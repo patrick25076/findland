@@ -33,6 +33,7 @@ profile updates on screen. (Keenable Monitor)
 - Real or fake per service is set by USE_REAL_* env values and shown at /api/health. The MCP tools and owner pages still import the fakes directly until their owners switch to getServices() from src/services
 - Wallet: real CREEM test-mode code in src/creem, used when USE_REAL_CREEM=1; webhook secret not yet on Vercel
 - Real voice, Verda reader and store are slots in src/services (real-voice.ts, real-verda.ts, real-store.ts) that tasks a4, c2 and s1 fill in
+- Voice call: built (voice/, task a4) and proven in a browser with typed replies. Off on Vercel until VOICE_AGENT_URL and USE_REAL_VOICE=1 are set; no Twilio keys yet, so no real phone call has been made
 - Owner channel: fake
 - Answer reader: fake
 - Store: in memory
