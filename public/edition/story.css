@@ -1,0 +1,123 @@
+/* Sections added around the Edition demo: logo marquee, how it works, channels, travel, owners, pricing. */
+.px-ready [data-reveal]:not(.shown){opacity:0}
+[data-reveal]{position:relative}
+.px-veil{position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated;pointer-events:none;z-index:3}
+
+.px-icon{display:block;width:62px;height:auto;color:#e6eae6;shape-rendering:crispEdges;overflow:visible}
+.px-icon rect{fill:currentColor}
+.px-icon rect.g{fill:#8fd3ad}
+.shown .px-icon rect{animation:px-in .42s steps(3) both;animation-delay:var(--d)}
+.shown .px-icon rect.g{animation:px-in .42s steps(3) both,px-blink 2.8s steps(1) infinite;animation-delay:var(--d),calc(var(--d) + 1.2s)}
+@keyframes px-in{from{opacity:0}to{opacity:1}}
+@keyframes px-blink{0%,62%{opacity:1}63%,78%{opacity:.25}79%{opacity:1}}
+html[data-motion-playing="false"] .px-icon rect{animation:none!important}
+
+.launch-actions{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1.4rem}
+.fixture-note a,.lede a{color:#d0d6d1;text-decoration:underline;text-decoration-color:#6d766e;text-underline-offset:4px}
+
+/* Logo marquee */
+.logo-strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#0b0d0c;overflow:hidden;position:relative}
+.logo-strip::before,.logo-strip::after{content:"";position:absolute;top:0;bottom:0;width:min(16vw,180px);z-index:1;pointer-events:none}
+.logo-strip::before{left:0;background:linear-gradient(90deg,#0b0d0c,transparent)}
+.logo-strip::after{right:0;background:linear-gradient(270deg,#0b0d0c,transparent)}
+.logo-track{display:flex;width:max-content;animation:marquee 42s linear infinite}
+.logo-set{display:flex;align-items:center;gap:clamp(56px,8vw,120px);padding:26px clamp(28px,4vw,60px)}
+.logo-item{display:flex;align-items:center;gap:16px;white-space:nowrap}
+.logo-item img{height:24px;width:auto;filter:brightness(0) invert(1);opacity:.86}
+.logo-item .mark{height:22px}
+.logo-item b{font:700 1.2rem/1 var(--ui);letter-spacing:-.02em;color:#eef1ee;opacity:.9}
+.logo-item span{font:.82rem/1.3 var(--ui);color:#8f988f}
+.logo-strip:hover .logo-track,.logo-strip:focus-within .logo-track,html[data-motion-playing="false"] .logo-track{animation-play-state:paused}
+@keyframes marquee{to{transform:translateX(-50%)}}
+
+/* Shared section rhythm */
+.story{border-top:1px solid var(--line);padding:clamp(72px,9vw,150px) 0}
+.story h2,.pricing h2{font:800 clamp(2.8rem,4.7vw,5.6rem)/.97 var(--display);letter-spacing:-.043em;font-variation-settings:"opsz" 96;margin:0;max-width:15ch}
+.lede{font:400 clamp(1.1rem,1.45vw,1.5rem)/1.4 var(--text);color:#c9cfc8;max-width:40ch;margin:1.1rem 0 0}
+.story-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:clamp(28px,6vw,96px);align-items:end}
+
+/* How it works */
+.how-steps{list-style:none;margin:clamp(44px,6vw,88px) 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line)}
+.how-steps li{padding:30px clamp(18px,2.4vw,34px) 6px 0;display:grid;gap:22px;align-content:start}
+.how-steps li+li{padding-left:clamp(18px,2.4vw,34px);border-left:1px solid var(--line)}
+.how-steps p,.channels p,.owner-lines p{margin:0;color:#aeb6ae;font-size:.97rem;line-height:1.55;max-width:30ch}
+.how-steps b,.channels b,.owner-lines b{color:#eef1ee;font-weight:600}
+.step-n{font:400 1.05rem/1 var(--text);color:#b6dfc6}
+
+/* Channels */
+.channels{list-style:none;margin:clamp(44px,6vw,88px) 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:0 clamp(28px,4vw,64px)}
+.channels li{display:grid;grid-template-columns:62px minmax(0,1fr);gap:22px;align-items:start;padding:26px 0;border-top:1px solid var(--line)}
+.channels p{max-width:38ch}
+
+/* Travel first */
+.travel{background:#0d100e}
+.asks{list-style:none;margin:clamp(40px,5vw,72px) 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,44px)}
+.asks li{border-top:1px solid var(--line);padding-top:22px;font:400 clamp(1.2rem,1.7vw,1.6rem)/1.32 var(--text);color:#dfe4de}
+.asks small{display:block;margin-top:12px;font:400 .84rem/1.4 var(--ui);color:#8f988f}
+
+/* Owners */
+.owner-lines{list-style:none;margin:0;padding:0;width:100%;max-width:630px;justify-self:end}
+.owner-lines li{display:grid;grid-template-columns:2.4rem minmax(0,1fr);gap:.4rem;padding:1.15rem 0;border-top:1px solid var(--line)}
+.owner-lines li::before{content:"";width:8px;height:8px;margin-top:.5rem;background:#b6dfc6;box-shadow:8px 0 #b6dfc622,0 8px #b6dfc622}
+.owner-actions{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1.4rem;margin-top:1.4rem}
+
+/* Pricing */
+.pricing{border-top:1px solid var(--line);padding:clamp(72px,9vw,150px) 0}
+.fee-note{color:#8f988f;font:.86rem/1.5 var(--ui);margin:1.1rem 0 0;max-width:46ch}
+.fee-lines dt small{display:block;color:#8f988f;font-size:.8rem;margin-top:.2rem}
+
+/* Connect */
+.connect-note{background:var(--night)}
+.connect-steps{list-style:none;counter-reset:step;margin:0;padding:0;width:100%;max-width:630px;justify-self:end}
+.connect-steps li{counter-increment:step;display:grid;grid-template-columns:2.4rem minmax(0,1fr);gap:.4rem;padding:1.25rem 0;border-top:1px solid var(--line);color:#cbd1cb;font-size:.95rem;line-height:1.5}
+.connect-steps li::before{content:counter(step);font:400 1.5rem/1.1 var(--text);color:#b6dfc6}
+.mcp-url{display:flex;align-items:center;gap:.5rem;margin-top:.75rem;padding:.2rem .3rem .2rem 1rem;border:1px solid var(--line);border-radius:14px;background:#ffffff08}
+.mcp-url code{flex:1;min-width:0;font:500 clamp(.95rem,1.35vw,1.12rem)/1.4 var(--ui);color:var(--ink);overflow-wrap:normal;word-break:normal}
+.mcp-url .quiet-action{flex:none;padding:0 .8rem}
+
+/* Footer links */
+.footer-links{display:flex;flex-wrap:wrap;gap:.2rem 1.4rem}
+.footer-links a{display:inline-flex;align-items:center;min-height:44px;color:#c4cac4}
+.footer-links a:hover{color:#fff}
+
+:focus-visible{outline:2px solid #b6dfc6;outline-offset:3px}
+
+@media(max-width:960px){
+  .how-steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .how-steps li:nth-child(3){padding-left:0;border-left:0}
+  .how-steps li:nth-child(n+3){border-top:1px solid var(--line);margin-top:24px}
+  .story-head{grid-template-columns:1fr;align-items:start}
+}
+@media(max-width:760px){
+  .how-steps,.asks{grid-template-columns:1fr}
+  .how-steps li,.how-steps li+li{padding:24px 0 4px;border-left:0}
+  .how-steps li+li{border-top:1px solid var(--line);margin-top:20px}
+  .how-steps li:nth-child(n+3){margin-top:20px}
+  .connect-steps,.owner-lines{max-width:none}
+  .mcp-url code{font-size:.9rem}
+  .px-icon{width:52px}
+  .channels li{grid-template-columns:52px minmax(0,1fr);gap:16px}
+  .logo-set{gap:48px;padding:20px 24px}
+}
+@media(prefers-reduced-motion:reduce){
+  .logo-track{animation:none}
+  .logo-strip{overflow-x:auto}
+  .px-icon rect{animation:none!important}
+}
+.business-note .owner-lines p{font:400 .97rem/1.55 var(--ui);color:#aeb6ae;max-width:42ch;margin:0}
+.connect-steps a{color:#e6eae6;text-decoration:underline;text-decoration-color:#6d766e;text-underline-offset:4px}
+
+/* Persistent nav: one transparent bar across the content width, fixed on scroll. */
+html{scroll-padding-top:96px}
+.edition .masthead{position:fixed;inset:0 0 auto;z-index:20;padding-top:clamp(12px,1.5vw,22px);pointer-events:none}
+.edition .nav-row{pointer-events:auto;width:min(calc(100% - var(--edge)*2),1520px);background:#080a0938;border:1px solid #e4efe41c;-webkit-backdrop-filter:blur(16px) saturate(1.15);backdrop-filter:blur(16px) saturate(1.15);transition:background .3s,border-color .3s}
+.edition.scrolled .nav-row{background:#080a098c;border-color:#e4efe42e}
+@media(min-width:761px){.edition .nav-row{grid-template-columns:auto 1fr auto;padding-left:24px}.edition .nav-row nav{justify-self:center}}
+@media(max-width:760px){.edition .masthead{padding-top:10px}.edition .mobile-menu{pointer-events:auto;position:fixed;inset:72px var(--edge) auto}}
+
+/* Design gate: one heading scale, calmer fee figures, focus ring on the card frame, a fact on the first screen. */
+.edition .booking-intro h2{font-size:clamp(2.8rem,4.7vw,5.6rem)}
+.edition .fee-lines dd{font-size:clamp(1.3rem,1.8vw,2rem)}
+#card-slot iframe:focus-visible{outline:2px solid #b6dfc6;outline-offset:3px}
+.hero-facts{margin:1.4rem 0 0;font:500 .84rem/1.5 var(--ui);color:#b9c0b9}
+.edition .mobile-menu{background:#0b0e0ce8;-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);border-color:#e4efe42e}
