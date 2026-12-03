@@ -16,3 +16,16 @@
     }
   });
 })();
+// "Try in ChatGPT" and "Try in your agent": copy the address as the link opens, and say what to do next.
+(() => {
+  const URL_MCP = 'https://mcp.findland.app/mcp';
+  const note = document.getElementById('try-note');
+  const say = {
+    chatgpt: 'Address copied. In ChatGPT: Settings, then Connectors, then Create. Paste it and save.',
+    agent: 'Address copied: ' + URL_MCP + '. Paste it where your agent adds an MCP server.',
+  };
+  document.querySelectorAll('[data-copy-mcp]').forEach((a) => a.addEventListener('click', () => {
+    navigator.clipboard?.writeText(URL_MCP).catch(() => {});
+    if (note) note.textContent = say[a.dataset.copyMcp] || '';
+  }));
+})();

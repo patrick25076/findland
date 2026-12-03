@@ -1,5 +1,5 @@
 // findland.app/vision: why FindLand exists and where it goes. "Next" items are said plainly as not built yet.
-import { CHANNELS, icon, page } from "@/edition-site/shell";
+import { ADD_TO_CLAUDE, CHANNELS, icon, page } from "@/edition-site/shell";
 
 const BODY = `    <section class="page-head" aria-labelledby="vision-title"><div class="wrap story-head">
       <h1 id="vision-title">The execution layer for the physical economy.</h1>
@@ -43,7 +43,7 @@ const BODY = `    <section class="page-head" aria-labelledby="vision-title"><div
     </div></section>
 
     <section class="story page-cta" aria-label="Next"><div class="wrap page-cta-row" data-reveal>
-      <a class="button bright" href="/#connect">Add FindLand to Claude</a><a class="button ghost" href="/map">See the live map</a><a class="button ghost" href="/owners">Claim your business</a>
+      <a class="button bright" href="${ADD_TO_CLAUDE}" target="_blank" rel="noopener">Add FindLand to Claude</a><a class="button ghost" href="/map">See the live map</a><a class="button ghost" href="/owners">Claim your business</a>
     </div></section>`;
 
 export function GET() {

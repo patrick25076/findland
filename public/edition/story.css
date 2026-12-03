@@ -592,3 +592,10 @@ body.edition,.owners-page{overscroll-behavior:none}
 html[data-motion-playing="false"] .m-open .m-ring{animation:none}
 .dc-acts .button{min-height:42px}
 .dc-chip{font-size:.78rem}.road-when{font-size:.78rem}
+
+/* Hero: try it in your assistant */
+.try-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.try-row .button{min-height:48px}
+.try-note{margin:16px 0 0;max-width:34em;font:400 .95rem/1.5 var(--ui);color:#aeb6c4;text-shadow:0 1px 14px rgba(5,7,12,.9)}
+.connect-steps .button.small{display:inline-flex;margin:0 6px;vertical-align:middle}
+@media(max-width:600px){.try-row .button{flex:1 1 auto;justify-content:center}}

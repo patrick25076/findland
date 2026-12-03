@@ -1,6 +1,6 @@
 // findland.app/: the short version. How it works, pricing and the live map have their own pages.
 // The booking demo here uses sample businesses; the live service is the MCP address under Connect.
-import { icon, page } from "@/edition-site/shell";
+import { ADD_TO_CLAUDE, icon, page } from "@/edition-site/shell";
 
 // Three logos, repeated so one set is always wider than the screen: the marquee never shows a gap.
 const LOGOS = (named: boolean) =>
@@ -12,19 +12,17 @@ const BODY = `    <section class="hero" aria-labelledby="headline">
       <div class="wrap launch-stage"><div class="launch-copy">
         <h1 id="headline" class="enter"><img src="/edition/assets/findland.svg" width="1000" height="224" alt="FindLand"><span class="sr-only">: book local businesses from any AI assistant</span></h1>
         <p class="launch-dek enter">Any business, bookable by AI.<br> Even the ones that only answer the phone.</p>
-        <form id="find-form" class="find-box enter" action="/find" role="search">
-          <label class="sr-only" for="find-q">What do you need?</label>
-          <textarea id="find-q" name="q" rows="1" maxlength="160" placeholder="A husky safari for two in Rovaniemi on Friday"></textarea>
-          <button class="button bright" type="submit">Find</button>
-        </form>
-        <div class="launch-actions enter"><a class="button ghost" href="#demo-frame">Try a sample booking</a><a class="button ghost" href="/owners">Your business? Claim it</a></div>
+        <div class="try-row enter">
+          <a class="button bright" href="${ADD_TO_CLAUDE}" target="_blank" rel="noopener">Try in Claude</a>
+          <a class="button ghost" href="https://chatgpt.com/#settings/Connectors" target="_blank" rel="noopener" data-copy-mcp="chatgpt">Try in ChatGPT</a>
+          <a class="button ghost" href="#connect" data-copy-mcp="agent">Try in your agent</a>
+        </div>
+        <p class="try-note enter" id="try-note" aria-live="polite">One click adds FindLand. Then ask: “Find a husky safari for two in Rovaniemi on Friday.”</p>
       </div>
       <div class="optics" data-finish="ice"><div class="optic-art"><img id="lens-art" src="/edition/assets/ice-lens.webp" alt="" width="1350" height="1350" fetchpriority="high"></div></div>
       </div>
       <button class="sky-control" data-motion-control type="button" aria-label="Pause motion"><span class="motion-icon" aria-hidden="true"></span><span class="motion-word">Pause motion</span></button>
     </section>
-
-    <section id="find-results" class="find-results" aria-live="polite" hidden><div class="wrap"><p id="find-status" class="find-status"></p></div></section>
 
     <section class="logo-strip" aria-label="Built with Keenable, CREEM and boat">
       <div class="logo-track">
@@ -42,7 +40,7 @@ const BODY = `    <section class="hero" aria-labelledby="headline">
           <li><span>9:02</span>FindLand finds who fits.</li>
           <li><span>9:04</span>The owner says yes from their phone.</li>
         </ol>
-        <a class="button ghost" href="#connect">Add FindLand to your assistant</a>
+        <a class="button ghost" href="${ADD_TO_CLAUDE}" target="_blank" rel="noopener">Add FindLand to Claude</a>
       </div>
       <div class="phone" role="img" aria-label="A chat on a phone. Someone asks for a husky safari for two in Rovaniemi on Friday morning. FindLand finds Northwind Husky Farm, the person asks the owner, and the owner confirms Friday at 9:00 for 2 people.">
         <div class="phone-btn b1"></div><div class="phone-btn b2"></div><div class="phone-btn b3"></div><div class="phone-btn b4"></div>
@@ -93,10 +91,10 @@ const BODY = `    <section class="hero" aria-labelledby="headline">
     <section id="connect" class="business-note connect-note" aria-labelledby="connect-title"><div class="wrap business-grid">
       <div data-reveal><h2 id="connect-title">Book for real<br> from your chat.</h2><p>Add FindLand to Claude. It finds real businesses, reads their own websites and sends your request to the owner.</p></div>
       <ol class="connect-steps" data-reveal>
-        <li><span>In Claude, open Settings, then Connectors, then Add custom connector.</span></li>
-        <li><span>Paste this address.<span class="mcp-url"><code id="mcp-url">https://<wbr>mcp.findland.app/mcp</code><button class="quiet-action" type="button" id="copy-mcp" aria-label="Copy the MCP address">Copy</button></span></span></li>
-        <li><span>Ask: “Find a husky safari for two in Rovaniemi on Friday.”</span></li>
-        <li><span>In ChatGPT or another assistant, add the same address wherever it accepts an MCP server. Agents can read <a href="/llms.txt">llms.txt</a>.</span></li>
+        <li><span>Press <a class="button bright small" href="${ADD_TO_CLAUDE}" target="_blank" rel="noopener">Add to Claude</a> Claude opens with FindLand filled in. Press Add.</span></li>
+        <li><span>Anywhere else, paste this address where your assistant adds an MCP server.<span class="mcp-url"><code id="mcp-url">https://<wbr>mcp.findland.app/mcp</code><button class="quiet-action" type="button" id="copy-mcp" aria-label="Copy the MCP address">Copy</button></span></span></li>
+        <li><span>In ChatGPT: Settings, then Connectors, then Create. Paste the address and save.</span></li>
+        <li><span>Ask: “Find a husky safari for two in Rovaniemi on Friday.” Agents can read <a href="/agents.md">agents.md</a> and <a href="/llms.txt">llms.txt</a>.</span></li>
       </ol>
     </div></section>
   <dialog id="source-dialog" aria-labelledby="source-title"><div class="source-heading"><h2 id="source-title">Listing source</h2><button class="quiet-action" type="button" id="close-source">Close</button></div><p id="source-address"></p><ul id="source-facts"></ul><p class="fixture-note">From the sample business record.</p></dialog>`;
@@ -108,6 +106,6 @@ export function GET() {
     description:
       "FindLand lets Claude, ChatGPT and other AI assistants book local businesses that only take bookings by phone. Owners answer from their phone and pay only for confirmed bookings.",
     body: BODY,
-    scripts: ["/edition/find.js", "/edition/phone.js", "/edition/edition-sky.js", "/edition/cards/fixtures.js", "/edition/edition-booking.js", "/edition/connect.js"],
+    scripts: ["/edition/phone.js", "/edition/edition-sky.js", "/edition/cards/fixtures.js", "/edition/edition-booking.js", "/edition/connect.js"],
   });
 }

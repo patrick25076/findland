@@ -3,6 +3,9 @@
 
 const SITE = "https://findland.app";
 
+// Opens Claude's "Add custom connector" window with FindLand's name and address filled in; the person presses Add.
+export const ADD_TO_CLAUDE = "https://claude.ai/customize/connectors?modal=add-custom-connector&amp;connectorName=FindLand&amp;connectorUrl=https%3A%2F%2Fmcp.findland.app%2Fmcp";
+
 export type PageOptions = {
   path: string;
   title: string;
@@ -60,7 +63,7 @@ export function nav(path: string): string {
     <div class="wrap nav-row">
       <a class="brand-home" href="/" aria-label="FindLand home"><img class="nav-logo" src="/edition/assets/findland.svg" alt="FindLand" width="118" height="27"></a>
       <nav aria-label="Main navigation">${links.map(item).join("")}</nav>
-      <a class="nav-cta" href="/#connect">Add to Claude</a><button class="menu-button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button>
+      <a class="nav-cta" href="${ADD_TO_CLAUDE}" target="_blank" rel="noopener">Add to Claude</a><button class="menu-button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button>
     </div>
     <nav id="mobile-menu" class="mobile-menu" aria-label="Mobile navigation" hidden>${links.map(item).join("")}<a href="/#connect">Connect</a></nav>
   </header>`;
