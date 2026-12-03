@@ -22,3 +22,4 @@ the screen (pulse, waiting, confirmed, countdown, credit taken) and an empty wal
 Screenshots at 1280 and 1920 wide. The whole demo path runs on `/live` three times in a row.
 
 ## Result
+Shipped `/live` (map of 83 Rovaniemi doors from `data/towns/rovaniemi.json`, live log, door card, wallet with countdown, build-a-town box); full path (pulse, waiting, confirmed, countdown, 3 credits taken, refusal) proven locally at 1280 and 1920. BLOCKED on live: the store is still in memory on Vercel (`USE_REAL_STORE` off, no Upstash keys), so a booking shows on one copy of the app and is gone on the next; the human must connect Upstash and set `USE_REAL_STORE=1`, then rerun the proof 3 times. Build-a-town box needs f1's `/api/town/build` (404 today). Map worker loads from jsdelivr.
