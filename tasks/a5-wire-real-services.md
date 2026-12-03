@@ -1,5 +1,5 @@
-owner: Patrick's agents
-status: todo
+owner: Patrick's agent (a5)
+status: doing
 folders: src/services
 on the demo path: every step (this is where fake becomes real)
 
