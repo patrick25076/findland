@@ -1,5 +1,5 @@
 owner: Patrick's agent (b1)
-status: doing
+status: done
 folders: src/keenable, src/doors
 on the demo path: step 1
 
@@ -24,3 +24,4 @@ same facts come back. Time per door is printed (target under 10 seconds). Open t
 and confirm the facts are really on those pages.
 
 ## Result
+`KeenableDoorBuilder` in `src/doors` (client in `src/keenable`) builds real doors in 2 to 5 s (Soukan Putkihuolto: phone, Huskypoint: unknown, Polarised Tours: email). 3 runs give the same phone, email, town, booking method and sources; offer wording varies a little because a model reads the page. Phone, email, prices and hours checked by hand on 3 source pages. The app still uses FakeDoorBuilder until a5 wires this in. Proof: `pnpm dlx tsx --env-file=.env.local src/doors/prove.ts "Soukan Putkihuolto Espoo" "Huskypoint Rovaniemi" "Polarised Tours Rovaniemi"`.
