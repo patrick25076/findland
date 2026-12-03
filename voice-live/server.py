@@ -54,6 +54,7 @@ from pipecat.serializers.base_serializer import FrameSerializer
 from pipecat.serializers.twilio import TwilioFrameSerializer
 from pipecat.services.google.gemini_live.llm import GeminiLiveLLMService
 from pipecat.services.llm_service import FunctionCallParams
+from pipecat.turns.user_mute import MuteUntilFirstBotCompleteUserMuteStrategy
 from pipecat.transports.websocket.fastapi import FastAPIWebsocketParams, FastAPIWebsocketTransport
 from pipecat.workers.runner import WorkerRunner
 
@@ -377,7 +378,12 @@ async def run_call(ws: WebSocket, serializer: FrameSerializer, s: Session) -> No
     user_agg, assistant_agg = LLMContextAggregatorPair(
         context,
         realtime_service_mode=True,
-        user_params=LLMUserAggregatorParams(vad_analyzer=SileroVADAnalyzer()),
+        # People say "hello" as they pick up, right on top of the opening. The opening is never interrupted
+        # or restarted: the line is not listened to until the first sentence has finished playing.
+        user_params=LLMUserAggregatorParams(
+            vad_analyzer=SileroVADAnalyzer(),
+            user_mute_strategies=[MuteUntilFirstBotCompleteUserMuteStrategy()],
+        ),
     )
     pipeline = Pipeline(
         [transport.input(), user_agg, Tap(s, False), llm, Tap(s, True), transport.output(), assistant_agg]

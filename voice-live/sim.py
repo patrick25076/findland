@@ -88,6 +88,8 @@ async def main() -> None:
                                 to_bot.extend(down_owner.resample_chunk(np.frombuffer(m.data, dtype=np.int16)).tobytes())
 
                 talk = asyncio.create_task(speak())
+                # Real people say hello as they pick up, on top of the caller's first words.
+                await owner.send_realtime_input(text="(You just picked up. Say only: Hello, Koski Plumbing?)")
                 feed = asyncio.create_task(feed_owner())
                 try:
                     await hear_bot()

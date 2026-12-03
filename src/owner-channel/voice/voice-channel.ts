@@ -6,13 +6,24 @@ import type { OwnerChannel } from "@/contracts/owner-channel";
 const TIMEOUT_MS = 10_000;
 const CallStartedSchema = z.object({ ref: z.string(), url: z.string() });
 
-// Asks the voice service (voice/server.ts, behind cloudflared) to call the owner. Returns at once;
-// the service writes the answer and the transcript onto the booking when the call ends.
+// VOICE_ENGINE picks who makes the call. "basic" (default): voice/server.ts at VOICE_AGENT_URL, Twilio's own
+// voice and speech recognition. "live": voice-live/ at VOICE_LIVE_URL, one speech to speech model on the line.
+// Both take the same POST /calls { door, booking } and write the answer onto the booking themselves.
+export function voiceEngine(): "live" | "basic" {
+  return process.env.VOICE_ENGINE?.trim().toLowerCase() === "live" ? "live" : "basic";
+}
+
+function voiceBaseUrl(): string {
+  return (voiceEngine() === "live" ? process.env.VOICE_LIVE_URL : process.env.VOICE_AGENT_URL) ?? "";
+}
+
+// Asks the voice service to call the owner. Returns at once; the service writes the answer and the
+// transcript onto the booking when the call ends.
 export class VoiceOwnerChannel implements OwnerChannel {
   private baseUrl: string;
 
-  constructor(baseUrl = process.env.VOICE_AGENT_URL ?? "") {
-    if (!baseUrl) throw new Error("VOICE_AGENT_URL is not set");
+  constructor(baseUrl = voiceBaseUrl()) {
+    if (!baseUrl) throw new Error(`${voiceEngine() === "live" ? "VOICE_LIVE_URL" : "VOICE_AGENT_URL"} is not set`);
     this.baseUrl = baseUrl.replace(/\/+$/, "");
   }
 
