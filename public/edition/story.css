@@ -777,3 +777,5 @@ html[data-motion-playing="false"] .relay-wire i{animation:none}
 .real-map .maplibregl-ctrl-group button span{filter:invert(1)}
 .map-chips .sq.k-call{background:#7ff0c3}.map-chips .sq.k-form{background:#a9c1ff}.map-chips .sq.k-email{background:#f2c46b}.map-chips .sq.k-link{background:#eef2f6}
 @media(max-width:640px){.real-map-box{height:66vh;min-height:360px}}
+.real-map .maplibregl-ctrl.maplibregl-ctrl-attrib,.real-map .maplibregl-ctrl-attrib.maplibregl-compact-show{background:rgba(5,7,12,.78);color:#8a94a6;box-shadow:inset 0 0 0 1px rgba(238,242,246,.1)}
+.real-map .maplibregl-ctrl-attrib-button{filter:invert(1);background-color:transparent}
