@@ -44,13 +44,16 @@ profile updates on screen. (Keenable Monitor)
 - Owner channel: the confirm page on the owner's phone. No message leaves the app
 - Voice call: built (voice/, task a4) and proven in a browser with typed replies. Off on Vercel until VOICE_AGENT_URL and USE_REAL_VOICE=1 are set; no Twilio keys yet, so no real phone call has been made
 - Earnings receipt: "page version" is the time the fact was read, until t1 stores the Time Machine copy
-- Owner pages: claiming a door has no code check yet; while the wallet is fake, a pack button adds its credits without a payment and the fake wallet takes 1 credit per booking whatever the door's fee
+- Owner pages: a real business's door is claimed only with a 6 digit code for the phone or email on its own
+  site (`src/claim/guard.ts`). The code is made but not sent yet, so no real business can be claimed today.
+  Doors whose id starts with `door-demo` are claimed with one press, and tests may claim only those.
+- Owner pages: while the wallet is fake, a pack button adds its credits without a payment and the fake wallet takes 1 credit per booking whatever the door's fee
 
 ## Checked end to end at 13:40 on 3 December (task h1)
 
 On https://findland.app with real Keenable, the CREEM test wallet, the shared store and the Claude answer
-reader. Door used: Putkimies Rovaniemi (a real plumber, built from its own site, claimed by the tester, now
-switched off). Three runs, 6 small breaks found and fixed on the way. Run 3 passed all 12 steps. Run 2 passed
+reader. Door used: Putkimies Rovaniemi (a real plumber, built from its own site, claimed by the tester, and set
+back to unclaimed at 14:05, see below). Three runs, 6 small breaks found and fixed on the way. Run 3 passed all 12 steps. Run 2 passed
 too, apart from an unclear refusal reason (fixed before run 3). After run 3 one more break was fixed: the owner
 page showed 64 credits with 65 in CREEM. So there are not yet two runs in a row with nothing to fix.
 Seconds are from run 3. Screenshots: `docs/e2e/`.
@@ -73,9 +76,12 @@ Seconds are from run 3. Screenshots: `docs/e2e/`.
 Still open after the check:
 - One booking in run 1 (d0908f85) was marked charged with a fake charge id and CREEM was not debited. Some
   process that shares the live store but runs the fake wallet settled it. It did not happen again in runs 2 and 3.
-- Test data is still in the live store (the delete was not allowed for the agent): the claimed door
-  `door-putkimiesrovaniemi-fi` with 15 test bookings and 65 test credits, 4 refused test bookings on
-  `door-demo-business` and `voice-test-a4`, and `door-findland-app`, a second copy of the demo business.
+- Test data: cleaned at 14:05 (task clean1). `door-putkimiesrovaniemi-fi` is unclaimed again and information
+  only, with its 20 facts kept. Its 15 test bookings, its log lines and its CREEM test wallet (65 credits) are
+  gone. Also gone: the 4 refused E2E bookings, the test door `voice-test-a4` and `door-findland-app`.
+  List what a later check left behind: `pnpm dlx tsx --env-file-if-exists=.env.local scripts/store-clean.ts`
+  (a dry run, add `--apply` to remove).
+- Every check from now on claims and books only `door-demo-business`. Never a real business.
 
 ## Backups
 
