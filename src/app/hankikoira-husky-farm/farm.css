@@ -1,0 +1,193 @@
+@font-face {
+  font-family: "Bricolage";
+  src: url("/edition/assets/bricolage.woff2") format("woff2");
+  font-display: swap;
+}
+.hk {
+  --night: #05070c;
+  --ink: #eef2f6;
+  --quiet: #abb4bd;
+  --green: #3dffa2;
+  --glacier: #a9c1ff;
+  --edge: rgba(238, 242, 246, 0.13);
+  --glass: linear-gradient(160deg, rgba(22, 34, 60, 0.58), rgba(8, 12, 26, 0.5));
+  flex: 1;
+  background: var(--night);
+  color: var(--ink);
+  font-family: var(--font-geist-sans), Arial, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}
+.hk-hero {
+  position: relative;
+  overflow: hidden;
+  padding: clamp(56px, 10vw, 120px) clamp(22px, 6vw, 104px) clamp(120px, 16vw, 200px);
+  background:
+    radial-gradient(90% 60% at 20% -10%, rgba(61, 255, 162, 0.3), transparent 60%),
+    radial-gradient(70% 55% at 85% 0%, rgba(61, 123, 255, 0.28), transparent 65%),
+    linear-gradient(180deg, #05070c 0%, #0a1426 100%);
+}
+.hk-hero svg {
+  position: absolute;
+  left: 0;
+  bottom: -1px;
+  width: 100%;
+  height: clamp(90px, 14vw, 170px);
+  display: block;
+}
+.hk-kicker {
+  margin: 0;
+  color: var(--green);
+  font-size: 0.8125rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+.hk h1 {
+  margin: 14px 0 18px;
+  max-width: 12em;
+  font-family: Bricolage, Arial, sans-serif;
+  font-size: clamp(2.6rem, 8vw, 5.5rem);
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  line-height: 0.98;
+}
+.hk-lead {
+  margin: 0;
+  max-width: 34em;
+  color: #dbe4ee;
+  font-size: clamp(1.125rem, 2vw, 1.375rem);
+}
+.hk-jump {
+  display: inline-block;
+  margin-top: 28px;
+  padding: 13px 24px;
+  border-radius: 999px;
+  background: var(--green);
+  color: #03130b;
+  font-weight: 600;
+  text-decoration: none;
+}
+.hk-jump:hover {
+  background: #fff;
+}
+.hk-body {
+  display: grid;
+  gap: clamp(28px, 4vw, 56px);
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: clamp(32px, 5vw, 64px) clamp(22px, 6vw, 104px) 48px;
+}
+@media (min-width: 940px) {
+  .hk-body {
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+    align-items: start;
+  }
+}
+.hk h2 {
+  margin: 0 0 12px;
+  font-family: Bricolage, Arial, sans-serif;
+  font-size: 1.625rem;
+  letter-spacing: -0.02em;
+}
+.hk section + section {
+  margin-top: 36px;
+}
+.hk p {
+  margin: 0 0 10px;
+}
+.hk-soft {
+  color: var(--quiet);
+}
+.hk table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.hk td {
+  padding: 14px 0;
+  border-bottom: 1px solid var(--edge);
+  vertical-align: top;
+}
+.hk td:last-child {
+  padding-left: 16px;
+  text-align: right;
+  white-space: nowrap;
+  color: var(--green);
+  font-weight: 600;
+}
+.hk-card {
+  padding: clamp(20px, 3vw, 32px);
+  border: 1px solid var(--edge);
+  border-radius: 20px;
+  background: var(--glass);
+}
+.hk-card label {
+  display: block;
+  margin-top: 14px;
+  color: var(--quiet);
+  font-size: 0.875rem;
+}
+.hk-card input,
+.hk-card textarea {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  margin-top: 6px;
+  padding: 11px 12px;
+  border: 1px solid rgba(238, 242, 246, 0.24);
+  border-radius: 10px;
+  background: rgba(5, 7, 12, 0.6);
+  color: var(--ink);
+  color-scheme: dark;
+  font: inherit;
+}
+.hk-card input:focus-visible,
+.hk-card textarea:focus-visible,
+.hk-card button:focus-visible,
+.hk-jump:focus-visible {
+  outline: 2px solid var(--green);
+  outline-offset: 2px;
+}
+.hk-row {
+  display: grid;
+  gap: 0 14px;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+}
+.hk-card button {
+  width: 100%;
+  margin-top: 22px;
+  padding: 14px 22px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--green);
+  color: #03130b;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+.hk-card button:hover {
+  background: #fff;
+}
+.hk-foot {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 8px clamp(22px, 6vw, 104px) 56px;
+  color: var(--quiet);
+  font-size: 0.8125rem;
+}
+.hk-received th {
+  padding: 12px 20px 12px 0;
+  border-bottom: 1px solid var(--edge);
+  color: var(--quiet);
+  font-weight: 400;
+  text-align: left;
+  vertical-align: top;
+  white-space: nowrap;
+}
+.hk-received td:last-child {
+  padding-left: 0;
+  text-align: left;
+  white-space: normal;
+  color: var(--ink);
+  font-weight: 400;
+  overflow-wrap: anywhere;
+}

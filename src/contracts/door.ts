@@ -1,5 +1,6 @@
 import { z } from "zod";
 import { FactSchema } from "@/contracts/fact";
+import { HowToPaySchema } from "@/contracts/how-to-pay";
 
 export const DoorStatusSchema = z.enum(["unclaimed", "claimed", "paused", "off"]);
 export type DoorStatus = z.infer<typeof DoorStatusSchema>;
@@ -58,6 +59,8 @@ export const DoorSchema = z.object({
   feeSourceUrl: z.url().optional(),
   // Free confirmed bookings this business still has before it must claim and top up. Missing means 5.
   freeBookingsLeft: z.number().int().min(0).optional(),
+  // How the guest pays this business, set by the owner at claim. Missing means the business sends payment details.
+  howToPay: HowToPaySchema.optional(),
 });
 
 export type Door = z.infer<typeof DoorSchema>;
