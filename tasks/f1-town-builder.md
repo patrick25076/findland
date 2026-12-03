@@ -1,5 +1,5 @@
-owner: Patrick's agents
-status: todo
+owner: Patrick's agent (f1)
+status: doing
 folders: src/town, scripts/town, data
 on the demo path: the opening picture. "We made a whole town reachable while you watched."
 
