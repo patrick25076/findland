@@ -13419,7 +13419,56 @@
    "name": "All About Salmon",
    "town": "Rovaniemi",
    "website": "https://www.allaboutsalmon.fi/",
-   "offers": [],
+   "offers": [
+    {
+     "name": "Open fire salmon",
+     "price": "26 €"
+    },
+    {
+     "name": "Salmon soup",
+     "price": "16 €"
+    },
+    {
+     "name": "Squeaky Cheese Dessert",
+     "price": "8 €"
+    },
+    {
+     "name": "Cake of the day",
+     "price": "6 €"
+    },
+    {
+     "name": "Bun of the day",
+     "price": "4 €"
+    },
+    {
+     "name": "Blueberry juice",
+     "price": "4 €"
+    },
+    {
+     "name": "Traditional \"mummon mehu\"",
+     "price": "4 €"
+    },
+    {
+     "name": "Traditional \"glögi\"",
+     "price": "4 €"
+    },
+    {
+     "name": "Hot water",
+     "price": "2,00 €"
+    },
+    {
+     "name": "Cold water",
+     "price": "1,00 €"
+    },
+    {
+     "name": "Finnish Tea",
+     "price": "4 €"
+    },
+    {
+     "name": "Hot chocolate",
+     "price": "4 €"
+    }
+   ],
    "hours": "Mo-Su 12:00-17:00",
    "bookingMethod": "unknown",
    "status": "unclaimed",
@@ -13459,13 +13508,92 @@
      "value": "Mo-Su 12:00-17:00",
      "sourceUrl": "https://www.openstreetmap.org/node/11453799550",
      "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "offer",
+     "value": "Open fire salmon, 26 €",
+     "sourceUrl": "https://www.allaboutsalmon.fi/menus",
+     "readAt": "2026-12-03T12:00:37.012Z"
+    },
+    {
+     "about": "offer",
+     "value": "Salmon soup, 16 €",
+     "sourceUrl": "https://www.allaboutsalmon.fi/menus",
+     "readAt": "2026-12-03T12:00:37.012Z"
+    },
+    {
+     "about": "offer",
+     "value": "Squeaky Cheese Dessert, 8 €",
+     "sourceUrl": "https://www.allaboutsalmon.fi/menus",
+     "readAt": "2026-12-03T12:00:37.012Z"
+    },
+    {
+     "about": "offer",
+     "value": "Cake of the day, 6 €",
+     "sourceUrl": "https://www.allaboutsalmon.fi/menus",
+     "readAt": "2026-12-03T12:00:37.012Z"
+    },
+    {
+     "about": "offer",
+     "value": "Bun of the day, 4 €",
+     "sourceUrl": "https://www.allaboutsalmon.fi/menus",
+     "readAt": "2026-12-03T12:00:37.012Z"
+    },
+    {
+     "about": "offer",
+     "value": "Blueberry juice, 4 €",
+     "sourceUrl": "https://www.allaboutsalmon.fi/menus",
+     "readAt": "2026-12-03T12:00:37.012Z"
+    },
+    {
+     "about": "offer",
+     "value": "Traditional \"mummon mehu\", 4 €",
+     "sourceUrl": "https://www.allaboutsalmon.fi/menus",
+     "readAt": "2026-12-03T12:00:37.012Z"
+    },
+    {
+     "about": "offer",
+     "value": "Traditional \"glögi\", 4 €",
+     "sourceUrl": "https://www.allaboutsalmon.fi/menus",
+     "readAt": "2026-12-03T12:00:37.012Z"
+    },
+    {
+     "about": "offer",
+     "value": "Hot water, 2,00 €",
+     "sourceUrl": "https://www.allaboutsalmon.fi/menus",
+     "readAt": "2026-12-03T12:00:37.012Z"
+    },
+    {
+     "about": "offer",
+     "value": "Cold water, 1,00 €",
+     "sourceUrl": "https://www.allaboutsalmon.fi/menus",
+     "readAt": "2026-12-03T12:00:37.012Z"
+    },
+    {
+     "about": "offer",
+     "value": "Finnish Tea, 4 €",
+     "sourceUrl": "https://www.allaboutsalmon.fi/menus",
+     "readAt": "2026-12-03T12:00:37.012Z"
+    },
+    {
+     "about": "offer",
+     "value": "Hot chocolate, 4 €",
+     "sourceUrl": "https://www.allaboutsalmon.fi/menus",
+     "readAt": "2026-12-03T12:00:37.012Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://www.allaboutsalmon.fi/favicon.ico",
+     "sourceUrl": "https://www.allaboutsalmon.fi/",
+     "readAt": "2026-12-03T12:00:37.012Z"
     }
    ],
    "kind": "restaurant",
    "lat": 66.5438114,
    "lng": 25.8455872,
    "placed": "osm",
-   "source": "osm"
+   "logo": "https://www.allaboutsalmon.fi/favicon.ico",
+   "source": "keenable+osm"
   },
   {
    "id": "door-osm-node-282471585",
@@ -15130,7 +15258,10 @@
    "town": "Rovaniemi",
    "website": "https://www.santaclausholidayvillage.fi/en/restaurants/aulabaari-en-us/",
    "offers": [],
-   "bookingMethod": "unknown",
+   "hours": "Open from morning to mid-night",
+   "phone": "+358 400 306 273",
+   "email": "info@schv.fi",
+   "bookingMethod": "online",
    "status": "unclaimed",
    "facts": [
     {
@@ -15162,13 +15293,50 @@
      "value": "https://www.santaclausholidayvillage.fi/en/restaurants/aulabaari-en-us/",
      "sourceUrl": "https://www.openstreetmap.org/node/9191948955",
      "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Open from morning to mid-night",
+     "sourceUrl": "https://www.santaclausholidayvillage.fi/restaurants/lobby-bar",
+     "readAt": "2026-12-03T12:01:30.204Z"
+    },
+    {
+     "about": "area",
+     "value": "Santa Claus Village in Rovaniemi",
+     "sourceUrl": "https://www.santaclausholidayvillage.fi/contact",
+     "readAt": "2026-12-03T12:01:30.204Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 400 306 273",
+     "sourceUrl": "https://www.santaclausholidayvillage.fi/contact",
+     "readAt": "2026-12-03T12:01:30.204Z"
+    },
+    {
+     "about": "email",
+     "value": "info@schv.fi",
+     "sourceUrl": "https://www.santaclausholidayvillage.fi/contact",
+     "readAt": "2026-12-03T12:01:30.204Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Direct booking",
+     "sourceUrl": "https://www.santaclausholidayvillage.fi/contact",
+     "readAt": "2026-12-03T12:01:30.204Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://www.santaclausholidayvillage.fi/favicon.ico",
+     "sourceUrl": "https://www.santaclausholidayvillage.fi/restaurants/lobby-bar",
+     "readAt": "2026-12-03T12:01:30.204Z"
     }
    ],
    "kind": "bar",
    "lat": 66.5431363,
    "lng": 25.8447098,
    "placed": "osm",
-   "source": "osm"
+   "logo": "https://www.santaclausholidayvillage.fi/favicon.ico",
+   "source": "keenable+osm"
   },
   {
    "id": "door-osm-way-1479880309",
@@ -15260,8 +15428,51 @@
    "name": "Auttin kyläkartano",
    "town": "Rovaniemi",
    "website": "https://auttinkylakartano.fi/",
-   "offers": [],
-   "hours": "Mo-Th 10:00-21:00; Fr 10:00-02:00; Sa 12:00-02:00; Su 15:00-21:00",
+   "offers": [
+    {
+     "name": "1 hlö 40€/yö",
+     "price": "40€/yö"
+    },
+    {
+     "name": "2 hlöä 70€/yö",
+     "price": "70€/yö"
+    },
+    {
+     "name": "Aamupala",
+     "price": "10€/hlö"
+    },
+    {
+     "name": "Sauna",
+     "price": "10€/hlö/saunakerta"
+    },
+    {
+     "name": "kotitekoiset leivonnaiset"
+    },
+    {
+     "name": "lämpimät ja kylmät pikaruuat"
+    },
+    {
+     "name": "kahvia, teetä ja virvokkeita"
+    },
+    {
+     "name": "ruokailu ryhmille tilauksesta"
+    },
+    {
+     "name": "Sähkösauna max 4 hlöä 75 min."
+    },
+    {
+     "name": "Infrasauna max 2 hlöä 20 min."
+    },
+    {
+     "name": "pyyhkeellä 20€/hlö",
+     "price": "20€/hlö"
+    },
+    {
+     "name": "ilman pyyhettä 15€/hlö",
+     "price": "15€/hlö"
+    }
+   ],
+   "hours": "Ma – To 12–21\n Pe – La 12–02\n Su suljettu",
    "bookingMethod": "unknown",
    "status": "unclaimed",
    "facts": [
@@ -15297,16 +15508,107 @@
     },
     {
      "about": "hours",
-     "value": "Mo-Th 10:00-21:00; Fr 10:00-02:00; Sa 12:00-02:00; Su 15:00-21:00",
-     "sourceUrl": "https://www.openstreetmap.org/node/7737963782",
-     "readAt": "2026-12-03T11:42:47.000Z"
+     "value": "Ma – To 12–21\n Pe – La 12–02\n Su suljettu",
+     "sourceUrl": "https://auttinkylakartano.fi/",
+     "readAt": "2026-12-03T12:01:14.042Z"
+    },
+    {
+     "about": "area",
+     "value": "Rovaniemellä",
+     "sourceUrl": "https://auttinkylakartano.fi/",
+     "readAt": "2026-12-03T12:01:14.042Z"
+    },
+    {
+     "about": "offer",
+     "value": "1 hlö 40€/yö, 40€/yö",
+     "sourceUrl": "https://auttinkylakartano.fi/",
+     "readAt": "2026-12-03T12:01:14.042Z"
+    },
+    {
+     "about": "offer",
+     "value": "2 hlöä 70€/yö, 70€/yö",
+     "sourceUrl": "https://auttinkylakartano.fi/",
+     "readAt": "2026-12-03T12:01:14.042Z"
+    },
+    {
+     "about": "offer",
+     "value": "Aamupala, 10€/hlö",
+     "sourceUrl": "https://auttinkylakartano.fi/",
+     "readAt": "2026-12-03T12:01:14.042Z"
+    },
+    {
+     "about": "offer",
+     "value": "Sauna, 10€/hlö/saunakerta",
+     "sourceUrl": "https://auttinkylakartano.fi/",
+     "readAt": "2026-12-03T12:01:14.042Z"
+    },
+    {
+     "about": "offer",
+     "value": "kotitekoiset leivonnaiset",
+     "sourceUrl": "https://auttinkylakartano.fi/",
+     "readAt": "2026-12-03T12:01:14.042Z"
+    },
+    {
+     "about": "offer",
+     "value": "lämpimät ja kylmät pikaruuat",
+     "sourceUrl": "https://auttinkylakartano.fi/",
+     "readAt": "2026-12-03T12:01:14.042Z"
+    },
+    {
+     "about": "offer",
+     "value": "kahvia, teetä ja virvokkeita",
+     "sourceUrl": "https://auttinkylakartano.fi/",
+     "readAt": "2026-12-03T12:01:14.042Z"
+    },
+    {
+     "about": "offer",
+     "value": "ruokailu ryhmille tilauksesta",
+     "sourceUrl": "https://auttinkylakartano.fi/",
+     "readAt": "2026-12-03T12:01:14.042Z"
+    },
+    {
+     "about": "offer",
+     "value": "Sähkösauna max 4 hlöä 75 min.",
+     "sourceUrl": "https://auttinkylakartano.fi/",
+     "readAt": "2026-12-03T12:01:14.042Z"
+    },
+    {
+     "about": "offer",
+     "value": "Infrasauna max 2 hlöä 20 min.",
+     "sourceUrl": "https://auttinkylakartano.fi/",
+     "readAt": "2026-12-03T12:01:14.042Z"
+    },
+    {
+     "about": "offer",
+     "value": "pyyhkeellä 20€/hlö, 20€/hlö",
+     "sourceUrl": "https://auttinkylakartano.fi/",
+     "readAt": "2026-12-03T12:01:14.042Z"
+    },
+    {
+     "about": "offer",
+     "value": "ilman pyyhettä 15€/hlö, 15€/hlö",
+     "sourceUrl": "https://auttinkylakartano.fi/",
+     "readAt": "2026-12-03T12:01:14.042Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://auttinkylakartano.fi/favicon.ico",
+     "sourceUrl": "https://auttinkylakartano.fi/",
+     "readAt": "2026-12-03T12:01:14.042Z"
+    },
+    {
+     "about": "image",
+     "value": "https://auttinkylakartano.fi/wp-content/uploads/2023/11/cropped-Auttin-Kylakartano-Rovaniemi_some.png",
+     "sourceUrl": "https://auttinkylakartano.fi/",
+     "readAt": "2026-12-03T12:01:14.042Z"
     }
    ],
    "kind": "cafe",
    "lat": 66.3155233,
    "lng": 27.1001695,
    "placed": "osm",
-   "source": "osm"
+   "logo": "https://auttinkylakartano.fi/favicon.ico",
+   "source": "keenable+osm"
   },
   {
    "id": "door-osm-node-13340030648",
@@ -15977,10 +16279,51 @@
    "name": "Cafe & Bar 21",
    "town": "Rovaniemi",
    "website": "https://www.cafebar21.fi/",
-   "offers": [],
-   "hours": "Mo-Th 08:00-22:00, Fr 08:00-23:00, Sa 08:00-23:00, Su 08:00-22:00",
+   "offers": [
+    {
+     "name": "Vohvelit"
+    },
+    {
+     "name": "Bowlit"
+    },
+    {
+     "name": "Salaatit"
+    },
+    {
+     "name": "Leivokset"
+    },
+    {
+     "name": "Drinkit"
+    },
+    {
+     "name": "Gelatot"
+    },
+    {
+     "name": "kakkutilaukset"
+    },
+    {
+     "name": "Nord Catering"
+    },
+    {
+     "name": "Sugar-jäätelökioski"
+    },
+    {
+     "name": "CRISPY CHICKEN (L/G)",
+     "price": "€14.50"
+    },
+    {
+     "name": "SKAGEN (L/G)",
+     "price": "€14.50"
+    },
+    {
+     "name": "LÄMMINSAVULOHI (L/G)",
+     "price": "€14.50"
+    }
+   ],
+   "hours": "Ma-To 08-22\n\nPe-La 08-23\n\nSu 08-22",
    "phone": "+358408117037",
-   "bookingMethod": "unknown",
+   "email": "info@cafebar21.fi",
+   "bookingMethod": "form",
    "status": "unclaimed",
    "facts": [
     {
@@ -16021,16 +16364,107 @@
     },
     {
      "about": "hours",
-     "value": "Mo-Th 08:00-22:00, Fr 08:00-23:00, Sa 08:00-23:00, Su 08:00-22:00",
-     "sourceUrl": "https://www.openstreetmap.org/node/1930132572",
-     "readAt": "2026-12-03T11:42:47.000Z"
+     "value": "Ma-To 08-22\n\nPe-La 08-23\n\nSu 08-22",
+     "sourceUrl": "https://www.cafebar21.fi/",
+     "readAt": "2026-12-03T12:00:49.500Z"
+    },
+    {
+     "about": "email",
+     "value": "info@cafebar21.fi",
+     "sourceUrl": "https://www.cafebar21.fi/",
+     "readAt": "2026-12-03T12:00:49.500Z"
+    },
+    {
+     "about": "offer",
+     "value": "Vohvelit",
+     "sourceUrl": "https://www.cafebar21.fi/",
+     "readAt": "2026-12-03T12:00:49.500Z"
+    },
+    {
+     "about": "offer",
+     "value": "Bowlit",
+     "sourceUrl": "https://www.cafebar21.fi/",
+     "readAt": "2026-12-03T12:00:49.500Z"
+    },
+    {
+     "about": "offer",
+     "value": "Salaatit",
+     "sourceUrl": "https://www.cafebar21.fi/",
+     "readAt": "2026-12-03T12:00:49.500Z"
+    },
+    {
+     "about": "offer",
+     "value": "Leivokset",
+     "sourceUrl": "https://www.cafebar21.fi/",
+     "readAt": "2026-12-03T12:00:49.500Z"
+    },
+    {
+     "about": "offer",
+     "value": "Drinkit",
+     "sourceUrl": "https://www.cafebar21.fi/",
+     "readAt": "2026-12-03T12:00:49.500Z"
+    },
+    {
+     "about": "offer",
+     "value": "Gelatot",
+     "sourceUrl": "https://www.cafebar21.fi/",
+     "readAt": "2026-12-03T12:00:49.500Z"
+    },
+    {
+     "about": "offer",
+     "value": "kakkutilaukset",
+     "sourceUrl": "https://www.cafebar21.fi/",
+     "readAt": "2026-12-03T12:00:49.500Z"
+    },
+    {
+     "about": "offer",
+     "value": "Nord Catering",
+     "sourceUrl": "https://www.cafebar21.fi/",
+     "readAt": "2026-12-03T12:00:49.500Z"
+    },
+    {
+     "about": "offer",
+     "value": "Sugar-jäätelökioski",
+     "sourceUrl": "https://www.cafebar21.fi/",
+     "readAt": "2026-12-03T12:00:49.500Z"
+    },
+    {
+     "about": "offer",
+     "value": "CRISPY CHICKEN (L/G), €14.50",
+     "sourceUrl": "https://cafebar21.fi/fi/lounas",
+     "readAt": "2026-12-03T12:00:49.500Z"
+    },
+    {
+     "about": "offer",
+     "value": "SKAGEN (L/G), €14.50",
+     "sourceUrl": "https://cafebar21.fi/fi/lounas",
+     "readAt": "2026-12-03T12:00:49.500Z"
+    },
+    {
+     "about": "offer",
+     "value": "LÄMMINSAVULOHI (L/G), €14.50",
+     "sourceUrl": "https://cafebar21.fi/fi/lounas",
+     "readAt": "2026-12-03T12:00:49.500Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "form: Tee tilaus helposti lomakkeen kautta ja palaamme vahvistuksen kanssa pian.",
+     "sourceUrl": "https://www.cafebar21.fi/",
+     "readAt": "2026-12-03T12:00:49.500Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://www.cafebar21.fi/favicon.ico",
+     "sourceUrl": "https://www.cafebar21.fi/",
+     "readAt": "2026-12-03T12:00:49.500Z"
     }
    ],
    "kind": "restaurant",
    "lat": 66.5012754,
    "lng": 25.7270804,
    "placed": "osm",
-   "source": "osm"
+   "logo": "https://www.cafebar21.fi/favicon.ico",
+   "source": "keenable+osm"
   },
   {
    "id": "door-osm-node-9191949013",
@@ -16122,7 +16556,46 @@
    "name": "Cafe Picnic",
    "town": "Rovaniemi",
    "website": "https://www.picnic.fi/",
-   "offers": [],
+   "offers": [
+    {
+     "name": "SPICY TUNA UUNIPERUNA"
+    },
+    {
+     "name": "All day aamiainen"
+    },
+    {
+     "name": "Lastenateria"
+    },
+    {
+     "name": "oven-baked potatoes"
+    },
+    {
+     "name": "stuffed baguettes"
+    },
+    {
+     "name": "salad"
+    },
+    {
+     "name": "Tofuskagen (VEG, G)"
+    },
+    {
+     "name": "Aasian BBQ-tofu (VEG,G)"
+    },
+    {
+     "name": "Pikkelöity punakaali (VEG, G)"
+    },
+    {
+     "name": "Pikkelöity punasipuli (VEG, G)"
+    },
+    {
+     "name": "Picnic-raastesalaatti (VEG, G)"
+    },
+    {
+     "name": "Pikkelöity Fenkoli (VEG, G)"
+    }
+   ],
+   "phone": "020 753 0600",
+   "email": "taloushallinto@picnic.fi",
    "bookingMethod": "unknown",
    "status": "unclaimed",
    "facts": [
@@ -16155,13 +16628,116 @@
      "value": "https://www.picnic.fi/",
      "sourceUrl": "https://www.openstreetmap.org/node/3789283523",
      "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "area",
+     "value": "aina helsingistä rovaniemelle",
+     "sourceUrl": "https://picnic.fi/",
+     "readAt": "2026-12-03T12:01:22.308Z"
+    },
+    {
+     "about": "phone",
+     "value": "020 753 0600",
+     "sourceUrl": "https://picnic.fi/en/privacy-policy/",
+     "readAt": "2026-12-03T12:01:22.308Z"
+    },
+    {
+     "about": "email",
+     "value": "taloushallinto@picnic.fi",
+     "sourceUrl": "https://picnic.fi/en/privacy-policy/",
+     "readAt": "2026-12-03T12:01:22.308Z"
+    },
+    {
+     "about": "offer",
+     "value": "SPICY TUNA UUNIPERUNA",
+     "sourceUrl": "https://picnic.fi/",
+     "readAt": "2026-12-03T12:01:22.308Z"
+    },
+    {
+     "about": "offer",
+     "value": "All day aamiainen",
+     "sourceUrl": "https://picnic.fi/",
+     "readAt": "2026-12-03T12:01:22.308Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lastenateria",
+     "sourceUrl": "https://picnic.fi/",
+     "readAt": "2026-12-03T12:01:22.308Z"
+    },
+    {
+     "about": "offer",
+     "value": "oven-baked potatoes",
+     "sourceUrl": "https://picnic.fi/en/picnic-opens-in-kaare-shopping-centre/",
+     "readAt": "2026-12-03T12:01:22.308Z"
+    },
+    {
+     "about": "offer",
+     "value": "stuffed baguettes",
+     "sourceUrl": "https://picnic.fi/en/picnic-opens-in-kaare-shopping-centre/",
+     "readAt": "2026-12-03T12:01:22.308Z"
+    },
+    {
+     "about": "offer",
+     "value": "salad",
+     "sourceUrl": "https://picnic.fi/en/picnic-opens-in-kaare-shopping-centre/",
+     "readAt": "2026-12-03T12:01:22.308Z"
+    },
+    {
+     "about": "offer",
+     "value": "Tofuskagen (VEG, G)",
+     "sourceUrl": "https://picnic.fi/our-menu/",
+     "readAt": "2026-12-03T12:01:22.308Z"
+    },
+    {
+     "about": "offer",
+     "value": "Aasian BBQ-tofu (VEG,G)",
+     "sourceUrl": "https://picnic.fi/our-menu/",
+     "readAt": "2026-12-03T12:01:22.308Z"
+    },
+    {
+     "about": "offer",
+     "value": "Pikkelöity punakaali (VEG, G)",
+     "sourceUrl": "https://picnic.fi/our-menu/",
+     "readAt": "2026-12-03T12:01:22.308Z"
+    },
+    {
+     "about": "offer",
+     "value": "Pikkelöity punasipuli (VEG, G)",
+     "sourceUrl": "https://picnic.fi/our-menu/",
+     "readAt": "2026-12-03T12:01:22.308Z"
+    },
+    {
+     "about": "offer",
+     "value": "Picnic-raastesalaatti (VEG, G)",
+     "sourceUrl": "https://picnic.fi/our-menu/",
+     "readAt": "2026-12-03T12:01:22.308Z"
+    },
+    {
+     "about": "offer",
+     "value": "Pikkelöity Fenkoli (VEG, G)",
+     "sourceUrl": "https://picnic.fi/our-menu/",
+     "readAt": "2026-12-03T12:01:22.308Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://picnic.fi/favicon.ico",
+     "sourceUrl": "https://picnic.fi/",
+     "readAt": "2026-12-03T12:01:22.308Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 1989, status active. Business ID 0789907-1",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/0789907-1",
+     "readAt": "2026-12-03T12:01:22.425Z"
     }
    ],
    "kind": "cafe",
    "lat": 66.5027851,
    "lng": 25.722603,
    "placed": "osm",
-   "source": "osm"
+   "logo": "https://picnic.fi/favicon.ico",
+   "source": "keenable+osm"
   },
   {
    "id": "door-osm-node-13415615085",
@@ -16398,7 +16974,45 @@
    "name": "Curry Masala",
    "town": "Rovaniemi",
    "website": "https://www.currymasala.fi/",
-   "offers": [],
+   "offers": [
+    {
+     "name": "Alkuruoat"
+    },
+    {
+     "name": "Nepalilainen keittiö"
+    },
+    {
+     "name": "Tandooriruoat"
+    },
+    {
+     "name": "Kanaruoat"
+    },
+    {
+     "name": "Kasvisruoat"
+    },
+    {
+     "name": "Lammasruoat"
+    },
+    {
+     "name": "Intialainen keittiö"
+    },
+    {
+     "name": "Talon erikoisuudet"
+    },
+    {
+     "name": "Paneer-ruoat"
+    },
+    {
+     "name": "Tofu-ruoat"
+    },
+    {
+     "name": "Kalaruoat"
+    },
+    {
+     "name": "Härkäruoat"
+    }
+   ],
+   "hours": "Ma/Mon 13:00-21:30 Ti/Tue 13:00-21:30 Ke-To/Wed-Thu 13:00-21:30 Pe/Fri 12:00-21:30 La/Sat 12:00-21:30 Su/Sun 13:00-21:00",
    "phone": "+358442376113",
    "bookingMethod": "unknown",
    "status": "unclaimed",
@@ -16438,13 +17052,98 @@
      "value": "+358442376113",
      "sourceUrl": "https://www.openstreetmap.org/node/10735262886",
      "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Ma/Mon 13:00-21:30 Ti/Tue 13:00-21:30 Ke-To/Wed-Thu 13:00-21:30 Pe/Fri 12:00-21:30 La/Sat 12:00-21:30 Su/Sun 13:00-21:00",
+     "sourceUrl": "https://currymasala.fi/",
+     "readAt": "2026-12-03T12:00:45.300Z"
+    },
+    {
+     "about": "offer",
+     "value": "Alkuruoat",
+     "sourceUrl": "https://currymasala.fi/",
+     "readAt": "2026-12-03T12:00:45.300Z"
+    },
+    {
+     "about": "offer",
+     "value": "Nepalilainen keittiö",
+     "sourceUrl": "https://currymasala.fi/",
+     "readAt": "2026-12-03T12:00:45.300Z"
+    },
+    {
+     "about": "offer",
+     "value": "Tandooriruoat",
+     "sourceUrl": "https://currymasala.fi/",
+     "readAt": "2026-12-03T12:00:45.300Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kanaruoat",
+     "sourceUrl": "https://currymasala.fi/",
+     "readAt": "2026-12-03T12:00:45.300Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kasvisruoat",
+     "sourceUrl": "https://currymasala.fi/",
+     "readAt": "2026-12-03T12:00:45.300Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lammasruoat",
+     "sourceUrl": "https://currymasala.fi/",
+     "readAt": "2026-12-03T12:00:45.300Z"
+    },
+    {
+     "about": "offer",
+     "value": "Intialainen keittiö",
+     "sourceUrl": "https://currymasala.fi/",
+     "readAt": "2026-12-03T12:00:45.300Z"
+    },
+    {
+     "about": "offer",
+     "value": "Talon erikoisuudet",
+     "sourceUrl": "https://currymasala.fi/",
+     "readAt": "2026-12-03T12:00:45.300Z"
+    },
+    {
+     "about": "offer",
+     "value": "Paneer-ruoat",
+     "sourceUrl": "https://currymasala.fi/",
+     "readAt": "2026-12-03T12:00:45.300Z"
+    },
+    {
+     "about": "offer",
+     "value": "Tofu-ruoat",
+     "sourceUrl": "https://currymasala.fi/",
+     "readAt": "2026-12-03T12:00:45.300Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kalaruoat",
+     "sourceUrl": "https://currymasala.fi/",
+     "readAt": "2026-12-03T12:00:45.300Z"
+    },
+    {
+     "about": "offer",
+     "value": "Härkäruoat",
+     "sourceUrl": "https://currymasala.fi/",
+     "readAt": "2026-12-03T12:00:45.300Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://currymasala.fi/favicon.ico",
+     "sourceUrl": "https://currymasala.fi/",
+     "readAt": "2026-12-03T12:00:45.300Z"
     }
    ],
    "kind": "restaurant",
    "lat": 66.5016805,
    "lng": 25.7281324,
    "placed": "osm",
-   "source": "osm"
+   "logo": "https://currymasala.fi/favicon.ico",
+   "source": "keenable+osm"
   },
   {
    "id": "door-osm-node-6421058285",
@@ -16675,8 +17374,10 @@
    "town": "Rovaniemi",
    "website": "https://santashotels.fi/lappiravintola-gaissa/",
    "offers": [],
-   "hours": "Mo-Fr 07:00-10:00, 17:00-21:30; Sa-Su 08:00-11:00, 17:00-21:30",
-   "bookingMethod": "unknown",
+   "hours": "ympäri vuoden",
+   "phone": "+358 40 199 3525",
+   "email": "sanna.sandgren(at)santashotels.fi",
+   "bookingMethod": "online",
    "status": "unclaimed",
    "facts": [
     {
@@ -16711,16 +17412,53 @@
     },
     {
      "about": "hours",
-     "value": "Mo-Fr 07:00-10:00, 17:00-21:30; Sa-Su 08:00-11:00, 17:00-21:30",
-     "sourceUrl": "https://www.openstreetmap.org/node/677283603",
-     "readAt": "2026-12-03T11:42:47.000Z"
+     "value": "ympäri vuoden",
+     "sourceUrl": "https://santashotels.fi/",
+     "readAt": "2026-12-03T12:00:46.327Z"
+    },
+    {
+     "about": "area",
+     "value": "Rovaniemellä, Luostolla, Saariselällä, Kilpisjärvellä sekä Kalajoella, ketjuun kuuluu myös luksushuvila Levillä.",
+     "sourceUrl": "https://santashotels.fi/tiedote-kohtaamishetki/",
+     "readAt": "2026-12-03T12:00:46.327Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 199 3525",
+     "sourceUrl": "https://santashotels.fi/tiedote-kohtaamishetki/",
+     "readAt": "2026-12-03T12:00:46.327Z"
+    },
+    {
+     "about": "email",
+     "value": "sanna.sandgren(at)santashotels.fi",
+     "sourceUrl": "https://santashotels.fi/tiedote-kohtaamishetki/",
+     "readAt": "2026-12-03T12:00:46.327Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: VARAA PÖYTÄ",
+     "sourceUrl": "https://santashotels.fi/lappiravintola-gaissa/",
+     "readAt": "2026-12-03T12:00:46.327Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://santashotels.fi/favicon.ico",
+     "sourceUrl": "https://santashotels.fi/lappiravintola-gaissa/",
+     "readAt": "2026-12-03T12:00:46.327Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2000, status active. Business ID 1614402-5",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1614402-5",
+     "readAt": "2026-12-03T12:00:46.734Z"
     }
    ],
    "kind": "restaurant",
    "lat": 66.5026268,
    "lng": 25.7318701,
    "placed": "osm",
-   "source": "osm"
+   "logo": "https://santashotels.fi/favicon.ico",
+   "source": "keenable+osm"
   },
   {
    "id": "door-osm-node-11181212036",
@@ -17110,7 +17848,7 @@
    "town": "Rovaniemi",
    "website": "https://www.bargrande.fi/",
    "offers": [],
-   "hours": "Mo-Tu 16:00-02:00; We-Fr 16:00-04:00; Sa 16:00-04:00; Su 18:00-02:00",
+   "hours": "ma 16.00 - 02.00\n ti 16.00 - 02.00\n ke 16.00 - 04.00\n to 16.00 - 04.00\n pe 16.00 - 04.00\n la 16.00 - 04.00\n su 18.00 - 02.00",
    "bookingMethod": "unknown",
    "status": "unclaimed",
    "facts": [
@@ -17146,16 +17884,29 @@
     },
     {
      "about": "hours",
-     "value": "Mo-Tu 16:00-02:00; We-Fr 16:00-04:00; Sa 16:00-04:00; Su 18:00-02:00",
-     "sourceUrl": "https://www.openstreetmap.org/node/13315355701",
-     "readAt": "2026-12-03T11:42:47.000Z"
+     "value": "ma 16.00 - 02.00\n ti 16.00 - 02.00\n ke 16.00 - 04.00\n to 16.00 - 04.00\n pe 16.00 - 04.00\n la 16.00 - 04.00\n su 18.00 - 02.00",
+     "sourceUrl": "https://www.bargrande.fi/",
+     "readAt": "2026-12-03T12:01:25.413Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://www.bargrande.fi/favicon.ico",
+     "sourceUrl": "https://www.bargrande.fi/",
+     "readAt": "2026-12-03T12:01:25.413Z"
+    },
+    {
+     "about": "image",
+     "value": "https://bargrande.fi/assets/img/hero-1.jpg",
+     "sourceUrl": "https://www.bargrande.fi/",
+     "readAt": "2026-12-03T12:01:25.413Z"
     }
    ],
    "kind": "bar",
    "lat": 66.5018678,
    "lng": 25.729072,
    "placed": "osm",
-   "source": "osm"
+   "logo": "https://www.bargrande.fi/favicon.ico",
+   "source": "keenable+osm"
   },
   {
    "id": "door-osm-way-1544130983",
@@ -17333,7 +18084,7 @@
    "town": "Rovaniemi",
    "website": "https://hailongravintola.fi/",
    "offers": [],
-   "hours": "Mo-Fr 10:30-21:30; Sa 11:30-21:00; Su 12:00-20:30",
+   "hours": "Maanantai–perjantai: 10.30–21.30 Lauantai: 11.30–21.00 Sunnuntai: 11.30–21.00",
    "phone": "+358 16 313 133",
    "bookingMethod": "unknown",
    "status": "unclaimed",
@@ -17376,16 +18127,23 @@
     },
     {
      "about": "hours",
-     "value": "Mo-Fr 10:30-21:30; Sa 11:30-21:00; Su 12:00-20:30",
-     "sourceUrl": "https://www.openstreetmap.org/node/14222393502",
-     "readAt": "2026-12-03T11:42:47.000Z"
+     "value": "Maanantai–perjantai: 10.30–21.30 Lauantai: 11.30–21.00 Sunnuntai: 11.30–21.00",
+     "sourceUrl": "https://hailongravintola.fi/",
+     "readAt": "2026-12-03T12:00:45.326Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://hailongravintola.fi/favicon.ico",
+     "sourceUrl": "https://hailongravintola.fi/",
+     "readAt": "2026-12-03T12:00:45.326Z"
     }
    ],
    "kind": "restaurant",
    "lat": 66.5030918,
    "lng": 25.7325212,
    "placed": "osm",
-   "source": "osm"
+   "logo": "https://hailongravintola.fi/favicon.ico",
+   "source": "keenable+osm"
   },
   {
    "id": "door-osm-node-2973294044",
@@ -17778,10 +18536,55 @@
    "name": "Hostel Café Koti",
    "town": "Rovaniemi",
    "website": "https://hostelcafekoti.fi/",
-   "offers": [],
-   "hours": "Mo-Fr 07:00-18:00; Sa 08:00-18:00; Su,PH 08:00-11:00",
+   "offers": [
+    {
+     "name": "BED IN A DORM",
+     "price": "29€ / night"
+    },
+    {
+     "name": "Lunch buffet",
+     "price": "15 €"
+    },
+    {
+     "name": "Dorms",
+     "price": "29€ / night"
+    },
+    {
+     "name": "Standard Twin Room",
+     "price": "69€ / night"
+    },
+    {
+     "name": "Superior Twin Room",
+     "price": "85€ / night"
+    },
+    {
+     "name": "Triple Room",
+     "price": "98€ / night"
+    },
+    {
+     "name": "Family Room",
+     "price": "119€ / night"
+    },
+    {
+     "name": "Quadruple Room"
+    },
+    {
+     "name": "Mixed Dorm L"
+    },
+    {
+     "name": "Mixed Dorm Repo"
+    },
+    {
+     "name": "Female Dorm"
+    },
+    {
+     "name": "Apartment"
+    }
+   ],
+   "hours": "Café Koti open\nMon - Fri 7.00 - 18.00\nSat 8.00 - 18.00\nSun 8.00 - 11.00\n& public holidays\n\nReception open\nMon - Fri 7.00 - 20.00\nSat - Sun 7.00 - 20.00\n& Public holidays",
    "phone": "+358 44 796 1333",
-   "bookingMethod": "unknown",
+   "email": "info@hostelcafekoti.fi",
+   "bookingMethod": "email",
    "status": "unclaimed",
    "facts": [
     {
@@ -17822,16 +18625,113 @@
     },
     {
      "about": "hours",
-     "value": "Mo-Fr 07:00-18:00; Sa 08:00-18:00; Su,PH 08:00-11:00",
-     "sourceUrl": "https://www.openstreetmap.org/node/4452594800",
-     "readAt": "2026-12-03T11:42:47.000Z"
+     "value": "Café Koti open\nMon - Fri 7.00 - 18.00\nSat 8.00 - 18.00\nSun 8.00 - 11.00\n& public holidays\n\nReception open\nMon - Fri 7.00 - 20.00\nSat - Sun 7.00 - 20.00\n& Public holidays",
+     "sourceUrl": "https://hostelcafekoti.fi/",
+     "readAt": "2026-12-03T12:00:32.792Z"
+    },
+    {
+     "about": "email",
+     "value": "info@hostelcafekoti.fi",
+     "sourceUrl": "https://hostelcafekoti.fi/",
+     "readAt": "2026-12-03T12:00:32.792Z"
+    },
+    {
+     "about": "offer",
+     "value": "BED IN A DORM, 29€ / night",
+     "sourceUrl": "https://hostelcafekoti.fi/",
+     "readAt": "2026-12-03T12:00:32.792Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lunch buffet, 15 €",
+     "sourceUrl": "https://hostelcafekoti.fi/",
+     "readAt": "2026-12-03T12:00:32.792Z"
+    },
+    {
+     "about": "offer",
+     "value": "Dorms, 29€ / night",
+     "sourceUrl": "https://hostelcafekoti.fi/",
+     "readAt": "2026-12-03T12:00:32.792Z"
+    },
+    {
+     "about": "offer",
+     "value": "Standard Twin Room, 69€ / night",
+     "sourceUrl": "https://hostelcafekoti.fi/",
+     "readAt": "2026-12-03T12:00:32.792Z"
+    },
+    {
+     "about": "offer",
+     "value": "Superior Twin Room, 85€ / night",
+     "sourceUrl": "https://hostelcafekoti.fi/",
+     "readAt": "2026-12-03T12:00:32.792Z"
+    },
+    {
+     "about": "offer",
+     "value": "Triple Room, 98€ / night",
+     "sourceUrl": "https://hostelcafekoti.fi/",
+     "readAt": "2026-12-03T12:00:32.792Z"
+    },
+    {
+     "about": "offer",
+     "value": "Family Room, 119€ / night",
+     "sourceUrl": "https://hostelcafekoti.fi/",
+     "readAt": "2026-12-03T12:00:32.792Z"
+    },
+    {
+     "about": "offer",
+     "value": "Quadruple Room",
+     "sourceUrl": "https://hostelcafekoti.fi/hck/feedback",
+     "readAt": "2026-12-03T12:00:32.792Z"
+    },
+    {
+     "about": "offer",
+     "value": "Mixed Dorm L",
+     "sourceUrl": "https://hostelcafekoti.fi/hck/feedback",
+     "readAt": "2026-12-03T12:00:32.792Z"
+    },
+    {
+     "about": "offer",
+     "value": "Mixed Dorm Repo",
+     "sourceUrl": "https://hostelcafekoti.fi/hck/feedback",
+     "readAt": "2026-12-03T12:00:32.792Z"
+    },
+    {
+     "about": "offer",
+     "value": "Female Dorm",
+     "sourceUrl": "https://hostelcafekoti.fi/hck/feedback",
+     "readAt": "2026-12-03T12:00:32.792Z"
+    },
+    {
+     "about": "offer",
+     "value": "Apartment",
+     "sourceUrl": "https://hostelcafekoti.fi/hck/feedback",
+     "readAt": "2026-12-03T12:00:32.792Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "email: Varauksen voi tehdä suoraan majoitusvarauksen yhteydessä tai varaamalla sen vastaanotostamme sähköpostitse.",
+     "sourceUrl": "https://hostelcafekoti.fi/faq",
+     "readAt": "2026-12-03T12:00:32.792Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://hostelcafekoti.fi/favicon.ico",
+     "sourceUrl": "https://hostelcafekoti.fi/",
+     "readAt": "2026-12-03T12:00:32.792Z"
+    },
+    {
+     "about": "image",
+     "value": "https://hostelcafekoti.fi/photos/HostelCafeKoti-FBimg0916.jpg",
+     "sourceUrl": "https://hostelcafekoti.fi/",
+     "readAt": "2026-12-03T12:00:32.792Z"
     }
    ],
    "kind": "hostel",
    "lat": 66.5012268,
    "lng": 25.7340021,
    "placed": "osm",
-   "source": "osm"
+   "logo": "https://hostelcafekoti.fi/favicon.ico",
+   "source": "keenable+osm"
   },
   {
    "id": "door-osm-way-200205935",
@@ -18128,7 +19028,10 @@
    "town": "Rovaniemi",
    "website": "https://arcticsnowhotel.fi/restaurants",
    "offers": [],
-   "bookingMethod": "unknown",
+   "hours": "Open daily between December 15th – March 31st from 10:00 to 20:00",
+   "phone": "+358 40 845 3774",
+   "email": "sales@arcticsnowhotel.fi",
+   "bookingMethod": "online",
    "status": "unclaimed",
    "facts": [
     {
@@ -18160,13 +19063,50 @@
      "value": "https://arcticsnowhotel.fi/restaurants",
      "sourceUrl": "https://www.openstreetmap.org/node/9191956402",
      "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Open daily between December 15th – March 31st from 10:00 to 20:00",
+     "sourceUrl": "https://arcticsnowhotel.fi/en/visit/tickets/",
+     "readAt": "2026-12-03T12:00:49.473Z"
+    },
+    {
+     "about": "area",
+     "value": "Rovaniemi ja Lappi",
+     "sourceUrl": "https://arcticsnowhotel.fi/",
+     "readAt": "2026-12-03T12:00:49.473Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 845 3774",
+     "sourceUrl": "https://arcticsnowhotel.fi/en/about-us/",
+     "readAt": "2026-12-03T12:00:49.473Z"
+    },
+    {
+     "about": "email",
+     "value": "sales@arcticsnowhotel.fi",
+     "sourceUrl": "https://arcticsnowhotel.fi/en/about-us/",
+     "readAt": "2026-12-03T12:00:49.473Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Guests staying in our glass igloos or the snow hotel can conveniently make restaurant reservations through the Your Stay -page, without the need to purchase entrance tickets.",
+     "sourceUrl": "https://arcticsnowhotel.fi/en/eat-drink/",
+     "readAt": "2026-12-03T12:00:49.473Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://arcticsnowhotel.fi/favicon.ico",
+     "sourceUrl": "https://arcticsnowhotel.fi/en/eat-drink/",
+     "readAt": "2026-12-03T12:00:49.473Z"
     }
    ],
    "kind": "restaurant",
    "lat": 66.6375129,
    "lng": 25.3430924,
    "placed": "osm",
-   "source": "osm"
+   "logo": "https://arcticsnowhotel.fi/favicon.ico",
+   "source": "keenable+osm"
   },
   {
    "id": "door-osm-node-440979900",
@@ -18626,7 +19566,10 @@
    "town": "Rovaniemi",
    "website": "https://www.santaclausholidayvillage.fi/en/restaurants/christmas-house-restaurant-and-coffee-bar/",
    "offers": [],
-   "bookingMethod": "unknown",
+   "hours": "Open daily from 7:00 - 21:30",
+   "phone": "+358 400 306 273 (24/7)",
+   "email": "info@schv.fi",
+   "bookingMethod": "online",
    "status": "unclaimed",
    "facts": [
     {
@@ -18658,13 +19601,50 @@
      "value": "https://www.santaclausholidayvillage.fi/en/restaurants/christmas-house-restaurant-and-coffee-bar/",
      "sourceUrl": "https://www.openstreetmap.org/node/4987801070",
      "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Open daily from 7:00 - 21:30",
+     "sourceUrl": "https://www.santaclausholidayvillage.fi/restaurants/christmas-house-restaurant",
+     "readAt": "2026-12-03T12:00:55.704Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 400 306 273 (24/7)",
+     "sourceUrl": "https://www.santaclausholidayvillage.fi/contact",
+     "readAt": "2026-12-03T12:00:55.704Z"
+    },
+    {
+     "about": "email",
+     "value": "info@schv.fi",
+     "sourceUrl": "https://www.santaclausholidayvillage.fi/contact",
+     "readAt": "2026-12-03T12:00:55.704Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Direct booking",
+     "sourceUrl": "https://www.santaclausholidayvillage.fi/contact",
+     "readAt": "2026-12-03T12:00:55.704Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://www.santaclausholidayvillage.fi/favicon.ico",
+     "sourceUrl": "https://www.santaclausholidayvillage.fi/restaurants/christmas-house-restaurant",
+     "readAt": "2026-12-03T12:00:55.704Z"
+    },
+    {
+     "about": "image",
+     "value": "https://r.profitroom.pl/santaclausholidayvillage1/images/202110181518500.Santa_Claus_Village_Drone_Feb_2021_2_Copy.jpg",
+     "sourceUrl": "https://www.santaclausholidayvillage.fi/restaurants/christmas-house-restaurant",
+     "readAt": "2026-12-03T12:00:55.704Z"
     }
    ],
    "kind": "restaurant",
    "lat": 66.5430015,
    "lng": 25.8424145,
    "placed": "osm",
-   "source": "osm"
+   "logo": "https://www.santaclausholidayvillage.fi/favicon.ico",
+   "source": "keenable+osm"
   },
   {
    "id": "door-osm-way-200198510",
@@ -19269,9 +20249,56 @@
    "name": "Kauppayhtiö / Pure Burger",
    "town": "Rovaniemi",
    "website": "https://www.kauppayhtio.fi/fi",
-   "offers": [],
+   "offers": [
+    {
+     "name": "Burgerit"
+    },
+    {
+     "name": "Pizzat"
+    },
+    {
+     "name": "Wingsit"
+    },
+    {
+     "name": "Salaatit"
+    },
+    {
+     "name": "CHEESE BURGER",
+     "price": "14€"
+    },
+    {
+     "name": "CHILI BURGER",
+     "price": "15€"
+    },
+    {
+     "name": "BACON JALAPEÑO BURGER",
+     "price": "16€"
+    },
+    {
+     "name": "BLUE CHEESE BURGER",
+     "price": "16€"
+    },
+    {
+     "name": "GRILLIT HUURUSSA BURGER",
+     "price": "24€"
+    },
+    {
+     "name": "REINDEER BURGER",
+     "price": "21€"
+    },
+    {
+     "name": "REINDEER CHEESE BURGER",
+     "price": "20€"
+    },
+    {
+     "name": "BEETROOT & GOAT CHEESE",
+     "price": "14€"
+    }
+   ],
+   "hours": "ti-pe 11-22 (keittiö 21:30) la 13-22 (keittiö 21:30) su 13-21 (keittiö 20:30)",
+   "phone": "016 3422 422",
    "email": "info@kauppayhtio.fi",
-   "bookingMethod": "unknown",
+   "bookingMethod": "phone",
    "status": "unclaimed",
    "facts": [
     {
@@ -19309,13 +20336,110 @@
      "value": "info@kauppayhtio.fi",
      "sourceUrl": "https://www.openstreetmap.org/node/434134020",
      "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "ti-pe 11-22 (keittiö 21:30) la 13-22 (keittiö 21:30) su 13-21 (keittiö 20:30)",
+     "sourceUrl": "https://kauppayhtio.fi/fi",
+     "readAt": "2026-12-03T12:00:51.420Z"
+    },
+    {
+     "about": "phone",
+     "value": "016 3422 422",
+     "sourceUrl": "https://kauppayhtio.fi/fi",
+     "readAt": "2026-12-03T12:00:51.420Z"
+    },
+    {
+     "about": "offer",
+     "value": "Burgerit",
+     "sourceUrl": "https://kauppayhtio.fi/fi",
+     "readAt": "2026-12-03T12:00:51.420Z"
+    },
+    {
+     "about": "offer",
+     "value": "Pizzat",
+     "sourceUrl": "https://kauppayhtio.fi/fi",
+     "readAt": "2026-12-03T12:00:51.420Z"
+    },
+    {
+     "about": "offer",
+     "value": "Wingsit",
+     "sourceUrl": "https://kauppayhtio.fi/fi",
+     "readAt": "2026-12-03T12:00:51.420Z"
+    },
+    {
+     "about": "offer",
+     "value": "Salaatit",
+     "sourceUrl": "https://kauppayhtio.fi/fi",
+     "readAt": "2026-12-03T12:00:51.420Z"
+    },
+    {
+     "about": "offer",
+     "value": "CHEESE BURGER, 14€",
+     "sourceUrl": "https://kauppayhtio.fi/en/menus/pure-burger",
+     "readAt": "2026-12-03T12:00:51.420Z"
+    },
+    {
+     "about": "offer",
+     "value": "CHILI BURGER, 15€",
+     "sourceUrl": "https://kauppayhtio.fi/en/menus/pure-burger",
+     "readAt": "2026-12-03T12:00:51.420Z"
+    },
+    {
+     "about": "offer",
+     "value": "BACON JALAPEÑO BURGER, 16€",
+     "sourceUrl": "https://kauppayhtio.fi/en/menus/pure-burger",
+     "readAt": "2026-12-03T12:00:51.420Z"
+    },
+    {
+     "about": "offer",
+     "value": "BLUE CHEESE BURGER, 16€",
+     "sourceUrl": "https://kauppayhtio.fi/en/menus/pure-burger",
+     "readAt": "2026-12-03T12:00:51.420Z"
+    },
+    {
+     "about": "offer",
+     "value": "GRILLIT HUURUSSA BURGER, 24€",
+     "sourceUrl": "https://kauppayhtio.fi/en/menus/pure-burger",
+     "readAt": "2026-12-03T12:00:51.420Z"
+    },
+    {
+     "about": "offer",
+     "value": "REINDEER BURGER, 21€",
+     "sourceUrl": "https://kauppayhtio.fi/en/menus/pure-burger",
+     "readAt": "2026-12-03T12:00:51.420Z"
+    },
+    {
+     "about": "offer",
+     "value": "REINDEER CHEESE BURGER, 20€",
+     "sourceUrl": "https://kauppayhtio.fi/en/menus/pure-burger",
+     "readAt": "2026-12-03T12:00:51.420Z"
+    },
+    {
+     "about": "offer",
+     "value": "BEETROOT & GOAT CHEESE, 14€",
+     "sourceUrl": "https://kauppayhtio.fi/en/menus/pure-burger",
+     "readAt": "2026-12-03T12:00:51.420Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "phone: Pöytävaraukset puhelimitse ravintolan aukioloaikoina.",
+     "sourceUrl": "https://kauppayhtio.fi/fi",
+     "readAt": "2026-12-03T12:00:51.420Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://kauppayhtio.fi/favicon.ico",
+     "sourceUrl": "https://kauppayhtio.fi/fi",
+     "readAt": "2026-12-03T12:00:51.420Z"
     }
    ],
    "kind": "restaurant",
    "lat": 66.5028774,
    "lng": 25.7347664,
    "placed": "osm",
-   "source": "osm"
+   "logo": "https://kauppayhtio.fi/favicon.ico",
+   "source": "keenable+osm"
   },
   {
    "id": "door-osm-node-8312150321",
@@ -19571,7 +20695,11 @@
    "name": "Konditoria Kahvila Antinkaapo",
    "town": "Rovaniemi",
    "website": "https://www.antinkaapo.com/",
-   "offers": [],
+   "offers": [
+    {
+     "name": "makeilla ja suolaisilla leivonnaisilla sekä täytekakuilla"
+    }
+   ],
    "hours": "Mo-Fr 07:30-17:00",
    "bookingMethod": "unknown",
    "status": "unclaimed",
@@ -19611,13 +20739,32 @@
      "value": "Mo-Fr 07:30-17:00",
      "sourceUrl": "https://www.openstreetmap.org/node/11626670086",
      "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "area",
+     "value": "noin 15 kilometrin säteelle kahvilastamme",
+     "sourceUrl": "https://www.antinkaapo.fi/",
+     "readAt": "2026-12-03T12:01:16.517Z"
+    },
+    {
+     "about": "offer",
+     "value": "makeilla ja suolaisilla leivonnaisilla sekä täytekakuilla",
+     "sourceUrl": "https://www.antinkaapo.fi/",
+     "readAt": "2026-12-03T12:01:16.517Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://www.antinkaapo.fi/favicon.ico",
+     "sourceUrl": "https://www.antinkaapo.fi/",
+     "readAt": "2026-12-03T12:01:16.517Z"
     }
    ],
    "kind": "cafe",
    "lat": 66.4996829,
    "lng": 25.726307,
    "placed": "osm",
-   "source": "osm"
+   "logo": "https://www.antinkaapo.fi/favicon.ico",
+   "source": "keenable+osm"
   },
   {
    "id": "door-osm-way-615174348",
@@ -19854,10 +21001,48 @@
    "name": "Korvalan Kestikievari leirintäalue",
    "town": "Rovaniemi",
    "website": "https://www.korvala.com/",
-   "offers": [],
+   "offers": [
+    {
+     "name": "Breakfast Baskets",
+     "price": "€20/adult, €10/child (3-12 yrs)."
+    },
+    {
+     "name": "Lunch",
+     "price": "€26/adult, €13/child (3-12 yrs)"
+    },
+    {
+     "name": "Dinner",
+     "price": "€52/adult, €26/child (3-12 yrs)."
+    },
+    {
+     "name": "Continental Breakfast Box, €20/adult, €10/child aged 3-12 yrs",
+     "price": "€20/adult, €10/child aged 3-12 yrs"
+    },
+    {
+     "name": "Traditional Candlelit Dinner, €52/adult, €26/child aged 3-12 yrs",
+     "price": "€52/adult, €26/child aged 3-12 yrs"
+    },
+    {
+     "name": "Traditional Lapland Lunch, €26/adult, €13/child aged 3-12 yrs",
+     "price": "€26/adult, €13/child aged 3-12 yrs"
+    },
+    {
+     "name": "Morning hike, 6,5 km",
+     "price": "35€/adult"
+    },
+    {
+     "name": "Evening hike, 15 km",
+     "price": "55€/adult"
+    },
+    {
+     "name": "Kennel tour only",
+     "price": "10€/adult, 5€/child aged 6-12 yrs"
+    }
+   ],
+   "hours": "The restaurant is open throughout winter but closed during the summer.",
    "phone": "+358 407 229 515",
    "email": "korvalan.kestikievari@co.inet.fi",
-   "bookingMethod": "unknown",
+   "bookingMethod": "online",
    "status": "unclaimed",
    "facts": [
     {
@@ -19901,13 +21086,86 @@
      "value": "korvalan.kestikievari@co.inet.fi",
      "sourceUrl": "https://www.openstreetmap.org/way/400407964",
      "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "The restaurant is open throughout winter but closed during the summer.",
+     "sourceUrl": "https://www.korvala.com/restaurant-service",
+     "readAt": "2026-12-03T12:00:33.170Z"
+    },
+    {
+     "about": "offer",
+     "value": "Breakfast Baskets, €20/adult, €10/child (3-12 yrs).",
+     "sourceUrl": "https://www.korvala.com/restaurant-service",
+     "readAt": "2026-12-03T12:00:33.170Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lunch, €26/adult, €13/child (3-12 yrs)",
+     "sourceUrl": "https://www.korvala.com/restaurant-service",
+     "readAt": "2026-12-03T12:00:33.170Z"
+    },
+    {
+     "about": "offer",
+     "value": "Dinner, €52/adult, €26/child (3-12 yrs).",
+     "sourceUrl": "https://www.korvala.com/restaurant-service",
+     "readAt": "2026-12-03T12:00:33.170Z"
+    },
+    {
+     "about": "offer",
+     "value": "Continental Breakfast Box, €20/adult, €10/child aged 3-12 yrs, €20/adult, €10/child aged 3-12 yrs",
+     "sourceUrl": "https://www.korvala.com/experiences",
+     "readAt": "2026-12-03T12:00:33.170Z"
+    },
+    {
+     "about": "offer",
+     "value": "Traditional Candlelit Dinner, €52/adult, €26/child aged 3-12 yrs, €52/adult, €26/child aged 3-12 yrs",
+     "sourceUrl": "https://www.korvala.com/experiences",
+     "readAt": "2026-12-03T12:00:33.170Z"
+    },
+    {
+     "about": "offer",
+     "value": "Traditional Lapland Lunch, €26/adult, €13/child aged 3-12 yrs, €26/adult, €13/child aged 3-12 yrs",
+     "sourceUrl": "https://www.korvala.com/experiences",
+     "readAt": "2026-12-03T12:00:33.170Z"
+    },
+    {
+     "about": "offer",
+     "value": "Morning hike, 6,5 km, 35€/adult",
+     "sourceUrl": "https://www.korvala.com/summer",
+     "readAt": "2026-12-03T12:00:33.170Z"
+    },
+    {
+     "about": "offer",
+     "value": "Evening hike, 15 km, 55€/adult",
+     "sourceUrl": "https://www.korvala.com/summer",
+     "readAt": "2026-12-03T12:00:33.170Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kennel tour only, 10€/adult, 5€/child aged 6-12 yrs",
+     "sourceUrl": "https://www.korvala.com/summer",
+     "readAt": "2026-12-03T12:00:33.170Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: You can make your bookings online via the buttons below and if you have any questions, please send us an email.",
+     "sourceUrl": "https://www.korvala.com/",
+     "readAt": "2026-12-03T12:00:33.170Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://www.korvala.com/favicon.ico",
+     "sourceUrl": "https://www.korvala.com/",
+     "readAt": "2026-12-03T12:00:33.170Z"
     }
    ],
    "kind": "campsite",
    "lat": 66.8982571,
    "lng": 26.1982536,
    "placed": "osm",
-   "source": "osm"
+   "logo": "https://www.korvala.com/favicon.ico",
+   "source": "keenable+osm"
   },
   {
    "id": "door-osm-way-1544163252",
@@ -19954,7 +21212,10 @@
    "town": "Rovaniemi",
    "website": "https://arcticsnowhotel.fi/restaurants",
    "offers": [],
-   "bookingMethod": "unknown",
+   "hours": "Open daily between December 15th – March 31st from 10:00 to 20:00",
+   "phone": "+358 40 845 3774",
+   "email": "sales@arcticsnowhotel.fi",
+   "bookingMethod": "online",
    "status": "unclaimed",
    "facts": [
     {
@@ -19986,13 +21247,50 @@
      "value": "https://arcticsnowhotel.fi/restaurants",
      "sourceUrl": "https://www.openstreetmap.org/node/9191956400",
      "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Open daily between December 15th – March 31st from 10:00 to 20:00",
+     "sourceUrl": "https://arcticsnowhotel.fi/en/visit/tickets/",
+     "readAt": "2026-12-03T12:00:49.473Z"
+    },
+    {
+     "about": "area",
+     "value": "Rovaniemi ja Lappi",
+     "sourceUrl": "https://arcticsnowhotel.fi/",
+     "readAt": "2026-12-03T12:00:49.473Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 845 3774",
+     "sourceUrl": "https://arcticsnowhotel.fi/en/about-us/",
+     "readAt": "2026-12-03T12:00:49.473Z"
+    },
+    {
+     "about": "email",
+     "value": "sales@arcticsnowhotel.fi",
+     "sourceUrl": "https://arcticsnowhotel.fi/en/about-us/",
+     "readAt": "2026-12-03T12:00:49.473Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Guests staying in our glass igloos or the snow hotel can conveniently make restaurant reservations through the Your Stay -page, without the need to purchase entrance tickets.",
+     "sourceUrl": "https://arcticsnowhotel.fi/en/eat-drink/",
+     "readAt": "2026-12-03T12:00:49.473Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://arcticsnowhotel.fi/favicon.ico",
+     "sourceUrl": "https://arcticsnowhotel.fi/en/eat-drink/",
+     "readAt": "2026-12-03T12:00:49.473Z"
     }
    ],
    "kind": "restaurant",
    "lat": 66.6370266,
    "lng": 25.3422164,
    "placed": "osm",
-   "source": "osm"
+   "logo": "https://arcticsnowhotel.fi/favicon.ico",
+   "source": "keenable+osm"
   },
   {
    "id": "door-osm-node-13432349110",
@@ -21641,8 +22939,48 @@
    "name": "Loft Café",
    "town": "Rovaniemi",
    "website": "https://loftcafe.fi/fi/loft-cafe-kahvila/",
-   "offers": [],
-   "bookingMethod": "unknown",
+   "offers": [
+    {
+     "name": "homemade cakes"
+    },
+    {
+     "name": "filled sandwiches"
+    },
+    {
+     "name": "freshly grounded coffee"
+    },
+    {
+     "name": "refreshing beverages"
+    },
+    {
+     "name": "sweet and savory café treats"
+    },
+    {
+     "name": "Signature House Cocktails"
+    },
+    {
+     "name": "Classic Cocktails"
+    },
+    {
+     "name": "Hot glögi & glühwein"
+    },
+    {
+     "name": "Wine"
+    },
+    {
+     "name": "Beer"
+    },
+    {
+     "name": "Mocktails & other non-alcoholic drinks"
+    },
+    {
+     "name": "Coffee"
+    }
+   ],
+   "hours": "Olemme avoinna päivittäin!",
+   "phone": "+358 44 245 8845",
+   "email": "info@loftcafe.fi",
+   "bookingMethod": "online",
    "status": "unclaimed",
    "facts": [
     {
@@ -21674,13 +23012,122 @@
      "value": "https://loftcafe.fi/fi/loft-cafe-kahvila/",
      "sourceUrl": "https://www.openstreetmap.org/node/9191949174",
      "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Olemme avoinna päivittäin!",
+     "sourceUrl": "https://loftcafe.fi/fi/loft-cafe-kahvila/",
+     "readAt": "2026-12-03T12:01:21.626Z"
+    },
+    {
+     "about": "area",
+     "value": "Santa Claus Village",
+     "sourceUrl": "https://loftcafe.fi/loft-cocktail-lounge/",
+     "readAt": "2026-12-03T12:01:21.626Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 44 245 8845",
+     "sourceUrl": "https://loftcafe.fi/",
+     "readAt": "2026-12-03T12:01:21.626Z"
+    },
+    {
+     "about": "email",
+     "value": "info@loftcafe.fi",
+     "sourceUrl": "https://loftcafe.fi/fi/ota-yhteytta/",
+     "readAt": "2026-12-03T12:01:21.626Z"
+    },
+    {
+     "about": "offer",
+     "value": "homemade cakes",
+     "sourceUrl": "https://loftcafe.fi/",
+     "readAt": "2026-12-03T12:01:21.626Z"
+    },
+    {
+     "about": "offer",
+     "value": "filled sandwiches",
+     "sourceUrl": "https://loftcafe.fi/",
+     "readAt": "2026-12-03T12:01:21.626Z"
+    },
+    {
+     "about": "offer",
+     "value": "freshly grounded coffee",
+     "sourceUrl": "https://loftcafe.fi/",
+     "readAt": "2026-12-03T12:01:21.626Z"
+    },
+    {
+     "about": "offer",
+     "value": "refreshing beverages",
+     "sourceUrl": "https://loftcafe.fi/",
+     "readAt": "2026-12-03T12:01:21.626Z"
+    },
+    {
+     "about": "offer",
+     "value": "sweet and savory café treats",
+     "sourceUrl": "https://loftcafe.fi/",
+     "readAt": "2026-12-03T12:01:21.626Z"
+    },
+    {
+     "about": "offer",
+     "value": "Signature House Cocktails",
+     "sourceUrl": "https://loftcafe.fi/loft-cocktail-lounge/",
+     "readAt": "2026-12-03T12:01:21.626Z"
+    },
+    {
+     "about": "offer",
+     "value": "Classic Cocktails",
+     "sourceUrl": "https://loftcafe.fi/loft-cocktail-lounge/",
+     "readAt": "2026-12-03T12:01:21.626Z"
+    },
+    {
+     "about": "offer",
+     "value": "Hot glögi & glühwein",
+     "sourceUrl": "https://loftcafe.fi/loft-cocktail-lounge/",
+     "readAt": "2026-12-03T12:01:21.626Z"
+    },
+    {
+     "about": "offer",
+     "value": "Wine",
+     "sourceUrl": "https://loftcafe.fi/loft-cocktail-lounge/",
+     "readAt": "2026-12-03T12:01:21.626Z"
+    },
+    {
+     "about": "offer",
+     "value": "Beer",
+     "sourceUrl": "https://loftcafe.fi/loft-cocktail-lounge/",
+     "readAt": "2026-12-03T12:01:21.626Z"
+    },
+    {
+     "about": "offer",
+     "value": "Mocktails & other non-alcoholic drinks",
+     "sourceUrl": "https://loftcafe.fi/loft-cocktail-lounge/",
+     "readAt": "2026-12-03T12:01:21.626Z"
+    },
+    {
+     "about": "offer",
+     "value": "Coffee",
+     "sourceUrl": "https://loftcafe.fi/loft-cocktail-lounge/",
+     "readAt": "2026-12-03T12:01:21.626Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Suosittelemme pöytävarausta",
+     "sourceUrl": "https://loftcafe.fi/fi/aamiainen/",
+     "readAt": "2026-12-03T12:01:21.626Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://loftcafe.fi/favicon.ico",
+     "sourceUrl": "https://loftcafe.fi/fi/loft-cafe-kahvila/",
+     "readAt": "2026-12-03T12:01:21.626Z"
     }
    ],
    "kind": "cafe",
    "lat": 66.5439554,
    "lng": 25.8484463,
    "placed": "osm",
-   "source": "osm"
+   "logo": "https://loftcafe.fi/favicon.ico",
+   "source": "keenable+osm"
   },
   {
    "id": "door-osm-node-4336903713",
@@ -21733,9 +23180,30 @@
    "name": "Lohihovi",
    "town": "Rovaniemi",
    "website": "https://www.lohihovi.fi/",
-   "offers": [],
-   "hours": "Mo-Fr 08:00-17:00; Sa 09:00-17:00; Su 10:00-17:00",
-   "bookingMethod": "unknown",
+   "offers": [
+    {
+     "name": "Kahvi & munkki"
+    },
+    {
+     "name": "Herkuttele maistuvilla aterioilla ja grillituotteilla"
+    },
+    {
+     "name": "Majoitus"
+    },
+    {
+     "name": "Tilava ja kodikas omakotitalo – 6 henkilölle"
+    },
+    {
+     "name": "Tunnelmallinen mökki – 4 henkilölle"
+    },
+    {
+     "name": "Matkamuistot"
+    }
+   ],
+   "hours": "Ma–la klo 9–17, Su klo 10–17",
+   "phone": "040 571 0684",
+   "email": "info@lohihovi.fi",
+   "bookingMethod": "email",
    "status": "unclaimed",
    "facts": [
     {
@@ -21770,16 +23238,83 @@
     },
     {
      "about": "hours",
-     "value": "Mo-Fr 08:00-17:00; Sa 09:00-17:00; Su 10:00-17:00",
-     "sourceUrl": "https://www.openstreetmap.org/way/415089141",
-     "readAt": "2026-12-03T11:42:47.000Z"
+     "value": "Ma–la klo 9–17, Su klo 10–17",
+     "sourceUrl": "https://lohihovi.fi/",
+     "readAt": "2026-12-03T12:01:19.109Z"
+    },
+    {
+     "about": "area",
+     "value": "Rovaniemen ja Levin välillä",
+     "sourceUrl": "https://lohihovi.fi/",
+     "readAt": "2026-12-03T12:01:19.109Z"
+    },
+    {
+     "about": "phone",
+     "value": "040 571 0684",
+     "sourceUrl": "https://lohihovi.fi/",
+     "readAt": "2026-12-03T12:01:19.109Z"
+    },
+    {
+     "about": "email",
+     "value": "info@lohihovi.fi",
+     "sourceUrl": "https://lohihovi.fi/",
+     "readAt": "2026-12-03T12:01:19.109Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kahvi & munkki",
+     "sourceUrl": "https://lohihovi.fi/",
+     "readAt": "2026-12-03T12:01:19.109Z"
+    },
+    {
+     "about": "offer",
+     "value": "Herkuttele maistuvilla aterioilla ja grillituotteilla",
+     "sourceUrl": "https://lohihovi.fi/",
+     "readAt": "2026-12-03T12:01:19.109Z"
+    },
+    {
+     "about": "offer",
+     "value": "Majoitus",
+     "sourceUrl": "https://lohihovi.fi/",
+     "readAt": "2026-12-03T12:01:19.109Z"
+    },
+    {
+     "about": "offer",
+     "value": "Tilava ja kodikas omakotitalo – 6 henkilölle",
+     "sourceUrl": "https://lohihovi.fi/",
+     "readAt": "2026-12-03T12:01:19.109Z"
+    },
+    {
+     "about": "offer",
+     "value": "Tunnelmallinen mökki – 4 henkilölle",
+     "sourceUrl": "https://lohihovi.fi/",
+     "readAt": "2026-12-03T12:01:19.109Z"
+    },
+    {
+     "about": "offer",
+     "value": "Matkamuistot",
+     "sourceUrl": "https://lohihovi.fi/",
+     "readAt": "2026-12-03T12:01:19.109Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "email: Lähetä meille varaustiedustelu ja kerro toivomasi ajankohta sekä henkilömäärä.",
+     "sourceUrl": "https://lohihovi.fi/",
+     "readAt": "2026-12-03T12:01:19.109Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://lohihovi.fi/favicon.ico",
+     "sourceUrl": "https://lohihovi.fi/",
+     "readAt": "2026-12-03T12:01:19.109Z"
     }
    ],
    "kind": "cafe",
    "lat": 67.1673856,
    "lng": 24.9564385,
    "placed": "osm",
-   "source": "osm"
+   "logo": "https://lohihovi.fi/favicon.ico",
+   "source": "keenable+osm"
   },
   {
    "id": "door-osm-node-9191949029",
@@ -22208,7 +23743,10 @@
    "town": "Rovaniemi",
    "website": "https://santaclausvillage.info/services/restaurant-and-bars/restaurant-forest-manor-metsakartano",
    "offers": [],
-   "bookingMethod": "unknown",
+   "hours": "Ympäri vuoden",
+   "phone": "+358 40 8351428",
+   "email": "company@santatelevision.com",
+   "bookingMethod": "online",
    "status": "unclaimed",
    "facts": [
     {
@@ -22240,13 +23778,56 @@
      "value": "https://santaclausvillage.info/services/restaurant-and-bars/restaurant-forest-manor-metsakartano",
      "sourceUrl": "https://www.openstreetmap.org/way/995434145",
      "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Ympäri vuoden",
+     "sourceUrl": "https://santaclausvillage.info/fi/palvelut/santatelevisionin-joulupukki-palvelut-rovaniemella/",
+     "readAt": "2026-12-03T12:00:56.342Z"
+    },
+    {
+     "about": "area",
+     "value": "Rovaniemi, Napapiiri",
+     "sourceUrl": "https://santaclausvillage.info/fi/palvelut/santatelevisionin-joulupukki-palvelut-rovaniemella/",
+     "readAt": "2026-12-03T12:00:56.342Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 8351428",
+     "sourceUrl": "https://santaclausvillage.info/fi/palvelut/santatelevisionin-joulupukki-palvelut-rovaniemella/",
+     "readAt": "2026-12-03T12:00:56.342Z"
+    },
+    {
+     "about": "email",
+     "value": "company@santatelevision.com",
+     "sourceUrl": "https://santaclausvillage.info/fi/palvelut/santatelevisionin-joulupukki-palvelut-rovaniemella/",
+     "readAt": "2026-12-03T12:00:56.342Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Check out the cruise schedules and book an arctic Icebreaker Sampo Cruise at https://www.icebreaking.com/icebreaker-sampo-cruise/",
+     "sourceUrl": "https://santaclausvillage.info/activities/icebreaker-sampo-arktis-cruises/",
+     "readAt": "2026-12-03T12:00:56.342Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://santaclausvillage.info/favicon.ico",
+     "sourceUrl": "https://santaclausvillage.info/",
+     "readAt": "2026-12-03T12:00:56.342Z"
+    },
+    {
+     "about": "image",
+     "value": "https://santaclausvillage.info/wp-content/uploads/2023/06/share.jpg",
+     "sourceUrl": "https://santaclausvillage.info/",
+     "readAt": "2026-12-03T12:00:56.342Z"
     }
    ],
    "kind": "restaurant",
    "lat": 66.5439384,
    "lng": 25.856956,
    "placed": "osm",
-   "source": "osm"
+   "logo": "https://santaclausvillage.info/favicon.ico",
+   "source": "keenable+osm"
   },
   {
    "id": "door-osm-way-1478897481",
@@ -22601,13 +24182,20 @@
      "value": "Mo-Su 12:00-20:00",
      "sourceUrl": "https://www.openstreetmap.org/node/11592226418",
      "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://naava-adventures.fi/favicon.ico",
+     "sourceUrl": "https://naava-adventures.fi/",
+     "readAt": "2026-12-03T12:01:26.969Z"
     }
    ],
    "kind": "cafe",
    "lat": 66.5046337,
    "lng": 25.7342661,
    "placed": "osm",
-   "source": "osm"
+   "logo": "https://naava-adventures.fi/favicon.ico",
+   "source": "keenable+osm"
   },
   {
    "id": "door-osm-node-7727010560",
@@ -22798,10 +24386,60 @@
    "name": "Nili",
    "town": "Rovaniemi",
    "website": "https://nili.fi/en/mainpage-english/",
-   "offers": [],
-   "hours": "Mo-Fr 16:00-23:00; Sa 14:00-23:00",
+   "offers": [
+    {
+     "name": "Kammi Elf Mulled Wine",
+     "price": "12,90"
+    },
+    {
+     "name": "non-alcoholic",
+     "price": "8,90"
+    },
+    {
+     "name": "62 €/person",
+     "price": "62 €"
+    },
+    {
+     "name": "Wine package for Christmas menu 29,00 per person",
+     "price": "29,00"
+    },
+    {
+     "name": "Tornion Panimo’s Christmas Ale gluten-free 4,5% 0,44L",
+     "price": "9,90"
+    },
+    {
+     "name": "Nili’s porcini kuksa L,(G)",
+     "price": "13.60"
+    },
+    {
+     "name": "Riverman’s salmon soup L,(G)",
+     "price": "15.80/24.20"
+    },
+    {
+     "name": "Salmon and Spruce D,(G)",
+     "price": "15.60"
+    },
+    {
+     "name": "Reindeer herd L,(G)",
+     "price": "16.90"
+    },
+    {
+     "name": "Rovaniemi market L,(D),(G)",
+     "price": "25.20"
+    },
+    {
+     "name": "Local bread and whipped churned butter L",
+     "price": "3.80"
+    },
+    {
+     "name": "Autumn harvest L,(G),(VEG)",
+     "price": "25.90"
+    }
+   ],
+   "hours": "Closed: 1.-3.11. 4.-29.11. Mon-Fri 16-(23), Sat 14-(23), Sun 16-(23) 30.11.2026-28.2.2027 Mon-Sun 12-(23) 1.3.-21.3.2027 Mon-Sat 12-(23), Sun 16-(23) 22.3.-3.4.2027 Mon-Sun 16-(23)",
    "phone": "+358 40 0369669",
-   "bookingMethod": "unknown",
+   "email": "restaurant@nili.fi",
+   "bookingMethod": "online",
    "status": "unclaimed",
    "facts": [
     {
@@ -22842,16 +24480,107 @@
     },
     {
      "about": "hours",
-     "value": "Mo-Fr 16:00-23:00; Sa 14:00-23:00",
-     "sourceUrl": "https://www.openstreetmap.org/node/434134031",
-     "readAt": "2026-12-03T11:42:47.000Z"
+     "value": "Closed: 1.-3.11. 4.-29.11. Mon-Fri 16-(23), Sat 14-(23), Sun 16-(23) 30.11.2026-28.2.2027 Mon-Sun 12-(23) 1.3.-21.3.2027 Mon-Sat 12-(23), Sun 16-(23) 22.3.-3.4.2027 Mon-Sun 16-(23)",
+     "sourceUrl": "https://nili.fi/en/contact/",
+     "readAt": "2026-12-03T12:00:54.395Z"
+    },
+    {
+     "about": "email",
+     "value": "restaurant@nili.fi",
+     "sourceUrl": "https://nili.fi/en/contact/",
+     "readAt": "2026-12-03T12:00:54.395Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kammi Elf Mulled Wine, 12,90",
+     "sourceUrl": "https://nili.fi/en/christmas-menu-7-11-25-12",
+     "readAt": "2026-12-03T12:00:54.395Z"
+    },
+    {
+     "about": "offer",
+     "value": "non-alcoholic, 8,90",
+     "sourceUrl": "https://nili.fi/en/christmas-menu-7-11-25-12",
+     "readAt": "2026-12-03T12:00:54.395Z"
+    },
+    {
+     "about": "offer",
+     "value": "62 €/person, 62 €",
+     "sourceUrl": "https://nili.fi/en/christmas-menu-7-11-25-12",
+     "readAt": "2026-12-03T12:00:54.395Z"
+    },
+    {
+     "about": "offer",
+     "value": "Wine package for Christmas menu 29,00 per person, 29,00",
+     "sourceUrl": "https://nili.fi/en/christmas-menu-7-11-25-12",
+     "readAt": "2026-12-03T12:00:54.395Z"
+    },
+    {
+     "about": "offer",
+     "value": "Tornion Panimo’s Christmas Ale gluten-free 4,5% 0,44L, 9,90",
+     "sourceUrl": "https://nili.fi/en/christmas-menu-7-11-25-12",
+     "readAt": "2026-12-03T12:00:54.395Z"
+    },
+    {
+     "about": "offer",
+     "value": "Nili’s porcini kuksa L,(G), 13.60",
+     "sourceUrl": "https://nili.fi/en/menu-english/",
+     "readAt": "2026-12-03T12:00:54.395Z"
+    },
+    {
+     "about": "offer",
+     "value": "Riverman’s salmon soup L,(G), 15.80/24.20",
+     "sourceUrl": "https://nili.fi/en/menu-english/",
+     "readAt": "2026-12-03T12:00:54.395Z"
+    },
+    {
+     "about": "offer",
+     "value": "Salmon and Spruce D,(G), 15.60",
+     "sourceUrl": "https://nili.fi/en/menu-english/",
+     "readAt": "2026-12-03T12:00:54.395Z"
+    },
+    {
+     "about": "offer",
+     "value": "Reindeer herd L,(G), 16.90",
+     "sourceUrl": "https://nili.fi/en/menu-english/",
+     "readAt": "2026-12-03T12:00:54.395Z"
+    },
+    {
+     "about": "offer",
+     "value": "Rovaniemi market L,(D),(G), 25.20",
+     "sourceUrl": "https://nili.fi/en/menu-english/",
+     "readAt": "2026-12-03T12:00:54.395Z"
+    },
+    {
+     "about": "offer",
+     "value": "Local bread and whipped churned butter L, 3.80",
+     "sourceUrl": "https://nili.fi/en/menu-english/",
+     "readAt": "2026-12-03T12:00:54.395Z"
+    },
+    {
+     "about": "offer",
+     "value": "Autumn harvest L,(G),(VEG), 25.90",
+     "sourceUrl": "https://nili.fi/en/menu-english/",
+     "readAt": "2026-12-03T12:00:54.395Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Book a table",
+     "sourceUrl": "https://nili.fi/en/mainpage-english/",
+     "readAt": "2026-12-03T12:00:54.395Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://nili.fi/favicon.ico",
+     "sourceUrl": "https://nili.fi/en/mainpage-english/",
+     "readAt": "2026-12-03T12:00:54.395Z"
     }
    ],
    "kind": "restaurant",
    "lat": 66.5019146,
    "lng": 25.7343611,
    "placed": "osm",
-   "source": "osm"
+   "logo": "https://nili.fi/favicon.ico",
+   "source": "keenable+osm"
   },
   {
    "id": "door-osm-node-282473914",
@@ -23113,7 +24842,28 @@
    "name": "Nova Skyland Restaurant",
    "town": "Rovaniemi",
    "website": "https://novaskylandrestaurant.com/",
-   "offers": [],
+   "offers": [
+    {
+     "name": "Prestige Package",
+     "price": "Up to A$1,200 + 250 Free Spins"
+    },
+    {
+     "name": "1,000+ pokies and tables"
+    },
+    {
+     "name": "Up to AU$10,000 + 500 spins"
+    },
+    {
+     "name": "Book of Dead"
+    },
+    {
+     "name": "Starburst"
+    },
+    {
+     "name": "Bonanza"
+    }
+   ],
+   "hours": "24/7",
    "bookingMethod": "unknown",
    "status": "unclaimed",
    "facts": [
@@ -23146,13 +24896,68 @@
      "value": "https://novaskylandrestaurant.com/",
      "sourceUrl": "https://www.openstreetmap.org/way/995434099",
      "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "24/7",
+     "sourceUrl": "https://novaskylandrestaurant.com/",
+     "readAt": "2026-12-03T12:00:53.004Z"
+    },
+    {
+     "about": "area",
+     "value": "Australian players",
+     "sourceUrl": "https://novaskylandrestaurant.com/",
+     "readAt": "2026-12-03T12:00:53.004Z"
+    },
+    {
+     "about": "offer",
+     "value": "Prestige Package, Up to A$1,200 + 250 Free Spins",
+     "sourceUrl": "https://au-casinycasino.org/",
+     "readAt": "2026-12-03T12:00:53.004Z"
+    },
+    {
+     "about": "offer",
+     "value": "1,000+ pokies and tables",
+     "sourceUrl": "https://novaskylandrestaurant.com/",
+     "readAt": "2026-12-03T12:00:53.004Z"
+    },
+    {
+     "about": "offer",
+     "value": "Up to AU$10,000 + 500 spins",
+     "sourceUrl": "https://novaskylandrestaurant.com/",
+     "readAt": "2026-12-03T12:00:53.004Z"
+    },
+    {
+     "about": "offer",
+     "value": "Book of Dead",
+     "sourceUrl": "https://novaskylandrestaurant.com/",
+     "readAt": "2026-12-03T12:00:53.004Z"
+    },
+    {
+     "about": "offer",
+     "value": "Starburst",
+     "sourceUrl": "https://novaskylandrestaurant.com/",
+     "readAt": "2026-12-03T12:00:53.004Z"
+    },
+    {
+     "about": "offer",
+     "value": "Bonanza",
+     "sourceUrl": "https://novaskylandrestaurant.com/",
+     "readAt": "2026-12-03T12:00:53.004Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://au-casinycasino.org/favicon.ico",
+     "sourceUrl": "https://au-casinycasino.org/",
+     "readAt": "2026-12-03T12:00:53.004Z"
     }
    ],
    "kind": "restaurant",
    "lat": 66.5414003,
    "lng": 25.8479439,
    "placed": "osm",
-   "source": "osm"
+   "logo": "https://au-casinycasino.org/favicon.ico",
+   "source": "keenable+osm"
   },
   {
    "id": "door-osm-way-1531242615",
@@ -23517,9 +25322,51 @@
    "name": "Ounaskoski Camping",
    "town": "Rovaniemi",
    "website": "https://www.ounaskoski-camping-rovaniemi.com/",
-   "offers": [],
+   "offers": [
+    {
+     "name": "Pesukone",
+     "price": "8€"
+    },
+    {
+     "name": "kuivuri",
+     "price": "7€"
+    },
+    {
+     "name": "Perhesauna majoittujille (max. 2 aik. + 1-3 lasta)",
+     "price": "39€ / 1 h"
+    },
+    {
+     "name": "Sisu- ja Lumberjack-mökkimme"
+    },
+    {
+     "name": "Aurora Luxury"
+    },
+    {
+     "name": "Yhteisten tilojen käyttö, joissa on suurempi keittiö, WC ja suihkut"
+    },
+    {
+     "name": "Yksityinen iltasauna ja avantouinti (vain talvella)"
+    },
+    {
+     "name": "Kota-grillipaikka, jossa voi grillata esimerkiksi makkaroita, vaahtokarkkeja jne."
+    },
+    {
+     "name": "Aamiainen"
+    },
+    {
+     "name": "Poreallas"
+    },
+    {
+     "name": "Nuotioaktiviteetit"
+    },
+    {
+     "name": "Pyykkitupa (pesukone ja kuivausrumpu)"
+    }
+   ],
+   "hours": "Avoinna vuoden ympäri",
    "phone": "+358 16 345304",
-   "bookingMethod": "unknown",
+   "email": "ounaskoskicamping@gmail.com",
+   "bookingMethod": "online",
    "status": "unclaimed",
    "facts": [
     {
@@ -23557,13 +25404,122 @@
      "value": "+358 16 345304",
      "sourceUrl": "https://www.openstreetmap.org/way/38400059",
      "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Avoinna vuoden ympäri",
+     "sourceUrl": "https://www.ounaskoski-camping-rovaniemi.com/",
+     "readAt": "2026-12-03T12:00:46.757Z"
+    },
+    {
+     "about": "area",
+     "value": "Rovaniemestä",
+     "sourceUrl": "https://www.ounaskoski-camping-rovaniemi.com/viihtyisat-majoituksemme/",
+     "readAt": "2026-12-03T12:00:46.757Z"
+    },
+    {
+     "about": "email",
+     "value": "ounaskoskicamping@gmail.com",
+     "sourceUrl": "https://www.ounaskoski-camping-rovaniemi.com/yhteystiedot/",
+     "readAt": "2026-12-03T12:00:46.757Z"
+    },
+    {
+     "about": "offer",
+     "value": "Pesukone, 8€",
+     "sourceUrl": "https://www.ounaskoski-camping-rovaniemi.com/",
+     "readAt": "2026-12-03T12:00:46.757Z"
+    },
+    {
+     "about": "offer",
+     "value": "kuivuri, 7€",
+     "sourceUrl": "https://www.ounaskoski-camping-rovaniemi.com/",
+     "readAt": "2026-12-03T12:00:46.757Z"
+    },
+    {
+     "about": "offer",
+     "value": "Perhesauna majoittujille (max. 2 aik. + 1-3 lasta), 39€ / 1 h",
+     "sourceUrl": "https://www.ounaskoski-camping-rovaniemi.com/yhteystiedot/",
+     "readAt": "2026-12-03T12:00:46.757Z"
+    },
+    {
+     "about": "offer",
+     "value": "Sisu- ja Lumberjack-mökkimme",
+     "sourceUrl": "https://www.ounaskoski-camping-rovaniemi.com/viihtyisat-majoituksemme/",
+     "readAt": "2026-12-03T12:00:46.757Z"
+    },
+    {
+     "about": "offer",
+     "value": "Aurora Luxury",
+     "sourceUrl": "https://www.ounaskoski-camping-rovaniemi.com/viihtyisat-majoituksemme/",
+     "readAt": "2026-12-03T12:00:46.757Z"
+    },
+    {
+     "about": "offer",
+     "value": "Yhteisten tilojen käyttö, joissa on suurempi keittiö, WC ja suihkut",
+     "sourceUrl": "https://www.ounaskoski-camping-rovaniemi.com/viihtyisat-majoituksemme/",
+     "readAt": "2026-12-03T12:00:46.757Z"
+    },
+    {
+     "about": "offer",
+     "value": "Yksityinen iltasauna ja avantouinti (vain talvella)",
+     "sourceUrl": "https://www.ounaskoski-camping-rovaniemi.com/viihtyisat-majoituksemme/",
+     "readAt": "2026-12-03T12:00:46.757Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kota-grillipaikka, jossa voi grillata esimerkiksi makkaroita, vaahtokarkkeja jne.",
+     "sourceUrl": "https://www.ounaskoski-camping-rovaniemi.com/viihtyisat-majoituksemme/",
+     "readAt": "2026-12-03T12:00:46.757Z"
+    },
+    {
+     "about": "offer",
+     "value": "Aamiainen",
+     "sourceUrl": "https://www.ounaskoski-camping-rovaniemi.com/viihtyisat-majoituksemme/",
+     "readAt": "2026-12-03T12:00:46.757Z"
+    },
+    {
+     "about": "offer",
+     "value": "Poreallas",
+     "sourceUrl": "https://www.ounaskoski-camping-rovaniemi.com/viihtyisat-majoituksemme/",
+     "readAt": "2026-12-03T12:00:46.757Z"
+    },
+    {
+     "about": "offer",
+     "value": "Nuotioaktiviteetit",
+     "sourceUrl": "https://www.ounaskoski-camping-rovaniemi.com/viihtyisat-majoituksemme/",
+     "readAt": "2026-12-03T12:00:46.757Z"
+    },
+    {
+     "about": "offer",
+     "value": "Pyykkitupa (pesukone ja kuivausrumpu)",
+     "sourceUrl": "https://www.ounaskoski-camping-rovaniemi.com/viihtyisat-majoituksemme/",
+     "readAt": "2026-12-03T12:00:46.757Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Varata voit sivuillamme olevasta linkistä tai soittamalla numeroon +358504329965.",
+     "sourceUrl": "https://www.ounaskoski-camping-rovaniemi.com/",
+     "readAt": "2026-12-03T12:00:46.757Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://www.ounaskoski-camping-rovaniemi.com/favicon.ico",
+     "sourceUrl": "https://www.ounaskoski-camping-rovaniemi.com/",
+     "readAt": "2026-12-03T12:00:46.757Z"
+    },
+    {
+     "about": "image",
+     "value": "https://www.ounaskoski-camping-rovaniemi.com/wp-content/uploads/2025/04/ounaskoski-camping-rovaniemi-14.jpg",
+     "sourceUrl": "https://www.ounaskoski-camping-rovaniemi.com/",
+     "readAt": "2026-12-03T12:00:46.757Z"
     }
    ],
    "kind": "campsite",
    "lat": 66.4980456,
    "lng": 25.7428734,
    "placed": "osm",
-   "source": "osm"
+   "logo": "https://www.ounaskoski-camping-rovaniemi.com/favicon.ico",
+   "source": "keenable+osm"
   },
   {
    "id": "door-osm-way-379148075",
@@ -23761,7 +25717,51 @@
    "name": "Ounasvaaran Maja",
    "town": "Rovaniemi",
    "website": "https://www.royalreindeer.com/",
-   "offers": [],
+   "offers": [
+    {
+     "name": "Aurora flight from Rovaniemi",
+     "price": "3 250 €"
+    },
+    {
+     "name": "Rovaniemi (Finland) - Tromsø (Norway)",
+     "price": "6 400 €"
+    },
+    {
+     "name": "Rovaniemi (Finland) - Kiruna (Sweden)",
+     "price": "3 900 €"
+    },
+    {
+     "name": "Rovaniemi (Finland) - Ivalo (Finland)",
+     "price": "3 400 €"
+    },
+    {
+     "name": "custom flights in Nordic countries"
+    },
+    {
+     "name": "Weddings"
+    },
+    {
+     "name": "Birthday party"
+    },
+    {
+     "name": "Memorial service"
+    },
+    {
+     "name": "Christening"
+    },
+    {
+     "name": "Graduation"
+    },
+    {
+     "name": "Dinner party"
+    },
+    {
+     "name": "Sauna evenings"
+    }
+   ],
+   "hours": "10.00 AM. to 5.00 PM",
+   "phone": "+358 50 5057 654",
+   "email": "info@royalreindeer.com",
    "bookingMethod": "unknown",
    "status": "unclaimed",
    "facts": [
@@ -23794,13 +25794,110 @@
      "value": "https://www.royalreindeer.com/",
      "sourceUrl": "https://www.openstreetmap.org/way/56110391",
      "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "10.00 AM. to 5.00 PM",
+     "sourceUrl": "https://royalreindeer.com/en/Contact",
+     "readAt": "2026-12-03T12:00:54.138Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 50 5057 654",
+     "sourceUrl": "https://royalreindeer.com/en/Contact",
+     "readAt": "2026-12-03T12:00:54.138Z"
+    },
+    {
+     "about": "email",
+     "value": "info@royalreindeer.com",
+     "sourceUrl": "https://royalreindeer.com/en/Contact",
+     "readAt": "2026-12-03T12:00:54.138Z"
+    },
+    {
+     "about": "offer",
+     "value": "Aurora flight from Rovaniemi, 3 250 €",
+     "sourceUrl": "https://royalreindeer.com/en/Charter-flights",
+     "readAt": "2026-12-03T12:00:54.138Z"
+    },
+    {
+     "about": "offer",
+     "value": "Rovaniemi (Finland) - Tromsø (Norway), 6 400 €",
+     "sourceUrl": "https://royalreindeer.com/en/Charter-flights",
+     "readAt": "2026-12-03T12:00:54.138Z"
+    },
+    {
+     "about": "offer",
+     "value": "Rovaniemi (Finland) - Kiruna (Sweden), 3 900 €",
+     "sourceUrl": "https://royalreindeer.com/en/Charter-flights",
+     "readAt": "2026-12-03T12:00:54.138Z"
+    },
+    {
+     "about": "offer",
+     "value": "Rovaniemi (Finland) - Ivalo (Finland), 3 400 €",
+     "sourceUrl": "https://royalreindeer.com/en/Charter-flights",
+     "readAt": "2026-12-03T12:00:54.138Z"
+    },
+    {
+     "about": "offer",
+     "value": "custom flights in Nordic countries",
+     "sourceUrl": "https://royalreindeer.com/en/About-Us",
+     "readAt": "2026-12-03T12:00:54.138Z"
+    },
+    {
+     "about": "offer",
+     "value": "Weddings",
+     "sourceUrl": "https://royalreindeer.com/en/Services",
+     "readAt": "2026-12-03T12:00:54.138Z"
+    },
+    {
+     "about": "offer",
+     "value": "Birthday party",
+     "sourceUrl": "https://royalreindeer.com/en/Services",
+     "readAt": "2026-12-03T12:00:54.138Z"
+    },
+    {
+     "about": "offer",
+     "value": "Memorial service",
+     "sourceUrl": "https://royalreindeer.com/en/Services",
+     "readAt": "2026-12-03T12:00:54.138Z"
+    },
+    {
+     "about": "offer",
+     "value": "Christening",
+     "sourceUrl": "https://royalreindeer.com/en/Services",
+     "readAt": "2026-12-03T12:00:54.138Z"
+    },
+    {
+     "about": "offer",
+     "value": "Graduation",
+     "sourceUrl": "https://royalreindeer.com/en/Services",
+     "readAt": "2026-12-03T12:00:54.138Z"
+    },
+    {
+     "about": "offer",
+     "value": "Dinner party",
+     "sourceUrl": "https://royalreindeer.com/en/Services",
+     "readAt": "2026-12-03T12:00:54.138Z"
+    },
+    {
+     "about": "offer",
+     "value": "Sauna evenings",
+     "sourceUrl": "https://royalreindeer.com/en/Services",
+     "readAt": "2026-12-03T12:00:54.138Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://royalreindeer.com/favicon.ico",
+     "sourceUrl": "https://royalreindeer.com/fi",
+     "readAt": "2026-12-03T12:00:54.138Z"
     }
    ],
    "kind": "restaurant",
    "lat": 66.5014015,
    "lng": 25.7829264,
    "placed": "osm",
-   "source": "osm"
+   "logo": "https://royalreindeer.com/favicon.ico",
+   "source": "keenable+osm"
   },
   {
    "id": "door-osm-node-1433594857",
@@ -24224,8 +26321,34 @@
    "name": "Parpalandia Main Lodge",
    "town": "Rovaniemi",
    "website": "https://www.parpalandia.com/",
-   "offers": [],
-   "bookingMethod": "unknown",
+   "offers": [
+    {
+     "name": "Accommodations"
+    },
+    {
+     "name": "Activity"
+    },
+    {
+     "name": "Parpalandia Lodge"
+    },
+    {
+     "name": "Husky Rides"
+    },
+    {
+     "name": "Northern Lights Adventures"
+    },
+    {
+     "name": "Husky safaris – Ride through snowy forests with a team of trained huskies."
+    },
+    {
+     "name": "Snowmobile excursions – Explore the surrounding wilderness on guided snowmobile trips."
+    },
+    {
+     "name": "Ice fishing – Enjoy a peaceful moment on the frozen lake while trying traditional Arctic ice fishing."
+    }
+   ],
+   "email": "[email protected]",
+   "bookingMethod": "online",
    "status": "unclaimed",
    "facts": [
     {
@@ -24257,13 +26380,80 @@
      "value": "https://www.parpalandia.com/",
      "sourceUrl": "https://www.openstreetmap.org/way/995758279",
      "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "email",
+     "value": "[email protected]",
+     "sourceUrl": "https://parpalandia.com/accommodations/",
+     "readAt": "2026-12-03T12:00:26.253Z"
+    },
+    {
+     "about": "offer",
+     "value": "Accommodations",
+     "sourceUrl": "https://parpalandia.com/",
+     "readAt": "2026-12-03T12:00:26.253Z"
+    },
+    {
+     "about": "offer",
+     "value": "Activity",
+     "sourceUrl": "https://parpalandia.com/",
+     "readAt": "2026-12-03T12:00:26.253Z"
+    },
+    {
+     "about": "offer",
+     "value": "Parpalandia Lodge",
+     "sourceUrl": "https://parpalandia.com/",
+     "readAt": "2026-12-03T12:00:26.253Z"
+    },
+    {
+     "about": "offer",
+     "value": "Husky Rides",
+     "sourceUrl": "https://parpalandia.com/",
+     "readAt": "2026-12-03T12:00:26.253Z"
+    },
+    {
+     "about": "offer",
+     "value": "Northern Lights Adventures",
+     "sourceUrl": "https://parpalandia.com/",
+     "readAt": "2026-12-03T12:00:26.253Z"
+    },
+    {
+     "about": "offer",
+     "value": "Husky safaris – Ride through snowy forests with a team of trained huskies.",
+     "sourceUrl": "https://parpalandia.com/accommodations/",
+     "readAt": "2026-12-03T12:00:26.253Z"
+    },
+    {
+     "about": "offer",
+     "value": "Snowmobile excursions – Explore the surrounding wilderness on guided snowmobile trips.",
+     "sourceUrl": "https://parpalandia.com/accommodations/",
+     "readAt": "2026-12-03T12:00:26.253Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ice fishing – Enjoy a peaceful moment on the frozen lake while trying traditional Arctic ice fishing.",
+     "sourceUrl": "https://parpalandia.com/accommodations/",
+     "readAt": "2026-12-03T12:00:26.253Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Book now Via Airbnb",
+     "sourceUrl": "https://parpalandia.com/",
+     "readAt": "2026-12-03T12:00:26.253Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://parpalandia.com/favicon.ico",
+     "sourceUrl": "https://parpalandia.com/",
+     "readAt": "2026-12-03T12:00:26.253Z"
     }
    ],
    "kind": "guesthouse",
    "lat": 66.2861025,
    "lng": 25.2314086,
    "placed": "osm",
-   "source": "osm"
+   "logo": "https://parpalandia.com/favicon.ico",
+   "source": "keenable+osm"
   },
   {
    "id": "door-osm-node-13312194270",
@@ -24433,8 +26623,58 @@
    "name": "Piparina",
    "town": "Rovaniemi",
    "website": "https://piparina.fi/",
-   "offers": [],
-   "bookingMethod": "unknown",
+   "offers": [
+    {
+     "name": "Aikuiset",
+     "price": "75 €/henkilö"
+    },
+    {
+     "name": "Lapset",
+     "price": "45 €/henkilö"
+    },
+    {
+     "name": "Adult package",
+     "price": "75 €/person"
+    },
+    {
+     "name": "Kids package",
+     "price": "45 €/person"
+    },
+    {
+     "name": "Small cabin",
+     "price": "100 € first hour / 50 € additional hour"
+    },
+    {
+     "name": "Medium cabin",
+     "price": "150 € first hour / 100 € additional hour"
+    },
+    {
+     "name": "Large cabin",
+     "price": "200 € first hour / 150 € additional hour"
+    },
+    {
+     "name": "Pikkujoululounas"
+    },
+    {
+     "name": "Pikkujouluillallinen"
+    },
+    {
+     "name": "Juomapaketti lisäpalveluna",
+     "price": "29 € / hlö"
+    },
+    {
+     "name": "At the restaurant",
+     "price": "€41 / person"
+    },
+    {
+     "name": "In a private gingerbread cabin",
+     "price": "€79 / person"
+    }
+   ],
+   "hours": "7.1.–4.4.2027 klo 14.00 alkaen",
+   "phone": "040 575 7805",
+   "email": "myynti@piparina.fi",
+   "bookingMethod": "online",
    "status": "unclaimed",
    "facts": [
     {
@@ -24466,13 +26706,128 @@
      "value": "https://piparina.fi/",
      "sourceUrl": "https://www.openstreetmap.org/way/638826900",
      "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "7.1.–4.4.2027 klo 14.00 alkaen",
+     "sourceUrl": "https://piparina.fi/",
+     "readAt": "2026-12-03T12:00:56.636Z"
+    },
+    {
+     "about": "area",
+     "value": "Santa Claus Village",
+     "sourceUrl": "https://piparina.fi/en/day-cabins/",
+     "readAt": "2026-12-03T12:00:56.636Z"
+    },
+    {
+     "about": "phone",
+     "value": "040 575 7805",
+     "sourceUrl": "https://piparina.fi/",
+     "readAt": "2026-12-03T12:00:56.636Z"
+    },
+    {
+     "about": "email",
+     "value": "myynti@piparina.fi",
+     "sourceUrl": "https://piparina.fi/",
+     "readAt": "2026-12-03T12:00:56.636Z"
+    },
+    {
+     "about": "offer",
+     "value": "Aikuiset, 75 €/henkilö",
+     "sourceUrl": "https://piparina.fi/",
+     "readAt": "2026-12-03T12:00:56.636Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lapset, 45 €/henkilö",
+     "sourceUrl": "https://piparina.fi/",
+     "readAt": "2026-12-03T12:00:56.636Z"
+    },
+    {
+     "about": "offer",
+     "value": "Adult package, 75 €/person",
+     "sourceUrl": "https://piparina.fi/en/",
+     "readAt": "2026-12-03T12:00:56.636Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kids package, 45 €/person",
+     "sourceUrl": "https://piparina.fi/en/",
+     "readAt": "2026-12-03T12:00:56.636Z"
+    },
+    {
+     "about": "offer",
+     "value": "Small cabin, 100 € first hour / 50 € additional hour",
+     "sourceUrl": "https://piparina.fi/en/day-cabins/",
+     "readAt": "2026-12-03T12:00:56.636Z"
+    },
+    {
+     "about": "offer",
+     "value": "Medium cabin, 150 € first hour / 100 € additional hour",
+     "sourceUrl": "https://piparina.fi/en/day-cabins/",
+     "readAt": "2026-12-03T12:00:56.636Z"
+    },
+    {
+     "about": "offer",
+     "value": "Large cabin, 200 € first hour / 150 € additional hour",
+     "sourceUrl": "https://piparina.fi/en/day-cabins/",
+     "readAt": "2026-12-03T12:00:56.636Z"
+    },
+    {
+     "about": "offer",
+     "value": "Pikkujoululounas",
+     "sourceUrl": "https://piparina.fi/ravintola/pikkujoulut/",
+     "readAt": "2026-12-03T12:00:56.636Z"
+    },
+    {
+     "about": "offer",
+     "value": "Pikkujouluillallinen",
+     "sourceUrl": "https://piparina.fi/ravintola/pikkujoulut/",
+     "readAt": "2026-12-03T12:00:56.636Z"
+    },
+    {
+     "about": "offer",
+     "value": "Juomapaketti lisäpalveluna, 29 € / hlö",
+     "sourceUrl": "https://piparina.fi/ravintola/pikkujoulut/",
+     "readAt": "2026-12-03T12:00:56.636Z"
+    },
+    {
+     "about": "offer",
+     "value": "At the restaurant, €41 / person",
+     "sourceUrl": "https://piparina.fi/en/restaurant/pre-christmas-packages/",
+     "readAt": "2026-12-03T12:00:56.636Z"
+    },
+    {
+     "about": "offer",
+     "value": "In a private gingerbread cabin, €79 / person",
+     "sourceUrl": "https://piparina.fi/en/restaurant/pre-christmas-packages/",
+     "readAt": "2026-12-03T12:00:56.636Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Voit varata mökin Piparinan vastaanotosta tai verkkokaupastamme.",
+     "sourceUrl": "https://piparina.fi/",
+     "readAt": "2026-12-03T12:00:56.636Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://piparina.fi/favicon.ico",
+     "sourceUrl": "https://piparina.fi/",
+     "readAt": "2026-12-03T12:00:56.636Z"
+    },
+    {
+     "about": "image",
+     "value": "https://piparina.fi/wp-content/uploads/2026/01/Piparkakkukyla-Joulupukin-pajakyla-Rovaniemi-Piparina-Day-Cabins-Dining-1600x960.jpg",
+     "sourceUrl": "https://piparina.fi/",
+     "readAt": "2026-12-03T12:00:56.636Z"
     }
    ],
    "kind": "restaurant",
    "lat": 66.5438302,
    "lng": 25.8505074,
    "placed": "osm",
-   "source": "osm"
+   "logo": "https://piparina.fi/favicon.ico",
+   "source": "keenable+osm"
   },
   {
    "id": "door-osm-node-7749823970",
@@ -24656,8 +27011,46 @@
    "name": "Polar Fun",
    "town": "Rovaniemi",
    "website": "https://polarfun.fi/",
-   "offers": [],
+   "offers": [
+    {
+     "name": "Game"
+    },
+    {
+     "name": "Warm food"
+    },
+    {
+     "name": "Beverage"
+    },
+    {
+     "name": "Hotpot & Light Meal"
+    },
+    {
+     "name": "Desktop Racing"
+    },
+    {
+     "name": "Billiards"
+    },
+    {
+     "name": "Mini Bowling"
+    },
+    {
+     "name": "Interaktiiviset viihdeprojektit"
+    },
+    {
+     "name": "Henkilökohtainen hot pot, räätälöitävä perusramen"
+    },
+    {
+     "name": "kuplatee, hedelmäjuomat ja olut"
+    },
+    {
+     "name": "Chinese hot pot"
+    },
+    {
+     "name": "bubble tea"
+    }
+   ],
    "phone": "+358 41 7415271",
+   "email": "polarfunno.1@gmail.com",
    "bookingMethod": "unknown",
    "status": "unclaimed",
    "facts": [
@@ -24696,13 +27089,104 @@
      "value": "+358 41 7415271",
      "sourceUrl": "https://www.openstreetmap.org/node/14248345846",
      "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "area",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://polarfun.fi/fi",
+     "readAt": "2026-12-03T12:00:58.458Z"
+    },
+    {
+     "about": "email",
+     "value": "polarfunno.1@gmail.com",
+     "sourceUrl": "https://polarfun.fi/",
+     "readAt": "2026-12-03T12:00:58.458Z"
+    },
+    {
+     "about": "offer",
+     "value": "Game",
+     "sourceUrl": "https://polarfun.fi/",
+     "readAt": "2026-12-03T12:00:58.458Z"
+    },
+    {
+     "about": "offer",
+     "value": "Warm food",
+     "sourceUrl": "https://polarfun.fi/",
+     "readAt": "2026-12-03T12:00:58.458Z"
+    },
+    {
+     "about": "offer",
+     "value": "Beverage",
+     "sourceUrl": "https://polarfun.fi/",
+     "readAt": "2026-12-03T12:00:58.458Z"
+    },
+    {
+     "about": "offer",
+     "value": "Hotpot & Light Meal",
+     "sourceUrl": "https://polarfun.fi/",
+     "readAt": "2026-12-03T12:00:58.458Z"
+    },
+    {
+     "about": "offer",
+     "value": "Desktop Racing",
+     "sourceUrl": "https://polarfun.fi/",
+     "readAt": "2026-12-03T12:00:58.458Z"
+    },
+    {
+     "about": "offer",
+     "value": "Billiards",
+     "sourceUrl": "https://polarfun.fi/",
+     "readAt": "2026-12-03T12:00:58.458Z"
+    },
+    {
+     "about": "offer",
+     "value": "Mini Bowling",
+     "sourceUrl": "https://polarfun.fi/",
+     "readAt": "2026-12-03T12:00:58.458Z"
+    },
+    {
+     "about": "offer",
+     "value": "Interaktiiviset viihdeprojektit",
+     "sourceUrl": "https://polarfun.fi/fi",
+     "readAt": "2026-12-03T12:00:58.458Z"
+    },
+    {
+     "about": "offer",
+     "value": "Henkilökohtainen hot pot, räätälöitävä perusramen",
+     "sourceUrl": "https://polarfun.fi/fi",
+     "readAt": "2026-12-03T12:00:58.458Z"
+    },
+    {
+     "about": "offer",
+     "value": "kuplatee, hedelmäjuomat ja olut",
+     "sourceUrl": "https://polarfun.fi/fi",
+     "readAt": "2026-12-03T12:00:58.458Z"
+    },
+    {
+     "about": "offer",
+     "value": "Chinese hot pot",
+     "sourceUrl": "https://polarfun.fi/chinese-restaurant-rovaniemi",
+     "readAt": "2026-12-03T12:00:58.458Z"
+    },
+    {
+     "about": "offer",
+     "value": "bubble tea",
+     "sourceUrl": "https://polarfun.fi/chinese-restaurant-rovaniemi",
+     "readAt": "2026-12-03T12:00:58.458Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://polarfun.fi/favicon.ico",
+     "sourceUrl": "https://polarfun.fi/",
+     "readAt": "2026-12-03T12:00:58.458Z"
     }
    ],
    "kind": "restaurant",
    "lat": 66.5013403,
    "lng": 25.7276627,
    "placed": "osm",
-   "source": "osm"
+   "logo": "https://polarfun.fi/favicon.ico",
+   "source": "keenable+osm"
   },
   {
    "id": "door-osm-way-1106175083",
@@ -25119,9 +27603,56 @@
    "name": "Pure Pizza",
    "town": "Rovaniemi",
    "website": "https://www.kauppayhtio.fi/fi",
-   "offers": [],
+   "offers": [
+    {
+     "name": "Burgerit"
+    },
+    {
+     "name": "Pizzat"
+    },
+    {
+     "name": "Wingsit"
+    },
+    {
+     "name": "Salaatit"
+    },
+    {
+     "name": "CHEESE BURGER",
+     "price": "14€"
+    },
+    {
+     "name": "CHILI BURGER",
+     "price": "15€"
+    },
+    {
+     "name": "BACON JALAPEÑO BURGER",
+     "price": "16€"
+    },
+    {
+     "name": "BLUE CHEESE BURGER",
+     "price": "16€"
+    },
+    {
+     "name": "GRILLIT HUURUSSA BURGER",
+     "price": "24€"
+    },
+    {
+     "name": "REINDEER BURGER",
+     "price": "21€"
+    },
+    {
+     "name": "REINDEER CHEESE BURGER",
+     "price": "20€"
+    },
+    {
+     "name": "BEETROOT & GOAT CHEESE",
+     "price": "14€"
+    }
+   ],
+   "hours": "ti-pe 11-22 (keittiö 21:30) la 13-22 (keittiö 21:30) su 13-21 (keittiö 20:30)",
+   "phone": "016 3422 422",
    "email": "info@kauppayhtio.fi",
-   "bookingMethod": "unknown",
+   "bookingMethod": "phone",
    "status": "unclaimed",
    "facts": [
     {
@@ -25159,20 +27690,167 @@
      "value": "info@kauppayhtio.fi",
      "sourceUrl": "https://www.openstreetmap.org/node/6467723633",
      "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "ti-pe 11-22 (keittiö 21:30) la 13-22 (keittiö 21:30) su 13-21 (keittiö 20:30)",
+     "sourceUrl": "https://kauppayhtio.fi/fi",
+     "readAt": "2026-12-03T12:00:51.420Z"
+    },
+    {
+     "about": "phone",
+     "value": "016 3422 422",
+     "sourceUrl": "https://kauppayhtio.fi/fi",
+     "readAt": "2026-12-03T12:00:51.420Z"
+    },
+    {
+     "about": "offer",
+     "value": "Burgerit",
+     "sourceUrl": "https://kauppayhtio.fi/fi",
+     "readAt": "2026-12-03T12:00:51.420Z"
+    },
+    {
+     "about": "offer",
+     "value": "Pizzat",
+     "sourceUrl": "https://kauppayhtio.fi/fi",
+     "readAt": "2026-12-03T12:00:51.420Z"
+    },
+    {
+     "about": "offer",
+     "value": "Wingsit",
+     "sourceUrl": "https://kauppayhtio.fi/fi",
+     "readAt": "2026-12-03T12:00:51.420Z"
+    },
+    {
+     "about": "offer",
+     "value": "Salaatit",
+     "sourceUrl": "https://kauppayhtio.fi/fi",
+     "readAt": "2026-12-03T12:00:51.420Z"
+    },
+    {
+     "about": "offer",
+     "value": "CHEESE BURGER, 14€",
+     "sourceUrl": "https://kauppayhtio.fi/en/menus/pure-burger",
+     "readAt": "2026-12-03T12:00:51.420Z"
+    },
+    {
+     "about": "offer",
+     "value": "CHILI BURGER, 15€",
+     "sourceUrl": "https://kauppayhtio.fi/en/menus/pure-burger",
+     "readAt": "2026-12-03T12:00:51.420Z"
+    },
+    {
+     "about": "offer",
+     "value": "BACON JALAPEÑO BURGER, 16€",
+     "sourceUrl": "https://kauppayhtio.fi/en/menus/pure-burger",
+     "readAt": "2026-12-03T12:00:51.420Z"
+    },
+    {
+     "about": "offer",
+     "value": "BLUE CHEESE BURGER, 16€",
+     "sourceUrl": "https://kauppayhtio.fi/en/menus/pure-burger",
+     "readAt": "2026-12-03T12:00:51.420Z"
+    },
+    {
+     "about": "offer",
+     "value": "GRILLIT HUURUSSA BURGER, 24€",
+     "sourceUrl": "https://kauppayhtio.fi/en/menus/pure-burger",
+     "readAt": "2026-12-03T12:00:51.420Z"
+    },
+    {
+     "about": "offer",
+     "value": "REINDEER BURGER, 21€",
+     "sourceUrl": "https://kauppayhtio.fi/en/menus/pure-burger",
+     "readAt": "2026-12-03T12:00:51.420Z"
+    },
+    {
+     "about": "offer",
+     "value": "REINDEER CHEESE BURGER, 20€",
+     "sourceUrl": "https://kauppayhtio.fi/en/menus/pure-burger",
+     "readAt": "2026-12-03T12:00:51.420Z"
+    },
+    {
+     "about": "offer",
+     "value": "BEETROOT & GOAT CHEESE, 14€",
+     "sourceUrl": "https://kauppayhtio.fi/en/menus/pure-burger",
+     "readAt": "2026-12-03T12:00:51.420Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "phone: Pöytävaraukset puhelimitse ravintolan aukioloaikoina.",
+     "sourceUrl": "https://kauppayhtio.fi/fi",
+     "readAt": "2026-12-03T12:00:51.420Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://kauppayhtio.fi/favicon.ico",
+     "sourceUrl": "https://kauppayhtio.fi/fi",
+     "readAt": "2026-12-03T12:00:51.420Z"
     }
    ],
    "kind": "restaurant",
    "lat": 66.5027721,
    "lng": 25.734611,
    "placed": "osm",
-   "source": "osm"
+   "logo": "https://kauppayhtio.fi/favicon.ico",
+   "source": "keenable+osm"
   },
   {
    "id": "door-osm-node-1434674015",
    "name": "Pöykkolanpiste",
    "town": "Rovaniemi",
    "website": "https://www.poykkolanpiste.fi/",
-   "offers": [],
+   "offers": [
+    {
+     "name": "Lounas",
+     "price": "12,50€"
+    },
+    {
+     "name": "Jättipizza Neljällä normaalitäytteellä",
+     "price": "30€-34€"
+    },
+    {
+     "name": "Kinkku",
+     "price": "11,50€"
+    },
+    {
+     "name": "Bolognese",
+     "price": "11,50€"
+    },
+    {
+     "name": "Täysikuu",
+     "price": "13,50€"
+    },
+    {
+     "name": "Duhok special",
+     "price": "13,50€"
+    },
+    {
+     "name": "Aurinko",
+     "price": "13,50€"
+    },
+    {
+     "name": "Opera",
+     "price": "12,50€"
+    },
+    {
+     "name": "Opera special",
+     "price": "13,50€"
+    },
+    {
+     "name": "Frutti di mare",
+     "price": "13,50€"
+    },
+    {
+     "name": "Americana",
+     "price": "13,50€"
+    },
+    {
+     "name": "Pollo americana",
+     "price": "13,50€"
+    }
+   ],
+   "hours": "arkisin kello 10 - 15",
    "bookingMethod": "unknown",
    "status": "unclaimed",
    "facts": [
@@ -25205,13 +27883,98 @@
      "value": "https://www.poykkolanpiste.fi/",
      "sourceUrl": "https://www.openstreetmap.org/node/1434674015",
      "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "arkisin kello 10 - 15",
+     "sourceUrl": "https://www.poykkolanpiste.fi/Etusivu",
+     "readAt": "2026-12-03T12:00:59.582Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lounas, 12,50€",
+     "sourceUrl": "https://www.poykkolanpiste.fi/Etusivu",
+     "readAt": "2026-12-03T12:00:59.582Z"
+    },
+    {
+     "about": "offer",
+     "value": "Jättipizza Neljällä normaalitäytteellä, 30€-34€",
+     "sourceUrl": "https://www.poykkolanpiste.fi/Etusivu",
+     "readAt": "2026-12-03T12:00:59.582Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kinkku, 11,50€",
+     "sourceUrl": "https://www.poykkolanpiste.fi/Etusivu",
+     "readAt": "2026-12-03T12:00:59.582Z"
+    },
+    {
+     "about": "offer",
+     "value": "Bolognese, 11,50€",
+     "sourceUrl": "https://www.poykkolanpiste.fi/Etusivu",
+     "readAt": "2026-12-03T12:00:59.582Z"
+    },
+    {
+     "about": "offer",
+     "value": "Täysikuu, 13,50€",
+     "sourceUrl": "https://www.poykkolanpiste.fi/Etusivu",
+     "readAt": "2026-12-03T12:00:59.582Z"
+    },
+    {
+     "about": "offer",
+     "value": "Duhok special, 13,50€",
+     "sourceUrl": "https://www.poykkolanpiste.fi/Etusivu",
+     "readAt": "2026-12-03T12:00:59.582Z"
+    },
+    {
+     "about": "offer",
+     "value": "Aurinko, 13,50€",
+     "sourceUrl": "https://www.poykkolanpiste.fi/Etusivu",
+     "readAt": "2026-12-03T12:00:59.582Z"
+    },
+    {
+     "about": "offer",
+     "value": "Opera, 12,50€",
+     "sourceUrl": "https://www.poykkolanpiste.fi/Etusivu",
+     "readAt": "2026-12-03T12:00:59.582Z"
+    },
+    {
+     "about": "offer",
+     "value": "Opera special, 13,50€",
+     "sourceUrl": "https://www.poykkolanpiste.fi/Etusivu",
+     "readAt": "2026-12-03T12:00:59.582Z"
+    },
+    {
+     "about": "offer",
+     "value": "Frutti di mare, 13,50€",
+     "sourceUrl": "https://www.poykkolanpiste.fi/Etusivu",
+     "readAt": "2026-12-03T12:00:59.582Z"
+    },
+    {
+     "about": "offer",
+     "value": "Americana, 13,50€",
+     "sourceUrl": "https://www.poykkolanpiste.fi/Etusivu",
+     "readAt": "2026-12-03T12:00:59.582Z"
+    },
+    {
+     "about": "offer",
+     "value": "Pollo americana, 13,50€",
+     "sourceUrl": "https://www.poykkolanpiste.fi/Etusivu",
+     "readAt": "2026-12-03T12:00:59.582Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://www.poykkolanpiste.fi/favicon.ico",
+     "sourceUrl": "https://www.poykkolanpiste.fi/Etusivu",
+     "readAt": "2026-12-03T12:00:59.582Z"
     }
    ],
    "kind": "restaurant",
    "lat": 66.4791118,
    "lng": 25.7440824,
    "placed": "osm",
-   "source": "osm"
+   "logo": "https://www.poykkolanpiste.fi/favicon.ico",
+   "source": "keenable+osm"
   },
   {
    "id": "door-osm-node-5329269059",
@@ -25278,8 +28041,18 @@
    "name": "Rang Mahal",
    "town": "Rovaniemi",
    "website": "https://www.rangmahal.fi/",
-   "offers": [],
-   "hours": "Mo-Th 11:00-21:00; Fr-Sa 11:00-22:00; Su 12:00-21:00",
+   "offers": [
+    {
+     "name": "Lunch Buffet"
+    },
+    {
+     "name": "á la carte"
+    },
+    {
+     "name": "TakeAway"
+    }
+   ],
+   "hours": "Mon-Thu11-21 Fri-Sat11-22 Sun12-21",
    "bookingMethod": "unknown",
    "status": "unclaimed",
    "facts": [
@@ -25315,16 +28088,41 @@
     },
     {
      "about": "hours",
-     "value": "Mo-Th 11:00-21:00; Fr-Sa 11:00-22:00; Su 12:00-21:00",
-     "sourceUrl": "https://www.openstreetmap.org/node/7746397712",
-     "readAt": "2026-12-03T11:42:47.000Z"
+     "value": "Mon-Thu11-21 Fri-Sat11-22 Sun12-21",
+     "sourceUrl": "http://rangmahal.fi",
+     "readAt": "2026-12-03T12:00:59.168Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lunch Buffet",
+     "sourceUrl": "http://rangmahal.fi",
+     "readAt": "2026-12-03T12:00:59.168Z"
+    },
+    {
+     "about": "offer",
+     "value": "á la carte",
+     "sourceUrl": "http://rangmahal.fi",
+     "readAt": "2026-12-03T12:00:59.168Z"
+    },
+    {
+     "about": "offer",
+     "value": "TakeAway",
+     "sourceUrl": "http://rangmahal.fi",
+     "readAt": "2026-12-03T12:00:59.168Z"
+    },
+    {
+     "about": "logo",
+     "value": "http://rangmahal.fi/favicon.ico",
+     "sourceUrl": "http://rangmahal.fi",
+     "readAt": "2026-12-03T12:00:59.168Z"
     }
    ],
    "kind": "restaurant",
    "lat": 66.5015204,
    "lng": 25.7278973,
    "placed": "osm",
-   "source": "osm"
+   "logo": "http://rangmahal.fi/favicon.ico",
+   "source": "keenable+osm"
   },
   {
    "id": "door-osm-node-6364550772",
@@ -25449,7 +28247,7 @@
    "town": "Rovaniemi",
    "website": "https://ravintola-milan.fi/",
    "offers": [],
-   "hours": "Mo-Sa 10:00-20:00; Su 12:00-20:00",
+   "hours": "Maanantai 10:00 – 20:00\nTiistai 10:00 – 20:00\nKeskiviikko 10:00 – 20:00\nTorstai 10:00 – 20:00\nPerjantai 10:00 – 20:00\nLauantai 10:00 – 20:00\nSunnuntai 12:00 – 20:00",
    "phone": "+358 40 7730080",
    "bookingMethod": "unknown",
    "status": "unclaimed",
@@ -25492,16 +28290,23 @@
     },
     {
      "about": "hours",
-     "value": "Mo-Sa 10:00-20:00; Su 12:00-20:00",
-     "sourceUrl": "https://www.openstreetmap.org/node/13347179801",
-     "readAt": "2026-12-03T11:42:47.000Z"
+     "value": "Maanantai 10:00 – 20:00\nTiistai 10:00 – 20:00\nKeskiviikko 10:00 – 20:00\nTorstai 10:00 – 20:00\nPerjantai 10:00 – 20:00\nLauantai 10:00 – 20:00\nSunnuntai 12:00 – 20:00",
+     "sourceUrl": "https://ravintola-milan.fi/",
+     "readAt": "2026-12-03T12:01:02.001Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://ravintola-milan.fi/favicon.ico",
+     "sourceUrl": "https://ravintola-milan.fi/",
+     "readAt": "2026-12-03T12:01:02.001Z"
     }
    ],
    "kind": "restaurant",
    "lat": 66.4898499,
    "lng": 25.6594452,
    "placed": "osm",
-   "source": "osm"
+   "logo": "https://ravintola-milan.fi/favicon.ico",
+   "source": "keenable+osm"
   },
   {
    "id": "door-osm-node-8150772047",
@@ -25561,7 +28366,46 @@
    "name": "Ravintola Napatapuli",
    "town": "Rovaniemi",
    "website": "https://napatapuli.com/",
-   "offers": [],
+   "offers": [
+    {
+     "name": "Group Reservations ( Lunch, Dinner )"
+    },
+    {
+     "name": "Breakfast Reservation and Delivery"
+    },
+    {
+     "name": "Santa burger"
+    },
+    {
+     "name": "Reindeer burger"
+    },
+    {
+     "name": "Salmon Burger"
+    },
+    {
+     "name": "Cheese burger"
+    },
+    {
+     "name": "chicken burger"
+    },
+    {
+     "name": "sauteed reindeer"
+    },
+    {
+     "name": "reindeer kebab"
+    },
+    {
+     "name": "Reindeer soup"
+    },
+    {
+     "name": "Salmon suop"
+    },
+    {
+     "name": "fish and chips"
+    }
+   ],
+   "hours": "Monday - Sunday : 10am - 17pm",
+   "phone": "040 1439365",
    "bookingMethod": "unknown",
    "status": "unclaimed",
    "facts": [
@@ -25594,13 +28438,110 @@
      "value": "https://napatapuli.com/",
      "sourceUrl": "https://www.openstreetmap.org/node/9191949182",
      "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Monday - Sunday : 10am - 17pm",
+     "sourceUrl": "https://www.napatapuli.com/",
+     "readAt": "2026-12-03T12:01:06.599Z"
+    },
+    {
+     "about": "area",
+     "value": "Pajakylä area and beyond",
+     "sourceUrl": "https://www.napatapuli.com/",
+     "readAt": "2026-12-03T12:01:06.599Z"
+    },
+    {
+     "about": "phone",
+     "value": "040 1439365",
+     "sourceUrl": "https://napatapuli.com/feedback",
+     "readAt": "2026-12-03T12:01:06.599Z"
+    },
+    {
+     "about": "offer",
+     "value": "Group Reservations ( Lunch, Dinner )",
+     "sourceUrl": "https://www.napatapuli.com/",
+     "readAt": "2026-12-03T12:01:06.599Z"
+    },
+    {
+     "about": "offer",
+     "value": "Breakfast Reservation and Delivery",
+     "sourceUrl": "https://www.napatapuli.com/",
+     "readAt": "2026-12-03T12:01:06.599Z"
+    },
+    {
+     "about": "offer",
+     "value": "Santa burger",
+     "sourceUrl": "https://www.napatapuli.com/menus",
+     "readAt": "2026-12-03T12:01:06.599Z"
+    },
+    {
+     "about": "offer",
+     "value": "Reindeer burger",
+     "sourceUrl": "https://www.napatapuli.com/menus",
+     "readAt": "2026-12-03T12:01:06.599Z"
+    },
+    {
+     "about": "offer",
+     "value": "Salmon Burger",
+     "sourceUrl": "https://www.napatapuli.com/menus",
+     "readAt": "2026-12-03T12:01:06.599Z"
+    },
+    {
+     "about": "offer",
+     "value": "Cheese burger",
+     "sourceUrl": "https://www.napatapuli.com/menus",
+     "readAt": "2026-12-03T12:01:06.599Z"
+    },
+    {
+     "about": "offer",
+     "value": "chicken burger",
+     "sourceUrl": "https://www.napatapuli.com/menus",
+     "readAt": "2026-12-03T12:01:06.599Z"
+    },
+    {
+     "about": "offer",
+     "value": "sauteed reindeer",
+     "sourceUrl": "https://www.napatapuli.com/menus",
+     "readAt": "2026-12-03T12:01:06.599Z"
+    },
+    {
+     "about": "offer",
+     "value": "reindeer kebab",
+     "sourceUrl": "https://www.napatapuli.com/menus",
+     "readAt": "2026-12-03T12:01:06.599Z"
+    },
+    {
+     "about": "offer",
+     "value": "Reindeer soup",
+     "sourceUrl": "https://www.napatapuli.com/menus",
+     "readAt": "2026-12-03T12:01:06.599Z"
+    },
+    {
+     "about": "offer",
+     "value": "Salmon suop",
+     "sourceUrl": "https://www.napatapuli.com/menus",
+     "readAt": "2026-12-03T12:01:06.599Z"
+    },
+    {
+     "about": "offer",
+     "value": "fish and chips",
+     "sourceUrl": "https://www.napatapuli.com/menus",
+     "readAt": "2026-12-03T12:01:06.599Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://www.napatapuli.com/favicon.ico",
+     "sourceUrl": "https://www.napatapuli.com/",
+     "readAt": "2026-12-03T12:01:06.599Z"
     }
    ],
    "kind": "restaurant",
    "lat": 66.5438537,
    "lng": 25.8467141,
    "placed": "osm",
-   "source": "osm"
+   "logo": "https://www.napatapuli.com/favicon.ico",
+   "source": "keenable+osm"
   },
   {
    "id": "door-osm-node-1433594862",
@@ -25646,10 +28587,53 @@
    "name": "Ravintola Valdemari",
    "town": "Rovaniemi",
    "website": "https://valdemari.fi/",
-   "offers": [],
+   "offers": [
+    {
+     "name": "christmas buffet"
+    },
+    {
+     "name": "New Year Party",
+     "price": "15 €"
+    },
+    {
+     "name": "Summer menu 1.5-31.8"
+    },
+    {
+     "name": "Christmas menu (reservations only)"
+    },
+    {
+     "name": "Winter menu 26.12-31.3"
+    },
+    {
+     "name": "Catering & party menues"
+    },
+    {
+     "name": "Erotic Bingo",
+     "price": "€3"
+    },
+    {
+     "name": "Mother’s Day Lunch"
+    },
+    {
+     "name": "Stand-up comedy with Robert Petterson and Saana Peltola",
+     "price": "€22.50"
+    },
+    {
+     "name": "Terrace & Car Boot Flea Market"
+    },
+    {
+     "name": "Table spots",
+     "price": "€10 each"
+    },
+    {
+     "name": "Evening party with 90’s Fin Cover Boys and Girls & DJ Tottelematon",
+     "price": "€15"
+    }
+   ],
+   "hours": "Olemme avoinna toistaiseksi tapahtumailtoina ja tilauksesta..",
    "phone": "+358 16 344181",
    "email": "info@valdemari.fi",
-   "bookingMethod": "unknown",
+   "bookingMethod": "email",
    "status": "unclaimed",
    "facts": [
     {
@@ -25693,13 +28677,104 @@
      "value": "info@valdemari.fi",
      "sourceUrl": "https://www.openstreetmap.org/node/434134079",
      "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Olemme avoinna toistaiseksi tapahtumailtoina ja tilauksesta..",
+     "sourceUrl": "https://valdemari.fi/",
+     "readAt": "2026-12-03T12:01:07.405Z"
+    },
+    {
+     "about": "offer",
+     "value": "christmas buffet",
+     "sourceUrl": "https://valdemari.fi/en/contact",
+     "readAt": "2026-12-03T12:01:07.405Z"
+    },
+    {
+     "about": "offer",
+     "value": "New Year Party, 15 €",
+     "sourceUrl": "https://valdemari.fi/en/contact",
+     "readAt": "2026-12-03T12:01:07.405Z"
+    },
+    {
+     "about": "offer",
+     "value": "Summer menu 1.5-31.8",
+     "sourceUrl": "https://valdemari.fi/en/restaurant",
+     "readAt": "2026-12-03T12:01:07.405Z"
+    },
+    {
+     "about": "offer",
+     "value": "Christmas menu (reservations only)",
+     "sourceUrl": "https://valdemari.fi/en/restaurant",
+     "readAt": "2026-12-03T12:01:07.405Z"
+    },
+    {
+     "about": "offer",
+     "value": "Winter menu 26.12-31.3",
+     "sourceUrl": "https://valdemari.fi/en/restaurant",
+     "readAt": "2026-12-03T12:01:07.405Z"
+    },
+    {
+     "about": "offer",
+     "value": "Catering & party menues",
+     "sourceUrl": "https://valdemari.fi/en/restaurant",
+     "readAt": "2026-12-03T12:01:07.405Z"
+    },
+    {
+     "about": "offer",
+     "value": "Erotic Bingo, €3",
+     "sourceUrl": "https://valdemari.fi/en/programs/programs",
+     "readAt": "2026-12-03T12:01:07.405Z"
+    },
+    {
+     "about": "offer",
+     "value": "Mother’s Day Lunch",
+     "sourceUrl": "https://valdemari.fi/en/programs/programs",
+     "readAt": "2026-12-03T12:01:07.405Z"
+    },
+    {
+     "about": "offer",
+     "value": "Stand-up comedy with Robert Petterson and Saana Peltola, €22.50",
+     "sourceUrl": "https://valdemari.fi/en/programs/programs",
+     "readAt": "2026-12-03T12:01:07.405Z"
+    },
+    {
+     "about": "offer",
+     "value": "Terrace & Car Boot Flea Market",
+     "sourceUrl": "https://valdemari.fi/en/programs/programs",
+     "readAt": "2026-12-03T12:01:07.405Z"
+    },
+    {
+     "about": "offer",
+     "value": "Table spots, €10 each",
+     "sourceUrl": "https://valdemari.fi/en/programs/programs",
+     "readAt": "2026-12-03T12:01:07.405Z"
+    },
+    {
+     "about": "offer",
+     "value": "Evening party with 90’s Fin Cover Boys and Girls & DJ Tottelematon, €15",
+     "sourceUrl": "https://valdemari.fi/en/programs/programs",
+     "readAt": "2026-12-03T12:01:07.405Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "email: Reservations only. Booking. info@valdemari.fi",
+     "sourceUrl": "https://valdemari.fi/en/contact",
+     "readAt": "2026-12-03T12:01:07.405Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://valdemari.fi/favicon.ico",
+     "sourceUrl": "https://valdemari.fi/",
+     "readAt": "2026-12-03T12:01:07.405Z"
     }
    ],
    "kind": "restaurant",
    "lat": 66.5017702,
    "lng": 25.7455945,
    "placed": "osm",
-   "source": "osm"
+   "logo": "https://valdemari.fi/favicon.ico",
+   "source": "keenable+osm"
   },
   {
    "id": "door-osm-node-9191949173",
@@ -25745,8 +28820,27 @@
    "name": "Restaurant Aitta",
    "town": "Rovaniemi",
    "website": "https://apukkaresort.fi/food-drink",
-   "offers": [],
-   "bookingMethod": "unknown",
+   "offers": [
+    {
+     "name": "breakfast"
+    },
+    {
+     "name": "lunch"
+    },
+    {
+     "name": "dinner"
+    },
+    {
+     "name": "three-course dinner"
+    },
+    {
+     "name": "snacks and drinks"
+    }
+   ],
+   "hours": "Open daily 24h",
+   "phone": "+358 29 370 0269",
+   "email": "sales@apukkaresort.fi",
+   "bookingMethod": "online",
    "status": "unclaimed",
    "facts": [
     {
@@ -25778,13 +28872,80 @@
      "value": "https://apukkaresort.fi/food-drink",
      "sourceUrl": "https://www.openstreetmap.org/node/7749984216",
      "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Open daily 24h",
+     "sourceUrl": "https://apukkaresort.fi/",
+     "readAt": "2026-12-03T12:01:02.448Z"
+    },
+    {
+     "about": "area",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://apukkaresort.fi/activities/winter-activities/husky-tours-in-winter/apukka-husky-adventure",
+     "readAt": "2026-12-03T12:01:02.448Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 29 370 0269",
+     "sourceUrl": "https://apukkaresort.fi/",
+     "readAt": "2026-12-03T12:01:02.448Z"
+    },
+    {
+     "about": "email",
+     "value": "sales@apukkaresort.fi",
+     "sourceUrl": "https://apukkaresort.fi/",
+     "readAt": "2026-12-03T12:01:02.448Z"
+    },
+    {
+     "about": "offer",
+     "value": "breakfast",
+     "sourceUrl": "https://apukkaresort.fi/food-drink",
+     "readAt": "2026-12-03T12:01:02.448Z"
+    },
+    {
+     "about": "offer",
+     "value": "lunch",
+     "sourceUrl": "https://apukkaresort.fi/food-drink",
+     "readAt": "2026-12-03T12:01:02.448Z"
+    },
+    {
+     "about": "offer",
+     "value": "dinner",
+     "sourceUrl": "https://apukkaresort.fi/food-drink",
+     "readAt": "2026-12-03T12:01:02.448Z"
+    },
+    {
+     "about": "offer",
+     "value": "three-course dinner",
+     "sourceUrl": "https://apukkaresort.fi/food-drink",
+     "readAt": "2026-12-03T12:01:02.448Z"
+    },
+    {
+     "about": "offer",
+     "value": "snacks and drinks",
+     "sourceUrl": "https://apukkaresort.fi/food-drink",
+     "readAt": "2026-12-03T12:01:02.448Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: A booking can be done in written form or through our booking system.",
+     "sourceUrl": "https://apukkaresort.fi/about/terms-and-conditions",
+     "readAt": "2026-12-03T12:01:02.448Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://apukkaresort.fi/favicon.ico",
+     "sourceUrl": "https://apukkaresort.fi/food-drink",
+     "readAt": "2026-12-03T12:01:02.448Z"
     }
    ],
    "kind": "restaurant",
    "lat": 66.5783025,
    "lng": 26.0162017,
    "placed": "osm",
-   "source": "osm"
+   "logo": "https://apukkaresort.fi/favicon.ico",
+   "source": "keenable+osm"
   },
   {
    "id": "door-osm-node-9192012960",
@@ -25877,11 +29038,60 @@
    "name": "Restaurant Gustav",
    "town": "Rovaniemi",
    "website": "https://www.gustavkitchenbar.fi/",
-   "offers": [],
-   "hours": "Tu-Th 11:00-23:00; Fr 11:00-00:00; Sa 14:00-00:00",
+   "offers": [
+    {
+     "name": "KOKOUS AAMIAISELLA",
+     "price": "45€/HLÖ"
+    },
+    {
+     "name": "PUOLEN PÄIVÄN KOKOUS",
+     "price": "49€/hlö"
+    },
+    {
+     "name": "KOKO PÄIVÄN KOKOUS",
+     "price": "59€/hlö"
+    },
+    {
+     "name": "Red Feta Spread",
+     "price": "7€"
+    },
+    {
+     "name": "Olive Tapenade",
+     "price": "7€"
+    },
+    {
+     "name": "Tzatziki",
+     "price": "7€"
+    },
+    {
+     "name": "Foie Gras & Pineapple",
+     "price": "12€"
+    },
+    {
+     "name": "Southern European Cold Cuts",
+     "price": "13€"
+    },
+    {
+     "name": "Extra Bread Basket",
+     "price": "6€"
+    },
+    {
+     "name": "Olives",
+     "price": "5€"
+    },
+    {
+     "name": "Feta in Filo Pastry, Honey & Sesame Seeds",
+     "price": "12€"
+    },
+    {
+     "name": "Burrata, Cherry Tomatoes & Basil Oil",
+     "price": "12€"
+    }
+   ],
+   "hours": "Arkisin MA-PE",
    "phone": "+358 40 0421244",
    "email": "info@gustavkitchenbar.fi",
-   "bookingMethod": "unknown",
+   "bookingMethod": "online",
    "status": "unclaimed",
    "facts": [
     {
@@ -25928,25 +29138,129 @@
     },
     {
      "about": "hours",
-     "value": "Tu-Th 11:00-23:00; Fr 11:00-00:00; Sa 14:00-00:00",
-     "sourceUrl": "https://www.openstreetmap.org/node/8068151414",
-     "readAt": "2026-12-03T11:42:47.000Z"
+     "value": "Arkisin MA-PE",
+     "sourceUrl": "https://www.gustavkitchenbar.fi/fi/kokous",
+     "readAt": "2026-12-03T12:01:11.537Z"
+    },
+    {
+     "about": "area",
+     "value": "Rovaniemen",
+     "sourceUrl": "https://www.gustavkitchenbar.fi/fi/kokous",
+     "readAt": "2026-12-03T12:01:11.537Z"
+    },
+    {
+     "about": "offer",
+     "value": "KOKOUS AAMIAISELLA, 45€/HLÖ",
+     "sourceUrl": "https://www.gustavkitchenbar.fi/fi/kokous",
+     "readAt": "2026-12-03T12:01:11.537Z"
+    },
+    {
+     "about": "offer",
+     "value": "PUOLEN PÄIVÄN KOKOUS, 49€/hlö",
+     "sourceUrl": "https://www.gustavkitchenbar.fi/fi/kokous",
+     "readAt": "2026-12-03T12:01:11.537Z"
+    },
+    {
+     "about": "offer",
+     "value": "KOKO PÄIVÄN KOKOUS, 59€/hlö",
+     "sourceUrl": "https://www.gustavkitchenbar.fi/fi/kokous",
+     "readAt": "2026-12-03T12:01:11.537Z"
+    },
+    {
+     "about": "offer",
+     "value": "Red Feta Spread, 7€",
+     "sourceUrl": "https://www.gustavkitchenbar.fi/en/menu",
+     "readAt": "2026-12-03T12:01:11.537Z"
+    },
+    {
+     "about": "offer",
+     "value": "Olive Tapenade, 7€",
+     "sourceUrl": "https://www.gustavkitchenbar.fi/en/menu",
+     "readAt": "2026-12-03T12:01:11.537Z"
+    },
+    {
+     "about": "offer",
+     "value": "Tzatziki, 7€",
+     "sourceUrl": "https://www.gustavkitchenbar.fi/en/menu",
+     "readAt": "2026-12-03T12:01:11.537Z"
+    },
+    {
+     "about": "offer",
+     "value": "Foie Gras & Pineapple, 12€",
+     "sourceUrl": "https://www.gustavkitchenbar.fi/en/menu",
+     "readAt": "2026-12-03T12:01:11.537Z"
+    },
+    {
+     "about": "offer",
+     "value": "Southern European Cold Cuts, 13€",
+     "sourceUrl": "https://www.gustavkitchenbar.fi/en/menu",
+     "readAt": "2026-12-03T12:01:11.537Z"
+    },
+    {
+     "about": "offer",
+     "value": "Extra Bread Basket, 6€",
+     "sourceUrl": "https://www.gustavkitchenbar.fi/en/menu",
+     "readAt": "2026-12-03T12:01:11.537Z"
+    },
+    {
+     "about": "offer",
+     "value": "Olives, 5€",
+     "sourceUrl": "https://www.gustavkitchenbar.fi/en/menu",
+     "readAt": "2026-12-03T12:01:11.537Z"
+    },
+    {
+     "about": "offer",
+     "value": "Feta in Filo Pastry, Honey & Sesame Seeds, 12€",
+     "sourceUrl": "https://www.gustavkitchenbar.fi/en/menu",
+     "readAt": "2026-12-03T12:01:11.537Z"
+    },
+    {
+     "about": "offer",
+     "value": "Burrata, Cherry Tomatoes & Basil Oil, 12€",
+     "sourceUrl": "https://www.gustavkitchenbar.fi/en/menu",
+     "readAt": "2026-12-03T12:01:11.537Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online",
+     "sourceUrl": "https://gustavkitchenbar.fi/cart",
+     "readAt": "2026-12-03T12:01:11.537Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://www.gustavkitchenbar.fi/favicon.ico",
+     "sourceUrl": "https://www.gustavkitchenbar.fi/",
+     "readAt": "2026-12-03T12:01:11.537Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2019, status active. Business ID 3108417-1",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3108417-1",
+     "readAt": "2026-12-03T12:01:11.615Z"
     }
    ],
    "kind": "restaurant",
    "lat": 66.502431,
    "lng": 25.7330119,
    "placed": "osm",
-   "source": "osm"
+   "logo": "https://www.gustavkitchenbar.fi/favicon.ico",
+   "source": "keenable+osm"
   },
   {
    "id": "door-osm-node-12545967766",
    "name": "Restaurant Kota",
    "town": "Rovaniemi",
    "website": "https://apukkaresort.fi/food-drink/restaurant-kota",
-   "offers": [],
-   "hours": "Mo-Su 18:00-22:00",
-   "bookingMethod": "unknown",
+   "offers": [
+    {
+     "name": "Restaurant Kota Dinner at Apukka Resort",
+     "price": "54 € / adult with advance reservation / 58 € walk-in"
+    }
+   ],
+   "hours": "We offer two seatings at 17:30 and 20:00.",
+   "phone": "+358 50 505 4378",
+   "email": "sales@apukkaresort.fi",
+   "bookingMethod": "online",
    "status": "unclaimed",
    "facts": [
     {
@@ -25981,16 +29295,59 @@
     },
     {
      "about": "hours",
-     "value": "Mo-Su 18:00-22:00",
-     "sourceUrl": "https://www.openstreetmap.org/node/12545967766",
-     "readAt": "2026-12-03T11:42:47.000Z"
+     "value": "We offer two seatings at 17:30 and 20:00.",
+     "sourceUrl": "https://apukkaresort.fi/food-drink/restaurant-kota",
+     "readAt": "2026-12-03T12:01:05.844Z"
+    },
+    {
+     "about": "area",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://apukkaresort.fi/activities/winter-activities/husky-tours-in-winter/apukka-husky-adventure",
+     "readAt": "2026-12-03T12:01:05.844Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 50 505 4378",
+     "sourceUrl": "https://apukkaresort.fi/food-drink/restaurant-kota",
+     "readAt": "2026-12-03T12:01:05.844Z"
+    },
+    {
+     "about": "email",
+     "value": "sales@apukkaresort.fi",
+     "sourceUrl": "https://apukkaresort.fi/food-drink/restaurant-kota",
+     "readAt": "2026-12-03T12:01:05.844Z"
+    },
+    {
+     "about": "offer",
+     "value": "Restaurant Kota Dinner at Apukka Resort, 54 € / adult with advance reservation / 58 € walk-in",
+     "sourceUrl": "https://apukkaresort.fi/food-drink/restaurant-kota",
+     "readAt": "2026-12-03T12:01:05.844Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: You can reserve online or by calling +358 50 505 4378 (phone reservations daily, 17:00–22:30).",
+     "sourceUrl": "https://apukkaresort.fi/food-drink/restaurant-kota",
+     "readAt": "2026-12-03T12:01:05.844Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://apukkaresort.fi/favicon.ico",
+     "sourceUrl": "https://apukkaresort.fi/food-drink/restaurant-kota",
+     "readAt": "2026-12-03T12:01:05.844Z"
+    },
+    {
+     "about": "image",
+     "value": "https://apukkaresort.fi/wp-content/uploads/2024/05/megamenu-food-drink-restaurant-kota.jpg",
+     "sourceUrl": "https://apukkaresort.fi/food-drink/restaurant-kota",
+     "readAt": "2026-12-03T12:01:05.844Z"
     }
    ],
    "kind": "restaurant",
    "lat": 66.5778866,
    "lng": 26.0183608,
    "placed": "osm",
-   "source": "osm"
+   "logo": "https://apukkaresort.fi/favicon.ico",
+   "source": "keenable+osm"
   },
   {
    "id": "door-osm-way-995434109",
@@ -26122,7 +29479,14 @@
    "name": "Restaurant Yuca",
    "town": "Rovaniemi",
    "website": "https://www.yuca.fi/",
-   "offers": [],
+   "offers": [
+    {
+     "name": "tacos"
+    }
+   ],
+   "hours": "MON-thu 11-20\n\nfri 11-21\n\nsat 14-21\n\nSUN closed\n\nKitchen will close 30 minutes before",
+   "phone": "+358 400 998 754",
+   "email": "INFO@YUCA.FI",
    "bookingMethod": "unknown",
    "status": "unclaimed",
    "facts": [
@@ -26155,13 +29519,44 @@
      "value": "https://www.yuca.fi/",
      "sourceUrl": "https://www.openstreetmap.org/node/6467723634",
      "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "MON-thu 11-20\n\nfri 11-21\n\nsat 14-21\n\nSUN closed\n\nKitchen will close 30 minutes before",
+     "sourceUrl": "https://www.yuca.fi/en/contact",
+     "readAt": "2026-12-03T12:01:07.764Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 400 998 754",
+     "sourceUrl": "https://www.yuca.fi/en/contact",
+     "readAt": "2026-12-03T12:01:07.764Z"
+    },
+    {
+     "about": "email",
+     "value": "INFO@YUCA.FI",
+     "sourceUrl": "https://www.yuca.fi/en/contact",
+     "readAt": "2026-12-03T12:01:07.764Z"
+    },
+    {
+     "about": "offer",
+     "value": "tacos",
+     "sourceUrl": "https://www.yuca.fi/en/home",
+     "readAt": "2026-12-03T12:01:07.764Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://www.yuca.fi/favicon.ico",
+     "sourceUrl": "https://www.yuca.fi/",
+     "readAt": "2026-12-03T12:01:07.764Z"
     }
    ],
    "kind": "restaurant",
    "lat": 66.5011551,
    "lng": 25.7270418,
    "placed": "osm",
-   "source": "osm"
+   "logo": "https://www.yuca.fi/favicon.ico",
+   "source": "keenable+osm"
   },
   {
    "id": "door-osm-node-13449591925",
@@ -26773,13 +30168,20 @@
      "value": "Mo-Fr 10:00-14:00",
      "sourceUrl": "https://www.openstreetmap.org/node/6049808586",
      "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://ruokahuonemariza.fi/favicon.ico",
+     "sourceUrl": "https://ruokahuonemariza.fi",
+     "readAt": "2026-12-03T12:01:08.471Z"
     }
    ],
    "kind": "restaurant",
    "lat": 66.499981,
    "lng": 25.731402,
    "placed": "osm",
-   "source": "osm"
+   "logo": "https://ruokahuonemariza.fi/favicon.ico",
+   "source": "keenable+osm"
   },
   {
    "id": "door-osm-way-1116324026",
@@ -26832,8 +30234,57 @@
    "name": "Saaren Taverna",
    "town": "Rovaniemi",
    "website": "https://saarentaverna.fi/",
-   "offers": [],
-   "hours": "Mo-Th 10:00-21:00; Fr 10:00-22:00; Sa 11:00-22:00; Su 11:00-21:00",
+   "offers": [
+    {
+     "name": "Lounas",
+     "price": "13,50 €"
+    },
+    {
+     "name": "1. Margarita",
+     "price": "11,50 €"
+    },
+    {
+     "name": "2. Bolognese",
+     "price": "11,50 €"
+    },
+    {
+     "name": "3. Salamipizza",
+     "price": "11,50 €"
+    },
+    {
+     "name": "4. Kinkkupizza",
+     "price": "11,50 €"
+    },
+    {
+     "name": "5. Tropicana",
+     "price": "12,00 €"
+    },
+    {
+     "name": "6. Opera",
+     "price": "12,00 €"
+    },
+    {
+     "name": "7. Taverna special",
+     "price": "13,50 €"
+    },
+    {
+     "name": "8. Americano",
+     "price": "13,00 €"
+    },
+    {
+     "name": "9. Chicken Hawaii",
+     "price": "13,00 €"
+    },
+    {
+     "name": "10. Frutti di mare",
+     "price": "13,00 €"
+    },
+    {
+     "name": "11. Vegetariana",
+     "price": "13,00 €"
+    }
+   ],
+   "hours": "ma–pe 10.00–15.00",
    "phone": "+358442309922",
    "email": "lapinruokahuone@gmail.com",
    "bookingMethod": "unknown",
@@ -26883,16 +30334,101 @@
     },
     {
      "about": "hours",
-     "value": "Mo-Th 10:00-21:00; Fr 10:00-22:00; Sa 11:00-22:00; Su 11:00-21:00",
-     "sourceUrl": "https://www.openstreetmap.org/node/13261228299",
-     "readAt": "2026-12-03T11:42:47.000Z"
+     "value": "ma–pe 10.00–15.00",
+     "sourceUrl": "https://www.saarentaverna.fi/",
+     "readAt": "2026-12-03T12:01:14.973Z"
+    },
+    {
+     "about": "area",
+     "value": "Saarenkylässä",
+     "sourceUrl": "https://www.saarentaverna.fi/",
+     "readAt": "2026-12-03T12:01:14.973Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lounas, 13,50 €",
+     "sourceUrl": "https://www.saarentaverna.fi/",
+     "readAt": "2026-12-03T12:01:14.973Z"
+    },
+    {
+     "about": "offer",
+     "value": "1. Margarita, 11,50 €",
+     "sourceUrl": "https://www.saarentaverna.fi/",
+     "readAt": "2026-12-03T12:01:14.973Z"
+    },
+    {
+     "about": "offer",
+     "value": "2. Bolognese, 11,50 €",
+     "sourceUrl": "https://www.saarentaverna.fi/",
+     "readAt": "2026-12-03T12:01:14.973Z"
+    },
+    {
+     "about": "offer",
+     "value": "3. Salamipizza, 11,50 €",
+     "sourceUrl": "https://www.saarentaverna.fi/",
+     "readAt": "2026-12-03T12:01:14.973Z"
+    },
+    {
+     "about": "offer",
+     "value": "4. Kinkkupizza, 11,50 €",
+     "sourceUrl": "https://www.saarentaverna.fi/",
+     "readAt": "2026-12-03T12:01:14.973Z"
+    },
+    {
+     "about": "offer",
+     "value": "5. Tropicana, 12,00 €",
+     "sourceUrl": "https://www.saarentaverna.fi/",
+     "readAt": "2026-12-03T12:01:14.973Z"
+    },
+    {
+     "about": "offer",
+     "value": "6. Opera, 12,00 €",
+     "sourceUrl": "https://www.saarentaverna.fi/",
+     "readAt": "2026-12-03T12:01:14.973Z"
+    },
+    {
+     "about": "offer",
+     "value": "7. Taverna special, 13,50 €",
+     "sourceUrl": "https://www.saarentaverna.fi/",
+     "readAt": "2026-12-03T12:01:14.973Z"
+    },
+    {
+     "about": "offer",
+     "value": "8. Americano, 13,00 €",
+     "sourceUrl": "https://www.saarentaverna.fi/",
+     "readAt": "2026-12-03T12:01:14.973Z"
+    },
+    {
+     "about": "offer",
+     "value": "9. Chicken Hawaii, 13,00 €",
+     "sourceUrl": "https://www.saarentaverna.fi/",
+     "readAt": "2026-12-03T12:01:14.973Z"
+    },
+    {
+     "about": "offer",
+     "value": "10. Frutti di mare, 13,00 €",
+     "sourceUrl": "https://www.saarentaverna.fi/",
+     "readAt": "2026-12-03T12:01:14.973Z"
+    },
+    {
+     "about": "offer",
+     "value": "11. Vegetariana, 13,00 €",
+     "sourceUrl": "https://www.saarentaverna.fi/",
+     "readAt": "2026-12-03T12:01:14.973Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://www.saarentaverna.fi/favicon.ico",
+     "sourceUrl": "https://www.saarentaverna.fi/",
+     "readAt": "2026-12-03T12:01:14.973Z"
     }
    ],
    "kind": "restaurant",
    "lat": 66.5206293,
    "lng": 25.7816643,
    "placed": "osm",
-   "source": "osm"
+   "logo": "https://www.saarentaverna.fi/favicon.ico",
+   "source": "keenable+osm"
   },
   {
    "id": "door-osm-node-8412631726",
@@ -28999,7 +32535,10 @@
    "town": "Rovaniemi",
    "website": "https://arcticsnowhotel.fi/restaurants",
    "offers": [],
-   "bookingMethod": "unknown",
+   "hours": "Open daily between December 15th – March 31st from 10:00 to 20:00",
+   "phone": "+358 40 845 3774",
+   "email": "sales@arcticsnowhotel.fi",
+   "bookingMethod": "online",
    "status": "unclaimed",
    "facts": [
     {
@@ -29031,13 +32570,50 @@
      "value": "https://arcticsnowhotel.fi/restaurants",
      "sourceUrl": "https://www.openstreetmap.org/node/9191956401",
      "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Open daily between December 15th – March 31st from 10:00 to 20:00",
+     "sourceUrl": "https://arcticsnowhotel.fi/en/visit/tickets/",
+     "readAt": "2026-12-03T12:00:49.473Z"
+    },
+    {
+     "about": "area",
+     "value": "Rovaniemi ja Lappi",
+     "sourceUrl": "https://arcticsnowhotel.fi/",
+     "readAt": "2026-12-03T12:00:49.473Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 845 3774",
+     "sourceUrl": "https://arcticsnowhotel.fi/en/about-us/",
+     "readAt": "2026-12-03T12:00:49.473Z"
+    },
+    {
+     "about": "email",
+     "value": "sales@arcticsnowhotel.fi",
+     "sourceUrl": "https://arcticsnowhotel.fi/en/about-us/",
+     "readAt": "2026-12-03T12:00:49.473Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Guests staying in our glass igloos or the snow hotel can conveniently make restaurant reservations through the Your Stay -page, without the need to purchase entrance tickets.",
+     "sourceUrl": "https://arcticsnowhotel.fi/en/eat-drink/",
+     "readAt": "2026-12-03T12:00:49.473Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://arcticsnowhotel.fi/favicon.ico",
+     "sourceUrl": "https://arcticsnowhotel.fi/en/eat-drink/",
+     "readAt": "2026-12-03T12:00:49.473Z"
     }
    ],
    "kind": "bar",
    "lat": 66.6371765,
    "lng": 25.3422733,
    "placed": "osm",
-   "source": "osm"
+   "logo": "https://arcticsnowhotel.fi/favicon.ico",
+   "source": "keenable+osm"
   },
   {
    "id": "door-osm-node-282473116",
@@ -29863,7 +33439,10 @@
    "town": "Rovaniemi",
    "website": "https://www.santaclausholidayvillage.fi/en/restaurants/three-elves-restaurant-en-us/",
    "offers": [],
-   "bookingMethod": "unknown",
+   "hours": "Open 1 October 2026–31 March 2027",
+   "phone": "+358 400 306 273",
+   "email": "info@schv.fi",
+   "bookingMethod": "online",
    "status": "unclaimed",
    "facts": [
     {
@@ -29895,13 +33474,50 @@
      "value": "https://www.santaclausholidayvillage.fi/en/restaurants/three-elves-restaurant-en-us/",
      "sourceUrl": "https://www.openstreetmap.org/node/9191948951",
      "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Open 1 October 2026–31 March 2027",
+     "sourceUrl": "https://www.santaclausholidayvillage.fi/restaurants/three-elves-restaurant",
+     "readAt": "2026-12-03T12:01:16.582Z"
+    },
+    {
+     "about": "area",
+     "value": "Lapland",
+     "sourceUrl": "https://www.santaclausholidayvillage.fi/destination/conference-rooms",
+     "readAt": "2026-12-03T12:01:16.582Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 400 306 273",
+     "sourceUrl": "https://www.santaclausholidayvillage.fi/contact",
+     "readAt": "2026-12-03T12:01:16.582Z"
+    },
+    {
+     "about": "email",
+     "value": "info@schv.fi",
+     "sourceUrl": "https://www.santaclausholidayvillage.fi/contact",
+     "readAt": "2026-12-03T12:01:16.582Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Direct booking",
+     "sourceUrl": "https://www.santaclausholidayvillage.fi/contact",
+     "readAt": "2026-12-03T12:01:16.582Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://www.santaclausholidayvillage.fi/favicon.ico",
+     "sourceUrl": "https://www.santaclausholidayvillage.fi/restaurants/three-elves-restaurant",
+     "readAt": "2026-12-03T12:01:16.582Z"
     }
    ],
    "kind": "restaurant",
    "lat": 66.542951,
    "lng": 25.8446496,
    "placed": "osm",
-   "source": "osm"
+   "logo": "https://www.santaclausholidayvillage.fi/favicon.ico",
+   "source": "keenable+osm"
   },
   {
    "id": "door-osm-node-12511846695",
@@ -30871,7 +34487,10 @@
    "town": "Rovaniemi",
    "website": "https://apukkaresort.fi/stay/villa-apukka",
    "offers": [],
-   "bookingMethod": "unknown",
+   "hours": "In Autumn, our reception is open at 6.00-2.00 and in winter 24 hours.",
+   "phone": "+358 29 370 0269",
+   "email": "sales@apukkaresort.fi",
+   "bookingMethod": "online",
    "status": "unclaimed",
    "facts": [
     {
@@ -30903,13 +34522,50 @@
      "value": "https://apukkaresort.fi/stay/villa-apukka",
      "sourceUrl": "https://www.openstreetmap.org/way/258170798",
      "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "In Autumn, our reception is open at 6.00-2.00 and in winter 24 hours.",
+     "sourceUrl": "https://apukkaresort.fi/accommodation/villa-apukka/",
+     "readAt": "2026-12-03T12:00:26.982Z"
+    },
+    {
+     "about": "area",
+     "value": "Rovaniemi, Lapland",
+     "sourceUrl": "https://apukkaresort.fi/activities/winter-activities/husky-tours-in-winter/apukka-husky-adventure",
+     "readAt": "2026-12-03T12:00:26.982Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 29 370 0269",
+     "sourceUrl": "https://apukkaresort.fi/",
+     "readAt": "2026-12-03T12:00:26.982Z"
+    },
+    {
+     "about": "email",
+     "value": "sales@apukkaresort.fi",
+     "sourceUrl": "https://apukkaresort.fi/",
+     "readAt": "2026-12-03T12:00:26.982Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Press the booking button to initiate the booking process.",
+     "sourceUrl": "https://apukkaresort.fi/accommodation/villa-apukka/",
+     "readAt": "2026-12-03T12:00:26.982Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://apukkaresort.fi/favicon.ico",
+     "sourceUrl": "https://apukkaresort.fi/accommodation/villa-apukka/",
+     "readAt": "2026-12-03T12:00:26.982Z"
     }
    ],
    "kind": "guesthouse",
    "lat": 66.5795262,
    "lng": 26.0186403,
    "placed": "osm",
-   "source": "osm"
+   "logo": "https://apukkaresort.fi/favicon.ico",
+   "source": "keenable+osm"
   },
   {
    "id": "door-osm-way-1458510645",
@@ -30917,6 +34573,7 @@
    "town": "Rovaniemi",
    "website": "https://villalehtoniemi.fi/",
    "offers": [],
+   "email": "info@christmashousesanta.fi",
    "bookingMethod": "unknown",
    "status": "unclaimed",
    "facts": [
@@ -30949,13 +34606,32 @@
      "value": "https://villalehtoniemi.fi/",
      "sourceUrl": "https://www.openstreetmap.org/way/1458510645",
      "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "area",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://villalehtoniemi.fi/useful-links/",
+     "readAt": "2026-12-03T12:00:24.666Z"
+    },
+    {
+     "about": "email",
+     "value": "info@christmashousesanta.fi",
+     "sourceUrl": "https://villalehtoniemi.fi/privacy-policy/",
+     "readAt": "2026-12-03T12:00:24.666Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://villalehtoniemi.fi/favicon.ico",
+     "sourceUrl": "https://villalehtoniemi.fi/",
+     "readAt": "2026-12-03T12:00:24.666Z"
     }
    ],
    "kind": "guesthouse",
    "lat": 66.6240364,
    "lng": 25.2014353,
    "placed": "osm",
-   "source": "osm"
+   "logo": "https://villalehtoniemi.fi/favicon.ico",
+   "source": "keenable+osm"
   },
   {
    "id": "door-osm-way-1117295599",

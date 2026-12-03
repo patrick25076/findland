@@ -162,6 +162,11 @@ function save(town: { doors: TownDoor[] } & Record<string, unknown>) {
 async function main() {
   const town = TownSchema.parse(JSON.parse(readFileSync(MERGED, "utf8")));
   if (applyOnly) return report(save(town));
+  // A timeout or a rate limit says nothing about the business: read those again, once.
+  for (const [id, e] of Object.entries(enriched.doors)) {
+    if (e.failed && /did not respond|429|rate limit|timeout/i.test(e.failed) && !/^again: /.test(e.failed)) delete enriched.doors[id];
+  }
+  const secondTry = new Set(Object.keys(JSON.parse(existsSync(STORE) ? readFileSync(STORE, "utf8") : "{\"doors\":{}}").doors));
 
   // Doors an owner has claimed live in the store. Their business is never touched, whatever id it has here.
   const claimedIds = new Set<string>();
@@ -255,7 +260,8 @@ async function main() {
         console.log(`${s()}s OK   ${d.name} (${d.kind}): ${offers.length} offers, ${offers.filter((o) => o.price).length} priced, books by ${door.bookingMethod}`);
       } catch (e) {
         if (stop) break;
-        enriched.doors[d.id] = { website: d.website!, at, failed: (e as Error).message.slice(0, 200) };
+        const again = secondTry.has(d.id) ? "again: " : "";
+        enriched.doors[d.id] = { website: d.website!, at, failed: again + (e as Error).message.slice(0, 200) };
         console.log(`${s()}s FAIL ${d.name}: ${(e as Error).message.slice(0, 120)}`);
       }
     }
