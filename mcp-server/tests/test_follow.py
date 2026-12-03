@@ -32,8 +32,8 @@ def bk(status: str, **more: Any) -> dict[str, Any]:
 def test_every_waiting_answer_tells_the_assistant_to_keep_checking(status: str) -> None:
     step = booking_view(bk(status), None)["next_step"]
     assert step == (
-        "Not final yet. Call get_booking with id bk_42 again in about 10 seconds and keep checking until it says booked, "
-        "declined or cancelled; show the card each time."
+        f'Not final yet. Call get_booking with id bk_42, wait true and seen "{status}": it answers as soon as the status '
+        "changes, or after about 20 seconds. Keep calling it that way until it says booked, declined or cancelled."
     )
 
 
@@ -41,13 +41,13 @@ def test_the_cancel_window_says_when_the_fee_settles() -> None:
     v = booking_view(bk("in_window", cancelUntil="2026-12-04T08:10:00Z"), None)
     assert (
         v["next_step"]
-        == "The owner said yes. The fee settles when the cancel window ends at 10:10; check again with get_booking (id bk_42) then."
+        == 'The owner said yes. The fee settles when the cancel window ends at 10:10. Call get_booking with id bk_42, wait true and seen "in_window" to see it settle.'
     )
 
 
 async def test_the_text_of_a_new_request_says_to_keep_checking_with_its_id() -> None:
     env = await FindLand(FakeUpstream(), clock=lambda: NOW).call("request_booking", BOOK)
-    assert env.data is not None and f"Call get_booking with id {env.data['id']} again in about 10 seconds" in text_answer(env)
+    assert env.data is not None and f"Call get_booking with id {env.data['id']}, wait true" in text_answer(env)
 
 
 def test_get_booking_is_marked_callable_from_the_card_for_both_hosts() -> None:
@@ -96,3 +96,51 @@ def test_a_door_paused_by_its_own_charge_keeps_five_steps_with_credit_lit() -> N
     paused = {"doorId": "door-x", "name": "Koski Plumbing", "claimed": False, "canBook": False, "reachBy": "link"}
     v = booking_view(bk("charged", charged=True), paused)
     assert [s["label"] for s in v["steps"]] == list(STEPS) and all(s["on"] for s in v["steps"]) and v["final"] is True
+
+
+class Steps:
+    """An upstream whose booking moves through the given statuses, one per get_booking."""
+
+    mode = "live"
+
+    def __init__(self, *statuses: str) -> None:
+        self.statuses, self.calls = list(statuses), 0
+
+    async def call(self, name: str, arguments: Any, *, write: bool = False) -> Any:
+        from findland_mcp.upstream import Reply
+
+        if name != "get_booking":
+            return Reply({}, True, "not here")
+        status = self.statuses[min(self.calls, len(self.statuses) - 1)]
+        self.calls += 1
+        return Reply(bk(status), False, "")
+
+
+def quick(up: Steps) -> FindLand:
+    fl = FindLand(up, clock=lambda: NOW)  # type: ignore[arg-type]
+    fl.wait_for, fl.wait_step = 0.5, 0.01
+    return fl
+
+
+async def test_wait_answers_as_soon_as_the_status_changes() -> None:
+    up = Steps("sent_to_owner", "sent_to_owner", "in_window")
+    env = await quick(up).call("get_booking", {"id": "bk_42", "wait": True, "seen": "sent_to_owner"})
+    assert env.data is not None and env.data["status"] == "in_window" and up.calls == 3
+
+
+async def test_wait_answers_at_once_when_the_status_already_moved_past_what_was_seen() -> None:
+    up = Steps("in_window")
+    env = await quick(up).call("get_booking", {"id": "bk_42", "wait": True, "seen": "sent_to_owner"})
+    assert env.data is not None and env.data["status"] == "in_window" and up.calls == 1
+
+
+async def test_wait_gives_up_after_its_time_with_the_same_status() -> None:
+    up = Steps("sent_to_owner")
+    env = await quick(up).call("get_booking", {"id": "bk_42", "wait": True})
+    assert env.data is not None and env.data["status"] == "sent_to_owner" and 2 < up.calls < 80
+
+
+async def test_without_wait_get_booking_looks_once() -> None:
+    up = Steps("sent_to_owner", "in_window")
+    env = await quick(up).call("get_booking", {"id": "bk_42"})
+    assert env.data is not None and env.data["status"] == "sent_to_owner" and up.calls == 1

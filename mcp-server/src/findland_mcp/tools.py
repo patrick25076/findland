@@ -87,6 +87,18 @@ class BookingArgs(Args):
     id: str = Field(pattern=ID, description="The booking id from request_booking.")
 
 
+class FollowArgs(BookingArgs):
+    wait: bool = Field(
+        default=False,
+        description="true: answer as soon as the status is no longer `seen`, or after about 20 seconds. Keeps a "
+        "conversation from checking again and again.",
+    )
+    seen: str | None = Field(default=None, pattern=r"^[a-z_]{3,20}$", description="The status you last saw for this booking.")
+
+
+OPEN_STATES: Final = frozenset({"requested", "sent_to_owner", "confirmed", "in_window"})
+
+
 @dataclass(frozen=True)
 class ToolDef:
     name: str
@@ -129,8 +141,8 @@ TOOLS: Final[dict[str, ToolDef]] = {
             "Ask the business owner for a booking. First confirm the service, the time, the party size and the "
             "guest's name with the user. The owner answers by phone or email within minutes, so this returns at "
             "once with a booking id and the status sent_to_owner, or a refusal with the reason and the next step. "
-            "Then call get_booking every 10 seconds until the status is charged, declined, counter_offer, cancelled or "
-            "refused (a yes goes through a short cancel window before it is charged), showing the card each time. Sending the same "
+            "Then call get_booking with wait true and seen set to the status you last saw, until the status is charged, "
+            "declined, counter_offer, cancelled or refused (a yes goes through a short cancel window before it is charged). Sending the same "
             "arguments again while that booking is open replays it, never a second request.",
             RequestArgs,
             "write",
@@ -139,9 +151,10 @@ TOOLS: Final[dict[str, ToolDef]] = {
         ToolDef(
             "get_booking",
             "Check a booking",
-            "The status of a booking and the owner's answer. After request_booking, call this every 10 seconds "
-            "until the status is final, then tell the user. Follow next_step.",
-            BookingArgs,
+            "The status of a booking and the owner's answer. After request_booking, call this with wait true and seen "
+            "set to the status you last saw: it answers as soon as the status changes, or after about 20 seconds. Keep "
+            "calling until the status is final, then tell the user. Follow next_step.",
+            FollowArgs,
             "read",
             "booking",
         ),
@@ -284,6 +297,7 @@ class FindLand:
         self._background: set[asyncio.Task[Any]] = set()
         self.handler_timeout = handler_timeout
         self.clock = clock
+        self.wait_for, self.wait_step = 20.0, 2.0  # get_booking with wait: the longest wait, and how often it looks
         self._handlers: dict[str, Callable[[Any, str], Awaitable[Envelope]]] = {
             "find_businesses": self.find_businesses,
             "get_business": self.get_business,
@@ -428,10 +442,35 @@ class FindLand:
             return self._refused("booking", Code.KEY_REUSED, rid, reason="The answer was for another request, so it is not shown.")
         return self._booking(got, found.data, rid, tool="request_booking")
 
-    async def get_booking(self, a: BookingArgs, rid: str) -> Envelope:
+    async def get_booking(self, a: FollowArgs, rid: str) -> Envelope:
         got = await self.upstream.call("get_booking", {"bookingId": a.id}, write=False)
+        if a.wait:
+            got = await self._until_changed(a, got)
         business = await self._business_of(got)
         return self._booking(got, business, rid, tool="get_booking")
+
+    async def _until_changed(self, a: FollowArgs, got: Reply | Failed) -> Reply | Failed:
+        """Look again every few seconds while the booking is open and still shows the status the caller saw, for at
+        most `wait_for` seconds and never past the handler's deadline. A failed look keeps the last good answer."""
+        first = got.data.get("status") if isinstance(got, Reply) and not got.is_error else None
+        seen = a.seen or first
+        stop = time.monotonic() + self.wait_for
+        deadline = DEADLINE.get()
+        if deadline is not None:
+            stop = min(stop, deadline - 12)
+        while (
+            isinstance(got, Reply)
+            and not got.is_error
+            and got.data.get("status") == seen
+            and seen in OPEN_STATES
+            and time.monotonic() + self.wait_step < stop
+        ):
+            await asyncio.sleep(self.wait_step)
+            again = await self.upstream.call("get_booking", {"bookingId": a.id}, write=False)
+            if not isinstance(again, Reply) or again.is_error:
+                break
+            got = again
+        return got
 
     async def answer_offer(self, a: OfferArgs, rid: str) -> Envelope:
         """The owner's other time. The FindLand app has no call to answer an offer; its own next step is a new

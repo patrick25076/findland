@@ -384,16 +384,17 @@ STATUS: Final[dict[str, tuple[int, str, str]]] = {
 
 # status -> what the assistant does next. Ours, never the FindLand app's free text (kit rule 6).
 # A card cannot always follow itself (a host may not let it call tools), so every answer that is not final tells the
-# assistant, in plain words with the id, to keep checking and to show the card each time.
+# assistant, in plain words with the id, to keep checking. `wait` makes each check last until something changes, so a
+# conversation shows one card per change instead of many alike.
 FOLLOW: Final = (
-    "Not final yet. Call get_booking with id {id} again in about 10 seconds and keep checking until it says booked, "
-    "declined or cancelled; show the card each time."
+    'Not final yet. Call get_booking with id {id}, wait true and seen "{status}": it answers as soon as the status '
+    "changes, or after about 20 seconds. Keep calling it that way until it says booked, declined or cancelled."
 )
 NEXT: Final[dict[str, str]] = {
-    "requested": "Not final yet: the owner has not been reached. Call get_booking with id {id} again in about a minute; show the card each time.",
+    "requested": FOLLOW,
     "sent_to_owner": FOLLOW,
     "confirmed": FOLLOW,
-    "in_window": "The owner said yes. The fee settles when the cancel window ends{at}; check again with get_booking (id {id}) then.",
+    "in_window": 'The owner said yes. The fee settles when the cancel window ends{at}. Call get_booking with id {id}, wait true and seen "in_window" to see it settle.',
     "charged": "Tell the user it is booked.",
     "declined": "Tell the user the owner said no, and offer other businesses from find_businesses.",
     "counter_offer": "Ask the user whether the other time suits them, then call answer_offer with their answer.",
@@ -438,7 +439,7 @@ def next_step(status: str, bid: str, until: Local | None, open_door: bool) -> st
         return None
     if open_door and status == "confirmed":
         text = "Tell the user the business said yes."  # no wallet follows a yes from a business with no owner here
-    text = text.format(id=bid, at=f" at {until.hour:02d}:{until.minute:02d}" if until else "")
+    text = text.format(id=bid, status=status, at=f" at {until.hour:02d}:{until.minute:02d}" if until else "")
     return text.replace("the owner", "the business") if open_door else text
 
 
