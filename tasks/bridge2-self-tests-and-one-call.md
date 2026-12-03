@@ -71,6 +71,17 @@ voice, turn-taking and audio are frozen from there). Measured on a test copy and
 The next real request shows the real numbers in `/tmp/bridge.log`: `[store] fast read`, `[twilio] POST
 Calls.json`, `[store] answer ... (warm)`.
 
+16:52 Finnish time, the project owner's final word: the call is direct ("Hi, this is FindLand calling. I'd like to book ... Can you confirm that?", then "Perfect, thank you. Goodbye.") in the male voice Iapetus, live on the bridge since 16:51; the seven owners on the test copy all recorded the right answer at 2.4 to 2.7 words per second with complete openings.
+- Voices tried (words per second, two calls each): Charon 3.3 and 3.1, Algieba 2.7 and 3.0, Umbriel 3.0 and
+  3.0, Achird 3.0 and 2.7, Iapetus 2.5 and 2.7. The model accepted all five.
+- Only the instruction text and the voice changed. Audio and turn-taking settings are as on the 16:17 call.
+- Not solid: the slow thinker. In 3 runs on the test copy its "yes" was recorded once and lost twice (the call
+  ended "could not reach"), because the assistant tried to record while the owner was still thinking and did
+  not always try again. Fixing it needs a turn-taking change, which is frozen.
+- The opening no longer says it is an AI. It says so only when asked ("FindLand, an AI assistant booking for a
+  guest"). Today every call goes to the team's own phone. Before any real business is called, the opening
+  should say it again.
+
 What was wrong at the start: the bridge's shell had `GOOGLE_API_KEY` set but empty and the loader kept the
 empty value; and the SDK's default API version (v1) answers 404 for live sessions (v1beta works). The fallback
 model gemini-3.8-live refused the thinking setting, so the fallback step could never start. All three fixed.

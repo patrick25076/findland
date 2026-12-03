@@ -123,3 +123,29 @@ conversion, and the wire carries it at real time.
 | 13:52 | opening always says AI assistant; filler before the goodbye taken off the line; a yes that lands during the thinking hold waits 1.5 s instead of being refused | rambling | gemini-4-live | 1.88 | 0 | 0 | 1.11 / 1.18 | 2.8 | 12 / 12 | yes (want yes) | clean |
 | 13:52 | opening always says AI assistant; filler before the goodbye taken off the line; a yes that lands during the thinking hold waits 1.5 s instead of being refused | silence | gemini-4-live | 1.74 | 0 | 0 | - | 2.9 | 16 / 16 | could_not_reach (want could_not_reach) | clean |
 | 13:52 | opening always says AI assistant; filler before the goodbye taken off the line; a yes that lands during the thinking hold waits 1.5 s instead of being refused | realistic | gemini-4-live | 1.24 | 0 | 0 | 1.18 / 1.34 | 2.9 | 13 / 13 | yes (want yes) | clean |
+
+## From 14:50 UTC: the direct call (the project owner's final word) and a male voice
+
+The opening now carries the whole request: "Hi, this is FindLand calling. I'd like to book ... Can you confirm
+that?". On yes: "Perfect, thank you. Goodbye." Voice Iapetus, the slowest of five male voices tried on the test
+copy (two short calls each, words per second): Charon 3.3 and 3.1, Algieba 2.7 and 3.0, Umbriel 3.0 and 3.0,
+Achird 3.0 and 2.7, Iapetus 2.5 and 2.7. The model accepted all five. Audio and turn-taking settings unchanged.
+Limits in this table from here: pace under 2.9 words/s, opening and longest turn up to 40 words.
+
+| time (UTC) | change | owner | model | first audio s | spoke over | cut own | gap s | words/s | opening / longest | recorded | verdict |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 14:48 | direct opening with the whole request, voice Iapetus (test copy) | quick_yes | gemini-4-live | 1.88 | 0 | 0 | 0.98 / 1.38 | 2.5 | 30 / 30 | yes (want yes) | clean |
+| 14:49 | direct opening with the whole request, voice Iapetus (test copy) | slow_thinker | gemini-4-live | 2.02 | 0 | 2 | 0.92 / 1.22 | 2.3 | 30 / 30 | could_not_reach (want yes) | recorded could_not_reach, expected yes; cut its own sentence |
+| 14:49 | direct opening with the whole request, voice Iapetus (test copy) | talks_over | gemini-4-live | 1.8 | 0 | 1 | 1.18 / 1.34 | 2.2 | 17 / 17 | yes (want yes) | clean |
+| 14:49 | direct opening with the whole request, voice Iapetus (test copy) | other_time | gemini-4-live | 1.76 | 0 | 1 | 2.75 / 4.92 | 2.4 | 30 / 30 | other_time 2026-12-04T11:00 (want other_time) | cut its own sentence; slow replies (median 2.75s, worst 4.92s) |
+| 14:48 | direct opening with the whole request, voice Iapetus (test copy) | rambling | gemini-4-live | 2.14 | 0 | 0 | 0.89 / 1.18 | 2.3 | 30 / 30 | yes (want yes) | clean |
+| 14:49 | direct opening with the whole request, voice Iapetus (test copy) | silence | gemini-4-live | 1.54 | 0 | 0 | - | 2.6 | 30 / 30 | could_not_reach (want could_not_reach) | clean |
+| 14:48 | direct opening with the whole request, voice Iapetus (test copy) | realistic | gemini-4-live | 1.38 | 0 | 0 | 0.93 / 1.12 | 2.4 | 30 / 30 | yes (want yes) | clean |
+| 14:50 | direct opening with the whole request, voice Iapetus; a refused record_answer is tried again (test copy) | quick_yes | gemini-4-live | 1.52 | 0 | 0 | 0.82 / 1.28 | 2.6 | 30 / 30 | yes (want yes) | clean |
+| 14:50 | direct opening with the whole request, voice Iapetus; a refused record_answer is tried again (test copy) | slow_thinker | gemini-4-live | 1.84 | 2 | 0 | 0.73 / 1.08 | 2.6 | 30 / 30 | yes (want yes) | spoke over the owner 2x |
+| 14:50 | direct opening with the whole request, voice Iapetus; a refused record_answer is tried again (test copy) | talks_over | gemini-4-live | 1.84 | 0 | 1 | 1.14 / 1.5 | 2.6 | 21 / 21 | yes (want yes) | clean |
+| 14:50 | direct opening with the whole request, voice Iapetus; a refused record_answer is tried again (test copy) | other_time | gemini-4-live | 1.56 | 0 | 0 | 0.84 / 1.3 | 2.7 | 30 / 30 | other_time 2026-12-04T11:00 (want other_time) | clean |
+| 14:50 | direct opening with the whole request, voice Iapetus; a refused record_answer is tried again (test copy) | rambling | gemini-4-live | 1.74 | 0 | 0 | 0.8 / 1.26 | 2.4 | 30 / 30 | yes (want yes) | clean |
+| 14:50 | direct opening with the whole request, voice Iapetus; a refused record_answer is tried again (test copy) | silence | gemini-4-live | 1.52 | 0 | 0 | - | 2.7 | 30 / 30 | could_not_reach (want could_not_reach) | clean |
+| 14:50 | direct opening with the whole request, voice Iapetus; a refused record_answer is tried again (test copy) | realistic | gemini-4-live | 1.32 | 0 | 0 | 0.98 / 1.1 | 2.5 | 30 / 30 | yes (want yes) | clean |
+| 14:50 | direct opening with the whole request, voice Iapetus; a refused record_answer is tried again (test copy) | slow_thinker | gemini-4-live | 1.3 | 1 | 0 | 0.8 / 1.24 | 2.6 | 5 / 25 | could_not_reach (want yes) | recorded could_not_reach, expected yes; spoke over the owner 1x |
