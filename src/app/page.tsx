@@ -1,68 +1,113 @@
-import Image from "next/image";
+import type { Metadata } from "next";
+import { Schibsted_Grotesk } from "next/font/google";
+import Link from "next/link";
+import { Suspense } from "react";
+import { CopyAddress } from "@/landing/copy-address";
+import { CountLine, CountLineWaiting, TownDots, TownDotsWaiting } from "@/landing/town-now";
+import "@/landing/landing.css";
+
+const grotesk = Schibsted_Grotesk({ variable: "--fl-font", subsets: ["latin"] });
+
+const LINE = "Any AI assistant can book a local business in Finland that only takes bookings by phone or email.";
+const CONNECTOR = "https://mcp.findland.app/mcp";
+
+export const metadata: Metadata = {
+  title: "Findland: AI assistants can book local businesses in Finland",
+  description: `${LINE} The owner confirms each booking on their phone and pays a fixed fee only for bookings they confirm.`,
+  openGraph: {
+    title: "Findland",
+    description: LINE,
+    url: "https://findland.app",
+    siteName: "Findland",
+    type: "website",
+  },
+};
 
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
+    <div className={`fl ${grotesk.variable}`}>
+      <main className="fl-wrap">
+        <section className="fl-hero">
+          <div>
+            <h1 className="fl-name">Findland</h1>
+            <p className="fl-line">{LINE}</p>
+            <Suspense fallback={<CountLineWaiting />}>
+              <CountLine />
+            </Suspense>
+            <div className="fl-actions">
+              <Link href="/live" className="fl-btn">
+                Watch the live map
+              </Link>
+              <Link href="/chat" className="fl-btn fl-btn-quiet">
+                Book by chat
+              </Link>
+            </div>
+          </div>
+          <Suspense fallback={<TownDotsWaiting />}>
+            <TownDots />
+          </Suspense>
+        </section>
+
+        <ol className="fl-steps">
+          <li>
+            <h2>Found from its own website</h2>
+            <p>
+              Keenable reads the pages the business already has. Services, hours and phone number each keep a link
+              to the page they came from.
+            </p>
+          </li>
+          <li>
+            <h2>The owner confirms on their phone</h2>
+            <p>
+              An assistant sends a booking request. The owner answers yes, no or another time, and the assistant
+              tells the guest.
+            </p>
+          </li>
+          <li>
+            <h2>A fixed fee per confirmed booking</h2>
+            <p>
+              The business pays through CREEM, only for bookings it confirms. Questions and declined requests cost
+              nothing.
+            </p>
+          </li>
+        </ol>
+
+        <section className="fl-two">
+          <div className="fl-panel">
+            <h2>Add Findland to your assistant</h2>
+            <CopyAddress address={CONNECTOR} />
+            <ol className="fl-how">
+              <li>In Claude, open Settings, then Connectors, and choose &quot;Add custom connector&quot;.</li>
+              <li>Paste the address, then ask Claude to find a plumber in Rovaniemi for tomorrow at 9:00.</li>
+            </ol>
+          </div>
+          <div className="fl-panel">
+            <h2>Is this your business?</h2>
+            <p>
+              Being found is free. Claim your business and assistants can send you booking requests. You confirm
+              each one yourself.
+            </p>
+            <Link href="/owners" className="fl-btn">
+              Claim it
+            </Link>
+            <Link href="/owners?remove=1" className="fl-link">
+              Remove my listing
+            </Link>
+          </div>
+        </section>
+
+        <footer className="fl-foot">
+          <p>
+            Business pages are found and read by <a href="https://keenable.ai">Keenable</a>. Payments run through{" "}
+            <a href="https://www.creem.io">CREEM</a> and are in test mode: no real money moves.
           </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
+          <p>
+            Data: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, the Finnish
+            company register (<a href="https://www.prh.fi/en/">PRH</a>),{" "}
+            <a href="https://www.digitraffic.fi/en/">Digitraffic</a> and the{" "}
+            <a href="https://en.ilmatieteenlaitos.fi/open-data">Finnish Meteorological Institute</a>.
+          </p>
+        </footer>
       </main>
     </div>
   );
