@@ -2,28 +2,29 @@
 
 Four people and many coding agents built Findland in one day, all pushing to one `main` branch.
 This page says how that worked, where it failed, and what we changed when it did.
-Every number below was counted with the command next to it on 3 December 2026 at 15:20 Finnish time.
+Every number below was counted with the command next to it on 3 December 2026. Commits and tasks were
+recounted at 16:02 Finnish time. The GitHub check counts, the work folders and the account split are from 15:20.
 
 ## The numbers
 
 | What | Count | How it was counted |
 |---|---|---|
-| Commits on `main` | 257 | `git rev-list --count origin/main` |
+| Commits on `main` | 296 | `git rev-list --count origin/main` |
 | First commit | 3 Dec 2026, 10:31 Finnish time | `TZ=Europe/Helsinki git log origin/main --reverse --date=format-local:'%H:%M' --format='%ad %s'`, first line |
 | Merge commits | 0 | `git rev-list --count --merges origin/main` |
 | Revert commits | 0 | `git log origin/main --format=%s`, subjects that start with "revert" |
-| Task files | 49 | files in [`tasks/`](../tasks) without `README.md` and the one `NOTE-` file |
-| Tasks by status | 42 done, 6 doing, 1 cut | `grep -h '^status:' tasks/*.md`, minus the template line in the README |
+| Task files | 53 | files in [`tasks/`](../tasks) without `README.md` and the one `NOTE-` file |
+| Tasks by status | 46 done, 6 doing, 1 cut | `grep -h '^status:' tasks/*.md`, minus the template line in the README |
 | Commits that only take a task | 45 | subjects that start with `tasks: take` |
 | Commits that only add a dependency | 5 | subjects that start with `deps` |
-| GitHub accounts that pushed | 2 | `git log origin/main --format=%an` (227 and 30 commits) |
+| GitHub accounts that pushed | 2 | `git log origin/main --format=%an` (227 and 30 commits at 15:20) |
 | Agent work folders on the build machine | 54 | `git worktree list`, minus the main checkout |
 | Checks run on `main` by GitHub | 238 for the app, 12 for the connector | `gh run list --branch main --limit 300` |
 | App checks: passed, failed, cancelled | 71, 4, 163 | same command, by result |
 | Connector checks: passed, failed | 12, 0 | same command |
 
 A cancelled check is not a failure. The workflow cancels a run when a newer commit lands, so only the
-newest state of `main` is checked. With a commit about every 67 seconds on average (285 minutes, 257 commits), most runs are overtaken.
+newest state of `main` is checked. With a commit about every 67 seconds on average, most runs are overtaken.
 
 ### Commits per hour (Finnish time)
 
@@ -34,7 +35,7 @@ newest state of `main` is checked. With a commit about every 67 seconds on avera
 | 12:00 to 12:59 | 27 | 5 |
 | 13:00 to 13:59 | 55 | 7 |
 | 14:00 to 14:59 | 74 | 13 |
-| 15:00 to 15:16 | 33 | 4 |
+| 15:00 to 15:59 | 72 | not recounted |
 
 Commits: `TZ=Europe/Helsinki git log origin/main --date=format-local:'%H' --format='%ad' | sort | uniq -c`.
 Tasks: commits under `tasks/` that add or remove the text `status: done`
@@ -46,13 +47,13 @@ until the fix landed at 12:21. See "What went wrong".
 
 ## Who did what
 
-Two GitHub accounts pushed: Patrick's (227 commits) and Ioan's (30 commits, all in
+Two GitHub accounts pushed. At 15:20: Patrick's (227 commits) and Ioan's (30 commits, all in
 [`mcp-server/`](../mcp-server), the README and the brand files). Almost every commit was written by a
 coding agent that one of them started and gave a task. Travis and Daniel did not push code. Their work
 was the sponsor workshops, the demo businesses, breaking the live site after each checkpoint, the
 script and the video ([`TEAM-PLAYBOOK.md`](../TEAM-PLAYBOOK.md)).
 
-Owners named in the task files (`grep -h "^owner:" tasks/*.md`): 43 tasks by Patrick's agents, 4 by Ioan's agent,
+Owners named in the task files at 15:20 (`grep -h "^owner:" tasks/*.md`): 43 tasks by Patrick's agents, 4 by Ioan's agent,
 2 by Patrick himself.
 
 ## One task file per piece of work
@@ -101,7 +102,7 @@ Code: [`scripts/ship.mjs`](../scripts/ship.mjs). Used as `pnpm ship "area: what 
    touched `src/contracts`, the dependencies, or a file this branch also changed.
 8. It stops with a clear message on a conflict or a failed check. Nothing is pushed in either case.
 
-Result: 257 commits, no merge commit, a straight history. The "Landed on main" list replaced a shared
+Result: 296 commits, no merge commit, a straight history. The "Landed on main" list replaced a shared
 changelog. Each agent read what changed at the moment it mattered, right after its own ship.
 
 ## The push guard
@@ -162,7 +163,7 @@ run on the live address showed it.
 | Before 13:40 | One test booking was marked charged with a fake charge id, and CREEM was not debited. A local server shared the live store but ran the fake wallet | The end-to-end check compared the app's wallet with CREEM | Not fully closed. The rule now is: a local server pointed at the live store must run the real wallet. It did not happen again in runs 2 and 3 |
 | 13:40 | The end-to-end check claimed a real plumber's profile to test with, and could not delete its own test data | The check's own Result section | Task [`clean1`](../tasks/clean1-store-clean-and-claim-guard.md) removed the data at 14:05 and added a claim guard ([`src/claim/guard.ts`](../src/claim/guard.ts)). Checks now claim and book only our own demo businesses |
 | 15:00 | Every reachable business became bookable. A real one could have been phoned by a test | Seen while planning the change | The demo-mode switch ([`src/outreach/`](../src/outreach)) shipped in the same commit. It is the default, and it sends every contact to the team |
-| Afternoon | The natural voice call interrupted the owner on real calls | A person on the phone, then a self-test of 24 simulated calls | The engine stays off by default. The task is still `doing` and says the bar is not met |
+| Afternoon | The natural voice call interrupted the owner on real calls | A person on the phone, then a self-test of 24 simulated calls | A second engine, the voice bridge ([`voice-bridge/`](../voice-bridge)), was measured with simulated owners and one real call, then set on the server. Its task file says what is still not good: no real call on it has ended with a recorded yes |
 
 No commit was reverted. Every break was fixed forward within minutes, which the 5-minute rule in
 [`CLAUDE.md`](../CLAUDE.md) allows. Had a fix taken longer, the rule was to revert.
@@ -170,7 +171,7 @@ No commit was reverted. Every break was fixed forward within minutes, which the 
 ## What we would keep
 
 - The task file as the unit of work. It gave each agent a small scope and a proof to run.
-- The ship command. 257 commits from 54 work folders reached `main` with no merge commit and no force push.
+- The ship command. 296 commits from more than 54 work folders reached `main` with no merge commit and no force push.
 - "Reading the code does not count." A task is done when someone ran it for real. That rule found the
   fake wallet on the live site.
 

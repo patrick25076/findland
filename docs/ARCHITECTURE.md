@@ -15,7 +15,7 @@ appears only in code names.
 | Shared store | Upstash Redis over REST | [`src/store/`](../src/store) |
 | Wallet | CREEM test API, customer credits | [`src/creem/`](../src/creem) |
 | Profile builder, page monitors, kept page copies | Keenable | [`src/doors/`](../src/doors), [`src/keenable/`](../src/keenable) |
-| Phone call to the owner | A small Node service with Twilio | [`voice/`](../voice) |
+| Phone call to the owner | Three services behind one switch, `VOICE_ENGINE`: basic ([`voice/`](../voice)), live ([`voice-live/`](../voice-live)) and bridge ([`voice-bridge/`](../voice-bridge), the one set on the server at 16:00) | [`src/owner-channel/voice/voice-channel.ts`](../src/owner-channel/voice/voice-channel.ts) |
 | Web form filled by a browser | A browser on a cloud machine | [`src/owner-channel/form/`](../src/owner-channel/form), [`browser/`](../browser) |
 
 ## The booking state machine
@@ -281,7 +281,7 @@ covers. A double charge for one booking is still not possible, because of the CR
 
 [`src/app/api/health/route.ts`](../src/app/api/health/route.ts) returns one entry per service: its flag,
 `mode` real or fake, whether its key is present (names only, never values), and `ready`. `ok` is true when
-every service is ready. Read at https://findland.app/api/health on 3 December 2026 at 15:29 Finnish time:
+every service is ready. Read at https://findland.app/api/health on 3 December 2026 at 16:02 Finnish time:
 
 | Service | Mode |
 |---|---|

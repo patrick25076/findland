@@ -20,37 +20,41 @@
 
 [![The live map of Rovaniemi: every dot is a business built from its own website](docs/screens/live-map.png)](https://findland.app/live)
 
-You ask Claude for a plumber tomorrow at 9:00. Findland finds one from its own website, asks the owner the way
-the owner already works (a phone call, their own web form, or a link on their phone), and brings the answer back
-into the chat. The guest pays the business as today. The business pays Findland a fixed fee, only when it says yes.
+A tourist asks Claude for a husky safari for two tomorrow morning. Findland finds Hankikoira Husky Farm from its
+own website, and its voice assistant phones the owner and asks. The owner says yes, no, or offers another time,
+and the answer comes back into the chat. The guest pays the farm as today. The farm pays Findland a fixed fee,
+only when it says yes. (The farm is our own demo business. A business can also be asked through its own web form
+or a link on the owner's phone.)
 
 | A business card, every fact with its source | The owner's confirm page | The wallet after one charge | A refusal |
 |---|---|---|---|
 | [![card](docs/screens/business-card.png)](docs/screens/business-card.png) | [![confirm](docs/screens/owner-confirm-phone.png)](docs/screens/owner-confirm-phone.png) | [![wallet](docs/screens/wallet-after-charge.png)](docs/screens/wallet-after-charge.png) | [![refusal](docs/screens/refusal-live.png)](docs/screens/refusal-live.png) |
 
-All five pictures were taken from https://findland.app on 3 December 2026 at 15:20 Finnish time. The booking in
-them is real: one request to our own demo business, confirmed on the phone page, 3 credits debited in CREEM
-test mode (30 to 27), receipt in [`docs/screens/earnings-receipt.png`](docs/screens/earnings-receipt.png).
-There is no screen recording in the repo, only stills.
+The map and the card were taken from https://findland.app on 3 December 2026 at 16:02 Finnish time. The log
+on the map shows a phone call made one minute earlier: the owner's spoken answer, read as "another time". The
+other three are from 15:20: one request to Koski Plumbing, another demo business of ours, confirmed on the phone
+page, 3 credits debited in CREEM test mode (30 to 27), receipt in
+[`docs/screens/earnings-receipt.png`](docs/screens/earnings-receipt.png). The refusal is a request for 40 people
+where the owner's limit is 8. There is no screen recording in the repo, only stills.
 
 ## The numbers
 
-Counted on 3 December 2026 at 15:25 Finnish time. Refresh all of them with `node scripts/readme/count.mjs`
+Counted on 3 December 2026 at 16:02 Finnish time. Refresh all of them with `node scripts/readme/count.mjs`
 ([`scripts/readme/count.mjs`](scripts/readme/count.mjs)).
 
 | What | Number | Where it comes from |
 |---|---|---|
-| Businesses found in Rovaniemi | 479 | the live map, [`/live/state`](https://findland.app/live/state) |
-| Can be booked through an assistant | 305: 104 by call, 31 by web form, 170 through their own online booking link | same. 5 more have only an email, and sending by email is not on yet |
-| Profiles stored in the repo | 449, with 5,536 facts | [`data/towns/`](data/towns) |
-| Facts with a link to the page they came from | 5,536 of 5,536 | the schema refuses a fact without one: [`src/contracts/fact.ts`](src/contracts/fact.ts) |
+| Businesses found in Rovaniemi | 781 | the live map, [`/live/state`](https://findland.app/live/state) |
+| Can be booked through an assistant | 565: 164 by call, 66 by web form, 335 through their own online booking link | same. 16 more have only an email, and a request cannot go out by email yet |
+| Profiles stored in the repo | 754, with 9,338 facts | [`data/towns/`](data/towns) |
+| Facts with a link to the page they came from | 9,338 of 9,338 | the schema refuses a fact without one: [`src/contracts/fact.ts`](src/contracts/fact.ts) |
 | Price comparisons across the town | 4 tables, 60 rows (husky 16, northern lights 16, reindeer 15, sauna 13) | [`data/compare/`](data/compare) |
-| Tasks | 50 task files: 44 done, 5 in progress, 1 cut | [`tasks/`](tasks) |
-| Commits | 267 since the first one at 10:31, 0 reverts | `git log` |
-| Tests | 85 in the app (all pass), 154 pass and 1 skipped in the connector | `src/**/*.test.ts`, `make -C mcp-server check` |
+| Tasks | 53 task files: 46 done, 6 in progress, 1 cut | [`tasks/`](tasks) |
+| Commits | 296 since the first one at 10:31, 0 reverts | `git log` |
+| Tests | 97 in the app (all pass), 154 pass and 1 skipped in the connector | `src/**/*.test.ts`, `make -C mcp-server check` |
 | End-to-end check on the live site | 12 of 12 steps passed on run 3 of 3, at 13:40. 6 breaks found and fixed on the way | the table in [`DEMO.md`](DEMO.md) |
 | Building one profile from a name | 12 to 13 seconds the first time, 0.4 after | same check, step 3 |
-| A search (`find_businesses`) | 0.8 to 1.2 seconds on the app, 1.3 through the connector | timed with curl from the cloud machine at 15:23 |
+| A search (`find_businesses`) | 0.6 to 0.8 seconds on the app, 1.0 through the connector | timed with curl from the cloud machine at 16:02 |
 
 ## How one booking works
 
@@ -61,17 +65,17 @@ sequenceDiagram
     participant F as Findland
     participant O as Business owner
     participant C as CREEM
-    Guest->>A: "Leaking pipe, can someone come tomorrow at 9:00?"
+    Guest->>A: "A husky safari for two tomorrow morning, at Hankikoira Husky Farm"
     A->>F: find_businesses, then request_booking
     F->>F: check the owner's limits, free bookings left or credits in the wallet
     alt wallet empty, outside the limits, or no way to reach the business
         F-->>A: refused, with the reason in words
     else can be asked
-        F->>O: the request, by phone call, web form or confirm link
+        F->>O: a phone call from the voice assistant (or a web form, or a confirm link)
         O-->>F: yes, no, or another time
         F->>F: on yes, hold the fee and start the cancel window
         F-->>A: confirmed (get_booking)
-        A-->>Guest: "Booked for 9:00. You pay the plumber directly."
+        A-->>Guest: "Booked. You pay the farm directly."
         F->>C: window over: debit the fee once, keyed by the booking id
         C-->>F: signed webhook, new balance
     end
@@ -181,7 +185,7 @@ The app's own endpoint has 8 tools: the same flow under its own names, plus `ask
 - **Every outside service behind an interface, with a fake.** Keenable, CREEM, the owner channel, the answer
   reader and the store. With no keys the whole app runs on fakes ([`src/services/index.ts`](src/services/index.ts)).
 - **A health route that says real or fake per service.** [`/api/health`](https://findland.app/api/health). Today:
-  all five services say real since 15:27 Finnish time: Keenable, CREEM, the phone channel, the reader and the store.
+  all five services say real (read at 16:02 Finnish time): Keenable, CREEM, the phone channel, the reader and the store.
 - **Charges that cannot repeat.** Keyed by booking id in CREEM. The end-to-end check asked 4 more times and the
   wallet did not move.
 - **A switch that makes it impossible to contact a real business today.** `OUTREACH_MODE` is demo unless it is
@@ -192,32 +196,40 @@ The app's own endpoint has 8 tools: the same flow under its own names, plus `ask
   its own site ([`src/claim/guard.ts`](src/claim/guard.ts)).
 - **Timeouts and one log line on every outside call.** [`src/services/guard.ts`](src/services/guard.ts).
 - **A check on every push.** GitHub runs typecheck and a full build for the app, and lint, strict types, tests
-  and ranking cases for the connector ([`.github/workflows/`](.github/workflows)). The app's 85 tests are run by
+  and ranking cases for the connector ([`.github/workflows/`](.github/workflows)). The app's 97 tests are run by
   hand, they are not in that check.
 
-How four people and many coding agents shipped 267 commits to `main` in five hours without a revert:
+How four people and many coding agents shipped 296 commits to `main` in five and a half hours without a revert:
 [`docs/HOW-WE-BUILT-IT.md`](docs/HOW-WE-BUILT-IT.md).
 
 ## What is real and what is not
 
 - **Payments are CREEM test mode.** No real money can move: the client refuses a live key.
-- **Three businesses are ours, for the demonstration:** Koski Plumbing, Koski Sauna Repair and Kuura Aurora
-  Tours, plus the Hankikoira Husky Farm page with its own booking form. Each page says the Findland team runs
+- **Four businesses are ours, for the demonstration:** Hankikoira Husky Farm, Kuura Aurora Tours, Koski Plumbing
+  and Koski Sauna Repair. Each page says the Findland team runs
   it. A teammate plays the owner.
 - **Real businesses are listed from their public pages and are never contacted.** In demo mode a request for a
   real business is answered by our team on the confirm page, and the booking, the log, the card and the page
   all say so. No real business has claimed a profile: the ownership code is made but not sent yet.
-- **The phone call.** Real calls through Twilio reached a teammate's phone today, with the real store, the CREEM
-  test wallet and the answer read by Claude ([`voice/`](voice)). Since 15:27 the call is on at findland.app with the speech to speech voice
-  ([`voice-live/`](voice-live)): a request to a business reached by call rings the team's test phone. At 15:28
-  one such call was picked up, the voice spoke 0.94 seconds after pickup, the person hung up after 27 seconds
-  without answering, and the booking ended refused with "could not reach the business by phone". No real call
-  with this voice has yet ended with a recorded yes. The call rings only the team's test phone, speaks English
-  only, and our phone provider does not allow automated calls to Finnish numbers.
+- **The phone call.** It is on at findland.app: `/api/health` says the channel is real, and a request to a
+  business reached by call rings the team's test phone. Three voice services exist. The first one
+  ([`voice/`](voice), Twilio's own voice, the answer read by Claude) made three real calls today where the
+  person said yes, then no, then another time ([`tasks/call1-real-phone-call.md`](tasks/call1-real-phone-call.md)).
+  The one set on the server now is the speech to speech bridge ([`voice-bridge/`](voice-bridge),
+  call.findland.app, whose health route says `engine: bridge`). What is measured on it
+  ([`tasks/bridge2-self-tests-and-one-call.md`](tasks/bridge2-self-tests-and-one-call.md)): one real call at
+  15:42 was picked up, first audio 1.27 seconds after pickup, replies 0.95 and 0.83 seconds after the owner's
+  last word, it spoke over him 0 times, and he hung up at 20 seconds before an answer was recorded. At 16:01 a
+  call for Hankikoira Husky Farm through findland.app recorded the owner's spoken answer as "another time"
+  (the log in the first picture). We have not yet seen a real call on the bridge end with a recorded yes. It
+  speaks faster than we want: 2.8 to 3.1 words a second against a target of 2.2 to 2.8. Calls ring only the
+  team's test phone and only for our demo businesses, in English only, and our phone provider does not allow
+  automated calls to Finnish numbers.
 - **The web form.** A browser on a cloud machine fills and sends our own demo forms, in about 16 to 18 seconds.
   It has never sent a real business's form.
-- **Email.** Switched on at 15:27: the confirm link is also emailed, only ever to the team's test address,
-  whatever address the business has. `/api/health` does not report email, so this line rests on the server settings.
+- **Email.** On since 15:27: when a request goes to the confirm page, the link is also emailed, only ever to the
+  team's test address, whatever address the business has. `/api/health` does not report email, so this line
+  rests on the server settings. A business that has only an email address cannot be asked yet.
 - **No timer settles a booking.** The charge happens when the booking is next read after the window. An owner
   who never answers a confirm link leaves the booking waiting, with nothing held.
 - **The store has no locks.** Two confirmations in the same instant could share one free booking. A double
