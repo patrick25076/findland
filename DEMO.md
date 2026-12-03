@@ -208,7 +208,9 @@ We never take the guest's money. The guest pays the business the way that busine
 - The message "you have received 5 bookings through Findland; claim your profile and top up" is written to the
   log with the claim link. It is not sent to the owner
 - Claiming still adds credits for 5 free bookings, also when the business already used some of its 5 before claiming
-- /live headline and map: 293 of the dots are OpenStreetMap places shown for information only (task osm1). `find_businesses` does not return them yet, it reads the 82 Keenable doors
+- /live headline (task tours1): in demo mode the big number counts every found business, because every request is a phone call to the team. The line under it gives the count by contacts really found (call, web form, own online link), email only, and none yet. Outside demo mode the big number is that smaller count
+- Town data (task tours1): the map, the headline, /owners and /api/town-facts read the whole town (846 businesses in the files: OpenStreetMap, SELECT discovery, company register). `find_businesses` in the app still reads `data/towns/rovaniemi.json` (82 doors) plus the store, so an assistant does not find the new operators by search yet
+- 222 businesses on the map have no phone, form or email on record (mostly OpenStreetMap places without a website). "How it takes bookings" is still not stated for about 290
 - Real or fake per service is set by USE_REAL_* env values and shown at /api/health. Live at 13:40: Keenable, CREEM (test mode), the Claude answer reader and the shared store are real. The MCP tools and owner pages use them since 13:07 (task h1)
 - Owner channel: one router picks link, call or form per door and logs why (task w1). Link is the confirm page
   on the owner's phone: no message leaves the app. Form is real for `door-demo-form` only (a boat browser fills
