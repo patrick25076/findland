@@ -14,3 +14,4 @@ A script sends 6 owner answers ("yes that works", "no we are full", "can they co
 messy ones) and prints the structured result and the time each took. The log shows the call went to Verda.
 
 ## Result
+BLOCKED on keys, status stays doing. Shipped src/verda/verda-answer-reader.ts (Verda chat completions with a record_answer tool call, model picked from /v1/models preferring Flash, VERDA_MODEL overrides; falls back to Claude Haiku 5.5, then the fake; one log line per call naming who answered), plugged into src/services/real-verda.ts behind USE_REAL_VERDA. Proof script src/verda/prove.ts runs the 6 answers, but this worktree has no VERDA_API_KEY and no ANTHROPIC_API_KEY, so every answer was read by the fake. Needed: VERDA_API_KEY (and ANTHROPIC_API_KEY for the fallback, missing from .env.example) in .env.local and on Vercel, then rerun `pnpm dlx tsx --env-file=.env.local src/verda/prove.ts` and check that the lines say verda.
