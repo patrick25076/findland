@@ -7,6 +7,7 @@ import { creemWallet } from "@/creem/instance";
 import { KeenableDoorBuilder } from "@/doors/keenable-door-builder";
 import { fakes } from "@/fakes/instances";
 import { BoatFormChannel } from "@/owner-channel/form/boat-channel";
+import { withEmail } from "@/owner-channel/email/email-channel";
 import { createRoutedChannel } from "@/owner-channel/router/routed-channel";
 import { guard } from "@/services/guard";
 import { realStore } from "@/services/real-store";
@@ -65,7 +66,7 @@ function pick<N extends Name>(name: N): Services[N] {
 function routedChannel(): OwnerChannel {
   return createRoutedChannel({
     store: pick("store"),
-    link: sentAs("link", fakes.channel),
+    link: sentAs("link", withEmail(fakes.channel)),
     call: isReal("channel") ? sentAs("call", pick("channel")) : undefined,
     form: sentAs("form", new BoatFormChannel()),
   });

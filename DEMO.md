@@ -112,6 +112,7 @@ The amount is fixed per business at claim, from the prices found on its own site
   real store, the CREEM test wallet and the Claude reader. On findland.app the call is still off: the router
   uses it only when `USE_REAL_VOICE=1` is set on Vercel, and it is not set. The voice service speaks English
   only and calls only OWNER_TEST_PHONE, whatever number the business has
+- Email to the owner (task em1): the confirm link is also emailed when RESEND_API_KEY and OWNER_TEST_EMAIL are set on Vercel, and only ever to OWNER_TEST_EMAIL, whatever address the business has. Off until both are set
 - Earnings receipt: "page version" is the time the fact was read, until t1 stores the Time Machine copy
 - Steady line on the card and in get_door (task tm2): compared once at 14:00 on 3 December for the 82 doors of the town file and stored in the repo. A door built later has no line
 - Owner pages: a real business's door is claimed only with a 6 digit code for the phone or email on its own
