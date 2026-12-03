@@ -14,6 +14,7 @@ from datetime import datetime
 from html import escape
 from pathlib import Path
 from typing import Any
+from urllib.parse import parse_qs
 from zoneinfo import ZoneInfo
 
 import httpx
@@ -98,8 +99,9 @@ You always:
 - Speak the language the person answers in. Allowed languages: English, Finnish, Romanian. No other language.
 - Let the person finish. Wait while they say a time, a date or a number.
 - If they can take it: say one short sentence that repeats what, how many and when, and ask "Is that right?". After they clearly confirm, call record_answer with answer "yes".
-- If they cannot take it: call record_answer with answer "no" right away.
+- If they cannot take it: call record_answer with answer "no" at once, before you say anything else.
 - If they offer another time: repeat that day and time back and ask if you got it right. After they confirm, call record_answer with answer "other_time" and the time.
+- Call record_answer silently: no words before it ("let me note that", "processing"), wait for it to return.
 - After record_answer returns: say one short closing sentence ("Thanks, I'll pass that on to the customer. Goodbye." or, for another time, "Thanks, I'll check with the customer. Goodbye.") and then say nothing more.
 - If the answer is unclear: ask once, in a few words, whether that is a yes, a no, or another time.
 - Start a reply with a small acknowledgement like "Great, thanks" or "Got it" when it fits.
@@ -184,6 +186,7 @@ class Session:
     silences: int = 0
     ending: bool = False
     ending_at: float = 0.0
+    bot_stopped_at: float = 0.0
     ended: bool = False
     worker: Any = None
     llm: Any = None
@@ -235,7 +238,8 @@ class Session:
             quiet = now - self.quiet_since
             if self.recorded_at or self.ending:
                 mark = self.recorded_at or self.ending_at
-                if quiet > (1.0 if self.quiet_since > mark + 0.3 else 8.0):
+                said_bye = self.bot_stopped_at > mark + 0.3 and now - self.bot_stopped_at > 1.0
+                if said_bye or now - mark > 10.0:
                     await self.end("goodbye said")
                     return
                 continue
@@ -274,7 +278,7 @@ class Tap(FrameProcessor):
             elif isinstance(frame, BotStoppedSpeakingFrame):
                 if s.bot_speaking:
                     s.bot_speaking = False
-                    s.quiet_since = time.perf_counter()
+                    s.quiet_since = s.bot_stopped_at = time.perf_counter()
                     s.flush_agent()
                     if s.lines and s.leg == "browser":
                         await self.push_frame(
@@ -603,7 +607,7 @@ async def calls_route(req: Request) -> JSONResponse:
 @app.post("/twilio/status/{booking_id}")
 async def twilio_status(booking_id: str, req: Request, k: str = "") -> dict:
     call = phone_calls.get(booking_id)
-    form = await req.form()
+    form = {k: v[0] for k, v in parse_qs((await req.body()).decode()).items()}
     status = str(form.get("CallStatus", ""))
     logger.info(f"[twilio] call for {booking_id} status {status} {form.get('CallDuration', 0)}s")
     if not call or not secrets.compare_digest(k, call["key"]):
