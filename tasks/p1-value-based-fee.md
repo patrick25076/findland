@@ -1,5 +1,5 @@
-owner: Patrick's agents
-status: todo
+owner: Patrick's agent (p1)
+status: doing
 folders: src/pricing, src/creem, and the claim page's wallet box
 on the demo path: step 3 (the fee) and the claim page
 
