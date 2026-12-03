@@ -60,10 +60,17 @@ HELD_AUDIO_MAX_BYTES = (
 
 START_FRAME_TIMEOUT_S = 15.0
 
-SPEECH_RMS = int(os.getenv("VOICELAB_SPEECH_RMS", "500"))
+SPEECH_RMS = int(os.getenv("VOICELAB_SPEECH_RMS", "800"))
 SPEECH_MIN_MS = int(os.getenv("VOICELAB_SPEECH_MIN_MS", "120"))
 SILENCE_HOLD_MS = int(os.getenv("VOICELAB_SILENCE_HOLD_MS", "200"))
 TURN_MIN_MS = int(os.getenv("VOICELAB_TURN_MIN_MS", "300"))
+PICKUP_QUIET_S = float(os.getenv("BRIDGE_PICKUP_QUIET_S", "0.35"))
+WIRE_FRAME_MS = 20
+WIRE_LEAD_S = float(os.getenv("BRIDGE_WIRE_LEAD_MS", "120")) / 1000.0
+WIRE_HOLE_MS = float(os.getenv("BRIDGE_WIRE_HOLE_MS", "20"))
+BARGE_RMS = int(os.getenv("BRIDGE_BARGE_RMS", "1200"))
+BARGE_KEEP_S = float(os.getenv("BRIDGE_BARGE_KEEP_MS", "600")) / 1000.0
+PICKUP_WAIT_S = float(os.getenv("BRIDGE_PICKUP_WAIT_S", "1.5"))
 
 QUEUE_WARN_FRAMES = 50
 
@@ -168,6 +175,14 @@ class BridgeSession:
         self._model_heard_caller_turn = False
         self._missed_answer_task: asyncio.Task[None] | None = None
         self._greeting_gate = bool((cfg.greeting or "").strip())
+        self.pickup_hold_s = 0.0
+        self._pickup_done = False
+        self.drop_model_audio_until = 0.0
+        self.wire_holes: list[int] = []
+        self._wire_frames = 0
+        self._loud_until = 0.0
+        self.quieted_ms = 0.0
+        self._t_pickup: float | None = None
         self._gated_bytes = 0
         self._t_kickoff: float | None = None
         self._first_model_audio_logged = False
@@ -268,6 +283,7 @@ class BridgeSession:
                 return None
 
     def _prepare(self, start: CallStart) -> None:
+        self._t_pickup = time.monotonic()
         self._inbound = InboundAudio(start.inbound_encoding, start.inbound_rate, GEMINI_IN_RATE)
         self._outbound = OutboundAudio(start.outbound_encoding, start.outbound_rate)
         self.scorecard.start(start.call_id)
@@ -611,6 +627,14 @@ class BridgeSession:
         if not pcm:
             return
         self._note_caller_level(pcm)
+        if self._pickup_done and (self._playing_out() or not self._queue.empty()):
+            # While the assistant is heard, only sound clearly louder than the room counts as the person.
+            now = time.monotonic()
+            if audioop.rms(pcm, 2) >= BARGE_RMS:
+                self._loud_until = now + BARGE_KEEP_S
+            if now >= self._loud_until:
+                self.quieted_ms += 1000.0 * len(pcm) / (GEMINI_IN_RATE * 2)
+                pcm = bytes(len(pcm))
         self._gate(pcm)
         if self._greeting_gate:
             self._gated_bytes += len(pcm)
@@ -1721,7 +1745,8 @@ class BridgeSession:
                     self.scorecard.trace.audio(
                         "model.out", len(pcm), ms=1000.0 * len(pcm) / float(max(1, rate) * 2)
                     )
-                    self._open_greeting_gate("first model audio")
+                    if self._pickup_done or self.pickup_hold_s <= 0:
+                        self._open_greeting_gate("first model audio")
                     self._bot_audio_this_utterance = True
                     if not self._bot_turn_open:
                         self._turn_audio_s = 0.0
@@ -1796,6 +1821,9 @@ class BridgeSession:
         out = self._outbound
         if out is None or not pcm:
             return
+        if time.monotonic() < self.drop_model_audio_until:
+            self.scorecard.trace.event("model.audio.dropped", bytes=len(pcm))
+            return
         if rate != out.src_rate:
             logger.warning("lane emitted %d Hz, ladder expects %d — rebuilding", rate, out.src_rate)
             self._enqueue_payload(out.flush())
@@ -1817,30 +1845,72 @@ class BridgeSession:
         if depth == QUEUE_WARN_FRAMES:
             logger.warning("outbound queue at %d frames — the websocket is falling behind", depth)
 
+    def _frame_bytes(self) -> int:
+        out = self._outbound
+        if out is None:
+            return 160
+        width = 1 if out.dst_encoding in ("mulaw", "alaw", "ulaw") else 2
+        return max(1, out.dst_rate * width * WIRE_FRAME_MS // 1000)
+
     async def _writer(self) -> None:
+        """Audio leaves in 20 ms frames at the speed it is heard, at most WIRE_LEAD_S ahead of the playout clock."""
         while True:
             chunk = await self._queue.get()
-            async with self._write_lock:
-                if chunk.epoch != self._epoch:
-                    continue
-                self._note_bot_audio()
-                if self._wire_turn_pending is not None:
-                    self.scorecard.trace.event(
-                        "wire.first", turn=self._wire_turn_pending, queued=self._queue.qsize()
-                    )
-                    self._wire_turn_pending = None
-                if not self._first_wire_logged and self._t_kickoff is not None:
-                    self._first_wire_logged = True
-                    logger.info(
-                        "first frame on the wire +%.0f ms after the kick-off (%d chunks queued)",
-                        (time.monotonic() - self._t_kickoff) * 1000,
-                        self._queue.qsize(),
-                    )
-                    self.scorecard.mark_event("first_wire", queued=self._queue.qsize())
-                await self.ws.send_text(self.serializer.media(chunk.payload))
-                self.scorecard.add_audio_out(len(chunk.payload))
-                seconds = self._note_playout(len(chunk.payload))
-                self.scorecard.trace.audio("wire.out", len(chunk.payload), ms=seconds * 1000.0)
+            if not self._pickup_done:
+                await self._wait_for_pickup_words()
+            size = self._frame_bytes()
+            for at in range(0, len(chunk.payload), size):
+                frame = chunk.payload[at : at + size]
+                ahead = self._playout_until - time.monotonic() - WIRE_LEAD_S
+                if ahead > 0:
+                    await asyncio.sleep(ahead)
+                async with self._write_lock:
+                    if chunk.epoch != self._epoch:
+                        break
+                    self._note_bot_audio()
+                    first_of_turn = self._wire_turn_pending is not None
+                    if first_of_turn:
+                        self.scorecard.trace.event(
+                            "wire.first", turn=self._wire_turn_pending, queued=self._queue.qsize()
+                        )
+                        self._wire_turn_pending = None
+                    if not self._first_wire_logged and self._t_kickoff is not None:
+                        self._first_wire_logged = True
+                        logger.info(
+                            "first frame on the wire +%.0f ms after the kick-off (%d chunks queued)",
+                            (time.monotonic() - self._t_kickoff) * 1000,
+                            self._queue.qsize(),
+                        )
+                        self.scorecard.mark_event("first_wire", queued=self._queue.qsize())
+                    dry_ms = (time.monotonic() - self._playout_until) * 1000.0
+                    if not first_of_turn and self._wire_frames and WIRE_HOLE_MS <= dry_ms < 1500.0:
+                        self.wire_holes.append(round(dry_ms))
+                        self.scorecard.mark_event("wire_hole", ms=round(dry_ms))
+                    self._wire_frames += 1
+                    await self.ws.send_text(self.serializer.media(frame))
+                    self.scorecard.add_audio_out(len(frame))
+                    seconds = self._note_playout(len(frame))
+                    self.scorecard.trace.audio("wire.out", len(frame), ms=seconds * 1000.0)
+
+    async def _wait_for_pickup_words(self) -> None:
+        """The person who picks up speaks first. The opening waits for their "hello?" to end, or 1.5 s of nothing."""
+        began = time.monotonic()
+        t0 = self._t_pickup or began
+        while self.pickup_hold_s > 0:
+            now = time.monotonic()
+            heard = self._last_caller_sound_at
+            if heard is None and now - t0 >= PICKUP_WAIT_S:
+                break
+            if heard is not None and not self._in_speech and now - heard >= PICKUP_QUIET_S:
+                break
+            if now - t0 >= self.pickup_hold_s:
+                break
+            await asyncio.sleep(0.02)
+        self._pickup_done = True
+        held_ms = round((time.monotonic() - began) * 1000)
+        if self.pickup_hold_s > 0:
+            self.scorecard.mark_event("pickup_hold", ms=held_ms)
+            self._open_greeting_gate("pickup words over")
 
     def _note_playout(self, payload_bytes: int) -> float:
         out = self._outbound

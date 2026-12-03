@@ -36,7 +36,7 @@ async function main(): Promise<unknown> {
       what: "a leak repair",
       when: "2026-12-04T09:00:00+02:00",
       partySize: 2,
-      guestName: "bridge1 proof",
+      guestName: "Maria",
       idempotencyKey: `bridge1-proof-${Date.now()}`,
     });
     return { ok: asked.status === "sent_to_owner", bookingId: asked.id, status: asked.status, reason: asked.refusedReason };
@@ -58,6 +58,7 @@ async function main(): Promise<unknown> {
       partySize: booking.request.partySize,
       when: booking.request.when,
       whenSpoken: sayWhen(booking.request.when),
+      guestName: booking.request.guestName,
       ownerAnswer: booking.ownerAnswer,
       transcript: booking.transcript,
       refusedReason: booking.refusedReason,

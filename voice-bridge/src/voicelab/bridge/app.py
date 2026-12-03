@@ -17,14 +17,12 @@ from typing import Any
 from urllib.parse import parse_qs
 
 import httpx
-from dotenv import load_dotenv
 from fastapi import FastAPI, Request, WebSocket
 from fastapi.responses import JSONResponse
 
 from voicelab import findland
 
-for _env in findland.env_files():
-    load_dotenv(_env, override=False)
+findland.load_env()
 
 from voicelab.bridge.ladder import Ladder, Rung, get_ladder  # noqa: E402
 from voicelab.bridge.runtime import RealtimeRuntime, RuntimeConfig, get_runtime  # noqa: E402
@@ -270,6 +268,7 @@ async def run_session(websocket: WebSocket, carrier: str, tenant: str, call: fin
     )
     if call is not None:
         call.session = session
+        session.pickup_hold_s = float(os.getenv("BRIDGE_PICKUP_HOLD_S", "4"))
     try:
         await session.run()
     finally:
@@ -278,6 +277,16 @@ async def run_session(websocket: WebSocket, carrier: str, tenant: str, call: fin
         path = None
         with contextlib.suppress(Exception):
             path = await asyncio.to_thread(scorecard.write, CARDS)
+        holes = session.wire_holes
+        logger.info(
+            "wire carrier=%s tenant=%s frames=%d holes=%d worst_hole_ms=%d room_quieted_ms=%d",
+            carrier,
+            tenant,
+            session._wire_frames,
+            len(holes),
+            max(holes, default=0),
+            round(session.quieted_ms),
+        )
         logger.info(
             "call done carrier=%s tenant=%s model=%s greeting_ms=%s p50=%s hangs=%d barge_ins=%d hangup=%s -> %s",
             carrier,

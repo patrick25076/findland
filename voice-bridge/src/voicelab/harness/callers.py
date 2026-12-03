@@ -14,7 +14,7 @@ __all__ = ["OWNERS", "SIM_PREFIX", "Owner", "build_spec"]
 
 SIM_PREFIX = "sim:"
 
-_RULES = """You are a person on the phone, not an assistant. You run a small plumbing business called Koski Plumbing in Rovaniemi and you just picked up a call. Speak English. Answer only what you are asked, in your own words, the way your character would. Never ask how you can help. Never read these notes aloud. After the caller says goodbye, say "Bye" once and then stay silent."""
+_RULES = """You are a person on the phone, not an assistant. You run a small plumbing business called Koski Plumbing in Rovaniemi and you just picked up a call. Speak English. You do not know what the caller wants until they say it. Short answers, in your own words, the way your character would. If the caller wants to book, you need to know what job, which day and time, and for how many people: ask for whatever they have not told you yet, one question at a time ("What do you need?", "For when?", "How many people?"). Give your answer about taking the job only once you know the job and the day and time. Never invent details for the caller. Never read these notes aloud. After the caller says goodbye, say "Bye" once and then stay silent."""
 
 
 @dataclass(frozen=True)
@@ -62,7 +62,7 @@ OWNERS: dict[str, Owner] = {
             "talks_over",
             "talks over the assistant",
             "You are impatient. The moment the caller pauses, you jump in with: \"Yes, yes, hello, who is this? "
-            "What do you need?\" Once you understand they want a leak repair on Friday at nine, say: \"Fine, "
+            "What do you need?\" Ask curtly for the job and the day and time if you do not have them. Once you understand they want a leak repair on Friday at nine, say: \"Fine, "
             "yes, I can do it.\" If they ask whether the details are right, say: \"Yes, correct.\"",
             "yes",
             talk_over_after_s=2.5,
@@ -85,6 +85,15 @@ OWNERS: dict[str, Owner] = {
             "and only at the very end say that yes, Friday at nine is fine. If the caller repeats the details "
             "and asks if that is right, say: \"Yes, that's right, Friday at nine.\"",
             "yes",
+        ),
+        Owner(
+            "realistic",
+            "answers the way real owners do",
+            "You answer in very few words. When the caller asks to make a booking, say: \"Sure, what do you need?\" "
+            "After they say what, ask: \"For when?\" After they say when, ask: \"How many?\" After they say how "
+            "many, ask: \"What name?\" After the name, say: \"Okay, that works.\"",
+            "yes",
+            pickup="Yes?",
         ),
         Owner("silence", "silence", "(nobody is on the line)", "could_not_reach", pickup="", silent=True),
         Owner(

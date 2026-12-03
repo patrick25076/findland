@@ -28,6 +28,20 @@ Changed today, 3 December:
 - New self-test (`harness/simulate.py`, `harness/callers.py`): an AI owner answers the assistant's call.
 - Removed: every other carrier and model lane, all earlier personas, tests, pages and deploy files.
 
+Changed later on 3 December (task bridge2):
+- The key loads: a variable that is set but empty in the shell now counts as missing, and the live API version
+  is v1beta (the SDK default v1 answers 404 for live sessions). Only gemini-4-live gets the thinking level:
+  gemini-3.8-live refuses it.
+- The call sounds like a customer booking: one short opening sentence with no details, then what, when, how
+  many and the name one piece per turn. No fixed sentences.
+- The person who picks up speaks first: the opening waits for the end of their "hello?", or 1.5 s of nothing.
+- Audio leaves in 20 ms frames at the speed it is heard, at most 120 ms ahead (`BRIDGE_WIRE_LEAD_MS`). Each
+  call logs its holes: `wire carrier=twilio ... holes=2 worst_hole_ms=55`.
+- Noisy room: while the assistant speaks, sound under `BRIDGE_BARGE_RMS` (1200) is not passed to the model, so
+  the room cannot interrupt it. The model's start-of-speech sensitivity is low.
+- "Hmm, let me check" holds the assistant's reply until a real answer comes. After the answer is recorded and
+  the goodbye is said, nothing more is played and the call ends.
+
 ## Run it
 
 ```

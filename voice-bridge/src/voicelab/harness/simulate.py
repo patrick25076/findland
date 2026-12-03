@@ -25,6 +25,7 @@ import audioop
 import base64
 import contextlib
 import json
+import re
 import statistics
 import time
 import uuid
@@ -137,7 +138,8 @@ async def _line(assistant: Leg, owner: Leg | None, who: Owner, line: Line, stop:
     hold = 0
     quiet = 1000
     burst_speech = 0
-    paused = thought = False
+    paused = False
+    thought = bool(who.pickup)
     assistant_speech = 0
     deaf_left = int(DEAF_S / FRAME_S) if who.talk_over_after_s else 0
     while not stop.is_set() and not assistant.closed:
@@ -153,7 +155,8 @@ async def _line(assistant: Leg, owner: Leg | None, who: Owner, line: Line, stop:
                 if who.think_s and not thought:
                     thought = True
                     hold = int(who.think_s / FRAME_S)
-            if hold == 0 and who.pause_s and not paused and burst_speech >= 60 and rms < LOW_RMS:
+            more = len(assistant.pending) >= FRAME_BYTES * 15
+            if hold == 0 and who.pause_s and not paused and burst_speech >= 60 and rms < LOW_RMS and more:
                 paused = True
                 hold = int(who.pause_s / FRAME_S)
             if hold == 0:
@@ -241,11 +244,17 @@ def measure(line: Line) -> dict[str, Any]:
     hello_end = o_segs[0][1] * FRAME_S if o_segs and (not a_segs or o_segs[0][0] < a_segs[0][0]) else 0.0
     return {
         "first_audio_s": round(a_segs[0][0] * FRAME_S, 2) if a_segs else None,
+        "assistant_audio_s": round(sum(b - a for a, b in a_segs) * FRAME_S, 1),
         "pickup_words_end_s": round(hello_end, 2),
         "spoke_over": spoke_over,
         "gaps_s": gaps,
         "gap_median_s": round(statistics.median(gaps), 2) if gaps else None,
         "gap_max_s": max(gaps) if gaps else None,
+        "timeline": {
+            "assistant": [(round(a * FRAME_S, 1), round(b * FRAME_S, 1)) for a, b in a_segs],
+            "owner": [(round(a * FRAME_S, 1), round(b * FRAME_S, 1)) for a, b in o_segs],
+            "owner_paused": [(round(a * FRAME_S, 1), round(b * FRAME_S, 1)) for a, b in segments(line.held)],
+        },
     }
 
 
@@ -254,6 +263,21 @@ def _card(call_id: str) -> dict[str, Any] | None:
         with contextlib.suppress(Exception):
             return json.loads(path.read_text(encoding="utf-8"))
     return None
+
+
+def _pace(call_id: str) -> float | None:
+    """Words the model said divided by the seconds of audio it made for them, both from the call's trace."""
+    words = 0
+    ms = 0.0
+    for path in CARDS.glob(f"*{call_id[:40]}.trace.jsonl"):
+        for raw in path.read_text(encoding="utf-8").splitlines():
+            with contextlib.suppress(ValueError):
+                e = json.loads(raw)
+                if e.get("k") == "model.transcript.out" and "<" not in str(e.get("text")):
+                    words += len(re.findall(r"[\w']+", str(e.get("text") or "")))
+                elif e.get("k") == "audio" and e.get("s") == "model.out":
+                    ms += float(e.get("ms") or 0.0)
+    return round(words / (ms / 1000.0), 1) if ms > 2000 and words else None
 
 
 def _recording(run_id: str, assistant: Leg, owner: Leg | None) -> str | None:
@@ -292,6 +316,11 @@ async def run(base: str, who: Owner) -> dict[str, Any]:
             owner = Leg("owner", o_ws)
             await o_ws.send(_start_frame(f"{booking_id}-owner"))
             tasks.append(asyncio.create_task(_reader(owner, assistant, stop)))
+            if who.pickup:
+                # A person says hello as they pick up: the line opens when the owner's first word is ready.
+                ready = time.monotonic() + 6.0
+                while time.monotonic() < ready and len(assistant.pending) < FRAME_BYTES:
+                    await asyncio.sleep(0.01)
         await a_ws.send(_start_frame(booking_id))
         tasks.append(asyncio.create_task(_reader(assistant, owner, stop)))
         tasks.append(asyncio.create_task(_line(assistant, owner, who, line, stop)))
@@ -325,7 +354,7 @@ async def run(base: str, who: Owner) -> dict[str, Any]:
     if right and who.expect_other_time:
         right = str(answer.get("otherTime", "")).startswith(who.expect_other_time)
     first = m["first_audio_s"]
-    first_ok = first is not None and first <= max(1.5, m["pickup_words_end_s"] + 1.0)
+    first_ok = first is not None and first <= max(1.8, m["pickup_words_end_s"] + 1.0)
     cut_allowed = 1 if who.talk_over_after_s else 0
     over_allowed = 0
     gap_ok = m["gap_median_s"] is None or (m["gap_median_s"] <= 1.5 and m["gap_max_s"] <= 2.5)
@@ -343,8 +372,25 @@ async def run(base: str, who: Owner) -> dict[str, Any]:
         )
         if bad
     ]
+    said = [str(t.get("text") or "") for t in card.get("transcript") or [] if t.get("role") == "assistant"]
+    counts = [len(re.findall(r"[\w']+", t)) for t in said if "<no" not in t]
+    wps = _pace(booking_id)
+    opening_words = counts[0] if counts else None
+    longest = max(counts) if counts else None
+    problems += [
+        text
+        for bad, text in (
+            (wps is not None and wps > 3.0, f"speaks {wps} words/s"),
+            (opening_words is not None and opening_words > 18, f"opening of {opening_words} words"),
+            (longest is not None and longest > 18, f"a turn of {longest} words"),
+        )
+        if bad
+    ]
     result = {
         "run": run_id,
+        "words_per_s": wps,
+        "opening_words": opening_words,
+        "longest_turn_words": longest,
         "at": time.strftime("%H:%M", time.gmtime()),
         "scenario": who.id,
         "model": card.get("model"),
@@ -369,7 +415,8 @@ def row(r: dict[str, Any], note: str) -> str:
     verdict = "clean" if r["clean"] else "; ".join(r["problems"])
     return (
         f"| {r['at']} | {note} | {r['scenario']} | {r['model']} | {r['first_audio_s']} | {r['spoke_over']} "
-        f"| {r['cut_own']} | {gap} | {r['recorded']} (want {r['expected']}) | {verdict} |"
+        f"| {r['cut_own']} | {gap} | {r['words_per_s']} | {r['opening_words']} / {r['longest_turn_words']} "
+        f"| {r['recorded']} (want {r['expected']}) | {verdict} |"
     )
 
 
@@ -379,12 +426,14 @@ async def main() -> int:
     parser.add_argument("--base", default="ws://127.0.0.1:8789")
     parser.add_argument("--note", default="")
     parser.add_argument("--no-table", action="store_true")
+    parser.add_argument("--together", action="store_true", help="run the owners at the same time")
     args = parser.parse_args()
-    six = ["quick_yes", "slow_thinker", "talks_over", "other_time", "rambling", "silence"]
+    six = ["quick_yes", "slow_thinker", "talks_over", "other_time", "rambling", "silence", "realistic"]
     names = six if args.scenarios == ["all"] else args.scenarios
     clean = 0
-    for name in names:
-        r = await run(args.base, OWNERS[name])
+    results = await asyncio.gather(*(run(args.base, OWNERS[name]) for name in names)) if args.together else None
+    for i, name in enumerate(names):
+        r = results[i] if results else await run(args.base, OWNERS[name])
         clean += r["clean"]
         line = row(r, args.note)
         print(line)

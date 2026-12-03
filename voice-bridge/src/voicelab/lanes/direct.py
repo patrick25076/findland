@@ -51,6 +51,7 @@ RECONNECT_BACKOFF_S = 0.5
 _SEND_TRACE_EVERY = 100
 
 _GEMINI_3X_LIVE = re.compile(r"gemini-[3-9](?:\.\d+)?[-.]", re.IGNORECASE)
+_TAKES_THINKING_LEVEL = re.compile(r"gemini-[4-9](?:\.\d+)?[-.]", re.IGNORECASE)
 
 
 def _resolve_api_key(cfg: RuntimeConfig) -> str:
@@ -199,7 +200,9 @@ class GeminiDirectRuntime:
         self._reconnect_attempts = reconnect_attempts
         self._input_mime = f"audio/pcm;rate={self.input_rate}"
 
-        self._client = client if client is not None else genai.Client(api_key=_resolve_api_key(cfg))
+        self._client = client if client is not None else genai.Client(
+            api_key=_resolve_api_key(cfg), http_options=types.HttpOptions(api_version="v1beta")
+        )
 
         self._cm: Any | None = None
         self._session: Any | None = None
@@ -244,7 +247,7 @@ class GeminiDirectRuntime:
 
         level = (os.environ.get("VOICELAB_THINKING") or "low").strip().upper()
         thinking: types.ThinkingConfig | None = None
-        if level not in {"", "OFF", "DEFAULT"} and _GEMINI_3X_LIVE.match(
+        if level not in {"", "OFF", "DEFAULT"} and _TAKES_THINKING_LEVEL.match(
             self.cfg.model or DEFAULT_MODEL
         ):
             thinking = types.ThinkingConfig(thinking_level=types.ThinkingLevel(level))
