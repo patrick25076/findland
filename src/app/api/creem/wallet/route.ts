@@ -1,0 +1,8 @@
+import { creemConfigured, creemWallet } from "@/creem/instance";
+
+export async function GET(request: Request) {
+  const doorId = new URL(request.url).searchParams.get("doorId");
+  if (!doorId) return Response.json({ error: "doorId is required" }, { status: 400 });
+  if (!creemConfigured()) return Response.json({ error: "CREEM test key not set" }, { status: 503 });
+  return Response.json(await creemWallet.balance(doorId));
+}
