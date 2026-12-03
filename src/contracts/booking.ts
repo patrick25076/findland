@@ -1,0 +1,32 @@
+import { z } from "zod";
+import { BookingRequestSchema } from "@/contracts/booking-request";
+import { OwnerAnswerSchema } from "@/contracts/owner-answer";
+
+export const BookingStatusSchema = z.enum([
+  "requested",
+  "sent_to_owner",
+  "confirmed",
+  "declined",
+  "counter_offer",
+  "in_window",
+  "charged",
+  "cancelled",
+  "refused",
+]);
+export type BookingStatus = z.infer<typeof BookingStatusSchema>;
+
+export const BookingSchema = z.object({
+  id: z.string(),
+  doorId: z.string(),
+  request: BookingRequestSchema,
+  status: BookingStatusSchema,
+  createdAt: z.iso.datetime({ offset: true }),
+  updatedAt: z.iso.datetime({ offset: true }),
+  ownerAnswer: OwnerAnswerSchema.optional(),
+  windowEndsAt: z.iso.datetime({ offset: true }).optional(),
+  chargeId: z.string().optional(),
+  refusedReason: z.string().optional(),
+  transcript: z.string().optional(),
+});
+
+export type Booking = z.infer<typeof BookingSchema>;

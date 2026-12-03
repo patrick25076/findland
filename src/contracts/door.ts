@@ -1,0 +1,47 @@
+import { z } from "zod";
+import { FactSchema } from "@/contracts/fact";
+
+export const DoorStatusSchema = z.enum(["unclaimed", "claimed", "paused", "off"]);
+export type DoorStatus = z.infer<typeof DoorStatusSchema>;
+
+export const BookingMethodSchema = z.enum(["phone", "email", "form", "online", "unknown"]);
+export type BookingMethod = z.infer<typeof BookingMethodSchema>;
+
+export const WeekdaySchema = z.enum(["mon", "tue", "wed", "thu", "fri", "sat", "sun"]);
+export type Weekday = z.infer<typeof WeekdaySchema>;
+
+export const OfferSchema = z.object({
+  name: z.string(),
+  price: z.string().optional(),
+});
+export type Offer = z.infer<typeof OfferSchema>;
+
+export const DoorLimitsSchema = z.object({
+  maxPartySize: z.number().int().positive(),
+  days: z.array(WeekdaySchema),
+  fromHour: z.number().int().min(0).max(23),
+  toHour: z.number().int().min(1).max(24),
+});
+export type DoorLimits = z.infer<typeof DoorLimitsSchema>;
+
+export const OwnerReachSchema = z.enum(["link", "call"]);
+export type OwnerReach = z.infer<typeof OwnerReachSchema>;
+
+export const DoorSchema = z.object({
+  id: z.string(),
+  name: z.string(),
+  town: z.string(),
+  website: z.url().optional(),
+  offers: z.array(OfferSchema),
+  hours: z.string().optional(),
+  phone: z.string().optional(),
+  email: z.string().optional(),
+  bookingMethod: BookingMethodSchema,
+  status: DoorStatusSchema,
+  limits: DoorLimitsSchema.optional(),
+  reachBy: OwnerReachSchema.optional(),
+  ownerContact: z.string().optional(),
+  facts: z.array(FactSchema),
+});
+
+export type Door = z.infer<typeof DoorSchema>;
