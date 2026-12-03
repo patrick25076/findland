@@ -1,5 +1,5 @@
-owner: Patrick's agents
-status: todo
+owner: Patrick's agent (b1)
+status: doing
 folders: src/keenable, src/doors
 on the demo path: step 1
 
