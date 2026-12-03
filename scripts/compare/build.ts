@@ -2,6 +2,7 @@
 // Run: pnpm dlx tsx --env-file-if-exists=.env.local scripts/compare/build.ts [kind words] [--force] [--dry]
 // A table younger than one hour is kept, unless --force. --dry prints the table and stores nothing.
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
+import { Keenable } from "keenable";
 import { buildTable, type KnownBusiness } from "@/compare/build-table";
 import { COMPARE_KINDS, COMPARE_TOWN, type CompareKind } from "@/compare/kinds";
 import { readTable, writeTable } from "@/compare/table-store";
@@ -39,7 +40,18 @@ function knownFor(kind: CompareKind): KnownBusiness[] {
   return out;
 }
 
+// The organization's Keenable balance in USD, to print what a build cost. Other work on the same key moves it too.
+async function balance(): Promise<number | null> {
+  try {
+    const b = await new Keenable({ clientSource: "findland", timeoutMs: 10_000 }).billing();
+    return b.account ? Number(b.account.balance.available.amount) : null;
+  } catch {
+    return null;
+  }
+}
+
 async function main() {
+  const before = await balance();
   const kinds = words ? COMPARE_KINDS.filter((k) => k.match.test(words)) : COMPARE_KINDS;
   const lines: string[] = [];
   for (const kind of kinds) {
@@ -51,9 +63,11 @@ async function main() {
     try {
       const known = knownFor(kind);
       const table = await buildTable(kind, COMPARE_TOWN, known);
-      mkdirSync("data/compare", { recursive: true });
-      writeFileSync(`data/compare/${kind.kind.replace(/\s+/g, "-")}.json`, JSON.stringify(table, null, 2));
-      if (!dry) await writeTable(table);
+      if (!dry) {
+        mkdirSync("data/compare", { recursive: true });
+        writeFileSync(`data/compare/${kind.kind.replace(/\s+/g, "-")}.json`, JSON.stringify(table, null, 2));
+        await writeTable(table);
+      }
       const priced = table.rows.filter((r) => r.priceAdultEur !== undefined).length;
       lines.push(
         `${kind.kind}: ${table.rows.length} businesses (${priced} with a price, ${table.rows.filter((r) => r.doorId).length} are our doors), ` +
@@ -65,6 +79,10 @@ async function main() {
     console.log(lines[lines.length - 1]);
   }
   console.log("\n" + lines.join("\n"));
+  const after = await balance();
+  if (before !== null && after !== null) {
+    console.log(`Keenable balance ${before.toFixed(3)} -> ${after.toFixed(3)} USD: this run cost ${(before - after).toFixed(3)} USD`);
+  }
 }
 
 main().then(() => process.exit(0));

@@ -16,6 +16,16 @@ import {
 import { OutdoorInput, findOutdoorPlaces } from "@/outdoor/tool";
 import { CompareInput, compareOffers } from "@/compare/answer";
 
+
+// Whether a row of the compare table can be booked: the full check, and a quick one used when that is slow.
+const compareCanBook = {
+  full: async (doorId: string) => {
+    const d = await getDoor({ doorId });
+    return "canBook" in d && d.canBook;
+  },
+  quick: async (doorId: string) => (await defaultServices().store.getDoor(doorId))?.status === "claimed",
+};
+
 const SOURCES =
   "Every fact has a source address: when you tell the user a fact, show its source link next to it.";
 
@@ -132,12 +142,7 @@ const handler = createMcpHandler(
         inputSchema: CompareInput,
         annotations: { readOnlyHint: true },
       },
-      run("compare_offers", (input: z.infer<typeof CompareInput>) =>
-        compareOffers(input, async (doorId) => {
-          const d = await getDoor({ doorId });
-          return "canBook" in d && d.canBook;
-        }),
-      ),
+      run("compare_offers", (input: z.infer<typeof CompareInput>) => compareOffers(input, compareCanBook)),
     );
   },
   {

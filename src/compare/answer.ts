@@ -11,9 +11,12 @@ export const CompareInput = z.object({
 export const COMPARE_NOTE =
   "Each value was read from the page next to it by Keenable SELECT. Extraction does not fact-check its sources: a page can be out of date or wrong. Show the source link with every value.";
 
-// Asked per row that is one of our doors. Must be fast: the answer does not wait longer than this.
-export type CanBook = (doorId: string) => Promise<boolean>;
-const CAN_BOOK_MS = 600;
+// Asked per row that is one of our doors. `full` is the same check request_booking makes (it reads the wallet,
+// which can take half a second). The answer waits for it only briefly: after that it uses the last full
+// answer for that door, or `quick` (the door is claimed).
+export type CanBook = { full: (doorId: string) => Promise<boolean>; quick: (doorId: string) => Promise<boolean> };
+const CAN_BOOK_MS = 300;
+const lastFull = new Map<string, boolean>();
 
 const cell = (v?: CompareValue) => (v ? { value: v.value, source: v.source } : undefined);
 
@@ -29,10 +32,19 @@ async function bookable(rows: CompareRow[], canBook?: CanBook): Promise<Map<stri
   if (!canBook) return out;
   const ids = rows.flatMap((r) => (r.doorId ? [r.doorId] : []));
   const late = new Promise<void>((r) => setTimeout(r, CAN_BOOK_MS));
-  await Promise.race([
-    Promise.all(ids.map(async (id) => out.set(id, await canBook(id).catch(() => false)))),
-    late,
-  ]);
+  await Promise.all(
+    ids.map(async (id) => {
+      const quick = canBook.quick(id).catch(() => false);
+      const full = canBook
+        .full(id)
+        .then((ok) => (lastFull.set(id, ok), ok))
+        .catch(() => undefined);
+      // A door that is not claimed is settled by the quick check alone.
+      if (!(await quick)) return out.set(id, false);
+      const got = await Promise.race([full, late]);
+      out.set(id, got ?? lastFull.get(id) ?? true);
+    }),
+  );
   return out;
 }
 
