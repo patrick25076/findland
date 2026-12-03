@@ -68,7 +68,7 @@ the dot pulses, the owner's phone gets the request, the countdown runs, one cred
 | Showpiece way | Our voice agent phones the owner | Businesses that only have a phone can still answer |
 | Computer use | Not today. One line in the pitch as "next" | A third way to act is a third thing that can break |
 | Which assistant in the demo | Claude, through a custom connector. Own chat page as fallback | ChatGPT's rules for tools that act are unclear |
-| Verda | One real step runs on Verda Inference (reading the owner's spoken answer into yes / no / other time) | Open-weight model on European compute; Verda bounty rule: one Verda service runs the solution |
+| Verda | Dropped at 12:15. The owner's answer is read by Claude (task c3) | Team decision: one less thing to wire and pitch |
 | boat challenge | Skip | Does not count for the train |
 
 We sell booking software for a fixed fee per confirmed booking. The guest's money never passes through us.
