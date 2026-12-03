@@ -1,0 +1,96 @@
+import { z } from "zod";
+import type { CompareRow, CompareValue } from "@/contracts/compare";
+import { COMPARE_KINDS, COMPARE_TOWN, kindFor } from "@/compare/kinds";
+import { readTable } from "@/compare/table-store";
+
+export const CompareInput = z.object({
+  kind: z.string().min(1).describe('Kind of offer: "husky safari", "northern lights tour", "reindeer farm" or "sauna"'),
+  town: z.string().optional().describe("Town in Finland. Only Rovaniemi has tables today"),
+});
+
+export const COMPARE_NOTE =
+  "Each value was read from the page next to it by Keenable SELECT. Extraction does not fact-check its sources: a page can be out of date or wrong. Show the source link with every value.";
+
+// Asked per row that is one of our doors. Must be fast: the answer does not wait longer than this.
+export type CanBook = (doorId: string) => Promise<boolean>;
+const CAN_BOOK_MS = 600;
+
+const cell = (v?: CompareValue) => (v ? { value: v.value, source: v.source } : undefined);
+
+function median(xs: number[]): number | undefined {
+  if (!xs.length) return undefined;
+  const s = [...xs].sort((a, b) => a - b);
+  const m = Math.floor(s.length / 2);
+  return s.length % 2 ? s[m] : Math.round(((s[m - 1] + s[m]) / 2) * 100) / 100;
+}
+
+async function bookable(rows: CompareRow[], canBook?: CanBook): Promise<Map<string, boolean>> {
+  const out = new Map<string, boolean>();
+  if (!canBook) return out;
+  const ids = rows.flatMap((r) => (r.doorId ? [r.doorId] : []));
+  const late = new Promise<void>((r) => setTimeout(r, CAN_BOOK_MS));
+  await Promise.race([
+    Promise.all(ids.map(async (id) => out.set(id, await canBook(id).catch(() => false)))),
+    late,
+  ]);
+  return out;
+}
+
+export async function compareOffers(input: z.infer<typeof CompareInput>, canBook?: CanBook) {
+  const kind = kindFor(input.kind);
+  const kinds = COMPARE_KINDS.map((k) => k.kind);
+  if (!kind) return { error: `No compare table for "${input.kind}". Tables exist for: ${kinds.join(", ")}.`, kinds };
+  const town = input.town?.trim() || COMPARE_TOWN;
+  if (town.toLowerCase() !== COMPARE_TOWN.toLowerCase()) {
+    return { error: `Compare tables exist only for ${COMPARE_TOWN} today.`, kinds };
+  }
+  const table = await readTable(COMPARE_TOWN, kind.kind);
+  if (!table) return { error: `The table for ${kind.plural} in ${COMPARE_TOWN} is not built yet. Use find_businesses.`, kinds };
+
+  const can = await bookable(table.rows, canBook);
+  const priced = table.rows.filter((r) => r.priceAdultEur !== undefined);
+  const prices = priced.map((r) => r.priceAdultEur!);
+  const cheapest = priced[0];
+  const rows = table.rows.map((r) => ({
+    business: r.business,
+    doorId: r.doorId,
+    canBook: r.doorId ? (can.get(r.doorId) ?? false) : false,
+    website: r.website,
+    offer: r.offer.value,
+    priceAdultEur: r.priceAdultEur,
+    priceSource: r.price?.source ?? r.offer.source,
+    priceQuote: r.price?.quote,
+    duration: cell(r.duration),
+    groupSize: cell(r.groupSize),
+    included: cell(r.included),
+    howToBook: cell(r.howToBook),
+    offersRead: r.offersRead,
+  }));
+  return {
+    kind: kind.kind,
+    town: table.town,
+    businesses: rows.length,
+    withPrice: priced.length,
+    medianPriceAdultEur: median(prices),
+    priceRangeAdultEur: prices.length ? { min: Math.min(...prices), max: Math.max(...prices) } : undefined,
+    cheapest: cheapest
+      ? {
+          business: cheapest.business,
+          offer: cheapest.offer.value,
+          priceAdultEur: cheapest.priceAdultEur,
+          source: cheapest.price?.source ?? cheapest.offer.source,
+        }
+      : undefined,
+    bookableThroughUs: rows
+      .filter((r) => r.canBook)
+      .map((r) => ({ business: r.business, doorId: r.doorId, offer: r.offer, priceAdultEur: r.priceAdultEur })),
+    builtAt: table.builtAt,
+    ageMinutes: Math.round((Date.now() - Date.parse(table.builtAt)) / 60_000),
+    buildSeconds: table.buildSeconds,
+    resultSetId: table.resultSetId,
+    note: COMPARE_NOTE,
+    rows,
+  };
+}
+
+export type CompareAnswer = Awaited<ReturnType<typeof compareOffers>>;

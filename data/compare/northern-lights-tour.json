@@ -1,0 +1,464 @@
+{
+  "kind": "northern lights tour",
+  "town": "Rovaniemi",
+  "builtAt": "2026-12-03T12:54:55.339Z",
+  "buildSeconds": 111.3,
+  "resultSetId": "rc6d1a0faced",
+  "pagesRead": 35,
+  "extractedRows": 145,
+  "rows": [
+    {
+      "business": "Polar Lapland",
+      "doorId": "door-polarlapland-com",
+      "website": "https://polarlapland.com",
+      "offer": {
+        "value": "group tour",
+        "source": "https://polarlapland.com/faq",
+        "quote": "The [group tour](https://polarlapland.com/tour/guaranteed-northern-lights-group-tour) (79€ per person, up to 48 guests, 4-6 hours) is the best price, for solo travellers, friends and families."
+      },
+      "priceAdultEur": 79,
+      "price": {
+        "value": "79 €",
+        "source": "https://polarlapland.com/faq",
+        "quote": "The [group tour](https://polarlapland.com/tour/guaranteed-northern-lights-group-tour) (79€ per person, up to 48 guests, 4-6 hours) is the best price, for solo travellers, friends and families."
+      },
+      "duration": {
+        "value": "4-6 hours",
+        "source": "https://polarlapland.com/faq",
+        "quote": "The [group tour](https://polarlapland.com/tour/guaranteed-northern-lights-group-tour) (79€ per person, up to 48 guests, 4-6 hours) is the best price, for solo travellers, friends and families."
+      },
+      "groupSize": {
+        "value": "48",
+        "source": "https://polarlapland.com/faq",
+        "quote": "The [group tour](https://polarlapland.com/tour/guaranteed-northern-lights-group-tour) (79€ per person, up to 48 guests, 4-6 hours) is the best price, for solo travellers, friends and families."
+      },
+      "included": {
+        "value": "professional photos, Aurora Guarantee (full refund if no photo of you with the lights), hot drinks at every stop, heated van",
+        "source": "https://polarlapland.com/faq",
+        "quote": "All three include professional photos and the Aurora Guarantee."
+      },
+      "howToBook": {
+        "value": "Online booking: open the tour and use the booking calendar on the tour page (tap Book now or See dates), pay when you book; questions via WhatsApp at +358 41 325 3131 or email Sales@polarlapland.com",
+        "source": "https://polarlapland.com/faq",
+        "quote": "How do I book a tour?"
+      },
+      "offersRead": 21
+    },
+    {
+      "business": "Kuura Aurora Tours (Findland demo business)",
+      "doorId": "door-demo-aurora",
+      "website": "https://findland.app",
+      "offer": {
+        "value": "Northern lights evening tour by minibus",
+        "source": "https://findland.app/kuura-aurora-tours",
+        "quote": "| Northern lights evening tour by minibus, 3 hours, per person | €89 |"
+      },
+      "priceAdultEur": 89,
+      "price": {
+        "value": "89 €",
+        "source": "https://findland.app/kuura-aurora-tours",
+        "quote": "| Northern lights evening tour by minibus, 3 hours, per person | €89 |"
+      },
+      "duration": {
+        "value": "3 hours",
+        "source": "https://findland.app/kuura-aurora-tours",
+        "quote": "| Northern lights evening tour by minibus, 3 hours, per person | €89 |"
+      },
+      "groupSize": {
+        "value": "8",
+        "source": "https://findland.app/kuura-aurora-tours",
+        "quote": "We drive out of the town lights every evening, up to 8 guests in one minibus."
+      },
+      "included": {
+        "value": "Overalls, boots, campfire snack",
+        "source": "https://findland.app/kuura-aurora-tours",
+        "quote": "Overalls, boots and a campfire snack are included on every tour."
+      },
+      "howToBook": {
+        "value": "By phone (no phone number given on the page); questions by email: bookings@findland.app",
+        "source": "https://findland.app/kuura-aurora-tours",
+        "quote": "We take bookings by phone and confirm each one ourselves, usually within a few minutes."
+      },
+      "offersRead": 4
+    },
+    {
+      "business": "Experience Tours",
+      "doorId": "door-experiencetours-fi",
+      "website": "https://experiencetours.fi",
+      "offer": {
+        "value": "The Bus Tour",
+        "source": "https://experiencetours.fi/northern-lights-tour?month=2026-11",
+        "quote": "02 — Best Value"
+      },
+      "priceAdultEur": 99,
+      "price": {
+        "value": "99 €",
+        "source": "https://experiencetours.fi/northern-lights-tour?month=2026-11",
+        "quote": "From €99 / Per Person"
+      },
+      "duration": {
+        "value": "5–8 hours",
+        "source": "https://experiencetours.fi/northern-lights-tour?month=2026-11",
+        "quote": "An expert-guided 5–8 hour aurora hunt with unlimited mileage — we'll even cross into Sweden when the sky is clearer there."
+      },
+      "groupSize": {
+        "value": "55",
+        "source": "https://experiencetours.fi/northern-lights-tour?month=2026-11",
+        "quote": "- Group Size Up to 55 — fun group vibe"
+      },
+      "included": {
+        "value": "Unlimited-mileage aurora hunt, 2–3 expert guides, unlimited professional photos delivered within 3 days, complimentary hot drinks",
+        "source": "https://experiencetours.fi/northern-lights-tour?month=2026-11",
+        "quote": "What's included in the tour?"
+      },
+      "howToBook": {
+        "value": "Online booking on the page (choose date and tour option, secure booking with instant confirmation); questions via WhatsApp +358 44 242 6326",
+        "source": "https://experiencetours.fi/northern-lights-tour?month=2026-11",
+        "quote": "Choose your date and tour option below. Secure booking, instant confirmation."
+      },
+      "offersRead": 2
+    },
+    {
+      "business": "Nordic Adventures",
+      "website": "https://nordicadventures.fi",
+      "offer": {
+        "value": "Small-Group Minibus Aurora Hunt - Rovaniemi",
+        "source": "https://nordicadventures.fi/adventures/northern-lights-hunting-by-minibus-small-group?fdee584e_page=3",
+        "quote": "Seek the magic of the Arctic night. [**Book**](https://www.nordicadventures.fi/adventures/northern-lights-hunting-by-minibus-small-group#Book-now) your Small-Group Minibus Aurora Hunt - Rovaniemi today!"
+      },
+      "priceAdultEur": 105,
+      "price": {
+        "value": "105 €",
+        "source": "https://nordicadventures.fi/adventures/northern-lights-hunting-by-minibus-small-group?fdee584e_page=3",
+        "quote": "### Price from 105.00 EUR"
+      },
+      "duration": {
+        "value": "3 hours",
+        "source": "https://nordicadventures.fi/adventures/northern-lights-hunting-by-minibus-small-group?fdee584e_page=3",
+        "quote": "Designed for small groups, this 3-hour evening excursion takes you away from city lights into secluded country locations, optimizing your chances of witnessing the magical dancing Northern Lights."
+      },
+      "included": {
+        "value": "Air-conditioned minivan/minibus transportation, professional English-speaking Aurora expert/guide, campfire, hot sausages, BBQ snacks, hot drinks and cookies, hotel pickup & drop-off in Rovaniemi, Northern lights (if lucky!)",
+        "source": "https://nordicadventures.fi/adventures/northern-lights-hunting-by-minibus-small-group?fdee584e_page=3",
+        "quote": "- **Included:** Comfortable minibus/van transportation, professional English-speaking guide, campfire, hot sausages, BBQ snacks, warm drinks, hotel pickup & drop-off in Rovaniemi."
+      },
+      "howToBook": {
+        "value": "Online booking via the Book link / booking form on the page (no booking fees, instant confirmation, fast and secure payment)",
+        "source": "https://nordicadventures.fi/adventures/northern-lights-hunting-by-minibus-small-group?fdee584e_page=3",
+        "quote": "Seek the magic of the Arctic night. [**Book**](https://www.nordicadventures.fi/adventures/northern-lights-hunting-by-minibus-small-group#Book-now) your Small-Group Minibus Aurora Hunt - Rovaniemi today!"
+      },
+      "offersRead": 1
+    },
+    {
+      "business": "Snowtrail Safaris",
+      "website": "https://snowtrailsafaris.com",
+      "offer": {
+        "value": "Northern Lights Tour with Snacks",
+        "source": "https://snowtrailsafaris.com/husky-safari-rovaniemi-price",
+        "quote": "| Northern Lights Tour with Snacks | 109 € | 3 h |"
+      },
+      "priceAdultEur": 109,
+      "price": {
+        "value": "109 €",
+        "source": "https://snowtrailsafaris.com/husky-safari-rovaniemi-price",
+        "quote": "| Northern Lights Tour with Snacks | 109 € | 3 h |"
+      },
+      "duration": {
+        "value": "3 h",
+        "source": "https://snowtrailsafaris.com/husky-safari-rovaniemi-price",
+        "quote": "| Northern Lights Tour with Snacks | 109 € | 3 h |"
+      },
+      "offersRead": 1
+    },
+    {
+      "business": "Polarised Tours",
+      "doorId": "door-polarisedtours-com",
+      "website": "https://polarisedtours.com",
+      "offer": {
+        "value": "Northern Lights Tour",
+        "source": "https://polarisedtours.com/",
+        "quote": "**Tour Highlights :**"
+      },
+      "priceAdultEur": 120,
+      "price": {
+        "value": "120 €",
+        "source": "https://polarisedtours.com/",
+        "quote": "- Pricing – Adults: 120€ – Children (under 12): 80€"
+      },
+      "groupSize": {
+        "value": "12",
+        "source": "https://polarisedtours.com/",
+        "quote": "- Intimate group size — max 12 people"
+      },
+      "included": {
+        "value": "Hot drinks & snacks; pickup within 10 km of Rovaniemi (free pickup from Rovaniemi Airport and accommodations within 10 km)",
+        "source": "https://polarisedtours.com/",
+        "quote": "- Hot drinks & snacks included - Pickup within 10 km of Rovaniemi"
+      },
+      "offersRead": 1
+    },
+    {
+      "business": "Beyond Arctic",
+      "website": "https://beyondarctic.com",
+      "offer": {
+        "value": "The Best and Original Northern Lights Experience with Pro Photographer",
+        "source": "https://beyondarctic.com/tours-and-adventures/aurora-tours",
+        "quote": "Title: Aurora Tours in Rovaniemi | Beyond Arctic"
+      },
+      "priceAdultEur": 145,
+      "price": {
+        "value": "145 €",
+        "source": "https://beyondarctic.com/tours-and-adventures/aurora-tours",
+        "quote": "![](https://beyondarctic.com/wp-content/themes/beyond-arctic/assets/img/beyond-arctic-mark-chip.svg)Rovaniemi **145 €** / person"
+      },
+      "duration": {
+        "value": "3–4 hours",
+        "source": "https://beyondarctic.com/tours-and-adventures/aurora-tours",
+        "quote": "Ski through the dark winter forest outside Rovaniemi on a private 3–4-hour backcountry adventure combining Arctic nature and night photography."
+      },
+      "included": {
+        "value": "Experienced photography guide, flexible route planning, professionally edited photos",
+        "source": "https://beyondarctic.com/tours-and-adventures/aurora-tours",
+        "quote": "Hunt for the Northern Lights from Rovaniemi with an experienced photography guide, flexible route planning and professionally edited photos included."
+      },
+      "offersRead": 18
+    },
+    {
+      "business": "Lapland Safaris",
+      "website": "https://laplandsafaris.com",
+      "offer": {
+        "value": "Excursion to Aurora Borealis Camp by Bus Christmas Season",
+        "source": "https://laplandsafaris.com/en/destinations/rovaniemi/activities/ROWF021",
+        "quote": "Excursion to Aurora Borealis Camp by Bus Christmas Season (Rovaniemi)"
+      },
+      "priceAdultEur": 149,
+      "price": {
+        "value": "149 €",
+        "source": "https://laplandsafaris.com/en/destinations/rovaniemi/activities/ROWF021",
+        "quote": "Price: 149.00 EUR"
+      },
+      "offersRead": 1
+    },
+    {
+      "business": "Taava Reindeer Farm",
+      "doorId": "door-wildaboutlapland-com",
+      "website": "https://wildaboutlapland.com",
+      "offer": {
+        "value": "Guaranteed Northern Lights Wilderness Tour with Professional Camera",
+        "source": "https://wildaboutlapland.com/northern-lights-tours-in-rovaniemi/guaranteed-northern-lights-wilderness-tour-with-professional-camera",
+        "quote": "# Guaranteed Northern Lights Wilderness Tour with Professional Camera"
+      },
+      "priceAdultEur": 155,
+      "price": {
+        "value": "155 €",
+        "source": "https://wildaboutlapland.com/northern-lights-tours-in-rovaniemi/guaranteed-northern-lights-wilderness-tour-with-professional-camera",
+        "quote": "Price 155€ / adult 125€ / child"
+      },
+      "duration": {
+        "value": "4 hours",
+        "source": "https://wildaboutlapland.com/northern-lights-tours-in-rovaniemi/guaranteed-northern-lights-wilderness-tour-with-professional-camera",
+        "quote": "During this **4-hour Northern Lights hunt**, you can **visit up to 3 different locations** to maximize your chances of observing the Northern Lights."
+      },
+      "groupSize": {
+        "value": "8",
+        "source": "https://wildaboutlapland.com/northern-lights-tours-in-rovaniemi/guaranteed-northern-lights-wilderness-tour-with-professional-camera",
+        "quote": "On all our excursions, our groups are **limited to 8 people maximum**."
+      },
+      "included": {
+        "value": "Northern Lights guarantee (see refund terms below); Hotel pick-up/drop-off for accommodations outside the city centre (extra surcharge if staying 10 kilometres or further from the centre); Professional winter clothing and boots; Professional Aurora guide with camera; Pictures taken by the guide sent",
+        "source": "https://wildaboutlapland.com/northern-lights-tours-in-rovaniemi/guaranteed-northern-lights-wilderness-tour-with-professional-camera",
+        "quote": "## What's included Northern Lights guarantee (see refund terms below) Hotel pick-up/drop-off for accommodations outside the city centre. Extra surcharge if staying 10 kilometres or further from the centre Professional winter clothing and boots Professional Aurora guide wi"
+      },
+      "howToBook": {
+        "value": "Online booking via the 'Book your tour' section on the page",
+        "source": "https://wildaboutlapland.com/northern-lights-tours-in-rovaniemi/guaranteed-northern-lights-wilderness-tour-with-professional-camera",
+        "quote": "Book your tour"
+      },
+      "offersRead": 2
+    },
+    {
+      "business": "Santa Claus Reindeer",
+      "website": "https://santaclausreindeer.fi",
+      "offer": {
+        "value": "Caza de Auroras en Trineo de Renos",
+        "source": "https://santaclausreindeer.fi/en",
+        "quote": "Vive la magia de Laponia en un inolvidable safari de auroras boreales en trineo de renos."
+      },
+      "priceAdultEur": 169,
+      "price": {
+        "value": "169 €",
+        "source": "https://santaclausreindeer.fi/en",
+        "quote": "- **Precio:** desde 169 €"
+      },
+      "duration": {
+        "value": "2 horas y 30 minutos",
+        "source": "https://santaclausreindeer.fi/en",
+        "quote": "- **Duración:** 2 horas y 30 minutos"
+      },
+      "included": {
+        "value": "Traslados de ida y vuelta desde puntos seleccionados de Rovaniemi; paseo en trineo de renos de 1,5 km con pieles de reno; visita y alimentación de los renos; aperitivos junto al fuego en la kota (karjalanpiirakka, galletas de jengibre, glögi caliente); guías de renos",
+        "source": "https://santaclausreindeer.fi/en",
+        "quote": "La velada empieza con el traslado incluido desde los puntos de recogida establecidos en Rovaniemi hasta Taava Reindeer Farm para el safari **In Search of the Northern Lights**."
+      },
+      "offersRead": 1
+    },
+    {
+      "business": "Lapland Glow",
+      "website": "https://laplandglowhotel.fi",
+      "offer": {
+        "value": "The aurora hunt",
+        "source": "https://laplandglowhotel.fi/northern-lights-tours",
+        "quote": "### The aurora hunt"
+      },
+      "priceAdultEur": 179,
+      "price": {
+        "value": "179 €",
+        "source": "https://laplandglowhotel.fi/northern-lights-tours",
+        "quote": "€179 per adult"
+      },
+      "duration": {
+        "value": "4–7 hours",
+        "source": "https://laplandglowhotel.fi/northern-lights-tours",
+        "quote": "Evening · 4–7 hours"
+      },
+      "groupSize": {
+        "value": "16",
+        "source": "https://laplandglowhotel.fi/northern-lights-tours",
+        "quote": "Private, total for your group"
+      },
+      "included": {
+        "value": "Pick-up at your chalet and return; guide photographs the evening (photos within 24–72 hours); guarantee: free second tour or 75% refund if no aurora is seen or caught on camera",
+        "source": "https://laplandglowhotel.fi/northern-lights-tours",
+        "quote": "- The guide photographs the evening; photos arrive within 24–72 hours"
+      },
+      "howToBook": {
+        "value": "Online booking, or ask us first (enquiry replied to by email); phone or WhatsApp +358 41 325 3257",
+        "source": "https://laplandglowhotel.fi/northern-lights-tours",
+        "quote": "[Book online](https://widgets.bokun.io/online-sales/e7b35bc6-29d7-4a99-9752-d65807fb20b5/experience-calendar/1291701)[Book a private tour](https://widgets.bokun.io/online-sales/e7b35bc6-29d7-4a99-9752-d65807fb20b5/experience-calendar/1291730)Ask us first"
+      },
+      "offersRead": 1
+    },
+    {
+      "business": "Arctic Circle Snowmobile Park",
+      "website": "https://laplandsnowmobilesafari.com",
+      "offer": {
+        "value": "Aurora Borealis Snowmobile Safari with Campfire",
+        "source": "https://laplandsnowmobilesafari.com",
+        "quote": "## Six Lapland snowmobile safaris, *one card each*"
+      },
+      "duration": {
+        "value": "4 hours",
+        "source": "https://laplandsnowmobilesafari.com",
+        "quote": "Four hours from 7:00 pm, with about two on the snowmobile across unlit forest and lakes (one reviewer counted one)."
+      },
+      "included": {
+        "value": "Winter clothes, a helmet, transport from the city center, campfire stop with hot juice and cookies",
+        "source": "https://laplandsnowmobilesafari.com",
+        "quote": "A campfire stop brings hot juice and cookies."
+      },
+      "howToBook": {
+        "value": "Online booking through GetYourGuide (sold on GetYourGuide only)",
+        "source": "https://laplandsnowmobilesafari.com",
+        "quote": "Sold on GetYourGuide only."
+      },
+      "offersRead": 1
+    },
+    {
+      "business": "Lapland Legacy",
+      "doorId": "door-laplandlegacy-com",
+      "website": "https://laplandlegacy.com",
+      "offer": {
+        "value": "Northern Lights Snowmobile Safari Campfire",
+        "source": "https://laplandlegacy.com/northern-lights",
+        "quote": "If you would rather be moving, the aurora can be chased by [snowmobile after dark](https://laplandlegacy.com/product/northern-lights-snowmobile-safari-campfire/) or on [snowshoes to a private hilltop camp](https://laplandlegacy.com/product/northern-lights-snowshoeing-hiking/)."
+      },
+      "duration": {
+        "value": "three hours",
+        "source": "https://laplandlegacy.com/northern-lights",
+        "quote": "Our [Northern Lights tour and campfire](https://laplandlegacy.com/product/northern-lights-tour-and-campfire-in-rovaniemi/) is the straightforward three hours: a guide, a forecast-led route away from the city lights, and a fire to wait beside."
+      },
+      "included": {
+        "value": "guide, forecast-led route away from the city lights, a fire to wait beside",
+        "source": "https://laplandlegacy.com/northern-lights",
+        "quote": "Our [Northern Lights tour and campfire](https://laplandlegacy.com/product/northern-lights-tour-and-campfire-in-rovaniemi/) is the straightforward three hours: a guide, a forecast-led route away from the city lights, and a fire to wait beside."
+      },
+      "howToBook": {
+        "value": "Online booking via the linked product page on laplandlegacy.com",
+        "source": "https://laplandlegacy.com/northern-lights",
+        "quote": "If you would rather be moving, the aurora can be chased by [snowmobile after dark](https://laplandlegacy.com/product/northern-lights-snowmobile-safari-campfire/) or on [snowshoes to a private hilltop camp](https://laplandlegacy.com/product/northern-lights-snowshoeing-hiking/)."
+      },
+      "offersRead": 4
+    },
+    {
+      "business": "Rovaniemi Tours",
+      "website": "https://rovaniemi.tours",
+      "offer": {
+        "value": "Aurora Hunt With Photography",
+        "source": "https://rovaniemi.tours/northern-lights-tours",
+        "quote": "Choose Your Rovaniemi Experience"
+      },
+      "duration": {
+        "value": "8 hours",
+        "source": "https://rovaniemi.tours/northern-lights-tours",
+        "quote": "Listed duration: 8 hours; the provider also describes unlimited time and distance. Keep the night flexible. No natural aurora sighting is assured; review the provider’s guarantee terms."
+      },
+      "included": {
+        "value": "Professional photography, thermal overalls, hotel pickup/drop-off, flexible night drive",
+        "source": "https://rovaniemi.tours/northern-lights-tours",
+        "quote": "A flexible night drive with professional photography, thermal overalls and hotel pickup/drop-off."
+      },
+      "howToBook": {
+        "value": "Online booking via the Viator 'Check Dates For Aurora Hunt With Photography' link on this page",
+        "source": "https://rovaniemi.tours/northern-lights-tours",
+        "quote": "[Check Dates For Aurora Hunt With Photography](https://www.viator.com/tours/Rovaniemi/Northern-Lights-Tour-Guaranteed-Viewing-and-Unlimited-Mileage/d22130-424075P1?mcid=42383&pid=P00062370&medium=api&api_version=2.0&campaign=rovaniemi_tours)"
+      },
+      "offersRead": 3
+    },
+    {
+      "business": "Royal Nordic",
+      "doorId": "door-royalnordic-fi",
+      "website": "https://royalnordic.fi",
+      "offer": {
+        "value": "Northern Lights tour",
+        "source": "https://royalnordic.fi/",
+        "quote": "Northern Lights, private adventures and custom journeys — planned by a local team around your dates and group."
+      },
+      "groupSize": {
+        "value": "8",
+        "source": "https://royalnordic.fi/",
+        "quote": "- Small Groups Max 8 guests per vehicle."
+      },
+      "howToBook": {
+        "value": "Online booking via https://royalnordic.fi/northern-lights-tour",
+        "source": "https://royalnordic.fi/",
+        "quote": "## Ready to Experience Lapland? Book your tour today and see the Northern Lights with us. [Book a tour](https://royalnordic.fi/northern-lights-tour)"
+      },
+      "offersRead": 1
+    },
+    {
+      "business": "Royal Reindeer",
+      "website": "https://royalreindeer.com",
+      "offer": {
+        "value": "Aurora flight from Rovaniemi",
+        "source": "https://royalreindeer.com/en/Charter-flights",
+        "quote": "Aurora flight from Rovaniemi 3 250 € / 1 - 8 persons / duration 3 hours."
+      },
+      "duration": {
+        "value": "3 hours",
+        "source": "https://royalreindeer.com/en/Charter-flights",
+        "quote": "Aurora flight from Rovaniemi 3 250 € / 1 - 8 persons / duration 3 hours."
+      },
+      "groupSize": {
+        "value": "8",
+        "source": "https://royalreindeer.com/en/Charter-flights",
+        "quote": "Aurora flight from Rovaniemi 3 250 € / 1 - 8 persons / duration 3 hours."
+      },
+      "included": {
+        "value": "Northern Lights presentation and flight time approx. 55 min (transfers optional for 399 €)",
+        "source": "https://royalreindeer.com/en/Charter-flights",
+        "quote": "Includes the Northern Lights presentation and flight time approx. 55 min."
+      },
+      "offersRead": 1
+    }
+  ]
+}
