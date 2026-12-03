@@ -269,7 +269,11 @@ function merge(town: { doors: TownDoor[]; centre: { lat: number; lng: number } }
   };
 
   for (const [host, e] of Object.entries(built.sites).sort((a, b) => b[1].mentions - a[1].mentions)) {
-    const p = e.profile;
+    // A "price" without a currency is a discount or a count, not a price (spot check: "-15%").
+    const p = e.profile && {
+      ...e.profile,
+      offers: e.profile.offers.map((o) => (o.price && !/€|eur|\$|£|\bkr\b|sek|usd/i.test(o.price) ? { name: o.name } : o)),
+    };
     if (!p) {
       drop("site could not be read");
       continue;
