@@ -18,6 +18,8 @@ profile updates on screen. (Keenable Monitor)
 ## Live address
 
 - Main address: https://findland.app (same app also on https://findland-app.vercel.app)
+- Connector for Claude and ChatGPT: https://mcp.findland.app/mcp (ranked cards, signed receipts). This is the
+  only address to add in an assistant. The app's own tool endpoint keeps running behind it.
 - Last good version: (D fills this in after each checkpoint, and pins the main address to it at 15:30)
 
 ## Prepared businesses (tested, with consent or played by a teammate)
@@ -100,5 +102,5 @@ Still open after the check:
 ## Backups
 
 - Call does not connect: the confirm page on the owner's phone.
-- Claude connector fails: our own chat page, same tools.
+- The connector (https://mcp.findland.app/mcp) fails in Claude: our own chat page at https://findland.app/chat, same tools.
 - Network fails: the 2-minute video.

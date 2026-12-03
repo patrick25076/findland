@@ -40,8 +40,8 @@ the dot pulses, the owner's phone gets the request, the countdown runs, one cred
 | What | Address |
 |---|---|
 | The app (map, chat, owner pages, health) | https://findland.app |
-| The app's own MCP endpoint (keep tool names and shapes stable) | https://findland.app/api/mcp |
-| The connector assistants add (ranking, cards, signed receipts; calls the app) | https://mcp.findland.app/mcp |
+| THE CONNECTOR: the one address people add in Claude and ChatGPT (ranked cards, signed receipts) | https://mcp.findland.app/mcp |
+| Behind the connector: the app's own tool endpoint. Keeps running, never given out as the connector. Keep tool names and shapes stable | https://findland.app/api/mcp |
 | Voice service (runs on the cloud machine, port 8787, behind Caddy) | https://voice.findland.app |
 | Demo business and its reset page | https://findland.app/demo-business and /demo-business/reset |
 
@@ -80,7 +80,7 @@ per business whether a request goes by link, call or form. Do not switch every b
 | First way to reach the owner | A confirm link on the owner's phone | Works on any network, done by 11:30 |
 | Showpiece way | Our voice agent phones the owner | Businesses that only have a phone can still answer |
 | Computer use | Not today. One line in the pitch as "next" | A third way to act is a third thing that can break |
-| Which assistant in the demo | Claude, through a custom connector. Own chat page as fallback | ChatGPT's rules for tools that act are unclear |
+| Which assistant in the demo | Claude, through the connector https://mcp.findland.app/mcp (the same address works in ChatGPT). Own chat page as fallback | One public address for every assistant |
 | Verda | Dropped at 12:15. The owner's answer is read by Claude (task c3) | Team decision: one less thing to wire and pitch |
 | boat challenge | Skip | Does not count for the train |
 
@@ -89,8 +89,11 @@ We sell booking software for a fixed fee per confirmed booking. The guest's mone
 ## The pieces
 
 ```
-Claude (custom connector) ──> MCP server  /api/mcp        tools: find_businesses, get_door,
-                                   │                             request_booking, get_booking, cancel_booking
+Claude or ChatGPT ──> the connector  https://mcp.findland.app/mcp   (mcp-server/: ranked cards, signed receipts)
+                                   │
+                                   ▼
+                              the app's tools  /api/mcp   find_businesses, get_door,
+                                   │                      request_booking, get_booking, cancel_booking
                                    ▼
                     Booking flow (one state machine)   requested → sent_to_owner → confirmed | declined |
                       │            │           │       counter_offer → in_window → charged | cancelled | refused
@@ -107,7 +110,8 @@ Claude (custom connector) ──> MCP server  /api/mcp        tools: find_busine
 - App: Next.js on Vercel (already rehearsed). One small store for doors, bookings and the log
   (Upstash Redis or Neon through Vercel, whichever A gets running in 10 minutes; in-memory fake first).
 - The wallet's balance lives in CREEM (customer credits). Our side keeps only the holds.
-- MCP: `mcp-handler` in `src/app/api/mcp/route.ts`. A tool call must answer within 240 seconds, so
+- MCP: assistants connect to https://mcp.findland.app/mcp (`mcp-server/`), which calls the app's tools:
+  `mcp-handler` in `src/app/api/mcp/route.ts`. A tool call must answer within 240 seconds, so
   `request_booking` returns at once with a booking id and "pending", and the assistant polls `get_booking`.
 - Voice: a small separate service on the cloud machine behind `cloudflared`. Start from the smallest voice
   piece (Patrick knows where). Code only, no customer names, say in the README what existed before.
