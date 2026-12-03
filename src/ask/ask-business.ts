@@ -21,6 +21,7 @@ export const AskInput = z.object({
 
 export const CACHE_SECONDS = 15 * 60;
 const MAX_PAGES = 3;
+const GENERAL_PAGE = /faq|info|general|terms|conditions|policy|ukk|usein|ehdot|tietoa/i;
 const FETCH_TIMEOUT_MS = 9000;
 
 const PageAnswerSchema = z.object({
@@ -191,7 +192,9 @@ export async function askBusiness(input: z.infer<typeof AskInput>, deps: AskDeps
   if (!answers.length) {
     return finish({ stated: false, askThem: contacts, pagesRead, line: sayNotStated(door, contacts, answered.length) });
   }
-  const [first, ...rest] = answers;
+  // A general page (FAQ, info, terms) speaks for the whole business, one tour's page only for that tour.
+  const general = (u: string) => (GENERAL_PAGE.test(new URL(u).pathname) ? 0 : 1);
+  const [first, ...rest] = answers.sort((a, b) => general(a.sourceUrl) - general(b.sourceUrl));
   return finish({
     stated: true,
     ...first,

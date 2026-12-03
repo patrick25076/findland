@@ -78,3 +78,16 @@ test("pages Keenable could not answer for give an error, not 'does not say'", as
   assert.ok("error" in a);
   assert.equal(d.cached.size, 0);
 });
+
+test("a general page's answer comes before one tour's page", async () => {
+  const tour = "Children younger than 3 years are free of charge.";
+  const faq = "For children under 4 years old, contact our team before booking.";
+  const d = deps([]);
+  d.search = async () => [{ url: "https://x.fi/tours/cruise" }, { url: "https://x.fi/faq" }];
+  d.fetchAnswers = async () => [
+    { url: "https://x.fi/tours/cruise", content: tour, structured: { stated: true, answer: "Under 3 free", quote: tour } },
+    { url: "https://x.fi/faq", content: faq, structured: { stated: true, answer: "Contact them", quote: faq } },
+  ];
+  const a = await askBusiness({ doorId: "door-x", question: "Can children under 5 come?" }, d);
+  assert.ok(!("error" in a) && a.sourceUrl === "https://x.fi/faq" && a.alsoOn?.[0].sourceUrl === "https://x.fi/tours/cruise");
+});

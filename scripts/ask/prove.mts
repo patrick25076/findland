@@ -1,4 +1,4 @@
-import { askBusiness } from "../../src/ask/ask-business";
+import { askBusiness, defaultDeps } from "../../src/ask/ask-business";
 
 // Eight real questions on four Rovaniemi businesses from the town file. Run twice: the second run is the cache.
 const QUESTIONS: [string, string][] = [
@@ -12,10 +12,14 @@ const QUESTIONS: [string, string][] = [
   ["door-wildaboutlapland-com", "Do you take groups of 12?"],
 ];
 
-const only = process.argv[2];
+// --fresh: skip the cache read, so every time is a real read of the pages. The answer is still stored.
+const fresh = process.argv.includes("--fresh");
+const only = process.argv.slice(2).find((a) => !a.startsWith("--"));
+const base = defaultDeps();
+const deps = fresh ? { ...base, cache: { getCached: async () => null, setCached: (k: string, v: string, s: number) => base.cache.setCached(k, v, s) } } : base;
 for (const [doorId, question] of QUESTIONS) {
   if (only && !doorId.includes(only)) continue;
-  const a = await askBusiness({ doorId, question });
+  const a = await askBusiness({ doorId, question }, deps);
   if ("error" in a) {
     console.log(`\n${doorId} | ${question}\n  ERROR ${a.error}`);
     continue;
