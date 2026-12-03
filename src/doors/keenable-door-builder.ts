@@ -1,0 +1,246 @@
+import type { Page } from "keenable";
+import { DoorSchema, type BookingMethod, type Door, type Offer } from "@/contracts/door";
+import type { DoorBuilder } from "@/contracts/door-builder";
+import type { Fact } from "@/contracts/fact";
+import { fetchWithSchema, search } from "@/keenable/client";
+
+const NOT_OWN_SITE = [
+  "cards.keenable.ai",
+  "tripadvisor", "getyourguide", "viator", "visitrovaniemi", "visitfinland", "booking.com", "expedia",
+  "klook", "trivago", "airbnb", "hotels.com", "agoda", "kayak", "lonelyplanet", "civitatis", "musement",
+  "tiqets", "headout", "bokun", "fareharbor.com", "facebook.com", "instagram.com", "youtube.com",
+  "tiktok.com", "linkedin.com", "x.com", "twitter.com", "wikipedia.org", "reddit.com", "google.",
+  "yelp.", "fonecta", "finder.fi", "urakkamaailma", "asiakastieto", "kauppalehti", "yrityshaku",
+  "092.fi", "eniro", "palvelukartta", "oikotie", "tori.fi", "duunitori",
+];
+
+const LEGAL_PAGE = /(privacy|tietosuoja|terms|ehdot|cookie|evaste|gdpr|rekisteriseloste)/i;
+
+const BOOKING_METHODS = ["phone", "email", "form", "online", "unknown"] as const;
+
+const SCHEMA = {
+  type: "object",
+  properties: {
+    business_name: { type: "string", description: "The business's own name as written on the page" },
+    town: { type: "string", description: "Town or city of the business address. Empty if not on the page" },
+    offers: {
+      type: "array",
+      description:
+        "Services, tours or products the business sells, as listed on this page. Copy each name word for word " +
+        "from the page. Not legal or privacy text. Empty if none",
+      items: {
+        type: "object",
+        properties: {
+          name: { type: "string", description: "Name copied word for word from the page" },
+          price: { type: "string", description: "Price exactly as written, with currency. Empty if not stated" },
+        },
+        required: ["name", "price"],
+      },
+    },
+    opening_hours: { type: "string", description: "Opening hours or season, copied word for word. Empty if not on the page" },
+    service_area: { type: "string", description: "Area or towns served, copied word for word. Empty if not on the page" },
+    phone: { type: "string", description: "Phone number exactly as written. Empty if not on the page" },
+    email: { type: "string", description: "Email address exactly as written. Empty if not on the page" },
+    booking_method: {
+      type: "string",
+      enum: [...BOOKING_METHODS],
+      description:
+        "How a customer books: phone, email, form (a contact or request-a-quote form), online (a booking " +
+        "calendar or booking system with instant booking), unknown if the page does not say",
+    },
+    booking_evidence: {
+      type: "string",
+      description: "The sentence on the page that says how to book, copied word for word. Empty if none",
+    },
+  },
+  required: [
+    "business_name", "town", "offers", "opening_hours", "service_area", "phone", "email",
+    "booking_method", "booking_evidence",
+  ],
+};
+
+const EMPTY = new Set(["", "null", "unknown", "none", "n/a", "na", "not found", "not stated", "not available", "-"]);
+
+function text(v: unknown): string | undefined {
+  if (typeof v !== "string") return undefined;
+  const t = v.trim();
+  return EMPTY.has(t.toLowerCase()) ? undefined : t;
+}
+
+function hostOf(url: string): string {
+  return new URL(url).hostname.toLowerCase().replace(/^www\./, "");
+}
+
+function isOwnSite(url: string): boolean {
+  try {
+    const host = hostOf(url);
+    return !NOT_OWN_SITE.some((bad) => host.includes(bad));
+  } catch {
+    return false;
+  }
+}
+
+function digits(s: string): string {
+  return s.replace(/\D/g, "");
+}
+
+/** A value the model returns must be on the page it cites, or it was guessed. */
+function onPage(page: Page, about: "phone" | "email", value: string): boolean {
+  if (!page.content || page.truncated) return about === "email" ? /\S+@\S+\.\S+/.test(value) : digits(value).length >= 6;
+  if (about === "email") return page.content.toLowerCase().includes(value.toLowerCase());
+  const want = digits(value).slice(-7);
+  return want.length >= 6 && digits(page.content).includes(want);
+}
+
+function doorId(website: string): string {
+  return `door-${hostOf(website).replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}`;
+}
+
+function sleep(ms: number) {
+  return new Promise((r) => setTimeout(r, ms));
+}
+
+function usable(pages: Page[]): Page[] {
+  return pages.filter((p) => !p.error && !p.answerError && p.structured);
+}
+
+export class KeenableDoorBuilder implements DoorBuilder {
+  async build(nameOrSearch: string): Promise<Door> {
+    const started = performance.now();
+    const results = await search(nameOrSearch, { maxResults: 10 });
+    const home = results.find((r) => isOwnSite(r.url));
+    if (!home) throw new Error(`No own website found for "${nameOrSearch}"`);
+    const door = await this.buildFromSite(home.url);
+    console.log(`[door] ${door.id} built in ${Math.round(performance.now() - started)}ms`);
+    return door;
+  }
+
+  async find(searchText: string, max = 3): Promise<Door[]> {
+    const results = await search(searchText, { maxResults: 15 });
+    const sites: string[] = [];
+    const hosts = new Set<string>();
+    for (const r of results) {
+      if (!isOwnSite(r.url)) continue;
+      const h = hostOf(r.url);
+      if (hosts.has(h)) continue;
+      hosts.add(h);
+      sites.push(r.url);
+      if (sites.length >= max) break;
+    }
+    const doors: Door[] = [];
+    for (const site of sites) {
+      try {
+        doors.push(await this.buildFromSite(site));
+      } catch (err) {
+        console.log(`[door] skipped ${site}: ${(err as Error).message}`);
+      }
+    }
+    return doors;
+  }
+
+  async buildFromSite(foundUrl: string): Promise<Door> {
+    const origin = new URL(foundUrl).origin;
+    const domain = hostOf(foundUrl);
+    const [contact, prices] = await Promise.all([
+      search("contact phone email address yhteystiedot puhelin", { site: domain, maxResults: 3 }),
+      search("prices services tours book hinnasto palvelut varaa", { site: domain, maxResults: 3 }),
+    ]);
+    // Order sets which page wins a field: found page, home, contact pages, then price pages.
+    const urls = [foundUrl, origin, ...contact.map((r) => r.url), ...prices.map((r) => r.url)]
+      .filter((u) => hostOf(u) === domain)
+      .slice(0, 8);
+
+    let pages = usable(await fetchWithSchema(urls, SCHEMA));
+    if (pages.length === 0) {
+      await sleep(500);
+      pages = usable(await fetchWithSchema(urls, SCHEMA));
+    }
+    if (pages.length === 0) throw new Error(`Keenable could not read ${domain}`);
+    return this.merge(origin, pages);
+  }
+
+  private merge(website: string, pages: Page[]): Door {
+    const readAt = new Date().toISOString();
+    const facts: Fact[] = [];
+    const add = (about: string, value: string, page: Page) =>
+      facts.push({ about, value, sourceUrl: page.url, readAt });
+
+    const first = (key: string, check?: (page: Page, v: string) => boolean) => {
+      for (const page of pages) {
+        const v = text(page.structured?.[key]);
+        if (v && (!check || check(page, v))) return { v, page };
+      }
+      return undefined;
+    };
+
+    const name = first("business_name");
+    if (name) add("name", name.v, name.page);
+    const town = first("town");
+    if (town) add("town", town.v, town.page);
+    const hours = first("opening_hours");
+    if (hours) add("hours", hours.v, hours.page);
+    const area = first("service_area");
+    if (area) add("area", area.v, area.page);
+    const phone = first("phone", (p, v) => onPage(p, "phone", v));
+    if (phone) add("phone", phone.v, phone.page);
+    const email = first("email", (p, v) => onPage(p, "email", v));
+    if (email) add("email", email.v, email.page);
+
+    const offers: Offer[] = [];
+    const offerNames = new Set<string>();
+    for (const page of pages) {
+      if (LEGAL_PAGE.test(page.url)) continue;
+      const list = page.structured?.offers;
+      if (!Array.isArray(list)) continue;
+      for (const o of list as Record<string, unknown>[]) {
+        const offerName = text(o?.name);
+        if (!offerName || offerNames.has(offerName.toLowerCase())) continue;
+        offerNames.add(offerName.toLowerCase());
+        const price = text(o?.price);
+        offers.push(price ? { name: offerName, price } : { name: offerName });
+        add("offer", price ? `${offerName}, ${price}` : offerName, page);
+        if (offers.length >= 12) break;
+      }
+      if (offers.length >= 12) break;
+    }
+
+    // An online booking tool on any page beats a phone line on another: only say "not bookable online" when none was seen.
+    let bookingMethod: BookingMethod = "unknown";
+    let bookingPage: Page | undefined;
+    for (const page of pages) {
+      const m = page.structured?.booking_method;
+      if (typeof m !== "string" || !BOOKING_METHODS.includes(m as BookingMethod) || m === "unknown") continue;
+      if (m === "online") {
+        bookingMethod = "online";
+        bookingPage = page;
+        break;
+      }
+      if (bookingMethod === "unknown") {
+        bookingMethod = m as BookingMethod;
+        bookingPage = page;
+      }
+    }
+    if (bookingPage) {
+      const evidence = text(bookingPage.structured?.booking_evidence);
+      add("bookingMethod", evidence ? `${bookingMethod}: ${evidence}` : bookingMethod, bookingPage);
+    }
+
+    const look = pages.find((p) => p.favicon || p.image);
+    if (look?.favicon) add("logo", look.favicon, look);
+    if (look?.image) add("image", look.image, look);
+
+    return DoorSchema.parse({
+      id: doorId(website),
+      name: name?.v ?? pages[0].title ?? hostOf(website),
+      town: town?.v ?? "",
+      website,
+      offers,
+      hours: hours?.v,
+      phone: phone?.v,
+      email: email?.v,
+      bookingMethod,
+      status: "unclaimed",
+      facts: facts.filter((f) => /^https?:\/\//.test(f.sourceUrl)),
+    });
+  }
+}
