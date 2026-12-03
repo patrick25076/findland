@@ -118,7 +118,7 @@ The amount is fixed per business at claim, from the prices found on its own site
      Run, from the cloud machine (works today): in the repo folder
      `USE_REAL_VOICE=1 node --env-file-if-exists=.env.local --import tsx voice/call-proof.ts yes`.
      The phone rings within 3 seconds. It prints the booking, the transcript and the wallet before and after.
-     Run, from Claude or /chat on findland.app: works once `USE_REAL_VOICE=1` is set on Vercel and the app is
+     Run, from Claude or ChatGPT through the connector: works once `USE_REAL_VOICE=1` is set on Vercel and the app is
      deployed again (until then the router logs "call is not running" and uses the confirm page). Then ask
      for a booking at the demo business and the phone rings.
      Back to the confirm page: on https://findland.app/claim/door-demo-business pick "link" and save, or
@@ -252,5 +252,5 @@ Still open after the check:
 ## Backups
 
 - Call does not connect: the confirm page on the owner's phone.
-- The connector (https://mcp.findland.app/mcp) fails in Claude: our own chat page at https://findland.app/chat, same tools.
+- The connector (https://mcp.findland.app/mcp) fails in Claude: add the same address in ChatGPT, or ask from the business page and answer on the owner page.
 - Network fails: the 2-minute video.

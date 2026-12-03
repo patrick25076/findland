@@ -8,16 +8,14 @@
 <p align="center"><b>Any AI assistant can book a local business in Finland that only takes bookings by phone, email or a form.</b></p>
 
 <p align="center">
-  <a href="https://findland.app/chat">Try it in a chat</a> ·
-  <a href="https://findland.app/live">See the live map</a> ·
-  <a href="https://findland.app">Add the connector to Claude</a> (<code>https://mcp.findland.app/mcp</code>, no sign-in)
+  <a href="https://findland.app">Add the connector to Claude or ChatGPT</a> (<code>https://mcp.findland.app/mcp</code>, no sign-in) ·
+  <a href="https://findland.app/live">Watch bookings live</a>
 </p>
 
 <p align="center">
   If your network blocks the new domain, the same site is at
   <a href="https://findland-app.vercel.app">https://findland-app.vercel.app</a>
-  (<a href="https://findland-app.vercel.app/chat">chat</a>,
-  <a href="https://findland-app.vercel.app/live">live map</a>).
+  (<a href="https://findland-app.vercel.app/live">live screen</a>).
 </p>
 
 [![The live map of Rovaniemi: every dot is a business built from its own website](docs/screens/live-map.png)](https://findland.app/live)
@@ -144,7 +142,6 @@ The euro amounts in the middle column are our arithmetic on the published rates.
 flowchart LR
     A[Claude or ChatGPT] -->|MCP| M[Connector<br/>mcp.findland.app/mcp]
     M -->|MCP| T[App tools<br/>findland.app/api/mcp]
-    Chat[findland.app/chat] --> T
     T --> F[Booking flow<br/>one state machine]
     F --> S[(Store<br/>Upstash Redis)]
     F --> W[Wallet] --> CREEM[CREEM test API]
@@ -175,7 +172,7 @@ The tools the connector offers (read from its live `tools/list` today):
 | `cancel_booking` | Cancels for the guest until the cancel window ends |
 
 The app's own endpoint has 8 tools: the same flow under its own names, plus `ask_business`, `compare_offers` and
-`find_outdoor_places` ([`src/app/api/mcp/route.ts`](src/app/api/mcp/route.ts)). The chat page uses those.
+`find_outdoor_places` ([`src/app/api/mcp/route.ts`](src/app/api/mcp/route.ts)).
 
 ## Built to not break
 
