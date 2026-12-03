@@ -21,6 +21,9 @@ export function LiveScreen() {
   const [focus, setFocus] = useState<string | null>(null);
   const [built, setBuilt] = useState<Built | null>(null);
   const [clock, setClock] = useState(0);
+  // The town builder shows only with ?build, so it never covers the map on stage.
+  const [canBuild, setCanBuild] = useState(false);
+  useEffect(() => setCanBuild(new URLSearchParams(window.location.search).has("build")), []);
   const skew = useRef(0);
   const town = useRef<string | null>(null);
 
@@ -115,7 +118,7 @@ export function LiveScreen() {
           onPick={pick}
         />
         <Legend bookable={funnel?.bookable} />
-        <BuildTown built={built} setBuilt={setBuilt} />
+        {canBuild && <BuildTown built={built} setBuilt={setBuilt} />}
         <ComparePanel
           focusId={state?.focus?.door.id ?? null}
           hint={state?.focus ? `${state.focus.door.name} ${state.focus.door.offers.map((o) => o.name).join(" ")}` : ""}
@@ -381,7 +384,7 @@ function Transcript({ text }: { text?: string }) {
     .split("\n")
     .map((l) => l.trim())
     .filter(Boolean)
-    .slice(-4);
+    .slice(-2);
   if (lines.length === 0) return null;
   return (
     <div className="flex min-h-0 flex-col gap-1 overflow-hidden" data-testid="call-transcript">
