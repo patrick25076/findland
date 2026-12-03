@@ -1,10 +1,10 @@
 import { connection } from "next/server";
-import { fakes } from "@/fakes/instances";
+import { getServices } from "@/services";
 import { createBookingFlow } from "@/flow/booking-flow";
 
 export async function services() {
   await connection();
-  const { store, wallet, channel, reader } = fakes;
+  const { store, wallet, channel, reader } = getServices();
   return { store, wallet, flow: createBookingFlow({ store, wallet, channel, reader }) };
 }
 

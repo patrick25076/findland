@@ -7,7 +7,7 @@ import type { OwnerChannel } from "@/contracts/owner-channel";
 import type { Store } from "@/contracts/store";
 import type { WalletService } from "@/contracts/wallet-service";
 import type { DoorBuilder } from "@/contracts/door-builder";
-import { fakes } from "@/fakes/instances";
+import { getServices } from "@/services";
 import { createBookingFlow, FlowError } from "@/flow/booking-flow";
 
 // The five tools, as plain functions. The MCP route and the /chat page both call these.
@@ -20,7 +20,7 @@ export type ToolServices = {
   doorBuilder: DoorBuilder;
 };
 
-export const defaultServices = (): ToolServices => fakes;
+export const defaultServices = (): ToolServices => getServices();
 
 const flowFor = (s: ToolServices) => createBookingFlow(s);
 
