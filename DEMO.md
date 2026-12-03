@@ -29,6 +29,15 @@ The amount is fixed per business at claim, from the prices found on its own site
   only address to add in an assistant. The app's own tool endpoint keeps running behind it.
 - Last good version: (D fills this in after each checkpoint, and pins the main address to it at 15:30)
 
+## Settings for the event
+
+- `BOOKING_WINDOW_SECONDS` is 30 on Vercel production for the event, so the cancel window ends on stage in
+  half a minute. It goes back to 300 afterwards.
+- A booking keeps the way its request went (`channel`: link, call or form), and `get_booking` and
+  `cancel_booking` return it. It says "call" only when the voice service started the call. The voice service
+  on the cloud machine must be restarted once on the code from 3 December 12:30 or later: an older one drops
+  `channel` from the booking when it writes the owner's answer.
+
 ## Prepared businesses (tested, with consent or played by a teammate)
 
 1. Kuura Aurora Tours. Ours, not a real company: the last line of its page says the Findland team runs it for
