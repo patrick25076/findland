@@ -2,6 +2,7 @@ import { createHmac, timingSafeEqual } from "node:crypto";
 import { z } from "zod";
 import type { Store } from "@/contracts/store";
 import type { CreemWallet } from "@/creem/creem-wallet";
+import { sharedStore } from "@/store/shared";
 
 const EventSchema = z.object({
   id: z.string(),
@@ -25,21 +26,22 @@ export function signatureIsValid(rawBody: string, signature: string | null, secr
 
 export type WebhookResult = { status: number; text: string };
 
-const g = globalThis as typeof globalThis & { __creemSeenEvents?: Set<string> };
-const seen = (g.__creemSeenEvents ??= new Set<string>());
+type Seen = { seen(key: string): Promise<boolean>; markSeen(key: string): Promise<void> };
 
 // Credits are granted by CREEM itself (the pack's customerCredits feature), so a repeated delivery
 // can never grant twice. Here we only reopen a paused door and log, both safe to repeat.
 export async function handleCreemWebhook(
   rawBody: string,
   signature: string | null,
-  deps: { secret: string; wallet: CreemWallet; store: Store },
+  deps: { secret: string; wallet: CreemWallet; store: Store; seen?: Seen },
 ): Promise<WebhookResult> {
   if (!signatureIsValid(rawBody, signature, deps.secret)) return { status: 401, text: "bad signature" };
   const parsed = EventSchema.safeParse(JSON.parse(rawBody));
   if (!parsed.success) return { status: 400, text: "bad event" };
   const event = parsed.data;
-  if (seen.has(event.id)) return { status: 200, text: "already handled" };
+  const seen = deps.seen ?? sharedStore;
+  const key = `creem-event:${event.id}`;
+  if (await seen.seen(key)) return { status: 200, text: "already handled" };
 
   if (event.eventType === "credits.granted" || event.eventType === "credits.consumed") {
     const c = CreditsSchema.parse(event.object);
@@ -54,6 +56,6 @@ export async function handleCreemWebhook(
       if (granted && Number(c.balance_after_minor_units) > 0) await deps.wallet.setPaused(doorId, false);
     }
   }
-  seen.add(event.id);
+  await seen.markSeen(key);
   return { status: 200, text: "ok" };
 }
