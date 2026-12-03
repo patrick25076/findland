@@ -281,7 +281,7 @@ covers. A double charge for one booking is still not possible, because of the CR
 
 [`src/app/api/health/route.ts`](../src/app/api/health/route.ts) returns one entry per service: its flag,
 `mode` real or fake, whether its key is present (names only, never values), and `ready`. `ok` is true when
-every service is ready. Read at https://findland.app/api/health on 3 December 2026 at 15:25 Finnish time:
+every service is ready. Read at https://findland.app/api/health on 3 December 2026 at 15:29 Finnish time:
 
 | Service | Mode |
 |---|---|
@@ -289,7 +289,7 @@ every service is ready. Read at https://findland.app/api/health on 3 December 20
 | wallet (CREEM, test mode) | real |
 | reader (Claude) | real |
 | store (Upstash Redis) | real |
-| channel (voice call) | fake: requests go to the confirm page or the form, the call is off on the live site |
+| channel (voice call) | real since 15:27: a request reached by call rings the team's test phone. If the call cannot start, the confirm page is used |
 
 `/api/health/store` says which store is in use and whether it is shared.
 

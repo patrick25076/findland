@@ -177,7 +177,7 @@ The app's own endpoint has 8 tools: the same flow under its own names, plus `ask
 - **Every outside service behind an interface, with a fake.** Keenable, CREEM, the owner channel, the answer
   reader and the store. With no keys the whole app runs on fakes ([`src/services/index.ts`](src/services/index.ts)).
 - **A health route that says real or fake per service.** [`/api/health`](https://findland.app/api/health). Today:
-  Keenable, CREEM, the reader and the store are real. The phone channel says fake, see below.
+  all five services say real since 15:27 Finnish time: Keenable, CREEM, the phone channel, the reader and the store.
 - **Charges that cannot repeat.** Keyed by booking id in CREEM. The end-to-end check asked 4 more times and the
   wallet did not move.
 - **A switch that makes it impossible to contact a real business today.** `OUTREACH_MODE` is demo unless it is
@@ -204,13 +204,16 @@ How four people and many coding agents shipped 267 commits to `main` in five hou
   real business is answered by our team on the confirm page, and the booking, the log, the card and the page
   all say so. No real business has claimed a profile: the ownership code is made but not sent yet.
 - **The phone call.** Real calls through Twilio reached a teammate's phone today, with the real store, the CREEM
-  test wallet and the answer read by Claude ([`voice/`](voice)). On findland.app the call is switched off, so a
-  request goes to the confirm page. The call rings only the team's test phone, speaks English only, and our
-  phone provider does not allow automated calls to Finnish numbers. The natural-voice version
-  ([`voice-live/`](voice-live)) has not yet finished a real phone call with a recorded answer.
+  test wallet and the answer read by Claude ([`voice/`](voice)). Since 15:27 the call is on at findland.app with the speech to speech voice
+  ([`voice-live/`](voice-live)): a request to a business reached by call rings the team's test phone. At 15:28
+  one such call was picked up, the voice spoke 0.94 seconds after pickup, the person hung up after 27 seconds
+  without answering, and the booking ended refused with "could not reach the business by phone". No real call
+  with this voice has yet ended with a recorded yes. The call rings only the team's test phone, speaks English
+  only, and our phone provider does not allow automated calls to Finnish numbers.
 - **The web form.** A browser on a cloud machine fills and sends our own demo forms, in about 16 to 18 seconds.
   It has never sent a real business's form.
-- **Email.** The confirm link can be emailed, only to the team's test address, and it is off on the live site.
+- **Email.** Switched on at 15:27: the confirm link is also emailed, only ever to the team's test address,
+  whatever address the business has. `/api/health` does not report email, so this line rests on the server settings.
 - **No timer settles a booking.** The charge happens when the booking is next read after the window. An owner
   who never answers a confirm link leaves the booking waiting, with nothing held.
 - **The store has no locks.** Two confirmations in the same instant could share one free booking. A double
