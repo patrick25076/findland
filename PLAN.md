@@ -1,6 +1,6 @@
-# Plan: Door
+# Plan: Findland
 
-The plan every person and every agent builds from. `DEMO.md` is the path, `tasks/` is the work.
+Findland: any AI assistant can book a local business in Finland that only takes bookings by phone or email. The plan every person and every agent builds from. `DEMO.md` is the path, `tasks/` is the work.
 
 ## One line
 
