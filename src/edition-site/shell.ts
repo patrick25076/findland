@@ -75,7 +75,7 @@ export const FOOTER = `<footer><div class="wrap footer-row"><a href="/" aria-lab
 
 export function page(o: PageOptions): Response {
   const url = `${SITE}${o.path === "/" ? "/" : o.path}`;
-  const scripts = ["/edition/main.js", "/edition/edition-sky.js", ...(o.scripts ?? []).filter((x) => x !== "/edition/edition-sky.js" && x !== "/edition/connect.js"), "/edition/connect.js", "/edition/story.js", "/edition/snow.js"]
+  const scripts = ["/edition/main.js", "/edition/edition-sky.js", ...(o.scripts ?? []).filter((x) => x !== "/edition/edition-sky.js" && x !== "/edition/connect.js"), "/edition/connect.js", "/edition/story.js", "/edition/snow.js", "/edition/bg.js"]
     .map((s) => `<script defer src="${s}"></script>`)
     .join("");
   const html = `<!doctype html>

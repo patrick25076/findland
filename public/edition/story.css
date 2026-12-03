@@ -599,3 +599,20 @@ html[data-motion-playing="false"] .m-open .m-ring{animation:none}
 .try-note{margin:16px 0 0;max-width:34em;font:400 .95rem/1.5 var(--ui);color:#aeb6c4;text-shadow:0 1px 14px rgba(5,7,12,.9)}
 .connect-steps .button.small{display:inline-flex;margin:0 6px;vertical-align:middle}
 @media(max-width:600px){.try-row .button{flex:1 1 auto;justify-content:center}}
+
+/* No divider lines between sections */
+.booking-spread,.business-note,.connect-note,.story,.story.travel,.story.page-cta,.chat-spread,.logo-strip,.page-head,.map-stage,.doors,.owners-results,main>section{border-top:0;border-bottom:0}
+footer{border-top:0}
+
+/* Readability: once you scroll past the hero, the sky calms down behind the text (--calm goes 0 to 1, set by bg.js) */
+html[data-bg] .sky-field{will-change:filter,opacity}
+html[data-bg="mono"] .sky-field{filter:grayscale(var(--calm,0)) brightness(calc(1 - var(--calm,0) * .5))}
+html[data-bg="blur"] .sky-field{inset:-60px;filter:blur(calc(var(--calm,0) * 22px)) brightness(calc(1 - var(--calm,0) * .45))}
+html[data-bg="fade"] .sky-field{opacity:calc(1 - var(--calm,0) * .85)}
+html[data-bg="fade"] body.edition::before{opacity:calc(1 - var(--calm,0) * .85)}
+html[data-bg="ink"] .sky-field{inset:-40px;filter:grayscale(calc(var(--calm,0) * .9)) blur(calc(var(--calm,0) * 10px)) brightness(calc(1 - var(--calm,0) * .62))}
+html[data-bg] .page-head::before,html[data-bg] .businesses::before,html[data-bg] .connect-note::before,html[data-bg] .booking-spread::before,html[data-bg] .story.travel::before{opacity:calc(1 - var(--calm,0) * .85)}
+.bg-switch{position:fixed;left:16px;bottom:16px;z-index:60;display:flex;gap:4px;padding:5px;border-radius:99px;background:rgba(5,7,12,.82);border:1px solid rgba(238,242,246,.18);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);font:500 .8rem var(--ui)}
+.bg-switch b{padding:7px 10px;color:#8a94a6;font-weight:500}
+.bg-switch button{border:0;border-radius:99px;padding:7px 12px;background:none;color:#dce3eb;font:inherit;cursor:pointer}
+.bg-switch button[aria-pressed="true"]{background:#eef2f6;color:#05070c}
