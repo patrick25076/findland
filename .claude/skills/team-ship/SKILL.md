@@ -1,5 +1,5 @@
 ---
-name: ship
+name: team-ship
 description: Ship the current work to main the team way - one command that commits, rebases on origin/main, runs the check and fast-forward pushes, with retries. Use whenever a piece of work is finished or the human says ship, merge or push.
 ---
 

@@ -27,7 +27,7 @@ If a task is off the path, say so in one line and stop.
 - Your human starts you with `claude -w <owner>-<task>`, so you are in your own worktree and branch under
   `.claude/worktrees/`. If you are not, use the built-in worktree tool. Never `git worktree add` by hand.
 - Ship with one command: `pnpm ship "area: what changed"`. It commits, rebases on `origin/main`, runs
-  `pnpm check`, pushes fast-forward and retries when someone shipped first. Details: the `ship` skill.
+  `pnpm check`, pushes fast-forward and retries when someone shipped first. Details: the `team-ship` skill.
 - Ship every piece that works, at least every 30 minutes. Small commits. A branch older than an hour is a problem.
 - Conflict: fix the files keeping both sides' intent, `git add` them, run `pnpm ship` again.
 - After each ship read the "Landed on main while you worked" list. That list is how you stay up to date.

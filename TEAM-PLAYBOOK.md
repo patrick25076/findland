@@ -51,7 +51,7 @@ Lunch 11:00 to 13:00 and the sauna are optional. Eat in shifts.
 
 ## How each person runs agents
 
-- One terminal tab per agent, in the repo folder: `claude -w <yourname>-<task>`. That gives the agent its own
+- One terminal tab per agent, in the repo folder: `claude -w <yourname>-<task> --permission-mode auto`. That gives the agent its own
   copy of the code and its own branch. Give it one task file.
 - When the agent says it is done, it has already shipped with `pnpm ship`. Close the tab, start the next.
 - Other tools (Cursor, Codex) follow the same rules through `AGENTS.md` and ship with `pnpm ship` too.
