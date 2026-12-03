@@ -27,6 +27,9 @@ export type DoorLimits = z.infer<typeof DoorLimitsSchema>;
 export const OwnerReachSchema = z.enum(["link", "call"]);
 export type OwnerReach = z.infer<typeof OwnerReachSchema>;
 
+export const FeeLevelSchema = z.enum(["small", "standard", "large"]);
+export type FeeLevel = z.infer<typeof FeeLevelSchema>;
+
 export const DoorSchema = z.object({
   id: z.string(),
   name: z.string(),
@@ -46,6 +49,11 @@ export const DoorSchema = z.object({
   monitorId: z.string().optional(),
   pageVersion: z.number().int().optional(),
   pageFetchedAt: z.iso.datetime({ offset: true }).optional(),
+  // Fixed fee per confirmed booking, set when the owner claims. 1 credit = 1 euro. Missing means 1.
+  feeLevel: FeeLevelSchema.optional(),
+  creditsPerBooking: z.number().int().positive().optional(),
+  feeReason: z.string().optional(),
+  feeSourceUrl: z.url().optional(),
 });
 
 export type Door = z.infer<typeof DoorSchema>;
