@@ -4,7 +4,8 @@
   const root = document.documentElement;
   const reduce = matchMedia('(prefers-reduced-motion: reduce)');
 
-  const nav = () => document.body.classList.toggle('scrolled', scrollY > 24);
+  const shell = document.querySelector('.edition') || document.body;
+  const nav = () => shell.classList.toggle('scrolled', scrollY > 24);
   addEventListener('scroll', nav, { passive: true });
   nav();
 

@@ -47,8 +47,9 @@ const LD = JSON.stringify({
   ],
 });
 
-function nav(path: string): string {
+export function nav(path: string): string {
   const links: [string, string][] = [
+    ["/vision", "Vision"],
     ["/how-it-works", "How it works"],
     ["/pricing", "Pricing"],
     ["/map", "Live map"],
@@ -65,13 +66,13 @@ function nav(path: string): string {
   </header>`;
 }
 
-const FOOTER = `<footer><div class="wrap footer-row"><a href="/" aria-label="FindLand home"><img src="/edition/assets/findland.svg" alt="FindLand" width="110" height="25"></a>
-    <nav class="footer-links" aria-label="Footer"><a href="/how-it-works">How it works</a><a href="/pricing">Pricing</a><a href="/map">Live map</a><a href="/live">Live screen</a><a href="/owners">For owners</a><a href="/llms.txt">llms.txt</a></nav>
+export const FOOTER = `<footer><div class="wrap footer-row"><a href="/" aria-label="FindLand home"><img src="/edition/assets/findland.svg" alt="FindLand" width="110" height="25"></a>
+    <nav class="footer-links" aria-label="Footer"><a href="/vision">Vision</a><a href="/how-it-works">How it works</a><a href="/pricing">Pricing</a><a href="/map">Live map</a><a href="/live">Live screen</a><a href="/owners">For owners</a><a href="/llms.txt">llms.txt</a><a href="/agents.md">agents.md</a></nav>
     <button class="quiet-action" data-motion-control type="button">Pause motion</button></div></footer>`;
 
 export function page(o: PageOptions): Response {
   const url = `${SITE}${o.path === "/" ? "/" : o.path}`;
-  const scripts = ["/edition/main.js", ...(o.scripts ?? []), "/edition/story.js"]
+  const scripts = ["/edition/main.js", "/edition/edition-sky.js", ...(o.scripts ?? []).filter((x) => x !== "/edition/edition-sky.js"), "/edition/story.js", "/edition/snow.js"]
     .map((s) => `<script defer src="${s}"></script>`)
     .join("");
   const html = `<!doctype html>
@@ -81,7 +82,7 @@ export function page(o: PageOptions): Response {
   <title>${o.title}</title>
   <meta name="description" content="${o.description}">
   <link rel="canonical" href="${url}">
-  <meta name="theme-color" content="#080a09"><meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#05070c"><meta name="color-scheme" content="dark">
   <meta property="og:type" content="website"><meta property="og:site_name" content="FindLand"><meta property="og:url" content="${url}">
   <meta property="og:title" content="${o.title}"><meta property="og:description" content="${o.description}">
   <meta property="og:image" content="${SITE}/edition/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
@@ -96,6 +97,7 @@ export function page(o: PageOptions): Response {
   ${scripts}
 </head>
 <body class="edition${o.bodyClass ? " " + o.bodyClass : ""}">
+  <div class="sky-field" aria-hidden="true"><canvas id="pixel-night"></canvas></div>
   <a class="skip" href="#main">Skip to content</a>
   ${nav(o.path)}
   <main id="main">

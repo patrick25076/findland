@@ -38,14 +38,21 @@
       if (['comparison','business','booking'][i]===stage) el.setAttribute('aria-current','step');
       else el.removeAttribute('aria-current');
     });
-    const oldHeight=frame?.getBoundingClientRect().height;
-    if(frame)send({id:'close',method:'ui/resource-teardown',params:{}});
+    // Crossfade: the old card stays on screen until the new one has drawn and told us its height, so a
+    // switch never flashes an empty frame or jumps in size.
+    const old=frame;
+    const oldHeight=old?.getBoundingClientRect().height;
+    if(old){send({id:'close',method:'ui/resource-teardown',params:{}});old.classList.remove('current');old.classList.add('outgoing');}
+    slot.querySelector('.plain-answer')?.remove();
     frame=document.createElement('iframe');
     frame.title={comparison:'Matching businesses',business:'Business details',booking:'Booking status'}[stage];
     frame.setAttribute('sandbox','allow-scripts');
+    frame.className='current'+(old?' incoming':'');
     if(oldHeight)frame.style.height=Math.min(620,oldHeight)+'px';
     frame.src='/edition/cards/edition-card.html';
-    slot.replaceChildren(frame);
+    slot.querySelectorAll('iframe.outgoing').forEach(f=>{if(f!==old)f.remove();});
+    slot.append(frame);
+    if(old){const mine=frame;mine.reveal=()=>{if(!mine.classList.contains('incoming'))return;mine.classList.remove('incoming');old.classList.add('gone');setTimeout(()=>old.remove(),340);};setTimeout(()=>mine.reveal(),1200);}
     updateControls();
     announce(view.say || view.data?.say || frame.title);
   }
@@ -149,6 +156,7 @@
       motion();
     }else if(m.method==='ui/notifications/size-changed'){
       if(Number.isFinite(params.height) && params.height>0)frame.style.height=Math.min(1600,Math.ceil(params.height))+'px';
+      if(frame.reveal)requestAnimationFrame(()=>frame.reveal());
     }else if(m.method==='edition/facts' && stage==='comparison'){
       const row=story.comparison.data.results[params.index];
       if(row && !row.bookable)details(row);
@@ -182,4 +190,18 @@
     showBooking();host.focus({preventScroll:true});host.scrollIntoView({block:'center'});
   });
   chooseStory('safari');
+
+  // Until the visitor touches the demo, it turns between the two stories on its own. Pointer over it pauses;
+  // any choice inside it, or keyboard focus, stops the turning for good.
+  let rotating=true, over=false;
+  const stopRotating=()=>{rotating=false;};
+  host.addEventListener('pointerenter',()=>{over=true;});
+  host.addEventListener('pointerleave',()=>{over=false;});
+  host.addEventListener('focusin',stopRotating);
+  document.querySelector('.story-picks').addEventListener('pointerdown',stopRotating);
+  addEventListener('message',e=>{if(e.source===frame?.contentWindow && ['ui/message','ui/open-link','edition/facts'].includes(e.data?.method))stopRotating();});
+  setInterval(()=>{
+    if(!rotating||over||!visible||document.hidden||stage!=='comparison'||matchMedia('(prefers-reduced-motion: reduce)').matches||document.documentElement.dataset.motionPlaying==='false')return;
+    chooseStory(story===editionFixtures.safari?'repair':'safari');
+  },7000);
 })();

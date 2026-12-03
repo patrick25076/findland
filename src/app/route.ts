@@ -9,7 +9,6 @@ const LOGOS = (named: boolean) =>
   `<li class="logo-item"><img src="/edition/logos/boat.svg" alt="${named ? "boat" : ""}" width="86" height="24"></li>`;
 
 const BODY = `    <section class="hero" aria-labelledby="headline">
-      <div class="sky-field" aria-hidden="true"><canvas id="pixel-night"></canvas></div>
       <div class="wrap launch-stage"><div class="launch-copy">
         <h1 id="headline" class="enter"><img src="/edition/assets/findland.svg" width="1000" height="224" alt="FindLand"><span class="sr-only">: book local businesses from any AI assistant</span></h1>
         <p class="launch-dek enter">Any business, bookable by AI.<br> Even the ones that only answer the phone.</p>
@@ -18,8 +17,7 @@ const BODY = `    <section class="hero" aria-labelledby="headline">
           <textarea id="find-q" name="q" rows="1" maxlength="160" placeholder="A husky safari for two in Rovaniemi on Friday"></textarea>
           <button class="button bright" type="submit">Find</button>
         </form>
-        <div class="launch-actions enter"><a class="quiet-action" href="#demo-frame">Try a sample booking</a><a class="quiet-action" href="/owners">Your business? Claim it</a></div>
-        <p class="hero-facts enter">Works in Claude and ChatGPT today. Free to list. €3 per confirmed booking.</p>
+        <div class="launch-actions enter"><a class="button ghost" href="#demo-frame">Try a sample booking</a><a class="button ghost" href="/owners">Your business? Claim it</a></div>
       </div>
       <div class="optics" data-finish="ice"><div class="optic-art"><img id="lens-art" src="/edition/assets/ice-lens.webp" alt="" width="1350" height="1350" fetchpriority="high"></div></div>
       </div>
@@ -33,12 +31,6 @@ const BODY = `    <section class="hero" aria-labelledby="headline">
         <ul class="logo-set" role="list">${LOGOS(true).repeat(1)}${LOGOS(false).repeat(3)}</ul>
         <ul class="logo-set" aria-hidden="true">${LOGOS(false).repeat(4)}</ul>
       </div>
-    </section>
-
-    <section id="businesses" class="businesses" aria-labelledby="ring-title" hidden><div class="wrap">
-      <div class="story-head"><h2 id="ring-title">Already on FindLand.</h2><p class="lede" id="ring-count">Every business in Rovaniemi, each read from its own website.</p></div></div>
-      <div class="ring-stage" id="ring-stage" aria-hidden="true"><div class="ring"></div></div>
-      <div class="wrap page-cta-row ring-actions"><a class="quiet-action" href="/map">See them all on the live map</a><a class="quiet-action" href="/owners">Find yours and claim it</a></div>
     </section>
 
     <section id="product" class="booking-spread" aria-labelledby="booking-title"><div class="wrap spread-grid">
@@ -63,11 +55,14 @@ const BODY = `    <section class="hero" aria-labelledby="headline">
 
     <section id="owners" class="business-note" aria-labelledby="owner-title"><div class="wrap business-grid">
       <div data-reveal><h2 id="owner-title">Your phone is<br> the booking desk.</h2><p>Accept a visit, offer a different time, or turn it down. The answer goes straight back to the guest’s chat.</p>
-        <div class="owner-actions"><a class="button bright" href="/owners">Claim your business</a><button id="owner-example" class="quiet-action" type="button">Try an owner’s counteroffer</button></div></div>
-      <ul class="owner-lines" data-reveal>
-        <li><p><b>New guests from AI assistants.</b> People who ask Claude for a safari can now book yours.</p></li>
-        <li><p><b>No new software.</b> Keep your phone, your inbox and your own website.</p></li>
-        <li><p><b>Pay only for bookings.</b> €3 per confirmed booking. Your first 5 bookings are free.</p></li>
+        <div class="owner-actions"><a class="button bright" href="/owners">Claim your business</a><button id="owner-example" class="button ghost" type="button">Try an owner’s counteroffer</button></div></div>
+      <ul class="benefits">
+        <li data-reveal>${icon("chat")}<p><b>New guests from AI assistants.</b> People who ask Claude or ChatGPT for a safari can now book yours.</p></li>
+        <li data-reveal>${icon("phone")}<p><b>No new software.</b> Keep your phone, your inbox and your own website. Nothing to install.</p></li>
+        <li data-reveal>${icon("paid")}<p><b>Pay only for bookings.</b> €3 per confirmed booking. Your first 5 are free.</p></li>
+        <li data-reveal>${icon("answer")}<p><b>Your rules.</b> Largest group, days and hours. Requests outside them never reach you.</p></li>
+        <li data-reveal>${icon("link")}<p><b>Answer your way.</b> A link on your phone, a short call, or your own web form.</p></li>
+        <li data-reveal>${icon("watch")}<p><b>Always up to date.</b> Change your website and the listing follows, every fact with its source.</p></li>
       </ul>
     </div></section>
 
@@ -97,6 +92,6 @@ export function GET() {
     description:
       "FindLand lets Claude, ChatGPT and other AI assistants book local businesses that only take bookings by phone. Owners answer from their phone and pay only for confirmed bookings.",
     body: BODY,
-    scripts: ["/edition/find.js", "/edition/ring.js", "/edition/edition-sky.js", "/edition/cards/fixtures.js", "/edition/edition-booking.js", "/edition/connect.js"],
+    scripts: ["/edition/find.js", "/edition/edition-sky.js", "/edition/cards/fixtures.js", "/edition/edition-booking.js", "/edition/connect.js"],
   });
 }

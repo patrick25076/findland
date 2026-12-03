@@ -27,7 +27,7 @@ export async function GET() {
         </svg>
         <figcaption id="map-caption"><span><i class="k-found"></i>Found from its own website</span><span><i class="k-open"></i>Takes bookings from assistants</span><span class="m-updated" id="map-updated">Updated just now</span></figcaption>
       </figure>
-      <div class="page-cta-row map-actions"><a class="button bright" href="/owners">Claim your business</a><a class="quiet-action" href="/live">Watch bookings on the live screen</a></div>
+      <div class="page-cta-row map-actions"><a class="button bright" href="/owners">Claim your business</a><a class="button ghost" href="/live">Watch bookings on the live screen</a></div>
     </div></section>`;
   return page({
     path: "/map",

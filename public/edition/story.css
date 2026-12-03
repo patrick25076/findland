@@ -211,3 +211,127 @@ html[data-motion-playing="false"] .m-ring{animation:none}
 @media(max-width:760px){.bcard{left:-110px;top:-86px;width:220px;height:172px}.ring-stage{perspective:900px}}
 @media(prefers-reduced-motion:reduce){.ring-stage{cursor:default}}
 .ring-actions{justify-content:center;margin-top:clamp(8px,1.5vw,20px)}
+.businesses h2{font:800 clamp(2.8rem,4.7vw,5.6rem)/.97 var(--display);letter-spacing:-.043em;font-variation-settings:"opsz" 96;margin:0;max-width:15ch}
+
+/* Ghost buttons: the quiet second choice, a soft glass pill instead of an underline */
+.button.ghost{background:#e4efe40d;color:#e6eae6;border:1px solid #e4efe42b;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);font-weight:520}
+.button.ghost:hover{background:#e4efe41c;border-color:#e4efe452;color:#fff}
+.button.ghost:focus-visible{outline:2px solid #b6dfc6;outline-offset:3px}
+.launch-actions{gap:.6rem}
+.find-box + .launch-actions{margin-top:1rem}
+.launch-actions .button{min-height:44px;font-size:.88rem;padding:0 1.15rem}
+
+/* Owners page */
+.owners-page{min-height:100vh;background:var(--night);color:var(--ink)}
+.owners-head{padding-bottom:clamp(72px,9vw,140px)}
+.owners-head h1{margin-bottom:.4rem}
+.owners-search{max-width:640px;margin-top:2rem}
+.owners-search input{flex:1;min-width:0;border:0;outline:0;background:transparent;color:var(--ink);font:400 1.02rem/1.45 var(--ui);padding:10px 0}
+.owners-search input::placeholder{color:#8f988f}
+.owners-note{margin:1.6rem 0 0;font:.9rem/1.5 var(--ui);color:#aeb6ae}
+.owners-list{list-style:none;margin:1rem 0 0;padding:0;border-top:1px solid var(--line)}
+.owners-list li{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.owners-who{display:grid;gap:3px;min-width:0}
+.owners-who b{font:700 1.02rem/1.25 var(--display);letter-spacing:-.01em;color:#eef1ee}
+.owners-who small{font:.8rem/1.3 var(--ui);color:#8f988f;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.owners-acts{display:flex;align-items:center;gap:8px;flex:none}
+@media(max-width:600px){.owners-list li{flex-direction:column;align-items:flex-start}.owners-acts{flex-wrap:wrap}}
+
+/* Demo card swap: the new card fades in over the old one, the frame eases to its new height */
+#card-slot{position:relative}
+#card-slot iframe{transition:height .38s var(--ease),opacity .32s ease}
+#card-slot iframe.incoming{opacity:0}
+#card-slot iframe.outgoing{position:absolute;left:0;top:0;z-index:1;pointer-events:none}
+#card-slot iframe.outgoing.gone{opacity:0}
+
+/* Aurora: soft green light that drifts behind headers and sections. Subtle, slow, and still under reduced motion. */
+.page-head,.businesses,.next-pages,.connect-note,.pricing-head,.story,.booking-spread,.business-note,.find-results{position:relative;isolation:isolate}
+.page-head::before,.businesses::before,.connect-note::before,.booking-spread::before,.story.travel::before{content:"";position:absolute;z-index:-1;pointer-events:none;inset:-10% -10% auto;height:min(80vh,720px);
+  background:radial-gradient(38% 46% at 18% 30%,#2f7a5552,transparent 70%),radial-gradient(30% 40% at 62% 12%,#3c9b6e44,transparent 72%),radial-gradient(42% 36% at 88% 44%,#1f5d4040,transparent 70%);
+  filter:blur(28px);animation:aurora-drift 38s ease-in-out infinite alternate;opacity:.9}
+.businesses::before{inset:0 -10% auto;height:100%;background:radial-gradient(40% 50% at 50% 60%,#2f7a5552,transparent 72%),radial-gradient(26% 36% at 20% 30%,#3c9b6e38,transparent 70%)}
+.booking-spread::before{inset:auto -10% -10%;top:10%;background:radial-gradient(34% 44% at 80% 40%,#2f7a554a,transparent 70%),radial-gradient(28% 34% at 10% 80%,#1f5d403a,transparent 70%)}
+.connect-note::before{inset:-20% -10% auto;background:radial-gradient(40% 50% at 80% 50%,#3c9b6e46,transparent 70%),radial-gradient(30% 40% at 15% 70%,#2f7a553c,transparent 70%)}
+.story.travel::before{background:radial-gradient(50% 50% at 70% 20%,#3c9b6e40,transparent 70%)}
+@keyframes aurora-drift{0%{transform:translate3d(-3%,0,0) scale(1)}50%{transform:translate3d(2%,-2%,0) scale(1.06)}100%{transform:translate3d(4%,1%,0) scale(1)}}
+html[data-motion-playing="false"] .page-head::before,html[data-motion-playing="false"] .businesses::before,html[data-motion-playing="false"] .connect-note::before,html[data-motion-playing="false"] .booking-spread::before,html[data-motion-playing="false"] .story.travel::before{animation:none}
+@media(prefers-reduced-motion:reduce){.page-head::before,.businesses::before,.connect-note::before,.booking-spread::before,.story.travel::before{animation:none}}
+.town-map{box-shadow:0 0 0 1px #3c9b6e14,0 40px 120px -40px #2f7a5560}
+
+/* Green accents: hover and focus pick up the aurora */
+.button.bright:hover,.nav-cta:hover{box-shadow:0 0 0 4px #b6dfc626,0 8px 30px -8px #8fd3ad66}
+.button.ghost:hover{border-color:#b6dfc666;box-shadow:0 0 24px -6px #8fd3ad55}
+.page-links a:hover,.find-card:hover{border-color:#b6dfc640;box-shadow:0 20px 60px -30px #2f7a5599}
+.bcard{box-shadow:0 20px 40px #0007,0 0 0 1px #3c9b6e10,inset 0 1px 0 #ffffff12}
+.find-box{box-shadow:0 0 0 1px #3c9b6e12,0 18px 60px -30px #2f7a5588}
+.find-box:focus-within{box-shadow:0 0 0 4px #b6dfc61f,0 18px 60px -24px #2f7a55aa}
+.step-n,.connect-steps li::before{text-shadow:0 0 18px #8fd3ad66}
+.nav-row nav a:hover{color:#d9f0e3}
+.nav-row nav a[aria-current="page"]:after{background:#b6dfc6}
+
+/* Deep-sea night: one sky behind every page (from the Edition artifact), sections let it through */
+html{background:#05070c}
+.edition{--night:#05070c;--glacier:#a9c1ff;background:transparent}
+body.edition::before,.owners-page::before{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;
+  background:radial-gradient(70% 45% at 30% 18%,#2eff8c14,transparent 70%),radial-gradient(55% 40% at 80% 30%,#2d5bd71f,transparent 72%),linear-gradient(180deg,#02040c 0%,#050b1c 40%,#0a1a3a 78%,#132e66 100%)}
+.snowfall{position:fixed;inset:0;width:100vw;height:100vh;z-index:-1;pointer-events:none}
+.business-note,.travel,.connect-note,.logo-strip,.businesses,.booking-spread,.next-pages,.find-results,.pricing,.story,.map-stage{background:transparent}
+.business-note,.travel{background:linear-gradient(180deg,#0a12241f,#0a12243d)}
+.hero{-webkit-mask-image:linear-gradient(180deg,#000 82%,transparent);mask-image:linear-gradient(180deg,#000 82%,transparent)}
+.logo-strip::before,.logo-strip::after{display:none}
+.logo-strip{-webkit-mask-image:linear-gradient(90deg,transparent,#000 18%,#000 82%,transparent);mask-image:linear-gradient(90deg,transparent,#000 18%,#000 82%,transparent)}
+footer{background:linear-gradient(180deg,transparent,#02040c99)}
+.edition .nav-row{background:#05070c4d}
+.edition.scrolled .nav-row{background:#05070c99}
+.town-map{background:radial-gradient(120% 90% at 50% 40%,#0f2a3a 0%,#081220 55%,#05070c 100%)}
+
+/* Aurora gets a sea-blue partner */
+.page-head::before,.businesses::before,.connect-note::before,.booking-spread::before,.story.travel::before{
+  background:radial-gradient(38% 46% at 18% 30%,#2f7a5552,transparent 70%),radial-gradient(30% 40% at 62% 12%,#2d5bd740,transparent 72%),radial-gradient(42% 36% at 88% 44%,#3c9b6e3a,transparent 70%)}
+
+/* Glacier blue in the details */
+.step-n,.connect-steps li::before{color:var(--glacier);text-shadow:0 0 18px #a9c1ff66}
+.m-on{fill:#bdefd9}.k-open{background:#bdefd9}
+.line-icon{color:#dbe6f5}
+.chip.on{background:linear-gradient(90deg,#bdefd9,#a9c1ff)}
+.page-links a:hover .line-icon:last-child{color:var(--glacier)}
+.find-box{background:#05070c80}
+
+/* Owner benefits on the home page */
+#owners .business-grid{align-items:start}
+.benefits{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;width:100%;max-width:720px;justify-self:end}
+.benefits li{display:grid;gap:14px;align-content:start;padding:22px;border:1px solid #e4efe41c;border-radius:18px;background:linear-gradient(160deg,#ffffff08,#ffffff02);transition:border-color .25s,background .25s}
+.benefits li:hover{border-color:#a9c1ff40;background:linear-gradient(160deg,#a9c1ff0d,#ffffff03)}
+.benefits .line-icon{width:28px;height:28px;color:var(--glacier)}
+.business-note .benefits p{font:400 .94rem/1.5 var(--ui);color:#aeb6ae;margin:0;max-width:none}
+.benefits b{color:#eef1ee;font-weight:600}
+@media(max-width:760px){.benefits{grid-template-columns:1fr;max-width:none}}
+.owners-head{padding-bottom:clamp(24px,3vw,48px)}
+.owners-results{padding:0 0 clamp(72px,9vw,140px)}
+
+/* Vision */
+.vision-parts{grid-template-columns:repeat(3,minmax(0,1fr))}
+.vision-parts .step-n{font:600 .78rem/1 var(--ui);letter-spacing:.08em;text-transform:uppercase}
+.roadmap{list-style:none;margin:clamp(40px,5vw,72px) 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.roadmap li{display:grid;gap:14px;align-content:start;padding:22px;border:1px solid #e4efe41c;border-radius:18px;background:linear-gradient(160deg,#ffffff07,#ffffff02)}
+.roadmap p{margin:0;color:#aeb6ae;font-size:.94rem;line-height:1.5}
+.roadmap b{color:#eef1ee;font-weight:600}
+.road-when{justify-self:start;font:600 .74rem/1 var(--ui);padding:6px 10px;border-radius:99px;border:1px solid #e4efe42b;color:#aeb6ae}
+.road-when.now{color:#05070c;background:linear-gradient(90deg,#bdefd9,#a9c1ff);border-color:transparent}
+.wide-benefits{max-width:none;margin-top:clamp(40px,5vw,72px);grid-template-columns:repeat(3,minmax(0,1fr))}
+.story .benefits p{font:400 .94rem/1.5 var(--ui);color:#aeb6ae;margin:0}
+@media(max-width:960px){.roadmap,.wide-benefits,.vision-parts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.roadmap,.wide-benefits,.vision-parts{grid-template-columns:1fr}}
+
+/* The hero's pixel sky runs behind the whole page, on every page */
+.edition .sky-field{position:fixed;inset:0;z-index:-2;background:#05070c url('/edition/assets/pixel-night.webp') center/cover}
+.edition .sky-field:after{background:linear-gradient(180deg,#05070c59 0%,transparent 22%,transparent 72%,#05070c73 100%)}
+body.edition::before,.owners-page::before{z-index:-3}
+.edition .hero{background:transparent;-webkit-mask-image:none;mask-image:none}
+.edition .hero::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(60% 70% at 22% 52%,#05070cb3,transparent 70%)}
+.business-note,.travel{background:linear-gradient(180deg,#05070c33,#05070c66)}
+.story,.booking-spread,.pricing,.next-pages,.businesses,.find-results,.map-stage{background:linear-gradient(180deg,#05070c26,#05070c4d)}
+.page-head{background:linear-gradient(180deg,transparent,#05070c40)}
+footer{background:linear-gradient(180deg,#05070c66,#05070ccc)}
+/* React pages (owners) sit inside the root layout's light body: give the wrapper its own stacking context */
+.owners-page{position:relative;isolation:isolate;z-index:0;background:#05070c}

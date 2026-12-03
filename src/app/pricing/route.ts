@@ -4,7 +4,7 @@ import { FEES, page } from "@/edition-site/shell";
 const BODY = `    <section class="page-head pricing-head" aria-labelledby="pricing-title"><div class="wrap business-grid">
       <div><h1 id="pricing-title">Pay for bookings, not listings.</h1><p class="lede">€3 per confirmed booking. Your first 5 bookings are free. Nothing for requests, questions or bookings the business declines.</p>
         <p class="fee-note">Charged from a prepaid CREEM wallet once the cancellation window has passed. A cancelled booking costs nothing.</p>
-        <div class="owner-actions"><a class="button bright" href="/owners">Claim your business</a><a class="quiet-action" href="/how-it-works">How it works</a></div></div>
+        <div class="owner-actions"><a class="button bright" href="/owners">Claim your business</a><a class="button ghost" href="/how-it-works">How it works</a></div></div>
       ${FEES}
     </div></section>
     <section class="story" aria-labelledby="why-title"><div class="wrap">

@@ -19,7 +19,7 @@ const BODY = `    <section class="page-head" aria-labelledby="how-title"><div cl
       </ul>
     </div></section>
     <section class="story page-cta" aria-label="Next"><div class="wrap page-cta-row" data-reveal>
-      <a class="button bright" href="/#connect">Add FindLand to Claude</a><a class="quiet-action" href="/map">See every business on the live map</a>
+      <a class="button bright" href="/#connect">Add FindLand to Claude</a><a class="button ghost" href="/map">See every business on the live map</a>
     </div></section>`;
 
 export function GET() {
