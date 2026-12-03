@@ -17,7 +17,6 @@ const BODY = `    <section class="hero" aria-labelledby="headline">
           <a class="button ghost" href="https://chatgpt.com/#settings/Connectors" target="_blank" rel="noopener" data-copy-mcp="chatgpt">Try in ChatGPT</a>
           <a class="button ghost" href="#connect" data-copy-mcp="agent">Try in your agent</a>
         </div>
-        <p class="try-note enter" id="try-note" aria-live="polite">One click adds FindLand. Then ask: “Find a husky safari for two in Rovaniemi on Friday.”</p>
       </div>
       <div class="optics" data-finish="ice"><div class="optic-art"><img id="lens-art" src="/edition/assets/ice-lens.webp" alt="" width="1350" height="1350" fetchpriority="high"></div></div>
       </div>

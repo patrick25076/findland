@@ -7,6 +7,8 @@
 
 <p align="center"><b>Any AI assistant can book a local business in Finland that only takes bookings by phone, email or a form.</b></p>
 
+<p align="center"><a href="https://github.com/patrick25076/findland/releases/download/v1.0.0-film/findland-film.mp4"><b>▶ Watch the launch film</b></a> · <a href="https://github.com/patrick25076/findland/releases/tag/v1.0.0-film">release, source and credits</a></p>
+
 <p align="center">
   <a href="https://findland.app">Add the connector to Claude or ChatGPT</a> (<code>https://mcp.findland.app/mcp</code>, no sign-in) ·
   <a href="https://findland.app/live">Watch bookings live</a>

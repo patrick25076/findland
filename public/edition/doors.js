@@ -33,27 +33,35 @@ function start() {
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
   const link = (href, cls, text) => { const a = el('a', cls, text); a.href = href; return a; };
 
+  // Each card reads like FindLand's in-chat card: pixel sky on top (CSS), initials tile and name, one line of
+  // kind and website, the offer with its price, how the business is booked, and pill buttons.
+  const HOW = { call: 'Booked by phone call', form: 'Booked by web form', email: 'Booked by email', link: 'Online booking' };
   function card(d) {
     const c = el('article', 'door-card');
     c.dataset.id = d.id;
+    c.dataset.status = d.status;
     const top = el('div', 'dc-top');
-    top.append(el('span', 'dc-mono', initials(d.name)));
-    const HOW = { call: 'Booked by phone call', form: 'Booked by web form', email: 'Booked by email', link: 'Online booking' };
-    const chip = el('span', 'dc-chip ' + d.status, d.status === 'claimed' ? 'Claimed' : d.status === 'off' ? 'Listing removed' : HOW[d.reach] || 'Not claimed yet');
-    top.append(chip);
-    c.append(top, el('h3', 'dc-name', d.name));
+    const mono = el('span', 'dc-mono', initials(d.name));
+    mono.setAttribute('aria-hidden', 'true');
+    const who = el('div', 'dc-who');
+    who.append(el('h3', 'dc-name', d.name));
     const meta = [d.kind, d.host].filter(Boolean).join(' · ');
-    if (meta) c.append(el('p', 'dc-meta', meta));
+    if (meta) who.append(el('p', 'dc-meta', meta));
+    top.append(mono, who);
+    c.append(top);
     if (d.offer) {
       const o = el('p', 'dc-offer');
       o.append(el('span', '', d.offer));
       if (d.price) o.append(el('b', '', d.price));
       c.append(o);
     }
+    const how = el('p', 'dc-how');
+    how.append(el('span', 'dc-chip ' + d.status + (HOW[d.reach] ? ' reach' : ''), d.status === 'claimed' ? 'Claimed' : d.status === 'off' ? 'Listing removed' : HOW[d.reach] || 'Not claimed yet'));
+    c.append(how);
     const acts = el('div', 'dc-acts');
     if (d.status !== 'off') {
-      const claim = link('/claim/' + encodeURIComponent(d.id), removing ? 'button ghost small' : 'button bright small', d.status === 'claimed' ? 'Owner page' : 'Claim');
-      const remove = link('/owners/remove/' + encodeURIComponent(d.id), removing ? 'button bright small' : 'button ghost small', 'Remove');
+      const claim = link('/claim/' + encodeURIComponent(d.id), removing ? 'dc-btn dc-go' : 'dc-btn dc-pill', d.status === 'claimed' ? 'Owner page' : 'Claim');
+      const remove = link('/owners/remove/' + encodeURIComponent(d.id), removing ? 'dc-btn dc-pill' : 'dc-btn dc-go', 'Remove');
       acts.append(...(removing ? [remove, claim] : [claim, remove]));
     }
     c.append(acts);
