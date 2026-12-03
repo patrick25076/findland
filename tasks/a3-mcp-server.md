@@ -1,5 +1,5 @@
 owner: Patrick's agent (a3)
-status: doing
+status: done
 folders: src/app/api/mcp
 on the demo path: step 2
 
@@ -17,3 +17,4 @@ Then added in Claude as a custom connector and one booking made from a chat. If 
 by 11:30, say so at once: the fallback is our own chat page.
 
 ## Result
+Shipped `/api/mcp` (5 tools in `src/app/api/mcp/tools.ts`, reusable by `/chat`; request/get/cancel go through `src/flow`, so polling `get_booking` settles the charge); initialize, tools/list, request_booking, refusals and cancel verified by HTTP on https://findland.app/api/mcp on fakes; still to do by a human: add `https://findland.app/api/mcp` as a custom connector in claude.ai and make one booking from a chat.
