@@ -54,11 +54,11 @@
       const r = el('div', 'pc-row');
       const who = el('div', 'pc-who');
       who.append(el('b', '', name), el('span', '', line));
-      r.append(el('em', '', n), who, ask ? el('span', 'pc-ask', 'Ask the owner') : el('span', 'pc-facts', 'Facts only'));
+      r.append(el('em', '', n), who, el('span', ask ? 'pc-ask' : 'pc-ask pc-ask-2', 'Ask the owner'));
       return r;
     };
-    c.append(row('1', 'Northwind Husky Farm', 'Takes bookings · 2 hours · €150', true));
-    c.append(row('2', 'Aurora Sleds', 'Read from its website', false));
+    c.append(row('1', 'Northwind Husky Farm', 'Online booking · 2 hours · €150', true));
+    c.append(row('2', 'Aurora Sleds', 'By phone call · 3 hours · €190', false));
     const foot = el('div', 'pc-card-foot');
     foot.append(el('b', '', 'FindLand'), el('span', '', 'In order of fit'));
     c.append(foot);
@@ -121,7 +121,7 @@
     await wait(1700);
     t.remove();
     step(1);
-    say('Two places fit. Northwind Husky Farm takes bookings. Aurora Sleds only lists its facts.');
+    say('Two places fit. Northwind Husky Farm has Friday at 9:00. Aurora Sleds books by phone, so FindLand can call them for you.');
     await wait(500);
     const card = results();
     await wait(1900);
@@ -146,7 +146,7 @@
   if (still) {
     // The finished chat, no motion.
     user('Find a husky safari for two in Rovaniemi on Friday morning');
-    say('Two places fit. Northwind Husky Farm takes bookings. Aurora Sleds only lists its facts.');
+    say('Two places fit. Northwind Husky Farm has Friday at 9:00. Aurora Sleds books by phone, so FindLand can call them for you.');
     results();
     user('Yes, send it');
     confirm(booking());

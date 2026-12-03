@@ -8,6 +8,7 @@ import { getServices } from "@/services";
 import { FOOTER, nav } from "@/edition-site/shell";
 import { FEE_TEXT } from "@/pricing/fee";
 import { mergedDoors } from "@/landing/town-count";
+import { reachOf } from "@/town/funnel";
 
 export const metadata: Metadata = {
   title: "For owners: find your business on FindLand",
@@ -129,6 +130,7 @@ async function Search({ searchParams }: { searchParams: Query }) {
       ),
       host,
       status: d.status ?? "unclaimed",
+      reach: reachOf(d) ?? "",
       offer: String(d.offers?.[0]?.name ?? "").slice(0, 70),
       price: String(d.offers?.[0]?.price ?? "").slice(0, 24),
     }));
@@ -141,8 +143,8 @@ async function Search({ searchParams }: { searchParams: Query }) {
   const doorsHtml = `<section id="doors" class="doors" aria-label="Businesses on FindLand" hidden>
     <div class="wrap"><div class="door-filters" role="group" aria-label="Show">
       <button type="button" data-f="all" aria-pressed="true">All <span>${everyone.length}</span></button>
-      <button type="button" data-f="claimed" aria-pressed="false">Takes bookings <span>${claimedCount}</span></button>
-      <button type="button" data-f="found" aria-pressed="false">Read from their sites <span>${everyone.length - claimedCount}</span></button>
+      <button type="button" data-f="claimed" aria-pressed="false">Claimed <span>${claimedCount}</span></button>
+      <button type="button" data-f="found" aria-pressed="false">Not claimed yet <span>${everyone.length - claimedCount}</span></button>
     </div></div>
     <div class="door-stage" tabindex="0" aria-label="Businesses. Use the arrow keys to move between them"></div>
     <div class="door-nav"><button type="button" class="door-prev" aria-label="Previous business">‹</button><span class="door-count"></span><button type="button" class="door-next" aria-label="Next business">›</button></div>
@@ -219,7 +221,7 @@ async function Search({ searchParams }: { searchParams: Query }) {
                     ) : (
                       <div className="owners-acts">
                         {door.status === "claimed" && (
-                          <span className="chip on">Takes bookings</span>
+                          <span className="chip on">Claimed</span>
                         )}
                         <Link
                           href={`/claim/${door.id}`}

@@ -28,7 +28,7 @@ FindLand lets an AI assistant find and book local businesses in Finland that onl
 5. Call `get_booking` every 10 seconds until the status is final. Tell the person the answer.
 6. If the status is `counter_offer`, the owner proposed another time. Ask the person, then call `answer_offer`.
 
-A business that is not claimed yet shows its facts and its own contact details only. Do not promise a booking there.
+Every business can be asked. FindLand reaches the owner the way the business already works: its own online booking link, its web form, a phone call or an email. `get_business` says which.
 
 ## Rules
 

@@ -27,13 +27,12 @@
         for (const r of rows) {
           const li = el('li', 'find-card');
           const head = el('div', 'find-head');
-          head.append(el('b', '', r.name), el('span', r.bookable ? 'chip on' : 'chip', r.bookable ? 'Takes bookings' : 'Facts only'));
+          head.append(el('b', '', r.name));
           li.append(head);
           if (r.line) li.append(el('p', 'find-line', r.line));
           if (r.offers.length) { const ul = el('ul', 'find-offers'); r.offers.forEach(o => ul.append(el('li', '', o))); li.append(ul); }
           const acts = el('div', 'find-acts');
-          if (r.bookable) { const a = el('a', 'button bright small', 'Book it in chat'); a.href = '/chat'; acts.append(a); }
-          else { const a = el('a', 'quiet-action', 'Is this yours? Claim it'); a.href = '/owners?q=' + encodeURIComponent(r.name); acts.append(a); }
+          { const a = el('a', 'button bright small', 'Book it in chat'); a.href = '/chat'; acts.append(a); }
           if (r.website) { const w = el('a', 'quiet-action', 'Their website'); w.href = r.website; w.target = '_blank'; w.rel = 'noopener nofollow'; acts.append(w); }
           li.append(acts);
           list.append(li);
@@ -47,4 +46,11 @@
       out.removeAttribute('aria-busy');
     }
   });
+})();
+// iOS Safari has no field-sizing: grow the search box with what is typed.
+(() => {
+  const ta = document.getElementById('find-q');
+  if (!ta || CSS.supports('field-sizing', 'content')) return;
+  const fit = () => { ta.style.height = 'auto'; ta.style.height = Math.min(ta.scrollHeight, 160) + 'px'; };
+  ta.addEventListener('input', fit);
 })();

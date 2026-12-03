@@ -1,9 +1,8 @@
-// The live map's numbers and dots, read by /map every few seconds. Same source as /live: town file plus store.
+// The live map's numbers as JSON, for public/edition/map.js.
 import { connection } from "next/server";
-import { townCount } from "@/landing/town-count";
+import { townReach } from "@/edition-site/reach";
 
 export async function GET() {
   await connection();
-  const { town, total, bookable, dots } = await townCount();
-  return Response.json({ town, total, bookable, dots }, { headers: { "cache-control": "no-store" } });
+  return Response.json(await townReach(), { headers: { "cache-control": "no-store" } });
 }

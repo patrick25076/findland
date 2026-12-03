@@ -38,7 +38,8 @@ function start() {
     c.dataset.id = d.id;
     const top = el('div', 'dc-top');
     top.append(el('span', 'dc-mono', initials(d.name)));
-    const chip = el('span', 'dc-chip ' + d.status, d.status === 'claimed' ? 'Takes bookings' : d.status === 'off' ? 'Listing removed' : 'Not claimed yet');
+    const HOW = { call: 'Booked by phone call', form: 'Booked by web form', email: 'Booked by email', link: 'Online booking' };
+    const chip = el('span', 'dc-chip ' + d.status, d.status === 'claimed' ? 'Claimed' : d.status === 'off' ? 'Listing removed' : HOW[d.reach] || 'Not claimed yet');
     top.append(chip);
     c.append(top, el('h3', 'dc-name', d.name));
     const meta = [d.kind, d.host].filter(Boolean).join(' · ');

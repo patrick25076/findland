@@ -576,3 +576,19 @@ body.edition,.owners-page{overscroll-behavior:none}
 @media(max-width:360px){.phone{transform:scale(.92);transform-origin:top center}}
 @media(prefers-reduced-motion:reduce){.pc-msg{transition:none}.pc-dot,.pc-shimmer,.pc-waiting i{animation:none}}
 .page-cta-row{justify-content:center;flex-wrap:wrap;text-align:center}
+
+/* Map: every dot is bookable; colour says how (call, web form, email, own booking link) */
+.m-open.m-call .m-on,.k-call{fill:#3dffa2;background:#3dffa2}
+.m-open.m-form .m-on,.k-form{fill:#7fa8ff;background:#7fa8ff}
+.m-open.m-email .m-on,.k-email{fill:#f2c46b;background:#f2c46b}
+.m-open.m-link .m-on,.k-link{fill:#eef2f6;background:#eef2f6}
+.m-open.m-call .m-ring{stroke:#3dffa2}.m-open.m-form .m-ring{stroke:#7fa8ff}.m-open.m-email .m-ring{stroke:#f2c46b}.m-open.m-link .m-ring{stroke:#eef2f6}
+#map-caption i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px;vertical-align:middle}
+#map-count b{color:#eef2f6}
+/* Mobile: the search box shows the whole prompt (iOS has no field-sizing) */
+@media(max-width:600px){.find-box{align-items:center}.find-box textarea{min-height:calc(2 * 1.45em + 20px);line-height:1.45}.launch-actions{gap:8px}.launch-actions .button{font-size:.9rem;padding:0 16px}}
+.m-open .m-ring{animation:none;opacity:.3}
+.m-open:nth-child(9n) .m-ring{animation:m-pulse 2.6s ease-out infinite}
+html[data-motion-playing="false"] .m-open .m-ring{animation:none}
+.dc-acts .button{min-height:42px}
+.dc-chip{font-size:.78rem}.road-when{font-size:.78rem}

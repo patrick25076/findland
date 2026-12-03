@@ -18,17 +18,15 @@
       if (!res.ok) return;
       const d = await res.json();
       const nodes = [];
-      for (const p of d.dots.filter(p => !p.bookable)) nodes.push(circle('m-dot', p.x, p.y, 0.42));
-      for (const p of d.dots.filter(p => p.bookable)) {
-        const grp = document.createElementNS(NS, 'g'); grp.setAttribute('class', 'm-open');
-        grp.append(circle('m-ring', p.x, p.y, 1.6), circle('m-on', p.x, p.y, 0.8));
+      for (const p of d.dots.filter(p => !p.reach)) nodes.push(circle('m-dot', p.x, p.y, 0.42));
+      for (const p of d.dots.filter(p => p.reach)) {
+        const grp = document.createElementNS(NS, 'g'); grp.setAttribute('class', 'm-open m-' + p.reach);
+        grp.append(circle('m-ring', p.x, p.y, 1.5), circle('m-on', p.x, p.y, 0.75));
         nodes.push(grp);
       }
       g.replaceChildren(...nodes);
-      count.innerHTML = '';
-      const b1 = document.createElement('b'); b1.textContent = d.total;
-      const b2 = document.createElement('b'); b2.className = 'm-green'; b2.textContent = d.bookable;
-      count.append(b1, ' businesses in ' + d.town + ' can now be found by AI assistants. ', b2, d.bookable === 1 ? ' takes bookings.' : ' take bookings.');
+      const c = d.counts, b = (v) => { const e = document.createElement('b'); e.textContent = v; return e; };
+      count.replaceChildren(b(d.total), ' businesses in ' + d.town + ', each booked the way it already works: ', b(c.call), ' by phone call, ', b(c.form), ' by web form, ', b(c.email), ' by email, ', b(c.link), ' through their own booking link.');
       last = Date.now();
     } catch { /* keep the last picture */ }
   }

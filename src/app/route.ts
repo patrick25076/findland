@@ -69,7 +69,7 @@ const BODY = `    <section class="hero" aria-labelledby="headline">
       </div>
       <div class="card-host" id="demo-frame" tabindex="-1">
         <div class="flow-nav"><ol aria-label="Booking progress"><li aria-current="step">Find</li><li>Choose</li><li>Book</li></ol><button id="restart" class="quiet-action" type="button" hidden>Start over</button></div>
-        <div id="card-slot"><p class="plain-answer">Northwind Husky Farm offers a two-hour safari. Aurora Sleds has an information-only listing.</p></div>
+        <div id="card-slot"><p class="plain-answer">Northwind Husky Farm offers a two-hour safari. Aurora Sleds takes bookings by phone.</p></div>
         <div id="host-actions"></div>
         <div id="confirmation" class="guest-confirm" hidden><h3>Send this request?</h3><p id="request-summary"></p><div><button id="send-request" class="button bright" type="button">Send demo request</button><button id="change-time" class="quiet-action" type="button">Change time</button></div></div>
         <p id="flow-announcement" class="sr-only" aria-live="polite"></p>
