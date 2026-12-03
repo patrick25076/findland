@@ -1,5 +1,5 @@
-owner: Patrick's agents
-status: todo
+owner: Patrick's agent (d2)
+status: doing
 folders: src/app/live, src/app/town
 on the demo path: every step is shown here. This is the picture people remember.
 
