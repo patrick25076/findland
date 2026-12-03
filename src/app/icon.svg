@@ -1,5 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="12" fill="#003580"/>
-  <path d="M20 14h26v9H30v8h13v9H30v12H20z" fill="#fff"/>
-  <circle cx="47" cy="47" r="6" fill="#6ef0a0"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><title>FindLand</title><defs><radialGradient id="g" cx=".4" cy=".36" r=".7"><stop offset="0" stop-color="#fff"/><stop offset=".6" stop-color="#e3f1ea"/><stop offset="1" stop-color="#a9d6bf"/></radialGradient><radialGradient id="h" r=".5"><stop offset="0" stop-color="#b6dfc6" stop-opacity=".55"/><stop offset="1" stop-color="#b6dfc6" stop-opacity="0"/></radialGradient></defs><rect width="64" height="64" rx="14" fill="#090b0a"/><path d="M17 15h25v9.5H28.5v7H40v9.5H28.5V52H17z" fill="#eef1ee"/><circle cx="48.5" cy="19.5" r="12" fill="url(#h)"/><circle cx="48.5" cy="19.5" r="6" fill="url(#g)"/></svg>
