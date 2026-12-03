@@ -33,7 +33,24 @@ confirmation, one fee from the wallet. Plumbers print no prices, so there is no 
 Only if task e1 passed its proof three times: change a price on a page we control, the profile updates on
 screen. (Keenable Monitor)
 
-## A real business from the map, answered in demo mode (task open1, 3 December)
+## Any business: in demo mode every request calls the team's phone (project owner, 3 December 16:10, task husky2)
+
+Anyone who adds the connector and says "book me anything", or presses "Ask the owner" on any card, makes the
+test phone ring. In demo mode (`OUTREACH_MODE` is not `live`, which is today) the rule `DEMO_ALL_CALLS` is on:
+- Every real business has `canBook: true` and is reached by call, whatever was found for it: a phone, a form,
+  only an email, its own online booking system, or nothing. Its own booking link is still shown.
+- The call goes to OWNER_TEST_PHONE and nowhere else. No real number can be dialled: the channel is handed a
+  copy of the business with only the team's phone on it (`src/outreach/target.ts`, tested).
+- Never refused or held: the 5 free bookings counter does not block in demo mode. Nothing is charged.
+- The result says `sentBy: "call"`, `demoMode: true`, and starts with "DEMO MODE, NOT A REAL BOOKING. This
+  request was answered by the Findland team, not by <business>".
+- Exceptions: the team's own demo businesses keep their own way in. The husky farm switched to "its own web
+  form" goes by form, and an emptied wallet still refuses.
+- Off switch: `DEMO_ALL_CALLS=off` on Vercel brings back the rules in the next section. The rule can never
+  apply when `OUTREACH_MODE=live`.
+- EVERY REQUEST RINGS THE PHONE. Search and read freely, but do not send test requests.
+
+## A real business from the map, answered in demo mode (task open1, 3 December). Applies only with `DEMO_ALL_CALLS=off`
 
 Step 2 can now use any reachable business on the map, not only ours. Every business has 5 free confirmed bookings.
 

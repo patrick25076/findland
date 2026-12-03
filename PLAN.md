@@ -56,6 +56,10 @@ CHANGED 3 December 15:00 (project owner's decision, task open1): Findland is a c
 business. Any business we can reach is bookable from the first day, claimed or not. Where the steps below
 say "unclaimed: not bookable", this block wins.
 
+- CHANGED 16:10 (project owner, task husky2): in demo mode every booking request for a real business is a
+  phone call to the team's test phone (`DEMO_ALL_CALLS`, on by default in demo mode, never in live mode).
+  `canBook` is true for every business, nothing is held or refused because of the free bookings counter, and
+  nothing is charged. The lines below describe live mode and demo mode with `DEMO_ALL_CALLS=off`.
 - Reachable comes from what Keenable found: a phone (our voice assistant calls for the customer), the
   business's own web form (a browser fills it), or its own online booking system (the assistant gets that
   link, we send nothing and charge nothing). Email is found but sending by email is not built yet: the reason

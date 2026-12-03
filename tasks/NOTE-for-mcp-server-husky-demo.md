@@ -28,3 +28,13 @@ so it is in the structured result. It is not in `say`.
 
 Please, one change: when the booking has `demoMode: true`, start `say` with the `reason` (or `notice`) text,
 keep "the owner" out of the business's name, and show the same line on the card.
+
+## "Ask the owner" on any business (project owner, 16:10)
+The app now answers `canBook: true` and `reachBy: "call"` for every real business in demo mode, and
+`request_booking` is a call to the team's phone. Read in your code, not changed:
+- `card.html` adds the Ask button to every card, also when `bookable` is false. Good, nothing hidden.
+- `tools.py` `request_booking` refuses before the app is asked when `canBook` is not true. With the app's
+  new answer that no longer happens for any business.
+- `rules.check` still refuses on a claimed business's limits (party size, days, hours) before the app is
+  asked. Real businesses are unclaimed today, so this does not block. If one is claimed later, it would.
+- No extra field is needed for the button to work.
