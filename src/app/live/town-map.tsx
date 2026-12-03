@@ -29,7 +29,7 @@ export function TownMap({
 
   useEffect(() => {
     if (!box.current) return;
-    maplibregl.setWorkerUrl(new URL("/live/map-worker", window.location.origin).href);
+    maplibregl.setWorkerUrl(`https://cdn.jsdelivr.net/npm/maplibre-gl@${maplibregl.getVersion()}/dist/maplibre-gl-worker.mjs`);
     const m = new maplibregl.Map({
       container: box.current,
       style: STYLE,

@@ -69,7 +69,7 @@ export function LiveScreen() {
       <header className="col-span-2 flex items-baseline justify-between gap-6 bg-[#0b0d10] px-8 py-5">
         <h1 className="text-[clamp(1.5rem,2.6vw,3rem)] font-semibold leading-tight tracking-tight">
           <span className="tabular-nums">{dots.length}</span> {dots.length === 1 ? "business" : "businesses"} in {townName} can now be found by AI
-          assistants. <span className="tabular-nums text-green-400">{bookable}</span> take bookings.
+          assistants. <span className="tabular-nums text-green-400">{bookable}</span> {bookable === 1 ? "takes" : "take"} bookings.
         </h1>
         <span className={`shrink-0 text-sm ${offline ? "text-red-400" : "text-zinc-500"}`}>
           {offline ? "Connection lost, retrying" : "Live"}
