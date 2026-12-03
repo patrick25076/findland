@@ -1,5 +1,5 @@
-owner: Patrick's agents
-status: todo
+owner: Patrick's agent (s1)
+status: doing
 folders: src/store
 on the demo path: every step. WITHOUT THIS THE LIVE DEMO BREAKS.
 
