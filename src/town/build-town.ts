@@ -21,7 +21,7 @@ const NOT_OWN_SITE = [
   "lapinkansa", "hs.fi", "iltalehti", "is.fi", "mtvuutiset", "suomi.fi", "ytj.fi", "prh.fi", "theculturetrip",
   "timeout.com", "medium.com", "blogspot", "wordpress.com", "santaclausvillage.info", "uber.com", "bolt.eu",
   "trip.com", "lastminute", "maps.apple.com", "infobel", "marriott", "fixmera", "venuu", "booksalon",
-  "getfromairport", "kontakto", "infoweb", "yritys",
+  "getfromairport", "kontakto", "infoweb", "yritys", "rekisteri",
 ];
 
 function hostOf(url: string): string {
