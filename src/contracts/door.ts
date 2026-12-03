@@ -42,6 +42,10 @@ export const DoorSchema = z.object({
   reachBy: OwnerReachSchema.optional(),
   ownerContact: z.string().optional(),
   facts: z.array(FactSchema),
+  // Keenable page monitor on the page the offers came from, started when the owner claims.
+  monitorId: z.string().optional(),
+  pageVersion: z.number().int().optional(),
+  pageFetchedAt: z.iso.datetime({ offset: true }).optional(),
 });
 
 export type Door = z.infer<typeof DoorSchema>;

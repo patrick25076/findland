@@ -29,6 +29,9 @@ export const BookingSchema = z.object({
   transcript: z.string().optional(),
   // What the owner typed as the job's value, in euro cents. Never guessed from the page.
   jobValueCents: z.number().int().min(0).optional(),
+  // Receipt of what the business page said when the booking was made: Keenable monitor version.
+  pageVersion: z.number().int().optional(),
+  pageFetchedAt: z.iso.datetime({ offset: true }).optional(),
 });
 
 export type Booking = z.infer<typeof BookingSchema>;
