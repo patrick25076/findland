@@ -222,7 +222,7 @@ const STATUS_LINE: Record<Booking["status"], string> = {
   declined: "Owner declined. No charge",
   counter_offer: "Owner offered another time",
   in_window: "Booked. Free to cancel until the window ends",
-  charged: "Booked. 1 credit taken",
+  charged: "Booked. Booking fee taken",
   cancelled: "Cancelled in time. No charge",
   refused: "Refused",
 };
