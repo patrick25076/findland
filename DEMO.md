@@ -36,6 +36,7 @@ profile updates on screen. (Keenable Monitor)
 - Owner channel: fake
 - Answer reader: fake
 - Store: in memory
+- Earnings receipt: "page version" is the time the fact was read, until t1 stores the Time Machine copy
 - Owner pages: claiming a door has no code check yet; Top up adds 5 test credits while the wallet is fake
 
 ## Backups

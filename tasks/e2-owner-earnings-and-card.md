@@ -1,5 +1,5 @@
 owner: Patrick (agent e2)
-status: doing
+status: done
 folders: src/app/(owner)/earnings, src/doors/card
 on the demo path: step 4 (what the owner sees) and step 1 (the card). Wave 2.
 
@@ -19,3 +19,4 @@ On the live address, on fakes: three confirmed bookings show the right totals an
 for two different businesses with their own logo and colour. Screenshots of both.
 
 ## Result
+Shipped on findland.app: earnings at /earnings/<doorId> (task folder, so not /owner/), live proof 3 jobs = €515.50 and €3 fees with receipts; `DoorCard` from src/doors/card shows at /earnings/card-preview for 2 businesses with their own colours, but /live, /chat and the claim page still have to import it (their owners).
