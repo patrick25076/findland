@@ -1,5 +1,5 @@
 owner: Patrick's agent (a2)
-status: doing
+status: done
 folders: src/flow
 on the demo path: steps 2, 3, 4
 
@@ -15,3 +15,4 @@ Tests on fakes for: the happy path, a cancel inside the window (wallet unchanged
 for the same booking (no second charge), an empty wallet (refused), a party larger than the limit (refused).
 
 ## Result
+Shipped `src/flow/booking-flow.ts` (`createBookingFlow({store, wallet, channel, reader})`: request, answer/answerSaid, cancel, get/settle/settleDue; `get` charges once the window is over, so polling is enough), 7 tests pass on fakes (`pnpm dlx tsx --test src/flow/booking-flow.test.ts`); window length is env `BOOKING_WINDOW_SECONDS` (default 20), not yet in `.env.example`.
