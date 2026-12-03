@@ -252,8 +252,6 @@ take real money.
   with `OwnerAnswerSchema`. On a timeout or a bad output it falls back to the keyword reader in
   [`src/fakes/fake-answer-reader.ts`](../src/fakes/fake-answer-reader.ts). Limit: that reader treats a reply
   with no "no" word as yes. The three buttons on the confirm page do not go through a model at all.
-- The chat page: [`src/app/chat/agent.ts`](../src/app/chat/agent.ts) has a 60 second timeout per model call,
-  1 retry and at most 14 steps. Without a model key a fixed script runs the same tools.
 - The tools themselves never wait for the owner. `request_booking` returns at once and the assistant polls
   `get_booking`.
 
@@ -297,7 +295,8 @@ every service is ready. Read at https://findland.app/api/health on 3 December 20
 
 **The app's own tools**, `/api/mcp`: [`src/app/api/mcp/route.ts`](../src/app/api/mcp/route.ts) registers 8
 tools with `mcp-handler`. The logic is plain functions in [`tools.ts`](../src/app/api/mcp/tools.ts), and the
-chat page calls the same functions.
+connector calls these tools as an MCP client. (The app's own chat page was removed on 3 December: `/chat` now
+sends the visitor to the home page.)
 
 | Tool | What it does |
 |---|---|
