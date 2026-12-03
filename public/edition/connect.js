@@ -22,6 +22,7 @@
   const note = document.getElementById('try-note');
   const say = {
     chatgpt: 'Address copied. In ChatGPT: Settings, then Connectors, then Create. Paste it and save.',
+    claude: 'Claude opens with FindLand filled in. Press Add. The address is copied too.',
     agent: 'Address copied: ' + URL_MCP + '. Paste it where your agent adds an MCP server.',
   };
   document.querySelectorAll('[data-copy-mcp]').forEach((a) => a.addEventListener('click', () => {

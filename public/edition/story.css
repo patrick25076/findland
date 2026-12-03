@@ -743,3 +743,4 @@ html[data-motion-playing="false"] .relay-wire i{animation:none}
 .relay-wire i{background:#eef2f6;box-shadow:0 0 8px rgba(238,242,246,.8)}
 .relay-flow{grid-template-columns:minmax(0,1fr) 56px minmax(0,1fr) 56px minmax(0,.9fr) 56px minmax(0,1fr)}
 @media(max-width:1000px){.relay-node,.relay-core,.relay-yes{justify-items:start;text-align:left}.relay-ways{max-width:320px}.relay-wire{background:repeating-linear-gradient(180deg,rgba(238,242,246,.18) 0 3px,transparent 3px 7px);margin-left:31px}}
+.connect-steps a.button,.connect-steps a.button:hover{color:#05070c;text-decoration:none;background:#eef2f6}

@@ -13,7 +13,7 @@ const BODY = `    <section class="hero" aria-labelledby="headline">
         <h1 id="headline" class="enter"><img src="/edition/assets/findland.svg" width="1000" height="224" alt="FindLand"><span class="sr-only">: book local businesses from any AI assistant</span></h1>
         <p class="launch-dek enter">Any business, bookable by AI.<br> Even the ones that only answer the phone.</p>
         <div class="try-row enter">
-          <a class="button bright" href="${ADD_TO_CLAUDE}" target="_blank" rel="noopener">Try in Claude</a>
+          <a class="button bright" href="${ADD_TO_CLAUDE}" target="_blank" rel="noopener" data-copy-mcp="claude">Try in Claude</a>
           <a class="button ghost" href="https://chatgpt.com/#settings/Connectors" target="_blank" rel="noopener" data-copy-mcp="chatgpt">Try in ChatGPT</a>
           <a class="button ghost" href="#connect" data-copy-mcp="agent">Try in your agent</a>
         </div>
@@ -134,7 +134,7 @@ const BODY = `    <section class="hero" aria-labelledby="headline">
     <section id="connect" class="business-note connect-note" aria-labelledby="connect-title"><div class="wrap business-grid">
       <div data-reveal><h2 id="connect-title">Book for real<br> from your chat.</h2><p>Add FindLand to Claude. It finds real businesses, reads their own websites and sends your request to the owner.</p></div>
       <ol class="connect-steps" data-reveal>
-        <li><span>Press <a class="button bright small" href="${ADD_TO_CLAUDE}" target="_blank" rel="noopener">Add to Claude</a> Claude opens with FindLand filled in. Press Add.</span></li>
+        <li><span>Press <a class="button bright small" href="${ADD_TO_CLAUDE}" target="_blank" rel="noopener" data-copy-mcp="claude">Add to Claude</a> Claude opens with FindLand filled in. Press Add.</span></li>
         <li><span>Anywhere else, paste this address where your assistant adds an MCP server.<span class="mcp-url"><code id="mcp-url">https://<wbr>mcp.findland.app/mcp</code><button class="quiet-action" type="button" id="copy-mcp" aria-label="Copy the MCP address">Copy</button></span></span></li>
         <li><span>In ChatGPT: Settings, then Connectors, then Create. Paste the address and save.</span></li>
         <li><span>Ask: “Find a husky safari for two in Rovaniemi on Friday.” Agents can read <a href="/agents.md">agents.md</a> and <a href="/llms.txt">llms.txt</a>.</span></li>
