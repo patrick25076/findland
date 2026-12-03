@@ -1,4 +1,4 @@
-import { Keenable } from "keenable";
+import { Keenable, type MonitorRun } from "keenable";
 
 export type PageReading = { version: number | null; fetchedAt: string | null };
 export type RunReading = PageReading & { changed: boolean; summary: string | null; items: string[] };
@@ -42,12 +42,26 @@ export class KeenableWatcher implements PageWatcher {
         }),
       (r) => r.id,
     );
-    const first = await this.runNow(m.id);
+    // Creating a page monitor starts its baseline run: wait for that one.
+    const first = await this.runNow(m.id, false);
     return { monitorId: m.id, version: first.version, fetchedAt: first.fetchedAt };
   }
 
-  async runNow(monitorId: string): Promise<RunReading> {
-    const queued = await timed(`trigger ${monitorId}`, () => this.client.monitors.trigger(monitorId), (r) => r.status);
+  private async newestRun(monitorId: string): Promise<MonitorRun> {
+    const list = await timed(`runs ${monitorId}`, () => this.client.monitors.runs(monitorId, { limit: 1 }));
+    if (!list.data[0]) throw new Error(`monitor ${monitorId} has no run`);
+    return list.data[0];
+  }
+
+  async runNow(monitorId: string, trigger = true): Promise<RunReading> {
+    let queued: MonitorRun;
+    try {
+      if (!trigger) throw new Error("run_in_progress");
+      queued = await timed(`trigger ${monitorId}`, () => this.client.monitors.trigger(monitorId), (r) => r.status);
+    } catch (err) {
+      if (!/run_in_progress|409/.test((err as Error).message)) throw err;
+      queued = await this.newestRun(monitorId);
+    }
     const until = Date.now() + RUN_WAIT_MS;
     let run = queued;
     while (!["completed", "failed", "cancelled"].includes(run.status)) {
