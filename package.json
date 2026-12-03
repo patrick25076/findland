@@ -13,6 +13,7 @@
     "check": "pnpm -s typecheck"
   },
   "dependencies": {
+    "@anthropic-ai/sdk": "^1.16.0",
     "@upstash/redis": "^1.41.1",
     "creem": "^2.1.0",
     "keenable": "^0.5.0",
