@@ -2,6 +2,7 @@ import { DoorSchema, type Door, type DoorLimits } from "@/contracts/door";
 import { creem } from "@/creem/creem-api";
 import { creemWallet } from "@/creem/instance";
 import { createBookingFlow, FlowError } from "@/flow/booking-flow";
+import { AURORA_DOOR_ID, auroraDoor } from "@/demo-aurora/door";
 import { DEMO_DOOR_ID } from "@/keenable/monitor/demo-price";
 import { buildDemoDoor, DEMO_LABEL, readDemoDoor } from "@/keenable/monitor/refresh";
 import { DEMO_FORM_DOOR_ID, demoFormDoor } from "@/owner-channel/form/demo-form-door";
@@ -33,7 +34,7 @@ type FakeTopUp = { topUp(doorId: string, credits: number): Promise<void> };
  * Puts the demo business in a known state: claimed, limits set, no open bookings, and exactly `credits`
  * in its wallet. 0 empties the wallet, so the next request is refused. Only ever touches the demo door.
  */
-export const DEMO_DOOR_IDS = [DEMO_DOOR_ID, DEMO_FORM_DOOR_ID] as const;
+export const DEMO_DOOR_IDS = [DEMO_DOOR_ID, DEMO_FORM_DOOR_ID, AURORA_DOOR_ID] as const;
 export type DemoDoorId = (typeof DEMO_DOOR_IDS)[number];
 
 export async function resetDemoDoor(origin: string, credits: number, doorId: DemoDoorId = DEMO_DOOR_ID): Promise<DemoReset> {
@@ -43,6 +44,9 @@ export async function resetDemoDoor(origin: string, credits: number, doorId: Dem
   if (doorId === DEMO_FORM_DOOR_ID) {
     // The form door is fixed data, written again on every reset: web form only, form switched on.
     door = DoorSchema.parse(demoFormDoor());
+  } else if (doorId === AURORA_DOOR_ID) {
+    // Fixed data too, the same list its page shows. Every reset puts it back on "reach by: call".
+    door = DoorSchema.parse(auroraDoor());
   } else {
     const stored = await store.getDoor(doorId);
     if (stored) {

@@ -24,11 +24,24 @@ profile updates on screen. (Keenable Monitor)
 
 ## Prepared businesses (tested, with consent or played by a teammate)
 
-1. Koski Plumbing (Findland demo business). Ours, not a real company. A teammate plays the owner.
-   - Door id: `door-demo-business`. Business page: https://findland.app/demo-business
-   - Found by `find_businesses` for "northern lights", "husky safari" and "plumber" in Rovaniemi, first in the
-     list, `canBook: true`. Offers: leak repair, drain cleaning, husky safari, northern lights evening tour (€85).
+1. Kuura Aurora Tours. Ours, not a real company: the last line of its page says the Findland team runs it for
+   demonstrations. A teammate plays the owner. This is the business for the northern lights booking on stage.
+   - Door id: `door-demo-aurora`. Business page: https://findland.app/kuura-aurora-tours
+   - Found by `find_businesses` for "northern lights" in Rovaniemi, first in the list, `canBook: true`.
+     Offers: evening tour by minibus €89, snowshoe walk €109, photography tour €149, private tour €520.
    - Fee: 3 credits per confirmed booking. Limits: up to 8 people, every day, 7:00 to 24:00 (a 21:00 tour is accepted).
+   - Reached by call. The phone that rings is always OWNER_TEST_PHONE, never another number. While
+     `USE_REAL_VOICE=1` is not set on Vercel, the request goes to the confirm page instead and the booking says `channel: "link"`.
+   - RESET BEFORE EACH RUN: open https://findland.app/demo-business/reset and press "Set wallet to 30 credits"
+     in the first block (Kuura Aurora Tours). It writes the door again (claimed, limits, reach by call), cancels
+     its open bookings and sets the wallet. "Empty the wallet" in the same block prepares the refusal.
+     Without a browser: `POST https://findland.app/api/demo/reset` with `{"credits": 30, "doorId": "door-demo-aurora"}`.
+   - Owner page: https://findland.app/claim/door-demo-aurora
+2. Koski Plumbing (Findland demo business). Ours, not a real company. A teammate plays the owner.
+   - Door id: `door-demo-business`. Business page: https://findland.app/demo-business
+   - Found by `find_businesses` for "husky safari" and "plumber" in Rovaniemi, first in the
+     list, `canBook: true`. Offers: leak repair, drain cleaning, husky safari. No northern lights tour any more.
+   - Fee: 3 credits per confirmed booking. Limits: up to 8 people, every day, 7:00 to 24:00.
    - The reset below also reads the page again, so a new offer on /demo-business is on the door after one reset.
    - Reset the wallet to 30 credits: open https://findland.app/demo-business/reset and press
      "Set wallet to 30 credits". It also cancels the door's open bookings and opens the door again.
@@ -60,7 +73,7 @@ profile updates on screen. (Keenable Monitor)
      `node --env-file-if-exists=.env.local --import tsx voice/call-proof.ts reach link` (`reach call` turns
      the call back on).
      One phone call at a time, only for doors whose id starts with `door-demo`. Anything else gets the confirm page.
-2. Koski Sauna Repair (Findland demo business). Ours, not a real company. Its only way in is a web form.
+3. Koski Sauna Repair (Findland demo business). Ours, not a real company. Its only way in is a web form.
    - Door id: `door-demo-form`. Its form: https://findland.app/demo-business/contact (the page still says Koski Plumbing).
    - A booking request to it starts a browser on a boat cloud machine that types the request into the form and
      sends it once. Open https://findland.app/live first: the browser shows there while it works (about 18
@@ -70,7 +83,6 @@ profile updates on screen. (Keenable Monitor)
    - Fee: 3 credits. Reset to 30 credits: https://findland.app/demo-business/reset, second block. Without a
      browser: `POST https://findland.app/api/demo/reset` with `{"credits": 30, "doorId": "door-demo-form"}`.
    - Only this one form on `findland.app` can be filled. Any other door with the form switch on gets the confirm page.
-3. (fill in)
 
 ## Mocked right now
 

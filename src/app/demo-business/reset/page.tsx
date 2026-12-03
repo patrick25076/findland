@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { connection } from "next/server";
+import { AURORA_DOOR_ID, AURORA_NAME } from "@/demo-aurora/door";
 import { DEMO_DOOR_ID } from "@/keenable/monitor/demo-price";
 import { DEMO_FORM_DOOR_ID } from "@/owner-channel/form/demo-form-door";
 import { creditsFor, feeFor } from "@/pricing/fee";
@@ -48,9 +49,14 @@ export default async function ResetDemoBusiness() {
         Each button also claims the door, sets its limits and cancels its open bookings. CREEM test mode only.
       </p>
       <DoorReset
+        doorId={AURORA_DOOR_ID}
+        title={`${AURORA_NAME}: northern lights tours, requests go out as a phone call`}
+        note="Business page: /kuura-aurora-tours. The phone that rings is always OWNER_TEST_PHONE. Each reset sets it back to call."
+      />
+      <DoorReset
         doorId={DEMO_DOOR_ID}
-        title="Koski Plumbing: requests go to the owner's confirm link"
-        note="Business page: /demo-business."
+        title="Koski Plumbing: the second demo business"
+        note="Business page: /demo-business. Requests reach it the way its owner page says, link or call."
       />
       <DoorReset
         doorId={DEMO_FORM_DOOR_ID}
