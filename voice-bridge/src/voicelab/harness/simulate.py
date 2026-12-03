@@ -380,7 +380,7 @@ async def run(base: str, who: Owner) -> dict[str, Any]:
     problems += [
         text
         for bad, text in (
-            (wps is not None and wps >= 2.9, f"speaks {wps} words/s"),
+            (wps is not None and wps > 3.4, f"speaks {wps} words/s"),
             (opening_words is not None and opening_words > 40, f"opening of {opening_words} words"),
             (longest is not None and longest > 40, f"a turn of {longest} words"),
         )

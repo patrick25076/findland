@@ -28,7 +28,7 @@ logger = logging.getLogger(__name__)
 TENANT_PREFIX = "findland:"
 TZ = ZoneInfo("Europe/Helsinki")
 REPO = Path(__file__).resolve().parents[3]
-VOICE = os.getenv("BRIDGE_VOICE", "Iapetus")
+VOICE = os.getenv("BRIDGE_VOICE", "Charon")
 
 SAMPLE = {
     "ok": True,
@@ -42,7 +42,7 @@ SAMPLE = {
     "guestName": "Maria",
 }
 
-KICK_OFF = "(The call was just picked up. Say your opening now, in your own words and unhurried, then stop and listen.)"
+KICK_OFF = "(The call was just picked up. Say your opening now, in your own words, then stop and listen.)"
 
 FAREWELL = (
     r"\b(goodbye|good bye|bye( bye)?|have a (good|nice|great|lovely) (day|evening|one)|take care"
@@ -98,10 +98,10 @@ def instruction(info: dict[str, Any]) -> str:
     today = datetime.now(TZ).strftime("%A %d %B %Y")
     name = str(info.get("guestName") or "").strip()
     under = f", under the name {name}" if name else ""
-    return f"""You are on a live phone call. You are FindLand, an AI assistant phoning {info['business']} to book for a guest. You speak slowly, calmly and clearly, like someone relaxed on the phone with time to spare: an unhurried pace, a small pause between phrases, never rushed.
+    return f"""You are on a live phone call. You are FindLand, an AI assistant phoning {info['business']} to book for a guest. You speak clearly at a natural, brisk conversational pace, like a friendly, busy person on the phone who gets to the point.
 
 You always:
-- Open in English, in your own words, with two short unhurried sentences and a question, about this: "Hi, this is FindLand calling. I'd like to book {info['what']} for {people}, on {info['whenSpoken']}{under}. Can you confirm that?" Say the name FindLand clearly, with a little weight on it. Say the day and time the short way a person would. Then stop and listen.
+- Open in English, in your own words, with two short sentences and a question, about this: "Hi, this is FindLand calling. I'd like to book {info['what']} for {people}, on {info['whenSpoken']}{under}. Can you confirm that?" Say the name FindLand clearly, with a little weight on it. Say the day and time the short way a person would. Then stop and listen.
 - After the opening, say ONE short sentence per turn, about 12 words at most.
 - Stop talking the moment the person talks. Never start a sentence again from its beginning.
 - Stay completely silent while the person thinks or checks. "Hmm", "let me check", "one second" and half sentences need no reply, not even "okay".

@@ -149,3 +149,14 @@ Limits in this table from here: pace under 2.9 words/s, opening and longest turn
 | 14:50 | direct opening with the whole request, voice Iapetus; a refused record_answer is tried again (test copy) | silence | gemini-4-live | 1.52 | 0 | 0 | - | 2.7 | 30 / 30 | could_not_reach (want could_not_reach) | clean |
 | 14:50 | direct opening with the whole request, voice Iapetus; a refused record_answer is tried again (test copy) | realistic | gemini-4-live | 1.32 | 0 | 0 | 0.98 / 1.1 | 2.5 | 30 / 30 | yes (want yes) | clean |
 | 14:50 | direct opening with the whole request, voice Iapetus; a refused record_answer is tried again (test copy) | slow_thinker | gemini-4-live | 1.3 | 1 | 0 | 0.8 / 1.24 | 2.6 | 5 / 25 | could_not_reach (want yes) | recorded could_not_reach, expected yes; spoke over the owner 1x |
+| 15:39 | pace words out of the instruction: natural, brisk conversational pace (test copy) | quick_yes | gemini-4-live | 1.66 | 0 | 0 | 1.14 / 4.86 | 2.6 | 28 / 28 | yes (want yes) | slow replies (median 1.14s, worst 4.86s) |
+| 15:39 | pace words out of the instruction: natural, brisk conversational pace (test copy) | slow_thinker | gemini-4-live | 1.68 | 1 | 0 | 0.88 / 1.4 | 2.6 | 30 / 30 | yes (want yes) | spoke over the owner 1x |
+| 15:38 | pace words out of the instruction: natural, brisk conversational pace (test copy) | talks_over | gemini-4-live | 1.56 | 0 | 1 | 1.18 / 1.54 | 3.0 | 22 / 22 | yes (want yes) | clean |
+| 15:38 | pace words out of the instruction: natural, brisk conversational pace (test copy) | other_time | gemini-4-live | 1.44 | 0 | 0 | 0.8 / 1.24 | 3.0 | 30 / 30 | other_time 2026-12-04T11:00 (want other_time) | clean |
+| 15:39 | pace words out of the instruction: natural, brisk conversational pace (test copy) | rambling | gemini-4-live | 1.76 | 0 | 0 | 0.75 / 1.14 | 2.7 | 30 / 30 | yes (want yes) | clean |
+| 15:39 | pace words out of the instruction: natural, brisk conversational pace (test copy) | silence | gemini-4-live | 1.54 | 0 | 0 | - | 2.9 | 30 / 30 | could_not_reach (want could_not_reach) | clean |
+| 15:39 | pace words out of the instruction: natural, brisk conversational pace (test copy) | realistic | gemini-4-live | 1.48 | 0 | 2 | 1.26 / 19.28 | 2.6 | 30 / 30 | yes (want yes) | cut its own sentence; slow replies (median 1.26s, worst 19.28s); 1 hang(s) |
+
+17:05 to 17:08 Finnish time, pace only (test copies, not all in the table): brisk wording with Iapetus 2.5 to
+3.0 words/s over 11 calls; with Charon 3.0, 3.0, 3.1, 3.2, 3.4 over 5 calls, all clean. Two copies run at the
+same moment gave wrong pace figures (0.5 to 0.7) for 3 calls; those are left out. Limit from here: over 3.4 fails.

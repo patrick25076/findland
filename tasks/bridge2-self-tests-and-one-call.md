@@ -82,6 +82,12 @@ Calls.json`, `[store] answer ... (warm)`.
   guest"). Today every call goes to the team's own phone. Before any real business is called, the opening
   should say it again.
 
+17:08 Finnish time, pace only: the instruction now says "a natural, brisk conversational pace" (no slow, calm or unhurried), and the voice is Charon at 3.0 to 3.4 words per second on the test copy (5 calls, all clean, answers right, opening complete), live on the bridge.
+- Iapetus with the same wording reached 2.5 to 3.0 (11 calls), under the 2.9 to 3.2 target in most runs, so the
+  rule given applied: the fastest male voice tested. To go back to Iapetus at 2.5 to 3.0: start the bridge
+  with `BRIDGE_VOICE=Iapetus`.
+- No time-stretch or slow-down is applied to the audio in the bridge. The pace is the model's.
+
 What was wrong at the start: the bridge's shell had `GOOGLE_API_KEY` set but empty and the loader kept the
 empty value; and the SDK's default API version (v1) answers 404 for live sessions (v1beta works). The fallback
 model gemini-3.8-live refused the thinking setting, so the fallback step could never start. All three fixed.

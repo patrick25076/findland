@@ -42,6 +42,8 @@ Changed later on 3 December (task bridge2):
 - From 16:52: the call is direct. The opening carries the whole request ("Hi, this is FindLand calling. I'd
   like to book ... Can you confirm that?"), and the voice is `Iapetus` (`BRIDGE_VOICE`), the slowest of five
   male voices measured. This replaces the piece-by-piece opening described above.
+- From 17:08: a natural, brisk pace in the instruction and voice `Charon` (3.0 to 3.4 words per second
+  measured; `Iapetus` reached 2.5 to 3.0 with the same wording).
 - Before that: voice `Vindemiatrix`, measured slower than the first choice. Filler such as "Let me save
   that" before the goodbye is taken off the line.
 - "Hmm, let me check" holds the assistant's reply until a real answer comes. After the answer is recorded and
