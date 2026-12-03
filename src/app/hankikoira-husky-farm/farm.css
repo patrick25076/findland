@@ -157,9 +157,15 @@
   outline-offset: 2px;
 }
 .hk-row {
-  display: grid;
+  display: flex;
+  flex-wrap: wrap;
   gap: 0 14px;
-  grid-template-columns: repeat(auto-fit, minmax(92px, 1fr));
+}
+.hk-row label {
+  flex: 1 1 96px;
+}
+.hk-row label:first-child {
+  flex: 1.6 1 160px;
 }
 .hk-card button {
   width: 100%;
@@ -176,7 +182,7 @@
 .hk-card button:hover {
   background: #fff;
 }
-.hk-foot {
+.hk .hk-foot {
   box-sizing: border-box;
   max-width: 1180px;
   margin: 0 auto;

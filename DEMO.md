@@ -179,6 +179,13 @@ We never take the guest's money. The guest pays the business the way that busine
   Doors whose id starts with `door-demo` are claimed with one press, and tests may claim only those.
 - Owner pages: while the wallet is fake, a pack button adds its credits without a payment and the fake wallet takes 1 credit per booking whatever the door's fee
 
+- Husky farm (task husky1): its page, form and receiving page are ours. The form fill is real (a boat browser).
+  Its profile is read from the page by Keenable on each reset. If Keenable cannot read the page at that
+  moment, the reset writes the same texts the page shows, and the live log says which of the two happened
+- How the guest pays (task husky1): we show the business's payment option and never process a payment. The
+  aurora payment link leads to a page of ours, not to a real payment page. `mcp.findland.app` does not show
+  the new `pay` fields on its cards yet (note: `tasks/NOTE-for-mcp-server-payment.md`)
+
 ## Checked end to end at 13:40 on 3 December (task h1)
 
 On https://findland.app with real Keenable, the CREEM test wallet, the shared store and the Claude answer
