@@ -3,8 +3,8 @@ import { connection } from "next/server";
 import { getDemoPrice } from "@/keenable/monitor/demo-price";
 
 export const metadata: Metadata = {
-  title: "Koski Plumbing, Rovaniemi",
-  description: "Plumber in Rovaniemi. Leak repair and drain cleaning. Book by email.",
+  title: "Koski Plumbing, Rovaniemi (Findland demo business)",
+  description: "A demo business run by the Findland team. Plumber in Rovaniemi, and husky safaris in winter.",
 };
 
 // Blocking render: a crawler must get the price in the first HTML, not a streamed placeholder.
@@ -15,8 +15,14 @@ export default async function DemoBusiness() {
   const price = await getDemoPrice();
   return (
     <main style={{ maxWidth: 640, margin: "0 auto", padding: "48px 24px", fontFamily: "Georgia, serif", lineHeight: 1.6 }}>
+      <p style={{ margin: 0, padding: "8px 12px", background: "#fff3c4", border: "1px solid #e0c060", fontSize: 14 }}>
+        Findland demo business. Not a real company: the Findland team runs this page and answers its bookings.
+      </p>
       <h1>Koski Plumbing</h1>
-      <p>Plumber in Rovaniemi since 1998. We fix leaks and blocked drains in homes and small shops.</p>
+      <p>
+        Plumber in Rovaniemi since 1998. We fix leaks and blocked drains in homes and small shops. In winter the
+        family farm also runs husky safaris.
+      </p>
 
       <h2>Services and prices</h2>
       <table style={{ borderCollapse: "collapse", width: "100%" }}>
@@ -28,6 +34,10 @@ export default async function DemoBusiness() {
           <tr>
             <td style={{ padding: "6px 0" }}>Drain cleaning</td>
             <td style={{ padding: "6px 0", textAlign: "right" }}>€120</td>
+          </tr>
+          <tr>
+            <td style={{ padding: "6px 0" }}>Husky safari, 2 hours, per person</td>
+            <td style={{ padding: "6px 0", textAlign: "right" }}>€95</td>
           </tr>
         </tbody>
       </table>

@@ -23,6 +23,9 @@ const label = { display: "block", marginTop: 14, fontSize: 15 };
 export default function DemoBusinessContact() {
   return (
     <main style={{ maxWidth: 640, margin: "0 auto", padding: "32px 24px", fontFamily: "Georgia, serif", lineHeight: 1.4, color: "#111" }}>
+      <p style={{ margin: "0 0 12px", padding: "6px 10px", background: "#fff3c4", border: "1px solid #e0c060", fontSize: 14 }}>
+        Findland demo business. Not a real company.
+      </p>
       <h1 style={{ margin: 0, fontSize: 32, fontWeight: 700 }}>Koski Plumbing</h1>
       <p style={{ marginTop: 6 }}>Ask for a visit. We answer within the hour.</p>
 

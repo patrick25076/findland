@@ -97,6 +97,8 @@ export function pageReceipt(door: Door): { pageVersion?: number; pageFetchedAt?:
   return { pageVersion: door.pageVersion, pageFetchedAt: door.pageFetchedAt };
 }
 
+export const DEMO_LABEL = "Findland demo business";
+
 /** Builds the demo business's door from its page (read by Keenable), unclaimed. Replaces an old copy. */
 export async function buildDemoDoor(origin: string): Promise<Door> {
   const url = `${origin}/demo-business`;
@@ -113,8 +115,11 @@ export async function buildDemoDoor(origin: string): Promise<Door> {
     offers = [
       { name: "Leak repair, call-out", price: `€${await getDemoPrice()}` },
       { name: "Drain cleaning", price: "€120" },
+      { name: "Husky safari, 2 hours, per person", price: "€95" },
     ];
   }
+  // The label travels with the name, so every screen and every assistant sees it is ours.
+  if (!/demo business/i.test(name)) name = `${name} (${DEMO_LABEL})`;
   const fact = (about: string, value: string): Fact => ({ about, value, sourceUrl: url, readAt });
   const door = DoorSchema.parse({
     id: DEMO_DOOR_ID,
