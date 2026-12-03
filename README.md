@@ -34,8 +34,8 @@ business as today. The business pays a small fee only when it says yes.
    whether they can take the booking now. Places are never sold: no business pays to rank higher.
 2. **Check.** The owner's own rules (days, hours, party size, area) are checked before anything is sent.
 3. **Ask.** FindLand reaches the business the way it takes bookings today: a voice agent phones the owner, a
-   browser fills in the business's own web form, an email goes out, or the guest gets the business's own
-   booking link (no fee).
+   browser fills in the business's own web form, or the guest gets the business's own booking link (no fee).
+   Email is not built yet: a business with an email address is reached by call or form when it has one.
 4. **Answer.** The owner says yes, no, or offers another time. Another time comes back as a question in the chat.
 5. **Cancel window.** After a yes, the guest has a short window to cancel. Then the fee is charged.
 6. **Receipt.** Every step of a booking gets a receipt signed with FindLand's key (Ed25519), chained to the one

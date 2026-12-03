@@ -15,6 +15,24 @@ Work that is not on this path does not get built today. Full plan: `PLAN.md`.
 Only if task e1 passed its proof three times: between 3 and 4, change a price on a page we control, the
 profile updates on screen. (Keenable Monitor)
 
+## A real business from the map, answered in demo mode (task open1, 3 December)
+
+Step 2 can now use any reachable business on the map, not only ours. Every business has 5 free confirmed bookings.
+
+1. On https://findland.app/live click a green dot, for example Polarised Tours (`door-polarisedtours-com`).
+   The card says "Can be booked by a phone call from our voice assistant. 5 of 5 free bookings left" and
+   "Demo mode: requests are answered by the Findland team, not sent to Polarised Tours".
+2. In Claude: "Book a northern lights tour for 2 with Polarised Tours on Saturday at 20:00." The result carries
+   `demoNote`, and Claude says it.
+3. A teammate opens `https://findland.app/r/<booking id>`. The page says "Demo mode: this page is answered by
+   the Findland team. Nothing was sent to Polarised Tours." Press Confirm.
+4. The card's free bookings go down by one, the log says "free booking 1 of 5 used, nothing charged".
+5. After 5 confirmed bookings the next request is refused with "held: ... has used its 5 free bookings", and
+   the log shows the message for the owner with the claim link.
+
+Nothing reaches the real business in any of these steps. `OUTREACH_MODE` is not set on Vercel, so it is demo.
+Say on stage: "In demo mode our team answers. With consent, the same request is a phone call to the business."
+
 ## The fee, in one sentence
 
 A fixed fee per confirmed booking, 3 euro for most businesses. Your first 5 bookings are free. Nothing for requests, questions or bookings you decline.
@@ -103,6 +121,13 @@ The amount is fixed per business at claim, from the prices found on its own site
 ## Mocked right now
 
 (Every step that is faked is listed here. Remove the line when it becomes real.)
+- Outreach to real businesses: demo mode (`OUTREACH_MODE=demo`, the default). A request for a real business is
+  answered by the Findland team on the confirm page (or OWNER_TEST_PHONE, or our demo form). No real business
+  is phoned, emailed or sent a form. Every booking, log line, card and confirm page says "demo mode"
+- Email as a way to send a request: not built. Email-only businesses answer "cannot be reached through Findland yet"
+- The message "you have received 5 bookings through Findland; claim your profile and top up" is written to the
+  log with the claim link. It is not sent to the owner
+- Claiming still adds credits for 5 free bookings, also when the business already used some of its 5 before claiming
 - /live headline and map: 293 of the dots are OpenStreetMap places shown for information only (task osm1). `find_businesses` does not return them yet, it reads the 82 Keenable doors
 - Real or fake per service is set by USE_REAL_* env values and shown at /api/health. Live at 13:40: Keenable, CREEM (test mode), the Claude answer reader and the shared store are real. The MCP tools and owner pages use them since 13:07 (task h1)
 - Owner channel: one router picks link, call or form per door and logs why (task w1). Link is the confirm page

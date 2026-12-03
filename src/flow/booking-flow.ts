@@ -181,7 +181,8 @@ export function createBookingFlow(deps: FlowDeps) {
     const ans = OwnerAnswerSchema.parse(input);
     const b = await load(id);
     if (!OPEN.includes(b.status)) throw new FlowError(`booking is ${b.status}, cannot answer`, "bad_state");
-    await log("owner", b, `owner said ${ans.kind}${ans.said ? `: "${ans.said}"` : ""}`);
+    const who = b.demoMode ? "demo mode: the Findland team answered, not the business. It" : "owner";
+    await log("owner", b, `${who} said ${ans.kind}${ans.said ? `: "${ans.said}"` : ""}`);
 
     if (ans.kind === "no") return move(b, "declined", { ownerAnswer: ans });
     if (ans.kind === "other_time") return move(b, "counter_offer", { ownerAnswer: ans }, ans.otherTime);

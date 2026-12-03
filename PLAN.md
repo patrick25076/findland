@@ -30,8 +30,9 @@ most small businesses have no booking system to plug into. We give each of them 
 
 ## The picture people remember
 
-A map of the whole town. Every business is a dot, built from its own website by Keenable: grey when it is
-information only, green when its owner has claimed it and it takes bookings. The town is built in bulk
+A map of the whole town. Every business is a dot, built from its own website by Keenable: green when an
+assistant can book it (by call, by its web form, or through its own online booking link), grey when we found
+no way to reach it yet. The headline says how many can be booked and how each is reached. The town is built in bulk
 (task f1) and stored in the repo, so the map is instant. A booking made in Claude moves across this screen:
 the dot pulses, the owner's phone gets the request, the countdown runs, one credit leaves the wallet.
 
@@ -50,16 +51,39 @@ per business whether a request goes by link, call or form. Do not switch every b
 
 ## How it works, start to finish
 
+CHANGED 3 December 15:00 (project owner's decision, task open1): Findland is a customer channel for every
+business. Any business we can reach is bookable from the first day, claimed or not. Where the steps below
+say "unclaimed: not bookable", this block wins.
+
+- Reachable comes from what Keenable found: a phone (our voice assistant calls for the customer), the
+  business's own web form (a browser fills it), or its own online booking system (the assistant gets that
+  link, we send nothing and charge nothing). Email is found but sending by email is not built yet: the reason
+  says so, and the request goes by call or form when there is one.
+- Every business has 5 free confirmed bookings (`freeBookingsLeft` on the door). A confirmed booking uses one.
+  Declined, cancelled and unanswered requests use none.
+- After the fifth, the next request is held: the assistant gets a refusal it can explain, and the owner's
+  message is "You have received 5 bookings through Findland; claim your profile and top up to keep receiving
+  them" with the claim link. Claiming and topping up through CREEM work as before, and a claimed business pays
+  the fee in credits.
+- `canBook` is true when the business is reachable and (it has free bookings left, or it is claimed with credits).
+- SAFETY SWITCH: `OUTREACH_MODE=demo` is the default and stays on today. In demo mode no real business is
+  phoned, emailed or sent a form. The whole flow runs, but the contact is redirected: the call goes to
+  OWNER_TEST_PHONE, the form is our own demo form, and the confirm page is answered by the team. The booking,
+  the log, the card and the confirm page say "demo mode: the request was answered by the Findland team, not
+  sent to <business>". Only doors whose id starts with `door-demo` (ours) are not redirected. Code:
+  `src/outreach/`, proof: `src/outreach/outreach.test.ts`.
+
 1. BUILD THE DOOR (Keenable). Someone names a business, or an assistant searches "husky safari Rovaniemi".
    Keenable searches and reads the business's own pages. We keep what it offers, prices, opening hours,
    phone, email, and how it takes bookings today. Every fact keeps the address of the page it came from.
-   The door now exists as "unclaimed": visible, with sources, not bookable.
+   The door now exists as "unclaimed": visible, with sources, and bookable when it can be reached (5 free bookings).
 2. THE OWNER CLAIMS IT (CREEM). The owner opens the claim link, proves it is theirs (code to the phone or
    email found on their own site), sets limits (largest group, days, hours), picks how requests reach them
    (link by SMS, or a phone call from our voice agent), and tops up a wallet through a CREEM checkout.
    One credit = one confirmed booking.
 3. AN ASSISTANT ASKS (our MCP server). Inside Claude the assistant calls our tools: find businesses, read a
-   door, request a booking. Unclaimed or empty-wallet doors answer with facts only. Claimed doors accept.
+   door, request a booking. A reachable door with free bookings left accepts, and so does a claimed door with
+   credits. A door with no way in, or with its free bookings used and no claim, answers with facts and the reason.
 4. THE OWNER ANSWERS. The request reaches the owner the way they chose. They say yes, no, or another time.
    With the voice agent this is a real phone call: "A guest wants a husky safari for 2 on Friday at 10. Can
    you take it?" The answer goes back to the assistant.
@@ -76,6 +100,9 @@ per business whether a request goes by link, call or form. Do not switch every b
 | Who pays? | The business, a fixed fee per confirmed booking, from a prepaid CREEM wallet | Clear buyer, and the wallet is CREEM credits doing real work |
 | Percentage or fixed? | Fixed. Never a cut of the booking price | CREEM forbids marketplaces and merchant payouts. We sell software |
 | Does the guest pay us? | Never. The guest pays the business as today | Keeps the guest's money out of CREEM entirely |
+| Who can be booked? (3 Dec 15:00) | Every business we can reach, claimed or not. 5 free confirmed bookings each, then held until the owner claims and tops up | A customer channel for every business from day one. The map says how many can be booked, not how many claimed |
+| Do we contact real businesses today? | No. `OUTREACH_MODE=demo`: the team answers, and every screen says so | Our phone provider does not allow automated calls to Finnish numbers and the event's rules ask for consent |
+| Email as a way to reach a business | Not built yet. Said in the reason, call or form is used instead when there is one | Honest beats pretending |
 | Is being listed free? | Yes. Position can never be bought | Supply grows, and the assistant can trust the results |
 | First way to reach the owner | A confirm link on the owner's phone | Works on any network, done by 11:30 |
 | Showpiece way | Our voice agent phones the owner | Businesses that only have a phone can still answer |
@@ -167,7 +194,8 @@ Each outside service gets one small interface with a fake: `DoorBuilder`, `Walle
 Rules for the demo:
 - Three prepared businesses, tested ten times.
 - The "owner" is a teammate. The phone that rings is not a Finnish number (Twilio blocks automated calls to
-  Finland). Nothing is ever sent to a real business that has not claimed its door.
+  Finland). Nothing is ever sent to a real business: in demo mode a request for one is answered by the team
+  and labelled "demo mode" everywhere.
 - The voice agent says in its first sentence that it is an AI assistant.
 - Backup for every beat: the confirm page instead of the call, the 2-minute video instead of live.
 - The cancelled booking (wallet does not move) goes in the video and the 3-minute version.
