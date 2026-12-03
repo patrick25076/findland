@@ -1,6 +1,6 @@
 // One call to Keenable SELECT (the table tool) over its MCP address. Returns the tool's text answer.
 const ADDRESS = "https://select.keenable.ai/mcp";
-const TIMEOUT_MS = 6 * 60_000;
+const TIMEOUT_MS = 9 * 60_000;
 
 type Answer = { result?: { content?: { text?: string }[]; isError?: boolean }; error?: { message: string } };
 

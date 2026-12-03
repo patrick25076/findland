@@ -6,7 +6,9 @@ import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { select } from "./select";
 
 const OUT = "data/towns/rovaniemi.tours.select.json";
-const AT_ONCE = 3;
+const AT_ONCE = 2;
+// The widest queries timed out on 3 December with 11 to 14 searches each: eight is what SELECT answered in time.
+const MAX_SEARCHES = 8;
 
 type Group = { group: string; what: string; searches: string[] };
 
@@ -194,7 +196,7 @@ FROM (
     recursive := true
   )
   FROM WEB_SEARCH(
-    ${g.searches.map(quote).join(",\n    ")}
+    ${g.searches.slice(0, MAX_SEARCHES).map(quote).join(",\n    ")}
   )
 )
 WHERE operator IS NOT NULL

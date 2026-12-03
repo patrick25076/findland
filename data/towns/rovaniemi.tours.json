@@ -1,6 +1,6 @@
 {
  "town": "Rovaniemi",
- "builtAt": "2026-12-03T13:46:05.312Z",
+ "builtAt": "2026-12-03T13:54:05.208Z",
  "doors": [
   {
    "id": "door-beyondarctic-com",
@@ -8039,6 +8039,286 @@
    "source": "keenable"
   },
   {
+   "id": "door-kivalodesign-com",
+   "name": "Kivalo",
+   "town": "Rovaniemi",
+   "website": "https://kivalodesign.com",
+   "offers": [
+    {
+     "name": "Iso Hirvi Puukko",
+     "price": "169,00 €"
+    },
+    {
+     "name": "Aurora Puukko",
+     "price": "175,00 €"
+    },
+    {
+     "name": "Pöllö Puukko",
+     "price": "169,00 €"
+    },
+    {
+     "name": "Korppi Puukko",
+     "price": "169,00 €"
+    },
+    {
+     "name": "Kivalo Filetti Teräsuojalla",
+     "price": "89,90 €"
+    },
+    {
+     "name": "Teeri Puukko",
+     "price": "185,00€"
+    },
+    {
+     "name": "Karhu Puukko",
+     "price": "179,00€"
+    },
+    {
+     "name": "Kivalo Yleisveitsi",
+     "price": "40,00€"
+    },
+    {
+     "name": "Kuukkeli Puukko",
+     "price": "120,00€"
+    },
+    {
+     "name": "Hirvi Avauspuukko",
+     "price": "95,00€"
+    },
+    {
+     "name": "Hirvi Puukko",
+     "price": "139,00€"
+    },
+    {
+     "name": "Kivalo Fileerausveitsi",
+     "price": "35,00€"
+    }
+   ],
+   "hours": "mon-fri 10:00-16:00",
+   "phone": "+358 40 669 7257",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kivalo",
+     "sourceUrl": "https://kivalodesign.com/en/cart",
+     "readAt": "2026-12-03T13:47:47.845Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://www.kivalodesign.com/",
+     "readAt": "2026-12-03T13:47:47.845Z"
+    },
+    {
+     "about": "hours",
+     "value": "mon-fri 10:00-16:00",
+     "sourceUrl": "https://kivalodesign.com/en/cart",
+     "readAt": "2026-12-03T13:47:47.845Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 669 7257",
+     "sourceUrl": "https://kivalodesign.com/en/cart",
+     "readAt": "2026-12-03T13:47:47.845Z"
+    },
+    {
+     "about": "offer",
+     "value": "Iso Hirvi Puukko, 169,00 €",
+     "sourceUrl": "https://www.kivalodesign.com/",
+     "readAt": "2026-12-03T13:47:47.845Z"
+    },
+    {
+     "about": "offer",
+     "value": "Aurora Puukko, 175,00 €",
+     "sourceUrl": "https://www.kivalodesign.com/",
+     "readAt": "2026-12-03T13:47:47.845Z"
+    },
+    {
+     "about": "offer",
+     "value": "Pöllö Puukko, 169,00 €",
+     "sourceUrl": "https://www.kivalodesign.com/",
+     "readAt": "2026-12-03T13:47:47.845Z"
+    },
+    {
+     "about": "offer",
+     "value": "Korppi Puukko, 169,00 €",
+     "sourceUrl": "https://www.kivalodesign.com/",
+     "readAt": "2026-12-03T13:47:47.845Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kivalo Filetti Teräsuojalla, 89,90 €",
+     "sourceUrl": "https://www.kivalodesign.com/",
+     "readAt": "2026-12-03T13:47:47.845Z"
+    },
+    {
+     "about": "offer",
+     "value": "Teeri Puukko, 185,00€",
+     "sourceUrl": "https://www.kivalodesign.com/Tuotteet/puukot-veitset",
+     "readAt": "2026-12-03T13:47:47.845Z"
+    },
+    {
+     "about": "offer",
+     "value": "Karhu Puukko, 179,00€",
+     "sourceUrl": "https://www.kivalodesign.com/Tuotteet/puukot-veitset",
+     "readAt": "2026-12-03T13:47:47.845Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kivalo Yleisveitsi, 40,00€",
+     "sourceUrl": "https://www.kivalodesign.com/Tuotteet/puukot-veitset",
+     "readAt": "2026-12-03T13:47:47.845Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kuukkeli Puukko, 120,00€",
+     "sourceUrl": "https://www.kivalodesign.com/Tuotteet/puukot-veitset",
+     "readAt": "2026-12-03T13:47:47.845Z"
+    },
+    {
+     "about": "offer",
+     "value": "Hirvi Avauspuukko, 95,00€",
+     "sourceUrl": "https://www.kivalodesign.com/Tuotteet/puukot-veitset",
+     "readAt": "2026-12-03T13:47:47.845Z"
+    },
+    {
+     "about": "offer",
+     "value": "Hirvi Puukko, 139,00€",
+     "sourceUrl": "https://www.kivalodesign.com/Tuotteet/puukot-veitset",
+     "readAt": "2026-12-03T13:47:47.845Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kivalo Fileerausveitsi, 35,00€",
+     "sourceUrl": "https://www.kivalodesign.com/Tuotteet/puukot-veitset",
+     "readAt": "2026-12-03T13:47:47.845Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: [Continue shopping](/en/)",
+     "sourceUrl": "https://kivalodesign.com/en/cart",
+     "readAt": "2026-12-03T13:47:47.845Z"
+    }
+   ],
+   "kind": "shop",
+   "lat": 66.493594,
+   "lng": 25.71222,
+   "placed": "near-centre",
+   "source": "keenable"
+  },
+  {
+   "id": "door-rovaniemisouvenirsshop-fi",
+   "name": "rovaniemisouvenirsshop.fi",
+   "town": "Rovaniemi",
+   "website": "https://rovaniemisouvenirsshop.fi",
+   "offers": [
+    {
+     "name": "Key Rings"
+    },
+    {
+     "name": "Servers"
+    },
+    {
+     "name": "Bottle Openers"
+    },
+    {
+     "name": "Coffee Measures"
+    },
+    {
+     "name": "Reindeer Horn Necklases and Jewellery"
+    },
+    {
+     "name": "Reindeer Horn Whistle Necklases"
+    },
+    {
+     "name": "Reindeer Bells"
+    },
+    {
+     "name": "Reindeer Horns"
+    },
+    {
+     "name": "Candle Holders"
+    }
+   ],
+   "hours": "Sales outlet open every day 10 - 18",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://rovaniemisouvenirsshop.fi",
+     "readAt": "2026-12-03T13:47:47.845Z"
+    },
+    {
+     "about": "hours",
+     "value": "Sales outlet open every day 10 - 18",
+     "sourceUrl": "https://rovaniemisouvenirsshop.fi",
+     "readAt": "2026-12-03T13:47:47.845Z"
+    },
+    {
+     "about": "offer",
+     "value": "Key Rings",
+     "sourceUrl": "https://rovaniemisouvenirsshop.fi",
+     "readAt": "2026-12-03T13:47:47.845Z"
+    },
+    {
+     "about": "offer",
+     "value": "Servers",
+     "sourceUrl": "https://rovaniemisouvenirsshop.fi",
+     "readAt": "2026-12-03T13:47:47.845Z"
+    },
+    {
+     "about": "offer",
+     "value": "Bottle Openers",
+     "sourceUrl": "https://rovaniemisouvenirsshop.fi",
+     "readAt": "2026-12-03T13:47:47.845Z"
+    },
+    {
+     "about": "offer",
+     "value": "Coffee Measures",
+     "sourceUrl": "https://rovaniemisouvenirsshop.fi",
+     "readAt": "2026-12-03T13:47:47.845Z"
+    },
+    {
+     "about": "offer",
+     "value": "Reindeer Horn Necklases and Jewellery",
+     "sourceUrl": "https://rovaniemisouvenirsshop.fi",
+     "readAt": "2026-12-03T13:47:47.845Z"
+    },
+    {
+     "about": "offer",
+     "value": "Reindeer Horn Whistle Necklases",
+     "sourceUrl": "https://rovaniemisouvenirsshop.fi",
+     "readAt": "2026-12-03T13:47:47.845Z"
+    },
+    {
+     "about": "offer",
+     "value": "Reindeer Bells",
+     "sourceUrl": "https://rovaniemisouvenirsshop.fi",
+     "readAt": "2026-12-03T13:47:47.845Z"
+    },
+    {
+     "about": "offer",
+     "value": "Reindeer Horns",
+     "sourceUrl": "https://rovaniemisouvenirsshop.fi",
+     "readAt": "2026-12-03T13:47:47.845Z"
+    },
+    {
+     "about": "offer",
+     "value": "Candle Holders",
+     "sourceUrl": "https://rovaniemisouvenirsshop.fi",
+     "readAt": "2026-12-03T13:47:47.845Z"
+    }
+   ],
+   "kind": "souvenir shop",
+   "lat": 66.509611,
+   "lng": 25.745423,
+   "placed": "near-centre",
+   "source": "keenable"
+  },
+  {
    "id": "door-lapintaivas-com",
    "name": "Lapin Taivas",
    "town": "Rovaniemi",
@@ -8941,6 +9221,125 @@
    "source": "keenable"
   },
   {
+   "id": "door-hornwork-fi",
+   "name": "Decorative & Artistic Handicrafts A.Kangasniemi Ky",
+   "town": "Rovaniemi",
+   "website": "https://hornwork.fi",
+   "offers": [
+    {
+     "name": "Tarinalliset taidekäsityöt"
+    },
+    {
+     "name": "Somistus"
+    },
+    {
+     "name": "Työpajat"
+    },
+    {
+     "name": "Ohjelmapalveluna vierailua verstaallemme"
+    },
+    {
+     "name": "Interior design"
+    },
+    {
+     "name": "Workshops"
+    },
+    {
+     "name": "storytelling-based handicraft programs"
+    }
+   ],
+   "phone": "+358 40 718 0232, +358 400 857 672",
+   "email": "kangasniemi@poista_tämä.hornwork.fi",
+   "bookingMethod": "email",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Decorative & Artistic Handicrafts A.Kangasniemi Ky",
+     "sourceUrl": "https://hornwork.fi/en/contact/",
+     "readAt": "2026-12-03T13:47:47.846Z"
+    },
+    {
+     "about": "town",
+     "value": "Saarenkylä",
+     "sourceUrl": "https://hornwork.fi/en/contact/",
+     "readAt": "2026-12-03T13:47:47.846Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 718 0232, +358 400 857 672",
+     "sourceUrl": "https://hornwork.fi/en/contact/",
+     "readAt": "2026-12-03T13:47:47.846Z"
+    },
+    {
+     "about": "email",
+     "value": "kangasniemi@poista_tämä.hornwork.fi",
+     "sourceUrl": "https://hornwork.fi/en/contact/",
+     "readAt": "2026-12-03T13:47:47.846Z"
+    },
+    {
+     "about": "offer",
+     "value": "Tarinalliset taidekäsityöt",
+     "sourceUrl": "https://hornwork.fi/",
+     "readAt": "2026-12-03T13:47:47.846Z"
+    },
+    {
+     "about": "offer",
+     "value": "Somistus",
+     "sourceUrl": "https://hornwork.fi/",
+     "readAt": "2026-12-03T13:47:47.846Z"
+    },
+    {
+     "about": "offer",
+     "value": "Työpajat",
+     "sourceUrl": "https://hornwork.fi/",
+     "readAt": "2026-12-03T13:47:47.846Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ohjelmapalveluna vierailua verstaallemme",
+     "sourceUrl": "https://hornwork.fi/",
+     "readAt": "2026-12-03T13:47:47.846Z"
+    },
+    {
+     "about": "offer",
+     "value": "Interior design",
+     "sourceUrl": "https://hornwork.fi/en/",
+     "readAt": "2026-12-03T13:47:47.846Z"
+    },
+    {
+     "about": "offer",
+     "value": "Workshops",
+     "sourceUrl": "https://hornwork.fi/en/",
+     "readAt": "2026-12-03T13:47:47.846Z"
+    },
+    {
+     "about": "offer",
+     "value": "storytelling-based handicraft programs",
+     "sourceUrl": "https://hornwork.fi/en/",
+     "readAt": "2026-12-03T13:47:47.846Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "email: Jos et ennätä verstaallemme, soita meille. Me tuomme kädentaidot ja niiden opetuksen luoksesi. Varaathan ajan etukäteen lähettämällä sähköpostia tai soittamalla meille!",
+     "sourceUrl": "https://hornwork.fi/",
+     "readAt": "2026-12-03T13:47:47.846Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://hornwork.fi/wp-content/uploads/Hornwork-logo-harmaa-savy.webp",
+     "sourceUrl": "https://hornwork.fi/",
+     "readAt": "2026-12-03T13:47:47.846Z"
+    }
+   ],
+   "kind": "souvenir shop",
+   "lat": 66.493281,
+   "lng": 25.749461,
+   "placed": "near-centre",
+   "logo": "https://hornwork.fi/wp-content/uploads/Hornwork-logo-harmaa-savy.webp",
+   "source": "keenable"
+  },
+  {
    "id": "door-ranuaresort-com",
    "name": "Ranua Resort",
    "town": "Rovaniemi",
@@ -9419,6 +9818,121 @@
    "source": "keenable"
   },
   {
+   "id": "door-tiedekeskus-pilke-fi",
+   "name": "Tiedekeskus Pilkke",
+   "town": "Rovaniemi",
+   "website": "https://tiedekeskus-pilke.fi",
+   "offers": [
+    {
+     "name": "The future is in the forest -workshop",
+     "price": "EUR 105 / group up to 25 persons + admission."
+    },
+    {
+     "name": "Admission to the science centre: Adults",
+     "price": "7 €"
+    },
+    {
+     "name": "Admission to the science centre: Seniors, students",
+     "price": "5€"
+    },
+    {
+     "name": "Admission to the science centre: Children 7-15 yrs",
+     "price": "5 €"
+    },
+    {
+     "name": "Admission to the science centre: Children under 7 yrs"
+    },
+    {
+     "name": "Mottimetsä – outdoor learning area",
+     "price": "10-14 persons: 100 €/person, 15-19 persons: 67 €/ person, 20-25 persons: 50 €/ person"
+    }
+   ],
+   "hours": "Science Centre Pilke and Pilke Info & Shop are permanently closed on October 2nd 2026.",
+   "phone": "020 639 7820",
+   "email": "pilke@metsa.fi",
+   "bookingMethod": "form",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Tiedekeskus Pilkke",
+     "sourceUrl": "https://www.tiedekeskus-pilke.fi/",
+     "readAt": "2026-12-03T13:47:47.848Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://www.tiedekeskus-pilke.fi/pilke-tiimi/",
+     "readAt": "2026-12-03T13:47:47.848Z"
+    },
+    {
+     "about": "hours",
+     "value": "Science Centre Pilke and Pilke Info & Shop are permanently closed on October 2nd 2026.",
+     "sourceUrl": "https://www.tiedekeskus-pilke.fi/en/contact-information/",
+     "readAt": "2026-12-03T13:47:47.848Z"
+    },
+    {
+     "about": "phone",
+     "value": "020 639 7820",
+     "sourceUrl": "https://www.tiedekeskus-pilke.fi/pilke-tiimi/",
+     "readAt": "2026-12-03T13:47:47.848Z"
+    },
+    {
+     "about": "email",
+     "value": "pilke@metsa.fi",
+     "sourceUrl": "https://www.tiedekeskus-pilke.fi/pilke-tiimi/",
+     "readAt": "2026-12-03T13:47:47.848Z"
+    },
+    {
+     "about": "offer",
+     "value": "The future is in the forest -workshop, EUR 105 / group up to 25 persons + admission.",
+     "sourceUrl": "https://www.tiedekeskus-pilke.fi/en/home/visit-the-science-centre-pilke/learning-in-pilke/",
+     "readAt": "2026-12-03T13:47:47.848Z"
+    },
+    {
+     "about": "offer",
+     "value": "Admission to the science centre: Adults, 7 €",
+     "sourceUrl": "https://www.tiedekeskus-pilke.fi/en/home/visit-the-science-centre-pilke/learning-in-pilke/",
+     "readAt": "2026-12-03T13:47:47.848Z"
+    },
+    {
+     "about": "offer",
+     "value": "Admission to the science centre: Seniors, students, 5€",
+     "sourceUrl": "https://www.tiedekeskus-pilke.fi/en/home/visit-the-science-centre-pilke/learning-in-pilke/",
+     "readAt": "2026-12-03T13:47:47.848Z"
+    },
+    {
+     "about": "offer",
+     "value": "Admission to the science centre: Children 7-15 yrs, 5 €",
+     "sourceUrl": "https://www.tiedekeskus-pilke.fi/en/home/visit-the-science-centre-pilke/learning-in-pilke/",
+     "readAt": "2026-12-03T13:47:47.848Z"
+    },
+    {
+     "about": "offer",
+     "value": "Admission to the science centre: Children under 7 yrs, free",
+     "sourceUrl": "https://www.tiedekeskus-pilke.fi/en/home/visit-the-science-centre-pilke/learning-in-pilke/",
+     "readAt": "2026-12-03T13:47:47.848Z"
+    },
+    {
+     "about": "offer",
+     "value": "Mottimetsä – outdoor learning area, 10-14 persons: 100 €/person, 15-19 persons: 67 €/ person, 20-25 persons: 50 €/ person",
+     "sourceUrl": "https://www.tiedekeskus-pilke.fi/en/mottimetsa/",
+     "readAt": "2026-12-03T13:47:47.848Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "form: **Ryhmien varauskyselyt Pilke Infoon pilke@metsa.fi tai [ryhmävarauslomakkeen ](https://www.tiedekeskus-pilke.fi/ryhmavaraus/)kautta.**",
+     "sourceUrl": "https://www.tiedekeskus-pilke.fi/pilke-tiimi/",
+     "readAt": "2026-12-03T13:47:47.848Z"
+    }
+   ],
+   "kind": "shop",
+   "lat": 66.498903,
+   "lng": 25.734936,
+   "placed": "near-centre",
+   "source": "keenable"
+  },
+  {
    "id": "door-arctoslapland-com",
    "name": "Arctos Lapland",
    "town": "Rovaniemi",
@@ -9683,6 +10197,182 @@
    "lng": 25.729413,
    "placed": "near-centre",
    "logo": "https://kutilan.fi/application/themes/kutila/images/kutilan-liikenne.logo.png",
+   "source": "keenable"
+  },
+  {
+   "id": "door-rovaniementeatteri-fi",
+   "name": "Rovaniemen Teatteri",
+   "town": "Rovaniemi",
+   "website": "https://rovaniementeatteri.fi",
+   "offers": [
+    {
+     "name": "Saiturin joulu – A Christmas Carol",
+     "price": "25 €/kpl. (norm. 38€)"
+    },
+    {
+     "name": "Kermainen lohikeitto (G, L)",
+     "price": "16 €"
+    },
+    {
+     "name": "Lapin äijän käristyskeitto (G, L)",
+     "price": "16 €"
+    },
+    {
+     "name": "Metsäsienikeitto (G, L)",
+     "price": "15 €"
+    },
+    {
+     "name": "Riista-, lohi- tai feta-kasviskiusaus (G, L)",
+     "price": "23 €"
+    },
+    {
+     "name": "Juustoinen uunimakkara ja perunamuusi (G, L)",
+     "price": "23 €"
+    },
+    {
+     "name": "Karjalanpaisti ja perunamuusi (G, L)",
+     "price": "26 €"
+    },
+    {
+     "name": "Bearnaisekana; kanaa (G, M), bearnaise-kastiketta (G, M), riisi (G, VEG)",
+     "price": "28 €"
+    },
+    {
+     "name": "Butter chicken (G, L), riisi (G, VEG)",
+     "price": "28 €"
+    },
+    {
+     "name": "Maatiaispossun ylikypsää poskea pippurisessa kastikkeessa ja perunamuusi (G, L)",
+     "price": "28 €"
+    },
+    {
+     "name": "Perinteinen poronkäristys ja perunamuusi (G, L)",
+     "price": "37 €"
+    },
+    {
+     "name": "Vuolukermalohi (G, L), perunamuusi (G, L), säräjuures (VEG, G)",
+     "price": "37 €"
+    }
+   ],
+   "hours": "ti-la klo 12-18 (pois lukien pyhäpäivät) sekä tunti ennen esitystä (mikäli esitys ei ole loppuunmyyty)",
+   "phone": "0400282484",
+   "email": "teatteri@rovaniementeatteri.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Rovaniemen Teatteri",
+     "sourceUrl": "https://rovaniementeatteri.fi/",
+     "readAt": "2026-12-03T13:47:47.849Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://rovaniementeatteri.fi/",
+     "readAt": "2026-12-03T13:47:47.849Z"
+    },
+    {
+     "about": "hours",
+     "value": "ti-la klo 12-18 (pois lukien pyhäpäivät) sekä tunti ennen esitystä (mikäli esitys ei ole loppuunmyyty)",
+     "sourceUrl": "https://rovaniementeatteri.fi/yhteystiedot/",
+     "readAt": "2026-12-03T13:47:47.849Z"
+    },
+    {
+     "about": "phone",
+     "value": "0400282484",
+     "sourceUrl": "https://rovaniementeatteri.fi/yhteystiedot/",
+     "readAt": "2026-12-03T13:47:47.849Z"
+    },
+    {
+     "about": "email",
+     "value": "teatteri@rovaniementeatteri.fi",
+     "sourceUrl": "https://rovaniementeatteri.fi/yhteystiedot/",
+     "readAt": "2026-12-03T13:47:47.849Z"
+    },
+    {
+     "about": "offer",
+     "value": "Saiturin joulu – A Christmas Carol, 25 €/kpl. (norm. 38€)",
+     "sourceUrl": "https://rovaniementeatteri.fi/",
+     "readAt": "2026-12-03T13:47:47.849Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kermainen lohikeitto (G, L), 16 €",
+     "sourceUrl": "https://rovaniementeatteri.fi/wp-content/uploads/2026/04/Rovaniemen-Teatterin-ryhmamenut-2026.pdf",
+     "readAt": "2026-12-03T13:47:47.849Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lapin äijän käristyskeitto (G, L), 16 €",
+     "sourceUrl": "https://rovaniementeatteri.fi/wp-content/uploads/2026/04/Rovaniemen-Teatterin-ryhmamenut-2026.pdf",
+     "readAt": "2026-12-03T13:47:47.849Z"
+    },
+    {
+     "about": "offer",
+     "value": "Metsäsienikeitto (G, L), 15 €",
+     "sourceUrl": "https://rovaniementeatteri.fi/wp-content/uploads/2026/04/Rovaniemen-Teatterin-ryhmamenut-2026.pdf",
+     "readAt": "2026-12-03T13:47:47.849Z"
+    },
+    {
+     "about": "offer",
+     "value": "Riista-, lohi- tai feta-kasviskiusaus (G, L), 23 €",
+     "sourceUrl": "https://rovaniementeatteri.fi/wp-content/uploads/2026/04/Rovaniemen-Teatterin-ryhmamenut-2026.pdf",
+     "readAt": "2026-12-03T13:47:47.849Z"
+    },
+    {
+     "about": "offer",
+     "value": "Juustoinen uunimakkara ja perunamuusi (G, L), 23 €",
+     "sourceUrl": "https://rovaniementeatteri.fi/wp-content/uploads/2026/04/Rovaniemen-Teatterin-ryhmamenut-2026.pdf",
+     "readAt": "2026-12-03T13:47:47.849Z"
+    },
+    {
+     "about": "offer",
+     "value": "Karjalanpaisti ja perunamuusi (G, L), 26 €",
+     "sourceUrl": "https://rovaniementeatteri.fi/wp-content/uploads/2026/04/Rovaniemen-Teatterin-ryhmamenut-2026.pdf",
+     "readAt": "2026-12-03T13:47:47.849Z"
+    },
+    {
+     "about": "offer",
+     "value": "Bearnaisekana; kanaa (G, M), bearnaise-kastiketta (G, M), riisi (G, VEG), 28 €",
+     "sourceUrl": "https://rovaniementeatteri.fi/wp-content/uploads/2026/04/Rovaniemen-Teatterin-ryhmamenut-2026.pdf",
+     "readAt": "2026-12-03T13:47:47.849Z"
+    },
+    {
+     "about": "offer",
+     "value": "Butter chicken (G, L), riisi (G, VEG), 28 €",
+     "sourceUrl": "https://rovaniementeatteri.fi/wp-content/uploads/2026/04/Rovaniemen-Teatterin-ryhmamenut-2026.pdf",
+     "readAt": "2026-12-03T13:47:47.849Z"
+    },
+    {
+     "about": "offer",
+     "value": "Maatiaispossun ylikypsää poskea pippurisessa kastikkeessa ja perunamuusi (G, L), 28 €",
+     "sourceUrl": "https://rovaniementeatteri.fi/wp-content/uploads/2026/04/Rovaniemen-Teatterin-ryhmamenut-2026.pdf",
+     "readAt": "2026-12-03T13:47:47.849Z"
+    },
+    {
+     "about": "offer",
+     "value": "Perinteinen poronkäristys ja perunamuusi (G, L), 37 €",
+     "sourceUrl": "https://rovaniementeatteri.fi/wp-content/uploads/2026/04/Rovaniemen-Teatterin-ryhmamenut-2026.pdf",
+     "readAt": "2026-12-03T13:47:47.849Z"
+    },
+    {
+     "about": "offer",
+     "value": "Vuolukermalohi (G, L), perunamuusi (G, L), säräjuures (VEG, G), 37 €",
+     "sourceUrl": "https://rovaniementeatteri.fi/wp-content/uploads/2026/04/Rovaniemen-Teatterin-ryhmamenut-2026.pdf",
+     "readAt": "2026-12-03T13:47:47.849Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Alennus on lunastettavissa Netticket.fi verkkokaupassa kampanjakoodilla SAITURI26.",
+     "sourceUrl": "https://rovaniementeatteri.fi/",
+     "readAt": "2026-12-03T13:47:47.849Z"
+    }
+   ],
+   "kind": "shop",
+   "lat": 66.497124,
+   "lng": 25.720957,
+   "placed": "geocoded",
    "source": "keenable"
   },
   {
@@ -10521,6 +11211,152 @@
    "kind": "attraction",
    "lat": 66.50234,
    "lng": 25.754827,
+   "placed": "near-centre",
+   "source": "keenable"
+  },
+  {
+   "id": "door-marou-fi",
+   "name": "MaRou",
+   "town": "Rovaniemi",
+   "website": "https://marou.fi",
+   "offers": [
+    {
+     "name": "Lahjakortti"
+    },
+    {
+     "name": "Pirttitossut"
+    },
+    {
+     "name": "Käyrästossut"
+    },
+    {
+     "name": "Ruunatossut"
+    },
+    {
+     "name": "Kippuratossut"
+    },
+    {
+     "name": "leipätuotteita"
+    },
+    {
+     "name": "huopasaippuoitamme"
+    },
+    {
+     "name": "saunatuotteita"
+    },
+    {
+     "name": "kierrätyskoruja"
+    },
+    {
+     "name": "saippuatuotteita"
+    }
+   ],
+   "hours": "Joulukuussa tämän jälkeen päivittäin n. klo 11-16 aina 6.1. saakka (Huom! säävaraus & suljettu 9.12).",
+   "phone": "045-3512640",
+   "email": "tilaukset@marou.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "MaRou",
+     "sourceUrl": "https://www.marou.fi/fi/",
+     "readAt": "2026-12-03T13:47:47.851Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://www.marou.fi/fi/",
+     "readAt": "2026-12-03T13:47:47.851Z"
+    },
+    {
+     "about": "hours",
+     "value": "Joulukuussa tämän jälkeen päivittäin n. klo 11-16 aina 6.1. saakka (Huom! säävaraus & suljettu 9.12).",
+     "sourceUrl": "https://www.marou.fi/fi/ajankohtaista/",
+     "readAt": "2026-12-03T13:47:47.851Z"
+    },
+    {
+     "about": "phone",
+     "value": "045-3512640",
+     "sourceUrl": "http://www.marou.fi/fi/privacy-policy/",
+     "readAt": "2026-12-03T13:47:47.851Z"
+    },
+    {
+     "about": "email",
+     "value": "tilaukset@marou.fi",
+     "sourceUrl": "http://www.marou.fi/fi/privacy-policy/",
+     "readAt": "2026-12-03T13:47:47.851Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lahjakortti",
+     "sourceUrl": "https://www.marou.fi/fi/",
+     "readAt": "2026-12-03T13:47:47.851Z"
+    },
+    {
+     "about": "offer",
+     "value": "Pirttitossut",
+     "sourceUrl": "https://www.marou.fi/fi/",
+     "readAt": "2026-12-03T13:47:47.851Z"
+    },
+    {
+     "about": "offer",
+     "value": "Käyrästossut",
+     "sourceUrl": "https://www.marou.fi/fi/",
+     "readAt": "2026-12-03T13:47:47.851Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ruunatossut",
+     "sourceUrl": "https://www.marou.fi/fi/",
+     "readAt": "2026-12-03T13:47:47.851Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kippuratossut",
+     "sourceUrl": "https://www.marou.fi/fi/",
+     "readAt": "2026-12-03T13:47:47.851Z"
+    },
+    {
+     "about": "offer",
+     "value": "leipätuotteita",
+     "sourceUrl": "https://www.marou.fi/fi/ajankohtaista/",
+     "readAt": "2026-12-03T13:47:47.851Z"
+    },
+    {
+     "about": "offer",
+     "value": "huopasaippuoitamme",
+     "sourceUrl": "https://www.marou.fi/fi/ajankohtaista/",
+     "readAt": "2026-12-03T13:47:47.851Z"
+    },
+    {
+     "about": "offer",
+     "value": "saunatuotteita",
+     "sourceUrl": "https://www.marou.fi/fi/ajankohtaista/",
+     "readAt": "2026-12-03T13:47:47.851Z"
+    },
+    {
+     "about": "offer",
+     "value": "kierrätyskoruja",
+     "sourceUrl": "https://www.marou.fi/fi/ajankohtaista/",
+     "readAt": "2026-12-03T13:47:47.851Z"
+    },
+    {
+     "about": "offer",
+     "value": "saippuatuotteita",
+     "sourceUrl": "https://www.marou.fi/fi/ajankohtaista/",
+     "readAt": "2026-12-03T13:47:47.851Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Voit tilata tuotteita verkkokauppamme kotisivuilla siirtämällä niitä ostoskoriin ja vahvistamalla tilauksen ja maksamalla ostoskorin sisällön maksupalvelussa.",
+     "sourceUrl": "http://www.marou.fi/fi/privacy-policy/",
+     "readAt": "2026-12-03T13:47:47.851Z"
+    }
+   ],
+   "kind": "cabin",
+   "lat": 66.509296,
+   "lng": 25.742792,
    "placed": "near-centre",
    "source": "keenable"
   },
@@ -11450,6 +12286,185 @@
    "source": "keenable"
   },
   {
+   "id": "door-wigel-fi",
+   "name": "WIGEL",
+   "town": "Rovaniemi",
+   "website": "https://wigel.fi",
+   "offers": [
+    {
+     "name": "Mehiläisvaha käsittely",
+     "price": "5,90 € (sis alv)"
+    },
+    {
+     "name": "Elle Laukku",
+     "price": "Hintaluokka: 72,90 € - 89,00 € (sis alv)"
+    },
+    {
+     "name": "Korttikukkaro 2-osainen",
+     "price": "35,00 € (sis alv)"
+    },
+    {
+     "name": "Kahvipussi",
+     "price": "39,00 € (sis alv)"
+    },
+    {
+     "name": "Nahkapala- Poronnahkaa",
+     "price": "Hintaluokka: 14,90 € - 15,90 € (sis alv)"
+    },
+    {
+     "name": "Unni laukku",
+     "price": "Hintaluokka: 125,00 € - 142,00 € (sis alv)"
+    },
+    {
+     "name": "Eräsetti",
+     "price": "79,00 € (sis alv)"
+    },
+    {
+     "name": "Vyölaukku",
+     "price": "Hintaluokka: 72,90 € - 89,00 € (sis alv)"
+    },
+    {
+     "name": "poronnahkalaukut"
+    },
+    {
+     "name": "poronnahkalompakot"
+    },
+    {
+     "name": "poronnahka-asusteet"
+    },
+    {
+     "name": "kotimaiset nahkatuotteet"
+    }
+   ],
+   "hours": "Ma-Pe 11-18 La 11-16",
+   "phone": "040 153 1131",
+   "email": "info@wigel.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "WIGEL",
+     "sourceUrl": "https://wigel.fi/",
+     "readAt": "2026-12-03T13:50:20.907Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://wigel.fi/",
+     "readAt": "2026-12-03T13:50:20.907Z"
+    },
+    {
+     "about": "hours",
+     "value": "Ma-Pe 11-18 La 11-16",
+     "sourceUrl": "https://wigel.fi/",
+     "readAt": "2026-12-03T13:50:20.907Z"
+    },
+    {
+     "about": "phone",
+     "value": "040 153 1131",
+     "sourceUrl": "https://wigel.fi/",
+     "readAt": "2026-12-03T13:50:20.907Z"
+    },
+    {
+     "about": "email",
+     "value": "info@wigel.fi",
+     "sourceUrl": "https://wigel.fi/",
+     "readAt": "2026-12-03T13:50:20.907Z"
+    },
+    {
+     "about": "offer",
+     "value": "Mehiläisvaha käsittely, 5,90 € (sis alv)",
+     "sourceUrl": "https://wigel.fi/kauppa/",
+     "readAt": "2026-12-03T13:50:20.907Z"
+    },
+    {
+     "about": "offer",
+     "value": "Elle Laukku, Hintaluokka: 72,90 € - 89,00 € (sis alv)",
+     "sourceUrl": "https://wigel.fi/kauppa/",
+     "readAt": "2026-12-03T13:50:20.907Z"
+    },
+    {
+     "about": "offer",
+     "value": "Korttikukkaro 2-osainen, 35,00 € (sis alv)",
+     "sourceUrl": "https://wigel.fi/kauppa/",
+     "readAt": "2026-12-03T13:50:20.907Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kahvipussi, 39,00 € (sis alv)",
+     "sourceUrl": "https://wigel.fi/kauppa/",
+     "readAt": "2026-12-03T13:50:20.907Z"
+    },
+    {
+     "about": "offer",
+     "value": "Nahkapala- Poronnahkaa, Hintaluokka: 14,90 € - 15,90 € (sis alv)",
+     "sourceUrl": "https://wigel.fi/kauppa/",
+     "readAt": "2026-12-03T13:50:20.907Z"
+    },
+    {
+     "about": "offer",
+     "value": "Unni laukku, Hintaluokka: 125,00 € - 142,00 € (sis alv)",
+     "sourceUrl": "https://wigel.fi/kauppa/",
+     "readAt": "2026-12-03T13:50:20.907Z"
+    },
+    {
+     "about": "offer",
+     "value": "Eräsetti, 79,00 € (sis alv)",
+     "sourceUrl": "https://wigel.fi/kauppa/",
+     "readAt": "2026-12-03T13:50:20.907Z"
+    },
+    {
+     "about": "offer",
+     "value": "Vyölaukku, Hintaluokka: 72,90 € - 89,00 € (sis alv)",
+     "sourceUrl": "https://wigel.fi/kauppa/",
+     "readAt": "2026-12-03T13:50:20.907Z"
+    },
+    {
+     "about": "offer",
+     "value": "poronnahkalaukut",
+     "sourceUrl": "https://wigel.fi/",
+     "readAt": "2026-12-03T13:50:20.907Z"
+    },
+    {
+     "about": "offer",
+     "value": "poronnahkalompakot",
+     "sourceUrl": "https://wigel.fi/",
+     "readAt": "2026-12-03T13:50:20.907Z"
+    },
+    {
+     "about": "offer",
+     "value": "poronnahka-asusteet",
+     "sourceUrl": "https://wigel.fi/",
+     "readAt": "2026-12-03T13:50:20.907Z"
+    },
+    {
+     "about": "offer",
+     "value": "kotimaiset nahkatuotteet",
+     "sourceUrl": "https://wigel.fi/",
+     "readAt": "2026-12-03T13:50:20.907Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: #### Ota yhteyttä",
+     "sourceUrl": "https://wigel.fi/",
+     "readAt": "2026-12-03T13:50:20.907Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://wigel.fi/wp/wp-content/uploads/2026/05/Sami-Made-logo-scaled.png",
+     "sourceUrl": "https://wigel.fi/",
+     "readAt": "2026-12-03T13:50:20.907Z"
+    }
+   ],
+   "kind": "shop",
+   "lat": 66.503837,
+   "lng": 25.722582,
+   "placed": "near-centre",
+   "logo": "https://wigel.fi/wp/wp-content/uploads/2026/05/Sami-Made-logo-scaled.png",
+   "source": "keenable"
+  },
+  {
    "id": "door-pinewoodshuskies-fi",
    "name": "Pinewood's huskies",
    "town": "Rovaniemi",
@@ -12287,6 +13302,155 @@
    "kind": "taxi",
    "lat": 66.504972,
    "lng": 25.719213,
+   "placed": "near-centre",
+   "source": "keenable"
+  },
+  {
+   "id": "door-korunilo-fi",
+   "name": "Korunilo",
+   "town": "Rovaniemi",
+   "website": "https://korunilo.fi",
+   "offers": [
+    {
+     "name": "Mini Arctic flower korvakorut Nro: K1702",
+     "price": "950,00€"
+    },
+    {
+     "name": "Lapinlumo sormus",
+     "price": "1 590,00€"
+    },
+    {
+     "name": "Tiny Arctic flower riipus Nro:K1401",
+     "price": "149,00€"
+    },
+    {
+     "name": "Talven kuiskaus kaulakääty Nro:",
+     "price": "1 290,00€"
+    },
+    {
+     "name": "Lapinlumo sormus valkokultaa",
+     "price": "2 490,00€"
+    },
+    {
+     "name": "Hippusydän Nro;K201",
+     "price": "349,00€"
+    },
+    {
+     "name": "Jääkukka korvakorut Nro:K602",
+     "price": "790,00€"
+    },
+    {
+     "name": "Mini Arctic flower korvakorut zirkonilla Nro;1702T",
+     "price": "69,00€"
+    },
+    {
+     "name": "Kettu riipus Nro: K200",
+     "price": "630,00€"
+    },
+    {
+     "name": "Kuura rannekoru Nro.900",
+     "price": "109,00€"
+    },
+    {
+     "name": "Tiny Arctic flower korvakorut Nro: 1400",
+     "price": "46,00€"
+    },
+    {
+     "name": "Noitarumpu korvakorut Nro:402T",
+     "price": "39,00€"
+    }
+   ],
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Korunilo",
+     "sourceUrl": "https://korunilo.fi/",
+     "readAt": "2026-12-03T13:50:20.907Z"
+    },
+    {
+     "about": "offer",
+     "value": "Mini Arctic flower korvakorut Nro: K1702, 950,00€",
+     "sourceUrl": "https://korunilo.fi/",
+     "readAt": "2026-12-03T13:50:20.907Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lapinlumo sormus, 1 590,00€",
+     "sourceUrl": "https://korunilo.fi/",
+     "readAt": "2026-12-03T13:50:20.907Z"
+    },
+    {
+     "about": "offer",
+     "value": "Tiny Arctic flower riipus Nro:K1401, 149,00€",
+     "sourceUrl": "https://korunilo.fi/",
+     "readAt": "2026-12-03T13:50:20.907Z"
+    },
+    {
+     "about": "offer",
+     "value": "Talven kuiskaus kaulakääty Nro:, 1 290,00€",
+     "sourceUrl": "https://korunilo.fi/",
+     "readAt": "2026-12-03T13:50:20.907Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lapinlumo sormus valkokultaa, 2 490,00€",
+     "sourceUrl": "https://korunilo.fi/",
+     "readAt": "2026-12-03T13:50:20.907Z"
+    },
+    {
+     "about": "offer",
+     "value": "Hippusydän Nro;K201, 349,00€",
+     "sourceUrl": "https://korunilo.fi/",
+     "readAt": "2026-12-03T13:50:20.907Z"
+    },
+    {
+     "about": "offer",
+     "value": "Jääkukka korvakorut Nro:K602, 790,00€",
+     "sourceUrl": "https://korunilo.fi/",
+     "readAt": "2026-12-03T13:50:20.907Z"
+    },
+    {
+     "about": "offer",
+     "value": "Mini Arctic flower korvakorut zirkonilla Nro;1702T, 69,00€",
+     "sourceUrl": "https://korunilo.fi/",
+     "readAt": "2026-12-03T13:50:20.907Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kettu riipus Nro: K200, 630,00€",
+     "sourceUrl": "https://korunilo.fi/",
+     "readAt": "2026-12-03T13:50:20.907Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kuura rannekoru Nro.900, 109,00€",
+     "sourceUrl": "https://korunilo.fi/",
+     "readAt": "2026-12-03T13:50:20.907Z"
+    },
+    {
+     "about": "offer",
+     "value": "Tiny Arctic flower korvakorut Nro: 1400, 46,00€",
+     "sourceUrl": "https://korunilo.fi/",
+     "readAt": "2026-12-03T13:50:20.907Z"
+    },
+    {
+     "about": "offer",
+     "value": "Noitarumpu korvakorut Nro:402T, 39,00€",
+     "sourceUrl": "https://korunilo.fi/",
+     "readAt": "2026-12-03T13:50:20.907Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: [![Image 1: Mini Arctic flower korvakorut Nro: K1702](https://kauppa.korunilo.fi/tuotekuvat/600x600/20250220_150507.jpg)](https://kauppa.korunilo.fi/product/120/mini-arctic-flower-korvakorut-nro-k1702) Hinta**950,00€**",
+     "sourceUrl": "https://korunilo.fi/",
+     "readAt": "2026-12-03T13:50:20.907Z"
+    }
+   ],
+   "kind": "shop",
+   "lat": 66.4912,
+   "lng": 25.734518,
    "placed": "near-centre",
    "source": "keenable"
   },
@@ -14293,6 +15457,109 @@
    "source": "keenable"
   },
   {
+   "id": "door-pokkareindeerhides-com",
+   "name": "Lapin Nahka Oy",
+   "town": "Rovaniemi",
+   "website": "https://pokkareindeerhides.com",
+   "offers": [
+    {
+     "name": "Reindeer hides"
+    },
+    {
+     "name": "Reindeer hide seat covers"
+    },
+    {
+     "name": "Sorted semi-finished products"
+    },
+    {
+     "name": "Premium-Laatuiset Poronnahat"
+    },
+    {
+     "name": "istuinverhoilut"
+    },
+    {
+     "name": "lajitellut puolivalmiit tuotteet nahkateollisuudelle"
+    }
+   ],
+   "phone": "+358 400 521 329",
+   "email": "sales@pokkareindeerhides.com",
+   "bookingMethod": "form",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lapin Nahka Oy",
+     "sourceUrl": "https://pokkareindeerhides.com/",
+     "readAt": "2026-12-03T13:50:20.908Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://pokkareindeerhides.com/",
+     "readAt": "2026-12-03T13:50:20.908Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 400 521 329",
+     "sourceUrl": "https://pokkareindeerhides.com/privacy/",
+     "readAt": "2026-12-03T13:50:20.908Z"
+    },
+    {
+     "about": "email",
+     "value": "sales@pokkareindeerhides.com",
+     "sourceUrl": "https://pokkareindeerhides.com/privacy/",
+     "readAt": "2026-12-03T13:50:20.908Z"
+    },
+    {
+     "about": "offer",
+     "value": "Reindeer hides",
+     "sourceUrl": "https://pokkareindeerhides.com/",
+     "readAt": "2026-12-03T13:50:20.908Z"
+    },
+    {
+     "about": "offer",
+     "value": "Reindeer hide seat covers",
+     "sourceUrl": "https://pokkareindeerhides.com/",
+     "readAt": "2026-12-03T13:50:20.908Z"
+    },
+    {
+     "about": "offer",
+     "value": "Sorted semi-finished products",
+     "sourceUrl": "https://pokkareindeerhides.com/",
+     "readAt": "2026-12-03T13:50:20.908Z"
+    },
+    {
+     "about": "offer",
+     "value": "Premium-Laatuiset Poronnahat",
+     "sourceUrl": "https://pokkareindeerhides.com/fi/",
+     "readAt": "2026-12-03T13:50:20.908Z"
+    },
+    {
+     "about": "offer",
+     "value": "istuinverhoilut",
+     "sourceUrl": "https://pokkareindeerhides.com/fi/",
+     "readAt": "2026-12-03T13:50:20.908Z"
+    },
+    {
+     "about": "offer",
+     "value": "lajitellut puolivalmiit tuotteet nahkateollisuudelle",
+     "sourceUrl": "https://pokkareindeerhides.com/fi/",
+     "readAt": "2026-12-03T13:50:20.908Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "form: The enquiry form does not send anything by itself: it writes an email in your own email app, and you decide whether to send it to sales@pokkareindeerhides.com.",
+     "sourceUrl": "https://pokkareindeerhides.com/privacy/",
+     "readAt": "2026-12-03T13:50:20.908Z"
+    }
+   ],
+   "kind": "shop",
+   "lat": 66.491662,
+   "lng": 25.731647,
+   "placed": "near-centre",
+   "source": "keenable"
+  },
+  {
    "id": "door-rovaniementaksipalvelu-fi",
    "name": "ROVANIEMEN TAKSIPALVELU",
    "town": "Rovaniemi",
@@ -14847,6 +16114,182 @@
    "lng": 25.735704,
    "placed": "near-centre",
    "logo": "https://www.laplandpro.com/wp-content/uploads/2026/10/smal-logo-nettiversio-jpg-4-e1791379097474.jpg",
+   "source": "keenable"
+  },
+  {
+   "id": "door-taitolappi-fi",
+   "name": "Taito käsityökoulu Peukku",
+   "town": "Rovaniemi",
+   "website": "https://taitolappi.fi",
+   "offers": [
+    {
+     "name": "Naperot (6-7 v)",
+     "price": "115 €"
+    },
+    {
+     "name": "Minit (7 - 10 v)",
+     "price": "125 €"
+    },
+    {
+     "name": "Perusryhmä (10 -) ja jatkoryhmä (13 -)",
+     "price": "130 €"
+    },
+    {
+     "name": "Aikuiset",
+     "price": "130 €"
+    },
+    {
+     "name": "Materiaalit (Naperot)",
+     "price": "20 €"
+    },
+    {
+     "name": "Materiaalit (Minit)",
+     "price": "20 €"
+    },
+    {
+     "name": "Materiaalit (Perusryhmä ja jatkoryhmä)",
+     "price": "30 €"
+    },
+    {
+     "name": "Materiaalit (Aikuiset)",
+     "price": "30 €"
+    },
+    {
+     "name": "Mattoloimi, 82 cm VALKOINEN (palttina+ruusukas)",
+     "price": "€0,00 EUR"
+    },
+    {
+     "name": "Siimes -mattoloimi, 85 cm VALKOINEN (palttina+kuviosidos)",
+     "price": "€0,00 EUR"
+    },
+    {
+     "name": "Poppana- / Raanuloimi, 49 cm MUSTA (palttina+ripsi)",
+     "price": "€0,00 EUR"
+    },
+    {
+     "name": "Mattoloimi, 90 cm MUSTA (palttina+ripsi)",
+     "price": "€0,00 EUR"
+    }
+   ],
+   "hours": "Ryhmät kokoontuvat alkaen viikolla 36. Ryhmät kokoontuvat viikoilla 4 - 20.",
+   "phone": "040 861 6913",
+   "email": "toimisto@taitolappi.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Taito käsityökoulu Peukku",
+     "sourceUrl": "https://taitolappi.fi/pages/maksutavat",
+     "readAt": "2026-12-03T13:50:20.910Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://taitolappi.fi/pages/maksutavat",
+     "readAt": "2026-12-03T13:50:20.910Z"
+    },
+    {
+     "about": "hours",
+     "value": "Ryhmät kokoontuvat alkaen viikolla 36. Ryhmät kokoontuvat viikoilla 4 - 20.",
+     "sourceUrl": "https://taitolappi.fi/pages/maksutavat",
+     "readAt": "2026-12-03T13:50:20.910Z"
+    },
+    {
+     "about": "phone",
+     "value": "040 861 6913",
+     "sourceUrl": "https://taitolappi.fi/pages/maksutavat",
+     "readAt": "2026-12-03T13:50:20.910Z"
+    },
+    {
+     "about": "email",
+     "value": "toimisto@taitolappi.fi",
+     "sourceUrl": "https://taitolappi.fi/pages/maksutavat",
+     "readAt": "2026-12-03T13:50:20.910Z"
+    },
+    {
+     "about": "offer",
+     "value": "Naperot (6-7 v), 115 €",
+     "sourceUrl": "https://taitolappi.fi/pages/maksutavat",
+     "readAt": "2026-12-03T13:50:20.910Z"
+    },
+    {
+     "about": "offer",
+     "value": "Minit (7 - 10 v), 125 €",
+     "sourceUrl": "https://taitolappi.fi/pages/maksutavat",
+     "readAt": "2026-12-03T13:50:20.910Z"
+    },
+    {
+     "about": "offer",
+     "value": "Perusryhmä (10 -) ja jatkoryhmä (13 -), 130 €",
+     "sourceUrl": "https://taitolappi.fi/pages/maksutavat",
+     "readAt": "2026-12-03T13:50:20.910Z"
+    },
+    {
+     "about": "offer",
+     "value": "Aikuiset, 130 €",
+     "sourceUrl": "https://taitolappi.fi/pages/maksutavat",
+     "readAt": "2026-12-03T13:50:20.910Z"
+    },
+    {
+     "about": "offer",
+     "value": "Materiaalit (Naperot), 20 €",
+     "sourceUrl": "https://taitolappi.fi/pages/maksutavat",
+     "readAt": "2026-12-03T13:50:20.910Z"
+    },
+    {
+     "about": "offer",
+     "value": "Materiaalit (Minit), 20 €",
+     "sourceUrl": "https://taitolappi.fi/pages/maksutavat",
+     "readAt": "2026-12-03T13:50:20.910Z"
+    },
+    {
+     "about": "offer",
+     "value": "Materiaalit (Perusryhmä ja jatkoryhmä), 30 €",
+     "sourceUrl": "https://taitolappi.fi/pages/maksutavat",
+     "readAt": "2026-12-03T13:50:20.910Z"
+    },
+    {
+     "about": "offer",
+     "value": "Materiaalit (Aikuiset), 30 €",
+     "sourceUrl": "https://taitolappi.fi/pages/maksutavat",
+     "readAt": "2026-12-03T13:50:20.910Z"
+    },
+    {
+     "about": "offer",
+     "value": "Mattoloimi, 82 cm VALKOINEN (palttina+ruusukas), €0,00 EUR",
+     "sourceUrl": "https://www.taitolappi.fi/collections/varaa-kangaspuut",
+     "readAt": "2026-12-03T13:50:20.910Z"
+    },
+    {
+     "about": "offer",
+     "value": "Siimes -mattoloimi, 85 cm VALKOINEN (palttina+kuviosidos), €0,00 EUR",
+     "sourceUrl": "https://www.taitolappi.fi/collections/varaa-kangaspuut",
+     "readAt": "2026-12-03T13:50:20.910Z"
+    },
+    {
+     "about": "offer",
+     "value": "Poppana- / Raanuloimi, 49 cm MUSTA (palttina+ripsi), €0,00 EUR",
+     "sourceUrl": "https://www.taitolappi.fi/collections/varaa-kangaspuut",
+     "readAt": "2026-12-03T13:50:20.910Z"
+    },
+    {
+     "about": "offer",
+     "value": "Mattoloimi, 90 cm MUSTA (palttina+ripsi), €0,00 EUR",
+     "sourceUrl": "https://www.taitolappi.fi/collections/varaa-kangaspuut",
+     "readAt": "2026-12-03T13:50:20.910Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Voit myös ostaa verkosta ja noutaa myymälästä! [Verkkokauppamme löydät täältä.](https://www.taitolappi.fi/pages/verkkokauppa)",
+     "sourceUrl": "https://www.taitolappi.fi/",
+     "readAt": "2026-12-03T13:50:20.910Z"
+    }
+   ],
+   "kind": "souvenir shop",
+   "lat": 66.499915,
+   "lng": 25.748206,
+   "placed": "near-centre",
    "source": "keenable"
   },
   {
@@ -16431,6 +17874,75 @@
    "source": "keenable"
   },
   {
+   "id": "door-aurorashop-fi",
+   "name": "Aurora Shop",
+   "town": "Rovaniemi",
+   "website": "https://aurorashop.fi",
+   "offers": [
+    {
+     "name": "Cheese Slicer – reindeer antler",
+     "price": "€28.00"
+    },
+    {
+     "name": "Northern Lights – Poster",
+     "price": "€39.00"
+    }
+   ],
+   "phone": "+358 45 311 8838",
+   "email": "hello@aurorashop.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Aurora Shop",
+     "sourceUrl": "https://aurorashop.fi/",
+     "readAt": "2026-12-03T13:50:20.912Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://aurorashop.fi/",
+     "readAt": "2026-12-03T13:50:20.912Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 45 311 8838",
+     "sourceUrl": "https://aurorashop.fi/",
+     "readAt": "2026-12-03T13:50:20.912Z"
+    },
+    {
+     "about": "email",
+     "value": "hello@aurorashop.fi",
+     "sourceUrl": "https://aurorashop.fi/",
+     "readAt": "2026-12-03T13:50:20.912Z"
+    },
+    {
+     "about": "offer",
+     "value": "Cheese Slicer – reindeer antler, €28.00",
+     "sourceUrl": "https://aurorashop.fi/product/cheese-slicer-regular-2/",
+     "readAt": "2026-12-03T13:50:20.912Z"
+    },
+    {
+     "about": "offer",
+     "value": "Northern Lights – Poster, €39.00",
+     "sourceUrl": "https://aurorashop.fi/product/northern-lights-poster/",
+     "readAt": "2026-12-03T13:50:20.912Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: # aurora shop lapland",
+     "sourceUrl": "https://aurorashop.fi/",
+     "readAt": "2026-12-03T13:50:20.912Z"
+    }
+   ],
+   "kind": "souvenir shop",
+   "lat": 66.503695,
+   "lng": 25.706239,
+   "placed": "near-centre",
+   "source": "keenable"
+  },
+  {
    "id": "door-flowlapland-com",
    "name": "Flow Lapland",
    "town": "Rovaniemi",
@@ -17933,6 +19445,234 @@
    "source": "keenable"
   },
   {
+   "id": "door-blue-tomato-com",
+   "name": "Blue Tomato",
+   "town": "Rovaniemi",
+   "website": "https://blue-tomato.com",
+   "offers": [
+    {
+     "name": "maßgeschneiderte Traumreisen zum Surfen"
+    },
+    {
+     "name": "Blue Tomato Snowboardschule in Obertauern"
+    },
+    {
+     "name": "Rent your Ride Shops"
+    }
+   ],
+   "hours": "Mo.-Fr.: 08:00 - 18:00 Uhr",
+   "phone": "+49 89 414 356 60",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Blue Tomato",
+     "sourceUrl": "https://www.blue-tomato.com/de-DE/",
+     "readAt": "2026-12-03T13:47:33.228Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo.-Fr.: 08:00 - 18:00 Uhr",
+     "sourceUrl": "https://www.blue-tomato.com/de-DE/",
+     "readAt": "2026-12-03T13:47:33.228Z"
+    },
+    {
+     "about": "phone",
+     "value": "+49 89 414 356 60",
+     "sourceUrl": "https://www.blue-tomato.com/de-DE/",
+     "readAt": "2026-12-03T13:47:33.228Z"
+    },
+    {
+     "about": "offer",
+     "value": "maßgeschneiderte Traumreisen zum Surfen",
+     "sourceUrl": "https://www.blue-tomato.com/de-DE/",
+     "readAt": "2026-12-03T13:47:33.228Z"
+    },
+    {
+     "about": "offer",
+     "value": "Blue Tomato Snowboardschule in Obertauern",
+     "sourceUrl": "https://www.blue-tomato.com/de-DE/",
+     "readAt": "2026-12-03T13:47:33.228Z"
+    },
+    {
+     "about": "offer",
+     "value": "Rent your Ride Shops",
+     "sourceUrl": "https://www.blue-tomato.com/de-DE/",
+     "readAt": "2026-12-03T13:47:33.228Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Mit unseren verschiedenen, praktischen „[Easy Shopping](https://blue-tomato.com/de-DE/info/Easy+shopping-00006VOW/)“ Einkaufsmöglichkeiten steht dir alles offen: **schnell und einfach bestellen, nach Hause oder in einen Shop liefern lassen** oder deine Bestellung ganz einfach in einen unserer Blue T",
+     "sourceUrl": "https://www.blue-tomato.com/de-DE/",
+     "readAt": "2026-12-03T13:47:33.228Z"
+    }
+   ],
+   "kind": "shop",
+   "lat": 66.497141,
+   "lng": 25.725952,
+   "placed": "near-centre",
+   "source": "keenable"
+  },
+  {
+   "id": "door-kellopulkkinen-fi",
+   "name": "Kelloliike Pulkkinen",
+   "town": "Rovaniemi",
+   "website": "https://kellopulkkinen.fi",
+   "offers": [
+    {
+     "name": "Tarkemman kustannusarvion teettäminen",
+     "price": "20€"
+    },
+    {
+     "name": "ainutlaatuisten korujen valmistus"
+    },
+    {
+     "name": "ranne-, tasku- ja seinäkellojen huoltaminen ja korjaus"
+    },
+    {
+     "name": "Kellot"
+    },
+    {
+     "name": "Korut"
+    },
+    {
+     "name": "Lahjatuotteet"
+    },
+    {
+     "name": "seinäkellot"
+    },
+    {
+     "name": "herätyskellot"
+    },
+    {
+     "name": "taskukellot"
+    },
+    {
+     "name": "sormukset"
+    },
+    {
+     "name": "ketjut"
+    },
+    {
+     "name": "rannekorut"
+    }
+   ],
+   "hours": "Olemme auki arkisin 10-18 ja lauantaisin 10-16.",
+   "phone": "010 279 6090",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kelloliike Pulkkinen",
+     "sourceUrl": "https://kellopulkkinen.fi/",
+     "readAt": "2026-12-03T13:50:20.912Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://kellopulkkinen.fi/yritys/",
+     "readAt": "2026-12-03T13:50:20.912Z"
+    },
+    {
+     "about": "hours",
+     "value": "Olemme auki arkisin 10-18 ja lauantaisin 10-16.",
+     "sourceUrl": "https://kellopulkkinen.fi/yritys/",
+     "readAt": "2026-12-03T13:50:20.912Z"
+    },
+    {
+     "about": "phone",
+     "value": "010 279 6090",
+     "sourceUrl": "https://kellopulkkinen.fi/yritys/",
+     "readAt": "2026-12-03T13:50:20.912Z"
+    },
+    {
+     "about": "offer",
+     "value": "Tarkemman kustannusarvion teettäminen, 20€",
+     "sourceUrl": "https://kellopulkkinen.fi/palvelut/",
+     "readAt": "2026-12-03T13:50:20.912Z"
+    },
+    {
+     "about": "offer",
+     "value": "ainutlaatuisten korujen valmistus",
+     "sourceUrl": "https://kellopulkkinen.fi/",
+     "readAt": "2026-12-03T13:50:20.912Z"
+    },
+    {
+     "about": "offer",
+     "value": "ranne-, tasku- ja seinäkellojen huoltaminen ja korjaus",
+     "sourceUrl": "https://kellopulkkinen.fi/",
+     "readAt": "2026-12-03T13:50:20.912Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kellot",
+     "sourceUrl": "https://kellopulkkinen.fi/yritys/",
+     "readAt": "2026-12-03T13:50:20.912Z"
+    },
+    {
+     "about": "offer",
+     "value": "Korut",
+     "sourceUrl": "https://kellopulkkinen.fi/yritys/",
+     "readAt": "2026-12-03T13:50:20.912Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lahjatuotteet",
+     "sourceUrl": "https://kellopulkkinen.fi/yritys/",
+     "readAt": "2026-12-03T13:50:20.912Z"
+    },
+    {
+     "about": "offer",
+     "value": "seinäkellot",
+     "sourceUrl": "https://kellopulkkinen.fi/yritys/",
+     "readAt": "2026-12-03T13:50:20.912Z"
+    },
+    {
+     "about": "offer",
+     "value": "herätyskellot",
+     "sourceUrl": "https://kellopulkkinen.fi/yritys/",
+     "readAt": "2026-12-03T13:50:20.912Z"
+    },
+    {
+     "about": "offer",
+     "value": "taskukellot",
+     "sourceUrl": "https://kellopulkkinen.fi/yritys/",
+     "readAt": "2026-12-03T13:50:20.912Z"
+    },
+    {
+     "about": "offer",
+     "value": "sormukset",
+     "sourceUrl": "https://kellopulkkinen.fi/yritys/",
+     "readAt": "2026-12-03T13:50:20.912Z"
+    },
+    {
+     "about": "offer",
+     "value": "ketjut",
+     "sourceUrl": "https://kellopulkkinen.fi/yritys/",
+     "readAt": "2026-12-03T13:50:20.912Z"
+    },
+    {
+     "about": "offer",
+     "value": "rannekorut",
+     "sourceUrl": "https://kellopulkkinen.fi/yritys/",
+     "readAt": "2026-12-03T13:50:20.912Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Korttimaksaminen tapahtuu turvallisesti suojatulla maksulomakkeella, eikä maksukortin tietoja tallenneta verkkokaupan järjestelmiin.",
+     "sourceUrl": "https://kellopulkkinen.fi/tilaus-ja-sopimusehdot/",
+     "readAt": "2026-12-03T13:50:20.912Z"
+    }
+   ],
+   "kind": "souvenir shop",
+   "lat": 66.496575,
+   "lng": 25.730182,
+   "placed": "near-centre",
+   "source": "keenable"
+  },
+  {
    "id": "door-reindeertaxi-fi",
    "name": "Rovaniemi Private Transfers",
    "town": "Rovaniemi",
@@ -18880,6 +20620,267 @@
    "lng": 25.714262,
    "placed": "near-centre",
    "logo": "https://laplandwinteractivities.com/assets/logo-112-LrKK-5OM.webp",
+   "source": "keenable"
+  },
+  {
+   "id": "door-akmeelikoru-com",
+   "name": "Akmeelikoru",
+   "town": "Rovaniemi",
+   "website": "https://akmeelikoru.com",
+   "offers": [
+    {
+     "name": "Sun – silver ring",
+     "price": "116,00 Euro"
+    },
+    {
+     "name": "Snowflake - silver ring",
+     "price": "116,00 Euro"
+    },
+    {
+     "name": "Snowdrift - Silver Signet Ring",
+     "price": "216,00 Euro"
+    },
+    {
+     "name": "Sun – Silver Signet Ring",
+     "price": "216,00 Euro"
+    }
+   ],
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Akmeelikoru",
+     "sourceUrl": "https://akmeelikoru.com/en/",
+     "readAt": "2026-12-03T13:47:33.231Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://akmeelikoru.com/en/",
+     "readAt": "2026-12-03T13:47:33.231Z"
+    },
+    {
+     "about": "offer",
+     "value": "Sun – silver ring, 116,00 Euro",
+     "sourceUrl": "https://akmeelikoru.com/en/",
+     "readAt": "2026-12-03T13:47:33.231Z"
+    },
+    {
+     "about": "offer",
+     "value": "Snowflake - silver ring, 116,00 Euro",
+     "sourceUrl": "https://akmeelikoru.com/en/",
+     "readAt": "2026-12-03T13:47:33.231Z"
+    },
+    {
+     "about": "offer",
+     "value": "Snowdrift - Silver Signet Ring, 216,00 Euro",
+     "sourceUrl": "https://akmeelikoru.com/en/",
+     "readAt": "2026-12-03T13:47:33.231Z"
+    },
+    {
+     "about": "offer",
+     "value": "Sun – Silver Signet Ring, 216,00 Euro",
+     "sourceUrl": "https://akmeelikoru.com/en/",
+     "readAt": "2026-12-03T13:47:33.231Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: 116,00 Euro Incl. VAT 25.5 % ](https://akmeelikoru.com/en/product/aurinko-hopeasormus/)[Select options](https://akmeelikoru.com/en/product/aurinko-hopeasormus/) This product has multiple variants. The options may be chosen on the product page",
+     "sourceUrl": "https://akmeelikoru.com/en/",
+     "readAt": "2026-12-03T13:47:33.231Z"
+    }
+   ],
+   "kind": "shop",
+   "lat": 66.495326,
+   "lng": 25.740778,
+   "placed": "near-centre",
+   "source": "keenable"
+  },
+  {
+   "id": "door-kinosdesign-com",
+   "name": "Kinos Design",
+   "town": "Rovaniemi",
+   "website": "https://kinosdesign.com",
+   "offers": [
+    {
+     "name": "Gift cards"
+    },
+    {
+     "name": "card cases"
+    },
+    {
+     "name": "kitchen towels"
+    },
+    {
+     "name": "käsipyyhkeet"
+    },
+    {
+     "name": "karonkkapuku"
+    }
+   ],
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kinos Design",
+     "sourceUrl": "https://kinosdesign.com",
+     "readAt": "2026-12-03T13:47:33.232Z"
+    },
+    {
+     "about": "offer",
+     "value": "Gift cards",
+     "sourceUrl": "https://kinosdesign.com",
+     "readAt": "2026-12-03T13:47:33.232Z"
+    },
+    {
+     "about": "offer",
+     "value": "card cases",
+     "sourceUrl": "https://kinosdesign.com",
+     "readAt": "2026-12-03T13:47:33.232Z"
+    },
+    {
+     "about": "offer",
+     "value": "kitchen towels",
+     "sourceUrl": "https://kinosdesign.com",
+     "readAt": "2026-12-03T13:47:33.232Z"
+    },
+    {
+     "about": "offer",
+     "value": "käsipyyhkeet",
+     "sourceUrl": "https://kinosdesign.com",
+     "readAt": "2026-12-03T13:47:33.232Z"
+    },
+    {
+     "about": "offer",
+     "value": "karonkkapuku",
+     "sourceUrl": "https://kinosdesign.com",
+     "readAt": "2026-12-03T13:47:33.232Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Some are ready for you at the online store, with limited inventory.",
+     "sourceUrl": "https://kinosdesign.com",
+     "readAt": "2026-12-03T13:47:33.232Z"
+    }
+   ],
+   "kind": "shop",
+   "lat": 66.502639,
+   "lng": 25.714132,
+   "placed": "near-centre",
+   "source": "keenable"
+  },
+  {
+   "id": "door-chocodeli-fi",
+   "name": "Choco Deli",
+   "town": "Rovaniemi",
+   "website": "https://chocodeli.fi",
+   "offers": [
+    {
+     "name": "suklaaelämykset"
+    },
+    {
+     "name": "tuoreet leivät"
+    },
+    {
+     "name": "leivonnaiset"
+    },
+    {
+     "name": "gelato-jäätelöt"
+    },
+    {
+     "name": "vaihtuvat sesonkituotteet"
+    },
+    {
+     "name": "catering-palvelut"
+    },
+    {
+     "name": "Suklaakurssi"
+    }
+   ],
+   "phone": "+358 500 714 910",
+   "email": "jouko.rajanen@chocodeli.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Choco Deli",
+     "sourceUrl": "https://chocodeli.fi/",
+     "readAt": "2026-12-03T13:47:33.232Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://chocodeli.fi/",
+     "readAt": "2026-12-03T13:47:33.232Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 500 714 910",
+     "sourceUrl": "https://chocodeli.fi/yhteystiedot/",
+     "readAt": "2026-12-03T13:47:33.232Z"
+    },
+    {
+     "about": "email",
+     "value": "jouko.rajanen@chocodeli.fi",
+     "sourceUrl": "https://chocodeli.fi/yhteystiedot/",
+     "readAt": "2026-12-03T13:47:33.232Z"
+    },
+    {
+     "about": "offer",
+     "value": "suklaaelämykset",
+     "sourceUrl": "https://chocodeli.fi/",
+     "readAt": "2026-12-03T13:47:33.232Z"
+    },
+    {
+     "about": "offer",
+     "value": "tuoreet leivät",
+     "sourceUrl": "https://chocodeli.fi/",
+     "readAt": "2026-12-03T13:47:33.232Z"
+    },
+    {
+     "about": "offer",
+     "value": "leivonnaiset",
+     "sourceUrl": "https://chocodeli.fi/",
+     "readAt": "2026-12-03T13:47:33.232Z"
+    },
+    {
+     "about": "offer",
+     "value": "gelato-jäätelöt",
+     "sourceUrl": "https://chocodeli.fi/",
+     "readAt": "2026-12-03T13:47:33.232Z"
+    },
+    {
+     "about": "offer",
+     "value": "vaihtuvat sesonkituotteet",
+     "sourceUrl": "https://chocodeli.fi/",
+     "readAt": "2026-12-03T13:47:33.232Z"
+    },
+    {
+     "about": "offer",
+     "value": "catering-palvelut",
+     "sourceUrl": "https://chocodeli.fi/",
+     "readAt": "2026-12-03T13:47:33.232Z"
+    },
+    {
+     "about": "offer",
+     "value": "Suklaakurssi",
+     "sourceUrl": "https://chocodeli.fi/palvelut/",
+     "readAt": "2026-12-03T13:47:33.232Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: ## Suositut tuotteet",
+     "sourceUrl": "https://chocodeli.fi/",
+     "readAt": "2026-12-03T13:47:33.232Z"
+    }
+   ],
+   "kind": "shop",
+   "lat": 66.492177,
+   "lng": 25.721496,
+   "placed": "near-centre",
    "source": "keenable"
   },
   {
@@ -20608,6 +22609,374 @@
    "lng": 25.710098,
    "placed": "near-centre",
    "logo": "https://app.advcollective.com/atlas-static/images/tac-logo.webp",
+   "source": "keenable"
+  },
+  {
+   "id": "door-oikkudesign-fi",
+   "name": "Oikku Design",
+   "town": "Rovaniemi",
+   "website": "https://oikkudesign.fi",
+   "offers": [
+    {
+     "name": "nappikorvakoruja"
+    },
+    {
+     "name": "roikkuvia korvakoruja eri pituuksilla"
+    },
+    {
+     "name": "kaulakoruja"
+    },
+    {
+     "name": "Mittatilaustyöt"
+    }
+   ],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Oikku Design",
+     "sourceUrl": "https://oikkudesign.fi",
+     "readAt": "2026-12-03T13:47:33.233Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://oikkudesign.fi",
+     "readAt": "2026-12-03T13:47:33.233Z"
+    },
+    {
+     "about": "offer",
+     "value": "nappikorvakoruja",
+     "sourceUrl": "https://oikkudesign.fi",
+     "readAt": "2026-12-03T13:47:33.233Z"
+    },
+    {
+     "about": "offer",
+     "value": "roikkuvia korvakoruja eri pituuksilla",
+     "sourceUrl": "https://oikkudesign.fi",
+     "readAt": "2026-12-03T13:47:33.233Z"
+    },
+    {
+     "about": "offer",
+     "value": "kaulakoruja",
+     "sourceUrl": "https://oikkudesign.fi",
+     "readAt": "2026-12-03T13:47:33.233Z"
+    },
+    {
+     "about": "offer",
+     "value": "Mittatilaustyöt",
+     "sourceUrl": "https://oikkudesign.fi",
+     "readAt": "2026-12-03T13:47:33.233Z"
+    }
+   ],
+   "kind": "shop",
+   "lat": 66.508494,
+   "lng": 25.727801,
+   "placed": "near-centre",
+   "source": "keenable"
+  },
+  {
+   "id": "door-estervisual-fi",
+   "name": "Ester Visual",
+   "town": "Rovaniemi",
+   "website": "https://estervisual.fi",
+   "offers": [
+    {
+     "name": "Julisteet"
+    },
+    {
+     "name": "Sisustustuotteet"
+    },
+    {
+     "name": "Lasinalustat"
+    },
+    {
+     "name": "Leikkuualustat"
+    },
+    {
+     "name": "Pellavatekstiilit"
+    },
+    {
+     "name": "Tarjottimet"
+    },
+    {
+     "name": "Kortit"
+    },
+    {
+     "name": "Jääkaappimagneetit"
+    },
+    {
+     "name": "Muistikirjat"
+    },
+    {
+     "name": "Kangaskassit"
+    },
+    {
+     "name": "Lahjakortti"
+    }
+   ],
+   "phone": "040 594 6675",
+   "email": "asiakaspalvelu@estervisual.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ester Visual",
+     "sourceUrl": "https://estervisual.fi/",
+     "readAt": "2026-12-03T13:47:33.233Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://estervisual.fi/",
+     "readAt": "2026-12-03T13:47:33.233Z"
+    },
+    {
+     "about": "phone",
+     "value": "040 594 6675",
+     "sourceUrl": "https://estervisual.fi/tilaus-ja-sopimusehdot/",
+     "readAt": "2026-12-03T13:47:33.233Z"
+    },
+    {
+     "about": "email",
+     "value": "asiakaspalvelu@estervisual.fi",
+     "sourceUrl": "https://estervisual.fi/tilaus-ja-sopimusehdot/",
+     "readAt": "2026-12-03T13:47:33.233Z"
+    },
+    {
+     "about": "offer",
+     "value": "Julisteet",
+     "sourceUrl": "https://estervisual.fi/jalleenmyyjat",
+     "readAt": "2026-12-03T13:47:33.233Z"
+    },
+    {
+     "about": "offer",
+     "value": "Sisustustuotteet",
+     "sourceUrl": "https://estervisual.fi/jalleenmyyjat",
+     "readAt": "2026-12-03T13:47:33.233Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lasinalustat",
+     "sourceUrl": "https://estervisual.fi/jalleenmyyjat",
+     "readAt": "2026-12-03T13:47:33.233Z"
+    },
+    {
+     "about": "offer",
+     "value": "Leikkuualustat",
+     "sourceUrl": "https://estervisual.fi/jalleenmyyjat",
+     "readAt": "2026-12-03T13:47:33.233Z"
+    },
+    {
+     "about": "offer",
+     "value": "Pellavatekstiilit",
+     "sourceUrl": "https://estervisual.fi/jalleenmyyjat",
+     "readAt": "2026-12-03T13:47:33.233Z"
+    },
+    {
+     "about": "offer",
+     "value": "Tarjottimet",
+     "sourceUrl": "https://estervisual.fi/jalleenmyyjat",
+     "readAt": "2026-12-03T13:47:33.233Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kortit",
+     "sourceUrl": "https://estervisual.fi/jalleenmyyjat",
+     "readAt": "2026-12-03T13:47:33.233Z"
+    },
+    {
+     "about": "offer",
+     "value": "Jääkaappimagneetit",
+     "sourceUrl": "https://estervisual.fi/jalleenmyyjat",
+     "readAt": "2026-12-03T13:47:33.233Z"
+    },
+    {
+     "about": "offer",
+     "value": "Muistikirjat",
+     "sourceUrl": "https://estervisual.fi/jalleenmyyjat",
+     "readAt": "2026-12-03T13:47:33.233Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kangaskassit",
+     "sourceUrl": "https://estervisual.fi/jalleenmyyjat",
+     "readAt": "2026-12-03T13:47:33.233Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lahjakortti",
+     "sourceUrl": "https://estervisual.fi/jalleenmyyjat",
+     "readAt": "2026-12-03T13:47:33.233Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Tuotteiden hinnat eivät sisällä toimituskuluja, vaan ne lisätään tilaukselle ostoskorissa. Ostoskorissa näet erittelyn kuluista ja veroista, sekä lopullisen summan ennen kuin vahvistat tilauksesi.",
+     "sourceUrl": "https://estervisual.fi/tilaus-ja-sopimusehdot/",
+     "readAt": "2026-12-03T13:47:33.233Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://estervisual.fi/wp-content/uploads/2020/11/estervisuallogo.png",
+     "sourceUrl": "https://estervisual.fi/",
+     "readAt": "2026-12-03T13:47:33.233Z"
+    }
+   ],
+   "kind": "shop",
+   "lat": 66.498892,
+   "lng": 25.726077,
+   "placed": "near-centre",
+   "logo": "https://estervisual.fi/wp-content/uploads/2020/11/estervisuallogo.png",
+   "source": "keenable"
+  },
+  {
+   "id": "door-korupajakaamos-com",
+   "name": "Korupaja Kaamos",
+   "town": "Rovaniemi",
+   "website": "https://korupajakaamos.com",
+   "offers": [
+    {
+     "name": "KORPPI-KORUT"
+    },
+    {
+     "name": "ENKELI-KORU"
+    },
+    {
+     "name": "HILLANKUKKA"
+    },
+    {
+     "name": "SAALIS-KORU"
+    },
+    {
+     "name": "LEIJONA-KORU"
+    },
+    {
+     "name": "KOIRA-KORUT"
+    },
+    {
+     "name": "UKONKIRVES"
+    },
+    {
+     "name": "tilaustyönä valmistetut korut"
+    },
+    {
+     "name": "hopeiset kaulakorut"
+    },
+    {
+     "name": "sormukset"
+    },
+    {
+     "name": "korvakorut"
+    }
+   ],
+   "phone": "044-3346454",
+   "email": "korupajakaamos@gmail.com",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Korupaja Kaamos",
+     "sourceUrl": "https://korupajakaamos.com/",
+     "readAt": "2026-12-03T13:47:33.233Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://korupajakaamos.com/",
+     "readAt": "2026-12-03T13:47:33.233Z"
+    },
+    {
+     "about": "phone",
+     "value": "044-3346454",
+     "sourceUrl": "https://korupajakaamos.com/",
+     "readAt": "2026-12-03T13:47:33.233Z"
+    },
+    {
+     "about": "email",
+     "value": "korupajakaamos@gmail.com",
+     "sourceUrl": "https://korupajakaamos.com/",
+     "readAt": "2026-12-03T13:47:33.233Z"
+    },
+    {
+     "about": "offer",
+     "value": "KORPPI-KORUT",
+     "sourceUrl": "https://korupajakaamos.com/",
+     "readAt": "2026-12-03T13:47:33.233Z"
+    },
+    {
+     "about": "offer",
+     "value": "ENKELI-KORU",
+     "sourceUrl": "https://korupajakaamos.com/",
+     "readAt": "2026-12-03T13:47:33.233Z"
+    },
+    {
+     "about": "offer",
+     "value": "HILLANKUKKA",
+     "sourceUrl": "https://korupajakaamos.com/",
+     "readAt": "2026-12-03T13:47:33.233Z"
+    },
+    {
+     "about": "offer",
+     "value": "SAALIS-KORU",
+     "sourceUrl": "https://korupajakaamos.com/",
+     "readAt": "2026-12-03T13:47:33.233Z"
+    },
+    {
+     "about": "offer",
+     "value": "LEIJONA-KORU",
+     "sourceUrl": "https://korupajakaamos.com/",
+     "readAt": "2026-12-03T13:47:33.233Z"
+    },
+    {
+     "about": "offer",
+     "value": "KOIRA-KORUT",
+     "sourceUrl": "https://korupajakaamos.com/",
+     "readAt": "2026-12-03T13:47:33.233Z"
+    },
+    {
+     "about": "offer",
+     "value": "UKONKIRVES",
+     "sourceUrl": "https://korupajakaamos.com/",
+     "readAt": "2026-12-03T13:47:33.233Z"
+    },
+    {
+     "about": "offer",
+     "value": "tilaustyönä valmistetut korut",
+     "sourceUrl": "https://korupajakaamos.com/",
+     "readAt": "2026-12-03T13:47:33.233Z"
+    },
+    {
+     "about": "offer",
+     "value": "hopeiset kaulakorut",
+     "sourceUrl": "https://korupajakaamos.com/collections/kaikki-korut",
+     "readAt": "2026-12-03T13:47:33.233Z"
+    },
+    {
+     "about": "offer",
+     "value": "sormukset",
+     "sourceUrl": "https://korupajakaamos.com/collections/kaikki-korut",
+     "readAt": "2026-12-03T13:47:33.233Z"
+    },
+    {
+     "about": "offer",
+     "value": "korvakorut",
+     "sourceUrl": "https://korupajakaamos.com/collections/kaikki-korut",
+     "readAt": "2026-12-03T13:47:33.233Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Hei! [**Korupaja Kaamos**](http://www.korupajakaamos.com) on pieni korupaja ja hopeakorujen nettikauppa Rovaniemellä, Suomen Lapissa.",
+     "sourceUrl": "https://korupajakaamos.com/",
+     "readAt": "2026-12-03T13:47:33.233Z"
+    }
+   ],
+   "kind": "shop",
+   "lat": 66.5096,
+   "lng": 25.741362,
+   "placed": "near-centre",
    "source": "keenable"
   },
   {
@@ -22498,6 +24867,274 @@
    "kind": "igloo",
    "lat": 66.497435,
    "lng": 25.743306,
+   "placed": "near-centre",
+   "source": "keenable"
+  },
+  {
+   "id": "door-suomenebike-fi",
+   "name": "Suomen eBike & Outdoors",
+   "town": "Rovaniemi",
+   "website": "https://suomenebike.fi",
+   "offers": [
+    {
+     "name": "Sähköpyörät"
+    },
+    {
+     "name": "Pyörähuolto"
+    },
+    {
+     "name": "Talviliikunta"
+    },
+    {
+     "name": "Kesäliikunta"
+    },
+    {
+     "name": "Tunturihiihtosukset"
+    },
+    {
+     "name": "liukulumikengät/sukset"
+    },
+    {
+     "name": "lumikengät"
+    },
+    {
+     "name": "monot"
+    },
+    {
+     "name": "sauvat"
+    },
+    {
+     "name": "retkiluistimet"
+    },
+    {
+     "name": "Kanootit"
+    },
+    {
+     "name": "kajakit"
+    }
+   ],
+   "hours": "MON 10:00-18:00\nTUE 10:00-17:00\nWED by agreement*\nTHU by agreement*\nFRI 10.00-17.00\nSAT 10:00-15:00\nSU by agreement*",
+   "phone": "+358 40 220 84 77",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Suomen eBike & Outdoors",
+     "sourceUrl": "https://suomenebike.fi/",
+     "readAt": "2026-12-03T13:48:51.877Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://suomenebike.fi/in-english/",
+     "readAt": "2026-12-03T13:48:51.877Z"
+    },
+    {
+     "about": "hours",
+     "value": "MON 10:00-18:00\nTUE 10:00-17:00\nWED by agreement*\nTHU by agreement*\nFRI 10.00-17.00\nSAT 10:00-15:00\nSU by agreement*",
+     "sourceUrl": "https://suomenebike.fi/in-english/",
+     "readAt": "2026-12-03T13:48:51.877Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 220 84 77",
+     "sourceUrl": "https://suomenebike.fi/in-english/",
+     "readAt": "2026-12-03T13:48:51.877Z"
+    },
+    {
+     "about": "offer",
+     "value": "Sähköpyörät",
+     "sourceUrl": "https://suomenebike.fi/",
+     "readAt": "2026-12-03T13:48:51.877Z"
+    },
+    {
+     "about": "offer",
+     "value": "Pyörähuolto",
+     "sourceUrl": "https://suomenebike.fi/",
+     "readAt": "2026-12-03T13:48:51.877Z"
+    },
+    {
+     "about": "offer",
+     "value": "Talviliikunta",
+     "sourceUrl": "https://suomenebike.fi/",
+     "readAt": "2026-12-03T13:48:51.877Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kesäliikunta",
+     "sourceUrl": "https://suomenebike.fi/",
+     "readAt": "2026-12-03T13:48:51.877Z"
+    },
+    {
+     "about": "offer",
+     "value": "Tunturihiihtosukset",
+     "sourceUrl": "https://suomenebike.fi/",
+     "readAt": "2026-12-03T13:48:51.877Z"
+    },
+    {
+     "about": "offer",
+     "value": "liukulumikengät/sukset",
+     "sourceUrl": "https://suomenebike.fi/",
+     "readAt": "2026-12-03T13:48:51.877Z"
+    },
+    {
+     "about": "offer",
+     "value": "lumikengät",
+     "sourceUrl": "https://suomenebike.fi/",
+     "readAt": "2026-12-03T13:48:51.877Z"
+    },
+    {
+     "about": "offer",
+     "value": "monot",
+     "sourceUrl": "https://suomenebike.fi/",
+     "readAt": "2026-12-03T13:48:51.877Z"
+    },
+    {
+     "about": "offer",
+     "value": "sauvat",
+     "sourceUrl": "https://suomenebike.fi/",
+     "readAt": "2026-12-03T13:48:51.877Z"
+    },
+    {
+     "about": "offer",
+     "value": "retkiluistimet",
+     "sourceUrl": "https://suomenebike.fi/",
+     "readAt": "2026-12-03T13:48:51.877Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kanootit",
+     "sourceUrl": "https://suomenebike.fi/",
+     "readAt": "2026-12-03T13:48:51.877Z"
+    },
+    {
+     "about": "offer",
+     "value": "kajakit",
+     "sourceUrl": "https://suomenebike.fi/",
+     "readAt": "2026-12-03T13:48:51.877Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: [ KATSO TÄÄLTÄ TUOTTEEMME JA PALVELUMME. TOIMITAMME KAIKKIALLE SUOMEEN JA VOIT TEHDÄ TILAUKSEN VERKKOKAUPASSA, SOITTAMALLA, VIESTILLÄ, SÄHKÖPOSTILLA TAI MYYMÄLÄSSÄ. ](https://suomenebike.fi/kauppa/)",
+     "sourceUrl": "https://suomenebike.fi/",
+     "readAt": "2026-12-03T13:48:51.877Z"
+    }
+   ],
+   "kind": "bike rental",
+   "lat": 66.50435,
+   "lng": 25.748049,
+   "placed": "near-centre",
+   "source": "keenable"
+  },
+  {
+   "id": "door-annelin-net",
+   "name": "Annelin Yrtit & Karkit",
+   "town": "Rovaniemi",
+   "website": "https://annelin.net",
+   "offers": [
+    {
+     "name": "Cloudberry Sweets",
+     "price": "6.00 €"
+    },
+    {
+     "name": "Siirappeja"
+    },
+    {
+     "name": "hilloja & hyytelöitä"
+    },
+    {
+     "name": "mehuja"
+    },
+    {
+     "name": "mausteita"
+    },
+    {
+     "name": "makeisia"
+    }
+   ],
+   "hours": "Myymälöiden aukioloajat vaihtelevat sesonkien mukaan.",
+   "phone": "+358 40 594 1998",
+   "email": "posti@annelin.net",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Annelin Yrtit & Karkit",
+     "sourceUrl": "https://annelin.net/",
+     "readAt": "2026-12-03T13:48:51.877Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://annelin.net/",
+     "readAt": "2026-12-03T13:48:51.877Z"
+    },
+    {
+     "about": "hours",
+     "value": "Myymälöiden aukioloajat vaihtelevat sesonkien mukaan.",
+     "sourceUrl": "https://annelin.net/yhteystiedot/",
+     "readAt": "2026-12-03T13:48:51.877Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 594 1998",
+     "sourceUrl": "https://annelin.net/",
+     "readAt": "2026-12-03T13:48:51.877Z"
+    },
+    {
+     "about": "email",
+     "value": "posti@annelin.net",
+     "sourceUrl": "https://annelin.net/",
+     "readAt": "2026-12-03T13:48:51.877Z"
+    },
+    {
+     "about": "offer",
+     "value": "Cloudberry Sweets, 6.00 €",
+     "sourceUrl": "https://annelin.net/en/tuote/hillamakeinen/",
+     "readAt": "2026-12-03T13:48:51.877Z"
+    },
+    {
+     "about": "offer",
+     "value": "Siirappeja",
+     "sourceUrl": "https://annelin.net/",
+     "readAt": "2026-12-03T13:48:51.877Z"
+    },
+    {
+     "about": "offer",
+     "value": "hilloja & hyytelöitä",
+     "sourceUrl": "https://annelin.net/",
+     "readAt": "2026-12-03T13:48:51.877Z"
+    },
+    {
+     "about": "offer",
+     "value": "mehuja",
+     "sourceUrl": "https://annelin.net/",
+     "readAt": "2026-12-03T13:48:51.877Z"
+    },
+    {
+     "about": "offer",
+     "value": "mausteita",
+     "sourceUrl": "https://annelin.net/",
+     "readAt": "2026-12-03T13:48:51.877Z"
+    },
+    {
+     "about": "offer",
+     "value": "makeisia",
+     "sourceUrl": "https://annelin.net/",
+     "readAt": "2026-12-03T13:48:51.877Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: ## Myymälät",
+     "sourceUrl": "https://annelin.net/",
+     "readAt": "2026-12-03T13:48:51.877Z"
+    }
+   ],
+   "kind": "shop",
+   "lat": 66.502877,
+   "lng": 25.746498,
    "placed": "near-centre",
    "source": "keenable"
   },
@@ -27483,6 +30120,860 @@
    "lng": 25.74207,
    "placed": "near-centre",
    "logo": "https://whitewinterlapland.com/wp-content/uploads/white-winter-lapland-logo-white.png",
+   "source": "keenable"
+  },
+  {
+   "id": "door-santasreindeershop-fi",
+   "name": "santasreindeershop.fi",
+   "town": "Rovaniemi",
+   "website": "https://santasreindeershop.fi",
+   "offers": [
+    {
+     "name": "Sun wool canvas",
+     "price": "€49.50"
+    },
+    {
+     "name": "Northern lights wool canvas",
+     "price": "€49.50"
+    },
+    {
+     "name": "Blueberry picture frame",
+     "price": "€75.00"
+    },
+    {
+     "name": "Reindeer horn button elongated",
+     "price": "€3.00"
+    },
+    {
+     "name": "Reindeer bone necklace",
+     "price": "€38.00"
+    },
+    {
+     "name": "Reindeer pendant with 9 antler parts",
+     "price": "€40.00"
+    },
+    {
+     "name": "Kota horn necklace",
+     "price": "€32.00"
+    },
+    {
+     "name": "Female reindeer silver necklace",
+     "price": "€55.00"
+    },
+    {
+     "name": "Male reindeer necklace",
+     "price": "€60.00"
+    },
+    {
+     "name": "Helve necklace",
+     "price": "€38.00"
+    },
+    {
+     "name": "Niiles necklace",
+     "price": "€25.00"
+    },
+    {
+     "name": "Saaga necklace",
+     "price": "€18.00"
+    }
+   ],
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "offer",
+     "value": "Sun wool canvas, €49.50",
+     "sourceUrl": "https://santasreindeershop.fi/",
+     "readAt": "2026-12-03T13:48:51.880Z"
+    },
+    {
+     "about": "offer",
+     "value": "Northern lights wool canvas, €49.50",
+     "sourceUrl": "https://santasreindeershop.fi/",
+     "readAt": "2026-12-03T13:48:51.880Z"
+    },
+    {
+     "about": "offer",
+     "value": "Blueberry picture frame, €75.00",
+     "sourceUrl": "https://santasreindeershop.fi/",
+     "readAt": "2026-12-03T13:48:51.880Z"
+    },
+    {
+     "about": "offer",
+     "value": "Reindeer horn button elongated, €3.00",
+     "sourceUrl": "https://santasreindeershop.fi/",
+     "readAt": "2026-12-03T13:48:51.880Z"
+    },
+    {
+     "about": "offer",
+     "value": "Reindeer bone necklace, €38.00",
+     "sourceUrl": "https://santasreindeershop.fi/",
+     "readAt": "2026-12-03T13:48:51.880Z"
+    },
+    {
+     "about": "offer",
+     "value": "Reindeer pendant with 9 antler parts, €40.00",
+     "sourceUrl": "https://santasreindeershop.fi/",
+     "readAt": "2026-12-03T13:48:51.880Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kota horn necklace, €32.00",
+     "sourceUrl": "https://santasreindeershop.fi/",
+     "readAt": "2026-12-03T13:48:51.880Z"
+    },
+    {
+     "about": "offer",
+     "value": "Female reindeer silver necklace, €55.00",
+     "sourceUrl": "https://santasreindeershop.fi/",
+     "readAt": "2026-12-03T13:48:51.880Z"
+    },
+    {
+     "about": "offer",
+     "value": "Male reindeer necklace, €60.00",
+     "sourceUrl": "https://santasreindeershop.fi/",
+     "readAt": "2026-12-03T13:48:51.880Z"
+    },
+    {
+     "about": "offer",
+     "value": "Helve necklace, €38.00",
+     "sourceUrl": "https://santasreindeershop.fi/",
+     "readAt": "2026-12-03T13:48:51.880Z"
+    },
+    {
+     "about": "offer",
+     "value": "Niiles necklace, €25.00",
+     "sourceUrl": "https://santasreindeershop.fi/",
+     "readAt": "2026-12-03T13:48:51.880Z"
+    },
+    {
+     "about": "offer",
+     "value": "Saaga necklace, €18.00",
+     "sourceUrl": "https://santasreindeershop.fi/",
+     "readAt": "2026-12-03T13:48:51.880Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Top picks from our store: Showing 1–12 of 16 results Sale! Sun wool canvas €49.50 Northern lights wool canvas €49.50 Blueberry picture frame €75.00 Reindeer horn button elongated €3.00 Reindeer bone necklace €38.00 Reindeer pendant with 9 antler parts €40.00 Kota horn necklace €32.00 Female reindeer",
+     "sourceUrl": "https://santasreindeershop.fi/",
+     "readAt": "2026-12-03T13:48:51.880Z"
+    }
+   ],
+   "kind": "souvenir shop",
+   "lat": 66.509176,
+   "lng": 25.729419,
+   "placed": "near-centre",
+   "source": "keenable"
+  },
+  {
+   "id": "door-shop-app",
+   "name": "shop.app",
+   "town": "Rovaniemi",
+   "website": "https://shop.app",
+   "offers": [
+    {
+     "name": "Sospiro Vibrato EDP by Sospiro for Unisex — 3.4 oz authentic niche perfume",
+     "price": "$179.99"
+    },
+    {
+     "name": "Parfums De Marly Althair EDP",
+     "price": "$169.99"
+    },
+    {
+     "name": "4259 Batman Compression Tees New Colors",
+     "price": "$48.00"
+    },
+    {
+     "name": "2062 Comfy Collection Sweats",
+     "price": "$60.00"
+    },
+    {
+     "name": "CloudAlign Pillow",
+     "price": "$49.99"
+    },
+    {
+     "name": "Marshmellow Comforter",
+     "price": "$89.99"
+    },
+    {
+     "name": "HiPP Dutch Stage 2 - Organic Combiotic Formula (800g)",
+     "price": "$49.99"
+    },
+    {
+     "name": "HiPP Dutch Stage 1 Organic Combiotic Formula (800g)",
+     "price": "$49.99"
+    },
+    {
+     "name": "PR-5000 Crossmembers Metallic Black 41\" Set of Four",
+     "price": "$114.99"
+    },
+    {
+     "name": "Weight Horns 5000 Series 12\" Pair",
+     "price": "$59.99"
+    },
+    {
+     "name": "Doll Hairbrush",
+     "price": "$10.00"
+    },
+    {
+     "name": "Daisy Davenport 18-inch Doll Book Girl of the Year 2027",
+     "price": "$135.00"
+    }
+   ],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "offer",
+     "value": "Sospiro Vibrato EDP by Sospiro for Unisex — 3.4 oz authentic niche perfume, $179.99",
+     "sourceUrl": "https://shop.app/",
+     "readAt": "2026-12-03T13:48:51.881Z"
+    },
+    {
+     "about": "offer",
+     "value": "Parfums De Marly Althair EDP, $169.99",
+     "sourceUrl": "https://shop.app/",
+     "readAt": "2026-12-03T13:48:51.881Z"
+    },
+    {
+     "about": "offer",
+     "value": "4259 Batman Compression Tees New Colors, $48.00",
+     "sourceUrl": "https://shop.app/",
+     "readAt": "2026-12-03T13:48:51.881Z"
+    },
+    {
+     "about": "offer",
+     "value": "2062 Comfy Collection Sweats, $60.00",
+     "sourceUrl": "https://shop.app/",
+     "readAt": "2026-12-03T13:48:51.881Z"
+    },
+    {
+     "about": "offer",
+     "value": "CloudAlign Pillow, $49.99",
+     "sourceUrl": "https://shop.app/",
+     "readAt": "2026-12-03T13:48:51.881Z"
+    },
+    {
+     "about": "offer",
+     "value": "Marshmellow Comforter, $89.99",
+     "sourceUrl": "https://shop.app/",
+     "readAt": "2026-12-03T13:48:51.881Z"
+    },
+    {
+     "about": "offer",
+     "value": "HiPP Dutch Stage 2 - Organic Combiotic Formula (800g), $49.99",
+     "sourceUrl": "https://shop.app/",
+     "readAt": "2026-12-03T13:48:51.881Z"
+    },
+    {
+     "about": "offer",
+     "value": "HiPP Dutch Stage 1 Organic Combiotic Formula (800g), $49.99",
+     "sourceUrl": "https://shop.app/",
+     "readAt": "2026-12-03T13:48:51.881Z"
+    },
+    {
+     "about": "offer",
+     "value": "PR-5000 Crossmembers Metallic Black 41\" Set of Four, $114.99",
+     "sourceUrl": "https://shop.app/",
+     "readAt": "2026-12-03T13:48:51.881Z"
+    },
+    {
+     "about": "offer",
+     "value": "Weight Horns 5000 Series 12\" Pair, $59.99",
+     "sourceUrl": "https://shop.app/",
+     "readAt": "2026-12-03T13:48:51.881Z"
+    },
+    {
+     "about": "offer",
+     "value": "Doll Hairbrush, $10.00",
+     "sourceUrl": "https://shop.app/",
+     "readAt": "2026-12-03T13:48:51.881Z"
+    },
+    {
+     "about": "offer",
+     "value": "Daisy Davenport 18-inch Doll Book Girl of the Year 2027, $135.00",
+     "sourceUrl": "https://shop.app/",
+     "readAt": "2026-12-03T13:48:51.881Z"
+    }
+   ],
+   "kind": "shop",
+   "lat": 66.512523,
+   "lng": 25.712814,
+   "placed": "near-centre",
+   "source": "keenable"
+  },
+  {
+   "id": "door-valvimo-fi",
+   "name": "Valvimo",
+   "town": "Rovaniemi",
+   "website": "https://valvimo.fi",
+   "offers": [
+    {
+     "name": "Valvimo Golf -golfkorut"
+    },
+    {
+     "name": "Rannalla"
+    },
+    {
+     "name": "Rakas eläinystäväni"
+    },
+    {
+     "name": "Pienet kaupunkikorut"
+    },
+    {
+     "name": "hopeakorut"
+    },
+    {
+     "name": "taideprintit"
+    },
+    {
+     "name": "postikortit"
+    },
+    {
+     "name": "avaimenperät"
+    }
+   ],
+   "phone": "+358 (0)50 374 1220",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Valvimo",
+     "sourceUrl": "https://valvimo.fi/",
+     "readAt": "2026-12-03T13:50:24.429Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://valvimo.fi/",
+     "readAt": "2026-12-03T13:50:24.429Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 (0)50 374 1220",
+     "sourceUrl": "https://valvimo.fi/policies/terms-of-service",
+     "readAt": "2026-12-03T13:50:24.429Z"
+    },
+    {
+     "about": "offer",
+     "value": "Valvimo Golf -golfkorut",
+     "sourceUrl": "https://valvimo.fi/",
+     "readAt": "2026-12-03T13:50:24.429Z"
+    },
+    {
+     "about": "offer",
+     "value": "Rannalla",
+     "sourceUrl": "https://valvimo.fi/",
+     "readAt": "2026-12-03T13:50:24.429Z"
+    },
+    {
+     "about": "offer",
+     "value": "Rakas eläinystäväni",
+     "sourceUrl": "https://valvimo.fi/",
+     "readAt": "2026-12-03T13:50:24.429Z"
+    },
+    {
+     "about": "offer",
+     "value": "Pienet kaupunkikorut",
+     "sourceUrl": "https://valvimo.fi/",
+     "readAt": "2026-12-03T13:50:24.429Z"
+    },
+    {
+     "about": "offer",
+     "value": "hopeakorut",
+     "sourceUrl": "https://valvimo.fi/",
+     "readAt": "2026-12-03T13:50:24.429Z"
+    },
+    {
+     "about": "offer",
+     "value": "taideprintit",
+     "sourceUrl": "https://valvimo.fi/",
+     "readAt": "2026-12-03T13:50:24.429Z"
+    },
+    {
+     "about": "offer",
+     "value": "postikortit",
+     "sourceUrl": "https://valvimo.fi/",
+     "readAt": "2026-12-03T13:50:24.429Z"
+    },
+    {
+     "about": "offer",
+     "value": "avaimenperät",
+     "sourceUrl": "https://valvimo.fi/",
+     "readAt": "2026-12-03T13:50:24.429Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Tervetuloa suomalaiseen verkkokauppaamme!",
+     "sourceUrl": "https://valvimo.fi/",
+     "readAt": "2026-12-03T13:50:24.429Z"
+    }
+   ],
+   "kind": "shop",
+   "lat": 66.491279,
+   "lng": 25.735846,
+   "placed": "near-centre",
+   "source": "keenable"
+  },
+  {
+   "id": "door-sisustuscafe-fi",
+   "name": "Sisustuscafe",
+   "town": "Rovaniemi",
+   "website": "https://sisustuscafe.fi",
+   "offers": [
+    {
+     "name": "Haomy Viti pellava tyynynpäällinen",
+     "price": "19,65 €"
+    },
+    {
+     "name": "Haomy Viti puolipäiväpeitto 85x200 cm",
+     "price": "98,50 €"
+    },
+    {
+     "name": "Mili verho 2 kpl 140x275 cm monta väriä"
+    },
+    {
+     "name": "Celeste verho 2 kpl 130x250 cm monta väriä"
+    },
+    {
+     "name": "Verhot monitoiminauhalla 2 kp 140x236 cm"
+    },
+    {
+     "name": "Verhot monitoiminauhalla 2 kp, 135x295cm"
+    },
+    {
+     "name": "Pyöreä sametti tyynynpäällinen Tilde 50 cm monta väriä"
+    },
+    {
+     "name": "Svanefors Elise samettityynynpäällinen monta väriä"
+    },
+    {
+     "name": "Haomy Propriano pellava tyynynpäällinen 40x60 cm"
+    },
+    {
+     "name": "Ib Laursen metallinen talolyhty 17,5 cm"
+    },
+    {
+     "name": "Ib Laursen talolyhty metallia 17,2 cm kolme väriä"
+    },
+    {
+     "name": "Ib Laursen Keraaminen talolyhty beige 19 cm"
+    }
+   ],
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Sisustuscafe",
+     "sourceUrl": "https://sisustuscafe.fi/",
+     "readAt": "2026-12-03T13:50:24.429Z"
+    },
+    {
+     "about": "offer",
+     "value": "Haomy Viti pellava tyynynpäällinen, 19,65 €",
+     "sourceUrl": "https://sisustuscafe.fi/",
+     "readAt": "2026-12-03T13:50:24.429Z"
+    },
+    {
+     "about": "offer",
+     "value": "Haomy Viti puolipäiväpeitto 85x200 cm, 98,50 €",
+     "sourceUrl": "https://sisustuscafe.fi/",
+     "readAt": "2026-12-03T13:50:24.429Z"
+    },
+    {
+     "about": "offer",
+     "value": "Mili verho 2 kpl 140x275 cm monta väriä",
+     "sourceUrl": "https://sisustuscafe.fi/",
+     "readAt": "2026-12-03T13:50:24.429Z"
+    },
+    {
+     "about": "offer",
+     "value": "Celeste verho 2 kpl 130x250 cm monta väriä",
+     "sourceUrl": "https://sisustuscafe.fi/",
+     "readAt": "2026-12-03T13:50:24.429Z"
+    },
+    {
+     "about": "offer",
+     "value": "Verhot monitoiminauhalla 2 kp 140x236 cm",
+     "sourceUrl": "https://sisustuscafe.fi/",
+     "readAt": "2026-12-03T13:50:24.429Z"
+    },
+    {
+     "about": "offer",
+     "value": "Verhot monitoiminauhalla 2 kp, 135x295cm",
+     "sourceUrl": "https://sisustuscafe.fi/",
+     "readAt": "2026-12-03T13:50:24.429Z"
+    },
+    {
+     "about": "offer",
+     "value": "Pyöreä sametti tyynynpäällinen Tilde 50 cm monta väriä",
+     "sourceUrl": "https://sisustuscafe.fi/",
+     "readAt": "2026-12-03T13:50:24.429Z"
+    },
+    {
+     "about": "offer",
+     "value": "Svanefors Elise samettityynynpäällinen monta väriä",
+     "sourceUrl": "https://sisustuscafe.fi/",
+     "readAt": "2026-12-03T13:50:24.429Z"
+    },
+    {
+     "about": "offer",
+     "value": "Haomy Propriano pellava tyynynpäällinen 40x60 cm",
+     "sourceUrl": "https://sisustuscafe.fi/",
+     "readAt": "2026-12-03T13:50:24.429Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ib Laursen metallinen talolyhty 17,5 cm",
+     "sourceUrl": "https://sisustuscafe.fi/",
+     "readAt": "2026-12-03T13:50:24.429Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ib Laursen talolyhty metallia 17,2 cm kolme väriä",
+     "sourceUrl": "https://sisustuscafe.fi/",
+     "readAt": "2026-12-03T13:50:24.429Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ib Laursen Keraaminen talolyhty beige 19 cm",
+     "sourceUrl": "https://sisustuscafe.fi/",
+     "readAt": "2026-12-03T13:50:24.429Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Kotimainen sisustusverkkokauppa",
+     "sourceUrl": "https://sisustuscafe.fi/",
+     "readAt": "2026-12-03T13:50:24.429Z"
+    }
+   ],
+   "kind": "cafe",
+   "lat": 66.502171,
+   "lng": 25.748635,
+   "placed": "near-centre",
+   "source": "keenable"
+  },
+  {
+   "id": "door-arcticdoll-com",
+   "name": "Arctic Doll",
+   "town": "Rovaniemi",
+   "website": "https://arcticdoll.com",
+   "offers": [
+    {
+     "name": "Antti, 29cm, poika, siniset vaatteet"
+    },
+    {
+     "name": "Aslak, 18cm, poika, siniset vaatteet"
+    },
+    {
+     "name": "Eila, 29cm, tyttö, punaiset vaatteet, lyhyet hiukset"
+    },
+    {
+     "name": "Satu, 18cm, tyttö, punaiset vaatteet"
+    },
+    {
+     "name": "Kynttilänjalka, 2 metallikuppia, poronsarvi"
+    },
+    {
+     "name": "Lasikoriste, joulupukki ja poro kuva, Lapland – Finland, 9x7cm"
+    },
+    {
+     "name": "Poron sarvijauhe, kotelossa"
+    },
+    {
+     "name": "Ovenkolkutin, 22cm, avain"
+    },
+    {
+     "name": "Servettiteline, hammastikut, 14cm, keloa, sellofaanipakkaus"
+    },
+    {
+     "name": "Arctic Doll"
+    },
+    {
+     "name": "Doll's bodies"
+    },
+    {
+     "name": "Dressed Dolls – authentic traditional designs"
+    }
+   ],
+   "phone": "+358 10 3222 120",
+   "email": "info@arcticdoll.com",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Arctic Doll",
+     "sourceUrl": "https://arcticdoll.com/",
+     "readAt": "2026-12-03T13:50:24.430Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://arcticdoll.com/",
+     "readAt": "2026-12-03T13:50:24.430Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 10 3222 120",
+     "sourceUrl": "https://arcticdoll.com/en/tuote/maahinen-lapinlakilla-ja-poro",
+     "readAt": "2026-12-03T13:50:24.430Z"
+    },
+    {
+     "about": "email",
+     "value": "info@arcticdoll.com",
+     "sourceUrl": "https://arcticdoll.com/en/product-information/",
+     "readAt": "2026-12-03T13:50:24.430Z"
+    },
+    {
+     "about": "offer",
+     "value": "Antti, 29cm, poika, siniset vaatteet",
+     "sourceUrl": "https://arcticdoll.com/",
+     "readAt": "2026-12-03T13:50:24.430Z"
+    },
+    {
+     "about": "offer",
+     "value": "Aslak, 18cm, poika, siniset vaatteet",
+     "sourceUrl": "https://arcticdoll.com/",
+     "readAt": "2026-12-03T13:50:24.430Z"
+    },
+    {
+     "about": "offer",
+     "value": "Eila, 29cm, tyttö, punaiset vaatteet, lyhyet hiukset",
+     "sourceUrl": "https://arcticdoll.com/",
+     "readAt": "2026-12-03T13:50:24.430Z"
+    },
+    {
+     "about": "offer",
+     "value": "Satu, 18cm, tyttö, punaiset vaatteet",
+     "sourceUrl": "https://arcticdoll.com/",
+     "readAt": "2026-12-03T13:50:24.430Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kynttilänjalka, 2 metallikuppia, poronsarvi",
+     "sourceUrl": "https://arcticdoll.com/",
+     "readAt": "2026-12-03T13:50:24.430Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lasikoriste, joulupukki ja poro kuva, Lapland – Finland, 9x7cm",
+     "sourceUrl": "https://arcticdoll.com/",
+     "readAt": "2026-12-03T13:50:24.430Z"
+    },
+    {
+     "about": "offer",
+     "value": "Poron sarvijauhe, kotelossa",
+     "sourceUrl": "https://arcticdoll.com/",
+     "readAt": "2026-12-03T13:50:24.430Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ovenkolkutin, 22cm, avain",
+     "sourceUrl": "https://arcticdoll.com/",
+     "readAt": "2026-12-03T13:50:24.430Z"
+    },
+    {
+     "about": "offer",
+     "value": "Servettiteline, hammastikut, 14cm, keloa, sellofaanipakkaus",
+     "sourceUrl": "https://arcticdoll.com/",
+     "readAt": "2026-12-03T13:50:24.430Z"
+    },
+    {
+     "about": "offer",
+     "value": "Arctic Doll",
+     "sourceUrl": "https://arcticdoll.com/en/product-information/",
+     "readAt": "2026-12-03T13:50:24.430Z"
+    },
+    {
+     "about": "offer",
+     "value": "Doll's bodies",
+     "sourceUrl": "https://arcticdoll.com/en/product-information/",
+     "readAt": "2026-12-03T13:50:24.430Z"
+    },
+    {
+     "about": "offer",
+     "value": "Dressed Dolls – authentic traditional designs",
+     "sourceUrl": "https://arcticdoll.com/en/product-information/",
+     "readAt": "2026-12-03T13:50:24.430Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Verkkokauppa on tarkoitettu vain yritysasiakkaille. Voit selata tuotevalikoimaamme kuitenkin myös ilman y-tunnusta.",
+     "sourceUrl": "https://arcticdoll.com/",
+     "readAt": "2026-12-03T13:50:24.430Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://arcticdoll.com/wp-content/uploads/2025/02/cropped-cropped-Arctic-Doll-logo-1-90x90.png",
+     "sourceUrl": "https://arcticdoll.com/",
+     "readAt": "2026-12-03T13:50:24.430Z"
+    }
+   ],
+   "kind": "souvenir shop",
+   "lat": 66.502139,
+   "lng": 25.702463,
+   "placed": "near-centre",
+   "logo": "https://arcticdoll.com/wp-content/uploads/2025/02/cropped-cropped-Arctic-Doll-logo-1-90x90.png",
+   "source": "keenable"
+  },
+  {
+   "id": "door-skibikestore-fi",
+   "name": "Ski & Bike Store Rovaniemi",
+   "town": "Rovaniemi",
+   "website": "https://skibikestore.fi",
+   "offers": [
+    {
+     "name": "maantiepyörät"
+    },
+    {
+     "name": "maastopyörät"
+    },
+    {
+     "name": "sähköpyörät"
+    },
+    {
+     "name": "cravel-pyörät"
+    },
+    {
+     "name": "fatbike pyörät"
+    },
+    {
+     "name": "ympärivuotinen pyörähuolto"
+    },
+    {
+     "name": "Rossignol tuotteet maastohiihtoon"
+    },
+    {
+     "name": "suksihuolto"
+    },
+    {
+     "name": "hionnat"
+    },
+    {
+     "name": "voitelut"
+    },
+    {
+     "name": "siteiden vaihdot"
+    },
+    {
+     "name": "pohjien paikkaukset"
+    }
+   ],
+   "hours": "Ti-Pe 9.00 – 17.00 La 10.00 – 14.00 Ma-Su Suljettu",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ski & Bike Store Rovaniemi",
+     "sourceUrl": "https://skibikestore.fi/",
+     "readAt": "2026-12-03T13:50:24.430Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://skibikestore.fi/",
+     "readAt": "2026-12-03T13:50:24.430Z"
+    },
+    {
+     "about": "hours",
+     "value": "Ti-Pe 9.00 – 17.00 La 10.00 – 14.00 Ma-Su Suljettu",
+     "sourceUrl": "https://skibikestore.fi/myymala/",
+     "readAt": "2026-12-03T13:50:24.430Z"
+    },
+    {
+     "about": "offer",
+     "value": "maantiepyörät",
+     "sourceUrl": "https://skibikestore.fi/",
+     "readAt": "2026-12-03T13:50:24.430Z"
+    },
+    {
+     "about": "offer",
+     "value": "maastopyörät",
+     "sourceUrl": "https://skibikestore.fi/",
+     "readAt": "2026-12-03T13:50:24.430Z"
+    },
+    {
+     "about": "offer",
+     "value": "sähköpyörät",
+     "sourceUrl": "https://skibikestore.fi/",
+     "readAt": "2026-12-03T13:50:24.430Z"
+    },
+    {
+     "about": "offer",
+     "value": "cravel-pyörät",
+     "sourceUrl": "https://skibikestore.fi/",
+     "readAt": "2026-12-03T13:50:24.430Z"
+    },
+    {
+     "about": "offer",
+     "value": "fatbike pyörät",
+     "sourceUrl": "https://skibikestore.fi/",
+     "readAt": "2026-12-03T13:50:24.430Z"
+    },
+    {
+     "about": "offer",
+     "value": "ympärivuotinen pyörähuolto",
+     "sourceUrl": "https://skibikestore.fi/",
+     "readAt": "2026-12-03T13:50:24.430Z"
+    },
+    {
+     "about": "offer",
+     "value": "Rossignol tuotteet maastohiihtoon",
+     "sourceUrl": "https://skibikestore.fi/",
+     "readAt": "2026-12-03T13:50:24.430Z"
+    },
+    {
+     "about": "offer",
+     "value": "suksihuolto",
+     "sourceUrl": "https://skibikestore.fi/",
+     "readAt": "2026-12-03T13:50:24.430Z"
+    },
+    {
+     "about": "offer",
+     "value": "hionnat",
+     "sourceUrl": "https://skibikestore.fi/",
+     "readAt": "2026-12-03T13:50:24.430Z"
+    },
+    {
+     "about": "offer",
+     "value": "voitelut",
+     "sourceUrl": "https://skibikestore.fi/",
+     "readAt": "2026-12-03T13:50:24.430Z"
+    },
+    {
+     "about": "offer",
+     "value": "siteiden vaihdot",
+     "sourceUrl": "https://skibikestore.fi/",
+     "readAt": "2026-12-03T13:50:24.430Z"
+    },
+    {
+     "about": "offer",
+     "value": "pohjien paikkaukset",
+     "sourceUrl": "https://skibikestore.fi/",
+     "readAt": "2026-12-03T13:50:24.430Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: ## Olemme ainoa Lapissa, jolta voi tilata Orbea pyörät meille.",
+     "sourceUrl": "https://skibikestore.fi/myymala/",
+     "readAt": "2026-12-03T13:50:24.430Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://skibikestore.fi/wp-content/uploads/2020/10/halti-logo.png",
+     "sourceUrl": "https://skibikestore.fi/",
+     "readAt": "2026-12-03T13:50:24.430Z"
+    }
+   ],
+   "kind": "bike rental",
+   "lat": 66.504583,
+   "lng": 25.741981,
+   "placed": "near-centre",
+   "logo": "https://skibikestore.fi/wp-content/uploads/2020/10/halti-logo.png",
    "source": "keenable"
   },
   {
@@ -35498,6 +38989,1513 @@
    "source": "keenable"
   },
   {
+   "id": "door-tuuli-viiri-fi",
+   "name": "Tuuli-Viiri Kirpputori – Second Hand",
+   "town": "Rovaniemi",
+   "website": "https://tuuli-viiri.fi",
+   "offers": [
+    {
+     "name": "PÖYTÄVUOKRA ( 1 vko = 7 myyntipäivää )",
+     "price": "32 € /vko + 5 % myynnistä"
+    },
+    {
+     "name": "HINTALAPPUARKKI",
+     "price": "1€/33 kpl tarroja"
+    },
+    {
+     "name": "PAHVIPOHJA TARROILLE",
+     "price": "1,20 €/ 100 kpl"
+    },
+    {
+     "name": "NYLONLENKKI",
+     "price": "1€ / n. 50 kpl"
+    },
+    {
+     "name": "TUOTETURVAHÄLYTTIMET",
+     "price": "0,25 – 0,50 €"
+    },
+    {
+     "name": "KONEELLE OHJELMOITU ALENNUS% +MAINOS",
+     "price": "3€"
+    }
+   ],
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Tuuli-Viiri Kirpputori – Second Hand",
+     "sourceUrl": "https://tuuli-viiri.fi/",
+     "readAt": "2026-12-03T13:50:47.623Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://tuuli-viiri.fi/",
+     "readAt": "2026-12-03T13:50:47.623Z"
+    },
+    {
+     "about": "offer",
+     "value": "PÖYTÄVUOKRA ( 1 vko = 7 myyntipäivää ), 32 € /vko + 5 % myynnistä",
+     "sourceUrl": "https://tuuli-viiri.fi/",
+     "readAt": "2026-12-03T13:50:47.623Z"
+    },
+    {
+     "about": "offer",
+     "value": "HINTALAPPUARKKI, 1€/33 kpl tarroja",
+     "sourceUrl": "https://tuuli-viiri.fi/",
+     "readAt": "2026-12-03T13:50:47.623Z"
+    },
+    {
+     "about": "offer",
+     "value": "PAHVIPOHJA TARROILLE, 1,20 €/ 100 kpl",
+     "sourceUrl": "https://tuuli-viiri.fi/",
+     "readAt": "2026-12-03T13:50:47.623Z"
+    },
+    {
+     "about": "offer",
+     "value": "NYLONLENKKI, 1€ / n. 50 kpl",
+     "sourceUrl": "https://tuuli-viiri.fi/",
+     "readAt": "2026-12-03T13:50:47.623Z"
+    },
+    {
+     "about": "offer",
+     "value": "TUOTETURVAHÄLYTTIMET, 0,25 – 0,50 €",
+     "sourceUrl": "https://tuuli-viiri.fi/",
+     "readAt": "2026-12-03T13:50:47.623Z"
+    },
+    {
+     "about": "offer",
+     "value": "KONEELLE OHJELMOITU ALENNUS% +MAINOS, 3€",
+     "sourceUrl": "https://tuuli-viiri.fi/",
+     "readAt": "2026-12-03T13:50:47.623Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Vuokraa pöytä netissä helposti. Klikkaa vain yläpuolella olevaa kalenteria ja rekisteröidy varausjärjestelmään",
+     "sourceUrl": "https://tuuli-viiri.fi/",
+     "readAt": "2026-12-03T13:50:47.623Z"
+    }
+   ],
+   "kind": "shop",
+   "lat": 66.50651,
+   "lng": 25.727178,
+   "placed": "near-centre",
+   "source": "keenable"
+  },
+  {
+   "id": "door-ukonhattu-com",
+   "name": "Kukkakauppa Ukonhattu",
+   "town": "Rovaniemi",
+   "website": "https://ukonhattu.com",
+   "offers": [
+    {
+     "name": "Hautajaiskukat"
+    },
+    {
+     "name": "HÄÄt & muut juhlat"
+    },
+    {
+     "name": "LEIKKOkukat"
+    },
+    {
+     "name": "Ruukkukukat"
+    }
+   ],
+   "hours": "MA-PE 9-18 ja LA 9-16, muina aikoina sopimuksen mukaan",
+   "phone": "016 319 340",
+   "email": "kukkakauppa@ukonhattu.com",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kukkakauppa Ukonhattu",
+     "sourceUrl": "https://ukonhattu.com/",
+     "readAt": "2026-12-03T13:50:47.624Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://ukonhattu.com/",
+     "readAt": "2026-12-03T13:50:47.624Z"
+    },
+    {
+     "about": "hours",
+     "value": "MA-PE 9-18 ja LA 9-16, muina aikoina sopimuksen mukaan",
+     "sourceUrl": "https://ukonhattu.com/",
+     "readAt": "2026-12-03T13:50:47.624Z"
+    },
+    {
+     "about": "phone",
+     "value": "016 319 340",
+     "sourceUrl": "https://ukonhattu.com/",
+     "readAt": "2026-12-03T13:50:47.624Z"
+    },
+    {
+     "about": "email",
+     "value": "kukkakauppa@ukonhattu.com",
+     "sourceUrl": "https://ukonhattu.com/",
+     "readAt": "2026-12-03T13:50:47.624Z"
+    },
+    {
+     "about": "offer",
+     "value": "Hautajaiskukat",
+     "sourceUrl": "https://ukonhattu.com/",
+     "readAt": "2026-12-03T13:50:47.624Z"
+    },
+    {
+     "about": "offer",
+     "value": "HÄÄt & muut juhlat",
+     "sourceUrl": "https://ukonhattu.com/",
+     "readAt": "2026-12-03T13:50:47.624Z"
+    },
+    {
+     "about": "offer",
+     "value": "LEIKKOkukat",
+     "sourceUrl": "https://ukonhattu.com/",
+     "readAt": "2026-12-03T13:50:47.624Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ruukkukukat",
+     "sourceUrl": "https://ukonhattu.com/",
+     "readAt": "2026-12-03T13:50:47.624Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: # **leikkokukat**",
+     "sourceUrl": "https://ukonhattu.com/Leikkokukat/",
+     "readAt": "2026-12-03T13:50:47.624Z"
+    }
+   ],
+   "kind": "souvenir shop",
+   "lat": 66.491167,
+   "lng": 25.731864,
+   "placed": "near-centre",
+   "source": "keenable"
+  },
+  {
+   "id": "door-laplandreindeer-fi",
+   "name": "laplandreindeer.fi",
+   "town": "Rovaniemi",
+   "website": "https://laplandreindeer.fi",
+   "offers": [
+    {
+     "name": "Key Rings"
+    },
+    {
+     "name": "Servers"
+    },
+    {
+     "name": "Bottle Openers"
+    },
+    {
+     "name": "Other"
+    },
+    {
+     "name": "Coffee Measures"
+    },
+    {
+     "name": "Reindeer Horn Necklases and Jewellery"
+    },
+    {
+     "name": "Reindeer Horn Whistle Necklases"
+    },
+    {
+     "name": "Reindeer Bells"
+    },
+    {
+     "name": "Reindeer Horns"
+    },
+    {
+     "name": "Candle Holders"
+    }
+   ],
+   "hours": "open every day 10 - 20",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://laplandreindeer.fi",
+     "readAt": "2026-12-03T13:50:47.624Z"
+    },
+    {
+     "about": "hours",
+     "value": "open every day 10 - 20",
+     "sourceUrl": "https://laplandreindeer.fi",
+     "readAt": "2026-12-03T13:50:47.624Z"
+    },
+    {
+     "about": "offer",
+     "value": "Key Rings",
+     "sourceUrl": "https://laplandreindeer.fi",
+     "readAt": "2026-12-03T13:50:47.624Z"
+    },
+    {
+     "about": "offer",
+     "value": "Servers",
+     "sourceUrl": "https://laplandreindeer.fi",
+     "readAt": "2026-12-03T13:50:47.624Z"
+    },
+    {
+     "about": "offer",
+     "value": "Bottle Openers",
+     "sourceUrl": "https://laplandreindeer.fi",
+     "readAt": "2026-12-03T13:50:47.624Z"
+    },
+    {
+     "about": "offer",
+     "value": "Other",
+     "sourceUrl": "https://laplandreindeer.fi",
+     "readAt": "2026-12-03T13:50:47.624Z"
+    },
+    {
+     "about": "offer",
+     "value": "Coffee Measures",
+     "sourceUrl": "https://laplandreindeer.fi",
+     "readAt": "2026-12-03T13:50:47.624Z"
+    },
+    {
+     "about": "offer",
+     "value": "Reindeer Horn Necklases and Jewellery",
+     "sourceUrl": "https://laplandreindeer.fi",
+     "readAt": "2026-12-03T13:50:47.624Z"
+    },
+    {
+     "about": "offer",
+     "value": "Reindeer Horn Whistle Necklases",
+     "sourceUrl": "https://laplandreindeer.fi",
+     "readAt": "2026-12-03T13:50:47.624Z"
+    },
+    {
+     "about": "offer",
+     "value": "Reindeer Bells",
+     "sourceUrl": "https://laplandreindeer.fi",
+     "readAt": "2026-12-03T13:50:47.624Z"
+    },
+    {
+     "about": "offer",
+     "value": "Reindeer Horns",
+     "sourceUrl": "https://laplandreindeer.fi",
+     "readAt": "2026-12-03T13:50:47.624Z"
+    },
+    {
+     "about": "offer",
+     "value": "Candle Holders",
+     "sourceUrl": "https://laplandreindeer.fi",
+     "readAt": "2026-12-03T13:50:47.624Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: # Reindeer horn products from Lapland, Rovaniemi.",
+     "sourceUrl": "https://laplandreindeer.fi",
+     "readAt": "2026-12-03T13:50:47.624Z"
+    }
+   ],
+   "kind": "shop",
+   "lat": 66.499359,
+   "lng": 25.719323,
+   "placed": "near-centre",
+   "source": "keenable"
+  },
+  {
+   "id": "door-tikkurituote-fi",
+   "name": "Tikkurituote",
+   "town": "Rovaniemi",
+   "website": "https://tikkurituote.fi",
+   "offers": [
+    {
+     "name": "poromokasta rukkasia"
+    }
+   ],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Tikkurituote",
+     "sourceUrl": "http://tikkurituote.fi/",
+     "readAt": "2026-12-03T13:52:19.659Z"
+    },
+    {
+     "about": "offer",
+     "value": "poromokasta rukkasia",
+     "sourceUrl": "http://tikkurituote.fi/",
+     "readAt": "2026-12-03T13:52:19.659Z"
+    }
+   ],
+   "kind": "shop",
+   "lat": 66.512143,
+   "lng": 25.719408,
+   "placed": "near-centre",
+   "source": "keenable"
+  },
+  {
+   "id": "door-santasgear-fi",
+   "name": "Santa's Tactical Gear",
+   "town": "Rovaniemi",
+   "website": "https://santasgear.fi",
+   "offers": [
+    {
+     "name": "GXG Mini Tactical Backpack",
+     "price": "50,51 €"
+    },
+    {
+     "name": "KILO Combat Pants Tiger Stripe",
+     "price": "61,74 €"
+    },
+    {
+     "name": "Delta Armory AR15 SilentOps CQB Alpha EAGLE",
+     "price": "226,51 €"
+    },
+    {
+     "name": "M18A1 CLAYMORE",
+     "price": "140,63 €"
+    },
+    {
+     "name": "Earmor"
+    },
+    {
+     "name": "ExFog"
+    },
+    {
+     "name": "hihanauha"
+    }
+   ],
+   "hours": "Varastomyynti palvelee sopimuksen mukaan",
+   "phone": "+358 45 3108586",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Santa's Tactical Gear",
+     "sourceUrl": "https://santasgear.fi/",
+     "readAt": "2026-12-03T13:52:19.661Z"
+    },
+    {
+     "about": "hours",
+     "value": "Varastomyynti palvelee sopimuksen mukaan",
+     "sourceUrl": "https://santasgear.fi/",
+     "readAt": "2026-12-03T13:52:19.661Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 45 3108586",
+     "sourceUrl": "https://santasgear.fi/",
+     "readAt": "2026-12-03T13:52:19.661Z"
+    },
+    {
+     "about": "offer",
+     "value": "GXG Mini Tactical Backpack, 50,51 €",
+     "sourceUrl": "https://santasgear.fi/",
+     "readAt": "2026-12-03T13:52:19.661Z"
+    },
+    {
+     "about": "offer",
+     "value": "KILO Combat Pants Tiger Stripe, 61,74 €",
+     "sourceUrl": "https://santasgear.fi/",
+     "readAt": "2026-12-03T13:52:19.661Z"
+    },
+    {
+     "about": "offer",
+     "value": "Delta Armory AR15 SilentOps CQB Alpha EAGLE, 226,51 €",
+     "sourceUrl": "https://santasgear.fi/",
+     "readAt": "2026-12-03T13:52:19.661Z"
+    },
+    {
+     "about": "offer",
+     "value": "M18A1 CLAYMORE, 140,63 €",
+     "sourceUrl": "https://santasgear.fi/kentaelle/1101-m18a1-claymore.html",
+     "readAt": "2026-12-03T13:52:19.661Z"
+    },
+    {
+     "about": "offer",
+     "value": "Earmor",
+     "sourceUrl": "https://santasgear.fi/",
+     "readAt": "2026-12-03T13:52:19.661Z"
+    },
+    {
+     "about": "offer",
+     "value": "ExFog",
+     "sourceUrl": "https://santasgear.fi/",
+     "readAt": "2026-12-03T13:52:19.661Z"
+    },
+    {
+     "about": "offer",
+     "value": "hihanauha",
+     "sourceUrl": "https://santasgear.fi/",
+     "readAt": "2026-12-03T13:52:19.661Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: ## Meiltä myös paketti tarjoukset! 1. rekisteröidy kauppaan 2. laita tuotteet ostoskoriin 3. ota yhteyttä sähköpostilla",
+     "sourceUrl": "https://santasgear.fi/",
+     "readAt": "2026-12-03T13:52:19.661Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://santasgear.fi/img/logo-1762937328.jpg",
+     "sourceUrl": "https://santasgear.fi/",
+     "readAt": "2026-12-03T13:52:19.661Z"
+    }
+   ],
+   "kind": "shop",
+   "lat": 66.503788,
+   "lng": 25.712602,
+   "placed": "near-centre",
+   "logo": "https://santasgear.fi/img/logo-1762937328.jpg",
+   "source": "keenable"
+  },
+  {
+   "id": "door-designsaarinen-fi",
+   "name": "Design Saarinen Sisustussuunnittelu ja erikoismaalauspalvelu",
+   "town": "Rovaniemi",
+   "website": "https://designsaarinen.fi",
+   "offers": [
+    {
+     "name": "Konsultaatiokäynti",
+     "price": "65€ / tunti sis.alv 24"
+    },
+    {
+     "name": "sisustussuunnittelu"
+    },
+    {
+     "name": "erikoismaalaus"
+    },
+    {
+     "name": "Julkitilojen sisustussuunnittelu"
+    },
+    {
+     "name": "3D-visualiasointi ja ennakkomarkkinointi"
+    },
+    {
+     "name": "Erikoismaalaus ja muraalit"
+    },
+    {
+     "name": "Somistuspalvelu"
+    }
+   ],
+   "phone": "040 760 2034",
+   "email": "marjo@designsaarinen.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Design Saarinen Sisustussuunnittelu ja erikoismaalauspalvelu",
+     "sourceUrl": "https://designsaarinen.fi/galleria",
+     "readAt": "2026-12-03T13:52:19.661Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://designsaarinen.fi/",
+     "readAt": "2026-12-03T13:52:19.661Z"
+    },
+    {
+     "about": "phone",
+     "value": "040 760 2034",
+     "sourceUrl": "https://designsaarinen.fi/galleria",
+     "readAt": "2026-12-03T13:52:19.661Z"
+    },
+    {
+     "about": "email",
+     "value": "marjo@designsaarinen.fi",
+     "sourceUrl": "https://designsaarinen.fi/galleria",
+     "readAt": "2026-12-03T13:52:19.661Z"
+    },
+    {
+     "about": "offer",
+     "value": "Konsultaatiokäynti, 65€ / tunti sis.alv 24",
+     "sourceUrl": "https://designsaarinen.fi/oidom/palvelut/",
+     "readAt": "2026-12-03T13:52:19.661Z"
+    },
+    {
+     "about": "offer",
+     "value": "sisustussuunnittelu",
+     "sourceUrl": "https://designsaarinen.fi/",
+     "readAt": "2026-12-03T13:52:19.661Z"
+    },
+    {
+     "about": "offer",
+     "value": "erikoismaalaus",
+     "sourceUrl": "https://designsaarinen.fi/",
+     "readAt": "2026-12-03T13:52:19.661Z"
+    },
+    {
+     "about": "offer",
+     "value": "Julkitilojen sisustussuunnittelu",
+     "sourceUrl": "https://designsaarinen.fi/oidom/palvelut/",
+     "readAt": "2026-12-03T13:52:19.661Z"
+    },
+    {
+     "about": "offer",
+     "value": "3D-visualiasointi ja ennakkomarkkinointi",
+     "sourceUrl": "https://designsaarinen.fi/oidom/palvelut/",
+     "readAt": "2026-12-03T13:52:19.661Z"
+    },
+    {
+     "about": "offer",
+     "value": "Erikoismaalaus ja muraalit",
+     "sourceUrl": "https://designsaarinen.fi/oidom/palvelut/",
+     "readAt": "2026-12-03T13:52:19.661Z"
+    },
+    {
+     "about": "offer",
+     "value": "Somistuspalvelu",
+     "sourceUrl": "https://designsaarinen.fi/oidom/palvelut/",
+     "readAt": "2026-12-03T13:52:19.661Z"
+    }
+   ],
+   "kind": "shop",
+   "lat": 66.508314,
+   "lng": 25.741951,
+   "placed": "near-centre",
+   "source": "keenable"
+  },
+  {
+   "id": "door-arcticrally-fi",
+   "name": "61. Arctic Lapland Rally",
+   "town": "Rovaniemi",
+   "website": "https://arcticrally.fi",
+   "offers": [
+    {
+     "name": "SM luokat LK 1 - 5 (SM / sarjaan rekisteröityneet)",
+     "price": "1310 €"
+    },
+    {
+     "name": "SM luokat LK 1 - 5 (SM / ei sarjarekisteröintiä)",
+     "price": "1460 €"
+    },
+    {
+     "name": "SM luokat LK 1 - 5 (Muu kuin AKK:n lisenssi)",
+     "price": "1460 €"
+    },
+    {
+     "name": "LK 6 - 21",
+     "price": "1260 €"
+    },
+    {
+     "name": "LK 22–24",
+     "price": "710 €"
+    },
+    {
+     "name": "Rallipassi (sähköinen)",
+     "price": "50€"
+    },
+    {
+     "name": "Rallipassi (Fyysinen)",
+     "price": "60€"
+    },
+    {
+     "name": "Erikoiskoelippu ennakkoon netistä",
+     "price": "15€"
+    },
+    {
+     "name": "Erikoiskoelippu paikan päältä",
+     "price": "20€"
+    },
+    {
+     "name": "Avustajat tapahtumaan",
+     "price": "ilmaiseksi"
+    },
+    {
+     "name": "Rally Pass (electronic)",
+     "price": "€50"
+    },
+    {
+     "name": "Rally Pass (physical)",
+     "price": "€60"
+    }
+   ],
+   "hours": "Ma 26.01. klo 16:00 – 22:00; Ti 27.01 klo 07:00 – 18:00; Ke 28.01 klo 10:00 – 18:00; To 29.01 klo 07:00 – 20:00; Pe 30.01 klo 08:00 – 24:00; La 31.01 klo 08:00 – 21:30",
+   "phone": "+358 40 7302712",
+   "email": "toimisto@arcticrally.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "61. Arctic Lapland Rally",
+     "sourceUrl": "https://arcticrally.fi/wp-content/uploads/2025/12/61.-Arctic-Lapland-Rally-saannot.pdf",
+     "readAt": "2026-12-03T13:52:19.661Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://arcticrally.fi/wp-content/uploads/2025/12/61.-Arctic-Lapland-Rally-saannot.pdf",
+     "readAt": "2026-12-03T13:52:19.661Z"
+    },
+    {
+     "about": "hours",
+     "value": "Ma 26.01. klo 16:00 – 22:00; Ti 27.01 klo 07:00 – 18:00; Ke 28.01 klo 10:00 – 18:00; To 29.01 klo 07:00 – 20:00; Pe 30.01 klo 08:00 – 24:00; La 31.01 klo 08:00 – 21:30",
+     "sourceUrl": "https://arcticrally.fi/wp-content/uploads/2025/12/61.-Arctic-Lapland-Rally-saannot.pdf",
+     "readAt": "2026-12-03T13:52:19.661Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 7302712",
+     "sourceUrl": "https://arcticrally.fi/wp-content/uploads/2025/12/61.-Arctic-Lapland-Rally-saannot.pdf",
+     "readAt": "2026-12-03T13:52:19.661Z"
+    },
+    {
+     "about": "email",
+     "value": "toimisto@arcticrally.fi",
+     "sourceUrl": "https://arcticrally.fi/wp-content/uploads/2025/12/61.-Arctic-Lapland-Rally-saannot.pdf",
+     "readAt": "2026-12-03T13:52:19.661Z"
+    },
+    {
+     "about": "offer",
+     "value": "SM luokat LK 1 - 5 (SM / sarjaan rekisteröityneet), 1310 €",
+     "sourceUrl": "https://arcticrally.fi/wp-content/uploads/2025/12/61.-Arctic-Lapland-Rally-saannot.pdf",
+     "readAt": "2026-12-03T13:52:19.661Z"
+    },
+    {
+     "about": "offer",
+     "value": "SM luokat LK 1 - 5 (SM / ei sarjarekisteröintiä), 1460 €",
+     "sourceUrl": "https://arcticrally.fi/wp-content/uploads/2025/12/61.-Arctic-Lapland-Rally-saannot.pdf",
+     "readAt": "2026-12-03T13:52:19.661Z"
+    },
+    {
+     "about": "offer",
+     "value": "SM luokat LK 1 - 5 (Muu kuin AKK:n lisenssi), 1460 €",
+     "sourceUrl": "https://arcticrally.fi/wp-content/uploads/2025/12/61.-Arctic-Lapland-Rally-saannot.pdf",
+     "readAt": "2026-12-03T13:52:19.661Z"
+    },
+    {
+     "about": "offer",
+     "value": "LK 6 - 21, 1260 €",
+     "sourceUrl": "https://arcticrally.fi/wp-content/uploads/2025/12/61.-Arctic-Lapland-Rally-saannot.pdf",
+     "readAt": "2026-12-03T13:52:19.661Z"
+    },
+    {
+     "about": "offer",
+     "value": "LK 22–24, 710 €",
+     "sourceUrl": "https://arcticrally.fi/wp-content/uploads/2025/12/61.-Arctic-Lapland-Rally-saannot.pdf",
+     "readAt": "2026-12-03T13:52:19.661Z"
+    },
+    {
+     "about": "offer",
+     "value": "Rallipassi (sähköinen), 50€",
+     "sourceUrl": "https://arcticrally.fi/fi/usein-kysytyt-kysymykset/",
+     "readAt": "2026-12-03T13:52:19.661Z"
+    },
+    {
+     "about": "offer",
+     "value": "Rallipassi (Fyysinen), 60€",
+     "sourceUrl": "https://arcticrally.fi/fi/usein-kysytyt-kysymykset/",
+     "readAt": "2026-12-03T13:52:19.661Z"
+    },
+    {
+     "about": "offer",
+     "value": "Erikoiskoelippu ennakkoon netistä, 15€",
+     "sourceUrl": "https://arcticrally.fi/fi/usein-kysytyt-kysymykset/",
+     "readAt": "2026-12-03T13:52:19.661Z"
+    },
+    {
+     "about": "offer",
+     "value": "Erikoiskoelippu paikan päältä, 20€",
+     "sourceUrl": "https://arcticrally.fi/fi/usein-kysytyt-kysymykset/",
+     "readAt": "2026-12-03T13:52:19.661Z"
+    },
+    {
+     "about": "offer",
+     "value": "Avustajat tapahtumaan, ilmaiseksi",
+     "sourceUrl": "https://arcticrally.fi/fi/usein-kysytyt-kysymykset/",
+     "readAt": "2026-12-03T13:52:19.661Z"
+    },
+    {
+     "about": "offer",
+     "value": "Rally Pass (electronic), €50",
+     "sourceUrl": "https://arcticrally.fi/fi/frequently-asked-questions/",
+     "readAt": "2026-12-03T13:52:19.661Z"
+    },
+    {
+     "about": "offer",
+     "value": "Rally Pass (physical), €60",
+     "sourceUrl": "https://arcticrally.fi/fi/frequently-asked-questions/",
+     "readAt": "2026-12-03T13:52:19.661Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Jokaisen, joka haluaa osallistua 61. Arctic Lapland Rallyn, on ilmoittauduttava kilpailuun 19.01.2026 klo 22.00 mennessä KITI-\njärjestelmän välityksellä tai kilpailusihteeriltä erikseen saatavien ilmoittautumisohjeiden mukaisesti.",
+     "sourceUrl": "https://arcticrally.fi/wp-content/uploads/2025/12/61.-Arctic-Lapland-Rally-saannot.pdf",
+     "readAt": "2026-12-03T13:52:19.661Z"
+    }
+   ],
+   "kind": "shop",
+   "lat": 66.502568,
+   "lng": 25.738751,
+   "placed": "near-centre",
+   "source": "keenable"
+  },
+  {
+   "id": "door-laplandfoodclub-com",
+   "name": "Lapland Food Club",
+   "town": "Rovaniemi",
+   "website": "https://laplandfoodclub.com",
+   "offers": [
+    {
+     "name": "Syrups and Sauces"
+    },
+    {
+     "name": "Snacks"
+    },
+    {
+     "name": "Elixirs"
+    },
+    {
+     "name": "Juices"
+    },
+    {
+     "name": "The Northern Lights Beef"
+    },
+    {
+     "name": "Sweets"
+    },
+    {
+     "name": "Sparkling Drinks"
+    },
+    {
+     "name": "Jams and Jellies"
+    },
+    {
+     "name": "Powders"
+    },
+    {
+     "name": "customized tour"
+    }
+   ],
+   "phone": "+358 43 824 2290",
+   "email": "juho.ikonen@laplandfoodclub.com",
+   "bookingMethod": "email",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lapland Food Club",
+     "sourceUrl": "https://laplandfoodclub.com/en",
+     "readAt": "2026-12-03T13:52:19.662Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 43 824 2290",
+     "sourceUrl": "https://laplandfoodclub.com/en",
+     "readAt": "2026-12-03T13:52:19.662Z"
+    },
+    {
+     "about": "email",
+     "value": "juho.ikonen@laplandfoodclub.com",
+     "sourceUrl": "https://laplandfoodclub.com/en",
+     "readAt": "2026-12-03T13:52:19.662Z"
+    },
+    {
+     "about": "offer",
+     "value": "Syrups and Sauces",
+     "sourceUrl": "https://laplandfoodclub.com/en",
+     "readAt": "2026-12-03T13:52:19.662Z"
+    },
+    {
+     "about": "offer",
+     "value": "Snacks",
+     "sourceUrl": "https://laplandfoodclub.com/en",
+     "readAt": "2026-12-03T13:52:19.662Z"
+    },
+    {
+     "about": "offer",
+     "value": "Elixirs",
+     "sourceUrl": "https://laplandfoodclub.com/en",
+     "readAt": "2026-12-03T13:52:19.662Z"
+    },
+    {
+     "about": "offer",
+     "value": "Juices",
+     "sourceUrl": "https://laplandfoodclub.com/en",
+     "readAt": "2026-12-03T13:52:19.662Z"
+    },
+    {
+     "about": "offer",
+     "value": "The Northern Lights Beef",
+     "sourceUrl": "https://laplandfoodclub.com/en",
+     "readAt": "2026-12-03T13:52:19.662Z"
+    },
+    {
+     "about": "offer",
+     "value": "Sweets",
+     "sourceUrl": "https://laplandfoodclub.com/en",
+     "readAt": "2026-12-03T13:52:19.662Z"
+    },
+    {
+     "about": "offer",
+     "value": "Sparkling Drinks",
+     "sourceUrl": "https://laplandfoodclub.com/en",
+     "readAt": "2026-12-03T13:52:19.662Z"
+    },
+    {
+     "about": "offer",
+     "value": "Jams and Jellies",
+     "sourceUrl": "https://laplandfoodclub.com/en",
+     "readAt": "2026-12-03T13:52:19.662Z"
+    },
+    {
+     "about": "offer",
+     "value": "Powders",
+     "sourceUrl": "https://laplandfoodclub.com/en",
+     "readAt": "2026-12-03T13:52:19.662Z"
+    },
+    {
+     "about": "offer",
+     "value": "customized tour",
+     "sourceUrl": "https://laplandfoodclub.com/en",
+     "readAt": "2026-12-03T13:52:19.662Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "email: ## Please Contact Us",
+     "sourceUrl": "https://laplandfoodclub.com/en",
+     "readAt": "2026-12-03T13:52:19.662Z"
+    }
+   ],
+   "kind": "shop",
+   "lat": 66.514701,
+   "lng": 25.71659,
+   "placed": "near-centre",
+   "source": "keenable"
+  },
+  {
+   "id": "door-travelhouse-fi",
+   "name": "Wild and Free",
+   "town": "Rovaniemi",
+   "website": "https://travelhouse.fi",
+   "offers": [
+    {
+     "name": "Kokous- ja palkkiomatkat"
+    },
+    {
+     "name": "Luontomatkailu"
+    },
+    {
+     "name": "Erikoismatkailu"
+    },
+    {
+     "name": "Extreme -matkailu"
+    },
+    {
+     "name": "Fly & drive"
+    }
+   ],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Wild and Free",
+     "sourceUrl": "https://travelhouse.fi/",
+     "readAt": "2026-12-03T13:52:19.662Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kokous- ja palkkiomatkat",
+     "sourceUrl": "https://travelhouse.fi/",
+     "readAt": "2026-12-03T13:52:19.662Z"
+    },
+    {
+     "about": "offer",
+     "value": "Luontomatkailu",
+     "sourceUrl": "https://travelhouse.fi/",
+     "readAt": "2026-12-03T13:52:19.662Z"
+    },
+    {
+     "about": "offer",
+     "value": "Erikoismatkailu",
+     "sourceUrl": "https://travelhouse.fi/",
+     "readAt": "2026-12-03T13:52:19.662Z"
+    },
+    {
+     "about": "offer",
+     "value": "Extreme -matkailu",
+     "sourceUrl": "https://travelhouse.fi/",
+     "readAt": "2026-12-03T13:52:19.662Z"
+    },
+    {
+     "about": "offer",
+     "value": "Fly & drive",
+     "sourceUrl": "https://travelhouse.fi/",
+     "readAt": "2026-12-03T13:52:19.662Z"
+    }
+   ],
+   "kind": "souvenir shop",
+   "lat": 66.497691,
+   "lng": 25.705054,
+   "placed": "near-centre",
+   "source": "keenable"
+  },
+  {
+   "id": "door-sirmakko-fi",
+   "name": "sirmakko.fi",
+   "town": "Rovaniemi",
+   "website": "https://sirmakko.fi",
+   "offers": [
+    {
+     "name": "Digitaalinen infotaulu"
+    },
+    {
+     "name": "Sähkötyöt Tampere"
+    },
+    {
+     "name": "Sähköturvallisuuden tarkistuspalveluja"
+    },
+    {
+     "name": "Energiaremontti"
+    },
+    {
+     "name": "Naisten vaatteet"
+    },
+    {
+     "name": "Sahalan teollisuuden asennuspalvelu"
+    },
+    {
+     "name": "Sokerointi (karvanpoisto)"
+    },
+    {
+     "name": "Metsän arviointi"
+    },
+    {
+     "name": "Metsän myynti"
+    },
+    {
+     "name": "Maalaus"
+    },
+    {
+     "name": "Huoneistoremontti"
+    },
+    {
+     "name": "Kattotyöt"
+    }
+   ],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "offer",
+     "value": "Digitaalinen infotaulu",
+     "sourceUrl": "https://www.sirmakko.fi/",
+     "readAt": "2026-12-03T13:53:10.563Z"
+    },
+    {
+     "about": "offer",
+     "value": "Sähkötyöt Tampere",
+     "sourceUrl": "https://www.sirmakko.fi/",
+     "readAt": "2026-12-03T13:53:10.563Z"
+    },
+    {
+     "about": "offer",
+     "value": "Sähköturvallisuuden tarkistuspalveluja",
+     "sourceUrl": "https://www.sirmakko.fi/",
+     "readAt": "2026-12-03T13:53:10.563Z"
+    },
+    {
+     "about": "offer",
+     "value": "Energiaremontti",
+     "sourceUrl": "https://www.sirmakko.fi/",
+     "readAt": "2026-12-03T13:53:10.563Z"
+    },
+    {
+     "about": "offer",
+     "value": "Naisten vaatteet",
+     "sourceUrl": "https://www.sirmakko.fi/",
+     "readAt": "2026-12-03T13:53:10.563Z"
+    },
+    {
+     "about": "offer",
+     "value": "Sahalan teollisuuden asennuspalvelu",
+     "sourceUrl": "https://www.sirmakko.fi/",
+     "readAt": "2026-12-03T13:53:10.563Z"
+    },
+    {
+     "about": "offer",
+     "value": "Sokerointi (karvanpoisto)",
+     "sourceUrl": "https://www.sirmakko.fi/",
+     "readAt": "2026-12-03T13:53:10.563Z"
+    },
+    {
+     "about": "offer",
+     "value": "Metsän arviointi",
+     "sourceUrl": "https://www.sirmakko.fi/",
+     "readAt": "2026-12-03T13:53:10.563Z"
+    },
+    {
+     "about": "offer",
+     "value": "Metsän myynti",
+     "sourceUrl": "https://www.sirmakko.fi/",
+     "readAt": "2026-12-03T13:53:10.563Z"
+    },
+    {
+     "about": "offer",
+     "value": "Maalaus",
+     "sourceUrl": "https://www.sirmakko.fi/",
+     "readAt": "2026-12-03T13:53:10.563Z"
+    },
+    {
+     "about": "offer",
+     "value": "Huoneistoremontti",
+     "sourceUrl": "https://www.sirmakko.fi/",
+     "readAt": "2026-12-03T13:53:10.563Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kattotyöt",
+     "sourceUrl": "https://www.sirmakko.fi/",
+     "readAt": "2026-12-03T13:53:10.563Z"
+    }
+   ],
+   "kind": "souvenir shop",
+   "lat": 66.544065,
+   "lng": 25.84842,
+   "placed": "geocoded",
+   "source": "keenable"
+  },
+  {
+   "id": "door-loimutar-com",
+   "name": "LOIMUTAR",
+   "town": "Rovaniemi",
+   "website": "https://loimutar.com",
+   "offers": [
+    {
+     "name": "kynttilät"
+    },
+    {
+     "name": "ripustettavat huonetuoksut"
+    },
+    {
+     "name": "candles"
+    },
+    {
+     "name": "hanging room fragrances"
+    },
+    {
+     "name": "Charming marmalade candles"
+    }
+   ],
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "LOIMUTAR",
+     "sourceUrl": "https://www.loimutar.com/",
+     "readAt": "2026-12-03T13:53:10.563Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://www.loimutar.com/",
+     "readAt": "2026-12-03T13:53:10.563Z"
+    },
+    {
+     "about": "offer",
+     "value": "kynttilät",
+     "sourceUrl": "https://www.loimutar.com/",
+     "readAt": "2026-12-03T13:53:10.563Z"
+    },
+    {
+     "about": "offer",
+     "value": "ripustettavat huonetuoksut",
+     "sourceUrl": "https://www.loimutar.com/",
+     "readAt": "2026-12-03T13:53:10.563Z"
+    },
+    {
+     "about": "offer",
+     "value": "candles",
+     "sourceUrl": "https://www.loimutar.com/en",
+     "readAt": "2026-12-03T13:53:10.563Z"
+    },
+    {
+     "about": "offer",
+     "value": "hanging room fragrances",
+     "sourceUrl": "https://www.loimutar.com/en",
+     "readAt": "2026-12-03T13:53:10.563Z"
+    },
+    {
+     "about": "offer",
+     "value": "Charming marmalade candles",
+     "sourceUrl": "https://www.loimutar.com/en",
+     "readAt": "2026-12-03T13:53:10.563Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Verkkokauppaostoksilla on 14 päivän palautusoikeus.",
+     "sourceUrl": "https://www.loimutar.com/",
+     "readAt": "2026-12-03T13:53:10.563Z"
+    }
+   ],
+   "kind": "shop",
+   "lat": 66.5084,
+   "lng": 25.729962,
+   "placed": "near-centre",
+   "source": "keenable"
+  },
+  {
+   "id": "door-tools-fi",
+   "name": "TOOLS",
+   "town": "Rovaniemi",
+   "website": "https://tools.fi",
+   "offers": [
+    {
+     "name": "TOOLS ReCare – älykäs pesupalvelu työvaatteille"
+    },
+    {
+     "name": "Smart Service"
+    },
+    {
+     "name": "Ensiapukoulutus"
+    },
+    {
+     "name": "Tulityökoulutus"
+    },
+    {
+     "name": "Putoamissuojakoulutus"
+    },
+    {
+     "name": "Sähköturvallisuuskoulutus"
+    },
+    {
+     "name": "Nostoturvallisuuskoulutus"
+    },
+    {
+     "name": "Putoamissuojainten tarkastus"
+    },
+    {
+     "name": "Nimibrodeeraus"
+    },
+    {
+     "name": "Näkyvyyttä parantavat työvaatteet painatuksella"
+    },
+    {
+     "name": "Yksilölliset ratkaisut yrityksesi tarpeisiin"
+    }
+   ],
+   "hours": "Arkisin klo 8–16",
+   "phone": "010 5850 000",
+   "email": "asiakaspalvelu@tools.fi",
+   "bookingMethod": "email",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "TOOLS",
+     "sourceUrl": "https://www.tools.fi/yhteystiedot/asiakaspalvelu",
+     "readAt": "2026-12-03T13:53:10.564Z"
+    },
+    {
+     "about": "hours",
+     "value": "Arkisin klo 8–16",
+     "sourceUrl": "https://www.tools.fi/yhteystiedot/asiakaspalvelu",
+     "readAt": "2026-12-03T13:53:10.564Z"
+    },
+    {
+     "about": "phone",
+     "value": "010 5850 000",
+     "sourceUrl": "https://www.tools.fi/yhteystiedot/asiakaspalvelu",
+     "readAt": "2026-12-03T13:53:10.564Z"
+    },
+    {
+     "about": "email",
+     "value": "asiakaspalvelu@tools.fi",
+     "sourceUrl": "https://www.tools.fi/yhteystiedot/asiakaspalvelu",
+     "readAt": "2026-12-03T13:53:10.564Z"
+    },
+    {
+     "about": "offer",
+     "value": "TOOLS ReCare – älykäs pesupalvelu työvaatteille",
+     "sourceUrl": "https://www.tools.fi/",
+     "readAt": "2026-12-03T13:53:10.564Z"
+    },
+    {
+     "about": "offer",
+     "value": "Smart Service",
+     "sourceUrl": "https://www.tools.fi/",
+     "readAt": "2026-12-03T13:53:10.564Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ensiapukoulutus",
+     "sourceUrl": "https://www.tools.fi/",
+     "readAt": "2026-12-03T13:53:10.564Z"
+    },
+    {
+     "about": "offer",
+     "value": "Tulityökoulutus",
+     "sourceUrl": "https://www.tools.fi/",
+     "readAt": "2026-12-03T13:53:10.564Z"
+    },
+    {
+     "about": "offer",
+     "value": "Putoamissuojakoulutus",
+     "sourceUrl": "https://www.tools.fi/",
+     "readAt": "2026-12-03T13:53:10.564Z"
+    },
+    {
+     "about": "offer",
+     "value": "Sähköturvallisuuskoulutus",
+     "sourceUrl": "https://www.tools.fi/",
+     "readAt": "2026-12-03T13:53:10.564Z"
+    },
+    {
+     "about": "offer",
+     "value": "Nostoturvallisuuskoulutus",
+     "sourceUrl": "https://www.tools.fi/",
+     "readAt": "2026-12-03T13:53:10.564Z"
+    },
+    {
+     "about": "offer",
+     "value": "Putoamissuojainten tarkastus",
+     "sourceUrl": "https://www.tools.fi/",
+     "readAt": "2026-12-03T13:53:10.564Z"
+    },
+    {
+     "about": "offer",
+     "value": "Nimibrodeeraus",
+     "sourceUrl": "https://www.tools.fi/palvelut/painatukset",
+     "readAt": "2026-12-03T13:53:10.564Z"
+    },
+    {
+     "about": "offer",
+     "value": "Näkyvyyttä parantavat työvaatteet painatuksella",
+     "sourceUrl": "https://www.tools.fi/palvelut/painatukset",
+     "readAt": "2026-12-03T13:53:10.564Z"
+    },
+    {
+     "about": "offer",
+     "value": "Yksilölliset ratkaisut yrityksesi tarpeisiin",
+     "sourceUrl": "https://www.tools.fi/palvelut/painatukset",
+     "readAt": "2026-12-03T13:53:10.564Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "email: ## Ota yhteyttä asiakaspalveluun",
+     "sourceUrl": "https://www.tools.fi/yhteystiedot/asiakaspalvelu",
+     "readAt": "2026-12-03T13:53:10.564Z"
+    }
+   ],
+   "kind": "shop",
+   "lat": 66.49506,
+   "lng": 25.726515,
+   "placed": "near-centre",
+   "source": "keenable"
+  },
+  {
+   "id": "door-kukkakauppahelmi-fi",
+   "name": "Kukkakauppa Helmi",
+   "town": "Rovaniemi",
+   "website": "https://kukkakauppahelmi.fi",
+   "offers": [
+    {
+     "name": "Kukkasidonta"
+    },
+    {
+     "name": "Tilakoristelu"
+    },
+    {
+     "name": "Hääsidonta"
+    },
+    {
+     "name": "Surusidonta"
+    }
+   ],
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kukkakauppa Helmi",
+     "sourceUrl": "https://www.kukkakauppahelmi.fi/",
+     "readAt": "2026-12-03T13:53:10.566Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://www.kukkakauppahelmi.fi/",
+     "readAt": "2026-12-03T13:53:10.566Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kukkasidonta",
+     "sourceUrl": "https://www.kukkakauppahelmi.fi/",
+     "readAt": "2026-12-03T13:53:10.566Z"
+    },
+    {
+     "about": "offer",
+     "value": "Tilakoristelu",
+     "sourceUrl": "https://www.kukkakauppahelmi.fi/",
+     "readAt": "2026-12-03T13:53:10.566Z"
+    },
+    {
+     "about": "offer",
+     "value": "Hääsidonta",
+     "sourceUrl": "https://www.kukkakauppahelmi.fi/",
+     "readAt": "2026-12-03T13:53:10.566Z"
+    },
+    {
+     "about": "offer",
+     "value": "Surusidonta",
+     "sourceUrl": "https://www.kukkakauppahelmi.fi/",
+     "readAt": "2026-12-03T13:53:10.566Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: ### Tilaa kukat myös kätevästi netistä, klikkaa verkkokauppaan!",
+     "sourceUrl": "https://www.kukkakauppahelmi.fi/",
+     "readAt": "2026-12-03T13:53:10.566Z"
+    }
+   ],
+   "kind": "souvenir shop",
+   "lat": 66.50045,
+   "lng": 25.727285,
+   "placed": "geocoded",
+   "source": "keenable"
+  },
+  {
+   "id": "door-vallatonvilla-fi",
+   "name": "Vallaton Villa",
+   "town": "Rovaniemi",
+   "website": "https://vallatonvilla.fi",
+   "offers": [
+    {
+     "name": "langat"
+    },
+    {
+     "name": "matonkuteita"
+    },
+    {
+     "name": "neuleiltoja"
+    }
+   ],
+   "phone": "040 5141213",
+   "email": "info@vallatonvilla.fi",
+   "bookingMethod": "email",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Vallaton Villa",
+     "sourceUrl": "https://vallatonvilla.fi",
+     "readAt": "2026-12-03T13:53:10.566Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://vallatonvilla.fi",
+     "readAt": "2026-12-03T13:53:10.566Z"
+    },
+    {
+     "about": "phone",
+     "value": "040 5141213",
+     "sourceUrl": "https://vallatonvilla.fi",
+     "readAt": "2026-12-03T13:53:10.566Z"
+    },
+    {
+     "about": "email",
+     "value": "info@vallatonvilla.fi",
+     "sourceUrl": "https://vallatonvilla.fi",
+     "readAt": "2026-12-03T13:53:10.566Z"
+    },
+    {
+     "about": "offer",
+     "value": "langat",
+     "sourceUrl": "https://vallatonvilla.fi",
+     "readAt": "2026-12-03T13:53:10.566Z"
+    },
+    {
+     "about": "offer",
+     "value": "matonkuteita",
+     "sourceUrl": "https://vallatonvilla.fi",
+     "readAt": "2026-12-03T13:53:10.566Z"
+    },
+    {
+     "about": "offer",
+     "value": "neuleiltoja",
+     "sourceUrl": "https://vallatonvilla.fi",
+     "readAt": "2026-12-03T13:53:10.566Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "email: ## Yhteystiedot",
+     "sourceUrl": "https://vallatonvilla.fi",
+     "readAt": "2026-12-03T13:53:10.566Z"
+    }
+   ],
+   "kind": "souvenir shop",
+   "lat": 66.498895,
+   "lng": 25.741878,
+   "placed": "near-centre",
+   "source": "keenable"
+  },
+  {
+   "id": "door-vausti-com",
+   "name": "Vausti",
+   "town": "Rovaniemi",
+   "website": "https://vausti.com",
+   "offers": [
+    {
+     "name": "pipot"
+    },
+    {
+     "name": "matot"
+    }
+   ],
+   "email": "katariina@vausti.com",
+   "bookingMethod": "email",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Vausti",
+     "sourceUrl": "https://vausti.com/",
+     "readAt": "2026-12-03T13:53:10.569Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://vausti.com/kasityot/",
+     "readAt": "2026-12-03T13:53:10.569Z"
+    },
+    {
+     "about": "email",
+     "value": "katariina@vausti.com",
+     "sourceUrl": "https://vausti.com/kasityot/",
+     "readAt": "2026-12-03T13:53:10.569Z"
+    },
+    {
+     "about": "offer",
+     "value": "pipot",
+     "sourceUrl": "https://vausti.com/kasityot/",
+     "readAt": "2026-12-03T13:53:10.569Z"
+    },
+    {
+     "about": "offer",
+     "value": "matot",
+     "sourceUrl": "https://vausti.com/kasityot/",
+     "readAt": "2026-12-03T13:53:10.569Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "email: Vaustilla ei ole vielä toistaiseksi verkkokauppaa, mutta jos sinulla on myssy, matto tai muu käsityötoive mielessäsi, otahan reilusti yhteyttä!",
+     "sourceUrl": "https://vausti.com/kasityot/",
+     "readAt": "2026-12-03T13:53:10.569Z"
+    }
+   ],
+   "kind": "souvenir shop",
+   "lat": 66.498622,
+   "lng": 25.731863,
+   "placed": "near-centre",
+   "source": "keenable"
+  },
+  {
    "id": "door-luxuryaction-com",
    "name": "Luxury Action",
    "town": "Rovaniemi",
@@ -36772,74 +41770,6 @@
    "kind": "guesthouse",
    "lat": 66.506237,
    "lng": 25.736639,
-   "placed": "near-centre",
-   "source": "keenable"
-  },
-  {
-   "id": "door-wildandfree-com",
-   "name": "Wild and Free",
-   "town": "Rovaniemi",
-   "website": "https://wildandfree.com",
-   "offers": [
-    {
-     "name": "Kokous- ja palkkiomatkat"
-    },
-    {
-     "name": "Luontomatkailu"
-    },
-    {
-     "name": "Erikoismatkailu"
-    },
-    {
-     "name": "Extreme -matkailu"
-    },
-    {
-     "name": "Fly & drive"
-    }
-   ],
-   "bookingMethod": "unknown",
-   "status": "unclaimed",
-   "facts": [
-    {
-     "about": "name",
-     "value": "Wild and Free",
-     "sourceUrl": "https://wildandfree.com/",
-     "readAt": "2026-12-03T13:40:21.456Z"
-    },
-    {
-     "about": "offer",
-     "value": "Kokous- ja palkkiomatkat",
-     "sourceUrl": "https://wildandfree.com/",
-     "readAt": "2026-12-03T13:40:21.456Z"
-    },
-    {
-     "about": "offer",
-     "value": "Luontomatkailu",
-     "sourceUrl": "https://wildandfree.com/",
-     "readAt": "2026-12-03T13:40:21.456Z"
-    },
-    {
-     "about": "offer",
-     "value": "Erikoismatkailu",
-     "sourceUrl": "https://wildandfree.com/",
-     "readAt": "2026-12-03T13:40:21.456Z"
-    },
-    {
-     "about": "offer",
-     "value": "Extreme -matkailu",
-     "sourceUrl": "https://wildandfree.com/",
-     "readAt": "2026-12-03T13:40:21.456Z"
-    },
-    {
-     "about": "offer",
-     "value": "Fly & drive",
-     "sourceUrl": "https://wildandfree.com/",
-     "readAt": "2026-12-03T13:40:21.456Z"
-    }
-   ],
-   "kind": "guesthouse",
-   "lat": 66.500623,
-   "lng": 25.707312,
    "placed": "near-centre",
    "source": "keenable"
   },
@@ -44288,6 +49218,52 @@
      "value": "SEO- polttoaineautomaatti",
      "sourceUrl": "https://pandakeidas.com/",
      "readAt": "2026-12-03T13:24:57.457Z"
+    }
+   ],
+   "source": "keenable+osm"
+  },
+  "door-osm-node-13534400801": {
+   "website": "https://tehdasasu.fi",
+   "offers": [],
+   "phone": "016 - 344 045",
+   "email": "tehdasasu@tehdasasu.fi",
+   "bookingMethod": "unknown",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Tehdas-Asu",
+     "sourceUrl": "https://www.openstreetmap.org/node/13534400801",
+     "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "clothes shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/13534400801",
+     "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.5003864",
+     "sourceUrl": "https://www.openstreetmap.org/node/13534400801",
+     "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "25.725314",
+     "sourceUrl": "https://www.openstreetmap.org/node/13534400801",
+     "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "016 - 344 045",
+     "sourceUrl": "https://tehdasasu.fi/yhteystiedot",
+     "readAt": "2026-12-03T13:48:51.879Z"
+    },
+    {
+     "about": "email",
+     "value": "tehdasasu@tehdasasu.fi",
+     "sourceUrl": "https://tehdasasu.fi/yhteystiedot",
+     "readAt": "2026-12-03T13:48:51.879Z"
     }
    ],
    "source": "keenable+osm"
