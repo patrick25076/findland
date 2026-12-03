@@ -11,6 +11,7 @@ import { getServices } from "@/services";
 import { createBookingFlow, FlowError } from "@/flow/booking-flow";
 import { fastFind, type FindCache } from "@/find/fast-find";
 import { sharedStore } from "@/store/shared";
+import { steadyFor } from "@/keenable/time-machine/steady";
 
 // The five tools, as plain functions. The MCP route and the /chat page both call these.
 
@@ -104,6 +105,20 @@ async function whyNotBookable(
   return null;
 }
 
+// Optional: what two kept copies of the home page both say (Keenable Time Machine). Missing when they do not support it.
+function steadyView(door: Door) {
+  const s = steadyFor(door);
+  if (!s) return undefined;
+  const base = process.env.APP_URL ?? "https://findland.app";
+  return {
+    line: s.line,
+    samePhone: s.phone,
+    sameOffers: s.offers,
+    monthsApart: s.monthsApart,
+    sources: s.sources.map((x) => ({ label: x.label, url: `${base}${x.href}` })),
+  };
+}
+
 function doorView(door: Door) {
   return {
     doorId: door.id,
@@ -116,6 +131,7 @@ function doorView(door: Door) {
     email: door.email,
     takesBookingsBy: door.bookingMethod,
     limits: door.limits,
+    steady: steadyView(door),
     facts: door.facts.map((f) => ({ about: f.about, value: f.value, source: f.sourceUrl, readAt: f.readAt })),
   };
 }
@@ -148,12 +164,18 @@ function bookingView(b: Booking) {
 export async function findBusinesses(input: z.infer<typeof FindInput>, s = defaultServices()) {
   const found = await fastFind(input, { store: s.store, doorBuilder: s.doorBuilder, cache: s.cache ?? sharedStore });
 
-  // Doors the assistant can book come first, then the best match. Position cannot be bought.
+  // Doors the assistant can book come first, then the best match. Between equal matches the one whose
+  // kept copies show the same phone or offers months apart goes first. Position cannot be bought.
   const checked = await Promise.all(
     found.map(async (f) => ({ ...f, why: await whyNotBookable(s, f.door, input.partySize, input.when) })),
   );
   const top = checked
-    .sort((a, b) => Number(b.why === null) - Number(a.why === null) || b.score - a.score)
+    .sort(
+      (a, b) =>
+        Number(b.why === null) - Number(a.why === null) ||
+        b.score - a.score ||
+        Number(Boolean(steadyFor(b.door))) - Number(Boolean(steadyFor(a.door))),
+    )
     .slice(0, 5);
 
   // A door that so far lived only in the town file or a live build goes into the store,

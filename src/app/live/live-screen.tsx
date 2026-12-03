@@ -1,5 +1,6 @@
 "use client";
 
+import { steadyFor } from "@/keenable/time-machine/steady";
 import { useCallback, useEffect, useRef, useState } from "react";
 import type { Booking } from "@/contracts/booking";
 import type { Dot, LiveState, LogLine } from "@/app/live/live-state";
@@ -168,6 +169,7 @@ function DoorCard({ focus }: { focus: LiveState["focus"] }) {
   const d = focus.door;
   const facts = d.facts.filter((f) => f.about !== "logo" && f.about !== REGISTERED);
   const registered = registeredLine(d.facts);
+  const steady = steadyFor(d);
   const bookable = d.status === "claimed";
   const demo = d.name.match(/^(.*?)\s*\(([^()]*demo business)\)$/i);
   const statusLine =
@@ -211,6 +213,16 @@ function DoorCard({ focus }: { focus: LiveState["focus"] }) {
             <a href={registered.url} target="_blank" rel="noreferrer" className="text-sky-400">
               Business ID {registered.businessId}, company register (PRH)
             </a>
+          </p>
+        )}
+        {steady && (
+          <p className="line-clamp-2 text-base text-zinc-400" data-trust="steady">
+            {steady.line}{" "}
+            {steady.sources.map((x) => (
+              <a key={x.href} href={x.href} target="_blank" rel="noreferrer" className="mr-2 text-sky-400">
+                {x.label}
+              </a>
+            ))}
           </p>
         )}
       </div>

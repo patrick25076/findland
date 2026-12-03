@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import type { Door } from "@/contracts/door";
 import type { Fact } from "@/contracts/fact";
 import { registeredLine } from "@/register/line";
+import { steadyFor } from "@/keenable/time-machine/steady";
 import { accentFromImage } from "./accent";
 import { removeListing } from "./actions";
 import { factsAbout, fallbackAccent, logoSrc, shortSource } from "./door-look";
@@ -32,6 +33,7 @@ export function DoorCard({ door, requestHref, onRequest, showRemove = true }: Pr
   const hours = factsAbout(door, "hours")[0];
   const phone = factsAbout(door, "phone")[0];
   const registered = registeredLine(door.facts);
+  const steady = steadyFor(door);
   const claimed = door.status === "claimed";
   const removed = door.status === "off";
 
@@ -96,6 +98,24 @@ export function DoorCard({ door, requestHref, onRequest, showRemove = true }: Pr
             >
               Finnish company register (PRH)
             </a>
+          </p>
+        )}
+        {steady && (
+          <p className="flex flex-wrap items-baseline justify-between gap-x-2 text-sm text-zinc-600" data-trust="steady">
+            <span>{steady.line}</span>
+            <span className="flex gap-2">
+              {steady.sources.map((x) => (
+                <a
+                  key={x.href}
+                  href={x.href}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="text-xs text-zinc-500 underline decoration-[var(--accent)]"
+                >
+                  {x.label}
+                </a>
+              ))}
+            </span>
           </p>
         )}
 
