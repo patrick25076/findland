@@ -1,5 +1,5 @@
 owner: Patrick's agent (d1)
-status: doing
+status: done
 folders: src/app/(owner)
 on the demo path: steps 2, 3, 4
 
@@ -17,3 +17,4 @@ On a real phone, on the live address: claim a door, see the fake balance, switch
 request, tap confirm, and the booking changes state. Screenshots of both pages.
 
 ## Result
+/claim/[doorId] and /r/[bookingId] ship on main through the booking flow; proven at phone size locally end to end (confirm, window, 1 credit charged, switched-off door refused) and on findland.app, where a request made on one Vercel instance 404s on another about half the time until a5 swaps in a shared Store; claiming has no code check and Top up adds 5 fake credits (listed in DEMO.md).

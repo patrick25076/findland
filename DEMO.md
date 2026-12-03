@@ -34,6 +34,7 @@ profile updates on screen. (Keenable Monitor)
 - Owner channel: fake
 - Answer reader: fake
 - Store: in memory
+- Owner pages: claiming a door has no code check yet; Top up adds 5 test credits while the wallet is fake
 
 ## Backups
 
