@@ -1,5 +1,5 @@
 owner: Patrick's agent (f1)
-status: doing
+status: done
 folders: src/town, scripts/town, data
 on the demo path: the opening picture. "We made a whole town reachable while you watched."
 
@@ -23,3 +23,4 @@ READ FIRST: `~/hack-kit/notes/keenable-door-findings.md` (recipe, duplicate-addr
 many take bookings only by phone, email or form. A second, small town builds live in under 60 seconds.
 
 ## Result
+Shipped `pnpm town:build <town>` and `POST /api/town/build` (NDJSON stream). `data/towns/rovaniemi.json` has 82 doors across 15 kinds: 73 with a phone, 65 with an email, 81 with offers, 30 booking only by phone (12), email (6) or form (12); 38 book online, 14 unknown. Live builds: Sodankylä 7 doors in 21 s locally, Kittilä 3 doors in 9 s on the live URL. Mocked or rough: only 18 of 82 dots come from a Nominatim match on the business name (the door has no street address); the other 64 sit at a fixed spot within about 1.5 km of the centre. Kind comes from the search query, so a small town can label a campsite "hairdresser". Without a Keenable key the route replays the stored town.
