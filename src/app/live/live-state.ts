@@ -48,6 +48,7 @@ const TOOL_WORDS: Record<string, string> = {
   request_booking: "An assistant asked to book",
   get_booking: "An assistant checked the booking",
   cancel_booking: "An assistant cancelled the booking",
+  compare_offers: "An assistant compared every business of one kind",
 };
 
 const STATUS_WORDS: Record<string, string> = {

@@ -9,6 +9,7 @@ import { TownMap } from "@/app/live/town-map";
 import { REGISTERED, registeredLine } from "@/register/line";
 import { TonightStrip } from "@/tonight/strip";
 import { TownFactsLine } from "@/opendata/town-facts-line";
+import { ComparePanel } from "@/compare/compare-panel";
 import "@/app/live/live.css";
 
 type Built = { town: string; dots: Dot[]; note: string; running: boolean };
@@ -96,6 +97,10 @@ export function LiveScreen() {
         />
         <Legend />
         <BuildTown built={built} setBuilt={setBuilt} />
+        <ComparePanel
+          focusId={state?.focus?.door.id ?? null}
+          hint={state?.focus ? `${state.focus.door.name} ${state.focus.door.offers.map((o) => o.name).join(" ")}` : ""}
+        />
         <FormBrowser key={state?.form?.bookingId ?? "none"} form={state?.form} now={clock + skew.current} />
       </section>
 
