@@ -7,6 +7,9 @@ export const metadata: Metadata = {
   description: "Plumber in Rovaniemi. Leak repair and drain cleaning. Book by email.",
 };
 
+// Blocking render: a crawler must get the price in the first HTML, not a streamed placeholder.
+export const instant = false;
+
 export default async function DemoBusiness() {
   await connection();
   const price = await getDemoPrice();

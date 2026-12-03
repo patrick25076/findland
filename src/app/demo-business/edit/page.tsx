@@ -2,6 +2,8 @@ import { connection } from "next/server";
 import { getDemoPrice } from "@/keenable/monitor/demo-price";
 import { changePrice } from "./actions";
 
+export const instant = false;
+
 export default async function EditDemoPrice() {
   await connection();
   const price = await getDemoPrice();
