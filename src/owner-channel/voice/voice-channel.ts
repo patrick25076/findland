@@ -8,13 +8,22 @@ const CallStartedSchema = z.object({ ref: z.string(), url: z.string() });
 
 // VOICE_ENGINE picks who makes the call. "basic" (default): voice/server.ts at VOICE_AGENT_URL, Twilio's own
 // voice and speech recognition. "live": voice-live/ at VOICE_LIVE_URL, one speech to speech model on the line.
-// Both take the same POST /calls { door, booking } and write the answer onto the booking themselves.
-export function voiceEngine(): "live" | "basic" {
-  return process.env.VOICE_ENGINE?.trim().toLowerCase() === "live" ? "live" : "basic";
+// "bridge": voice-bridge/ at VOICE_BRIDGE_URL, the team's own voice bridge with the same kind of model.
+// All take the same POST /calls { door, booking } and write the answer onto the booking themselves.
+type Engine = "basic" | "live" | "bridge";
+const URL_NAME: Record<Engine, string> = {
+  basic: "VOICE_AGENT_URL",
+  live: "VOICE_LIVE_URL",
+  bridge: "VOICE_BRIDGE_URL",
+};
+
+export function voiceEngine(): Engine {
+  const asked = process.env.VOICE_ENGINE?.trim().toLowerCase();
+  return asked === "live" || asked === "bridge" ? asked : "basic";
 }
 
 function voiceBaseUrl(): string {
-  return (voiceEngine() === "live" ? process.env.VOICE_LIVE_URL : process.env.VOICE_AGENT_URL) ?? "";
+  return process.env[URL_NAME[voiceEngine()]] ?? "";
 }
 
 // Asks the voice service to call the owner. Returns at once; the service writes the answer and the
@@ -23,7 +32,7 @@ export class VoiceOwnerChannel implements OwnerChannel {
   private baseUrl: string;
 
   constructor(baseUrl = voiceBaseUrl()) {
-    if (!baseUrl) throw new Error(`${voiceEngine() === "live" ? "VOICE_LIVE_URL" : "VOICE_AGENT_URL"} is not set`);
+    if (!baseUrl) throw new Error(`${URL_NAME[voiceEngine()]} is not set`);
     this.baseUrl = baseUrl.replace(/\/+$/, "");
   }
 
