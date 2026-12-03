@@ -31,30 +31,6 @@ const BODY = `    <section class="hero" aria-labelledby="headline">
       </div>
     </section>
 
-    <section class="gap" aria-labelledby="gap-title"><div class="wrap">
-      <h2 id="gap-title" class="gap-title" data-reveal>Your assistant can find a business.<br> Booking it is where it stops.</h2>
-      <div class="gap-grid">
-        <figure class="gap-card gap-before" data-reveal>
-          <figcaption>Today</figcaption>
-          <p class="gap-ask">Book a husky safari for two on Friday morning.</p>
-          <p class="gap-reply">Northwind Husky Farm looks good. Here is their phone number. They answer between 9 and 17.</p>
-          <span class="gap-tag">You make the call</span>
-        </figure>
-        <figure class="gap-card gap-after" data-reveal>
-          <figcaption>With FindLand</figcaption>
-          <p class="gap-ask">Book a husky safari for two on Friday morning.</p>
-          <p class="gap-reply">Booked. Northwind confirmed Friday at 9:00 for 2 people. The receipt is signed.</p>
-          <span class="gap-tag on">The owner said yes</span>
-        </figure>
-      </div>
-      <ul class="stat-band" aria-label="FindLand in numbers">
-        <li data-reveal><b data-stat="total">449</b><span>businesses in Rovaniemi, read from their own websites</span></li>
-        <li data-reveal><b>4</b><span>ways to reach an owner: call, web form, email, booking link</span></li>
-        <li data-reveal><b>€3</b><span>per confirmed booking. Nothing for questions or no</span></li>
-        <li data-reveal><b>0</b><span>apps for the owner to install</span></li>
-      </ul>
-    </div></section>
-
     <section class="relay" aria-labelledby="relay-title"><div class="wrap">
       <div class="story-head" data-reveal><h2 id="relay-title">One request, the way each business works.</h2><p class="lede">FindLand takes the request from any assistant and gets it to the owner by the channel they already use. The answer comes back to the chat.</p></div>
       <div class="relay-flow" aria-hidden="true">
@@ -149,6 +125,6 @@ export function GET() {
     description:
       "FindLand lets Claude, ChatGPT and other AI assistants book local businesses that only take bookings by phone. Owners answer from their phone and pay only for confirmed bookings.",
     body: BODY,
-    scripts: ["/edition/phone.js", "/edition/stats.js", "/edition/edition-sky.js", "/edition/cards/fixtures.js", "/edition/edition-booking.js", "/edition/connect.js"],
+    scripts: ["/edition/phone.js", "/edition/edition-sky.js", "/edition/cards/fixtures.js", "/edition/edition-booking.js", "/edition/connect.js"],
   });
 }
