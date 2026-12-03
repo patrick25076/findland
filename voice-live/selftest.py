@@ -1,0 +1,247 @@
+"""An AI calls the AI: a second live model plays the business owner over the phone's audio path
+(Twilio media stream format, 8 kHz mu-law, with an echo of the assistant mixed back in) through six scripted
+behaviours, and the turn taking is measured on the owner's side of the line. No phone rings.
+
+  uv run python selftest.py "<what changed>" [scenario ...]
+
+Appends one row per call to TESTS.md. Measured per call:
+  over   times the assistant started speaking while the owner was still speaking (pauses inside a sentence count
+         as still speaking). The opening at pickup is not counted: the owner's "hello" lands on it by design.
+  cuts   times the assistant's own sentence was cut off while it was playing
+  gap    seconds from the owner's last word to the assistant's first word (largest, and the average)
+  answer whether the right answer was recorded
+"""
+
+import asyncio
+import audioop
+import base64
+import json
+import os
+import sys
+import time
+import uuid
+from datetime import datetime
+from pathlib import Path
+
+import httpx
+import numpy as np
+import soxr
+import websockets
+from dotenv import load_dotenv
+from google import genai
+from google.genai import types
+
+HERE = Path(__file__).resolve().parent
+load_dotenv(HERE.parent / ".env.local", override=True)
+
+BASE = os.getenv("SELFTEST_BASE", "127.0.0.1:8788")
+OWNER_MODEL = os.getenv("SIM_MODEL", "gemini-3.8-live")
+ECHO_GAIN = float(os.getenv("SELFTEST_ECHO_GAIN", "0.25"))
+ECHO_DELAY_S = 0.12
+LOUD = 300
+CHUNK = 320  # 20 ms of 8 kHz 16-bit audio
+
+CONFIRM = "If the caller repeats the details and asks if that is right, say: Yes, that's right."
+SCENARIOS: dict[str, tuple[str | None, str | None]] = {
+    "quick yes": (f"You can take the job. Say so at once in three or four words. {CONFIRM}", "yes"),
+    "slow thinker": (
+        "You think out loud before you answer, like: 'Hmm, Friday... let me think... nine o'clock... yeah, okay, "
+        f"I can take that.' Always end up saying you can take it. {CONFIRM}",
+        "yes",
+    ),
+    "talks over": (f"You can take the job. Say so briefly. {CONFIRM}", "yes"),
+    "another time": (
+        "You cannot do 9 in the morning. You can do the same day at 2 in the afternoon. Offer that. "
+        "If the caller repeats it back, confirm it.",
+        "other_time",
+    ),
+    "long rambling": (
+        "Give one long rambling answer of about six sentences: your busy week, the van that broke down, your new "
+        f"apprentice. Only at the very end say that yes, you can take the job. {CONFIRM}",
+        "yes",
+    ),
+    "silence": (None, None),
+}
+OWNER = (
+    "You are Mika, the owner of Koski Plumbing, a small plumbing company. Your phone just rang and you picked up. "
+    "You are a busy, friendly tradesman. Speak English in everyday sentences, like on a real phone call. "
+    "{behaviour} When the caller says goodbye, say bye in two words and stop."
+)
+
+
+def rms(pcm: bytes) -> int:
+    return audioop.rms(pcm, 2) if pcm else 0
+
+
+async def run_one(name: str, client: genai.Client) -> dict:
+    behaviour, expected = SCENARIOS[name]
+    tag = uuid.uuid4().hex[:10]
+    to_bot = bytearray()
+    echo = bytearray(int(ECHO_DELAY_S * 8000) * 2)
+    to_owner = bytearray()
+    up = soxr.ResampleStream(8000, 16000, 1, dtype="int16")
+    down_owner = soxr.ResampleStream(24000, 8000, 1, dtype="int16")
+    m = {"over": 0, "cuts": 0, "gaps": [], "segments": 0}
+    st = {
+        "agent_loud": 0.0, "seg_start": 0.0, "last_owner_loud": 0.0, "owner_spoke": False, "pause_left": 0,
+        "since_pause": 0, "nudged": False, "done": False,
+    }  # fmt: skip
+
+    def owner_talking() -> bool:
+        return len(to_bot) > 0 or st["pause_left"] > 0 or time.perf_counter() - st["last_owner_loud"] < 0.25
+
+    async with websockets.connect(f"ws://{BASE}/ws-sim?tag={tag}") as bot:
+        await bot.send(json.dumps({"event": "connected"}))
+        await bot.send(json.dumps({"event": "start", "start": {"streamSid": "MZsim", "callSid": "CAsim"}}))
+
+        async def line_out() -> None:
+            """What the phone sends to the assistant every 20 ms: the owner's voice plus an echo of the assistant."""
+            nxt = time.perf_counter()
+            while not st["done"]:
+                own = b""
+                if st["pause_left"] > 0:
+                    st["pause_left"] -= 1
+                elif to_bot:
+                    own = bytes(to_bot[:CHUNK])
+                    del to_bot[:CHUNK]
+                    if name == "slow thinker":
+                        st["since_pause"] += 1
+                        if st["since_pause"] >= 60 and len(to_bot) > CHUNK * 15:
+                            st["since_pause"] = 0
+                            st["pause_left"] = 35  # 0.7 s of silence in the middle of a sentence
+                own += bytes(CHUNK - len(own))
+                if rms(own) > LOUD:
+                    st["last_owner_loud"] = time.perf_counter()
+                    st["owner_spoke"] = True
+                back = bytes(echo[:CHUNK])
+                del echo[:CHUNK]
+                back += bytes(CHUNK - len(back))
+                mixed = audioop.add(own, audioop.mul(back, 2, ECHO_GAIN), 2)
+                payload = base64.b64encode(audioop.lin2ulaw(mixed, 2)).decode()
+                await bot.send(json.dumps({"event": "media", "streamSid": "MZsim", "media": {"payload": payload}}))
+                nxt += 0.02
+                await asyncio.sleep(max(0, nxt - time.perf_counter()))
+
+        async def line_in(owner) -> None:
+            """What the phone plays: the assistant's audio. Segments, cuts and gaps are measured here."""
+            async for msg in bot:
+                event = json.loads(msg)
+                now = time.perf_counter()
+                if event.get("event") == "clear":
+                    if now - st["agent_loud"] < 0.3:
+                        m["cuts"] += 1
+                    del echo[int(ECHO_DELAY_S * 8000) * 2 :]
+                    continue
+                if event.get("event") != "media":
+                    continue
+                pcm = audioop.ulaw2lin(base64.b64decode(event["media"]["payload"]), 2)
+                echo.extend(pcm)
+                to_owner.extend(up.resample_chunk(np.frombuffer(pcm, dtype=np.int16)).tobytes())
+                if rms(pcm) > LOUD:
+                    if now - st["agent_loud"] > 0.6:
+                        m["segments"] += 1
+                        st["seg_start"] = now
+                        if m["segments"] > 1:
+                            if owner_talking():
+                                m["over"] += 1
+                            elif st["owner_spoke"]:
+                                m["gaps"].append(now - st["last_owner_loud"])
+                        st["owner_spoke"] = False
+                    st["agent_loud"] = now
+                if name == "talks over" and owner and not st["nudged"] and m["segments"] == 2 and now - st["seg_start"] > 1.2:
+                    st["nudged"] = True
+                    await owner.send_realtime_input(text="(Interrupt the caller right now. Say loudly: Yes yes, that's right, that's fine!)")
+
+        async def with_owner() -> None:
+            if behaviour is None:
+                await line_in(None)
+                return
+            config = types.LiveConnectConfig(
+                response_modalities=["AUDIO"], system_instruction=OWNER.format(behaviour=behaviour)
+            )
+            async with client.aio.live.connect(model=OWNER_MODEL, config=config) as owner:
+
+                async def feed_owner() -> None:
+                    while True:
+                        chunk = bytes(to_owner[:640])
+                        del to_owner[:640]
+                        chunk += bytes(640 - len(chunk))
+                        await owner.send_realtime_input(audio=types.Blob(data=chunk, mime_type="audio/pcm;rate=16000"))
+                        await asyncio.sleep(0.02)
+
+                async def speak() -> None:
+                    while True:
+                        async for msg in owner.receive():
+                            if msg.server_content and msg.server_content.interrupted:
+                                to_bot.clear()
+                            if msg.data:
+                                to_bot.extend(down_owner.resample_chunk(np.frombuffer(msg.data, dtype=np.int16)).tobytes())
+
+                tasks = [asyncio.create_task(speak()), asyncio.create_task(feed_owner())]
+                await owner.send_realtime_input(text="(You just picked up. Say only: Hello, Koski Plumbing?)")
+                try:
+                    await line_in(owner)
+                finally:
+                    for t in tasks:
+                        t.cancel()
+
+        pump = asyncio.create_task(line_out())
+        try:
+            await asyncio.wait_for(with_owner(), timeout=110)
+        except (websockets.ConnectionClosed, TimeoutError):
+            pass
+        finally:
+            st["done"] = True
+            pump.cancel()
+
+    result: dict = {}
+    async with httpx.AsyncClient(timeout=5) as http:
+        for _ in range(20):
+            result = (await http.get(f"http://{BASE}/result", params={"tag": tag})).json()
+            if result:
+                break
+            await asyncio.sleep(0.5)
+    got = (result.get("answer") or {}).get("kind")
+    return {
+        "scenario": name,
+        "over": m["over"],
+        "cuts": m["cuts"],
+        "gap_max": max(m["gaps"]) if m["gaps"] else None,
+        "gap_avg": sum(m["gaps"]) / len(m["gaps"]) if m["gaps"] else None,
+        "answer_ok": got == expected,
+        "answer": got,
+        "first_audio": result.get("firstAudioS"),
+        "seconds": result.get("seconds"),
+        "transcript": result.get("transcript", ""),
+    }
+
+
+async def main() -> None:
+    change = sys.argv[1] if len(sys.argv) > 1 else "(no label)"
+    names = sys.argv[2:] or list(SCENARIOS)
+    client = genai.Client(api_key=os.environ["GOOGLE_API_KEY"])
+    rows = await asyncio.gather(*(run_one(n, client) for n in names))
+    stamp = datetime.now().strftime("%H:%M:%S")
+    f = lambda v: "-" if v is None else f"{v:.2f}"  # noqa: E731
+    out = HERE / "TESTS.md"
+    lines = []
+    for r in rows:
+        lines.append(
+            f"| {stamp} | {change} | {r['scenario']} | {r['over']} | {r['cuts']} | {f(r['gap_max'])} | {f(r['gap_avg'])} | "
+            f"{'yes' if r['answer_ok'] else 'NO'} ({r['answer'] or 'none'}) | {f(r['first_audio'])} | {f(r['seconds'])} |"
+        )
+    with out.open("a") as fh:
+        fh.write("\n".join(lines) + "\n")
+    print("\n".join(lines))
+    log = HERE / ".selftest-transcripts.log"
+    with log.open("a") as fh:
+        for r in rows:
+            fh.write(f"--- {stamp} {change} / {r['scenario']}\n{r['transcript']}\n")
+    clean = all(
+        r["over"] == 0 and r["answer_ok"] and (r["cuts"] == 0 or r["scenario"] == "talks over") and (r["gap_max"] or 0) < 1.2
+        for r in rows
+    )
+    print("CLEAN RUN" if clean else "NOT CLEAN")
+
+
+asyncio.run(main())

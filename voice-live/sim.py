@@ -2,6 +2,9 @@
 Run: uv run python sim.py yes|no|other|silence [bookingId]. The result is the "call done" line in /tmp/talk.log."""
 
 import asyncio
+import audioop
+import base64
+import json
 import os
 import sys
 from pathlib import Path
@@ -17,7 +20,12 @@ load_dotenv(Path(__file__).resolve().parent.parent / ".env.local", override=True
 
 MODE = sys.argv[1] if len(sys.argv) > 1 else "yes"
 BOOKING = sys.argv[2] if len(sys.argv) > 2 else ""
-URL = os.getenv("SIM_URL", "ws://127.0.0.1:8788/browser") + (f"?booking={BOOKING}" if BOOKING else "")
+# SIM_LEG=phone speaks Twilio's media stream format (8 kHz mu-law) to /ws-sim: the phone's audio path, no phone.
+PHONE = os.getenv("SIM_LEG") == "phone"
+URL = os.getenv("SIM_URL", "ws://127.0.0.1:8788/" + ("ws-sim" if PHONE else "browser")) + (f"?booking={BOOKING}" if BOOKING else "")
+IN_RATE = 8000 if PHONE else 24000
+OUT_RATE = 8000 if PHONE else 16000
+CHUNK = OUT_RATE // 50 * 2
 OWNER_MODEL = os.getenv("SIM_MODEL", "gemini-3.8-live")
 
 BEHAVIOUR = {
@@ -37,18 +45,36 @@ async def main() -> None:
     client = genai.Client(api_key=os.environ["GOOGLE_API_KEY"])
     to_bot = bytearray()
     to_owner = bytearray()
-    down = soxr.ResampleStream(24000, 16000, 1, dtype="int16")
-    down_owner = soxr.ResampleStream(24000, 16000, 1, dtype="int16")
+    heard = bytearray()
+    down = soxr.ResampleStream(IN_RATE, 16000, 1, dtype="int16")
+    down_owner = soxr.ResampleStream(24000, OUT_RATE, 1, dtype="int16")
     done = asyncio.Event()
 
     async with websockets.connect(URL) as bot:
 
+        if PHONE:
+            await bot.send(json.dumps({"event": "connected"}))
+            await bot.send(json.dumps({"event": "start", "start": {"streamSid": "MZsim", "callSid": "CAsim"}}))
+
         async def pump() -> None:
             while not done.is_set():
-                chunk = bytes(to_bot[:640])
-                del to_bot[:640]
-                await bot.send(chunk + b"\x00" * (640 - len(chunk)))
+                chunk = bytes(to_bot[:CHUNK])
+                del to_bot[:CHUNK]
+                chunk += b"\x00" * (CHUNK - len(chunk))
+                if PHONE:
+                    payload = base64.b64encode(audioop.lin2ulaw(chunk, 2)).decode()
+                    await bot.send(json.dumps({"event": "media", "streamSid": "MZsim", "media": {"payload": payload}}))
+                else:
+                    await bot.send(chunk)
                 await asyncio.sleep(0.02)
+
+        def pcm_from(msg: str | bytes) -> bytes | None:
+            if not PHONE:
+                return msg if isinstance(msg, bytes) else None
+            event = json.loads(msg)
+            if event.get("event") != "media":
+                return None
+            return audioop.ulaw2lin(base64.b64decode(event["media"]["payload"]), 2)
 
         async def run_owner() -> None:
             if MODE == "silence":
@@ -64,11 +90,13 @@ async def main() -> None:
                 async def hear_bot() -> None:
                     n = 0
                     async for msg in bot:
-                        if isinstance(msg, bytes):
+                        pcm = pcm_from(msg)
+                        if pcm:
                             n += 1
                             if n == 1:
                                 print("sim hears the agent", flush=True)
-                            to_owner.extend(down.resample_chunk(np.frombuffer(msg, dtype=np.int16)).tobytes())
+                            heard.extend(pcm)
+                            to_owner.extend(down.resample_chunk(np.frombuffer(pcm, dtype=np.int16)).tobytes())
 
                 async def feed_owner() -> None:
                     # A phone line never stops sending: silence between words is what ends a turn.
@@ -105,7 +133,15 @@ async def main() -> None:
         finally:
             done.set()
             feeder.cancel()
-    print(f"sim {MODE} finished")
+    if os.getenv("SIM_WAV"):
+        import wave
+
+        with wave.open(os.environ["SIM_WAV"], "wb") as w:
+            w.setnchannels(1)
+            w.setsampwidth(2)
+            w.setframerate(IN_RATE)
+            w.writeframes(bytes(heard))
+    print(f"sim {MODE} finished, heard {len(heard) / 2 / IN_RATE:.1f}s of agent audio")
 
 
 asyncio.run(main())
