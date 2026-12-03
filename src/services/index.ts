@@ -1,0 +1,97 @@
+import type { AnswerReader } from "@/contracts/answer-reader";
+import type { DoorBuilder } from "@/contracts/door-builder";
+import type { OwnerChannel } from "@/contracts/owner-channel";
+import type { Store } from "@/contracts/store";
+import type { WalletService } from "@/contracts/wallet-service";
+import { creemWallet } from "@/creem/instance";
+import { KeenableDoorBuilder } from "@/doors/keenable-door-builder";
+import { fakes } from "@/fakes/instances";
+import { guard } from "@/services/guard";
+import { realStore } from "@/services/real-store";
+import { realVerda } from "@/services/real-verda";
+import { realVoice } from "@/services/real-voice";
+
+export type Services = {
+  doorBuilder: DoorBuilder;
+  wallet: WalletService;
+  channel: OwnerChannel;
+  reader: AnswerReader;
+  store: Store;
+};
+
+type Name = keyof Services;
+
+const SERVICES: Record<Name, { flag: string; keys: string[][]; timeoutMs: number }> = {
+  doorBuilder: { flag: "USE_REAL_KEENABLE", keys: [["KEENABLE_API_KEY"]], timeoutMs: 60_000 },
+  wallet: { flag: "USE_REAL_CREEM", keys: [["CREEM_TEST_API_KEY", "CREEM_WEBHOOK_SECRET"]], timeoutMs: 20_000 },
+  channel: { flag: "USE_REAL_VOICE", keys: [["VOICE_AGENT_URL"]], timeoutMs: 20_000 },
+  reader: { flag: "USE_REAL_VERDA", keys: [["VERDA_API_KEY"]], timeoutMs: 20_000 },
+  store: {
+    flag: "USE_REAL_STORE",
+    keys: [
+      ["KV_REST_API_URL", "KV_REST_API_TOKEN"],
+      ["UPSTASH_REDIS_REST_URL", "UPSTASH_REDIS_REST_TOKEN"],
+    ],
+    timeoutMs: 10_000,
+  },
+};
+
+const makeReal: { [N in Name]: () => Services[N] } = {
+  doorBuilder: () => new KeenableDoorBuilder(),
+  wallet: () => creemWallet,
+  channel: realVoice,
+  reader: realVerda,
+  store: realStore,
+};
+
+export function isReal(name: Name): boolean {
+  const v = process.env[SERVICES[name].flag]?.trim().toLowerCase();
+  return v === "1" || v === "true" || v === "yes" || v === "on";
+}
+
+const g = globalThis as typeof globalThis & { __realServices?: Partial<Services> };
+const real: Partial<Services> = (g.__realServices ??= {});
+
+function pick<N extends Name>(name: N): Services[N] {
+  if (!isReal(name)) return fakes[name] as Services[N];
+  real[name] ??= guard(name, makeReal[name](), SERVICES[name].timeoutMs);
+  return real[name] as Services[N];
+}
+
+export function getServices(): Services {
+  return {
+    doorBuilder: pick("doorBuilder"),
+    wallet: pick("wallet"),
+    channel: pick("channel"),
+    reader: pick("reader"),
+    store: pick("store"),
+  };
+}
+
+export type ServiceHealth = {
+  service: Name;
+  flag: string;
+  mode: "real" | "fake";
+  keyPresent: boolean;
+  keyNames: string[];
+  ready: boolean;
+  problem?: string;
+};
+
+export function servicesHealth(): ServiceHealth[] {
+  return (Object.keys(SERVICES) as Name[]).map((service) => {
+    const { flag, keys } = SERVICES[service];
+    const mode = isReal(service) ? "real" : "fake";
+    const keyPresent = keys.some((set) => set.every((k) => Boolean(process.env[k])));
+    let problem: string | undefined;
+    if (mode === "real") {
+      try {
+        pick(service);
+      } catch (err) {
+        problem = (err as Error).message;
+      }
+      if (!problem && !keyPresent) problem = `key missing: ${keys.map((s) => s.join(" + ")).join(" or ")}`;
+    }
+    return { service, flag, mode, keyPresent, keyNames: keys.flat(), ready: !problem, problem };
+  });
+}
