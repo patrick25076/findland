@@ -1,5 +1,5 @@
-owner: Patrick's agents
-status: todo
+owner: Patrick's agent (c3)
+status: doing
 folders: src/reader
 on the demo path: step 2 (reads the owner's answer)
 
