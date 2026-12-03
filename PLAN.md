@@ -1,6 +1,6 @@
 # Plan: Findland
 
-Findland: any AI assistant can book a local business in Finland that only takes bookings by phone or email. The plan every person and every agent builds from. `DEMO.md` is the path, `tasks/` is the work.
+Findland: any AI assistant can book a local business in Finland that only takes bookings by phone or email. The stage demo: a tourist asks their own ChatGPT or Claude, through our connector at mcp.findland.app, to book a husky safari in Rovaniemi. The assistant finds the farm and sends the request, the owner's phone rings with our voice assistant asking like a customer, he says yes, the booking is confirmed in the chat and one fee leaves the farm's CREEM wallet. The plan every person and every agent builds from. `DEMO.md` is the path, `tasks/` is the work.
 
 ## One line
 
@@ -13,7 +13,8 @@ most small businesses have no booking system to plug into. We give each of them 
 ## Scope, updated 11:00 (from the team's one-pager)
 
 - The product is for ANY business an assistant cannot book yet: plumbers and electricians, tours and venues,
-  small shops. The pitch is wide. The demo is one service, end to end: a plumber ("leaking pipe, tomorrow 9:00").
+  small shops. The pitch is wide. The demo is one service, end to end: a husky safari booked by phone call
+  (decided 3 December, task husky2). The plumber ("leaking pipe, tomorrow 9:00") is the second example.
 - Plumbers do not print prices (checked on real sites), so the plumber card shows services, area and hours,
   and the owner confirms the job. Nothing in the plumber demo depends on a price from the page.
 - Built today, in this order: found (profile from the website, with sources and the business's own logo),
@@ -185,8 +186,9 @@ Each outside service gets one small interface with a fake: `DoorBuilder`, `Walle
 
 1. (15 s) "This husky farm takes bookings by phone. No assistant can book it." Name it: its door appears,
    every fact with its source. Keenable built it.
-2. (35 s) In Claude: "Book a husky safari for 2 on Friday at 10." A phone on the table rings. Our voice agent
-   asks the owner. "Yes." Claude shows the confirmed booking.
+2. (35 s) In the tourist's own ChatGPT or Claude: "Book a husky safari in Rovaniemi for 2 on Saturday at 11."
+   A phone on the table rings. Our voice assistant asks the owner like a customer. "Yes." The chat shows the
+   confirmed booking.
 3. (15 s) The window ends on screen. One credit leaves the wallet in CREEM.
 4. (20 s) The wallet is now empty. The next request is refused. "The business pays only for bookings it
    confirms. When it stops paying, the door closes."

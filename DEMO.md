@@ -2,18 +2,36 @@
 
 Work that is not on this path does not get built today. Full plan: `PLAN.md`.
 
-## The 90 seconds (one plumber, end to end)
+## The 90 seconds: a husky safari, booked from the tourist's own assistant (decided 3 December, task husky2)
 
-1. A plumbing business that takes jobs by phone. Name it: its card appears with its own logo, services, area
-   and hours, every fact with its source. (Keenable)
-2. In Claude: "I have a leaking pipe, can someone come tomorrow at 9:00?" The owner's phone gets the request,
-   the owner confirms, Claude shows the appointment. (MCP tools, owner channel)
-3. The cancel window ends on screen. One credit leaves the wallet, and the owner's screen shows the job, the
-   fee and the receipt. (CREEM)
-4. The wallet is empty. The next request is refused.
+A tourist asks their own ChatGPT or Claude to book a husky safari in Rovaniemi. The assistant finds the farm
+and sends the request, the owner's phone rings, he says yes, the chat shows the confirmed booking and one
+fee leaves the farm's CREEM wallet. The business is Hankikoira Husky Farm (`door-demo-husky`, ours).
 
-Only if task e1 passed its proof three times: between 3 and 4, change a price on a page we control, the
-profile updates on screen. (Keenable Monitor)
+Before you start: press "Set wallet to 30 credits" in the first block of https://findland.app/demo-business/reset
+(it also puts the farm back on phone call). Open https://findland.app/live on the big screen. The connector
+https://mcp.findland.app/mcp is added in the assistant. The teammate who plays the owner holds the test phone.
+
+| Beat | Seconds | Say | Do | What appears |
+|---|---|---|---|---|
+| 1 | 10 | "A husky farm near Rovaniemi. It takes bookings by phone. No assistant can book it." | Point at the map on /live | The farm's card: 2 hour husky safari €95 per person, hours, where it is, each fact with its source. "Requests reach this business by: call" |
+| 2 | 15 | "I'm a tourist. I ask my own assistant." | Type in ChatGPT or Claude: "Book a husky safari in Rovaniemi for 2 people on Saturday at 11. My name is Anna." | `find_businesses`: Hankikoira Husky Farm first, then the real husky operators of the town. Then `request_booking`, status "sent to owner" |
+| 3 | 30 | Nothing. Let the room hear the call. | The owner picks up the test phone and answers like a busy owner | The phone rings within about 5 seconds. Our voice assistant says it is an AI assistant calling for a customer, then gives one piece at a time: a two hour husky safari, Saturday 5 December at 11 AM, 2 people, the name Anna. The owner says yes |
+| 4 | 15 | "He said yes on the phone. My assistant knows." | Ask the assistant "Is it confirmed?" if it has not said so | The chat shows the booking confirmed: €190 in total (2 x €95), pay on arrival by card or cash, free cancellation up to 24 hours before |
+| 5 | 20 | "The farm pays only for the booking it confirmed. 3 euro, once." | Point at /live | The cancel window (30 seconds) ends on screen, the wallet goes from 30 to 27 credits, the log shows the CREEM charge |
+
+Second way in, same farm (only if there is time): on the reset page flip "Reached by" to "its own web form",
+ask for the same booking again, and /live shows a browser typing the request into the form on the farm's own
+page (about 16 seconds). Flip it back to "phone call (default)" afterwards. Every reset does that too.
+
+The refusal, if asked: "Empty the wallet" on the reset page, ask again, the request is refused.
+
+Second example, a plumber (Koski Plumbing, `door-demo-business`): "I have a leaking pipe, can someone come
+tomorrow at 9:00?" Same steps: the card with services, area and hours, the request to the owner, the
+confirmation, one fee from the wallet. Plumbers print no prices, so there is no total in that booking.
+
+Only if task e1 passed its proof three times: change a price on a page we control, the profile updates on
+screen. (Keenable Monitor)
 
 ## A real business from the map, answered in demo mode (task open1, 3 December)
 
@@ -59,7 +77,7 @@ The amount is fixed per business at claim, from the prices found on its own site
 ## Prepared businesses (tested, with consent or played by a teammate)
 
 1. Kuura Aurora Tours. Ours, not a real company: the last line of its page says the Findland team runs it for
-   demonstrations. A teammate plays the owner. This is the business for the northern lights booking on stage.
+   demonstrations. A teammate plays the owner. The business for a northern lights booking, a second tour example.
    - Door id: `door-demo-aurora`. Business page: https://findland.app/kuura-aurora-tours
    - Found by `find_businesses` for "northern lights" in Rovaniemi, first in the list, `canBook: true`.
      Offers: evening tour by minibus €89, snowshoe walk €109, photography tour €149, private tour €520.
@@ -67,7 +85,7 @@ The amount is fixed per business at claim, from the prices found on its own site
    - Reached by call. The phone that rings is always OWNER_TEST_PHONE, never another number. While
      `USE_REAL_VOICE=1` is not set on Vercel, the request goes to the confirm page instead and the booking says `channel: "link"`.
    - RESET BEFORE EACH RUN: open https://findland.app/demo-business/reset and press "Set wallet to 30 credits"
-     in the first block (Kuura Aurora Tours). It writes the door again (claimed, limits, reach by call), cancels
+     in the second block (Kuura Aurora Tours). It writes the door again (claimed, limits, reach by call), cancels
      its open bookings and sets the wallet. "Empty the wallet" in the same block prepares the refusal.
      Without a browser: `POST https://findland.app/api/demo/reset` with `{"credits": 30, "doorId": "door-demo-aurora"}`.
    - Owner page: https://findland.app/claim/door-demo-aurora
@@ -117,25 +135,36 @@ The amount is fixed per business at claim, from the prices found on its own site
    - Fee: 3 credits. Reset to 30 credits: https://findland.app/demo-business/reset, third block. Without a
      browser: `POST https://findland.app/api/demo/reset` with `{"credits": 30, "doorId": "door-demo-form"}`.
    - Only this form and the husky farm's form (4) can be filled. Any other door with the form switch on gets the confirm page.
-4. Hankikoira Husky Farm. Ours, not a real company: the last line of its page says the Findland team runs it
-   for demonstrations. Its only way in is the booking form on its own page.
+4. Hankikoira Husky Farm. THE MAIN DEMO BUSINESS (task husky2). Ours, not a real company: the last line of
+   its page says the Findland team runs it for demonstrations. A teammate plays the owner.
    - Door id: `door-demo-husky`. Business page and form: https://findland.app/hankikoira-husky-farm
-   - What arrived through the form: https://findland.app/hankikoira-husky-farm/received (the last 20 requests).
-   - The profile is built by the door builder: Keenable reads the farm's page live, like any other site. Offers:
-     husky safari 2 hours €95 per person, half-day safari €179 per person, kennel visit €35 per person. Open
-     8:00 to 18:00, up to 8 people.
-   - Found by `find_businesses` for "husky safari" and "husky farm" in Rovaniemi, first in the list, `canBook: true`.
-   - A booking request starts a browser on a boat cloud machine that types the request into the farm's form and
-     sends it once (`channel: "form"`). Open https://findland.app/live first to watch it (about 18 seconds).
-     The owner answers with the link inside the form message (`/r/<booking id>`).
-   - 5 free bookings: the farm is claimed and its wallet holds 15 credits, 3 per confirmed booking.
+   - Reached by PHONE CALL by default. The phone that rings is always OWNER_TEST_PHONE, never another number.
+     The call is made by the team's voice bridge (https://call.findland.app, `VOICE_ENGINE=bridge` on Vercel).
+     EVERY request to this farm rings that phone while it is on call. Do not test with it casually.
+   - The switch: https://findland.app/demo-business/reset, first block, "Reached by: phone call (default) |
+     its own web form". On "its own web form" a browser on a boat cloud machine types the request into the
+     form on the farm's page and sends it once (`channel: "form"`, about 16 seconds, watch it on /live). The
+     owner then answers with the link inside the form message (`/r/<booking id>`). What arrived through the
+     form: https://findland.app/hankikoira-husky-farm/received (the last 20 requests).
+   - The profile is built by the door builder: Keenable reads the farm's page live, like any other site. Offers,
+     the 2 hour safari always first: husky safari 2 hours €95 per person, half-day safari €179 per person,
+     kennel visit €35 per person. Open 8:00 to 18:00, up to 8 people.
+   - Found first by `find_businesses` in Rovaniemi for "husky", "husky safari", "husky tour", "husky farm",
+     "dog sledding" and "sled dogs", `canBook: true`. The real husky operators of the town follow it.
+   - What the call carries: the offer in spoken words ("a two hour husky safari", "a half-day husky safari",
+     "a one hour kennel visit"), the number of people, the day and time as a person says them ("Saturday 5
+     December at 11 AM") and the guest's name. The booking keeps the same spoken offer name, so the chat, the
+     form and the confirm page show it too.
+   - Fee: 3 credits per confirmed booking. A reset sets 30 credits. "Set to 5 free bookings (15 credits)" is
+     the amount a business gets when it claims.
    - How the guest pays: on arrival, card or cash. After the owner confirms, `get_booking` returns `pay`: for
-     "Husky safari, 2 hours" and 2 people the total is €190 (2 x €95, source: the farm's page), pay on
-     arrival, free cancellation up to 24 hours before the start. No payment is taken on the form or by us.
-   - RESET BEFORE EACH RUN: open https://findland.app/demo-business/reset and press "Set to 5 free bookings
-     (15 credits)" in the last block (Hankikoira Husky Farm). It reads the page again with Keenable, claims the
-     door, switches the form on, cancels its open bookings, empties the list of arrived requests and sets the wallet.
-     Without a browser: `POST https://findland.app/api/demo/reset` with `{"credits": 15, "doorId": "door-demo-husky"}`.
+     the two hour safari and 2 people the total is €190 (2 x €95, source: the farm's page), pay on arrival,
+     free cancellation up to 24 hours before the start. No payment is taken on the form or by us.
+   - RESET BEFORE EACH RUN: open https://findland.app/demo-business/reset and press "Set wallet to 30 credits"
+     in the first block (Hankikoira Husky Farm). It reads the page again with Keenable, claims the door, puts
+     it back on phone call, cancels its open bookings, empties the list of arrived requests and sets the wallet.
+     Without a browser: `POST https://findland.app/api/demo/reset` with `{"credits": 30, "doorId": "door-demo-husky"}`.
+     Add `"reach": "form"` to end on the web form instead.
    - Owner page: https://findland.app/claim/door-demo-husky
 
 ## How the guest pays (task husky1)

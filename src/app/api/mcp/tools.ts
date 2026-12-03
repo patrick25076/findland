@@ -37,7 +37,7 @@ export const defaultServices = (): ToolServices => getServices();
 const flowFor = (s: ToolServices) => createBookingFlow(s);
 
 export const FindInput = z.object({
-  query: z.string().min(1).describe('What the guest needs, e.g. "plumber leaking pipe" or "husky safari"'),
+  query: z.string().min(1).describe('What the guest needs, e.g. "husky safari" or "plumber leaking pipe"'),
   town: z.string().optional().describe("Town in Finland, e.g. Rovaniemi"),
   when: z.string().optional().describe("ISO date-time the guest wants, e.g. 2026-12-04T09:00"),
   partySize: z.number().int().positive().optional().describe("Number of people"),

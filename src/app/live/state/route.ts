@@ -2,6 +2,7 @@ import { connection, type NextRequest } from "next/server";
 import type { Booking } from "@/contracts/booking";
 import type { LogEvent } from "@/contracts/log-event";
 import { plainWords, type Activity, type Dot, type LiveState, type LogLine } from "@/app/live/live-state";
+import { HUSKY_DOOR_ID } from "@/demo-husky/farm";
 import { getBoatFill } from "@/owner-channel/form/boat-fill";
 import type { FormFillView } from "@/app/live/live-state";
 import { liveServices } from "@/app/live/services";
@@ -75,6 +76,8 @@ export async function GET(req: NextRequest) {
   const focusId =
     (wantFocus && doors.has(wantFocus) ? wantFocus : null) ??
     lastDoorEvent?.doorId ??
+    // Nothing has happened yet: the husky farm of the stage booking is the business on screen.
+    (doors.has(HUSKY_DOOR_ID) ? HUSKY_DOOR_ID : undefined) ??
     all.find((d) => d.status === "claimed")?.id ??
     all[0]?.id;
   const focusDoor = focusId ? doors.get(focusId) : undefined;
