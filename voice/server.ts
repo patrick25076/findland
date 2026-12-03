@@ -9,7 +9,7 @@ import { createBookingFlow, FlowError } from "@/flow/booking-flow";
 import { closingLine, openingLines, retryLine } from "@/owner-channel/voice/call-script";
 import { getServices } from "@/services";
 import { storeStatus } from "@/store/shared";
-import { VerdaAnswerReader } from "@/verda/verda-answer-reader";
+import { ClaudeAnswerReader } from "@/reader/claude-answer-reader";
 import { callPage, phonePage } from "./pages";
 import { placeCall, twilioEnv, twimlAsk, twimlSayAndHangUp, validSignature } from "./twilio";
 
@@ -31,7 +31,7 @@ export type Call = {
 
 const calls = new Map<string, Call>();
 const services = getServices();
-const reader = new VerdaAnswerReader();
+const reader = new ClaudeAnswerReader();
 const flow = createBookingFlow({ ...services, reader });
 
 const StartSchema = z.object({ door: DoorSchema, booking: BookingSchema });

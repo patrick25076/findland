@@ -2,7 +2,7 @@
 
 Calls the owner of a claimed door, says first that it is an AI assistant, asks one question, and writes the
 answer (yes, no, or another time) and the call transcript onto the booking. Claude reads what the owner said
-(`src/verda/verda-answer-reader.ts`). Written fresh during the event. Nothing was copied from older code.
+(`src/reader/claude-answer-reader.ts`). Written fresh during the event. Nothing was copied from older code.
 
 ## Run it on the cloud machine
 
