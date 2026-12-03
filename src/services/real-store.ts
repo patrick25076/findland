@@ -1,7 +1,9 @@
 import type { Store } from "@/contracts/store";
-import { notBuilt } from "@/services/guard";
+import { sharedStore, storeStatus } from "@/store/shared";
 
-// Task s1 replaces this body with the Upstash store.
 export function realStore(): Store {
-  return notBuilt("USE_REAL_STORE", "s1-shared-store");
+  if (storeStatus().kind !== "redis") {
+    throw new Error("USE_REAL_STORE is on but KV_REST_API_URL/TOKEN or UPSTASH_REDIS_REST_URL/TOKEN is missing");
+  }
+  return sharedStore;
 }
