@@ -7,7 +7,7 @@ import type { OwnerChannel } from "@/contracts/owner-channel";
 import type { Store } from "@/contracts/store";
 import type { WalletService } from "@/contracts/wallet-service";
 import type { DoorBuilder } from "@/contracts/door-builder";
-import { getServices } from "@/services";
+import { getServices, isReal } from "@/services";
 import { createBookingFlow, FlowError } from "@/flow/booking-flow";
 import { fastFind, type FindCache } from "@/find/fast-find";
 import { sharedStore } from "@/store/shared";
@@ -120,9 +120,12 @@ function steadyView(door: Door) {
   };
 }
 
+// The way a request really goes. The router may choose a call, but the voice agent runs only when
+// USE_REAL_VOICE is on: without it the confirm link is used, so "link" is what we say.
 function reachOf(door: Door): "link" | "call" | "form" | undefined {
   const { way } = chooseChannel(door);
-  return way === "none" ? undefined : way;
+  if (way === "none") return undefined;
+  return way === "call" && !isReal("channel") ? "link" : way;
 }
 
 function doorView(door: Door) {
@@ -138,6 +141,9 @@ function doorView(door: Door) {
     takesBookingsBy: door.bookingMethod,
     // How a request sent through us reaches the owner: link, call or form. Missing when nothing is sent.
     requestsReachBy: reachOf(door),
+    // Same value under the name the connector's cards read.
+    reachBy: reachOf(door),
+    claimed: door.status === "claimed",
     // Only for a business that already has its own online booking: book there, we send nothing.
     bookingLink: chooseChannel(door).bookingLink,
     limits: door.limits,
@@ -163,6 +169,7 @@ function bookingView(b: Booking) {
     bookingId: b.id,
     doorId: b.doorId,
     status: b.status,
+    charged: b.status === "charged",
     request: b.request,
     ownerAnswer: b.ownerAnswer,
     reason: b.refusedReason,
@@ -221,8 +228,9 @@ export async function requestBooking(input: z.infer<typeof RequestInput>, s = de
     }
     return { ...bookingView(b), error: "The owner could not be reached. Contact them directly." };
   }
-  const sentBy = b.status === "sent_to_owner" && choice && choice.way !== "none" ? choice.way : undefined;
-  return { ...bookingView(b), sentBy };
+  const sentBy = b.status === "sent_to_owner" && door ? reachOf(door) : undefined;
+  // channel: the same value under the name the connector's cards read.
+  return { ...bookingView(b), sentBy, channel: sentBy };
 }
 
 async function withBooking(id: string, fn: (id: string) => Promise<Booking>) {
