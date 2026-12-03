@@ -91,12 +91,31 @@ async function sleep(ms: number) {
   await new Promise((r) => setTimeout(r, ms));
 }
 
+// Owner pages read a time without offset as UTC, so every request carries Helsinki's offset.
+export function withHelsinkiOffset(when: string): string {
+  if (/(Z|[+-]\d{2}:?\d{2})$/.test(when)) return when;
+  const m = when.match(/^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})/);
+  if (!m) return when;
+  const guess = new Date(Date.UTC(+m[1], +m[2] - 1, +m[3], +m[4], +m[5]));
+  const name = new Intl.DateTimeFormat("en-US", { timeZone: "Europe/Helsinki", timeZoneName: "longOffset" })
+    .formatToParts(guess)
+    .find((p) => p.type === "timeZoneName")?.value;
+  const off = name?.match(/GMT([+-]\d{2}:\d{2})/)?.[1] ?? "+02:00";
+  return `${m[0]}:00${off}`;
+}
+
+function withOffsetInput(name: string, input: unknown): unknown {
+  if (name !== "request_booking" || !input || typeof input !== "object") return input;
+  const when = (input as { when?: unknown }).when;
+  return typeof when === "string" ? { ...input, when: withHelsinkiOffset(when) } : input;
+}
+
 async function runTool(name: string, rawInput: unknown, emit: Emit): Promise<{ output: object; isError: boolean }> {
   const tool = TOOLS[name];
   const s = defaultServices();
   const t0 = Date.now();
   if (!tool) return { output: { error: `Unknown tool ${name}` }, isError: true };
-  const parsed = tool.schema.safeParse(rawInput);
+  const parsed = tool.schema.safeParse(withOffsetInput(name, rawInput));
   if (!parsed.success) return { output: { error: `Bad input: ${parsed.error.message}` }, isError: true };
   try {
     let output = await tool.run(parsed.data as never);
