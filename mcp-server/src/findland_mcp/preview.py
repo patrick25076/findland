@@ -130,7 +130,7 @@ async def samples() -> list[dict[str, Any]]:
     )
     await take("Comparison, nothing matches", "find_businesses", {"query": "ice hotel", "town": "Inari"})
     await take("Business, bookable", "get_business", {"id": "door-northwind-huskies"})
-    await take("Business, facts only", "get_business", {"id": "door-pohjolan-lampo"})
+    await take("Business, not reachable yet", "get_business", {"id": "door-pohjolan-lampo"})
     booking = await take(
         "Booking, sent to the owner (the card follows it: watch the dots)",
         "request_booking",

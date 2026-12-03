@@ -31,7 +31,7 @@ def test_paused_off_or_out_of_credit_never_mentions_wallets() -> None:
 
 def test_not_on_findland_at_all_says_book_directly() -> None:
     unclaimed = {**BASE, "why_not": "The owner has not claimed this listing yet. Facts only: contact them directly."}
-    assert business_sentence(unclaimed) == "Apukka Resort in Rovaniemi. Book with them directly by phone or email."
+    assert business_sentence(unclaimed) == "Apukka Resort in Rovaniemi. Contact them yourself for now."
 
 
 async def test_only_sample_answers_say_they_are_samples_in_the_text() -> None:

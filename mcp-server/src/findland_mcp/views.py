@@ -56,7 +56,7 @@ def line(value: object, limit: int = 160) -> str:
 
 
 NOT_NOW: Final = "This business is not taking requests through FindLand right now."
-NOT_ON_FINDLAND: Final = "This business does not take bookings through FindLand."
+NOT_ON_FINDLAND: Final = "FindLand can't reach this business yet."
 # The FindLand app's own reasons (src/app/api/mcp/tools.ts whyNotBookable, src/flow/booking-flow.ts refusalFor) as a
 # guest reads them. Wallets, credits and pauses are the owner's business: a guest only hears NOT_NOW.
 GUEST_REASONS: Final = (

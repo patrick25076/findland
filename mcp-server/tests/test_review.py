@@ -61,7 +61,7 @@ async def test_a_search_row_and_its_text_show_the_matching_offer() -> None:
     [
         ("door is switched off", NOT_NOW),
         ("wallet empty: the door is paused until the owner tops up", NOT_NOW),
-        ("door is not claimed by its owner yet", "This business does not take bookings through FindLand."),
+        ("door is not claimed by its owner yet", "FindLand can't reach this business yet."),
         ("door not found", "This business is not on FindLand."),
         ("The door owner is away", "The business owner is away"),
     ],

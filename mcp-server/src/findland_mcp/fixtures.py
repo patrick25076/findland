@@ -81,6 +81,7 @@ BUSINESSES: Final[list[dict[str, Any]]] = [
         "takesBookingsBy": "phone",
         "limits": {"maxPartySize": 8, "days": ["mon", "tue", "wed", "thu", "fri"], "fromHour": 10, "toHour": 16},
         "facts": _facts("aurora-sleds.example", [("offer", "Husky sled ride, 1 hour, €95 per adult", "/rides")]),
+        "reachBy": "call",
         "_claimed": False,
     },
     {
@@ -139,7 +140,7 @@ def listing(d: Mapping[str, Any], *, party: int | None = None, when: str | None 
     view = {k: copy.deepcopy(v) for k, v in d.items() if not k.startswith("_")}
     why: str | None = None
     if not d.get("_claimed") and d.get("reachBy") not in ("form", "whatsapp", "call"):
-        why = "The owner has not claimed this door yet. Facts only: contact them directly."
+        why = "No phone, email, form or booking link found for this business yet."
     else:
         lim = d.get("limits")
         why = over_party(lim, party) or (outside_hours(lim, helsinki_time(when)) if when else None)

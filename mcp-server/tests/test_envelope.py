@@ -63,10 +63,10 @@ async def test_an_unknown_id_is_not_found_and_never_echoed() -> None:
 
 
 async def test_refusals_come_from_a_closed_list_with_a_next_step() -> None:
-    env = await app().call("request_booking", {**BOOK, "business_id": "door-aurora-sleds"})
+    env = await app().call("request_booking", {**BOOK, "business_id": "door-pohjolan-lampo"})
     assert env.refusal is not None and env.refusal.code in {c.value for c in Code}
     assert env.refusal.code == Code.NOT_BOOKABLE
-    assert env.refusal.next_step.hint == "Book with them directly by phone or email."
+    assert env.refusal.next_step.hint == "Contact them yourself for now."
     assert "claimed" not in env.say and "Facts only" not in env.say and "door" not in env.say
 
 

@@ -668,7 +668,7 @@ def say_refusal(reason: str, hint: str) -> str:
     return f"Refused: {reason} Next: {hint}"
 
 
-DIRECT: Final = "Book with them directly by phone or email."
+DIRECT: Final = "Contact them yourself for now."
 # The FindLand app's refusals (src/flow/booking-flow.ts FlowError messages) that are safe to say, in plain words.
 # Anything else stays the generic UPSTREAM_REFUSED; its own words go to the log only.
 KNOWN_REFUSALS: Final = (
