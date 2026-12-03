@@ -95,3 +95,25 @@ and gap under about 1.2 s.
 | 13:15:40 | 9.2: end of turn back to 850 ms; no answer can be recorded if the owner never spoke | another time | 0 | 0 | 1.57 | 1.46 | yes (other_time) | 0.85 | 31.20 |
 | 13:15:40 | 9.2: end of turn back to 850 ms; no answer can be recorded if the owner never spoke | long rambling | 0 | 0 | 1.70 | 1.67 | yes (yes) | 0.91 | 47.70 |
 | 13:15:40 | 9.2: end of turn back to 850 ms; no answer can be recorded if the owner never spoke | silence | 0 | 0 | - | - | yes (none) | 0.90 | 29.40 |
+
+## Talking like a customer (task voice4, from 15:40 Finnish time on 3 Dec)
+
+The owner's feedback on a real call: too fast, everything at once, not a conversation. New columns: words and
+booking facts in the opening (target 0 facts), the longest turn in words (target under 15), words per second
+(target 2.2 to 2.8), seconds of audio the model produced against seconds that reached the phone line (equal
+means nothing skipped or sped up). On the line itself: holes (gaps over 120 ms between frames inside a turn),
+burst (most frames arriving within 100 ms, real time is 5 or 6) and frames that are not 20 ms of mu-law.
+"piece by piece" is the realistic owner: "Yes?", "Sure, what do you need?", "For when?", "How many?", "What
+name?". "loud hall" is the same owner with steady noise on the line.
+
+| time (UTC) | change | owner behaviour | opening words | opening facts | longest turn | w/s | model s | line s | holes | burst | odd frames | over | cuts | gap avg s | answer right | call s |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 13:42:12 | v4.2: playout clock (one 20 ms frame per 20 ms), noise gate, slower pace asked, 14 word opening | piece by piece | 14 | 0 | 14 | 2.80 | 18.58 | 16.56 | 0 | 6 | 0 | 0 | 0 | 2.11 | yes (yes) | 46.90 |
+| 13:42:12 | v4.2: playout clock (one 20 ms frame per 20 ms), noise gate, slower pace asked, 14 word opening | loud hall | 4 | 0 | 8 | 1.87 | 15.47 | 13.68 | 0 | 6 | 0 | 0 | 0 | 1.61 | yes (yes) | 49.20 |
+| 13:42:12 | v4.2: playout clock (one 20 ms frame per 20 ms), noise gate, slower pace asked, 14 word opening | quick yes | 5 | 0 | 7 | 1.89 | 14.78 | 13.66 | 0 | 6 | 0 | 0 | 0 | 1.59 | yes (yes) | 34.20 |
+| 13:44:15 | v4.3: slow calm voice in the persona line | piece by piece | 16 | 0 | 16 | 2.86 | 17.46 | 14.78 | 0 | 6 | 0 | 0 | 0 | 1.44 | yes (yes) | 38.40 |
+| 13:44:15 | v4.3: slow calm voice in the persona line | loud hall | 5 | 0 | 6 | 1.58 | 15.83 | 14.24 | 0 | 6 | 0 | 0 | 0 | 1.54 | yes (yes) | 38.30 |
+| 13:44:15 | v4.3: slow calm voice in the persona line | another time | 14 | 0 | 14 | 2.53 | 12.64 | 10.90 | 0 | 6 | 0 | 0 | 0 | 1.43 | yes (other_time) | 27.90 |
+| 13:45:28 | v4.4: the call ends only after the phone has played the whole goodbye | piece by piece | 5 | 0 | 8 | 1.88 | 15.92 | 14.36 | 0 | 6 | 0 | 0 | 0 | 1.52 | yes (yes) | 37.50 |
+| 13:45:28 | v4.4: the call ends only after the phone has played the whole goodbye | loud hall | 14 | 0 | 14 | 2.73 | 16.46 | 14.92 | 0 | 6 | 0 | 0 | 0 | 1.53 | yes (yes) | 37.40 |
+| 13:46:34 | v4.4b: same, per-turn line seconds logged | piece by piece | 14 | 0 | 14 | 2.53 | 18.19 | 15.86 | 0 | 6 | 0 | 0 | 0 | 1.67 | yes (yes) | 40.10 |

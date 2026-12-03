@@ -40,6 +40,7 @@ async function main(): Promise<unknown> {
       partySize: booking.request.partySize,
       when: booking.request.when,
       whenSpoken: sayWhen(booking.request.when),
+      guestName: booking.request.guestName,
     };
   }
 

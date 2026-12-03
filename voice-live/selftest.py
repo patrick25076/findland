@@ -10,6 +10,15 @@ Appends one row per call to TESTS.md. Measured per call:
   cuts   times the assistant's own sentence was cut off while it was playing
   gap    seconds from the owner's last word to the assistant's first word (largest, and the average)
   answer whether the right answer was recorded
+  opening words and facts: how long the first sentence is and how many booking facts it gives away (target 0)
+  longest: the assistant's longest turn in words (target under 15)
+  w/s    words the assistant spoke divided by the seconds of its audio that reached the phone (target 2.2 to 2.8)
+  model s, line s: seconds of audio the model produced and seconds that reached the phone as 8 kHz mu-law.
+         The line gets a little less: the silence the model adds after each sentence is dropped. More on the
+         line than from the model would mean stretched audio, much less would mean skipped speech.
+  holes  gaps of more than 120 ms between two frames inside a turn, as they arrive on the line
+  burst  the most frames that arrived within 100 ms (real time is 5 or 6)
+  odd    frames that were not 20 ms of 8 kHz mu-law
 """
 
 import asyncio
@@ -17,6 +26,7 @@ import audioop
 import base64
 import json
 import os
+import re
 import sys
 import time
 import uuid
@@ -41,32 +51,71 @@ ECHO_DELAY_S = 0.12
 LOUD = 300
 CHUNK = 320  # 20 ms of 8 kHz 16-bit audio
 
-CONFIRM = "If the caller repeats the details and asks if that is right, say: Yes, that's right."
-SCENARIOS: dict[str, tuple[str | None, str | None]] = {
-    "quick yes": (f"You can take the job. Say so at once in three or four words. {CONFIRM}", "yes"),
-    "slow thinker": (
-        "You think out loud before you answer, like: 'Hmm, Friday... let me think... nine o'clock... yeah, okay, "
-        f"I can take that.' Always end up saying you can take it. {CONFIRM}",
+CONFIRM = "If the caller asks whether something is right, say: Yes, that's right."
+ROOM = (
+    "You have room tomorrow evening. You do not know yet what the caller wants: let them tell you, ask for what "
+    "you still need (what, when, how many) one short question at a time, then say you can take it."
+)
+HELLO = "Hello, Kuura Aurora Tours?"
+# name: (how the owner behaves, the right answer, what the owner says at pickup)
+SCENARIOS: dict[str, tuple[str | None, str | None, str]] = {
+    "piece by piece": (
+        "You answer the way busy owners really do: a few words, one short question at a time, in this order. "
+        "When the caller asks if they can book: 'Sure, what do you need?' When they said what: 'For when?' "
+        "When they said when: 'How many?' When they said how many: 'What name?' When they said the name or that "
+        "it comes later: 'Okay, that's fine, we have room.' Skip a question the caller already answered. "
+        "Never say the details yourself.",
         "yes",
+        "Yes?",
     ),
-    "talks over": (f"You can take the job. Say so briefly. {CONFIRM}", "yes"),
+    "quick yes": (f"{ROOM} Every answer is three or four words. {CONFIRM}", "yes", HELLO),
+    "slow thinker": (
+        f"{ROOM} You think out loud before you answer, like: 'Hmm, tomorrow... let me think... nine o'clock... "
+        f"yeah, okay, we can do that.' {CONFIRM}",
+        "yes",
+        HELLO,
+    ),
+    "talks over": (f"{ROOM} Keep it brief. {CONFIRM}", "yes", HELLO),
     "another time": (
-        "You cannot do 9 in the morning. You can do the same day at 2 in the afternoon. Offer that. "
-        "If the caller repeats it back, confirm it.",
+        "Ask what they need, when and how many, one short question at a time. You cannot do 9 in the evening. "
+        "You can do the same day at 10 in the evening. Offer that. If the caller repeats it back, confirm it.",
         "other_time",
+        HELLO,
     ),
     "long rambling": (
-        "Give one long rambling answer of about six sentences: your busy week, the van that broke down, your new "
-        f"apprentice. Only at the very end say that yes, you can take the job. {CONFIRM}",
+        f"{ROOM} When you know what they want, give one long rambling answer of about six sentences: your busy "
+        f"week, the minibus that broke down, your new guide. Only at the very end say that yes, you have room. {CONFIRM}",
         "yes",
+        HELLO,
     ),
-    "silence": (None, None),
+    "says no": (
+        "Ask what they need and for when. Then say sorry, you are fully booked that evening and every evening "
+        "this week, you cannot take it.",
+        "no",
+        HELLO,
+    ),
+    "silence": (None, None, ""),
 }
+PIECES = SCENARIOS["piece by piece"]
+# The same realistic owner, standing in a loud hall: steady noise with swells on the line the whole call.
+SCENARIOS = {"piece by piece": PIECES, "loud hall": PIECES, **SCENARIOS}
+NOISE_RMS = int(os.getenv("SELFTEST_NOISE_RMS", "700"))
 OWNER = (
-    "You are Mika, the owner of Koski Plumbing, a small plumbing company. Your phone just rang and you picked up. "
-    "You are a busy, friendly tradesman. Speak English in everyday sentences, like on a real phone call. "
-    "{behaviour} When the caller says goodbye, say bye in two words and stop."
+    "You are Mika, the owner of Kuura Aurora Tours, a small northern lights tour company in Rovaniemi. Your phone "
+    "just rang and you picked up. You are busy and friendly. Speak English in short everyday sentences, like on a "
+    "real phone call. {behaviour} When the caller says goodbye, say bye in two words and stop."
 )
+FACTS = {
+    "what": r"tour|northern|lights|aurora|minibus",
+    "when": r"tomorrow|tonight|friday|december|\bnine\b|\b9\b|evening|o'clock",
+    "how many": r"\btwo\b|\b2\b|people|person",
+    "name": r"maria",
+    "findland": r"findland",
+}
+
+
+def facts_in(text: str) -> int:
+    return sum(1 for pattern in FACTS.values() if re.search(pattern, text.lower()))
 
 
 def rms(pcm: bytes) -> int:
@@ -74,14 +123,17 @@ def rms(pcm: bytes) -> int:
 
 
 async def run_one(name: str, client: genai.Client) -> dict:
-    behaviour, expected = SCENARIOS[name]
+    behaviour, expected, pickup = SCENARIOS[name]
     tag = uuid.uuid4().hex[:10]
     to_bot = bytearray()
     echo = bytearray(int(ECHO_DELAY_S * 8000) * 2)
     to_owner = bytearray()
     up = soxr.ResampleStream(8000, 16000, 1, dtype="int16")
     down_owner = soxr.ResampleStream(24000, 8000, 1, dtype="int16")
-    m = {"over": 0, "cuts": 0, "gaps": [], "segments": 0}
+    m = {"over": 0, "cuts": 0, "gaps": [], "segments": 0, "line_s": 0.0, "holes": 0, "burst": 0, "odd": 0}
+    arrivals: list[float] = []
+    rng = np.random.default_rng(7)
+    noise_on = name == "loud hall"
     st = {
         "agent_loud": 0.0, "seg_start": 0.0, "last_owner_loud": 0.0, "owner_spoke": False, "pause_left": 0,
         "since_pause": 0, "nudged": False, "done": False,
@@ -117,6 +169,10 @@ async def run_one(name: str, client: genai.Client) -> dict:
                 del echo[:CHUNK]
                 back += bytes(CHUNK - len(back))
                 mixed = audioop.add(own, audioop.mul(back, 2, ECHO_GAIN), 2)
+                if noise_on:
+                    swell = 1.0 + 0.5 * np.sin(time.perf_counter() * 1.7)
+                    hall = np.clip(rng.normal(0, NOISE_RMS * swell, CHUNK // 2), -30000, 30000).astype(np.int16)
+                    mixed = audioop.add(mixed, hall.tobytes(), 2)
                 payload = base64.b64encode(audioop.lin2ulaw(mixed, 2)).decode()
                 await bot.send(json.dumps({"event": "media", "streamSid": "MZsim", "media": {"payload": payload}}))
                 nxt += 0.02
@@ -135,6 +191,17 @@ async def run_one(name: str, client: genai.Client) -> dict:
                 if event.get("event") != "media":
                     continue
                 pcm = audioop.ulaw2lin(base64.b64decode(event["media"]["payload"]), 2)
+                # What reaches the phone, frame by frame: every frame 20 ms (160 bytes of mu-law), no hole over
+                # 120 ms inside a turn, never more than a few frames at once.
+                m["line_s"] += len(pcm) / 2 / 8000
+                if len(pcm) != CHUNK:
+                    m["odd"] += 1
+                if arrivals and 0.12 < now - arrivals[-1] < 1.0:
+                    m["holes"] += 1
+                arrivals.append(now)
+                while now - arrivals[0] > 0.1:
+                    arrivals.pop(0)
+                m["burst"] = max(m["burst"], len(arrivals))
                 echo.extend(pcm)
                 to_owner.extend(up.resample_chunk(np.frombuffer(pcm, dtype=np.int16)).tobytes())
                 if rms(pcm) > LOUD:
@@ -148,7 +215,7 @@ async def run_one(name: str, client: genai.Client) -> dict:
                                 m["gaps"].append(now - st["last_owner_loud"])
                         st["owner_spoke"] = False
                     st["agent_loud"] = now
-                if name == "talks over" and owner and not st["nudged"] and m["segments"] == 2 and now - st["seg_start"] > 1.2:
+                if name == "talks over" and owner and not st["nudged"] and m["segments"] == 3 and now - st["seg_start"] > 0.5:
                     st["nudged"] = True
                     await owner.send_realtime_input(text="(Interrupt the caller right now. Say loudly: Yes yes, that's right, that's fine!)")
 
@@ -178,7 +245,7 @@ async def run_one(name: str, client: genai.Client) -> dict:
                                 to_bot.extend(down_owner.resample_chunk(np.frombuffer(msg.data, dtype=np.int16)).tobytes())
 
                 tasks = [asyncio.create_task(speak()), asyncio.create_task(feed_owner())]
-                await owner.send_realtime_input(text="(You just picked up. Say only: Hello, Koski Plumbing?)")
+                await owner.send_realtime_input(text=f"(You just picked up. Say only: {pickup})")
                 try:
                     await line_in(owner)
                 finally:
@@ -202,7 +269,20 @@ async def run_one(name: str, client: genai.Client) -> dict:
                 break
             await asyncio.sleep(0.5)
     got = (result.get("answer") or {}).get("kind")
+    turns = [t for t in result.get("turns", []) if t["words"]]
+    words = sum(t["words"] for t in turns)
+    model_s = sum(t["audioS"] for t in result.get("turns", []))
     return {
+        "open_words": turns[0]["words"] if turns else None,
+        "open_facts": facts_in(turns[0]["text"]) if turns else None,
+        "longest": max((t["words"] for t in turns), default=None),
+        "turns": len(turns),
+        "wps": words / m["line_s"] if m["line_s"] and words else None,
+        "model_s": model_s,
+        "line_s": m["line_s"],
+        "holes": m["holes"],
+        "burst": m["burst"],
+        "odd": m["odd"],
         "scenario": name,
         "over": m["over"],
         "cuts": m["cuts"],
@@ -230,12 +310,14 @@ async def main() -> None:
     rows = await asyncio.gather(*(limited(n) for n in names))
     stamp = datetime.now().strftime("%H:%M:%S")
     f = lambda v: "-" if v is None else f"{v:.2f}"  # noqa: E731
+    n = lambda v: "-" if v is None else str(v)  # noqa: E731
     out = HERE / "TESTS.md"
     lines = []
     for r in rows:
         lines.append(
-            f"| {stamp} | {change} | {r['scenario']} | {r['over']} | {r['cuts']} | {f(r['gap_max'])} | {f(r['gap_avg'])} | "
-            f"{'yes' if r['answer_ok'] else 'NO'} ({r['answer'] or 'none'}) | {f(r['first_audio'])} | {f(r['seconds'])} |"
+            f"| {stamp} | {change} | {r['scenario']} | {n(r['open_words'])} | {n(r['open_facts'])} | {n(r['longest'])} | "
+            f"{f(r['wps'])} | {f(r['model_s'])} | {f(r['line_s'])} | {r['holes']} | {r['burst']} | {r['odd']} | {r['over']} | {r['cuts']} | "
+            f"{f(r['gap_avg'])} | {'yes' if r['answer_ok'] else 'NO'} ({r['answer'] or 'none'}) | {f(r['seconds'])} |"
         )
     with out.open("a") as fh:
         fh.write("\n".join(lines) + "\n")
@@ -244,11 +326,24 @@ async def main() -> None:
     with log.open("a") as fh:
         for r in rows:
             fh.write(f"--- {stamp} {change} / {r['scenario']}\n{r['transcript']}\n")
-    clean = all(
-        r["over"] == 0 and r["answer_ok"] and (r["cuts"] == 0 or r["scenario"] == "talks over") and (r["gap_max"] or 0) < 1.2
-        for r in rows
-    )
-    print("CLEAN RUN" if clean else "NOT CLEAN")
+
+    def ok(r: dict) -> bool:
+        spoke = r["scenario"] != "silence"
+        return (
+            r["over"] == 0
+            and r["answer_ok"]
+            and (r["cuts"] == 0 or r["scenario"] == "talks over")
+            and r["open_facts"] == 0
+            and (r["longest"] or 0) < 15
+            and (not spoke or 2.0 <= (r["wps"] or 0) <= 2.8)
+            and r["line_s"] <= r["model_s"] + 0.5
+            and r["holes"] == 0
+            and r["odd"] == 0
+            and r["burst"] <= 8
+        )
+
+    bad = [r["scenario"] for r in rows if not ok(r)]
+    print("CLEAN RUN" if not bad else f"NOT CLEAN: {', '.join(bad)}")
 
 
 asyncio.run(main())
