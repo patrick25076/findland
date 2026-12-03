@@ -1,0 +1,11 @@
+[project]
+name = "findland-voice-live"
+version = "0.1.0"
+description = "Speech to speech phone call for Findland: Pipecat with Gemini Live over a Twilio media stream"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "pipecat-ai[google,silero,websocket]==1.8.1",
+    "fastapi>=0.115",
+    "uvicorn>=0.30",
+    "httpx>=0.27",
+]
