@@ -39,7 +39,14 @@ export function TownMap({
     });
     map.current = m;
     const all = markers.current;
+    // A panel that appears above the map changes its height: tell the map, then fit the town again.
+    const watch = new ResizeObserver(() => {
+      m.resize();
+      fitted.current = "";
+    });
+    watch.observe(box.current);
     return () => {
+      watch.disconnect();
       m.remove();
       map.current = null;
       all.clear();
