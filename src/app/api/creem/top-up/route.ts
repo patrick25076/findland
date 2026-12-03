@@ -4,5 +4,6 @@ export async function GET(request: Request) {
   const doorId = new URL(request.url).searchParams.get("doorId");
   if (!doorId) return Response.json({ error: "doorId is required" }, { status: 400 });
   if (!creemConfigured()) return Response.json({ error: "CREEM test key not set" }, { status: 503 });
-  return Response.redirect(await creemWallet.topUpLink(doorId), 303);
+  const pack = Number(new URL(request.url).searchParams.get("pack")) || 10;
+  return Response.redirect(await creemWallet.topUpLink(doorId, pack), 303);
 }

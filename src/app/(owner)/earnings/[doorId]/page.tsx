@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { DoorCard } from "@/doors/card/door-card";
 import { shortSource } from "@/doors/card/door-look";
+import { creditsFor, feeLine } from "@/pricing/fee";
 import { AutoRefresh } from "../../auto-refresh";
 import { formatWhen, services } from "../../services";
 import { setJobValue } from "../actions";
@@ -53,8 +54,10 @@ async function Earnings({ params }: { params: Promise<{ doorId: string }> }) {
           {free} <span className="text-xl font-normal">credits</span>
         </p>
         <p className="text-sm text-zinc-500">
-          {balance.held > 0 ? `${balance.held} held for jobs still in the cancel window. ` : ""}
-          1 credit ({euro(week.jobs[0]?.feeCents ?? 100)}) per confirmed job.
+          {balance.held > 0 ? `${balance.held} held for jobs still in the cancel window. ` : ""}1 credit = 1 euro.
+        </p>
+        <p className="mt-2 font-semibold" data-testid="fee-line">
+          {feeLine(creditsFor(door))}
         </p>
       </section>
 

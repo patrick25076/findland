@@ -53,7 +53,8 @@ export async function handleCreemWebhook(
         doorId,
         text: `CREEM: ${granted ? "+" : "-"}${c.amount_minor_units} credits, balance ${c.balance_after_minor_units} (${event.id})`,
       });
-      if (granted && Number(c.balance_after_minor_units) > 0) await deps.wallet.setPaused(doorId, false);
+      // Reading the balance opens the door again once it covers one booking at this door's fee.
+      if (granted) await deps.wallet.balance(doorId);
     }
   }
   await seen.markSeen(key);

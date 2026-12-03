@@ -1,9 +1,8 @@
 import type { Booking, BookingStatus } from "@/contracts/booking";
 import type { Door } from "@/contracts/door";
 import type { Fact } from "@/contracts/fact";
-import { PACK } from "@/creem/creem-wallet";
+import { creditsFor } from "@/pricing/fee";
 
-export const FEE_CENTS = Math.round(PACK.priceCents / PACK.credits);
 const CONFIRMED: BookingStatus[] = ["confirmed", "in_window", "charged"];
 const TIME_ZONE = "Europe/Helsinki";
 
@@ -65,7 +64,7 @@ export function thisWeek(door: Door, bookings: Booking[], now = new Date()): Wee
     .sort((a, b) => b.createdAt.localeCompare(a.createdAt))
     .map<Receipt>((b) => ({
       booking: b,
-      feeCents: FEE_CENTS,
+      feeCents: creditsFor(door) * 100,
       feeState: b.status === "charged" ? "paid" : "held",
       source: sourceFor(door, b),
     }));

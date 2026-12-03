@@ -1,0 +1,128 @@
+import type { Door, FeeLevel } from "@/contracts/door";
+
+// 1 credit = 1 euro. The fee is a fixed number of credits per confirmed booking, never a share of a booking.
+export const LEVELS: Record<FeeLevel, { credits: number; label: string; typical: string }> = {
+  small: { credits: 1, label: "Small", typical: "typical booking under 40 euro" },
+  standard: { credits: 3, label: "Standard", typical: "typical booking 40 to 150 euro" },
+  large: { credits: 6, label: "Large", typical: "typical booking over 150 euro" },
+};
+
+export const FREE_BOOKINGS = 5;
+export const PACK_SIZES = [30, 75, 150] as const;
+export type PackSize = (typeof PACK_SIZES)[number];
+
+export type Fee = { level: FeeLevel; credits: number; reason: string; sourceUrl?: string; medianEuro?: number };
+
+const NUM = String.raw`\d{1,3}(?:[  .,]\d{3})+(?:[.,]\d{1,2})?|\d+(?:[.,]\d{1,2})?`;
+const PRICE = new RegExp(String.raw`(?:€|eur(?:oa?)?)\s*(${NUM})|(${NUM})\s*(?:€|eur(?:oa?)?\b|e\b)`, "i");
+
+// First euro amount in a price as the page wrote it: "€145 per adult", "alkaen 89,00 €", "1 290 EUR".
+export function euroIn(text: string | undefined): number | undefined {
+  const m = text?.match(PRICE);
+  if (!m) return undefined;
+  const n = (m[1] ?? m[2])
+    .replace(/[  ]/g, "")
+    .replace(/[.,](?=\d{3}(\D|$))/g, "")
+    .replace(",", ".");
+  const value = Number(n);
+  return Number.isFinite(value) && value > 0 ? value : undefined;
+}
+
+export function levelForEuro(euro: number): FeeLevel {
+  if (euro < 40) return "small";
+  if (euro <= 150) return "standard";
+  return "large";
+}
+
+const KIND_DEFAULTS: { level: FeeLevel; kind: string; words: RegExp }[] = [
+  {
+    level: "standard",
+    kind: "trades",
+    words: /plumb|putki|lvi|electric|sähkö|sahko|car repair|autokorjaamo|locksmith|lukko|roof|remontti|repair/i,
+  },
+  { level: "small", kind: "saunas and salons", words: /sauna|hairdress|kampaamo|parturi|barber|haircut/i },
+  { level: "large", kind: "multi-day trips", words: /expedition|multi-day|multiday/i },
+];
+
+function sourceFor(door: Door, price: string): string | undefined {
+  const fact = door.facts.find((f) => f.about === "offer" && f.value.includes(price));
+  return fact?.sourceUrl ?? door.website;
+}
+
+const shortUrl = (url: string) => url.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "");
+
+// The level a door gets when its owner claims: the median price of the offers found on its own pages.
+export function feeFor(door: Door): Fee {
+  const priced = door.offers
+    .map((o) => ({ price: o.price ?? "", euro: euroIn(o.price) }))
+    .filter((o): o is { price: string; euro: number } => o.euro !== undefined)
+    .sort((a, b) => a.euro - b.euro);
+
+  if (priced.length > 0) {
+    const mid = priced[Math.floor((priced.length - 1) / 2)];
+    const upper = priced[Math.floor(priced.length / 2)];
+    const medianEuro = Math.round((mid.euro + upper.euro) / 2);
+    const level = levelForEuro(medianEuro);
+    const sourceUrl = sourceFor(door, mid.price);
+    const around = priced.length === 1 ? "Your offer is" : "Your offers are mostly";
+    return {
+      level,
+      credits: LEVELS[level].credits,
+      medianEuro,
+      sourceUrl,
+      reason: `${around} around ${medianEuro} euro${sourceUrl ? `, source: ${shortUrl(sourceUrl)}` : ""}.`,
+    };
+  }
+
+  const text = [door.name, ...door.offers.map((o) => o.name), ...door.facts.map((f) => f.value)].join(" ");
+  const match = KIND_DEFAULTS.find((k) => k.words.test(text));
+  const level = match?.level ?? "standard";
+  return {
+    level,
+    credits: LEVELS[level].credits,
+    reason: match
+      ? `No prices on your pages, so we use the usual level for ${match.kind}.`
+      : "No prices on your pages, so we use the standard level.",
+  };
+}
+
+// What a confirmed booking costs this door now. Doors claimed before fee levels existed stay at 1.
+export function creditsFor(door: Pick<Door, "creditsPerBooking"> | null | undefined): number {
+  return door?.creditsPerBooking ?? 1;
+}
+
+// What the owner sees: the fee set at claim, or the fee the door would get if claimed now.
+export function shownFee(door: Door): Fee {
+  if (door.status === "unclaimed") return feeFor(door);
+  const credits = creditsFor(door);
+  const level =
+    door.feeLevel ?? (Object.keys(LEVELS) as FeeLevel[]).find((l) => LEVELS[l].credits === credits) ?? "small";
+  return { level, credits, reason: door.feeReason ?? "", sourceUrl: door.feeSourceUrl };
+}
+
+export function withFee(door: Door, fee: Fee): Door {
+  return {
+    ...door,
+    feeLevel: fee.level,
+    creditsPerBooking: fee.credits,
+    feeReason: fee.reason,
+    feeSourceUrl: fee.sourceUrl,
+  };
+}
+
+export function lowerLevel(level: FeeLevel): FeeLevel | null {
+  if (level === "large") return "standard";
+  if (level === "standard") return "small";
+  return null;
+}
+
+// The owner asked for a lower level. Levels only ever go down after the claim.
+export function lowered(door: Door): Door | null {
+  const next = lowerLevel(shownFee(door).level);
+  if (!next) return null;
+  return withFee(door, { level: next, credits: LEVELS[next].credits, reason: "Lowered because you asked." });
+}
+
+export function feeLine(credits: number): string {
+  return `You pay ${credits} euro per confirmed booking. Nothing for requests, questions or declined bookings.`;
+}

@@ -3,6 +3,9 @@
 import { refresh } from "next/cache";
 import { redirect } from "next/navigation";
 import { DoorSchema, OwnerReachSchema, WeekdaySchema, type Door } from "@/contracts/door";
+import type { WalletService } from "@/contracts/wallet-service";
+import { creemWallet } from "@/creem/instance";
+import { feeFor, FREE_BOOKINGS, lowered, PACK_SIZES, withFee } from "@/pricing/fee";
 import { services } from "../../services";
 
 async function loadDoor(formData: FormData) {
@@ -19,10 +22,33 @@ async function saveDoor(door: Door, text: string) {
   refresh();
 }
 
+type FakeTopUp = WalletService & { topUp(doorId: string, credits: number): Promise<void> };
+const isFake = (w: WalletService): w is FakeTopUp => "topUp" in w && typeof w.topUp === "function";
+
 export async function claimDoor(formData: FormData) {
   const door = await loadDoor(formData);
   if (door.status !== "unclaimed") return;
-  await saveDoor({ ...door, status: "claimed" }, `${door.name} claimed by its owner`);
+  const fee = feeFor(door);
+  const { wallet, store } = await services();
+  // Credits first, so the door never opens with a wallet that cannot cover a booking.
+  if (isFake(wallet)) {
+    await wallet.topUp(door.id, FREE_BOOKINGS * fee.credits);
+    await store.log({ kind: "wallet", doorId: door.id, text: `${FREE_BOOKINGS * fee.credits} free credits (fake wallet)` });
+  } else {
+    await creemWallet.grantFreeBookings(door.id, fee.credits);
+  }
+  await saveDoor(
+    withFee({ ...door, status: "claimed" }, fee),
+    `${door.name} claimed by its owner: ${fee.credits} euro per confirmed booking (${fee.level} level)`,
+  );
+}
+
+export async function askLowerLevel(formData: FormData) {
+  const door = await loadDoor(formData);
+  if (door.status === "unclaimed") return;
+  const next = lowered(door);
+  if (!next) return;
+  await saveDoor(next, `${door.name} moved to the ${next.feeLevel} level at the owner's request: ${next.creditsPerBooking} euro per confirmed booking`);
 }
 
 export async function setDoorOn(formData: FormData) {
@@ -51,13 +77,15 @@ export async function saveSettings(formData: FormData) {
 export async function topUp(formData: FormData) {
   const door = await loadDoor(formData);
   const { wallet, store } = await services();
-  if ("topUp" in wallet && typeof wallet.topUp === "function") {
-    await wallet.topUp(door.id, 5);
-    await store.log({ kind: "wallet", doorId: door.id, text: "Test top up: 5 credits added (fake wallet)" });
+  const asked = Number(formData.get("pack"));
+  const pack = PACK_SIZES.find((p) => p === asked) ?? PACK_SIZES[0];
+  if (isFake(wallet)) {
+    await wallet.topUp(door.id, pack);
+    await store.log({ kind: "wallet", doorId: door.id, text: `Test top up: ${pack} credits added (fake wallet)` });
     refresh();
     return;
   }
-  redirect(await wallet.topUpLink(door.id));
+  redirect(await wallet.topUpLink(door.id, pack));
 }
 
 export async function sendTestRequest(formData: FormData) {
