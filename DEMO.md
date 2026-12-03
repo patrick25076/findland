@@ -17,7 +17,7 @@ profile updates on screen. (Keenable Monitor)
 
 ## Live address
 
-- Main address: https://findland-app.vercel.app
+- Main address: https://findland.app (same app also on https://findland-app.vercel.app)
 - Last good version: (D fills this in after each checkpoint, and pins the main address to it at 15:30)
 
 ## Prepared businesses (tested, with consent or played by a teammate)
