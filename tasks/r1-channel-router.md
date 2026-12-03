@@ -1,5 +1,5 @@
 owner: Patrick's agent (agent-r1)
-status: doing
+status: done
 folders: src/owner-channel/router
 on the demo path: step 2 (how a request reaches the owner)
 
@@ -25,3 +25,4 @@ On the live address the card of three real doors shows the right way and the log
 ## Result
 Shipped in `src/owner-channel/router` (69a487f): `chooseChannel(door, { formOn })`, `reachLine(door)` for the card text, and `createRoutedChannel({ store, link, call, form })`, an OwnerChannel that logs the reason and falls back to the confirm page. 13 tests pass (`pnpm dlx tsx --test src/owner-channel/router/router.test.ts`), and `prove.ts` gives the right way for the 82 real Rovaniemi doors in `data/towns` (31 link, 12 call, 1 form, 38 none).
 BLOCKED, not done: the live proof needs changes outside this task's folders, so nothing on findland.app shows the line or logs the reason yet. Needed from the owners: (1) `src/services/index.ts`: wrap `channel` in `createRoutedChannel`; (2) `src/doors/card/door-card.tsx` and `src/app/live/live-screen.tsx`: render `reachLine(door)`; (3) `src/contracts/door.ts` and the claim page: an optional "form switched on" field, until then `formOn` is always false; (4) `src/app/api/mcp/tools.ts`: return `chooseChannel(door).bookingLink` for online doors and skip the request. The form channel (cu1) is not shipped yet, so `form` falls back to link.
+Finished in task w1 (3 December, 14:10): the router is wired into `src/services`, the line shows on the card and `/live`, `formOn` is on the door and the claim page, and the MCP tools return the chosen way.

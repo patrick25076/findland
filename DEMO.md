@@ -35,7 +35,16 @@ profile updates on screen. (Keenable Monitor)
    - Same step without a browser: `POST https://findland.app/api/demo/reset` with `{"credits": 30}` or `{"credits": 0}`.
    - Owner page: https://findland.app/claim/door-demo-business (wallet, limits, CREEM test checkout, card 4111 1111 1111 1111).
    - Do not press reset twice at the same moment: two resets at once add the credits twice.
-2. (fill in)
+2. Koski Sauna Repair (Findland demo business). Ours, not a real company. Its only way in is a web form.
+   - Door id: `door-demo-form`. Its form: https://findland.app/demo-business/contact (the page still says Koski Plumbing).
+   - A booking request to it starts a browser on a boat cloud machine that types the request into the form and
+     sends it once. Open https://findland.app/live first: the browser shows there while it works (about 18
+     seconds), then the before and after screenshots stay for 90 seconds.
+   - The owner answers with the link inside the form message (`/r/<booking id>`), same confirm page as always.
+   - Found by `find_businesses` for "sauna repair" in Rovaniemi. Not in the results for "plumber".
+   - Fee: 3 credits. Reset to 30 credits: https://findland.app/demo-business/reset, second block. Without a
+     browser: `POST https://findland.app/api/demo/reset` with `{"credits": 30, "doorId": "door-demo-form"}`.
+   - Only this one form on `findland.app` can be filled. Any other door with the form switch on gets the confirm page.
 3. (fill in)
 
 ## Mocked right now
@@ -43,7 +52,9 @@ profile updates on screen. (Keenable Monitor)
 (Every step that is faked is listed here. Remove the line when it becomes real.)
 - /live headline and map: 293 of the dots are OpenStreetMap places shown for information only (task osm1). `find_businesses` does not return them yet, it reads the 82 Keenable doors
 - Real or fake per service is set by USE_REAL_* env values and shown at /api/health. Live at 13:40: Keenable, CREEM (test mode), the Claude answer reader and the shared store are real. The MCP tools and owner pages use them since 13:07 (task h1)
-- Owner channel: the confirm page on the owner's phone. No message leaves the app
+- Owner channel: one router picks link, call or form per door and logs why (task w1). Link is the confirm page
+  on the owner's phone: no message leaves the app. Form is real for `door-demo-form` only (a boat browser fills
+  our own demo form). Call falls back to the confirm page until the voice service is on
 - Voice call: built (voice/, task a4) and proven in a browser with typed replies. Off on Vercel until VOICE_AGENT_URL and USE_REAL_VOICE=1 are set; no Twilio keys yet, so no real phone call has been made
 - Earnings receipt: "page version" is the time the fact was read, until t1 stores the Time Machine copy
 - Steady line on the card and in get_door (task tm2): compared once at 14:00 on 3 December for the 82 doors of the town file and stored in the repo. A door built later has no line

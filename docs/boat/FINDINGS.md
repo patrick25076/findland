@@ -90,6 +90,25 @@ Playwright install 0.8 s, open the page and record 3.9 s, download 0.2 s, delete
 It stopped with `needs_human (no_form)` because the live page has no form yet. Nothing was submitted.
 With the form live the total should be about 12 s (est.).
 
+## Fills of the real form on findland.app (task w1, 3 December, 14:00 to 14:10 Finnish time)
+
+The form is live now, and the app starts the fill itself: `POST /api/form/fill` on Vercel runs the driver after
+it answers, with no service on our own machine. Times are the driver's whole run for one booking: start the
+machine, live view, 3 seconds for viewers to connect, record, type, send, download the proof, delete the machine.
+
+| Run | Started from | Typing delay | Whole run | Result |
+| - | - | - | - | - |
+| 1 | the app on the cloud machine | 25 ms a key | 27.5 s | sent, receiving page showed all six values |
+| 2 | the app on the cloud machine | 12 ms a key | 16.4 s | same |
+| 3 | findland.app (Vercel) | 12 ms a key | 18.1 s | same |
+| 4 | findland.app (Vercel) | 12 ms a key | 17.7 s | same, then the owner confirmed with the link from the message |
+| 5 | findland.app (Vercel) | 12 ms a key | 17.5 s | same. Screenshot of `/live` after it: `docs/live/form-fill-proof.png` |
+
+Without the 3 second wait a fill is 13 to 15 s. The 9 s measured in the lab was against a copy of the form
+inside the machine, without the wait. The live view works inside an iframe on `/live` (checked in a browser).
+Each run kept `before.png`, `after.png` and an MP4 of 300 to 330 KB, served by `/api/form/shot`.
+The machine list was empty after the runs.
+
 ## Stopping machines
 
 - Stop (keeps the disk): `POST /sandboxes/{id}/stop`. State goes to `archived` in 4 s.
