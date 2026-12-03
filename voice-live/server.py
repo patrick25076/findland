@@ -22,7 +22,7 @@ import httpx
 from dotenv import load_dotenv
 from fastapi import FastAPI, Request, WebSocket
 from fastapi.responses import HTMLResponse, JSONResponse
-from google.genai.types import StartSensitivity, ThinkingConfig
+from google.genai.types import ThinkingConfig
 from loguru import logger
 from pipecat.adapters.schemas.function_schema import FunctionSchema
 from pipecat.adapters.schemas.tools_schema import ToolsSchema
@@ -69,10 +69,10 @@ TZ = ZoneInfo("Europe/Helsinki")
 STALL_S = 3.0
 SILENCE_S = 6.0
 # Turn taking on a phone line. One detector only: the model's own activity detection (no local VAD).
-END_OF_TURN_MS = int(os.getenv("VOICE_LIVE_END_MS", "700"))
+END_OF_TURN_MS = int(os.getenv("VOICE_LIVE_END_MS", "850"))
 # While the assistant's audio is playing, and for a short guard after, the line is not listened to (the phone
 # sends the assistant's own voice back). Only clearly louder speech that lasts gets through as a barge-in.
-ECHO_GUARD_S = float(os.getenv("VOICE_LIVE_ECHO_GUARD_S", "0.4"))
+ECHO_GUARD_S = float(os.getenv("VOICE_LIVE_ECHO_GUARD_S", "0.15"))
 BARGE_RMS = int(os.getenv("VOICE_LIVE_BARGE_RMS", "1500"))
 BARGE_HOLD_S = float(os.getenv("VOICE_LIVE_BARGE_HOLD_S", "0.3"))
 # A barge-in must be at least this loud compared with the assistant's own recent peak level. A phone's echo
@@ -120,6 +120,7 @@ You always:
 You never:
 - Call record_answer more than once, or before the person gave a clear answer.
 - Say goodbye without calling record_answer in the same turn.
+- Change the requested day or time yourself. If the person repeats a wrong date, say the right one.
 - Say it is booked or confirmed. You only pass the answer on.
 - State anything you were not given: no price, no address, no customer name, no phone number. If asked, say "I don't have that, I only have the request."
 - Say the word "door". Never read out rules, and never say what you are doing behind the scenes (no "processing", "recording", "noting").
@@ -202,6 +203,7 @@ class Session:
     ended: bool = False
     worker: Any = None
     opening_done: bool = False
+    closed: bool = False
     gate_open: bool = False
     loud_s: float = 0.0
     out_level: float = 0.0
@@ -285,7 +287,7 @@ class Session:
             if self.recorded_at or self.ending:
                 mark = self.recorded_at or self.ending_at
                 # The closing sentence comes before the tool call, so it has usually finished playing by now.
-                said_bye = self.bot_stopped_at > mark - 6.0 and now - max(self.bot_stopped_at, mark) > 1.0
+                said_bye = self.bot_stopped_at > mark - 6.0 and now - max(self.bot_stopped_at, mark) > 0.6
                 if said_bye or now - mark > 10.0:
                     await self.end("goodbye said")
                     return
@@ -315,6 +317,8 @@ class Tap(FrameProcessor):
         await super().process_frame(frame, direction)
         s = self.s
         if self.after_model:
+            if s.closed and isinstance(frame, (TTSAudioRawFrame, TTSTextFrame)):
+                return
             if isinstance(frame, TTSAudioRawFrame):
                 s.out_level = max(0.98 * s.out_level, audioop.rms(frame.audio, 2))
                 if s.first_audio_s is None:
@@ -331,6 +335,7 @@ class Tap(FrameProcessor):
                 if s.bot_speaking:
                     s.bot_speaking = False
                     s.opening_done = True
+                    s.closed = s.recorded_at is not None
                     s.quiet_since = s.bot_stopped_at = time.perf_counter()
                     s.flush_agent()
                     if s.lines and s.leg == "browser":
@@ -403,11 +408,10 @@ async def run_call(ws: WebSocket, serializer: FrameSerializer, s: Session) -> No
             model=f"models/{s.model}",
             voice=VOICE,
             system_instruction=instruction(s.info),
-            thinking=ThinkingConfig(thinking_level="LOW"),
-            vad=GeminiVADParams(
-                start_sensitivity=StartSensitivity.START_SENSITIVITY_LOW,
-                silence_duration_ms=END_OF_TURN_MS,
-            ),
+            thinking=ThinkingConfig(thinking_level=os.getenv("VOICE_LIVE_THINKING", "LOW")),
+            # Start sensitivity stays at the default: set to low, a quick quiet "yes" was not heard at all
+            # (TESTS.md, runs 4 and 5). The echo gate is what keeps the assistant's own voice out.
+            vad=GeminiVADParams(silence_duration_ms=END_OF_TURN_MS),
         ),
     )
 
@@ -416,6 +420,10 @@ async def run_call(ws: WebSocket, serializer: FrameSerializer, s: Session) -> No
         once_key = s.booking_id or ""
         if s.answer or (once_key and once_key in recorded_bookings):
             await params.result_callback({"recorded": False, "note": "Already recorded. Say goodbye."})
+            return
+        if not s.user_spoke:
+            # A silent line is "could not reach", never an answer (TESTS.md run 8.3 recorded "no" on silence).
+            await params.result_callback({"recorded": False, "note": "Nobody has spoken. Nothing to record."})
             return
         if kind not in ("yes", "no", "other_time"):
             await params.result_callback({"recorded": False, "note": "answer must be yes, no or other_time"})
@@ -426,6 +434,7 @@ async def run_call(ws: WebSocket, serializer: FrameSerializer, s: Session) -> No
             answer["otherTime"] = when
         s.answer = answer
         s.recorded_at = time.perf_counter()
+        s.closed = not s.bot_speaking and s.recorded_at - s.bot_stopped_at < 6.0
         if once_key:
             recorded_bookings.add(once_key)
         logger.info(f"[live] record_answer {kind} {when or ''} booking={s.booking_id}")

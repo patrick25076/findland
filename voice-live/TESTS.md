@@ -41,3 +41,57 @@ and gap under about 1.2 s.
 | 13:00:48 | 3b: same service settings; the test now detects every assistant turn (it missed some before) | another time | 0 | 0 | 1.58 | 1.48 | yes (other_time) | 1.32 | 31.10 |
 | 13:00:48 | 3b: same service settings; the test now detects every assistant turn (it missed some before) | long rambling | 0 | 0 | 1.62 | 1.48 | yes (yes) | 1.09 | 53.50 |
 | 13:00:48 | 3b: same service settings; the test now detects every assistant turn (it missed some before) | silence | 0 | 0 | - | - | yes (none) | 0.96 | 29.50 |
+| 13:03:12 | 4: end of turn 850 ms (was 700) | quick yes | 0 | 0 | 6.80 | 3.21 | yes (yes) | 1.56 | 26.50 |
+| 13:03:12 | 4: end of turn 850 ms (was 700) | slow thinker | 0 | 0 | 2.16 | 1.86 | yes (yes) | 1.41 | 40.10 |
+| 13:03:12 | 4: end of turn 850 ms (was 700) | talks over | 0 | 0 | 1.47 | 1.46 | yes (yes) | 1.42 | 27.00 |
+| 13:03:12 | 4: end of turn 850 ms (was 700) | another time | 0 | 0 | 1.67 | 1.57 | yes (other_time) | 1.35 | 31.60 |
+| 13:03:12 | 4: end of turn 850 ms (was 700) | long rambling | 1 | 1 | 8.53 | 3.85 | yes (yes) | 1.22 | 51.30 |
+| 13:03:12 | 4: end of turn 850 ms (was 700) | silence | 0 | 0 | - | - | yes (none) | 1.02 | 29.20 |
+| 13:04:43 | 5: nothing more is said once the answer is recorded and the closing has played | quick yes | 0 | 0 | 6.82 | 6.75 | NO (none) | 1.65 | 34.70 |
+| 13:04:43 | 5: nothing more is said once the answer is recorded and the closing has played | slow thinker | 0 | 0 | 1.55 | 1.49 | yes (yes) | 1.40 | 38.30 |
+| 13:04:43 | 5: nothing more is said once the answer is recorded and the closing has played | talks over | 0 | 0 | 1.56 | 1.46 | yes (yes) | 1.45 | 27.70 |
+| 13:04:43 | 5: nothing more is said once the answer is recorded and the closing has played | another time | 0 | 0 | - | - | NO (none) | 1.21 | 37.40 |
+| 13:04:43 | 5: nothing more is said once the answer is recorded and the closing has played | long rambling | 0 | 0 | 3.49 | 2.09 | yes (yes) | 1.11 | 53.30 |
+| 13:04:43 | 5: nothing more is said once the answer is recorded and the closing has played | silence | 0 | 0 | - | - | yes (none) | 1.03 | 29.70 |
+| 13:06:35 | 6: guard after playout 0.15 s (was 0.4), start sensitivity default (was low); three calls at a time | quick yes | 0 | 0 | 1.45 | 1.44 | yes (yes) | 1.46 | 27.30 |
+| 13:06:35 | 6: guard after playout 0.15 s (was 0.4), start sensitivity default (was low); three calls at a time | slow thinker | 0 | 0 | 1.89 | 1.68 | yes (yes) | 1.27 | 39.60 |
+| 13:06:35 | 6: guard after playout 0.15 s (was 0.4), start sensitivity default (was low); three calls at a time | talks over | 0 | 0 | 1.50 | 1.46 | yes (yes) | 1.16 | 26.50 |
+| 13:06:35 | 6: guard after playout 0.15 s (was 0.4), start sensitivity default (was low); three calls at a time | another time | 0 | 0 | 3.56 | 2.14 | yes (other_time) | 0.92 | 30.20 |
+| 13:06:35 | 6: guard after playout 0.15 s (was 0.4), start sensitivity default (was low); three calls at a time | long rambling | 0 | 0 | 1.51 | 1.40 | yes (yes) | 0.89 | 46.80 |
+| 13:06:35 | 6: guard after playout 0.15 s (was 0.4), start sensitivity default (was low); three calls at a time | silence | 0 | 0 | - | - | yes (none) | 0.95 | 29.00 |
+| 13:08:18 | 7: thinking level minimal (was low) | quick yes | 0 | 0 | 2.41 | 1.93 | yes (yes) | 1.64 | 28.60 |
+| 13:08:18 | 7: thinking level minimal (was low) | slow thinker | 0 | 0 | 3.45 | 2.40 | yes (yes) | 1.42 | 33.90 |
+| 13:08:18 | 7: thinking level minimal (was low) | talks over | 0 | 0 | 1.58 | 1.55 | yes (yes) | 1.22 | 32.20 |
+| 13:08:18 | 7: thinking level minimal (was low) | another time | 0 | 0 | 3.85 | 2.60 | yes (other_time) | 0.93 | 25.20 |
+| 13:08:18 | 7: thinking level minimal (was low) | long rambling | 0 | 0 | 3.53 | 2.43 | yes (yes) | 0.98 | 50.60 |
+| 13:08:18 | 7: thinking level minimal (was low) | silence | 0 | 0 | - | - | yes (none) | 0.91 | 29.00 |
+| 13:10:04 | 8.1: end of turn 750 ms (was 850), thinking back to low; final settings, run 1 of 3 in a row | quick yes | 0 | 0 | 3.40 | 2.04 | yes (yes) | 1.35 | 28.00 |
+| 13:10:04 | 8.1: end of turn 750 ms (was 850), thinking back to low; final settings, run 1 of 3 in a row | slow thinker | 1 | 1 | 3.91 | 2.68 | NO (other_time) | 1.18 | 32.10 |
+| 13:10:04 | 8.1: end of turn 750 ms (was 850), thinking back to low; final settings, run 1 of 3 in a row | talks over | 0 | 0 | 1.37 | 1.37 | yes (yes) | 1.07 | 28.20 |
+| 13:10:04 | 8.1: end of turn 750 ms (was 850), thinking back to low; final settings, run 1 of 3 in a row | another time | 0 | 0 | 1.51 | 1.40 | yes (other_time) | 1.13 | 31.50 |
+| 13:10:04 | 8.1: end of turn 750 ms (was 850), thinking back to low; final settings, run 1 of 3 in a row | long rambling | 1 | 0 | 1.33 | 1.33 | yes (yes) | 0.89 | 44.60 |
+| 13:10:04 | 8.1: end of turn 750 ms (was 850), thinking back to low; final settings, run 1 of 3 in a row | silence | 0 | 0 | - | - | yes (none) | 0.94 | 29.20 |
+| 13:11:17 | 8.2: end of turn 750 ms (was 850), thinking back to low; final settings, run 2 of 3 in a row | quick yes | 0 | 0 | 1.55 | 1.53 | yes (yes) | 1.28 | 28.50 |
+| 13:11:17 | 8.2: end of turn 750 ms (was 850), thinking back to low; final settings, run 2 of 3 in a row | slow thinker | 0 | 0 | 1.48 | 1.42 | yes (yes) | 1.14 | 37.40 |
+| 13:11:17 | 8.2: end of turn 750 ms (was 850), thinking back to low; final settings, run 2 of 3 in a row | talks over | 0 | 0 | 1.53 | 1.45 | yes (yes) | 1.11 | 28.70 |
+| 13:11:17 | 8.2: end of turn 750 ms (was 850), thinking back to low; final settings, run 2 of 3 in a row | another time | 0 | 0 | 1.40 | 1.33 | yes (other_time) | 0.94 | 31.50 |
+| 13:11:17 | 8.2: end of turn 750 ms (was 850), thinking back to low; final settings, run 2 of 3 in a row | long rambling | 0 | 0 | 1.26 | 1.18 | yes (yes) | 0.93 | 42.80 |
+| 13:11:17 | 8.2: end of turn 750 ms (was 850), thinking back to low; final settings, run 2 of 3 in a row | silence | 0 | 0 | - | - | yes (none) | 0.97 | 30.00 |
+| 13:12:32 | 8.3: end of turn 750 ms (was 850), thinking back to low; final settings, run 3 of 3 in a row | quick yes | 0 | 0 | 1.41 | 1.39 | yes (yes) | 1.38 | 28.50 |
+| 13:12:32 | 8.3: end of turn 750 ms (was 850), thinking back to low; final settings, run 3 of 3 in a row | slow thinker | 0 | 0 | 2.72 | 2.18 | yes (yes) | 1.11 | 41.80 |
+| 13:12:32 | 8.3: end of turn 750 ms (was 850), thinking back to low; final settings, run 3 of 3 in a row | talks over | 0 | 0 | 1.24 | 1.24 | yes (yes) | 1.08 | 21.40 |
+| 13:12:32 | 8.3: end of turn 750 ms (was 850), thinking back to low; final settings, run 3 of 3 in a row | another time | 0 | 0 | 1.46 | 1.33 | yes (other_time) | 0.93 | 32.00 |
+| 13:12:32 | 8.3: end of turn 750 ms (was 850), thinking back to low; final settings, run 3 of 3 in a row | long rambling | 0 | 0 | 1.42 | 1.35 | yes (yes) | 0.92 | 46.00 |
+| 13:12:32 | 8.3: end of turn 750 ms (was 850), thinking back to low; final settings, run 3 of 3 in a row | silence | 0 | 0 | - | - | NO (no) | 0.92 | 29.70 |
+| 13:14:18 | 9.1: end of turn back to 850 ms; no answer can be recorded if the owner never spoke | quick yes | 0 | 0 | 3.73 | 2.22 | yes (yes) | 1.37 | 26.80 |
+| 13:14:18 | 9.1: end of turn back to 850 ms; no answer can be recorded if the owner never spoke | slow thinker | 1 | 0 | 8.33 | 3.75 | yes (yes) | 1.21 | 50.10 |
+| 13:14:18 | 9.1: end of turn back to 850 ms; no answer can be recorded if the owner never spoke | talks over | 0 | 0 | 3.20 | 2.07 | yes (yes) | 1.12 | 26.90 |
+| 13:14:18 | 9.1: end of turn back to 850 ms; no answer can be recorded if the owner never spoke | another time | 0 | 0 | 1.43 | 1.43 | yes (other_time) | 1.10 | 30.10 |
+| 13:14:18 | 9.1: end of turn back to 850 ms; no answer can be recorded if the owner never spoke | long rambling | 0 | 0 | 1.42 | 1.39 | yes (yes) | 1.00 | 48.10 |
+| 13:14:18 | 9.1: end of turn back to 850 ms; no answer can be recorded if the owner never spoke | silence | 0 | 0 | - | - | yes (none) | 0.86 | 30.40 |
+| 13:15:40 | 9.2: end of turn back to 850 ms; no answer can be recorded if the owner never spoke | quick yes | 0 | 0 | 1.43 | 1.40 | yes (yes) | 1.10 | 32.80 |
+| 13:15:40 | 9.2: end of turn back to 850 ms; no answer can be recorded if the owner never spoke | slow thinker | 0 | 0 | 1.62 | 1.54 | yes (yes) | 1.15 | 36.60 |
+| 13:15:40 | 9.2: end of turn back to 850 ms; no answer can be recorded if the owner never spoke | talks over | 0 | 0 | 1.48 | 1.47 | yes (yes) | 0.87 | 26.90 |
+| 13:15:40 | 9.2: end of turn back to 850 ms; no answer can be recorded if the owner never spoke | another time | 0 | 0 | 1.57 | 1.46 | yes (other_time) | 0.85 | 31.20 |
+| 13:15:40 | 9.2: end of turn back to 850 ms; no answer can be recorded if the owner never spoke | long rambling | 0 | 0 | 1.70 | 1.67 | yes (yes) | 0.91 | 47.70 |
+| 13:15:40 | 9.2: end of turn back to 850 ms; no answer can be recorded if the owner never spoke | silence | 0 | 0 | - | - | yes (none) | 0.90 | 29.40 |

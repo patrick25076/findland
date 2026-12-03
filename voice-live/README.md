@@ -30,6 +30,27 @@ timers, the store bridge and the pages were written during the event.
 - Twilio: this service creates outbound calls and ends its own call. It reads the account's numbers to pick
   a caller id in the owner's country. It never buys a number and never changes a number's settings.
 
+## Turn taking (who speaks when)
+
+The owner's first feedback on a real call was "the voice is right but it interrupts a lot". What changed:
+
+- One detector. Only the model's own activity detection decides when the owner has started and finished.
+  The local voice detector that ran next to it is gone.
+- The owner's turn ends after 850 ms of silence (`VOICE_LIVE_END_MS`). 700 and 750 were too short for someone
+  who pauses in the middle of a sentence: the assistant started talking in the pause.
+- Nothing can be recorded on a call where the owner never spoke.
+- Echo gate. While the assistant's audio is playing (the output clock, not when the model stopped sending)
+  and for 0.15 s after, the line is replaced by silence, because a phone sends the assistant's own voice back.
+  Speech gets through as a barge-in only when it is at least half as loud as the assistant's own recent level
+  for 0.3 s. A longer guard (0.4 s) swallowed a quick "yes".
+- Start sensitivity stays at the default. Set to low, a quick quiet "yes" was not heard at all.
+- The opening sentence is never interrupted or restarted: people say "hello" as they pick up.
+- The assistant says the closing sentence first and records the answer in the same turn. The other order
+  left 4 to 5 seconds of dead air after the owner's last word. Once the closing has played it says nothing.
+- At most two silence prompts per call, whatever happens in between.
+
+`selftest.py` measures all of this without ringing anyone, and `TESTS.md` has every run.
+
 ## Run it on the cloud machine
 
 ```

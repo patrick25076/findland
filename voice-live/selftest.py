@@ -220,7 +220,14 @@ async def main() -> None:
     change = sys.argv[1] if len(sys.argv) > 1 else "(no label)"
     names = sys.argv[2:] or list(SCENARIOS)
     client = genai.Client(api_key=os.environ["GOOGLE_API_KEY"])
-    rows = await asyncio.gather(*(run_one(n, client) for n in names))
+    # Three calls at a time: with six at once the live API dropped transcripts and some audio.
+    limit = asyncio.Semaphore(int(os.getenv("SELFTEST_PARALLEL", "3")))
+
+    async def limited(n: str) -> dict:
+        async with limit:
+            return await run_one(n, client)
+
+    rows = await asyncio.gather(*(limited(n) for n in names))
     stamp = datetime.now().strftime("%H:%M:%S")
     f = lambda v: "-" if v is None else f"{v:.2f}"  # noqa: E731
     out = HERE / "TESTS.md"
