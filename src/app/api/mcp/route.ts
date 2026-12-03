@@ -1,4 +1,5 @@
 import { createMcpHandler } from "mcp-handler";
+import type { z } from "zod";
 import {
   BookingIdInput,
   DoorIdInput,
@@ -13,6 +14,7 @@ import {
   requestBooking,
 } from "./tools";
 import { OutdoorInput, findOutdoorPlaces } from "@/outdoor/tool";
+import { CompareInput, compareOffers } from "@/compare/answer";
 
 const SOURCES =
   "Every fact has a source address: when you tell the user a fact, show its source link next to it.";
@@ -116,6 +118,26 @@ const handler = createMcpHandler(
         annotations: { readOnlyHint: true },
       },
       run("find_outdoor_places", findOutdoorPlaces),
+    );
+
+    server.registerTool(
+      "compare_offers",
+      {
+        title: "Compare one kind of offer across a town",
+        description:
+          "One stored table for a whole town: every business that sells one kind of offer (husky safari, northern lights tour, reindeer farm, sauna in Rovaniemi), " +
+          "with the price per adult, duration, group size, what is included and how to book, each with its source page. " +
+          "Also the median price, the cheapest, the price range and which businesses can be booked through request_booking. Answers at once from a table built in the background (see builtAt). " +
+          "Extraction does not fact-check its sources: show the source link with every value.",
+        inputSchema: CompareInput,
+        annotations: { readOnlyHint: true },
+      },
+      run("compare_offers", (input: z.infer<typeof CompareInput>) =>
+        compareOffers(input, async (doorId) => {
+          const d = await getDoor({ doorId });
+          return "canBook" in d && d.canBook;
+        }),
+      ),
     );
   },
   {
