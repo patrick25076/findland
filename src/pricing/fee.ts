@@ -86,6 +86,31 @@ export function feeFor(door: Door): Fee {
   };
 }
 
+// The fee per confirmed booking: €3; a booking worth over €150 pays 2% of it instead, up to €8, in whole euros.
+export const BASE_FEE = 3;
+export function feeForValue(euro: number | undefined): number {
+  if (euro === undefined || euro <= 150) return BASE_FEE;
+  return Math.min(8, Math.max(BASE_FEE, Math.round(euro * 0.02)));
+}
+
+const PER_HEAD = /per (person|adult|head|guest)|\/\s*(person|hlö)|per hlö|hengeltä/i;
+
+// What a booking is worth by the business's own listed price: the offer asked for, times the party when the price
+// is per person. Undefined when no price is listed for it.
+export function bookingValue(door: Pick<Door, "offers">, request: { what: string; partySize: number }): number | undefined {
+  const want = request.what.trim().toLowerCase();
+  const offer =
+    door.offers.find((o) => o.name.trim().toLowerCase() === want) ??
+    door.offers.find((o) => want.includes(o.name.trim().toLowerCase()) || o.name.trim().toLowerCase().includes(want));
+  const euro = euroIn(offer?.price);
+  if (!offer || euro === undefined) return undefined;
+  return PER_HEAD.test(`${offer.name} ${offer.price ?? ""}`) ? euro * Math.max(1, request.partySize) : euro;
+}
+
+export function feeForBooking(door: Pick<Door, "offers">, request: { what: string; partySize: number }): number {
+  return feeForValue(bookingValue(door, request));
+}
+
 // What a confirmed booking costs this door now. Doors claimed before fee levels existed stay at 1.
 export function creditsFor(door: Pick<Door, "creditsPerBooking"> | null | undefined): number {
   return door?.creditsPerBooking ?? 1;

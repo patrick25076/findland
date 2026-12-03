@@ -2,7 +2,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { DoorSchema, type Door } from "@/contracts/door";
-import { creditsFor, euroIn, feeFor, feeLine, lowered, shownFee, withFee } from "@/pricing/fee";
+import { bookingValue, creditsFor, euroIn, feeFor, feeForBooking, feeForValue, feeLine, lowered, shownFee, withFee } from "@/pricing/fee";
 
 const readAt = "2026-12-03T08:00:00.000Z";
 
@@ -87,4 +87,31 @@ test("the owner can ask for a lower level, never below small", () => {
 
 test("the line the owner reads", () => {
   assert.equal(feeLine(3), "Your fee: 3 euro per confirmed booking.");
+});
+
+test("the fee per booking: €3, or 2% over €150, up to €8, in whole euros", () => {
+  assert.equal(feeForValue(undefined), 3);
+  assert.equal(feeForValue(89), 3);
+  assert.equal(feeForValue(150), 3);
+  assert.equal(feeForValue(178), 4);
+  assert.equal(feeForValue(358), 7);
+  assert.equal(feeForValue(520), 8);
+});
+
+test("a booking is worth the listed price, times the party when priced per person", () => {
+  const door = {
+    offers: [
+      { name: "Northern lights evening tour by minibus, 3 hours, per person", price: "€89" },
+      { name: "Husky safari, 2 hours", price: "€95 per person" },
+      { name: "Private aurora tour, up to 4 people, 4 hours", price: "€520" },
+      { name: "Sauna repair call-out" },
+    ],
+  } as unknown as Door;
+  const ask = (what: string, partySize: number) => ({ what, partySize });
+  assert.equal(bookingValue(door, ask("Northern lights evening tour by minibus, 3 hours, per person", 2)), 178);
+  assert.equal(feeForBooking(door, ask("Northern lights evening tour by minibus, 3 hours, per person", 1)), 3);
+  assert.equal(feeForBooking(door, ask("Husky safari, 2 hours", 2)), 4);
+  assert.equal(feeForBooking(door, ask("Private aurora tour, up to 4 people, 4 hours", 4)), 8);
+  assert.equal(feeForBooking(door, ask("Sauna repair call-out", 1)), 3);
+  assert.equal(feeForBooking(door, ask("something else", 3)), 3);
 });

@@ -1,8 +1,9 @@
+import type { Booking } from "@/contracts/booking";
 import type { Store } from "@/contracts/store";
 import type { Wallet } from "@/contracts/wallet";
 import type { ChargeResult, HoldResult, WalletService } from "@/contracts/wallet-service";
 import { creem, CreemError } from "@/creem/creem-api";
-import { creditsFor, FREE_BOOKINGS, PACK_SIZES, type PackSize } from "@/pricing/fee";
+import { creditsFor, feeForBooking, FREE_BOOKINGS, PACK_SIZES, type PackSize } from "@/pricing/fee";
 
 const BUCKET = "default";
 
@@ -77,6 +78,12 @@ export class CreemWallet implements WalletService {
   // What one confirmed booking costs this door, in credits. Set at claim, read from the door every time.
   private async fee(doorId: string): Promise<number> {
     return creditsFor(await this.store?.getDoor(doorId));
+  }
+
+  // This booking's fee: €3, or 2% up to €8 when it is worth over €150. Without the door or booking: the door's fee.
+  private async bookingFee(doorId: string, bookingId: string, known?: Booking | null): Promise<number> {
+    const [door, booking] = await Promise.all([this.store?.getDoor(doorId), known ?? this.store?.getBooking(bookingId)]);
+    return door && booking ? feeForBooking(door, booking.request) : this.fee(doorId);
   }
 
   private async customer(doorId: string): Promise<Customer> {
@@ -207,8 +214,8 @@ export class CreemWallet implements WalletService {
   async hold(doorId: string, bookingId: string): Promise<HoldResult> {
     const held = await this.heldIds(doorId);
     if (held.has(bookingId)) return { ok: true };
-    const [credits, fee] = await Promise.all([this.credits(doorId), this.fee(doorId)]);
-    if (credits - held.size * fee < fee) {
+    const [credits, base, fee] = await Promise.all([this.credits(doorId), this.fee(doorId), this.bookingFee(doorId, bookingId)]);
+    if (credits - held.size * base < fee) {
       await this.setPaused(doorId, true);
       return { ok: false, reason: "empty" };
     }
@@ -222,7 +229,7 @@ export class CreemWallet implements WalletService {
     // A booking that already has a charge is never sent again, so a fee lowered later cannot change it.
     const booking = await this.store?.getBooking(bookingId);
     if (booking?.chargeId) return { chargeId: booking.chargeId, alreadyCharged: true };
-    const [{ accountId }, fee] = await Promise.all([this.accountIds(doorId), this.fee(doorId)]);
+    const [{ accountId }, fee] = await Promise.all([this.accountIds(doorId), this.bookingFee(doorId, bookingId, booking)]);
     const { data, replay } = await creem<{ id: string }>(
       "POST",
       `/v1/customer-credits/accounts/${accountId}/debit`,
