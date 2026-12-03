@@ -23,6 +23,7 @@ export function packSize(value: unknown): PackSize {
 }
 
 const HOLDING = new Set(["confirmed", "in_window"]);
+const DONE = new Set(["charged", "cancelled", "declined", "refused"]);
 
 type Ids = { customerId: string; accountId: string };
 type Customer = { id: string; external_id?: string };
@@ -138,10 +139,16 @@ export class CreemWallet implements WalletService {
   }
 
   private async heldIds(doorId: string): Promise<Set<string>> {
-    const held = new Set(this.holds.get(doorId) ?? []);
+    const mine = this.holds.get(doorId);
+    const held = new Set(mine ?? []);
     if (this.store) {
       for (const b of await this.store.listBookings(doorId)) {
         if (HOLDING.has(b.status) && !b.chargeId) held.add(b.id);
+        else if (b.chargeId || DONE.has(b.status)) {
+          // Another server instance charged or released it: forget the hold kept in this one's memory.
+          held.delete(b.id);
+          mine?.delete(b.id);
+        }
       }
     }
     return held;
