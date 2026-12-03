@@ -23,7 +23,7 @@ businesses can be booked through an assistant, by the rule the tools use (`reach
 `funnel`. Screenshot: `docs/live/tours1-live.png`.
 
 ## Result
-Ran: `pnpm check` green in every ship (13 ships), the scripts for real, /live and /api/town-facts locally and on
+Ran: `pnpm check` green in every ship (16 ships), the scripts for real, /live and /api/town-facts locally and on
 https://findland.app, screenshot looked at.
 
 Town files, before and after (businesses / with offers / with a price):
@@ -79,7 +79,7 @@ Rough or missing:
 - `find_businesses` in the app still reads `data/towns/rovaniemi.json`, so assistants do not find the new
   businesses by search. One import in `src/find/fast-find.ts` would add them. Not done: it can change which
   business comes first in the demo search, and it is not my folder.
-- Kinds are rough for some (a snow tubing park filed under "cabin"). 329 new doors sit near the centre because
-  Nominatim did not find the name. Logos only where the page links a file with "logo" in its name.
+- Kinds are rough for some (a snow tubing park filed under "cabin"). 438 of the 471 new doors sit at a made-up spot near the centre because
+  Nominatim did not find the name. Logos for 116 of the 471, only where the page links a file with "logo" in its name.
 - The big headline number in demo mode is every found business. Owner's call whether the stage should show 873
   or 634.
