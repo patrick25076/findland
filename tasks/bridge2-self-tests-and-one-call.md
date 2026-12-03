@@ -40,8 +40,11 @@ What is not good yet, said plainly:
   the model's: it is measured on the model's audio before conversion, and the wire carries it at real time.
 - The slow thinker and the "another time" owners are not clean in every run (the assistant sometimes answers
   into a pause, or says a half sentence before the goodbye).
-- Calls are made only for businesses whose id starts with `door-demo` (same rule as the other engine). A
-  request for any other business gets HTTP 409 from the bridge.
+- Changed at 16:08 on husky2's request: in demo mode (`OUTREACH_MODE` not `live`) a request for any business
+  rings OWNER_TEST_PHONE. The bridge never dials another number. And the facts the app sends in `call` are
+  used after a 0.2 s check against the stored booking, which saves about 1 s before the phone rings. Checked
+  with reads only; no ring has gone through this path yet.
+- One open test booking of mine is left on `door-demo-business` (ed6fb24f). The reset page clears it.
 - `VOICE_CALLS_PAUSED`: no code in this repo reads that name, so it does not stop the bridge.
 
 Changed after the real call, 15:50 to 16:02 Finnish time (self-tests only, no second call):
