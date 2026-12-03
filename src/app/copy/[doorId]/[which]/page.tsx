@@ -10,7 +10,14 @@ import steady from "../../../../../data/time-machine/rovaniemi-steady.json";
 
 export const metadata: Metadata = { title: "Kept copy of a home page", robots: { index: false } };
 
-type Kept = { url: string; oldest: { acquiredAt: string; text: string }; newest: { acquiredAt: string; text: string } };
+export function generateStaticParams() {
+  return Object.keys(copies).flatMap((doorId) => [
+    { doorId, which: "oldest" },
+    { doorId, which: "newest" },
+  ]);
+}
+
+type Kept ={ url: string; oldest: { acquiredAt: string; text: string }; newest: { acquiredAt: string; text: string } };
 
 const escape = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 
