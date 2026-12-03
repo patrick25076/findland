@@ -31,6 +31,49 @@ const BODY = `    <section class="hero" aria-labelledby="headline">
       </div>
     </section>
 
+    <section class="gap" aria-labelledby="gap-title"><div class="wrap">
+      <h2 id="gap-title" class="gap-title" data-reveal>Your assistant can find a business.<br> Booking it is where it stops.</h2>
+      <div class="gap-grid">
+        <figure class="gap-card gap-before" data-reveal>
+          <figcaption>Today</figcaption>
+          <p class="gap-ask">Book a husky safari for two on Friday morning.</p>
+          <p class="gap-reply">Northwind Husky Farm looks good. Here is their phone number. They answer between 9 and 17.</p>
+          <span class="gap-tag">You make the call</span>
+        </figure>
+        <figure class="gap-card gap-after" data-reveal>
+          <figcaption>With FindLand</figcaption>
+          <p class="gap-ask">Book a husky safari for two on Friday morning.</p>
+          <p class="gap-reply">Booked. Northwind confirmed Friday at 9:00 for 2 people. The receipt is signed.</p>
+          <span class="gap-tag on">The owner said yes</span>
+        </figure>
+      </div>
+      <ul class="stat-band" aria-label="FindLand in numbers">
+        <li data-reveal><b data-stat="total">449</b><span>businesses in Rovaniemi, read from their own websites</span></li>
+        <li data-reveal><b>4</b><span>ways to reach an owner: call, web form, email, booking link</span></li>
+        <li data-reveal><b>€3</b><span>per confirmed booking. Nothing for questions or no</span></li>
+        <li data-reveal><b>0</b><span>apps for the owner to install</span></li>
+      </ul>
+    </div></section>
+
+    <section class="relay" aria-labelledby="relay-title"><div class="wrap">
+      <div class="story-head" data-reveal><h2 id="relay-title">One request, the way each business works.</h2><p class="lede">FindLand takes the request from any assistant and gets it to the owner by the channel they already use. The answer comes back to the chat.</p></div>
+      <div class="relay-flow" aria-hidden="true">
+        <div class="relay-node">${icon("chat")}<b>Your assistant</b><span>Claude, ChatGPT, any MCP client</span></div>
+        <div class="relay-wire"><i></i></div>
+        <div class="relay-node relay-core"><img src="/edition/assets/favicon.svg" alt="" width="34" height="34"><b>FindLand</b><span>Finds who fits, checks the owner’s rules</span></div>
+        <div class="relay-wire"><i></i></div>
+        <ul class="relay-ways">
+          <li class="w-call">${icon("phone")}<b>Phone call</b><span>A voice agent asks one question</span></li>
+          <li class="w-form">${icon("form")}<b>Web form</b><span>Filled in on their own site</span></li>
+          <li class="w-email">${icon("chat")}<b>Email</b><span>Answered with one tap</span></li>
+          <li class="w-link">${icon("link")}<b>Booking link</b><span>Their own online system</span></li>
+        </ul>
+        <div class="relay-wire"><i></i></div>
+        <div class="relay-node relay-yes">${icon("answer")}<b>The owner says yes</b><span>Back in your chat, with a receipt</span></div>
+      </div>
+      <p class="sr-only">A request goes from your assistant to FindLand, then to the owner by phone call, web form, email or their booking link, and the answer comes back to your chat.</p>
+    </div></section>
+
     <section id="in-chat" class="chat-spread" aria-labelledby="chat-title"><div class="wrap chat-grid">
       <div class="chat-copy" data-reveal>
         <h2 id="chat-title">Booked in a chat.</h2>
@@ -106,6 +149,6 @@ export function GET() {
     description:
       "FindLand lets Claude, ChatGPT and other AI assistants book local businesses that only take bookings by phone. Owners answer from their phone and pay only for confirmed bookings.",
     body: BODY,
-    scripts: ["/edition/phone.js", "/edition/edition-sky.js", "/edition/cards/fixtures.js", "/edition/edition-booking.js", "/edition/connect.js"],
+    scripts: ["/edition/phone.js", "/edition/stats.js", "/edition/edition-sky.js", "/edition/cards/fixtures.js", "/edition/edition-booking.js", "/edition/connect.js"],
   });
 }

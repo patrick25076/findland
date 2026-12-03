@@ -6,7 +6,7 @@
   const read = () => { try { return sessionStorage.getItem('fl-bg'); } catch { return null; } };
   const save = (m) => { try { sessionStorage.setItem('fl-bg', m); } catch {} };
   const params = new URLSearchParams(location.search);
-  let mode = params.get('bg') || read() || root.dataset.bgDefault || 'off';
+  let mode = params.get('bg') || read() || 'mono';
   const set = (m) => {
     mode = MODES[m] ? m : 'off';
     if (mode === 'off') delete root.dataset.bg; else root.dataset.bg = mode;

@@ -9,12 +9,20 @@ const BODY = `    <section class="page-head pricing-head" aria-labelledby="prici
     </div></section>
     <section class="story" aria-labelledby="why-title"><div class="wrap">
       <div class="story-head" data-reveal><h2 id="why-title">You pay when it works.</h2><p class="lede">A listing or a question costs nothing. The fee comes only after a guest’s booking is confirmed and the cancellation window has passed.</p></div>
-      <ul class="owner-lines wide" data-reveal>
-        <li><p><b>Your first 5 bookings are free.</b> Their credit is added when you claim.</p></li>
-        <li><p><b>Top up when you like.</b> Packs of 30, 75 or 150 credits. One credit is one euro.</p></li>
-        <li><p><b>One clear fee.</b> You see the exact fee before you say yes. No subscription.</p></li>
-        <li><p><b>Wallet empty, door paused.</b> Assistants still see your facts, they just cannot send requests until you top up.</p></li>
+      <div class="fee-calc" data-reveal>
+        <div class="fee-in">
+          <label for="fee-price">A booking worth <output id="fee-price-out" for="fee-price">€150</output></label>
+          <input id="fee-price" type="range" min="20" max="600" step="10" value="150">
+          <div class="fee-presets" role="group" aria-label="Examples"><button type="button" data-v="40">Sauna evening €40</button><button type="button" data-v="150">Husky ride €150</button><button type="button" data-v="400">Family ride €400</button></div>
+        </div>
+        <div class="fee-out" aria-live="polite"><span>You pay</span><b id="fee-value">€3</b><small id="fee-why">€3 per confirmed booking</small></div>
+      </div>
+      <ul class="packs" aria-label="Credit packs">
+        <li data-reveal><b>30</b><span>credits</span><small>About 10 bookings</small></li>
+        <li data-reveal class="pack-mid"><b>75</b><span>credits</span><small>About 25 bookings</small></li>
+        <li data-reveal><b>150</b><span>credits</span><small>About 50 bookings</small></li>
       </ul>
+      <p class="packs-note" data-reveal>One credit is one euro, paid through CREEM. Your first 5 bookings are free. If the wallet runs out, requests wait until you top up.</p>
     </div></section>`;
 
 export function GET() {
@@ -24,5 +32,6 @@ export function GET() {
     description:
       "Free to list. €3 per confirmed booking, and on bookings over €150, 2% of the booking up to €8. Your first 5 bookings are free. Nothing for requests, questions or bookings you decline.",
     body: BODY,
+    scripts: ["/edition/fee.js"],
   });
 }
