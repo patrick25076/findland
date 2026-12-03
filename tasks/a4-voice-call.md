@@ -1,5 +1,5 @@
-owner: Patrick's agents
-status: todo
+owner: Patrick's agent (a4)
+status: doing
 folders: voice/, src/owner-channel/voice
 on the demo path: step 2 (showpiece). Hard stop 13:30.
 
