@@ -1,5 +1,5 @@
 owner: Patrick agent t1
-status: doing
+status: done
 folders: src/keenable/time-machine
 on the demo path: one line on the card and one line on the receipt. Wave 3.
 
@@ -23,3 +23,4 @@ oldest and newest copy (they differ for at least one). A booking shows its recei
 the stored copy.
 
 ## Result
+Shipped src/keenable/time-machine (trustForDoor, recordReceipt + whatThePageSaid, claimContacts, a fake), proven on 3 real doors with `prove.ts` (huskypark.fi "since at least January 2025, 9 copies", oldest and newest differ on all 3, a swapped-in phone is refused on 2 of 3, receipt copy read back); not wired yet, owned by other folders: the card line (src/doors/card), the receipt link and its route on the earnings page, `recordReceipt` on confirm (src/flow), `claimContacts` in the claim page.
