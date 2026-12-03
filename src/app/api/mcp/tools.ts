@@ -164,15 +164,16 @@ export async function findBusinesses(input: z.infer<typeof FindInput>, s = defau
       const score = q.filter((w) => hay.some((h) => h.startsWith(w) || w.startsWith(h))).length + (builtIds.has(d.id) ? 1 : 0);
       return { d, score };
     })
-    .filter((x) => x.score > 0)
-    .sort((a, b) => b.score - a.score)
-    .slice(0, 5);
+    .filter((x) => x.score > 0);
 
-  const results = [];
-  for (const { d } of scored) {
-    const why = await whyNotBookable(s, d, input.partySize, input.when);
-    results.push({ ...doorView(d), canBook: why === null, whyNot: why ?? undefined });
-  }
+  // Doors the assistant can book come first, then the best word match. Position cannot be bought.
+  const checked = await Promise.all(
+    scored.map(async ({ d, score }) => ({ d, score, why: await whyNotBookable(s, d, input.partySize, input.when) })),
+  );
+  const results = checked
+    .sort((a, b) => Number(b.why === null) - Number(a.why === null) || b.score - a.score)
+    .slice(0, 5)
+    .map(({ d, why }) => ({ ...doorView(d), canBook: why === null, whyNot: why ?? undefined }));
   return { count: results.length, businesses: results };
 }
 
