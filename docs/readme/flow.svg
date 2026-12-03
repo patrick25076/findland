@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" role="img" aria-label="One booking: a guest asks an AI assistant for a husky safari, Findland finds the farm from its own website, phones the owner, and the booking is confirmed with a 3 euro fee from the farm's prepaid credits.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#101827"/>
+      <stop offset="1" stop-color="#080B12"/>
+    </linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="60"/></filter>
+    <filter id="glow" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="6"/></filter>
+    <clipPath id="frame"><rect width="1200" height="470" rx="28"/></clipPath>
+  </defs>
+  <style>
+    text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+    .eyebrow{fill:#7C8AA5;font-size:15px;font-weight:600;letter-spacing:3px}
+    .t{fill:#EEF2F8;font-size:25px;font-weight:700}
+    .s{fill:#A9B4C8;font-size:17px}
+    .q{fill:#EEF2F8;font-size:17px;font-style:italic}
+    .n{fill:#7C8AA5;font-size:14px;font-weight:700;letter-spacing:1px}
+    .card{fill:#121A2A;stroke:#26334D;stroke-width:1.5}
+    .step{opacity:1;animation:12s infinite}
+    .s1{animation-name:on1}.s2{animation-name:on2}.s3{animation-name:on3}.s4{animation-name:on4}
+    @keyframes on1{0%,1%{opacity:.25}5%,95%{opacity:1}100%{opacity:.25}}
+    @keyframes on2{0%,23%{opacity:.25}27%,95%{opacity:1}100%{opacity:.25}}
+    @keyframes on3{0%,45%{opacity:.25}49%,95%{opacity:1}100%{opacity:.25}}
+    @keyframes on4{0%,69%{opacity:.25}73%,95%{opacity:1}100%{opacity:.25}}
+    .dot{animation:run 12s infinite linear}
+    @keyframes run{0%{transform:translateX(0);opacity:0}3%{transform:translateX(0);opacity:1}72%{transform:translateX(855px);opacity:1}94%{transform:translateX(855px);opacity:1}100%{transform:translateX(855px);opacity:0}}
+    .ring{transform-box:fill-box;transform-origin:center;animation:ring 1.4s infinite ease-out}
+    .ring2{animation-delay:.7s}
+    @keyframes ring{0%{transform:scale(.6);opacity:.9}100%{transform:scale(1.9);opacity:0}}
+    .aur{animation:drift 14s infinite ease-in-out alternate}
+    @keyframes drift{0%{transform:translateX(-60px)}100%{transform:translateX(90px)}}
+    .ok{animation:pop 12s infinite}
+    @keyframes pop{0%,71%{opacity:0}75%,95%{opacity:1}100%{opacity:0}}
+  </style>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="470" fill="url(#bg)"/>
+    <g class="aur" filter="url(#blur)" opacity=".55">
+      <ellipse cx="260" cy="-10" rx="300" ry="90" fill="#22C777"/>
+      <ellipse cx="820" cy="0" rx="340" ry="80" fill="#3D6FDB"/>
+    </g>
+
+    <text x="600" y="62" text-anchor="middle" class="eyebrow">ONE BOOKING, START TO FINISH</text>
+
+    <!-- 1 guest -->
+    <g class="step s1">
+      <rect class="card" x="45" y="100" width="255" height="240" rx="20"/>
+      <text class="n" x="69" y="138">1 · THE GUEST</text>
+      <rect x="69" y="158" width="60" height="42" rx="12" fill="#5B8CE6"/>
+      <path d="M83 198 l0 16 l16 -16z" fill="#5B8CE6"/>
+      <circle cx="87" cy="179" r="4" fill="#0B0F17"/><circle cx="99" cy="179" r="4" fill="#0B0F17"/><circle cx="111" cy="179" r="4" fill="#0B0F17"/>
+      <text class="t" x="69" y="254">Asks their AI</text>
+      <text class="q" x="69" y="286">“A husky safari for two,</text>
+      <text class="q" x="69" y="310">tomorrow at ten.”</text>
+    </g>
+
+    <!-- 2 findland -->
+    <g class="step s2">
+      <rect class="card" x="330" y="100" width="255" height="240" rx="20"/>
+      <text class="n" x="354" y="138">2 · FINDLAND</text>
+      <circle cx="376" cy="178" r="17" fill="none" stroke="#2EE281" stroke-width="6"/>
+      <path d="M389 191 l15 15" stroke="#2EE281" stroke-width="7" stroke-linecap="round"/>
+      <text class="t" x="354" y="254">Finds the farm</text>
+      <text class="s" x="354" y="286">Its own website, read</text>
+      <text class="s" x="354" y="310">live by Keenable</text>
+    </g>
+
+    <!-- 3 call -->
+    <g class="step s3">
+      <rect class="card" x="615" y="100" width="255" height="240" rx="20"/>
+      <text class="n" x="639" y="138">3 · THE OWNER</text>
+      <circle class="ring" cx="662" cy="180" r="20" fill="none" stroke="#FFD84D" stroke-width="2.5"/>
+      <circle class="ring ring2" cx="662" cy="180" r="20" fill="none" stroke="#FFD84D" stroke-width="2.5"/>
+      <rect x="651" y="160" width="22" height="40" rx="6" fill="#FFD84D"/>
+      <rect x="655" y="165" width="14" height="26" rx="2" fill="#121A2A"/>
+      <text class="t" x="639" y="254">Gets a phone call</text>
+      <text class="q" x="639" y="286">“Do you have room?”</text>
+      <text class="q" x="639" y="310">“Yes, we do.”</text>
+    </g>
+
+    <!-- 4 booked -->
+    <g class="step s4">
+      <rect class="card" x="900" y="100" width="255" height="240" rx="20"/>
+      <text class="n" x="924" y="138">4 · DONE</text>
+      <circle cx="944" cy="180" r="21" fill="#2EE281"/>
+      <path d="M933 181 l8 8 l15 -17" fill="none" stroke="#0B0F17" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text class="t" x="924" y="254">Booked</text>
+      <text class="s" x="924" y="286">Answer back in the chat.</text>
+      <text class="s" x="924" y="310">€3 fee from CREEM credits</text>
+    </g>
+
+    <!-- progress line -->
+    <path d="M172 395 H1028" stroke="#26334D" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="172" cy="395" r="6" fill="#3A4A6B"/><circle cx="457" cy="395" r="6" fill="#3A4A6B"/>
+    <circle cx="742" cy="395" r="6" fill="#3A4A6B"/><circle cx="1028" cy="395" r="6" fill="#3A4A6B"/>
+    <g class="dot">
+      <circle cx="172" cy="395" r="12" fill="#2EE281" filter="url(#glow)"/>
+      <circle cx="172" cy="395" r="7" fill="#EFFFF6"/>
+    </g>
+    <text class="s ok" x="600" y="438" text-anchor="middle">No app for the farm. No new software. Just their phone.</text>
+  </g>
+</svg>
