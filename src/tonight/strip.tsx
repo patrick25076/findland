@@ -152,7 +152,7 @@ export function TonightStrip({ tone = "dark" }: { tone?: Tone }) {
           {tours && (
             <p data-tonight-line="tours">
               {tours.line}{" "}
-              {tours.doors.map((d) => (
+              {tours.doors.slice(0, 6).map((d) => (
                 <a
                   key={d.id}
                   href={d.website}
@@ -165,6 +165,7 @@ export function TonightStrip({ tone = "dark" }: { tone?: Tone }) {
                   {d.bookable ? " · bookable" : ""}
                 </a>
               ))}
+              {tours.doors.length > 6 && <span className={t.dim}>and {tours.doors.length - 6} more</span>}
             </p>
           )}
         </div>
