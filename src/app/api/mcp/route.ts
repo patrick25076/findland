@@ -12,6 +12,7 @@ import {
   logToolCall,
   requestBooking,
 } from "./tools";
+import { OutdoorInput, findOutdoorPlaces } from "@/outdoor/tool";
 
 const SOURCES =
   "Every fact has a source address: when you tell the user a fact, show its source link next to it.";
@@ -100,6 +101,21 @@ const handler = createMcpHandler(
         annotations: { readOnlyHint: false, destructiveHint: true, idempotentHint: true },
       },
       run("cancel_booking", cancelBooking),
+    );
+
+    server.registerTool(
+      "find_outdoor_places",
+      {
+        title: "Find public outdoor places",
+        description:
+          "Public outdoor places near a Finnish town from Lipas, the national register of sports and outdoor facilities: ski tracks, hiking and nature trails, " +
+          "ice rinks, viewpoints and bird towers, lean-to shelters, swimming spots. Information only: free to use, not businesses, cannot be booked. " +
+          "Use next to find_businesses when the user asks what to do outdoors. " +
+          SOURCES,
+        inputSchema: OutdoorInput,
+        annotations: { readOnlyHint: true },
+      },
+      run("find_outdoor_places", findOutdoorPlaces),
     );
   },
   {

@@ -59,6 +59,17 @@ Nothing. The first commit of this repo is 3 December 2026, 10:31 Finnish time. T
   4.0 (CC BY 4.0). Looked up only by a business ID (Y-tunnus) that the business prints on its own site, never by
   name search. Each line links to the company's entry at https://tietopalvelu.ytj.fi. 11 of the 82 Rovaniemi
   doors have it (3 December 2026); rerun with `pnpm dlx tsx --env-file-if-exists=.env.local scripts/town/registered.ts rovaniemi`.
+- Town numbers (residents, registered companies, hotel nights for the latest month and the share from abroad):
+  [Aura](https://github.com/trotor/aura) by Futuai, the open MCP server for Finnish public data at
+  https://aura.futuai.fi/mcp (code MIT, no key). Aura names the source and licence of each number, and we show
+  them as given: Statistics Finland (Tilastokeskus) and PRH, CC BY 4.0. One quiet line on `/live`, JSON at
+  `/api/town-facts` (`aura`). Kept in the shared store for a day. `AURA_FAKE=1` returns the numbers of 3 December 2026, marked `sample`.
+- Public outdoor places (ski tracks, trails, ice rinks, bird towers, lean-to shelters, swimming spots):
+  [Lipas](https://www.lipas.fi), the national register of sports and outdoor facilities (University of
+  Jyväskylä), API https://api.lipas.fi/v2, CC BY 4.0. `pnpm town:lipas rovaniemi` writes
+  `data/towns/rovaniemi.outdoor.json` (183 places on 3 December 2026). Information only, kind `outdoor`: not
+  businesses, never claimable or bookable, kept apart from the doors. Each place links to its Lipas record.
+  Assistants read them with the read-only tool `find_outdoor_places` on `/api/mcp`.
 
 The "Tonight in Rovaniemi" strip (`/live`, `/chat`, JSON at `/api/tonight`) reads four open sources. No keys.
 Each line on screen names its source and the time it was fetched. Each source is cached for 10 minutes.

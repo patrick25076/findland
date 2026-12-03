@@ -10,6 +10,7 @@
     "ship": "node scripts/ship.mjs",
     "voice": "node --env-file-if-exists=.env.local --import tsx voice/server.ts",
     "town:osm": "pnpm dlx tsx scripts/town/osm.ts",
+    "town:lipas": "pnpm dlx tsx scripts/town/lipas.ts",
     "town:build": "pnpm dlx tsx --env-file-if-exists=.env.local scripts/town/build.ts",
     "prepare": "node scripts/setup-git.mjs",
     "typecheck": "next typegen && tsc --noEmit",

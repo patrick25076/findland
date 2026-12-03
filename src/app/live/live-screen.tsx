@@ -8,6 +8,7 @@ import { reachLine } from "@/owner-channel/router/choose-channel";
 import { TownMap } from "@/app/live/town-map";
 import { REGISTERED, registeredLine } from "@/register/line";
 import { TonightStrip } from "@/tonight/strip";
+import { TownFactsLine } from "@/opendata/town-facts-line";
 import "@/app/live/live.css";
 
 type Built = { town: string; dots: Dot[]; note: string; running: boolean };
@@ -82,6 +83,7 @@ export function LiveScreen() {
 
       <div className="col-span-2 bg-[#0b0d10]">
         <TonightStrip />
+        <TownFactsLine />
       </div>
 
       <section className="relative overflow-hidden bg-[#0b0d10]">
