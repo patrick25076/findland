@@ -1,0 +1,80 @@
+"""FindLand's cards: views of a tool's answer, for hosts that render MCP Apps (`ui://` resources).
+
+One HTML document (`card.html`) draws every
+kind: the comparison (find_businesses), the business (get_business) and the booking (request_booking,
+cancel_booking). The card reads the envelope's `type`; the text answer stays complete for hosts without cards.
+
+Checked against the MCP Apps spec 2026-01-26 (`io.modelcontextprotocol/ui`): a tool links
+its card in `_meta.ui.resourceUri` (and the flat `ui/resourceUri` older SDKs read; `openai/outputTemplate` is
+ChatGPT's alias); the card is served by `resources/read` as `text/html;profile=mcp-app`; `_meta.ui.prefersBorder`
+is false because the card draws its own sheet. The card fetches nothing, so it declares no outside origin.
+Every address carries the version: a host that cached an older card asks for the new one, and any old version
+is answered with the current document (ChatGPT kept the old address, 15 Nov).
+"""
+
+import json
+import re
+from pathlib import Path
+from typing import Any, Final
+
+from mcp import types
+
+from findland_mcp.contracts import Kind
+
+EXTENSION: Final = "io.modelcontextprotocol/ui"
+MIME: Final = "text/html;profile=mcp-app"
+VERSION: Final = 1
+KINDS: Final[tuple[Kind, ...]] = ("comparison", "business", "booking")
+OLD: Final = re.compile(r"ui://findland/(comparison|business|booking)-v\d+\.html")
+TEMPLATE: Final = (Path(__file__).parent / "card.html").read_text(encoding="utf-8")
+SLOT: Final = '<script id="findland-card" type="application/json">{}</script>'
+if TEMPLATE.count(SLOT) != 1:
+    raise RuntimeError("card.html must hold exactly one findland-card slot")
+
+TITLES: Final[dict[str, tuple[str, str]]] = {
+    "comparison": ("Businesses that fit", "Up to five businesses in order of fit, each with why, and Ask on each one that can be asked."),
+    "business": ("One business", "Its facts in one paragraph with numbered sources, times that fit, and one action."),
+    "booking": ("The booking", "Where the request is: asked, sent, yes, window, credit; or why it was refused."),
+}
+WAITING: Final = {"comparison": "Finding businesses.", "business": "Reading the business.", "booking": "Asking the owner."}
+
+
+def uri(kind: str) -> str:
+    return f"ui://findland/{kind}-v{VERSION}.html"
+
+
+def tool_meta(kind: str | None) -> dict[str, Any] | None:
+    if kind is None:
+        return None
+    return {"ui": {"resourceUri": uri(kind)}, "ui/resourceUri": uri(kind), "openai/outputTemplate": uri(kind)}
+
+
+CONTENT_META: Final = {"ui": {"prefersBorder": False}}
+
+
+def resource(kind: str) -> types.Resource:
+    return types.Resource(
+        uri=uri(kind),
+        name=f"findland-{kind}",
+        title=TITLES[kind][0],
+        description=TITLES[kind][1],
+        mime_type=MIME,
+        _meta=CONTENT_META,
+    )
+
+
+def script_json(value: Any) -> str:
+    """JSON that is safe inside a <script> element: no `<`, `>` or `&` can close it or open a comment."""
+    text = json.dumps(value, ensure_ascii=False, separators=(",", ":"))
+    return text.replace("<", "\\u003c").replace(">", "\\u003e").replace("&", "\\u0026")
+
+
+def html(kind: str) -> str:
+    config = {"kind": kind, "waiting": WAITING[kind], "version": VERSION}
+    return TEMPLATE.replace(SLOT, f'<script id="findland-card" type="application/json">{script_json(config)}</script>')
+
+
+def read(address: str) -> tuple[str, dict[str, Any]] | None:
+    """The card at `address`; any version answers with the current document. None for an unknown address."""
+    m = OLD.fullmatch(address)
+    return (html(m.group(1)), CONTENT_META) if m else None

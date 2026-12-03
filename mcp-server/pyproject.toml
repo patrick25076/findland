@@ -1,0 +1,48 @@
+[project]
+name = "findland-mcp"
+version = "0.1.0"
+description = "FindLand's MCP server: the tools assistants see, our ranking and the in-chat cards. Data and bookings come from the FindLand app's MCP."
+requires-python = ">=3.12,<3.13"
+license = "MIT"
+dependencies = [
+  "mcp==2.3.0",
+  "mcp-types==2.3.0",
+  "starlette>=1.8,<2",
+  "uvicorn>=0.54,<1",
+  "httpx>=0.28,<1",
+  "pydantic>=2.14,<3",
+  "tzdata==2026.6",
+  "cryptography>=45",
+]
+
+[dependency-groups]
+dev = [
+    "mypy>=2.4.1",
+    "pytest>=8.4",
+    "pytest-asyncio>=1.0",
+    "ruff>=0.17.6",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/findland_mcp"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+
+[tool.ruff]
+line-length = 140
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "ASYNC", "T20"]
+ignore = ["E501"]
+
+[tool.mypy]
+strict = true
+files = ["src", "tests"]

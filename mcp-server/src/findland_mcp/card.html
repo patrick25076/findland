@@ -1,0 +1,525 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FindLand</title>
+<!-- FindLand's card: one document draws every kind of answer (comparison, business, booking) inside a host that
+     renders MCP Apps, set in the round-4 magazine look: a glass sheet on night, a ranked contents list, a feature with its facts as one
+     sentence and numbered sources, a dateline with a five-dot timeline. It fetches nothing: no fonts, no images
+     but a checked data: logo. Outside text only ever goes in through textContent. -->
+<script id="findland-card" type="application/json">{}</script>
+<style>
+/* ---------- tokens: a restyle changes this block and nothing below ---------- */
+:root{
+--night:#06080D;--glass-1:rgba(24,30,43,.94);--glass-2:rgba(11,14,21,.96);
+--frost:#EEF2F6;--paper:#DCE3EB;--stone:#8A94A6;--faint:#6B7588;
+--rule:rgba(238,242,246,.07);--rule-2:rgba(238,242,246,.12);--rim:rgba(238,242,246,.10);
+--mist:#BDEFD9;--glacier:#A9C1FF;--ember:#FF8A66;
+--accent:#2D5BD7;--on-accent:#FFFFFF;
+--drift-1:rgba(189,239,217,.10);--drift-2:rgba(169,193,255,.09);
+--f-display:var(--host-sans,ui-sans-serif),system-ui,-apple-system,"SF Pro Display","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+--f-text:Charter,"Iowan Old Style",Georgia,"Times New Roman",serif;
+--f-ui:var(--host-sans,ui-sans-serif),system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+--r-sheet:26px;--pad:26px;--ease:cubic-bezier(.22,1,.36,1);
+color-scheme:light}
+/* Night only. The scheme still follows the host's theme, so Chromium paints no opaque square behind the frame. */
+:root[data-theme=dark]{color-scheme:dark}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark}}
+
+/* ---------- the page: transparent, the sheet is all there is ---------- */
+html,body{margin:0;padding:0;background:transparent}
+body{color:var(--frost);font:400 15px/1.5 var(--f-ui);-webkit-font-smoothing:antialiased}
+*{box-sizing:border-box}
+p,h1,ol{margin:0}
+button{font:inherit;color:inherit}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--mist);outline-offset:3px;border-radius:6px}
+
+/* ---------- the sheet: glass over a faint drift, a 1px rim, depth drawn inside ---------- */
+.sheet{position:relative;isolation:isolate;overflow:hidden;max-width:640px;padding:var(--pad);border-radius:var(--r-sheet);
+background:var(--night);display:flex;flex-direction:column;gap:22px}
+.sheet::before{content:"";position:absolute;inset:-30%;z-index:-2;filter:blur(36px);
+background:radial-gradient(36% 30% at 18% 12%,var(--drift-1),transparent 70%),radial-gradient(40% 34% at 88% 20%,var(--drift-2),transparent 70%);
+animation:drift 60s ease-in-out infinite alternate}
+.sheet::after{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;
+background:linear-gradient(180deg,var(--glass-1),var(--glass-2));
+box-shadow:inset 0 0 0 1px var(--rim),inset 0 1px 0 rgba(255,255,255,.07),inset 0 -14px 24px -18px rgba(0,0,0,.6)}
+@keyframes drift{to{transform:translate(3%,-2%) rotate(6deg)}}
+.sheet.in{animation:rise .7s var(--ease) both}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}}
+.folio{display:flex;justify-content:space-between;gap:16px;padding-top:14px;border-top:1px solid var(--rule);
+font:500 12px/1.4 var(--f-ui);color:var(--faint)}
+.folio .sample{color:var(--ember)}
+.folio a{color:var(--stone);border-bottom:1px solid var(--rule-2);margin-left:6px;cursor:pointer}
+.folio a:hover{color:var(--frost)}
+.offer:empty{display:none}
+.num{font-variant-numeric:lining-nums tabular-nums}
+.wait{color:var(--stone);font:400 17px/1.4 var(--f-text)}
+
+/* ---------- contents: the ranked list ---------- */
+.c-title{font:800 26px/1.05 var(--f-display);letter-spacing:-.035em;text-wrap:balance;overflow-wrap:anywhere}
+.c-list{list-style:none;padding:0;display:grid}
+.c-list li{display:grid;grid-template-columns:36px minmax(0,1fr) auto;gap:14px;align-items:start;padding:15px 0;border-top:1px solid var(--rule)}
+.c-n{font:300 38px/.9 var(--f-text);color:var(--stone);letter-spacing:-.04em;font-variant-numeric:lining-nums}
+.c-list b{display:flex;align-items:center;gap:8px;font:700 17px/1.2 var(--f-display);letter-spacing:-.02em;overflow-wrap:anywhere}
+.c-list b i{flex:none;width:6px;height:6px;border-radius:50%;background:var(--mist)}
+.c-list p{font:400 15px/1.45 var(--f-text);color:var(--stone);margin-top:4px;overflow-wrap:anywhere}
+.go{height:36px;padding:0 15px;border-radius:999px;border:1px solid var(--rule-2);background:transparent;font:600 13px/1 var(--f-ui);
+cursor:pointer;white-space:nowrap;transition:border-color .2s,background .2s,transform .15s var(--ease)}
+.go:hover{border-color:var(--frost);background:rgba(238,242,246,.05)}
+.go:active{transform:scale(.97)}
+.go:disabled{opacity:.5;cursor:default;transform:none}
+.info{font:500 12.5px/36px var(--f-ui);color:var(--faint);white-space:nowrap}
+.more{font:400 14px/1.45 var(--f-text);color:var(--stone)}
+
+/* ---------- feature: one business ---------- */
+.f-mark{display:flex;align-items:center;gap:12px}
+.f-logo{width:48px;height:48px;flex:none;border-radius:14px;background:var(--accent);display:grid;place-items:center;
+font:800 18px/1 var(--f-display);letter-spacing:-.04em;color:var(--on-accent);object-fit:contain}
+img.f-logo{background:#fff}
+.f-name{font:800 44px/.92 var(--f-display);letter-spacing:-.05em;text-wrap:balance;overflow-wrap:anywhere;hyphens:auto}
+.f-text{font:400 18px/1.55 var(--f-text);color:var(--paper);max-width:40ch;overflow-wrap:anywhere}
+.f-text sup,.notes .n{font:600 .6em/0 var(--f-ui);color:var(--mist);vertical-align:.7em;margin-left:.1em}
+.f-why{font:400 15px/1.45 var(--f-text);color:var(--stone)}
+.f-book{display:flex;flex-wrap:wrap;gap:14px 18px;align-items:flex-end;justify-content:space-between}
+.times{display:flex;gap:4px;flex-wrap:wrap}
+.times button{border:0;background:transparent;cursor:pointer;padding:6px 11px 8px;border-radius:14px;
+font:400 28px/1 var(--f-text);letter-spacing:-.02em;color:var(--stone);font-variant-numeric:lining-nums;transition:color .2s,background .2s}
+.times button small{display:block;font:500 11.5px/1 var(--f-ui);letter-spacing:.02em;margin-bottom:6px;color:var(--faint)}
+.times button:hover{color:var(--frost)}
+.times button[aria-pressed=true]{color:var(--frost);background:rgba(238,242,246,.06);box-shadow:inset 0 0 0 1px var(--rule-2)}
+.ask{height:48px;padding:0 24px;border-radius:999px;border:0;background:var(--accent);color:var(--on-accent);font:600 15px/1 var(--f-ui);
+cursor:pointer;transition:filter .2s,transform .15s var(--ease)}
+.ask:hover{filter:brightness(1.12)}
+.ask:active{transform:scale(.97)}
+.ask:disabled{opacity:.55;cursor:default;transform:none;filter:none}
+.ask.quiet{background:var(--frost);color:var(--night)}
+.said{font:400 14px/1.45 var(--f-ui);color:var(--stone)}
+.said:empty{display:none}
+.notes{list-style:none;padding:0;display:grid;gap:6px;font:400 13px/1.45 var(--f-ui);color:var(--stone)}
+.notes li{display:grid;grid-template-columns:18px minmax(0,1fr);gap:6px}
+.notes li>span:first-child{color:var(--mist);font-weight:600;font-size:11px;padding-top:2px}
+.notes a{border-bottom:1px solid var(--rule-2);overflow-wrap:anywhere;cursor:pointer}
+.notes a:hover{color:var(--frost)}
+
+/* ---------- dateline: the booking ---------- */
+.d-top{display:flex;align-items:flex-end;gap:16px;min-width:0}
+.d-top .d-time{font:300 76px/.8 var(--f-text);letter-spacing:-.05em;font-variant-numeric:lining-nums;flex:none}
+.d-top div{min-width:0}
+.d-top div b{display:block;font:700 17px/1.2 var(--f-display);letter-spacing:-.02em}
+.d-top div span{display:block;font-size:14px;color:var(--stone);overflow-wrap:anywhere}
+.d-say{font:400 20px/1.4 var(--f-text);color:var(--paper);min-height:1.4em}
+.d-say span{display:inline-block;transition:opacity .25s,transform .25s var(--ease)}
+.d-say.swap span{opacity:0;transform:translateY(-6px)}
+.no .d-say{color:var(--ember)}
+.d-line{list-style:none;padding:22px 0 0;position:relative;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));--tone:var(--mist)}
+.d-line::before,.d-line::after{content:"";position:absolute;top:26px;left:4px;right:4px;height:1px;background:var(--rule-2)}
+.d-line::after{right:auto;width:calc((100% - 8px) * var(--p,0));background:linear-gradient(90deg,var(--glacier),var(--tone));transition:width 1.2s var(--ease)}
+.d-line li{position:relative;padding-top:20px;font:500 12px/1.3 var(--f-ui);color:var(--faint);min-width:0;overflow-wrap:anywhere}
+.d-line li::before{content:"";position:absolute;top:0;left:0;width:9px;height:9px;border-radius:50%;background:var(--night);
+border:1px solid var(--rule-2);transition:background .4s,border-color .4s,box-shadow .4s}
+.d-line li.on{color:var(--stone)}
+.d-line li.on::before{background:var(--tone);border-color:var(--tone);box-shadow:0 0 12px color-mix(in srgb,var(--tone) 60%,transparent)}
+.wait-tone .d-line{--tone:var(--glacier)}
+.no .d-line{--tone:var(--ember)}
+.off .d-line{--tone:var(--stone)}
+
+/* ---------- a refusal or an answer with nothing to draw ---------- */
+.plain .f-text i{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--ember);margin-right:10px;vertical-align:.15em}
+
+@media (max-width:440px){:root{--pad:20px;--r-sheet:22px}.f-name{font-size:36px}.d-top .d-time{font-size:60px}.c-title{font-size:22px}
+.c-list li{grid-template-columns:28px minmax(0,1fr);}.c-list .go,.c-list .info{grid-column:2;justify-self:start}.times button{font-size:24px}}
+@media (prefers-reduced-motion:reduce){.sheet,.sheet::before{animation:none!important}*{transition-duration:1ms!important}}
+</style>
+</head>
+<body>
+<div id="root"><article class="sheet"><p class="wait">One moment.</p></article></div>
+<script>
+(function () {
+  "use strict";
+  var PROTOCOL = "2026-01-26", VERSION = "1";
+  var ID = /^[A-Za-z0-9_.:-]{1,120}$/, ISO = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}$/, ACCENT = /^#[0-9a-fA-F]{6}$/;
+  var LOGO = /^data:image\/(png|jpeg|webp|gif|svg\+xml);base64,[A-Za-z0-9+\/=]+$/, NAME = /^[\p{L}\p{N} &'.,\-]{1,60}$/u;
+  var cfg = readConfig(), root = document.getElementById("root"), caps = {}, pending = {}, nextId = 1;
+  var resize = function () {}, follow = null, settled = {};
+
+  function readConfig() {
+    var c = {};
+    try { c = JSON.parse(document.getElementById("findland-card").textContent || "{}") || {}; } catch (e) { c = {}; }
+    return { kind: str(c.kind), waiting: str(c.waiting) || "One moment." };
+  }
+
+  // ---------- the host bridge: JSON-RPC 2.0 over postMessage (MCP Apps 2026-01-26) ----------
+
+  function post(m) { m.jsonrpc = "2.0"; window.parent.postMessage(m, "*"); }
+  function request(method, params, done, ms) {
+    var id = nextId++;
+    pending[id] = done || function () {};
+    post({ id: id, method: method, params: params });
+    setTimeout(function () { if (pending[id]) { var d = pending[id]; delete pending[id]; d(null, { code: -1 }); } }, ms || 15000);
+  }
+  function notify(method, params) { post({ method: method, params: params || {} }); }
+
+  window.addEventListener("message", function (e) {
+    if (e.source !== window.parent) return;
+    var m = e.data;
+    if (!m || typeof m !== "object" || m.jsonrpc !== "2.0") return;
+    if (m.method === undefined && m.id != null) {
+      var done = pending[m.id];
+      delete pending[m.id];
+      if (done) done(m.error ? null : m.result, m.error);
+      return;
+    }
+    switch (m.method) {
+      case "ui/notifications/tool-result": show(m.params); break;
+      case "ui/notifications/tool-cancelled": waiting("Cancelled before an answer came."); break;
+      case "ui/notifications/host-context-changed": context(m.params); break;
+      case "ui/resource-teardown": stopFollow();  // falls through: answered like a ping
+      case "ping": if (m.id != null) post({ id: m.id, result: {} }); break;
+      default: if (m.id != null) post({ id: m.id, error: { code: -32601, message: "Method not found" } });
+    }
+  });
+
+  function context(c) {
+    if (!c || typeof c !== "object") return;
+    var html = document.documentElement;
+    if (c.theme === "light" || c.theme === "dark") html.setAttribute("data-theme", c.theme);
+    var vars = c.styles && c.styles.variables;
+    if (vars && typeof vars["--font-sans"] === "string") html.style.setProperty("--host-sans", vars["--font-sans"]);
+    var dims = c.containerDimensions;
+    if (dims && typeof dims.maxHeight === "number") { html.style.maxHeight = dims.maxHeight + "px"; html.style.overflowY = "auto"; }
+  }
+
+  function watchSize() {
+    var lastW = 0, lastH = 0, queued = false;
+    function measure() {
+      if (!queued) return;
+      queued = false;
+      var html = document.documentElement, was = html.style.height;
+      html.style.height = "max-content";
+      var h = Math.ceil(html.getBoundingClientRect().height);
+      html.style.height = was;
+      var w = Math.ceil(window.innerWidth);
+      if (w !== lastW || h !== lastH) { lastW = w; lastH = h; notify("ui/notifications/size-changed", { width: w, height: h }); }
+    }
+    resize = function () {
+      if (queued) return;
+      queued = true;
+      requestAnimationFrame(measure);  // rAF can stall in a frame the host has not sized yet:
+      setTimeout(measure, 60);         // the timer makes sure the size goes out
+    };
+    resize();
+    if (window.ResizeObserver) {
+      var ro = new ResizeObserver(function () { resize(); });
+      ro.observe(document.documentElement);
+      ro.observe(document.body);
+    }
+  }
+
+  var LINK = /^(https:\/\/|http:\/\/(localhost|127\.0\.0\.1)(:\d+)?\/)/;
+  function openLink(url) {
+    if (!LINK.test(url)) return;
+    if (caps.openLinks) request("ui/open-link", { url: url }, function (ok) { if (!ok) window.open(url, "_blank", "noopener"); });
+    else window.open(url, "_blank", "noopener");
+  }
+
+  // What the assistant is told after the person acts: fixed words, ids and codes that passed a check. Never site text.
+  function tell(text) { request("ui/update-model-context", { content: [{ type: "text", text: text }] }, function () {}); }
+
+  // ---------- small helpers ----------
+
+  function str(v) { return typeof v === "string" ? v : ""; }
+  function obj(v) { return v && typeof v === "object" && !Array.isArray(v) ? v : {}; }
+  function arr(v) { return Array.isArray(v) ? v : []; }
+  function el(tag, cls, text) {
+    var n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (text != null && text !== "") n.textContent = String(text);
+    return n;
+  }
+  function add(parent) { for (var i = 1; i < arguments.length; i++) if (arguments[i]) parent.appendChild(arguments[i]); return parent; }
+  function sheet(cls) { var s = el("article", "sheet " + (cls || "")); root.textContent = ""; root.appendChild(s); void s.offsetWidth; s.classList.add("in"); return s; }
+  function folio(env, left, right) {
+    var f = el("div", "folio");
+    var l = el("span", "", left);
+    if (env.mode === "fixture") { l = el("span", "sample", "Sample data" + (left ? " · " + left : "")); }
+    return add(f, l, el("span", "", right));
+  }
+  function brand(node, lookv) {
+    var a = str(obj(lookv).accent);
+    if (ACCENT.test(a)) node.style.setProperty("--accent", a);
+  }
+  function logo(lookv) {
+    var l = obj(lookv), src = str(l.logo);
+    if (LOGO.test(src) && src.length < 90000) { var img = el("img", "f-logo"); img.alt = ""; img.src = src; return img; }
+    return el("div", "f-logo", str(l.monogram).slice(0, 2) || "·");
+  }
+
+  // The message a press sends as the person's own words, so the assistant confirms the details and asks for the
+  // guest's name. Only checked parts go in: the id, the time, the party size, and the name if it is plain words.
+  function askOwner(b, time, party, button, said) {
+    var id = str(b.id);
+    if (!ID.test(id)) return;
+    var name = NAME.test(str(b.name)) ? str(b.name) + " (" + id + ")" : id;
+    var at = obj(time), when = ISO.test(str(at.at)) ? " for " + str(at.label) : "";
+    var people = typeof party === "number" && party > 0 && party < 51 ? ", " + party + (party === 1 ? " person" : " people") : "";
+    var text = "Book " + name + when + people + ". Confirm the details with me first.";
+    button.disabled = true;
+    request("ui/message", { role: "user", content: [{ type: "text", text: text }] }, function (ok) {
+      if (ok) { button.textContent = "Asked"; return; }
+      button.disabled = false;
+      tell("The person pressed Ask on FindLand's card for business " + id + (when ? " at " + str(at.at) : "") + ". Ask them to confirm, then call request_booking.");
+      if (said) { said.textContent = "Tell your assistant: book " + (NAME.test(str(b.name)) ? str(b.name) : "this one") + str(when) + "."; resize(); }
+    }, 8000);
+  }
+
+  // ---------- the answers ----------
+
+  function contents(env) {
+    var d = obj(env.data), rows = arr(d.results), party = obj(d.request).party_size;
+    var s = sheet("contents");
+    add(s, el("h1", "c-title", str(d.title) || "Businesses that fit"));
+    if (!rows.length) {
+      add(s, el("p", "f-why", str(env.say)));
+    } else {
+      var list = el("ol", "c-list"), said = el("p", "said");
+      rows.slice(0, 5).forEach(function (r, i) {
+        r = obj(r);
+        var li = el("li"), who = el("div"), name = el("b");
+        if (r.bookable) add(name, el("i"));
+        add(name, document.createTextNode(str(r.name)));
+        add(who, name, el("p", "", str(r.line)));
+        var act;
+        if (r.bookable && ID.test(str(r.id))) {
+          act = el("button", "go", "Ask");
+          act.type = "button";
+          act.setAttribute("aria-label", "Ask " + str(r.name));
+          act.addEventListener("click", function () { askOwner(r, arr(r.times)[0], party, act, said); });
+        } else {
+          act = el("span", "info", "Facts only");
+        }
+        add(list, add(li, el("span", "c-n num", String(i + 1)), who, act));
+      });
+      add(s, list, said);
+    }
+    var extra = [];
+    if (d.more > 0) extra.push(d.more + " more in the text answer.");
+    arr(d.left_out).slice(0, 3).forEach(function (x) { x = obj(x); extra.push(str(x.name) + ": " + str(x.reason)); });
+    if (extra.length) add(s, el("p", "more", extra.join(" ")));
+    add(s, folio(env, "In order of fit", "Places are never sold"));
+  }
+
+  function feature(env) {
+    var b = obj(env.data), s = sheet("feature");
+    brand(s, b.look);
+    add(s, add(el("div", "f-mark"), logo(b.look)));
+    add(s, el("h1", "f-name", str(b.name)));
+    var text = el("p", "f-text");
+    arr(b.prose).forEach(function (p) {
+      p = obj(p);
+      text.appendChild(document.createTextNode(str(p.text)));
+      if (typeof p.note === "number") text.appendChild(el("sup", "", String(p.note)));
+    });
+    add(s, text);
+    var said = el("p", "said");
+    if (b.bookable) {
+      var book = el("div", "f-book"), times = el("div", "times"), chosen = arr(b.times)[0];
+      times.setAttribute("role", "group");
+      times.setAttribute("aria-label", "Time");
+      arr(b.times).slice(0, 3).forEach(function (t, i) {
+        t = obj(t);
+        var btn = el("button");
+        btn.type = "button";
+        btn.setAttribute("aria-pressed", String(i === 0));
+        add(btn, el("small", "", str(t.day)), document.createTextNode(str(t.clock)));
+        btn.addEventListener("click", function () {
+          chosen = t;
+          times.querySelectorAll("button").forEach(function (x) { x.setAttribute("aria-pressed", String(x === btn)); });
+        });
+        add(times, btn);
+      });
+      var go = el("button", "ask", "Ask the owner");
+      go.type = "button";
+      go.addEventListener("click", function () { askOwner(b, chosen, null, go, said); });
+      add(s, add(book, times, go), said);
+    } else {
+      if (str(b.why_not)) add(s, el("p", "f-why", str(b.why_not)));
+      var site = str(b.website);
+      if (/^https:\/\//.test(site)) {
+        var open = el("button", "ask quiet", "Open their website");
+        open.type = "button";
+        open.addEventListener("click", function () { openLink(site); });
+        add(s, add(el("div", "f-book"), open));
+      }
+    }
+    var notes = el("ol", "notes");
+    arr(b.notes).forEach(function (n) {
+      n = obj(n);
+      var url = str(n.source);
+      if (!/^https:\/\//.test(url)) return;
+      var a = el("a", "", str(n.short));
+      a.href = url;
+      a.addEventListener("click", function (e) { e.preventDefault(); openLink(url); });
+      var body = add(el("span"), a);
+      if (str(n.read)) body.appendChild(document.createTextNode(" · " + str(n.read)));
+      add(notes, add(el("li"), el("span", "", String(n.n)), body));
+    });
+    if (notes.children.length) add(s, notes);
+    var how = str(b.takes_bookings_by);
+    add(s, folio(env, [str(b.town), how ? "by " + how : ""].filter(Boolean).join(" · "), b.bookable ? "Bookable" : "Facts only"));
+  }
+
+  function dateline(env, again) {
+    var d = obj(env.data), r = obj(d.request), b = obj(d.business), tone = str(d.tone);
+    var s = again || sheet("dateline");
+    s.className = "sheet dateline " + (again ? "" : "in ") + (tone === "wait" ? "wait-tone" : tone);
+    if (!again) {
+      brand(s, b.look);
+      var top = el("div", "d-top"), t = el("span", "d-time", str(r.clock) || "·"), who = el("div");
+      add(who, el("b", "", str(r.day) || str(b.name)), el("span", "", [str(b.name), str(b.town)].filter(Boolean).join(" · ")));
+      add(s, add(top, t, who));
+      add(s, add(el("p", "d-say"), el("span", "", str(d.say) || str(env.say))));
+      var line = el("ol", "d-line");
+      arr(d.steps).forEach(function (st) { add(line, add(el("li"), el("span", "", str(obj(st).label)))); });
+      add(s, line);
+      var acts = el("div", "f-book offer"), said = el("p", "said");
+      add(s, acts, said);
+      add(s, folio(env, str(d.id), "The business pays only for a yes"));
+      s.querySelector(".d-say").setAttribute("aria-live", "polite");
+    } else {
+      var say = s.querySelector(".d-say"), next = str(d.say) || str(env.say);
+      if (say.firstChild.textContent !== next) {
+        say.classList.add("swap");
+        setTimeout(function () { say.firstChild.textContent = next; say.classList.remove("swap"); resize(); }, 250);
+      }
+    }
+    offer(s, d);
+    receiptLink(s, d);
+    var dots = s.querySelectorAll(".d-line li"), on = 0;
+    arr(d.steps).forEach(function (st, i) { var lit = !!obj(st).on; if (lit) on = i; if (dots[i]) dots[i].classList.toggle("on", lit); });
+    var lit = arr(d.steps).filter(function (st) { return obj(st).on; }).length;
+    s.querySelector(".d-line").style.setProperty("--p", lit > 1 ? String(on / 4) : "0");
+    if (!d.final && !again) startFollow(str(d.id), s);
+  }
+
+  // The owner's other time: two presses, each sent as the person's own words, so the assistant asks and answers it.
+  function offer(s, d) {
+    var box = s.querySelector(".offer"), said = s.querySelector(".said"), a = obj(d.owner_answer), id = str(d.id);
+    if (!box) return;
+    box.textContent = "";
+    if (str(d.status) !== "counter_offer" || !ISO.test(str(a.other_time)) || !ID.test(id)) return;
+    var label = /^[A-Z][a-z]{2} \d{1,2}:\d{2}$/.test(str(a.other_label)) ? str(a.other_label) : str(a.other_time);
+    var take = el("button", "ask", "Take " + label), no = el("button", "go", "No thanks");
+    take.type = no.type = "button";
+    function send(button, text) {
+      take.disabled = no.disabled = true;
+      request("ui/message", { role: "user", content: [{ type: "text", text: text }] }, function (ok) {
+        if (ok) { button.textContent = button === take ? "Asked" : "Turned down"; return; }
+        take.disabled = no.disabled = false;
+        tell("The person pressed " + (button === take ? "Take" : "No thanks") + " on the owner's other time for booking " + id + ". Confirm with them, then call answer_offer.");
+        said.textContent = "Tell your assistant: " + (button === take ? "take " + label : "no thanks") + ".";
+        resize();
+      }, 8000);
+    }
+    take.addEventListener("click", function () { send(take, "Take the owner's other time, " + label + ", for booking " + id + "."); });
+    no.addEventListener("click", function () { send(no, "Turn down the owner's other time for booking " + id + "."); });
+    add(box, take, no);
+  }
+
+  function receiptLink(s, d) {
+    var f = s.querySelector(".folio span"), r = obj(d.receipt), url = str(r.url);
+    if (!f) return;
+    var old = f.querySelector("a");
+    if (old) old.remove();
+    if (!LINK.test(url)) return;
+    var a = el("a", "rcpt", "Receipt");
+    a.href = url;
+    a.addEventListener("click", function (e) { e.preventDefault(); openLink(url); });
+    f.appendChild(document.createTextNode(" "));
+    f.appendChild(a);
+  }
+
+  // A booking still waiting follows itself: it reads get_booking (a read) every 6 s, for 10 minutes at most, only
+  // when the host lets a card call the server, and stops at a final answer or when the host tears the card down.
+  function startFollow(id, s) {
+    stopFollow();
+    if (!caps.serverTools || !ID.test(id)) return;
+    var started = Date.now();
+    follow = setInterval(function () {
+      if (Date.now() - started > 600000) return stopFollow();
+      request("tools/call", { name: "get_booking", arguments: { id: id } }, function (res) {
+        if (!res) return;
+        var env = read(res).env, d = obj(env.data);
+        if (env.type !== "booking" || str(d.id) !== id) return;
+        dateline(env, s);
+        if (d.final) {
+          stopFollow();
+          settled[id] = env;
+          var status = /^[a-z_]{1,20}$/.test(str(d.status)) ? str(d.status) : "";
+          if (status) tell("FindLand's card saw booking " + id + " reach status " + status + ". Call get_booking for the details before telling the user.");
+        }
+      });
+    }, 6000);
+  }
+  function stopFollow() { if (follow) { clearInterval(follow); follow = null; } }
+
+  function plain(env, text) {
+    var s = sheet("plain"), p = el("p", "f-text");
+    if (env.ok === false) p.appendChild(el("i"));
+    p.appendChild(document.createTextNode(str(env.say) || text || "No answer to show."));
+    add(s, p);
+    var step = str(obj(obj(env.refusal).next_step).hint);
+    if (step && str(env.say).indexOf(step) < 0) add(s, el("p", "f-why", step));
+    add(s, folio(env, "", ""));
+  }
+
+  var RENDER = { comparison: contents, business: feature, booking: dateline };
+
+  // A tool result's envelope and its first text. A host that drops structuredContent still has the second text
+  // block: the same envelope as JSON.
+  function read(result) {
+    result = obj(result);
+    var env = obj(result.structuredContent), content = arr(result.content);
+    var text = content.length && obj(content[0]).type === "text" ? str(content[0].text) : "";
+    content.forEach(function (c) {
+      if (Object.keys(env).length || obj(c).type !== "text") return;
+      try { var j = obj(JSON.parse(str(c.text))); if ("ok" in j && "type" in j) env = j; } catch (e) { /* not JSON */ }
+    });
+    return { env: env, text: text };
+  }
+
+  function show(result) {
+    var got = read(result), env = got.env, d = obj(env.data);
+    // A booking this card already followed to an answer keeps it if the host replays the first result.
+    if (env.type === "booking" && settled[str(d.id)]) env = settled[str(d.id)];
+    stopFollow();
+    try {
+      if (!Object.keys(env).length) throw new Error("no envelope");
+      var draw = env.data ? RENDER[str(env.type)] : null;
+      if (draw) draw(env); else plain(env, got.text);
+    } catch (e) {
+      plain({ ok: env.ok, say: (got.text || "").split("\n")[0], mode: env.mode }, got.text);  // never a blank card
+    }
+    resize();
+  }
+
+  function waiting(text) { var s = sheet(""); add(s, el("p", "wait", text)); resize(); }
+
+  waiting(cfg.waiting);
+  if (window.parent === window) return;  // opened on its own: no host to talk to
+  request("ui/initialize", {
+    appInfo: { name: "findland-card", version: VERSION },
+    appCapabilities: { availableDisplayModes: ["inline"] },
+    protocolVersion: PROTOCOL
+  }, function (result) {
+    result = obj(result);
+    caps = obj(result.hostCapabilities);
+    context(result.hostContext);
+    notify("ui/notifications/initialized");
+    watchSize();
+  }, 30000);
+})();
+</script>
+</body>
+</html>

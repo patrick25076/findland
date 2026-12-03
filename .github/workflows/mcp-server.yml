@@ -1,0 +1,24 @@
+name: mcp-server
+on:
+  push:
+    branches: [main]
+    paths: ["mcp-server/**", ".github/workflows/mcp-server.yml"]
+  pull_request:
+    paths: ["mcp-server/**", ".github/workflows/mcp-server.yml"]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: mcp-server
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.7.9"
+      - run: uv sync --locked
+      - run: make check
+      - run: make evals

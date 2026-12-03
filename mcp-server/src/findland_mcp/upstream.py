@@ -1,0 +1,183 @@
+"""Our MCP client for the FindLand app's MCP (Patrick's, on Vercel): one JSON-RPC `tools/call` per request.
+
+That server is stateless Streamable HTTP (mcp-handler): it answers a `tools/call` without a session, as
+`application/json` or as one SSE `message` event. So this client sends one POST per call and reads either.
+
+Failure rules (kit rules 4 and 13):
+- A read is retried once, on a transport error only (connection refused or reset, a broken stream), never after
+  a full timeout and never on an HTTP status or a JSON-RPC error.
+- A write is never retried. If the connection was never made, nothing was sent (`unavailable`). Any later
+  failure means the owner may have the request (`unknown`): never shown as success, never resent blind.
+- After three failures in a row the circuit opens for 30 s and calls answer `unavailable` at once.
+"""
+
+import itertools
+import json
+from collections.abc import Mapping
+from dataclasses import dataclass
+from typing import Any, Final, Literal, Protocol
+
+import httpx
+
+from findland_mcp.log import emit
+from findland_mcp.resilience import CircuitBreaker
+
+MAX_BODY: Final = 2_000_000
+PROTOCOL: Final = "2025-06-18"
+
+
+@dataclass(frozen=True)
+class Reply:
+    """What the tool answered. `data` is its structuredContent (or its text parsed as JSON)."""
+
+    data: dict[str, Any]
+    is_error: bool
+    text: str
+
+
+@dataclass(frozen=True)
+class Failed:
+    """No usable answer. `unavailable`: nothing was changed. `unknown`: a write may have gone through.
+    `rejected`: the service answered with a JSON-RPC error (a bad argument, an unknown tool)."""
+
+    kind: Literal["unavailable", "unknown", "rejected"]
+    detail: str
+
+
+Outcome = Reply | Failed
+
+
+class Upstream(Protocol):
+    """The FindLand app's five tools, by their names there."""
+
+    @property
+    def mode(self) -> Literal["live", "fixture"]: ...
+
+    async def call(self, tool: str, args: Mapping[str, Any], *, write: bool) -> Outcome: ...
+
+
+class HttpUpstream:
+    def __init__(
+        self,
+        url: str,
+        *,
+        read_timeout: float = 25.0,
+        write_timeout: float = 25.0,
+        token: str | None = None,
+        transport: httpx.AsyncBaseTransport | None = None,
+        breaker: CircuitBreaker | None = None,
+    ) -> None:
+        self.url = url
+        self._read, self._write = read_timeout, write_timeout
+        headers = {
+            "accept": "application/json, text/event-stream",
+            "content-type": "application/json",
+            "mcp-protocol-version": PROTOCOL,
+            "user-agent": "findland-mcp/0.1",
+        }
+        if token:
+            headers["authorization"] = f"Bearer {token}"
+        self._client = httpx.AsyncClient(transport=transport, headers=headers, follow_redirects=False)
+        self.breaker = breaker or CircuitBreaker()
+        self._ids = itertools.count(1)
+
+    @property
+    def mode(self) -> Literal["live", "fixture"]:
+        return "live"
+
+    async def aclose(self) -> None:
+        await self._client.aclose()
+
+    async def call(self, tool: str, args: Mapping[str, Any], *, write: bool) -> Outcome:
+        if not self.breaker.allow():
+            return Failed("unavailable", "circuit open")
+        attempts = 1 if write else 2
+        last: Failed = Failed("unavailable", "not tried")
+        for attempt in range(attempts):
+            rpc_id = next(self._ids)
+            body = {"jsonrpc": "2.0", "id": rpc_id, "method": "tools/call", "params": {"name": tool, "arguments": dict(args)}}
+            try:
+                resp = await self._client.post(self.url, json=body, timeout=self._write if write else self._read)
+            except (httpx.ConnectError, httpx.ConnectTimeout) as e:  # the request never left: nothing was sent
+                self.breaker.failure()
+                last = Failed("unavailable", type(e).__name__)
+                emit("upstream.failed", {"tool": tool, "error": last.detail, "attempt": attempt + 1})
+                if write:
+                    return last
+                continue
+            except httpx.TransportError as e:  # it may have arrived
+                self.breaker.failure()
+                emit("upstream.failed", {"tool": tool, "error": type(e).__name__, "attempt": attempt + 1})
+                if write:
+                    return Failed("unknown", type(e).__name__)
+                last = Failed("unavailable", type(e).__name__)
+                if isinstance(e, httpx.TimeoutException):
+                    return last  # a full timeout already spent: no second wait inside the host's deadline
+                continue
+            outcome = self._read_response(resp, rpc_id, write)
+            if isinstance(outcome, Failed) and outcome.kind != "rejected":
+                self.breaker.failure()
+            else:
+                self.breaker.success()
+            return outcome
+        return last
+
+    def _read_response(self, resp: httpx.Response, rpc_id: int, write: bool) -> Outcome:
+        if resp.status_code >= 500:
+            return Failed("unknown" if write else "unavailable", f"HTTP {resp.status_code}")
+        if resp.status_code >= 400:
+            return Failed("rejected", f"HTTP {resp.status_code}")
+        raw = resp.content[:MAX_BODY]
+        message = _message(raw, resp.headers.get("content-type", ""), rpc_id)
+        if message is None:
+            return Failed("unknown" if write else "unavailable", "unreadable answer")
+        if "error" in message:
+            err = message["error"] if isinstance(message["error"], dict) else {}
+            return Failed("rejected", str(err.get("message", "error"))[:200])
+        result = message.get("result")
+        if not isinstance(result, dict):
+            return Failed("unknown" if write else "unavailable", "no result")
+        return reply_of(result)
+
+
+def _message(raw: bytes, content_type: str, rpc_id: int) -> dict[str, Any] | None:
+    """The JSON-RPC answer to `rpc_id`, from a JSON body or from an SSE stream's `data:` lines."""
+    try:
+        text = raw.decode("utf-8")
+    except UnicodeDecodeError:
+        return None
+    candidates: list[Any] = []
+    if "text/event-stream" in content_type:
+        for line in text.splitlines():
+            if line.startswith("data:"):
+                try:
+                    candidates.append(json.loads(line[5:].strip()))
+                except ValueError:
+                    continue
+    else:
+        try:
+            candidates.append(json.loads(text))
+        except ValueError:
+            return None
+    for c in candidates:
+        if isinstance(c, dict) and c.get("id") == rpc_id and ("result" in c or "error" in c):
+            return c
+    return None
+
+
+def reply_of(result: Mapping[str, Any]) -> Reply:
+    """A CallToolResult as a Reply: structuredContent when there is one, else its first text parsed as JSON,
+    else the text itself as an error message (`Error: ...`, as the FindLand app writes a thrown error)."""
+    content = result.get("content")
+    text = ""
+    if isinstance(content, list) and content and isinstance(content[0], dict):
+        text = str(content[0].get("text", ""))
+    is_error = bool(result.get("isError"))
+    data = result.get("structuredContent")
+    if not isinstance(data, dict):
+        try:
+            parsed = json.loads(text)
+            data = parsed if isinstance(parsed, dict) else {}
+        except ValueError:
+            data = {"error": text.removeprefix("Error:").strip()[:300]} if is_error else {}
+    return Reply(data=data, is_error=is_error, text=text[:2000])

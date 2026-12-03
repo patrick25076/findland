@@ -1,0 +1,848 @@
+{
+ "now": "2026-12-03T09:30:00+00:00",
+ "cases": [
+  {
+   "name": "party over the limit is left out",
+   "ask": {
+    "query": "plumber",
+    "town": "Helsinki",
+    "when": "2026-12-04T09:00",
+    "party_size": 6
+   },
+   "businesses": [
+    {
+     "doorId": "small",
+     "name": "Business small",
+     "town": "Helsinki",
+     "canBook": true,
+     "limits": {
+      "maxPartySize": 4,
+      "days": [
+       "mon",
+       "tue",
+       "wed",
+       "thu",
+       "fri"
+      ],
+      "fromHour": 8,
+      "toHour": 16
+     }
+    },
+    {
+     "doorId": "big",
+     "name": "Business big",
+     "town": "Helsinki",
+     "canBook": true,
+     "limits": {
+      "maxPartySize": 8,
+      "days": [
+       "mon",
+       "tue",
+       "wed",
+       "thu",
+       "fri"
+      ],
+      "fromHour": 8,
+      "toHour": 16
+     }
+    }
+   ],
+   "expect": {
+    "order": [
+     "big"
+    ],
+    "left_out": [
+     "small"
+    ]
+   }
+  },
+  {
+   "name": "outside the owner's hours comes after one that fits",
+   "ask": {
+    "query": "plumber",
+    "when": "2026-12-04T17:00"
+   },
+   "businesses": [
+    {
+     "doorId": "early",
+     "name": "Business early",
+     "town": "Helsinki",
+     "canBook": true,
+     "limits": {
+      "maxPartySize": 4,
+      "days": [
+       "mon",
+       "tue",
+       "wed",
+       "thu",
+       "fri"
+      ],
+      "fromHour": 8,
+      "toHour": 16
+     }
+    },
+    {
+     "doorId": "late",
+     "name": "Business late",
+     "town": "Helsinki",
+     "canBook": true,
+     "limits": {
+      "maxPartySize": 4,
+      "days": [
+       "mon",
+       "tue",
+       "wed",
+       "thu",
+       "fri"
+      ],
+      "fromHour": 8,
+      "toHour": 20
+     }
+    }
+   ],
+   "expect": {
+    "order": [
+     "late",
+     "early"
+    ]
+   }
+  },
+  {
+   "name": "outside the owner's days comes after one that fits",
+   "ask": {
+    "query": "sauna",
+    "when": "2026-12-05T12:00"
+   },
+   "businesses": [
+    {
+     "doorId": "weekdays",
+     "name": "Business weekdays",
+     "town": "Helsinki",
+     "canBook": true,
+     "limits": {
+      "maxPartySize": 4,
+      "days": [
+       "mon",
+       "tue",
+       "wed",
+       "thu",
+       "fri"
+      ],
+      "fromHour": 8,
+      "toHour": 16
+     }
+    },
+    {
+     "doorId": "weekend",
+     "name": "Business weekend",
+     "town": "Helsinki",
+     "canBook": true,
+     "limits": {
+      "maxPartySize": 4,
+      "days": [
+       "sat",
+       "sun"
+      ],
+      "fromHour": 8,
+      "toHour": 16
+     }
+    }
+   ],
+   "expect": {
+    "order": [
+     "weekend",
+     "weekdays"
+    ]
+   }
+  },
+  {
+   "name": "unclaimed comes after bookable",
+   "ask": {
+    "query": "plumber",
+    "when": "2026-12-04T09:00"
+   },
+   "businesses": [
+    {
+     "doorId": "unclaimed",
+     "name": "Business unclaimed",
+     "town": "Helsinki",
+     "canBook": false,
+     "limits": {
+      "maxPartySize": 4,
+      "days": [
+       "mon",
+       "tue",
+       "wed",
+       "thu",
+       "fri"
+      ],
+      "fromHour": 8,
+      "toHour": 16
+     },
+     "whyNot": "The owner has not claimed this door yet."
+    },
+    {
+     "doorId": "claimed",
+     "name": "Business claimed",
+     "town": "Helsinki",
+     "canBook": true,
+     "limits": {
+      "maxPartySize": 4,
+      "days": [
+       "mon",
+       "tue",
+       "wed",
+       "thu",
+       "fri"
+      ],
+      "fromHour": 8,
+      "toHour": 16
+     }
+    }
+   ],
+   "expect": {
+    "order": [
+     "claimed",
+     "unclaimed"
+    ]
+   }
+  },
+  {
+   "name": "an empty wallet ranks with facts-only",
+   "ask": {
+    "query": "plumber",
+    "when": "2026-12-04T09:00"
+   },
+   "businesses": [
+    {
+     "doorId": "empty",
+     "name": "Business empty",
+     "town": "Helsinki",
+     "canBook": false,
+     "limits": {
+      "maxPartySize": 4,
+      "days": [
+       "mon",
+       "tue",
+       "wed",
+       "thu",
+       "fri"
+      ],
+      "fromHour": 8,
+      "toHour": 16
+     },
+     "whyNot": "This business cannot take requests through us right now."
+    },
+    {
+     "doorId": "funded",
+     "name": "Business funded",
+     "town": "Helsinki",
+     "canBook": true,
+     "limits": {
+      "maxPartySize": 4,
+      "days": [
+       "mon",
+       "tue",
+       "wed",
+       "thu",
+       "fri"
+      ],
+      "fromHour": 8,
+      "toHour": 16
+     }
+    }
+   ],
+   "expect": {
+    "order": [
+     "funded",
+     "empty"
+    ]
+   }
+  },
+  {
+   "name": "the owner who answers more often comes first",
+   "ask": {
+    "query": "plumber",
+    "when": "2026-12-04T09:00"
+   },
+   "businesses": [
+    {
+     "doorId": "slow",
+     "name": "Business slow",
+     "town": "Helsinki",
+     "canBook": true,
+     "limits": {
+      "maxPartySize": 4,
+      "days": [
+       "mon",
+       "tue",
+       "wed",
+       "thu",
+       "fri"
+      ],
+      "fromHour": 8,
+      "toHour": 16
+     },
+     "answerRate": 0.4
+    },
+    {
+     "doorId": "fast",
+     "name": "Business fast",
+     "town": "Helsinki",
+     "canBook": true,
+     "limits": {
+      "maxPartySize": 4,
+      "days": [
+       "mon",
+       "tue",
+       "wed",
+       "thu",
+       "fri"
+      ],
+      "fromHour": 8,
+      "toHour": 16
+     },
+     "answerRate": 0.9
+    },
+    {
+     "doorId": "mid",
+     "name": "Business mid",
+     "town": "Helsinki",
+     "canBook": true,
+     "limits": {
+      "maxPartySize": 4,
+      "days": [
+       "mon",
+       "tue",
+       "wed",
+       "thu",
+       "fri"
+      ],
+      "fromHour": 8,
+      "toHour": 16
+     },
+     "answerRate": 0.7
+    }
+   ],
+   "expect": {
+    "order": [
+     "fast",
+     "mid",
+     "slow"
+    ]
+   }
+  },
+  {
+   "name": "no history counts as one half",
+   "ask": {
+    "query": "plumber",
+    "when": "2026-12-04T09:00"
+   },
+   "businesses": [
+    {
+     "doorId": "low",
+     "name": "Business low",
+     "town": "Helsinki",
+     "canBook": true,
+     "limits": {
+      "maxPartySize": 4,
+      "days": [
+       "mon",
+       "tue",
+       "wed",
+       "thu",
+       "fri"
+      ],
+      "fromHour": 8,
+      "toHour": 16
+     },
+     "answerRate": 0.3
+    },
+    {
+     "doorId": "new",
+     "name": "Business new",
+     "town": "Helsinki",
+     "canBook": true,
+     "limits": {
+      "maxPartySize": 4,
+      "days": [
+       "mon",
+       "tue",
+       "wed",
+       "thu",
+       "fri"
+      ],
+      "fromHour": 8,
+      "toHour": 16
+     }
+    },
+    {
+     "doorId": "high",
+     "name": "Business high",
+     "town": "Helsinki",
+     "canBook": true,
+     "limits": {
+      "maxPartySize": 4,
+      "days": [
+       "mon",
+       "tue",
+       "wed",
+       "thu",
+       "fri"
+      ],
+      "fromHour": 8,
+      "toHour": 16
+     },
+     "answerRate": 0.6
+    }
+   ],
+   "expect": {
+    "order": [
+     "high",
+     "new",
+     "low"
+    ]
+   }
+  },
+  {
+   "name": "fit beats bookable",
+   "ask": {
+    "query": "plumber",
+    "when": "2026-12-04T18:00"
+   },
+   "businesses": [
+    {
+     "doorId": "bookable-closed",
+     "name": "Business bookable-closed",
+     "town": "Helsinki",
+     "canBook": true,
+     "limits": {
+      "maxPartySize": 4,
+      "days": [
+       "mon",
+       "tue",
+       "wed",
+       "thu",
+       "fri"
+      ],
+      "fromHour": 8,
+      "toHour": 16
+     }
+    },
+    {
+     "doorId": "facts-open",
+     "name": "Business facts-open",
+     "town": "Helsinki",
+     "canBook": false,
+     "limits": {
+      "maxPartySize": 4,
+      "days": [
+       "mon",
+       "tue",
+       "wed",
+       "thu",
+       "fri"
+      ],
+      "fromHour": 8,
+      "toHour": 20
+     },
+     "whyNot": "Not claimed."
+    }
+   ],
+   "expect": {
+    "order": [
+     "facts-open",
+     "bookable-closed"
+    ]
+   }
+  },
+  {
+   "name": "ties keep one order for the same request on the same day",
+   "ask": {
+    "query": "plumber",
+    "when": "2026-12-04T09:00"
+   },
+   "businesses": [
+    {
+     "doorId": "a",
+     "name": "Business a",
+     "town": "Helsinki",
+     "canBook": true,
+     "limits": {
+      "maxPartySize": 4,
+      "days": [
+       "mon",
+       "tue",
+       "wed",
+       "thu",
+       "fri"
+      ],
+      "fromHour": 8,
+      "toHour": 16
+     }
+    },
+    {
+     "doorId": "b",
+     "name": "Business b",
+     "town": "Helsinki",
+     "canBook": true,
+     "limits": {
+      "maxPartySize": 4,
+      "days": [
+       "mon",
+       "tue",
+       "wed",
+       "thu",
+       "fri"
+      ],
+      "fromHour": 8,
+      "toHour": 16
+     }
+    },
+    {
+     "doorId": "c",
+     "name": "Business c",
+     "town": "Helsinki",
+     "canBook": true,
+     "limits": {
+      "maxPartySize": 4,
+      "days": [
+       "mon",
+       "tue",
+       "wed",
+       "thu",
+       "fri"
+      ],
+      "fromHour": 8,
+      "toHour": 16
+     }
+    },
+    {
+     "doorId": "d",
+     "name": "Business d",
+     "town": "Helsinki",
+     "canBook": true,
+     "limits": {
+      "maxPartySize": 4,
+      "days": [
+       "mon",
+       "tue",
+       "wed",
+       "thu",
+       "fri"
+      ],
+      "fromHour": 8,
+      "toHour": 16
+     }
+    }
+   ],
+   "expect": {
+    "tie_set": [
+     "a",
+     "b",
+     "c",
+     "d"
+    ],
+    "stable": true
+   }
+  },
+  {
+   "name": "a price or a fee never moves a place",
+   "ask": {
+    "query": "plumber",
+    "when": "2026-12-04T09:00"
+   },
+   "businesses": [
+    {
+     "doorId": "cheap",
+     "name": "Business cheap",
+     "town": "Helsinki",
+     "canBook": true,
+     "limits": {
+      "maxPartySize": 4,
+      "days": [
+       "mon",
+       "tue",
+       "wed",
+       "thu",
+       "fri"
+      ],
+      "fromHour": 8,
+      "toHour": 16
+     },
+     "answerRate": 0.5,
+     "offers": [
+      {
+       "name": "Visit",
+       "price": "€40"
+      }
+     ],
+     "fee": 0
+    },
+    {
+     "doorId": "paid",
+     "name": "Business paid",
+     "town": "Helsinki",
+     "canBook": true,
+     "limits": {
+      "maxPartySize": 4,
+      "days": [
+       "mon",
+       "tue",
+       "wed",
+       "thu",
+       "fri"
+      ],
+      "fromHour": 8,
+      "toHour": 16
+     },
+     "answerRate": 0.5,
+     "offers": [
+      {
+       "name": "Visit",
+       "price": "€400"
+      }
+     ],
+     "fee": 99,
+     "credits": 1000
+    }
+   ],
+   "expect": {
+    "same_order_without": [
+     "offers",
+     "fee",
+     "credits"
+    ]
+   }
+  },
+  {
+   "name": "a time with an offset is read as Helsinki time",
+   "ask": {
+    "query": "plumber",
+    "when": "2026-12-04T06:30:00Z"
+   },
+   "businesses": [
+    {
+     "doorId": "opens-8",
+     "name": "Business opens-8",
+     "town": "Helsinki",
+     "canBook": true,
+     "limits": {
+      "maxPartySize": 4,
+      "days": [
+       "mon",
+       "tue",
+       "wed",
+       "thu",
+       "fri"
+      ],
+      "fromHour": 8,
+      "toHour": 16
+     }
+    },
+    {
+     "doorId": "opens-9",
+     "name": "Business opens-9",
+     "town": "Helsinki",
+     "canBook": true,
+     "limits": {
+      "maxPartySize": 4,
+      "days": [
+       "mon",
+       "tue",
+       "wed",
+       "thu",
+       "fri"
+      ],
+      "fromHour": 9,
+      "toHour": 16
+     }
+    }
+   ],
+   "expect": {
+    "order": [
+     "opens-8",
+     "opens-9"
+    ],
+    "chips": {
+     "opens-8": [
+      "fits_time"
+     ]
+    }
+   }
+  },
+  {
+   "name": "a town matches with or without accents",
+   "ask": {
+    "query": "sauna",
+    "town": "Hameenlinna"
+   },
+   "businesses": [
+    {
+     "doorId": "h",
+     "name": "Business h",
+     "town": "Hämeenlinna",
+     "canBook": true,
+     "limits": {
+      "maxPartySize": 4,
+      "days": [
+       "mon",
+       "tue",
+       "wed",
+       "thu",
+       "fri"
+      ],
+      "fromHour": 8,
+      "toHour": 16
+     }
+    }
+   ],
+   "expect": {
+    "chips": {
+     "h": [
+      "in_area",
+      "bookable_now"
+     ]
+    }
+   }
+  },
+  {
+   "name": "at most five, and the rest are counted",
+   "ask": {
+    "query": "plumber"
+   },
+   "businesses": [
+    {
+     "doorId": "p0",
+     "name": "Business p0",
+     "town": "Helsinki",
+     "canBook": true,
+     "limits": {
+      "maxPartySize": 4,
+      "days": [
+       "mon",
+       "tue",
+       "wed",
+       "thu",
+       "fri"
+      ],
+      "fromHour": 8,
+      "toHour": 16
+     }
+    },
+    {
+     "doorId": "p1",
+     "name": "Business p1",
+     "town": "Helsinki",
+     "canBook": true,
+     "limits": {
+      "maxPartySize": 4,
+      "days": [
+       "mon",
+       "tue",
+       "wed",
+       "thu",
+       "fri"
+      ],
+      "fromHour": 8,
+      "toHour": 16
+     }
+    },
+    {
+     "doorId": "p2",
+     "name": "Business p2",
+     "town": "Helsinki",
+     "canBook": true,
+     "limits": {
+      "maxPartySize": 4,
+      "days": [
+       "mon",
+       "tue",
+       "wed",
+       "thu",
+       "fri"
+      ],
+      "fromHour": 8,
+      "toHour": 16
+     }
+    },
+    {
+     "doorId": "p3",
+     "name": "Business p3",
+     "town": "Helsinki",
+     "canBook": true,
+     "limits": {
+      "maxPartySize": 4,
+      "days": [
+       "mon",
+       "tue",
+       "wed",
+       "thu",
+       "fri"
+      ],
+      "fromHour": 8,
+      "toHour": 16
+     }
+    },
+    {
+     "doorId": "p4",
+     "name": "Business p4",
+     "town": "Helsinki",
+     "canBook": true,
+     "limits": {
+      "maxPartySize": 4,
+      "days": [
+       "mon",
+       "tue",
+       "wed",
+       "thu",
+       "fri"
+      ],
+      "fromHour": 8,
+      "toHour": 16
+     }
+    },
+    {
+     "doorId": "p5",
+     "name": "Business p5",
+     "town": "Helsinki",
+     "canBook": true,
+     "limits": {
+      "maxPartySize": 4,
+      "days": [
+       "mon",
+       "tue",
+       "wed",
+       "thu",
+       "fri"
+      ],
+      "fromHour": 8,
+      "toHour": 16
+     }
+    },
+    {
+     "doorId": "p6",
+     "name": "Business p6",
+     "town": "Helsinki",
+     "canBook": true,
+     "limits": {
+      "maxPartySize": 4,
+      "days": [
+       "mon",
+       "tue",
+       "wed",
+       "thu",
+       "fri"
+      ],
+      "fromHour": 8,
+      "toHour": 16
+     }
+    }
+   ],
+   "expect": {
+    "count": 5,
+    "more": 2
+   }
+  }
+ ]
+}
