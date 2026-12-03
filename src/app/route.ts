@@ -40,7 +40,7 @@ const HTML = `<!doctype html>
         <h1 id="headline" class="enter"><img src="/edition/assets/findland.svg" width="1000" height="224" alt="FindLand"><span class="sr-only">: book local businesses from any AI assistant</span></h1>
         <p class="launch-dek enter">Any business, bookable by AI.<br> Even the ones that only answer the phone.</p>
         <div class="launch-actions enter"><a class="button bright" href="#demo-frame">Try a booking</a><a class="quiet-action" href="/claim/door-demo-business">Your business? Claim it</a></div>
-        <p class="hero-facts enter">Works in Claude today. Free to list. Owners pay €1 to €6 per confirmed booking.</p>
+        <p class="hero-facts enter">Works in Claude and ChatGPT today. Free to list. Owners pay €1 to €6 per confirmed booking.</p>
       </div>
       <div class="optics" data-finish="ice"><div class="optic-art"><img id="lens-art" src="/edition/assets/ice-lens.webp" alt="" width="1350" height="1350" fetchpriority="high"></div></div>
       </div>
@@ -50,14 +50,14 @@ const HTML = `<!doctype html>
     <section class="logo-strip" aria-label="Built with Keenable, CREEM and boat">
       <div class="logo-track">
         <ul class="logo-set" role="list">
-          <li class="logo-item"><img class="mark" src="/edition/logos/keenable.png" alt="" width="160" height="94"><b>Keenable</b><span>reads each business’s own website</span></li>
-          <li class="logo-item"><img src="/edition/logos/creem.svg" alt="CREEM" width="111" height="24"><span>prepaid wallets, charged per booking</span></li>
-          <li class="logo-item"><img src="/edition/logos/boat.svg" alt="boat" width="86" height="24"><span>browsers that fill booking forms</span></li>
+          <li class="logo-item"><img class="mark" src="/edition/logos/keenable.png" alt="" width="160" height="94"><b>Keenable</b></li>
+          <li class="logo-item"><img src="/edition/logos/creem.svg" alt="CREEM" width="111" height="24"></li>
+          <li class="logo-item"><img src="/edition/logos/boat.svg" alt="boat" width="86" height="24"></li>
         </ul>
         <ul class="logo-set" aria-hidden="true">
-          <li class="logo-item"><img class="mark" src="/edition/logos/keenable.png" alt="" width="160" height="94"><b>Keenable</b><span>reads each business’s own website</span></li>
-          <li class="logo-item"><img src="/edition/logos/creem.svg" alt="" width="111" height="24"><span>prepaid wallets, charged per booking</span></li>
-          <li class="logo-item"><img src="/edition/logos/boat.svg" alt="" width="86" height="24"><span>browsers that fill booking forms</span></li>
+          <li class="logo-item"><img class="mark" src="/edition/logos/keenable.png" alt="" width="160" height="94"><b>Keenable</b></li>
+          <li class="logo-item"><img src="/edition/logos/creem.svg" alt="" width="111" height="24"></li>
+          <li class="logo-item"><img src="/edition/logos/boat.svg" alt="" width="86" height="24"></li>
         </ul>
       </div>
     </section>

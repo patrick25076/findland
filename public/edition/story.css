@@ -16,16 +16,16 @@ html[data-motion-playing="false"] .px-icon rect{animation:none!important}
 .fixture-note a,.lede a{color:#d0d6d1;text-decoration:underline;text-decoration-color:#6d766e;text-underline-offset:4px}
 
 /* Logo marquee */
-.logo-strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#0b0d0c;overflow:hidden;position:relative}
-.logo-strip::before,.logo-strip::after{content:"";position:absolute;top:0;bottom:0;width:min(16vw,180px);z-index:1;pointer-events:none}
-.logo-strip::before{left:0;background:linear-gradient(90deg,#0b0d0c,transparent)}
-.logo-strip::after{right:0;background:linear-gradient(270deg,#0b0d0c,transparent)}
-.logo-track{display:flex;width:max-content;animation:marquee 42s linear infinite}
-.logo-set{display:flex;align-items:center;gap:clamp(56px,8vw,120px);padding:26px clamp(28px,4vw,60px)}
+.logo-strip{background:var(--night);overflow:hidden;position:relative;padding:clamp(10px,2vw,26px) 0}
+.logo-strip::before,.logo-strip::after{content:"";position:absolute;top:0;bottom:0;width:min(26vw,320px);z-index:1;pointer-events:none}
+.logo-strip::before{left:0;background:linear-gradient(90deg,var(--night),transparent)}
+.logo-strip::after{right:0;background:linear-gradient(270deg,var(--night),transparent)}
+.logo-track{display:flex;width:max-content;animation:marquee 60s linear infinite}
+.logo-set{display:flex;align-items:center;gap:clamp(72px,10vw,160px);padding:22px clamp(36px,5vw,80px);margin:0;list-style:none}
 .logo-item{display:flex;align-items:center;gap:16px;white-space:nowrap}
-.logo-item img{height:24px;width:auto;filter:brightness(0) invert(1);opacity:.86}
+.logo-item img{height:24px;width:auto;filter:brightness(0) invert(1);opacity:.62}
 .logo-item .mark{height:22px}
-.logo-item b{font:700 1.2rem/1 var(--ui);letter-spacing:-.02em;color:#eef1ee;opacity:.9}
+.logo-item b{font:700 1.2rem/1 var(--ui);letter-spacing:-.02em;color:#eef1ee;opacity:.62}
 .logo-item span{font:.82rem/1.3 var(--ui);color:#8f988f}
 .logo-strip:hover .logo-track,.logo-strip:focus-within .logo-track,html[data-motion-playing="false"] .logo-track{animation-play-state:paused}
 @keyframes marquee{to{transform:translateX(-50%)}}
