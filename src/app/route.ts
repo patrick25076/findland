@@ -2,12 +2,23 @@
 // The booking demo here uses sample businesses; the live service is the MCP address under Connect.
 import { icon, page } from "@/edition-site/shell";
 
+// Three logos, repeated so one set is always wider than the screen: the marquee never shows a gap.
+const LOGOS = (named: boolean) =>
+  `<li class="logo-item"><img class="mark" src="/edition/logos/keenable.png" alt="" width="160" height="94"><b>Keenable</b></li>` +
+  `<li class="logo-item"><img src="/edition/logos/creem.svg" alt="${named ? "CREEM" : ""}" width="111" height="24"></li>` +
+  `<li class="logo-item"><img src="/edition/logos/boat.svg" alt="${named ? "boat" : ""}" width="86" height="24"></li>`;
+
 const BODY = `    <section class="hero" aria-labelledby="headline">
       <div class="sky-field" aria-hidden="true"><canvas id="pixel-night"></canvas></div>
       <div class="wrap launch-stage"><div class="launch-copy">
         <h1 id="headline" class="enter"><img src="/edition/assets/findland.svg" width="1000" height="224" alt="FindLand"><span class="sr-only">: book local businesses from any AI assistant</span></h1>
         <p class="launch-dek enter">Any business, bookable by AI.<br> Even the ones that only answer the phone.</p>
-        <div class="launch-actions enter"><a class="button bright" href="#demo-frame">Try a booking</a><a class="quiet-action" href="/owners">Your business? Claim it</a></div>
+        <form id="find-form" class="find-box enter" action="/find" role="search">
+          <label class="sr-only" for="find-q">What do you need?</label>
+          <textarea id="find-q" name="q" rows="1" maxlength="160" placeholder="A husky safari for two in Rovaniemi on Friday"></textarea>
+          <button class="button bright" type="submit">Find</button>
+        </form>
+        <div class="launch-actions enter"><a class="quiet-action" href="#demo-frame">Try a sample booking</a><a class="quiet-action" href="/owners">Your business? Claim it</a></div>
         <p class="hero-facts enter">Works in Claude and ChatGPT today. Free to list. €3 per confirmed booking.</p>
       </div>
       <div class="optics" data-finish="ice"><div class="optic-art"><img id="lens-art" src="/edition/assets/ice-lens.webp" alt="" width="1350" height="1350" fetchpriority="high"></div></div>
@@ -15,18 +26,12 @@ const BODY = `    <section class="hero" aria-labelledby="headline">
       <button class="sky-control" data-motion-control type="button" aria-label="Pause motion"><span class="motion-icon" aria-hidden="true"></span><span class="motion-word">Pause motion</span></button>
     </section>
 
+    <section id="find-results" class="find-results" aria-live="polite" hidden><div class="wrap"><p id="find-status" class="find-status"></p></div></section>
+
     <section class="logo-strip" aria-label="Built with Keenable, CREEM and boat">
       <div class="logo-track">
-        <ul class="logo-set" role="list">
-          <li class="logo-item"><img class="mark" src="/edition/logos/keenable.png" alt="" width="160" height="94"><b>Keenable</b></li>
-          <li class="logo-item"><img src="/edition/logos/creem.svg" alt="CREEM" width="111" height="24"></li>
-          <li class="logo-item"><img src="/edition/logos/boat.svg" alt="boat" width="86" height="24"></li>
-        </ul>
-        <ul class="logo-set" aria-hidden="true">
-          <li class="logo-item"><img class="mark" src="/edition/logos/keenable.png" alt="" width="160" height="94"><b>Keenable</b></li>
-          <li class="logo-item"><img src="/edition/logos/creem.svg" alt="" width="111" height="24"></li>
-          <li class="logo-item"><img src="/edition/logos/boat.svg" alt="" width="86" height="24"></li>
-        </ul>
+        <ul class="logo-set" role="list">${LOGOS(true).repeat(1)}${LOGOS(false).repeat(3)}</ul>
+        <ul class="logo-set" aria-hidden="true">${LOGOS(false).repeat(4)}</ul>
       </div>
     </section>
 
@@ -86,6 +91,6 @@ export function GET() {
     description:
       "FindLand lets Claude, ChatGPT and other AI assistants book local businesses that only take bookings by phone. Owners answer from their phone and pay only for confirmed bookings.",
     body: BODY,
-    scripts: ["/edition/edition-sky.js", "/edition/cards/fixtures.js", "/edition/edition-booking.js", "/edition/connect.js"],
+    scripts: ["/edition/find.js", "/edition/edition-sky.js", "/edition/cards/fixtures.js", "/edition/edition-booking.js", "/edition/connect.js"],
   });
 }
