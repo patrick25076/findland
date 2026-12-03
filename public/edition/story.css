@@ -725,3 +725,5 @@ html[data-motion-playing="false"] .relay-wire i{animation:none}
 .relay .story-head{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:end}
 .relay .story-head .lede{margin:0}
 @media(max-width:860px){.relay .story-head{grid-template-columns:1fr}}
+.gap-before .gap-tag{background:rgba(238,242,246,.12);color:#c7d0dc;border:1px solid rgba(238,242,246,.16)}
+.gap-after .gap-tag{background:#3dffa2;color:#04102a;box-shadow:0 0 22px -4px rgba(61,255,162,.7)}
