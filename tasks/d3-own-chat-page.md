@@ -1,5 +1,5 @@
 owner: Patrick's agent d3
-status: doing
+status: done
 folders: src/app/chat
 on the demo path: step 2, as the fallback if the connector inside Claude does not work
 
@@ -14,4 +14,4 @@ On the live address: one booking made from `/chat` on fakes, the tool calls visi
 booking shows up on the owner's confirm page.
 
 ## Result
-BLOCKED on env, status stays doing. Shipped /chat (src/app/chat): Claude Sonnet 5.5 with tool use calls the same five functions as /api/mcp (imported from its tools.ts), every call and result streams onto the page with fact source links and a link to the owner's confirm page; get_booking waits up to 20 s server side while the owner has not answered. Without ANTHROPIC_API_KEY a fixed offline script walks the same tools. Proof: on localhost the full path works (chat booking, confirmed on /r/<id>, chat shows in_window). On findland.app the chat runs and makes the request (offline mode), but /r/<id> is 404 because /api/health/store says memory, not shared. Needed on Vercel: ANTHROPIC_API_KEY, and the Upstash pair (KV_REST_API_URL/TOKEN) from task s1; then rerun the proof, nothing in /chat has to change.
+Done: on findland.app/chat Claude Sonnet 5.5 booked Northwind Husky Farm for 2 on Friday 11:00 (booking 11020f1c), all tool calls with sources on the page, owner confirmed on /r/11020f1c which showed 11:00, chat then showed in_window; fixed on the way: times now carry the Helsinki offset, before that the owner page showed 2 hours late.
