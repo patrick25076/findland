@@ -1,6 +1,6 @@
 owner: Patrick's agent (land1)
-status: doing
-folders: src/app/page.tsx, src/app/icon.svg (replaces src/app/favicon.ico), src/landing, src/app/owners
+status: done
+folders: src/app/page.tsx, src/app/icon.svg (replaces src/app/favicon.ico), src/landing, src/app/owners, docs/landing
 on the demo path: the front door. https://findland.app is the address a judge types first (asked by Patrick, 14:10)
 
 ## What
@@ -16,4 +16,9 @@ Screenshots of https://findland.app at 390 and 1440 wide. Every link on the page
 equals the one on `/live`.
 
 ## Result
-(filled when done)
+Shipped in a387c32, live on https://findland.app. Screenshots from the live address: `docs/landing/findland-app-1440.png`
+and `docs/landing/findland-app-390.png`. All 11 links on the page answer 200, and so do `/owners`, a search,
+a claim page and a remove page. The count is the town file plus the store, the same as `/live` (396 and 2 at 14:35).
+The Copy button shows "Copied". Nothing is faked. Not pressed on the live store: the Remove button (it uses the
+existing `removeListing` action, which switches a door off with no proof of ownership, as the door card already did).
+Other pages still have the tab title "Create Next App" where they set none: that is in the root layout, not this task.
