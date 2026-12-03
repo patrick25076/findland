@@ -10,6 +10,7 @@ import { REGISTERED, registeredLine } from "@/register/line";
 import { TonightStrip } from "@/tonight/strip";
 import { TownFactsLine } from "@/opendata/town-facts-line";
 import { ComparePanel } from "@/compare/compare-panel";
+import { PixelSky } from "@/app/live/pixel-sky";
 import "@/app/live/live.css";
 
 type Built = { town: string; dots: Dot[]; note: string; running: boolean };
@@ -72,12 +73,16 @@ export function LiveScreen() {
   const funnel = showBuilt ? undefined : state?.funnel;
 
   return (
-    <div className="fixed inset-0 grid grid-cols-[minmax(0,1fr)_minmax(360px,30vw)] grid-rows-[auto_auto_minmax(0,1fr)_minmax(220px,32vh)] gap-px bg-zinc-800 font-sans text-zinc-100">
-      <header className="col-span-2 flex items-baseline justify-between gap-6 bg-[#0b0d10] px-8 py-5">
+    <div className="fixed inset-0 grid grid-cols-[minmax(0,1fr)_minmax(360px,30vw)] grid-rows-[auto_auto_minmax(0,1fr)_minmax(220px,32vh)] live-root font-sans">
+      <PixelSky className="live-sky-back" strength={0.8} />
+      <header className="live-head col-span-2 flex items-center justify-between gap-6 live-panel">
+        <PixelSky strength={1.1} />
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src="/brand/wordmark-frost.png" alt="FindLand" className="relative h-8 w-auto shrink-0" />
         {funnel ? (
-          <div>
-            <h1 className="text-[clamp(1.5rem,2.6vw,3rem)] font-semibold leading-tight tracking-tight">
-              <span className="tabular-nums text-green-400">{funnel.bookable}</span> {funnel.bookable === 1 ? "business" : "businesses"} in {townName} can be
+          <div className="relative min-w-0 flex-1">
+            <h1 className="live-display text-[clamp(1.4rem,2.3vw,2.6rem)] leading-tight">
+              <span className="tabular-nums text-[#bdefd9]">{funnel.bookable}</span> {funnel.bookable === 1 ? "business" : "businesses"} in {townName} can be
               booked through AI assistants.
             </h1>
             <p className="mt-2 text-sm text-zinc-400">
@@ -85,22 +90,23 @@ export function LiveScreen() {
             </p>
           </div>
         ) : (
-          <h1 className="text-[clamp(1.5rem,2.6vw,3rem)] font-semibold leading-tight tracking-tight">
+          <h1 className="live-display relative min-w-0 flex-1 text-[clamp(1.4rem,2.3vw,2.6rem)] leading-tight">
             <span className="tabular-nums">{dots.length}</span> {dots.length === 1 ? "business" : "businesses"} in {townName} can now be found by AI
             assistants.
           </h1>
         )}
-        <span className={`shrink-0 text-sm ${offline ? "text-red-400" : "text-zinc-500"}`}>
+        <span className={`relative flex shrink-0 items-center gap-2 text-sm ${offline ? "text-[#ff8a66]" : "text-[#bdefd9]"}`}>
+          {!offline && <i className="live-ring scale-75" />}
           {offline ? "Connection lost, retrying" : "Live"}
         </span>
       </header>
 
-      <div className="col-span-2 bg-[#0b0d10]">
+      <div className="col-span-2 live-panel">
         <TonightStrip />
         <TownFactsLine />
       </div>
 
-      <section className="relative overflow-hidden bg-[#0b0d10]">
+      <section className="relative overflow-hidden live-panel">
         <TownMap
           dots={dots}
           centre={state?.centre ?? null}
@@ -145,19 +151,19 @@ function FormBrowser({ form, now }: { form?: FormFillView; now: number }) {
   const business = form.doorName.replace(/\s*\([^()]*\)$/, "");
   return (
     <div
-      className={`${big ? "fixed inset-x-[5vw] inset-y-[5vh] z-50" : "absolute inset-3 z-20"} flex flex-col overflow-hidden rounded-lg bg-black ring-2 ring-sky-400`}
+      className={`${big ? "fixed inset-x-[5vw] inset-y-[5vh] z-50" : "absolute inset-3 z-20"} flex flex-col overflow-hidden rounded-lg bg-black ring-2 ring-[#a9c1ff]`}
       data-testid="form-browser"
     >
       <div className="flex items-center justify-between gap-4 px-5 py-3 text-xl">
         <span>
           {working ? (
             <>
-              <i className="mr-3 inline-block size-3 animate-pulse rounded-full bg-sky-400" />A browser is filling the web form of {business}
+              <i className="mr-3 inline-block size-3 animate-pulse rounded-full bg-[#a9c1ff]" />A browser is filling the web form of {business}
             </>
           ) : form.status === "done" ? (
-            <span className="text-green-400">The browser sent the web form of {business} in {form.seconds} seconds</span>
+            <span className="text-[#bdefd9]">The browser sent the web form of {business} in {form.seconds} seconds</span>
           ) : (
-            <span className="text-red-400">The browser stopped: {form.reason ?? form.status}. The confirm page is used instead</span>
+            <span className="text-[#ff8a66]">The browser stopped: {form.reason ?? form.status}. The confirm page is used instead</span>
           )}
         </span>
         <button onClick={() => setClosed(true)} className="rounded px-3 py-1 text-base text-zinc-400 ring-1 ring-zinc-700">
@@ -194,15 +200,15 @@ function FormBrowser({ form, now }: { form?: FormFillView; now: number }) {
 
 function Legend({ bookable }: { bookable?: number }) {
   return (
-    <div className="pointer-events-none absolute left-4 top-4 flex gap-5 rounded-md bg-black/70 px-4 py-2 text-base text-zinc-300">
+    <div className="live-panel pointer-events-none absolute left-4 top-4 flex gap-5 px-4 py-2 text-base text-[#dce3eb]">
       <span className="flex items-center gap-2">
-        <i className="inline-block size-3 rounded-full bg-zinc-500" /> Found, no way to reach it yet
+        <i className="inline-block size-3 rounded-full bg-[#bdefd9]" /> Takes requests{bookable === undefined ? "" : `: ${bookable}`}
       </span>
       <span className="flex items-center gap-2">
-        <i className="inline-block size-3 rounded-full bg-green-500" /> Can be booked{bookable === undefined ? "" : `: ${bookable}`}
+        <i className="inline-block size-3 rounded-full bg-[#a9c1ff]" /> Waiting for the owner
       </span>
       <span className="flex items-center gap-2">
-        <i className="inline-block size-3 rounded-full bg-yellow-300" /> Waiting for the owner
+        <i className="inline-block size-3 rounded-full bg-[#7ff0c3] shadow-[0_0_10px_#7ff0c3]" /> Owner said yes
       </span>
     </div>
   );
@@ -210,17 +216,17 @@ function Legend({ bookable }: { bookable?: number }) {
 
 function LogPanel({ log }: { log: LogLine[] }) {
   const color: Record<string, string> = {
-    tool_call: "text-sky-300",
-    booking: "text-zinc-100",
-    owner: "text-yellow-200",
-    wallet: "text-green-300",
-    refusal: "text-red-400",
-    error: "text-red-400",
-    door: "text-zinc-300",
+    tool_call: "text-[#a9c1ff]",
+    booking: "text-[#eef2f6]",
+    owner: "text-[#bdefd9]",
+    wallet: "text-[#bdefd9]",
+    refusal: "text-[#ff8a66]",
+    error: "text-[#ff8a66]",
+    door: "text-[#dce3eb]",
   };
   return (
-    <aside className="row-span-1 flex min-h-0 flex-col bg-[#0b0d10]">
-      <h2 className="px-6 pb-2 pt-4 text-sm uppercase tracking-widest text-zinc-500">What is happening</h2>
+    <aside className="row-span-1 flex min-h-0 flex-col live-panel">
+      <h2 className="live-label px-6 pb-2 pt-5">What is happening</h2>
       <ol className="min-h-0 flex-1 overflow-hidden px-3">
         {log.length === 0 && <li className="px-3 py-2 text-lg text-zinc-500">Waiting for the first assistant.</li>}
         {log.map((l) => (
@@ -254,7 +260,7 @@ function sourceLabel(url: string) {
 const FACT_LABEL: Record<string, string> = { bookingMethod: "booking", offer: "service" };
 
 function DoorCard({ focus }: { focus: LiveState["focus"] }) {
-  if (!focus) return <section className="bg-[#0b0d10] p-6 text-xl text-zinc-500">No business in focus.</section>;
+  if (!focus) return <section className="live-panel p-6 text-xl text-zinc-500">No business in focus.</section>;
   const d = focus.door;
   const facts = d.facts.filter((f) => f.about !== "logo" && f.about !== REGISTERED);
   const registered = registeredLine(d.facts);
@@ -270,9 +276,9 @@ function DoorCard({ focus }: { focus: LiveState["focus"] }) {
         ? "Claimed. Wallet empty, so requests are refused"
         : d.status === "off"
           ? "Claimed. Switched off by its owner"
-          : "Found, not claimed yet";
+          : "Takes requests through FindLand";
   return (
-    <section className="flex min-h-0 gap-6 overflow-hidden bg-[#0b0d10] px-8 py-5">
+    <section className="flex min-h-0 gap-6 overflow-hidden live-panel px-8 py-5">
       <div className="flex min-h-0 w-[38%] shrink-0 flex-col gap-2 overflow-hidden">
         <div className="flex items-center gap-4">
           {d.logo ? (
@@ -284,21 +290,17 @@ function DoorCard({ focus }: { focus: LiveState["focus"] }) {
             </div>
           )}
           <div className="min-w-0">
-            <h2 className="truncate text-[clamp(1.3rem,1.8vw,2rem)] font-semibold">{demo ? demo[1] : d.name}</h2>
-            {demo && (
-              <p className="w-fit rounded bg-amber-300 px-2 text-sm font-semibold text-black">{demo[2]}</p>
-            )}
-            <p className={`text-base ${bookable ? "text-green-400" : d.status === "paused" ? "text-red-400" : "text-zinc-400"}`}>
+            <h2 className="live-display truncate text-[clamp(1.3rem,1.8vw,2rem)]">{demo ? demo[1] : d.name}</h2>
+            <p className={`text-base ${bookable ? "text-[#bdefd9]" : d.status === "paused" ? "text-[#ff8a66]" : "text-zinc-400"}`}>
               {statusLine}
             </p>
-            {reach?.demo && <p className="text-base text-amber-300">{reach.demo}</p>}
           </div>
         </div>
         {d.offers.length > 0 && (
           <p className="line-clamp-2 text-base text-zinc-200">{d.offers.map((o) => (o.price ? `${o.name} (${o.price})` : o.name)).join(" · ")}</p>
         )}
         {d.hours && <p className="line-clamp-1 text-base text-zinc-300">{d.hours}</p>}
-        <p className="line-clamp-1 text-base text-zinc-400">Today it takes bookings by {d.bookingMethod === "unknown" ? "unknown means" : d.bookingMethod}</p>
+        {d.bookingMethod !== "unknown" && <p className="line-clamp-1 text-base text-zinc-400">Today it takes bookings by {d.bookingMethod}</p>}
         {registered && (
           <p
             className="line-clamp-1 shrink-0 text-base text-zinc-400"
@@ -306,7 +308,7 @@ function DoorCard({ focus }: { focus: LiveState["focus"] }) {
             title={`${registered.text}. Business ID ${registered.businessId}. Source: Finnish company register (PRH)`}
           >
             {registered.text} ·{" "}
-            <a href={registered.url} target="_blank" rel="noreferrer" className="text-sky-400">
+            <a href={registered.url} target="_blank" rel="noreferrer" className="text-[#a9c1ff]">
               {registered.businessId} (PRH)
             </a>
           </p>
@@ -315,20 +317,20 @@ function DoorCard({ focus }: { focus: LiveState["focus"] }) {
           <p className="line-clamp-2 text-base text-zinc-400" data-trust="steady">
             {steady.line}{" "}
             {steady.sources.map((x) => (
-              <a key={x.href} href={x.href} target="_blank" rel="noreferrer" className="mr-2 text-sky-400">
+              <a key={x.href} href={x.href} target="_blank" rel="noreferrer" className="mr-2 text-[#a9c1ff]">
                 {x.label}
               </a>
             ))}
           </p>
         )}
-        <p className="line-clamp-1 text-base text-sky-300" data-testid="reach-line">{reachLine(d)}</p>
+        <p className="line-clamp-1 text-base text-[#a9c1ff]" data-testid="reach-line">{reachLine(d)}</p>
       </div>
       <ul className="min-h-0 flex-1 space-y-1 overflow-hidden text-base">
         {facts.slice(0, 8).map((f, i) => (
           <li key={i} className="flex gap-3">
             <span className="w-20 shrink-0 text-zinc-500">{FACT_LABEL[f.about] ?? f.about}</span>
             <span className="min-w-0 flex-1 truncate text-zinc-200">{f.value}</span>
-            <a href={f.sourceUrl} target="_blank" rel="noreferrer" className="max-w-[40%] shrink-0 truncate text-sky-400">
+            <a href={f.sourceUrl} target="_blank" rel="noreferrer" className="max-w-[40%] shrink-0 truncate text-[#a9c1ff]">
               {sourceLabel(f.sourceUrl)}
             </a>
           </li>
@@ -351,8 +353,49 @@ const STATUS_LINE: Record<Booking["status"], string> = {
   refused: "Refused",
 };
 
+const STEP_INDEX: Partial<Record<Booking["status"], number>> = {
+  requested: 0,
+  sent_to_owner: 1,
+  counter_offer: 1,
+  confirmed: 2,
+  in_window: 3,
+  charged: 4,
+};
+const SENT_LABEL: Record<string, string> = { call: "Called", form: "Form sent", link: "Sent" };
+
+// "21:00" and "Fri 4 Dec" in Helsinki time. A time without an offset is already local.
+function timeOf(when: string): { clock: string; day: string } {
+  const local = !/(Z|[+-]\d{2}:?\d{2})$/.test(when);
+  const d = new Date(local ? `${when}Z` : when);
+  if (Number.isNaN(d.getTime())) return { clock: "", day: when };
+  const timeZone = local ? "UTC" : "Europe/Helsinki";
+  return {
+    clock: d.toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit", hour12: false, timeZone }),
+    day: d.toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "short", timeZone }),
+  };
+}
+
+// The phone call as it happens: the last lines of the transcript the voice agent writes onto the booking.
+function Transcript({ text }: { text?: string }) {
+  const lines = (text ?? "")
+    .split("\n")
+    .map((l) => l.trim())
+    .filter(Boolean)
+    .slice(-4);
+  if (lines.length === 0) return null;
+  return (
+    <div className="flex min-h-0 flex-col gap-1 overflow-hidden" data-testid="call-transcript">
+      {lines.map((l, i) => (
+        <p key={`${i}-${l}`} className="live-bubble live-row-new" data-who={/^owner:/i.test(l) ? "owner" : "agent"}>
+          {l.replace(/^(agent|owner):\s*/i, "")}
+        </p>
+      ))}
+    </div>
+  );
+}
+
 function WalletPanel({ focus, now }: { focus: LiveState["focus"]; now: number }) {
-  if (!focus) return <section className="bg-[#0b0d10]" />;
+  if (!focus) return <section className="live-panel" />;
   const { wallet, booking } = focus;
   const freeBookings = focus.reach?.free;
   const free = freeBookings ? freeBookings.left : wallet.credits - wallet.held;
@@ -360,39 +403,70 @@ function WalletPanel({ focus, now }: { focus: LiveState["focus"]; now: number })
   const left = ends ? Math.max(0, ends - now) : 0;
   const total = booking?.updatedAt && ends ? Math.max(1, ends - Date.parse(booking.updatedAt)) : 1;
   const refused = booking?.status === "refused";
+  const step = booking ? STEP_INDEX[booking.status] : undefined;
+  const steps = ["Asked", SENT_LABEL[booking?.channel ?? "link"] ?? "Sent", "Yes", "Window", "Credit"];
+  const calling = booking?.channel === "call" && booking.status === "sent_to_owner";
+  const ended = booking ? ["declined", "refused", "cancelled"].includes(booking.status) : false;
+  const t = booking ? timeOf(booking.request.when) : null;
   return (
-    <section className="flex min-h-0 flex-col gap-3 bg-[#0b0d10] px-6 py-5">
-      <h2 className="text-sm uppercase tracking-widest text-zinc-500">{freeBookings ? `Free bookings (first ${freeBookings.of}, no fee)` : "Wallet (CREEM credits)"}</h2>
-      <div className="flex items-end gap-6">
-        <div>
-          <div className={`text-[clamp(2.5rem,4.5vw,4rem)] font-semibold leading-none tabular-nums ${free <= 0 ? "text-red-400" : "text-zinc-50"}`}>
-            {freeBookings ? freeBookings.left : wallet.credits}
-          </div>
-          <div className="text-base text-zinc-400">{freeBookings ? `of ${freeBookings.of} left` : "credits"}</div>
-        </div>
-        <div>
-          <div className="text-3xl tabular-nums text-yellow-200">{wallet.held}</div>
-          <div className="text-base text-zinc-400">held</div>
-        </div>
+    <section className="live-panel flex min-h-0 flex-col gap-3 px-6 py-5">
+      <div className="flex items-baseline justify-between gap-3">
+        <h2 className="live-label">Booking now</h2>
+        <span className={`text-sm tabular-nums ${free <= 0 ? "text-[#ff8a66]" : "text-[#8a94a6]"}`}>
+          {freeBookings ? `${freeBookings.left} of ${freeBookings.of} free bookings left` : `${wallet.credits} credits`}
+          {wallet.held ? ` · ${wallet.held} held` : ""}
+        </span>
       </div>
-      {ends ? (
-        <div>
-          <div className="flex items-baseline justify-between text-lg">
-            <span>Cancel window</span>
-            <span className="text-3xl font-semibold tabular-nums">{(left / 1000).toFixed(0)}s</span>
+      {booking && t ? (
+        <>
+          <div className="flex items-baseline gap-4">
+            <span className="live-text text-[clamp(2.2rem,3.6vw,3.4rem)] font-light leading-none tabular-nums">{t.clock}</span>
+            <div className="min-w-0">
+              <p className="live-display truncate text-lg">{t.day}</p>
+              <p className="truncate text-sm text-[#8a94a6]">
+                {booking.request.what} · {booking.request.partySize} · {booking.request.guestName}
+              </p>
+            </div>
           </div>
-          <div className="mt-1 h-2 overflow-hidden rounded bg-zinc-800">
-            <div className="h-full bg-green-400 transition-[width] duration-200" style={{ width: `${(left / total) * 100}%` }} />
-          </div>
-        </div>
-      ) : booking && !(free <= 0 && !refused) ? (
-        <p className={`text-xl ${refused ? "text-red-400" : "text-zinc-200"}`}>
-          {booking.status === "charged" && booking.paidBy === "free" ? "Booked. Free booking, no fee taken" : STATUS_LINE[booking.status]}
-          {refused && booking.refusedReason ? `: ${booking.refusedReason}` : ""}
-        </p>
-      ) : null}
+          <ol className="live-steps">
+            {steps.map((label, i) => (
+              <li key={label} className="live-step" data-on={step !== undefined && i <= step} data-now={step === i && i < 4}>
+                {label}
+              </li>
+            ))}
+          </ol>
+          {calling && (
+            <p className="flex items-center gap-3 text-base text-[#bdefd9]">
+              <i className="live-ring" /> Calling the owner now
+            </p>
+          )}
+          <Transcript text={booking.transcript} />
+          {ends ? (
+            <div>
+              <div className="flex items-baseline justify-between text-base">
+                <span className="text-[#dce3eb]">Cancel window</span>
+                <span className="live-text text-2xl tabular-nums">{(left / 1000).toFixed(0)}s</span>
+              </div>
+              <div className="mt-1 h-1.5 overflow-hidden rounded-full bg-[#1d2330]">
+                <div className="h-full bg-[#bdefd9] transition-[width] duration-200" style={{ width: `${(left / total) * 100}%` }} />
+              </div>
+            </div>
+          ) : ended ? (
+            <p className="text-base text-[#ff8a66]">
+              {STATUS_LINE[booking.status]}
+              {refused && booking.refusedReason ? `: ${booking.refusedReason}` : ""}
+            </p>
+          ) : booking.status === "charged" ? (
+            <p className="text-base text-[#bdefd9]">
+              {booking.paidBy === "free" ? "Booked. Free booking, no fee taken" : STATUS_LINE.charged}
+            </p>
+          ) : null}
+        </>
+      ) : (
+        <p className="live-text text-xl text-[#8a94a6]">Waiting for the first request.</p>
+      )}
       {free <= 0 && !ends && !refused && (
-        <p className="text-xl text-red-400">
+        <p className="text-base text-[#ff8a66]">
           {freeBookings ? "Free bookings used. The next request is held until the owner claims." : "Wallet empty. The next request is refused."}
         </p>
       )}
@@ -443,7 +517,7 @@ function BuildTown({ built, setBuilt }: { built: Built | null; setBuilt: (b: Bui
   return (
     <form
       onSubmit={run}
-      className="absolute bottom-4 left-4 flex max-w-[min(32rem,90%)] flex-col gap-2 rounded-md bg-black/75 p-3 text-base"
+      className="live-panel absolute bottom-4 left-4 flex max-w-[min(32rem,90%)] flex-col gap-2 p-3 text-base"
     >
       <div className="flex gap-2">
         <input
