@@ -51,7 +51,7 @@ export const RequestInput = BookingRequestSchema.extend({
   idempotencyKey: z
     .string()
     .optional()
-    .describe("Any unique string for this request. Sending the same key again returns the same booking"),
+    .describe("Any unique string for this request. Sending the same key again returns the same booking while it is open. After it ended, the key starts a new one"),
 });
 
 export const BookingIdInput = z.object({

@@ -128,6 +128,52 @@ test("owner declines or offers another time; same idempotency key returns the sa
   assert.ok(c.ownerAnswer?.otherTime);
 });
 
+test("a repeated key returns the same booking in every open state, without a second send", async () => {
+  const { flow, channel } = setup(3);
+  const a = await flow.request(req({ idempotencyKey: "open" }));
+  assert.equal(a.status, "sent_to_owner");
+  assert.equal((await flow.request(req({ idempotencyKey: "open" }))).id, a.id);
+
+  await flow.answerSaid(a.id, "Could they come at 12 instead?");
+  const counter = await flow.request(req({ idempotencyKey: "open" }));
+  assert.deepEqual([counter.id, counter.status], [a.id, "counter_offer"]);
+
+  await flow.answerSaid(a.id, "Yes");
+  const inWindow = await flow.request(req({ idempotencyKey: "open" }));
+  assert.deepEqual([inWindow.id, inWindow.status], [a.id, "in_window"]);
+  assert.equal(channel.sent.length, 1);
+});
+
+test("a key whose booking was cancelled, declined, refused or charged makes a new booking", async () => {
+  const { flow, tick, channel, store } = setup(9);
+
+  const cancelled = await flow.request(req({ idempotencyKey: "k-cancel" }));
+  await flow.cancel(cancelled.id);
+  const again = await flow.request(req({ idempotencyKey: "k-cancel" }));
+  assert.notEqual(again.id, cancelled.id);
+  assert.equal(again.status, "sent_to_owner");
+  assert.equal((await flow.request(req({ idempotencyKey: "k-cancel" }))).id, again.id);
+
+  const declined = await flow.request(req({ idempotencyKey: "k-no" }));
+  await flow.answerSaid(declined.id, "Sorry, we are full");
+  assert.notEqual((await flow.request(req({ idempotencyKey: "k-no" }))).id, declined.id);
+
+  const refused = await flow.request(req({ idempotencyKey: "k-big", partySize: 20 }));
+  assert.equal(refused.status, "refused");
+  const smaller = await flow.request(req({ idempotencyKey: "k-big" }));
+  assert.notEqual(smaller.id, refused.id);
+  assert.equal(smaller.status, "sent_to_owner");
+
+  const charged = await flow.request(req({ idempotencyKey: "k-paid" }));
+  await flow.answerSaid(charged.id, "Yes");
+  tick(20_000);
+  assert.equal((await flow.get(charged.id)).status, "charged");
+  assert.notEqual((await flow.request(req({ idempotencyKey: "k-paid" }))).id, charged.id);
+
+  assert.equal((await store.getBooking(cancelled.id))?.status, "cancelled");
+  assert.equal(channel.sent.length, 7);
+});
+
 test("the way the request went is stored on the booking and survives the answer and the cancel", async () => {
   const { store, wallet } = setup(3);
   const called = { send: async () => ({ ref: "voice 1", way: "call" as const }) };

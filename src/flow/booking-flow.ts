@@ -28,6 +28,8 @@ export class FlowError extends Error {
 }
 
 const OPEN: BookingStatus[] = ["requested", "sent_to_owner", "counter_offer"];
+// A repeated idempotency key returns its booking only while that booking is still alive.
+const REUSE: BookingStatus[] = [...OPEN, "confirmed", "in_window"];
 const DAYS: Weekday[] = ["sun", "mon", "tue", "wed", "thu", "fri", "sat"];
 const TIME_ZONE = "Europe/Helsinki";
 
@@ -97,9 +99,10 @@ export function createBookingFlow(deps: FlowDeps) {
   async function request(input: unknown): Promise<Booking> {
     const req = BookingRequestSchema.parse(input);
     if (req.idempotencyKey) {
-      const same = (await store.listBookings(req.doorId)).find(
-        (b) => b.request.idempotencyKey === req.idempotencyKey,
-      );
+      // A key whose booking ended (cancelled, declined, refused, charged) starts a new booking.
+      const same = (await store.listBookings(req.doorId))
+        .filter((b) => b.request.idempotencyKey === req.idempotencyKey && REUSE.includes(b.status))
+        .sort((a, b) => b.createdAt.localeCompare(a.createdAt))[0];
       if (same) return same;
     }
     const at = now().toISOString();
