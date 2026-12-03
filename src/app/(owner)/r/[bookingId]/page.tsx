@@ -23,9 +23,8 @@ function helsinkiInput(iso: string) {
 
 async function Request({ params }: { params: Promise<{ bookingId: string }> }) {
   const { bookingId } = await params;
-  const { store } = await services();
-  const booking = await store.getBooking(bookingId);
-  if (!booking) notFound();
+  const { store, flow } = await services();
+  const booking = await flow.get(bookingId).catch(() => notFound());
   const door = await store.getDoor(booking.doorId);
   const others = (await store.listBookings(booking.doorId)).filter(
     (b) => b.id !== booking.id && (b.status === "sent_to_owner" || b.status === "requested"),
@@ -116,7 +115,7 @@ function Answered({ booking }: { booking: Booking }) {
     declined: ["Declined", "bg-red-100 text-red-900"],
     counter_offer: ["You offered another time", "bg-amber-100 text-amber-900"],
     cancelled: ["Cancelled by the guest", "bg-zinc-200 text-zinc-800"],
-    refused: ["Refused: your wallet is empty", "bg-red-100 text-red-900"],
+    refused: [`Refused: ${booking.refusedReason ?? "outside your limits"}`, "bg-red-100 text-red-900"],
   };
   const [text, color] = words[booking.status] ?? [booking.status, "bg-zinc-200"];
   const other = booking.ownerAnswer?.otherTime;

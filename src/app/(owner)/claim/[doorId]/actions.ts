@@ -1,10 +1,7 @@
 "use server";
 
-import { randomUUID } from "node:crypto";
 import { refresh } from "next/cache";
 import { redirect } from "next/navigation";
-import { BookingSchema } from "@/contracts/booking";
-import { BookingRequestSchema } from "@/contracts/booking-request";
 import { DoorSchema, OwnerReachSchema, WeekdaySchema, type Door } from "@/contracts/door";
 import { services } from "../../services";
 
@@ -65,27 +62,15 @@ export async function topUp(formData: FormData) {
 
 export async function sendTestRequest(formData: FormData) {
   const door = await loadDoor(formData);
-  const { store, channel } = await services();
+  const { flow } = await services();
   const when = new Date(Date.now() + 24 * 3600_000);
   when.setUTCHours(7, 0, 0, 0);
-  const request = BookingRequestSchema.parse({
+  const booking = await flow.request({
     doorId: door.id,
     what: door.offers[0]?.name ?? "A visit",
     when: when.toISOString(),
     partySize: 2,
     guestName: "Test guest",
   });
-  const now = new Date().toISOString();
-  const booking = BookingSchema.parse({
-    id: randomUUID(),
-    doorId: door.id,
-    request,
-    status: "sent_to_owner",
-    createdAt: now,
-    updatedAt: now,
-  });
-  await store.saveBooking(booking);
-  await channel.send(door, booking);
-  await store.log({ kind: "booking", doorId: door.id, bookingId: booking.id, text: "Test request sent to the owner" });
   redirect(`/r/${booking.id}`);
 }

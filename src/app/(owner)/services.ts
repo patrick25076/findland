@@ -1,9 +1,11 @@
 import { connection } from "next/server";
 import { fakes } from "@/fakes/instances";
+import { createBookingFlow } from "@/flow/booking-flow";
 
 export async function services() {
   await connection();
-  return { store: fakes.store, wallet: fakes.wallet, channel: fakes.channel };
+  const { store, wallet, channel, reader } = fakes;
+  return { store, wallet, flow: createBookingFlow({ store, wallet, channel, reader }) };
 }
 
 export function formatWhen(iso: string) {

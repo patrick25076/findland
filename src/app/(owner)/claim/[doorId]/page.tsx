@@ -42,9 +42,10 @@ export default function ClaimPage({ params }: PageProps<"/claim/[doorId]">) {
 
 async function Claim({ params }: { params: Promise<{ doorId: string }> }) {
   const { doorId } = await params;
-  const { store, wallet } = await services();
+  const { store, wallet, flow } = await services();
   const door = await store.getDoor(doorId);
   if (!door) notFound();
+  await flow.settleDue();
   const [balance, bookings] = await Promise.all([wallet.balance(door.id), store.listBookings(door.id)]);
   const free = balance.credits - balance.held;
   const isOn = door.status === "claimed";

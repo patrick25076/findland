@@ -1,32 +1,17 @@
 "use server";
 
 import { refresh } from "next/cache";
-import { BookingSchema, type Booking } from "@/contracts/booking";
-import { OwnerAnswerSchema, type OwnerAnswer } from "@/contracts/owner-answer";
+import type { OwnerAnswer } from "@/contracts/owner-answer";
+import { FlowError } from "@/flow/booking-flow";
 import { services } from "../../services";
 
-// Until the booking flow (task a2) is wired in, these moves run directly on the store and wallet.
 async function answer(formData: FormData, ownerAnswer: OwnerAnswer) {
-  const { store, wallet } = await services();
-  const booking = await store.getBooking(String(formData.get("bookingId")));
-  if (!booking) throw new Error("booking not found");
-  if (booking.status !== "sent_to_owner" && booking.status !== "requested") return;
-
-  let next: Booking;
-  const base = { ...booking, ownerAnswer: OwnerAnswerSchema.parse(ownerAnswer), updatedAt: new Date().toISOString() };
-  if (ownerAnswer.kind === "yes") {
-    const held = await wallet.hold(booking.doorId, booking.id);
-    next = held.ok ? { ...base, status: "confirmed" } : { ...base, status: "refused", refusedReason: "wallet empty" };
-  } else {
-    next = { ...base, status: ownerAnswer.kind === "no" ? "declined" : "counter_offer" };
+  const { flow } = await services();
+  try {
+    await flow.answer(String(formData.get("bookingId")), ownerAnswer);
+  } catch (e) {
+    if (!(e instanceof FlowError && e.code === "bad_state")) throw e;
   }
-  await store.saveBooking(BookingSchema.parse(next));
-  await store.log({
-    kind: "owner",
-    doorId: next.doorId,
-    bookingId: next.id,
-    text: `Owner answered ${ownerAnswer.kind}${ownerAnswer.otherTime ? ` (${ownerAnswer.otherTime})` : ""}: booking ${next.status}`,
-  });
   refresh();
 }
 
