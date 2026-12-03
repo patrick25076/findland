@@ -4,6 +4,7 @@ Run: `uv run uvicorn --factory findland_mcp.main:app --port 8080`. Hosts the ser
 address and this machine; any other Host is refused.
 """
 
+import os
 from collections.abc import AsyncIterator
 from contextlib import asynccontextmanager
 from typing import Final
@@ -11,30 +12,35 @@ from urllib.parse import urlsplit
 
 from mcp.server.transport_security import TransportSecuritySettings
 from starlette.applications import Starlette
+from starlette.datastructures import MutableHeaders
+from starlette.middleware import Middleware
 from starlette.requests import Request
 from starlette.responses import HTMLResponse, JSONResponse, Response
 from starlette.routing import BaseRoute, Mount, Route
+from starlette.types import ASGIApp, Message, Receive, Scope, Send
 
 from findland_mcp import onboarding, preview
 from findland_mcp.a2a import A2A
 from findland_mcp.config import VERSION, Settings, from_env
 from findland_mcp.discovery import Discovery
 from findland_mcp.fixtures import FakeUpstream
+from findland_mcp.limits import Limiter
 from findland_mcp.log import emit
 from findland_mcp.receipts import Receipts, Signer
 from findland_mcp.server import build_server
 from findland_mcp.tools import FindLand
 from findland_mcp.upstream import HttpUpstream, Upstream
 
-LOCAL: Final = ("localhost", "127.0.0.1", "0.0.0.0")
+LOCAL: Final = ("localhost", "127.0.0.1", "0.0.0.0")  # noqa: S104  Host header names allowed, not a bind
 RAILWAY_HEALTH: Final = "healthcheck.railway.app"
 
 
-def transport_security(public_url: str) -> TransportSecuritySettings:
+def transport_security(public_url: str, extra_hosts: tuple[str, ...] = ()) -> TransportSecuritySettings:
     url = urlsplit(public_url)
-    names = [n for n in (url.hostname, *LOCAL, RAILWAY_HEALTH) if n]
-    hosts = [url.netloc, *(h for n in names for h in (n, f"{n}:*"))]
-    origins = [f"{url.scheme}://{url.netloc}", *(o for n in LOCAL for o in (f"http://{n}", f"http://{n}:*"))]
+    names = [n for n in (url.hostname, *extra_hosts, *LOCAL, RAILWAY_HEALTH) if n]
+    hosts = [url.netloc, *(h for n in names for h in ((n,) if ":" in n else (n, f"{n}:*")))]
+    origins = [f"{url.scheme}://{url.netloc}", *(f"https://{h}" for h in extra_hosts if ":" not in h)]
+    origins += [o for n in LOCAL for o in (f"http://{n}", f"http://{n}:*")]
     origins += ["https://claude.ai", "https://chatgpt.com", "https://chat.openai.com"]
     return TransportSecuritySettings(
         enable_dns_rebinding_protection=True,
@@ -50,15 +56,16 @@ def app(settings: Settings | None = None, upstream: Upstream | None = None) -> S
         if cfg.fixture
         else HttpUpstream(cfg.upstream_url, read_timeout=cfg.read_timeout, write_timeout=cfg.write_timeout, token=cfg.upstream_token)
     )
-    receipts = Receipts(Signer(cfg.receipt_key), cfg.public_url)
-    findland = FindLand(up, handler_timeout=cfg.handler_timeout, receipts=receipts)
+    receipts = Receipts(Signer(cfg.receipt_key), cfg.public_url, path=cfg.receipts_path)
+    limiter = Limiter(per_minute=cfg.tool_rate, burst=max(1.0, cfg.tool_rate / 3), total_per_minute=cfg.tool_total)
+    findland = FindLand(up, handler_timeout=cfg.handler_timeout, receipts=receipts, limiter=limiter)
     server = build_server(findland)
     mcp_app = server.streamable_http_app(
         streamable_http_path="/mcp",
         stateless_http=True,
         json_response=True,
-        transport_security=transport_security(cfg.public_url),
-        host="0.0.0.0",
+        transport_security=transport_security(cfg.public_url, cfg.extra_hosts),
+        host="0.0.0.0",  # noqa: S104  the container's port; Railway's proxy is the only way in
     )
     discovery = Discovery(cfg)
     a2a = A2A(findland, cfg.public_url)
@@ -71,11 +78,17 @@ def app(settings: Settings | None = None, upstream: Upstream | None = None) -> S
                 "mode": up.mode,
                 "upstream": urlsplit(cfg.upstream_url).netloc,
                 "receipt_key": "ephemeral" if receipts.signer.ephemeral else "set",
+                "receipts": "file" if receipts.path else "memory",
+                "commit": (os.environ.get("RAILWAY_GIT_COMMIT_SHA") or "")[:7] or None,
             }
         )
 
+    built: list[str] = []
+
     async def preview_page(request: Request) -> Response:
-        return HTMLResponse(await preview.page(), headers={"Cache-Control": "no-store"})
+        if not built:  # the samples are fixed (sample businesses, a fixed clock): built once, not per visit
+            built.append(await preview.page())
+        return HTMLResponse(built[0], headers={"Cache-Control": "no-store"})
 
     @asynccontextmanager
     async def lifespan(_: Starlette) -> AsyncIterator[None]:
@@ -91,7 +104,40 @@ def app(settings: Settings | None = None, upstream: Upstream | None = None) -> S
         *discovery.routes(),
         *a2a.routes(),
         *receipts.routes(),
-        *onboarding.routes(findland),
+        *onboarding.routes(
+            findland,
+            Limiter(per_minute=cfg.listing_rate, burst=max(1.0, cfg.listing_rate / 2), total_per_minute=cfg.listing_total),
+        ),
         Mount("/", app=mcp_app),
     ]
-    return Starlette(routes=routes, lifespan=lifespan)
+    return Starlette(routes=routes, lifespan=lifespan, middleware=[Middleware(PageHeaders)])
+
+
+class PageHeaders:
+    """Headers for the pages people open (/preview, /listing, /r): not framed by other sites, no sniffing, no
+    referrer. Script rules for the receipt page are set on that page itself."""
+
+    def __init__(self, app: ASGIApp) -> None:
+        self.app = app
+
+    async def __call__(self, scope: Scope, receive: Receive, send: Send) -> None:
+        if scope["type"] != "http":
+            await self.app(scope, receive, send)
+            return
+
+        async def send_with_headers(message: Message) -> None:
+            if message["type"] == "http.response.start":
+                headers = MutableHeaders(scope=message)
+                if headers.get("content-type", "").startswith("text/html"):
+                    for name, value in PAGE_HEADERS.items():
+                        headers.setdefault(name, value)
+            await send(message)
+
+        await self.app(scope, receive, send_with_headers)
+
+
+PAGE_HEADERS: Final = {
+    "content-security-policy": "frame-ancestors 'self'; base-uri 'none'; object-src 'none'; form-action 'self'",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer",
+}

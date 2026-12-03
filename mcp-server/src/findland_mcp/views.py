@@ -293,21 +293,33 @@ STATUS: Final[dict[str, tuple[int, str, str]]] = {
 }
 
 
+# status -> what the assistant does next. Ours, never the FindLand app's free text (kit rule 6).
+NEXT: Final[dict[str, str]] = {
+    "requested": "The owner has not been reached yet. Call get_booking again in a minute.",
+    "sent_to_owner": "Call get_booking every 10 seconds until the owner answers, and tell the user you are waiting.",
+    "confirmed": "Tell the user the owner said yes.",
+    "in_window": "Tell the user the owner said yes, and until when they can still cancel.",
+    "charged": "Tell the user it is booked.",
+    "declined": "Tell the user the owner said no, and offer other businesses from find_businesses.",
+    "counter_offer": "Ask the user whether the other time suits them, then call answer_offer with their answer.",
+    "cancelled": "Tell the user it is cancelled.",
+    "refused": "Tell the user why, and offer other businesses from find_businesses.",
+}
+
+
 def booking_view(bk: Mapping[str, Any], business: Mapping[str, Any] | None) -> dict[str, Any]:
     status = str(bk.get("status") or "")
     lit, tone, say = STATUS.get(status, (1, "wait", "Status unknown."))
-    req = bk.get("request") if isinstance(bk.get("request"), Mapping) else {}
-    assert isinstance(req, Mapping)
+    req: Mapping[str, Any] = r if isinstance(r := bk.get("request"), Mapping) else {}
     when = str(req.get("when") or "")
     at = helsinki_time(when) if when else None
-    answer = bk.get("ownerAnswer") if isinstance(bk.get("ownerAnswer"), Mapping) else {}
-    assert isinstance(answer, Mapping)
+    answer: Mapping[str, Any] = o if isinstance(o := bk.get("ownerAnswer"), Mapping) else {}
     other = helsinki_time(str(answer.get("otherTime"))) if answer.get("otherTime") else None
     if status == "counter_offer" and other:
         say = f"The owner offered {other.label()} instead."
     reason = said(bk.get("reason") or bk.get("refusedReason")) or None
     if status == "refused" and reason:
-        say = f"Refused. {reason}"
+        say = f'Refused. The reason given: "{reason}"'  # their words, quoted as data
     until = helsinki_time(str(bk.get("cancelUntil"))) if bk.get("cancelUntil") else None
     if status == "in_window" and until:
         say = f"The owner said yes. The guest can cancel until {until.hour:02d}:{until.minute:02d}."
@@ -338,6 +350,6 @@ def booking_view(bk: Mapping[str, Any], business: Mapping[str, Any] | None) -> d
         else None,
         "reason": reason,
         "cancel_until": str(bk.get("cancelUntil")) if bk.get("cancelUntil") else None,
-        "next_step": line(bk.get("nextStep"), 240) or None,
+        "next_step": NEXT.get(status),
         "sample": bool(business and sample(business)),
     }

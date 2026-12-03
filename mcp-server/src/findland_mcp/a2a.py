@@ -25,6 +25,7 @@ from starlette.routing import Route
 
 from findland_mcp.config import VERSION
 from findland_mcp.discovery import CORS, answer
+from findland_mcp.limits import client_ip
 from findland_mcp.tools import FindLand, text_answer
 
 PROTOCOL_VERSION: Final = "1.0"
@@ -97,6 +98,20 @@ def ask_of(message: Any) -> tuple[str, dict[str, Any]]:
     return "find_businesses", {"query": query}
 
 
+async def read_capped(request: Request, limit: int) -> bytes | None:
+    """The body, or None once it passes `limit` bytes: a stated length is checked first, then the stream is
+    counted as it arrives, so a large body is never held in memory."""
+    stated = request.headers.get("content-length", "")
+    if stated.isdigit() and int(stated) > limit:
+        return None
+    raw = bytearray()
+    async for chunk in request.stream():
+        raw += chunk
+        if len(raw) > limit:
+            return None
+    return bytes(raw)
+
+
 class A2A:
     def __init__(self, app: FindLand, public_url: str) -> None:
         self.app = app
@@ -142,10 +157,10 @@ class A2A:
         return answer(request, json.dumps(self.card(), ensure_ascii=False, separators=(",", ":")).encode(), "application/json")
 
     async def rpc(self, request: Request) -> Response:
-        raw = await request.body()
+        raw = await read_capped(request, MAX_BODY)
         rpc_id: Any = None
         try:
-            if not 0 < len(raw) <= MAX_BODY:
+            if raw is None or not raw:
                 raise _Error(PARSE_ERROR, "Invalid JSON payload")
             try:
                 call = json.loads(raw)
@@ -161,7 +176,8 @@ class A2A:
             params = call.get("params") or {}
             if not isinstance(params, dict):
                 raise _Error(INVALID_PARAMS, "Invalid parameters")
-            result = await self._dispatch(method, params)
+            caller = client_ip(request.headers, request.client.host if request.client else None)
+            result = await self._dispatch(method, params, caller)
         except _Error as e:
             error: dict[str, Any] = {"code": e.code, "message": e.message}
             if e.reason:
@@ -169,9 +185,9 @@ class A2A:
             return JSONResponse({"jsonrpc": "2.0", "id": rpc_id, "error": error})
         return JSONResponse({"jsonrpc": "2.0", "id": rpc_id, "result": result})
 
-    async def _dispatch(self, method: str, params: dict[str, Any]) -> dict[str, Any]:
+    async def _dispatch(self, method: str, params: dict[str, Any], caller: str) -> dict[str, Any]:
         if method == "SendMessage":
-            return await self._send(params.get("message"))
+            return await self._send(params.get("message"), caller)
         if method in ("GetTask", "CancelTask"):
             if not isinstance(params.get("id"), str):
                 raise _Error(INVALID_PARAMS, "id is required")
@@ -184,9 +200,9 @@ class A2A:
             raise _a2a("PUSH_NOTIFICATION_NOT_SUPPORTED")
         raise _Error(METHOD_NOT_FOUND, "Method not found")
 
-    async def _send(self, message: Any) -> dict[str, Any]:
+    async def _send(self, message: Any, caller: str) -> dict[str, Any]:
         skill, args = ask_of(message)
-        env = await self.app.call(skill, args, client="a2a")
+        env = await self.app.call(skill, args, client="a2a", caller=caller)
         context = message.get("contextId") if isinstance(message, dict) else None
         return {
             "message": {

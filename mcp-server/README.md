@@ -12,6 +12,7 @@ make dev                # http://localhost:8080, against the FindLand app's live
 make dev-fixture        # same, on built-in sample businesses, no network
 make check              # ruff, ruff format --check, mypy --strict, pytest
 make evals              # the offline ranking cases (evals/ranking_cases.json)
+make smoke URL=...      # reads only, against a running server: health, tools, a card, a search, a business
 make up / make down     # Docker: docker compose up -d --build, on http://localhost:8080
 make tunnel             # cloudflared quick tunnel to the compose server; prints the /mcp URL for a connector
 ```
@@ -28,7 +29,7 @@ use (`make tunnel` does this for its own address).
 | `/preview` | every card drawn in a sandboxed frame by a page that plays the host, with the text beside it |
 | `/listing?site=...` | onboarding preview: the card assistants show for a business, from its website (read-only) |
 | `/r/{id}` | a booking receipt; the page checks its Ed25519 signature in the browser (`/r/{id}.json` raw) |
-| `/healthz` | health, mode, receipt key state |
+| `/healthz` | health, mode, receipt key state (`ephemeral` or `set`), receipts store, commit |
 | `/llms.txt`, `/mcp/server-card`, `/.well-known/ai-catalog.json` | discovery |
 | `/.well-known/agent-card.json`, `POST /a2a` | read-only A2A 1.0 (find and read; no booking) |
 
@@ -39,42 +40,114 @@ use (`make tunnel` does this for its own address).
 `answer_offer(id, accept)`, `cancel_booking(id)`.
 
 Every answer: a text that is complete on its own (first line the outcome, last line the mode), the envelope as JSON
-text, and `structuredContent` (`{ok, type, mode, say, data, refusal, request_id}`). A refusal is a value: a code from
-a closed list (`contracts.py`), the reason, the next step. A bad argument names the field, never its value.
+text, and `structuredContent` (`{ok, type, mode, say, data, refusal, request_id}`), published as every tool's
+`outputSchema`. A refusal is a value: a code from a closed list (`contracts.py`), the reason, the next step. A bad
+argument names the field, never its value. Next steps are this server's own words per status; the FindLand app's
+free text never becomes an instruction, and an owner's reason is quoted as their words.
 
 - Ranking (`rank.py`): over the party limit is left out; then fits the time asked (Helsinki), then bookable now,
   then how reliably the owner answers, then a seeded shuffle of ties. Never by price, fee or wallet. Each result
   carries its reasons (fits the time, in the area, bookable now, answers fast, sourced facts, read how long ago).
 - Owner rules (`rules.py`) are checked before a request is sent: time readable and not past, party, days, hours,
   area. Nothing reaches the owner when one breaks.
-- Writes are never retried; a write whose answer was lost is `OUTCOME_UNKNOWN`, and sending the same arguments
-  again is safe (the idempotency key is derived from the request). Reads retry once on a transport error.
+- Writes are never retried; a write whose answer was lost is `OUTCOME_UNKNOWN` with a next step per tool (send
+  the same request again, or check with `get_booking` after a lost cancel). The idempotency key is always derived
+  from the request written one way (Helsinki time to the minute, names case and accent folded), plus the caller's
+  key when given: the same request reworded replays, a reused key with other arguments is `KEY_REUSED`, and an
+  answer for another request is never shown. Reads retry once on a transport error, never after a timeout. Each
+  try is cut to what is left of the call's 50 s, and a write starts only with 8 s left.
 - `answer_offer`: the FindLand app has no call to answer an owner's other time; accepting sends a new request at
   that time (its own documented next step), declining sends nothing.
 - Receipts (`receipts.py`): one per booking state change, Ed25519-signed, chained by hash, naming the facts the
-  booking relied on with their sources and read times. Kept in memory: lost on restart (a store is designed).
+  booking relied on with their sources and read times. A receipt names the booking by a hash, never its id (the
+  id alone can cancel it). Kept in memory, and in a file when `FINDLAND_RECEIPTS_PATH` is set. Without
+  `FINDLAND_RECEIPT_KEY` the page says the key was made at start.
+- Logs: one JSON line per tool call and one per call to the FindLand app (service, tool, ms, outcome, tries),
+  each with a time and the call's `request_id`; never arguments, guest names or secrets.
 
 ## Cards
 
 One `card.html` draws three kinds from the envelope's `type`: `comparison` (find_businesses), `business`
-(get_business) and `booking` (request_booking, answer_offer, cancel_booking), at `ui://findland/{kind}-v1.html`.
-`get_booking` has no card: assistants poll it every 10 s and a card per poll would stack; instead the booking card
-follows itself by calling `get_booking` every 6 s (at most 10 minutes) when the host lets a card call tools. Card
-buttons send the person's own words with `ui/message` (the assistant confirms and calls the tool); nothing books
-from a card. Styling is one token block at the top of `card.html`. Bump `VERSION` in `cards.py` on every card change.
+(get_business) and `booking` (request_booking, get_booking, answer_offer, cancel_booking), at
+`ui://findland/{kind}-v1.html`. A waiting booking card also follows itself by calling `get_booking` every 6 s (at
+most 10 minutes) when the host lets a card call tools. Card buttons send the person's own words with `ui/message`
+(the assistant confirms and calls the tool); nothing books from a card. Bump `VERSION` in `cards.py` on every card
+change, and re-add the connector in each host after a bump.
+
+## Limits
+
+Every tool call that reaches the FindLand app counts against a per-IP limit (60 a minute, bursts of 20) and a total
+(600 a minute); over it, the answer is the refusal `RATE_LIMITED` with the seconds to wait, and nothing is sent.
+`/listing` has its own, lower limit (6 a minute per IP, 60 in total), answers 429 with `Retry-After`, keeps each
+site's answer for 10 minutes, and refuses anything that is not an http(s) website address with 400. The client IP is
+`X-Real-IP` (set by Railway's proxy); `X-Forwarded-For` is never read.
 
 ## Configuration
 
-| Variable | Default | |
-|---|---|---|
-| `FINDLAND_PUBLIC_URL` | `http://localhost:8080` (or `https://$RAILWAY_PUBLIC_DOMAIN`) | the one public address |
-| `FINDLAND_UPSTREAM_MCP` | `https://findland.app/api/mcp` | the FindLand app's MCP |
-| `FINDLAND_FIXTURE` | `0` | `1` answers from the sample businesses, no network |
-| `FINDLAND_RECEIPT_KEY` | unset: a key is made at start (ephemeral) | base64 32-byte Ed25519 seed; set it in Railway, never commit it |
-| `FINDLAND_UPSTREAM_TOKEN` | unset | a bearer for the FindLand app, if it ever needs one |
-| `FINDLAND_READ_TIMEOUT` / `_WRITE_TIMEOUT` / `_HANDLER_TIMEOUT` | 25 / 25 / 50 s | upstream call < handler < host |
+Every value is read once at start (`config.py`). A bad one stops the server with the variable's name, never its value.
 
-Railway: build from the `Dockerfile` (it reads `PORT`), health check path `/healthz`. No `railway.json`.
+| Variable | Default | What |
+|---|---|---|
+| `FINDLAND_PUBLIC_URL` | `https://$RAILWAY_PUBLIC_DOMAIN`, else `http://localhost:8080` | the one address assistants connect to; set it before adding a connector and never move it |
+| `FINDLAND_ALLOWED_HOSTS` | none | more host names the server answers to, comma separated (the Railway domain is always added) |
+| `FINDLAND_UPSTREAM_MCP` | `https://findland.app/api/mcp` | the FindLand app's MCP |
+| `FINDLAND_UPSTREAM_TOKEN` | unset | a bearer for the FindLand app, if it ever needs one (secret) |
+| `FINDLAND_FIXTURE` | `0` | `1` answers from the sample businesses, no network |
+| `FINDLAND_RECEIPT_KEY` | unset: a key is made at start, `/healthz` says `ephemeral` | base64 of a 32-byte Ed25519 seed (secret) |
+| `FINDLAND_RECEIPTS_PATH` | unset: memory only | a JSON-lines file receipts are kept in, e.g. `/data/receipts.jsonl` on a volume |
+| `FINDLAND_TOOL_RATE` / `FINDLAND_TOOL_TOTAL` | 60 / 600 | tool calls a minute, per IP / in total |
+| `FINDLAND_LISTING_RATE` / `FINDLAND_LISTING_TOTAL` | 6 / 60 | `/listing` lookups a minute, per IP / in total |
+| `FINDLAND_READ_TIMEOUT` / `_WRITE_TIMEOUT` / `_HANDLER_TIMEOUT` | 10 / 20 / 50 s | one upstream try < the handler < the host; a write starts only with 8 s of the handler left |
+| `PORT` | 8080 | set by Railway |
+
+Make a receipt key: `python3 -c "import os,base64;print(base64.b64encode(os.urandom(32)).decode())"`, paste it
+straight into the Railway variable, and do not keep it anywhere else.
+
+## Deploy on Railway
+
+Not deployed yet. Settings for one service in the `findland` project:
+
+1. New service from the GitHub repo `patrick25076/findland`, **Root Directory** `mcp-server`.
+2. Builder: Dockerfile (found at `mcp-server/Dockerfile`; it starts uvicorn on `$PORT`). No start command needed.
+3. Healthcheck path `/healthz`, timeout 300 s.
+4. Networking: generate a domain, or add `mcp.findland.app`. Set `FINDLAND_PUBLIC_URL` to the address assistants
+   will use before anyone adds a connector. With both a custom domain and the Railway one, list the second in
+   `FINDLAND_ALLOWED_HOSTS` (the Railway domain is added on its own).
+5. Variables: `FINDLAND_RECEIPT_KEY` (secret), `FINDLAND_UPSTREAM_MCP` if not the default.
+6. Optional, receipts that survive a restart: attach a volume at `/data`, set
+   `FINDLAND_RECEIPTS_PATH=/data/receipts.jsonl` and `RAILWAY_RUN_UID=0` (the image runs as a non-root user and
+   Railway volumes are owned by root; without it the server stops at start and says so).
+7. Watch paths: `mcp-server/**`, so a change elsewhere in the repo does not redeploy it.
+8. After the deploy: `curl https://<domain>/healthz` shows `receipt_key: set`, then run the host checks below.
+
+There is no `railway.json`: Railway's docs say Config as Code is deprecated and new services cannot opt into it.
+`.railway/railway.ts` holds the same settings as Infrastructure as Code, written from the docs and not yet run.
+
+## Check in a real host
+
+Run `make up` then `make tunnel`; it prints `https://<random>.trycloudflare.com/mcp` to paste (or use the Railway
+address). The address changes on every tunnel, so add the connector again each time.
+
+Claude (web or desktop): Settings > Connectors > Add custom connector, paste the `/mcp` address, no auth. Open a new
+chat, enable the connector, then:
+
+- [ ] "Husky safari in Rovaniemi for 2 on Friday at 10": a comparison card, a numbered list, each row with why it
+  is placed there, an Ask button on rows that can be asked, "Places are never sold" at the foot.
+- [ ] "Tell me about Northwind": a business card with its name large, the facts as one paragraph with numbered
+  sources and read times, three times inside the owner's hours, Ask the owner in the business's colour.
+- [ ] Press Ask the owner: the chat gets a message from you; the assistant repeats the details and asks your name.
+- [ ] Say yes: a booking card with a big time, "Waiting for the owner.", two of five dots lit; it moves on its own.
+- [ ] "Did they answer?": get_booking draws the same card with the current status.
+- [ ] A receipt link in the booking card's foot opens a page that says "Signature valid".
+- [ ] Each card says Sample data at the foot while the FindLand app serves `.example` businesses.
+- [ ] Screenshot each card.
+
+ChatGPT: turn on developer mode (in Settings, under Apps and Connectors; names may move), then create a connector with the `/mcp` address, no
+auth. Run the same prompts. ChatGPT asks to confirm a tool that writes (request_booking, answer_offer,
+cancel_booking): that is expected.
+
+If a card does not draw: the answer's text is still complete. Check `/preview` on the same server first; a card
+that draws there but not in the host is a host problem, not a server one.
 
 ## Mode
 

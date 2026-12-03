@@ -5,7 +5,12 @@ import json
 import logging
 import sys
 from collections.abc import Mapping
+from contextvars import ContextVar
+from datetime import UTC, datetime
 from typing import Any
+
+# The tool call a line belongs to, set once per call in FindLand.call, so upstream lines carry it too.
+REQUEST_ID: ContextVar[str | None] = ContextVar("request_id", default=None)
 
 _log = logging.getLogger("findland_mcp")
 if not _log.handlers:
@@ -17,4 +22,8 @@ if not _log.handlers:
 
 
 def emit(event: str, attrs: Mapping[str, Any] | None = None) -> None:
-    _log.info(json.dumps({"event": event, **(attrs or {})}, ensure_ascii=False, default=str))
+    line: dict[str, Any] = {"at": datetime.now(UTC).isoformat(timespec="milliseconds"), "event": event}
+    rid = REQUEST_ID.get()
+    if rid:
+        line["request_id"] = rid
+    _log.info(json.dumps({**line, **(attrs or {})}, ensure_ascii=False, default=str))

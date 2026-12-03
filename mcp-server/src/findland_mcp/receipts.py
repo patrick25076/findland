@@ -7,25 +7,30 @@ hash, so a missing or changed one shows.
 
 The key: `FINDLAND_RECEIPT_KEY` (base64 of a 32-byte Ed25519 seed), read in `config.py` and never logged or
 committed. Without it a key is made when the process starts and said to be ephemeral: receipts then verify, but
-not across a restart. Receipts are kept in memory (one process); a durable store is designed, not built.
+not across a restart. Receipts are kept in memory, and in a JSON-lines file when `FINDLAND_RECEIPTS_PATH` is set
+(a Railway volume), read back at start. Each record keeps the public key it was signed with.
 """
 
 import base64
 import hashlib
 import html
 import json
+import os
 import uuid
 from collections.abc import Mapping
 from dataclasses import dataclass, field
 from datetime import datetime
 from typing import Any, Final
 
+from cryptography.exceptions import InvalidSignature
 from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PrivateKey, Ed25519PublicKey
 from cryptography.hazmat.primitives.serialization import Encoding, PublicFormat
 from starlette.requests import Request
 from starlette.responses import HTMLResponse, JSONResponse, Response
 from starlette.routing import Route
 
+from findland_mcp.config import ConfigError
+from findland_mcp.log import emit
 from findland_mcp.views import fact_view, line
 
 KEYS_PATH: Final = "/.well-known/findland-receipt-keys.json"
@@ -53,24 +58,61 @@ class Signer:
 def verify(public: bytes, data: bytes, signature: bytes) -> bool:
     try:
         Ed25519PublicKey.from_public_bytes(public).verify(signature, data)
-    except Exception:
+    except (InvalidSignature, ValueError):  # a wrong signature, or a key or signature of the wrong length
         return False
     return True
+
+
+def mapping(value: Any) -> Mapping[str, Any]:
+    return value if isinstance(value, Mapping) else {}
+
+
+def booking_ref(booking_id: str) -> str:
+    """What a public receipt names the booking by. The booking id itself is enough to cancel it, so it is never
+    shown on a page anyone with the link can open."""
+    return "bk_" + hashlib.sha256(booking_id.encode()).hexdigest()[:24]
 
 
 @dataclass
 class Receipts:
     signer: Signer
     base_url: str
+    path: str | None = None  # a JSON-lines file: read at start, one line appended per receipt
     _by_id: dict[str, dict[str, Any]] = field(default_factory=dict)
     _last: dict[str, tuple[str, str, str]] = field(default_factory=dict)  # booking -> (status, receipt id, hash)
     _facts: dict[str, list[dict[str, Any]]] = field(default_factory=dict)  # booking -> the facts it relied on
 
+    def __post_init__(self) -> None:
+        if not self.path:
+            return
+        try:
+            with open(self.path, "a", encoding="utf-8"):
+                pass
+        except OSError:
+            raise ConfigError("FINDLAND_RECEIPTS_PATH cannot be written. On Railway with a volume, set RAILWAY_RUN_UID=0.") from None
+        with open(self.path, encoding="utf-8") as f:
+            for n, raw in enumerate(f, start=1):
+                try:
+                    self._keep(json.loads(raw), check=True)
+                except (ValueError, KeyError, TypeError):
+                    emit("receipts.line_unreadable", {"line": n})  # skipped, never fatal: the rest still verify
+        emit("receipts.loaded", {"count": len(self._by_id)})
+
+    def _keep(self, record: dict[str, Any], *, check: bool = False) -> None:
+        body, rid = record["body"], str(record["body"]["id"])
+        data, sig = base64.b64decode(record["bytes"]), base64.b64decode(record["signature"])
+        if check and (json.loads(data) != body or not verify(base64.b64decode(record["public"]), data, sig)):
+            raise ValueError("a receipt on disk does not verify")
+        self._by_id[rid] = record
+        self._facts.setdefault(str(body["booking"]), list(body["facts"]))
+        self._last[str(body["booking"])] = (str(body["status"]), rid, hashlib.sha256(data + sig).hexdigest())
+
     def note(self, booking: Mapping[str, Any], business: Mapping[str, Any] | None, now: datetime) -> dict[str, str] | None:
         """The receipt for this booking's current status: a new one when the status changed, else the last one."""
-        bid, status = str(booking.get("id") or ""), str(booking.get("status") or "")
-        if not bid or not status:
+        raw_id, status = str(booking.get("id") or ""), str(booking.get("status") or "")
+        if not raw_id or not status:
             return None
+        bid = booking_ref(raw_id)
         last = self._last.get(bid)
         if last and last[0] == status:
             return self.ref(last[1])
@@ -81,10 +123,8 @@ class Receipts:
                 if isinstance(raw, list)
                 else []
             )
-        biz = booking.get("business") if isinstance(booking.get("business"), Mapping) else {}
-        assert isinstance(biz, Mapping)
-        req = booking.get("request") if isinstance(booking.get("request"), Mapping) else {}
-        assert isinstance(req, Mapping)
+        biz = mapping(booking.get("business"))
+        req = mapping(booking.get("request"))
         body = {
             "v": 1,
             "id": f"rc_{uuid.uuid4().hex[:16]}",
@@ -100,8 +140,19 @@ class Receipts:
         data = canonical(body)
         sig = self.signer.sign(data)
         rid = str(body["id"])
-        self._by_id[rid] = {"body": body, "bytes": b64(data), "signature": b64(sig)}
-        self._last[bid] = (status, rid, hashlib.sha256(data + sig).hexdigest())
+        record = {
+            "body": body,
+            "bytes": b64(data),
+            "signature": b64(sig),
+            "public": b64(self.signer.public),
+            "ephemeral": self.signer.ephemeral,
+        }
+        if self.path:  # written before it is shown: a receipt the page links to is on disk
+            with open(self.path, "a", encoding="utf-8") as f:
+                f.write(json.dumps(record, ensure_ascii=False) + "\n")
+                f.flush()
+                os.fsync(f.fileno())
+        self._keep(record)
         return self.ref(rid)
 
     def ref(self, rid: str) -> dict[str, str]:
@@ -129,15 +180,16 @@ class Receipts:
         r = self.get(request.path_params["rid"])
         if r is None:
             return JSONResponse({"error": "No such receipt."}, status_code=404)
-        return JSONResponse({**r, "public": b64(self.signer.public), "alg": "Ed25519"}, headers={"Access-Control-Allow-Origin": "*"})
+        return JSONResponse({**r, "alg": "Ed25519"}, headers={"Access-Control-Allow-Origin": "*"})
 
     async def page(self, request: Request) -> Response:
         r = self.get(request.path_params["rid"])
         if r is None:
             return HTMLResponse("<!doctype html><title>No receipt</title><p>No such receipt.</p>", status_code=404)
-        data = json.dumps({"bytes": r["bytes"], "signature": r["signature"], "public": b64(self.signer.public)})
+        data = json.dumps({"bytes": r["bytes"], "signature": r["signature"], "public": r["public"], "ephemeral": bool(r.get("ephemeral"))})
         data = data.replace("<", "\\u003c").replace(">", "\\u003e").replace("&", "\\u0026")
-        return HTMLResponse(PAGE.replace("__DATA__", data).replace("__ID__", html.escape(request.path_params["rid"])))
+        page = PAGE.replace("__DATA__", data).replace("__ID__", html.escape(request.path_params["rid"]))
+        return HTMLResponse(page, headers={"content-security-policy": PAGE_CSP})
 
 
 PAGE: Final = r"""<!doctype html>
@@ -168,7 +220,7 @@ small{color:var(--stone)}code{font:12px/1.4 ui-monospace,monospace;color:var(--s
   function bytes(b) { return Uint8Array.from(atob(b), function (c) { return c.charCodeAt(0); }); }
   var raw = bytes(d.bytes), text = new TextDecoder().decode(raw), body = JSON.parse(text), v = document.getElementById("v");
   function row(k, val) { var div = document.createElement("div"), dt = document.createElement("dt"), dd = document.createElement("dd"); dt.textContent = k; dd.textContent = val == null ? "" : String(val); div.append(dt, dd); document.getElementById("d").append(div); }
-  row("Booking", body.booking); row("Status", body.status); row("At", body.at);
+  row("Booking ref", body.booking); row("Status", body.status); row("At", body.at);
   row("Business", body.business && body.business.name); row("What", body.request && body.request.what);
   row("When", body.request && body.request.when); row("People", body.request && body.request.party_size);
   row("Previous", body.prev || "none: the first receipt of this booking"); row("Key", body.key);
@@ -182,7 +234,8 @@ small{color:var(--stone)}code{font:12px/1.4 ui-monospace,monospace;color:var(--s
   try {
     var key = await crypto.subtle.importKey("raw", bytes(d.public), { name: "Ed25519" }, false, ["verify"]);
     var ok = await crypto.subtle.verify({ name: "Ed25519" }, key, bytes(d.signature), raw);
-    v.textContent = ok ? "Signature valid: these bytes were signed by FindLand's key." : "Signature does not match: do not trust this receipt.";
+    var who = d.ephemeral ? "a key this server made when it started, not FindLand's lasting key" : "FindLand's key";
+    v.textContent = ok ? "Signature valid: these bytes were signed by " + who + "." : "Signature does not match: do not trust this receipt.";
     v.className = "v " + (ok ? "ok" : "no");
   } catch (e) {
     v.textContent = "This browser cannot check Ed25519 signatures. Fetch the .json and check it with any Ed25519 library.";
@@ -190,3 +243,16 @@ small{color:var(--stone)}code{font:12px/1.4 ui-monospace,monospace;color:var(--s
 })();
 </script></body></html>
 """
+
+
+def _script_hash(page: str) -> str:
+    start = page.index("<script>") + len("<script>")
+    body = page[start : page.index("</script>", start)]
+    return "'sha256-" + base64.b64encode(hashlib.sha256(body.encode()).digest()).decode() + "'"
+
+
+# Only this page's own script runs; links open, nothing is framed.
+PAGE_CSP: Final = (
+    f"default-src 'none'; script-src {_script_hash(PAGE)}; style-src 'unsafe-inline'; img-src 'self' data:; "
+    "connect-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+)

@@ -56,3 +56,31 @@ async def test_the_receipt_page_carries_the_signed_bytes_and_the_key() -> None:
 
 def test_without_a_key_one_is_made_and_called_ephemeral() -> None:
     assert Signer(None).ephemeral is True
+
+
+async def test_receipts_on_file_survive_a_restart_and_a_bad_line_is_skipped(tmp_path: object) -> None:
+    from pathlib import Path
+
+    path = Path(str(tmp_path)) / "receipts.jsonl"
+    first = Receipts(Signer(None), "https://findland.example", path=str(path))
+    findland = FindLand(FakeUpstream(), clock=lambda: NOW, receipts=first)
+    sent = await findland.call("request_booking", BOOK)
+    assert sent.data is not None
+    rid = sent.data["receipt"]["id"]
+    with path.open("a") as f:
+        f.write(
+            '{"body": {"id": "rc_forged", "booking": "x", "status": "charged", "facts": []}, "bytes": "e30=", "signature": "AAAA", "public": "AAAA"}\n'
+        )
+    again = Receipts(Signer(None), "https://findland.example", path=str(path))  # a new process, a new key
+    kept = again.get(rid)
+    assert kept is not None and again.get("rc_forged") is None
+    assert verify(base64.b64decode(kept["public"]), base64.b64decode(kept["bytes"]), base64.b64decode(kept["signature"]))
+
+
+def test_an_unwritable_receipts_path_stops_the_start() -> None:
+    import pytest
+
+    from findland_mcp.config import ConfigError
+
+    with pytest.raises(ConfigError, match="FINDLAND_RECEIPTS_PATH"):
+        Receipts(Signer(None), "https://findland.example", path="/proc/no/such/dir/receipts.jsonl")

@@ -11,13 +11,20 @@ from findland_mcp.server import listed_tools
 
 def test_each_card_tool_links_a_versioned_card_with_both_keys() -> None:
     tools = {t.name: t for t in listed_tools()}
-    want = {"find_businesses": "comparison", "get_business": "business", "request_booking": "booking", "cancel_booking": "booking"}
+    want = {
+        "find_businesses": "comparison",
+        "get_business": "business",
+        "request_booking": "booking",
+        "get_booking": "booking",
+        "answer_offer": "booking",
+        "cancel_booking": "booking",
+    }
     for name, kind in want.items():
         meta = tools[name].meta
         assert meta is not None
         uri = f"ui://findland/{kind}-v{cards.VERSION}.html"
         assert meta["ui"]["resourceUri"] == uri and meta["ui/resourceUri"] == uri
-    assert tools["get_booking"].meta is None  # polled: no card stacks up per poll
+    assert tools["get_booking"].meta is not None and tools["get_booking"].meta["ui"]["resourceUri"].startswith("ui://findland/booking-v")
     assert tools["cancel_booking"].annotations is not None and tools["cancel_booking"].annotations.destructive_hint
     assert tools["find_businesses"].annotations is not None and tools["find_businesses"].annotations.read_only_hint
 

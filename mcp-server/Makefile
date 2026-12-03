@@ -1,4 +1,4 @@
-.PHONY: check lint fmt types test evals dev dev-fixture preview up down logs tunnel
+.PHONY: check lint fmt types test evals smoke dev dev-fixture preview up down logs tunnel
 
 check: lint types test  ## ruff, ruff format --check, mypy, pytest
 
@@ -18,6 +18,9 @@ test:
 
 evals:  ## the offline ranking cases
 	uv run python -m findland_mcp.evals evals/ranking_cases.json
+
+smoke:  ## reads only, against a running server: make smoke URL=https://<host>
+	uv run python -m findland_mcp.smoke $(or $(URL),http://localhost:8080)
 
 dev:  ## local server against the FindLand app's live MCP, reloads on change
 	uv run uvicorn --factory findland_mcp.main:app --port 8080 --reload

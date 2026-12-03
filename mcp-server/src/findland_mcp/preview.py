@@ -117,7 +117,7 @@ async def samples() -> list[dict[str, Any]]:
     out: list[dict[str, Any]] = []
 
     async def take(title: str, tool: str, args: dict[str, Any]) -> dict[str, Any]:
-        env = await app.call(tool, args)
+        env = await app.call(tool, args, client="preview")
         wire = _wire(env)
         kind = TOOLS[tool].card or "booking"
         s = {"title": title, "tool": tool, "doc": kind, "args": args, "result": wire, "text": wire["content"][0]["text"]}
@@ -139,7 +139,7 @@ async def samples() -> list[dict[str, Any]]:
     bid = booking["result"]["structuredContent"]["data"]["id"]
     follow = []
     for _ in range(3):
-        follow.append(_wire(await app.call("get_booking", {"id": bid})))
+        follow.append(_wire(await app.call("get_booking", {"id": bid}, client="preview")))
     booking["follow"] = follow
     out.append({**booking, "title": "Booking, booked", "result": follow[-1], "text": follow[-1]["content"][0]["text"], "follow": []})
     offered = await take(
@@ -148,7 +148,7 @@ async def samples() -> list[dict[str, Any]]:
         {"business_id": "door-kaamos-putki", "what": "Leaking pipe repair", "when": FRI_9, "party_size": 1, "guest_name": "Aino"},
     )
     oid = offered["result"]["structuredContent"]["data"]["id"]
-    offered["follow"] = [_wire(await app.call("get_booking", {"id": oid}))]
+    offered["follow"] = [_wire(await app.call("get_booking", {"id": oid}, client="preview"))]
     await take(
         "Booking, refused by the owner",
         "request_booking",

@@ -5,15 +5,20 @@ That server is stateless Streamable HTTP (mcp-handler): it answers a `tools/call
 
 Failure rules (kit rules 4 and 13):
 - A read is retried once, on a transport error only (connection refused or reset, a broken stream), never after
-  a full timeout and never on an HTTP status or a JSON-RPC error.
+  a timeout and never on an HTTP status or a JSON-RPC error.
+- Each try is cut to what is left of the tool call's deadline (`DEADLINE`); a write is not started with less
+  than `MIN_WRITE` seconds left, so the host never cuts one off half way.
 - A write is never retried. If the connection was never made, nothing was sent (`unavailable`). Any later
   failure means the owner may have the request (`unknown`): never shown as success, never resent blind.
 - After three failures in a row the circuit opens for 30 s and calls answer `unavailable` at once.
 """
 
+import asyncio
 import itertools
 import json
+import time
 from collections.abc import Mapping
+from contextvars import ContextVar
 from dataclasses import dataclass
 from typing import Any, Final, Literal, Protocol
 
@@ -24,6 +29,13 @@ from findland_mcp.resilience import CircuitBreaker
 
 MAX_BODY: Final = 2_000_000
 PROTOCOL: Final = "2025-06-18"
+CONNECT: Final = 3.0  # seconds to open a connection; a longer wait will not succeed inside a host's deadline
+MIN_READ: Final = 2.0
+MIN_WRITE: Final = 8.0  # a write is only started with this much of the tool call's time left
+
+# When the current tool call must be done by (time.monotonic()), set once per call in FindLand.call. Each try is
+# cut to what is left, so a write is never started too late and then cut off half way by the host.
+DEADLINE: ContextVar[float | None] = ContextVar("deadline", default=None)
 
 
 @dataclass(frozen=True)
@@ -61,8 +73,8 @@ class HttpUpstream:
         self,
         url: str,
         *,
-        read_timeout: float = 25.0,
-        write_timeout: float = 25.0,
+        read_timeout: float = 10.0,
+        write_timeout: float = 20.0,
         token: str | None = None,
         transport: httpx.AsyncBaseTransport | None = None,
         breaker: CircuitBreaker | None = None,
@@ -89,38 +101,81 @@ class HttpUpstream:
         await self._client.aclose()
 
     async def call(self, tool: str, args: Mapping[str, Any], *, write: bool) -> Outcome:
+        """One call, logged as one line: service, tool, how long, the outcome and how many tries. Never the args."""
+        started = time.monotonic()
+        outcome: Outcome = Failed("unknown" if write else "unavailable", "cancelled")
+        tries = 0
+        try:
+            outcome, tries = await self._call(tool, args, write=write)
+            return outcome
+        finally:  # logged even when the tool call is cancelled around it
+            said: str = outcome.kind if isinstance(outcome, Failed) else ("tool_error" if outcome.is_error else "ok")
+            emit(
+                "upstream.call",
+                {
+                    "service": "findland-app",
+                    "tool": tool,
+                    "write": write,
+                    "ms": round((time.monotonic() - started) * 1000),
+                    "outcome": said,
+                    "detail": outcome.detail if isinstance(outcome, Failed) else None,
+                    "tries": tries,
+                },
+            )
+
+    def _limit(self, write: bool) -> float | None:
+        """Seconds this try may take: the configured timeout, cut to what is left of the tool call's deadline.
+        None when too little is left to start (a write needs `MIN_WRITE`, so it is never cut off by the host)."""
+        limit = self._write if write else self._read
+        deadline = DEADLINE.get()
+        if deadline is None:
+            return limit
+        left = deadline - time.monotonic()
+        if left < (MIN_WRITE if write else MIN_READ):
+            return None
+        return min(limit, left)
+
+    async def _call(self, tool: str, args: Mapping[str, Any], *, write: bool) -> tuple[Outcome, int]:
+        if self._limit(write) is None:
+            return Failed("unavailable", "no time left"), 0  # checked before the breaker: no probe is spent
         if not self.breaker.allow():
-            return Failed("unavailable", "circuit open")
+            return Failed("unavailable", "circuit open"), 0
         attempts = 1 if write else 2
         last: Failed = Failed("unavailable", "not tried")
         for attempt in range(attempts):
+            limit = self._limit(write)
+            if limit is None:  # no time for a second try
+                self.breaker.failure()
+                return last, attempt
             rpc_id = next(self._ids)
             body = {"jsonrpc": "2.0", "id": rpc_id, "method": "tools/call", "params": {"name": tool, "arguments": dict(args)}}
             try:
-                resp = await self._client.post(self.url, json=body, timeout=self._write if write else self._read)
+                async with asyncio.timeout(limit):
+                    resp = await self._client.post(self.url, json=body, timeout=httpx.Timeout(limit, connect=min(CONNECT, limit)))
             except (httpx.ConnectError, httpx.ConnectTimeout) as e:  # the request never left: nothing was sent
                 self.breaker.failure()
                 last = Failed("unavailable", type(e).__name__)
-                emit("upstream.failed", {"tool": tool, "error": last.detail, "attempt": attempt + 1})
-                if write:
-                    return last
+                if write or isinstance(e, httpx.ConnectTimeout):
+                    return last, attempt + 1
                 continue
-            except httpx.TransportError as e:  # it may have arrived
+            except (httpx.RequestError, TimeoutError) as e:  # it may have arrived (a timeout, a broken stream, a bad body)
                 self.breaker.failure()
-                emit("upstream.failed", {"tool": tool, "error": type(e).__name__, "attempt": attempt + 1})
                 if write:
-                    return Failed("unknown", type(e).__name__)
+                    return Failed("unknown", type(e).__name__), attempt + 1
                 last = Failed("unavailable", type(e).__name__)
-                if isinstance(e, httpx.TimeoutException):
-                    return last  # a full timeout already spent: no second wait inside the host's deadline
+                if isinstance(e, httpx.TimeoutException | TimeoutError):
+                    return last, attempt + 1  # a full timeout already spent: no second wait inside the host's deadline
                 continue
+            except BaseException:  # cancelled by the host: the probe, if this was one, is released as a failure
+                self.breaker.failure()
+                raise
             outcome = self._read_response(resp, rpc_id, write)
             if isinstance(outcome, Failed) and outcome.kind != "rejected":
                 self.breaker.failure()
             else:
                 self.breaker.success()
-            return outcome
-        return last
+            return outcome, attempt + 1
+        return last, attempts
 
     def _read_response(self, resp: httpx.Response, rpc_id: int, write: bool) -> Outcome:
         if resp.status_code >= 500:

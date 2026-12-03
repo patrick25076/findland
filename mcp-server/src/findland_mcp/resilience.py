@@ -20,6 +20,7 @@ class CircuitBreaker:
         self._failures = 0
         self._opened_until = 0.0
         self._probing = False
+        self._probe_at = 0.0
 
     @property
     def state(self) -> State:
@@ -34,8 +35,9 @@ class CircuitBreaker:
         s = self.state
         if s == "closed":
             return True
-        if s == "half_open" and not self._probing:
-            self._probing = True  # exactly one call tests the service
+        if s == "half_open" and (not self._probing or self._clock() - self._probe_at > self.cooldown):
+            self._probing = True  # one call tests the service; a probe never answered is replaced after a cooldown
+            self._probe_at = self._clock()
             return True
         return False
 

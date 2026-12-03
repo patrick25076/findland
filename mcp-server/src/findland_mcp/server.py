@@ -29,6 +29,7 @@ from starlette.requests import Request
 from findland_mcp import cards
 from findland_mcp.config import VERSION
 from findland_mcp.contracts import Envelope
+from findland_mcp.limits import client_ip
 from findland_mcp.tools import TOOLS, FindLand, text_answer
 
 INSTRUCTIONS: Final = (
@@ -40,6 +41,28 @@ INSTRUCTIONS: Final = (
 _CONTROL: Final = re.compile(r"[\x00-\x1f\x7f]")
 
 
+def inline(schema: dict[str, Any]) -> dict[str, Any]:
+    """The schema with every `$ref` written out in place and no `$defs`, so any client's validator reads it."""
+    defs = schema.get("$defs", {})
+
+    def walk(node: Any) -> Any:
+        if isinstance(node, dict):
+            ref = node.get("$ref")
+            if isinstance(ref, str) and ref.startswith("#/$defs/"):
+                return walk({**defs[ref.removeprefix("#/$defs/")], **{k: v for k, v in node.items() if k != "$ref"}})
+            return {k: walk(v) for k, v in node.items() if k != "$defs"}
+        if isinstance(node, list):
+            return [walk(v) for v in node]
+        return node
+
+    out: dict[str, Any] = walk(schema)
+    return out
+
+
+# Every tool answers the same envelope (contracts.Envelope); its structuredContent always matches this.
+OUTPUT_SCHEMA: Final = inline(Envelope.model_json_schema(mode="serialization"))
+
+
 def listed_tools() -> list[Tool]:
     return [
         Tool(
@@ -47,6 +70,7 @@ def listed_tools() -> list[Tool]:
             title=t.title,
             description=t.description,
             input_schema=t.args.model_json_schema(),
+            output_schema=OUTPUT_SCHEMA,
             annotations=ToolAnnotations(
                 title=t.title,
                 read_only_hint=t.kind == "read",
@@ -79,6 +103,13 @@ def client_label(ctx: ServerRequestContext[Any]) -> str | None:
     return _CONTROL.sub(" ", agent).strip()[:80] or None
 
 
+def caller_of(ctx: ServerRequestContext[Any]) -> str:
+    request = ctx.request if isinstance(ctx.request, Request) else None
+    if request is None:
+        return "unknown"
+    return client_ip(request.headers, request.client.host if request.client else None)
+
+
 def build_server(app: FindLand) -> Server[Any]:
     tools = listed_tools()
     schemas = {t.name: t.input_schema for t in tools}
@@ -89,7 +120,7 @@ def build_server(app: FindLand) -> Server[Any]:
     async def on_call_tool(ctx: ServerRequestContext[Any], params: CallToolRequestParams) -> CallToolResult:
         if params.name not in TOOLS:
             raise MCPError(code=INVALID_PARAMS, message="Unknown tool.")
-        env = await app.call(params.name, params.arguments or {}, client=client_label(ctx))
+        env = await app.call(params.name, params.arguments or {}, client=client_label(ctx), caller=caller_of(ctx))
         return result(env)
 
     async def on_list_resources(ctx: ServerRequestContext[Any], params: PaginatedRequestParams | None) -> ListResourcesResult:

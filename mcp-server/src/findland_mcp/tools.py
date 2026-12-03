@@ -10,9 +10,11 @@ the same idempotency key (`request_key`).
 import asyncio
 import hashlib
 import json
+import math
 import re
 import time
 import uuid
+from collections import OrderedDict
 from collections.abc import Awaitable, Callable, Mapping
 from dataclasses import dataclass
 from datetime import UTC, datetime
@@ -22,15 +24,17 @@ from pydantic import BaseModel, ConfigDict, Field, ValidationError
 
 from findland_mcp import rules
 from findland_mcp.contracts import Code, Envelope, Kind, Mode, refusal
-from findland_mcp.log import emit
-from findland_mcp.rank import Ask, rank
+from findland_mcp.limits import Cache, Limiter
+from findland_mcp.log import REQUEST_ID, emit
+from findland_mcp.rank import Ask, helsinki_time, normalise, rank
 from findland_mcp.receipts import Receipts
-from findland_mcp.upstream import Failed, Reply, Upstream
+from findland_mcp.upstream import DEADLINE, Failed, Reply, Upstream
 from findland_mcp.views import booking_view, business_view, comparison_view, line, said, sample
 
 ISO: Final = r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(:\d{2}(\.\d+)?)?(Z|[+-]\d{2}:\d{2})?$"
 ID: Final = r"^[A-Za-z0-9_.:-]{1,120}$"
 MAX_FIELDS: Final = 5
+MAX_KEYS: Final = 10_000
 SOURCES: Final = "Every fact has a source link and the time it was read: when you tell the user a fact, show its source link next to it."
 
 
@@ -131,7 +135,7 @@ TOOLS: Final[dict[str, ToolDef]] = {
             "until the status is final, then tell the user. Follow next_step.",
             BookingArgs,
             "read",
-            None,  # polled every 10 s: a card on each poll would stack; the request's card follows it itself
+            "booking",
         ),
         ToolDef(
             "answer_offer",
@@ -167,13 +171,71 @@ def bad_fields(e: ValidationError) -> str:
     return ", ".join(names[:MAX_FIELDS])
 
 
+def local_when(when: str) -> str:
+    """The time as Helsinki's clock shows it, to the minute (`2026-12-04T09:00`): `09:00`, `09:00:00` and `07:00Z`
+    are one time. What is sent to the FindLand app, which reads a time without an offset as Helsinki time."""
+    at = helsinki_time(when)
+    return at.iso() if at else when
+
+
+def fingerprint(a: RequestArgs) -> str:
+    """The request itself, written one way only, so a model that rewords a time or a name still sends one request."""
+    basis = json.dumps([a.business_id, normalise(a.what), local_when(a.when), a.party_size, normalise(a.guest_name)])
+    return hashlib.sha256(basis.encode()).hexdigest()
+
+
 def request_key(a: RequestArgs) -> str:
-    """The idempotency key sent to the FindLand app: the caller's, or one derived from the request itself, so
-    the same request sent again (after OUTCOME_UNKNOWN, or by a second press) replays instead of asking twice."""
-    if a.idempotency_key:
-        return a.idempotency_key
-    basis = json.dumps([a.business_id, a.what.casefold(), a.when, a.party_size, a.guest_name.casefold()])
+    """The idempotency key sent to the FindLand app, always derived from the request (and the caller's key, when
+    one is given), so the same request sent again replays, and a key can never fetch another request's booking."""
+    basis = f"{a.idempotency_key}|{fingerprint(a)}" if a.idempotency_key else fingerprint(a)
     return "fl-" + hashlib.sha256(basis.encode()).hexdigest()[:32]
+
+
+UNKNOWN_HINT: Final[dict[str, str]] = {
+    "request_booking": "Call request_booking again with exactly the same arguments: the same request is never sent twice.",
+    "answer_offer": "Call answer_offer again with the same arguments: the same answer is never sent twice.",
+    "cancel_booking": "Call get_booking with the booking id to see whether it was cancelled before trying again.",
+    "get_booking": "Call get_booking again in a minute.",
+}
+
+
+class OwnerAnswerReply(BaseModel):
+    model_config = ConfigDict(extra="ignore")
+    kind: str | None = None
+    otherTime: str | None = Field(default=None, pattern=ISO)  # noqa: N815  (the FindLand app's field name)
+
+
+class RequestReply(BaseModel):
+    model_config = ConfigDict(extra="ignore")
+    what: str = Field(min_length=1, max_length=200)
+    when: str = Field(pattern=ISO)
+    partySize: int = Field(ge=1, le=50)  # noqa: N815
+    guestName: str = Field(min_length=1, max_length=80)  # noqa: N815
+
+
+class BookingReply(BaseModel):
+    """A booking as the FindLand app answers it, checked once here; anything else is not a booking."""
+
+    model_config = ConfigDict(extra="ignore")
+    bookingId: str = Field(pattern=ID)  # noqa: N815
+    doorId: str = Field(pattern=ID)  # noqa: N815
+    status: Literal["requested", "sent_to_owner", "confirmed", "declined", "counter_offer", "in_window", "charged", "cancelled", "refused"]
+    request: RequestReply | None = None
+    ownerAnswer: OwnerAnswerReply | None = None  # noqa: N815
+
+
+def same_request(reply: Mapping[str, Any], sent: Mapping[str, Any]) -> bool:
+    """The booking that came back is the one asked for: same business, party and time. An old answer to a reused
+    key is never shown as this request's. Fields the answer leaves out are not held against it."""
+    if reply.get("doorId") not in (None, sent["doorId"]):
+        return False
+    req = reply.get("request")
+    if not isinstance(req, Mapping):
+        return True
+    if req.get("partySize") not in (None, sent["partySize"]):
+        return False
+    when = req.get("when")
+    return when is None or local_when(str(when)) == sent["when"]
 
 
 class FindLand:
@@ -187,9 +249,13 @@ class FindLand:
         clock: Callable[[], datetime] = lambda: datetime.now(UTC),
         random: Callable[[], float] | None = None,
         receipts: Receipts | None = None,
+        limiter: Limiter | None = None,
     ) -> None:
         self.upstream = upstream
         self.receipts = receipts
+        self.limiter = limiter
+        self._keys: OrderedDict[str, str] = OrderedDict()  # a caller's idempotency key -> the request it was used for
+        self._businesses: Cache[Mapping[str, Any]] = Cache(seconds=60)
         self.handler_timeout = handler_timeout
         self.clock = clock
         self.random = random
@@ -202,38 +268,54 @@ class FindLand:
             "answer_offer": self.answer_offer,
         }
 
-    async def call(self, name: str, arguments: Mapping[str, Any], *, client: str | None = None) -> Envelope:
-        """One tool call, start to end. Never raises for a refusal or an outside failure."""
+    async def call(self, name: str, arguments: Mapping[str, Any], *, client: str | None = None, caller: str | None = None) -> Envelope:
+        """One tool call, start to end. Never raises for a refusal or an outside failure. `caller` (the client IP)
+        is counted against the rate limit before anything reaches the FindLand app."""
         started = time.monotonic()
         request_id = f"req_{uuid.uuid4().hex[:16]}"
+        token = REQUEST_ID.set(request_id)  # every log line of this call, upstream ones too, carries it
+        deadline = DEADLINE.set(started + self.handler_timeout - 1)  # each upstream try fits inside the handler's time
         tool = TOOLS[name]
-        env: Envelope
+        env: Envelope | None = None
         field: str | None = None
         try:
-            args = tool.args.model_validate(dict(arguments))
-        except ValidationError as e:
-            field = bad_fields(e)
-            env = self._refused(tool.card or "text", Code.INPUT_INVALID, request_id, field=field)
-        else:
             try:
-                env = await asyncio.wait_for(self._handlers[name](args, request_id), self.handler_timeout)
-            except Exception as e:  # the safety net: an assistant always gets an envelope
-                emit("tool.crashed", {"tool": name, "error": type(e).__name__, "request_id": request_id})
-                code = Code.OUTCOME_UNKNOWN if tool.kind == "write" else Code.UPSTREAM_UNAVAILABLE
-                env = self._refused(tool.card or "text", code, request_id)
-        emit(
-            "tool.called",
-            {
-                "tool": name,
-                "outcome": "ok" if env.ok else (env.refusal.code if env.refusal else "refused"),
-                "field": field,
-                "mode": env.mode,
-                "client": client,
-                "ms": round((time.monotonic() - started) * 1000),
-                "request_id": request_id,
-            },
-        )
-        return env
+                args = tool.args.model_validate(dict(arguments))
+            except ValidationError as e:
+                field = bad_fields(e)
+                env = self._refused(tool.card or "text", Code.INPUT_INVALID, request_id, field=field)
+            else:
+                wait = self.limiter.wait(caller or "unknown") if self.limiter is not None else 0.0
+                if wait:
+                    hint = f"Wait {max(1, math.ceil(wait))} seconds, then call again."
+                    env = self._refused(tool.card or "text", Code.RATE_LIMITED, request_id, hint=hint)
+                else:
+                    env = await self._run(name, tool, args, request_id)
+            return env
+        finally:  # logged even when the host cancels the call
+            outcome = "cancelled" if env is None else "ok" if env.ok else (env.refusal.code if env.refusal else "refused")
+            emit(
+                "tool.called",
+                {
+                    "tool": name,
+                    "outcome": outcome,
+                    "field": field,
+                    "mode": env.mode if env else None,
+                    "client": client,
+                    "ms": round((time.monotonic() - started) * 1000),
+                },
+            )
+            REQUEST_ID.reset(token)
+            DEADLINE.reset(deadline)
+
+    async def _run(self, name: str, tool: ToolDef, args: Args, request_id: str) -> Envelope:
+        try:
+            return await asyncio.wait_for(self._handlers[name](args, request_id), self.handler_timeout)
+        except Exception as e:  # noqa: BLE001  the safety net: an assistant always gets an envelope
+            emit("tool.crashed", {"tool": name, "error": type(e).__name__})
+            if tool.kind == "write":
+                return self._refused(tool.card or "text", Code.OUTCOME_UNKNOWN, request_id, hint=UNKNOWN_HINT[name])
+            return self._refused(tool.card or "text", Code.UPSTREAM_UNAVAILABLE, request_id)
 
     # ---------- the five tools ----------
 
@@ -249,7 +331,7 @@ class FindLand:
         got = await self.upstream.call("find_businesses", up, write=False)
         if isinstance(got, Failed) or got.is_error:
             # A failed search is "search failed, count unknown", never zero results (kit 03 §6).
-            return self._failed(got, "comparison", rid, write=False)
+            return self._failed(got, "comparison", rid, tool="find_businesses")
         raw = got.data.get("businesses")
         businesses = [b for b in raw if isinstance(b, Mapping)] if isinstance(raw, list) else []
         now = self.clock()
@@ -261,7 +343,7 @@ class FindLand:
     async def get_business(self, a: BusinessArgs, rid: str) -> Envelope:
         got = await self.upstream.call("get_door", {"doorId": a.id}, write=False)
         if isinstance(got, Failed) or got.is_error:
-            return self._failed(got, "business", rid, write=False)
+            return self._failed(got, "business", rid, tool="get_business")
         view = business_view(got.data, now=self.clock())
         mode = self._mode([view["sample"]])
         return Envelope(ok=True, type="business", mode=mode, say=business_sentence(view), data=view, request_id=rid)
@@ -270,7 +352,7 @@ class FindLand:
         # The id the assistant sent must name a real business before anything is sent (kit rule 20).
         found = await self.upstream.call("get_door", {"doorId": a.business_id}, write=False)
         if isinstance(found, Failed) or found.is_error:
-            return self._failed(found, "booking", rid, write=False)
+            return self._failed(found, "booking", rid, tool="get_business")
         if found.data.get("canBook") is not True:
             why = said(found.data.get("whyNot")) or None
             return self._refused("booking", Code.NOT_BOOKABLE, rid, reason=why, mode=self._mode([sample(found.data)]))
@@ -279,33 +361,43 @@ class FindLand:
             return self._refused(
                 "booking", Code.RULE_BLOCKED, rid, reason=broken.reason, hint=broken.hint, mode=self._mode([sample(found.data)])
             )
+        if a.idempotency_key:  # the same key with other arguments is refused here (kit rule 5); same key replays
+            seen = self._keys.setdefault(a.idempotency_key, fingerprint(a))
+            self._keys.move_to_end(a.idempotency_key)
+            while len(self._keys) > MAX_KEYS:
+                self._keys.popitem(last=False)
+            if seen != fingerprint(a):
+                return self._refused("booking", Code.KEY_REUSED, rid, mode=self._mode([sample(found.data)]))
         up = {
             "doorId": a.business_id,
             "what": a.what,
-            "when": a.when,
+            "when": local_when(a.when),
             "partySize": a.party_size,
             "guestName": a.guest_name,
             "idempotencyKey": request_key(a),
         }
         got = await self.upstream.call("request_booking", up, write=True)
-        return self._booking(got, found.data, rid)
+        if isinstance(got, Reply) and not got.is_error and not same_request(got.data, up):
+            return self._refused("booking", Code.KEY_REUSED, rid, reason="The answer was for another request, so it is not shown.")
+        return self._booking(got, found.data, rid, tool="request_booking")
 
     async def get_booking(self, a: BookingArgs, rid: str) -> Envelope:
         got = await self.upstream.call("get_booking", {"bookingId": a.id}, write=False)
         business = await self._business_of(got)
-        return self._booking(got, business, rid, write=False)
+        return self._booking(got, business, rid, tool="get_booking")
 
     async def answer_offer(self, a: OfferArgs, rid: str) -> Envelope:
         """The owner's other time. The FindLand app has no call to answer an offer; its own next step is a new
         request at the offered time, which is what accepting sends. Turning it down sends nothing."""
         got = await self.upstream.call("get_booking", {"bookingId": a.id}, write=False)
         if isinstance(got, Failed) or got.is_error:
-            return self._failed(got, "booking", rid, write=False)
-        answer = got.data.get("ownerAnswer") if isinstance(got.data.get("ownerAnswer"), Mapping) else {}
-        req = got.data.get("request") if isinstance(got.data.get("request"), Mapping) else {}
-        assert isinstance(answer, Mapping) and isinstance(req, Mapping)
-        other = answer.get("otherTime")
-        if got.data.get("status") != "counter_offer" or not isinstance(other, str):
+            return self._failed(got, "booking", rid, tool="get_booking")
+        try:
+            booking = BookingReply.model_validate(got.data)
+        except ValidationError:
+            return self._refused("booking", Code.UPSTREAM_UNAVAILABLE, rid)
+        other = booking.ownerAnswer.otherTime if booking.ownerAnswer else None
+        if booking.status != "counter_offer" or other is None:
             return self._refused("booking", Code.OFFER_CLOSED, rid)
         business = await self._business_of(got)
         if not a.accept:
@@ -315,38 +407,61 @@ class FindLand:
             return Envelope(
                 ok=True, type="booking", mode=self._mode([view["sample"]]), say=booking_sentence(view), data=view, request_id=rid
             )
-        key = "fl-offer-" + hashlib.sha256(f"{a.id}|{other}".encode()).hexdigest()[:32]
+        req = booking.request
+        if req is None or business is None:
+            return self._refused("booking", Code.UPSTREAM_UNAVAILABLE, rid)
+        if business.get("canBook") is not True:  # the same checks as any request (kit rule 20)
+            return self._refused("booking", Code.NOT_BOOKABLE, rid, reason=said(business.get("whyNot")) or None)
+        broken = rules.check(business, when=other, party_size=req.partySize, area=None, now=self.clock())
+        if broken is not None:
+            return self._refused("booking", Code.RULE_BLOCKED, rid, reason=broken.reason, hint=broken.hint)
         up = {
-            "doorId": got.data.get("doorId"),
-            "what": req.get("what"),
-            "when": other,
-            "partySize": req.get("partySize"),
-            "guestName": req.get("guestName"),
-            "idempotencyKey": key,
+            "doorId": booking.doorId,
+            "what": req.what,
+            "when": local_when(other),
+            "partySize": req.partySize,
+            "guestName": req.guestName,
+            "idempotencyKey": "fl-offer-" + hashlib.sha256(f"{a.id}|{local_when(other)}".encode()).hexdigest()[:32],
         }
         sent = await self.upstream.call("request_booking", up, write=True)
-        return self._booking(sent, business, rid)
+        if isinstance(sent, Reply) and not sent.is_error and not same_request(sent.data, up):
+            return self._refused("booking", Code.KEY_REUSED, rid, reason="The answer was for another request, so it is not shown.")
+        return self._booking(sent, business, rid, tool="answer_offer")
 
     async def cancel_booking(self, a: BookingArgs, rid: str) -> Envelope:
         got = await self.upstream.call("cancel_booking", {"bookingId": a.id}, write=True)
         business = await self._business_of(got)
-        return self._booking(got, business, rid)
+        return self._booking(got, business, rid, tool="cancel_booking")
 
     # ---------- shared ----------
 
     async def _business_of(self, got: Reply | Failed) -> Mapping[str, Any] | None:
-        """The business a booking is with (the FindLand app names it `doorId` and reads it with `get_door`)."""
+        """The business a booking is with (the FindLand app names it `doorId` and reads it with `get_door`). Kept a
+        minute: a booking polled every few seconds by the card and the assistant reads it once."""
         if isinstance(got, Failed) or got.is_error or not isinstance(got.data.get("doorId"), str):
             return None
-        found = await self.upstream.call("get_door", {"doorId": got.data["doorId"]}, write=False)
-        return found.data if isinstance(found, Reply) and not found.is_error else None
+        bid = got.data["doorId"]
+        hit, kept = self._businesses.get(bid)
+        if hit:
+            return kept
+        found = await self.upstream.call("get_door", {"doorId": bid}, write=False)
+        business = found.data if isinstance(found, Reply) and not found.is_error else None
+        if business is not None:
+            self._businesses.put(bid, business)
+        return business
 
-    def _booking(self, got: Reply | Failed, business: Mapping[str, Any] | None, rid: str, *, write: bool = True) -> Envelope:
+    def _booking(self, got: Reply | Failed, business: Mapping[str, Any] | None, rid: str, *, tool: str) -> Envelope:
         if isinstance(got, Failed):
-            return self._failed(got, "booking", rid, write=write)
-        status = got.data.get("status")
-        if not isinstance(status, str):
-            return self._failed(got, "booking", rid, write=write)
+            return self._failed(got, "booking", rid, tool=tool)
+        try:  # a booking can come flagged as an error ("requested": the owner was not reached); it is still read
+            status = BookingReply.model_validate(got.data).status
+        except ValidationError:  # an answer we cannot read is never shown as a booking
+            if got.is_error:
+                return self._failed(got, "booking", rid, tool=tool)
+            emit("upstream.unreadable", {"tool": tool})
+            unknown = TOOLS[tool].kind == "write"
+            code = Code.OUTCOME_UNKNOWN if unknown else Code.UPSTREAM_UNAVAILABLE
+            return self._refused("booking", code, rid, hint=UNKNOWN_HINT[tool] if unknown else None)
         view = booking_view(got.data, business)
         if self.receipts is not None:
             view["receipt"] = self.receipts.note(view, business, self.clock())
@@ -363,16 +478,18 @@ class FindLand:
             )
         return Envelope(ok=True, type="booking", mode=mode, say=booking_sentence(view), data=view, request_id=rid)
 
-    def _failed(self, got: Reply | Failed, kind: Kind, rid: str, *, write: bool) -> Envelope:
+    def _failed(self, got: Reply | Failed, kind: Kind, rid: str, *, tool: str) -> Envelope:
+        write = TOOLS[tool].kind == "write" if tool in TOOLS else False
         if isinstance(got, Failed):
             code = {"unavailable": Code.UPSTREAM_UNAVAILABLE, "unknown": Code.OUTCOME_UNKNOWN, "rejected": Code.UPSTREAM_REFUSED}[got.kind]
             if code == Code.OUTCOME_UNKNOWN and not write:
                 code = Code.UPSTREAM_UNAVAILABLE
-            return self._refused(kind, code, rid)
+            return self._refused(kind, code, rid, hint=UNKNOWN_HINT.get(tool) if code == Code.OUTCOME_UNKNOWN else None)
         message = str(got.data.get("error") or "")
         if re.match(r"No (door|booking) with id", message):
             return self._refused(kind, Code.NOT_FOUND, rid)  # never echo the id back
-        return self._refused(kind, Code.UPSTREAM_REFUSED, rid, reason=line(message, 200) or None)
+        emit("upstream.refused", {"tool": tool, "detail": line(message, 120)})  # its words go to the log, not the answer
+        return self._refused(kind, Code.UPSTREAM_REFUSED, rid)
 
     def _refused(
         self,

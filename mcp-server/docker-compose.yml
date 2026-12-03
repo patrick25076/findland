@@ -12,4 +12,11 @@ services:
       FINDLAND_UPSTREAM_MCP: ${FINDLAND_UPSTREAM_MCP:-https://findland.app/api/mcp}
       FINDLAND_FIXTURE: ${FINDLAND_FIXTURE:-0}
       FINDLAND_RECEIPT_KEY: ${FINDLAND_RECEIPT_KEY:-}
+      FINDLAND_ALLOWED_HOSTS: ${FINDLAND_ALLOWED_HOSTS:-}
+      FINDLAND_RECEIPTS_PATH: /data/receipts.jsonl
+    volumes:
+      - receipts:/data
     restart: unless-stopped
+
+volumes:
+  receipts:

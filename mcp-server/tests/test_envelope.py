@@ -161,3 +161,37 @@ async def test_the_circuit_opens_after_three_failures() -> None:
         await up.call("get_door", {}, write=False)
     got = await up.call("get_door", {}, write=False)
     assert isinstance(got, Failed) and got.detail == "circuit open"
+
+
+async def test_each_upstream_call_is_one_log_line(monkeypatch: pytest.MonkeyPatch) -> None:
+    from findland_mcp import upstream as up_module
+
+    lines: list[tuple[str, dict[str, Any]]] = []
+    monkeypatch.setattr(up_module, "emit", lambda event, attrs=None: lines.append((event, dict(attrs or {}))))
+    tries = 0
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        nonlocal tries
+        tries += 1
+        if tries == 1:
+            raise httpx.ConnectError("refused")
+        return httpx.Response(200, json=_rpc({"structuredContent": {"ok": 1}, "content": []}, json.loads(request.content)["id"]))
+
+    up = HttpUpstream("https://up.example/mcp", transport=httpx.MockTransport(handler))
+    await up.call("get_door", {"doorId": "secret-arg"}, write=False)
+    assert len(lines) == 1
+    event, attrs = lines[0]
+    assert event == "upstream.call" and attrs["service"] == "findland-app" and attrs["tool"] == "get_door"
+    assert attrs["outcome"] == "ok" and attrs["tries"] == 2 and isinstance(attrs["ms"], int)
+    assert "secret-arg" not in json.dumps(attrs)
+
+
+async def test_the_same_key_with_other_arguments_is_refused_and_the_same_request_replays() -> None:
+    fake = FakeUpstream()
+    findland = app(fake)
+    first = await findland.call("request_booking", {**BOOK, "idempotency_key": "guest-key-0001"})
+    replay = await findland.call("request_booking", {**BOOK, "idempotency_key": "guest-key-0001"})
+    assert first.data is not None and replay.data is not None and first.data["id"] == replay.data["id"]
+    other = await findland.call("request_booking", {**BOOK, "party_size": 3, "idempotency_key": "guest-key-0001"})
+    assert other.refusal is not None and other.refusal.code == Code.KEY_REUSED
+    assert len([c for c in fake.calls if c[0] == "request_booking"]) == 2  # the reused key never reached the owner

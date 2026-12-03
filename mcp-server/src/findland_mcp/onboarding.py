@@ -8,8 +8,11 @@ same host. Nothing is claimed or changed here; claiming is the FindLand app's.
 """
 
 import html
+import math
 import re
-from typing import Final
+import time
+import uuid
+from typing import Any, Final
 from urllib.parse import urlsplit
 
 from starlette.requests import Request
@@ -18,20 +21,37 @@ from starlette.routing import Route
 
 from findland_mcp import preview
 from findland_mcp.contracts import Envelope, Mode
+from findland_mcp.limits import Cache, Limiter, client_ip
+from findland_mcp.log import REQUEST_ID, emit
 from findland_mcp.tools import FindLand, business_sentence
-from findland_mcp.upstream import Failed
+from findland_mcp.upstream import DEADLINE, Failed
 from findland_mcp.views import business_view, sample
 
 MAX_SITE: Final = 300
+HOST: Final = re.compile(r"(?=.{3,253}$)([a-z0-9]([a-z0-9-]{0,61}[a-z0-9])?\.)+[a-z][a-z0-9-]{1,62}")
+CACHE_SECONDS: Final = 600
 _TLDS: Final = {"fi", "com", "net", "org", "eu", "example", "www", "io", "app"}
 
 
 def host_of(site: str) -> str | None:
-    site = site.strip()[:MAX_SITE]
-    if not re.match(r"^https?://", site):
+    """The host of a website address: an http(s) URL, or a bare name like `yourbusiness.fi`. None for anything
+    else: another scheme, a user or password in it, an IP address, spaces, or a name without a dot."""
+    site = site.strip()
+    if not site or len(site) > MAX_SITE or re.search(r"\s", site):
+        return None
+    if "://" not in site:
         site = "https://" + site
-    host = (urlsplit(site).hostname or "").lower().removeprefix("www.")
-    return host if re.fullmatch(r"[a-z0-9.-]{3,253}", host) and "." in host else None
+    try:
+        u = urlsplit(site)
+        port = u.port
+    except ValueError:
+        return None
+    if u.scheme not in ("http", "https") or u.username or u.password or port not in (None, 80, 443):
+        return None
+    host = (u.hostname or "").lower().removeprefix("www.")
+    if not HOST.fullmatch(host) or re.fullmatch(r"[0-9.]+", host):
+        return None
+    return host
 
 
 def query_of(host: str) -> str:
@@ -41,19 +61,37 @@ def query_of(host: str) -> str:
 
 
 async def listing(app: FindLand, site: str) -> Envelope | None | Failed:
-    """The business whose website is `site`, as get_business shows it; None when FindLand has no such business."""
+    """The business whose website is `site`, as get_business shows it; None when FindLand has no such business.
+    One lookup with its own id and deadline, logged as one line like a tool call."""
     host = host_of(site)
     if host is None:
         return None
-    got = await app.upstream.call("find_businesses", {"query": query_of(host)}, write=False)
-    if isinstance(got, Failed):
-        return got
-    found = got.data.get("businesses")
+    started = time.monotonic()
+    rid = f"req_{uuid.uuid4().hex[:16]}"
+    token, deadline = REQUEST_ID.set(rid), DEADLINE.set(started + app.handler_timeout - 1)
+    outcome = "error"
+    try:
+        got = await app.upstream.call("find_businesses", {"query": query_of(host)}, write=False)
+        if isinstance(got, Failed):
+            return got
+        if got.is_error:  # an error is never read as "not on FindLand"
+            return Failed("unavailable", "tool error")
+        found = _match(app, got.data.get("businesses"), host, rid)
+        outcome = "found" if found else "not_found"
+        return found
+    finally:
+        emit("listing.looked_up", {"outcome": outcome, "ms": round((time.monotonic() - started) * 1000)})
+        REQUEST_ID.reset(token)
+        DEADLINE.reset(deadline)
+
+
+def _match(app: FindLand, found: Any, host: str, rid: str) -> Envelope | None:
+    """The business among `found` whose own website is on `host`."""
     for b in found if isinstance(found, list) else []:
         if isinstance(b, dict) and host_of(str(b.get("website") or "")) == host:
             view = business_view(b, now=app.clock())
             mode: Mode = "fixture" if app.upstream.mode == "fixture" or sample(b) else "live"
-            return Envelope(ok=True, type="business", mode=mode, say=business_sentence(view), data=view, request_id="onboarding")
+            return Envelope(ok=True, type="business", mode=mode, say=business_sentence(view), data=view, request_id=rid)
     return None
 
 
@@ -67,22 +105,39 @@ FORM: Final = (
 )
 
 
-def routes(app: FindLand) -> list[Route]:
+def routes(app: FindLand, limiter: Limiter) -> list[Route]:
+    """`limiter` bounds lookups per client IP and in total; answers are kept `CACHE_SECONDS` per host, so the same
+    site asked again does not reach the FindLand app. A failed read is never kept."""
+    cache: Cache[Envelope | None] = Cache(seconds=CACHE_SECONDS)
+
     async def page(request: Request) -> Response:
-        site = request.query_params.get("site", "")[:MAX_SITE]
-        form = FORM.replace("{value}", html.escape(site, quote=True))
+        site = request.query_params.get("site", "")[: MAX_SITE + 1]
+        form = FORM.replace("{value}", html.escape(site[:MAX_SITE], quote=True))
         if not site:
             return HTMLResponse(
                 preview.render("Your card", "Paste your website to see the card assistants show for your business.", [], form)
             )
-        got = await listing(app, site)
-        if isinstance(got, Failed):
+        host = host_of(site)
+        if host is None:
             return HTMLResponse(
-                preview.render("Your card", "FindLand could not be read just now. Try again in a minute.", [], form), status_code=503
+                preview.render("Your card", "That is not a website address. Paste one like https://yourbusiness.fi.", [], form),
+                status_code=400,
             )
+        hit, got = cache.get(host)
+        if not hit:
+            wait = limiter.wait(client_ip(request.headers, request.client.host if request.client else None))
+            if wait:
+                seconds = max(1, math.ceil(wait))
+                text = f"Too many lookups right now. Try again in {seconds} seconds."
+                return HTMLResponse(preview.render("Your card", text, [], form), status_code=429, headers={"Retry-After": str(seconds)})
+            fresh = await listing(app, host)
+            if isinstance(fresh, Failed):
+                text = "FindLand could not be read just now. Try again in a minute."
+                return HTMLResponse(preview.render("Your card", text, [], form), status_code=503, headers={"Retry-After": "60"})
+            cache.put(host, fresh)
+            got = fresh
         if got is None:
-            host = html.escape(host_of(site) or site)
-            return HTMLResponse(preview.render("Your card", f"{host} is not on FindLand yet.", [], form))
+            return HTMLResponse(preview.render("Your card", f"{html.escape(host)} is not on FindLand yet.", [], form))
         shown = [preview.sample_of("As assistants show it", "get_business", {"id": (got.data or {}).get("id")}, got)]
         intro = "This is the card an assistant shows for your business, from your own website, each fact with its source."
         return HTMLResponse(preview.render("Your card", intro, shown, form))

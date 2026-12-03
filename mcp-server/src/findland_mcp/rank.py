@@ -284,7 +284,7 @@ def rank(
         )
         upstream_why = b.get("whyNot") if isinstance(b.get("whyNot"), str) else None
         why_not = None if bookable else (upstream_why or hours_why)
-        tie = random() if random is not None else _random.Random(f"{seed}:{bid}").random()
+        tie = random() if random is not None else _random.Random(f"{seed}:{bid}").random()  # noqa: S311  a fair tie order, not a secret
         key = (0 if fits is not False else 1, 0 if bookable else 1, -why.reliability, tie)
         scored.append((key, Ranked(business=b, why=why, chips=chips_of(why, b, at), why_not=why_not)))
     scored.sort(key=lambda x: x[0])

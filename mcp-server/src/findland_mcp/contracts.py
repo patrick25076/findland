@@ -53,6 +53,8 @@ class Code(StrEnum):
     OUTCOME_UNKNOWN = "OUTCOME_UNKNOWN"
     RULE_BLOCKED = "RULE_BLOCKED"
     OFFER_CLOSED = "OFFER_CLOSED"
+    RATE_LIMITED = "RATE_LIMITED"
+    KEY_REUSED = "KEY_REUSED"
 
 
 # (reason, next tool or None, hint). Fixed words: no argument value is ever placed in them.
@@ -97,6 +99,16 @@ TEXT: Final[dict[Code, tuple[str, str | None, str]]] = {
         "Outside the owner's rules, so nothing was sent.",
         "get_business",
         "Offer the user a time inside the owner's days and hours.",
+    ),
+    Code.KEY_REUSED: (
+        "This idempotency key was already used for a different request, so nothing was sent.",
+        "request_booking",
+        "Use a new key for a new request, or send the first request's arguments to see its booking.",
+    ),
+    Code.RATE_LIMITED: (
+        "Too many requests right now, so nothing was sent.",
+        None,
+        "Wait a little, then call again.",
     ),
     Code.OFFER_CLOSED: (
         "This booking has no open offer from the owner.",
