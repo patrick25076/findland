@@ -4,7 +4,7 @@ import type { LogEvent } from "@/contracts/log-event";
 import { plainWords, type Activity, type Dot, type LiveState, type LogLine } from "@/app/live/live-state";
 import { liveServices } from "@/app/live/services";
 import { logoOf, placeDoor, readTown, townSlug, type MapDoor } from "@/app/live/town-file";
-import { keepRegistered } from "@/register/line";
+import { withTownLine } from "@/register/town-lines";
 
 const ASKED_MS = 6_000;
 const WAITING = new Set<Booking["status"]>(["requested", "sent_to_owner", "counter_offer"]);
@@ -25,10 +25,8 @@ export async function GET(req: NextRequest) {
   ]);
 
   const doors = new Map<string, MapDoor>(town.doors.map((d) => [d.id, d]));
-  for (const d of stored) {
-    const fromFile = doors.get(d.id);
-    doors.set(d.id, { ...fromFile, ...d, facts: keepRegistered(d.facts, fromFile?.facts) });
-  }
+  for (const d of stored) doors.set(d.id, { ...doors.get(d.id), ...d });
+  for (const [id, d] of doors) doors.set(id, withTownLine(d));
   const all = [...doors.values()];
 
   const centre =
