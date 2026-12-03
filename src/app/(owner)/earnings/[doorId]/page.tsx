@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { DoorCard } from "@/doors/card/door-card";
 import { shortSource } from "@/doors/card/door-look";
-import { creditsFor, feeLine } from "@/pricing/fee";
+import { creditsFor, FEE_TEXT, feeLine } from "@/pricing/fee";
 import { AutoRefresh } from "../../auto-refresh";
 import { formatWhen, services } from "../../services";
 import { setJobValue } from "../actions";
@@ -58,6 +58,9 @@ async function Earnings({ params }: { params: Promise<{ doorId: string }> }) {
         </p>
         <p className="mt-2 font-semibold" data-testid="fee-line">
           {feeLine(creditsFor(door))}
+        </p>
+        <p className="mt-1 text-sm text-zinc-600" data-testid="fee-text">
+          {FEE_TEXT}
         </p>
       </section>
 

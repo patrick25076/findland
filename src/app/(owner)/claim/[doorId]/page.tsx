@@ -6,7 +6,7 @@ import type { Door, Weekday } from "@/contracts/door";
 import { AutoRefresh } from "../../auto-refresh";
 import { formatWhen, services } from "../../services";
 import { CODE_MINUTES, isDemoDoorId } from "@/claim/guard";
-import { feeLine, FREE_BOOKINGS, LEVELS, lowerLevel, PACK_SIZES, shownFee } from "@/pricing/fee";
+import { FEE_TEXT, feeLine, FREE_BOOKINGS, LEVELS, lowerLevel, PACK_SIZES, shownFee } from "@/pricing/fee";
 import { askLowerLevel, claimDoor, saveSettings, sendTestRequest, setDoorOn, topUp } from "./actions";
 
 const DAYS: [Weekday, string][] = [
@@ -137,6 +137,9 @@ async function Claim({
         <p className="mt-3 text-lg font-semibold" data-testid="fee-line">
           {feeLine(fee.credits)}
         </p>
+        <p className="mt-1 text-sm text-zinc-600" data-testid="fee-text">
+          {FEE_TEXT}
+        </p>
         <p className="mt-1 text-sm text-zinc-600" data-testid="fee-reason">
           {LEVELS[fee.level].label} level ({LEVELS[fee.level].typical}). {fee.reason}{" "}
           {fee.sourceUrl && (
@@ -147,8 +150,7 @@ async function Claim({
         </p>
         {door.status === "unclaimed" && (
           <p className="mt-1 text-sm text-zinc-600">
-            Your first {FREE_BOOKINGS} confirmed bookings are free: we add {FREE_BOOKINGS * fee.credits} credits when
-            you claim.
+            We add {FREE_BOOKINGS * fee.credits} credits for the free bookings when you claim.
           </p>
         )}
         {lower && (

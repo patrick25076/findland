@@ -123,6 +123,12 @@ export function lowered(door: Door): Door | null {
   return withFee(door, { level: next, credits: LEVELS[next].credits, reason: "Lowered because you asked." });
 }
 
+// The one fee sentence. Claim page, owner pages, README and DEMO.md all say exactly this.
+export const FEE_TEXT =
+  "A fixed fee per confirmed booking, 3 euro for most businesses. Your first 5 bookings are free. " +
+  "Nothing for requests, questions or bookings you decline.";
+
+// This business's own amount, next to the sentence above.
 export function feeLine(credits: number): string {
-  return `You pay ${credits} euro per confirmed booking. Nothing for requests, questions or declined bookings.`;
+  return `Your fee: ${credits} euro per confirmed booking.`;
 }

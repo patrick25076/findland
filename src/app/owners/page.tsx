@@ -5,6 +5,7 @@ import { connection } from "next/server";
 import { Suspense } from "react";
 import type { Door } from "@/contracts/door";
 import { readTown, townSlug } from "@/app/live/town-file";
+import { FEE_TEXT } from "@/pricing/fee";
 import { getServices } from "@/services";
 import "@/landing/landing.css";
 
@@ -72,7 +73,7 @@ async function Search({ searchParams }: { searchParams: Query }) {
       <p>
         {removing
           ? "Find your business, then choose Remove. Assistants can no longer send it requests."
-          : "Find your business, then choose Claim. Being found is free. You pay a fixed fee only for bookings you confirm."}
+          : `Find your business, then choose Claim. Being found is free. ${FEE_TEXT}`}
       </p>
       <form className="fl-search" action="/owners">
         {removing && <input type="hidden" name="remove" value="1" />}

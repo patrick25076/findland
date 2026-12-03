@@ -15,6 +15,13 @@ Work that is not on this path does not get built today. Full plan: `PLAN.md`.
 Only if task e1 passed its proof three times: between 3 and 4, change a price on a page we control, the
 profile updates on screen. (Keenable Monitor)
 
+## The fee, in one sentence
+
+A fixed fee per confirmed booking, 3 euro for most businesses. Your first 5 bookings are free. Nothing for requests, questions or bookings you decline.
+
+The amount is fixed per business at claim, from the prices found on its own site: 1, 3 or 6 euro (1 credit =
+1 euro). Both demo businesses are on 3. The claim page and the owner pages say the same sentence.
+
 ## Live address
 
 - Main address: https://findland.app (same app also on https://findland-app.vercel.app)
@@ -80,7 +87,7 @@ profile updates on screen. (Keenable Monitor)
      seconds), then the before and after screenshots stay for 90 seconds.
    - The owner answers with the link inside the form message (`/r/<booking id>`), same confirm page as always.
    - Found by `find_businesses` for "sauna repair" in Rovaniemi. Not in the results for "plumber".
-   - Fee: 3 credits. Reset to 30 credits: https://findland.app/demo-business/reset, second block. Without a
+   - Fee: 3 credits. Reset to 30 credits: https://findland.app/demo-business/reset, third block. Without a
      browser: `POST https://findland.app/api/demo/reset` with `{"credits": 30, "doorId": "door-demo-form"}`.
    - Only this one form on `findland.app` can be filled. Any other door with the form switch on gets the confirm page.
 

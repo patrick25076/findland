@@ -1,13 +1,20 @@
 # Findland
 
 Any AI assistant can book a local business in Finland that only takes bookings by phone or email.
-The business pays a small fixed fee, only for bookings it confirms. The guest pays the business as today.
+The business pays only for bookings it confirms. The guest pays the business as today.
+
+## What a business pays
+
+A fixed fee per confirmed booking, 3 euro for most businesses. Your first 5 bookings are free. Nothing for requests, questions or bookings you decline.
+
+The amount is fixed per business when its owner claims it: 1, 3 or 6 euro, set from the prices on the
+business's own site. It is never a share of the booking. Both demo businesses are on 3 euro.
 
 ## Live
 
 - App, town map and owner pages: https://findland.app (map at [/live](https://findland.app/live), chat at [/chat](https://findland.app/chat))
 - Connector for Claude and ChatGPT: `https://mcp.findland.app/mcp`
-- Our demo business: https://findland.app/demo-business
+- Our demo businesses: https://findland.app/kuura-aurora-tours and https://findland.app/demo-business
 
 ## Connect an assistant
 
@@ -26,8 +33,10 @@ The assistant finds businesses as ranked cards, sends the request to the owner, 
 ## What is real and what is demo
 
 - Real: Keenable search, fetch, Monitors and Time Machine; the CREEM wallet, checkout and webhook; the booking flow; both MCP servers.
-- Demo: payments run in CREEM test mode. One business can be booked: Koski Plumbing, our own demo business,
-  labelled as such everywhere. A teammate plays its owner. No request is sent to a real business.
+- Demo: payments run in CREEM test mode. The businesses that can be booked are ours: Kuura Aurora Tours
+  (https://findland.app/kuura-aurora-tours, its page says the Findland team runs it for demonstrations) and
+  Koski Plumbing and Koski Sauna Repair, both named "Findland demo business". A teammate plays the owner.
+  No request is sent to a real business.
 - `DEMO.md` lists every step that is still faked, under "Mocked right now".
 
 ## Before the event
