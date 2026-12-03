@@ -76,9 +76,10 @@ export async function saveSettings(formData: FormData) {
   };
   const reachBy = OwnerReachSchema.parse(formData.get("reachBy"));
   const ownerContact = String(formData.get("ownerContact") ?? "").trim() || undefined;
+  const formOn = formData.get("formOn") === "on";
   await saveDoor(
-    { ...door, limits, reachBy, ownerContact },
-    `${door.name} limits: up to ${limits.maxPartySize} people, ${limits.days.join(" ")}, ${limits.fromHour}:00 to ${limits.toHour}:00, reach by ${reachBy}`,
+    { ...door, limits, reachBy, ownerContact, formOn },
+    `${door.name} limits: up to ${limits.maxPartySize} people, ${limits.days.join(" ")}, ${limits.fromHour}:00 to ${limits.toHour}:00, reach by ${reachBy}${formOn ? ", website form allowed" : ""}`,
   );
 }
 

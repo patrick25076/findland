@@ -3,7 +3,8 @@
 import { steadyFor } from "@/keenable/time-machine/steady";
 import { useCallback, useEffect, useRef, useState } from "react";
 import type { Booking } from "@/contracts/booking";
-import type { Dot, LiveState, LogLine } from "@/app/live/live-state";
+import type { Dot, FormFillView, LiveState, LogLine } from "@/app/live/live-state";
+import { reachLine } from "@/owner-channel/router/choose-channel";
 import { TownMap } from "@/app/live/town-map";
 import { REGISTERED, registeredLine } from "@/register/line";
 import { TonightStrip } from "@/tonight/strip";
@@ -93,12 +94,75 @@ export function LiveScreen() {
         />
         <Legend />
         <BuildTown built={built} setBuilt={setBuilt} />
+        <FormBrowser key={state?.focus?.form?.bookingId ?? "none"} form={state?.focus?.form} name={state?.focus?.door.name ?? ""} now={clock + skew.current} />
       </section>
 
       <LogPanel log={state?.log ?? []} />
 
       <DoorCard focus={state?.focus ?? null} />
       <WalletPanel focus={state?.focus ?? null} now={clock + skew.current} />
+    </div>
+  );
+}
+
+const SHOW_PROOF_MS = 90_000;
+const BIG_PROOF_MS = 15_000;
+
+// The form channel on stage: the boat machine's desktop while the browser types, then the proof.
+function FormBrowser({ form, name, now }: { form?: FormFillView; name: string; now: number }) {
+  const [closed, setClosed] = useState(false);
+  // The live address carries a one-time token: keep the first one so the frame does not reload.
+  const [liveUrl, setLiveUrl] = useState<string | null>(null);
+  if (form?.liveUrl && !liveUrl) setLiveUrl(form.liveUrl);
+  if (!form || closed) return null;
+  const working = form.status === "starting" || form.status === "running";
+  const finishedAt = Date.parse(form.startedAt) + (form.seconds ?? 0) * 1000;
+  if (!working && now - finishedAt > SHOW_PROOF_MS) return null;
+  // Full screen while the browser works and for a moment after, then it moves into the map corner.
+  const big = working || now - finishedAt < BIG_PROOF_MS;
+  const business = name.replace(/\s*\([^()]*\)$/, "");
+  return (
+    <div
+      className={`${big ? "fixed inset-x-[5vw] inset-y-[5vh] z-50" : "absolute inset-3 z-20"} flex flex-col overflow-hidden rounded-lg bg-black ring-2 ring-sky-400`}
+      data-testid="form-browser"
+    >
+      <div className="flex items-center justify-between gap-4 px-5 py-3 text-xl">
+        <span>
+          {working ? (
+            <>
+              <i className="mr-3 inline-block size-3 animate-pulse rounded-full bg-sky-400" />A browser is filling the web form of {business}
+            </>
+          ) : form.status === "done" ? (
+            <span className="text-green-400">The browser sent the web form of {business} in {form.seconds} seconds</span>
+          ) : (
+            <span className="text-red-400">The browser stopped: {form.reason ?? form.status}. The confirm page is used instead</span>
+          )}
+        </span>
+        <button onClick={() => setClosed(true)} className="rounded px-3 py-1 text-base text-zinc-400 ring-1 ring-zinc-700">
+          Close
+        </button>
+      </div>
+      {working ? (
+        liveUrl ? (
+          <iframe src={liveUrl} title="The browser on a boat cloud machine" className="min-h-0 w-full flex-1 border-0 bg-zinc-900" allow="autoplay; clipboard-read; clipboard-write" />
+        ) : (
+          <p className="grid flex-1 place-items-center text-2xl text-zinc-400">Starting a cloud machine with a browser…</p>
+        )
+      ) : (
+        <div className="grid min-h-0 flex-1 grid-cols-2 gap-3 px-5 pb-4">
+          {(["before", "after"] as const).map((k) => (
+            <figure key={k} className="flex min-h-0 flex-col gap-1">
+              <figcaption className="text-base text-zinc-400">{k === "before" ? "Before sending: the form, filled in" : "After sending: what the business received"}</figcaption>
+              {form[k] ? (
+                // eslint-disable-next-line @next/next/no-img-element
+                <img src={form[k]} alt={k} className="min-h-0 flex-1 rounded bg-white object-contain object-top" />
+              ) : (
+                <div className="grid flex-1 place-items-center rounded bg-zinc-900 text-zinc-500">No screenshot</div>
+              )}
+            </figure>
+          ))}
+        </div>
+      )}
     </div>
   );
 }
@@ -225,6 +289,7 @@ function DoorCard({ focus }: { focus: LiveState["focus"] }) {
             ))}
           </p>
         )}
+        <p className="line-clamp-1 text-base text-sky-300" data-testid="reach-line">{reachLine(d)}</p>
       </div>
       <ul className="min-h-0 flex-1 space-y-1 overflow-hidden text-base">
         {facts.slice(0, 8).map((f, i) => (

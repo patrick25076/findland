@@ -4,6 +4,7 @@ import { creemWallet } from "@/creem/instance";
 import { createBookingFlow, FlowError } from "@/flow/booking-flow";
 import { DEMO_DOOR_ID } from "@/keenable/monitor/demo-price";
 import { buildDemoDoor, DEMO_LABEL } from "@/keenable/monitor/refresh";
+import { DEMO_FORM_DOOR_ID, demoFormDoor } from "@/owner-channel/form/demo-form-door";
 import { creditsFor, feeFor, withFee } from "@/pricing/fee";
 import { getServices, isReal } from "@/services";
 
@@ -32,14 +33,22 @@ type FakeTopUp = { topUp(doorId: string, credits: number): Promise<void> };
  * Puts the demo business in a known state: claimed, limits set, no open bookings, and exactly `credits`
  * in its wallet. 0 empties the wallet, so the next request is refused. Only ever touches the demo door.
  */
-export async function resetDemoDoor(origin: string, credits: number): Promise<DemoReset> {
-  const { store, wallet, channel, reader } = getServices();
-  const doorId = DEMO_DOOR_ID;
+export const DEMO_DOOR_IDS = [DEMO_DOOR_ID, DEMO_FORM_DOOR_ID] as const;
+export type DemoDoorId = (typeof DEMO_DOOR_IDS)[number];
 
-  let door = (await store.getDoor(doorId)) ?? (await buildDemoDoor(origin));
-  if (door.status === "unclaimed") door = withFee(door, feeFor(door));
-  const name = /demo business/i.test(door.name) ? door.name : `${door.name} (${DEMO_LABEL})`;
-  door = DoorSchema.parse({ ...door, name, status: "claimed", limits: door.limits ?? DEMO_LIMITS, reachBy: door.reachBy ?? "link" });
+export async function resetDemoDoor(origin: string, credits: number, doorId: DemoDoorId = DEMO_DOOR_ID): Promise<DemoReset> {
+  const { store, wallet, channel, reader } = getServices();
+
+  let door: Door;
+  if (doorId === DEMO_FORM_DOOR_ID) {
+    // The form door is fixed data, written again on every reset: web form only, form switched on.
+    door = DoorSchema.parse(demoFormDoor());
+  } else {
+    door = (await store.getDoor(doorId)) ?? (await buildDemoDoor(origin));
+    if (door.status === "unclaimed") door = withFee(door, feeFor(door));
+    const name = /demo business/i.test(door.name) ? door.name : `${door.name} (${DEMO_LABEL})`;
+    door = DoorSchema.parse({ ...door, name, status: "claimed", limits: door.limits ?? DEMO_LIMITS, reachBy: door.reachBy ?? "link" });
+  }
   await store.saveDoor(door);
 
   // Open bookings would hold credits or charge later, and the number would drift.

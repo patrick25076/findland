@@ -2,6 +2,8 @@ import { connection, type NextRequest } from "next/server";
 import type { Booking } from "@/contracts/booking";
 import type { LogEvent } from "@/contracts/log-event";
 import { plainWords, type Activity, type Dot, type LiveState, type LogLine } from "@/app/live/live-state";
+import { getBoatFill } from "@/owner-channel/form/boat-fill";
+import type { FormFillView } from "@/app/live/live-state";
 import { liveServices } from "@/app/live/services";
 import { logoOf, placeDoor, readTown, townSlug, type MapDoor } from "@/app/live/town-file";
 import { withTownLine } from "@/register/town-lines";
@@ -101,6 +103,33 @@ export async function GET(req: NextRequest) {
     if (log.length >= 40) break;
   }
 
+  const focusBooking = focusDoor
+    ? (bookings
+        .filter((b) => b.doorId === focusDoor.id && b.status === "in_window")
+        .sort((a, b) => (a.windowEndsAt ?? "").localeCompare(b.windowEndsAt ?? ""))[0] ??
+      latest.get(focusDoor.id) ??
+      null)
+    : null;
+  let form: FormFillView | undefined;
+  if (focusDoor?.formOn && focusBooking) {
+    const fill = await getBoatFill(focusBooking.id).catch(() => null);
+    if (fill) {
+      const shot = (kind: "before" | "after" | "video") =>
+        fill.files.includes(kind) ? `/api/form/shot?bookingId=${encodeURIComponent(fill.bookingId)}&kind=${kind}` : undefined;
+      form = {
+        bookingId: fill.bookingId,
+        status: fill.status,
+        startedAt: fill.startedAt,
+        liveUrl: fill.status === "running" ? fill.liveUrl : undefined,
+        seconds: fill.ms === undefined ? undefined : Math.round(fill.ms / 100) / 10,
+        reason: fill.reason,
+        before: shot("before"),
+        after: shot("after"),
+        video: shot("video"),
+      };
+    }
+  }
+
   const state: LiveState = {
     now: new Date(now).toISOString(),
     town: town.doors[0]?.town ?? slug.charAt(0).toUpperCase() + slug.slice(1),
@@ -110,12 +139,8 @@ export async function GET(req: NextRequest) {
       ? {
           door: { ...focusDoor, logo: logoOf(focusDoor) },
           wallet: await wallet.balance(focusDoor.id),
-          booking:
-            bookings
-              .filter((b) => b.doorId === focusDoor.id && b.status === "in_window")
-              .sort((a, b) => (a.windowEndsAt ?? "").localeCompare(b.windowEndsAt ?? ""))[0] ??
-            latest.get(focusDoor.id) ??
-            null,
+          booking: focusBooking,
+          form,
         }
       : null,
     log,

@@ -270,6 +270,10 @@ function Settings({ door }: { door: Door }) {
           <input type="radio" name="reachBy" value="call" defaultChecked={door.reachBy === "call"} className="h-5 w-5" />
           A phone call from our AI assistant
         </label>
+        <label className="mt-2 flex items-center gap-3">
+          <input type="checkbox" name="formOn" defaultChecked={door.formOn === true} className="h-5 w-5" />
+          Requests may be sent through my website form
+        </label>
       </fieldset>
       <label>
         Your phone

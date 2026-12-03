@@ -9,7 +9,7 @@ export type ChannelChoice = {
   bookingLink?: { url: string; sourceUrl: string };
 };
 
-// Door has no field yet for "the owner switched the form on at claim", so the caller passes it.
+// formOn here wins over the door's own formOn switch. Leave it out to use the door's.
 export type ChooseOptions = { formOn?: boolean };
 
 function pageOf(url: string): string {
@@ -47,7 +47,7 @@ export function chooseChannel(door: Door, opts: ChooseOptions = {}): ChannelChoi
 
   if (door.reachBy === "call") return { way: "call", reason: `${phoneNote}, owner chose call` };
 
-  if (door.bookingMethod === "form" && !door.phone && !door.email && opts.formOn) {
+  if (door.bookingMethod === "form" && !door.phone && !door.email && (opts.formOn ?? door.formOn)) {
     return {
       way: "form",
       reason: `web form found${where(door, "bookingMethod")}, no phone or email found, owner switched the form on`,

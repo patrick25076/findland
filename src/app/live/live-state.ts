@@ -16,12 +16,26 @@ export type Dot = {
 
 export type LogLine = { at: string; kind: LogEvent["kind"]; text: string; count: number };
 
+// A browser filling the business's web form for the booking in focus (the form channel).
+export type FormFillView = {
+  bookingId: string;
+  status: "starting" | "running" | "done" | "needs_human" | "error";
+  startedAt: string;
+  // The boat machine's desktop. Present only while the browser is working.
+  liveUrl?: string;
+  seconds?: number;
+  reason?: string;
+  before?: string;
+  after?: string;
+  video?: string;
+};
+
 export type LiveState = {
   now: string;
   town: string;
   centre: [number, number] | null;
   dots: Dot[];
-  focus: { door: Door & { logo?: string }; wallet: Wallet; booking: Booking | null } | null;
+  focus: { door: Door & { logo?: string }; wallet: Wallet; booking: Booking | null; form?: FormFillView } | null;
   log: LogLine[];
 };
 

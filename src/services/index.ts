@@ -6,6 +6,8 @@ import type { WalletService } from "@/contracts/wallet-service";
 import { creemWallet } from "@/creem/instance";
 import { KeenableDoorBuilder } from "@/doors/keenable-door-builder";
 import { fakes } from "@/fakes/instances";
+import { BoatFormChannel } from "@/owner-channel/form/boat-channel";
+import { createRoutedChannel } from "@/owner-channel/router/routed-channel";
 import { guard } from "@/services/guard";
 import { realStore } from "@/services/real-store";
 import { realReader } from "@/services/real-reader";
@@ -58,11 +60,22 @@ function pick<N extends Name>(name: N): Services[N] {
   return real[name] as Services[N];
 }
 
+// One channel that picks link, call or form per door and logs why. The confirm page is the link and the
+// fallback. The voice call runs only when USE_REAL_VOICE is on.
+function routedChannel(): OwnerChannel {
+  return createRoutedChannel({
+    store: pick("store"),
+    link: fakes.channel,
+    call: isReal("channel") ? pick("channel") : undefined,
+    form: new BoatFormChannel(),
+  });
+}
+
 export function getServices(): Services {
   return {
     doorBuilder: pick("doorBuilder"),
     wallet: pick("wallet"),
-    channel: pick("channel"),
+    channel: routedChannel(),
     reader: pick("reader"),
     store: pick("store"),
   };

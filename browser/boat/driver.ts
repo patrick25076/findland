@@ -98,7 +98,7 @@ export async function fillFormOnBoat(input: FillInput): Promise<BoatFillOutcome>
     onLive?.(liveUrl);
     if (waitForViewerMs > 0) await new Promise((r) => setTimeout(r, waitForViewerMs));
 
-    const job = { url, allowedHost: ALLOWED_HOST, values, outDir: `${REMOTE_DIR}/out` };
+    const job = { url, allowedHost: ALLOWED_HOST, values, outDir: `${REMOTE_DIR}/out`, typeDelayMs: 12 };
     const run = await machines.run(
       id,
       `cd ${REMOTE_DIR} && ascii-record-desktop start ${REMOTE_DIR}/video.mp4 >/dev/null 2>&1; node remote-fill.mjs; ascii-record-desktop stop >/dev/null 2>&1`,

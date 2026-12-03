@@ -5,6 +5,7 @@ import type { Door } from "@/contracts/door";
 import type { Fact } from "@/contracts/fact";
 import { registeredLine } from "@/register/line";
 import { steadyFor } from "@/keenable/time-machine/steady";
+import { reachLine } from "@/owner-channel/router/choose-channel";
 import { accentFromImage } from "./accent";
 import { removeListing } from "./actions";
 import { factsAbout, fallbackAccent, logoSrc, shortSource } from "./door-look";
@@ -118,6 +119,10 @@ export function DoorCard({ door, requestHref, onRequest, showRemove = true }: Pr
             </span>
           </p>
         )}
+
+        <p className="text-sm text-zinc-600" data-testid="reach-line">
+          {reachLine(door)}
+        </p>
 
         {removed ? (
           <p className="rounded-xl bg-zinc-100 px-3 py-2 text-center text-zinc-600">Listing removed by the business</p>

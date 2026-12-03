@@ -72,7 +72,7 @@ export const realBoat: BoatMachines = {
     return { exitCode: j.exitCode ?? -1, stdout: j.stdout ?? "", stderr: j.stderr ?? "" };
   },
   async liveUrl(id) {
-    const res = await call("live view", "POST", `/sandboxes/${id}/desktop?theme=light`);
+    const res = await call("live view", "POST", `/sandboxes/${id}/desktop?theme=dark`);
     const url = ((await res.json()) as { desktopUrl: string }).desktopUrl;
     // overlay=0 hides the viewer's side panel. It goes in the query, before the token in the fragment.
     return url.replace("#", "&overlay=0#");

@@ -12,6 +12,7 @@ import { createBookingFlow, FlowError } from "@/flow/booking-flow";
 import { fastFind, type FindCache } from "@/find/fast-find";
 import { sharedStore } from "@/store/shared";
 import { steadyFor } from "@/keenable/time-machine/steady";
+import { chooseChannel } from "@/owner-channel/router/choose-channel";
 
 // The five tools, as plain functions. The MCP route and the /chat page both call these.
 
@@ -119,6 +120,11 @@ function steadyView(door: Door) {
   };
 }
 
+function reachOf(door: Door): "link" | "call" | "form" | undefined {
+  const { way } = chooseChannel(door);
+  return way === "none" ? undefined : way;
+}
+
 function doorView(door: Door) {
   return {
     doorId: door.id,
@@ -130,6 +136,10 @@ function doorView(door: Door) {
     phone: door.phone,
     email: door.email,
     takesBookingsBy: door.bookingMethod,
+    // How a request sent through us reaches the owner: link, call or form. Missing when nothing is sent.
+    requestsReachBy: reachOf(door),
+    // Only for a business that already has its own online booking: book there, we send nothing.
+    bookingLink: chooseChannel(door).bookingLink,
     limits: door.limits,
     steady: steadyView(door),
     facts: door.facts.map((f) => ({ about: f.about, value: f.value, source: f.sourceUrl, readAt: f.readAt })),
@@ -199,8 +209,20 @@ export async function getDoor(input: z.infer<typeof DoorIdInput>, s = defaultSer
 
 export async function requestBooking(input: z.infer<typeof RequestInput>, s = defaultServices()) {
   const b = await flowFor(s).request(input);
-  if (b.status === "requested") return { ...bookingView(b), error: "The owner could not be reached. Contact them directly." };
-  return bookingView(b);
+  const door = await s.store.getDoor(b.doorId).catch(() => null);
+  const choice = door ? chooseChannel(door) : undefined;
+  if (b.status === "requested") {
+    if (choice?.bookingLink) {
+      return {
+        ...bookingView(b),
+        bookingLink: choice.bookingLink,
+        error: "This business already takes bookings online. Nothing was sent. Give the guest the booking link.",
+      };
+    }
+    return { ...bookingView(b), error: "The owner could not be reached. Contact them directly." };
+  }
+  const sentBy = b.status === "sent_to_owner" && choice && choice.way !== "none" ? choice.way : undefined;
+  return { ...bookingView(b), sentBy };
 }
 
 async function withBooking(id: string, fn: (id: string) => Promise<Booking>) {

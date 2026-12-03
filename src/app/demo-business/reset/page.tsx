@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { connection } from "next/server";
 import { DEMO_DOOR_ID } from "@/keenable/monitor/demo-price";
+import { DEMO_FORM_DOOR_ID } from "@/owner-channel/form/demo-form-door";
 import { creditsFor, feeFor } from "@/pricing/fee";
 import { getServices } from "@/services";
 import { resetWallet } from "./actions";
@@ -11,30 +12,51 @@ export const instant = false;
 
 const button = { padding: "14px 20px", fontSize: 18, cursor: "pointer" } as const;
 
-export default async function ResetDemoBusiness() {
-  await connection();
+async function DoorReset({ doorId, title, note }: { doorId: string; title: string; note: string }) {
   const { store, wallet } = getServices();
-  const door = await store.getDoor(DEMO_DOOR_ID);
-  const balance = door ? await wallet.balance(DEMO_DOOR_ID) : null;
+  const door = await store.getDoor(doorId);
+  const balance = door ? await wallet.balance(doorId) : null;
   const fee = !door ? 3 : door.status === "unclaimed" ? feeFor(door).credits : creditsFor(door);
   return (
-    <main style={{ maxWidth: 520, margin: "0 auto", padding: "48px 24px", fontFamily: "system-ui, sans-serif", lineHeight: 1.5 }}>
-      <h1 style={{ fontSize: 24 }}>Reset the demo business</h1>
+    <section style={{ marginBottom: 40 }}>
+      <h2 style={{ fontSize: 20 }}>{title}</h2>
       <p>
-        Door <code>{DEMO_DOOR_ID}</code>: {door ? `${door.name}, ${door.status}` : "not built yet"}.
+        Door <code>{doorId}</code>: {door ? `${door.name}, ${door.status}` : "not built yet"}.
         <br />
-        Wallet: <strong data-testid="credits">{balance ? balance.credits : 0} credits</strong>
+        Wallet: <strong data-testid={`credits-${doorId}`}>{balance ? balance.credits : 0} credits</strong>
         {balance && balance.held > 0 ? `, ${balance.held} held` : ""}. One confirmed booking takes {fee}.
       </p>
       <form action={resetWallet} style={{ display: "flex", gap: 12, flexWrap: "wrap" }}>
+        <input type="hidden" name="doorId" value={doorId} />
         <button name="credits" value="30" style={button}>Set wallet to 30 credits</button>
         <button name="credits" value={fee} style={button}>Leave one booking ({fee} credits)</button>
         <button name="credits" value="0" style={button}>Empty the wallet</button>
       </form>
       <p style={{ fontSize: 14, color: "#555" }}>
-        Each button also claims the door, sets its limits if it has none and cancels its open bookings. CREEM test
-        mode only. <a href={`/claim/${DEMO_DOOR_ID}`}>Owner page</a> · <a href="/demo-business">Business page</a>
+        {note} <a href={`/claim/${doorId}`}>Owner page</a> · <a href={`/live?focus=${doorId}`}>Live screen</a>
       </p>
+    </section>
+  );
+}
+
+export default async function ResetDemoBusiness() {
+  await connection();
+  return (
+    <main style={{ maxWidth: 560, margin: "0 auto", padding: "48px 24px", fontFamily: "system-ui, sans-serif", lineHeight: 1.5 }}>
+      <h1 style={{ fontSize: 24 }}>Reset the demo businesses</h1>
+      <p style={{ fontSize: 14, color: "#555" }}>
+        Each button also claims the door, sets its limits and cancels its open bookings. CREEM test mode only.
+      </p>
+      <DoorReset
+        doorId={DEMO_DOOR_ID}
+        title="Koski Plumbing: requests go to the owner's confirm link"
+        note="Business page: /demo-business."
+      />
+      <DoorReset
+        doorId={DEMO_FORM_DOOR_ID}
+        title="Koski Sauna Repair: requests go through its web form"
+        note="A browser on a boat cloud machine fills the form at /demo-business/contact. Watch it on the live screen."
+      />
     </main>
   );
 }
