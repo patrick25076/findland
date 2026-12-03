@@ -102,7 +102,7 @@ confirmed without it.
 | Refusal when empty | A wallet that cannot cover one booking pauses the business, and the next request is refused with the reason | `hold`, `setPaused`, [`src/flow/booking-flow.ts`](../src/flow/booking-flow.ts) |
 | Free first bookings | Unclaimed: a counter of 5, no credits involved. At claim: 5 bookings' worth of credits granted in CREEM, keyed by the business, so claiming twice grants once | [`src/outreach/free-bookings.ts`](../src/outreach/free-bookings.ts), `grantFreeBookings` |
 | Test mode | The client talks only to `test-api.creem.io` and refuses a key that does not start with `creem_test_` | [`src/creem/creem-api.ts`](../src/creem/creem-api.ts) |
-| The fee per business | 1, 3 or 6 credits, from the prices on its own pages | [`src/pricing/fee.ts`](../src/pricing/fee.ts) |
+| The fee per booking | €3 per confirmed booking; over €150, 2% of the booking up to €8, from the listed price times the party | [`src/pricing/fee.ts`](../src/pricing/fee.ts) |
 
 Proof scripts that run against CREEM test mode: [`src/creem/proof.ts`](../src/creem/proof.ts),
 [`src/creem/proof-fee.ts`](../src/creem/proof-fee.ts).
