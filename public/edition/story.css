@@ -765,3 +765,15 @@ html[data-motion-playing="false"] .relay-wire i{animation:none}
 .relay-flow{grid-template-columns:minmax(0,1fr) 56px minmax(0,1fr) 56px minmax(0,.9fr) 56px minmax(0,1fr)}
 @media(max-width:1000px){.relay-node,.relay-core,.relay-yes{justify-items:start;text-align:left}.relay-ways{max-width:320px}.relay-wire{background:repeating-linear-gradient(180deg,rgba(238,242,246,.18) 0 3px,transparent 3px 7px);margin-left:31px}}
 .connect-steps a.button,.connect-steps a.button:hover{color:#05070c;text-decoration:none;background:#eef2f6}
+/* /map: the real town map (OpenFreeMap dark, as on /live) with pixel squares. Calm: no glow, no blinking. */
+.real-map{position:relative;border:0;border-radius:24px;overflow:hidden;background:#06080d;box-shadow:inset 0 0 0 1px rgba(238,242,246,.08)}
+.real-map-box{width:100%;height:min(72vh,760px);min-height:420px}
+.real-map-off{display:grid;place-items:center;font:400 1rem/1.4 var(--ui);color:#8a94a6}
+.real-map figcaption{border-top:0;background:rgba(5,7,12,.72);justify-content:space-between}
+.real-map .maplibregl-ctrl-attrib{background:rgba(5,7,12,.72);color:#8a94a6}
+.real-map .maplibregl-ctrl-attrib a{color:#bdc6d3}
+.real-map .maplibregl-ctrl-group{background:rgba(11,14,21,.88);box-shadow:inset 0 0 0 1px rgba(238,242,246,.12)}
+.real-map .maplibregl-ctrl-group button+button{border-top-color:rgba(238,242,246,.12)}
+.real-map .maplibregl-ctrl-group button span{filter:invert(1)}
+.map-chips .sq.k-call{background:#7ff0c3}.map-chips .sq.k-form{background:#a9c1ff}.map-chips .sq.k-email{background:#f2c46b}.map-chips .sq.k-link{background:#eef2f6}
+@media(max-width:640px){.real-map-box{height:66vh;min-height:360px}}

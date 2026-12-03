@@ -1,9 +1,16 @@
 // How an assistant reaches each business on the map: its own booking link, a web form, a call or an email.
 import { mergedDoors, townCount } from "@/landing/town-count";
+import { placeDoor } from "@/app/live/town-file";
 import { reachOf, type Reach } from "@/town/funnel";
 
-export type ReachDot = { id: string; name: string; x: number; y: number; reach: Reach | null };
-export type TownReach = { town: string; total: number; counts: Record<Reach, number>; dots: ReachDot[] };
+export type ReachDot = { id: string; name: string; x: number; y: number; reach: Reach | null; lat?: number; lng?: number };
+export type TownReach = {
+  town: string;
+  total: number;
+  counts: Record<Reach, number>;
+  dots: ReachDot[];
+  centre?: [number, number] | null;
+};
 
 export const REACH_LABEL: Record<Reach, string> = {
   call: "Phone call",
@@ -13,16 +20,23 @@ export const REACH_LABEL: Record<Reach, string> = {
 };
 
 export async function townReach(): Promise<TownReach> {
-  const [{ town, total, dots }, { doors }] = await Promise.all([townCount(), mergedDoors()]);
-  const byId = new Map(doors.map((d) => [d.id, { reach: reachOf(d) ?? null, name: String(d.name ?? "").slice(0, 60) }]));
+  const [{ town, total, dots }, { doors, centre }] = await Promise.all([townCount(), mergedDoors()]);
+  const round = (n: number) => Math.round(n * 1e5) / 1e5;
+  const byId = new Map(
+    doors.map((d) => {
+      const at = centre ? placeDoor(d, centre) : undefined;
+      return [d.id, { reach: reachOf(d) ?? null, name: String(d.name ?? "").slice(0, 60), at }];
+    }),
+  );
   const counts: Record<Reach, number> = { call: 0, form: 0, email: 0, link: 0 };
   const list = dots.map((d) => {
     const one = byId.get(d.id);
     const reach = one?.reach ?? null;
     if (reach) counts[reach] += 1;
-    return { id: d.id, name: one?.name ?? "", x: d.x, y: d.y, reach };
+    const at = one?.at;
+    return { id: d.id, name: one?.name ?? "", x: d.x, y: d.y, reach, lat: at && round(at.lat), lng: at && round(at.lng) };
   });
-  return { town, total, counts, dots: list };
+  return { town, total, counts, dots: list, centre };
 }
 
 export function reachSentence(r: TownReach): string {

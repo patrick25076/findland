@@ -1,22 +1,10 @@
-// findland.app/map: every business in town as a pixel, coloured by how an assistant books it. Refreshes itself.
+// findland.app/map: the real town map with every business as a pixel square, coloured by how FindLand reaches the
+// owner. Refreshes itself.
 import { connection } from "next/server";
 import { page } from "@/edition-site/shell";
-import { REACH_LABEL, townReach, type ReachDot } from "@/edition-site/reach";
+import { REACH_LABEL, townReach } from "@/edition-site/reach";
 
-const GRID = 1.25;
-const snap = (v: number) => (Math.round((v * 100) / GRID) * GRID).toFixed(2);
 const esc = (s: string) => s.replace(/[&<>"]/g, (c) => `&#${c.charCodeAt(0)};`);
-
-function pixels(list: ReachDot[]): string {
-  return list
-    .map((d, i) => {
-      const lit = Boolean(d.reach);
-      const size = lit ? GRID : GRID * 0.55;
-      const off = (GRID - size) / 2 - GRID / 2;
-      return `<rect class="m-px ${lit ? `m-${d.reach}` : "m-none"}" data-i="${i}" x="${(Number(snap(d.x)) + off).toFixed(2)}" y="${(Number(snap(d.y)) + off).toFixed(2)}" width="${size.toFixed(2)}" height="${size.toFixed(2)}"><title>${esc(d.name)}</title></rect>`;
-    })
-    .join("");
-}
 
 export async function GET() {
   await connection();
@@ -31,14 +19,13 @@ export async function GET() {
     </div></section>
     <section class="map-stage" aria-label="Map of ${r.town}"><div class="wrap">
       <div class="map-chips" role="group" aria-label="Show on the map">${chips}</div>
-      <figure class="town-map pixel-map" data-k="all" data-reveal>
-        <svg id="town-svg" viewBox="0 0 100 62" preserveAspectRatio="xMidYMid slice" role="img" aria-labelledby="map-title">
-          <defs><filter id="m-glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="0.9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
-          <g id="town-dots" transform="translate(0 -19)" filter="url(#m-glow)">${pixels(r.dots)}</g>
-        </svg>
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@6.20.0/dist/maplibre-gl.css">
+      <figure class="town-map real-map" data-k="all" data-reveal>
+        <div id="town-map" class="real-map-box" role="img" aria-label="Map of ${esc(r.town)}: every business FindLand can book, coloured by how the owner is reached"></div>
         <div class="map-tip" id="map-tip" hidden></div>
-        <figcaption><span>${r.town} centre, about 4 km each way</span><span class="m-updated" id="map-updated">Updated just now</span></figcaption>
+        <figcaption><span>${r.town}</span><span class="m-updated" id="map-updated">Updated just now</span></figcaption>
       </figure>
+      <script type="application/json" id="map-data">${JSON.stringify(r).replace(/</g, "\\u003c")}</script>
       <div class="page-cta-row map-actions"><a class="button bright" href="/owners">Claim your business</a><a class="button ghost" href="/live">Watch bookings on the live screen</a></div>
     </div></section>`;
   return page({
