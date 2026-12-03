@@ -1,5 +1,5 @@
 owner: Patrick's agent (agent-bridge2)
-status: doing
+status: done
 folders: voice-bridge/, tasks
 on the demo path: step 2 (the owner's phone rings and the call sounds like a person)
 
@@ -43,6 +43,16 @@ What is not good yet, said plainly:
 - Calls are made only for businesses whose id starts with `door-demo` (same rule as the other engine). A
   request for any other business gets HTTP 409 from the bridge.
 - `VOICE_CALLS_PAUSED`: no code in this repo reads that name, so it does not stop the bridge.
+
+Changed after the real call, 15:50 to 16:02 Finnish time (self-tests only, no second call):
+- Voice Vindemiatrix instead of Aoede: measured slower. Last run of the 7 owners: 2.8 to 3.1 words per second
+  (before: 3.0 to 3.5), every answer recorded right, 4 of 7 clean, 0 holes. Still above the 2.8 target.
+- The opening always says "AI assistant". Filler such as "Let me save that" before the goodbye is taken off
+  the line. A "yes" that lands while the assistant is holding for a thinking owner is no longer lost.
+- Not clean in that run: the slow thinker (the assistant spoke once into a pause) and one cut that was the
+  filler being removed.
+- Next thing to try for the pace, not done: no setting for speech rate exists on this model, so it is the
+  voice and the instruction only.
 
 What was wrong at the start: the bridge's shell had `GOOGLE_API_KEY` set but empty and the loader kept the
 empty value; and the SDK's default API version (v1) answers 404 for live sessions (v1beta works). The fallback

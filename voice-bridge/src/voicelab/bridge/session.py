@@ -1892,6 +1892,19 @@ class BridgeSession:
                     seconds = self._note_playout(len(frame))
                     self.scorecard.trace.audio("wire.out", len(frame), ms=seconds * 1000.0)
 
+    async def drop_playout(self) -> None:
+        """Takes what is queued or just sent off the line, without telling the model it was interrupted."""
+        async with self._write_lock:
+            dropped, _bytes = self._drain()
+            self._epoch += 1
+            if self._outbound is not None:
+                self._outbound.reset()
+            frame = self.serializer.clear()
+            if frame is not None:
+                await self.ws.send_text(frame)
+                self.scorecard.trace.event("wire.clear", dropped_frames=dropped, why="filler")
+            self._playout_until = time.monotonic()
+
     async def _wait_for_pickup_words(self) -> None:
         """The person who picks up speaks first. The opening waits for their "hello?" to end, or 1.5 s of nothing."""
         began = time.monotonic()

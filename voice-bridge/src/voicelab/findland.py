@@ -27,7 +27,7 @@ logger = logging.getLogger(__name__)
 TENANT_PREFIX = "findland:"
 TZ = ZoneInfo("Europe/Helsinki")
 REPO = Path(__file__).resolve().parents[3]
-VOICE = os.getenv("BRIDGE_VOICE", "Aoede")
+VOICE = os.getenv("BRIDGE_VOICE", "Vindemiatrix")
 
 SAMPLE = {
     "ok": True,
@@ -59,6 +59,12 @@ ANSWERING = re.compile(
     re.IGNORECASE,
 )
 THINKING_HOLD_S = 8.0
+NARRATION = re.compile(
+    r"^\W*(let me(?! check w)|i'?ll (just )?(record|save|note|process|update)|i will (just )?(record|save|note|process|update)|one moment|just a moment|processing|saving|recording|noting|understood,? (i|let))"
+    r"(?!.*\b(check with|know)\b)",
+    re.IGNORECASE,
+)
+NARRATION_DROP_S = 2.5
 THINKING_NOTE = (
     "(The person is still thinking or checking and has not answered. They did not hear anything you just said. "
     "Stay silent. When they give a yes, a no or another time, carry on from there.)"
@@ -97,7 +103,7 @@ def instruction(info: dict[str, Any]) -> str:
 
 You always:
 - Say ONE short sentence per turn, about 12 words at most, in your own words. Then stop and listen.
-- Open with only who you are and that you'd like to book, like: "Hi, I'm an AI assistant calling for a customer. Could I make a booking with you?" Nothing else in the opening: no service, no day, no time, no number of people.
+- Open in English with only who you are and that you'd like to book. The opening always has the words "AI assistant" in it, like: "Hi, I'm an AI assistant calling for a customer. Could I make a booking with you?" Nothing else in the opening: no service, no day, no time, no number of people.
 - Give one piece at a time, when they ask or when it is the next thing missing. What: "{info['what']}, please." When: the day and time. How many: "{people}." Name: {name_line}.
 - If they do not ask, offer the next missing piece yourself as a short question, at most two facts in one turn, like "It would be for {people}. Do you have room?"
 - Stop talking the moment the person talks. Never start a sentence again from its beginning.
@@ -169,6 +175,7 @@ class Call:
     model: str = ""
     session: Any = None
     thinking_until: float = 0.0
+    narration_drop: bool = False
     _buf: dict[str, list[str]] = field(default_factory=lambda: {"user": [], "assistant": []})
     _write: asyncio.Task[dict[str, Any]] | None = None
 
@@ -190,9 +197,25 @@ class Call:
                 if session._runtime is not None:
                     asyncio.create_task(session._inject(session._runtime, THINKING_NOTE, hold_s=0))
 
+    def _watch_narration(self, text: str) -> None:
+        """ "Let me save that" is the model talking to itself: it is taken off the line, the goodbye is not."""
+        session = self.session
+        said = "".join(self._buf.get("assistant") or []) + text
+        if session is None or self.answer is not None or not 18 <= len(said) <= 60 or not NARRATION.search(said):
+            return
+        now = time.monotonic()
+        if session.drop_model_audio_until > now:
+            return
+        session.drop_model_audio_until = now + NARRATION_DROP_S
+        self.narration_drop = True
+        logger.info("[call] filler taken off the line booking=%s", self.booking_id)
+        asyncio.create_task(session.drop_playout())
+
     def on_transcript(self, role: str, text: str, final: bool) -> None:
         if role == "user" and text:
             self._watch_thinking(text)
+        elif role == "assistant" and text:
+            self._watch_narration(text)
         other = "assistant" if role == "user" else "user"
         if text:
             self._flush(other)
@@ -218,6 +241,13 @@ class Call:
         kind = str(args.get("answer", ""))
         if self.answer is not None or self.booking_id in RECORDED:
             return {"recorded": False, "note": "Already recorded. Say goodbye."}
+        for _ in range(30):
+            if self.thinking_until <= time.monotonic():
+                break
+            await asyncio.sleep(0.05)
+        if self.narration_drop and self.session is not None:
+            self.narration_drop = False
+            self.session.drop_model_audio_until = 0.0
         if self.thinking_until > time.monotonic():
             return {"recorded": False, "note": "The person has not answered yet. Stay silent and wait for them."}
         if kind not in ("yes", "no", "other_time"):
