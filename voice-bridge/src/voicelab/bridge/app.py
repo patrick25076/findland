@@ -10,6 +10,7 @@ import asyncio
 import contextlib
 import logging
 import os
+import json
 import secrets
 import time
 from pathlib import Path
@@ -108,7 +109,54 @@ async def caller_id(env: dict[str, str]) -> str:
     return _from_number
 
 
-async def place_call(booking_id: str) -> tuple[int, dict[str, Any]]:
+SENT_FIELDS = ("doorId", "business", "what", "partySize", "when", "whenSpoken", "guestName")
+
+
+async def checked_facts(booking_id: str, sent: Any) -> dict[str, Any] | None:
+    """The facts the app sent with the request, used only when the stored booking is open and says the same.
+
+    One read of the booking from the shared store (about 0.2 s) in place of the 1.3 s script. Anything
+    missing or different: None, and the caller reads the booking the slow way.
+    """
+    url, token = os.getenv("KV_REST_API_URL"), os.getenv("KV_REST_API_TOKEN")
+    if not isinstance(sent, dict) or not url or not token:
+        return None
+    started = time.perf_counter()
+    try:
+        async with httpx.AsyncClient(timeout=3.0) as client:
+            res = await client.get(
+                f"{url.rstrip('/')}/get/findland:booking:{booking_id}",
+                headers={"Authorization": f"Bearer {token}"},
+            )
+        raw = res.json().get("result")
+        booking = json.loads(raw) if isinstance(raw, str) else None
+    except Exception as exc:
+        logger.info("[store] fast read %s %dms error %s", booking_id, _ms(started), type(exc).__name__)
+        return None
+    asked = (booking or {}).get("request") or {}
+    same = (
+        booking is not None
+        and booking.get("id") == booking_id
+        and booking.get("status") in ("requested", "sent_to_owner")
+        and booking.get("doorId") == sent.get("doorId")
+        and asked.get("what") == sent.get("what")
+        and asked.get("when") == sent.get("when")
+        and asked.get("partySize") == sent.get("partySize")
+        and (asked.get("guestName") or None) == (sent.get("guestName") or None)
+        and isinstance(sent.get("partySize"), int)
+        and all(isinstance(sent.get(k), str) and 0 < len(sent[k]) <= 160 for k in ("business", "what", "when", "whenSpoken"))
+    )
+    logger.info("[store] fast read %s %dms %s", booking_id, _ms(started), "ok" if same else "not the same, reading the slow way")
+    if not same:
+        return None
+    return {"ok": True, "open": True, **{k: sent.get(k) for k in SENT_FIELDS}}
+
+
+def _ms(started: float) -> int:
+    return round((time.perf_counter() - started) * 1000)
+
+
+async def place_call(booking_id: str, sent: Any = None) -> tuple[int, dict[str, Any]]:
     global _last_phone_call
     env = twilio_env()
     if not env:
@@ -127,11 +175,12 @@ async def place_call(booking_id: str) -> tuple[int, dict[str, Any]]:
     if time.monotonic() - _last_phone_call < OPEN_CALL_GAP_S:
         return 409, {"error": "a phone call was started a moment ago"}
     _last_phone_call = time.monotonic()
-    info = await findland.store("get", booking_id)
+    info = await checked_facts(booking_id, sent) or await findland.store("get", booking_id)
     if not info.get("ok") or not info.get("open"):
         return 409, {"error": "no open booking with this id"}
-    if not str(info.get("doorId", "")).startswith("door-demo"):
-        return 409, {"error": "phone calls are made only for demo businesses today"}
+    live = (os.getenv("OUTREACH_MODE") or "demo").strip().lower() == "live"
+    if live and not str(info.get("doorId", "")).startswith("door-demo"):
+        return 409, {"error": "in live mode phone calls are made only for demo businesses"}
     call = findland.Call(booking_id=booking_id, info=info, key=secrets.token_hex(16))
     findland.CALLS[booking_id] = call
     host = PUBLIC_URL.removeprefix("https://")
@@ -186,7 +235,7 @@ async def call_route(req: Request) -> JSONResponse:
 async def calls_route(req: Request) -> JSONResponse:
     """The request the app's call channel sends to every voice engine: { door, booking }."""
     body = await req.json()
-    status, out = await place_call(str((body.get("booking") or {}).get("id", "")))
+    status, out = await place_call(str((body.get("booking") or {}).get("id", "")), body.get("call"))
     return JSONResponse(out, status_code=status)
 
 

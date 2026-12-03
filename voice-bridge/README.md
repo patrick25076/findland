@@ -60,7 +60,10 @@ Needs in `.env.local`: `GOOGLE_API_KEY`, `KV_REST_API_URL`, `KV_REST_API_TOKEN`,
 
 `POST /call {"bookingId": "..."}` (the app sends `POST /calls {door, booking}`, same thing).
 - Rings `OWNER_TEST_PHONE` only, whatever number the business has. Never a Finnish number.
-- Only for an open booking on a demo business (`door-demo...`), one call at a time, one call per booking.
+- Only for an open booking, one call at a time, one call per booking. In demo mode (`OUTREACH_MODE` not
+  `live`) any business's request rings OWNER_TEST_PHONE. In live mode only demo businesses (`door-demo...`).
+- The app may send the call's facts in the body (`call`). They are used only when the stored booking is open
+  and says the same (one 0.2 s read); otherwise the booking is read the slow way (1.2 s).
 - The caller id is a voice number the Twilio account already has (read from the account, nothing is changed).
 - The only things asked of Twilio: list the account's numbers, create one outbound call.
 - Nobody answers in 25 seconds, silence, or a voicemail: the booking ends refused with "could not reach".
