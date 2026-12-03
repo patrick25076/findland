@@ -1,5 +1,5 @@
-owner: Patrick's agents
-status: todo
+owner: Patrick's agent (e1)
+status: doing
 folders: src/keenable/monitor, src/app/api/keenable
 on the demo path: optional fifth beat ("kept true"). Wave 2. Cut it if the proof below fails.
 
