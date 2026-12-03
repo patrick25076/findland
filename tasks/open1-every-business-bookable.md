@@ -1,6 +1,6 @@
 owner: Patrick's agent (open1)
-status: doing
-folders: src/contracts (additive), src/outreach (new), src/flow, src/owner-channel/router, src/services (channel wiring only), src/app/api/mcp (tools.ts, optional fields only), src/town (funnel.ts words), src/app/live (words and numbers only), src/app/(owner)/r (words only), README.md, PLAN.md, DEMO.md, tasks
+status: done
+folders: src/contracts (additive), src/outreach (new), src/flow, src/owner-channel/router, src/owner-channel/form (demo-mode redirect only), src/find (test only), src/app/api/mcp (tools.ts, optional fields only), src/town (funnel.ts words), src/app/live (words and numbers only), src/app/(owner)/r (words only), README.md, PLAN.md, DEMO.md, tasks
 on the demo path: step 2. A real business from the map can be asked, answered in demo mode by the team.
 
 ## What
@@ -17,4 +17,29 @@ form in demo mode). On findland.app: a request to a real tour operator from the 
 confirm page with the demo label, and its free bookings go from 5 to 4.
 
 ## Result
-(filled when done)
+Shipped in 3 pieces (780437b, 402b9c7, db96ead). Ran: the tests, `pnpm check` on every ship, and the flow on findland.app.
+- Contracts (additive): `Door.freeBookingsLeft`, `Booking.paidBy`, `Booking.demoMode`, `Booking.demoNote`.
+- `src/outreach/`: the mode switch, the redirected target, the free counter, reach and the card words.
+- Router: an unclaimed business goes by call (phone found) or form (form found). Its own online booking: link
+  handed over, nothing sent. Email: "not built yet" in the reason, call or form used when there is one.
+- Flow: a confirm uses one free booking (5 to 4), a cancel in the window gives it back, the window end takes no
+  fee. After the fifth, the request is refused with "held: ..." and the owner message with the claim link is
+  logged. A claimed business pays credits as before. No wallet call for an unclaimed business.
+- MCP tools: same names and fields. New optional fields: `reachableBy`, `freeBookingsLeft`, `freeBookingsAtStart`,
+  `demoMode`, `demoNote`, `paidBy`. Among bookable results a claimed business is listed first.
+- Tests: 21 in `src/outreach/outreach.test.ts` (counter, fifth and sixth booking, safety switch over 120 shapes
+  of real business with spy channels and with the real voice and form channels on a stubbed network), 66 pass
+  in all. An independent review found no path to a real number or form.
+- Live proof, 15:11: `request_booking` for Polarised Tours (real, from the map) came back `sent_to_owner` with
+  the demo note. The confirm page showed the demo label, Confirm was pressed, `freeBookingsLeft` went 5 to 4,
+  the booking ended with `paidBy: free`. Screenshots: `docs/e2e/open1-confirm-demo-mode.png`, `open1-live-card-demo-mode.png`.
+
+Still open, not built here:
+- The headline (task tours1, `src/town/funnel.ts`) counts 23 email-only businesses as bookable. The tools say
+  they cannot be reached yet. 273 dots are green, the headline says 277.
+- The tonight strip on /live (`src/tonight`) still counts only claimed businesses ("0 take bookings from assistants").
+- Claiming still grants credits for 5 free bookings whatever was used before the claim (`src/app/(owner)/claim`).
+- Two confirms at the same moment with one free booking left can both pass (read then write, no lock).
+- The voice service on the cloud machine runs older code: restart it before `USE_REAL_VOICE=1`, or a call's
+  answer for an unclaimed business tries the CREEM wallet instead of the free counter.
+- Task em1 (email channel) must send through `outreachTarget` so demo mode holds for email too.
