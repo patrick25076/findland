@@ -35,6 +35,12 @@ const BODY = `    <section class="hero" aria-labelledby="headline">
       </div>
     </section>
 
+    <section id="businesses" class="businesses" aria-labelledby="ring-title" hidden><div class="wrap">
+      <div class="story-head"><h2 id="ring-title">Already on FindLand.</h2><p class="lede" id="ring-count">Every business in Rovaniemi, each read from its own website.</p></div></div>
+      <div class="ring-stage" id="ring-stage" aria-hidden="true"><div class="ring"></div></div>
+      <div class="wrap page-cta-row ring-actions"><a class="quiet-action" href="/map">See them all on the live map</a><a class="quiet-action" href="/owners">Find yours and claim it</a></div>
+    </section>
+
     <section id="product" class="booking-spread" aria-labelledby="booking-title"><div class="wrap spread-grid">
       <div class="booking-intro">
         <h2 id="booking-title">Try a booking.</h2>
@@ -91,6 +97,6 @@ export function GET() {
     description:
       "FindLand lets Claude, ChatGPT and other AI assistants book local businesses that only take bookings by phone. Owners answer from their phone and pay only for confirmed bookings.",
     body: BODY,
-    scripts: ["/edition/find.js", "/edition/edition-sky.js", "/edition/cards/fixtures.js", "/edition/edition-booking.js", "/edition/connect.js"],
+    scripts: ["/edition/find.js", "/edition/ring.js", "/edition/edition-sky.js", "/edition/cards/fixtures.js", "/edition/edition-booking.js", "/edition/connect.js"],
   });
 }

@@ -27,12 +27,19 @@ export async function GET(request: Request) {
     });
     const body = await res.json();
     const sc = body?.result?.structuredContent ?? {};
-    const results: Result[] = Array.isArray(sc?.data?.results) ? sc.data.results : [];
+    const all: Result[] = Array.isArray(sc?.data?.results) ? sc.data.results : [];
+    // The demo businesses are always bookable, so the ranking lifts them for any request. Keep one only when the
+    // request names what it does (pipe, sauna repair), so a safari search never opens with a plumber.
+    const words = q.toLowerCase().split(/[^a-zäöå]+/).filter((w) => w.length > 3);
+    const about = (r: Result) => `${r.name ?? ""} ${(r.offers ?? []).map((o) => text(o, 200)).join(" ")}`.toLowerCase();
+    const demo = (r: Result) => /findland demo business/i.test(String(r.name ?? ""));
+    const sample = (r: Result) => /\.example(\/|$)/.test(String(r.website ?? ""));
+    const results = all.filter((r) => !sample(r) && (!demo(r) || words.some((w) => about(r).includes(w.slice(0, 5)))));
     console.log(`find mcp find_businesses ${Date.now() - started}ms ok ${results.length}`);
     return Response.json(
       {
         ok: sc.ok !== false,
-        say: typeof sc.say === "string" ? sc.say : "",
+        say: results.length ? `Found ${results.length} ${results.length === 1 ? "business" : "businesses"}. First: ${text(results[0].name, 90)}.` : "Nothing found yet. Try other words, or a business name.",
         results: results.slice(0, 6).map((r) => ({
           name: text(r.name, 90),
           town: text(r.town, 40),

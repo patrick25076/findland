@@ -193,3 +193,21 @@ html[data-motion-playing="false"] .m-ring{animation:none}
 .find-acts{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;align-items:center;margin-top:4px}
 .button.small{min-height:40px;padding:0 1rem;font-size:.84rem}
 @media(max-width:760px){.find-box{border-radius:22px;padding-left:16px}.find-box textarea{font-size:16px}}
+
+/* Ring of real businesses */
+.businesses{padding:clamp(56px,7vw,110px) 0 clamp(40px,5vw,80px);overflow:hidden}
+.businesses .story-head{margin-bottom:clamp(8px,2vw,24px)}
+.ring-stage{position:relative;height:clamp(260px,30vw,320px);perspective:1500px;perspective-origin:50% 40%;touch-action:pan-y;cursor:grab;user-select:none;-webkit-mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent);mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent)}
+.ring-stage:active{cursor:grabbing}
+.ring{position:absolute;left:50%;top:50%;width:0;height:0;transform-style:preserve-3d}
+.bcard{position:absolute;left:-130px;top:-92px;width:260px;height:184px;display:flex;flex-direction:column;gap:8px;padding:18px;border-radius:18px;border:1px solid #e4efe41f;background:linear-gradient(160deg,#16201b 0%,#0d110f 60%,#0a0c0b 100%);box-shadow:0 20px 40px #0007,inset 0 1px 0 #ffffff12;backface-visibility:hidden;will-change:transform,opacity}
+.bc-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:4px}
+.bc-mono{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:#e4efe414;color:#dfe5df;font:700 .8rem/1 var(--ui);letter-spacing:.02em}
+.bc-name{font:700 1.05rem/1.2 var(--display);letter-spacing:-.015em;color:#eef1ee;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.bc-meta{font:.78rem/1.3 var(--ui);color:#8f988f;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bc-offer{margin:auto 0 0;font:.82rem/1.35 var(--ui);color:#c4cac4;display:flex;justify-content:space-between;gap:10px}
+.bc-offer{overflow:hidden}
+.bc-price{flex:none;color:#b6dfc6}
+@media(max-width:760px){.bcard{left:-110px;top:-86px;width:220px;height:172px}.ring-stage{perspective:900px}}
+@media(prefers-reduced-motion:reduce){.ring-stage{cursor:default}}
+.ring-actions{justify-content:center;margin-top:clamp(8px,1.5vw,20px)}
