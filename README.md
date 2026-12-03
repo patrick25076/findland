@@ -1,155 +1,266 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/brand/findland-wordmark-frost.svg">
-    <img src="docs/brand/findland-wordmark-night.svg" alt="FindLand" width="360">
+    <img src="docs/brand/findland-wordmark-night.svg" alt="Findland" width="320">
   </picture>
 </p>
 
-<p align="center"><b>Any AI assistant can book any local business, even the ones that only answer the phone.</b></p>
+<p align="center"><b>Any AI assistant can book a local business in Finland that only takes bookings by phone, email or a form.</b></p>
 
 <p align="center">
-  <a href="https://findland.app">findland.app</a> ·
-  Connector: <code>https://mcp.findland.app/mcp</code> ·
-  <a href="https://findland.app/live">Live map</a> ·
-  <a href="https://findland.app/agents.md">For agents</a>
+  <a href="https://findland.app/chat">Try it in a chat</a> ·
+  <a href="https://findland.app/live">See the live map</a> ·
+  <a href="https://findland.app">Add the connector to Claude</a> (<code>https://mcp.findland.app/mcp</code>, no sign-in)
 </p>
 
-## The idea
+[![The live map of Rovaniemi: every dot is a business built from its own website](docs/screens/live-map.png)](https://findland.app/live)
 
-Most small businesses in Finland take bookings by phone, email or a form on their own site. AI assistants can't
-book them. FindLand can: the assistant asks, FindLand reaches the business the way it already works (a phone call,
-its own web form, email or its booking link), and the answer comes back into the chat as a card. The guest pays the
-business as today. The business pays a small fee only when it says yes.
+You ask Claude for a plumber tomorrow at 9:00. Findland finds one from its own website, asks the owner the way
+the owner already works (a phone call, their own web form, or a link on their phone), and brings the answer back
+into the chat. The guest pays the business as today. The business pays Findland a fixed fee, only when it says yes.
 
-## Try it
-
-1. In Claude or ChatGPT, add a custom connector with the address `https://mcp.findland.app/mcp` (no sign-in).
-2. Ask: "I'm in Rovaniemi and want to see the northern lights tomorrow at 21:00. Book something for 2."
-3. You get ranked businesses as cards, every fact linked to the page it came from. Press **Ask the owner**.
-4. The owner answers. The card moves from Asked to Yes to Credit, and links to a signed receipt.
-
-## How a booking works
-
-1. **Find.** `find_businesses` ranks places by how well they match what you asked, then the time you want, then
-   whether they can take the booking now. Places are never sold: no business pays to rank higher.
-2. **Check.** The owner's own rules (days, hours, party size, area) are checked before anything is sent.
-3. **Ask.** FindLand reaches the business the way it takes bookings today: a voice agent phones the owner, a
-   browser fills in the business's own web form, or the guest gets the business's own booking link (no fee).
-   Email is not built yet: a business with an email address is reached by call or form when it has one.
-4. **Answer.** The owner says yes, no, or offers another time. Another time comes back as a question in the chat.
-5. **Cancel window.** After a yes, the guest has a short window to cancel. Then the fee is charged.
-6. **Receipt.** Every step of a booking gets a receipt signed with FindLand's key (Ed25519), chained to the one
-   before, at `mcp.findland.app/r/<id>`. Anyone can check the signature in the browser.
-
-Every business we can reach is bookable from day one, claimed or not. The first 5 confirmed bookings of every
-business are free. After that, its owner claims the listing and tops up to keep taking requests.
-
-## What a business pays
-
-**€3 per confirmed booking.** On bookings over €150, 2% of the booking, up to €8. The owner sees the exact fee
-before saying yes. The first 5 bookings are free. Nothing for requests, questions or bookings the business
-declines. Credits are prepaid in packs of 30, 75 or 150 through CREEM.
-
-For comparison: a tour marketplace takes 20 to 30% (€30 to €45 on a €150 husky ride), a beauty marketplace 30 to
-35% of a new client's first visit, and a paid lead for a plumber costs around €46 whether or not it becomes a job.
-
-## What runs where
-
-| Part | Address | Code | What it does |
+| A business card, every fact with its source | The owner's confirm page | The wallet after one charge | A refusal |
 |---|---|---|---|
-| The app | https://findland.app | `src/` (Next.js on Vercel) | Business profiles, the booking flow, owner pages, the CREEM wallet, the town map, its own MCP at `/api/mcp` |
-| The connector | https://mcp.findland.app/mcp | `mcp-server/` (Python on Railway) | What assistants add: ranking, owner rules, in-chat cards (MCP Apps), signed receipts. See `mcp-server/README.md` |
-| Phone calls | https://voice.findland.app | `voice/`, `voice-live/` | The voice agent that phones the owner (Twilio). It says it is an AI assistant calling for a customer |
-| Web forms | | `browser/` | Fills in a business's own booking form in a real browser. No CAPTCHA is ever solved |
-| Town data | | `data/`, `scripts/town/` | Every business in Rovaniemi, built from its own website |
+| [![card](docs/screens/business-card.png)](docs/screens/business-card.png) | [![confirm](docs/screens/owner-confirm-phone.png)](docs/screens/owner-confirm-phone.png) | [![wallet](docs/screens/wallet-after-charge.png)](docs/screens/wallet-after-charge.png) | [![refusal](docs/screens/refusal-live.png)](docs/screens/refusal-live.png) |
 
-**Keenable** reads each business's own website (search and page fetch) into a profile where every fact has its
-source. A Monitor updates the profile when the page changes, and Time Machine compares kept copies, so a card can
-say what has stayed the same for months. **CREEM** holds each business's prepaid wallet: checkout to top up, a
-hold on yes, one charge after the cancel window, and a webhook back to the app.
+All five pictures were taken from https://findland.app on 3 December 2026 at 15:20 Finnish time. The booking in
+them is real: one request to our own demo business, confirmed on the phone page, 3 credits debited in CREEM
+test mode (30 to 27), receipt in [`docs/screens/earnings-receipt.png`](docs/screens/earnings-receipt.png).
+There is no screen recording in the repo, only stills.
 
-## Live
+## The numbers
 
-- App, town map and owner pages: https://findland.app (map at [/live](https://findland.app/live), chat at [/chat](https://findland.app/chat))
-- Connector for Claude and ChatGPT: `https://mcp.findland.app/mcp`
-- Our demo businesses: https://findland.app/kuura-aurora-tours and https://findland.app/demo-business
+Counted on 3 December 2026 at 15:25 Finnish time. Refresh all of them with `node scripts/readme/count.mjs`
+([`scripts/readme/count.mjs`](scripts/readme/count.mjs)).
 
-## What is real and what is demo
+| What | Number | Where it comes from |
+|---|---|---|
+| Businesses found in Rovaniemi | 479 | the live map, [`/live/state`](https://findland.app/live/state) |
+| Can be booked through an assistant | 305: 104 by call, 31 by web form, 170 through their own online booking link | same. 5 more have only an email, and sending by email is not on yet |
+| Profiles stored in the repo | 449, with 5,536 facts | [`data/towns/`](data/towns) |
+| Facts with a link to the page they came from | 5,536 of 5,536 | the schema refuses a fact without one: [`src/contracts/fact.ts`](src/contracts/fact.ts) |
+| Price comparisons across the town | 4 tables, 60 rows (husky 16, northern lights 16, reindeer 15, sauna 13) | [`data/compare/`](data/compare) |
+| Tasks | 50 task files: 44 done, 5 in progress, 1 cut | [`tasks/`](tasks) |
+| Commits | 267 since the first one at 10:31, 0 reverts | `git log` |
+| Tests | 85 in the app (all pass), 154 pass and 1 skipped in the connector | `src/**/*.test.ts`, `make -C mcp-server check` |
+| End-to-end check on the live site | 12 of 12 steps passed on run 3 of 3, at 13:40. 6 breaks found and fixed on the way | the table in [`DEMO.md`](DEMO.md) |
+| Building one profile from a name | 12 to 13 seconds the first time, 0.4 after | same check, step 3 |
+| A search (`find_businesses`) | 0.8 to 1.2 seconds on the app, 1.3 through the connector | timed with curl from the cloud machine at 15:23 |
 
-- Real: Keenable search, fetch, Monitors and Time Machine; the CREEM wallet, checkout and webhook; the booking
-  flow; the phone call through Twilio; both MCP servers; the signed receipts.
-- Demo: payments run in CREEM test mode. Outreach runs in demo mode (`OUTREACH_MODE=demo`, the default): no real
-  business is phoned, emailed or sent a form. The call goes to a teammate's phone and the form is our own demo
-  form, and the booking, the log and the card say so. The businesses that take bookings on stage are ours: Kuura
-  Aurora Tours (its page says the FindLand team runs it for demonstrations), and Koski Plumbing and Koski Sauna
-  Repair, both named "Findland demo business". A teammate plays the owner.
-- `DEMO.md` lists every step that is still faked, under "Mocked right now".
+## How one booking works
+
+```mermaid
+sequenceDiagram
+    actor Guest
+    participant A as Assistant (Claude, ChatGPT)
+    participant F as Findland
+    participant O as Business owner
+    participant C as CREEM
+    Guest->>A: "Leaking pipe, can someone come tomorrow at 9:00?"
+    A->>F: find_businesses, then request_booking
+    F->>F: check the owner's limits, free bookings left or credits in the wallet
+    alt wallet empty, outside the limits, or no way to reach the business
+        F-->>A: refused, with the reason in words
+    else can be asked
+        F->>O: the request, by phone call, web form or confirm link
+        O-->>F: yes, no, or another time
+        F->>F: on yes, hold the fee and start the cancel window
+        F-->>A: confirmed (get_booking)
+        A-->>Guest: "Booked for 9:00. You pay the plumber directly."
+        F->>C: window over: debit the fee once, keyed by the booking id
+        C-->>F: signed webhook, new balance
+    end
+```
+
+A cancel inside the window releases the hold and the wallet does not move. The first 5 confirmed bookings of a
+business use no credits at all. Code: [`src/flow/booking-flow.ts`](src/flow/booking-flow.ts), state diagram in
+[`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md).
+
+## Where CREEM is the product
+
+The wallet is not a table of ours with a payment button. The balance lives in CREEM, and a booking cannot be
+confirmed without it.
+
+| What CREEM does | How we use it | File |
+|---|---|---|
+| Products created from code | Three credit packs (30, 75, 150 euro), each with a customer-credits feature, created on first use | [`src/creem/creem-wallet.ts`](src/creem/creem-wallet.ts) `packProductId` |
+| Checkout | The owner tops up from the owner page and lands back on it | `topUpLink`, [`src/app/api/creem/top-up/route.ts`](src/app/api/creem/top-up/route.ts) |
+| Signed webhook | HMAC SHA-256 over the raw body, compared in constant time. An event id is handled once | [`src/creem/webhook.ts`](src/creem/webhook.ts) |
+| Customer credits as the wallet | One CREEM customer and one credits account per business. We read the balance from CREEM every time and store none | `accountIds`, `balance` |
+| Hold, then a charge that cannot repeat | The hold is ours (a confirmed booking without a charge). The debit carries `idempotency_key: charge-<booking id>`, so a second ask is a replay | `hold`, `charge` |
+| Refusal when empty | A wallet that cannot cover one booking pauses the business, and the next request is refused with the reason | `hold`, `setPaused`, [`src/flow/booking-flow.ts`](src/flow/booking-flow.ts) |
+| Free first bookings | Unclaimed: a counter of 5, no credits involved. At claim: 5 bookings' worth of credits granted in CREEM, keyed by the business, so claiming twice grants once | [`src/outreach/free-bookings.ts`](src/outreach/free-bookings.ts), `grantFreeBookings` |
+| Test mode | The client talks only to `test-api.creem.io` and refuses a key that does not start with `creem_test_` | [`src/creem/creem-api.ts`](src/creem/creem-api.ts) |
+| The fee per business | 1, 3 or 6 credits, from the prices on its own pages | [`src/pricing/fee.ts`](src/pricing/fee.ts) |
+
+Proof scripts that run against CREEM test mode: [`src/creem/proof.ts`](src/creem/proof.ts),
+[`src/creem/proof-fee.ts`](src/creem/proof-fee.ts).
+
+## Where Keenable is the product
+
+Every business on the map exists because Keenable read its own website. There is no hand-written listing.
+
+| What Keenable does | How we use it | File |
+|---|---|---|
+| Search | Find a business's own site from a name or a need ("husky safari Rovaniemi") | [`src/doors/keenable-door-builder.ts`](src/doors/keenable-door-builder.ts) |
+| Site search | Two searches inside that site for the contact and the prices pages | same file |
+| Fetch with a schema | One typed read of those pages. Every value keeps the page it came from and the time it was read | [`src/keenable/client.ts`](src/keenable/client.ts), [`src/contracts/fact.ts`](src/contracts/fact.ts) |
+| The whole town | The same build run over a list of kinds of business, saved in the repo so the map loads at once | [`src/town/build-town.ts`](src/town/build-town.ts), [`scripts/town/build.ts`](scripts/town/build.ts) |
+| SELECT, the table tool | Discover tour operators we missed, and build one price table per kind of offer with evidence per field | [`scripts/tours/`](scripts/tours), [`src/compare/build-table.ts`](src/compare/build-table.ts) |
+| Monitors | Watch a business's page. When Keenable reports a change, the offers on the profile are rewritten. Proven 3 of 3 on our demo page, 5 to 26 seconds | [`src/keenable/monitor/`](src/keenable/monitor) |
+| Time Machine | Compare two kept copies of a home page months apart. 24 of the first 82 profiles carry a "steady" line on their card | [`src/keenable/time-machine/steady.ts`](src/keenable/time-machine/steady.ts), [`docs/time-machine/FINDINGS.md`](docs/time-machine/FINDINGS.md) |
+| Live answer | `ask_business`: one question, answered from the business's own pages read now. It counts only when the quoted sentence is really on the page | [`src/ask/ask-business.ts`](src/ask/ask-business.ts) |
+
+Two limits, stated here so nobody finds them later. A Monitor is started by a route call after a claim
+(`/api/keenable/watch`), not by the claim itself. The Time Machine lines "on the web since" and "what the page
+said when it was booked" are written and proven by script
+([`src/keenable/time-machine/`](src/keenable/time-machine)), but no page shows them yet.
+
+## Why a business pays
+
+**A fixed fee per confirmed booking: 3 euro for most businesses, 1 or 6 for cheap or expensive offers. The first
+5 bookings are free. Nothing for requests, questions or bookings the owner declines.** Credits are prepaid in
+packs of 30, 75 or 150 euro. The fee is never a share of the booking price, and the guest's money never passes
+through us.
+
+| The same booking elsewhere | What the business pays there | With Findland |
+|---|---|---|
+| A 150 euro husky ride sold through a tour reseller | 20 to 30% of the price, so 30 to 45 euro. GetYourGuide moved some operators from 20% to 30% in July 2025 ([Arival](https://arival.travel/article/getyourguide-commission-increasing-for-some-operators)) | 3 euro |
+| A new client's first visit to a salon, 60 euro | 35% plus VAT, so 21 euro plus VAT ([Treatwell's price page](https://www.treatwell.co.uk/partners/pricing/)) | 3 euro |
+| A plumbing job found through paid leads | About 57 dollars per lead in the US, whether or not the lead books ([Google Local Services Ads figures, February 2026](https://thevalleymarketinggroup.com/blog/google-local-service-ads-cost-per-lead-2026/)) | 3 euro, after the plumber said yes |
+
+The euro amounts in the middle column are our arithmetic on the published rates.
+
+## Architecture
+
+```mermaid
+flowchart LR
+    A[Claude or ChatGPT] -->|MCP| M[Connector<br/>mcp.findland.app/mcp]
+    M -->|MCP| T[App tools<br/>findland.app/api/mcp]
+    Chat[findland.app/chat] --> T
+    T --> F[Booking flow<br/>one state machine]
+    F --> S[(Store<br/>Upstash Redis)]
+    F --> W[Wallet] --> CREEM[CREEM test API]
+    F --> R[Channel router]
+    R --> L[Confirm link<br/>on the owner's phone]
+    R --> V[Phone call<br/>voice assistant]
+    R --> B[Web form<br/>filled by a browser]
+    T --> K[Profile builder] --> Keenable[Keenable]
+    S --> Map[findland.app/live]
+```
+
+Assistants add one address, the connector ([`mcp-server/`](mcp-server), Python, written by a teammate, see its
+[README](mcp-server/README.md)). It ranks, draws the cards in the chat, signs a receipt per booking step, and
+calls the app's own tools. The app (Next.js on Vercel, [`src/`](src)) owns profiles, the booking flow, the owner
+pages, the wallet and the map. One router picks how a request reaches each business and logs why. Every outside
+service sits behind an interface in [`src/contracts/`](src/contracts) with a fake in [`src/fakes/`](src/fakes).
+More in [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md).
+
+The tools the connector offers (read from its live `tools/list` today):
+
+| Tool | What it does |
+|---|---|
+| `find_businesses` | Up to 5 businesses, best fit first, each fact with its source link. Position cannot be bought |
+| `get_business` | All facts about one business, whether it can be asked now, its entry in the company register, the forecast for the asked time |
+| `request_booking` | Asks the owner. Returns at once with a booking id |
+| `get_booking` | The status and the owner's answer. Waits up to about 20 seconds for a change |
+| `answer_offer` | The owner proposed another time: accept it or turn it down |
+| `cancel_booking` | Cancels for the guest until the cancel window ends |
+
+The app's own endpoint has 8 tools: the same flow under its own names, plus `ask_business`, `compare_offers` and
+`find_outdoor_places` ([`src/app/api/mcp/route.ts`](src/app/api/mcp/route.ts)). The chat page uses those.
+
+## Built to not break
+
+- **One contract folder.** 17 zod schemas and interfaces in [`src/contracts/`](src/contracts), one file per
+  shape. The store parses on every read and write.
+- **Every outside service behind an interface, with a fake.** Keenable, CREEM, the owner channel, the answer
+  reader and the store. With no keys the whole app runs on fakes ([`src/services/index.ts`](src/services/index.ts)).
+- **A health route that says real or fake per service.** [`/api/health`](https://findland.app/api/health). Today:
+  Keenable, CREEM, the reader and the store are real. The phone channel says fake, see below.
+- **Charges that cannot repeat.** Keyed by booking id in CREEM. The end-to-end check asked 4 more times and the
+  wallet did not move.
+- **A switch that makes it impossible to contact a real business today.** `OUTREACH_MODE` is demo unless it is
+  exactly `live`. In demo mode the code that dials or types never receives a real business's phone, email or
+  form ([`src/outreach/target.ts`](src/outreach/target.ts), 15 tests in
+  [`src/outreach/outreach.test.ts`](src/outreach/outreach.test.ts)).
+- **A claim guard.** A real business's profile can be claimed only with a 6 digit code for the phone or email on
+  its own site ([`src/claim/guard.ts`](src/claim/guard.ts)).
+- **Timeouts and one log line on every outside call.** [`src/services/guard.ts`](src/services/guard.ts).
+- **A check on every push.** GitHub runs typecheck and a full build for the app, and lint, strict types, tests
+  and ranking cases for the connector ([`.github/workflows/`](.github/workflows)). The app's 85 tests are run by
+  hand, they are not in that check.
+
+How four people and many coding agents shipped 267 commits to `main` in five hours without a revert:
+[`docs/HOW-WE-BUILT-IT.md`](docs/HOW-WE-BUILT-IT.md).
+
+## What is real and what is not
+
+- **Payments are CREEM test mode.** No real money can move: the client refuses a live key.
+- **Three businesses are ours, for the demonstration:** Koski Plumbing, Koski Sauna Repair and Kuura Aurora
+  Tours, plus the Hankikoira Husky Farm page with its own booking form. Each page says the Findland team runs
+  it. A teammate plays the owner.
+- **Real businesses are listed from their public pages and are never contacted.** In demo mode a request for a
+  real business is answered by our team on the confirm page, and the booking, the log, the card and the page
+  all say so. No real business has claimed a profile: the ownership code is made but not sent yet.
+- **The phone call.** Real calls through Twilio reached a teammate's phone today, with the real store, the CREEM
+  test wallet and the answer read by Claude ([`voice/`](voice)). On findland.app the call is switched off, so a
+  request goes to the confirm page. The call rings only the team's test phone, speaks English only, and our
+  phone provider does not allow automated calls to Finnish numbers. The natural-voice version
+  ([`voice-live/`](voice-live)) has not yet finished a real phone call with a recorded answer.
+- **The web form.** A browser on a cloud machine fills and sends our own demo forms, in about 16 to 18 seconds.
+  It has never sent a real business's form.
+- **Email.** The confirm link can be emailed, only to the team's test address, and it is off on the live site.
+- **No timer settles a booking.** The charge happens when the booking is next read after the window. An owner
+  who never answers a confirm link leaves the booking waiting, with nothing held.
+- **The store has no locks.** Two confirmations in the same instant could share one free booking. A double
+  charge is still not possible.
+- **The end-to-end check** passed 12 of 12 on its third run. There were not yet two clean runs in a row.
+- **What existed before the event.** [`voice-bridge/`](voice-bridge) is adapted from the team's own earlier
+  voice work, reused with the organisers' permission, and its [README](voice-bridge/README.md) lists what was
+  kept and what changed today. [`voice-live/`](voice-live) started from the team's earlier small voice
+  experiment, declared in its [README](voice-live/README.md). Everything else was written during the event.
+  The first commit is 3 December 2026, 10:31 Finnish time.
+- [`DEMO.md`](DEMO.md) keeps the full list under "Mocked right now".
 
 ## Run it
 
 ```sh
 pnpm install
-pnpm dev                 # the app on http://localhost:3000, with fakes when keys are missing
-pnpm check               # typecheck and build
-
-cd mcp-server
-uv sync
-make dev                 # the connector on http://localhost:8080/mcp, against the live app
-make check && make evals # lint, types, tests, ranking cases
+pnpm dev                                   # http://localhost:3000, on fakes when keys are missing
+pnpm check                                 # typecheck and build, the same check GitHub runs
+node --import tsx --test src/*/*.test.ts src/*/*/*.test.ts   # the app's tests
+make -C mcp-server check                   # the connector: lint, types, tests (needs uv)
 ```
 
-Secrets go in `.env.local` (names in `.env.example`). Every outside service has a fake, so the app runs without a
-network.
-
-## Before the event
-
-Nothing. The first commit of this repo is 3 December 2026, 10:31 Finnish time. The open-source libraries we use
-are listed in `package.json` and `mcp-server/pyproject.toml`.
+Secrets go in `.env.local`. The names are in [`.env.example`](.env.example): `KEENABLE_API_KEY`,
+`CREEM_TEST_API_KEY`, `CREEM_WEBHOOK_SECRET`, `ANTHROPIC_API_KEY`, `KV_REST_API_URL`, `KV_REST_API_TOKEN`, and
+`OUTREACH_MODE` (leave it empty: demo). Each real service is switched on with its own `USE_REAL_*` flag.
 
 ## Data sources and credits
 
-- Places on the town map: © OpenStreetMap contributors, Open Database License (ODbL) 1.0,
-  https://www.openstreetmap.org/copyright. Fetched once through the Overpass API on 3 December 2026 and saved
-  in `data/osm/rovaniemi-osm-2026-12-03.json` (633 named places in Rovaniemi). `pnpm town:osm rovaniemi` turns
-  the business-like ones into information-only doors. Every fact links to its OpenStreetMap element.
-- The 82 richer doors in `data/towns/rovaniemi.json`: read from each business's own website with Keenable
-  search and page fetch. Every fact links to the page it was read from.
-- Positions of doors that are not matched to an OpenStreetMap place: Nominatim search, data © OpenStreetMap
-  contributors, ODbL 1.0.
-- Map background on /live: OpenFreeMap tiles, © OpenMapTiles, data © OpenStreetMap contributors.
-- "Registered company since YEAR, status active" on a business card: the Finnish Patent and Registration Office
-  (PRH) open data, YTJ company API v3, https://avoindata.prh.fi/opendata-ytj-api/v3, Creative Commons Attribution
-  4.0 (CC BY 4.0). Looked up only by a business ID (Y-tunnus) that the business prints on its own site, never by
-  name search. Each line links to the company's entry at https://tietopalvelu.ytj.fi. 11 of the 82 Rovaniemi
-  doors have it (3 December 2026); rerun with `pnpm dlx tsx --env-file-if-exists=.env.local scripts/town/registered.ts rovaniemi`.
-- The connector (`mcp-server/`) adds the PRH register entry when a business's legal or trade name matches
-  exactly (never a "not found" claim), and the weather forecast for the asked time from the Finnish
-  Meteorological Institute through Aura. Both CC BY 4.0, each with its source and read time on the card.
-- Town numbers (residents, registered companies, hotel nights for the latest month and the share from abroad):
-  [Aura](https://github.com/trotor/aura) by Futuai, the open MCP server for Finnish public data at
-  https://aura.futuai.fi/mcp (code MIT, no key). Aura names the source and licence of each number, and we show
-  them as given: Statistics Finland (Tilastokeskus) and PRH, CC BY 4.0. One quiet line on `/live`, JSON at
-  `/api/town-facts` (`aura`). Kept in the shared store for a day. `AURA_FAKE=1` returns the numbers of 3 December 2026, marked `sample`.
-- Public outdoor places (ski tracks, trails, ice rinks, bird towers, lean-to shelters, swimming spots):
-  [Lipas](https://www.lipas.fi), the national register of sports and outdoor facilities (University of
-  Jyväskylä), API https://api.lipas.fi/v2, CC BY 4.0. `pnpm town:lipas rovaniemi` writes
-  `data/towns/rovaniemi.outdoor.json` (183 places on 3 December 2026). Information only, kind `outdoor`: not
-  businesses, never claimable or bookable, kept apart from the doors. Each place links to its Lipas record.
-  Assistants read them with the read-only tool `find_outdoor_places` on `/api/mcp`.
-
-The "Tonight in Rovaniemi" strip (`/live`, `/chat`, JSON at `/api/tonight`) reads four open sources. No keys.
-Each line on screen names its source and the time it was fetched. Each source is cached for 10 minutes.
-When a source fails, its line is left out.
-
 | What | Source | Licence |
 |---|---|---|
-| Train arrivals at Rovaniemi (station ROI) | [Digitraffic rail API](https://www.digitraffic.fi/en/railway-traffic/), Fintraffic | CC BY 4.0 |
-| Cloud cover and temperature tonight | [Finnish Meteorological Institute open data](https://en.ilmatieteenlaitos.fi/open-data), Harmonie forecast | CC BY 4.0 |
-| Northern lights right now (R-index, nearest station) | Finnish Meteorological Institute, [R-index file](https://space.fmi.fi/MIRACLE/RWC/data/r_index_latest_fi.json) | CC BY 4.0 |
-| Northern lights forecast (planetary Kp) | [NOAA Space Weather Prediction Center](https://www.swpc.noaa.gov/) | US public data |
+| Business facts | Each business's own website, read with Keenable. Every fact links to its page | the businesses' own public pages |
+| Places on the map, 633 named places fetched once on 3 December | © OpenStreetMap contributors, through the Overpass API. Saved in [`data/osm/`](data/osm) | [ODbL 1.0](https://www.openstreetmap.org/copyright) |
+| Map background | OpenFreeMap tiles, © OpenMapTiles, data © OpenStreetMap contributors | ODbL 1.0 |
+| "Registered company since" line | Finnish Patent and Registration Office (PRH), [YTJ open data](https://avoindata.prh.fi/opendata-ytj-api/v3). Looked up only by a business ID the business prints on its own site | CC BY 4.0 |
+| Town numbers (residents, companies, hotel nights) | Statistics Finland and PRH through [Aura](https://github.com/trotor/aura) by Futuai (code MIT) | CC BY 4.0 |
+| 183 public outdoor places, information only | [Lipas](https://www.lipas.fi), University of Jyväskylä | CC BY 4.0 |
+| Trains to Rovaniemi | [Digitraffic](https://www.digitraffic.fi/en/railway-traffic/), Fintraffic | CC BY 4.0 |
+| Cloud cover, temperature, northern lights now | [Finnish Meteorological Institute open data](https://en.ilmatieteenlaitos.fi/open-data) | CC BY 4.0 |
+| Northern lights forecast (Kp) | [NOAA Space Weather Prediction Center](https://www.swpc.noaa.gov/) | US public data |
 
-Switch a source off with the env flag `TONIGHT_OFF` (for example `TONIGHT_OFF=trains,kp`; names: `trains`,
-`sky`, `kp`, `rindex`) or for one request with `/api/tonight?off=trains`. `TONIGHT_FAKE=1` shows a fixed
-sample, marked "sample", for work without a network.
+Open-source libraries are listed in [`package.json`](package.json) and
+[`mcp-server/pyproject.toml`](mcp-server/pyproject.toml). Fonts: see
+[`public/edition/assets/Font-Licenses.txt`](public/edition/assets/Font-Licenses.txt). This repository is MIT
+licensed, see [`LICENSE`](LICENSE).
+
+**The team**
+
+- **Patrick** planned the tasks and ran the coding agents that wrote the app, the voice services and the town data.
+- **Ioan** built the connector in `mcp-server/` (ranking, cards in the chat, signed receipts) and the brand.
+- **Travis** took the CREEM questions to the workshop, picked and tested the demo businesses and tried to break the live demo.
+- **Daniel** owns the story: the demo script, the video and the pitch.
 
 Built in one day at Arctic Express 2026, Finland, with Keenable and CREEM.
