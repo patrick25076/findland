@@ -13,6 +13,13 @@
   <a href="https://findland.app">Add the connector to Claude</a> (<code>https://mcp.findland.app/mcp</code>, no sign-in)
 </p>
 
+<p align="center">
+  If your network blocks the new domain, the same site is at
+  <a href="https://findland-app.vercel.app">https://findland-app.vercel.app</a>
+  (<a href="https://findland-app.vercel.app/chat">chat</a>,
+  <a href="https://findland-app.vercel.app/live">live map</a>).
+</p>
+
 [![The live map of Rovaniemi: every dot is a business built from its own website](docs/screens/live-map.png)](https://findland.app/live)
 
 You ask Claude for a plumber tomorrow at 9:00. Findland finds one from its own website, asks the owner the way
