@@ -31,10 +31,12 @@ in front of port 8787). Then on Vercel: `VOICE_AGENT_URL=<that address>` and `US
 
 - Browser (works now): the owner's phone opens `<address>/`. A request rings there. "Answer call" speaks the
   questions (browser speech) and listens through the mic (Chrome). A text box is there if the mic fails.
-- Phone call (Twilio): set `TWILIO_ACCOUNT_SID`, `TWILIO_AUTH_TOKEN`, `TWILIO_FROM_NUMBER`, `OWNER_TEST_PHONE`
-  and `VOICE_PUBLIC_URL` (the public address). Each request then calls `OWNER_TEST_PHONE` only, a teammate's
-  phone, never the number on the door, never a +358 number. Twilio speaks and hears; Claude reads the answer.
-  Twilio's webhooks are checked with their signature.
+- Phone call (Twilio): set `TWILIO_ACCOUNT_SID`, `TWILIO_API_KEY_SID`, `TWILIO_API_KEY_SECRET`, `TWILIO_REGION`,
+  `TWILIO_EDGE` (the key's own region, today ie1 and dublin), `TWILIO_FROM_NUMBER`, `OWNER_TEST_PHONE` and
+  `VOICE_PUBLIC_URL`. Each request for a demo business then calls `OWNER_TEST_PHONE` only, never the number on
+  the door, never a +358 number. One call at a time. Twilio speaks and hears, Claude reads the answer. Nobody
+  answers within 25 seconds: the booking ends refused with "could not reach".
+  Real call proof: `USE_REAL_VOICE=1 node --env-file-if-exists=.env.local --import tsx voice/call-proof.ts yes`.
 
 ## Proof
 
