@@ -14,9 +14,10 @@
   Connector for Claude and ChatGPT: <code>https://mcp.findland.app/mcp</code>
 </p>
 
-<!-- VIDEO: replace the link on the next line with the YouTube address -->
+<!-- VIDEO: the picture opens the demo video; swap the link for YouTube when it is up -->
 <p align="center">
-  <a href="https://findland.app"><img src="docs/readme/video.svg" alt="Watch the 2 minute demo" width="100%"></a>
+  <a href="https://findland.app/demo/findland-demo.mp4"><img src="docs/readme/demo-cover.jpg" alt="Press the picture to watch the FindLand demo video" width="100%"></a>
+  <br><b>Press the picture to watch the demo video</b> (46 seconds).
 </p>
 
 ## The problem
