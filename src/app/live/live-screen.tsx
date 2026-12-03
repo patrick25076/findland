@@ -272,10 +272,10 @@ function DoorCard({ focus }: { focus: LiveState["focus"] }) {
         {d.hours && <p className="line-clamp-1 text-base text-zinc-300">{d.hours}</p>}
         <p className="line-clamp-1 text-base text-zinc-400">Today it takes bookings by {d.bookingMethod === "unknown" ? "unknown means" : d.bookingMethod}</p>
         {registered && (
-          <p className="line-clamp-1 text-base text-zinc-400" data-trust="registered">
+          <p className="line-clamp-2 shrink-0 text-base text-zinc-400" data-trust="registered">
             {registered.text}.{" "}
             <a href={registered.url} target="_blank" rel="noreferrer" className="text-sky-400">
-              Business ID {registered.businessId}, company register (PRH)
+              Business ID {registered.businessId}, PRH register
             </a>
           </p>
         )}
