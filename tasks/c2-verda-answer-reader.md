@@ -1,5 +1,5 @@
-owner: Patrick's agents
-status: todo
+owner: Patrick's agent (c2)
+status: doing
 folders: src/verda
 on the demo path: step 2 (reads the owner's answer). Also our entry for the Verda bounty.
 
