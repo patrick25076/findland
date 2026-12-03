@@ -8,3 +8,10 @@ export function registeredLine(facts: Fact[]): { text: string; businessId: strin
   const m = fact && /^(Registered company since \d{4}, status active)\. Business ID (\d{7}-\d)$/.exec(fact.value);
   return m ? { text: m[1], businessId: m[2], url: fact.sourceUrl } : null;
 }
+
+/** A stored copy of a door made before the register was asked keeps the line its town file holds. */
+export function keepRegistered(facts: Fact[], fromTownFile: Fact[] | undefined): Fact[] {
+  if (facts.some((f) => f.about === REGISTERED)) return facts;
+  const line = fromTownFile?.find((f) => f.about === REGISTERED);
+  return line ? [...facts, line] : facts;
+}
