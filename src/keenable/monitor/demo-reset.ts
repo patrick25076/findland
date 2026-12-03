@@ -3,7 +3,7 @@ import { creem } from "@/creem/creem-api";
 import { creemWallet } from "@/creem/instance";
 import { createBookingFlow, FlowError } from "@/flow/booking-flow";
 import { DEMO_DOOR_ID } from "@/keenable/monitor/demo-price";
-import { buildDemoDoor, DEMO_LABEL } from "@/keenable/monitor/refresh";
+import { buildDemoDoor, DEMO_LABEL, readDemoDoor } from "@/keenable/monitor/refresh";
 import { DEMO_FORM_DOOR_ID, demoFormDoor } from "@/owner-channel/form/demo-form-door";
 import { creditsFor, feeFor, withFee } from "@/pricing/fee";
 import { getServices, isReal } from "@/services";
@@ -12,7 +12,7 @@ export const DEMO_LIMITS: DoorLimits = {
   maxPartySize: 8,
   days: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
   fromHour: 7,
-  toHour: 20,
+  toHour: 24,
 };
 
 const OPEN = new Set(["requested", "sent_to_owner", "counter_offer", "confirmed", "in_window"]);
@@ -44,10 +44,17 @@ export async function resetDemoDoor(origin: string, credits: number, doorId: Dem
     // The form door is fixed data, written again on every reset: web form only, form switched on.
     door = DoorSchema.parse(demoFormDoor());
   } else {
-    door = (await store.getDoor(doorId)) ?? (await buildDemoDoor(origin));
+    const stored = await store.getDoor(doorId);
+    if (stored) {
+      // The page is read again, so an offer added to it is on the door after one reset. Page not readable: keep the door.
+      const page = await readDemoDoor(origin).catch(() => null);
+      door = page?.offers.length ? { ...stored, offers: page.offers, hours: page.hours, facts: page.facts } : stored;
+    } else {
+      door = await buildDemoDoor(origin);
+    }
     if (door.status === "unclaimed") door = withFee(door, feeFor(door));
     const name = /demo business/i.test(door.name) ? door.name : `${door.name} (${DEMO_LABEL})`;
-    door = DoorSchema.parse({ ...door, name, status: "claimed", limits: door.limits ?? DEMO_LIMITS, reachBy: door.reachBy ?? "link" });
+    door = DoorSchema.parse({ ...door, name, status: "claimed", limits: DEMO_LIMITS, reachBy: door.reachBy ?? "link" });
   }
   await store.saveDoor(door);
 

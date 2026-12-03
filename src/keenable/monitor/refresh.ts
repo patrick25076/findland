@@ -98,9 +98,10 @@ export function pageReceipt(door: Door): { pageVersion?: number; pageFetchedAt?:
 }
 
 export const DEMO_LABEL = "Findland demo business";
+export const DEMO_HOURS = "Every day 7:00 to 24:00";
 
-/** Builds the demo business's door from its page (read by Keenable), unclaimed. Replaces an old copy. */
-export async function buildDemoDoor(origin: string): Promise<Door> {
+/** Reads the demo business's page (by Keenable) into an unclaimed door. Saves nothing. */
+export async function readDemoDoor(origin: string): Promise<Door> {
   const url = `${origin}/demo-business`;
   const readAt = new Date().toISOString();
   let name = "Koski Plumbing";
@@ -116,30 +117,36 @@ export async function buildDemoDoor(origin: string): Promise<Door> {
       { name: "Leak repair, call-out", price: `€${await getDemoPrice()}` },
       { name: "Drain cleaning", price: "€120" },
       { name: "Husky safari, 2 hours, per person", price: "€95" },
+      { name: "Northern lights evening tour, 3 hours, per person", price: "€85" },
     ];
   }
   // The label travels with the name, so every screen and every assistant sees it is ours.
   if (!/demo business/i.test(name)) name = `${name} (${DEMO_LABEL})`;
   const fact = (about: string, value: string): Fact => ({ about, value, sourceUrl: url, readAt });
-  const door = DoorSchema.parse({
+  return DoorSchema.parse({
     id: DEMO_DOOR_ID,
     name,
     town: "Rovaniemi",
     website: url,
     offers,
-    hours: "Mon to Fri 8:00 to 17:00",
+    hours: DEMO_HOURS,
     email: "bookings@findland.app",
     bookingMethod: "email",
     status: "unclaimed",
     facts: [
       fact("name", name),
       ...offers.map((o) => fact("offer", o.price ? `${o.name}, ${o.price}` : o.name)),
-      fact("hours", "Mon to Fri 8:00 to 17:00"),
+      fact("hours", DEMO_HOURS),
       fact("bookingMethod", "email: Book by email, we answer within the hour."),
       ...(favicon ? [fact("logo", favicon)] : []),
     ],
   });
+}
+
+/** Builds the demo business's door from its page, unclaimed. Replaces an old copy. */
+export async function buildDemoDoor(origin: string): Promise<Door> {
+  const door = await readDemoDoor(origin);
   await store.saveDoor(door);
-  await store.log({ kind: "door", doorId: door.id, text: `${name}: door built from ${url}` });
+  await store.log({ kind: "door", doorId: door.id, text: `${door.name}: door built from ${door.website}` });
   return door;
 }

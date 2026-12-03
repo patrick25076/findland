@@ -21,7 +21,7 @@ export default async function DemoBusiness() {
       <h1>Koski Plumbing</h1>
       <p>
         Plumber in Rovaniemi since 1998. We fix leaks and blocked drains in homes and small shops. In winter the
-        family farm also runs husky safaris.
+        family farm also runs husky safaris and northern lights evening tours.
       </p>
 
       <h2>Services and prices</h2>
@@ -39,11 +39,15 @@ export default async function DemoBusiness() {
             <td style={{ padding: "6px 0" }}>Husky safari, 2 hours, per person</td>
             <td style={{ padding: "6px 0", textAlign: "right" }}>€95</td>
           </tr>
+          <tr>
+            <td style={{ padding: "6px 0" }}>Northern lights evening tour, 3 hours, per person</td>
+            <td style={{ padding: "6px 0", textAlign: "right" }}>€85</td>
+          </tr>
         </tbody>
       </table>
 
       <h2>Opening hours</h2>
-      <p>Mon to Fri 8:00 to 17:00</p>
+      <p>Every day 7:00 to 24:00. Evening tours leave at 21:00.</p>
 
       <h2>Booking</h2>
       <p>Book by email, we answer within the hour: bookings@findland.app</p>
