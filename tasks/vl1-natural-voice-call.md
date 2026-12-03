@@ -1,4 +1,4 @@
-owner: Patrick's agent (agent-voice2)
+owner: Patrick's agent (agent-voice3, continues agent-voice2)
 status: doing
 folders: voice-live/, src/owner-channel/voice, src/services, .env.example, DEMO.md, tasks
 on the demo path: step 2 (the owner's phone rings and the call sounds like a person)

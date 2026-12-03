@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Findland call</title>
+<style>
+  body { font: 17px/1.45 system-ui, sans-serif; background: #0d1117; color: #e8edf2; margin: 0; padding: 24px; }
+  main { max-width: 520px; margin: 0 auto; }
+  h1 { font-size: 22px; margin: 0 0 4px; }
+  p.sub { color: #9aa7b4; margin: 0 0 20px; }
+  .card { background: #161c24; border: 1px solid #263140; border-radius: 12px; padding: 16px; margin-bottom: 16px; }
+  button { font: inherit; font-weight: 600; width: 100%; padding: 16px; border-radius: 12px; border: 0; background: #2fbf71; color: #06210f; }
+  button.end { background: #e5534b; color: #fff; }
+  #log div { margin: 8px 0; }
+  #log b { color: #8fd3ff; font-weight: 600; }
+  #state { color: #9aa7b4; margin-top: 12px; min-height: 1.4em; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Findland is calling</h1>
+  <p class="sub">Answer the way you would answer your phone. The caller is an AI assistant.</p>
+  <div class="card" id="what">Loading the request.</div>
+  <button id="btn">Answer call</button>
+  <div id="state"></div>
+  <div class="card" id="log" hidden></div>
+</main>
+<script>
+const booking = new URLSearchParams(location.search).get("booking") || "";
+const $ = (id) => document.getElementById(id);
+let ws, micCtx, outCtx, stream, nextTime = 0, playing = [];
+
+fetch("/info?booking=" + encodeURIComponent(booking)).then((r) => r.json()).then((i) => {
+  if (!i.ok) { $("what").textContent = "This request was not found."; return; }
+  const people = i.partySize === 1 ? "1 person" : i.partySize + " people";
+  $("what").textContent = i.business + ": " + i.what + " for " + people + ", " + i.whenSpoken +
+    (booking && i.open ? "" : " (practice call, nothing is saved)");
+});
+
+function line(who, text) {
+  $("log").hidden = false;
+  const d = document.createElement("div");
+  const b = document.createElement("b");
+  b.textContent = who === "Agent" ? "Assistant: " : "You: ";
+  d.append(b, text);
+  $("log").append(d);
+}
+
+function play(buf) {
+  const pcm = new Int16Array(buf);
+  const f = new Float32Array(pcm.length);
+  for (let i = 0; i < pcm.length; i++) f[i] = pcm[i] / 32768;
+  const ab = outCtx.createBuffer(1, f.length, 24000);
+  ab.copyToChannel(f, 0);
+  const src = outCtx.createBufferSource();
+  src.buffer = ab;
+  src.connect(outCtx.destination);
+  nextTime = Math.max(nextTime, outCtx.currentTime + 0.03);
+  src.start(nextTime);
+  nextTime += ab.duration;
+  playing.push(src);
+  src.onended = () => { playing = playing.filter((s) => s !== src); };
+}
+
+function clearAudio() {
+  for (const s of playing) { try { s.stop(); } catch (e) {} }
+  playing = [];
+  nextTime = 0;
+}
+
+function hangUp(text) {
+  if (ws) { ws.onclose = null; ws.close(); ws = null; }
+  if (stream) stream.getTracks().forEach((t) => t.stop());
+  if (micCtx) micCtx.close();
+  micCtx = null;
+  $("btn").textContent = "Answer call";
+  $("btn").className = "";
+  $("state").textContent = text;
+}
+
+async function answer() {
+  $("state").textContent = "Connecting.";
+  try {
+    stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true } });
+  } catch (e) { $("state").textContent = "The microphone is blocked. Allow it and try again."; return; }
+  outCtx = outCtx || new AudioContext({ sampleRate: 24000 });
+  await outCtx.resume();
+  micCtx = new AudioContext({ sampleRate: 16000 });
+  const src = micCtx.createMediaStreamSource(stream);
+  const node = micCtx.createScriptProcessor(512, 1, 1);
+  const mute = micCtx.createGain();
+  mute.gain.value = 0;
+  src.connect(node); node.connect(mute); mute.connect(micCtx.destination);
+  ws = new WebSocket((location.protocol === "https:" ? "wss://" : "ws://") + location.host + "/browser?booking=" + encodeURIComponent(booking));
+  ws.binaryType = "arraybuffer";
+  node.onaudioprocess = (e) => {
+    if (!ws || ws.readyState !== 1) return;
+    const f = e.inputBuffer.getChannelData(0);
+    const pcm = new Int16Array(f.length);
+    for (let i = 0; i < f.length; i++) pcm[i] = Math.max(-1, Math.min(1, f[i])) * 32767;
+    ws.send(pcm.buffer);
+  };
+  ws.onopen = () => { $("state").textContent = "On the call. Just talk."; $("btn").textContent = "Hang up"; $("btn").className = "end"; };
+  ws.onmessage = (m) => {
+    if (typeof m.data !== "string") return play(m.data);
+    const msg = JSON.parse(m.data);
+    if (msg.type === "clear") clearAudio();
+    if (msg.type === "line") line(msg.who, msg.text);
+  };
+  ws.onclose = () => setTimeout(() => hangUp("The call has ended."), Math.max(0, (nextTime - outCtx.currentTime) * 1000) + 200);
+}
+
+$("btn").onclick = () => (ws ? hangUp("You hung up.") : answer());
+</script>
+</body>
+</html>
