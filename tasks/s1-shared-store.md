@@ -21,4 +21,4 @@ On the live address: request a booking through `/api/mcp`, then open the confirm
 see it there, five times in a row.
 
 ## Result
-Done: Upstash Redis store in `src/store` (keys `findland:*`) used by every route and by `USE_REAL_STORE`, webhook seen ids in it; `src/store/proof.ts` passes on real Upstash, live `/api/health/store` says redis, and 5 of 5 bookings made through live `/api/mcp` showed on the confirm page in a separate browser. Still per instance: FakeWallet credits until `USE_REAL_CREEM` is on.
+Done on real Upstash: `src/store/proof.ts` passed (two Store objects), and 5 of 5 bookings made through live `/api/mcp` showed on `/r/<id>` in a fresh browser each time; those 6 test bookings are deleted, 6 from the 09:57 run ("Store proof", "Live check 1-5") are still in the store.
