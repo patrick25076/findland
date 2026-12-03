@@ -46,7 +46,8 @@ argument names the field, never its value. Next steps are this server's own word
 free text never becomes an instruction, and an owner's reason is quoted as their words.
 
 - Ranking (`rank.py`): over the party limit is left out; then how well a business matches the words asked (all of
-  them in one offer or its name, some, none; glue words, counts, days and the town dropped, plurals folded), then
+  them in one offer or its name, some, none; glue words, counts, days, the town and generic words like see, experience
+  and tour dropped, plurals folded, "northern lights", "aurora borealis" and "revontulet" read as one word), then
   fits the time asked (Helsinki), then bookable now, then how reliably the owner answers, then the FindLand app's
   own score (when it sends one) and order. The team's demo business is lifted by being bookable only when it
   matches every word asked. Never by price, fee or wallet. Each result carries its reasons (matches, fits the
@@ -106,7 +107,7 @@ Public transport routes (Digitransit) are not added: its API needs a key.
 
 One `card.html` draws three kinds from the envelope's `type`: `comparison` (find_businesses), `business`
 (get_business) and `booking` (request_booking, get_booking, answer_offer, cancel_booking), at
-`ui://findland/{kind}-v3.html` (an older version asked for gets the current card). A waiting booking card also follows itself by calling `get_booking` every 6 s (at
+`ui://findland/{kind}-v4.html` (an older version asked for gets the current card). A waiting booking card also follows itself by calling `get_booking` every 6 s (at
 most 10 minutes) when the host lets a card call tools. Card buttons send the person's own words with `ui/message`
 (the assistant confirms and calls the tool); nothing books from a card. Bump `VERSION` in `cards.py` on every card
 change, and re-add the connector in each host after a bump.
