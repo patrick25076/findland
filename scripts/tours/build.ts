@@ -14,6 +14,9 @@ import { TownDoorSchema, TownSchema, type TownDoor } from "@/town/town";
 const args = process.argv.slice(2);
 const applyOnly = args.includes("--apply");
 const max = args.includes("--max") ? Number(args[args.indexOf("--max") + 1]) : 60;
+// builder: the door builder (Keenable fetch with a schema). select: the same facts through Keenable SELECT.
+const engine = args.includes("--engine") ? args[args.indexOf("--engine") + 1] : "select";
+const BATCH = 12;
 const slug = "rovaniemi";
 const TOWN = "Rovaniemi";
 
@@ -122,6 +125,7 @@ const KIND_WORDS: [RegExp, string][] = [
   [/souvenir|gift|handicraft/i, "souvenir shop"], [/massage|spa\b/i, "massage shop"],
 ];
 export function kindOf(o: Operator): string {
+  if (o.group.startsWith("register:")) return o.group.slice(9);
   const base = KIND_OF_GROUP[o.group] ?? "tour guide";
   if (["husky safari", "reindeer farm", "snowmobile tour", "northern lights tour", "sauna", "taxi", "restaurant"].includes(base)) {
     if (base === "northern lights tour" && /photo/i.test(o.activity ?? "") && !/aurora|northern|lights/i.test(o.activity ?? "")) return "photography tour";
@@ -131,6 +135,34 @@ export function kindOf(o: Operator): string {
   }
   for (const [re, kind] of KIND_WORDS) if (re.test(o.activity ?? "")) return kind;
   return base;
+}
+
+// Companies from the register that gave it a website (scripts/tours/register.ts). Lines of business a guest
+// or resident books: travel, food, stays, shops, transport, repairs, personal services, trades.
+const REGISTER = `data/towns/${slug}.register.json`;
+const BOOKED_LINES = ["79", "55", "56", "93", "47", "49", "77", "90", "91", "96", "95", "43", "86", "74", "81", "85", "88", "45"];
+const LINE_KINDS: [RegExp, string][] = [
+  [/travel agen|tour operator|reservation service|guide/i, "tour guide"], [/restaurant|food service|catering/i, "restaurant"],
+  [/caf[eé]|beverage/i, "cafe"], [/hotel|accommodation|holiday|camping/i, "guesthouse"], [/taxi|passenger/i, "taxi"],
+  [/hairdress|barber/i, "hairdresser"], [/beauty|wellbeing|sauna/i, "beauty shop"], [/photograph/i, "photographer"],
+  [/plumb|heat and air/i, "plumber"], [/electrical install/i, "electrician"], [/motor vehicle/i, "car repair"],
+  [/retail/i, "shop"], [/rent|leas/i, "rental"], [/sport|fitness|recreation|amusement/i, "sports centre"],
+  [/dental|medical|physio|health/i, "health"], [/clean/i, "cleaning"], [/construction|build|paint|floor|roof|install/i, "builder"],
+  [/education|school|instruction/i, "school"],
+];
+export function registerOperators(): Operator[] {
+  if (!existsSync(REGISTER)) return [];
+  const reg = JSON.parse(readFileSync(REGISTER, "utf8")) as { companies: { name: string; line?: string; lineText?: string; website: string }[] };
+  const out: Operator[] = [];
+  for (const c of reg.companies) {
+    const rank = BOOKED_LINES.indexOf((c.line ?? "").slice(0, 2));
+    const host = hostOf(c.website);
+    if (rank === -1 || !host || !ownSite(host)) continue;
+    const kind = LINE_KINDS.find(([re]) => re.test(c.lineText ?? ""))?.[1] ?? "local service";
+    // Below every operator SELECT found, travel lines first.
+    out.push({ name: c.name, website: `https://${host}`, host, group: `register:${kind}`, mentions: 1 - (rank + 1) / 100, activity: c.lineText });
+  }
+  return out;
 }
 
 /** One candidate per own website: the name most pages use, the group that mentions it most. */
@@ -147,8 +179,8 @@ export function candidates(rows: Operator[]): Operator[] {
 
 // ---------- the store of what was read ----------
 type Profile = Pick<Door, "id" | "name" | "town" | "website" | "offers" | "hours" | "phone" | "email" | "bookingMethod"> & { facts: Fact[] };
-type Entry = { name: string; kind: string; group: string; mentions: number; at: string; profile?: Profile; failed?: string; spot?: { lat: number; lng: number } | null };
-type Built = { credits: { selectQueries: number; searches: number; pages: number }; sites: Record<string, Entry> };
+type Entry = { name: string; kind: string; group: string; mentions: number; at: string; profile?: Profile; failed?: string; spot?: { lat: number; lng: number } | null; engine?: "select" };
+type Built = { credits: { selectQueries: number; profileQueries?: number; searches: number; pages: number }; sites: Record<string, Entry> };
 const built: Built = existsSync(BUILT) ? JSON.parse(readFileSync(BUILT, "utf8")) : { credits: { selectQueries: 0, searches: 0, pages: 0 }, sites: {} };
 
 // ---------- Keenable gate ----------
@@ -195,6 +227,11 @@ function metres(a: { lat: number; lng: number }, b: { lat: number; lng: number }
   const dx = (a.lng - b.lng) * 111_320 * Math.cos((a.lat * Math.PI) / 180);
   return Math.hypot(dx, dy);
 }
+
+const BOOKING = `data/towns/${slug}.tours.booking.json`;
+type BookingSaved = { credits: { searches: number; pages: number }; doors: Record<string, { at: string; bookingMethod: Door["bookingMethod"]; evidence?: string; sourceUrl?: string }> };
+const bookingSaved = (): BookingSaved => (existsSync(BOOKING) ? JSON.parse(readFileSync(BOOKING, "utf8")) : { credits: { searches: 0, pages: 0 }, doors: {} });
+const bookingAnswers = () => bookingSaved().doors;
 
 type Result = { doors: TownDoor[]; updates: Record<string, Partial<TownDoor>>; dropped: Record<string, number> };
 
@@ -290,6 +327,27 @@ function merge(town: { doors: TownDoor[]; centre: { lat: number; lng: number } }
     seenNames.set(key, door.data);
     doors.push(door.data);
   }
+
+  // The second pass (scripts/tours/booking-pass.ts): an answer with its sentence fills in "unknown", never anything else.
+  for (const [id, a] of Object.entries(bookingAnswers())) {
+    if (a.bookingMethod === "unknown" || !a.evidence || !a.sourceUrl) continue;
+    // "Online" needs a sentence that is about booking or buying, not a heading like "Contact us".
+    if (a.bookingMethod === "online" && !/book|varaa|varau|reserv|shop|kauppa|osta|buy|order|tilaa|cart|ticket|liput/i.test(a.evidence)) continue;
+    const fact: Fact = { about: "bookingMethod", value: `${a.bookingMethod}: ${a.evidence}`, sourceUrl: a.sourceUrl, readAt: a.at };
+    const mine = doors.find((d) => d.id === id);
+    if (mine) {
+      if (mine.bookingMethod === "unknown") {
+        mine.bookingMethod = a.bookingMethod;
+        mine.facts = [...mine.facts.filter((f) => f.about !== "bookingMethod"), fact];
+      }
+      continue;
+    }
+    const old = town.doors.find((d) => d.id === id);
+    if (!old || old.status !== "unclaimed" || claimedIds.has(id)) continue;
+    const cur = updates[id];
+    if ((cur?.bookingMethod ?? old.bookingMethod) !== "unknown") continue;
+    updates[id] = { ...cur, bookingMethod: a.bookingMethod, facts: [...(cur?.facts ?? old.facts).filter((f) => f.about !== "bookingMethod"), fact] };
+  }
   return { doors, updates, dropped };
 }
 
@@ -329,7 +387,12 @@ function report(town: { doors: TownDoor[] }, r: Result, before: TownDoor[]) {
   console.log(`\nsites read: ${sites.length} (${sites.filter((s) => s.profile).length} with a profile). New doors: ${r.doors.length}. Doors of the town updated: ${Object.keys(r.updates).length}.`);
   console.log(`left out: ${JSON.stringify(r.dropped)}`);
   const c = built.credits;
-  console.log(`Keenable used by this task: ${c.selectQueries} SELECT queries, ${c.searches} searches + ${c.pages} pages = ${c.searches + c.pages} credits ($${((c.searches + c.pages) * 0.004).toFixed(2)})`);
+  const b = bookingSaved().credits;
+  const credits = c.searches + c.pages + b.searches + b.pages;
+  console.log(
+    `Keenable used by this task: ${c.selectQueries} SELECT queries; profiles ${c.searches} searches + ${c.pages} pages; ` +
+      `booking pass ${b.searches} searches + ${b.pages} pages = ${credits} credits ($${(credits * 0.004).toFixed(2)})`,
+  );
 }
 
 async function claimed(): Promise<{ ids: Set<string>; hosts: Set<string> }> {
@@ -362,13 +425,59 @@ function save(town: { doors: TownDoor[]; centre: { lat: number; lng: number } },
 async function main() {
   const town = TownSchema.parse(JSON.parse(readFileSync(MERGED, "utf8")));
   const c = await claimed();
-  if (existsSync(SELECTED)) built.credits.selectQueries = JSON.parse(readFileSync(SELECTED, "utf8")).queries ?? 0;
+  const discovery = existsSync(SELECTED) ? (JSON.parse(readFileSync(SELECTED, "utf8")).queries ?? 0) : 0;
+  built.credits.selectQueries = discovery + (built.credits.profileQueries ?? 0);
   if (applyOnly) return report(town, save(town, c), town.doors);
+  // A timeout or a page answer that could not be made says nothing about the business: read those again, once.
+  const secondTry = new Set<string>();
+  for (const [h, e] of Object.entries(built.sites)) {
+    if (e.failed && !e.failed.startsWith("again: ")) {
+      secondTry.add(h);
+      delete built.sites[h];
+    }
+  }
 
   const haveProfile = new Set(town.doors.filter((d) => d.website && d.offers.length > 0).map((d) => hostOf(d.website!)));
-  const all = candidates(readOperators());
+  const all = candidates([...readOperators(), ...registerOperators()]);
   const todo = all.filter((o) => !built.sites[o.host!] && !haveProfile.has(o.host!) && !c.hosts.has(o.host!)).slice(0, max);
   console.log(`SELECT found ${all.length} own websites. ${all.filter((o) => haveProfile.has(o.host!)).length} already have a profile in the town. Reading ${todo.length} now.`);
+
+  if (engine === "select") {
+    const { readProfiles } = await import("./select-profile");
+    const batches: Operator[][] = [];
+    for (let i = 0; i < todo.length; i += BATCH) batches.push(todo.slice(i, i + BATCH));
+    let nextBatch = 0;
+    const t0 = performance.now();
+    async function batchWorker() {
+      while (nextBatch < batches.length && !stop) {
+        const n = nextBatch++;
+        const batch = batches[n];
+        const { byHost, queries } = await readProfiles(batch.map((o) => ({ host: o.host!, website: o.website! })), `batch ${n + 1}/${batches.length}`);
+        built.credits.selectQueries += queries;
+        built.credits.profileQueries = (built.credits.profileQueries ?? 0) + queries;
+        for (const o of batch) {
+          const at = new Date().toISOString();
+          const base = { name: o.name, kind: kindOf(o), group: o.group, mentions: o.mentions, at };
+          const r = byHost.get(o.host!);
+          if (!r?.door) {
+            built.sites[o.host!] = { ...base, failed: (secondTry.has(o.host!) ? "again: " : "") + (r?.failed ?? "not read") };
+            console.log(`FAIL ${o.name} ${o.host}: ${r?.failed}`);
+            continue;
+          }
+          const d = r.door;
+          const profile: Profile = { id: d.id, name: d.name, town: d.town, website: d.website, offers: d.offers, hours: d.hours, phone: d.phone, email: d.email, bookingMethod: d.bookingMethod, facts: d.facts };
+          const spot = inArea(profile) && (d.offers.length || d.phone || d.email) ? await geocodePlace([`${d.name}, ${TOWN}`], town.centre) : null;
+          built.sites[o.host!] = { ...base, profile, spot, engine: "select" };
+          console.log(`OK   ${d.name} (${base.kind}): ${d.offers.length} offers, ${d.offers.filter((x) => x.price).length} priced, books by ${d.bookingMethod}`);
+        }
+        writeFileSync(BUILT, JSON.stringify(built, null, 1) + "\n");
+        console.log(`---- batch ${n + 1}/${batches.length} done at ${((performance.now() - t0) / 1000).toFixed(0)}s`);
+      }
+    }
+    await Promise.all(Array.from({ length: 3 }, batchWorker));
+    if (stop) console.error(`STOPPED: ${stop}`);
+    return report(town, save(town, c), town.doors);
+  }
 
   const { KeenableDoorBuilder } = await import("@/doors/keenable-door-builder");
   const builder = new KeenableDoorBuilder();

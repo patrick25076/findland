@@ -1,6 +1,6 @@
 {
  "town": "Rovaniemi",
- "builtAt": "2026-12-03T13:06:16.411Z",
+ "builtAt": "2026-12-03T13:19:04.087Z",
  "doors": [
   {
    "id": "door-beyondarctic-com",
@@ -1396,6 +1396,136 @@
    "source": "keenable"
   },
   {
+   "id": "door-santaclaussecretforest-com",
+   "name": "Joulukka – Santa Claus Secret Forest",
+   "town": "Rovaniemi",
+   "website": "https://santaclaussecretforest.com",
+   "offers": [
+    {
+     "name": "Christmas Eve Dinner in the Secret Forest",
+     "price": "€380.54 per adult"
+    },
+    {
+     "name": "Guardians of Lapland",
+     "price": "from €2,374.40"
+    },
+    {
+     "name": "Creamy leek and potato soup"
+    },
+    {
+     "name": "Traditional sauteed reindeer"
+    },
+    {
+     "name": "Glow fried Salmon"
+    },
+    {
+     "name": "Sautéed spelt"
+    },
+    {
+     "name": "Chocolate brownie & raspberry coulis"
+    },
+    {
+     "name": "Blueberry pie with vanilla cream"
+    }
+   ],
+   "hours": "Christmas, Winter, Spring, Summer, Autumn",
+   "phone": "+358 50 471 9229",
+   "email": "info@santapark.com",
+   "bookingMethod": "email",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Joulukka – Santa Claus Secret Forest",
+     "sourceUrl": "https://santaclaussecretforest.com/",
+     "readAt": "2026-12-03T13:16:05.925Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://santaclaussecretforest.com/locations.kml",
+     "readAt": "2026-12-03T13:16:05.925Z"
+    },
+    {
+     "about": "hours",
+     "value": "Christmas, Winter, Spring, Summer, Autumn",
+     "sourceUrl": "https://santaclaussecretforest.com/",
+     "readAt": "2026-12-03T13:16:05.925Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 50 471 9229",
+     "sourceUrl": "https://santaclaussecretforest.com/contact-us/",
+     "readAt": "2026-12-03T13:16:05.925Z"
+    },
+    {
+     "about": "email",
+     "value": "info@santapark.com",
+     "sourceUrl": "https://santaclaussecretforest.com/contact-us/",
+     "readAt": "2026-12-03T13:16:05.925Z"
+    },
+    {
+     "about": "offer",
+     "value": "Christmas Eve Dinner in the Secret Forest, €380.54 per adult",
+     "sourceUrl": "https://santaclaussecretforest.com/experiences/dinner-experiences/christmas-dinner-rovaniemi-santa-claus-secret-forest/",
+     "readAt": "2026-12-03T13:16:05.925Z"
+    },
+    {
+     "about": "offer",
+     "value": "Guardians of Lapland, from €2,374.40",
+     "sourceUrl": "https://santaclaussecretforest.com/experiences/dinner-experiences/guardians-of-lapland/",
+     "readAt": "2026-12-03T13:16:05.925Z"
+    },
+    {
+     "about": "offer",
+     "value": "Creamy leek and potato soup",
+     "sourceUrl": "https://santaclaussecretforest.com/experiences/dinner-experiences/guardians-of-lapland/",
+     "readAt": "2026-12-03T13:16:05.925Z"
+    },
+    {
+     "about": "offer",
+     "value": "Traditional sauteed reindeer",
+     "sourceUrl": "https://santaclaussecretforest.com/experiences/dinner-experiences/guardians-of-lapland/",
+     "readAt": "2026-12-03T13:16:05.925Z"
+    },
+    {
+     "about": "offer",
+     "value": "Glow fried Salmon",
+     "sourceUrl": "https://santaclaussecretforest.com/experiences/dinner-experiences/guardians-of-lapland/",
+     "readAt": "2026-12-03T13:16:05.925Z"
+    },
+    {
+     "about": "offer",
+     "value": "Sautéed spelt",
+     "sourceUrl": "https://santaclaussecretforest.com/experiences/dinner-experiences/guardians-of-lapland/",
+     "readAt": "2026-12-03T13:16:05.925Z"
+    },
+    {
+     "about": "offer",
+     "value": "Chocolate brownie & raspberry coulis",
+     "sourceUrl": "https://santaclaussecretforest.com/experiences/dinner-experiences/guardians-of-lapland/",
+     "readAt": "2026-12-03T13:16:05.925Z"
+    },
+    {
+     "about": "offer",
+     "value": "Blueberry pie with vanilla cream",
+     "sourceUrl": "https://santaclaussecretforest.com/experiences/dinner-experiences/guardians-of-lapland/",
+     "readAt": "2026-12-03T13:16:05.925Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "email: # Contact us",
+     "sourceUrl": "https://santaclaussecretforest.com/contact-us/",
+     "readAt": "2026-12-03T13:16:05.925Z"
+    }
+   ],
+   "kind": "attraction",
+   "lat": 66.515846,
+   "lng": 25.726844,
+   "placed": "near-centre",
+   "source": "keenable"
+  },
+  {
    "id": "door-rovaniemiinsider-com",
    "name": "Rovaniemi Insider",
    "town": "Rovaniemi",
@@ -1539,6 +1669,181 @@
    "lng": 25.719607,
    "placed": "near-centre",
    "logo": "https://rovaniemiinsider.com/favicon.ico",
+   "source": "keenable"
+  },
+  {
+   "id": "door-airportbus-fi",
+   "name": "LKM Trade Oy",
+   "town": "Rovaniemi",
+   "website": "https://airportbus.fi",
+   "offers": [
+    {
+     "name": "SODANKYLÄN ELOKUVAJUHLILLE express-kimppakyyti, 8hlöä ja enemmän",
+     "price": "25€ per henkilö"
+    },
+    {
+     "name": "SODANKYLÄN ELOKUVAJUHLILLE express-kimppakyyti, 7hlöä",
+     "price": "29€ per henkilö"
+    },
+    {
+     "name": "SODANKYLÄN ELOKUVAJUHLILLE express-kimppakyyti, 6hlöä",
+     "price": "34€ per henkilö"
+    },
+    {
+     "name": "SODANKYLÄN ELOKUVAJUHLILLE express-kimppakyyti, 5hlöä",
+     "price": "40€ per henkilö"
+    },
+    {
+     "name": "SODANKYLÄN ELOKUVAJUHLILLE express-kimppakyyti, 4hlöä",
+     "price": "50€ per henkilö"
+    },
+    {
+     "name": "SODANKYLÄN ELOKUVAJUHLILLE express-kimppakyyti, 3hlöä",
+     "price": "70€ per henkilö"
+    },
+    {
+     "name": "Bussiyhteys lentoasemalta kaupunkiin ja kaupungista lentokentälle",
+     "price": "alkaen 7 €"
+    },
+    {
+     "name": "Keskustan hotellit",
+     "price": "7€/hlö"
+    },
+    {
+     "name": "Keskusta koti-osoitteet",
+     "price": "10€/hlö"
+    },
+    {
+     "name": "Muut koti-osoitteet",
+     "price": "12€/hlö"
+    },
+    {
+     "name": "Airport express one way ticket (adult)",
+     "price": "€8,00 EUR"
+    },
+    {
+     "name": "Airport Bus ticket"
+    }
+   ],
+   "hours": "During the summer",
+   "phone": "+358 16 362 222",
+   "email": "taxi@airportbus.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "LKM Trade Oy",
+     "sourceUrl": "http://airportbus.fi/contact",
+     "readAt": "2026-12-03T13:16:05.926Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "http://airportbus.fi/contact",
+     "readAt": "2026-12-03T13:16:05.926Z"
+    },
+    {
+     "about": "hours",
+     "value": "During the summer",
+     "sourceUrl": "https://www.airportbus.fi/",
+     "readAt": "2026-12-03T13:16:05.926Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 16 362 222",
+     "sourceUrl": "http://airportbus.fi/contact",
+     "readAt": "2026-12-03T13:16:05.926Z"
+    },
+    {
+     "about": "email",
+     "value": "taxi@airportbus.fi",
+     "sourceUrl": "http://airportbus.fi/contact",
+     "readAt": "2026-12-03T13:16:05.926Z"
+    },
+    {
+     "about": "offer",
+     "value": "SODANKYLÄN ELOKUVAJUHLILLE express-kimppakyyti, 8hlöä ja enemmän, 25€ per henkilö",
+     "sourceUrl": "http://airportbus.fi/frontpage",
+     "readAt": "2026-12-03T13:16:05.926Z"
+    },
+    {
+     "about": "offer",
+     "value": "SODANKYLÄN ELOKUVAJUHLILLE express-kimppakyyti, 7hlöä, 29€ per henkilö",
+     "sourceUrl": "http://airportbus.fi/frontpage",
+     "readAt": "2026-12-03T13:16:05.926Z"
+    },
+    {
+     "about": "offer",
+     "value": "SODANKYLÄN ELOKUVAJUHLILLE express-kimppakyyti, 6hlöä, 34€ per henkilö",
+     "sourceUrl": "http://airportbus.fi/frontpage",
+     "readAt": "2026-12-03T13:16:05.926Z"
+    },
+    {
+     "about": "offer",
+     "value": "SODANKYLÄN ELOKUVAJUHLILLE express-kimppakyyti, 5hlöä, 40€ per henkilö",
+     "sourceUrl": "http://airportbus.fi/frontpage",
+     "readAt": "2026-12-03T13:16:05.926Z"
+    },
+    {
+     "about": "offer",
+     "value": "SODANKYLÄN ELOKUVAJUHLILLE express-kimppakyyti, 4hlöä, 50€ per henkilö",
+     "sourceUrl": "http://airportbus.fi/frontpage",
+     "readAt": "2026-12-03T13:16:05.926Z"
+    },
+    {
+     "about": "offer",
+     "value": "SODANKYLÄN ELOKUVAJUHLILLE express-kimppakyyti, 3hlöä, 70€ per henkilö",
+     "sourceUrl": "http://airportbus.fi/frontpage",
+     "readAt": "2026-12-03T13:16:05.926Z"
+    },
+    {
+     "about": "offer",
+     "value": "Bussiyhteys lentoasemalta kaupunkiin ja kaupungista lentokentälle, alkaen 7 €",
+     "sourceUrl": "http://airportbus.fi/frontpage",
+     "readAt": "2026-12-03T13:16:05.926Z"
+    },
+    {
+     "about": "offer",
+     "value": "Keskustan hotellit, 7€/hlö",
+     "sourceUrl": "http://airportbus.fi/frontpage",
+     "readAt": "2026-12-03T13:16:05.926Z"
+    },
+    {
+     "about": "offer",
+     "value": "Keskusta koti-osoitteet, 10€/hlö",
+     "sourceUrl": "http://airportbus.fi/frontpage",
+     "readAt": "2026-12-03T13:16:05.926Z"
+    },
+    {
+     "about": "offer",
+     "value": "Muut koti-osoitteet, 12€/hlö",
+     "sourceUrl": "http://airportbus.fi/frontpage",
+     "readAt": "2026-12-03T13:16:05.926Z"
+    },
+    {
+     "about": "offer",
+     "value": "Airport express one way ticket (adult), €8,00 EUR",
+     "sourceUrl": "https://www.airportbus.fi/products/airport-express-one-way-ticket",
+     "readAt": "2026-12-03T13:16:05.926Z"
+    },
+    {
+     "about": "offer",
+     "value": "Airport Bus ticket",
+     "sourceUrl": "https://www.airportbus.fi/",
+     "readAt": "2026-12-03T13:16:05.926Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: # **tilaa NETIN kautta (24h ennen koneen lähtöä painamalla** **Lentokentälle tilaa-painiketta****) tai puhelimitse (lentoa edeltävänä päivänä klo 21.00 mennessä!)**",
+     "sourceUrl": "http://airportbus.fi/frontpage",
+     "readAt": "2026-12-03T13:16:05.926Z"
+    }
+   ],
+   "kind": "bus charter",
+   "lat": 66.499737,
+   "lng": 25.710618,
+   "placed": "near-centre",
    "source": "keenable"
   },
   {
@@ -2437,6 +2742,171 @@
    "source": "keenable"
   },
   {
+   "id": "door-snowtrailsafaris-com",
+   "name": "Snowtrail Safaris Oy",
+   "town": "Rovaniemi",
+   "website": "https://snowtrailsafaris.com",
+   "offers": [
+    {
+     "name": "Husky Safari into the Arctic Wilderness",
+     "price": "199 €"
+    },
+    {
+     "name": "Small Group Snowmobile Safari to the Aurora Cabin (Northern Lights)",
+     "price": "149 €"
+    },
+    {
+     "name": "Small Group Electric Reindeer Safari with Reindeer Farm Visit",
+     "price": "139 €"
+    },
+    {
+     "name": "Small Group Snowmobile Safari & Reindeer Farm Visit",
+     "price": "149 €"
+    },
+    {
+     "name": "Private Ice Fishing Experience with Snowmobile Sleigh Ride",
+     "price": "159 €"
+    },
+    {
+     "name": "Northern Lights Evening at the Aurora Cabin",
+     "price": "109 €"
+    },
+    {
+     "name": "winter clothing for rent",
+     "price": "15 € per person"
+    },
+    {
+     "name": "Private Evening with Santa (Fireside Dinner & Northern Lights)",
+     "price": "1 540 €"
+    },
+    {
+     "name": "Electric Reindeer"
+    },
+    {
+     "name": "Husky Safari"
+    },
+    {
+     "name": "Northern Lights"
+    },
+    {
+     "name": "Santa Claus"
+    }
+   ],
+   "phone": "0407765466",
+   "email": "info@snowtrailsafaris.com",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Snowtrail Safaris Oy",
+     "sourceUrl": "https://snowtrailsafaris.com/",
+     "readAt": "2026-12-03T13:16:05.940Z"
+    },
+    {
+     "about": "town",
+     "value": "Muurola",
+     "sourceUrl": "https://snowtrailsafaris.com/",
+     "readAt": "2026-12-03T13:16:05.940Z"
+    },
+    {
+     "about": "phone",
+     "value": "0407765466",
+     "sourceUrl": "https://snowtrailsafaris.com/",
+     "readAt": "2026-12-03T13:16:05.940Z"
+    },
+    {
+     "about": "email",
+     "value": "info@snowtrailsafaris.com",
+     "sourceUrl": "https://snowtrailsafaris.com/",
+     "readAt": "2026-12-03T13:16:05.940Z"
+    },
+    {
+     "about": "offer",
+     "value": "Husky Safari into the Arctic Wilderness, 199 €",
+     "sourceUrl": "https://snowtrailsafaris.com/whats-included-in-a-safari/",
+     "readAt": "2026-12-03T13:16:05.940Z"
+    },
+    {
+     "about": "offer",
+     "value": "Small Group Snowmobile Safari to the Aurora Cabin (Northern Lights), 149 €",
+     "sourceUrl": "https://snowtrailsafaris.com/whats-included-in-a-safari/",
+     "readAt": "2026-12-03T13:16:05.940Z"
+    },
+    {
+     "about": "offer",
+     "value": "Small Group Electric Reindeer Safari with Reindeer Farm Visit, 139 €",
+     "sourceUrl": "https://snowtrailsafaris.com/whats-included-in-a-safari/",
+     "readAt": "2026-12-03T13:16:05.940Z"
+    },
+    {
+     "about": "offer",
+     "value": "Small Group Snowmobile Safari & Reindeer Farm Visit, 149 €",
+     "sourceUrl": "https://snowtrailsafaris.com/whats-included-in-a-safari/",
+     "readAt": "2026-12-03T13:16:05.940Z"
+    },
+    {
+     "about": "offer",
+     "value": "Private Ice Fishing Experience with Snowmobile Sleigh Ride, 159 €",
+     "sourceUrl": "https://snowtrailsafaris.com/whats-included-in-a-safari/",
+     "readAt": "2026-12-03T13:16:05.940Z"
+    },
+    {
+     "about": "offer",
+     "value": "Northern Lights Evening at the Aurora Cabin, 109 €",
+     "sourceUrl": "https://snowtrailsafaris.com/whats-included-in-a-safari/",
+     "readAt": "2026-12-03T13:16:05.940Z"
+    },
+    {
+     "about": "offer",
+     "value": "winter clothing for rent, 15 € per person",
+     "sourceUrl": "https://snowtrailsafaris.com/whats-included-in-a-safari/",
+     "readAt": "2026-12-03T13:16:05.940Z"
+    },
+    {
+     "about": "offer",
+     "value": "Private Evening with Santa (Fireside Dinner & Northern Lights), 1 540 €",
+     "sourceUrl": "https://snowtrailsafaris.com/lappish-barbecue-rovaniemi/",
+     "readAt": "2026-12-03T13:16:05.940Z"
+    },
+    {
+     "about": "offer",
+     "value": "Electric Reindeer",
+     "sourceUrl": "https://snowtrailsafaris.com/",
+     "readAt": "2026-12-03T13:16:05.940Z"
+    },
+    {
+     "about": "offer",
+     "value": "Husky Safari",
+     "sourceUrl": "https://snowtrailsafaris.com/",
+     "readAt": "2026-12-03T13:16:05.940Z"
+    },
+    {
+     "about": "offer",
+     "value": "Northern Lights",
+     "sourceUrl": "https://snowtrailsafaris.com/",
+     "readAt": "2026-12-03T13:16:05.940Z"
+    },
+    {
+     "about": "offer",
+     "value": "Santa Claus",
+     "sourceUrl": "https://snowtrailsafaris.com/",
+     "readAt": "2026-12-03T13:16:05.940Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: [Book now](https://snowtrailsafaris.com/tours/)",
+     "sourceUrl": "https://snowtrailsafaris.com/",
+     "readAt": "2026-12-03T13:16:05.940Z"
+    }
+   ],
+   "kind": "husky safari",
+   "lat": 66.512297,
+   "lng": 25.711703,
+   "placed": "near-centre",
+   "source": "keenable"
+  },
+  {
    "id": "door-arcticadventure-fi",
    "name": "WOLF Trail",
    "town": "Rovaniemi",
@@ -2951,6 +3421,132 @@
    "source": "keenable"
   },
   {
+   "id": "door-santassnowtubing-fi",
+   "name": "Santa's Snowtubing",
+   "town": "Rovaniemi",
+   "website": "https://santassnowtubing.fi",
+   "offers": [
+    {
+     "name": "Snow Tubing ticket",
+     "price": "€12 per person"
+    },
+    {
+     "name": "COMBO tickets (adult)",
+     "price": "€25 per adult"
+    },
+    {
+     "name": "COMBO tickets (child)",
+     "price": "€20 per child"
+    },
+    {
+     "name": "Snowtubing-lippu",
+     "price": "12 €"
+    },
+    {
+     "name": "COMBO-lippu aikuiselta",
+     "price": "25 €"
+    },
+    {
+     "name": "COMBO-lippu lapselta",
+     "price": "20 €"
+    },
+    {
+     "name": "1–2-vuotiaat lapset",
+     "price": "maksutta"
+    }
+   ],
+   "hours": "Santa’s Snowtubing will open 28.11.2026 and remain open until mid-March 2027. Open daily 12.00-18.00 (exception 24.12.2026: 11.00-15.00)",
+   "phone": "+358 40 6458 903",
+   "email": "contact@santaspets.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Santa's Snowtubing",
+     "sourceUrl": "https://santassnowtubing.fi/",
+     "readAt": "2026-12-03T13:16:05.941Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://santassnowtubing.fi/",
+     "readAt": "2026-12-03T13:16:05.941Z"
+    },
+    {
+     "about": "hours",
+     "value": "Santa’s Snowtubing will open 28.11.2026 and remain open until mid-March 2027. Open daily 12.00-18.00 (exception 24.12.2026: 11.00-15.00)",
+     "sourceUrl": "https://santassnowtubing.fi/",
+     "readAt": "2026-12-03T13:16:05.941Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 6458 903",
+     "sourceUrl": "https://santassnowtubing.fi/ask/",
+     "readAt": "2026-12-03T13:16:05.941Z"
+    },
+    {
+     "about": "email",
+     "value": "contact@santaspets.fi",
+     "sourceUrl": "https://santassnowtubing.fi/ask/",
+     "readAt": "2026-12-03T13:16:05.941Z"
+    },
+    {
+     "about": "offer",
+     "value": "Snow Tubing ticket, €12 per person",
+     "sourceUrl": "https://santassnowtubing.fi/",
+     "readAt": "2026-12-03T13:16:05.941Z"
+    },
+    {
+     "about": "offer",
+     "value": "COMBO tickets (adult), €25 per adult",
+     "sourceUrl": "https://santassnowtubing.fi/",
+     "readAt": "2026-12-03T13:16:05.941Z"
+    },
+    {
+     "about": "offer",
+     "value": "COMBO tickets (child), €20 per child",
+     "sourceUrl": "https://santassnowtubing.fi/",
+     "readAt": "2026-12-03T13:16:05.941Z"
+    },
+    {
+     "about": "offer",
+     "value": "Snowtubing-lippu, 12 €",
+     "sourceUrl": "https://santassnowtubing.fi/fi/hinnat/",
+     "readAt": "2026-12-03T13:16:05.941Z"
+    },
+    {
+     "about": "offer",
+     "value": "COMBO-lippu aikuiselta, 25 €",
+     "sourceUrl": "https://santassnowtubing.fi/fi/hinnat/",
+     "readAt": "2026-12-03T13:16:05.941Z"
+    },
+    {
+     "about": "offer",
+     "value": "COMBO-lippu lapselta, 20 €",
+     "sourceUrl": "https://santassnowtubing.fi/fi/hinnat/",
+     "readAt": "2026-12-03T13:16:05.941Z"
+    },
+    {
+     "about": "offer",
+     "value": "1–2-vuotiaat lapset, maksutta",
+     "sourceUrl": "https://santassnowtubing.fi/fi/hinnat/",
+     "readAt": "2026-12-03T13:16:05.941Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Buy tickets on arrival or in advance from our[ online shop](https://santassnowtubing.fi/bookonline/).",
+     "sourceUrl": "https://santassnowtubing.fi/",
+     "readAt": "2026-12-03T13:16:05.941Z"
+    }
+   ],
+   "kind": "cabin",
+   "lat": 66.490605,
+   "lng": 25.732819,
+   "placed": "near-centre",
+   "source": "keenable"
+  },
+  {
    "id": "door-happyfox-fi",
    "name": "Happy Fox",
    "town": "Rovaniemi",
@@ -3077,6 +3673,41 @@
    "lng": 25.730276,
    "placed": "near-centre",
    "logo": "https://happyfox.fi/favicon.ico",
+   "source": "keenable"
+  },
+  {
+   "id": "door-santasafaris-com",
+   "name": "Lapland Safaris Group Oy",
+   "town": "Rovaniemi",
+   "website": "https://santasafaris.com",
+   "offers": [],
+   "email": "gdpr.tietosuoja@laplandhotels.com",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lapland Safaris Group Oy",
+     "sourceUrl": "https://santasafaris.com/en/privacy-policy",
+     "readAt": "2026-12-03T13:17:53.150Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://santasafaris.com/en/privacy-policy",
+     "readAt": "2026-12-03T13:17:53.150Z"
+    },
+    {
+     "about": "email",
+     "value": "gdpr.tietosuoja@laplandhotels.com",
+     "sourceUrl": "https://santasafaris.com/en/privacy-policy",
+     "readAt": "2026-12-03T13:17:53.150Z"
+    }
+   ],
+   "kind": "cafe",
+   "lat": 66.512825,
+   "lng": 25.714684,
+   "placed": "near-centre",
    "source": "keenable"
   },
   {
@@ -3420,6 +4051,171 @@
    "source": "keenable"
   },
   {
+   "id": "door-wonderlapland-com",
+   "name": "WONDERLAPLAND",
+   "town": "Rovaniemi",
+   "website": "https://wonderlapland.com",
+   "offers": [
+    {
+     "name": "6-10km Self-Drive Husky & Arctic Wilderness Expedition",
+     "price": "From €180 per participant"
+    },
+    {
+     "name": "VIP Arctic"
+    },
+    {
+     "name": "Aurora Hunting"
+    },
+    {
+     "name": "Finnish Sauna"
+    },
+    {
+     "name": "Full arctic"
+    },
+    {
+     "name": "Santa Claus Experience"
+    },
+    {
+     "name": "Ice floating"
+    },
+    {
+     "name": "Midnight sun Kayaking"
+    },
+    {
+     "name": "Husky safari Rovaniemi"
+    },
+    {
+     "name": "reindeer farm experience rovaniemi"
+    },
+    {
+     "name": "Snowmobile safari rovaniemi"
+    },
+    {
+     "name": "aurora hunt rovaniemi"
+    }
+   ],
+   "hours": "November to April",
+   "phone": "+358408609410 / +358408516487",
+   "email": "bookings@wonderlapland.com / contact@wonderlapland.com",
+   "bookingMethod": "email",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "WONDERLAPLAND",
+     "sourceUrl": "https://wonderlapland.com/copy-of-new-home",
+     "readAt": "2026-12-03T13:17:53.150Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://wonderlapland.com/copy-of-new-home",
+     "readAt": "2026-12-03T13:17:53.150Z"
+    },
+    {
+     "about": "hours",
+     "value": "November to April",
+     "sourceUrl": "https://wonderlapland.com/copy-of-new-rovaniemi-1/huskies6to10kmadventure",
+     "readAt": "2026-12-03T13:17:53.150Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358408609410 / +358408516487",
+     "sourceUrl": "https://wonderlapland.com/copy-of-new-home",
+     "readAt": "2026-12-03T13:17:53.150Z"
+    },
+    {
+     "about": "email",
+     "value": "bookings@wonderlapland.com / contact@wonderlapland.com",
+     "sourceUrl": "https://wonderlapland.com/copy-of-new-home",
+     "readAt": "2026-12-03T13:17:53.150Z"
+    },
+    {
+     "about": "offer",
+     "value": "6-10km Self-Drive Husky & Arctic Wilderness Expedition, From €180 per participant",
+     "sourceUrl": "https://wonderlapland.com/copy-of-new-rovaniemi-1/huskies6to10kmadventure",
+     "readAt": "2026-12-03T13:17:53.150Z"
+    },
+    {
+     "about": "offer",
+     "value": "VIP Arctic",
+     "sourceUrl": "https://www.wonderlapland.com/",
+     "readAt": "2026-12-03T13:17:53.150Z"
+    },
+    {
+     "about": "offer",
+     "value": "Aurora Hunting",
+     "sourceUrl": "https://www.wonderlapland.com/",
+     "readAt": "2026-12-03T13:17:53.150Z"
+    },
+    {
+     "about": "offer",
+     "value": "Finnish Sauna",
+     "sourceUrl": "https://www.wonderlapland.com/",
+     "readAt": "2026-12-03T13:17:53.150Z"
+    },
+    {
+     "about": "offer",
+     "value": "Full arctic",
+     "sourceUrl": "https://www.wonderlapland.com/",
+     "readAt": "2026-12-03T13:17:53.150Z"
+    },
+    {
+     "about": "offer",
+     "value": "Santa Claus Experience",
+     "sourceUrl": "https://www.wonderlapland.com/",
+     "readAt": "2026-12-03T13:17:53.150Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ice floating",
+     "sourceUrl": "https://www.wonderlapland.com/",
+     "readAt": "2026-12-03T13:17:53.150Z"
+    },
+    {
+     "about": "offer",
+     "value": "Midnight sun Kayaking",
+     "sourceUrl": "https://www.wonderlapland.com/",
+     "readAt": "2026-12-03T13:17:53.150Z"
+    },
+    {
+     "about": "offer",
+     "value": "Husky safari Rovaniemi",
+     "sourceUrl": "https://wonderlapland.com/copy-of-new-home",
+     "readAt": "2026-12-03T13:17:53.150Z"
+    },
+    {
+     "about": "offer",
+     "value": "reindeer farm experience rovaniemi",
+     "sourceUrl": "https://wonderlapland.com/copy-of-new-home",
+     "readAt": "2026-12-03T13:17:53.150Z"
+    },
+    {
+     "about": "offer",
+     "value": "Snowmobile safari rovaniemi",
+     "sourceUrl": "https://wonderlapland.com/copy-of-new-home",
+     "readAt": "2026-12-03T13:17:53.150Z"
+    },
+    {
+     "about": "offer",
+     "value": "aurora hunt rovaniemi",
+     "sourceUrl": "https://wonderlapland.com/copy-of-new-home",
+     "readAt": "2026-12-03T13:17:53.150Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "email: ## Contact details for tours information and reservartions:[bookings@wonderlapland.com](mailto:bookings@wonderlapland.com) / +358408609410",
+     "sourceUrl": "https://wonderlapland.com/copy-of-new-home",
+     "readAt": "2026-12-03T13:17:53.150Z"
+    }
+   ],
+   "kind": "tour guide",
+   "lat": 66.502264,
+   "lng": 25.714582,
+   "placed": "near-centre",
+   "source": "keenable"
+  },
+  {
    "id": "door-santasmotorpark-com",
    "name": "Santa’s Motor Park",
    "town": "Rovaniemi",
@@ -3719,6 +4515,294 @@
    "source": "keenable"
   },
   {
+   "id": "door-sunnysafari-fi",
+   "name": "Sunny Safari",
+   "town": "Rovaniemi",
+   "website": "https://sunnysafari.fi",
+   "offers": [
+    {
+     "name": "Luggage Storage in Santa Claus Village",
+     "price": "€5 per item per day"
+    },
+    {
+     "name": "Husky Tours"
+    },
+    {
+     "name": "Snowmobile Tours"
+    },
+    {
+     "name": "Northern Lights Tours"
+    },
+    {
+     "name": "Reindeer Tours"
+    },
+    {
+     "name": "Combination Tours"
+    }
+   ],
+   "hours": "Daily 10:00–17:00 (September–March)",
+   "phone": "+358 40 189 5595",
+   "email": "info@sunnysafari.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Sunny Safari",
+     "sourceUrl": "https://sunnysafari.fi/",
+     "readAt": "2026-12-03T13:17:53.151Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://sunnysafari.fi/",
+     "readAt": "2026-12-03T13:17:53.151Z"
+    },
+    {
+     "about": "hours",
+     "value": "Daily 10:00–17:00 (September–March)",
+     "sourceUrl": "https://sunnysafari.fi/",
+     "readAt": "2026-12-03T13:17:53.151Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 189 5595",
+     "sourceUrl": "https://sunnysafari.fi/",
+     "readAt": "2026-12-03T13:17:53.151Z"
+    },
+    {
+     "about": "email",
+     "value": "info@sunnysafari.fi",
+     "sourceUrl": "https://sunnysafari.fi/",
+     "readAt": "2026-12-03T13:17:53.151Z"
+    },
+    {
+     "about": "offer",
+     "value": "Luggage Storage in Santa Claus Village, €5 per item per day",
+     "sourceUrl": "https://sunnysafari.fi/",
+     "readAt": "2026-12-03T13:17:53.151Z"
+    },
+    {
+     "about": "offer",
+     "value": "Husky Tours",
+     "sourceUrl": "https://sunnysafari.fi/",
+     "readAt": "2026-12-03T13:17:53.151Z"
+    },
+    {
+     "about": "offer",
+     "value": "Snowmobile Tours",
+     "sourceUrl": "https://sunnysafari.fi/",
+     "readAt": "2026-12-03T13:17:53.151Z"
+    },
+    {
+     "about": "offer",
+     "value": "Northern Lights Tours",
+     "sourceUrl": "https://sunnysafari.fi/",
+     "readAt": "2026-12-03T13:17:53.151Z"
+    },
+    {
+     "about": "offer",
+     "value": "Reindeer Tours",
+     "sourceUrl": "https://sunnysafari.fi/",
+     "readAt": "2026-12-03T13:17:53.151Z"
+    },
+    {
+     "about": "offer",
+     "value": "Combination Tours",
+     "sourceUrl": "https://sunnysafari.fi/",
+     "readAt": "2026-12-03T13:17:53.151Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: [Book Now](https://www.sunnysafari.fi/activities/)",
+     "sourceUrl": "https://sunnysafari.fi/",
+     "readAt": "2026-12-03T13:17:53.151Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://www.sunnysafari.fi/wp-content/uploads/2026/10/logo.png",
+     "sourceUrl": "https://sunnysafari.fi/",
+     "readAt": "2026-12-03T13:17:53.151Z"
+    }
+   ],
+   "kind": "snowmobile tour",
+   "lat": 66.509976,
+   "lng": 25.73401,
+   "placed": "near-centre",
+   "logo": "https://www.sunnysafari.fi/wp-content/uploads/2026/10/logo.png",
+   "source": "keenable"
+  },
+  {
+   "id": "door-olleroecolodge-com",
+   "name": "Ollero Eco Lodge",
+   "town": "Rovaniemi",
+   "website": "https://olleroecolodge.com",
+   "offers": [
+    {
+     "name": "SANTA CLAUS VISIT",
+     "price": "300 € / group"
+    },
+    {
+     "name": "PANORAMA SAUNA & JACUZZI",
+     "price": "250 € / day"
+    },
+    {
+     "name": "TRADITIONAL SMOKE SAUNA",
+     "price": "400 € / group"
+    },
+    {
+     "name": "ICE SWIMMING",
+     "price": "50 € / stay / day or 10 € / person"
+    },
+    {
+     "name": "ARCTIC NIGHT SNOWSHOE JOURNEY",
+     "price": "50 € / person"
+    },
+    {
+     "name": "ICE FISHING CAMP",
+     "price": "300 € / group"
+    },
+    {
+     "name": "Ollero Eco Lodge"
+    },
+    {
+     "name": "ice fishing"
+    },
+    {
+     "name": "snowshoeing"
+    },
+    {
+     "name": "cooking on open fire"
+    },
+    {
+     "name": "TRADITIONAL OPEN FIRE COOKING"
+    },
+    {
+     "name": "CANOEING & STAND-UP PADDLING"
+    }
+   ],
+   "hours": "Ollero Eco Lodge is available from 3:00 p.m. on the day of arrival, and it must be vacated by 11 noon on the day of departure.",
+   "phone": "+358 44 971 4115",
+   "email": "info@olleroecolodge.com",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ollero Eco Lodge",
+     "sourceUrl": "https://olleroecolodge.com/",
+     "readAt": "2026-12-03T13:16:05.946Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://olleroecolodge.com/",
+     "readAt": "2026-12-03T13:16:05.946Z"
+    },
+    {
+     "about": "hours",
+     "value": "Ollero Eco Lodge is available from 3:00 p.m. on the day of arrival, and it must be vacated by 11 noon on the day of departure.",
+     "sourceUrl": "https://olleroecolodge.com/info-and-terms",
+     "readAt": "2026-12-03T13:16:05.946Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 44 971 4115",
+     "sourceUrl": "https://olleroecolodge.com/contact",
+     "readAt": "2026-12-03T13:16:05.946Z"
+    },
+    {
+     "about": "email",
+     "value": "info@olleroecolodge.com",
+     "sourceUrl": "https://olleroecolodge.com/contact",
+     "readAt": "2026-12-03T13:16:05.946Z"
+    },
+    {
+     "about": "offer",
+     "value": "SANTA CLAUS VISIT, 300 € / group",
+     "sourceUrl": "https://olleroecolodge.com/local-lifestyle-and-activities",
+     "readAt": "2026-12-03T13:16:05.946Z"
+    },
+    {
+     "about": "offer",
+     "value": "PANORAMA SAUNA & JACUZZI, 250 € / day",
+     "sourceUrl": "https://olleroecolodge.com/local-lifestyle-and-activities",
+     "readAt": "2026-12-03T13:16:05.946Z"
+    },
+    {
+     "about": "offer",
+     "value": "TRADITIONAL SMOKE SAUNA, 400 € / group",
+     "sourceUrl": "https://olleroecolodge.com/local-lifestyle-and-activities",
+     "readAt": "2026-12-03T13:16:05.946Z"
+    },
+    {
+     "about": "offer",
+     "value": "ICE SWIMMING, 50 € / stay / day or 10 € / person",
+     "sourceUrl": "https://olleroecolodge.com/local-lifestyle-and-activities",
+     "readAt": "2026-12-03T13:16:05.946Z"
+    },
+    {
+     "about": "offer",
+     "value": "ARCTIC NIGHT SNOWSHOE JOURNEY, 50 € / person",
+     "sourceUrl": "https://olleroecolodge.com/local-lifestyle-and-activities",
+     "readAt": "2026-12-03T13:16:05.946Z"
+    },
+    {
+     "about": "offer",
+     "value": "ICE FISHING CAMP, 300 € / group",
+     "sourceUrl": "https://olleroecolodge.com/local-lifestyle-and-activities",
+     "readAt": "2026-12-03T13:16:05.946Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ollero Eco Lodge",
+     "sourceUrl": "https://olleroecolodge.com/",
+     "readAt": "2026-12-03T13:16:05.946Z"
+    },
+    {
+     "about": "offer",
+     "value": "ice fishing",
+     "sourceUrl": "https://olleroecolodge.com/",
+     "readAt": "2026-12-03T13:16:05.946Z"
+    },
+    {
+     "about": "offer",
+     "value": "snowshoeing",
+     "sourceUrl": "https://olleroecolodge.com/",
+     "readAt": "2026-12-03T13:16:05.946Z"
+    },
+    {
+     "about": "offer",
+     "value": "cooking on open fire",
+     "sourceUrl": "https://olleroecolodge.com/",
+     "readAt": "2026-12-03T13:16:05.946Z"
+    },
+    {
+     "about": "offer",
+     "value": "TRADITIONAL OPEN FIRE COOKING",
+     "sourceUrl": "https://olleroecolodge.com/local-lifestyle-and-activities",
+     "readAt": "2026-12-03T13:16:05.946Z"
+    },
+    {
+     "about": "offer",
+     "value": "CANOEING & STAND-UP PADDLING",
+     "sourceUrl": "https://olleroecolodge.com/local-lifestyle-and-activities",
+     "readAt": "2026-12-03T13:16:05.946Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: In this data protection statement, we solely inform on the customer register and the data processing of Johku ecommerce system, managing the bookings in Ollero Eco Lodge.",
+     "sourceUrl": "http://olleroecolodge.com/data-protection-statement",
+     "readAt": "2026-12-03T13:16:05.946Z"
+    }
+   ],
+   "kind": "igloo",
+   "lat": 66.498643,
+   "lng": 25.726144,
+   "placed": "near-centre",
+   "source": "keenable"
+  },
+  {
    "id": "door-polarmax-fi",
    "name": "PolarMax",
    "town": "Rovaniemi",
@@ -3907,6 +4991,519 @@
    "lng": 25.710666,
    "placed": "near-centre",
    "logo": "https://www.polarmax.fi/favicon.ico",
+   "source": "keenable"
+  },
+  {
+   "id": "door-haloigloos-com",
+   "name": "Halo Igloos",
+   "town": "Rovaniemi",
+   "website": "https://haloigloos.com",
+   "offers": [
+    {
+     "name": "Halo Sky Odyssey",
+     "price": "€249.00"
+    },
+    {
+     "name": "Hillside Husky Ride 5km",
+     "price": "€209.00"
+    },
+    {
+     "name": "Reindeer Farm Visit With Sleigh Ride",
+     "price": "€209.00"
+    },
+    {
+     "name": "Private Riverside Sauna & Cold Plunge",
+     "price": "€158.00"
+    },
+    {
+     "name": "Aurora Borealis Sleigh Ride & Camp Experience",
+     "price": "89€ per person"
+    },
+    {
+     "name": "Snowshoeing Adventure with Local Guide",
+     "price": "59€ per person"
+    },
+    {
+     "name": "Reindeer Walk",
+     "price": "55€ per person"
+    },
+    {
+     "name": "Reindeer Encounter – Meet, Feed & Learn",
+     "price": "49€ per person"
+    }
+   ],
+   "phone": "+358 44 748 1112",
+   "email": "sales@haloigloos.com",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Halo Igloos",
+     "sourceUrl": "https://haloigloos.com/",
+     "readAt": "2026-12-03T13:16:05.951Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://haloigloos.com/",
+     "readAt": "2026-12-03T13:16:05.951Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 44 748 1112",
+     "sourceUrl": "https://haloigloos.com/privacypolicy",
+     "readAt": "2026-12-03T13:16:05.951Z"
+    },
+    {
+     "about": "email",
+     "value": "sales@haloigloos.com",
+     "sourceUrl": "https://haloigloos.com/privacypolicy",
+     "readAt": "2026-12-03T13:16:05.951Z"
+    },
+    {
+     "about": "offer",
+     "value": "Halo Sky Odyssey, €249.00",
+     "sourceUrl": "https://haloigloos.com/",
+     "readAt": "2026-12-03T13:16:05.951Z"
+    },
+    {
+     "about": "offer",
+     "value": "Hillside Husky Ride 5km, €209.00",
+     "sourceUrl": "https://haloigloos.com/",
+     "readAt": "2026-12-03T13:16:05.951Z"
+    },
+    {
+     "about": "offer",
+     "value": "Reindeer Farm Visit With Sleigh Ride, €209.00",
+     "sourceUrl": "https://haloigloos.com/",
+     "readAt": "2026-12-03T13:16:05.951Z"
+    },
+    {
+     "about": "offer",
+     "value": "Private Riverside Sauna & Cold Plunge, €158.00",
+     "sourceUrl": "https://haloigloos.com/",
+     "readAt": "2026-12-03T13:16:05.951Z"
+    },
+    {
+     "about": "offer",
+     "value": "Aurora Borealis Sleigh Ride & Camp Experience, 89€ per person",
+     "sourceUrl": "https://haloigloos.com/halo-exclusive-activities",
+     "readAt": "2026-12-03T13:16:05.951Z"
+    },
+    {
+     "about": "offer",
+     "value": "Snowshoeing Adventure with Local Guide, 59€ per person",
+     "sourceUrl": "https://haloigloos.com/halo-exclusive-activities",
+     "readAt": "2026-12-03T13:16:05.951Z"
+    },
+    {
+     "about": "offer",
+     "value": "Reindeer Walk, 55€ per person",
+     "sourceUrl": "https://haloigloos.com/halo-exclusive-activities",
+     "readAt": "2026-12-03T13:16:05.951Z"
+    },
+    {
+     "about": "offer",
+     "value": "Reindeer Encounter – Meet, Feed & Learn, 49€ per person",
+     "sourceUrl": "https://haloigloos.com/halo-exclusive-activities",
+     "readAt": "2026-12-03T13:16:05.951Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Staying at Halo? Book your igloo directly on our website and get 10% off activities.",
+     "sourceUrl": "https://haloigloos.com/",
+     "readAt": "2026-12-03T13:16:05.951Z"
+    }
+   ],
+   "kind": "igloo",
+   "lat": 66.507006,
+   "lng": 25.745037,
+   "placed": "near-centre",
+   "source": "keenable"
+  },
+  {
+   "id": "door-guesthouseouta-com",
+   "name": "Guesthouse Outa",
+   "town": "Rovaniemi",
+   "website": "https://guesthouseouta.com",
+   "offers": [
+    {
+     "name": "Twin room"
+    }
+   ],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Guesthouse Outa",
+     "sourceUrl": "https://guesthouseouta.com/",
+     "readAt": "2026-12-03T13:16:05.952Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://guesthouseouta.com/",
+     "readAt": "2026-12-03T13:16:05.952Z"
+    },
+    {
+     "about": "offer",
+     "value": "Twin room",
+     "sourceUrl": "https://guesthouseouta.com/",
+     "readAt": "2026-12-03T13:16:05.952Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 66.489817,
+   "lng": 25.722457,
+   "placed": "near-centre",
+   "source": "keenable"
+  },
+  {
+   "id": "door-aitoresort-com",
+   "name": "Aito Hotel & Spa Resort",
+   "town": "Rovaniemi",
+   "website": "https://aitoresort.com",
+   "offers": [
+    {
+     "name": "Highlights of Rovaniemi",
+     "price": "219 €/adult (12+), 170 €/child (3 - 11)"
+    },
+    {
+     "name": "Guaranteed Northern Lights Photography Tour",
+     "price": "199 €/adult (12+), 159 €/child (3 - 11)"
+    },
+    {
+     "name": "Northern Lights Hunt with Lappish Barbecue",
+     "price": "98€/adult (12+), 79€/child (3 - 11)"
+    },
+    {
+     "name": "Northern Lights Ride | Snowmobile Adventure",
+     "price": "239 €/adult (18+) - Solo driving, 189 €/adult - Twin driving, 159 €/child (3 - 11) - Below 140cm"
+    },
+    {
+     "name": "Snowmobile Adventure",
+     "price": "179 €/adult (18+) - Solo driving, 129 €/adult - Twin driving, 89 €/child (3 - 11) - Below 140cm"
+    },
+    {
+     "name": "Midnight Sun Floating Experience",
+     "price": "139 €/Adults (12+)"
+    },
+    {
+     "name": "Reindeer Walk in the Arctic Forest",
+     "price": "139 €/adult (12+), 99 €/child (3 - 11)"
+    },
+    {
+     "name": "Northern Lights Floating Experience",
+     "price": "139 €/adults (12+)"
+    },
+    {
+     "name": "Private Tour | Snowmobile Adventure",
+     "price": "400 €/adult (18+) - Solo Driving, 350 €/adult - Twin driving"
+    },
+    {
+     "name": "Husky 10 KM Self Driving Forest Adventure",
+     "price": "219 €/adult (12+), 179 €/child (3 - 11)"
+    },
+    {
+     "name": "Reindeer Sleigh | Long Ride",
+     "price": "189 €/adults (12+), 159 €/children (3 - 11) - Less than 30kg"
+    },
+    {
+     "name": "Reindeer Sleigh | Short Ride",
+     "price": "98 €/adults (12+), 78 €/children (3 - 11) - Less than 30kg"
+    }
+   ],
+   "hours": "1 Nov - 25 Apr",
+   "phone": "+358 44 248 8100",
+   "email": "info@aitoresort.com",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Aito Hotel & Spa Resort",
+     "sourceUrl": "https://aitoresort.com/",
+     "readAt": "2026-12-03T13:17:53.153Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://aitoresort.com/",
+     "readAt": "2026-12-03T13:17:53.153Z"
+    },
+    {
+     "about": "hours",
+     "value": "1 Nov - 25 Apr",
+     "sourceUrl": "https://aitoresort.com/activity/reindeer-sleigh-ride/",
+     "readAt": "2026-12-03T13:17:53.153Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 44 248 8100",
+     "sourceUrl": "https://aitoresort.com/",
+     "readAt": "2026-12-03T13:17:53.153Z"
+    },
+    {
+     "about": "email",
+     "value": "info@aitoresort.com",
+     "sourceUrl": "https://aitoresort.com/",
+     "readAt": "2026-12-03T13:17:53.153Z"
+    },
+    {
+     "about": "offer",
+     "value": "Highlights of Rovaniemi, 219 €/adult (12+), 170 €/child (3 - 11)",
+     "sourceUrl": "https://aitoresort.com/",
+     "readAt": "2026-12-03T13:17:53.153Z"
+    },
+    {
+     "about": "offer",
+     "value": "Guaranteed Northern Lights Photography Tour, 199 €/adult (12+), 159 €/child (3 - 11)",
+     "sourceUrl": "https://aitoresort.com/",
+     "readAt": "2026-12-03T13:17:53.153Z"
+    },
+    {
+     "about": "offer",
+     "value": "Northern Lights Hunt with Lappish Barbecue, 98€/adult (12+), 79€/child (3 - 11)",
+     "sourceUrl": "https://aitoresort.com/",
+     "readAt": "2026-12-03T13:17:53.153Z"
+    },
+    {
+     "about": "offer",
+     "value": "Northern Lights Ride | Snowmobile Adventure, 239 €/adult (18+) - Solo driving, 189 €/adult - Twin driving, 159 €/child (3 - 11) - Below 140cm",
+     "sourceUrl": "https://aitoresort.com/",
+     "readAt": "2026-12-03T13:17:53.153Z"
+    },
+    {
+     "about": "offer",
+     "value": "Snowmobile Adventure, 179 €/adult (18+) - Solo driving, 129 €/adult - Twin driving, 89 €/child (3 - 11) - Below 140cm",
+     "sourceUrl": "https://aitoresort.com/",
+     "readAt": "2026-12-03T13:17:53.153Z"
+    },
+    {
+     "about": "offer",
+     "value": "Midnight Sun Floating Experience, 139 €/Adults (12+)",
+     "sourceUrl": "https://aitoresort.com/",
+     "readAt": "2026-12-03T13:17:53.153Z"
+    },
+    {
+     "about": "offer",
+     "value": "Reindeer Walk in the Arctic Forest, 139 €/adult (12+), 99 €/child (3 - 11)",
+     "sourceUrl": "https://aitoresort.com/",
+     "readAt": "2026-12-03T13:17:53.153Z"
+    },
+    {
+     "about": "offer",
+     "value": "Northern Lights Floating Experience, 139 €/adults (12+)",
+     "sourceUrl": "https://aitoresort.com/",
+     "readAt": "2026-12-03T13:17:53.153Z"
+    },
+    {
+     "about": "offer",
+     "value": "Private Tour | Snowmobile Adventure, 400 €/adult (18+) - Solo Driving, 350 €/adult - Twin driving",
+     "sourceUrl": "https://aitoresort.com/",
+     "readAt": "2026-12-03T13:17:53.153Z"
+    },
+    {
+     "about": "offer",
+     "value": "Husky 10 KM Self Driving Forest Adventure, 219 €/adult (12+), 179 €/child (3 - 11)",
+     "sourceUrl": "https://aitoresort.com/",
+     "readAt": "2026-12-03T13:17:53.153Z"
+    },
+    {
+     "about": "offer",
+     "value": "Reindeer Sleigh | Long Ride, 189 €/adults (12+), 159 €/children (3 - 11) - Less than 30kg",
+     "sourceUrl": "https://aitoresort.com/",
+     "readAt": "2026-12-03T13:17:53.153Z"
+    },
+    {
+     "about": "offer",
+     "value": "Reindeer Sleigh | Short Ride, 98 €/adults (12+), 78 €/children (3 - 11) - Less than 30kg",
+     "sourceUrl": "https://aitoresort.com/",
+     "readAt": "2026-12-03T13:17:53.153Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: [Book Your Stay](https://app.mews.com/distributor/f63f3cc7-578f-41cf-981f-b12a00ec6ae6)",
+     "sourceUrl": "https://aitoresort.com/",
+     "readAt": "2026-12-03T13:17:53.153Z"
+    }
+   ],
+   "kind": "igloo",
+   "lat": 66.509618,
+   "lng": 25.719898,
+   "placed": "near-centre",
+   "source": "keenable"
+  },
+  {
+   "id": "door-nortsav-fi",
+   "name": "NortsaV Tours",
+   "town": "Rovaniemi",
+   "website": "https://nortsav.fi",
+   "offers": [
+    {
+     "name": "Fishing in Rovaniemi and Lapland, Finland",
+     "price": "690€ for group of 1-4 persons"
+    },
+    {
+     "name": "The apartment Sarnes 1 is rented out as a package with the boat ALMA",
+     "price": "NOK 26,700 (one week / 7 nights for up to 6 people)"
+    },
+    {
+     "name": "The apartment Sarnes 2 is rented out as a package with the boat Viking Sea",
+     "price": "NOK 28,000 (one week / 7 nights for up to 6 people)"
+    },
+    {
+     "name": "The house Sarnes 3 is rented out as a package with the boat Shari",
+     "price": "NOK 30,100 (one week / 7 nights for up to 6 people)"
+    },
+    {
+     "name": "The house Sarnes 6 is rented out as a package with the boat Caroline II",
+     "price": "NOK 35,300 (one week / 7 nights for up to 7 people)"
+    },
+    {
+     "name": "Fishing in Sweden",
+     "price": "950€ for group of 1-4 persons"
+    },
+    {
+     "name": "Accommodation in Chalets"
+    },
+    {
+     "name": "Transportation"
+    },
+    {
+     "name": "Winter Tours"
+    },
+    {
+     "name": "Summer Tours"
+    },
+    {
+     "name": "Fishing Tours"
+    },
+    {
+     "name": "Fishing"
+    }
+   ],
+   "hours": "all year-round",
+   "phone": "+358 400 958 787",
+   "email": "info@nortsav.fi",
+   "bookingMethod": "form",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "NortsaV Tours",
+     "sourceUrl": "https://nortsav.fi/",
+     "readAt": "2026-12-03T13:17:53.153Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://nortsav.fi/",
+     "readAt": "2026-12-03T13:17:53.153Z"
+    },
+    {
+     "about": "hours",
+     "value": "all year-round",
+     "sourceUrl": "https://nortsav.fi/",
+     "readAt": "2026-12-03T13:17:53.153Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 400 958 787",
+     "sourceUrl": "https://nortsav.fi/contact",
+     "readAt": "2026-12-03T13:17:53.153Z"
+    },
+    {
+     "about": "email",
+     "value": "info@nortsav.fi",
+     "sourceUrl": "https://nortsav.fi/contact",
+     "readAt": "2026-12-03T13:17:53.153Z"
+    },
+    {
+     "about": "offer",
+     "value": "Fishing in Rovaniemi and Lapland, Finland, 690€ for group of 1-4 persons",
+     "sourceUrl": "https://nortsav.fi/fishing/",
+     "readAt": "2026-12-03T13:17:53.153Z"
+    },
+    {
+     "about": "offer",
+     "value": "The apartment Sarnes 1 is rented out as a package with the boat ALMA, NOK 26,700 (one week / 7 nights for up to 6 people)",
+     "sourceUrl": "https://nortsav.fi/fishing/",
+     "readAt": "2026-12-03T13:17:53.153Z"
+    },
+    {
+     "about": "offer",
+     "value": "The apartment Sarnes 2 is rented out as a package with the boat Viking Sea, NOK 28,000 (one week / 7 nights for up to 6 people)",
+     "sourceUrl": "https://nortsav.fi/fishing/",
+     "readAt": "2026-12-03T13:17:53.153Z"
+    },
+    {
+     "about": "offer",
+     "value": "The house Sarnes 3 is rented out as a package with the boat Shari, NOK 30,100 (one week / 7 nights for up to 6 people)",
+     "sourceUrl": "https://nortsav.fi/fishing/",
+     "readAt": "2026-12-03T13:17:53.153Z"
+    },
+    {
+     "about": "offer",
+     "value": "The house Sarnes 6 is rented out as a package with the boat Caroline II, NOK 35,300 (one week / 7 nights for up to 7 people)",
+     "sourceUrl": "https://nortsav.fi/fishing/",
+     "readAt": "2026-12-03T13:17:53.153Z"
+    },
+    {
+     "about": "offer",
+     "value": "Fishing in Sweden, 950€ for group of 1-4 persons",
+     "sourceUrl": "https://nortsav.fi/fishing/",
+     "readAt": "2026-12-03T13:17:53.153Z"
+    },
+    {
+     "about": "offer",
+     "value": "Accommodation in Chalets",
+     "sourceUrl": "https://nortsav.fi/",
+     "readAt": "2026-12-03T13:17:53.153Z"
+    },
+    {
+     "about": "offer",
+     "value": "Transportation",
+     "sourceUrl": "https://nortsav.fi/",
+     "readAt": "2026-12-03T13:17:53.153Z"
+    },
+    {
+     "about": "offer",
+     "value": "Winter Tours",
+     "sourceUrl": "https://nortsav.fi/",
+     "readAt": "2026-12-03T13:17:53.153Z"
+    },
+    {
+     "about": "offer",
+     "value": "Summer Tours",
+     "sourceUrl": "https://nortsav.fi/",
+     "readAt": "2026-12-03T13:17:53.153Z"
+    },
+    {
+     "about": "offer",
+     "value": "Fishing Tours",
+     "sourceUrl": "https://nortsav.fi/",
+     "readAt": "2026-12-03T13:17:53.153Z"
+    },
+    {
+     "about": "offer",
+     "value": "Fishing",
+     "sourceUrl": "https://nortsav.fi/contact",
+     "readAt": "2026-12-03T13:17:53.153Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "form: Thank you for you interest in NortsaV Tours! If you would like to inquire about tours, accommodations, transportation or any of our services, please fill out the form below and we will be happy to get back to you as soon as possible.",
+     "sourceUrl": "https://nortsav.fi/contact",
+     "readAt": "2026-12-03T13:17:53.153Z"
+    }
+   ],
+   "kind": "cabin",
+   "lat": 66.513899,
+   "lng": 25.737372,
+   "placed": "near-centre",
    "source": "keenable"
   },
   {
@@ -4648,6 +6245,335 @@
    "source": "keenable"
   },
   {
+   "id": "door-invisibleforestlodge-com",
+   "name": "Invisible Forest Lodge & Spa",
+   "town": "Rovaniemi",
+   "website": "https://invisibleforestlodge.com",
+   "offers": [
+    {
+     "name": "Kuumakivigrilli",
+     "price": "+20 € / henkilö"
+    },
+    {
+     "name": "Invisible Suite"
+    },
+    {
+     "name": "Log Cabin"
+    },
+    {
+     "name": "Authentic Finnish Log Villa"
+    },
+    {
+     "name": "Aurora Hut"
+    },
+    {
+     "name": "Arctic Forest Spa"
+    },
+    {
+     "name": "Arctic tasting menu"
+    },
+    {
+     "name": "Signature Hot Rock Grill"
+    },
+    {
+     "name": "Private lunch or dinner in an Aurora Igloo"
+    },
+    {
+     "name": "Icebreaker cruise"
+    },
+    {
+     "name": "Northern lights tours"
+    },
+    {
+     "name": "Husky and reindeer safaris"
+    }
+   ],
+   "hours": "Family holiday March 16th – October 31st Ages 14 and over November 1st – March 15th",
+   "phone": "+358 207 437 109",
+   "email": "info@invisibleforestlodge.com",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Invisible Forest Lodge & Spa",
+     "sourceUrl": "https://invisibleforestlodge.com/",
+     "readAt": "2026-12-03T13:17:53.154Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://invisibleforestlodge.com/",
+     "readAt": "2026-12-03T13:17:53.154Z"
+    },
+    {
+     "about": "hours",
+     "value": "Family holiday March 16th – October 31st Ages 14 and over November 1st – March 15th",
+     "sourceUrl": "https://invisibleforestlodge.com/",
+     "readAt": "2026-12-03T13:17:53.154Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 207 437 109",
+     "sourceUrl": "https://invisibleforestlodge.com/fi/tietosuoja",
+     "readAt": "2026-12-03T13:17:53.154Z"
+    },
+    {
+     "about": "email",
+     "value": "info@invisibleforestlodge.com",
+     "sourceUrl": "https://invisibleforestlodge.com/fi/tietosuoja",
+     "readAt": "2026-12-03T13:17:53.154Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kuumakivigrilli, +20 € / henkilö",
+     "sourceUrl": "https://invisibleforestlodge.com/fi/menu",
+     "readAt": "2026-12-03T13:17:53.154Z"
+    },
+    {
+     "about": "offer",
+     "value": "Invisible Suite",
+     "sourceUrl": "https://invisibleforestlodge.com/",
+     "readAt": "2026-12-03T13:17:53.154Z"
+    },
+    {
+     "about": "offer",
+     "value": "Log Cabin",
+     "sourceUrl": "https://invisibleforestlodge.com/",
+     "readAt": "2026-12-03T13:17:53.154Z"
+    },
+    {
+     "about": "offer",
+     "value": "Authentic Finnish Log Villa",
+     "sourceUrl": "https://invisibleforestlodge.com/",
+     "readAt": "2026-12-03T13:17:53.154Z"
+    },
+    {
+     "about": "offer",
+     "value": "Aurora Hut",
+     "sourceUrl": "https://invisibleforestlodge.com/",
+     "readAt": "2026-12-03T13:17:53.154Z"
+    },
+    {
+     "about": "offer",
+     "value": "Arctic Forest Spa",
+     "sourceUrl": "https://invisibleforestlodge.com/",
+     "readAt": "2026-12-03T13:17:53.154Z"
+    },
+    {
+     "about": "offer",
+     "value": "Arctic tasting menu",
+     "sourceUrl": "https://invisibleforestlodge.com/",
+     "readAt": "2026-12-03T13:17:53.154Z"
+    },
+    {
+     "about": "offer",
+     "value": "Signature Hot Rock Grill",
+     "sourceUrl": "https://invisibleforestlodge.com/",
+     "readAt": "2026-12-03T13:17:53.154Z"
+    },
+    {
+     "about": "offer",
+     "value": "Private lunch or dinner in an Aurora Igloo",
+     "sourceUrl": "https://invisibleforestlodge.com/",
+     "readAt": "2026-12-03T13:17:53.154Z"
+    },
+    {
+     "about": "offer",
+     "value": "Icebreaker cruise",
+     "sourceUrl": "https://invisibleforestlodge.com/",
+     "readAt": "2026-12-03T13:17:53.154Z"
+    },
+    {
+     "about": "offer",
+     "value": "Northern lights tours",
+     "sourceUrl": "https://invisibleforestlodge.com/",
+     "readAt": "2026-12-03T13:17:53.154Z"
+    },
+    {
+     "about": "offer",
+     "value": "Husky and reindeer safaris",
+     "sourceUrl": "https://invisibleforestlodge.com/",
+     "readAt": "2026-12-03T13:17:53.154Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Varausistunnon evästeet (Bókun ja varausjärjestelmämme osoitteessa book.invisibleforestlodge.com, istunnon ajan): pitävät varauksen ja maksun toiminnassa. Asetetaan vain avaamillasi varaussivuilla.",
+     "sourceUrl": "https://invisibleforestlodge.com/fi/tietosuoja",
+     "readAt": "2026-12-03T13:17:53.154Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 66.509908,
+   "lng": 25.717286,
+   "placed": "near-centre",
+   "source": "keenable"
+  },
+  {
+   "id": "door-vikajarvi-cottages-igloos-com",
+   "name": "Ahosen Lomamökit & Vikajärvi Lake View Experience Igloos",
+   "town": "Rovaniemi",
+   "website": "https://vikajarvi-cottages-igloos.com",
+   "offers": [
+    {
+     "name": "Kotiranta & Väliranta",
+     "price": "135-250€/night"
+    },
+    {
+     "name": "Vikaranta",
+     "price": "180-350€/night"
+    },
+    {
+     "name": "Liinavaatteet - Linens & towels",
+     "price": "10€/person"
+    },
+    {
+     "name": "Loppusiivous - Final cleaning",
+     "price": "50-70€"
+    },
+    {
+     "name": "Lemmikkilisä - Pet fee (Kotiranta)",
+     "price": "30€"
+    },
+    {
+     "name": "An igloo for 1-2 persons",
+     "price": "390-750€/night"
+    },
+    {
+     "name": "Igloo & cottage",
+     "price": "starting from 500€/night"
+    },
+    {
+     "name": "Pilkkivälineet - Ice fishing equipment",
+     "price": "30€"
+    },
+    {
+     "name": "Snowshoes",
+     "price": "15€/person"
+    },
+    {
+     "name": "Cottages"
+    },
+    {
+     "name": "Igloos"
+    }
+   ],
+   "hours": "The cottages are mainly rented from April to November. The igloos are mainly rented during the winter season from November to March.",
+   "phone": "+358 50 5473 888 (Hanne)",
+   "email": "info@ahosenlomamokit.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ahosen Lomamökit & Vikajärvi Lake View Experience Igloos",
+     "sourceUrl": "https://vikajarvi-cottages-igloos.com/",
+     "readAt": "2026-12-03T13:17:53.155Z"
+    },
+    {
+     "about": "town",
+     "value": "Vikajärvi",
+     "sourceUrl": "https://vikajarvi-cottages-igloos.com/",
+     "readAt": "2026-12-03T13:17:53.155Z"
+    },
+    {
+     "about": "hours",
+     "value": "The cottages are mainly rented from April to November. The igloos are mainly rented during the winter season from November to March.",
+     "sourceUrl": "https://www.vikajarvi-cottages-igloos.com/hintalista-pricelist/",
+     "readAt": "2026-12-03T13:17:53.155Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 50 5473 888 (Hanne)",
+     "sourceUrl": "https://www.vikajarvi-cottages-igloos.com/yhteystiedot/",
+     "readAt": "2026-12-03T13:17:53.155Z"
+    },
+    {
+     "about": "email",
+     "value": "info@ahosenlomamokit.fi",
+     "sourceUrl": "https://www.vikajarvi-cottages-igloos.com/yhteystiedot/",
+     "readAt": "2026-12-03T13:17:53.155Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kotiranta & Väliranta, 135-250€/night",
+     "sourceUrl": "https://www.vikajarvi-cottages-igloos.com/hintalista-pricelist/",
+     "readAt": "2026-12-03T13:17:53.155Z"
+    },
+    {
+     "about": "offer",
+     "value": "Vikaranta, 180-350€/night",
+     "sourceUrl": "https://www.vikajarvi-cottages-igloos.com/hintalista-pricelist/",
+     "readAt": "2026-12-03T13:17:53.155Z"
+    },
+    {
+     "about": "offer",
+     "value": "Liinavaatteet - Linens & towels, 10€/person",
+     "sourceUrl": "https://www.vikajarvi-cottages-igloos.com/hintalista-pricelist/",
+     "readAt": "2026-12-03T13:17:53.155Z"
+    },
+    {
+     "about": "offer",
+     "value": "Loppusiivous - Final cleaning, 50-70€",
+     "sourceUrl": "https://www.vikajarvi-cottages-igloos.com/hintalista-pricelist/",
+     "readAt": "2026-12-03T13:17:53.155Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lemmikkilisä - Pet fee (Kotiranta), 30€",
+     "sourceUrl": "https://www.vikajarvi-cottages-igloos.com/hintalista-pricelist/",
+     "readAt": "2026-12-03T13:17:53.155Z"
+    },
+    {
+     "about": "offer",
+     "value": "An igloo for 1-2 persons, 390-750€/night",
+     "sourceUrl": "https://www.vikajarvi-cottages-igloos.com/hintalista-pricelist/",
+     "readAt": "2026-12-03T13:17:53.155Z"
+    },
+    {
+     "about": "offer",
+     "value": "Igloo & cottage, starting from 500€/night",
+     "sourceUrl": "https://www.vikajarvi-cottages-igloos.com/hintalista-pricelist/",
+     "readAt": "2026-12-03T13:17:53.155Z"
+    },
+    {
+     "about": "offer",
+     "value": "Pilkkivälineet - Ice fishing equipment, 30€",
+     "sourceUrl": "https://www.vikajarvi-cottages-igloos.com/hintalista-pricelist/",
+     "readAt": "2026-12-03T13:17:53.155Z"
+    },
+    {
+     "about": "offer",
+     "value": "Snowshoes, 15€/person",
+     "sourceUrl": "https://www.vikajarvi-cottages-igloos.com/hintalista-pricelist/",
+     "readAt": "2026-12-03T13:17:53.155Z"
+    },
+    {
+     "about": "offer",
+     "value": "Cottages",
+     "sourceUrl": "https://vikajarvi-cottages-igloos.com/",
+     "readAt": "2026-12-03T13:17:53.155Z"
+    },
+    {
+     "about": "offer",
+     "value": "Igloos",
+     "sourceUrl": "https://vikajarvi-cottages-igloos.com/",
+     "readAt": "2026-12-03T13:17:53.155Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: **Bookings**",
+     "sourceUrl": "https://www.vikajarvi-cottages-igloos.com/yhteystiedot/",
+     "readAt": "2026-12-03T13:17:53.155Z"
+    }
+   ],
+   "kind": "igloo",
+   "lat": 66.499102,
+   "lng": 25.722506,
+   "placed": "near-centre",
+   "source": "keenable"
+  },
+  {
    "id": "door-auroraemotion-com",
    "name": "Aurora eMotion",
    "town": "Rovaniemi",
@@ -4752,6 +6678,217 @@
    "lng": 25.748511,
    "placed": "near-centre",
    "logo": "https://auroraemotion.com/favicon.ico",
+   "source": "keenable"
+  },
+  {
+   "id": "door-my-posti-fi",
+   "name": "Santa Claus Main Post Office",
+   "town": "Rovaniemi",
+   "website": "https://my.posti.fi",
+   "offers": [],
+   "hours": "7.1.-31.3. 10–18; 1.4.-31.5. 10-17; 1.6.-31.8. 9–18; 1.9.-31.10. 10–17; 1.11-30.11 10–18; 1.12.-6.1. 9-20",
+   "email": "joulupukinpaaposti@posti.com",
+   "bookingMethod": "form",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Santa Claus Main Post Office",
+     "sourceUrl": "https://my.posti.fi/en/privacy-statement-santa-claus-main-post-office",
+     "readAt": "2026-12-03T13:17:53.156Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://my.posti.fi/en/privacy-statement-santa-claus-main-post-office",
+     "readAt": "2026-12-03T13:17:53.156Z"
+    },
+    {
+     "about": "hours",
+     "value": "7.1.-31.3. 10–18; 1.4.-31.5. 10-17; 1.6.-31.8. 9–18; 1.9.-31.10. 10–17; 1.11-30.11 10–18; 1.12.-6.1. 9-20",
+     "sourceUrl": "https://my.posti.fi/en/privacy-statement-santa-claus-main-post-office",
+     "readAt": "2026-12-03T13:17:53.156Z"
+    },
+    {
+     "about": "email",
+     "value": "joulupukinpaaposti@posti.com",
+     "sourceUrl": "https://my.posti.fi/en/privacy-statement-santa-claus-main-post-office",
+     "readAt": "2026-12-03T13:17:53.156Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "form: If you order a letter from Santa Claus at Santa Claus Main Post Office using a paper form, the processing of your data is based on a contract – we want to make sure your letter reaches its destination.",
+     "sourceUrl": "https://my.posti.fi/en/privacy-statement-santa-claus-main-post-office",
+     "readAt": "2026-12-03T13:17:53.156Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://my.posti.fi/hubfs/joulupukin_paaposti/posti-logo.png",
+     "sourceUrl": "https://my.posti.fi/en/privacy-statement-santa-claus-main-post-office",
+     "readAt": "2026-12-03T13:17:53.156Z"
+    }
+   ],
+   "kind": "attraction",
+   "lat": 66.543528,
+   "lng": 25.845417,
+   "placed": "geocoded",
+   "logo": "https://my.posti.fi/hubfs/joulupukin_paaposti/posti-logo.png",
+   "source": "keenable"
+  },
+  {
+   "id": "door-novagalaxyvillage-com",
+   "name": "Nova Galaxy Village",
+   "town": "Rovaniemi",
+   "website": "https://novagalaxyvillage.com",
+   "offers": [
+    {
+     "name": "husky cart ride",
+     "price": "59€ per person"
+    },
+    {
+     "name": "Aurora Hut glass igloos"
+    },
+    {
+     "name": "husky experiences"
+    },
+    {
+     "name": "The Finnish Wood-Burning Sauna"
+    },
+    {
+     "name": "Aurora Huts"
+    },
+    {
+     "name": "Half Board"
+    },
+    {
+     "name": "Traditional Sauna"
+    },
+    {
+     "name": "Aurora Alert"
+    },
+    {
+     "name": "The Husky Experience"
+    },
+    {
+     "name": "Nature Trail Hike / Adventure Snowmobile Tour"
+    },
+    {
+     "name": "Surprise Dinner"
+    }
+   ],
+   "hours": "October - November, or until there is enough snow for using sleds",
+   "email": "sales@novagalaxyvillage.com",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Nova Galaxy Village",
+     "sourceUrl": "https://www.novagalaxyvillage.com/",
+     "readAt": "2026-12-03T13:17:53.157Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://www.novagalaxyvillage.com/",
+     "readAt": "2026-12-03T13:17:53.157Z"
+    },
+    {
+     "about": "hours",
+     "value": "October - November, or until there is enough snow for using sleds",
+     "sourceUrl": "https://www.novagalaxyvillage.com/activities/the-husky-experience-on-wheels",
+     "readAt": "2026-12-03T13:17:53.157Z"
+    },
+    {
+     "about": "email",
+     "value": "sales@novagalaxyvillage.com",
+     "sourceUrl": "https://www.novagalaxyvillage.com/privacy-policy",
+     "readAt": "2026-12-03T13:17:53.157Z"
+    },
+    {
+     "about": "offer",
+     "value": "husky cart ride, 59€ per person",
+     "sourceUrl": "https://www.novagalaxyvillage.com/activities/the-husky-experience-on-wheels",
+     "readAt": "2026-12-03T13:17:53.157Z"
+    },
+    {
+     "about": "offer",
+     "value": "Aurora Hut glass igloos",
+     "sourceUrl": "https://www.novagalaxyvillage.com/",
+     "readAt": "2026-12-03T13:17:53.157Z"
+    },
+    {
+     "about": "offer",
+     "value": "husky experiences",
+     "sourceUrl": "https://www.novagalaxyvillage.com/",
+     "readAt": "2026-12-03T13:17:53.157Z"
+    },
+    {
+     "about": "offer",
+     "value": "The Finnish Wood-Burning Sauna",
+     "sourceUrl": "https://www.novagalaxyvillage.com/",
+     "readAt": "2026-12-03T13:17:53.157Z"
+    },
+    {
+     "about": "offer",
+     "value": "Aurora Huts",
+     "sourceUrl": "https://www.novagalaxyvillage.com/offers/2-nights-package",
+     "readAt": "2026-12-03T13:17:53.157Z"
+    },
+    {
+     "about": "offer",
+     "value": "Half Board",
+     "sourceUrl": "https://www.novagalaxyvillage.com/offers/2-nights-package",
+     "readAt": "2026-12-03T13:17:53.157Z"
+    },
+    {
+     "about": "offer",
+     "value": "Traditional Sauna",
+     "sourceUrl": "https://www.novagalaxyvillage.com/offers/2-nights-package",
+     "readAt": "2026-12-03T13:17:53.157Z"
+    },
+    {
+     "about": "offer",
+     "value": "Aurora Alert",
+     "sourceUrl": "https://www.novagalaxyvillage.com/offers/2-nights-package",
+     "readAt": "2026-12-03T13:17:53.157Z"
+    },
+    {
+     "about": "offer",
+     "value": "The Husky Experience",
+     "sourceUrl": "https://www.novagalaxyvillage.com/offers/2-nights-package",
+     "readAt": "2026-12-03T13:17:53.157Z"
+    },
+    {
+     "about": "offer",
+     "value": "Nature Trail Hike / Adventure Snowmobile Tour",
+     "sourceUrl": "https://www.novagalaxyvillage.com/offers/2-nights-package",
+     "readAt": "2026-12-03T13:17:53.157Z"
+    },
+    {
+     "about": "offer",
+     "value": "Surprise Dinner",
+     "sourceUrl": "https://www.novagalaxyvillage.com/offers/2-nights-package",
+     "readAt": "2026-12-03T13:17:53.157Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Direct non-refundable bookings at Nova Galaxy Village include travel assistance coverage for selected unexpected events.",
+     "sourceUrl": "https://www.novagalaxyvillage.com/",
+     "readAt": "2026-12-03T13:17:53.157Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://novagalaxyvillage.com/templates/novaskyland/images/logo-white.svg",
+     "sourceUrl": "https://www.novagalaxyvillage.com/",
+     "readAt": "2026-12-03T13:17:53.157Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 66.508015,
+   "lng": 25.726545,
+   "placed": "near-centre",
+   "logo": "https://novagalaxyvillage.com/templates/novaskyland/images/logo-white.svg",
    "source": "keenable"
   },
   {
@@ -4882,6 +7019,182 @@
    "lng": 25.725113,
    "placed": "near-centre",
    "logo": "https://www.europaadventure.com/favicon.ico",
+   "source": "keenable"
+  },
+  {
+   "id": "door-skyviewigloos-com",
+   "name": "SkyView Igloo Resort",
+   "town": "Rovaniemi",
+   "website": "https://skyviewigloos.com",
+   "offers": [
+    {
+     "name": "Two-storey private glass igloos",
+     "price": "from €250"
+    },
+    {
+     "name": "The Family Retreat",
+     "price": "from €3,900"
+    },
+    {
+     "name": "The Stillness Stay",
+     "price": "from €4,000"
+    },
+    {
+     "name": "The Honeymoon Signature",
+     "price": "from €5,600"
+    },
+    {
+     "name": "The Arctic Retreat",
+     "price": "from €6,300"
+    },
+    {
+     "name": "The Arctic Family Journey",
+     "price": "from €6,300"
+    },
+    {
+     "name": "The Private Escape",
+     "price": "from €8,250"
+    },
+    {
+     "name": "Northern Lights Pro Tour",
+     "price": "from €199 per person"
+    },
+    {
+     "name": "SkyView Signature Husky Safari",
+     "price": "from €269"
+    },
+    {
+     "name": "Santa Claus Village Tour",
+     "price": "from €169"
+    },
+    {
+     "name": "SkyView Exclusive Reindeer Experience",
+     "price": "from €169"
+    },
+    {
+     "name": "Snowmobile & Reindeer Experience",
+     "price": "from €189"
+    }
+   ],
+   "hours": "from late August to early April",
+   "phone": "+358 20 767 1200",
+   "email": "sales@skyviewigloos.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "SkyView Igloo Resort",
+     "sourceUrl": "https://skyviewigloos.com/",
+     "readAt": "2026-12-03T13:17:50.999Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://skyviewigloos.com/",
+     "readAt": "2026-12-03T13:17:50.999Z"
+    },
+    {
+     "about": "hours",
+     "value": "from late August to early April",
+     "sourceUrl": "https://skyviewigloos.com/igloo-hotel-rovaniemi/",
+     "readAt": "2026-12-03T13:17:50.999Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 20 767 1200",
+     "sourceUrl": "https://skyviewigloos.com/faq",
+     "readAt": "2026-12-03T13:17:50.999Z"
+    },
+    {
+     "about": "email",
+     "value": "sales@skyviewigloos.fi",
+     "sourceUrl": "https://skyviewigloos.com/faq",
+     "readAt": "2026-12-03T13:17:50.999Z"
+    },
+    {
+     "about": "offer",
+     "value": "Two-storey private glass igloos, from €250",
+     "sourceUrl": "https://skyviewigloos.com/igloo-hotel-rovaniemi/",
+     "readAt": "2026-12-03T13:17:50.999Z"
+    },
+    {
+     "about": "offer",
+     "value": "The Family Retreat, from €3,900",
+     "sourceUrl": "https://skyviewigloos.com/igloo-hotel-rovaniemi/",
+     "readAt": "2026-12-03T13:17:50.999Z"
+    },
+    {
+     "about": "offer",
+     "value": "The Stillness Stay, from €4,000",
+     "sourceUrl": "https://skyviewigloos.com/igloo-hotel-rovaniemi/",
+     "readAt": "2026-12-03T13:17:50.999Z"
+    },
+    {
+     "about": "offer",
+     "value": "The Honeymoon Signature, from €5,600",
+     "sourceUrl": "https://skyviewigloos.com/igloo-hotel-rovaniemi/",
+     "readAt": "2026-12-03T13:17:50.999Z"
+    },
+    {
+     "about": "offer",
+     "value": "The Arctic Retreat, from €6,300",
+     "sourceUrl": "https://skyviewigloos.com/igloo-hotel-rovaniemi/",
+     "readAt": "2026-12-03T13:17:50.999Z"
+    },
+    {
+     "about": "offer",
+     "value": "The Arctic Family Journey, from €6,300",
+     "sourceUrl": "https://skyviewigloos.com/igloo-hotel-rovaniemi/",
+     "readAt": "2026-12-03T13:17:50.999Z"
+    },
+    {
+     "about": "offer",
+     "value": "The Private Escape, from €8,250",
+     "sourceUrl": "https://skyviewigloos.com/igloo-hotel-rovaniemi/",
+     "readAt": "2026-12-03T13:17:50.999Z"
+    },
+    {
+     "about": "offer",
+     "value": "Northern Lights Pro Tour, from €199 per person",
+     "sourceUrl": "https://skyviewigloos.com/igloo-hotel-rovaniemi/",
+     "readAt": "2026-12-03T13:17:50.999Z"
+    },
+    {
+     "about": "offer",
+     "value": "SkyView Signature Husky Safari, from €269",
+     "sourceUrl": "https://skyviewigloos.com/igloo-hotel-rovaniemi/",
+     "readAt": "2026-12-03T13:17:50.999Z"
+    },
+    {
+     "about": "offer",
+     "value": "Santa Claus Village Tour, from €169",
+     "sourceUrl": "https://skyviewigloos.com/igloo-hotel-rovaniemi/",
+     "readAt": "2026-12-03T13:17:50.999Z"
+    },
+    {
+     "about": "offer",
+     "value": "SkyView Exclusive Reindeer Experience, from €169",
+     "sourceUrl": "https://skyviewigloos.com/igloo-hotel-rovaniemi/",
+     "readAt": "2026-12-03T13:17:50.999Z"
+    },
+    {
+     "about": "offer",
+     "value": "Snowmobile & Reindeer Experience, from €189",
+     "sourceUrl": "https://skyviewigloos.com/igloo-hotel-rovaniemi/",
+     "readAt": "2026-12-03T13:17:50.999Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: You can book directly through our website, or contact our team for help building your perfect Arctic holiday.",
+     "sourceUrl": "https://skyviewigloos.com/faq",
+     "readAt": "2026-12-03T13:17:50.999Z"
+    }
+   ],
+   "kind": "igloo",
+   "lat": 66.569082,
+   "lng": 25.624663,
+   "placed": "geocoded",
    "source": "keenable"
   },
   {
@@ -5055,6 +7368,343 @@
    "lng": 25.713655,
    "placed": "near-centre",
    "logo": "https://www.aurorahorses.com/favicon.ico",
+   "source": "keenable"
+  },
+  {
+   "id": "door-rovaniemi-tours-com",
+   "name": "Scandinavian Travel Group",
+   "town": "Rovaniemi",
+   "website": "https://rovaniemi-tours.com",
+   "offers": [
+    {
+     "name": "Polarman's Camp",
+     "price": "€99"
+    },
+    {
+     "name": "By Car",
+     "price": "€99"
+    },
+    {
+     "name": "Snowmobile 3h",
+     "price": "€159"
+    },
+    {
+     "name": "Electric Snowmobile",
+     "price": "€207"
+    },
+    {
+     "name": "Reindeer Safari",
+     "price": "€139"
+    },
+    {
+     "name": "Ice Floating",
+     "price": "€129"
+    },
+    {
+     "name": "husky safaris in Rovaniemi"
+    },
+    {
+     "name": "reindeer safaris"
+    },
+    {
+     "name": "snowmobile adventures"
+    },
+    {
+     "name": "sauna experiences"
+    },
+    {
+     "name": "Northern Lights tours"
+    },
+    {
+     "name": "Airport transfers"
+    }
+   ],
+   "hours": "Online booking open 24/7 with live availability",
+   "phone": "+358 400 514 530",
+   "email": "office@gostg.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Scandinavian Travel Group",
+     "sourceUrl": "https://www.rovaniemi-tours.com/",
+     "readAt": "2026-12-03T13:17:51.000Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://www.rovaniemi-tours.com/",
+     "readAt": "2026-12-03T13:17:51.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Online booking open 24/7 with live availability",
+     "sourceUrl": "https://www.rovaniemi-tours.com/",
+     "readAt": "2026-12-03T13:17:51.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 400 514 530",
+     "sourceUrl": "https://www.rovaniemi-tours.com/",
+     "readAt": "2026-12-03T13:17:51.000Z"
+    },
+    {
+     "about": "email",
+     "value": "office@gostg.fi",
+     "sourceUrl": "https://www.rovaniemi-tours.com/",
+     "readAt": "2026-12-03T13:17:51.000Z"
+    },
+    {
+     "about": "offer",
+     "value": "Polarman's Camp, €99",
+     "sourceUrl": "https://www.rovaniemi-tours.com/aurora",
+     "readAt": "2026-12-03T13:17:51.000Z"
+    },
+    {
+     "about": "offer",
+     "value": "By Car, €99",
+     "sourceUrl": "https://www.rovaniemi-tours.com/aurora",
+     "readAt": "2026-12-03T13:17:51.000Z"
+    },
+    {
+     "about": "offer",
+     "value": "Snowmobile 3h, €159",
+     "sourceUrl": "https://www.rovaniemi-tours.com/aurora",
+     "readAt": "2026-12-03T13:17:51.000Z"
+    },
+    {
+     "about": "offer",
+     "value": "Electric Snowmobile, €207",
+     "sourceUrl": "https://www.rovaniemi-tours.com/aurora",
+     "readAt": "2026-12-03T13:17:51.000Z"
+    },
+    {
+     "about": "offer",
+     "value": "Reindeer Safari, €139",
+     "sourceUrl": "https://www.rovaniemi-tours.com/aurora",
+     "readAt": "2026-12-03T13:17:51.000Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ice Floating, €129",
+     "sourceUrl": "https://www.rovaniemi-tours.com/aurora",
+     "readAt": "2026-12-03T13:17:51.000Z"
+    },
+    {
+     "about": "offer",
+     "value": "husky safaris in Rovaniemi",
+     "sourceUrl": "https://www.rovaniemi-tours.com/contact",
+     "readAt": "2026-12-03T13:17:51.000Z"
+    },
+    {
+     "about": "offer",
+     "value": "reindeer safaris",
+     "sourceUrl": "https://www.rovaniemi-tours.com/contact",
+     "readAt": "2026-12-03T13:17:51.000Z"
+    },
+    {
+     "about": "offer",
+     "value": "snowmobile adventures",
+     "sourceUrl": "https://www.rovaniemi-tours.com/contact",
+     "readAt": "2026-12-03T13:17:51.000Z"
+    },
+    {
+     "about": "offer",
+     "value": "sauna experiences",
+     "sourceUrl": "https://www.rovaniemi-tours.com/contact",
+     "readAt": "2026-12-03T13:17:51.000Z"
+    },
+    {
+     "about": "offer",
+     "value": "Northern Lights tours",
+     "sourceUrl": "https://www.rovaniemi-tours.com/contact",
+     "readAt": "2026-12-03T13:17:51.000Z"
+    },
+    {
+     "about": "offer",
+     "value": "Airport transfers",
+     "sourceUrl": "https://www.rovaniemi-tours.com/contact",
+     "readAt": "2026-12-03T13:17:51.000Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: **Booking & support**",
+     "sourceUrl": "https://www.rovaniemi-tours.com/",
+     "readAt": "2026-12-03T13:17:51.000Z"
+    }
+   ],
+   "kind": "tour guide",
+   "lat": 66.502053,
+   "lng": 25.739617,
+   "placed": "near-centre",
+   "source": "keenable"
+  },
+  {
+   "id": "door-arctradmc-fi",
+   "name": "Arctra Oy",
+   "town": "Rovaniemi",
+   "website": "https://arctradmc.fi",
+   "offers": [
+    {
+     "name": "THE ALL-INCLUSIVE LUXURY EXPERIENCE",
+     "price": "€1500-2500 / person / day"
+    },
+    {
+     "name": "THE PREMIUM PRIVATE EXPERIENCE",
+     "price": "€1000-1500 / person / day"
+    },
+    {
+     "name": "THE PREMIUM SEMI-PRIVATE EXPERIENCE",
+     "price": "€500-1000 / person / day"
+    },
+    {
+     "name": "Otava Lodge"
+    },
+    {
+     "name": "Sky Lodge"
+    },
+    {
+     "name": "VIP Host with a Mercedes"
+    },
+    {
+     "name": "Private chef services"
+    },
+    {
+     "name": "Private Arctic Experiences"
+    },
+    {
+     "name": "snowmobiling"
+    },
+    {
+     "name": "husky safaris"
+    },
+    {
+     "name": "private Northern Lights expeditions"
+    },
+    {
+     "name": "Exclusive Private Chef Experience: Book Your Private Chef to Your Villa for the Day - Private"
+    }
+   ],
+   "phone": "+358 40 6606006",
+   "email": "sales@arctra.fi",
+   "bookingMethod": "email",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Arctra Oy",
+     "sourceUrl": "https://arctradmc.fi/privacy-policy",
+     "readAt": "2026-12-03T13:17:51.001Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://arctradmc.fi/",
+     "readAt": "2026-12-03T13:17:51.001Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 6606006",
+     "sourceUrl": "https://arctradmc.fi/privacy-policy",
+     "readAt": "2026-12-03T13:17:51.001Z"
+    },
+    {
+     "about": "email",
+     "value": "sales@arctra.fi",
+     "sourceUrl": "https://arctradmc.fi/privacy-policy",
+     "readAt": "2026-12-03T13:17:51.001Z"
+    },
+    {
+     "about": "offer",
+     "value": "THE ALL-INCLUSIVE LUXURY EXPERIENCE, €1500-2500 / person / day",
+     "sourceUrl": "https://arctradmc.fi/availability-inquiry",
+     "readAt": "2026-12-03T13:17:51.001Z"
+    },
+    {
+     "about": "offer",
+     "value": "THE PREMIUM PRIVATE EXPERIENCE, €1000-1500 / person / day",
+     "sourceUrl": "https://arctradmc.fi/availability-inquiry",
+     "readAt": "2026-12-03T13:17:51.001Z"
+    },
+    {
+     "about": "offer",
+     "value": "THE PREMIUM SEMI-PRIVATE EXPERIENCE, €500-1000 / person / day",
+     "sourceUrl": "https://arctradmc.fi/availability-inquiry",
+     "readAt": "2026-12-03T13:17:51.001Z"
+    },
+    {
+     "about": "offer",
+     "value": "Otava Lodge",
+     "sourceUrl": "https://arctradmc.fi/",
+     "readAt": "2026-12-03T13:17:51.001Z"
+    },
+    {
+     "about": "offer",
+     "value": "Sky Lodge",
+     "sourceUrl": "https://arctradmc.fi/",
+     "readAt": "2026-12-03T13:17:51.001Z"
+    },
+    {
+     "about": "offer",
+     "value": "VIP Host with a Mercedes",
+     "sourceUrl": "https://arctradmc.fi/",
+     "readAt": "2026-12-03T13:17:51.001Z"
+    },
+    {
+     "about": "offer",
+     "value": "Private chef services",
+     "sourceUrl": "https://arctradmc.fi/",
+     "readAt": "2026-12-03T13:17:51.001Z"
+    },
+    {
+     "about": "offer",
+     "value": "Private Arctic Experiences",
+     "sourceUrl": "https://arctradmc.fi/",
+     "readAt": "2026-12-03T13:17:51.001Z"
+    },
+    {
+     "about": "offer",
+     "value": "snowmobiling",
+     "sourceUrl": "https://arctradmc.fi/",
+     "readAt": "2026-12-03T13:17:51.001Z"
+    },
+    {
+     "about": "offer",
+     "value": "husky safaris",
+     "sourceUrl": "https://arctradmc.fi/",
+     "readAt": "2026-12-03T13:17:51.001Z"
+    },
+    {
+     "about": "offer",
+     "value": "private Northern Lights expeditions",
+     "sourceUrl": "https://arctradmc.fi/",
+     "readAt": "2026-12-03T13:17:51.001Z"
+    },
+    {
+     "about": "offer",
+     "value": "Exclusive Private Chef Experience: Book Your Private Chef to Your Villa for the Day - Private",
+     "sourceUrl": "https://arctradmc.fi/private-activities/exclusive-private-chef-experience-to-your-villa",
+     "readAt": "2026-12-03T13:17:51.001Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "email: Our team in Rovaniemi is here to turn your ideas into an unforgettable Arctic escape. From your first email to the final farewell, you’ll always have a dedicated contact who knows every detail of your trip.",
+     "sourceUrl": "https://arctradmc.fi/",
+     "readAt": "2026-12-03T13:17:51.001Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://arctradmc.fi/wp-content/uploads/2025/09/rovaniemi-logo.png",
+     "sourceUrl": "https://arctradmc.fi/",
+     "readAt": "2026-12-03T13:17:51.001Z"
+    }
+   ],
+   "kind": "tour guide",
+   "lat": 66.492249,
+   "lng": 25.739012,
+   "placed": "near-centre",
+   "logo": "https://arctradmc.fi/wp-content/uploads/2025/09/rovaniemi-logo.png",
    "source": "keenable"
   },
   {
@@ -5235,192 +7885,167 @@
    "source": "keenable"
   },
   {
-   "id": "door-scandinavian-travel-group-com",
-   "name": "SCANDINAVIAN TRAVEL GROUP",
+   "id": "door-shamanvillage-com",
+   "name": "Shaman Village",
    "town": "Rovaniemi",
-   "website": "https://scandinavian-travel-group.com",
+   "website": "https://shamanvillage.com",
    "offers": [
     {
-     "name": "Kids snowmobiling"
+     "name": "Log-Built Glass Igloo"
     },
     {
-     "name": "igloo building"
+     "name": "Private tours"
     },
     {
-     "name": "authentic Santa"
+     "name": "Entire property reservation for private use"
     },
     {
-     "name": "Private Experiences"
+     "name": "Sauna and spa experience"
     },
     {
-     "name": "Private Transfers"
+     "name": "Ice swimming area"
     },
     {
-     "name": "Accommodation"
+     "name": "Sleigh ride through winter landscapes in a heated sleigh"
     },
     {
-     "name": "Complete Itinenary"
+     "name": "Reindeer encounter and feeding"
     },
     {
-     "name": "Luxury"
+     "name": "Throwing a lasso to train to catch a reindeer"
     },
     {
-     "name": "FIT"
+     "name": "Decorating cookies"
     },
     {
-     "name": "Charter groups"
+     "name": "Grilling sausages on an open fire"
     },
     {
-     "name": "Incentives"
+     "name": "Kiksled riding"
     },
     {
-     "name": "Luxury accommodation in Levi and Rovaniemi"
+     "name": "Guided Tour At Shaman Village"
     }
    ],
-   "hours": "1.12.-15.4.2025: Monday - Friday 10.00 - 18.00  Saturday - Closed  Sunday - Closed    16.4 - 16.6.2025: Office closed.",
-   "phone": "+358-400-514-530",
-   "email": "incoming@gostg.fi",
+   "hours": "office hours (10 AM to 4 PM)",
+   "phone": "+358 40 551 8600",
+   "email": "info@shamanvillage.com",
    "bookingMethod": "online",
    "status": "unclaimed",
    "facts": [
     {
      "about": "name",
-     "value": "SCANDINAVIAN TRAVEL GROUP",
-     "sourceUrl": "https://www.scandinavian-travel-group.com/",
-     "readAt": "2026-12-03T13:05:55.958Z"
+     "value": "Shaman Village",
+     "sourceUrl": "https://shamanvillage.com/",
+     "readAt": "2026-12-03T13:17:51.001Z"
     },
     {
      "about": "town",
-     "value": "Sirkka",
-     "sourceUrl": "https://www.scandinavian-travel-group.com/",
-     "readAt": "2026-12-03T13:05:55.958Z"
+     "value": "Rovaniemi",
+     "sourceUrl": "https://shamanvillage.com/",
+     "readAt": "2026-12-03T13:17:51.001Z"
     },
     {
      "about": "hours",
-     "value": "1.12.-15.4.2025: Monday - Friday 10.00 - 18.00  Saturday - Closed  Sunday - Closed    16.4 - 16.6.2025: Office closed.",
-     "sourceUrl": "https://www.scandinavian-travel-group.com/contact",
-     "readAt": "2026-12-03T13:05:55.958Z"
-    },
-    {
-     "about": "area",
-     "value": "Levi and Rovaniemi",
-     "sourceUrl": "https://www.scandinavian-travel-group.com/",
-     "readAt": "2026-12-03T13:05:55.958Z"
+     "value": "office hours (10 AM to 4 PM)",
+     "sourceUrl": "https://shamanvillage.com/terms-conditions/",
+     "readAt": "2026-12-03T13:17:51.001Z"
     },
     {
      "about": "phone",
-     "value": "+358-400-514-530",
-     "sourceUrl": "https://39da290c-aaad-44ef-89a0-74fc3a116f63.filesusr.com/ugd/eea895_ace13d11e9744a8b99644a5dbd7db5d6.pdf",
-     "readAt": "2026-12-03T13:05:55.958Z"
+     "value": "+358 40 551 8600",
+     "sourceUrl": "https://shamanvillage.com/",
+     "readAt": "2026-12-03T13:17:51.001Z"
     },
     {
      "about": "email",
-     "value": "incoming@gostg.fi",
-     "sourceUrl": "https://39da290c-aaad-44ef-89a0-74fc3a116f63.filesusr.com/ugd/eea895_ace13d11e9744a8b99644a5dbd7db5d6.pdf",
-     "readAt": "2026-12-03T13:05:55.958Z"
+     "value": "info@shamanvillage.com",
+     "sourceUrl": "https://shamanvillage.com/",
+     "readAt": "2026-12-03T13:17:51.001Z"
     },
     {
      "about": "offer",
-     "value": "Kids snowmobiling",
-     "sourceUrl": "https://www.scandinavian-travel-group.com/",
-     "readAt": "2026-12-03T13:05:55.958Z"
+     "value": "Log-Built Glass Igloo",
+     "sourceUrl": "https://shamanvillage.com/",
+     "readAt": "2026-12-03T13:17:51.001Z"
     },
     {
      "about": "offer",
-     "value": "igloo building",
-     "sourceUrl": "https://www.scandinavian-travel-group.com/",
-     "readAt": "2026-12-03T13:05:55.958Z"
+     "value": "Private tours",
+     "sourceUrl": "https://shamanvillage.com/",
+     "readAt": "2026-12-03T13:17:51.001Z"
     },
     {
      "about": "offer",
-     "value": "authentic Santa",
-     "sourceUrl": "https://www.scandinavian-travel-group.com/",
-     "readAt": "2026-12-03T13:05:55.958Z"
+     "value": "Entire property reservation for private use",
+     "sourceUrl": "https://shamanvillage.com/",
+     "readAt": "2026-12-03T13:17:51.001Z"
     },
     {
      "about": "offer",
-     "value": "Private Experiences",
-     "sourceUrl": "https://www.scandinavian-travel-group.com/",
-     "readAt": "2026-12-03T13:05:55.958Z"
+     "value": "Sauna and spa experience",
+     "sourceUrl": "https://shamanvillage.com/",
+     "readAt": "2026-12-03T13:17:51.001Z"
     },
     {
      "about": "offer",
-     "value": "Private Transfers",
-     "sourceUrl": "https://www.scandinavian-travel-group.com/",
-     "readAt": "2026-12-03T13:05:55.958Z"
+     "value": "Ice swimming area",
+     "sourceUrl": "https://shamanvillage.com/",
+     "readAt": "2026-12-03T13:17:51.001Z"
     },
     {
      "about": "offer",
-     "value": "Accommodation",
-     "sourceUrl": "https://www.scandinavian-travel-group.com/",
-     "readAt": "2026-12-03T13:05:55.958Z"
+     "value": "Sleigh ride through winter landscapes in a heated sleigh",
+     "sourceUrl": "https://shamanvillage.com/",
+     "readAt": "2026-12-03T13:17:51.001Z"
     },
     {
      "about": "offer",
-     "value": "Complete Itinenary",
-     "sourceUrl": "https://www.scandinavian-travel-group.com/",
-     "readAt": "2026-12-03T13:05:55.958Z"
+     "value": "Reindeer encounter and feeding",
+     "sourceUrl": "https://shamanvillage.com/",
+     "readAt": "2026-12-03T13:17:51.001Z"
     },
     {
      "about": "offer",
-     "value": "Luxury",
-     "sourceUrl": "https://39da290c-aaad-44ef-89a0-74fc3a116f63.filesusr.com/ugd/eea895_06e41510525b446d9c9ac685f1f67d05.pdf",
-     "readAt": "2026-12-03T13:05:55.958Z"
+     "value": "Throwing a lasso to train to catch a reindeer",
+     "sourceUrl": "https://shamanvillage.com/",
+     "readAt": "2026-12-03T13:17:51.001Z"
     },
     {
      "about": "offer",
-     "value": "FIT",
-     "sourceUrl": "https://39da290c-aaad-44ef-89a0-74fc3a116f63.filesusr.com/ugd/eea895_06e41510525b446d9c9ac685f1f67d05.pdf",
-     "readAt": "2026-12-03T13:05:55.958Z"
+     "value": "Decorating cookies",
+     "sourceUrl": "https://shamanvillage.com/",
+     "readAt": "2026-12-03T13:17:51.001Z"
     },
     {
      "about": "offer",
-     "value": "Charter groups",
-     "sourceUrl": "https://39da290c-aaad-44ef-89a0-74fc3a116f63.filesusr.com/ugd/eea895_06e41510525b446d9c9ac685f1f67d05.pdf",
-     "readAt": "2026-12-03T13:05:55.958Z"
+     "value": "Grilling sausages on an open fire",
+     "sourceUrl": "https://shamanvillage.com/",
+     "readAt": "2026-12-03T13:17:51.001Z"
     },
     {
      "about": "offer",
-     "value": "Incentives",
-     "sourceUrl": "https://39da290c-aaad-44ef-89a0-74fc3a116f63.filesusr.com/ugd/eea895_06e41510525b446d9c9ac685f1f67d05.pdf",
-     "readAt": "2026-12-03T13:05:55.958Z"
+     "value": "Kiksled riding",
+     "sourceUrl": "https://shamanvillage.com/",
+     "readAt": "2026-12-03T13:17:51.001Z"
     },
     {
      "about": "offer",
-     "value": "Luxury accommodation in Levi and Rovaniemi",
-     "sourceUrl": "https://39da290c-aaad-44ef-89a0-74fc3a116f63.filesusr.com/ugd/eea895_06e41510525b446d9c9ac685f1f67d05.pdf",
-     "readAt": "2026-12-03T13:05:55.958Z"
+     "value": "Guided Tour At Shaman Village",
+     "sourceUrl": "https://shamanvillage.com/activities/guided-tour-at-shaman-village/",
+     "readAt": "2026-12-03T13:17:51.001Z"
     },
     {
      "about": "bookingMethod",
-     "value": "online: Browse scheduled tours with dates, prices and online booking in Levi and Rovaniemi.",
-     "sourceUrl": "https://www.scandinavian-travel-group.com/",
-     "readAt": "2026-12-03T13:05:55.958Z"
-    },
-    {
-     "about": "logo",
-     "value": "https://www.scandinavian-travel-group.com/favicon.ico",
-     "sourceUrl": "https://www.scandinavian-travel-group.com/",
-     "readAt": "2026-12-03T13:05:55.958Z"
-    },
-    {
-     "about": "image",
-     "value": "https://static.wixstatic.com/media/eea895_d83a3b298a0a4bd689afb46c9ead80c5~mv2.jpg/v1/fill/w_800,h_534,al_c/eea895_d83a3b298a0a4bd689afb46c9ead80c5~mv2.jpg",
-     "sourceUrl": "https://www.scandinavian-travel-group.com/",
-     "readAt": "2026-12-03T13:05:55.958Z"
-    },
-    {
-     "about": "registered",
-     "value": "Registered company since 2005, status active. Business ID 1942886-7",
-     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1942886-7",
-     "readAt": "2026-12-03T13:05:56.033Z"
+     "value": "online: **Orders**\n Orders are made by selecting products from our online store and adding them to the shopping cart. Orders are confirmed by using the checkout function to complete the payment.",
+     "sourceUrl": "https://shamanvillage.com/terms-conditions/",
+     "readAt": "2026-12-03T13:17:51.001Z"
     }
    ],
-   "kind": "husky safari",
-   "lat": 66.496767,
-   "lng": 25.728309,
+   "kind": "igloo",
+   "lat": 66.509699,
+   "lng": 25.740698,
    "placed": "near-centre",
-   "logo": "https://www.scandinavian-travel-group.com/favicon.ico",
    "source": "keenable"
   },
   {
@@ -6086,6 +8711,246 @@
    "source": "keenable"
   },
   {
+   "id": "door-pohjolanautokuljetus-fi",
+   "name": "Pohjolan Autokuljetus Oy",
+   "town": "Rovaniemi",
+   "website": "https://pohjolanautokuljetus.fi",
+   "offers": [
+    {
+     "name": "Avustamislisä",
+     "price": "20 €"
+    },
+    {
+     "name": "Avustamislisä paarikuljetuksessa",
+     "price": "30 €"
+    },
+    {
+     "name": "Ennakkotilaus",
+     "price": "0 €"
+    },
+    {
+     "name": "Lähtömaksu (Enintään 4 matkustajaa)",
+     "price": "9,00 €"
+    },
+    {
+     "name": "Lähtömaksu (Yli 4 matkustajaa)",
+     "price": "13,00 €"
+    },
+    {
+     "name": "Matkataksa (Enintään 4 matkustajaa)",
+     "price": "1,48 € / km"
+    },
+    {
+     "name": "Matkataksa (Yli 4 matkustajaa)",
+     "price": "2,10 € / km"
+    },
+    {
+     "name": "Aikaveloitus",
+     "price": "1,05 € / min"
+    },
+    {
+     "name": "Tavarankuljetuslisä",
+     "price": "6 €"
+    },
+    {
+     "name": "Henkilötaksi"
+    },
+    {
+     "name": "Invataksi"
+    },
+    {
+     "name": "Paaritaksi"
+    }
+   ],
+   "hours": "Tilaukset 24/7",
+   "phone": "020 1555 199",
+   "email": "info@pohjolanautokuljetus.fi",
+   "bookingMethod": "phone",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Pohjolan Autokuljetus Oy",
+     "sourceUrl": "https://pohjolanautokuljetus.fi/",
+     "readAt": "2026-12-03T13:17:51.003Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://pohjolanautokuljetus.fi/",
+     "readAt": "2026-12-03T13:17:51.003Z"
+    },
+    {
+     "about": "hours",
+     "value": "Tilaukset 24/7",
+     "sourceUrl": "https://pohjolanautokuljetus.fi/",
+     "readAt": "2026-12-03T13:17:51.003Z"
+    },
+    {
+     "about": "phone",
+     "value": "020 1555 199",
+     "sourceUrl": "https://pohjolanautokuljetus.fi/",
+     "readAt": "2026-12-03T13:17:51.003Z"
+    },
+    {
+     "about": "email",
+     "value": "info@pohjolanautokuljetus.fi",
+     "sourceUrl": "https://pohjolanautokuljetus.fi/",
+     "readAt": "2026-12-03T13:17:51.003Z"
+    },
+    {
+     "about": "offer",
+     "value": "Avustamislisä, 20 €",
+     "sourceUrl": "https://pohjolanautokuljetus.fi/",
+     "readAt": "2026-12-03T13:17:51.003Z"
+    },
+    {
+     "about": "offer",
+     "value": "Avustamislisä paarikuljetuksessa, 30 €",
+     "sourceUrl": "https://pohjolanautokuljetus.fi/",
+     "readAt": "2026-12-03T13:17:51.003Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ennakkotilaus, 0 €",
+     "sourceUrl": "https://pohjolanautokuljetus.fi/",
+     "readAt": "2026-12-03T13:17:51.003Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lähtömaksu (Enintään 4 matkustajaa), 9,00 €",
+     "sourceUrl": "https://pohjolanautokuljetus.fi/ryhmakuljetukset-rovaniemi/",
+     "readAt": "2026-12-03T13:17:51.003Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lähtömaksu (Yli 4 matkustajaa), 13,00 €",
+     "sourceUrl": "https://pohjolanautokuljetus.fi/ryhmakuljetukset-rovaniemi/",
+     "readAt": "2026-12-03T13:17:51.003Z"
+    },
+    {
+     "about": "offer",
+     "value": "Matkataksa (Enintään 4 matkustajaa), 1,48 € / km",
+     "sourceUrl": "https://pohjolanautokuljetus.fi/ryhmakuljetukset-rovaniemi/",
+     "readAt": "2026-12-03T13:17:51.003Z"
+    },
+    {
+     "about": "offer",
+     "value": "Matkataksa (Yli 4 matkustajaa), 2,10 € / km",
+     "sourceUrl": "https://pohjolanautokuljetus.fi/ryhmakuljetukset-rovaniemi/",
+     "readAt": "2026-12-03T13:17:51.003Z"
+    },
+    {
+     "about": "offer",
+     "value": "Aikaveloitus, 1,05 € / min",
+     "sourceUrl": "https://pohjolanautokuljetus.fi/ryhmakuljetukset-rovaniemi/",
+     "readAt": "2026-12-03T13:17:51.003Z"
+    },
+    {
+     "about": "offer",
+     "value": "Tavarankuljetuslisä, 6 €",
+     "sourceUrl": "https://pohjolanautokuljetus.fi/ryhmakuljetukset-rovaniemi/",
+     "readAt": "2026-12-03T13:17:51.003Z"
+    },
+    {
+     "about": "offer",
+     "value": "Henkilötaksi",
+     "sourceUrl": "https://pohjolanautokuljetus.fi/",
+     "readAt": "2026-12-03T13:17:51.003Z"
+    },
+    {
+     "about": "offer",
+     "value": "Invataksi",
+     "sourceUrl": "https://pohjolanautokuljetus.fi/",
+     "readAt": "2026-12-03T13:17:51.003Z"
+    },
+    {
+     "about": "offer",
+     "value": "Paaritaksi",
+     "sourceUrl": "https://pohjolanautokuljetus.fi/",
+     "readAt": "2026-12-03T13:17:51.003Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "phone: [ Soita 020 1555 199 ](tel:+358201555199)",
+     "sourceUrl": "https://pohjolanautokuljetus.fi/",
+     "readAt": "2026-12-03T13:17:51.003Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://pohjolanautokuljetus.fi/wp-content/uploads/2026/09/pohjolan-autokuljetus-logo-vaalea.png",
+     "sourceUrl": "https://pohjolanautokuljetus.fi/",
+     "readAt": "2026-12-03T13:17:51.003Z"
+    }
+   ],
+   "kind": "taxi",
+   "lat": 66.492907,
+   "lng": 25.713442,
+   "placed": "near-centre",
+   "logo": "https://pohjolanautokuljetus.fi/wp-content/uploads/2026/09/pohjolan-autokuljetus-logo-vaalea.png",
+   "source": "keenable"
+  },
+  {
+   "id": "door-santassleighflight-fi",
+   "name": "Santa's Sleigh Flight",
+   "town": "Rovaniemi",
+   "website": "https://santassleighflight.fi",
+   "offers": [
+    {
+     "name": "santa's sleigh flight",
+     "price": "from 10€/person"
+    }
+   ],
+   "hours": "OCTOBER, 28th – NOVEMBER: Mon – Sun: 10:00 – 18:00 DECEMBER, 1st – JANUARY, 10th: Mon – Sun: 09:00 – 20:00 JANUARY, 10th – MARCH: Mon – Sun: 10:00 – 19:00",
+   "email": "sales@santassleighflight.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Santa's Sleigh Flight",
+     "sourceUrl": "https://santassleighflight.fi/",
+     "readAt": "2026-12-03T13:17:51.004Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://santassleighflight.fi/",
+     "readAt": "2026-12-03T13:17:51.004Z"
+    },
+    {
+     "about": "hours",
+     "value": "OCTOBER, 28th – NOVEMBER: Mon – Sun: 10:00 – 18:00 DECEMBER, 1st – JANUARY, 10th: Mon – Sun: 09:00 – 20:00 JANUARY, 10th – MARCH: Mon – Sun: 10:00 – 19:00",
+     "sourceUrl": "https://santassleighflight.fi/",
+     "readAt": "2026-12-03T13:17:51.004Z"
+    },
+    {
+     "about": "email",
+     "value": "sales@santassleighflight.fi",
+     "sourceUrl": "https://santassleighflight.fi/it",
+     "readAt": "2026-12-03T13:17:51.004Z"
+    },
+    {
+     "about": "offer",
+     "value": "santa's sleigh flight, from 10€/person",
+     "sourceUrl": "https://santassleighflight.fi/",
+     "readAt": "2026-12-03T13:17:51.004Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://santassleighflight.fi/wp-content/uploads/2026/02/pngkey.com-google-review-logo-png-2133198-1920w.webp",
+     "sourceUrl": "https://santassleighflight.fi/",
+     "readAt": "2026-12-03T13:17:51.004Z"
+    }
+   ],
+   "kind": "attraction",
+   "lat": 66.51327,
+   "lng": 25.745736,
+   "placed": "near-centre",
+   "logo": "https://santassleighflight.fi/wp-content/uploads/2026/02/pngkey.com-google-review-logo-png-2133198-1920w.webp",
+   "source": "keenable"
+  },
+  {
    "id": "door-ranuaresort-com",
    "name": "Ranua Resort",
    "town": "Rovaniemi",
@@ -6410,6 +9275,168 @@
    "source": "keenable"
   },
   {
+   "id": "door-santaline-fi",
+   "name": "Santaline",
+   "town": "Rovaniemi",
+   "website": "https://santaline.fi",
+   "offers": [
+    {
+     "name": "Kemi-Tornio Airport (KEM) → Seaside Glass Villas, Kemi",
+     "price": "70,00 € (Standard), 105,00 € (Premium)"
+    },
+    {
+     "name": "Rovaniemi Airport (RVN) → Rovaniemi city centre",
+     "price": "96,00 € (Standard), 144,00 € (Premium)"
+    },
+    {
+     "name": "Rovaniemi city centre → Rovaniemi city centre",
+     "price": "68,00 € (Standard), 102,00 € (Premium)"
+    },
+    {
+     "name": "Rovaniemi Airport (RVN) → Arctic TreeHouse, Rovaniemi",
+     "price": "96,00 € (Standard), 144,00 € (Premium)"
+    },
+    {
+     "name": "Rovaniemi city centre → Arctic SnowHotel",
+     "price": "183,00 € (Standard), 274,50 € (Premium)"
+    },
+    {
+     "name": "Kemi-Tornio Airport (KEM) → Seaside Glass Villas, Kemi (Standard)",
+     "price": "70,00 €"
+    },
+    {
+     "name": "Kemi-Tornio Airport (KEM) → Seaside Glass Villas, Kemi (Premium)",
+     "price": "105,00 €"
+    },
+    {
+     "name": "Rovaniemi Airport (RVN) → Rovaniemi city centre (Standard)",
+     "price": "96,00 €"
+    },
+    {
+     "name": "Rovaniemi Airport (RVN) → Rovaniemi city centre (Premium)",
+     "price": "144,00 €"
+    },
+    {
+     "name": "Rovaniemi city centre → Rovaniemi city centre (Standard)",
+     "price": "68,00 €"
+    },
+    {
+     "name": "Rovaniemi city centre → Rovaniemi city centre (Premium)",
+     "price": "102,00 €"
+    },
+    {
+     "name": "Rovaniemi Airport (RVN) → Arctic TreeHouse, Rovaniemi (Standard)",
+     "price": "96,00 €"
+    }
+   ],
+   "phone": "+358 60 030 030; +358 400 691 401; +358 29 009 1090",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Santaline",
+     "sourceUrl": "https://santaline.fi/",
+     "readAt": "2026-12-03T13:17:51.005Z"
+    },
+    {
+     "about": "town",
+     "value": "Kemi and Rovaniemi",
+     "sourceUrl": "https://santaline.fi/contact/",
+     "readAt": "2026-12-03T13:17:51.005Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 60 030 030; +358 400 691 401; +358 29 009 1090",
+     "sourceUrl": "https://santaline.fi/contact/",
+     "readAt": "2026-12-03T13:17:51.005Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kemi-Tornio Airport (KEM) → Seaside Glass Villas, Kemi, 70,00 € (Standard), 105,00 € (Premium)",
+     "sourceUrl": "https://santaline.fi/",
+     "readAt": "2026-12-03T13:17:51.005Z"
+    },
+    {
+     "about": "offer",
+     "value": "Rovaniemi Airport (RVN) → Rovaniemi city centre, 96,00 € (Standard), 144,00 € (Premium)",
+     "sourceUrl": "https://santaline.fi/",
+     "readAt": "2026-12-03T13:17:51.005Z"
+    },
+    {
+     "about": "offer",
+     "value": "Rovaniemi city centre → Rovaniemi city centre, 68,00 € (Standard), 102,00 € (Premium)",
+     "sourceUrl": "https://santaline.fi/",
+     "readAt": "2026-12-03T13:17:51.005Z"
+    },
+    {
+     "about": "offer",
+     "value": "Rovaniemi Airport (RVN) → Arctic TreeHouse, Rovaniemi, 96,00 € (Standard), 144,00 € (Premium)",
+     "sourceUrl": "https://santaline.fi/",
+     "readAt": "2026-12-03T13:17:51.005Z"
+    },
+    {
+     "about": "offer",
+     "value": "Rovaniemi city centre → Arctic SnowHotel, 183,00 € (Standard), 274,50 € (Premium)",
+     "sourceUrl": "https://santaline.fi/",
+     "readAt": "2026-12-03T13:17:51.005Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kemi-Tornio Airport (KEM) → Seaside Glass Villas, Kemi (Standard), 70,00 €",
+     "sourceUrl": "https://santaline.fi/prices/",
+     "readAt": "2026-12-03T13:17:51.005Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kemi-Tornio Airport (KEM) → Seaside Glass Villas, Kemi (Premium), 105,00 €",
+     "sourceUrl": "https://santaline.fi/prices/",
+     "readAt": "2026-12-03T13:17:51.005Z"
+    },
+    {
+     "about": "offer",
+     "value": "Rovaniemi Airport (RVN) → Rovaniemi city centre (Standard), 96,00 €",
+     "sourceUrl": "https://santaline.fi/prices/",
+     "readAt": "2026-12-03T13:17:51.005Z"
+    },
+    {
+     "about": "offer",
+     "value": "Rovaniemi Airport (RVN) → Rovaniemi city centre (Premium), 144,00 €",
+     "sourceUrl": "https://santaline.fi/prices/",
+     "readAt": "2026-12-03T13:17:51.005Z"
+    },
+    {
+     "about": "offer",
+     "value": "Rovaniemi city centre → Rovaniemi city centre (Standard), 68,00 €",
+     "sourceUrl": "https://santaline.fi/prices/",
+     "readAt": "2026-12-03T13:17:51.005Z"
+    },
+    {
+     "about": "offer",
+     "value": "Rovaniemi city centre → Rovaniemi city centre (Premium), 102,00 €",
+     "sourceUrl": "https://santaline.fi/prices/",
+     "readAt": "2026-12-03T13:17:51.005Z"
+    },
+    {
+     "about": "offer",
+     "value": "Rovaniemi Airport (RVN) → Arctic TreeHouse, Rovaniemi (Standard), 96,00 €",
+     "sourceUrl": "https://santaline.fi/prices/",
+     "readAt": "2026-12-03T13:17:51.005Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: [ Book now ](https://santaline.fi/book/)",
+     "sourceUrl": "https://santaline.fi/",
+     "readAt": "2026-12-03T13:17:51.005Z"
+    }
+   ],
+   "kind": "taxi",
+   "lat": 66.498207,
+   "lng": 25.732868,
+   "placed": "near-centre",
+   "source": "keenable"
+  },
+  {
    "id": "door-arctoslapland-com",
    "name": "Arctos Lapland",
    "town": "Rovaniemi",
@@ -6510,6 +9537,170 @@
    "lng": 25.753865,
    "placed": "near-centre",
    "logo": "https://www.arctoslapland.com/favicon.ico",
+   "source": "keenable"
+  },
+  {
+   "id": "door-kutilan-fi",
+   "name": "Kutilan Liikenne",
+   "town": "Rovaniemi",
+   "website": "https://kutilan.fi",
+   "offers": [
+    {
+     "name": "PREMIUM MINIBUS service"
+    },
+    {
+     "name": "Reittiliikenne"
+    },
+    {
+     "name": "Tilausliikennepalvelut"
+    },
+    {
+     "name": "Matkaliput"
+    },
+    {
+     "name": "kertamaksu"
+    },
+    {
+     "name": "työmatkalippu"
+    },
+    {
+     "name": "seutulippu"
+    },
+    {
+     "name": "kaupunkilippu"
+    },
+    {
+     "name": "paikallisliikenteen linja numero 9"
+    },
+    {
+     "name": "koululaiskuljetukset"
+    },
+    {
+     "name": "Large buses"
+    },
+    {
+     "name": "Minibuses"
+    }
+   ],
+   "phone": "+358 16 364 300",
+   "email": "info@kutilan.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kutilan Liikenne",
+     "sourceUrl": "https://kutilan.fi/",
+     "readAt": "2026-12-03T13:17:48.976Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://kutilan.fi/fi/premium",
+     "readAt": "2026-12-03T13:17:48.976Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 16 364 300",
+     "sourceUrl": "https://kutilan.fi/fi/premium",
+     "readAt": "2026-12-03T13:17:48.976Z"
+    },
+    {
+     "about": "email",
+     "value": "info@kutilan.fi",
+     "sourceUrl": "https://kutilan.fi/fi/premium",
+     "readAt": "2026-12-03T13:17:48.976Z"
+    },
+    {
+     "about": "offer",
+     "value": "PREMIUM MINIBUS service",
+     "sourceUrl": "https://kutilan.fi/fi/premium",
+     "readAt": "2026-12-03T13:17:48.976Z"
+    },
+    {
+     "about": "offer",
+     "value": "Reittiliikenne",
+     "sourceUrl": "https://kutilan.fi/fi/yritys",
+     "readAt": "2026-12-03T13:17:48.976Z"
+    },
+    {
+     "about": "offer",
+     "value": "Tilausliikennepalvelut",
+     "sourceUrl": "https://kutilan.fi/fi/yritys",
+     "readAt": "2026-12-03T13:17:48.976Z"
+    },
+    {
+     "about": "offer",
+     "value": "Matkaliput",
+     "sourceUrl": "https://kutilan.fi/fi/yritys",
+     "readAt": "2026-12-03T13:17:48.976Z"
+    },
+    {
+     "about": "offer",
+     "value": "kertamaksu",
+     "sourceUrl": "https://kutilan.fi/fi/yritys",
+     "readAt": "2026-12-03T13:17:48.976Z"
+    },
+    {
+     "about": "offer",
+     "value": "työmatkalippu",
+     "sourceUrl": "https://kutilan.fi/fi/yritys",
+     "readAt": "2026-12-03T13:17:48.976Z"
+    },
+    {
+     "about": "offer",
+     "value": "seutulippu",
+     "sourceUrl": "https://kutilan.fi/fi/yritys",
+     "readAt": "2026-12-03T13:17:48.976Z"
+    },
+    {
+     "about": "offer",
+     "value": "kaupunkilippu",
+     "sourceUrl": "https://kutilan.fi/fi/yritys",
+     "readAt": "2026-12-03T13:17:48.976Z"
+    },
+    {
+     "about": "offer",
+     "value": "paikallisliikenteen linja numero 9",
+     "sourceUrl": "https://kutilan.fi/fi/yritys",
+     "readAt": "2026-12-03T13:17:48.976Z"
+    },
+    {
+     "about": "offer",
+     "value": "koululaiskuljetukset",
+     "sourceUrl": "https://kutilan.fi/fi/yritys",
+     "readAt": "2026-12-03T13:17:48.976Z"
+    },
+    {
+     "about": "offer",
+     "value": "Large buses",
+     "sourceUrl": "https://kutilan.fi/en/charters-fleet",
+     "readAt": "2026-12-03T13:17:48.976Z"
+    },
+    {
+     "about": "offer",
+     "value": "Minibuses",
+     "sourceUrl": "https://kutilan.fi/en/charters-fleet",
+     "readAt": "2026-12-03T13:17:48.976Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Emme aja liian suurilla autoilla: matkalippujen verkkomyynnin avulla voimme osoittaa sopivan kokoisen auton kullekin ajolle.",
+     "sourceUrl": "https://kutilan.fi/fi/yritys",
+     "readAt": "2026-12-03T13:17:48.976Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://kutilan.fi/application/themes/kutila/images/kutilan-liikenne.logo.png",
+     "sourceUrl": "https://kutilan.fi/",
+     "readAt": "2026-12-03T13:17:48.976Z"
+    }
+   ],
+   "kind": "taxi",
+   "lat": 66.494779,
+   "lng": 25.729413,
+   "placed": "near-centre",
+   "logo": "https://kutilan.fi/application/themes/kutila/images/kutilan-liikenne.logo.png",
    "source": "keenable"
   },
   {
@@ -7063,6 +10254,364 @@
    "source": "keenable"
   },
   {
+   "id": "door-snowglow-fi",
+   "name": "Rovaniemi SnowGlow Winterpark",
+   "town": "Rovaniemi",
+   "website": "https://snowglow.fi",
+   "offers": [
+    {
+     "name": "Aurora hunting",
+     "price": "Adult 120€"
+    },
+    {
+     "name": "karnevaali pelit",
+     "price": "3 €/kappale, 2 kpl hintaan 5 €"
+    },
+    {
+     "name": "mini moottorikelkat",
+     "price": "15€ per henkilö"
+    },
+    {
+     "name": "Ice Skating"
+    },
+    {
+     "name": "Banana Boat"
+    },
+    {
+     "name": "Tubing Slide"
+    },
+    {
+     "name": "Mini Snowmobiles"
+    },
+    {
+     "name": "Dazzling Lights"
+    },
+    {
+     "name": "Aurora Hunting Experience"
+    },
+    {
+     "name": "Snow Glow Entry"
+    },
+    {
+     "name": "Valoveistokset"
+    },
+    {
+     "name": "Lumiliukumäet"
+    }
+   ],
+   "hours": "18 Nov 2026 - 7 March 2027 Daily from 11am - 8pm",
+   "email": "sales@snowglow.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Rovaniemi SnowGlow Winterpark",
+     "sourceUrl": "https://www.snowglow.fi/",
+     "readAt": "2026-12-03T13:17:48.981Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://www.snowglow.fi/",
+     "readAt": "2026-12-03T13:17:48.981Z"
+    },
+    {
+     "about": "hours",
+     "value": "18 Nov 2026 - 7 March 2027 Daily from 11am - 8pm",
+     "sourceUrl": "https://www.snowglow.fi/",
+     "readAt": "2026-12-03T13:17:48.981Z"
+    },
+    {
+     "about": "email",
+     "value": "sales@snowglow.fi",
+     "sourceUrl": "https://www.snowglow.fi/fi/work-for-us",
+     "readAt": "2026-12-03T13:17:48.981Z"
+    },
+    {
+     "about": "offer",
+     "value": "Aurora hunting, Adult 120€",
+     "sourceUrl": "https://www.snowglow.fi/post/aurora-hunting",
+     "readAt": "2026-12-03T13:17:48.981Z"
+    },
+    {
+     "about": "offer",
+     "value": "karnevaali pelit, 3 €/kappale, 2 kpl hintaan 5 €",
+     "sourceUrl": "https://www.snowglow.fi/fi/attractions",
+     "readAt": "2026-12-03T13:17:48.981Z"
+    },
+    {
+     "about": "offer",
+     "value": "mini moottorikelkat, 15€ per henkilö",
+     "sourceUrl": "https://www.snowglow.fi/fi/attractions",
+     "readAt": "2026-12-03T13:17:48.981Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ice Skating",
+     "sourceUrl": "https://www.snowglow.fi/",
+     "readAt": "2026-12-03T13:17:48.981Z"
+    },
+    {
+     "about": "offer",
+     "value": "Banana Boat",
+     "sourceUrl": "https://www.snowglow.fi/",
+     "readAt": "2026-12-03T13:17:48.981Z"
+    },
+    {
+     "about": "offer",
+     "value": "Tubing Slide",
+     "sourceUrl": "https://www.snowglow.fi/",
+     "readAt": "2026-12-03T13:17:48.981Z"
+    },
+    {
+     "about": "offer",
+     "value": "Mini Snowmobiles",
+     "sourceUrl": "https://www.snowglow.fi/",
+     "readAt": "2026-12-03T13:17:48.981Z"
+    },
+    {
+     "about": "offer",
+     "value": "Dazzling Lights",
+     "sourceUrl": "https://www.snowglow.fi/",
+     "readAt": "2026-12-03T13:17:48.981Z"
+    },
+    {
+     "about": "offer",
+     "value": "Aurora Hunting Experience",
+     "sourceUrl": "https://www.snowglow.fi/",
+     "readAt": "2026-12-03T13:17:48.981Z"
+    },
+    {
+     "about": "offer",
+     "value": "Snow Glow Entry",
+     "sourceUrl": "https://www.snowglow.fi/",
+     "readAt": "2026-12-03T13:17:48.981Z"
+    },
+    {
+     "about": "offer",
+     "value": "Valoveistokset",
+     "sourceUrl": "https://www.snowglow.fi/fi/attractions",
+     "readAt": "2026-12-03T13:17:48.981Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lumiliukumäet",
+     "sourceUrl": "https://www.snowglow.fi/fi/attractions",
+     "readAt": "2026-12-03T13:17:48.981Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Book your seat now and experience something amazing!",
+     "sourceUrl": "https://www.snowglow.fi/post/aurora-hunting",
+     "readAt": "2026-12-03T13:17:48.981Z"
+    }
+   ],
+   "kind": "attraction",
+   "lat": 66.497573,
+   "lng": 25.745384,
+   "placed": "near-centre",
+   "source": "keenable"
+  },
+  {
+   "id": "door-santaclauscityoffice-com",
+   "name": "Santa Claus City Office",
+   "town": "Rovaniemi",
+   "website": "https://santaclauscityoffice.com",
+   "offers": [
+    {
+     "name": "Meet Santa",
+     "price": "Free"
+    },
+    {
+     "name": "Aurora Borealis with Santa Claus",
+     "price": "350€ per person"
+    },
+    {
+     "name": "Luxury Aurora Borealis Experience with Santa Claus",
+     "price": "350 € per person"
+    },
+    {
+     "name": "Santa’s Countryside Home"
+    },
+    {
+     "name": "Santa Art"
+    },
+    {
+     "name": "Santa photos on USB stick"
+    },
+    {
+     "name": "Aurora & Santa at Saariniemi Estate"
+    },
+    {
+     "name": "Ultimate Lapland Deluxe Experience"
+    }
+   ],
+   "hours": "15.11.2025 - 15.4.2026 11:00 – 21:00 (11 am–9 pm) Open until 22:00 (10 pm) if guests are still waiting to meet him",
+   "phone": "+358 40 567 4500",
+   "email": "info@santaclauscityoffice.com",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Santa Claus City Office",
+     "sourceUrl": "https://santaclauscityoffice.com/",
+     "readAt": "2026-12-03T13:17:48.982Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://santaclauscityoffice.com/",
+     "readAt": "2026-12-03T13:17:48.982Z"
+    },
+    {
+     "about": "hours",
+     "value": "15.11.2025 - 15.4.2026 11:00 – 21:00 (11 am–9 pm) Open until 22:00 (10 pm) if guests are still waiting to meet him",
+     "sourceUrl": "https://santaclauscityoffice.com/",
+     "readAt": "2026-12-03T13:17:48.982Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 567 4500",
+     "sourceUrl": "https://santaclauscityoffice.com/privacy-policy/",
+     "readAt": "2026-12-03T13:17:48.982Z"
+    },
+    {
+     "about": "email",
+     "value": "info@santaclauscityoffice.com",
+     "sourceUrl": "https://santaclauscityoffice.com/privacy-policy/",
+     "readAt": "2026-12-03T13:17:48.982Z"
+    },
+    {
+     "about": "offer",
+     "value": "Meet Santa, Free",
+     "sourceUrl": "https://santaclauscityoffice.com/",
+     "readAt": "2026-12-03T13:17:48.982Z"
+    },
+    {
+     "about": "offer",
+     "value": "Aurora Borealis with Santa Claus, 350€ per person",
+     "sourceUrl": "https://santaclauscityoffice.com/aurora-experiences/",
+     "readAt": "2026-12-03T13:17:48.982Z"
+    },
+    {
+     "about": "offer",
+     "value": "Luxury Aurora Borealis Experience with Santa Claus, 350 € per person",
+     "sourceUrl": "https://santaclauscityoffice.com/aurora-experiences/",
+     "readAt": "2026-12-03T13:17:48.982Z"
+    },
+    {
+     "about": "offer",
+     "value": "Santa’s Countryside Home",
+     "sourceUrl": "https://santaclauscityoffice.com/",
+     "readAt": "2026-12-03T13:17:48.982Z"
+    },
+    {
+     "about": "offer",
+     "value": "Santa Art",
+     "sourceUrl": "https://santaclauscityoffice.com/",
+     "readAt": "2026-12-03T13:17:48.982Z"
+    },
+    {
+     "about": "offer",
+     "value": "Santa photos on USB stick",
+     "sourceUrl": "https://santaclauscityoffice.com/",
+     "readAt": "2026-12-03T13:17:48.982Z"
+    },
+    {
+     "about": "offer",
+     "value": "Aurora & Santa at Saariniemi Estate",
+     "sourceUrl": "https://santaclauscityoffice.com/luxury-meeting/",
+     "readAt": "2026-12-03T13:17:48.982Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ultimate Lapland Deluxe Experience",
+     "sourceUrl": "https://santaclauscityoffice.com/luxury-meeting/",
+     "readAt": "2026-12-03T13:17:48.982Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: **Visit our webshop** to order your personal Santa photos online.",
+     "sourceUrl": "https://santaclauscityoffice.com/",
+     "readAt": "2026-12-03T13:17:48.982Z"
+    }
+   ],
+   "kind": "attraction",
+   "lat": 66.50234,
+   "lng": 25.754827,
+   "placed": "near-centre",
+   "source": "keenable"
+  },
+  {
+   "id": "door-liikenneniemela-fi",
+   "name": "Liikenne O. Niemelä Oy",
+   "town": "Rovaniemi",
+   "website": "https://liikenneniemela.fi",
+   "offers": [
+    {
+     "name": "Charter bus"
+    },
+    {
+     "name": "Tilausajot"
+    }
+   ],
+   "phone": "016 312280",
+   "email": "tilausajo@liikenneniemela.fi",
+   "bookingMethod": "email",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Liikenne O. Niemelä Oy",
+     "sourceUrl": "http://liikenneniemela.fi/fi/Ota_yhteytt%C3%A4",
+     "readAt": "2026-12-03T13:17:48.983Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "http://liikenneniemela.fi/fi/Ota_yhteytt%C3%A4",
+     "readAt": "2026-12-03T13:17:48.983Z"
+    },
+    {
+     "about": "phone",
+     "value": "016 312280",
+     "sourceUrl": "http://liikenneniemela.fi/fi/Ota_yhteytt%C3%A4",
+     "readAt": "2026-12-03T13:17:48.983Z"
+    },
+    {
+     "about": "email",
+     "value": "tilausajo@liikenneniemela.fi",
+     "sourceUrl": "http://liikenneniemela.fi/fi/Ota_yhteytt%C3%A4",
+     "readAt": "2026-12-03T13:17:48.983Z"
+    },
+    {
+     "about": "offer",
+     "value": "Charter bus",
+     "sourceUrl": "https://liikenneniemela.fi/en/charters/",
+     "readAt": "2026-12-03T13:17:48.983Z"
+    },
+    {
+     "about": "offer",
+     "value": "Tilausajot",
+     "sourceUrl": "https://liikenneniemela.fi/tilausajot/",
+     "readAt": "2026-12-03T13:17:48.983Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "email: Sähköposti:",
+     "sourceUrl": "http://liikenneniemela.fi/fi/Ota_yhteytt%C3%A4",
+     "readAt": "2026-12-03T13:17:48.983Z"
+    }
+   ],
+   "kind": "bus charter",
+   "lat": 66.505909,
+   "lng": 25.748828,
+   "placed": "near-centre",
+   "source": "keenable"
+  },
+  {
    "id": "door-christmashousesafaris-com",
    "name": "Christmas House Safaris",
    "town": "Rovaniemi",
@@ -7230,9 +10779,614 @@
    "placed": "near-centre",
    "logo": "https://christmashousesafaris.com/favicon.ico",
    "source": "keenable"
+  },
+  {
+   "id": "door-santaclauscottage-fi",
+   "name": "Santa Claus Cottage",
+   "town": "Rovaniemi",
+   "website": "https://santaclauscottage.fi",
+   "offers": [
+    {
+     "name": "Private meetings with Santa Claus in winter"
+    },
+    {
+     "name": "Private Santa meetings in summer"
+    },
+    {
+     "name": "Electric snowmobile excursions"
+    },
+    {
+     "name": "Reindeer rides"
+    },
+    {
+     "name": "Electric fat biking adventures"
+    },
+    {
+     "name": "Northern lights safaris"
+    },
+    {
+     "name": "Private Meeting with Santa in Summer in Rovaniemi"
+    }
+   ],
+   "hours": "year-round",
+   "phone": "+358 44 248 4116",
+   "email": "sales@porovaara.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Santa Claus Cottage",
+     "sourceUrl": "https://santaclauscottage.fi/",
+     "readAt": "2026-12-03T13:17:48.984Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://santaclauscottage.fi/",
+     "readAt": "2026-12-03T13:17:48.984Z"
+    },
+    {
+     "about": "hours",
+     "value": "year-round",
+     "sourceUrl": "https://santaclauscottage.fi/",
+     "readAt": "2026-12-03T13:17:48.984Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 44 248 4116",
+     "sourceUrl": "https://santaclauscottage.fi/info/contact-us",
+     "readAt": "2026-12-03T13:17:48.984Z"
+    },
+    {
+     "about": "email",
+     "value": "sales@porovaara.fi",
+     "sourceUrl": "https://santaclauscottage.fi/info/contact-us",
+     "readAt": "2026-12-03T13:17:48.984Z"
+    },
+    {
+     "about": "offer",
+     "value": "Private meetings with Santa Claus in winter",
+     "sourceUrl": "https://santaclauscottage.fi/",
+     "readAt": "2026-12-03T13:17:48.984Z"
+    },
+    {
+     "about": "offer",
+     "value": "Private Santa meetings in summer",
+     "sourceUrl": "https://santaclauscottage.fi/",
+     "readAt": "2026-12-03T13:17:48.984Z"
+    },
+    {
+     "about": "offer",
+     "value": "Electric snowmobile excursions",
+     "sourceUrl": "https://santaclauscottage.fi/",
+     "readAt": "2026-12-03T13:17:48.984Z"
+    },
+    {
+     "about": "offer",
+     "value": "Reindeer rides",
+     "sourceUrl": "https://santaclauscottage.fi/",
+     "readAt": "2026-12-03T13:17:48.984Z"
+    },
+    {
+     "about": "offer",
+     "value": "Electric fat biking adventures",
+     "sourceUrl": "https://santaclauscottage.fi/",
+     "readAt": "2026-12-03T13:17:48.984Z"
+    },
+    {
+     "about": "offer",
+     "value": "Northern lights safaris",
+     "sourceUrl": "https://santaclauscottage.fi/",
+     "readAt": "2026-12-03T13:17:48.984Z"
+    },
+    {
+     "about": "offer",
+     "value": "Private Meeting with Santa in Summer in Rovaniemi",
+     "sourceUrl": "https://santaclauscottage.fi/meet-santa-in-summer",
+     "readAt": "2026-12-03T13:17:48.984Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: ##### 7. Sources of personal information",
+     "sourceUrl": "https://santaclauscottage.fi/privacy-policy",
+     "readAt": "2026-12-03T13:17:48.984Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 66.542549,
+   "lng": 25.84884,
+   "placed": "geocoded",
+   "source": "keenable"
+  },
+  {
+   "id": "door-ruka-fi",
+   "name": "Ruka",
+   "town": "Rovaniemi",
+   "website": "https://ruka.fi",
+   "offers": [
+    {
+     "name": "Ski school introductory offer for the first beginner lesson: three hours equipment rental set",
+     "price": "12 years and up: X€ / children: X€"
+    },
+    {
+     "name": "50min adapted vertical skiing",
+     "price": "69 €"
+    },
+    {
+     "name": "1h 45min adapted vertical skiing",
+     "price": "138 €"
+    },
+    {
+     "name": "1h 45min adapted Bi-Ski sledge skiing, incl. if desired, an assistant's guidance on guided sledge skiing",
+     "price": "138 €"
+    },
+    {
+     "name": "Bi-ski sledge rental for lessons",
+     "price": "X €"
+    },
+    {
+     "name": "Bi-ski sledge rental for personal use; 10:00–13:00 / 13:30–16:30",
+     "price": "X €"
+    },
+    {
+     "name": "Arktinen sähkömoottorikelkkasafari",
+     "price": "Alkaen 159.00€"
+    },
+    {
+     "name": "Laskettelun starttitunti",
+     "price": "Alkaen 140.00€"
+    },
+    {
+     "name": "Lumikenkäretki Valtavaaran huipulle",
+     "price": "Alkaen 95.00€"
+    },
+    {
+     "name": "Lumikenkäretki pilkkimään",
+     "price": "Alkaen 89.00€"
+    },
+    {
+     "name": "Talviretki sähköfatbikella",
+     "price": "Alkaen 120.00€"
+    },
+    {
+     "name": "Winter Explorer Camp -seikkailuretki",
+     "price": "Alkaen 85.00€"
+    }
+   ],
+   "hours": "Available every day from 10 am to 5 pm.",
+   "phone": "+358 40 689 6802",
+   "email": "info@rukakuusamo.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ruka",
+     "sourceUrl": "https://www.ruka.fi/fi",
+     "readAt": "2026-12-03T13:17:48.985Z"
+    },
+    {
+     "about": "hours",
+     "value": "Available every day from 10 am to 5 pm.",
+     "sourceUrl": "https://www.ruka.fi/en/events/skischool-privatelesson",
+     "readAt": "2026-12-03T13:17:48.985Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 689 6802",
+     "sourceUrl": "https://www.ruka.fi/en/services-and-contact-details",
+     "readAt": "2026-12-03T13:17:48.985Z"
+    },
+    {
+     "about": "email",
+     "value": "info@rukakuusamo.fi",
+     "sourceUrl": "https://www.ruka.fi/en/services-and-contact-details",
+     "readAt": "2026-12-03T13:17:48.985Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ski school introductory offer for the first beginner lesson: three hours equipment rental set, 12 years and up: X€ / children: X€",
+     "sourceUrl": "https://www.ruka.fi/en/events/skischool-privatelesson",
+     "readAt": "2026-12-03T13:17:48.985Z"
+    },
+    {
+     "about": "offer",
+     "value": "50min adapted vertical skiing, 69 €",
+     "sourceUrl": "https://www.ruka.fi/en/events/skischool-privatelesson",
+     "readAt": "2026-12-03T13:17:48.985Z"
+    },
+    {
+     "about": "offer",
+     "value": "1h 45min adapted vertical skiing, 138 €",
+     "sourceUrl": "https://www.ruka.fi/en/events/skischool-privatelesson",
+     "readAt": "2026-12-03T13:17:48.985Z"
+    },
+    {
+     "about": "offer",
+     "value": "1h 45min adapted Bi-Ski sledge skiing, incl. if desired, an assistant's guidance on guided sledge skiing, 138 €",
+     "sourceUrl": "https://www.ruka.fi/en/events/skischool-privatelesson",
+     "readAt": "2026-12-03T13:17:48.985Z"
+    },
+    {
+     "about": "offer",
+     "value": "Bi-ski sledge rental for lessons, X €",
+     "sourceUrl": "https://www.ruka.fi/en/events/skischool-privatelesson",
+     "readAt": "2026-12-03T13:17:48.985Z"
+    },
+    {
+     "about": "offer",
+     "value": "Bi-ski sledge rental for personal use; 10:00–13:00 / 13:30–16:30, X €",
+     "sourceUrl": "https://www.ruka.fi/en/events/skischool-privatelesson",
+     "readAt": "2026-12-03T13:17:48.985Z"
+    },
+    {
+     "about": "offer",
+     "value": "Arktinen sähkömoottorikelkkasafari, Alkaen 159.00€",
+     "sourceUrl": "https://www.ruka.fi/fi/hiihtokeskus/ruka-guides",
+     "readAt": "2026-12-03T13:17:48.985Z"
+    },
+    {
+     "about": "offer",
+     "value": "Laskettelun starttitunti, Alkaen 140.00€",
+     "sourceUrl": "https://www.ruka.fi/fi/hiihtokeskus/ruka-guides",
+     "readAt": "2026-12-03T13:17:48.985Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lumikenkäretki Valtavaaran huipulle, Alkaen 95.00€",
+     "sourceUrl": "https://www.ruka.fi/fi/hiihtokeskus/ruka-guides",
+     "readAt": "2026-12-03T13:17:48.985Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lumikenkäretki pilkkimään, Alkaen 89.00€",
+     "sourceUrl": "https://www.ruka.fi/fi/hiihtokeskus/ruka-guides",
+     "readAt": "2026-12-03T13:17:48.985Z"
+    },
+    {
+     "about": "offer",
+     "value": "Talviretki sähköfatbikella, Alkaen 120.00€",
+     "sourceUrl": "https://www.ruka.fi/fi/hiihtokeskus/ruka-guides",
+     "readAt": "2026-12-03T13:17:48.985Z"
+    },
+    {
+     "about": "offer",
+     "value": "Winter Explorer Camp -seikkailuretki, Alkaen 85.00€",
+     "sourceUrl": "https://www.ruka.fi/fi/hiihtokeskus/ruka-guides",
+     "readAt": "2026-12-03T13:17:48.985Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: ### Osta kausikortti",
+     "sourceUrl": "https://www.ruka.fi/fi",
+     "readAt": "2026-12-03T13:17:48.985Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://ruka.fi/sites/ruka/files/ruka-logo.png",
+     "sourceUrl": "https://www.ruka.fi/fi",
+     "readAt": "2026-12-03T13:17:48.985Z"
+    }
+   ],
+   "kind": "tour guide",
+   "lat": 66.511135,
+   "lng": 25.749386,
+   "placed": "near-centre",
+   "logo": "https://ruka.fi/sites/ruka/files/ruka-logo.png",
+   "source": "keenable"
+  },
+  {
+   "id": "door-northernadventures-fi",
+   "name": "NORTHERN ADVENTURES OY",
+   "town": "Rovaniemi",
+   "website": "https://northernadventures.fi",
+   "offers": [
+    {
+     "name": "sleigh ride in Rovaniemi"
+    }
+   ],
+   "phone": "+358 45 851 1303",
+   "email": "info@northernadventures.fi",
+   "bookingMethod": "form",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "NORTHERN ADVENTURES OY",
+     "sourceUrl": "https://northernadventures.fi/contact-us.html",
+     "readAt": "2026-12-03T13:17:48.986Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://northernadventures.fi/",
+     "readAt": "2026-12-03T13:17:48.986Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 45 851 1303",
+     "sourceUrl": "https://northernadventures.fi/contact-us.html",
+     "readAt": "2026-12-03T13:17:48.986Z"
+    },
+    {
+     "about": "email",
+     "value": "info@northernadventures.fi",
+     "sourceUrl": "https://northernadventures.fi/contact-us.html",
+     "readAt": "2026-12-03T13:17:48.986Z"
+    },
+    {
+     "about": "offer",
+     "value": "sleigh ride in Rovaniemi",
+     "sourceUrl": "https://northernadventures.fi/",
+     "readAt": "2026-12-03T13:17:48.986Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "form: **Contact Us**\nHave a question? Send us a message and we’ll get back to you as soon as possible – usually the same day.",
+     "sourceUrl": "https://northernadventures.fi/contact-us.html",
+     "readAt": "2026-12-03T13:17:48.986Z"
+    }
+   ],
+   "kind": "cabin",
+   "lat": 66.515548,
+   "lng": 25.738486,
+   "placed": "near-centre",
+   "source": "keenable"
   }
  ],
  "updates": {
+  "door-osm-way-199884717": {
+   "website": "https://guesthouseborealis.com",
+   "offers": [
+    {
+     "name": "1 HH/Guest",
+     "price": "69€"
+    },
+    {
+     "name": "2 HH/Guests",
+     "price": "90€"
+    },
+    {
+     "name": "3 HH/Guests",
+     "price": "120€"
+    },
+    {
+     "name": "Huoneistot",
+     "price": "180€"
+    },
+    {
+     "name": "Saunaelämys",
+     "price": "70 e/henkilö"
+    }
+   ],
+   "hours": "Kesäkausi: toukokuu–lokakuu; Talvikausi: marraskuu–huhtikuu",
+   "phone": "+358 44 3131 771",
+   "email": "info@guesthouseborealis.com",
+   "bookingMethod": "unknown",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Guesthouse Borealis",
+     "sourceUrl": "https://www.openstreetmap.org/way/199884717",
+     "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hostel",
+     "sourceUrl": "https://www.openstreetmap.org/way/199884717",
+     "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.5000577",
+     "sourceUrl": "https://www.openstreetmap.org/way/199884717",
+     "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "25.704552",
+     "sourceUrl": "https://www.openstreetmap.org/way/199884717",
+     "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Kesäkausi: toukokuu–lokakuu; Talvikausi: marraskuu–huhtikuu",
+     "sourceUrl": "https://www.guesthouseborealis.com/saunaelamys/",
+     "readAt": "2026-12-03T13:16:05.938Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 44 3131 771",
+     "sourceUrl": "https://www.guesthouseborealis.com/kartta/",
+     "readAt": "2026-12-03T13:16:05.938Z"
+    },
+    {
+     "about": "email",
+     "value": "info@guesthouseborealis.com",
+     "sourceUrl": "https://www.guesthouseborealis.com/kartta/",
+     "readAt": "2026-12-03T13:16:05.938Z"
+    },
+    {
+     "about": "offer",
+     "value": "1 HH/Guest, 69€",
+     "sourceUrl": "https://www.guesthouseborealis.com/hinnasto/",
+     "readAt": "2026-12-03T13:16:05.938Z"
+    },
+    {
+     "about": "offer",
+     "value": "2 HH/Guests, 90€",
+     "sourceUrl": "https://www.guesthouseborealis.com/hinnasto/",
+     "readAt": "2026-12-03T13:16:05.938Z"
+    },
+    {
+     "about": "offer",
+     "value": "3 HH/Guests, 120€",
+     "sourceUrl": "https://www.guesthouseborealis.com/hinnasto/",
+     "readAt": "2026-12-03T13:16:05.938Z"
+    },
+    {
+     "about": "offer",
+     "value": "Huoneistot, 180€",
+     "sourceUrl": "https://www.guesthouseborealis.com/hinnasto/",
+     "readAt": "2026-12-03T13:16:05.938Z"
+    },
+    {
+     "about": "offer",
+     "value": "Saunaelämys, 70 e/henkilö",
+     "sourceUrl": "https://www.guesthouseborealis.com/saunaelamys/",
+     "readAt": "2026-12-03T13:16:05.938Z"
+    }
+   ],
+   "source": "keenable+osm"
+  },
+  "door-osm-way-202174949": {
+   "website": "https://guesthouse-arctic-heart.hotelsinfinland.net/en/",
+   "offers": [
+    {
+     "name": "rooms"
+    },
+    {
+     "name": "snow shoes"
+    },
+    {
+     "name": "bicycles"
+    },
+    {
+     "name": "single rooms"
+    },
+    {
+     "name": "double rooms"
+    },
+    {
+     "name": "dormitories"
+    },
+    {
+     "name": "snow shoe walking trips"
+    },
+    {
+     "name": "adventures to wilderness"
+    },
+    {
+     "name": "e-bike tours"
+    },
+    {
+     "name": "guided snow shoe walking"
+    },
+    {
+     "name": "ebike tours"
+    },
+    {
+     "name": "rent the bike"
+    }
+   ],
+   "bookingMethod": "unknown",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Guesthouse Arctic Heart",
+     "sourceUrl": "https://www.openstreetmap.org/way/202174949",
+     "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hostel",
+     "sourceUrl": "https://www.openstreetmap.org/way/202174949",
+     "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.5048383",
+     "sourceUrl": "https://www.openstreetmap.org/way/202174949",
+     "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "25.7189245",
+     "sourceUrl": "https://www.openstreetmap.org/way/202174949",
+     "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://guesthouse-arctic-heart.hotelsinfinland.net/en/",
+     "sourceUrl": "https://www.openstreetmap.org/way/202174949",
+     "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "offer",
+     "value": "rooms",
+     "sourceUrl": "https://arcticheart.fi",
+     "readAt": "2026-12-03T13:16:05.956Z"
+    },
+    {
+     "about": "offer",
+     "value": "snow shoes",
+     "sourceUrl": "https://arcticheart.fi",
+     "readAt": "2026-12-03T13:16:05.956Z"
+    },
+    {
+     "about": "offer",
+     "value": "bicycles",
+     "sourceUrl": "https://arcticheart.fi",
+     "readAt": "2026-12-03T13:16:05.956Z"
+    },
+    {
+     "about": "offer",
+     "value": "single rooms",
+     "sourceUrl": "https://arcticheart.fi/en",
+     "readAt": "2026-12-03T13:16:05.956Z"
+    },
+    {
+     "about": "offer",
+     "value": "double rooms",
+     "sourceUrl": "https://arcticheart.fi/en",
+     "readAt": "2026-12-03T13:16:05.956Z"
+    },
+    {
+     "about": "offer",
+     "value": "dormitories",
+     "sourceUrl": "https://arcticheart.fi/en",
+     "readAt": "2026-12-03T13:16:05.956Z"
+    },
+    {
+     "about": "offer",
+     "value": "snow shoe walking trips",
+     "sourceUrl": "https://arcticheart.fi/en",
+     "readAt": "2026-12-03T13:16:05.956Z"
+    },
+    {
+     "about": "offer",
+     "value": "adventures to wilderness",
+     "sourceUrl": "https://arcticheart.fi/en",
+     "readAt": "2026-12-03T13:16:05.956Z"
+    },
+    {
+     "about": "offer",
+     "value": "e-bike tours",
+     "sourceUrl": "https://arcticheart.fi/en",
+     "readAt": "2026-12-03T13:16:05.956Z"
+    },
+    {
+     "about": "offer",
+     "value": "guided snow shoe walking",
+     "sourceUrl": "https://arcticheart.fi/en",
+     "readAt": "2026-12-03T13:16:05.956Z"
+    },
+    {
+     "about": "offer",
+     "value": "ebike tours",
+     "sourceUrl": "https://arcticheart.fi/en",
+     "readAt": "2026-12-03T13:16:05.956Z"
+    },
+    {
+     "about": "offer",
+     "value": "rent the bike",
+     "sourceUrl": "https://arcticheart.fi/en",
+     "readAt": "2026-12-03T13:16:05.956Z"
+    }
+   ],
+   "source": "keenable+osm"
+  },
   "door-osm-node-9191948955": {
    "website": "https://www.santaclausholidayvillage.fi/en/restaurants/aulabaari-en-us/",
    "offers": [
@@ -7423,6 +11577,1504 @@
     }
    ],
    "source": "keenable+osm"
+  },
+  "door-osm-node-10735262886": {
+   "bookingMethod": "phone",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Curry Masala",
+     "sourceUrl": "https://www.openstreetmap.org/node/10735262886",
+     "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/10735262886",
+     "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.5016805",
+     "sourceUrl": "https://www.openstreetmap.org/node/10735262886",
+     "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "25.7281324",
+     "sourceUrl": "https://www.openstreetmap.org/node/10735262886",
+     "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.currymasala.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/10735262886",
+     "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358442376113",
+     "sourceUrl": "https://www.openstreetmap.org/node/10735262886",
+     "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Ma/Mon 13:00-21:30 Ti/Tue 13:00-21:30 Ke-To/Wed-Thu 13:00-21:30 Pe/Fri 12:00-21:30 La/Sat 12:00-21:30 Su/Sun 13:00-21:00",
+     "sourceUrl": "https://currymasala.fi/",
+     "readAt": "2026-12-03T12:00:45.300Z"
+    },
+    {
+     "about": "offer",
+     "value": "Alkuruoat",
+     "sourceUrl": "https://currymasala.fi/",
+     "readAt": "2026-12-03T12:00:45.300Z"
+    },
+    {
+     "about": "offer",
+     "value": "Nepalilainen keittiö",
+     "sourceUrl": "https://currymasala.fi/",
+     "readAt": "2026-12-03T12:00:45.300Z"
+    },
+    {
+     "about": "offer",
+     "value": "Tandooriruoat",
+     "sourceUrl": "https://currymasala.fi/",
+     "readAt": "2026-12-03T12:00:45.300Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kanaruoat",
+     "sourceUrl": "https://currymasala.fi/",
+     "readAt": "2026-12-03T12:00:45.300Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kasvisruoat",
+     "sourceUrl": "https://currymasala.fi/",
+     "readAt": "2026-12-03T12:00:45.300Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lammasruoat",
+     "sourceUrl": "https://currymasala.fi/",
+     "readAt": "2026-12-03T12:00:45.300Z"
+    },
+    {
+     "about": "offer",
+     "value": "Intialainen keittiö",
+     "sourceUrl": "https://currymasala.fi/",
+     "readAt": "2026-12-03T12:00:45.300Z"
+    },
+    {
+     "about": "offer",
+     "value": "Talon erikoisuudet",
+     "sourceUrl": "https://currymasala.fi/",
+     "readAt": "2026-12-03T12:00:45.300Z"
+    },
+    {
+     "about": "offer",
+     "value": "Paneer-ruoat",
+     "sourceUrl": "https://currymasala.fi/",
+     "readAt": "2026-12-03T12:00:45.300Z"
+    },
+    {
+     "about": "offer",
+     "value": "Tofu-ruoat",
+     "sourceUrl": "https://currymasala.fi/",
+     "readAt": "2026-12-03T12:00:45.300Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kalaruoat",
+     "sourceUrl": "https://currymasala.fi/",
+     "readAt": "2026-12-03T12:00:45.300Z"
+    },
+    {
+     "about": "offer",
+     "value": "Härkäruoat",
+     "sourceUrl": "https://currymasala.fi/",
+     "readAt": "2026-12-03T12:00:45.300Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://currymasala.fi/favicon.ico",
+     "sourceUrl": "https://currymasala.fi/",
+     "readAt": "2026-12-03T12:00:45.300Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "phone: Puh/Tel. 044 237 6113",
+     "sourceUrl": "https://currymasala.fi/",
+     "readAt": "2026-12-03T13:17:25.014Z"
+    }
+   ]
+  },
+  "door-osm-node-13442508001": {
+   "bookingMethod": "online",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hockey Base",
+     "sourceUrl": "https://www.openstreetmap.org/node/13442508001",
+     "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "sports shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/13442508001",
+     "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.491684",
+     "sourceUrl": "https://www.openstreetmap.org/node/13442508001",
+     "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "25.6974396",
+     "sourceUrl": "https://www.openstreetmap.org/node/13442508001",
+     "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.hockeybase.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/13442508001",
+     "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Tu-Fr 11:00-18:00; Sa 10:00-15:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/13442508001",
+     "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "offer",
+     "value": "Howies Joulukalenteri",
+     "sourceUrl": "https://www.hockeybase.fi/",
+     "readAt": "2026-12-03T12:02:41.236Z"
+    },
+    {
+     "about": "offer",
+     "value": "CCM Jetspeed FT GHOST 2",
+     "sourceUrl": "https://www.hockeybase.fi/",
+     "readAt": "2026-12-03T12:02:41.236Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lahjat hankkimatta?",
+     "sourceUrl": "https://www.hockeybase.fi/",
+     "readAt": "2026-12-03T12:02:41.236Z"
+    },
+    {
+     "about": "offer",
+     "value": "True Project X Glitch",
+     "sourceUrl": "https://www.hockeybase.fi/",
+     "readAt": "2026-12-03T12:02:41.236Z"
+    },
+    {
+     "about": "offer",
+     "value": "Plyrs Hydration",
+     "sourceUrl": "https://www.hockeybase.fi/",
+     "readAt": "2026-12-03T12:02:41.236Z"
+    },
+    {
+     "about": "offer",
+     "value": "Aycane tuotteet",
+     "sourceUrl": "https://www.hockeybase.fi/",
+     "readAt": "2026-12-03T12:02:41.236Z"
+    },
+    {
+     "about": "offer",
+     "value": "Tarjoukset",
+     "sourceUrl": "https://www.hockeybase.fi/",
+     "readAt": "2026-12-03T12:02:41.236Z"
+    },
+    {
+     "about": "offer",
+     "value": "CCM Hockey",
+     "sourceUrl": "https://www.hockeybase.fi/",
+     "readAt": "2026-12-03T12:02:41.236Z"
+    },
+    {
+     "about": "offer",
+     "value": "Warrior Hockey",
+     "sourceUrl": "https://www.hockeybase.fi/",
+     "readAt": "2026-12-03T12:02:41.236Z"
+    },
+    {
+     "about": "offer",
+     "value": "True Hockey",
+     "sourceUrl": "https://www.hockeybase.fi/",
+     "readAt": "2026-12-03T12:02:41.236Z"
+    },
+    {
+     "about": "offer",
+     "value": "Aycane",
+     "sourceUrl": "https://www.hockeybase.fi/",
+     "readAt": "2026-12-03T12:02:41.236Z"
+    },
+    {
+     "about": "offer",
+     "value": "Howies",
+     "sourceUrl": "https://www.hockeybase.fi/",
+     "readAt": "2026-12-03T12:02:41.236Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://www.hockeybase.fi/favicon.ico",
+     "sourceUrl": "https://www.hockeybase.fi/",
+     "readAt": "2026-12-03T12:02:41.236Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Tilaa varusteet helposti ja nopeasti suoraan Woltista!",
+     "sourceUrl": "https://www.hockeybase.fi/",
+     "readAt": "2026-12-03T13:17:25.015Z"
+    }
+   ]
+  },
+  "door-osm-node-9191949187": {
+   "bookingMethod": "online",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Marttiini",
+     "sourceUrl": "https://www.openstreetmap.org/node/9191949187",
+     "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "weapons shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/9191949187",
+     "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.5435037",
+     "sourceUrl": "https://www.openstreetmap.org/node/9191949187",
+     "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "25.8458927",
+     "sourceUrl": "https://www.openstreetmap.org/node/9191949187",
+     "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.marttiini.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/9191949187",
+     "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Su 10:00-17:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/9191949187",
+     "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 (0)403 110 600",
+     "sourceUrl": "https://www.marttiini.fi/Yhteystiedot",
+     "readAt": "2026-12-03T12:02:48.980Z"
+    },
+    {
+     "about": "email",
+     "value": "marttiini@marttiini.fi",
+     "sourceUrl": "https://www.marttiini.fi/Yhteystiedot",
+     "readAt": "2026-12-03T12:02:48.980Z"
+    },
+    {
+     "about": "offer",
+     "value": "Tokka, 89,00 €",
+     "sourceUrl": "https://www.marttiini.fi/",
+     "readAt": "2026-12-03T12:02:48.980Z"
+    },
+    {
+     "about": "offer",
+     "value": "Hirvi Black, 133,00 €",
+     "sourceUrl": "https://www.marttiini.fi/",
+     "readAt": "2026-12-03T12:02:48.980Z"
+    },
+    {
+     "about": "offer",
+     "value": "Deluxe Kinkkusetti, 124,00 €",
+     "sourceUrl": "https://www.marttiini.fi/",
+     "readAt": "2026-12-03T12:02:48.980Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kojamopuukko, 205,00 €",
+     "sourceUrl": "https://www.marttiini.fi/",
+     "readAt": "2026-12-03T12:02:48.980Z"
+    },
+    {
+     "about": "offer",
+     "value": "Aapa, 164,00 €",
+     "sourceUrl": "https://www.marttiini.fi/",
+     "readAt": "2026-12-03T12:02:48.980Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lapinleuku 240, 97,00 €",
+     "sourceUrl": "https://www.marttiini.fi/",
+     "readAt": "2026-12-03T12:02:48.980Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kulta Ilves, 62,00 €",
+     "sourceUrl": "https://www.marttiini.fi/",
+     "readAt": "2026-12-03T12:02:48.980Z"
+    },
+    {
+     "about": "offer",
+     "value": "Hiilileuku 240, 113,00 €",
+     "sourceUrl": "https://www.marttiini.fi/",
+     "readAt": "2026-12-03T12:02:48.980Z"
+    },
+    {
+     "about": "offer",
+     "value": "Vuonelo, 900,00 €",
+     "sourceUrl": "https://www.marttiini.fi/",
+     "readAt": "2026-12-03T12:02:48.980Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lumous, 900,00 €",
+     "sourceUrl": "https://www.marttiini.fi/",
+     "readAt": "2026-12-03T12:02:48.980Z"
+    },
+    {
+     "about": "offer",
+     "value": "Vasa, 699,00 €",
+     "sourceUrl": "https://www.marttiini.fi/",
+     "readAt": "2026-12-03T12:02:48.980Z"
+    },
+    {
+     "about": "offer",
+     "value": "Saana, 490,00 €",
+     "sourceUrl": "https://www.marttiini.fi/",
+     "readAt": "2026-12-03T12:02:48.980Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://www.marttiini.fi/favicon.ico",
+     "sourceUrl": "https://www.marttiini.fi/",
+     "readAt": "2026-12-03T12:02:48.980Z"
+    },
+    {
+     "about": "image",
+     "value": "https://www.marttiini.fi/WebRoot/Marttiini/Shops/MarttiiniShop/Marttiini-Logo-Black_S.png",
+     "sourceUrl": "https://www.marttiini.fi/",
+     "readAt": "2026-12-03T12:02:48.980Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: **WEB-SHOP CUSTOMER SERVICE**",
+     "sourceUrl": "https://www.marttiini.fi/CONTACT",
+     "readAt": "2026-12-03T13:17:25.016Z"
+    }
+   ]
+  },
+  "door-huskypoint-fi": {
+   "bookingMethod": "form",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Husky Point",
+     "sourceUrl": "https://huskypoint.fi/en/winter-safaris/deeper-forest/",
+     "readAt": "2026-12-03T09:31:55.606Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://huskypoint.fi/en/winter-safaris/deeper-forest/",
+     "readAt": "2026-12-03T09:31:55.606Z"
+    },
+    {
+     "about": "hours",
+     "value": "DEC 2026 – 3rd APRIL 2027",
+     "sourceUrl": "https://huskypoint.fi/en/winter-safaris/deeper-forest/",
+     "readAt": "2026-12-03T09:31:55.606Z"
+    },
+    {
+     "about": "area",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://huskypoint.fi/en/winter-safaris/deeper-forest/",
+     "readAt": "2026-12-03T09:31:55.606Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 400 790 096",
+     "sourceUrl": "https://huskypoint.fi/en/about-us/contact/",
+     "readAt": "2026-12-03T09:31:55.606Z"
+    },
+    {
+     "about": "email",
+     "value": "info@huskypoint.fi",
+     "sourceUrl": "https://huskypoint.fi/en/about-us/contact/",
+     "readAt": "2026-12-03T09:31:55.606Z"
+    },
+    {
+     "about": "offer",
+     "value": "Deeper Forest Husky Safari, EUR 240",
+     "sourceUrl": "https://huskypoint.fi/en/winter-safaris/deeper-forest/",
+     "readAt": "2026-12-03T09:31:55.606Z"
+    },
+    {
+     "about": "offer",
+     "value": "Child: 3-12 yrs., EUR 165",
+     "sourceUrl": "https://huskypoint.fi/en/winter-safaris/deeper-forest/",
+     "readAt": "2026-12-03T09:31:55.606Z"
+    },
+    {
+     "about": "offer",
+     "value": "huskysafareita",
+     "sourceUrl": "https://huskypoint.fi/fi/",
+     "readAt": "2026-12-03T09:31:55.606Z"
+    },
+    {
+     "about": "offer",
+     "value": "7 km husky safari, EUR 195",
+     "sourceUrl": "https://huskypoint.fi/en/winter-safaris/husky-favorite/",
+     "readAt": "2026-12-03T09:31:55.606Z"
+    },
+    {
+     "about": "offer",
+     "value": "Deeper Forest -huskysafari, 240 €",
+     "sourceUrl": "https://huskypoint.fi/safarit-talvella/deeper-forest-husky-safari/",
+     "readAt": "2026-12-03T09:31:55.606Z"
+    },
+    {
+     "about": "offer",
+     "value": "Husky Favorite -huskysafari, 195 €",
+     "sourceUrl": "https://huskypoint.fi/safarit-talvella/husky-favorite-husky-safari/",
+     "readAt": "2026-12-03T09:31:55.606Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://huskypoint.fi/favicon.ico",
+     "sourceUrl": "https://huskypoint.fi/en/winter-safaris/deeper-forest/",
+     "readAt": "2026-12-03T09:31:55.606Z"
+    },
+    {
+     "about": "image",
+     "value": "https://huskypoint.fi/wp-content/uploads/2026/09/valjakko-takaa-1600x960.jpg",
+     "sourceUrl": "https://huskypoint.fi/en/winter-safaris/deeper-forest/",
+     "readAt": "2026-12-03T09:31:55.606Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.6259347",
+     "sourceUrl": "https://www.openstreetmap.org/node/4494296290",
+     "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "25.5324684",
+     "sourceUrl": "https://www.openstreetmap.org/node/4494296290",
+     "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "form: # Booking",
+     "sourceUrl": "https://huskypoint.fi/en/booking",
+     "readAt": "2026-12-03T13:17:48.193Z"
+    }
+   ]
+  },
+  "door-eleline-fi": {
+   "bookingMethod": "email",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Eleline",
+     "sourceUrl": "http://eleline.fi/",
+     "readAt": "2026-12-03T09:32:06.748Z"
+    },
+    {
+     "about": "town",
+     "value": "ROVANIEMI",
+     "sourceUrl": "http://eleline.fi/",
+     "readAt": "2026-12-03T09:32:06.748Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 400 869 322",
+     "sourceUrl": "http://eleline.fi/",
+     "readAt": "2026-12-03T09:32:06.748Z"
+    },
+    {
+     "about": "email",
+     "value": "esa.leinonen@eleline.fi",
+     "sourceUrl": "http://eleline.fi/",
+     "readAt": "2026-12-03T09:32:06.748Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kuitukaapelityöt",
+     "sourceUrl": "http://eleline.fi/",
+     "readAt": "2026-12-03T09:32:06.748Z"
+    },
+    {
+     "about": "offer",
+     "value": "Aurinkosähkö",
+     "sourceUrl": "http://eleline.fi/",
+     "readAt": "2026-12-03T09:32:06.748Z"
+    },
+    {
+     "about": "offer",
+     "value": "Uudis- ja saneerauskohteet",
+     "sourceUrl": "http://eleline.fi/",
+     "readAt": "2026-12-03T09:32:06.748Z"
+    },
+    {
+     "about": "offer",
+     "value": "Sähköautojen latauspisteet",
+     "sourceUrl": "http://eleline.fi/",
+     "readAt": "2026-12-03T09:32:06.748Z"
+    },
+    {
+     "about": "logo",
+     "value": "http://eleline.fi/favicon.ico",
+     "sourceUrl": "http://eleline.fi/",
+     "readAt": "2026-12-03T09:32:06.748Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "email: Kun tarvitset pientä asennusapua tai suurempaa sähkötyön toteuttajaa, älä epäröi ottaa yhteyttä meihin!",
+     "sourceUrl": "http://eleline.fi/",
+     "readAt": "2026-12-03T13:17:48.193Z"
+    }
+   ]
+  },
+  "door-huskypark-fi": {
+   "bookingMethod": "email",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Pure Lapland",
+     "sourceUrl": "https://huskypark.fi/activities/pure-lapland-snowy-season/thrilling-day-with-siberian-huskies-and-snowmobile-safari/",
+     "readAt": "2026-12-03T09:32:44.631Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://huskypark.fi/activities/pure-lapland-snowy-season/thrilling-day-with-siberian-huskies-and-snowmobile-safari/",
+     "readAt": "2026-12-03T09:32:44.631Z"
+    },
+    {
+     "about": "hours",
+     "value": "Daily at 10:30 (1.12. – 31.3., depending on the snow situation).",
+     "sourceUrl": "https://huskypark.fi/activities/pure-lapland-snowy-season/thrilling-day-with-siberian-huskies-and-snowmobile-safari/",
+     "readAt": "2026-12-03T09:32:44.631Z"
+    },
+    {
+     "about": "area",
+     "value": "Rovaniemi, Lapland",
+     "sourceUrl": "https://huskypark.fi/",
+     "readAt": "2026-12-03T09:32:44.631Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 44 755 7736",
+     "sourceUrl": "https://huskypark.fi/",
+     "readAt": "2026-12-03T09:32:44.631Z"
+    },
+    {
+     "about": "email",
+     "value": "office@huskypark.fi",
+     "sourceUrl": "https://huskypark.fi/",
+     "readAt": "2026-12-03T09:32:44.631Z"
+    },
+    {
+     "about": "offer",
+     "value": "Thrilling Day with Siberian Huskies and Snowmobile Safari (Small-Group), 328 €/ adult, 233 €/ child",
+     "sourceUrl": "https://huskypark.fi/activities/pure-lapland-snowy-season/thrilling-day-with-siberian-huskies-and-snowmobile-safari/",
+     "readAt": "2026-12-03T09:32:44.631Z"
+    },
+    {
+     "about": "offer",
+     "value": "Husky Park Visit",
+     "sourceUrl": "https://huskypark.fi/",
+     "readAt": "2026-12-03T09:32:44.631Z"
+    },
+    {
+     "about": "offer",
+     "value": "Husky Meet and Greet",
+     "sourceUrl": "https://huskypark.fi/",
+     "readAt": "2026-12-03T09:32:44.631Z"
+    },
+    {
+     "about": "offer",
+     "value": "Santa’s Gift Package",
+     "sourceUrl": "https://huskypark.fi/",
+     "readAt": "2026-12-03T09:32:44.631Z"
+    },
+    {
+     "about": "offer",
+     "value": "Husky Park Visit with Jenga (500 m) Husky ride",
+     "sourceUrl": "https://huskypark.fi/",
+     "readAt": "2026-12-03T09:32:44.631Z"
+    },
+    {
+     "about": "offer",
+     "value": "Husky Park Visit with Thrilling ride(1 km)",
+     "sourceUrl": "https://huskypark.fi/",
+     "readAt": "2026-12-03T09:32:44.631Z"
+    },
+    {
+     "about": "offer",
+     "value": "PRIVATE HUSKY VISITING PACKAGE, 120 €/adult, 60 €/child (4-12 years)",
+     "sourceUrl": "https://huskypark.fi/activities/private-vip/private-husky-visiting-package/",
+     "readAt": "2026-12-03T09:32:44.631Z"
+    },
+    {
+     "about": "offer",
+     "value": "Husky Park VIP package, 340 €/adult, 290 €/child (4-12 years)",
+     "sourceUrl": "https://huskypark.fi/activities/private-vip/husky-park-vip-package/",
+     "readAt": "2026-12-03T09:32:44.631Z"
+    },
+    {
+     "about": "offer",
+     "value": "HUSKY VISITING PACKAGE, 30 €/adult, 15 €/child (4-12 years)",
+     "sourceUrl": "https://huskypark.fi/activities/current-activities/husky-visiting-package/",
+     "readAt": "2026-12-03T09:32:44.631Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://huskypark.fi/favicon.ico",
+     "sourceUrl": "https://huskypark.fi/activities/pure-lapland-snowy-season/thrilling-day-with-siberian-huskies-and-snowmobile-safari/",
+     "readAt": "2026-12-03T09:32:44.631Z"
+    },
+    {
+     "about": "image",
+     "value": "https://huskypark.fi/wp-content/uploads/2025/06/ce0c9b5f-f4ca-4da0-85c8-afca54985534-1536x1024-1.png",
+     "sourceUrl": "https://huskypark.fi/activities/pure-lapland-snowy-season/thrilling-day-with-siberian-huskies-and-snowmobile-safari/",
+     "readAt": "2026-12-03T09:32:44.631Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "email: Saatavilla Husky Parkin aukioloaikojen ulkopuolella. Tilaa sähköpostitse vähintään 3 päivää etukäteen.",
+     "sourceUrl": "https://huskypark.fi/fi/husky-park-ravintola-mushers-tavern/",
+     "readAt": "2026-12-03T13:17:48.193Z"
+    }
+   ]
+  },
+  "door-thekampaamo-fi": {
+   "bookingMethod": "phone",
+   "facts": [
+    {
+     "about": "name",
+     "value": "The Kampaamo Oy",
+     "sourceUrl": "https://thekampaamo.fi/new-page",
+     "readAt": "2026-12-03T09:33:01.986Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://thekampaamo.fi/new-page",
+     "readAt": "2026-12-03T09:33:01.986Z"
+    },
+    {
+     "about": "hours",
+     "value": "Ma-Pe 09-18\nLa 09-15",
+     "sourceUrl": "https://thekampaamo.fi/new-page",
+     "readAt": "2026-12-03T09:33:01.986Z"
+    },
+    {
+     "about": "phone",
+     "value": "050 592 9250",
+     "sourceUrl": "https://thekampaamo.fi/new-page",
+     "readAt": "2026-12-03T09:33:01.986Z"
+    },
+    {
+     "about": "email",
+     "value": "info@thekampaamo.fi",
+     "sourceUrl": "https://thekampaamo.fi/new-page",
+     "readAt": "2026-12-03T09:33:01.986Z"
+    },
+    {
+     "about": "offer",
+     "value": "KAMPAAMO LEIKKAUS VÄHÄN HIUKSIA, €28",
+     "sourceUrl": "https://www.thekampaamo.fi/",
+     "readAt": "2026-12-03T09:33:01.986Z"
+    },
+    {
+     "about": "offer",
+     "value": "KAMPAAMO LEIKKAUS ENEMMÄN & PALJON HIUKSIA, €32",
+     "sourceUrl": "https://www.thekampaamo.fi/",
+     "readAt": "2026-12-03T09:33:01.986Z"
+    },
+    {
+     "about": "offer",
+     "value": "KAMPAAMO LEIKKAUS LATVAT, €20",
+     "sourceUrl": "https://www.thekampaamo.fi/",
+     "readAt": "2026-12-03T09:33:01.986Z"
+    },
+    {
+     "about": "offer",
+     "value": "VÄRJÄYS VÄHÄN HIUKSIA, €62",
+     "sourceUrl": "https://www.thekampaamo.fi/",
+     "readAt": "2026-12-03T09:33:01.986Z"
+    },
+    {
+     "about": "offer",
+     "value": "VÄRJÄYS ENEMMÄN HIUKSIA, €72",
+     "sourceUrl": "https://www.thekampaamo.fi/",
+     "readAt": "2026-12-03T09:33:01.986Z"
+    },
+    {
+     "about": "offer",
+     "value": "VÄRJÄYS PALJON HIUKSIA, €82",
+     "sourceUrl": "https://www.thekampaamo.fi/",
+     "readAt": "2026-12-03T09:33:01.986Z"
+    },
+    {
+     "about": "offer",
+     "value": "RAITOJA VÄHÄN, €70",
+     "sourceUrl": "https://www.thekampaamo.fi/",
+     "readAt": "2026-12-03T09:33:01.986Z"
+    },
+    {
+     "about": "offer",
+     "value": "RAITOJA ENEMMÄN, €95",
+     "sourceUrl": "https://www.thekampaamo.fi/",
+     "readAt": "2026-12-03T09:33:01.986Z"
+    },
+    {
+     "about": "offer",
+     "value": "RAITOJA PALJON, €115",
+     "sourceUrl": "https://www.thekampaamo.fi/",
+     "readAt": "2026-12-03T09:33:01.986Z"
+    },
+    {
+     "about": "offer",
+     "value": "RAITOJA LIIKAA, €135",
+     "sourceUrl": "https://www.thekampaamo.fi/",
+     "readAt": "2026-12-03T09:33:01.986Z"
+    },
+    {
+     "about": "offer",
+     "value": "SÄVYTYS VÄHÄN / PALJON HIUKSIA, €15/20",
+     "sourceUrl": "https://www.thekampaamo.fi/",
+     "readAt": "2026-12-03T09:33:01.986Z"
+    },
+    {
+     "about": "offer",
+     "value": "PESU MUUN PALVELUN YHTEYDESSÄ, €15",
+     "sourceUrl": "https://www.thekampaamo.fi/",
+     "readAt": "2026-12-03T09:33:01.986Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://thekampaamo.fi/favicon.ico",
+     "sourceUrl": "https://thekampaamo.fi/new-page",
+     "readAt": "2026-12-03T09:33:01.986Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.4988334",
+     "sourceUrl": "https://www.openstreetmap.org/node/12149313807",
+     "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "25.725836",
+     "sourceUrl": "https://www.openstreetmap.org/node/12149313807",
+     "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "phone: # LIIKKEEMME JOHON",
+     "sourceUrl": "https://www.thekampaamo.fi/liikkeemme",
+     "readAt": "2026-12-03T13:17:48.194Z"
+    }
+   ]
+  },
+  "door-sahkopalveluriikola-fi": {
+   "bookingMethod": "form",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Sähköpalvelu Riikola Oy",
+     "sourceUrl": "https://sahkopalveluriikola.fi/",
+     "readAt": "2026-12-03T09:33:28.393Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://sahkopalveluriikola.fi/",
+     "readAt": "2026-12-03T09:33:28.393Z"
+    },
+    {
+     "about": "area",
+     "value": "Rovaniemi, Ranua, Kemi, Tornio, Kemijärvi, Sodankylä, Pello, Ylitornio, Tervola, Kolari, Kuusamo, Kerola, Sinettä ja koko Lapin lääni",
+     "sourceUrl": "https://sahkopalveluriikola.fi/",
+     "readAt": "2026-12-03T09:33:28.393Z"
+    },
+    {
+     "about": "offer",
+     "value": "Sähkötyöt",
+     "sourceUrl": "https://sahkopalveluriikola.fi/",
+     "readAt": "2026-12-03T09:33:28.393Z"
+    },
+    {
+     "about": "offer",
+     "value": "Sähköasennus ja sähköurakointi",
+     "sourceUrl": "https://sahkopalveluriikola.fi/",
+     "readAt": "2026-12-03T09:33:28.393Z"
+    },
+    {
+     "about": "offer",
+     "value": "Sähköautojen latausasemat",
+     "sourceUrl": "https://sahkopalveluriikola.fi/",
+     "readAt": "2026-12-03T09:33:28.393Z"
+    },
+    {
+     "about": "offer",
+     "value": "Sähkösuunnittelu",
+     "sourceUrl": "https://sahkopalveluriikola.fi/",
+     "readAt": "2026-12-03T09:33:28.393Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://sahkopalveluriikola.fi/favicon.ico",
+     "sourceUrl": "https://sahkopalveluriikola.fi/",
+     "readAt": "2026-12-03T09:33:28.393Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "form: [YHTEYDENOTTO >>](https://sahkopalveluriikola.fi/yhteystiedot.html)",
+     "sourceUrl": "https://sahkopalveluriikola.fi/",
+     "readAt": "2026-12-03T13:17:48.194Z"
+    }
+   ]
+  },
+  "door-monterosa-fi": {
+   "bookingMethod": "online",
+   "facts": [
+    {
+     "about": "name",
+     "value": "MONTE ROSA RESTAURANT",
+     "sourceUrl": "https://www.monterosa.fi/",
+     "readAt": "2026-12-03T09:33:46.881Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://www.monterosa.fi/",
+     "readAt": "2026-12-03T09:33:46.881Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mon - Sun 5pm - 11pm (kitchen 10:30pm)",
+     "sourceUrl": "https://www.monterosa.fi/contact-us-en",
+     "readAt": "2026-12-03T09:33:46.881Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 16 33 00 400",
+     "sourceUrl": "https://www.monterosa.fi/contact-us-en",
+     "readAt": "2026-12-03T09:33:46.881Z"
+    },
+    {
+     "about": "email",
+     "value": "sales@cityhotel.fi",
+     "sourceUrl": "https://www.monterosa.fi/",
+     "readAt": "2026-12-03T09:33:46.881Z"
+    },
+    {
+     "about": "offer",
+     "value": "A la Carte",
+     "sourceUrl": "https://www.monterosa.fi/contact-us-en",
+     "readAt": "2026-12-03T09:33:46.881Z"
+    },
+    {
+     "about": "offer",
+     "value": "Christmas Lunch, 39 € / adult | 12 € / children (under 12 yo)",
+     "sourceUrl": "https://www.monterosa.fi/specials",
+     "readAt": "2026-12-03T09:33:46.881Z"
+    },
+    {
+     "about": "offer",
+     "value": "Parsnip soup, pear and bread crumble, 15€",
+     "sourceUrl": "https://www.monterosa.fi/lounas",
+     "readAt": "2026-12-03T09:33:46.881Z"
+    },
+    {
+     "about": "offer",
+     "value": "Monte Rosa salmon soup, 21€",
+     "sourceUrl": "https://www.monterosa.fi/lounas",
+     "readAt": "2026-12-03T09:33:46.881Z"
+    },
+    {
+     "about": "offer",
+     "value": "Mushroom ravioli, pickled shiitake and parmesan, 24 €",
+     "sourceUrl": "https://www.monterosa.fi/lounas",
+     "readAt": "2026-12-03T09:33:46.881Z"
+    },
+    {
+     "about": "offer",
+     "value": "Traditional sautéed reindeer, mashed potatoes, lingonberries and pickles, 33 €",
+     "sourceUrl": "https://www.monterosa.fi/lounas",
+     "readAt": "2026-12-03T09:33:46.881Z"
+    },
+    {
+     "about": "offer",
+     "value": "Monte Rosa Burger with thyme mayonnaise, cheddar cheese, pickles, red onion, lettuce and country fries, 23 €",
+     "sourceUrl": "https://www.monterosa.fi/lounas",
+     "readAt": "2026-12-03T09:33:46.881Z"
+    },
+    {
+     "about": "offer",
+     "value": "Beef sirloin 200 g, French fries, roasted cherry tomatoes and herb butter, 35 €",
+     "sourceUrl": "https://www.monterosa.fi/lounas",
+     "readAt": "2026-12-03T09:33:46.881Z"
+    },
+    {
+     "about": "offer",
+     "value": "Monte Rosa Ceasar salad, croutons, parmesan",
+     "sourceUrl": "https://www.monterosa.fi/lounas",
+     "readAt": "2026-12-03T09:33:46.881Z"
+    },
+    {
+     "about": "offer",
+     "value": "Natural, 16 €",
+     "sourceUrl": "https://www.monterosa.fi/lounas",
+     "readAt": "2026-12-03T09:33:46.881Z"
+    },
+    {
+     "about": "offer",
+     "value": "Chicken, 25 €",
+     "sourceUrl": "https://www.monterosa.fi/lounas",
+     "readAt": "2026-12-03T09:33:46.881Z"
+    },
+    {
+     "about": "offer",
+     "value": "Salmon, 25 €",
+     "sourceUrl": "https://www.monterosa.fi/lounas",
+     "readAt": "2026-12-03T09:33:46.881Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://www.monterosa.fi/favicon.ico",
+     "sourceUrl": "https://www.monterosa.fi/",
+     "readAt": "2026-12-03T09:33:46.881Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.5011488",
+     "sourceUrl": "https://www.openstreetmap.org/node/434134030",
+     "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "25.7294366",
+     "sourceUrl": "https://www.openstreetmap.org/node/434134030",
+     "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: ## Make a table reservation",
+     "sourceUrl": "https://www.monterosa.fi/",
+     "readAt": "2026-12-03T13:17:48.194Z"
+    }
+   ]
+  },
+  "door-lapinvoimavirta-fi": {
+   "bookingMethod": "form",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lapin Voimavirta Oy",
+     "sourceUrl": "https://www.lapinvoimavirta.fi/",
+     "readAt": "2026-12-03T09:33:57.750Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://www.lapinvoimavirta.fi/",
+     "readAt": "2026-12-03T09:33:57.750Z"
+    },
+    {
+     "about": "area",
+     "value": "Rovaniemi ja lähiseudut",
+     "sourceUrl": "https://www.lapinvoimavirta.fi/",
+     "readAt": "2026-12-03T09:33:57.750Z"
+    },
+    {
+     "about": "offer",
+     "value": "Keskussaneeraukset",
+     "sourceUrl": "https://www.lapinvoimavirta.fi/",
+     "readAt": "2026-12-03T09:33:57.750Z"
+    },
+    {
+     "about": "offer",
+     "value": "Suurvirtajärjestelmät",
+     "sourceUrl": "https://www.lapinvoimavirta.fi/",
+     "readAt": "2026-12-03T09:33:57.750Z"
+    },
+    {
+     "about": "offer",
+     "value": "Liittymisjohdon saneeraus/rakennus",
+     "sourceUrl": "https://www.lapinvoimavirta.fi/",
+     "readAt": "2026-12-03T09:33:57.750Z"
+    },
+    {
+     "about": "offer",
+     "value": "Sähkösuunnittelu",
+     "sourceUrl": "https://www.lapinvoimavirta.fi/",
+     "readAt": "2026-12-03T09:33:57.750Z"
+    },
+    {
+     "about": "offer",
+     "value": "Keskusten lämpökuvaukset sekä jälkikiristykset",
+     "sourceUrl": "https://www.lapinvoimavirta.fi/",
+     "readAt": "2026-12-03T09:33:57.750Z"
+    },
+    {
+     "about": "offer",
+     "value": "Aurinkosähköjärjestelmät",
+     "sourceUrl": "https://www.lapinvoimavirta.fi/",
+     "readAt": "2026-12-03T09:33:57.750Z"
+    },
+    {
+     "about": "offer",
+     "value": "Sähköauton latausjärjestelmät",
+     "sourceUrl": "https://www.lapinvoimavirta.fi/",
+     "readAt": "2026-12-03T09:33:57.750Z"
+    },
+    {
+     "about": "offer",
+     "value": "Maakaapelointi",
+     "sourceUrl": "https://www.lapinvoimavirta.fi/",
+     "readAt": "2026-12-03T09:33:57.750Z"
+    },
+    {
+     "about": "offer",
+     "value": "Jakokaapit ja muuntamot",
+     "sourceUrl": "https://www.lapinvoimavirta.fi/",
+     "readAt": "2026-12-03T09:33:57.750Z"
+    },
+    {
+     "about": "offer",
+     "value": "Verkostotöiden valvonta ja konsultointi",
+     "sourceUrl": "https://www.lapinvoimavirta.fi/",
+     "readAt": "2026-12-03T09:33:57.750Z"
+    },
+    {
+     "about": "offer",
+     "value": "Jakeluverkon vuositarkastukset",
+     "sourceUrl": "https://www.lapinvoimavirta.fi/",
+     "readAt": "2026-12-03T09:33:57.750Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lämpökuvaukset",
+     "sourceUrl": "https://www.lapinvoimavirta.fi/",
+     "readAt": "2026-12-03T09:33:57.750Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://www.lapinvoimavirta.fi/favicon.ico",
+     "sourceUrl": "https://www.lapinvoimavirta.fi/",
+     "readAt": "2026-12-03T09:33:57.750Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "form: ## Yhteydenotto",
+     "sourceUrl": "https://www.lapinvoimavirta.fi/",
+     "readAt": "2026-12-03T13:17:48.194Z"
+    }
+   ]
+  },
+  "door-osm-node-14248345846": {
+   "bookingMethod": "phone",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Polar Fun",
+     "sourceUrl": "https://www.openstreetmap.org/node/14248345846",
+     "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/14248345846",
+     "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.5013403",
+     "sourceUrl": "https://www.openstreetmap.org/node/14248345846",
+     "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "25.7276627",
+     "sourceUrl": "https://www.openstreetmap.org/node/14248345846",
+     "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://polarfun.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/14248345846",
+     "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 41 7415271",
+     "sourceUrl": "https://www.openstreetmap.org/node/14248345846",
+     "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "area",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://polarfun.fi/fi",
+     "readAt": "2026-12-03T12:00:58.458Z"
+    },
+    {
+     "about": "email",
+     "value": "polarfunno.1@gmail.com",
+     "sourceUrl": "https://polarfun.fi/",
+     "readAt": "2026-12-03T12:00:58.458Z"
+    },
+    {
+     "about": "offer",
+     "value": "Game",
+     "sourceUrl": "https://polarfun.fi/",
+     "readAt": "2026-12-03T12:00:58.458Z"
+    },
+    {
+     "about": "offer",
+     "value": "Warm food",
+     "sourceUrl": "https://polarfun.fi/",
+     "readAt": "2026-12-03T12:00:58.458Z"
+    },
+    {
+     "about": "offer",
+     "value": "Beverage",
+     "sourceUrl": "https://polarfun.fi/",
+     "readAt": "2026-12-03T12:00:58.458Z"
+    },
+    {
+     "about": "offer",
+     "value": "Hotpot & Light Meal",
+     "sourceUrl": "https://polarfun.fi/",
+     "readAt": "2026-12-03T12:00:58.458Z"
+    },
+    {
+     "about": "offer",
+     "value": "Desktop Racing",
+     "sourceUrl": "https://polarfun.fi/",
+     "readAt": "2026-12-03T12:00:58.458Z"
+    },
+    {
+     "about": "offer",
+     "value": "Billiards",
+     "sourceUrl": "https://polarfun.fi/",
+     "readAt": "2026-12-03T12:00:58.458Z"
+    },
+    {
+     "about": "offer",
+     "value": "Mini Bowling",
+     "sourceUrl": "https://polarfun.fi/",
+     "readAt": "2026-12-03T12:00:58.458Z"
+    },
+    {
+     "about": "offer",
+     "value": "Interaktiiviset viihdeprojektit",
+     "sourceUrl": "https://polarfun.fi/fi",
+     "readAt": "2026-12-03T12:00:58.458Z"
+    },
+    {
+     "about": "offer",
+     "value": "Henkilökohtainen hot pot, räätälöitävä perusramen",
+     "sourceUrl": "https://polarfun.fi/fi",
+     "readAt": "2026-12-03T12:00:58.458Z"
+    },
+    {
+     "about": "offer",
+     "value": "kuplatee, hedelmäjuomat ja olut",
+     "sourceUrl": "https://polarfun.fi/fi",
+     "readAt": "2026-12-03T12:00:58.458Z"
+    },
+    {
+     "about": "offer",
+     "value": "Chinese hot pot",
+     "sourceUrl": "https://polarfun.fi/chinese-restaurant-rovaniemi",
+     "readAt": "2026-12-03T12:00:58.458Z"
+    },
+    {
+     "about": "offer",
+     "value": "bubble tea",
+     "sourceUrl": "https://polarfun.fi/chinese-restaurant-rovaniemi",
+     "readAt": "2026-12-03T12:00:58.458Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://polarfun.fi/favicon.ico",
+     "sourceUrl": "https://polarfun.fi/",
+     "readAt": "2026-12-03T12:00:58.458Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "phone: ##### Ota meihin yhteyttä",
+     "sourceUrl": "https://polarfun.fi/fi",
+     "readAt": "2026-12-03T13:18:34.736Z"
+    }
+   ]
+  },
+  "door-osm-node-3824873508": {
+   "bookingMethod": "phone",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Punttisali Hirmu",
+     "sourceUrl": "https://www.openstreetmap.org/node/3824873508",
+     "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "sports centre",
+     "sourceUrl": "https://www.openstreetmap.org/node/3824873508",
+     "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.4262125",
+     "sourceUrl": "https://www.openstreetmap.org/node/3824873508",
+     "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "25.3905183",
+     "sourceUrl": "https://www.openstreetmap.org/node/3824873508",
+     "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "website",
+     "value": "http://www.hirmu.net/",
+     "sourceUrl": "https://www.openstreetmap.org/node/3824873508",
+     "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 50 4999 773",
+     "sourceUrl": "https://www.openstreetmap.org/node/3824873508",
+     "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Kuntosali avoinna kulkuluvalla: Klo 9.00 - 21.00",
+     "sourceUrl": "http://hirmu.net/",
+     "readAt": "2026-12-03T12:02:25.222Z"
+    },
+    {
+     "about": "email",
+     "value": "info(at)hirmu.net",
+     "sourceUrl": "http://hirmu.net/",
+     "readAt": "2026-12-03T12:02:25.222Z"
+    },
+    {
+     "about": "logo",
+     "value": "http://hirmu.net/favicon.ico",
+     "sourceUrl": "http://hirmu.net/",
+     "readAt": "2026-12-03T12:02:25.222Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "phone: #### Kalliokummuntie 22 97130 Hirvas #### #### [P. +358 (0)50 4999 773](tel:0504999773) info(at)hirmu.net",
+     "sourceUrl": "http://hirmu.net/",
+     "readAt": "2026-12-03T13:18:34.736Z"
+    }
+   ]
+  },
+  "door-osm-way-1571733658": {
+   "bookingMethod": "online",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Rovaniemen Ratsastuskeskus Oy",
+     "sourceUrl": "https://www.openstreetmap.org/way/1571733658",
+     "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "horse riding",
+     "sourceUrl": "https://www.openstreetmap.org/way/1571733658",
+     "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.4813352",
+     "sourceUrl": "https://www.openstreetmap.org/way/1571733658",
+     "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "25.7479388",
+     "sourceUrl": "https://www.openstreetmap.org/way/1571733658",
+     "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.facebook.com/p/Rovaniemen-Ratsastuskeskus-Oy-100063709023300/?locale=fi_FI",
+     "sourceUrl": "https://www.openstreetmap.org/way/1571733658",
+     "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Tee pöytävaraus vierailemalla osoitteessa:",
+     "sourceUrl": "https://www.facebook.com/ravintolabluepeter",
+     "readAt": "2026-12-03T13:18:34.737Z"
+    }
+   ]
+  },
+  "door-osm-way-995434110": {
+   "bookingMethod": "email",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Snowman World",
+     "sourceUrl": "https://www.openstreetmap.org/way/995434110",
+     "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "theme park",
+     "sourceUrl": "https://www.openstreetmap.org/way/995434110",
+     "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.5424018",
+     "sourceUrl": "https://www.openstreetmap.org/way/995434110",
+     "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "25.8457168",
+     "sourceUrl": "https://www.openstreetmap.org/way/995434110",
+     "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://snowmanworld.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/way/995434110",
+     "readAt": "2026-12-03T11:42:47.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "10:00 – 20:00\n\nDec 6, 2026 – Jan 6, 2027 (on weather permit)\n\n11:00 – 19:00\n\nJan 7 – Mar 17, 2027 (on weather permit)",
+     "sourceUrl": "https://snowmanworld.fi/",
+     "readAt": "2026-12-03T11:58:51.064Z"
+    },
+    {
+     "about": "phone",
+     "value": "040 198 8877",
+     "sourceUrl": "https://snowmanworld.fi/fi/tietosuojaseloste-chatbot/",
+     "readAt": "2026-12-03T11:58:51.064Z"
+    },
+    {
+     "about": "email",
+     "value": "sales@snowmanworld.fi",
+     "sourceUrl": "https://snowmanworld.fi/fi/tietosuojaseloste-chatbot/",
+     "readAt": "2026-12-03T11:58:51.064Z"
+    },
+    {
+     "about": "offer",
+     "value": "Tickets, 35 € / person",
+     "sourceUrl": "https://snowmanworld.fi/",
+     "readAt": "2026-12-03T11:58:51.064Z"
+    },
+    {
+     "about": "offer",
+     "value": "Snowman World",
+     "sourceUrl": "https://snowmanworld.fi/",
+     "readAt": "2026-12-03T11:58:51.064Z"
+    },
+    {
+     "about": "offer",
+     "value": "Snowman Disco",
+     "sourceUrl": "https://snowmanworld.fi/",
+     "readAt": "2026-12-03T11:58:51.064Z"
+    },
+    {
+     "about": "offer",
+     "value": "Entrance ticket, 35 €",
+     "sourceUrl": "https://snowmanworld.fi/snowman-world/buy-tickets/",
+     "readAt": "2026-12-03T11:58:51.064Z"
+    },
+    {
+     "about": "offer",
+     "value": "Early access ticket + guided tour, 59 €",
+     "sourceUrl": "https://snowmanworld.fi/snowman-world/buy-tickets/",
+     "readAt": "2026-12-03T11:58:51.064Z"
+    },
+    {
+     "about": "offer",
+     "value": "Entrance ticket + meal, 59–72€",
+     "sourceUrl": "https://snowmanworld.fi/snowman-world/buy-tickets/",
+     "readAt": "2026-12-03T11:58:51.064Z"
+    },
+    {
+     "about": "offer",
+     "value": "Entrance ticket + dinner, 124 €",
+     "sourceUrl": "https://snowmanworld.fi/snowman-world/buy-tickets/",
+     "readAt": "2026-12-03T11:58:51.064Z"
+    },
+    {
+     "about": "offer",
+     "value": "Pääsylippu, 35 €",
+     "sourceUrl": "https://snowmanworld.fi/snowman-world/osta-liput/",
+     "readAt": "2026-12-03T11:58:51.064Z"
+    },
+    {
+     "about": "offer",
+     "value": "Aikainen sisäänpääsy + opastettu kierros, 59 €",
+     "sourceUrl": "https://snowmanworld.fi/snowman-world/osta-liput/",
+     "readAt": "2026-12-03T11:58:51.064Z"
+    },
+    {
+     "about": "offer",
+     "value": "Pääsylippu + ateria, 59–72€",
+     "sourceUrl": "https://snowmanworld.fi/snowman-world/osta-liput/",
+     "readAt": "2026-12-03T11:58:51.064Z"
+    },
+    {
+     "about": "offer",
+     "value": "Pääsylippu + illallinen, 124 €",
+     "sourceUrl": "https://snowmanworld.fi/snowman-world/osta-liput/",
+     "readAt": "2026-12-03T11:58:51.064Z"
+    },
+    {
+     "about": "offer",
+     "value": "Snow Restaurant",
+     "sourceUrl": "https://snowmanworld.fi/food-and-drink/",
+     "readAt": "2026-12-03T11:58:51.064Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://snowmanworld.fi/favicon.ico",
+     "sourceUrl": "https://snowmanworld.fi/",
+     "readAt": "2026-12-03T11:58:51.064Z"
+    },
+    {
+     "about": "image",
+     "value": "https://snowmanworld.fi/wp-content/uploads/2025/05/Hanki-Snowmen-Snowman-World-scaled.jpg",
+     "sourceUrl": "https://snowmanworld.fi/",
+     "readAt": "2026-12-03T11:58:51.064Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "email: ### I have just purchased entrance tickets, but I want to book a meal or dinner at the Snow restaurant too. Can you help?",
+     "sourceUrl": "https://snowmanworld.fi/faq/",
+     "readAt": "2026-12-03T13:18:35.569Z"
+    }
+   ]
   }
  }
 }

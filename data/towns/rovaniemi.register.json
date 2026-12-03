@@ -1,0 +1,5744 @@
+{
+ "town": "Rovaniemi",
+ "source": "Finnish Patent and Registration Office (PRH), open data of the Business Information System (YTJ), CC BY 4.0",
+ "sourceUrl": "https://avoindata.prh.fi/opendata-ytj-api/v3/companies?location=Rovaniemi",
+ "readAt": "2026-12-03T13:10:06.647Z",
+ "listed": 4507,
+ "active": 4275,
+ "activeWithWebsite": 1508,
+ "housingCompaniesWithWebsite": 841,
+ "companies": [
+  {
+   "businessId": "0186307-8",
+   "name": "Kuljetus Rova Oy",
+   "tradeNames": [
+    "Experience Tours Lapland",
+    "Car Rental Rovaniemi"
+   ],
+   "line": "49330",
+   "lineText": "On-demand passenger transport service activities by vehicle with driver",
+   "website": "www.experiencetours.fi"
+  },
+  {
+   "businessId": "0192039-4",
+   "name": "Suomen Akut Oy",
+   "tradeNames": [
+    "Akkumestari",
+    "Hämeen Akku",
+    "Linnan Akku",
+    "Lapin Akut"
+   ],
+   "line": "47822",
+   "lineText": "Retail sale of other motor vehicle parts and accessories",
+   "website": "www.suomenakut.fi"
+  },
+  {
+   "businessId": "0192100-4",
+   "name": "Rovaniemen Väri ja Matto Oy",
+   "tradeNames": [
+    "Kemin Värimestarit",
+    "Tornion Värimestarit",
+    "Kemijärven Värimestarit",
+    "Värisilmä Oulu"
+   ],
+   "line": "47532",
+   "lineText": "Retail sale of wall and floor coverings",
+   "website": "www.varisilma.fi"
+  },
+  {
+   "businessId": "0192171-7",
+   "name": "Kemijoki Oy",
+   "line": "35121",
+   "lineText": "Production of electricity from hydropower",
+   "website": "www.kemijoki.fi"
+  },
+  {
+   "businessId": "0192249-6",
+   "name": "Polar Moottori Oy",
+   "tradeNames": [
+    "Tiinan Toimisto",
+    "TM Aputalkkari"
+   ],
+   "line": "69201",
+   "lineText": "Accounting and bookkeeping activities; tax consultancy",
+   "website": "tiinantoimisto.fi"
+  },
+  {
+   "businessId": "0192379-8",
+   "name": "Taito Lappi ry",
+   "tradeNames": [
+    "Taito Lappi ry"
+   ],
+   "line": "94999",
+   "lineText": "Activities of other miscellaneous membership organisations n.e.c.",
+   "website": "www.taitolappi.fi"
+  },
+  {
+   "businessId": "0159046-0",
+   "name": "Rova-Sisustus Oy",
+   "line": "47529",
+   "lineText": "Other specialised retail sale of hardware, building materials and glass",
+   "website": "www.sisustustalo.net"
+  },
+  {
+   "businessId": "0192717-4",
+   "name": "Asianajotoimisto Veikko Pyyny Ky",
+   "line": "69101",
+   "lineText": "Legal representation activities",
+   "website": "www.veikkopyyny.fi"
+  },
+  {
+   "businessId": "0209016-9",
+   "name": "R-Optiikka Oy",
+   "tradeNames": [
+    "Opti-Roi"
+   ],
+   "line": "47741",
+   "lineText": "Retail sale of optical medical goods",
+   "website": "https://fennooptiikka.fi/myym%C3%A4l%C3%A4t/myymalat-fenno-optiikka-lappi/"
+  },
+  {
+   "businessId": "0210545-5",
+   "name": "Asianajotoimisto Lukkarila & Ahola Oy",
+   "line": "69101",
+   "lineText": "Legal representation activities",
+   "website": "www.lukkarila-ahola.fi"
+  },
+  {
+   "businessId": "0210654-6",
+   "name": "Sähköinsinööritoimisto Esko Laakso Oy",
+   "line": "71125",
+   "lineText": "Electrical engineering design and technical consultancy",
+   "website": "www.eskolaakso.fi"
+  },
+  {
+   "businessId": "0227583-3",
+   "name": "Eurofins Ahma Oy",
+   "tradeNames": [
+    "Juwe Ympäristötutkimus",
+    "LVT Consulting",
+    "Barentslab",
+    "Lapin Vesitutkimus"
+   ],
+   "line": "71202",
+   "lineText": "Other technical testing and analysis",
+   "website": "www.eurofins.fi"
+  },
+  {
+   "businessId": "0236244-3",
+   "name": "Köngäsmajat Oy",
+   "line": "55203",
+   "lineText": "Short-stay accommodation in holiday cottages and cabins",
+   "website": "www.kiinteistotahkola.fi"
+  },
+  {
+   "businessId": "0277001-7",
+   "name": "LähiTapiola Lappi Keskinäinen Vakuutusyhtiö",
+   "line": "65129",
+   "lineText": "Other non-life insurance",
+   "website": "www.lahitapiola.fi/lappi"
+  },
+  {
+   "businessId": "0283236-1",
+   "name": "Lapin Kauppiaat ja Yrittäjät r.y.",
+   "tradeNames": [
+    "Lapin Kauppiaat ja Yrittäjät r.y."
+   ],
+   "line": "69201",
+   "lineText": "Accounting and bookkeeping activities; tax consultancy",
+   "website": "www.lapinkauppiaat.fi"
+  },
+  {
+   "businessId": "0283294-3",
+   "name": "RLP Vänttinen Oy",
+   "tradeNames": [
+    "Ravintolalaitepalvelu Vänttinen"
+   ],
+   "line": "46470",
+   "lineText": "Wholesale of household, office and shop furniture, carpets and lighting equipment",
+   "website": "www.ravintolalaitepalvelu.com"
+  },
+  {
+   "businessId": "0351333-8",
+   "name": "Lapin Pitopalvelu Oy",
+   "tradeNames": [
+    "Valdemari"
+   ],
+   "line": "56210",
+   "lineText": "Event catering activities",
+   "website": "www.valdemari.fi"
+  },
+  {
+   "businessId": "0416710-7",
+   "name": "Sava-Group Oy",
+   "line": "64210",
+   "lineText": "Activities of holding companies",
+   "website": "www.savagroup.fi"
+  },
+  {
+   "businessId": "0584753-4",
+   "name": "Lapin Pultti Oy",
+   "line": "47521",
+   "lineText": "Retail sale of hardware and building materials without specialisation on any specific product group",
+   "website": "www.lapinpultti.fi"
+  },
+  {
+   "businessId": "0593444-3",
+   "name": "Rovaniemen Taksipalvelu Oy",
+   "tradeNames": [
+    "Lapin Opasmatkat",
+    "Taksi Napapiiri",
+    "Pohjolan Taksipalvelu",
+    "Santaline"
+   ],
+   "line": "49330",
+   "lineText": "On-demand passenger transport service activities by vehicle with driver",
+   "website": "www.rovaniementaksipalvelu.fi"
+  },
+  {
+   "businessId": "0598752-9",
+   "name": "Tarttis Oy",
+   "tradeNames": [
+    "Eräpalvi",
+    "Säästöpalvi"
+   ],
+   "line": "47110",
+   "lineText": "Non-specialised retail sale of predominately food, beverages or tobacco",
+   "website": "www.hovimaki.fi"
+  },
+  {
+   "businessId": "0606414-4",
+   "name": "Norrhydro Oy",
+   "line": "28130",
+   "lineText": "Manufacture of other pumps and compressors",
+   "website": "www.norrhydro.com"
+  },
+  {
+   "businessId": "0621705-9",
+   "name": "Arctic Driving Center Oy",
+   "line": "93290",
+   "lineText": "Amusement and recreation activities n.e.c.",
+   "website": "www.arcticdrivingcenter.com"
+  },
+  {
+   "businessId": "0623946-9",
+   "name": "Niemelän Auto Oy",
+   "line": "95312",
+   "lineText": "Other repair and maintenance of motor vehicles",
+   "website": "www.niemelanauto.fi"
+  },
+  {
+   "businessId": "0640364-4",
+   "name": "Morse Kodintekniikka Oy",
+   "tradeNames": [
+    "Toimistotekniikka Rovaniemi",
+    "Toimistotekniikka Kemijärvi"
+   ],
+   "line": "46500",
+   "lineText": "Wholesale of information and communication equipment",
+   "website": "www.toimistotekniikka.com"
+  },
+  {
+   "businessId": "0662428-7",
+   "name": "Napapiirin Kehitys Oy",
+   "tradeNames": [
+    "Christmas House Taxi",
+    "Arctic Dream Land",
+    "Christmas House Safaris",
+    "Christmas House"
+   ],
+   "line": "91210",
+   "lineText": "Museum and collection activities",
+   "website": "https://christmashousesafaris.com/"
+  },
+  {
+   "businessId": "0665142-9",
+   "name": "Masser Oy",
+   "line": "26510",
+   "lineText": "Manufacture of instruments and appliances for measuring, testing and navigation",
+   "website": "www.masser.fi"
+  },
+  {
+   "businessId": "0680468-3",
+   "name": "North liikemainoslahja Oy",
+   "tradeNames": [
+    "Pomppiduu",
+    "Pomppiduu Racing"
+   ],
+   "line": "47699",
+   "lineText": "Retail sale of other cultural and recreational goods n.e.c.",
+   "website": "www.pomppiduu.fi"
+  },
+  {
+   "businessId": "0682740-4",
+   "name": "Arctic Wheels Oy",
+   "line": "93120",
+   "lineText": "Activities of sports clubs",
+   "website": "www.arcticwheels.fi"
+  },
+  {
+   "businessId": "0683523-6",
+   "name": "Totaldesign Oy",
+   "line": "74110",
+   "lineText": "Industrial product and fashion design activities",
+   "website": "www.totaldesign.fi"
+  },
+  {
+   "businessId": "0646012-0",
+   "name": "Insinööritoimisto Airaksinen Ky",
+   "line": "71123",
+   "lineText": "Structural engineering design and technical consultancy",
+   "website": "www.inststoairaksinen.fi"
+  },
+  {
+   "businessId": "0702064-5",
+   "name": "Studio Saraste Oy",
+   "line": "74200",
+   "lineText": "Photographic activities",
+   "website": "www.studiosaraste.fi"
+  },
+  {
+   "businessId": "0702295-8",
+   "name": "SYJ-Tilitoimisto Oy",
+   "line": "69201",
+   "lineText": "Accounting and bookkeeping activities; tax consultancy",
+   "website": "www.tilitoimistorovaniemi.fi"
+  },
+  {
+   "businessId": "0717377-2",
+   "name": "Kairankulkija Oy",
+   "tradeNames": [
+    "Lakiasiaintoimisto Lex Lappia",
+    "Mediatoimisto North News",
+    "Wilderness Wanderer Ltd"
+   ],
+   "line": "69102",
+   "lineText": "Legal counselling and advising activities",
+   "website": "www.lexlappia.fi"
+  },
+  {
+   "businessId": "0730740-0",
+   "name": "Koneliike Jomatig Oy",
+   "line": "46642",
+   "lineText": "Wholesale of other machinery for use in industry",
+   "website": "www.jomatig.fi"
+  },
+  {
+   "businessId": "0730905-1",
+   "name": "Neve Oy",
+   "tradeNames": [
+    "Napapiirin Energia",
+    "Rovaniemen Energia",
+    "Naturlan"
+   ],
+   "line": "35110",
+   "lineText": "Production of electricity from non-renewable sources",
+   "website": "www.neve.fi"
+  },
+  {
+   "businessId": "0745617-4",
+   "name": "Rovaniemen Matkailupalvelu Oy",
+   "line": "55300",
+   "lineText": "Camping grounds and recreational vehicle parks",
+   "website": "https://www.ounaskoski-camping-rovaniemi.com"
+  },
+  {
+   "businessId": "0766301-8",
+   "name": "Rovaniemen Eläinklinikka Oy",
+   "line": "75000",
+   "lineText": "Veterinary activities",
+   "website": "www.rovaniemenelainklinikka.fi"
+  },
+  {
+   "businessId": "0793749-6",
+   "name": "Rovaniemen Laky Oy",
+   "tradeNames": [
+    "Cafe Tivoli"
+   ],
+   "line": "56301",
+   "lineText": "Bars and other alcoholic beverage serving activities",
+   "website": "www.lyy.fi"
+  },
+  {
+   "businessId": "0799393-0",
+   "name": "Oy Daniek Ab",
+   "tradeNames": [
+    "Tammisaaren Rengasmarket & Autonvuokraamo - Ekenäs Däckmarket & Biluthyrning"
+   ],
+   "line": "47821",
+   "lineText": "Retail sale of motor vehicle tyres",
+   "website": "www.ekenas-dackmarket.com"
+  },
+  {
+   "businessId": "0830833-3",
+   "name": "Päijät-Kumi Oy",
+   "line": "47821",
+   "lineText": "Retail sale of motor vehicle tyres",
+   "website": "www.paijatkumi.fi"
+  },
+  {
+   "businessId": "0834550-5",
+   "name": "Rovaniemen Kiekko ry",
+   "tradeNames": [
+    "Rovaniemen Kiekko ry"
+   ],
+   "line": "93120",
+   "lineText": "Activities of sports clubs",
+   "website": "www.rovaniemenkiekko.fi"
+  },
+  {
+   "businessId": "0837672-3",
+   "name": "Sammutinhuolto Avap Oy",
+   "tradeNames": [
+    "Avap"
+   ],
+   "line": "33129",
+   "lineText": "Repair and maintenance of other special-purpose machinery",
+   "website": "www.avap.fi"
+  },
+  {
+   "businessId": "0849855-2",
+   "name": "Rakennusliike Jouko Pesonen Oy",
+   "tradeNames": [
+    "Uni Kodit"
+   ],
+   "line": "41000",
+   "lineText": "Construction of residential and non-residential buildings",
+   "website": "www.rakennusliikepesonen.fi"
+  },
+  {
+   "businessId": "0862461-9",
+   "name": "Säätölaite- ja kiinteistön sähköhuolto Roi Ky",
+   "line": "43210",
+   "lineText": "Electrical installation",
+   "website": "saatosahko.fi"
+  },
+  {
+   "businessId": "0870444-0",
+   "name": "Monitoimimies Jaska Ky",
+   "tradeNames": [
+    "Meidän hyvä yritys by Jaska",
+    "Monitoimimies - Rovaniemi",
+    "Puolakka ravintolat"
+   ],
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "website": "www.monitoimimies.fi"
+  },
+  {
+   "businessId": "0883050-0",
+   "name": "Leo Pitkänen Oy",
+   "tradeNames": [
+    "Hailuodon Matkailu",
+    "Rovaniemen Keskusvaraamo",
+    "Hailuoto Travel",
+    "Lapin Lomahotellit"
+   ],
+   "line": "70200",
+   "lineText": "Business and other management consultancy activities",
+   "website": "www.leopitkanen.fi"
+  },
+  {
+   "businessId": "0910391-1",
+   "name": "Noreca Oy",
+   "line": "25530",
+   "lineText": "Machining of metals",
+   "website": "www.noreca.fi"
+  },
+  {
+   "businessId": "0915400-6",
+   "name": "ValtaPuro Oy",
+   "line": "69201",
+   "lineText": "Accounting and bookkeeping activities; tax consultancy",
+   "website": "www.tilitori.fi"
+  },
+  {
+   "businessId": "0917137-5",
+   "name": "Lapin Metallipinnoite Oy",
+   "tradeNames": [
+    "Kursulan Nostot"
+   ],
+   "line": "25510",
+   "lineText": "Coating of metals",
+   "website": "www.lapinmetallipinnoite.fi"
+  },
+  {
+   "businessId": "0917897-2",
+   "name": "Pinta Puu Oy",
+   "line": "43320",
+   "lineText": "Joinery installation",
+   "website": "www.pintapuu.fi"
+  },
+  {
+   "businessId": "0924017-4",
+   "name": "Roi Star Oy",
+   "tradeNames": [
+    "Tiinuska"
+   ],
+   "line": "47699",
+   "lineText": "Retail sale of other cultural and recreational goods n.e.c.",
+   "website": "www.tiinuska.fi"
+  },
+  {
+   "businessId": "0924076-4",
+   "name": "Pohjois-Suomen Metsämarkkinat Oy",
+   "tradeNames": [
+    "Pohjois-Suomen Metsämarkkinat LKV",
+    "Lapin Metsämarkkinat LKV",
+    "Kainuun Metsämarkkinat LKV"
+   ],
+   "line": "46832",
+   "lineText": "Wholesale of wood",
+   "website": "www.metsamarkkinat.fi"
+  },
+  {
+   "businessId": "0949981-3",
+   "name": "Stingray Cargo Oy",
+   "line": "49410",
+   "lineText": "Freight transport by road",
+   "website": "www.stingraycargo.com"
+  },
+  {
+   "businessId": "0951973-0",
+   "name": "Napapiirin Lahja Oy",
+   "tradeNames": [
+    "Villa Aurora Light",
+    "City Holiday Apartments",
+    "Cafe Restaurant Arctic Circle Center",
+    "Joulupukin Lomakylä"
+   ],
+   "line": "47699",
+   "lineText": "Retail sale of other cultural and recreational goods n.e.c.",
+   "website": "www.arcticholidayservices.fi"
+  },
+  {
+   "businessId": "0962874-2",
+   "name": "Bandaris Oy",
+   "tradeNames": [
+    "Rengasrekka"
+   ],
+   "line": "95311",
+   "lineText": "Repair of motor vehicles tyres",
+   "website": "www.bandaris.fi"
+  },
+  {
+   "businessId": "0967332-4",
+   "name": "Saarenkylän Näkökolmio Ky",
+   "line": "47741",
+   "lineText": "Retail sale of optical medical goods",
+   "website": "www.nakokolmio.fi"
+  },
+  {
+   "businessId": "0975504-7",
+   "name": "Herajärvi Car Center Oy",
+   "tradeNames": [
+    "Herajärvi Steel",
+    "Rovaniemen Ana Trade"
+   ],
+   "line": "47811",
+   "lineText": "Retail sale of cars and light motor vehicles",
+   "website": "www.bilmax.com"
+  },
+  {
+   "businessId": "0984124-4",
+   "name": "Lapin Tuli Oy",
+   "line": "16260",
+   "lineText": "Manufacture of solid fuels from vegetable biomass",
+   "website": "www.saariselka.fi/lapintuli/"
+  },
+  {
+   "businessId": "0985234-9",
+   "name": "Rovaniemen Master Oy",
+   "tradeNames": [
+    "RM Vuokraus"
+   ],
+   "line": "47811",
+   "lineText": "Retail sale of cars and light motor vehicles",
+   "website": "www.rovaniemenmaster.fi"
+  },
+  {
+   "businessId": "0989925-1",
+   "name": "KMH-Yhtiöt Oy",
+   "tradeNames": [
+    "KMH-Maanrakennus",
+    "KMH-Liikenne",
+    "KMH-Poraus"
+   ],
+   "line": "43120",
+   "lineText": "Site preparation",
+   "website": "www.mikahuttunen.com"
+  },
+  {
+   "businessId": "1003194-3",
+   "name": "Tilintarkastus Enbuske Oy",
+   "tradeNames": [
+    "Enbuske Consulting"
+   ],
+   "line": "69202",
+   "lineText": "Auditing activities",
+   "website": "www.enbuske.fi"
+  },
+  {
+   "businessId": "1008465-8",
+   "name": "Tietotalo Infocenter Oy",
+   "tradeNames": [
+    "MMI Tietoverkot",
+    "Infohuset Infocenter Ab",
+    "Infohouse Infocenter Ltd"
+   ],
+   "line": "63100",
+   "lineText": "Computing infrastructure, data processing, hosting and related activities",
+   "website": "www.tietotalo.fi"
+  },
+  {
+   "businessId": "1040171-3",
+   "name": "Suomen Välinehuoltajayhdistys ry, ruotsiksi Sterilteknikern Förening i Finland rf",
+   "tradeNames": [
+    "Suomen Välinehuoltajayhdistys ry, ruotsiksi Sterilteknikern Förening i Finland rf"
+   ],
+   "line": "94200",
+   "lineText": "Activities of trade unions",
+   "website": "https://www.valinehuoltajayhdistys.fi"
+  },
+  {
+   "businessId": "1043592-1",
+   "name": "Kiinteistö Oy Myyntimiesten Levirakka",
+   "line": "55100",
+   "lineText": "Hotels and similar accommodation",
+   "website": "https://kodinisannointi.fi/"
+  },
+  {
+   "businessId": "1049179-8",
+   "name": "Lakipoika Oy",
+   "line": "69102",
+   "lineText": "Legal counselling and advising activities",
+   "website": "www.luomajoki.fi"
+  },
+  {
+   "businessId": "1049309-9",
+   "name": "MP-Roskaton Oy",
+   "line": "38110",
+   "lineText": "Collection of non-hazardous waste",
+   "website": "www.roskatonoy.fi"
+  },
+  {
+   "businessId": "1059353-2",
+   "name": "Rovaniemen Kotivideo Oy",
+   "tradeNames": [
+    "Rovaniemen Viihdekeskus"
+   ],
+   "line": "77220",
+   "lineText": "Rental and leasing of other personal and household goods",
+   "website": "www.pelimies.fi"
+  },
+  {
+   "businessId": "1060595-1",
+   "name": "Winkatec Oy",
+   "line": "25110",
+   "lineText": "Manufacture of metal structures and parts of structures",
+   "website": "www.winkatec.fi"
+  },
+  {
+   "businessId": "1076359-7",
+   "name": "Kalottikone Oy",
+   "line": "28920",
+   "lineText": "Manufacture of machinery for mining, quarrying and construction",
+   "website": "www.kalottikone.fi"
+  },
+  {
+   "businessId": "1030999-2",
+   "name": "Insinööritoimisto Flygare Oy",
+   "tradeNames": [
+    "Rakennustoimisto Flygare",
+    "Rovaniemen Niemelän talo",
+    "Ingenieurbüro Flygare AG"
+   ],
+   "line": "71123",
+   "lineText": "Structural engineering design and technical consultancy",
+   "website": "www.flygare.fi"
+  },
+  {
+   "businessId": "1087876-5",
+   "name": "Asianajotoimisto Esa Luomajoki Oy",
+   "line": "69101",
+   "lineText": "Legal representation activities",
+   "website": "www.luomajoki.fi"
+  },
+  {
+   "businessId": "1095587-1",
+   "name": "TM-Konex Oy",
+   "tradeNames": [
+    "Hifi Konex"
+   ],
+   "line": "47540",
+   "lineText": "Retail sale of electrical household appliances",
+   "website": "www.hifikonex.fi"
+  },
+  {
+   "businessId": "1096086-5",
+   "name": "Roifoto Oy",
+   "line": "47781",
+   "lineText": "Retail sale of photographic goods",
+   "website": "www.roifoto.fi"
+  },
+  {
+   "businessId": "1096364-4",
+   "name": "Insinööritoimisto Eero Saarijärvi Oy",
+   "tradeNames": [
+    "Eesa Kiinteistönvälitys LKV",
+    "Kiinteistönvälitys Eero Saarijärvi LKV"
+   ],
+   "line": "41000",
+   "lineText": "Construction of residential and non-residential buildings",
+   "website": "www.eesa.fi"
+  },
+  {
+   "businessId": "1104280-4",
+   "name": "Kultahakku Oy",
+   "tradeNames": [
+    "Akmeeli-koru",
+    "Korukieppi",
+    "Akmeeli-smycke",
+    "Akmeeli-jewelry"
+   ],
+   "line": "32120",
+   "lineText": "Manufacture of jewellery and related articles",
+   "website": "www.akmeelikoru.com"
+  },
+  {
+   "businessId": "1444331-2",
+   "name": "Roadscanners Holding Oy",
+   "tradeNames": [
+    "Road Doctor",
+    "Tietohtorit"
+   ],
+   "line": "71122",
+   "lineText": "Civil engineering design and technical consultancy",
+   "website": "www.roadscanners.com"
+  },
+  {
+   "businessId": "1469870-2",
+   "name": "Hakos Trading Oy",
+   "line": "46140",
+   "lineText": "Activities of agents involved in the wholesale of machinery, industrial equipment, ships and aircraft",
+   "website": "www.halliosake.fi"
+  },
+  {
+   "businessId": "1477650-4",
+   "name": "Savaterra Oy",
+   "line": "39000",
+   "lineText": "Remediation activities and other waste management service activities",
+   "website": "ww.savaterra.fi"
+  },
+  {
+   "businessId": "1496676-2",
+   "name": "Dihtor Oy",
+   "line": "47400",
+   "lineText": "Retail sale of information and communication equipment",
+   "website": "www.dihtor.fi"
+  },
+  {
+   "businessId": "1508035-7",
+   "name": "Eduro-säätiö sr",
+   "line": "88999",
+   "lineText": "Other miscellaneous social work activities without accommodation n.e.c.",
+   "website": "www.eduro.fi"
+  },
+  {
+   "businessId": "1102478-8",
+   "name": "Lapland Husky Safaris Oy",
+   "tradeNames": [
+    "Northern Gate Safaris",
+    "Liikunta- ja hyvinvointipalvelu Pihka",
+    "Wild Motion",
+    "Lapland Huskies"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "website": "www.laplandsafaris.fi"
+  },
+  {
+   "businessId": "1571816-2",
+   "name": "Enontekiön Sähkö Oy",
+   "line": "35130",
+   "lineText": "Transmission of electricity",
+   "website": "www.neve.fi"
+  },
+  {
+   "businessId": "1592560-4",
+   "name": "Asianajotoimisto Artus Ky",
+   "line": "69101",
+   "lineText": "Legal representation activities",
+   "website": "www.artus.fi"
+  },
+  {
+   "businessId": "1594074-0",
+   "name": "Suomen Laitostekstiilit Ky",
+   "line": "13920",
+   "lineText": "Manufacture of household textiles and made-up furnishing articles",
+   "website": "www.suomenlaitostekstiilit.com"
+  },
+  {
+   "businessId": "1609129-3",
+   "name": "Avian Oy",
+   "line": "66220",
+   "lineText": "Activities of insurance agents and brokers",
+   "website": "www.avian.fi"
+  },
+  {
+   "businessId": "1614402-5",
+   "name": "Hotel Santa Claus Oy",
+   "tradeNames": [
+    "Hotelli Rudolf",
+    "Escape Outdoors",
+    "Santa's Arctic Experience",
+    "Santa's Hotels Rakka"
+   ],
+   "line": "55100",
+   "lineText": "Hotels and similar accommodation",
+   "website": "www.santashotels.fi"
+  },
+  {
+   "businessId": "1625181-6",
+   "name": "Arkkitehtisuunnittelu Hiilivirta Oy",
+   "tradeNames": [
+    "Graafinen suunnittelu Hiilivirta"
+   ],
+   "line": "71110",
+   "lineText": "Architectural activities",
+   "website": "www.hiilivirta.fi"
+  },
+  {
+   "businessId": "1625244-8",
+   "name": "Kiinteistöhuolto ja maanrakennus Martin Oy",
+   "tradeNames": [
+    "C.Martin"
+   ],
+   "line": "42990",
+   "lineText": "Construction of other civil engineering projects n.e.c.",
+   "website": "www.martinoy.fi"
+  },
+  {
+   "businessId": "1628335-9",
+   "name": "Nautilus Gym Finland Oy",
+   "line": "93120",
+   "lineText": "Activities of sports clubs",
+   "website": "nautilusgym.fi"
+  },
+  {
+   "businessId": "1631122-5",
+   "name": "Unique Creations International Oy",
+   "tradeNames": [
+    "Napapiirin Pienkonekorjaamo",
+    "Napsun Pienkone"
+   ],
+   "line": "74991",
+   "lineText": "Programme agencies and management service activities for culture",
+   "website": "www.wildnordic.fi"
+  },
+  {
+   "businessId": "1637865-7",
+   "name": "Rovakaira Oy",
+   "line": "35130",
+   "lineText": "Transmission of electricity",
+   "website": "www.rovakaira.fi"
+  },
+  {
+   "businessId": "1640191-7",
+   "name": "Lapin Satumaa Oy",
+   "tradeNames": [
+    "Santa Claus Cottage"
+   ],
+   "line": "90391",
+   "lineText": "Organising festivals and other cultural events",
+   "website": "www.santaclausfinland.com"
+  },
+  {
+   "businessId": "1640413-0",
+   "name": "Marrent Oy",
+   "line": "77390",
+   "lineText": "Rental and leasing of other machinery, equipment and tangible goods n.e.c.",
+   "website": "www.marrent.fi"
+  },
+  {
+   "businessId": "1643012-8",
+   "name": "Insinööritoimisto Lappialämpö Oy",
+   "line": "71124",
+   "lineText": "Engineering design and technical consultancy incidental to heating, plumbing and air-conditioning",
+   "website": "www.lappialampo.fi"
+  },
+  {
+   "businessId": "1648761-8",
+   "name": "Hartrans Ky",
+   "line": "49410",
+   "lineText": "Freight transport by road",
+   "website": "www.jakkila.fi"
+  },
+  {
+   "businessId": "1703637-6",
+   "name": "Toptester Oy",
+   "line": "71202",
+   "lineText": "Other technical testing and analysis",
+   "website": "www.toptester.com"
+  },
+  {
+   "businessId": "1703857-4",
+   "name": "Kiinteistötoimisto Pulkamo & Pulkamo",
+   "line": "69102",
+   "lineText": "Legal counselling and advising activities",
+   "website": "www.vpa.fi"
+  },
+  {
+   "businessId": "1708982-2",
+   "name": "Koillismaan Kunto Piste Oy",
+   "line": "86950",
+   "lineText": "Physiotherapy activities",
+   "website": "https://koillismaankuntopiste.fi/"
+  },
+  {
+   "businessId": "1712542-4",
+   "name": "Lakiasiaintoimisto Kiikeri Ky",
+   "tradeNames": [
+    "Kiikeri Law Firm",
+    "Studio legale Kiikeri"
+   ],
+   "line": "69102",
+   "lineText": "Legal counselling and advising activities",
+   "website": "www.kiikerilaw.com"
+  },
+  {
+   "businessId": "1724592-8",
+   "name": "Kansainvälinen Lakiasiaintoimisto Morini&Kiikeri Ky",
+   "tradeNames": [
+    "Morini&Kiikeri International Law Firm Limited Partnership",
+    "Studio Legale Internazionale Morini&Kiikeri Società a responsabilità limitata"
+   ],
+   "line": "69102",
+   "lineText": "Legal counselling and advising activities",
+   "website": "www.mkilf.eu"
+  },
+  {
+   "businessId": "1728822-3",
+   "name": "LVI-Lämsä Oy",
+   "line": "43220",
+   "lineText": "Plumbing, heat and air-conditioning installation",
+   "website": "www.lvi-lamsa.fi"
+  },
+  {
+   "businessId": "1730337-4",
+   "name": "Suomen ATOMIT Oy",
+   "line": "33200",
+   "lineText": "Installation of industrial machinery and equipment",
+   "website": "www.atomit.fi"
+  },
+  {
+   "businessId": "1732684-0",
+   "name": "Lapin Nahka Oy",
+   "tradeNames": [
+    "Pokka Reindeer Hides",
+    "Pokka-yhtiöt"
+   ],
+   "line": "15110",
+   "lineText": "Tanning, dressing, dyeing of leather and fur",
+   "website": "pokkareideerhides.com"
+  },
+  {
+   "businessId": "1734494-2",
+   "name": "Asianajotoimisto Oy Rovalex",
+   "tradeNames": [
+    "rovalex.fi"
+   ],
+   "line": "69101",
+   "lineText": "Legal representation activities",
+   "website": "www.rovalex.fi"
+  },
+  {
+   "businessId": "1744004-5",
+   "name": "Napapiirin Residuum Oy",
+   "line": "38320",
+   "lineText": "Landfilling or permanent storage",
+   "website": "www.residuum.fi"
+  },
+  {
+   "businessId": "1748934-0",
+   "name": "Nordic Trail Oy",
+   "line": "46642",
+   "lineText": "Wholesale of other machinery for use in industry",
+   "website": "www.nordictrail.fi"
+  },
+  {
+   "businessId": "1762306-0",
+   "name": "Safartica Oy",
+   "tradeNames": [
+    "Ylläksen melontakeskus",
+    "Ylläs Lake Hotel",
+    "Ylläs Canoe & Kayak Center",
+    "Lapland Winter Classic"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "website": "www.safartica.com"
+  },
+  {
+   "businessId": "1767240-1",
+   "name": "Roki Hockey Oy",
+   "line": "93120",
+   "lineText": "Activities of sports clubs",
+   "website": "www.rokihockey.fi"
+  },
+  {
+   "businessId": "1777302-6",
+   "name": "Lasipruukki Ky",
+   "line": "23130",
+   "lineText": "Manufacture of hollow glass",
+   "website": "www.lasipruukki.fi"
+  },
+  {
+   "businessId": "1794889-3",
+   "name": "Sähkötapio Oy",
+   "tradeNames": [
+    "Datatapio",
+    "Tornion Sähkötekniikka",
+    "Lapin Lämpökuvaus"
+   ],
+   "line": "43210",
+   "lineText": "Electrical installation",
+   "website": "www.sahkotapio.fi"
+  },
+  {
+   "businessId": "1800745-4",
+   "name": "Rovaniemen Monimetalli Oy",
+   "line": "25990",
+   "lineText": "Manufacture of other fabricated metal products n.e.c.",
+   "website": "www.monimetalli.fi"
+  },
+  {
+   "businessId": "1769111-9",
+   "name": "HammasPojat Oy Hammaslaboratorio",
+   "line": "32501",
+   "lineText": "Manufacture of dentures and artificial teeth",
+   "website": "www.hammaspojat.fi"
+  },
+  {
+   "businessId": "1769302-6",
+   "name": "Jarmo Juntura Oy",
+   "line": "64210",
+   "lineText": "Activities of holding companies",
+   "website": "www.junturamaatta.fi"
+  },
+  {
+   "businessId": "1719758-3",
+   "name": "Opetustarvike Oy",
+   "tradeNames": [
+    "Oppi-Kolmio",
+    "Ajonetti",
+    "EcoDriving Center",
+    "Planet Earth"
+   ],
+   "line": "85599",
+   "lineText": "Other miscellaneous educational n.e.c.",
+   "website": "www.eautokoulu.fi"
+  },
+  {
+   "businessId": "1806689-2",
+   "name": "Siipiravintola Wingston Oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "website": "www.wingston.fi"
+  },
+  {
+   "businessId": "1837195-0",
+   "name": "Silver Cars Rental Oy",
+   "tradeNames": [
+    "Scancar",
+    "Innolease"
+   ],
+   "line": "77110",
+   "lineText": "Rental and leasing of cars and light motor vehicles",
+   "website": "www.innolease.fi"
+  },
+  {
+   "businessId": "1839934-7",
+   "name": "Rovaniemen Matkailu ja Markkinointi Oy",
+   "tradeNames": [
+    "Visit Rovaniemi"
+   ],
+   "line": "73112",
+   "lineText": "Other activities of advertising agencies",
+   "website": "www.visitrovaniemi.fi"
+  },
+  {
+   "businessId": "1849149-3",
+   "name": "BRP Finland Oy",
+   "tradeNames": [
+    "BRP-Nordtrac",
+    "Bombardier-Nordtrac"
+   ],
+   "line": "29100",
+   "lineText": "Manufacture of motor vehicles",
+   "website": "www.brpscandinavia.com"
+  },
+  {
+   "businessId": "1851437-6",
+   "name": "Koneliike Korteniemi Oy",
+   "line": "47811",
+   "lineText": "Retail sale of cars and light motor vehicles",
+   "website": "www.koneliike.fi"
+  },
+  {
+   "businessId": "1869859-0",
+   "name": "ROVAMITTA OY",
+   "line": "71121",
+   "lineText": "Engineering design and technical consultancy incidental to urban planning",
+   "website": "www.rovamitta.fi"
+  },
+  {
+   "businessId": "1875089-7",
+   "name": "Kustannus Virkkoi kommandiittiyhtiö",
+   "tradeNames": [
+    "Levi Kustannus",
+    "Kirjarovio",
+    "Levi Times"
+   ],
+   "line": "58120",
+   "lineText": "Publishing of newspapers",
+   "website": "www.levinsanomat.fi"
+  },
+  {
+   "businessId": "1912307-8",
+   "name": "Arctic Drilling Company Oy Ltd",
+   "line": "09900",
+   "lineText": "Support activities for other mining and quarrying",
+   "website": "www.arcticdrillingcompany.com"
+  },
+  {
+   "businessId": "1929106-3",
+   "name": "Glass Resort Oy",
+   "tradeNames": [
+    "Glass Resort Restaurant",
+    "Sisustussuunnittelu Minna",
+    "Lapland Glass Resort",
+    "Lappish Luxury Hotel"
+   ],
+   "line": "55100",
+   "lineText": "Hotels and similar accommodation",
+   "website": "www.glassresort.fi"
+  },
+  {
+   "businessId": "1933790-6",
+   "name": "M-Training turvakoulutus Ky",
+   "tradeNames": [
+    "Lapin Eläinfysioterapia & Fysioterapia"
+   ],
+   "line": "74999",
+   "lineText": "All other miscellaneous professional, scientific and technical activities n.e.c.",
+   "website": "m-training.fi"
+  },
+  {
+   "businessId": "1953640-3",
+   "name": "Advertising KIOSKI Oy",
+   "line": "73112",
+   "lineText": "Other activities of advertising agencies",
+   "website": "www.adkioski.com"
+  },
+  {
+   "businessId": "1968005-0",
+   "name": "Vekisport Oy",
+   "line": "47632",
+   "lineText": "Retail sale of bicycles and other sports equipment",
+   "website": "www.intersport.fi"
+  },
+  {
+   "businessId": "1970691-9",
+   "name": "Ounasvaaran Hiihtokeskus Oy",
+   "tradeNames": [
+    "Ounasvaara Ski School",
+    "Ounasvaaran Hissit",
+    "Ounasvaara Caravan",
+    "Ounasvaara Ski Shop"
+   ],
+   "line": "93111",
+   "lineText": "Skiing centre activities",
+   "website": "www.ounasvaara.fi"
+  },
+  {
+   "businessId": "1974544-0",
+   "name": "Mainos Harila Oy",
+   "line": "73111",
+   "lineText": "Direct and outdoor advertising activities",
+   "website": "www.mainosharila.fi"
+  },
+  {
+   "businessId": "1988258-4",
+   "name": "Kauneus- ja Komeushoitola Sanna's Style Ky",
+   "tradeNames": [
+    "Parturi-Kampaamo Sanna's Style"
+   ],
+   "line": "96220",
+   "lineText": "Beauty care and other beauty treatment activities",
+   "website": "www.sannastyle.fi"
+  },
+  {
+   "businessId": "1989262-7",
+   "name": "JP-Rakennetekniikka Oy",
+   "line": "41000",
+   "lineText": "Construction of residential and non-residential buildings",
+   "website": "www.jp-rakennetekniikka.net"
+  },
+  {
+   "businessId": "2002410-6",
+   "name": "Nelituulia Oy",
+   "line": "10820",
+   "lineText": "Manufacture of cocoa, chocolate and sugar confectionery",
+   "website": "www.nelituulia.fi"
+  },
+  {
+   "businessId": "2004298-8",
+   "name": "Seniortek Oy",
+   "tradeNames": [
+    "MineSec"
+   ],
+   "line": "80010",
+   "lineText": "Investigation and private security activities",
+   "website": "www.seniortek.fi"
+  },
+  {
+   "businessId": "2007257-0",
+   "name": "Suuseppä Anneli Ahvenjärvi Oy",
+   "line": "86230",
+   "lineText": "Dental practice care activities",
+   "website": "www.oral.fi"
+  },
+  {
+   "businessId": "2024392-3",
+   "name": "LapSec Oy",
+   "tradeNames": [
+    "Stay Safe-LS"
+   ],
+   "line": "80010",
+   "lineText": "Investigation and private security activities",
+   "website": "www.lapsec.fi"
+  },
+  {
+   "businessId": "2024551-5",
+   "name": "Studio Artica Ky",
+   "tradeNames": [
+    "Nordic Shaman"
+   ],
+   "line": "74200",
+   "lineText": "Photographic activities",
+   "website": "www.studioartica.com"
+  },
+  {
+   "businessId": "2036963-0",
+   "name": "Timanttityöt PauKo Oy",
+   "line": "43999",
+   "lineText": "Other miscellaneous specialised construction activities n.e.c.",
+   "website": "www.pauko.fi"
+  },
+  {
+   "businessId": "2046766-0",
+   "name": "Päiväkoti Vihermetsän Muksut Oy",
+   "tradeNames": [
+    "Kaarnikkametsän Päiväkoti"
+   ],
+   "line": "85100",
+   "lineText": "Pre-primary education",
+   "website": "www.vihermetsanmuksut.com"
+  },
+  {
+   "businessId": "2051386-6",
+   "name": "T.H.Hiltunen Ky",
+   "tradeNames": [
+    "TH MEKLARIT"
+   ],
+   "line": "66220",
+   "lineText": "Activities of insurance agents and brokers",
+   "website": "vakuutustenkilpailuttaminen.fi"
+  },
+  {
+   "businessId": "2052419-4",
+   "name": "ARCTIC CONNECT OY",
+   "line": "62100",
+   "lineText": "Computer programming activities",
+   "website": "www.arctic-connect.com"
+  },
+  {
+   "businessId": "2053028-7",
+   "name": "Fun With Santa Oy",
+   "line": "55203",
+   "lineText": "Short-stay accommodation in holiday cottages and cabins",
+   "website": "www.funwithsanta.co.uk"
+  },
+  {
+   "businessId": "2063155-5",
+   "name": "ProSanta Oy",
+   "tradeNames": [
+    "Father Christmas Safaris",
+    "Santas Summer House",
+    "Suomen Virallinen Joulupukki",
+    "The Official Santa Claus of Finland"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "website": "www.prosanta.fi"
+  },
+  {
+   "businessId": "2064448-7",
+   "name": "Villi Pohjola Oy",
+   "tradeNames": [
+    "Unique Lapland",
+    "Wild Nordic Finland"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "website": "www.wildnordic.fi"
+  },
+  {
+   "businessId": "2065168-7",
+   "name": "Rovaniemen Verkko Oy",
+   "line": "35130",
+   "lineText": "Transmission of electricity",
+   "website": "www.ren.fi"
+  },
+  {
+   "businessId": "2078029-4",
+   "name": "Lumimiesfilmi avoin yhtiö",
+   "line": "59120",
+   "lineText": "Motion picture, video and television programme post-production activities",
+   "website": "www.lumimiesfilmi.com"
+  },
+  {
+   "businessId": "2082378-4",
+   "name": "LAPIN MESSUT OY",
+   "line": "82300",
+   "lineText": "Organisation of conventions and trade shows",
+   "website": "www.lapinmessut.fi"
+  },
+  {
+   "businessId": "2083296-3",
+   "name": "Rovaniemen Kymppi Oy",
+   "line": "81239",
+   "lineText": "Other cleaning activities n.e.c.",
+   "website": "https://decont.fi"
+  },
+  {
+   "businessId": "2083840-9",
+   "name": "Third Culture Group Oy",
+   "tradeNames": [
+    "VEEN Waters Finland",
+    "Zero Percent Finland",
+    "Third Culture Group Ltd"
+   ],
+   "line": "46340",
+   "lineText": "Wholesale of beverages",
+   "website": "www.veenwaters.com"
+  },
+  {
+   "businessId": "2086783-2",
+   "name": "NordicTrend Oy",
+   "line": "70200",
+   "lineText": "Business and other management consultancy activities",
+   "website": "www.nordictrend.net"
+  },
+  {
+   "businessId": "2090596-6",
+   "name": "Polarrengas Oy",
+   "tradeNames": [
+    "Rengaskeiju",
+    "Polar Race",
+    "North&Nook"
+   ],
+   "line": "47822",
+   "lineText": "Retail sale of other motor vehicle parts and accessories",
+   "website": "www.polarrengas.fi"
+  },
+  {
+   "businessId": "2114763-4",
+   "name": "Rovatek Ky",
+   "line": "46900",
+   "lineText": "Non-specialised wholesale trade",
+   "website": "www.rovatek.fi"
+  },
+  {
+   "businessId": "2120604-0",
+   "name": "Napapiirin taksi ja bussipalvelu Oy",
+   "tradeNames": [
+    "Rovaniemi Tilataksipalvelu",
+    "Santa Claus coach service",
+    "Rovaniemi Minibusservice",
+    "Arctic circle taxi and busservice Ltd"
+   ],
+   "line": "49330",
+   "lineText": "On-demand passenger transport service activities by vehicle with driver",
+   "website": "www.napapiirintaksijabussipalvelu.fi"
+  },
+  {
+   "businessId": "2121305-6",
+   "name": "Arctic Testing Services Oy",
+   "line": "71202",
+   "lineText": "Other technical testing and analysis",
+   "website": "www.arctictesting.fi"
+  },
+  {
+   "businessId": "2121387-3",
+   "name": "Arctic Protection Oy",
+   "line": "80010",
+   "lineText": "Investigation and private security activities",
+   "website": "www.arcticprotection.fi"
+  },
+  {
+   "businessId": "2126760-1",
+   "name": "Pestatilit Oy",
+   "line": "69201",
+   "lineText": "Accounting and bookkeeping activities; tax consultancy",
+   "website": "www.pestatilit.fi"
+  },
+  {
+   "businessId": "2129661-3",
+   "name": "Arcturia Oy",
+   "tradeNames": [
+    "Arcturia Ltd"
+   ],
+   "line": "61900",
+   "lineText": "Other telecommunication activities",
+   "website": "arcturia.fi"
+  },
+  {
+   "businessId": "2144656-2",
+   "name": "Norrhydro Group Oyj",
+   "tradeNames": [
+    "Norrhydro Group Abp",
+    "Norrhydro Group Plc",
+    "Norrhydro Group AG"
+   ],
+   "line": "25530",
+   "lineText": "Machining of metals",
+   "website": "www.norrhydro.com"
+  },
+  {
+   "businessId": "2144984-3",
+   "name": "Horse Hill Oy",
+   "line": "85510",
+   "lineText": "Sports and recreation education",
+   "website": "www.horsehill.fi"
+  },
+  {
+   "businessId": "2152557-8",
+   "name": "TaloTuki Rovaniemi Oy",
+   "line": "71126",
+   "lineText": "Other engineering design and technical consultancy incidental to building construction",
+   "website": "www.talotuki.fi"
+  },
+  {
+   "businessId": "2156405-9",
+   "name": "FunOnIce avoin yhtiö",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "website": "www.funonice.fi"
+  },
+  {
+   "businessId": "2160920-2",
+   "name": "Forte Manager Oy",
+   "tradeNames": [
+    "Suomen Tonttipörssi",
+    "Suomen Toimitilapörssi"
+   ],
+   "line": "70200",
+   "lineText": "Business and other management consultancy activities",
+   "website": "www.fortemanager.fi"
+  },
+  {
+   "businessId": "2162854-2",
+   "name": "Sähköinen Liiketoiminta Suomi Oy",
+   "tradeNames": [
+    "Sähköinen Sisällöntuotanto Suomi",
+    "Travel Academy Finland",
+    "Verkkokaupan koulutuskeskus Rovaniemi",
+    "DigiPro"
+   ],
+   "line": "85599",
+   "lineText": "Other miscellaneous educational n.e.c.",
+   "website": "www.liiketoiminta.info"
+  },
+  {
+   "businessId": "2163222-6",
+   "name": "Anttisworld Oy",
+   "line": "59110",
+   "lineText": "Motion picture, video and television programme production activities",
+   "website": "www.anttisworld.com"
+  },
+  {
+   "businessId": "2163289-1",
+   "name": "Uimaniemi & Selin Oy",
+   "tradeNames": [
+    "Rovaniemen Auto- ja Konemyynti",
+    "Polar Safaris"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "website": "www.polarsafaris.com"
+  },
+  {
+   "businessId": "2163547-8",
+   "name": "Kopiplus Oy",
+   "line": "82100",
+   "lineText": "Office administrative and support activities",
+   "website": "www.kopiplus.com"
+  },
+  {
+   "businessId": "2173325-4",
+   "name": "Reddo Partners Oy",
+   "tradeNames": [
+    "Reddo Partners Ltd",
+    "Reddo Partners Ab"
+   ],
+   "line": "70200",
+   "lineText": "Business and other management consultancy activities",
+   "website": "www.reddo.fi"
+  },
+  {
+   "businessId": "2176935-3",
+   "name": "Hammasasema Suusalonki Oy",
+   "line": "86230",
+   "lineText": "Dental practice care activities",
+   "website": "www.suusalonki.fi"
+  },
+  {
+   "businessId": "2188704-2",
+   "name": "Alomis Ky",
+   "tradeNames": [
+    "Kirjanpitopalvelut M. Kallunki"
+   ],
+   "line": "47763",
+   "lineText": "Retail sale of pets and pet food",
+   "website": "www.alomis.com"
+  },
+  {
+   "businessId": "2198102-0",
+   "name": "CodeGem Oy Ltd",
+   "line": "58210",
+   "lineText": "Publishing of video games",
+   "website": "www.codegem.fi"
+  },
+  {
+   "businessId": "2200970-0",
+   "name": "Lapland Welcome Oy",
+   "tradeNames": [
+    "Wild Lapland Safaris",
+    "Lapland Welcome Ltd"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "website": "www.laplandwelcome.fi"
+  },
+  {
+   "businessId": "2209737-6",
+   "name": "Oy Arctic Show Store Ltd",
+   "line": "74991",
+   "lineText": "Programme agencies and management service activities for culture",
+   "website": "www.arcticshowstore.com"
+  },
+  {
+   "businessId": "2210814-3",
+   "name": "Rovaniemen Taksiliikenne Oy",
+   "line": "49330",
+   "lineText": "On-demand passenger transport service activities by vehicle with driver",
+   "website": "WWW."
+  },
+  {
+   "businessId": "2212659-5",
+   "name": "Kuljetus Jokela Oy",
+   "line": "49410",
+   "lineText": "Freight transport by road",
+   "website": "www.kuljetusjokela.com"
+  },
+  {
+   "businessId": "2213119-1",
+   "name": "Rakennuspalvelu Lehtisalo Oy",
+   "line": "41000",
+   "lineText": "Construction of residential and non-residential buildings",
+   "website": "www.rakennuslehtisalo.fi"
+  },
+  {
+   "businessId": "2213165-0",
+   "name": "Mainostoimisto Puisto Oy",
+   "line": "73112",
+   "lineText": "Other activities of advertising agencies",
+   "website": "www.puistonpenkki.fi"
+  },
+  {
+   "businessId": "2215466-8",
+   "name": "Pera Hussi Oy",
+   "tradeNames": [
+    "Arctic Film Crew",
+    "Arctic Media Group",
+    "Kelkkalehti.com - EUROPE",
+    "Arctic Group"
+   ],
+   "line": "41000",
+   "lineText": "Construction of residential and non-residential buildings",
+   "website": "www.arcticmedia.net"
+  },
+  {
+   "businessId": "2220644-8",
+   "name": "MAPITARE Oy",
+   "tradeNames": [
+    "Mapitare Electronics"
+   ],
+   "line": "62100",
+   "lineText": "Computer programming activities",
+   "website": "www.mapitare.fi"
+  },
+  {
+   "businessId": "2223009-3",
+   "name": "ILCAN Oy",
+   "line": "63100",
+   "lineText": "Computing infrastructure, data processing, hosting and related activities",
+   "website": "www.nastasuoja.fi"
+  },
+  {
+   "businessId": "2230848-7",
+   "name": "Rdata Ky",
+   "line": "47400",
+   "lineText": "Retail sale of information and communication equipment",
+   "website": "rdata.websites.fi"
+  },
+  {
+   "businessId": "2236396-1",
+   "name": "TyrCon Oy",
+   "tradeNames": [
+    "TyrCon Ltd.",
+    "International Law Consulting Lapland",
+    "Mimosa Arctica",
+    "Terra Ultima"
+   ],
+   "line": "70200",
+   "lineText": "Business and other management consultancy activities",
+   "website": "www.ilcl.fi"
+  },
+  {
+   "businessId": "2241775-5",
+   "name": "POWERIA OY",
+   "tradeNames": [
+    "Insinööritoimisto Poweria"
+   ],
+   "line": "71126",
+   "lineText": "Other engineering design and technical consultancy incidental to building construction",
+   "website": "www.insinooripalvelut.com"
+  },
+  {
+   "businessId": "2254313-7",
+   "name": "Hautauspalvelu Luoma-aho Oy",
+   "line": "96300",
+   "lineText": "Funeral and related activities",
+   "website": "www.hautauspalveluluoma-aho.fi"
+  },
+  {
+   "businessId": "2254936-0",
+   "name": "Akkia Oy",
+   "line": "88999",
+   "lineText": "Other miscellaneous social work activities without accommodation n.e.c.",
+   "website": "www.akkia.fi"
+  },
+  {
+   "businessId": "2258680-7",
+   "name": "JoKa-palvelut Oy",
+   "line": "88999",
+   "lineText": "Other miscellaneous social work activities without accommodation n.e.c.",
+   "website": "www.joka-palvelut.fi"
+  },
+  {
+   "businessId": "2260210-9",
+   "name": "Luxury Action Oy",
+   "tradeNames": [
+    "Authentic Arctic",
+    "Santa Claus Concierge",
+    "Hotel Flying Finn",
+    "Arctic Circle Snowmobile Park"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "website": "luxuryaction.com"
+  },
+  {
+   "businessId": "2261531-3",
+   "name": "Husky Travels Oy",
+   "tradeNames": [
+    "Musher's Tavern",
+    "Vom og Hundemat Suomi",
+    "Arctic Circle Husky Park",
+    "Pure Lapland"
+   ],
+   "line": "93290",
+   "lineText": "Amusement and recreation activities n.e.c.",
+   "website": "www.huskypark.fi"
+  },
+  {
+   "businessId": "2262980-3",
+   "name": "MadBoy Audio International Oy",
+   "tradeNames": [
+    "MadBoy Karaoke"
+   ],
+   "line": "90209",
+   "lineText": "Other performing arts",
+   "website": "www.fatboy-karaoke.com"
+  },
+  {
+   "businessId": "2265488-1",
+   "name": "Digi- ja mainostoimisto Höyry Oy",
+   "tradeNames": [
+    "SolidWeb"
+   ],
+   "line": "73112",
+   "lineText": "Other activities of advertising agencies",
+   "website": "www.hoyry.net"
+  },
+  {
+   "businessId": "2266112-5",
+   "name": "Barona Lapland Oy",
+   "tradeNames": [
+    "Pohjoiskalotin Henkilöstöpalvelu",
+    "Nordkalottens Personaltjänst",
+    "Nordkalottens Personaluthyrning",
+    "Ochejohka Fly Fishing"
+   ],
+   "line": "78200",
+   "lineText": "Temporary employment agency activities and other human resource provisions",
+   "website": "www.barona.fi"
+  },
+  {
+   "businessId": "2267410-2",
+   "name": "ProLogo Oy",
+   "line": "47699",
+   "lineText": "Retail sale of other cultural and recreational goods n.e.c.",
+   "website": "www.prologo.fi"
+  },
+  {
+   "businessId": "2273284-3",
+   "name": "Kuljettajakoulutus Laine Oy",
+   "line": "85530",
+   "lineText": "Driving school activities",
+   "website": "www.laineoy.fi"
+  },
+  {
+   "businessId": "2278000-1",
+   "name": "Jari Anttonen Group Oy",
+   "line": "47523",
+   "lineText": "Retail sale of kitchen and sanitary fixtures",
+   "website": "jag-yhtiot.fi"
+  },
+  {
+   "businessId": "2280198-4",
+   "name": "Tallitontun Piha Oy",
+   "tradeNames": [
+    "Elf's Farmyard",
+    "Santa's Pets",
+    "Santa's Helpers",
+    "Santa's Snowtubing"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "website": "www.santaspets.fi"
+  },
+  {
+   "businessId": "2290571-6",
+   "name": "Speedball Games Ky",
+   "line": "77210",
+   "lineText": "Rental and leasing of recreational and sports goods",
+   "website": "www.speedballgames.com"
+  },
+  {
+   "businessId": "2294438-7",
+   "name": "Cent-Listat Oy",
+   "line": "16239",
+   "lineText": "Manufacture of other builders’ carpentry and joinery n.e.c.",
+   "website": "www.cent.fi"
+  },
+  {
+   "businessId": "2297446-3",
+   "name": "ApuLappi Oy",
+   "tradeNames": [
+    "Accessible Lapland"
+   ],
+   "line": "32502",
+   "lineText": "Manufacture of other medical and dental instruments and supplies",
+   "website": "www.apulappi.fi"
+  },
+  {
+   "businessId": "2298647-2",
+   "name": "Rovaniemen Kalla Oy",
+   "tradeNames": [
+    "Juhlapalvelu Kalla",
+    "Hautauspalvelu Kalla",
+    "Ohjelmapalvelu Kalla"
+   ],
+   "line": "56210",
+   "lineText": "Event catering activities",
+   "website": "www.kalla.fi"
+  },
+  {
+   "businessId": "2299690-2",
+   "name": "Meksystems Oy",
+   "line": "46500",
+   "lineText": "Wholesale of information and communication equipment",
+   "website": "www.meksystems.fi"
+  },
+  {
+   "businessId": "2311110-9",
+   "name": "A-Insinöörit Oy Lappi",
+   "tradeNames": [
+    "Prodeco Lappi"
+   ],
+   "line": "71126",
+   "lineText": "Other engineering design and technical consultancy incidental to building construction",
+   "website": "www.ains.fi"
+  },
+  {
+   "businessId": "2324656-4",
+   "name": "Rollappi Ky",
+   "tradeNames": [
+    "Kuutoskenttä",
+    "Rio Roi"
+   ],
+   "line": "93199",
+   "lineText": "Other sport activities n.e.c.",
+   "website": "www.madaboutsnow.fi"
+  },
+  {
+   "businessId": "2328720-0",
+   "name": "Mainoa DESIGN SHOP Ky",
+   "line": "74110",
+   "lineText": "Industrial product and fashion design activities",
+   "website": "www.mainoadesign.fi"
+  },
+  {
+   "businessId": "2329783-9",
+   "name": "Exilabs Oy",
+   "tradeNames": [
+    "Exilabs Ltd"
+   ],
+   "line": "62100",
+   "lineText": "Computer programming activities",
+   "website": "exilabs.com"
+  },
+  {
+   "businessId": "2350618-6",
+   "name": "Insinööritoimisto Lapikas Oy",
+   "tradeNames": [
+    "Pohjois-Suomen Kosteustutkimus",
+    "Lapin Kosteustutkimus"
+   ],
+   "line": "71126",
+   "lineText": "Other engineering design and technical consultancy incidental to building construction",
+   "website": "www.lapikas.fi"
+  },
+  {
+   "businessId": "2369893-1",
+   "name": "Stonerol Oy",
+   "line": "09900",
+   "lineText": "Support activities for other mining and quarrying",
+   "website": "www.stonerol.fi"
+  },
+  {
+   "businessId": "2373971-3",
+   "name": "Tilihallinto Anttila Oy",
+   "tradeNames": [
+    "Lapin Tilihallinto"
+   ],
+   "line": "69202",
+   "lineText": "Auditing activities",
+   "website": "www.tilihallinto.fi"
+  },
+  {
+   "businessId": "2375643-3",
+   "name": "KovaKoodarit Oy",
+   "line": "62100",
+   "lineText": "Computer programming activities",
+   "website": "www.kovakoodarit.com"
+  },
+  {
+   "businessId": "2382329-6",
+   "name": "Avertum Oy",
+   "line": "46140",
+   "lineText": "Activities of agents involved in the wholesale of machinery, industrial equipment, ships and aircraft",
+   "website": "www.detectorlabs.com"
+  },
+  {
+   "businessId": "2385516-7",
+   "name": "Luontaishoitola Natural Beauty Ky",
+   "line": "96220",
+   "lineText": "Beauty care and other beauty treatment activities",
+   "website": "www.natural-beauty.fi"
+  },
+  {
+   "businessId": "2387319-7",
+   "name": "Sibi & Marketing Oy",
+   "tradeNames": [
+    "SantaCircle",
+    "LaplandCircle",
+    "Nordic Cruises & Tours",
+    "Golden Circle Suites"
+   ],
+   "line": "79110",
+   "lineText": "Travel agency activities",
+   "website": "www.laplandincoming.fi"
+  },
+  {
+   "businessId": "2387964-4",
+   "name": "Tilintarkastus Saranki Oy",
+   "tradeNames": [
+    "Lapin Tilintarkastuskeskus",
+    "Audit Center Lapland"
+   ],
+   "line": "69202",
+   "lineText": "Auditing activities",
+   "website": "www.tilintarkastussaranki.fi"
+  },
+  {
+   "businessId": "2388861-2",
+   "name": "Rovaniemen Ravirata Oy",
+   "line": "93120",
+   "lineText": "Activities of sports clubs",
+   "website": "www.rovaniemenravirata.fi"
+  },
+  {
+   "businessId": "2397484-4",
+   "name": "TREEFORM Oy",
+   "tradeNames": [
+    "FIBRIO",
+    "TREEFORM LTD",
+    "TREEFORM S.L.",
+    "TREEFORM AB"
+   ],
+   "line": "74110",
+   "lineText": "Industrial product and fashion design activities",
+   "website": "www.treeform.fi"
+  },
+  {
+   "businessId": "2403048-2",
+   "name": "Insinööritoimisto J. A. Karjalainen Oy",
+   "line": "71123",
+   "lineText": "Structural engineering design and technical consultancy",
+   "website": "www.karjalainenoy.fi"
+  },
+  {
+   "businessId": "2405661-5",
+   "name": "JTK-Köökki Oy",
+   "tradeNames": [
+    "Lapin Gluteeniton",
+    "Luxury Catering"
+   ],
+   "line": "56220",
+   "lineText": "Contract catering service activities and other food service activities",
+   "website": "www.luxurycatering.fi"
+  },
+  {
+   "businessId": "2410144-7",
+   "name": "AN Sähkötekniikka Oy",
+   "line": "43210",
+   "lineText": "Electrical installation",
+   "website": "www.ansahkotekniikka.fi"
+  },
+  {
+   "businessId": "2414809-3",
+   "name": "kuropunkt Oy",
+   "tradeNames": [
+    "kuropunkt Ltd.",
+    "kuropunkt Inc."
+   ],
+   "line": "73112",
+   "lineText": "Other activities of advertising agencies",
+   "website": "www.kuropunkt.com"
+  },
+  {
+   "businessId": "2415552-5",
+   "name": "RAMAC OY",
+   "line": "24200",
+   "lineText": "Manufacture of tubes, pipes, hollow profiles and related fittings, of steel",
+   "website": "www.ramac.fi"
+  },
+  {
+   "businessId": "2415666-7",
+   "name": "Lapin Takuurakennus Oy",
+   "line": "41000",
+   "lineText": "Construction of residential and non-residential buildings",
+   "website": "www.juhoriikola.com"
+  },
+  {
+   "businessId": "2422062-2",
+   "name": "LAPIN MAALÄMPÖ JA PORAKAIVO OY",
+   "tradeNames": [
+    "Arctic Happy Taxi Rovaniemi"
+   ],
+   "line": "43999",
+   "lineText": "Other miscellaneous specialised construction activities n.e.c.",
+   "website": "www.lapinporaus.fi"
+  },
+  {
+   "businessId": "2427469-8",
+   "name": "Napapiirin Ovipaja Oy",
+   "tradeNames": [
+    "Napapiirin Kiinteistöhuolto",
+    "Fotopaja"
+   ],
+   "line": "25120",
+   "lineText": "Manufacture of doors and windows of metal",
+   "website": "www.ovipaja.fi"
+  },
+  {
+   "businessId": "2437454-1",
+   "name": "Mawson Oy",
+   "tradeNames": [
+    "Mawson Ltd"
+   ],
+   "line": "07100",
+   "lineText": "Mining of iron ores",
+   "website": "www.mawsonresources.com"
+  },
+  {
+   "businessId": "2439932-7",
+   "name": "Yrityspalvelut Hirttiö Oy",
+   "line": "69201",
+   "lineText": "Accounting and bookkeeping activities; tax consultancy",
+   "website": "www.yphirttio.fi"
+  },
+  {
+   "businessId": "2465550-3",
+   "name": "Markku Iljina GeoConsulting Oy",
+   "tradeNames": [
+    "Mineral Investment Targeting Group"
+   ],
+   "line": "72100",
+   "lineText": "Research and experimental development on natural sciences and engineering",
+   "website": "www.geoconsulting.fi"
+  },
+  {
+   "businessId": "2466235-9",
+   "name": "CAFE21 OY",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "website": "www.cafebar21.fi"
+  },
+  {
+   "businessId": "2466327-1",
+   "name": "Lapin Kuntoutus Oy",
+   "line": "86100",
+   "lineText": "Hospital activities",
+   "website": "www.lapinkuntoutus.fi"
+  },
+  {
+   "businessId": "2468457-4",
+   "name": "Sokeripalatalo Oy",
+   "line": "62200",
+   "lineText": "Computer consultancy and computer facilities management activities",
+   "website": "www.sokeripalatalo.fi"
+  },
+  {
+   "businessId": "2468777-5",
+   "name": "Moidom Oy",
+   "line": "87991",
+   "lineText": "Residential and professional family care activities for children and young people",
+   "website": "www.moidom.fi"
+  },
+  {
+   "businessId": "2472800-4",
+   "name": "Lapin seniori- ja aikuiskuntoutus Oy",
+   "line": "86950",
+   "lineText": "Physiotherapy activities",
+   "website": "www.lapinseniorikuntoutus.fi"
+  },
+  {
+   "businessId": "2475204-7",
+   "name": "Lapin Putkimestarit Oy",
+   "tradeNames": [
+    "Lapin Timpurimestarit"
+   ],
+   "line": "43220",
+   "lineText": "Plumbing, heat and air-conditioning installation",
+   "website": "www.lapinputkimestarit.fi"
+  },
+  {
+   "businessId": "2476491-0",
+   "name": "FINNDETECTOR OY",
+   "line": "46649",
+   "lineText": "Wholesale of other machinery and equipment n.e.c.",
+   "website": "www.finndetector.com"
+  },
+  {
+   "businessId": "2484394-2",
+   "name": "Lapin Akkumaailma Oy",
+   "line": "47822",
+   "lineText": "Retail sale of other motor vehicle parts and accessories",
+   "website": "www.lapinakkumaailma.fi"
+  },
+  {
+   "businessId": "2485428-9",
+   "name": "Lapin Kone- ja Hitsauspalvelu Oy",
+   "line": "25510",
+   "lineText": "Coating of metals",
+   "website": "www.khp.fi"
+  },
+  {
+   "businessId": "2485693-8",
+   "name": "Rovaniemen Moottorikoneistamo Oy",
+   "line": "33121",
+   "lineText": "Repair and maintenance of general-purpose machinery",
+   "website": "www.moottorikoneistamoroi.fi"
+  },
+  {
+   "businessId": "2486301-1",
+   "name": "HURJAT KUTSUT OY",
+   "line": "90209",
+   "lineText": "Other performing arts",
+   "website": "https://www.simerock.com/"
+  },
+  {
+   "businessId": "2487456-2",
+   "name": "Pohjolan Sähkö- ja Talotekniikka OY",
+   "line": "43210",
+   "lineText": "Electrical installation",
+   "website": "www.posatek.fi"
+  },
+  {
+   "businessId": "2488901-9",
+   "name": "LaplandTours Oy",
+   "tradeNames": [
+    "Liikenne O. Niemelä",
+    "Lapland Safaris CE",
+    "LaplandTours Ltd"
+   ],
+   "line": "49320",
+   "lineText": "Non-scheduled passenger transport by road",
+   "website": "www.liikenneniemela.fi"
+  },
+  {
+   "businessId": "2452473-0",
+   "name": "Lapin Ykkösjakelu Oy",
+   "tradeNames": [
+    "HierontaYkköset",
+    "Hierontamaailma"
+   ],
+   "line": "52310",
+   "lineText": "Intermediation service activities for freight transportation",
+   "website": "www.hierontaykkoset.fi"
+  },
+  {
+   "businessId": "2453256-2",
+   "name": "Maanrakennus Heikkilä Oy",
+   "line": "43120",
+   "lineText": "Site preparation",
+   "website": "www.maanrakennusheikkila.fi"
+  },
+  {
+   "businessId": "2499660-7",
+   "name": "AJ Rauta Oy",
+   "line": "47521",
+   "lineText": "Retail sale of hardware and building materials without specialisation on any specific product group",
+   "website": "www.k-rauta.fi"
+  },
+  {
+   "businessId": "2501101-3",
+   "name": "Lilja Yhtiöt Oy",
+   "tradeNames": [
+    "LAPIN LAATUAUTOT"
+   ],
+   "line": "95312",
+   "lineText": "Other repair and maintenance of motor vehicles",
+   "website": "www.lapinlaatuautot.fi"
+  },
+  {
+   "businessId": "2510791-2",
+   "name": "SieriPoro Safaris Avoin Yhtiö",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "website": "www.sieriporo.com"
+  },
+  {
+   "businessId": "2515397-8",
+   "name": "Specialty Bolt & Screw, Inc., Suomen sivuliike",
+   "tradeNames": [
+    "Specialty Bolt & Screw, Inc. branch in Finland"
+   ],
+   "line": "46130",
+   "lineText": "Activities of agents involved in the wholesale of timber and building materials",
+   "website": "www.specialtybolt.com"
+  },
+  {
+   "businessId": "2515993-1",
+   "name": "Roadscanners Oy",
+   "line": "71122",
+   "lineText": "Civil engineering design and technical consultancy",
+   "website": "www.roadscanners.com"
+  },
+  {
+   "businessId": "2515996-6",
+   "name": "Roadscanners Instruments Oy",
+   "line": "71122",
+   "lineText": "Civil engineering design and technical consultancy",
+   "website": "www.roadscanners.com"
+  },
+  {
+   "businessId": "2517229-8",
+   "name": "Valokuvaamo Kipinä Oy",
+   "tradeNames": [
+    "Kuva-Liisa",
+    "Kivalo - Pohjoinen kuvauspalvelu"
+   ],
+   "line": "74200",
+   "lineText": "Photographic activities",
+   "website": "www.valokuvaamokipina.ti"
+  },
+  {
+   "businessId": "2518480-3",
+   "name": "Flatlight Creative Oy",
+   "tradeNames": [
+    "Flatlight Consulting",
+    "Flatlight Lab",
+    "Auroraland",
+    "Flatlight Films"
+   ],
+   "line": "59110",
+   "lineText": "Motion picture, video and television programme production activities",
+   "website": "www.flatlight.fi"
+  },
+  {
+   "businessId": "2528147-8",
+   "name": "Lasi- ja levymyynti Halonen Oy",
+   "line": "43342",
+   "lineText": "Glazing",
+   "website": "www.lasihalonen.fi"
+  },
+  {
+   "businessId": "2528792-5",
+   "name": "Lapin ammattikorkeakoulu Oy",
+   "tradeNames": [
+    "Lapland University of Applied Sciences Ltd"
+   ],
+   "line": "85400",
+   "lineText": "Tertiary education",
+   "website": "www.lapinamk.fi"
+  },
+  {
+   "businessId": "2539006-8",
+   "name": "Asianajotoimisto Pulkamo Oy",
+   "line": "69101",
+   "lineText": "Legal representation activities",
+   "website": "www.pulkamo.fi"
+  },
+  {
+   "businessId": "2540816-8",
+   "name": "Annelin Yrtit & Karkit Oy",
+   "line": "10820",
+   "lineText": "Manufacture of cocoa, chocolate and sugar confectionery",
+   "website": "www.annelin.net"
+  },
+  {
+   "businessId": "2542469-4",
+   "name": "Lapin Pro-Urakoitsijat Oy",
+   "line": "41200",
+   "lineText": "Construction of residential and non-residential buildings",
+   "website": "pro-urakointi.fi"
+  },
+  {
+   "businessId": "2544039-5",
+   "name": "Kuntoutuspalvelu Paju Oy",
+   "line": "86990",
+   "lineText": "Other human health activities n.e.c.",
+   "website": "www.kuntoutuspaju.fi"
+  },
+  {
+   "businessId": "2556005-5",
+   "name": "Arctic Wellness Oy",
+   "line": "93130",
+   "lineText": "Activities of fitness centres",
+   "website": "www.ladyline.fi"
+  },
+  {
+   "businessId": "2558983-5",
+   "name": "Santa Claus Reindeer Oy",
+   "tradeNames": [
+    "Santa Claus Reindeer Village",
+    "KOTAHOVI",
+    "Mrs Santa Claus",
+    "Santa's Reindeer Shop"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "website": "www.santaclausreindeer.fi"
+  },
+  {
+   "businessId": "2564210-6",
+   "name": "AJT Group Oy",
+   "line": "43220",
+   "lineText": "Plumbing, heat and air-conditioning installation",
+   "website": "www.automaatiopalvelu.fi"
+  },
+  {
+   "businessId": "2565985-6",
+   "name": "Kolarin Kumi Oy",
+   "line": "46721",
+   "lineText": "Wholesale of motor vehicle tyres",
+   "website": "www.kolarinkumi.fi"
+  },
+  {
+   "businessId": "2578205-3",
+   "name": "KMN Advisor Oy",
+   "line": "74999",
+   "lineText": "All other miscellaneous professional, scientific and technical activities n.e.c.",
+   "website": "www.asesor.fi"
+  },
+  {
+   "businessId": "2580567-3",
+   "name": "Execute Finland Ky",
+   "tradeNames": [
+    "Bilmax"
+   ],
+   "line": "70200",
+   "lineText": "Business and other management consultancy activities",
+   "website": "www.execute.fi"
+  },
+  {
+   "businessId": "2584157-8",
+   "name": "PIBO Creative Oy",
+   "tradeNames": [
+    "Yellow Snow Guides"
+   ],
+   "line": "74121",
+   "lineText": "Graphic design activities",
+   "website": "www.pibo.fi"
+  },
+  {
+   "businessId": "2586202-9",
+   "name": "NortsaV Ky",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "website": "www.nortsav.fi"
+  },
+  {
+   "businessId": "2592945-7",
+   "name": "Bitparty osuuskunta",
+   "line": "82300",
+   "lineText": "Organisation of conventions and trade shows",
+   "website": "www.bitparty.info"
+  },
+  {
+   "businessId": "2593269-9",
+   "name": "Rajabin Ravintolan Piste Oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "website": "www.halfmoo.fi"
+  },
+  {
+   "businessId": "2597952-6",
+   "name": "Vitamind Oy",
+   "line": "86990",
+   "lineText": "Other human health activities n.e.c.",
+   "website": "www.vitamind.fi"
+  },
+  {
+   "businessId": "2599019-4",
+   "name": "Lahtela-Yhtiöt Oy",
+   "tradeNames": [
+    "JL-Lex",
+    "JL-Economy",
+    "JL-ICDesign",
+    "JL-BuildTech"
+   ],
+   "line": "69109",
+   "lineText": "Other legal activities",
+   "website": "www.taloasema.fi"
+  },
+  {
+   "businessId": "2602812-4",
+   "name": "CodeSystems Finland Oy",
+   "tradeNames": [
+    "CodeSystems Finland Inc."
+   ],
+   "line": "64990",
+   "lineText": "Other financial service activities, except insurance and pension funding n.e.c.",
+   "website": "www.codesystems.fi"
+  },
+  {
+   "businessId": "2603327-3",
+   "name": "Huolto Salmet Oy",
+   "line": "95220",
+   "lineText": "Repair and maintenance of household appliances and home and garden equipment",
+   "website": "www.salmet.fi"
+  },
+  {
+   "businessId": "2605976-4",
+   "name": "LVIS-Korhoset Oy",
+   "line": "43220",
+   "lineText": "Plumbing, heat and air-conditioning installation",
+   "website": "www.lvis-korhoset.fi"
+  },
+  {
+   "businessId": "2607226-4",
+   "name": "Vesianttila Oy",
+   "tradeNames": [
+    "Vaarala Racing Department",
+    "VRD Vuokraus"
+   ],
+   "line": "43220",
+   "lineText": "Plumbing, heat and air-conditioning installation",
+   "website": "www.vesianttila.fi"
+  },
+  {
+   "businessId": "2609075-3",
+   "name": "Beautyfly Oy",
+   "tradeNames": [
+    "Beautyfly Ab",
+    "Beautyfly Ltd",
+    "Beautyfly As"
+   ],
+   "line": "86990",
+   "lineText": "Other human health activities n.e.c.",
+   "website": "www.Beautyfly.fi"
+  },
+  {
+   "businessId": "2616201-6",
+   "name": "RAKENNUSLIIKE KORTENIEMI OY",
+   "tradeNames": [
+    "Lapin Peltimestarit"
+   ],
+   "line": "41000",
+   "lineText": "Construction of residential and non-residential buildings",
+   "website": "WWW.korteniemi.fi"
+  },
+  {
+   "businessId": "2619060-7",
+   "name": "HSK-Rakennus Oy",
+   "line": "41000",
+   "lineText": "Construction of residential and non-residential buildings",
+   "website": "www.hsk-rakennus.fi"
+  },
+  {
+   "businessId": "2619343-7",
+   "name": "Lapin Yrittäjät ry",
+   "tradeNames": [
+    "Lapin Yrittäjät ry"
+   ],
+   "line": "94999",
+   "lineText": "Activities of other miscellaneous membership organisations n.e.c.",
+   "website": "www.yrittajat.fi/lappi"
+  },
+  {
+   "businessId": "2622390-7",
+   "name": "Rovaniemen Sähkö- ja Säätölaite Oy",
+   "tradeNames": [
+    "Lapin Keskuskojeisto"
+   ],
+   "line": "43210",
+   "lineText": "Electrical installation",
+   "website": "www.rss.fi"
+  },
+  {
+   "businessId": "2623336-3",
+   "name": "Laki ja Metsä Oy",
+   "tradeNames": [
+    "Metsätilapörssi LKV",
+    "Metsälakipuhelin.fi",
+    "Freeridepark",
+    "Manttaali LKV"
+   ],
+   "line": "69102",
+   "lineText": "Legal counselling and advising activities",
+   "website": "www.lakijametsa.fi"
+  },
+  {
+   "businessId": "2628541-1",
+   "name": "Sähköasennus Liukkonen Oy",
+   "line": "43210",
+   "lineText": "Electrical installation",
+   "website": "www.sahkoasennusliukkonen.fi"
+  },
+  {
+   "businessId": "2629411-5",
+   "name": "Kamiri Oy",
+   "tradeNames": [
+    "Ravintola Rinne Feenix",
+    "Santa Catering"
+   ],
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "website": "Www.ravintolafeenix.fi"
+  },
+  {
+   "businessId": "2633124-6",
+   "name": "KateFix Oy",
+   "line": "43410",
+   "lineText": "Roofing activities",
+   "website": "www.katefix.com"
+  },
+  {
+   "businessId": "2634976-1",
+   "name": "Siivous- ja kotipalvelu Annet Oy",
+   "line": "81210",
+   "lineText": "General cleaning of buildings",
+   "website": "www.annet.fi"
+  },
+  {
+   "businessId": "2639738-4",
+   "name": "Hoivapalvelukeskus Hoiva Villa Oy",
+   "line": "86990",
+   "lineText": "Other human health activities n.e.c.",
+   "website": "www.hoivavilla.fi"
+  },
+  {
+   "businessId": "2640679-7",
+   "name": "Santasport Finland Oy",
+   "tradeNames": [
+    "OKP-Service"
+   ],
+   "line": "93120",
+   "lineText": "Activities of sports clubs",
+   "website": "www.santasport.fi"
+  },
+  {
+   "businessId": "2643557-1",
+   "name": "The Parturi Group Oy",
+   "tradeNames": [
+    "Das Parturi",
+    "Arctic Barbers",
+    "M The Parturi Tornio",
+    "The Parturi"
+   ],
+   "line": "96210",
+   "lineText": "Hairdressing and barber activities",
+   "website": "www.theparturi.com"
+  },
+  {
+   "businessId": "2646697-6",
+   "name": "Julius Oförsagd Company Oy",
+   "tradeNames": [
+    "Arctic Design Factory",
+    "Arctic Festival Factory",
+    "Arctic Bites Factory",
+    "Arctic Producing Factory"
+   ],
+   "line": "70200",
+   "lineText": "Business and other management consultancy activities",
+   "website": "www.arctic-factory.com"
+  },
+  {
+   "businessId": "2646906-9",
+   "name": "Oulujärven majoituspalvelut Oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "website": "www.merisuviranta.fi"
+  },
+  {
+   "businessId": "2650407-1",
+   "name": "Grainy Day Pictures Oy",
+   "line": "74200",
+   "lineText": "Photographic activities",
+   "website": "www.samivalikangas.com"
+  },
+  {
+   "businessId": "2654350-5",
+   "name": "Suvanto Care Oy",
+   "tradeNames": [
+    "Intelles Informatica",
+    "Suvanto Hoiva",
+    "Suvanto Care Ltd",
+    "Suvanto Care Ab"
+   ],
+   "line": "63920",
+   "lineText": "Other information service activities",
+   "website": "www.suvantocare.fi"
+  },
+  {
+   "businessId": "2661431-8",
+   "name": "Lemniskata Oy",
+   "tradeNames": [
+    "Boreas Hotel",
+    "Santa's Salmon Place"
+   ],
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "website": "lemniskata.fi"
+  },
+  {
+   "businessId": "2662974-7",
+   "name": "Konepalvelu Koukkula Oy",
+   "line": "49410",
+   "lineText": "Freight transport by road",
+   "website": "konepalvelukoukkula.com"
+  },
+  {
+   "businessId": "2663440-7",
+   "name": "Comadev Oy",
+   "tradeNames": [
+    "Geopard Company"
+   ],
+   "line": "71127",
+   "lineText": "Mechanical and process engineering design and technical consultancy",
+   "website": "www.comadev.com"
+  },
+  {
+   "businessId": "2664032-1",
+   "name": "Arctic Ice Cream Factory Oy",
+   "tradeNames": [
+    "Louen Meijeri"
+   ],
+   "line": "10520",
+   "lineText": "Manufacture of ice cream and other edible ice",
+   "website": "www.arcticicecreamfactory.fi"
+  },
+  {
+   "businessId": "2664080-7",
+   "name": "Lakiasiaintoimisto Neuvonen Oy",
+   "line": "69102",
+   "lineText": "Legal counselling and advising activities",
+   "website": "www.nlex.fi"
+  },
+  {
+   "businessId": "2665051-1",
+   "name": "Safe to Play Oy",
+   "line": "85599",
+   "lineText": "Other miscellaneous educational n.e.c.",
+   "website": "www.s2p.fi"
+  },
+  {
+   "businessId": "2667002-9",
+   "name": "Lapin Caravanhuolto Oy",
+   "tradeNames": [
+    "LCH myynti",
+    "Nordic Caravan"
+   ],
+   "line": "95312",
+   "lineText": "Other repair and maintenance of motor vehicles",
+   "website": "www.lapincaravanhuolto.fi"
+  },
+  {
+   "businessId": "2675847-7",
+   "name": "Tina Flinck psykoterapiapalvelu Oy",
+   "line": "86990",
+   "lineText": "Other human health activities n.e.c.",
+   "website": "www.tinaflinck.fi"
+  },
+  {
+   "businessId": "2678909-7",
+   "name": "Audiovalo Oy",
+   "line": "47742",
+   "lineText": "Retail sale of other medical and orthopaedic goods",
+   "website": "www.audiovalo.fi"
+  },
+  {
+   "businessId": "2680226-3",
+   "name": "Kiinteistörakennus ja Fiksaus Oy",
+   "tradeNames": [
+    "KRF-Sähköurakointi"
+   ],
+   "line": "41000",
+   "lineText": "Construction of residential and non-residential buildings",
+   "website": "www.krf.fi"
+  },
+  {
+   "businessId": "2680605-3",
+   "name": "Lapponia Experience Oy Ltd",
+   "line": "47699",
+   "lineText": "Retail sale of other cultural and recreational goods n.e.c.",
+   "website": "lapponiaexperience.fi"
+  },
+  {
+   "businessId": "2682898-1",
+   "name": "TarjoaMinulle.fi Suomi Oy",
+   "line": "63910",
+   "lineText": "Web search portal activities",
+   "website": "www.tarjoaminulle.fi"
+  },
+  {
+   "businessId": "2683885-6",
+   "name": "Lapin kotihoiva Aurora Oy",
+   "line": "88101",
+   "lineText": "Home help services for older persons and persons with disabilities",
+   "website": "www.akson.fi"
+  },
+  {
+   "businessId": "2685214-8",
+   "name": "EkoLogista Oy",
+   "tradeNames": [
+    "Central Taxi Rovaniemi",
+    "Central Taxi Kemijärvi"
+   ],
+   "line": "41000",
+   "lineText": "Construction of residential and non-residential buildings",
+   "website": "www.ekologista.fi"
+  },
+  {
+   "businessId": "2686687-3",
+   "name": "Ravintola Roka Oy",
+   "tradeNames": [
+    "Roka Wine Bar",
+    "Roka Kitchen & Wine Bar",
+    "Roka Street Bistro",
+    "Roka Street Food"
+   ],
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "website": "www.ravintolaroka.fi"
+  },
+  {
+   "businessId": "2691105-6",
+   "name": "Rovaniemen Eläinkeskus Oy",
+   "tradeNames": [
+    "Lapin Eläintuhkaus"
+   ],
+   "line": "75000",
+   "lineText": "Veterinary activities",
+   "website": "www.rovaniemenelainkeskus.fi"
+  },
+  {
+   "businessId": "2695000-4",
+   "name": "Taloasi Oy",
+   "line": "41000",
+   "lineText": "Construction of residential and non-residential buildings",
+   "website": "www.taloasi.fi"
+  },
+  {
+   "businessId": "2695027-4",
+   "name": "PINTAMASTER OY",
+   "line": "41000",
+   "lineText": "Construction of residential and non-residential buildings",
+   "website": "www.pintamaster.fi"
+  },
+  {
+   "businessId": "2697107-5",
+   "name": "Rakennusliike K. Alaoja Oy",
+   "line": "41000",
+   "lineText": "Construction of residential and non-residential buildings",
+   "website": "www.rakennusalaoja.fi"
+  },
+  {
+   "businessId": "2699138-3",
+   "name": "MM Autopalvelut Oy",
+   "line": "95312",
+   "lineText": "Other repair and maintenance of motor vehicles",
+   "website": "www.mmautopalvelut.fi"
+  },
+  {
+   "businessId": "2699239-4",
+   "name": "U-Rakennus Oy",
+   "line": "41000",
+   "lineText": "Construction of residential and non-residential buildings",
+   "website": "www.u-rakennus.com"
+  },
+  {
+   "businessId": "2700216-1",
+   "name": "Arctic Rally Center Oy",
+   "tradeNames": [
+    "Arctic Fast Racing",
+    "GT3 Rally",
+    "Lapland Driving",
+    "Levi Action Park"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "website": "www.arcticrallycenter.fi"
+  },
+  {
+   "businessId": "2700771-2",
+   "name": "Group Vaattovaara Oy",
+   "line": "41000",
+   "lineText": "Construction of residential and non-residential buildings",
+   "website": "www.groupvaattovaara.fi"
+  },
+  {
+   "businessId": "2704187-3",
+   "name": "NH Norrdigi Oy",
+   "line": "25530",
+   "lineText": "Machining of metals",
+   "website": "www.norrhydro.com"
+  },
+  {
+   "businessId": "2704502-2",
+   "name": "SANDAWES Oy",
+   "tradeNames": [
+    "Ájar Creative Digital"
+   ],
+   "line": "70200",
+   "lineText": "Business and other management consultancy activities",
+   "website": "sandawes.fi"
+  },
+  {
+   "businessId": "2705465-8",
+   "name": "Liki Solutions Oy",
+   "line": "62100",
+   "lineText": "Computer programming activities",
+   "website": "www.liki.io"
+  },
+  {
+   "businessId": "2705591-7",
+   "name": "Lapin Varaosapalvelu Oy",
+   "tradeNames": [
+    "Lappi Osat",
+    "Napapiirin Autohuolto",
+    "Napapiirin Pikahuolto"
+   ],
+   "line": "47822",
+   "lineText": "Retail sale of other motor vehicle parts and accessories",
+   "website": "WWW.fixusrovaniemi.fi"
+  },
+  {
+   "businessId": "2707477-1",
+   "name": "Kilpimaa Viemärihuolto Oy",
+   "line": "37000",
+   "lineText": "Sewerage",
+   "website": "www.kilpimaa.com"
+  },
+  {
+   "businessId": "2711390-2",
+   "name": "Kotileipomo Antinkaapo Oy",
+   "line": "10710",
+   "lineText": "Manufacture of bread; manufacture of fresh pastry goods and cakes",
+   "website": "www.antinkaapo.com"
+  },
+  {
+   "businessId": "2711692-7",
+   "name": "Respecton Oy",
+   "line": "70200",
+   "lineText": "Business and other management consultancy activities",
+   "website": "www.respecton.fi"
+  },
+  {
+   "businessId": "2715060-7",
+   "name": "RTJ Service Oy",
+   "tradeNames": [
+    "Crossroad Fishing Service",
+    "Crossroad Machine Service",
+    "ST Hoivapalvelut",
+    "Willa Wishing Well"
+   ],
+   "line": "47812",
+   "lineText": "Retail sale of touring caravans and other motor vehicles",
+   "website": "www.aistek.fi"
+  },
+  {
+   "businessId": "2722878-5",
+   "name": "Access Lapland Oy",
+   "tradeNames": [
+    "Cafe Ounaspaviljonki",
+    "Piano Bar Roi"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "website": "www.accesslapland.com"
+  },
+  {
+   "businessId": "2723810-7",
+   "name": "RengasPoint Oy",
+   "line": "95312",
+   "lineText": "Other repair and maintenance of motor vehicles",
+   "website": "www.rengaspoint.fi"
+  },
+  {
+   "businessId": "2726404-9",
+   "name": "Electrical Invest Oy",
+   "line": "71125",
+   "lineText": "Electrical engineering design and technical consultancy",
+   "website": "www.sdh.fi"
+  },
+  {
+   "businessId": "2726423-3",
+   "name": "Kooditehdas Oy",
+   "line": "62100",
+   "lineText": "Computer programming activities",
+   "website": "www.kooditehdas.fi"
+  },
+  {
+   "businessId": "2728174-6",
+   "name": "Lapin Puujaloste Oy",
+   "tradeNames": [
+    "Roskapuu",
+    "Kierrätyspenkki unlimited"
+   ],
+   "line": "02400",
+   "lineText": "Support services to forestry",
+   "website": "www.pajasuo.com"
+  },
+  {
+   "businessId": "2728442-9",
+   "name": "Hoiva Taiga Oy",
+   "line": "88101",
+   "lineText": "Home help services for older persons and persons with disabilities",
+   "website": "www.alinahoivatiimi"
+  },
+  {
+   "businessId": "2729147-7",
+   "name": "Kota Kollektiivi Oy",
+   "tradeNames": [
+    "Kota Collective Ltd"
+   ],
+   "line": "73112",
+   "lineText": "Other activities of advertising agencies",
+   "website": "www.kotacollective.com"
+  },
+  {
+   "businessId": "2730692-3",
+   "name": "Lapin Mittauspalvelu Oy",
+   "tradeNames": [
+    "Lapin Maalauspalvelu"
+   ],
+   "line": "71121",
+   "lineText": "Engineering design and technical consultancy incidental to urban planning",
+   "website": "www.lapinmittauspalvelu.fi"
+  },
+  {
+   "businessId": "2732706-2",
+   "name": "Napapiirin Infra Oy",
+   "line": "42110",
+   "lineText": "Construction of roads and motorways",
+   "website": "www.rovaniemeninfra.fi"
+  },
+  {
+   "businessId": "2733008-5",
+   "name": "A.C.Shine Oy",
+   "tradeNames": [
+    "Restaurant Royal Reindeer"
+   ],
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "website": "www.royalreindeer.com"
+  },
+  {
+   "businessId": "2733168-6",
+   "name": "Arctic Hall Oy",
+   "tradeNames": [
+    "Boring Tour"
+   ],
+   "line": "47699",
+   "lineText": "Retail sale of other cultural and recreational goods n.e.c.",
+   "website": "www.mysantagift.com"
+  },
+  {
+   "businessId": "2734136-6",
+   "name": "Henri & Ellinoora Oy",
+   "tradeNames": [
+    "Hidden Glass Villas"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "website": "www.hiddenglassvillas.com"
+  },
+  {
+   "businessId": "2734299-1",
+   "name": "Routamap Oy",
+   "tradeNames": [
+    "Routa Mapping"
+   ],
+   "line": "71121",
+   "lineText": "Engineering design and technical consultancy incidental to urban planning",
+   "website": "www.routamap.fi"
+  },
+  {
+   "businessId": "2735169-5",
+   "name": "ProBoost Finland Oy",
+   "line": "47822",
+   "lineText": "Retail sale of other motor vehicle parts and accessories",
+   "website": "www.proboost.fi"
+  },
+  {
+   "businessId": "2735637-3",
+   "name": "Rovaniemen Kosmetiikkapiste Ky",
+   "line": "96220",
+   "lineText": "Beauty care and other beauty treatment activities",
+   "website": "www.kosmetiikkapiste.fi"
+  },
+  {
+   "businessId": "2735694-7",
+   "name": "Age-Tek Oy",
+   "tradeNames": [
+    "Age-Tek Ab",
+    "Age-Tek Ltd",
+    "Age-Tek GmbH",
+    "Age-Tek As"
+   ],
+   "line": "74110",
+   "lineText": "Industrial product and fashion design activities",
+   "website": "www.age-tek.fi"
+  },
+  {
+   "businessId": "2736864-9",
+   "name": "Lapin Soodapuhallus Oy",
+   "tradeNames": [
+    "JJ Apartments",
+    "Rovaniemen Soodapuhallus"
+   ],
+   "line": "43999",
+   "lineText": "Other miscellaneous specialised construction activities n.e.c.",
+   "website": "www.rovaniemensoodapuhallus.fi"
+  },
+  {
+   "businessId": "2738599-1",
+   "name": "Pallas Rakennus Lappi Oy",
+   "tradeNames": [
+    "SSR Lappi"
+   ],
+   "line": "41000",
+   "lineText": "Construction of residential and non-residential buildings",
+   "website": "www.pallasrakennus.fi"
+  },
+  {
+   "businessId": "2739440-9",
+   "name": "Rovahuolto Oy",
+   "line": "95312",
+   "lineText": "Other repair and maintenance of motor vehicles",
+   "website": "www.rovahuolto.fi"
+  },
+  {
+   "businessId": "2749401-2",
+   "name": "Lapin Metsäpalvelut Oy",
+   "line": "02100",
+   "lineText": "Silviculture and other forestry activities",
+   "website": "www.lapinmetsapalvelut.fi"
+  },
+  {
+   "businessId": "2754276-6",
+   "name": "NOVA - ROI Oy",
+   "tradeNames": [
+    "Nova Skyland",
+    "Nova Trip"
+   ],
+   "line": "55100",
+   "lineText": "Hotels and similar accommodation",
+   "website": "www.novaskyland.com"
+  },
+  {
+   "businessId": "2755081-1",
+   "name": "Kauppahuone Aurum Oy",
+   "line": "46870",
+   "lineText": "Wholesale of waste and scrap",
+   "website": "www.aurumnordic.com"
+  },
+  {
+   "businessId": "2758751-8",
+   "name": "Harmaa Kurki Oy",
+   "line": "43320",
+   "lineText": "Joinery installation",
+   "website": "www.harmaakurki.com"
+  },
+  {
+   "businessId": "2759495-3",
+   "name": "Blom Janberg Oy",
+   "tradeNames": [
+    "Production & Fixer Service Finland"
+   ],
+   "line": "59110",
+   "lineText": "Motion picture, video and television programme production activities",
+   "website": "http://janblomberg.fi/"
+  },
+  {
+   "businessId": "2759881-5",
+   "name": "LVI-Lämpölukko Oy",
+   "line": "43220",
+   "lineText": "Plumbing, heat and air-conditioning installation",
+   "website": "www.lampolukko.fi"
+  },
+  {
+   "businessId": "2760723-2",
+   "name": "Särmäkoti Oy",
+   "line": "41000",
+   "lineText": "Construction of residential and non-residential buildings",
+   "website": "www.sarmakoti.fi"
+  },
+  {
+   "businessId": "2762878-9",
+   "name": "SLB Consulting Ky",
+   "line": "96999",
+   "lineText": "Other miscellaneous personal service activities n.e.c.",
+   "website": "www.lapinlemmikki.fi"
+  },
+  {
+   "businessId": "2763270-2",
+   "name": "Beyond Arctic Oy",
+   "tradeNames": [
+    "Kuru Events",
+    "Kuru Lounge"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "website": "www.beyondarctic.com"
+  },
+  {
+   "businessId": "2763885-6",
+   "name": "Eera-Rakennus Oy",
+   "line": "41000",
+   "lineText": "Construction of residential and non-residential buildings",
+   "website": "www.eesa.fi"
+  },
+  {
+   "businessId": "2765305-2",
+   "name": "Oy Zawar Resources Finland Ltd",
+   "line": "09900",
+   "lineText": "Support activities for other mining and quarrying",
+   "website": "www.zawar.co.in"
+  },
+  {
+   "businessId": "2766071-1",
+   "name": "GrowthFactor Oy",
+   "line": "70200",
+   "lineText": "Business and other management consultancy activities",
+   "website": "www.growthfactor.fi"
+  },
+  {
+   "businessId": "2767062-9",
+   "name": "Codeva Oy",
+   "tradeNames": [
+    "Retkivo",
+    "Back to Doris",
+    "Everdawnia",
+    "Tixamo"
+   ],
+   "line": "62100",
+   "lineText": "Computer programming activities",
+   "website": "https://codeva.fi"
+  },
+  {
+   "businessId": "2768813-2",
+   "name": "Napapiirin Kuituverkot Oy",
+   "tradeNames": [
+    "Napapiirin Dataverkot",
+    "Napapiirin Laajakaista"
+   ],
+   "line": "61100",
+   "lineText": "Wired, wireless, and satellite telecommunication activities",
+   "website": "www.neve.fi"
+  },
+  {
+   "businessId": "2771180-6",
+   "name": "Teemu Kinnunen Oy",
+   "line": "73112",
+   "lineText": "Other activities of advertising agencies",
+   "website": "www.internetmarkkinointi.fi"
+  },
+  {
+   "businessId": "2775289-4",
+   "name": "Napapiirin Sähkö Oy",
+   "line": "43210",
+   "lineText": "Electrical installation",
+   "website": "www.napapiirinsähkö.fi"
+  },
+  {
+   "businessId": "2778016-6",
+   "name": "Kontiovaaran Husky Oy",
+   "tradeNames": [
+    "Santa Clause Husky rides"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "website": "www.bearhillhusky.com"
+  },
+  {
+   "businessId": "2783158-4",
+   "name": "Katto Oy Rovaniemi",
+   "tradeNames": [
+    "muotostudio",
+    "Lapin BusinessTilat"
+   ],
+   "line": "43410",
+   "lineText": "Roofing activities",
+   "website": "www.kattorovaniemi.fi"
+  },
+  {
+   "businessId": "2783827-6",
+   "name": "Polartec Motor Oy",
+   "tradeNames": [
+    "Polartec Motor Ab",
+    "Polartec Motor Ltd."
+   ],
+   "line": "47812",
+   "lineText": "Retail sale of touring caravans and other motor vehicles",
+   "website": "www.polartecmotor.com"
+  },
+  {
+   "businessId": "2784679-4",
+   "name": "Lapin Hinauspalvelu Oy",
+   "line": "52219",
+   "lineText": "Other service activities incidental to land transportation",
+   "website": "www.lapinhinauspalvelu.fi"
+  },
+  {
+   "businessId": "2791135-7",
+   "name": "Innorova Oy",
+   "tradeNames": [
+    "Innorova Ab",
+    "Innorova Ltd",
+    "Debitum"
+   ],
+   "line": "70200",
+   "lineText": "Business and other management consultancy activities",
+   "website": "www.innorova.fi"
+  },
+  {
+   "businessId": "2795254-6",
+   "name": "DSBelieving Oy",
+   "line": "47711",
+   "lineText": "Specialised retail sale of clothing and accessories",
+   "website": "www.fcsantaclaus.com"
+  },
+  {
+   "businessId": "2796497-7",
+   "name": "LVI-Cupa Oy",
+   "line": "43220",
+   "lineText": "Plumbing, heat and air-conditioning installation",
+   "website": "www.cupa.fi"
+  },
+  {
+   "businessId": "2798332-6",
+   "name": "Sensor Tutkimus Oy",
+   "tradeNames": [
+    "Sensor Research Ltd"
+   ],
+   "line": "73200",
+   "lineText": "Market research and public opinion polling",
+   "website": "www.sensor.fi"
+  },
+  {
+   "businessId": "2802999-9",
+   "name": "Aurinkopuro Oy",
+   "tradeNames": [
+    "Sunbrook Ltd"
+   ],
+   "line": "90110",
+   "lineText": "Literary creation and musical composition activities",
+   "website": "www.siinne.com"
+  },
+  {
+   "businessId": "2804691-6",
+   "name": "Katsastus Karjalainen Oy",
+   "line": "71201",
+   "lineText": "Motor vehicle inspection",
+   "website": "www.katsastuskarjalainen.fi"
+  },
+  {
+   "businessId": "2807029-7",
+   "name": "Kataja Innovations Oy",
+   "tradeNames": [
+    "Ideavain",
+    "Halla Tuote"
+   ],
+   "line": "72100",
+   "lineText": "Research and experimental development on natural sciences and engineering",
+   "website": "www.katajainnovations.fi"
+  },
+  {
+   "businessId": "2813826-3",
+   "name": "HairVation Oy",
+   "tradeNames": [
+    "InnoLight Consulting"
+   ],
+   "line": "70200",
+   "lineText": "Business and other management consultancy activities",
+   "website": "www.innolightconsulting.com"
+  },
+  {
+   "businessId": "2814893-9",
+   "name": "Ibedcity Oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "website": "www.ibedcity.com"
+  },
+  {
+   "businessId": "2817213-8",
+   "name": "Tomerin Oy",
+   "line": "81210",
+   "lineText": "General cleaning of buildings",
+   "website": "www.tomerin.fi"
+  },
+  {
+   "businessId": "2817377-1",
+   "name": "Laplease Oy",
+   "tradeNames": [
+    "Autopesu M. Erola"
+   ],
+   "line": "95312",
+   "lineText": "Other repair and maintenance of motor vehicles",
+   "website": "www.autopesumerola.com"
+  },
+  {
+   "businessId": "2818518-2",
+   "name": "Roll Outdoors Oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "website": "www.rolloutdoors.com"
+  },
+  {
+   "businessId": "2819355-3",
+   "name": "Wigel Oy",
+   "tradeNames": [
+    "AiloShop"
+   ],
+   "line": "15120",
+   "lineText": "Manufacture of luggage, handbags, saddlery and harness of any material",
+   "website": "www.wigel.fi"
+  },
+  {
+   "businessId": "2820262-4",
+   "name": "Roverma Oy",
+   "tradeNames": [
+    "Tavarataivas Ajantasku"
+   ],
+   "line": "47782",
+   "lineText": "Retail sale of other new goods n.e.c.",
+   "website": "www.ajantaskushop.fi"
+  },
+  {
+   "businessId": "2825151-4",
+   "name": "Aurora Powertrains Oy",
+   "tradeNames": [
+    "Aurora Powertrains Ltd",
+    "Aurora eMotion"
+   ],
+   "line": "29100",
+   "lineText": "Manufacture of motor vehicles",
+   "website": "www.aurorapowertrains.com"
+  },
+  {
+   "businessId": "2827071-5",
+   "name": "Sunny Safari Oy",
+   "tradeNames": [
+    "Rovaniemi Safari Center"
+   ],
+   "line": "93290",
+   "lineText": "Amusement and recreation activities n.e.c.",
+   "website": "www.sunnysafari.fi"
+  },
+  {
+   "businessId": "2827374-8",
+   "name": "Lapin Timanttirakennus Oy",
+   "line": "43999",
+   "lineText": "Other miscellaneous specialised construction activities n.e.c.",
+   "website": "lapintimanttirakennus.fi"
+  },
+  {
+   "businessId": "2828746-1",
+   "name": "Makeekauppa Oy",
+   "line": "46900",
+   "lineText": "Non-specialised wholesale trade",
+   "website": "Makeekauppa.fi"
+  },
+  {
+   "businessId": "2829369-3",
+   "name": "Jounin Klapi Oy",
+   "tradeNames": [
+    "Ukonloma"
+   ],
+   "line": "02200",
+   "lineText": "Logging",
+   "website": "www.jouninklapi.fi"
+  },
+  {
+   "businessId": "2829490-1",
+   "name": "Rakennusliike Laamontti Oy",
+   "line": "41000",
+   "lineText": "Construction of residential and non-residential buildings",
+   "website": "www.laamontti.fi"
+  },
+  {
+   "businessId": "2831120-6",
+   "name": "Unka Oy",
+   "tradeNames": [
+    "Unka Ab",
+    "Unka Ltd",
+    "Unkatek",
+    "Haapo"
+   ],
+   "line": "93199",
+   "lineText": "Other sport activities n.e.c.",
+   "website": "www.unka.fi"
+  },
+  {
+   "businessId": "2833193-6",
+   "name": "SportaPost Oy",
+   "line": "62900",
+   "lineText": "Other information technology and computer service activities",
+   "website": "www.sportapost.com"
+  },
+  {
+   "businessId": "2840928-9",
+   "name": "Maanrakennus S. Kursula Oy",
+   "tradeNames": [
+    "Forest Metsä-Seppo"
+   ],
+   "line": "43120",
+   "lineText": "Site preparation",
+   "website": "www.kursula.fi"
+  },
+  {
+   "businessId": "2844820-2",
+   "name": "A & A Kurola Oy",
+   "tradeNames": [
+    "Kurola Photography",
+    "Husky & Yoga Nature"
+   ],
+   "line": "93290",
+   "lineText": "Amusement and recreation activities n.e.c.",
+   "website": "www.yoganature.fi"
+  },
+  {
+   "businessId": "2845986-8",
+   "name": "Aurora Enterprises Oy",
+   "line": "47712",
+   "lineText": "Retail sale of clothing without specialisation on any specific product group",
+   "website": "www.nettikenka.fi"
+  },
+  {
+   "businessId": "2849447-9",
+   "name": "Family Kader Oy",
+   "tradeNames": [
+    "Studio X F&M",
+    "Maisun Beauty",
+    "Maisun Wellness"
+   ],
+   "line": "96210",
+   "lineText": "Hairdressing and barber activities",
+   "website": "www.studiox.fi"
+  },
+  {
+   "businessId": "2853118-8",
+   "name": "Arktis-Rakennus Oy",
+   "tradeNames": [
+    "ArktisLVI",
+    "Polar X Consulting"
+   ],
+   "line": "41000",
+   "lineText": "Construction of residential and non-residential buildings",
+   "website": "www.arktisrakennus.fi"
+  },
+  {
+   "businessId": "2856977-6",
+   "name": "Psykoterapia Taru Ijäs-Kallio Oy",
+   "line": "86930",
+   "lineText": "Activities of psychologists and psychotherapists, except medical doctors",
+   "website": "www.tukeaoy.fi"
+  },
+  {
+   "businessId": "2860272-4",
+   "name": "Hilla House Oy",
+   "line": "55100",
+   "lineText": "Hotels and similar accommodation",
+   "website": "www.laurihouse.com"
+  },
+  {
+   "businessId": "2861297-3",
+   "name": "Artorio Oy",
+   "tradeNames": [
+    "Artvault"
+   ],
+   "line": "62100",
+   "lineText": "Computer programming activities",
+   "website": "www.artor.io"
+  },
+  {
+   "businessId": "2862690-2",
+   "name": "Motiomax Oy",
+   "line": "71125",
+   "lineText": "Electrical engineering design and technical consultancy",
+   "website": "www.norrhydro.com"
+  },
+  {
+   "businessId": "2864722-8",
+   "name": "Rock the Night Restaurants Oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "website": "www.pahakurki.fi"
+  },
+  {
+   "businessId": "2866759-5",
+   "name": "Rovaniemi Running Tours Oy",
+   "tradeNames": [
+    "Lapland Running Tours"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "website": "www.rovaniemirunningtours.com"
+  },
+  {
+   "businessId": "2870231-1",
+   "name": "Ompelimo Tiinaliina Oy",
+   "tradeNames": [
+    "Ecoliina - recycling shop -"
+   ],
+   "line": "95290",
+   "lineText": "Repair and maintenance of personal and household goods n.e.c.",
+   "website": "www.ompelimotiinaliina.com"
+  },
+  {
+   "businessId": "2870340-2",
+   "name": "Avea Media Oy",
+   "line": "59110",
+   "lineText": "Motion picture, video and television programme production activities",
+   "website": "www.avea.fi"
+  },
+  {
+   "businessId": "2876011-6",
+   "name": "Sarotek Oy",
+   "line": "71126",
+   "lineText": "Other engineering design and technical consultancy incidental to building construction",
+   "website": "www.sarotek.fi"
+  },
+  {
+   "businessId": "2878607-6",
+   "name": "Stark Adventures Oy",
+   "tradeNames": [
+    "Stark Adventures Ltd"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "website": "www.starkadventures.fi"
+  },
+  {
+   "businessId": "2882151-3",
+   "name": "FinnCredible Oy",
+   "tradeNames": [
+    "FinnArcticVenture"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "website": "finncredible.com"
+  },
+  {
+   "businessId": "2883617-6",
+   "name": "Arctic Heart Oy",
+   "line": "55100",
+   "lineText": "Hotels and similar accommodation",
+   "website": "www.arcticheart.fi"
+  },
+  {
+   "businessId": "2884061-8",
+   "name": "Lecker Berries Oy",
+   "tradeNames": [
+    "Fysial Back Method"
+   ],
+   "line": "46890",
+   "lineText": "Other specialised wholesale n.e.c.",
+   "website": "www.fysial.fi"
+  },
+  {
+   "businessId": "2890817-6",
+   "name": "Suunnittelutoimisto Tammikuu Oy",
+   "line": "74121",
+   "lineText": "Graphic design activities",
+   "website": "www.tammikuu.net"
+  },
+  {
+   "businessId": "2897869-2",
+   "name": "Venture Lapland Oy",
+   "line": "66190",
+   "lineText": "Other activities auxiliary to financial services, except insurance and pension funding",
+   "website": "www.venturelapland.fi"
+  },
+  {
+   "businessId": "2899280-6",
+   "name": "Beebike Oy",
+   "line": "95290",
+   "lineText": "Repair and maintenance of personal and household goods n.e.c.",
+   "website": "www.beebike.fi"
+  },
+  {
+   "businessId": "2949975-7",
+   "name": "Midnight Academy Oy",
+   "line": "85599",
+   "lineText": "Other miscellaneous educational n.e.c.",
+   "website": "www.midnight.academy"
+  },
+  {
+   "businessId": "2952139-5",
+   "name": "31holidays Oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "website": "www.31holidays.com"
+  },
+  {
+   "businessId": "2903833-6",
+   "name": "Notko Invest OY",
+   "tradeNames": [
+    "Speeddog"
+   ],
+   "line": "78200",
+   "lineText": "Temporary employment agency activities and other human resource provisions",
+   "website": "www.speeddog.eu"
+  },
+  {
+   "businessId": "2911614-6",
+   "name": "AR-Kiinteistöpalvelu Oy",
+   "line": "81100",
+   "lineText": "Combined facilities support activities",
+   "website": "www.ar-kiinteisto.fi"
+  },
+  {
+   "businessId": "2913496-9",
+   "name": "Marge oy",
+   "line": "43341",
+   "lineText": "Painting",
+   "website": "www.margeoy.com"
+  },
+  {
+   "businessId": "2915069-4",
+   "name": "Arctic Lines Oy",
+   "line": "59110",
+   "lineText": "Motion picture, video and television programme production activities",
+   "website": "arcticlines.com"
+  },
+  {
+   "businessId": "2916937-9",
+   "name": "RNP LAPPI OY",
+   "line": "43220",
+   "lineText": "Plumbing, heat and air-conditioning installation",
+   "website": "www.rnplappi.fi"
+  },
+  {
+   "businessId": "2918075-4",
+   "name": "Hostel Tikka Oy",
+   "line": "55100",
+   "lineText": "Hotels and similar accommodation",
+   "website": "www.hosteltikka.fi"
+  },
+  {
+   "businessId": "2920290-9",
+   "name": "Skyfire Village Oy",
+   "tradeNames": [
+    "Arctic Glamour",
+    "Erämaan Elämyslomat",
+    "Lapland Paradise",
+    "Sky Restaurant & Bar"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "website": "www.skyfirevillage.com"
+  },
+  {
+   "businessId": "2922405-9",
+   "name": "Lapin Master Oy",
+   "line": "47821",
+   "lineText": "Retail sale of motor vehicle tyres",
+   "website": "euromaster.fi"
+  },
+  {
+   "businessId": "2923926-9",
+   "name": "Bondata Lapland Oy",
+   "tradeNames": [
+    "Nordberg Henkilöstöpalvelut"
+   ],
+   "line": "78200",
+   "lineText": "Temporary employment agency activities and other human resource provisions",
+   "website": "www.bondata.fi"
+  },
+  {
+   "businessId": "2928392-1",
+   "name": "Vastuuremontti Oy",
+   "line": "43341",
+   "lineText": "Painting",
+   "website": "www.vastuuremontti.fi"
+  },
+  {
+   "businessId": "2931080-3",
+   "name": "Wild About Lapland Oy",
+   "tradeNames": [
+    "Silver birch resort"
+   ],
+   "line": "96999",
+   "lineText": "Other miscellaneous personal service activities n.e.c.",
+   "website": "https://wildaboutlapland.com/"
+  },
+  {
+   "businessId": "2933135-6",
+   "name": "Renosep Oy",
+   "line": "41000",
+   "lineText": "Construction of residential and non-residential buildings",
+   "website": "www.renosep.fi"
+  },
+  {
+   "businessId": "2934861-7",
+   "name": "Staffmax Oy",
+   "line": "78200",
+   "lineText": "Temporary employment agency activities and other human resource provisions",
+   "website": "www.staffmax.fi"
+  },
+  {
+   "businessId": "2939278-1",
+   "name": "eAccounting Finland Oy",
+   "tradeNames": [
+    "eAccounting Tampere",
+    "eAccounting Oulu",
+    "eAccounting Espoo",
+    "eAccounting Helsinki"
+   ],
+   "line": "69201",
+   "lineText": "Accounting and bookkeeping activities; tax consultancy",
+   "website": "www.eAccounting.fi"
+  },
+  {
+   "businessId": "2940131-8",
+   "name": "Rakennus Vepeso Oy",
+   "line": "43999",
+   "lineText": "Other miscellaneous specialised construction activities n.e.c.",
+   "website": "www.vepeso.fi"
+  },
+  {
+   "businessId": "2940698-7",
+   "name": "Novice Oy",
+   "line": "70200",
+   "lineText": "Business and other management consultancy activities",
+   "website": "www.novice.fi"
+  },
+  {
+   "businessId": "2942852-9",
+   "name": "Odeas Oy",
+   "tradeNames": [
+    "Kukkakauppa Helmi"
+   ],
+   "line": "47761",
+   "lineText": "Retail sale of flowers and ornamental plants",
+   "website": "www.kukkauppahelmi.fi"
+  },
+  {
+   "businessId": "2945066-2",
+   "name": "Ikigai Events Oy",
+   "line": "74991",
+   "lineText": "Programme agencies and management service activities for culture",
+   "website": "www.ikigai.events"
+  },
+  {
+   "businessId": "2946039-3",
+   "name": "PuheKuntoutus Lappi Oy",
+   "line": "86990",
+   "lineText": "Other human health activities n.e.c.",
+   "website": "www.puhekuntoutus.fi"
+  },
+  {
+   "businessId": "2947552-8",
+   "name": "Sanaster Oy",
+   "line": "86990",
+   "lineText": "Other human health activities n.e.c.",
+   "website": "www.sanaster.fi"
+  },
+  {
+   "businessId": "2956277-9",
+   "name": "LinArctic Oy",
+   "line": "70200",
+   "lineText": "Business and other management consultancy activities",
+   "website": "linarctic.com"
+  },
+  {
+   "businessId": "2956278-7",
+   "name": "Rovaniemen Latu ja Reitti Oy",
+   "line": "42990",
+   "lineText": "Construction of other civil engineering projects n.e.c.",
+   "website": "www.latujareitti.com"
+  },
+  {
+   "businessId": "2965237-9",
+   "name": "Norvajärvi Arctic Resort Oy",
+   "tradeNames": [
+    "Royal Reindeer Wilderness resort",
+    "Skyra Retreat"
+   ],
+   "line": "55100",
+   "lineText": "Hotels and similar accommodation",
+   "website": "www.royalreindeer.com"
+  },
+  {
+   "businessId": "2975743-7",
+   "name": "Suomen Siivousauditointi Oy",
+   "line": "70200",
+   "lineText": "Business and other management consultancy activities",
+   "website": "www.siivousauditointi.fi"
+  },
+  {
+   "businessId": "2977209-8",
+   "name": "Arcticpipe & Weldservice Oy",
+   "line": "25110",
+   "lineText": "Manufacture of metal structures and parts of structures",
+   "website": "https://arcticpipe-weldservice.fi"
+  },
+  {
+   "businessId": "2988522-8",
+   "name": "REDU Edu Oy",
+   "tradeNames": [
+    "REDU Edu Ltd",
+    "REDU Edu Ab"
+   ],
+   "line": "85599",
+   "lineText": "Other miscellaneous educational n.e.c.",
+   "website": "www.redu.fi"
+  },
+  {
+   "businessId": "2992695-8",
+   "name": "PF Talous Oy",
+   "line": "69201",
+   "lineText": "Accounting and bookkeeping activities; tax consultancy",
+   "website": "www.pftalous.fi"
+  },
+  {
+   "businessId": "2995004-2",
+   "name": "Lapin Myyntipalvelut Oy",
+   "tradeNames": [
+    "Lapland Sales services Ltd"
+   ],
+   "line": "46860",
+   "lineText": "Wholesale of other intermediate products",
+   "website": "lapinmyynti.fi"
+  },
+  {
+   "businessId": "2996440-1",
+   "name": "milan.eteläkeskus oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "website": "https://ravintola-milan.fi/"
+  },
+  {
+   "businessId": "2997914-4",
+   "name": "Luontoselvitys Kangas Oy",
+   "tradeNames": [
+    "PK Pyhäjooga"
+   ],
+   "line": "72100",
+   "lineText": "Research and experimental development on natural sciences and engineering",
+   "website": "www.luontoselvityskangas.fi"
+  },
+  {
+   "businessId": "2999160-2",
+   "name": "Lapin Ratsutalli Oy",
+   "line": "93199",
+   "lineText": "Other sport activities n.e.c.",
+   "website": "www.lapinratsutalli.fi"
+  },
+  {
+   "businessId": "2999470-7",
+   "name": "Fysiokeskus Kouta Oy",
+   "line": "86950",
+   "lineText": "Physiotherapy activities",
+   "website": "www.fysiokouta.fi"
+  },
+  {
+   "businessId": "3000429-9",
+   "name": "All About Lapland Oy",
+   "tradeNames": [
+    "Aurora Shop",
+    "Aurora Hunting",
+    "Aurora Hunting Lapland",
+    "Aurora Chasing"
+   ],
+   "line": "73112",
+   "lineText": "Other activities of advertising agencies",
+   "website": "www.allaboutlapland.fi"
+  },
+  {
+   "businessId": "3008700-4",
+   "name": "Ecocom Oy",
+   "tradeNames": [
+    "Ecocom Ltd"
+   ],
+   "line": "95100",
+   "lineText": "Repair and maintenance of computers and communication equipment",
+   "website": "www.ecocom.fi"
+  },
+  {
+   "businessId": "3009013-1",
+   "name": "Insinööritoimisto Pekka Alatalo Oy",
+   "line": "71126",
+   "lineText": "Other engineering design and technical consultancy incidental to building construction",
+   "website": "www.insinooritoimistopekkaalatalo.fi"
+  },
+  {
+   "businessId": "3011230-2",
+   "name": "JVJ Digital Design Oy",
+   "line": "62100",
+   "lineText": "Computer programming activities",
+   "website": "www.jvj.fi"
+  },
+  {
+   "businessId": "3016475-1",
+   "name": "Paavalniemen Konditoria & Catering Oy",
+   "line": "47240",
+   "lineText": "Retail sale of bread, cake and confectionery",
+   "website": "www.paavalniemenkonditoria.com"
+  },
+  {
+   "businessId": "3020116-1",
+   "name": "Suunnittelu Shop Oy",
+   "line": "74130",
+   "lineText": "Interior design activities",
+   "website": "www.suunnittelushop.fi"
+  },
+  {
+   "businessId": "3086692-1",
+   "name": "RTO Sähkö Oy",
+   "line": "43210",
+   "lineText": "Electrical installation",
+   "website": "www.rtosahko.fi"
+  },
+  {
+   "businessId": "3089678-4",
+   "name": "Rovaniemen Mini-Mani Oy",
+   "line": "47110",
+   "lineText": "Non-specialised retail sale of predominately food, beverages or tobacco",
+   "website": "www.minimani.fi"
+  },
+  {
+   "businessId": "3090335-8",
+   "name": "AP-Lasi Oy",
+   "line": "43342",
+   "lineText": "Glazing",
+   "website": "www.ap-lasi.com"
+  },
+  {
+   "businessId": "3090674-3",
+   "name": "The Kampaamo Oy",
+   "line": "96220",
+   "lineText": "Beauty care and other beauty treatment activities",
+   "website": "wwww.thekampaamo.fi"
+  },
+  {
+   "businessId": "3095722-5",
+   "name": "Modlog Oy",
+   "line": "41000",
+   "lineText": "Construction of residential and non-residential buildings",
+   "website": "www.modlog.fi"
+  },
+  {
+   "businessId": "3103162-7",
+   "name": "MutsFit Oy",
+   "line": "86950",
+   "lineText": "Physiotherapy activities",
+   "website": "www.mutsfit.com"
+  },
+  {
+   "businessId": "3104714-3",
+   "name": "KuukkeliQ Oy",
+   "line": "62200",
+   "lineText": "Computer consultancy and computer facilities management activities",
+   "website": "kuukkelicreations.com"
+  },
+  {
+   "businessId": "3109144-3",
+   "name": "Työnohjauspalvelut Kipinä Oy",
+   "line": "86990",
+   "lineText": "Other human health activities n.e.c.",
+   "website": "www.tyonohjauskipina.fi"
+  },
+  {
+   "businessId": "3110064-5",
+   "name": "Remontti & kuljetus paku oy",
+   "line": "41000",
+   "lineText": "Construction of residential and non-residential buildings",
+   "website": "www.remonttipaku.fi"
+  },
+  {
+   "businessId": "3110187-5",
+   "name": "ORDR OY",
+   "line": "62100",
+   "lineText": "Computer programming activities",
+   "website": "https://ordr.fi"
+  },
+  {
+   "businessId": "3110869-8",
+   "name": "Arctic lights video factory Oy",
+   "tradeNames": [
+    "Legit Media"
+   ],
+   "line": "59110",
+   "lineText": "Motion picture, video and television programme production activities",
+   "website": "www.arcticlightsvideofactory.com"
+  },
+  {
+   "businessId": "3112552-7",
+   "name": "Suomen Verkostohuolto Oy",
+   "line": "43220",
+   "lineText": "Plumbing, heat and air-conditioning installation",
+   "website": "www.verkostohuolto.fi"
+  },
+  {
+   "businessId": "3114916-6",
+   "name": "Kätevä Rakennus Oy",
+   "line": "41000",
+   "lineText": "Construction of residential and non-residential buildings",
+   "website": "www.kätevärakennus.fi"
+  },
+  {
+   "businessId": "3116472-9",
+   "name": "Olki Yhtiöt Oy",
+   "tradeNames": [
+    "Bistro & Bar Potkuri",
+    "Casual Tee"
+   ],
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "website": "www.bbpotkuri.fi"
+  },
+  {
+   "businessId": "3121028-9",
+   "name": "Elite6 eSports Oy",
+   "line": "93199",
+   "lineText": "Other sport activities n.e.c.",
+   "website": "www.elite6esports.fi"
+  },
+  {
+   "businessId": "3122717-9",
+   "name": "Del Ponte Oy",
+   "tradeNames": [
+    "Liikuntakeskus Rovaniemen Kunnon Paikka",
+    "Del Ponte  Ab",
+    "Del Ponte Ltd"
+   ],
+   "line": "93130",
+   "lineText": "Activities of fitness centres",
+   "website": "www.kunnon-paikka.com"
+  },
+  {
+   "businessId": "3123295-5",
+   "name": "Profugus Oy",
+   "tradeNames": [
+    "Profugus Engineering"
+   ],
+   "line": "71125",
+   "lineText": "Electrical engineering design and technical consultancy",
+   "website": "www.profugus.fi"
+  },
+  {
+   "businessId": "3126357-5",
+   "name": "Pohjoisen Eleline Oy",
+   "line": "43210",
+   "lineText": "Electrical installation",
+   "website": "www.eleline.fi"
+  },
+  {
+   "businessId": "3127405-5",
+   "name": "CAMARASS Oy",
+   "line": "96999",
+   "lineText": "Other miscellaneous personal service activities n.e.c.",
+   "website": "www.camarass.com"
+  },
+  {
+   "businessId": "3128681-4",
+   "name": "Bilmax Suomi Oy",
+   "line": "47811",
+   "lineText": "Retail sale of cars and light motor vehicles",
+   "website": "www.bilmax.com"
+  },
+  {
+   "businessId": "3136986-3",
+   "name": "Nparts Oy",
+   "tradeNames": [
+    "Your City Guide"
+   ],
+   "line": "71127",
+   "lineText": "Mechanical and process engineering design and technical consultancy",
+   "website": "www.nparts.fi"
+  },
+  {
+   "businessId": "3138548-4",
+   "name": "Kotiranta & Co Asianajotoimisto Pohjoinen Oy",
+   "tradeNames": [
+    "Kotiranta & Co Attorneys North Ltd",
+    "Kotiranta & Co Advokatbyrå Nord Ab"
+   ],
+   "line": "69101",
+   "lineText": "Legal representation activities",
+   "website": "www.kotirantaco.fi"
+  },
+  {
+   "businessId": "3141856-5",
+   "name": "Ramatak oy",
+   "line": "41000",
+   "lineText": "Construction of residential and non-residential buildings",
+   "website": "www.ramatak.fi"
+  },
+  {
+   "businessId": "3142203-8",
+   "name": "Pohjolan Palvelu PAMU Oy",
+   "tradeNames": [
+    "Inkan Salonki",
+    "Siedgi Jewellery"
+   ],
+   "line": "74999",
+   "lineText": "All other miscellaneous professional, scientific and technical activities n.e.c.",
+   "website": "www.pamu.fi"
+  },
+  {
+   "businessId": "3148042-2",
+   "name": "E-Ympäristöpalvelut Lappi Oy",
+   "line": "37000",
+   "lineText": "Sewerage",
+   "website": "www.eylappi.fi"
+  },
+  {
+   "businessId": "3149560-8",
+   "name": "Viljami Keittiöt Oy",
+   "tradeNames": [
+    "Seutula Outdoor"
+   ],
+   "line": "31000",
+   "lineText": "Manufacture of furniture",
+   "website": "www.viljamikeittiot.fi"
+  },
+  {
+   "businessId": "3156159-9",
+   "name": "ICE ROAD Oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "website": "slominski.fi"
+  },
+  {
+   "businessId": "3159001-5",
+   "name": "Kaivuriapu Oy",
+   "line": "42990",
+   "lineText": "Construction of other civil engineering projects n.e.c.",
+   "website": "https://kaivuriapu.fi/"
+  },
+  {
+   "businessId": "3163194-8",
+   "name": "Marmelli Oy",
+   "line": "56210",
+   "lineText": "Event catering activities",
+   "website": "www.marmelli.fi"
+  },
+  {
+   "businessId": "3164455-4",
+   "name": "Asianajotoimisto Arctica Oy",
+   "tradeNames": [
+    "Advokatbyrå Arctica Ab",
+    "Arctica Attorneys Ltd"
+   ],
+   "line": "69101",
+   "lineText": "Legal representation activities",
+   "website": "www.asianajoarctica.fi"
+  },
+  {
+   "businessId": "3166576-9",
+   "name": "Puuteko Oy",
+   "tradeNames": [
+    "Puuteko Sauli Muotio"
+   ],
+   "line": "85599",
+   "lineText": "Other miscellaneous educational n.e.c.",
+   "website": "www.puuteko.fi"
+  },
+  {
+   "businessId": "3166582-2",
+   "name": "NewStart Oy",
+   "tradeNames": [
+    "eLean Care",
+    "Pro eLean",
+    "Dotican"
+   ],
+   "line": "70200",
+   "lineText": "Business and other management consultancy activities",
+   "website": "https://www.newstart.fi"
+  },
+  {
+   "businessId": "3168094-2",
+   "name": "Arctic cooking Oy",
+   "line": "10890",
+   "lineText": "Manufacture of other food products n.e.c.",
+   "website": "https://yksityiskokki.com"
+  },
+  {
+   "businessId": "3171025-9",
+   "name": "Lorupussi Oy",
+   "line": "85100",
+   "lineText": "Pre-primary education",
+   "website": "https://www.päiväkotilorupussi.fi/"
+  },
+  {
+   "businessId": "3172417-5",
+   "name": "Nausteri Oy",
+   "tradeNames": [
+    "Helpompi Pyörähuolto"
+   ],
+   "line": "95290",
+   "lineText": "Repair and maintenance of personal and household goods n.e.c.",
+   "website": "www.helpompipyorahuolto.fi"
+  },
+  {
+   "businessId": "3173330-3",
+   "name": "Valmennustalo Wimmaa Oy",
+   "line": "70200",
+   "lineText": "Business and other management consultancy activities",
+   "website": "www.wimmaa.fi"
+  },
+  {
+   "businessId": "3173538-4",
+   "name": "Lapin Hullu ohjelmapalvelut Oy",
+   "tradeNames": [
+    "Arctic Lifestyle Safaris"
+   ],
+   "line": "93290",
+   "lineText": "Amusement and recreation activities n.e.c.",
+   "website": "lapinhullu.fi"
+  },
+  {
+   "businessId": "3175951-1",
+   "name": "Reindeer Taxi Oy",
+   "tradeNames": [
+    "Peltoperä Business Services"
+   ],
+   "line": "49330",
+   "lineText": "On-demand passenger transport service activities by vehicle with driver",
+   "website": "www.reindeertaxi.fi"
+  },
+  {
+   "businessId": "3176200-8",
+   "name": "Pauliina Mulari Oy",
+   "line": "96999",
+   "lineText": "Other miscellaneous personal service activities n.e.c.",
+   "website": "www.pauliinamulari.fi"
+  },
+  {
+   "businessId": "3176223-5",
+   "name": "Nordic Motors Oy",
+   "line": "95312",
+   "lineText": "Other repair and maintenance of motor vehicles",
+   "website": "www.nordicmotors.fi"
+  },
+  {
+   "businessId": "3176812-7",
+   "name": "Smuk Shop Oy",
+   "tradeNames": [
+    "Ärtsin paja"
+   ],
+   "line": "47712",
+   "lineText": "Retail sale of clothing without specialisation on any specific product group",
+   "website": "https://www.smukshop.fi"
+  },
+  {
+   "businessId": "3180325-2",
+   "name": "FysioMake Oy",
+   "tradeNames": [
+    "Workout Storage"
+   ],
+   "line": "86950",
+   "lineText": "Physiotherapy activities",
+   "website": "www.fysiomake.fi"
+  },
+  {
+   "businessId": "3183605-4",
+   "name": "KatefixPro Oy",
+   "line": "43410",
+   "lineText": "Roofing activities",
+   "website": "www.katefix.com"
+  },
+  {
+   "businessId": "3185652-2",
+   "name": "Lapland Private Oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "website": "www.laplandprivate.com"
+  },
+  {
+   "businessId": "3186484-8",
+   "name": "Valmennustalo Tempo Oy",
+   "line": "70200",
+   "lineText": "Business and other management consultancy activities",
+   "website": "www.valmennustalotempo.fi"
+  },
+  {
+   "businessId": "3186962-2",
+   "name": "Tilitoimisto Lapponia Oy",
+   "line": "69201",
+   "lineText": "Accounting and bookkeeping activities; tax consultancy",
+   "website": "www.lapponiatilitoimisto.fi"
+  },
+  {
+   "businessId": "3189898-4",
+   "name": "Nettiverstas Oy",
+   "tradeNames": [
+    "Polar Bear Machinery and Tools"
+   ],
+   "line": "28420",
+   "lineText": "Manufacture of other machine tools",
+   "website": "www.je-nettiverstas.fi"
+  },
+  {
+   "businessId": "3191131-7",
+   "name": "For Food Sake Oy",
+   "tradeNames": [
+    "Hosted by Daniela"
+   ],
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "website": "www.forfoodsake.fi"
+  },
+  {
+   "businessId": "3203278-7",
+   "name": "Outa Creative Oy",
+   "line": "73112",
+   "lineText": "Other activities of advertising agencies",
+   "website": "www.outacreative.fi"
+  },
+  {
+   "businessId": "3205168-9",
+   "name": "Solista Oy",
+   "tradeNames": [
+    "PhotoRiikka"
+   ],
+   "line": "85599",
+   "lineText": "Other miscellaneous educational n.e.c.",
+   "website": "Www.solista.fi"
+  },
+  {
+   "businessId": "3210774-2",
+   "name": "Kinnu Kuivaa Oy",
+   "line": "43999",
+   "lineText": "Other miscellaneous specialised construction activities n.e.c.",
+   "website": "www.kinnukuivaa.fi"
+  },
+  {
+   "businessId": "3210974-8",
+   "name": "Best House Oy",
+   "line": "41000",
+   "lineText": "Construction of residential and non-residential buildings",
+   "website": "www.besthouseoy.fi"
+  },
+  {
+   "businessId": "3211290-4",
+   "name": "Apupata Oy",
+   "tradeNames": [
+    "Helping Hand Pan Ltd."
+   ],
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "website": "www.apupata.fi"
+  },
+  {
+   "businessId": "3212484-1",
+   "name": "SafePro Oy",
+   "line": "28990",
+   "lineText": "Manufacture of other special-purpose machinery n.e.c.",
+   "website": "www.safepro.fi"
+  },
+  {
+   "businessId": "3214576-5",
+   "name": "Buer Travels Oy",
+   "line": "79110",
+   "lineText": "Travel agency activities",
+   "website": "www.buertravels.com"
+  },
+  {
+   "businessId": "3220382-2",
+   "name": "Sacred Consciousness Oy",
+   "tradeNames": [
+    "Sacred Consciousness Ltd",
+    "Sacred Consciousness Ab"
+   ],
+   "line": "96999",
+   "lineText": "Other miscellaneous personal service activities n.e.c.",
+   "website": "www.SylviaSalow.com"
+  },
+  {
+   "businessId": "3223608-5",
+   "name": "Insinööritoimisto Renderoi Oy",
+   "line": "71129",
+   "lineText": "Other engineering activities and related technical consultancy",
+   "website": "www.renderoi.fi"
+  },
+  {
+   "businessId": "3225546-2",
+   "name": "Lapland Story Oy",
+   "line": "93199",
+   "lineText": "Other sport activities n.e.c.",
+   "website": "www.fust.fi"
+  },
+  {
+   "businessId": "3227167-3",
+   "name": "Arkkitehtitoimisto SHY Oy",
+   "tradeNames": [
+    "SHY Architects Ltd"
+   ],
+   "line": "71110",
+   "lineText": "Architectural activities",
+   "website": "www.shy.sh"
+  },
+  {
+   "businessId": "3227596-5",
+   "name": "Lapland Car Center Oy",
+   "line": "47811",
+   "lineText": "Retail sale of cars and light motor vehicles",
+   "website": "laplandcarcenter.fi"
+  },
+  {
+   "businessId": "3227954-4",
+   "name": "Valkea Films Oy",
+   "line": "59110",
+   "lineText": "Motion picture, video and television programme production activities",
+   "website": "laplandfilms.com"
+  },
+  {
+   "businessId": "3231174-3",
+   "name": "LAH Oy",
+   "line": "41000",
+   "lineText": "Construction of residential and non-residential buildings",
+   "website": "www.lah.fi"
+  },
+  {
+   "businessId": "3233465-4",
+   "name": "Joonature Oy",
+   "tradeNames": [
+    "Rovaniemi weddings",
+    "Choco Media",
+    "City Apartments Rovaniemi"
+   ],
+   "line": "47782",
+   "lineText": "Retail sale of other new goods n.e.c.",
+   "website": "www.joonature.fi"
+  },
+  {
+   "businessId": "3235095-3",
+   "name": "Auto ReSet Oy",
+   "line": "95312",
+   "lineText": "Other repair and maintenance of motor vehicles",
+   "website": "www.autoreset.fi"
+  },
+  {
+   "businessId": "3239053-3",
+   "name": "Arkkitehdit Rantala & Kankaanpää Oy",
+   "tradeNames": [
+    "ArkRova"
+   ],
+   "line": "71110",
+   "lineText": "Architectural activities",
+   "website": "www.arkrova.fi"
+  },
+  {
+   "businessId": "3241840-1",
+   "name": "ADDIX Oy",
+   "tradeNames": [
+    "Yellow Mood"
+   ],
+   "line": "85599",
+   "lineText": "Other miscellaneous educational n.e.c.",
+   "website": "www.addix.fi"
+  },
+  {
+   "businessId": "3241855-9",
+   "name": "Quality Rentals Rovaniemi Oy",
+   "tradeNames": [
+    "StayLapland",
+    "Kuoksa Wilderness Park",
+    "Hotel Postmaster",
+    "Aurora Hill Resort"
+   ],
+   "line": "55203",
+   "lineText": "Short-stay accommodation in holiday cottages and cabins",
+   "website": "www.staylapland.com"
+  },
+  {
+   "businessId": "3250660-4",
+   "name": "Lapin Moottorihiomo Oy",
+   "line": "95312",
+   "lineText": "Other repair and maintenance of motor vehicles",
+   "website": "Kansiremontti.fi"
+  },
+  {
+   "businessId": "3251532-4",
+   "name": "Maankäyttö Pesonen Oy",
+   "line": "71121",
+   "lineText": "Engineering design and technical consultancy incidental to urban planning",
+   "website": "www.maankayttopesonen.com"
+  },
+  {
+   "businessId": "3252160-1",
+   "name": "Lapin Turvaajat Oy",
+   "line": "93290",
+   "lineText": "Amusement and recreation activities n.e.c.",
+   "website": "www.lapinturvaajat.fi"
+  },
+  {
+   "businessId": "3252458-9",
+   "name": "laten kala oy",
+   "line": "03120",
+   "lineText": "Freshwater fishing",
+   "website": "latenkala.com"
+  },
+  {
+   "businessId": "3253170-3",
+   "name": "Unlock Your Hero Oy",
+   "tradeNames": [
+    "Suopursu Soaps",
+    "Unlock Your Hero Ltd"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "website": "www.unlockyourhero.fi"
+  },
+  {
+   "businessId": "3255537-7",
+   "name": "Kaivuriapu Yhtiöt Oy",
+   "line": "78200",
+   "lineText": "Temporary employment agency activities and other human resource provisions",
+   "website": "https://kaivuriapu.fi/"
+  },
+  {
+   "businessId": "3259870-5",
+   "name": "Resaco Oy",
+   "tradeNames": [
+    "Resahost"
+   ],
+   "line": "73111",
+   "lineText": "Direct and outdoor advertising activities",
+   "website": "www.resaco.fi"
+  },
+  {
+   "businessId": "3261622-1",
+   "name": "Arctic Security Guards avoin yhtiö",
+   "line": "80010",
+   "lineText": "Investigation and private security activities",
+   "website": "www.arcticsec.fi"
+  },
+  {
+   "businessId": "3262381-9",
+   "name": "Namskis Oy",
+   "tradeNames": [
+    "Cafe STAAR"
+   ],
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "website": "www.cafestaar.fi"
+  },
+  {
+   "businessId": "3262750-2",
+   "name": "Introist Oy",
+   "tradeNames": [
+    "Introist Ltd"
+   ],
+   "line": "62100",
+   "lineText": "Computer programming activities",
+   "website": "wwww.introist.com"
+  },
+  {
+   "businessId": "3263564-1",
+   "name": "Tuulilukko Oy",
+   "line": "32999",
+   "lineText": "Other miscellaneous manufacturing n.e.c.",
+   "website": "www.tuulilukko.fi"
+  },
+  {
+   "businessId": "3266575-2",
+   "name": "TukeArt Oy",
+   "line": "62100",
+   "lineText": "Computer programming activities",
+   "website": "www.tukeart.com"
+  },
+  {
+   "businessId": "3267399-8",
+   "name": "Arctra Oy",
+   "tradeNames": [
+    "Villa North",
+    "Villa Northernstar",
+    "Villa Otava",
+    "Villa Snowflake"
+   ],
+   "line": "55202",
+   "lineText": "Short-stay accommodation in apartments and rooms",
+   "website": "https://arctradmc.fi"
+  },
+  {
+   "businessId": "3276115-4",
+   "name": "Vausti Oy",
+   "line": "70200",
+   "lineText": "Business and other management consultancy activities",
+   "website": "vausti.com"
+  },
+  {
+   "businessId": "3276478-5",
+   "name": "HR & Laki Salmela Oy",
+   "line": "69102",
+   "lineText": "Legal counselling and advising activities",
+   "website": "anusalmela.fi"
+  },
+  {
+   "businessId": "3276783-9",
+   "name": "Welding Service Sieppi Oy",
+   "line": "33110",
+   "lineText": "Repair and maintenance of fabricated metal products",
+   "website": "www.weldingservice.fi"
+  },
+  {
+   "businessId": "3278914-9",
+   "name": "Tulla Näkyväksi Oy",
+   "line": "86990",
+   "lineText": "Other human health activities n.e.c.",
+   "website": "www.katipuhakka.com"
+  },
+  {
+   "businessId": "3278934-1",
+   "name": "Kotipalvelu Kotiapuri Oy",
+   "line": "88101",
+   "lineText": "Home help services for older persons and persons with disabilities",
+   "website": "www.kotiapuri.fi"
+  },
+  {
+   "businessId": "3280495-1",
+   "name": "Johka Oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "website": "www.johka.fi"
+  },
+  {
+   "businessId": "3280763-4",
+   "name": "Glass Resort Pallas Oy",
+   "line": "55100",
+   "lineText": "Hotels and similar accommodation",
+   "website": "www.glassresort.fi"
+  },
+  {
+   "businessId": "3280843-4",
+   "name": "Näiltä Palkisilta Oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "website": "www.glassresort.fi"
+  },
+  {
+   "businessId": "3285044-8",
+   "name": "Insinööritoimisto Narako Oy",
+   "line": "71126",
+   "lineText": "Other engineering design and technical consultancy incidental to building construction",
+   "website": "www.narako.fi"
+  },
+  {
+   "businessId": "3287101-1",
+   "name": "OutdO2r Xperiences Oy",
+   "line": "77210",
+   "lineText": "Rental and leasing of recreational and sports goods",
+   "website": "www.bikerental.fi"
+  },
+  {
+   "businessId": "3288115-6",
+   "name": "Taidevellamo Oy",
+   "line": "47691",
+   "lineText": "Activities of commercial art galleries",
+   "website": "taidevellamo.fi"
+  },
+  {
+   "businessId": "3289296-3",
+   "name": "LVI-Pitkälä Rovaniemi Oy",
+   "line": "43220",
+   "lineText": "Plumbing, heat and air-conditioning installation",
+   "website": "https://lvipitkala.fi/toimipiste/rovaniemi/"
+  },
+  {
+   "businessId": "3291684-9",
+   "name": "Pohjoisen Lukitus- ja Turvatekniikka Oy",
+   "tradeNames": [
+    "Norr låse- og sikkerhetsteknologi AS",
+    "Nord Lås- och Säkerhetsteknik AB",
+    "Northern Locking and Security Technology Ltd"
+   ],
+   "line": "47529",
+   "lineText": "Other specialised retail sale of hardware, building materials and glass",
+   "website": "pohjoisenlukitus.fi"
+  },
+  {
+   "businessId": "3292987-7",
+   "name": "Reach for the Stars Oy",
+   "line": "90209",
+   "lineText": "Other performing arts",
+   "website": "www.starlinedance.com"
+  },
+  {
+   "businessId": "3294824-2",
+   "name": "Lumia Wellness Oy",
+   "line": "85510",
+   "lineText": "Sports and recreation education",
+   "website": "www.lumiawellness.fi"
+  },
+  {
+   "businessId": "3298712-9",
+   "name": "Ritnifjell Innovations OY",
+   "line": "25990",
+   "lineText": "Manufacture of other fabricated metal products n.e.c.",
+   "website": "www.ritnifjellinnovations.fi"
+  },
+  {
+   "businessId": "3299989-1",
+   "name": "Wonderlapland Experiences Oy",
+   "tradeNames": [
+    "Vip Arctic",
+    "Wonderlapland Experiences Ltd"
+   ],
+   "line": "79120",
+   "lineText": "Tour operator activities",
+   "website": "www.wonderlapland.com"
+  },
+  {
+   "businessId": "3303944-6",
+   "name": "NiPek Oy",
+   "tradeNames": [
+    "NiPek Sähköurakointi"
+   ],
+   "line": "43210",
+   "lineText": "Electrical installation",
+   "website": "www.nipek.fi"
+  },
+  {
+   "businessId": "3304375-2",
+   "name": "Hosalehto Oy",
+   "tradeNames": [
+    "Lapland Local Experience"
+   ],
+   "line": "79120",
+   "lineText": "Tour operator activities",
+   "website": "https://hosalehto.fi/"
+  },
+  {
+   "businessId": "3304572-3",
+   "name": "Psykoterapiapalvelut Kero Oy",
+   "line": "86990",
+   "lineText": "Other human health activities n.e.c.",
+   "website": "psykoterapiakero.fi"
+  },
+  {
+   "businessId": "3305409-9",
+   "name": "Terapiapalvelu Sirius Oy",
+   "line": "86990",
+   "lineText": "Other human health activities n.e.c.",
+   "website": "www.terapiasirius.fi"
+  },
+  {
+   "businessId": "3306619-6",
+   "name": "Minertec Oy",
+   "line": "09900",
+   "lineText": "Support activities for other mining and quarrying",
+   "website": "minertec.fi"
+  },
+  {
+   "businessId": "3307172-9",
+   "name": "Lapin Taida Oy",
+   "tradeNames": [
+    "Vuokratila Aida",
+    "Toimistopalvelut Sero"
+   ],
+   "line": "82990",
+   "lineText": "Other business support service activities n.e.c.",
+   "website": "https://www.niemelantalo.fi/"
+  },
+  {
+   "businessId": "3307824-2",
+   "name": "Arctic Road Trips Oy",
+   "tradeNames": [
+    "Lapland Road Trips",
+    "Aurora Road Trips",
+    "Aurora guarantee",
+    "Northern lights guarantee"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "website": "https://arcticroadtrips.com/"
+  },
+  {
+   "businessId": "3309719-5",
+   "name": "Työdiili Oy",
+   "line": "78200",
+   "lineText": "Temporary employment agency activities and other human resource provisions",
+   "website": "www.eezy.fi"
+  },
+  {
+   "businessId": "3312209-8",
+   "name": "A-CX Finland Oy",
+   "line": "62100",
+   "lineText": "Computer programming activities",
+   "website": "www.a-cx.com"
+  },
+  {
+   "businessId": "3322376-1",
+   "name": "Helposti Netistä Oy",
+   "line": "47120",
+   "lineText": "Other non-specialised retail sale",
+   "website": "www.helpostinetista.fi"
+  },
+  {
+   "businessId": "3326578-5",
+   "name": "Musta kaivo Oy",
+   "line": "96999",
+   "lineText": "Other miscellaneous personal service activities n.e.c.",
+   "website": "www.blackwellbodyart.fi"
+  },
+  {
+   "businessId": "3331823-4",
+   "name": "Rusamo Oy",
+   "line": "09900",
+   "lineText": "Support activities for other mining and quarrying",
+   "website": "www.zawarnatural.com"
+  },
+  {
+   "businessId": "3333560-8",
+   "name": "Suomen pääsykoevalmennukset Oy",
+   "line": "85599",
+   "lineText": "Other miscellaneous educational n.e.c.",
+   "website": "https://www.poliisikouluvalmennus.com"
+  },
+  {
+   "businessId": "3335870-3",
+   "name": "Nova Galaxy Village Oy",
+   "line": "55100",
+   "lineText": "Hotels and similar accommodation",
+   "website": "www.novagalaxyvillage.com"
+  },
+  {
+   "businessId": "3336171-8",
+   "name": "Arctic Intel Oy",
+   "line": "88999",
+   "lineText": "Other miscellaneous social work activities without accommodation n.e.c.",
+   "website": "www.ArcticIntel.fi"
+  },
+  {
+   "businessId": "3342021-2",
+   "name": "ATM Metsäpalvelu Oy",
+   "tradeNames": [
+    "Hehtaarit Liikkuu LKV"
+   ],
+   "line": "02100",
+   "lineText": "Silviculture and other forestry activities",
+   "website": "https://atmmetsa.fi/"
+  },
+  {
+   "businessId": "3342724-6",
+   "name": "Northern Future Oy",
+   "tradeNames": [
+    "City Center Tourist Infopoint",
+    "Northern Future Travel"
+   ],
+   "line": "79110",
+   "lineText": "Travel agency activities",
+   "website": "www.northernfuturetravel.com"
+  },
+  {
+   "businessId": "3343706-5",
+   "name": "Santa's Secret Oy",
+   "line": "47782",
+   "lineText": "Retail sale of other new goods n.e.c.",
+   "website": "www.santasecret.fi"
+  },
+  {
+   "businessId": "3343926-3",
+   "name": "LappiCars Oy",
+   "line": "47811",
+   "lineText": "Retail sale of cars and light motor vehicles",
+   "website": "www.lappicars.fi"
+  },
+  {
+   "businessId": "3344379-9",
+   "name": "Rovaniemen Viisaudenhammas Oy",
+   "line": "86230",
+   "lineText": "Dental practice care activities",
+   "website": "www.viisaudenhammas.com"
+  },
+  {
+   "businessId": "3345432-4",
+   "name": "Feel Career Oy",
+   "tradeNames": [
+    "Feel Career AB",
+    "Feel Career Ltd"
+   ],
+   "line": "70200",
+   "lineText": "Business and other management consultancy activities",
+   "website": "www.career.fi"
+  },
+  {
+   "businessId": "3346035-3",
+   "name": "Tuohimedia Oy",
+   "line": "59110",
+   "lineText": "Motion picture, video and television programme production activities",
+   "website": "tuohimedia.fi"
+  },
+  {
+   "businessId": "3346259-4",
+   "name": "Lapin Raksa Oy",
+   "line": "41000",
+   "lineText": "Construction of residential and non-residential buildings",
+   "website": "lapinraksa.fi"
+  },
+  {
+   "businessId": "3348565-7",
+   "name": "Rakennusliike Keskihannu Oy",
+   "line": "41000",
+   "lineText": "Construction of residential and non-residential buildings",
+   "website": "www.keskihannurakennus.fi"
+  },
+  {
+   "businessId": "3349059-5",
+   "name": "Koda Oy",
+   "line": "81210",
+   "lineText": "General cleaning of buildings",
+   "website": "Www.kodaoy.fi"
+  },
+  {
+   "businessId": "3350059-7",
+   "name": "StreamSale Oy",
+   "tradeNames": [
+    "StreamSale Ltd"
+   ],
+   "line": "62100",
+   "lineText": "Computer programming activities",
+   "website": "nevilly.com"
+  },
+  {
+   "businessId": "3350602-4",
+   "name": "Lapland Fishing Oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "website": "www.laplandfishing.fi"
+  },
+  {
+   "businessId": "3354462-9",
+   "name": "Asianajotoimisto Laki-Forum Oy",
+   "line": "69101",
+   "lineText": "Legal representation activities",
+   "website": "www.laki-forum.com"
+  },
+  {
+   "businessId": "3359050-2",
+   "name": "Reset Holidays Oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "website": "www.resetholidays.com"
+  },
+  {
+   "businessId": "3359084-4",
+   "name": "Asianajotoimisto Menna Oy",
+   "line": "69101",
+   "lineText": "Legal representation activities",
+   "website": "www.tiiamenna.fi"
+  },
+  {
+   "businessId": "3359811-7",
+   "name": "Amiko Lappi Oy",
+   "line": "78200",
+   "lineText": "Temporary employment agency activities and other human resource provisions",
+   "website": "www.amiko.fi"
+  },
+  {
+   "businessId": "3360233-1",
+   "name": "Tocca HR Lappi Oy",
+   "line": "78200",
+   "lineText": "Temporary employment agency activities and other human resource provisions",
+   "website": "www.tocca.fi"
+  },
+  {
+   "businessId": "3360838-9",
+   "name": "Oivallus Palvelut Oy",
+   "line": "74300",
+   "lineText": "Translation and interpretation activities",
+   "website": "www.sannanoivallus.fi"
+  },
+  {
+   "businessId": "3363423-7",
+   "name": "Host It Oy",
+   "tradeNames": [
+    "Book Lapland",
+    "After Check Out",
+    "Aurora Forecast & Experience Center",
+    "Aurora Forecast Center"
+   ],
+   "line": "55100",
+   "lineText": "Hotels and similar accommodation",
+   "website": "www.host-it.fi"
+  },
+  {
+   "businessId": "3365150-4",
+   "name": "Divanta Oy",
+   "tradeNames": [
+    "Tactical Bodyguard Finland",
+    "Hideaways Services",
+    "LuxCar",
+    "Arctra DMC"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "website": "https://arctradmc.fi/"
+  },
+  {
+   "businessId": "3365349-7",
+   "name": "Katto ja Rakennus Hooli Oy",
+   "line": "43410",
+   "lineText": "Roofing activities",
+   "website": "kattohooli.fi"
+  },
+  {
+   "businessId": "3366757-3",
+   "name": "Botnia Career Oy",
+   "tradeNames": [
+    "Botnia Career Ltd",
+    "Botnia Career AB"
+   ],
+   "line": "78200",
+   "lineText": "Temporary employment agency activities and other human resource provisions",
+   "website": "www.career.fi"
+  },
+  {
+   "businessId": "3367488-8",
+   "name": "Arctic GM Experiences OY",
+   "tradeNames": [
+    "Sonka Resort"
+   ],
+   "line": "79120",
+   "lineText": "Tour operator activities",
+   "website": "www.arcticgm.com"
+  },
+  {
+   "businessId": "3372983-4",
+   "name": "Myyntitalo Hakalat Oy",
+   "tradeNames": [
+    "Lapin lyhytvuokraus & siivous"
+   ],
+   "line": "74999",
+   "lineText": "All other miscellaneous professional, scientific and technical activities n.e.c.",
+   "website": "www.myyntitalohakalat.com"
+  },
+  {
+   "businessId": "3373268-9",
+   "name": "Rovapland Resort Oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "website": "www.rovapland.com"
+  },
+  {
+   "businessId": "3374223-8",
+   "name": "Suomen Taksiliikenne Oy",
+   "tradeNames": [
+    "Luxury Taxi Lapland",
+    "Luxury Taxi Levi",
+    "Luxury Taxi Finland",
+    "Luxury Taxi Helsinki"
+   ],
+   "line": "49330",
+   "lineText": "On-demand passenger transport service activities by vehicle with driver",
+   "website": "https://luxurytaxilapland.fi/"
+  },
+  {
+   "businessId": "3374957-9",
+   "name": "Bold Quest Oy",
+   "tradeNames": [
+    "Hellou Rent",
+    "Hellou Sport Management",
+    "Hellou Villa's",
+    "Hellou Capital"
+   ],
+   "line": "77390",
+   "lineText": "Rental and leasing of other machinery, equipment and tangible goods n.e.c.",
+   "website": "www.hellourent.fi"
+  },
+  {
+   "businessId": "3376656-3",
+   "name": "Rovaniemen sähköpalvelu Oy",
+   "line": "43210",
+   "lineText": "Electrical installation",
+   "website": "www.sahkopalvelut.fi"
+  },
+  {
+   "businessId": "3379911-1",
+   "name": "Arcticles Oy",
+   "tradeNames": [
+    "Winterent"
+   ],
+   "line": "77210",
+   "lineText": "Rental and leasing of recreational and sports goods",
+   "website": "www.winterent.com"
+  },
+  {
+   "businessId": "3381450-2",
+   "name": "US Hair Oy",
+   "line": "96210",
+   "lineText": "Hairdressing and barber activities",
+   "website": "https://www.ushaircompany.com"
+  },
+  {
+   "businessId": "3382539-1",
+   "name": "Lapin Autovaruste Oy",
+   "line": "95312",
+   "lineText": "Other repair and maintenance of motor vehicles",
+   "website": "lapinautovaruste.fi"
+  },
+  {
+   "businessId": "3385213-8",
+   "name": "Lapin Laatutyö Oy",
+   "tradeNames": [
+    "Rovaniemen Metsäpalvelut"
+   ],
+   "line": "02200",
+   "lineText": "Logging",
+   "website": "www.rovaniemenmetsapalvelut.fi"
+  },
+  {
+   "businessId": "3385580-6",
+   "name": "Arctic Ventures Oy",
+   "line": "93290",
+   "lineText": "Amusement and recreation activities n.e.c.",
+   "website": "www.arcticglowminigolf.com"
+  },
+  {
+   "businessId": "3394723-3",
+   "name": "Enerteles Oy",
+   "line": "43249",
+   "lineText": "Other construction installation n.e.c.",
+   "website": "teles.fi"
+  },
+  {
+   "businessId": "3396984-6",
+   "name": "I Am Your Productions Oy",
+   "line": "90209",
+   "lineText": "Other performing arts",
+   "website": "www.iamyourgodband.com"
+  },
+  {
+   "businessId": "3397208-4",
+   "name": "Kousu Oy",
+   "tradeNames": [
+    "SenioriSupport"
+   ],
+   "line": "96999",
+   "lineText": "Other miscellaneous personal service activities n.e.c.",
+   "website": "www.seniorisupport.fi"
+  },
+  {
+   "businessId": "3397579-5",
+   "name": "Rovaniemi Insider Oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "website": "www.rovaniemiinsider.com"
+  },
+  {
+   "businessId": "3397588-3",
+   "name": "Arctic Cherry Events Oy",
+   "line": "90209",
+   "lineText": "Other performing arts",
+   "website": "Www.arcticcherry.fi"
+  },
+  {
+   "businessId": "3398415-7",
+   "name": "Arctic Adventures Lapland Oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "website": "www.arcticadventureslapland.com"
+  },
+  {
+   "businessId": "3399596-4",
+   "name": "AINAGolf Rovaniemi Oy",
+   "line": "93199",
+   "lineText": "Other sport activities n.e.c.",
+   "website": "https://ainagolf.fi"
+  },
+  {
+   "businessId": "3402704-1",
+   "name": "Creative Hats Group Oy",
+   "tradeNames": [
+    "Arktiset e-tekstiilit",
+    "Muutostoimisto Kuohu"
+   ],
+   "line": "70200",
+   "lineText": "Business and other management consultancy activities",
+   "website": "muutostoimistokuohu.com"
+  },
+  {
+   "businessId": "3403109-1",
+   "name": "Hygge Host Oy",
+   "line": "55203",
+   "lineText": "Short-stay accommodation in holiday cottages and cabins",
+   "website": "www.hyggehost.fi"
+  },
+  {
+   "businessId": "3403170-2",
+   "name": "Hosted by Hoisko Oy",
+   "tradeNames": [
+    "TVR Maalaus"
+   ],
+   "line": "55203",
+   "lineText": "Short-stay accommodation in holiday cottages and cabins",
+   "website": "www.hostedbyhoisko.com"
+  },
+  {
+   "businessId": "3406876-7",
+   "name": "Minemo Oy",
+   "line": "33129",
+   "lineText": "Repair and maintenance of other special-purpose machinery",
+   "website": "www.minemo.fi"
+  },
+  {
+   "businessId": "3410378-8",
+   "name": "Lapin Kipinä Oy",
+   "line": "88999",
+   "lineText": "Other miscellaneous social work activities without accommodation n.e.c.",
+   "website": "www.lapinkipina.fi"
+  },
+  {
+   "businessId": "3410773-8",
+   "name": "Kiiveri Arkkitehdit Oy",
+   "tradeNames": [
+    "Kiiveri Architects Ltd"
+   ],
+   "line": "71110",
+   "lineText": "Architectural activities",
+   "website": "www.kiiveriark.fi"
+  },
+  {
+   "businessId": "3411340-9",
+   "name": "FysioHanneli Oy",
+   "line": "86950",
+   "lineText": "Physiotherapy activities",
+   "website": "www.fysiohanneli.fi"
+  },
+  {
+   "businessId": "3414392-3",
+   "name": "Zen Ventures Oy",
+   "line": "70200",
+   "lineText": "Business and other management consultancy activities",
+   "website": "https://arcticnexus.com/"
+  },
+  {
+   "businessId": "3421344-2",
+   "name": "Original Wild and Free Tours Oy",
+   "tradeNames": [
+    "Orginal Wild and Free Tours Ltd"
+   ],
+   "line": "55203",
+   "lineText": "Short-stay accommodation in holiday cottages and cabins",
+   "website": "www.wildandfree.com"
+  },
+  {
+   "businessId": "3424959-2",
+   "name": "Lvi MäkiNiva Oy",
+   "line": "43220",
+   "lineText": "Plumbing, heat and air-conditioning installation",
+   "website": "www.lvimakiniva.fi"
+  },
+  {
+   "businessId": "3426434-6",
+   "name": "Tilintarkastus Piila Oy",
+   "tradeNames": [
+    "Taloushallinto Piila"
+   ],
+   "line": "69202",
+   "lineText": "Auditing activities",
+   "website": "www.tilintarkastuspiila.fi"
+  },
+  {
+   "businessId": "3426634-1",
+   "name": "Taste the North Oy",
+   "tradeNames": [
+    "Lappish Restaurant TAIGA"
+   ],
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "website": "www.restauranttaiga.fi"
+  },
+  {
+   "businessId": "3428234-1",
+   "name": "European Destination Management Oy",
+   "tradeNames": [
+    "DMC Rovaniemi",
+    "DMC Saimaa",
+    "DMC Oulu",
+    "DMC Helsinki"
+   ],
+   "line": "79110",
+   "lineText": "Travel agency activities",
+   "website": "www.eudmc.com"
+  },
+  {
+   "businessId": "3434553-3",
+   "name": "HuoltoUkko J.Karjalainen Oy",
+   "tradeNames": [
+    "huoltoukko.fi",
+    "HuoltoUkko"
+   ],
+   "line": "33190",
+   "lineText": "Repair and maintenance of other equipment",
+   "website": "www.huoltoukko.fi"
+  },
+  {
+   "businessId": "3438087-3",
+   "name": "Hautaus Koponen Rovaniemi Oy",
+   "tradeNames": [
+    "Lapin LaserTyö"
+   ],
+   "line": "96300",
+   "lineText": "Funeral and related activities",
+   "website": "www.hautauskoponenrovaniemi.fi"
+  },
+  {
+   "businessId": "3441352-4",
+   "name": "Santa's Laundry Oy",
+   "line": "96101",
+   "lineText": "Washing and cleaning of textile and fur products for enterprises",
+   "website": "www.santaslaundry.fi"
+  },
+  {
+   "businessId": "3443266-1",
+   "name": "SähköMaki Oy",
+   "line": "43210",
+   "lineText": "Electrical installation",
+   "website": "https://sahkomaki.fi"
+  },
+  {
+   "businessId": "3448962-5",
+   "name": "Vaattovaara Group Oy",
+   "line": "09900",
+   "lineText": "Support activities for other mining and quarrying",
+   "website": "www.groupvaattovaara.fi"
+  },
+  {
+   "businessId": "3458939-4",
+   "name": "Asianajotoimisto Normia Oy",
+   "line": "69101",
+   "lineText": "Legal representation activities",
+   "website": "www.normia.fi"
+  },
+  {
+   "businessId": "3462065-4",
+   "name": "Kassavahti Oy",
+   "line": "82990",
+   "lineText": "Other business support service activities n.e.c.",
+   "website": "www.kassavahti.fi"
+  },
+  {
+   "businessId": "3462432-1",
+   "name": "Propulco Oy",
+   "line": "74999",
+   "lineText": "All other miscellaneous professional, scientific and technical activities n.e.c.",
+   "website": "www.propulco.com"
+  },
+  {
+   "businessId": "3463423-9",
+   "name": "ReiluPinta Oy",
+   "line": "81100",
+   "lineText": "Combined facilities support activities",
+   "website": "Reilupinta.fi"
+  },
+  {
+   "businessId": "3465649-7",
+   "name": "Santa's Gift Bag Oy",
+   "line": "47699",
+   "lineText": "Retail sale of other cultural and recreational goods n.e.c.",
+   "website": "https://santasgiftbag.fi/"
+  },
+  {
+   "businessId": "3470335-3",
+   "name": "Pink Phoenix Oy",
+   "line": "47712",
+   "lineText": "Retail sale of clothing without specialisation on any specific product group",
+   "website": "www.undergroundstore.fi"
+  },
+  {
+   "businessId": "3470946-4",
+   "name": "Rovaniemen Kuntotarkastus Oy",
+   "tradeNames": [
+    "Energiatodistus Rovaniemi",
+    "Rovaniemi Condition Inspection Ltd"
+   ],
+   "line": "71126",
+   "lineText": "Other engineering design and technical consultancy incidental to building construction",
+   "website": "www.rovaniemenkuntotarkastus.fi"
+  },
+  {
+   "businessId": "3471400-1",
+   "name": "Skin Rovaniemi Aesthetic Oy",
+   "line": "96220",
+   "lineText": "Beauty care and other beauty treatment activities",
+   "website": "www.skinrovaniemi.fi"
+  },
+  {
+   "businessId": "3472862-2",
+   "name": "Arctic Attitude Oy",
+   "line": "96999",
+   "lineText": "Other miscellaneous personal service activities n.e.c.",
+   "website": "https://arcticattitude.com/fi/"
+  },
+  {
+   "businessId": "3474836-7",
+   "name": "Autokorjaamo Vitikka Oy",
+   "tradeNames": [
+    "KV-Cars"
+   ],
+   "line": "95312",
+   "lineText": "Other repair and maintenance of motor vehicles",
+   "website": "www.autokorjaamovitikka.fi"
+  },
+  {
+   "businessId": "3476250-5",
+   "name": "Lapland Explorers Oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "website": "www.laplandexplorers.com"
+  },
+  {
+   "businessId": "3478076-2",
+   "name": "Kuljetus Ollonqvist Oy",
+   "line": "49410",
+   "lineText": "Freight transport by road",
+   "website": "Kuljetusollonqvist.fi"
+  },
+  {
+   "businessId": "3478324-2",
+   "name": "Lapland Royal Adventures Oy",
+   "tradeNames": [
+    "Norva Igloos Resort",
+    "Norva Resort"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "website": "www.laplandroyaladventures.fi"
+  },
+  {
+   "businessId": "3484015-5",
+   "name": "Rovaniemen Kotihoito Oy",
+   "tradeNames": [
+    "Enjoy real Lapland"
+   ],
+   "line": "88101",
+   "lineText": "Home help services for older persons and persons with disabilities",
+   "website": "www.rovaniemenkotihoito.fi"
+  },
+  {
+   "businessId": "3485645-6",
+   "name": "Arctic Native Oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "website": "https://arcticnative.fi/"
+  },
+  {
+   "businessId": "3491213-9",
+   "name": "House of Kumpula Oy",
+   "line": "59110",
+   "lineText": "Motion picture, video and television programme production activities",
+   "website": "houseofkumpula.com"
+  },
+  {
+   "businessId": "3496082-7",
+   "name": "Serafia Media Oy",
+   "line": "73112",
+   "lineText": "Other activities of advertising agencies",
+   "website": "https://www.serafiamedia.fi/"
+  },
+  {
+   "businessId": "3498664-8",
+   "name": "Armstrong Henkilöstöpalvelut Rovaniemi Oy",
+   "line": "78200",
+   "lineText": "Temporary employment agency activities and other human resource provisions",
+   "website": "armstrong.fi"
+  },
+  {
+   "businessId": "3499483-2",
+   "name": "LASH DISTRIBUTION OY",
+   "line": "46492",
+   "lineText": "Wholesale of sports goods",
+   "website": "www.vuorivaruste.com"
+  },
+  {
+   "businessId": "3500536-2",
+   "name": "Kuukkahainen Oy",
+   "tradeNames": [
+    "Lapland on a Budget"
+   ],
+   "line": "96230",
+   "lineText": "Day spa, sauna and steam bath activities",
+   "website": "bit.ly/hierojaeetu"
+  },
+  {
+   "businessId": "3503962-6",
+   "name": "Lapland X Tours Oy",
+   "line": "79110",
+   "lineText": "Travel agency activities",
+   "website": "https://laplandxtours.com/"
+  },
+  {
+   "businessId": "3505177-2",
+   "name": "Lapland Escape Oy",
+   "line": "79120",
+   "lineText": "Tour operator activities",
+   "website": "laplandescape.com"
+  },
+  {
+   "businessId": "3514270-3",
+   "name": "Asianajotoimisto Jurmu Oy",
+   "line": "69101",
+   "lineText": "Legal representation activities",
+   "website": "www.jurmu.fi"
+  },
+  {
+   "businessId": "3516110-3",
+   "name": "Tmi Hersh Oy",
+   "line": "43341",
+   "lineText": "Painting",
+   "website": "Lapinmaalarit.fi"
+  },
+  {
+   "businessId": "3520952-5",
+   "name": "Kemijärven Pumppuvoima Oy",
+   "tradeNames": [
+    "Pumppuvoima",
+    "Kemijoen Pumppuvoima"
+   ],
+   "line": "35121",
+   "lineText": "Production of electricity from hydropower",
+   "website": "www.kemijoki.fi"
+  },
+  {
+   "businessId": "3526662-6",
+   "name": "Lappitude Oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "website": "www.lappitude.fi"
+  },
+  {
+   "businessId": "3527344-7",
+   "name": "Kirakka Oy",
+   "line": "16260",
+   "lineText": "Manufacture of solid fuels from vegetable biomass",
+   "website": "www.kirakka.fi"
+  },
+  {
+   "businessId": "3531396-3",
+   "name": "LunDesign Oy",
+   "line": "74130",
+   "lineText": "Interior design activities",
+   "website": "www.lundesign.fi"
+  },
+  {
+   "businessId": "3531781-7",
+   "name": "SantaProfessional Oy",
+   "line": "93290",
+   "lineText": "Amusement and recreation activities n.e.c.",
+   "website": "www.santaprofessional.com"
+  },
+  {
+   "businessId": "3535595-2",
+   "name": "Ustek Oy",
+   "line": "43220",
+   "lineText": "Plumbing, heat and air-conditioning installation",
+   "website": "www.ustek.fi"
+  },
+  {
+   "businessId": "3536349-3",
+   "name": "Olento Productions Oy",
+   "tradeNames": [
+    "Olento Productions Ltd"
+   ],
+   "line": "62100",
+   "lineText": "Computer programming activities",
+   "website": "olentoproductions.com"
+  },
+  {
+   "businessId": "3538755-9",
+   "name": "Nordies Tour Oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "website": "www.nordiestour.com"
+  },
+  {
+   "businessId": "3543781-9",
+   "name": "Zenni Group Oy",
+   "tradeNames": [
+    "Zenni Siivouspalvelut"
+   ],
+   "line": "81210",
+   "lineText": "General cleaning of buildings",
+   "website": "www.zenni.fi"
+  },
+  {
+   "businessId": "3548912-5",
+   "name": "Nafta Films Oy",
+   "line": "59110",
+   "lineText": "Motion picture, video and television programme production activities",
+   "website": "www.nafta.ee"
+  },
+  {
+   "businessId": "3549166-3",
+   "name": "Location Unit Oy",
+   "line": "59110",
+   "lineText": "Motion picture, video and television programme production activities",
+   "website": "https://locationunit.fi/"
+  },
+  {
+   "businessId": "3550971-2",
+   "name": "Snowin Oy",
+   "tradeNames": [
+    "Café Snow"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "website": "www.snowin.fi"
+  },
+  {
+   "businessId": "3553652-6",
+   "name": "AO Experiences Oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "website": "www.arcticorigins.com"
+  },
+  {
+   "businessId": "3553902-2",
+   "name": "Aarnik Advisory & Accounting Oy",
+   "tradeNames": [
+    "Aarnik Advisory & Accounting Ltd"
+   ],
+   "line": "69201",
+   "lineText": "Accounting and bookkeeping activities; tax consultancy",
+   "website": "aarnik.fi"
+  },
+  {
+   "businessId": "3556011-2",
+   "name": "Arctic Context Kielipalvelut Ky",
+   "line": "74300",
+   "lineText": "Translation and interpretation activities",
+   "website": "www.arccon.fi"
+  },
+  {
+   "businessId": "3556447-1",
+   "name": "Psykoterapeutti Eeva Edds Oy",
+   "line": "86990",
+   "lineText": "Other human health activities n.e.c.",
+   "website": "https://psykoterapeuttieevaedds.fi/"
+  },
+  {
+   "businessId": "3560972-1",
+   "name": "Arctic Nomads Oy",
+   "tradeNames": [
+    "Work in Lapland"
+   ],
+   "line": "78100",
+   "lineText": "Activities of employment placement agencies",
+   "website": "workinlapland.eu"
+  },
+  {
+   "businessId": "3564849-9",
+   "name": "Nivaira Oy",
+   "line": "02300",
+   "lineText": "Gathering of wild growing non-wood products",
+   "website": "www.nivara.fi"
+  },
+  {
+   "businessId": "3566163-4",
+   "name": "Ecospark Cleaning Oy",
+   "line": "81210",
+   "lineText": "General cleaning of buildings",
+   "website": "www.ecosparkcleaning.eu"
+  },
+  {
+   "businessId": "3573739-5",
+   "name": "Napapiirin Nuohous ja LVI Oy",
+   "tradeNames": [
+    "IL-Tech"
+   ],
+   "line": "81220",
+   "lineText": "Other building and industrial cleaning activities",
+   "website": "www.napapiirinnuohous.fi"
+  },
+  {
+   "businessId": "3583864-7",
+   "name": "T-Huone Oy",
+   "line": "74300",
+   "lineText": "Translation and interpretation activities",
+   "website": "https://susannapitkanen.carrd.co/"
+  },
+  {
+   "businessId": "3584788-5",
+   "name": "Lapland Outfit Rental Oy",
+   "line": "77220",
+   "lineText": "Rental and leasing of other personal and household goods",
+   "website": "www.laplandoutfitrental.com"
+  },
+  {
+   "businessId": "3586425-5",
+   "name": "Lapin Kivituote Oy",
+   "tradeNames": [
+    "JT Kivituote"
+   ],
+   "line": "23700",
+   "lineText": "Cutting, shaping and finishing of stone",
+   "website": "www.lapinkivituote.fi"
+  },
+  {
+   "businessId": "3590113-2",
+   "name": "Illi-flow Oy",
+   "line": "79120",
+   "lineText": "Tour operator activities",
+   "website": "www.illi-flow.fi"
+  },
+  {
+   "businessId": "3615205-7",
+   "name": "Tiako Oy",
+   "tradeNames": [
+    "Napapiirin tilipalvelut"
+   ],
+   "line": "69201",
+   "lineText": "Accounting and bookkeeping activities; tax consultancy",
+   "website": "www.napapiirintilipalvelut.fi"
+  },
+  {
+   "businessId": "3619997-1",
+   "name": "Flow Lapland Experiences Oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "website": "www.flowlapland.com"
+  },
+  {
+   "businessId": "3622073-4",
+   "name": "Psykoterapia Rastas Oy",
+   "line": "86990",
+   "lineText": "Other human health activities n.e.c.",
+   "website": "www.tiinarastas.fi"
+  },
+  {
+   "businessId": "3622326-5",
+   "name": "Unda Soma Oy",
+   "line": "86990",
+   "lineText": "Other human health activities n.e.c.",
+   "website": "www.undasoma.fi"
+  },
+  {
+   "businessId": "3624619-2",
+   "name": "VN Laite- ja autohuolto oy",
+   "line": "95312",
+   "lineText": "Other repair and maintenance of motor vehicles",
+   "website": "https://vnlaitehuolto.fi/"
+  },
+  {
+   "businessId": "3652406-8",
+   "name": "SAARV-A Oy",
+   "line": "70200",
+   "lineText": "Business and other management consultancy activities",
+   "website": "www.saarv.fi"
+  },
+  {
+   "businessId": "3654428-8",
+   "name": "Miikala Oy",
+   "line": "43210",
+   "lineText": "Electrical installation",
+   "website": "www.miikala.fi"
+  },
+  {
+   "businessId": "3656167-8",
+   "name": "Brick&Mo Oy",
+   "line": "63100",
+   "lineText": "Computing infrastructure, data processing, hosting and related activities",
+   "website": "shopeasy.fi"
+  },
+  {
+   "businessId": "3669912-4",
+   "name": "Nordic Lights Adventures Oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "website": "www.nordiclightsadventures.com"
+  },
+  {
+   "businessId": "3672082-7",
+   "name": "Rovaniemen Työnohjaus Oy",
+   "line": "85599",
+   "lineText": "Other miscellaneous educational n.e.c.",
+   "website": "www.rovaniementyonohjaus.fi"
+  },
+  {
+   "businessId": "9126742-0",
+   "name": "Rakennusliike RPJ Oy",
+   "tradeNames": [
+    "Rakennus P Jokelainen"
+   ],
+   "line": "41000",
+   "lineText": "Construction of residential and non-residential buildings",
+   "website": "www.rpj.fi"
+  }
+ ]
+}

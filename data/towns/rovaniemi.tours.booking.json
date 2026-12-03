@@ -1,0 +1,393 @@
+{
+ "credits": {
+  "searches": 78,
+  "pages": 11
+ },
+ "doors": {
+  "door-osm-node-10735262886": {
+   "at": "2026-12-03T13:17:25.014Z",
+   "bookingMethod": "phone",
+   "evidence": "Puh/Tel. 044 237 6113",
+   "sourceUrl": "https://currymasala.fi/"
+  },
+  "door-osm-node-13315355701": {
+   "at": "2026-12-03T13:17:25.015Z",
+   "bookingMethod": "unknown",
+   "note": "the pages do not say"
+  },
+  "door-osm-way-202174949": {
+   "at": "2026-12-03T13:17:25.015Z",
+   "bookingMethod": "unknown",
+   "note": "the pages do not say"
+  },
+  "door-osm-way-199884717": {
+   "at": "2026-12-03T13:17:25.015Z",
+   "bookingMethod": "unknown",
+   "note": "the pages do not say"
+  },
+  "door-osm-node-14222393502": {
+   "at": "2026-12-03T13:17:25.015Z",
+   "bookingMethod": "unknown",
+   "note": "the pages do not say"
+  },
+  "door-osm-node-13442508001": {
+   "at": "2026-12-03T13:17:25.015Z",
+   "bookingMethod": "online",
+   "evidence": "Tilaa varusteet helposti ja nopeasti suoraan Woltista!",
+   "sourceUrl": "https://www.hockeybase.fi/",
+   "bookingUrl": "https://wolt.com/en/fin/helsinki/venue/hockey-base-helsinki?srsltid=AfmBOopF-3P1gVi6cvyeMKBrTfTr52iyX3hrkn8KS9uQICZOboeELRmW"
+  },
+  "door-osm-node-11626670086": {
+   "at": "2026-12-03T13:17:25.015Z",
+   "bookingMethod": "unknown",
+   "note": "no page could be read"
+  },
+  "door-osm-node-13540677601": {
+   "at": "2026-12-03T13:17:25.015Z",
+   "bookingMethod": "unknown",
+   "note": "the pages do not say"
+  },
+  "door-osm-node-12740171302": {
+   "at": "2026-12-03T13:17:25.016Z",
+   "bookingMethod": "unknown",
+   "note": "the pages do not say"
+  },
+  "door-osm-node-9191949187": {
+   "at": "2026-12-03T13:17:25.016Z",
+   "bookingMethod": "online",
+   "evidence": "**WEB-SHOP CUSTOMER SERVICE**",
+   "sourceUrl": "https://www.marttiini.fi/CONTACT"
+  },
+  "door-osm-node-11592226418": {
+   "at": "2026-12-03T13:17:25.016Z",
+   "bookingMethod": "unknown",
+   "note": "no page could be read"
+  },
+  "door-osm-way-995434099": {
+   "at": "2026-12-03T13:17:25.016Z",
+   "bookingMethod": "unknown",
+   "note": "no page could be read"
+  },
+  "door-osm-node-6647093377": {
+   "at": "2026-12-03T13:17:25.016Z",
+   "bookingMethod": "unknown",
+   "note": "no page could be read"
+  },
+  "door-osm-node-434134004": {
+   "at": "2026-12-03T13:17:25.016Z",
+   "bookingMethod": "unknown",
+   "note": "no page could be read"
+  },
+  "door-osm-way-56110391": {
+   "at": "2026-12-03T13:17:25.016Z",
+   "bookingMethod": "unknown",
+   "note": "no page could be read"
+  },
+  "door-osm-node-7688762478": {
+   "at": "2026-12-03T13:17:25.016Z",
+   "bookingMethod": "unknown",
+   "note": "no page could be read"
+  },
+  "door-osm-way-429302316": {
+   "at": "2026-12-03T13:17:25.016Z",
+   "bookingMethod": "unknown",
+   "note": "no page could be read"
+  },
+  "door-osm-node-11283917841": {
+   "at": "2026-12-03T13:17:25.016Z",
+   "bookingMethod": "unknown",
+   "note": "no page could be read"
+  },
+  "door-osm-node-1929023275": {
+   "at": "2026-12-03T13:17:25.016Z",
+   "bookingMethod": "unknown",
+   "note": "no page could be read"
+  },
+  "door-osm-node-6720077826": {
+   "at": "2026-12-03T13:17:25.016Z",
+   "bookingMethod": "unknown",
+   "note": "no page could be read"
+  },
+  "door-huskypoint-fi": {
+   "at": "2026-12-03T13:17:48.193Z",
+   "bookingMethod": "form",
+   "evidence": "# Booking",
+   "sourceUrl": "https://huskypoint.fi/en/booking"
+  },
+  "door-eleline-fi": {
+   "at": "2026-12-03T13:17:48.193Z",
+   "bookingMethod": "email",
+   "evidence": "Kun tarvitset pientä asennusapua tai suurempaa sähkötyön toteuttajaa, älä epäröi ottaa yhteyttä meihin!",
+   "sourceUrl": "http://eleline.fi/"
+  },
+  "door-studiohuner-fi": {
+   "at": "2026-12-03T13:17:48.193Z",
+   "bookingMethod": "online",
+   "evidence": "# Jono",
+   "sourceUrl": "https://www.studiohuner.fi/jono/"
+  },
+  "door-santasgifthouse-fi": {
+   "at": "2026-12-03T13:17:48.193Z",
+   "bookingMethod": "unknown",
+   "note": "the pages do not say"
+  },
+  "door-huskypark-fi": {
+   "at": "2026-12-03T13:17:48.193Z",
+   "bookingMethod": "email",
+   "evidence": "Saatavilla Husky Parkin aukioloaikojen ulkopuolella. Tilaa sähköpostitse vähintään 3 päivää etukäteen.",
+   "sourceUrl": "https://huskypark.fi/fi/husky-park-ravintola-mushers-tavern/"
+  },
+  "door-ravintolaroka-fi": {
+   "at": "2026-12-03T13:17:48.194Z",
+   "bookingMethod": "unknown",
+   "note": "the pages do not say"
+  },
+  "door-thekampaamo-fi": {
+   "at": "2026-12-03T13:17:48.194Z",
+   "bookingMethod": "phone",
+   "evidence": "# LIIKKEEMME JOHON",
+   "sourceUrl": "https://www.thekampaamo.fi/liikkeemme"
+  },
+  "door-sahkopalveluriikola-fi": {
+   "at": "2026-12-03T13:17:48.194Z",
+   "bookingMethod": "form",
+   "evidence": "[YHTEYDENOTTO >>](https://sahkopalveluriikola.fi/yhteystiedot.html)",
+   "sourceUrl": "https://sahkopalveluriikola.fi/",
+   "bookingUrl": "https://sahkopalveluriikola.fi/yhteystiedot.html"
+  },
+  "door-monterosa-fi": {
+   "at": "2026-12-03T13:17:48.194Z",
+   "bookingMethod": "online",
+   "evidence": "## Make a table reservation",
+   "sourceUrl": "https://www.monterosa.fi/"
+  },
+  "door-lapinvoimavirta-fi": {
+   "at": "2026-12-03T13:17:48.194Z",
+   "bookingMethod": "form",
+   "evidence": "## Yhteydenotto",
+   "sourceUrl": "https://www.lapinvoimavirta.fi/"
+  },
+  "door-lapinputkimestarit-fi": {
+   "at": "2026-12-03T13:17:48.194Z",
+   "bookingMethod": "unknown",
+   "note": "the pages do not say"
+  },
+  "door-miikala-fi": {
+   "at": "2026-12-03T13:17:48.194Z",
+   "bookingMethod": "unknown",
+   "note": "the pages do not say"
+  },
+  "door-valokuvaajatina-com": {
+   "at": "2026-12-03T13:17:48.194Z",
+   "bookingMethod": "unknown",
+   "note": "the pages do not say"
+  },
+  "door-lapinlaukku-fi": {
+   "at": "2026-12-03T13:17:48.194Z",
+   "bookingMethod": "unknown",
+   "note": "no page could be read"
+  },
+  "door-osm-node-7743607151": {
+   "at": "2026-12-03T13:17:48.194Z",
+   "bookingMethod": "unknown",
+   "note": "no page could be read"
+  },
+  "door-osm-node-11453799550": {
+   "at": "2026-12-03T13:17:48.194Z",
+   "bookingMethod": "unknown",
+   "note": "the pages do not say"
+  },
+  "door-osm-node-11659393788": {
+   "at": "2026-12-03T13:17:48.194Z",
+   "bookingMethod": "unknown",
+   "note": "no page could be read"
+  },
+  "door-osm-node-7737963782": {
+   "at": "2026-12-03T13:17:48.194Z",
+   "bookingMethod": "unknown",
+   "note": "no page could be read"
+  },
+  "door-osm-node-10723193076": {
+   "at": "2026-12-03T13:17:48.194Z",
+   "bookingMethod": "unknown",
+   "note": "no page could be read"
+  },
+  "door-osm-node-3789283523": {
+   "at": "2026-12-03T13:17:48.195Z",
+   "bookingMethod": "unknown",
+   "note": "no page could be read"
+  },
+  "door-osm-node-14248345846": {
+   "at": "2026-12-03T13:18:34.736Z",
+   "bookingMethod": "phone",
+   "evidence": "##### Ota meihin yhteyttä",
+   "sourceUrl": "https://polarfun.fi/fi"
+  },
+  "door-osm-node-9191949171": {
+   "at": "2026-12-03T13:18:34.736Z",
+   "bookingMethod": "online",
+   "evidence": "# [Lappilaiset käsityöt ja matkamuistot Napapiiriltä](https://sarvestasaparoon.com/wordpress-resources-at-siteground/)",
+   "sourceUrl": "https://sarvestasaparoon.com/"
+  },
+  "door-osm-node-3824873508": {
+   "at": "2026-12-03T13:18:34.736Z",
+   "bookingMethod": "phone",
+   "evidence": "#### Kalliokummuntie 22 97130 Hirvas #### #### [P. +358 (0)50 4999 773](tel:0504999773) info(at)hirmu.net",
+   "sourceUrl": "http://hirmu.net/"
+  },
+  "door-osm-node-1434674015": {
+   "at": "2026-12-03T13:18:34.736Z",
+   "bookingMethod": "unknown",
+   "note": "the pages do not say"
+  },
+  "door-osm-node-5329269059": {
+   "at": "2026-12-03T13:18:34.737Z",
+   "bookingMethod": "unknown",
+   "note": "no page could be read"
+  },
+  "door-osm-node-7746397712": {
+   "at": "2026-12-03T13:18:34.737Z",
+   "bookingMethod": "unknown",
+   "note": "the pages do not say"
+  },
+  "door-osm-node-13347179801": {
+   "at": "2026-12-03T13:18:34.737Z",
+   "bookingMethod": "unknown",
+   "note": "the pages do not say"
+  },
+  "door-osm-node-9191949182": {
+   "at": "2026-12-03T13:18:34.737Z",
+   "bookingMethod": "unknown",
+   "note": "the pages do not say"
+  },
+  "door-osm-node-6467723634": {
+   "at": "2026-12-03T13:18:34.737Z",
+   "bookingMethod": "unknown",
+   "note": "the pages do not say"
+  },
+  "door-osm-node-14311760901": {
+   "at": "2026-12-03T13:18:34.737Z",
+   "bookingMethod": "unknown",
+   "note": "the pages do not say"
+  },
+  "door-osm-way-1571733658": {
+   "at": "2026-12-03T13:18:34.737Z",
+   "bookingMethod": "online",
+   "evidence": "Tee pöytävaraus vierailemalla osoitteessa:",
+   "sourceUrl": "https://www.facebook.com/ravintolabluepeter",
+   "bookingUrl": "https://book.dinnerbooking.com/fi/fi-FI/book/table/pax/843/2"
+  },
+  "door-osm-node-6049808586": {
+   "at": "2026-12-03T13:18:34.738Z",
+   "bookingMethod": "unknown",
+   "note": "the pages do not say"
+  },
+  "door-osm-way-1116324026": {
+   "at": "2026-12-03T13:18:34.738Z",
+   "bookingMethod": "online",
+   "evidence": "# Tervetuloa kukkaostoksille!",
+   "sourceUrl": "https://saarankukka-kioski.ekukka.fi/",
+   "bookingUrl": "https://saarankukka-kioski.ekukka.fi/"
+  },
+  "door-osm-node-13261228299": {
+   "at": "2026-12-03T13:18:34.738Z",
+   "bookingMethod": "unknown",
+   "note": "the pages do not say"
+  },
+  "door-osm-node-7746397709": {
+   "at": "2026-12-03T13:18:34.738Z",
+   "bookingMethod": "unknown",
+   "note": "no page could be read"
+  },
+  "door-osm-way-638757507": {
+   "at": "2026-12-03T13:18:34.738Z",
+   "bookingMethod": "unknown",
+   "note": "no page could be read"
+  },
+  "door-osm-node-9191949176": {
+   "at": "2026-12-03T13:18:34.738Z",
+   "bookingMethod": "online",
+   "evidence": "# [Lappilaiset käsityöt ja matkamuistot Napapiiriltä](https://sarvestasaparoon.com/wordpress-resources-at-siteground/)",
+   "sourceUrl": "https://sarvestasaparoon.com/"
+  },
+  "door-osm-node-9191949017": {
+   "at": "2026-12-03T13:18:34.738Z",
+   "bookingMethod": "unknown",
+   "note": "no page could be read"
+  },
+  "door-osm-way-995434128": {
+   "at": "2026-12-03T13:18:34.738Z",
+   "bookingMethod": "unknown",
+   "note": "the pages do not say"
+  },
+  "door-osm-node-9191949011": {
+   "at": "2026-12-03T13:18:34.738Z",
+   "bookingMethod": "unknown",
+   "note": "the pages do not say"
+  },
+  "door-osm-way-1577536750": {
+   "at": "2026-12-03T13:18:35.569Z",
+   "bookingMethod": "unknown",
+   "note": "no page could be read"
+  },
+  "door-osm-way-995434110": {
+   "at": "2026-12-03T13:18:35.569Z",
+   "bookingMethod": "email",
+   "evidence": "### I have just purchased entrance tickets, but I want to book a meal or dinner at the Snow restaurant too. Can you help?",
+   "sourceUrl": "https://snowmanworld.fi/faq/"
+  },
+  "door-osm-way-429292290": {
+   "at": "2026-12-03T13:18:35.569Z",
+   "bookingMethod": "unknown",
+   "note": "no page could be read"
+  },
+  "door-osm-node-2351759884": {
+   "at": "2026-12-03T13:18:35.569Z",
+   "bookingMethod": "unknown",
+   "note": "the pages do not say"
+  },
+  "door-osm-node-2741734150": {
+   "at": "2026-12-03T13:18:35.569Z",
+   "bookingMethod": "unknown",
+   "note": "no page could be read"
+  },
+  "door-osm-node-9191949180": {
+   "at": "2026-12-03T13:18:35.569Z",
+   "bookingMethod": "unknown",
+   "note": "no page could be read"
+  },
+  "door-osm-way-1458510645": {
+   "at": "2026-12-03T13:18:35.569Z",
+   "bookingMethod": "unknown",
+   "note": "the pages do not say"
+  },
+  "door-osm-node-442347664": {
+   "at": "2026-12-03T13:18:35.569Z",
+   "bookingMethod": "unknown",
+   "note": "the pages do not say"
+  },
+  "door-nordictravels-eu": {
+   "at": "2026-12-03T13:18:35.569Z",
+   "bookingMethod": "online",
+   "evidence": "# Contact us",
+   "sourceUrl": "https://nordictravels.eu/contact-us/",
+   "bookingUrl": "https://nordictravels.eu/activities/"
+  },
+  "door-rovaniemiinsider-com": {
+   "at": "2026-12-03T13:18:35.570Z",
+   "bookingMethod": "unknown",
+   "note": "the pages do not say"
+  },
+  "door-guesthouseouta-com": {
+   "at": "2026-12-03T13:18:35.570Z",
+   "bookingMethod": "unknown",
+   "note": "the pages do not say"
+  },
+  "door-saunalauttarovaniemi-com": {
+   "at": "2026-12-03T13:18:35.570Z",
+   "bookingMethod": "unknown",
+   "note": "the pages do not say"
+  }
+ },
+ "selectQueries": 4
+}

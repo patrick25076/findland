@@ -127,9 +127,53 @@ export const GROUPS: Group[] = [
       "private guide Rovaniemi day trip", "Ranua Sinettä Vikajärvi activities company",
     ],
   },
+  // Wider than tours (owner's change, 15:00): every kind of local business.
+  {
+    group: "restaurants-2",
+    what: "restaurants, pizzerias, lunch places, bistros or pubs that serve food (not international fast food chains)",
+    searches: [
+      "pizzeria Rovaniemi", "lounasravintola Rovaniemi lounaslista", "sushi Rovaniemi", "kebab pizza Rovaniemi", "Arctic Restaurant Rovaniemi",
+      "Restaurant Sky Ounasvaara", "Gustav Kitchen Bar Rovaniemi", "Frans Chérie Bistro Rovaniemi", "burger restaurant Rovaniemi local", "vegan vegetarian restaurant Rovaniemi",
+      "pub Rovaniemi food live music", "Santa Claus Village restaurants list", "ravintolat Rovaniemi keskusta lista",
+    ],
+  },
+  {
+    group: "cafes",
+    what: "cafes, bakeries, coffee roasters, tea rooms, bars or nightclubs",
+    searches: [
+      "kahvila Rovaniemi", "best cafe Rovaniemi", "leipomo Rovaniemi", "bakery cafe Rovaniemi cinnamon bun", "coffee roastery Rovaniemi", "bar Rovaniemi cocktails",
+      "yökerho Rovaniemi", "Cafe & Bar 21 Rovaniemi", "Choco Deli Rovaniemi", "Kauppayhtiö Rovaniemi", "konditoria Rovaniemi", "ice bar Rovaniemi",
+    ],
+  },
+  {
+    group: "shops",
+    what: "local shops: souvenirs, handicrafts, design, outdoor gear, clothing, jewellery, food specialities",
+    searches: [
+      "souvenir shop Rovaniemi", "matkamuistot Rovaniemi", "handicraft shop Rovaniemi Lappish knives", "design shop Rovaniemi local", "outdoor shop Rovaniemi",
+      "käsityöläinen Rovaniemi myymälä", "jewellery Rovaniemi gold silver Lapland", "Marttiini factory shop Rovaniemi", "Lauri Tuotteet Rovaniemi", "reindeer leather fur shop Rovaniemi",
+      "local food shop Rovaniemi berries delicacies", "kukkakauppa Rovaniemi", "second hand kirpputori Rovaniemi", "Santa Claus Village shops list",
+    ],
+  },
+  {
+    group: "wellness",
+    what: "hairdressers, barbers, beauty salons, massage, spa treatments, physiotherapy, tattoo or photography studios",
+    searches: [
+      "kampaamo Rovaniemi", "parturi Rovaniemi", "kauneushoitola Rovaniemi", "hieronta Rovaniemi", "massage Rovaniemi", "spa treatments Rovaniemi day spa",
+      "fysioterapia Rovaniemi", "tatuointi Rovaniemi", "valokuvaaja Rovaniemi studio", "hairdresser Rovaniemi English", "kynsistudio ripsienpidennys Rovaniemi", "jalkahoitola Rovaniemi",
+    ],
+  },
+  {
+    group: "trades",
+    what: "local services: plumbers, electricians, car repair, tyre shops, cleaning, moving, locksmiths, laundry, pet care, builders",
+    searches: [
+      "putkimies Rovaniemi", "sähkömies Rovaniemi", "autokorjaamo Rovaniemi", "rengasliike Rovaniemi", "siivouspalvelu Rovaniemi", "muuttopalvelu Rovaniemi",
+      "lukkoseppä Rovaniemi", "pesula Rovaniemi", "remonttifirma Rovaniemi", "plumber electrician Rovaniemi", "koirahoitola eläinlääkäri Rovaniemi", "lumityöt kiinteistöhuolto Rovaniemi",
+      "car rental Rovaniemi local autovuokraamo",
+    ],
+  },
 ];
 
-const quote = (s: string) => `'${s.replace(/'/g, "''")}'`;
+const quote =(s: string) => `'${s.replace(/'/g, "''")}'`;
 
 export function sql(g: Group): string {
   const norm = `SEM_NORM(operator, 'merge spellings and legal forms of one company')`;
