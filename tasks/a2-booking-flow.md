@@ -1,5 +1,5 @@
-owner: Patrick's agents
-status: todo
+owner: Patrick's agent (a2)
+status: doing
 folders: src/flow
 on the demo path: steps 2, 3, 4
 
