@@ -1,5 +1,5 @@
-owner: Patrick's agents
-status: todo
+owner: Patrick agent t1
+status: doing
 folders: src/keenable/time-machine
 on the demo path: one line on the card and one line on the receipt. Wave 3.
 
