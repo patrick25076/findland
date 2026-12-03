@@ -1,5 +1,5 @@
 owner: Patrick's agent (c3)
-status: doing
+status: done
 folders: src/reader
 on the demo path: step 2 (reads the owner's answer)
 
@@ -19,3 +19,4 @@ live address shows the reader as real after `USE_REAL_READER=1` is set (ask the 
 or say so under Result).
 
 ## Result
+Done: src/reader/claude-answer-reader.ts reads the owner's answer with claude-haiku-5-5 (record_answer tool, 10 s timeout, one log line naming the model, fake reader if Claude fails); src/verda removed, switch is USE_REAL_READER in getServices, /api/health and .env.example. src/reader/prove.ts: 6 of 6 correct (yes, no, 11:00, messy yes, 13:30, Finnish Monday 10:00) in 1.2 to 1.9 s each. Live /api/health shows the reader as fake with the key present: a human must set USE_REAL_READER=1 on Vercel and redeploy.
