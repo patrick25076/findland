@@ -1,5 +1,5 @@
-owner: Patrick's agents
-status: todo
+owner: Patrick (agent e2)
+status: doing
 folders: src/app/(owner)/earnings, src/doors/card
 on the demo path: step 4 (what the owner sees) and step 1 (the card). Wave 2.
 
