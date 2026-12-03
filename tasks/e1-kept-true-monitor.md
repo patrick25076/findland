@@ -1,5 +1,5 @@
 owner: Patrick's agent (e1)
-status: doing
+status: done
 folders: src/keenable/monitor, src/app/api/keenable
 on the demo path: optional fifth beat ("kept true"). Wave 2. Cut it if the proof below fails.
 
@@ -20,3 +20,4 @@ door shows the new price and the log shows the change. Run it three times. If Ke
 change (my first test did not), write that under Result and stop: the beat is cut from the demo.
 
 ## Result
+Proven on findland.app, 3 of 3: a price change on /demo-business (edit at /demo-business/edit) came back from Keenable as changed in 5 to 26 s; the door's offers and the log ("profile updated: Leak repair, call-out €89 to €99") updated. A run with no change logs "no change". Routes: POST /api/keenable/demo-door, /watch and /refresh, each with {doorId}. Not wired, because both live in other owners' folders: claimDoor should call `watchDoor(door.id)` from src/keenable/monitor/refresh.ts (today /api/keenable/watch is called by hand after claiming), and the booking flow should copy `pageReceipt(door)` (pageVersion, pageFetchedAt) onto each booking.
