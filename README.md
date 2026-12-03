@@ -99,7 +99,7 @@ CREEM is the wallet. A booking cannot be confirmed without it.
 
 A business pays **only when it says yes to a booking**. Not for a listing, not for clicks, not for requests.
 
-- **€3 per confirmed booking** for most businesses (€1 for cheap services, €6 for expensive ones).
+- **€3 per confirmed booking.** On a booking over €150 the fee is 2% of it instead, up to €8, in whole euros.
 - **The first 5 bookings are free.** Every business we can reach is bookable from day one, before it has ever
   heard of us. After five, the owner claims the profile and tops up to keep receiving them.
 - **The guest pays the business directly**, as they do today. We never touch that money.
