@@ -1,0 +1,206 @@
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { Suspense } from "react";
+import type { BookingStatus } from "@/contracts/booking";
+import type { Door, Weekday } from "@/contracts/door";
+import { AutoRefresh } from "../../auto-refresh";
+import { formatWhen, services } from "../../services";
+import { claimDoor, saveSettings, sendTestRequest, setDoorOn, topUp } from "./actions";
+
+const DAYS: [Weekday, string][] = [
+  ["mon", "Mon"],
+  ["tue", "Tue"],
+  ["wed", "Wed"],
+  ["thu", "Thu"],
+  ["fri", "Fri"],
+  ["sat", "Sat"],
+  ["sun", "Sun"],
+];
+
+const STATUS_WORDS: Record<BookingStatus, string> = {
+  requested: "New",
+  sent_to_owner: "Waiting for you",
+  confirmed: "Confirmed",
+  declined: "Declined",
+  counter_offer: "You offered another time",
+  in_window: "Confirmed, can still be cancelled",
+  charged: "Done, 1 credit paid",
+  cancelled: "Cancelled",
+  refused: "Refused",
+};
+
+const card = "rounded-2xl bg-white p-4 shadow-sm";
+const bigButton = "w-full rounded-xl px-4 py-4 text-xl font-semibold";
+
+export default function ClaimPage({ params }: PageProps<"/claim/[doorId]">) {
+  return (
+    <Suspense fallback={<p className="text-zinc-500">Loading…</p>}>
+      <Claim params={params} />
+    </Suspense>
+  );
+}
+
+async function Claim({ params }: { params: Promise<{ doorId: string }> }) {
+  const { doorId } = await params;
+  const { store, wallet } = await services();
+  const door = await store.getDoor(doorId);
+  if (!door) notFound();
+  const [balance, bookings] = await Promise.all([wallet.balance(door.id), store.listBookings(door.id)]);
+  const free = balance.credits - balance.held;
+  const isOn = door.status === "claimed";
+  const recent = bookings.sort((a, b) => b.createdAt.localeCompare(a.createdAt)).slice(0, 5);
+
+  return (
+    <>
+      <AutoRefresh everyMs={4000} />
+      <header>
+        <p className="text-sm text-zinc-500">Your Findland door</p>
+        <h1 className="text-3xl font-bold">{door.name}</h1>
+        <p className="text-zinc-600">{door.town}</p>
+      </header>
+
+      {door.status === "unclaimed" ? (
+        <form action={claimDoor} className={card}>
+          <input type="hidden" name="doorId" value={door.id} />
+          <p className="mb-3">
+            AI assistants can already see this card. Claim it so they can send you bookings.
+          </p>
+          <button className={`${bigButton} bg-emerald-600 text-white`}>This is my business</button>
+        </form>
+      ) : (
+        <form action={setDoorOn} className={`${card} flex items-center justify-between gap-4`}>
+          <input type="hidden" name="doorId" value={door.id} />
+          <input type="hidden" name="on" value={isOn ? "0" : "1"} />
+          <div>
+            <p className="font-semibold">{isOn ? "Taking bookings" : "Not taking bookings"}</p>
+            <p className="text-sm text-zinc-500">
+              {isOn ? "Assistants can send you requests." : "Assistants are told you are closed."}
+            </p>
+          </div>
+          <button
+            aria-label={isOn ? "Switch off" : "Switch on"}
+            className={`relative h-10 w-20 shrink-0 rounded-full transition-colors ${isOn ? "bg-emerald-600" : "bg-zinc-300"}`}
+          >
+            <span
+              className={`absolute top-1 h-8 w-8 rounded-full bg-white shadow transition-all ${isOn ? "left-11" : "left-1"}`}
+            />
+          </button>
+        </form>
+      )}
+
+      <section className={card}>
+        <h2 className="text-sm font-semibold uppercase text-zinc-500">Wallet</h2>
+        <p className="mt-1 text-4xl font-bold">
+          {free} <span className="text-xl font-normal">credits</span>
+        </p>
+        <p className="text-sm text-zinc-500">
+          {balance.held > 0 ? `${balance.held} held for bookings still in the cancel window. ` : ""}1 credit pays
+          for 1 confirmed booking. Nothing else costs money.
+        </p>
+        {free <= 0 && <p className="mt-2 font-semibold text-red-700">Empty. New requests are refused.</p>}
+        <form action={topUp} className="mt-3">
+          <input type="hidden" name="doorId" value={door.id} />
+          <button className={`${bigButton} bg-zinc-900 text-white`}>Top up</button>
+        </form>
+      </section>
+
+      <section className={card}>
+        <h2 className="text-sm font-semibold uppercase text-zinc-500">Requests</h2>
+        {recent.length === 0 && <p className="mt-1 text-zinc-500">No requests yet.</p>}
+        <ul className="mt-1 divide-y divide-zinc-100">
+          {recent.map((b) => (
+            <li key={b.id}>
+              <Link href={`/r/${b.id}`} className="block py-3">
+                <span className="font-semibold">{b.request.what}</span>, {b.request.partySize} people
+                <br />
+                <span className="text-base text-zinc-600">
+                  {formatWhen(b.request.when)} · {STATUS_WORDS[b.status]}
+                </span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+        <form action={sendTestRequest} className="mt-2">
+          <input type="hidden" name="doorId" value={door.id} />
+          <button className="text-base text-zinc-600 underline">Send me a test request</button>
+        </form>
+      </section>
+
+      <Settings door={door} />
+
+      <section className={card}>
+        <h2 className="text-sm font-semibold uppercase text-zinc-500">What assistants read about you</h2>
+        <ul className="mt-2 flex flex-col gap-3">
+          {door.facts.map((f, i) => (
+            <li key={i}>
+              <p>{f.value}</p>
+              <a href={f.sourceUrl} target="_blank" rel="noreferrer" className="text-sm text-blue-700 underline">
+                {f.sourceUrl.replace(/^https?:\/\//, "")}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    </>
+  );
+}
+
+function Settings({ door }: { door: Door }) {
+  const limits = door.limits ?? { maxPartySize: 4, days: ["mon", "tue", "wed", "thu", "fri"], fromHour: 8, toHour: 17 };
+  const field = "mt-1 w-full rounded-lg border border-zinc-300 px-3 py-3 text-lg";
+  return (
+    <form action={saveSettings} className={`${card} flex flex-col gap-4`}>
+      <input type="hidden" name="doorId" value={door.id} />
+      <h2 className="text-sm font-semibold uppercase text-zinc-500">Your limits</h2>
+      <label>
+        Largest group
+        <input name="maxPartySize" type="number" min={1} defaultValue={limits.maxPartySize} className={field} />
+      </label>
+      <fieldset>
+        <legend>Days you take bookings</legend>
+        <div className="mt-1 grid grid-cols-4 gap-2">
+          {DAYS.map(([d, label]) => (
+            <label key={d} className="flex items-center gap-1 rounded-lg border border-zinc-300 px-2 py-2">
+              <input type="checkbox" name="days" value={d} defaultChecked={limits.days.includes(d)} className="h-5 w-5 shrink-0" />
+              {label}
+            </label>
+          ))}
+        </div>
+      </fieldset>
+      <div className="flex gap-3">
+        <label className="flex-1">
+          From
+          <select name="fromHour" defaultValue={limits.fromHour} className={field}>
+            {Array.from({ length: 24 }, (_, h) => (
+              <option key={h} value={h}>{`${h}:00`}</option>
+            ))}
+          </select>
+        </label>
+        <label className="flex-1">
+          To
+          <select name="toHour" defaultValue={limits.toHour} className={field}>
+            {Array.from({ length: 24 }, (_, h) => (
+              <option key={h + 1} value={h + 1}>{`${h + 1}:00`}</option>
+            ))}
+          </select>
+        </label>
+      </div>
+      <fieldset>
+        <legend>How should we reach you?</legend>
+        <label className="mt-2 flex items-center gap-3">
+          <input type="radio" name="reachBy" value="link" defaultChecked={door.reachBy !== "call"} className="h-5 w-5" />
+          A link by text message
+        </label>
+        <label className="mt-2 flex items-center gap-3">
+          <input type="radio" name="reachBy" value="call" defaultChecked={door.reachBy === "call"} className="h-5 w-5" />
+          A phone call from our AI assistant
+        </label>
+      </fieldset>
+      <label>
+        Your phone
+        <input name="ownerContact" type="tel" defaultValue={door.ownerContact ?? door.phone ?? ""} className={field} />
+      </label>
+      <button className={`${bigButton} bg-zinc-900 text-white`}>Save</button>
+    </form>
+  );
+}
