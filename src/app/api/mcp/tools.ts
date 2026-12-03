@@ -9,6 +9,8 @@ import type { WalletService } from "@/contracts/wallet-service";
 import type { DoorBuilder } from "@/contracts/door-builder";
 import { getServices } from "@/services";
 import { createBookingFlow, FlowError } from "@/flow/booking-flow";
+import { fastFind, type FindCache } from "@/find/fast-find";
+import { sharedStore } from "@/store/shared";
 
 // The five tools, as plain functions. The MCP route and the /chat page both call these.
 
@@ -18,6 +20,7 @@ export type ToolServices = {
   channel: OwnerChannel;
   reader: AnswerReader;
   doorBuilder: DoorBuilder;
+  cache?: FindCache;
 };
 
 export const defaultServices = (): ToolServices => getServices();
@@ -142,39 +145,26 @@ function bookingView(b: Booking) {
   };
 }
 
-function words(text: string) {
-  return text.toLowerCase().split(/[^\p{L}\p{N}]+/u).filter((w) => w.length > 2);
-}
-
 export async function findBusinesses(input: z.infer<typeof FindInput>, s = defaultServices()) {
-  const search = [input.query, input.town].filter(Boolean).join(" ");
-  const built = await s.doorBuilder.find(search, 5).catch((e: unknown) => {
-    console.log(`doorBuilder find "${search}" error ${String(e)}`);
-    return [] as Door[];
-  });
-  for (const d of built) if (!(await s.store.getDoor(d.id))) await s.store.saveDoor(d);
+  const found = await fastFind(input, { store: s.store, doorBuilder: s.doorBuilder, cache: s.cache ?? sharedStore });
 
-  const all = await s.store.listDoors();
-  const q = words(search);
-  const town = input.town?.toLowerCase();
-  const builtIds = new Set(built.map((d) => d.id));
-  const scored = all
-    .filter((d) => !town || d.town.toLowerCase() === town)
-    .map((d) => {
-      const hay = words([d.name, d.town, ...d.offers.map((o) => o.name), ...d.facts.map((f) => f.value)].join(" "));
-      const score = q.filter((w) => hay.some((h) => h.startsWith(w) || w.startsWith(h))).length + (builtIds.has(d.id) ? 1 : 0);
-      return { d, score };
-    })
-    .filter((x) => x.score > 0);
-
-  // Doors the assistant can book come first, then the best word match. Position cannot be bought.
+  // Doors the assistant can book come first, then the best match. Position cannot be bought.
   const checked = await Promise.all(
-    scored.map(async ({ d, score }) => ({ d, score, why: await whyNotBookable(s, d, input.partySize, input.when) })),
+    found.map(async (f) => ({ ...f, why: await whyNotBookable(s, f.door, input.partySize, input.when) })),
   );
-  const results = checked
+  const top = checked
     .sort((a, b) => Number(b.why === null) - Number(a.why === null) || b.score - a.score)
-    .slice(0, 5)
-    .map(({ d, why }) => ({ ...doorView(d), canBook: why === null, whyNot: why ?? undefined }));
+    .slice(0, 5);
+
+  // A door that so far lived only in the town file or a live build goes into the store,
+  // so get_door, request_booking and the claim page can read it.
+  await Promise.all(
+    top
+      .filter((f) => !f.inStore)
+      .map((f) => s.store.saveDoor(f.door).catch((e: unknown) => console.log(`find saveDoor ${f.door.id} error ${String(e)}`))),
+  );
+
+  const results = top.map(({ door, why }) => ({ ...doorView(door), canBook: why === null, whyNot: why ?? undefined }));
   return { count: results.length, businesses: results };
 }
 
