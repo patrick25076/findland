@@ -44,6 +44,8 @@ export const DoorSchema = z.object({
   limits: DoorLimitsSchema.optional(),
   reachBy: OwnerReachSchema.optional(),
   ownerContact: z.string().optional(),
+  // The owner's switch at claim: requests may be sent through the business's own website form. Missing means off.
+  formOn: z.boolean().optional(),
   facts: z.array(FactSchema),
   // Keenable page monitor on the page the offers came from, started when the owner claims.
   monitorId: z.string().optional(),
