@@ -162,6 +162,15 @@ function DoorCard({ focus }: { focus: LiveState["focus"] }) {
   const d = focus.door;
   const facts = d.facts.filter((f) => f.about !== "logo");
   const bookable = d.status === "claimed";
+  const demo = d.name.match(/^(.*?)\s*\(([^()]*demo business)\)$/i);
+  const statusLine =
+    d.status === "claimed"
+      ? "Takes bookings from assistants"
+      : d.status === "paused"
+        ? "Claimed. Wallet empty, so requests are refused"
+        : d.status === "off"
+          ? "Claimed. Switched off by its owner"
+          : "Information only, not claimed yet";
   return (
     <section className="flex min-h-0 gap-6 overflow-hidden bg-[#0b0d10] px-8 py-5">
       <div className="flex min-h-0 w-[38%] shrink-0 flex-col gap-2 overflow-hidden">
@@ -175,9 +184,12 @@ function DoorCard({ focus }: { focus: LiveState["focus"] }) {
             </div>
           )}
           <div className="min-w-0">
-            <h2 className="truncate text-[clamp(1.3rem,1.8vw,2rem)] font-semibold">{d.name}</h2>
-            <p className={`text-base ${bookable ? "text-green-400" : "text-zinc-400"}`}>
-              {bookable ? "Takes bookings from assistants" : "Information only, not claimed yet"}
+            <h2 className="truncate text-[clamp(1.3rem,1.8vw,2rem)] font-semibold">{demo ? demo[1] : d.name}</h2>
+            {demo && (
+              <p className="w-fit rounded bg-amber-300 px-2 text-sm font-semibold text-black">{demo[2]}</p>
+            )}
+            <p className={`text-base ${bookable ? "text-green-400" : d.status === "paused" ? "text-red-400" : "text-zinc-400"}`}>
+              {statusLine}
             </p>
           </div>
         </div>

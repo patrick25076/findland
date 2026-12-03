@@ -40,7 +40,7 @@ const STATUS_WORDS: Record<string, string> = {
   declined: "Owner declined",
   counter_offer: "Owner offered another time",
   in_window: "Booked. Cancel window running",
-  charged: "Window over. 1 credit taken",
+  charged: "Window over. Booking fee taken",
   cancelled: "Cancelled in time. Wallet unchanged",
   refused: "Refused",
 };
@@ -82,6 +82,8 @@ export function plainWords(e: LogEvent, doorName?: string): string {
       return `${STATUS_WORDS[status]}${extra}${where}`;
     }
   }
-  if (e.kind === "wallet" && e.text.startsWith("1 credit charged")) return `1 credit taken from the wallet${where}`;
+  // The flow logs "1 credit" whatever the door's fee; the wallet's own line carries the real number.
+  if (e.kind === "wallet" && e.text.startsWith("1 credit charged")) return `Booking fee taken from the wallet${where}`;
+  if (e.kind === "wallet" && e.text === "1 credit held") return `Booking fee held until the cancel window ends${where}`;
   return e.text + where;
 }
