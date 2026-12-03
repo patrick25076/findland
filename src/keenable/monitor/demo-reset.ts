@@ -114,7 +114,11 @@ export async function resetDemoDoor(origin: string, credits: number, doorId: Dem
     doorId,
     text: credits === 0 ? "Demo reset: wallet emptied" : `Demo reset: wallet set to ${after.credits} credits`,
   });
-  const saved = (await store.getDoor(doorId)) ?? door;
+  // Written once more at the end: a service still running older code (it shares this store) drops the
+  // fields it does not know when it opens or pauses the door. Only the status is taken from the store.
+  const latest = await store.getDoor(doorId);
+  const saved = DoorSchema.parse({ ...door, status: latest?.status ?? door.status });
+  await store.saveDoor(saved);
   return {
     doorId,
     name: saved.name,

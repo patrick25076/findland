@@ -176,7 +176,11 @@ export class KeenableDoorBuilder implements DoorBuilder {
 
   /** A business whose whole site is one page: that page alone, read live. No search, no other page of the host. */
   async buildFromPage(url: string): Promise<Door> {
-    const pages = usable(await fetchWithSchema([url], SCHEMA, { live: true }));
+    let pages = usable(await fetchWithSchema([url], SCHEMA, { live: true }));
+    for (let again = 0; pages.length === 0 && again < 2; again++) {
+      await sleep(700);
+      pages = usable(await fetchWithSchema([url], SCHEMA, { live: true }));
+    }
     if (pages.length === 0) throw new Error(`Keenable could not read ${url}`);
     return this.merge(url, pages);
   }
