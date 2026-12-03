@@ -295,12 +295,16 @@ border:1px solid var(--rule-2);transition:background .4s,border-color .4s,box-sh
     svg.appendChild(use);
     return svg;
   }
-  function folio(env, left, right) {
+  function folio() {
     var f = el("div", "folio");
     f.appendChild(mark());
-    var l = el("span", "", left);
-    if (env.mode === "fixture") { l = el("span", "sample", "Sample data" + (left ? " · " + left : "")); }
-    return add(f, l, el("span", "", right));
+    return add(f, el("span"));
+  }
+  // A row's one line: its first offer and price, else its town.
+  function offerLine(r) {
+    var o = obj(arr(r.offers)[0]), name = str(o.name), price = str(o.price);
+    if (name) return name + (price ? " · " + price : "");
+    return str(r.town);
   }
   function brand(node, lookv) {
     var a = str(obj(lookv).accent);
@@ -345,7 +349,7 @@ border:1px solid var(--rule-2);transition:background .4s,border-color .4s,box-sh
         var li = el("li"), who = el("div"), name = el("b");
         if (r.bookable) add(name, el("i"));
         add(name, document.createTextNode(str(r.name)));
-        add(who, name, el("p", "", str(r.line)));
+        add(who, name, el("p", "", offerLine(r)));
         var act;
         if (r.bookable && ID.test(str(r.id))) {
           act = el("button", "go", "Ask");
@@ -353,17 +357,13 @@ border:1px solid var(--rule-2);transition:background .4s,border-color .4s,box-sh
           act.setAttribute("aria-label", "Ask " + str(r.name));
           act.addEventListener("click", function () { askOwner(r, arr(r.times)[0], party, act, said); });
         } else {
-          act = el("span", "info", "Facts only");
+          act = el("span");
         }
         add(list, add(li, el("span", "c-n num", String(i + 1)), who, act));
       });
       add(s, list, said);
     }
-    var extra = [];
-    if (d.more > 0) extra.push(d.more + " more in the text answer.");
-    arr(d.left_out).slice(0, 3).forEach(function (x) { x = obj(x); extra.push(str(x.name) + ": " + str(x.reason)); });
-    if (extra.length) add(s, el("p", "more", extra.join(" ")));
-    add(s, folio(env, "In order of fit", "Places are never sold"));
+    add(s, folio());
   }
 
   function feature(env) {
@@ -400,7 +400,6 @@ border:1px solid var(--rule-2);transition:background .4s,border-color .4s,box-sh
       go.addEventListener("click", function () { askOwner(b, chosen, null, go, said); });
       add(s, add(book, times, go), said);
     } else {
-      if (str(b.why_not)) add(s, el("p", "f-why", str(b.why_not)));
       var site = str(b.website);
       if (/^https:\/\//.test(site)) {
         var open = el("button", "ask quiet", "Open their website");
@@ -423,7 +422,7 @@ border:1px solid var(--rule-2);transition:background .4s,border-color .4s,box-sh
     });
     if (notes.children.length) add(s, notes);
     var how = str(b.takes_bookings_by);
-    add(s, folio(env, [str(b.town), how ? "by " + how : ""].filter(Boolean).join(" · "), b.bookable ? "Bookable" : "Facts only"));
+    add(s, folio());
   }
 
   function dateline(env, again) {
@@ -441,7 +440,7 @@ border:1px solid var(--rule-2);transition:background .4s,border-color .4s,box-sh
       add(s, line);
       var acts = el("div", "f-book offer"), said = el("p", "said");
       add(s, acts, said);
-      add(s, folio(env, str(d.id), "The business pays only for a yes"));
+      add(s, folio());
       s.querySelector(".d-say").setAttribute("aria-live", "polite");
     } else {
       var say = s.querySelector(".d-say"), next = str(d.say) || str(env.say);
@@ -527,7 +526,7 @@ border:1px solid var(--rule-2);transition:background .4s,border-color .4s,box-sh
     add(s, p);
     var step = str(obj(obj(env.refusal).next_step).hint);
     if (step && str(env.say).indexOf(step) < 0) add(s, el("p", "f-why", step));
-    add(s, folio(env, "", ""));
+    add(s, folio());
   }
 
   var RENDER = { comparison: contents, business: feature, booking: dateline };
