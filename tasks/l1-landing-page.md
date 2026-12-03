@@ -1,6 +1,6 @@
 owner: Ioan's agent
-status: doing
-folders: src/app/route.ts (replaces src/app/page.tsx), public/edition, public/llms.txt, public/robots.txt, public/sitemap.xml
+status: done
+folders: src/app/route.ts (replaces src/app/page.tsx), src/app/how-it-works, src/app/pricing, src/app/map, src/edition-site, public/edition, public/llms.txt, public/robots.txt, public/sitemap.xml
 on the demo path: step 1 (the judge lands on findland.app)
 
 ## What
@@ -16,3 +16,9 @@ JSON-LD, robots.txt, sitemap.xml, llms.txt.
 every path (3 safari times, booked and cancelled, counteroffer taken and declined, refusal, facts only,
 sources); no sideways scroll at 1440, 1024, 768, 390 and 320 px; alt text, names, heading order and AA
 contrast checked.
+
+## Result
+Replaces land1's page at / by the owner's decision (3 Dec, 15:00); land1's /owners and src/landing stay, and
+/map reads land1's townCount (same numbers as /live). Pages: / (hero, logos, sample booking, owners, connect),
+/how-it-works, /pricing (flat 3 euro per confirmed booking, first 5 free), /map (live dots, refreshes every 15 s
+from /map/data). Mocked: the booking demo on / uses sample businesses and scripted owner replies, and says so.
