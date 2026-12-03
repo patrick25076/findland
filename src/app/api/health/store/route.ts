@@ -1,7 +1,7 @@
+import { connection } from "next/server";
 import { storeStatus } from "@/store/shared";
 
-export const dynamic = "force-dynamic";
-
-export function GET() {
-  return Response.json({ store: storeStatus() });
+export async function GET() {
+  await connection();
+  return Response.json({ store: storeStatus() }, { headers: { "cache-control": "no-store" } });
 }
