@@ -1,5 +1,5 @@
-owner: Patrick
-status: todo
+owner: Patrick (agent)
+status: doing
 folders: src/contracts, src/fakes
 on the demo path: everything depends on it
 
