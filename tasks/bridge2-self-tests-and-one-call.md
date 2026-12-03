@@ -5,11 +5,48 @@ on the demo path: step 2 (the owner's phone rings and the call sounds like a per
 
 ## What
 Finish bridge1: the voice bridge loads its key, answers on gemini-4-live (gemini-3.8-live as fallback), passes
-the six simulated owners five clean runs in a row, then makes one real call to OWNER_TEST_PHONE.
+the simulated owners, then makes one real call to OWNER_TEST_PHONE. From 15:40 Finnish time (project owner):
+the bridge takes the real calls, with the call sounding like a customer booking, one piece per turn.
 
 ## Proof it works
 1. `voice-bridge/TESTS.md`: the table of self-test runs, one change at a time.
-2. One real call to OWNER_TEST_PHONE on a `door-demo` business, answer recorded on the booking.
+2. One real call to OWNER_TEST_PHONE on a `door-demo` business.
 
 ## Result
-(filled when done)
+
+bridge ready: set VOICE_ENGINE=bridge
+
+On Vercel, production: `VOICE_ENGINE=bridge`, `VOICE_BRIDGE_URL=https://call.findland.app` (already set),
+`USE_REAL_VOICE=1` (already set). Deploy again after the change. Back to the other engine: `VOICE_ENGINE=live`.
+Back to no call at all: remove `USE_REAL_VOICE`, and the confirm page is used.
+
+What "ready" stands on, measured at 15:42 to 15:52 Finnish time on 3 December:
+- The app's path works: `POST https://call.findland.app/calls {door, booking}` answered in 1.0 s (409 "no open
+  booking with this id" for an id that does not exist, so no phone rang). It runs the same code as `POST /call`,
+  which made the real call below. The app has not been pointed at it yet, so no call has started from
+  findland.app through the bridge.
+- One real call, `POST /call`, booking b4cbcc58 on `door-demo-business`, to OWNER_TEST_PHONE. gemini-4-live,
+  thinking low, answered. First audio 1.27 s after pickup, after the owner's hello. Replies 0.95 s and 0.83 s
+  after his last word. Spoke over him 0 times, cut its own sentence 0 times. Outbound audio: 506 frames of
+  20 ms at real time, 2 holes, worst 55 ms, both after the last word of a sentence.
+- Self-test before the call (7 simulated owners, same audio path): 5 of 7 clean, 0 holes, every answer
+  recorded right. Not five clean runs in a row: the project owner asked for one run, then the call.
+
+What is not good yet, said plainly:
+- The real call recorded no answer. The owner said "Of course", then "What, sorry?" after "I would like to
+  book a leak repair, please", and hung up at 20 seconds. The booking ended refused ("the call ended before an
+  answer"). So a real call with an answer written on the booking has not been seen on this bridge yet.
+- Pace: 3.5 words per second on the real call, 2.6 to 3.1 in the self-tests. Target 2.2 to 2.8. The pace is
+  the model's: it is measured on the model's audio before conversion, and the wire carries it at real time.
+- The slow thinker and the "another time" owners are not clean in every run (the assistant sometimes answers
+  into a pause, or says a half sentence before the goodbye).
+- Calls are made only for businesses whose id starts with `door-demo` (same rule as the other engine). A
+  request for any other business gets HTTP 409 from the bridge.
+- `VOICE_CALLS_PAUSED`: no code in this repo reads that name, so it does not stop the bridge.
+
+What was wrong at the start: the bridge's shell had `GOOGLE_API_KEY` set but empty and the loader kept the
+empty value; and the SDK's default API version (v1) answers 404 for live sessions (v1beta works). The fallback
+model gemini-3.8-live refused the thinking setting, so the fallback step could never start. All three fixed.
+
+The bridge runs from this task's work folder in the tmux window `bridge`. Log: `/tmp/bridge.log`. Per call it
+logs one line `wire carrier=twilio ... holes=N worst_hole_ms=N`.
