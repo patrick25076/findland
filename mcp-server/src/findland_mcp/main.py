@@ -21,6 +21,7 @@ from starlette.types import ASGIApp, Message, Receive, Scope, Send
 
 from findland_mcp import onboarding, preview
 from findland_mcp.a2a import A2A
+from findland_mcp.aura import Context, FakeContext, OpenData
 from findland_mcp.config import VERSION, Settings, from_env
 from findland_mcp.discovery import Discovery
 from findland_mcp.fixtures import FakeUpstream
@@ -58,7 +59,12 @@ def app(settings: Settings | None = None, upstream: Upstream | None = None) -> S
     )
     receipts = Receipts(Signer(cfg.receipt_key), cfg.public_url, path=cfg.receipts_path)
     limiter = Limiter(per_minute=cfg.tool_rate, burst=max(1.0, cfg.tool_rate / 3), total_per_minute=cfg.tool_total)
-    findland = FindLand(up, handler_timeout=cfg.handler_timeout, receipts=receipts, limiter=limiter)
+    context: Context | None = None
+    if cfg.public_data:
+        context = FakeContext() if cfg.fixture else OpenData(aura_url=cfg.aura_url, timeout=cfg.public_data_wait)
+    findland = FindLand(
+        up, handler_timeout=cfg.handler_timeout, receipts=receipts, limiter=limiter, context=context, context_wait=cfg.public_data_wait
+    )
     server = build_server(findland)
     mcp_app = server.streamable_http_app(
         streamable_http_path="/mcp",
@@ -97,6 +103,8 @@ def app(settings: Settings | None = None, upstream: Upstream | None = None) -> S
             yield
         if isinstance(up, HttpUpstream):
             await up.aclose()
+        if isinstance(context, OpenData):
+            await context.aclose()
 
     routes: list[BaseRoute] = [
         Route("/healthz", healthz, methods=["GET", "HEAD"]),

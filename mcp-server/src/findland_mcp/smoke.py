@@ -48,7 +48,7 @@ def main() -> None:
         found = rpc(h, base, "tools/call", {"name": "find_businesses", "arguments": {"query": "husky safari", "town": "Rovaniemi"}})
         first = found["content"][0]["text"].splitlines()[0]
         data = found.get("structuredContent", {}).get("data") or {}
-        check("find_businesses", not found.get("isError") and "Mode:" in found["content"][0]["text"], first)
+        check("find_businesses", not found.get("isError") and found.get("structuredContent", {}).get("mode") in ("live", "fixture"), first)
         if data.get("results"):
             bid = data["results"][0]["id"]
             one = rpc(h, base, "tools/call", {"name": "get_business", "arguments": {"id": bid}})

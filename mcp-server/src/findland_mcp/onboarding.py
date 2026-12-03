@@ -25,7 +25,7 @@ from findland_mcp.limits import Cache, Limiter, client_ip
 from findland_mcp.log import REQUEST_ID, emit
 from findland_mcp.tools import FindLand, business_sentence
 from findland_mcp.upstream import DEADLINE, Failed
-from findland_mcp.views import business_view, sample
+from findland_mcp.views import business_view, line, made_up, sample
 
 MAX_SITE: Final = 300
 HOST: Final = re.compile(r"(?=.{3,253}$)([a-z0-9]([a-z0-9-]{0,61}[a-z0-9])?\.)+[a-z][a-z0-9-]{1,62}")
@@ -76,7 +76,7 @@ async def listing(app: FindLand, site: str) -> Envelope | None | Failed:
             return got
         if got.is_error:  # an error is never read as "not on FindLand"
             return Failed("unavailable", "tool error")
-        found = _match(app, got.data.get("businesses"), host, rid)
+        found = await _match(app, got.data.get("businesses"), host, rid)
         outcome = "found" if found else "not_found"
         return found
     finally:
@@ -85,11 +85,13 @@ async def listing(app: FindLand, site: str) -> Envelope | None | Failed:
         DEADLINE.reset(deadline)
 
 
-def _match(app: FindLand, found: Any, host: str, rid: str) -> Envelope | None:
-    """The business among `found` whose own website is on `host`."""
+async def _match(app: FindLand, found: Any, host: str, rid: str) -> Envelope | None:
+    """The business among `found` whose own website is on `host`, with its business register entry."""
     for b in found if isinstance(found, list) else []:
         if isinstance(b, dict) and host_of(str(b.get("website") or "")) == host:
-            view = business_view(b, now=app.clock())
+            name, town = line(b.get("name"), 80), line(b.get("town"), 60)
+            extra = await app.public_facts(name, town, None, check_register=not made_up(b))
+            view = business_view(b, now=app.clock(), extra=extra)
             mode: Mode = "fixture" if app.upstream.mode == "fixture" or sample(b) else "live"
             return Envelope(ok=True, type="business", mode=mode, say=business_sentence(view), data=view, request_id=rid)
     return None

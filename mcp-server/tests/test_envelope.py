@@ -32,8 +32,9 @@ async def test_the_wire_shape_is_sentence_json_and_structured_content() -> None:
     env = await app().call("find_businesses", {"query": "husky safari", "town": "Rovaniemi", "when": FRI_9, "party_size": 2})
     wire = result(env).model_dump(mode="json", by_alias=True, exclude_none=True)
     text, block = wire["content"][0]["text"], wire["content"][1]["text"]
-    assert text.splitlines()[0].startswith("Found 2 businesses; 1 can be asked now. First: Northwind Husky Farm")
-    assert text.endswith("Mode: fixture.")
+    assert text.splitlines()[0].startswith("Found 2 businesses. First: Northwind Husky Farm")
+    for machine in ("Mode:", "Bookable now", "sourced fact", "Facts only", "claimed"):
+        assert machine not in text  # plain sentences only; those stay in structuredContent
     assert json.loads(block) == wire["structuredContent"]
     s = wire["structuredContent"]
     assert (s["ok"], s["type"], s["mode"]) == (True, "comparison", "fixture")
@@ -64,8 +65,9 @@ async def test_an_unknown_id_is_not_found_and_never_echoed() -> None:
 async def test_refusals_come_from_a_closed_list_with_a_next_step() -> None:
     env = await app().call("request_booking", {**BOOK, "business_id": "door-aurora-sleds"})
     assert env.refusal is not None and env.refusal.code in {c.value for c in Code}
-    assert env.refusal.code == Code.NOT_BOOKABLE and env.refusal.next_step.hint
-    assert "listing" in env.refusal.reason and "door" not in env.refusal.reason
+    assert env.refusal.code == Code.NOT_BOOKABLE
+    assert env.refusal.next_step.hint == "Book with them directly by phone or email."
+    assert "claimed" not in env.say and "Facts only" not in env.say and "door" not in env.say
 
 
 async def test_a_booking_follows_the_owners_answer() -> None:

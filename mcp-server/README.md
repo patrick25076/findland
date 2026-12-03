@@ -35,11 +35,11 @@ use (`make tunnel` does this for its own address).
 
 ## Tools
 
-`find_businesses(query, town?, when?, party_size?)`, `get_business(id)`,
+`find_businesses(query, town?, when?, party_size?)`, `get_business(id, when?)`,
 `request_booking(business_id, what, when, party_size, guest_name, idempotency_key?, area?)`, `get_booking(id)`,
 `answer_offer(id, accept)`, `cancel_booking(id)`.
 
-Every answer: a text that is complete on its own (first line the outcome, last line the mode), the envelope as JSON
+Every answer: a text that is complete on its own in plain sentences (first line the outcome), the envelope as JSON
 text, and `structuredContent` (`{ok, type, mode, say, data, refusal, request_id}`), published as every tool's
 `outputSchema`. A refusal is a value: a code from a closed list (`contracts.py`), the reason, the next step. A bad
 argument names the field, never its value. Next steps are this server's own words per status; the FindLand app's
@@ -56,6 +56,11 @@ free text never becomes an instruction, and an owner's reason is quoted as their
   key when given: the same request reworded replays, a reused key with other arguments is `KEY_REUSED`, and an
   answer for another request is never shown. Reads retry once on a transport error, never after a timeout. Each
   try is cut to what is left of the call's 50 s, and a write starts only with 8 s left.
+- Unclaimed businesses: whether a business can be booked is only the FindLand app's `canBook`. When it sends
+  them, `claimed`, `reachBy`/`channel` (form, whatsapp, call, link) and a booking's `channel` and `charged` are
+  read: an unclaimed door's booking card has three steps (Asked, Form sent / WhatsApp sent / Called, Yes) and says
+  how the request reached it ("Sent to Apukka Resort through their booking form."). A door without these fields
+  shows exactly as before.
 - `answer_offer`: the FindLand app has no call to answer an owner's other time; accepting sends a new request at
   that time (its own documented next step), declining sends nothing.
 - Receipts (`receipts.py`): one per booking state change, Ed25519-signed, chained by hash, naming the facts the
@@ -64,6 +69,30 @@ free text never becomes an instruction, and an owner's reason is quoted as their
   `FINDLAND_RECEIPT_KEY` the page says the key was made at start.
 - Logs: one JSON line per tool call and one per call to the FindLand app (service, tool, ms, outcome, tries),
   each with a time and the call's `request_id`; never arguments, guest names or secrets.
+
+## Finnish public data
+
+`get_business` adds two facts from Finland's open data, each with its source, licence (CC BY 4.0) and read time,
+shown in the card's paragraph and numbered notes like the business's own facts:
+
+- The business register (PRH/YTJ): registered name, Business ID, registration date, and whether it has ended or
+  is in liquidation, bankruptcy or re-organisation. Looked up by the business's name and town; a name that is not
+  found is said plainly ("No company named ... in Finland's trade register for ..."), and never stops a booking.
+  Company data only: sole traders are not in that register, and no person's data is read.
+- The weather forecast (Finnish Meteorological Institute) for the time asked (`when`): temperature, sky, wind.
+
+Only a business's name, its town and a time are sent; never anything about a guest. Each lookup waits at most 4 s
+(`FINDLAND_PUBLIC_DATA_WAIT`); slow or down means no extra facts, never an error. Answers are kept 30 minutes, and
+calls are capped per minute. A search with a town and a time reads the forecast alongside the FindLand app's
+search, and reads the register entries of the first three results, so opening one of them adds no wait. Sample
+businesses (`.example`) and the team's demo business on findland.app get the forecast but no register lookup. `FINDLAND_PUBLIC_DATA=0` turns it off; fixture
+mode uses a fake (`aura.FakeContext`).
+
+The forecast comes through [Aura](https://github.com/trotor/aura) (MIT, by Futuai Oy), an MCP server for
+Finland's open data at `https://aura.futuai.fi/mcp`, called as an MCP client (`query_source` on FMI's edited
+point forecast). The register lookup uses the PRH search that Aura's catalogue lists (`prh-ytj-yrityshaku`), called
+at `avoindata.prh.fi` directly, because Aura's `query_source` can only fetch that dataset's example search.
+Public transport routes (Digitransit) are not added: its API needs a key.
 
 ## Cards
 
@@ -97,6 +126,9 @@ Every value is read once at start (`config.py`). A bad one stops the server with
 | `FINDLAND_RECEIPTS_PATH` | unset: memory only | a JSON-lines file receipts are kept in, e.g. `/data/receipts.jsonl` on a volume |
 | `FINDLAND_TOOL_RATE` / `FINDLAND_TOOL_TOTAL` | 60 / 600 | tool calls a minute, per IP / in total |
 | `FINDLAND_LISTING_RATE` / `FINDLAND_LISTING_TOTAL` | 6 / 60 | `/listing` lookups a minute, per IP / in total |
+| `FINDLAND_PUBLIC_DATA` | `1` | `0` turns off the register and forecast facts |
+| `FINDLAND_AURA_MCP` | `https://aura.futuai.fi/mcp` | Aura's MCP, for the forecast |
+| `FINDLAND_PUBLIC_DATA_WAIT` | 4 s | the longest a business card waits for public data |
 | `FINDLAND_READ_TIMEOUT` / `_WRITE_TIMEOUT` / `_HANDLER_TIMEOUT` | 10 / 20 / 50 s | one upstream try < the handler < the host; a write starts only with 8 s of the handler left |
 | `PORT` | 8080 | set by Railway |
 
@@ -131,15 +163,15 @@ address). The address changes on every tunnel, so add the connector again each t
 Claude (web or desktop): Settings > Connectors > Add custom connector, paste the `/mcp` address, no auth. Open a new
 chat, enable the connector, then:
 
-- [ ] "Husky safari in Rovaniemi for 2 on Friday at 10": a comparison card, a numbered list, each row with why it
-  is placed there, an Ask button on rows that can be asked, "Places are never sold" at the foot.
+- [ ] "Husky safari in Rovaniemi for 2 on Friday at 10": a comparison card, a numbered list, each row with its
+  first offer and price, an Ask button on rows that can be asked.
 - [ ] "Tell me about Northwind": a business card with its name large, the facts as one paragraph with numbered
-  sources and read times, three times inside the owner's hours, Ask the owner in the business's colour.
+  sources and read times (with the business register entry and the forecast when known), three times inside the
+  owner's hours, Ask the owner in the business's colour.
 - [ ] Press Ask the owner: the chat gets a message from you; the assistant repeats the details and asks your name.
 - [ ] Say yes: a booking card with a big time, "Waiting for the owner.", two of five dots lit; it moves on its own.
 - [ ] "Did they answer?": get_booking draws the same card with the current status.
 - [ ] A receipt link in the booking card's foot opens a page that says "Signature valid".
-- [ ] Each card says Sample data at the foot while the FindLand app serves `.example` businesses.
 - [ ] Screenshot each card.
 
 ChatGPT: turn on developer mode (in Settings, under Apps and Connectors; names may move), then create a connector with the `/mcp` address, no
@@ -151,5 +183,13 @@ that draws there but not in the host is a host problem, not a server one.
 
 ## Mode
 
-Every answer says `live` or `fixture`. It is `fixture` with `FINDLAND_FIXTURE=1`, and also when every address a
+Every answer's `structuredContent.mode` says `live` or `fixture` (not in the text a person reads). It is `fixture` with `FINDLAND_FIXTURE=1`, and also when every address a
 result names is on the reserved `.example` domain (the FindLand app's sample businesses today).
+
+## Credits
+
+- [Aura](https://github.com/trotor/aura), MIT licence, by Tero Rönkkö / Futuai Oy: Finland's open data over MCP.
+  We call its public server for the weather forecast and used its catalogue to find the PRH search.
+- Data: Finnish Patent and Registration Office (PRH) open data, CC BY 4.0; Finnish Meteorological Institute open
+  data, CC BY 4.0.
+- [MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk), MIT.

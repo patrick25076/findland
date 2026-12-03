@@ -418,6 +418,7 @@ border:1px solid var(--rule-2);transition:background .4s,border-color .4s,box-sh
       a.addEventListener("click", function (e) { e.preventDefault(); openLink(url); });
       var body = add(el("span"), a);
       if (str(n.read)) body.appendChild(document.createTextNode(" · " + str(n.read)));
+      if (/^[A-Za-z0-9 .\-]{2,24}$/.test(str(n.license))) body.appendChild(document.createTextNode(" · " + str(n.license)));
       add(notes, add(el("li"), el("span", "", String(n.n)), body));
     });
     if (notes.children.length) add(s, notes);
@@ -437,6 +438,7 @@ border:1px solid var(--rule-2);transition:background .4s,border-color .4s,box-sh
       add(s, add(el("p", "d-say"), el("span", "", str(d.say) || str(env.say))));
       var line = el("ol", "d-line");
       arr(d.steps).forEach(function (st) { add(line, add(el("li"), el("span", "", str(obj(st).label)))); });
+      line.style.gridTemplateColumns = "repeat(" + Math.max(1, arr(d.steps).length) + ",minmax(0,1fr))";
       add(s, line);
       var acts = el("div", "f-book offer"), said = el("p", "said");
       add(s, acts, said);
@@ -454,7 +456,8 @@ border:1px solid var(--rule-2);transition:background .4s,border-color .4s,box-sh
     var dots = s.querySelectorAll(".d-line li"), on = 0;
     arr(d.steps).forEach(function (st, i) { var lit = !!obj(st).on; if (lit) on = i; if (dots[i]) dots[i].classList.toggle("on", lit); });
     var lit = arr(d.steps).filter(function (st) { return obj(st).on; }).length;
-    s.querySelector(".d-line").style.setProperty("--p", lit > 1 ? String(on / 4) : "0");
+    var count = Math.max(1, arr(d.steps).length);
+    s.querySelector(".d-line").style.setProperty("--p", lit > 1 ? String(on / count) : "0");
     if (!d.final && !again) startFollow(str(d.id), s);
   }
 

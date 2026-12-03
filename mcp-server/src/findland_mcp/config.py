@@ -45,6 +45,10 @@ class Settings:
     # /listing lookups (each can make the FindLand app read a website), per client IP per minute, and in total.
     listing_rate: float = 6.0
     listing_total: float = 60.0
+    # Finnish public data on a business (aura.py): the register entry and the forecast, through Aura.
+    public_data: bool = True
+    aura_url: str = "https://aura.futuai.fi/mcp"
+    public_data_wait: float = 4.0
 
     @property
     def host(self) -> str:
@@ -62,6 +66,7 @@ class Settings:
             "receipts_path": bool(self.receipts_path),
             "tool_rate": self.tool_rate,
             "listing_rate": self.listing_rate,
+            "public_data": self.public_data,
         }
 
 
@@ -85,9 +90,11 @@ def _number(env: Mapping[str, str], name: str, default: float) -> float:
     return value
 
 
-def _flag(env: Mapping[str, str], name: str) -> bool:
+def _flag(env: Mapping[str, str], name: str, *, default: bool = False) -> bool:
     raw = env.get(name, "").strip().lower()
-    if raw in ("", "0", "false", "no", "off"):
+    if raw == "":
+        return default
+    if raw in ("0", "false", "no", "off"):
         return False
     if raw in ("1", "true", "yes", "on"):
         return True
@@ -131,6 +138,9 @@ def from_env(env: Mapping[str, str] | None = None) -> Settings:
         tool_total=_number(env, "FINDLAND_TOOL_TOTAL", 600),
         listing_rate=_number(env, "FINDLAND_LISTING_RATE", 6),
         listing_total=_number(env, "FINDLAND_LISTING_TOTAL", 60),
+        public_data=_flag(env, "FINDLAND_PUBLIC_DATA", default=True),
+        aura_url=_url("FINDLAND_AURA_MCP", env.get("FINDLAND_AURA_MCP", "https://aura.futuai.fi/mcp")),
+        public_data_wait=_number(env, "FINDLAND_PUBLIC_DATA_WAIT", 4),
     )
     if max(settings.read_timeout, settings.write_timeout) >= settings.handler_timeout:
         raise ConfigError("FINDLAND_HANDLER_TIMEOUT must be longer than the read and write timeouts.")

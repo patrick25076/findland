@@ -27,7 +27,7 @@ DAYS_LONG: Final = {
     "sun": "Sunday",
 }
 # The facts the prose names, in this order, and how it introduces each (the value is the business's own words).
-PROSE: Final = (("offer", ""), ("area", "Covers "), ("hours", "Open "), ("price", ""))
+PROSE: Final = (("offer", ""), ("area", "Covers "), ("hours", "Open "), ("price", ""), ("register", ""), ("weather", ""))
 LOWER: Final = frozenset({"Daily", "Every", "Weekdays", "Weekends", "Mostly", "Usually"})
 FINAL: Final = frozenset({"confirmed", "in_window", "charged", "declined", "counter_offer", "cancelled", "refused"})
 
@@ -50,7 +50,8 @@ def https(url: object) -> str | None:
 
 
 def short_source(url: str) -> str:
-    return re.sub(r"^https?://(www\.)?", "", url).rstrip("/")
+    short = re.sub(r"^https?://(www\.)?", "", url).split("?")[0].rstrip("/")
+    return short if len(short) <= 48 else short.split("/")[0]
 
 
 def read_at_label(raw: object) -> str | None:
@@ -142,14 +143,24 @@ def sample(b: Mapping[str, Any]) -> bool:
     return bool(hosts) and all(h.endswith(".example") for h in hosts)
 
 
+def made_up(b: Mapping[str, Any]) -> bool:
+    """A business that is not a real company: sample data, or the team's own demo business on findland.app.
+    Never looked up in the business register (a "not found" there would only be noise)."""
+    host = re.sub(r"^https?://", "", str(b.get("website") or "")).split("/")[0].lower()
+    return sample(b) or host == "findland.app" or host.endswith(".findland.app")
+
+
 def fact_view(f: Mapping[str, Any]) -> dict[str, Any]:
     src = https(f.get("source") or f.get("sourceUrl"))
-    return {
+    out = {
         "about": line(f.get("about"), 40),
         "value": line(f.get("value"), 240),
         "source": src,
         "read_at": str(f.get("readAt") or f.get("read_at") or "") or None,
     }
+    if f.get("license"):  # public data (aura.py) names its licence
+        out["license"] = line(f.get("license"), 40)
+    return out
 
 
 def prose(facts: Sequence[Mapping[str, Any]], town: str, method: str) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
@@ -164,7 +175,10 @@ def prose(facts: Sequence[Mapping[str, Any]], town: str, method: str) -> tuple[l
             return None
         if src not in by_source:
             by_source[src] = len(notes) + 1
-            notes.append({"n": by_source[src], "source": src, "short": short_source(src), "read": read_at_label(f.get("read_at"))})
+            n = {"n": by_source[src], "source": src, "short": short_source(src), "read": read_at_label(f.get("read_at"))}
+            if f.get("license"):
+                n["license"] = f["license"]
+            notes.append(n)
         return by_source[src]
 
     parts: list[dict[str, Any]] = []
@@ -190,8 +204,17 @@ def times_view(times: Sequence[Local]) -> list[dict[str, str]]:
     return [{"at": t.iso(), "day": DAY_NAMES[t.weekday], "clock": f"{t.hour}:{t.minute:02d}", "label": t.label()} for t in times]
 
 
-def business_view(b: Mapping[str, Any], *, now: datetime, ranked: Ranked | None = None, ask: Ask | None = None) -> dict[str, Any]:
+def business_view(
+    b: Mapping[str, Any],
+    *,
+    now: datetime,
+    ranked: Ranked | None = None,
+    ask: Ask | None = None,
+    extra: Sequence[Mapping[str, Any]] = (),
+) -> dict[str, Any]:
+    """`extra`: facts from Finland's public data (the register entry, the forecast), shown like the business's own."""
     facts = [fact_view(f) for f in facts_of(b) if f.get("about") not in ("logo", "image")]
+    facts += [fact_view(f) for f in extra]
     name = line(b.get("name"), 80)
     town = line(b.get("town"), 60)
     method = line(b.get("takesBookingsBy") or b.get("bookingMethod"), 20)
@@ -215,6 +238,8 @@ def business_view(b: Mapping[str, Any], *, now: datetime, ranked: Ranked | None 
         "limits": dict(lim) if lim else None,
         "bookable": bookable,
         "why_not": said(b.get("whyNot")) or None,
+        "claimed": b.get("claimed") if isinstance(b.get("claimed"), bool) else None,
+        "reach_by": channel_of(b),
         "facts": facts,
         "prose": parts,
         "notes": notes,
@@ -307,9 +332,42 @@ NEXT: Final[dict[str, str]] = {
 }
 
 
+# How a request reaches a business, when the FindLand app says (`reachBy` or `channel` on a door, `channel` on a
+# booking): (the step's label, the sentence once sent, the sentence on the business). Unknown: today's wording.
+CHANNELS: Final[dict[str, tuple[str, str, str]]] = {
+    "form": ("Form sent", "Sent to {name} through their booking form.", "Requests reach them through their own booking form."),
+    "whatsapp": ("WhatsApp sent", "Sent to {name} by WhatsApp.", "Requests reach them by WhatsApp."),
+    "call": ("Called", "Called {name} with the request.", "Requests reach them by a phone call."),
+    "link": ("Sent", "Waiting for {name}.", "Requests go straight to the owner."),
+}
+UNCLAIMED_STEPS: Final = ("Asked", "Sent", "Yes")
+
+
+def channel_of(*sources: Mapping[str, Any] | None) -> str | None:
+    """The first known channel named by a booking or its business, read from fields the FindLand app may send."""
+    for src in sources:
+        for key in ("channel", "reachBy"):
+            value = str((src or {}).get(key) or "").strip().lower()
+            if value in CHANNELS:
+                return value
+    return None
+
+
+def unclaimed(business: Mapping[str, Any] | None) -> bool:
+    """Only when the FindLand app says so (`claimed: false`); a door without the field is treated as today."""
+    return business is not None and business.get("claimed") is False
+
+
 def booking_view(bk: Mapping[str, Any], business: Mapping[str, Any] | None) -> dict[str, Any]:
     status = str(bk.get("status") or "")
     lit, tone, say = STATUS.get(status, (1, "wait", "Status unknown."))
+    channel = channel_of(bk, business)
+    who = line((business or {}).get("name"), 80) or "the business"
+    open_door = unclaimed(business)
+    if open_door:  # no owner in FindLand: the business itself answers, and no wallet steps follow a yes
+        say = say.replace("the owner", who).replace("The owner", who)
+    if status == "sent_to_owner" and channel:
+        say = CHANNELS[channel][1].format(name=who)
     req: Mapping[str, Any] = r if isinstance(r := bk.get("request"), Mapping) else {}
     when = str(req.get("when") or "")
     at = helsinki_time(when) if when else None
@@ -329,10 +387,16 @@ def booking_view(bk: Mapping[str, Any], business: Mapping[str, Any] | None) -> d
     return {
         "id": line(bk.get("bookingId") or bk.get("id"), 120),
         "status": status,
-        "final": status in FINAL,
+        "final": status in FINAL or (open_door and status == "confirmed"),  # no wallet steps follow an unclaimed yes
         "say": say,
         "tone": tone,
-        "steps": [{"label": s, "on": i < lit} for i, s in enumerate(STEPS)],
+        "steps": [
+            {"label": CHANNELS[channel][0] if (s == "Sent" and channel) else s, "on": i < lit}
+            for i, s in enumerate(UNCLAIMED_STEPS if open_door else STEPS)
+        ],
+        "channel": channel,
+        "claimed": business.get("claimed") if business and isinstance(business.get("claimed"), bool) else None,
+        "charged": bk.get("charged") if isinstance(bk.get("charged"), bool) else None,
         "business": biz,
         "request": {
             "what": line(req.get("what"), 120),
@@ -350,6 +414,6 @@ def booking_view(bk: Mapping[str, Any], business: Mapping[str, Any] | None) -> d
         else None,
         "reason": reason,
         "cancel_until": str(bk.get("cancelUntil")) if bk.get("cancelUntil") else None,
-        "next_step": NEXT.get(status),
+        "next_step": NEXT[status].replace("the owner", "the business") if open_door and status in NEXT else NEXT.get(status),
         "sample": bool(business and sample(business)),
     }

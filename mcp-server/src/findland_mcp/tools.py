@@ -23,18 +23,20 @@ from typing import Any, Final, Literal
 from pydantic import BaseModel, ConfigDict, Field, ValidationError
 
 from findland_mcp import rules
+from findland_mcp.aura import Context
 from findland_mcp.contracts import Code, Envelope, Kind, Mode, refusal
 from findland_mcp.limits import Cache, Limiter
 from findland_mcp.log import REQUEST_ID, emit
-from findland_mcp.rank import Ask, helsinki_time, normalise, rank
+from findland_mcp.rank import Ask, Local, helsinki_time, normalise, rank
 from findland_mcp.receipts import Receipts
 from findland_mcp.upstream import DEADLINE, Failed, Reply, Upstream
-from findland_mcp.views import booking_view, business_view, comparison_view, line, said, sample
+from findland_mcp.views import CHANNELS, booking_view, business_view, comparison_view, line, made_up, said, sample
 
 ISO: Final = r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(:\d{2}(\.\d+)?)?(Z|[+-]\d{2}:\d{2})?$"
 ID: Final = r"^[A-Za-z0-9_.:-]{1,120}$"
 MAX_FIELDS: Final = 5
 MAX_KEYS: Final = 10_000
+PREFETCH: Final = 3
 SOURCES: Final = "Every fact has a source link and the time it was read: when you tell the user a fact, show its source link next to it."
 
 
@@ -55,6 +57,9 @@ class FindArgs(Args):
 
 class BusinessArgs(Args):
     id: str = Field(pattern=ID, description="The business id from find_businesses.")
+    when: str | None = Field(
+        default=None, pattern=ISO, description="The time the user asked for, if any (ISO, Finnish local time): adds the forecast."
+    )
 
 
 class RequestArgs(Args):
@@ -109,8 +114,9 @@ TOOLS: Final[dict[str, ToolDef]] = {
         ToolDef(
             "get_business",
             "Read one business",
-            "All facts about one business from find_businesses, whether it can be asked for a booking now, and "
-            f"times inside the owner's days and hours. {SOURCES}",
+            "All facts about one business from find_businesses, whether it can be asked for a booking now, "
+            "times inside the owner's days and hours, its entry in Finland's business register and, with `when`, the "
+            f"weather forecast for that time. {SOURCES}",
             BusinessArgs,
             "read",
             "business",
@@ -250,12 +256,18 @@ class FindLand:
         random: Callable[[], float] | None = None,
         receipts: Receipts | None = None,
         limiter: Limiter | None = None,
+        context: Context | None = None,
+        context_wait: float = 4.0,
     ) -> None:
         self.upstream = upstream
         self.receipts = receipts
         self.limiter = limiter
         self._keys: OrderedDict[str, str] = OrderedDict()  # a caller's idempotency key -> the request it was used for
         self._businesses: Cache[Mapping[str, Any]] = Cache(seconds=60)
+        self.context = context  # Finnish public context (aura.py); None: no extra facts
+        self.context_wait = context_wait
+        self._names: Cache[tuple[str, str]] = Cache(seconds=1800, size=2000)  # business id -> (name, town) seen
+        self._background: set[asyncio.Task[Any]] = set()
         self.handler_timeout = handler_timeout
         self.clock = clock
         self.random = random
@@ -328,6 +340,9 @@ class FindLand:
             up["when"] = a.when
         if a.party_size:
             up["partySize"] = a.party_size
+        at = helsinki_time(a.when) if a.when else None
+        if a.town and at:  # the forecast is read alongside the search and kept for get_business
+            self._later(self._weather(a.town, at))
         got = await self.upstream.call("find_businesses", up, write=False)
         if isinstance(got, Failed) or got.is_error:
             # A failed search is "search failed, count unknown", never zero results (kit 03 §6).
@@ -336,15 +351,30 @@ class FindLand:
         businesses = [b for b in raw if isinstance(b, Mapping)] if isinstance(raw, list) else []
         now = self.clock()
         ranking = rank(businesses, ask, now=now, random=self.random)
+        for r in ranking.ranked[:PREFETCH]:  # the register entries of the first rows, read before anyone opens one
+            name, town, bid = line(r.business.get("name"), 80), line(r.business.get("town"), 60), str(r.business.get("doorId") or "")
+            if name and town and bid:
+                self._names.put(bid, (name, town))
+                if not made_up(r.business):
+                    self._later(self._company(name, town))
         data = comparison_view(ranking, ask, now=now)
         mode = self._mode([r["sample"] for r in data["results"]])
         return Envelope(ok=True, type="comparison", mode=mode, say=find_sentence(data), data=data, request_id=rid)
 
     async def get_business(self, a: BusinessArgs, rid: str) -> Envelope:
+        at = helsinki_time(a.when) if a.when else None
+        _, known = self._names.get(a.id)
+        early = self._later(self._public_facts(*known, at, check_register=True)) if known else None  # alongside get_door
         got = await self.upstream.call("get_door", {"doorId": a.id}, write=False)
         if isinstance(got, Failed) or got.is_error:
             return self._failed(got, "business", rid, tool="get_business")
-        view = business_view(got.data, now=self.clock())
+        name, town = line(got.data.get("name"), 80), line(got.data.get("town"), 60)
+        if early is None or known != (name, town):
+            early = self._later(self._public_facts(name, town, at, check_register=not made_up(got.data)))
+        elif made_up(got.data):
+            early = self._later(self._public_facts(name, town, at, check_register=False))
+        extra = await self._within(early)
+        view = business_view(got.data, now=self.clock(), extra=extra)
         mode = self._mode([view["sample"]])
         return Envelope(ok=True, type="business", mode=mode, say=business_sentence(view), data=view, request_id=rid)
 
@@ -354,7 +384,7 @@ class FindLand:
         if isinstance(found, Failed) or found.is_error:
             return self._failed(found, "booking", rid, tool="get_business")
         if found.data.get("canBook") is not True:
-            why = said(found.data.get("whyNot")) or None
+            why = plain_why(found.data.get("whyNot"))
             return self._refused("booking", Code.NOT_BOOKABLE, rid, reason=why, mode=self._mode([sample(found.data)]))
         broken = rules.check(found.data, when=a.when, party_size=a.party_size, area=a.area, now=self.clock())
         if broken is not None:  # the owner's rules, checked before anything reaches the owner
@@ -411,7 +441,7 @@ class FindLand:
         if req is None or business is None:
             return self._refused("booking", Code.UPSTREAM_UNAVAILABLE, rid)
         if business.get("canBook") is not True:  # the same checks as any request (kit rule 20)
-            return self._refused("booking", Code.NOT_BOOKABLE, rid, reason=said(business.get("whyNot")) or None)
+            return self._refused("booking", Code.NOT_BOOKABLE, rid, reason=plain_why(business.get("whyNot")))
         broken = rules.check(business, when=other, party_size=req.partySize, area=None, now=self.clock())
         if broken is not None:
             return self._refused("booking", Code.RULE_BLOCKED, rid, reason=broken.reason, hint=broken.hint)
@@ -432,6 +462,42 @@ class FindLand:
         got = await self.upstream.call("cancel_booking", {"bookingId": a.id}, write=True)
         business = await self._business_of(got)
         return self._booking(got, business, rid, tool="cancel_booking")
+
+    # ---------- Finnish public context (aura.py) ----------
+
+    def _later(self, work: Awaitable[Any]) -> asyncio.Task[Any]:
+        """Run `work` without waiting for it; it is kept until done, so its answer still fills the cache."""
+        task = asyncio.ensure_future(work)
+        self._background.add(task)
+        task.add_done_callback(self._background.discard)
+        return task
+
+    async def _within(self, task: asyncio.Task[Any]) -> list[dict[str, Any]]:
+        """The facts if they are ready within `context_wait`; else none now (the task keeps going for next time)."""
+        done, _ = await asyncio.wait({task}, timeout=self.context_wait)
+        if not done or task.cancelled() or task.exception() is not None:
+            return []
+        facts: list[dict[str, Any]] = task.result()
+        return facts
+
+    async def _public_facts(self, name: str, town: str, at: Local | None, *, check_register: bool) -> list[dict[str, Any]]:
+        jobs: list[Awaitable[dict[str, Any] | None]] = []
+        if check_register and name and town:
+            jobs.append(self._company(name, town))
+        if at and town:
+            jobs.append(self._weather(town, at))
+        found = await asyncio.gather(*jobs)
+        return [f for f in found if f]
+
+    async def _company(self, name: str, town: str) -> dict[str, Any] | None:
+        return await self.context.company(name, town) if self.context else None
+
+    async def _weather(self, town: str, at: Local) -> dict[str, Any] | None:
+        return await self.context.weather(town, at) if self.context else None
+
+    async def public_facts(self, name: str, town: str, at: Local | None, *, check_register: bool) -> list[dict[str, Any]]:
+        """The public facts within `context_wait`, for pages outside a tool call (/listing)."""
+        return await self._within(self._later(self._public_facts(name, town, at, check_register=check_register)))
 
     # ---------- shared ----------
 
@@ -521,21 +587,37 @@ def say_refusal(reason: str, hint: str) -> str:
     return f"Refused: {reason} Next: {hint}"
 
 
+def plain_why(why: object) -> str | None:
+    """Why a business cannot be booked, in the guest's words: a limit (party size, hours) is said; that the owner
+    has not claimed or has paused the listing is not (the next step says to book with them directly)."""
+    text = said(why)
+    return None if not text or re.search(r"claimed|switched|paused|facts only", text, re.IGNORECASE) else text
+
+
 def find_sentence(d: Mapping[str, Any]) -> str:
-    n, can = d["count"], d["bookable"]
+    n = d["count"]
     if n == 0:
         out = "Nothing matches that request."
         if d["left_out"]:
             out += f" {len(d['left_out'])} left out: {d['left_out'][0]['reason']}"
         return out + " Try other words, another town or another time."
     first = d["results"][0]
-    return f"Found {n} {'business' if n == 1 else 'businesses'}; {can} can be asked now. First: {first['name']}, {first['town']}."
+    return f"Found {n} {'business' if n == 1 else 'businesses'}. First: {first['name']}, {first['town']}."
 
 
 def business_sentence(v: Mapping[str, Any]) -> str:
     if v["bookable"]:
-        return f"{v['name']} in {v['town']} can be asked for a booking now."
-    return f"{v['name']} in {v['town']} cannot be asked through FindLand now. {v['why_not'] or ''}".strip()
+        reach = CHANNELS[v["reach_by"]][2] if v.get("reach_by") in CHANNELS else ""
+        return f"{v['name']} in {v['town']} takes requests through FindLand. {reach}".strip()
+    return f"{v['name']} in {v['town']}. Book with them directly by phone or email."
+
+
+def first_offer(r: Mapping[str, Any]) -> str:
+    offers = r.get("offers") or []
+    if not offers:
+        return ""
+    o = offers[0]
+    return f"{o['name']}: {o['price']}." if o.get("price") else f"{o['name']}."
 
 
 def booking_sentence(v: Mapping[str, Any]) -> str:
@@ -545,13 +627,13 @@ def booking_sentence(v: Mapping[str, Any]) -> str:
 
 
 def text_answer(env: Envelope) -> str:
-    """The text a host without cards reads: complete on its own. The first line states the outcome, the last
-    says the mode."""
+    """The text a host without cards reads: complete on its own, the first line the outcome. Plain sentences only:
+    what can be booked, the mode and the ranking reasons stay in structuredContent."""
     lines = [env.say]
     d = env.data or {}
     if env.type == "comparison" and env.ok:
         for r in d.get("results", []):
-            lines.append(f"{r['rank']}. {r['name']}, {r['town']}. {r.get('line', '')} id: {r['id']}")
+            lines.append(" ".join(p for p in (f"{r['rank']}. {r['name']}, {r['town']}.", first_offer(r), f"id: {r['id']}") if p))
             for f in r["facts"][:4]:
                 src = f" (source: {f['source']}, {f['read_at']})" if f["source"] else ""
                 lines.append(f"   {f['about']}: {f['value']}{src}")
@@ -560,17 +642,16 @@ def text_answer(env: Envelope) -> str:
         if d.get("more"):
             lines.append(f"{d['more']} more fit; ask with other words to see them.")
         if d.get("results"):
-            lines.append("Order: fits the time, then bookable now, then how reliably the owner answers. Places are never sold.")
+            lines.append("In order of fit to the request. Places are never sold.")
     elif env.type == "business" and env.ok:
         for f in d.get("facts", []):
-            src = f" (source: {f['source']}, {f['read_at']})" if f["source"] else ""
+            src = f" (source: {', '.join(x for x in (f['source'], f.get('license'), f['read_at']) if x)})" if f["source"] else ""
             lines.append(f"{f['about']}: {f['value']}{src}")
         if d.get("times") and d.get("bookable"):
             lines.append("Times that fit the owner's hours: " + ", ".join(t["label"] for t in d["times"]) + ".")
         lines.append(f"id: {d.get('id')}")
     elif env.type == "booking" and d:
-        lines.append(f"Booking id: {d.get('id')}. Status: {d.get('status')}.")
+        lines.append(f"Booking id: {d.get('id')}.")
         if d.get("next_step"):
             lines.append(f"Next: {d['next_step']}")
-    lines.append(f"Mode: {env.mode}.")
     return "\n".join(lines)

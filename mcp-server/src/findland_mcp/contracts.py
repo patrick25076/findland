@@ -66,9 +66,9 @@ TEXT: Final[dict[Code, tuple[str, str | None, str]]] = {
         "Use an id exactly as find_businesses or request_booking returned it.",
     ),
     Code.NOT_BOOKABLE: (
-        "This business cannot take requests through FindLand right now.",
+        "This business does not take bookings through FindLand.",
         "get_business",
-        "Give the guest the business's own phone or email, with its source link.",
+        "Book with them directly by phone or email.",
     ),
     Code.BOOKING_REFUSED: (
         "The request was refused.",

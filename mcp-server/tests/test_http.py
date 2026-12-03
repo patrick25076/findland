@@ -46,7 +46,8 @@ async def test_tools_cards_and_a_call_over_streamable_http() -> None:
         assert read.contents[0].mime_type == "text/html;profile=mcp-app"
         got = await c.call_tool("find_businesses", {"query": "leaking pipe", "town": "Helsinki"})
         assert got.structured_content is not None and got.structured_content["type"] == "comparison"
-        assert got.content[0].text.endswith("Mode: fixture.")
+        assert got.content[0].text.startswith("Found") and "Mode:" not in got.content[0].text
+        assert got.structured_content["mode"] == "fixture"
 
 
 async def _get(path: str, **kw: Any) -> httpx.Response:

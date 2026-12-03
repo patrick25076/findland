@@ -138,7 +138,7 @@ def listing(d: Mapping[str, Any], *, party: int | None = None, when: str | None 
     """A business as the FindLand app's find_businesses and get_door show it, with canBook and whyNot."""
     view = {k: copy.deepcopy(v) for k, v in d.items() if not k.startswith("_")}
     why: str | None = None
-    if not d.get("_claimed"):
+    if not d.get("_claimed") and d.get("reachBy") not in ("form", "whatsapp", "call"):
         why = "The owner has not claimed this door yet. Facts only: contact them directly."
     else:
         lim = d.get("limits")
@@ -203,6 +203,8 @@ class FakeUpstream:
                 status, reason = "refused", "That time is already full."
             req = {k: a[k] for k in ("doorId", "what", "when", "partySize", "guestName") if k in a}
             self.bookings[bid] = {"bookingId": bid, "doorId": d["doorId"], "status": status, "request": req, "reason": reason}
+            if d.get("reachBy"):  # the newer shape: how it reached them, and nothing charged without an owner
+                self.bookings[bid].update({"channel": d["reachBy"], "charged": False})
             return self._view(self.bookings[bid])
         if tool in ("get_booking", "cancel_booking"):
             bk = self.bookings.get(str(a.get("bookingId")))
@@ -213,8 +215,8 @@ class FakeUpstream:
             elif bk["status"] == "sent_to_owner" and self.businesses[bk["doorId"]].get("_counter"):
                 bk["status"] = "counter_offer"
                 bk["ownerAnswer"] = {"kind": "other_time", "otherTime": self.businesses[bk["doorId"]]["_counter"]}
-            elif bk["status"] in ORDER[:-1]:
-                bk["status"] = ORDER[ORDER.index(bk["status"]) + 1]
+            elif bk["status"] in (order := ORDER[:2] if self.businesses[bk["doorId"]].get("claimed") is False else ORDER)[:-1]:
+                bk["status"] = order[order.index(bk["status"]) + 1]  # no owner, no wallet: a yes is the end
                 if bk["status"] == "in_window":
                     bk["cancelUntil"] = "2026-12-04T09:10:00+02:00"
             return self._view(bk)

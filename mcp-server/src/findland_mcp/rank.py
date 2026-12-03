@@ -147,9 +147,9 @@ def outside_hours(limits: Mapping[str, Any] | None, at: Local | None) -> str | N
         return None
     days = [str(d) for d in limits["days"]]
     if at.weekday not in days:
-        return f"The owner takes bookings only on {', '.join(days)}."
+        return f"This business takes bookings only on {', '.join(days)}."
     if at.hour < limits["fromHour"] or at.hour >= limits["toHour"]:
-        return f"The owner takes bookings only between {limits['fromHour']}:00 and {limits['toHour']}:00."
+        return f"This business takes bookings only between {limits['fromHour']}:00 and {limits['toHour']}:00."
     return None
 
 
@@ -157,7 +157,7 @@ def over_party(limits: Mapping[str, Any] | None, party: int | None) -> str | Non
     if limits is None or not party or not isinstance(limits.get("maxPartySize"), int):
         return None
     most = int(limits["maxPartySize"])
-    return f"The owner takes at most {most} people per booking." if party > most else None
+    return f"This business takes at most {most} people per booking." if party > most else None
 
 
 # ---------- the parts of one place ----------

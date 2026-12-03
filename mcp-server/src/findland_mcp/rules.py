@@ -1,4 +1,4 @@
-"""The owner's rules, checked here before a request is sent to the FindLand app: the time can be read and has not
+"""The business's rules, checked here before a request is sent to the FindLand app: the time can be read and has not
 passed, the party fits, the day and the hour are ones the owner takes (Helsinki time), and a home visit is in the
 area the owner covers. A broken rule is a returned value with the reason and the next step: times that fit.
 Pure: the clock is an argument.
@@ -57,7 +57,7 @@ def check(business: Mapping[str, Any], *, when: str, party_size: int, area: str 
     covered = areas_of(business)
     if area and covered and not in_area(area, covered):
         return RuleBreak(
-            "area", f"The owner covers only {', '.join(covered[:6])}.", "Find a business that covers that area with find_businesses."
+            "area", f"This business covers only {', '.join(covered[:6])}.", "Find a business that covers that area with find_businesses."
         )
     return None
 
