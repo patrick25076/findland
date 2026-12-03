@@ -44,6 +44,7 @@ profile updates on screen. (Keenable Monitor)
 - Owner channel: the confirm page on the owner's phone. No message leaves the app
 - Voice call: built (voice/, task a4) and proven in a browser with typed replies. Off on Vercel until VOICE_AGENT_URL and USE_REAL_VOICE=1 are set; no Twilio keys yet, so no real phone call has been made
 - Earnings receipt: "page version" is the time the fact was read, until t1 stores the Time Machine copy
+- Steady line on the card and in get_door (task tm2): compared once at 14:00 on 3 December for the 82 doors of the town file and stored in the repo. A door built later has no line
 - Owner pages: a real business's door is claimed only with a 6 digit code for the phone or email on its own
   site (`src/claim/guard.ts`). The code is made but not sent yet, so no real business can be claimed today.
   Doors whose id starts with `door-demo` are claimed with one press, and tests may claim only those.

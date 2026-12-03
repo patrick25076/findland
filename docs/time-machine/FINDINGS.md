@@ -79,6 +79,21 @@ names on the home page, not the same prices. A business with no line is not unst
 | lvi-lamsa.fi | 9 services, April and November 2026 | 9 service names, for example "Huollot ja vikakorjaukset" | the same 9 names. The phone line is not claimed: the door's number 016 374 064 is only on the newest copy |
 | rakasrestaurant.com | same phone, February 2025 and December 2026 | "+358 505 176 909 rakas@rakasrestaurant.com" | the same |
 
+## Proof on the live address (3 December, after the ship)
+
+`python3 scripts/time-machine/prove-live.py` against https://findland.app:
+- `get_door` returns `steady` with the line and two source addresses for door-taksirovaniemi-fi,
+  door-rovanieminorthernlightstours-com and door-lvi-lamsa-fi. Each of the 6 copy pages answers 200 and
+  marks the matched phone and offer names.
+- `get_door` for door-demo-business has no `steady` field: no copies were compared for it, so nothing is shown.
+- Ranking: for "lämpöpumppu LVI" the bookable door is first, then the two doors with a steady line. For
+  "taxi" the steady door stays last, because the line only breaks ties and the others match better.
+- The card: `live-card-lvi-lamsa.png` (https://findland.app/earnings/door-lvi-lamsa-fi). One of its two
+  sources: `live-copy-lvi-lamsa-oldest.png` (https://findland.app/copy/door-lvi-lamsa-fi/oldest).
+
+Not live: the comparison ran once, at 14:00 on 3 December, for the 82 doors of the town file, and its result
+is stored in the repo. A door built later gets no line until `measure.ts` and `steady.ts` run again.
+
 ## Run it again
 
 1. `USE_REAL_KEENABLE=1 pnpm dlx tsx --env-file=.env.local scripts/time-machine/measure.ts <out.json>`
