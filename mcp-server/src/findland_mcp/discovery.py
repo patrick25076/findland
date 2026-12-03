@@ -34,7 +34,7 @@ CORS: Final = {
 }
 SUMMARY: Final = (
     "FindLand lets any AI assistant find and book a local business in Finland that only takes bookings by phone "
-    "or email. The business pays a fixed fee per confirmed booking; places in the results are never sold."
+    "or email. The business pays €3 per confirmed booking (2%, up to €8, on bookings over €150); places in the results are never sold."
 )
 NOTES: Final = (
     "Connect an MCP client to the address under Connect and list its tools. Every fact a tool returns has its "

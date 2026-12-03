@@ -251,8 +251,11 @@ STOPWORDS: Final = frozenset(
     booking please some any tonight today tomorrow week weekend morning afternoon people person persons guests guest adults
     adult kids children child family group one two three four five six seven eight nine ten eleven twelve
     mon tue wed thu fri sat sun monday tuesday wednesday thursday friday saturday sunday
-    ja tai seka varten kanssa lahella minulle meille huomenna tanaan henkea hengelle henkiloa henkilolle""".split()
+    ja tai seka varten kanssa lahella minulle meille huomenna tanaan henkea hengelle henkiloa henkilolle
+    see watch experience activity something thing trip tour adventure try like would love best good nice great""".split()
 )
+# One name for one thing: the northern lights in English, Latin and Finnish all read as "aurora".
+SAME: Final = ((re.compile(r"\b(northern\s+lights?|aurora\s+borealis|borealis|revontul\w*)\b"), "aurora"),)
 TIERS: Final = {"all": 0, "some": 1, "none": 2}
 
 
@@ -268,7 +271,10 @@ def stem(word: str) -> str:
 def content_words(text: str, *, drop: Sequence[str] = ()) -> set[str]:
     """The words of a request that say what is wanted: normalised, stemmed, without glue words, numbers or the town."""
     skip = set(STOPWORDS) | {stem(d) for d in drop} | set(drop)
-    words = {stem(w) for w in re.split(r"[^\w]+", normalise(text)) if len(w) >= 3 and not w.isdigit()}
+    plain = normalise(text)
+    for pattern, name in SAME:
+        plain = pattern.sub(name, plain)
+    words = {stem(w) for w in re.split(r"[^\w]+", plain) if len(w) >= 3 and not w.isdigit()}
     return {w for w in words if w not in skip}
 
 

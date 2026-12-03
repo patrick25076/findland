@@ -39,9 +39,9 @@ def test_fits_then_bookable_then_reliability_then_ties() -> None:
 
 def test_ties_keep_the_findland_apps_order_its_search_relevance() -> None:
     # The app found the aurora tour first for "Northern Lights"; a trekking firm that also matched stays after it.
-    found = [biz("aurora-tours"), biz("patagonia-treks"), biz("lake-cabins")]
-    assert order(found, Ask("Northern Lights", town="Rovaniemi")) == ["aurora-tours", "patagonia-treks", "lake-cabins"]
-    assert order(list(reversed(found)), Ask("Northern Lights", town="Rovaniemi")) == ["lake-cabins", "patagonia-treks", "aurora-tours"]
+    found = [biz("kuura"), biz("patagonia-treks"), biz("lake-cabins")]
+    assert order(found, Ask("Northern Lights", town="Rovaniemi")) == ["kuura", "patagonia-treks", "lake-cabins"]
+    assert order(list(reversed(found)), Ask("Northern Lights", town="Rovaniemi")) == ["lake-cabins", "patagonia-treks", "kuura"]
 
 
 def test_a_price_a_fee_or_a_wallet_never_moves_a_place() -> None:
@@ -96,7 +96,7 @@ def test_the_words_asked_are_content_words_only() -> None:
     from findland_mcp.rank import content_words
 
     assert content_words("Sauna evening for six people in Rovaniemi on Friday", drop=["rovaniemi"]) == {"sauna", "evening"}
-    assert content_words("Northern Lights tours") == {"northern", "light", "tour"}
+    assert content_words("Northern Lights tours") == {"aurora"}
     assert content_words("huskies") == {"husky"}
 
 
@@ -108,3 +108,13 @@ def test_relevance_comes_before_bookable_and_a_score_breaks_ties_within_a_tier()
     high = biz("high", offers=[{"name": "Sauna evening"}], matchScore=0.9)
     assert order([low, high], Ask("sauna evening")) == ["high", "low"]
     assert order([biz("a"), biz("b")], Ask("sauna evening")) == ["a", "b"]  # no score, no offers: the app's order
+
+
+def test_the_northern_lights_have_one_name_and_glue_words_drop() -> None:
+    from findland_mcp.rank import content_words
+
+    assert content_words("see the northern lights and book an experience") == {"aurora"}
+    assert content_words("Aurora borealis experience") == {"aurora"}
+    assert content_words("Revontulet tour for two") == {"aurora"}
+    assert content_words("Northern lights evening tour") == {"aurora", "evening"}
+    assert content_words("husky safari") == {"husky", "safari"}
