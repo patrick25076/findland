@@ -1,5 +1,5 @@
-owner: Patrick's agents
-status: todo
+owner: Patrick's agent (b3)
+status: doing
 folders: browser/boat, docs/boat
 on the demo path: optional. A second driver for the form channel, on boat's cloud machines.
 
