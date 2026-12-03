@@ -12,7 +12,7 @@ Work that is not on this path does not get built today. Full plan: `PLAN.md`.
 
 ## Live address
 
-- Main address: (fill in after the first deploy)
+- Main address: https://agent-door-alpha.vercel.app
 - Last good version: (D fills this in after each checkpoint, and pins the main address to it at 15:30)
 
 ## Prepared businesses (tested, with consent or played by a teammate)
