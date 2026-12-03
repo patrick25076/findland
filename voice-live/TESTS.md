@@ -117,3 +117,39 @@ name?". "loud hall" is the same owner with steady noise on the line.
 | 13:45:28 | v4.4: the call ends only after the phone has played the whole goodbye | piece by piece | 5 | 0 | 8 | 1.88 | 15.92 | 14.36 | 0 | 6 | 0 | 0 | 0 | 1.52 | yes (yes) | 37.50 |
 | 13:45:28 | v4.4: the call ends only after the phone has played the whole goodbye | loud hall | 14 | 0 | 14 | 2.73 | 16.46 | 14.92 | 0 | 6 | 0 | 0 | 0 | 1.53 | yes (yes) | 37.40 |
 | 13:46:34 | v4.4b: same, per-turn line seconds logged | piece by piece | 14 | 0 | 14 | 2.53 | 18.19 | 15.86 | 0 | 6 | 0 | 0 | 0 | 1.67 | yes (yes) | 40.10 |
+| 13:49:47 | v4.5: shipped build on the live service, all eight owners | piece by piece | 5 | 0 | 8 | 2.26 | 17.09 | 15.48 | 0 | 7 | 0 | 0 | 0 | 1.49 | yes (yes) | 38.00 |
+| 13:49:47 | v4.5: shipped build on the live service, all eight owners | loud hall | 3 | 0 | 8 | 2.11 | 17.90 | 16.14 | 0 | 6 | 0 | 0 | 0 | 1.52 | yes (yes) | 39.60 |
+| 13:49:47 | v4.5: shipped build on the live service, all eight owners | quick yes | 14 | 0 | 14 | 2.90 | 14.28 | 12.42 | 0 | 6 | 0 | 0 | 0 | 1.54 | yes (yes) | 32.10 |
+| 13:49:47 | v4.5: shipped build on the live service, all eight owners | slow thinker | 14 | 0 | 14 | 3.08 | 13.49 | 12.00 | 1 | 11 | 0 | 1 | 0 | 1.59 | yes (yes) | 41.80 |
+| 13:49:47 | v4.5: shipped build on the live service, all eight owners | talks over | 14 | 0 | 14 | 3.02 | 16.55 | 14.22 | 0 | 10 | 0 | 0 | 0 | 1.57 | yes (yes) | 39.00 |
+| 13:49:47 | v4.5: shipped build on the live service, all eight owners | another time | 14 | 0 | 14 | 2.95 | 14.37 | 11.86 | 1 | 6 | 0 | 0 | 0 | 1.52 | yes (other_time) | 34.90 |
+| 13:49:47 | v4.5: shipped build on the live service, all eight owners | long rambling | 4 | 0 | 11 | 2.26 | 14.59 | 12.82 | 0 | 6 | 0 | 0 | 0 | 1.53 | yes (yes) | 46.40 |
+| 13:49:47 | v4.5: shipped build on the live service, all eight owners | says no | 14 | 0 | 14 | 2.92 | 12.33 | 10.62 | 0 | 6 | 0 | 0 | 0 | 1.41 | yes (no) | 28.90 |
+| 13:49:47 | v4.5: shipped build on the live service, all eight owners | silence | 14 | 0 | 14 | 2.67 | 11.08 | 9.00 | 2 | 6 | 0 | 0 | 0 | - | yes (none) | 27.90 |
+| 13:53:35 | v4.6: speech slowed 1.18x on the line (pitch kept), 200 ms start buffer | piece by piece | 14 | 0 | 14 | 2.36 | 17.55 | 17.40 | 0/0 | 10 | 0 | 0 | 0 | 1.42 | yes (yes) | 40.50 |
+| 13:53:35 | v4.6: speech slowed 1.18x on the line (pitch kept), 200 ms start buffer | loud hall | 14 | 0 | 14 | 2.24 | 17.40 | 17.40 | 0/0 | 10 | 0 | 0 | 0 | 1.81 | yes (yes) | 41.60 |
+| 13:53:35 | v4.6: speech slowed 1.18x on the line (pitch kept), 200 ms start buffer | quick yes | 12 | 0 | 12 | 2.38 | 15.55 | 16.40 | 0/0 | 6 | 0 | 0 | 0 | 1.37 | yes (yes) | 36.20 |
+| 13:53:35 | v4.6: speech slowed 1.18x on the line (pitch kept), 200 ms start buffer | slow thinker | 4 | 0 | 10 | 1.95 | 16.22 | 16.88 | 0/0 | 10 | 0 | 1 | 0 | 3.27 | yes (yes) | 62.70 |
+| 13:53:35 | v4.6: speech slowed 1.18x on the line (pitch kept), 200 ms start buffer | talks over | 14 | 0 | 14 | 2.81 | 12.12 | 12.46 | 0/0 | 6 | 0 | 0 | 0 | 1.46 | yes (yes) | 32.40 |
+| 13:53:35 | v4.6: speech slowed 1.18x on the line (pitch kept), 200 ms start buffer | another time | 14 | 0 | 14 | 2.52 | 14.75 | 14.26 | 0/0 | 10 | 0 | 0 | 0 | 1.57 | yes (other_time) | 35.90 |
+| 13:53:35 | v4.6: speech slowed 1.18x on the line (pitch kept), 200 ms start buffer | long rambling | 5 | 0 | 8 | 1.88 | 15.52 | 15.92 | 0/0 | 10 | 0 | 0 | 0 | 1.43 | yes (yes) | 60.00 |
+| 13:53:35 | v4.6: speech slowed 1.18x on the line (pitch kept), 200 ms start buffer | says no | 14 | 0 | 14 | 2.69 | 11.90 | 11.14 | 0/0 | 6 | 0 | 0 | 0 | 1.71 | yes (no) | 28.90 |
+| 13:53:35 | v4.6: speech slowed 1.18x on the line (pitch kept), 200 ms start buffer | silence | 14 | 0 | 14 | 2.60 | 9.16 | 9.22 | 0/0 | 6 | 0 | 0 | 0 | - | yes (none) | 26.40 |
+| 13:56:06 | v4.7: slowed 1.22x, end of turn 1000 ms (was 850) | piece by piece | 14 | 0 | 14 | 2.13 | 16.07 | 17.84 | 0/0 | 6 | 0 | 0 | 0 | 1.51 | yes (yes) | 40.70 |
+| 13:56:06 | v4.7: slowed 1.22x, end of turn 1000 ms (was 850) | loud hall | 14 | 0 | 14 | 2.30 | 16.79 | 17.84 | 0/0 | 6 | 0 | 0 | 0 | 1.71 | yes (yes) | 41.30 |
+| 13:56:06 | v4.7: slowed 1.22x, end of turn 1000 ms (was 850) | quick yes | 14 | 0 | 14 | 2.54 | 12.87 | 13.38 | 0/0 | 6 | 0 | 0 | 0 | 1.59 | yes (yes) | 31.40 |
+| 13:56:06 | v4.7: slowed 1.22x, end of turn 1000 ms (was 850) | slow thinker | 14 | 0 | 14 | 2.23 | 17.34 | 18.80 | 0/0 | 10 | 0 | 2 | 0 | 1.36 | yes (yes) | 64.70 |
+| 13:56:06 | v4.7: slowed 1.22x, end of turn 1000 ms (was 850) | talks over | 15 | 0 | 15 | 2.09 | 14.39 | 15.32 | 0/0 | 6 | 0 | 0 | 0 | 1.59 | yes (yes) | 39.90 |
+| 13:56:06 | v4.7: slowed 1.22x, end of turn 1000 ms (was 850) | another time | 4 | 0 | 11 | 1.59 | 14.70 | 15.74 | 0/0 | 6 | 0 | 0 | 0 | 1.61 | yes (other_time) | 37.70 |
+| 13:56:06 | v4.7: slowed 1.22x, end of turn 1000 ms (was 850) | long rambling | 14 | 0 | 14 | 2.60 | 13.22 | 14.22 | 0/0 | 7 | 0 | 0 | 0 | 1.64 | yes (yes) | 48.80 |
+| 13:56:06 | v4.7: slowed 1.22x, end of turn 1000 ms (was 850) | says no | 14 | 0 | 14 | 2.25 | 12.49 | 12.88 | 0/0 | 9 | 0 | 0 | 0 | 1.71 | yes (no) | 30.90 |
+| 13:56:06 | v4.7: slowed 1.22x, end of turn 1000 ms (was 850) | silence | 14 | 0 | 14 | 2.42 | 8.85 | 9.52 | 0/0 | 6 | 0 | 0 | 0 | - | yes (none) | 26.40 |
+| 13:58:46 | v4.8: opening example 13 words | piece by piece | 13 | 0 | 13 | 2.27 | 17.62 | 18.98 | 0/0 | 10 | 0 | 0 | 0 | 1.60 | yes (yes) | 41.60 |
+| 13:58:46 | v4.8: opening example 13 words | loud hall | 14 | 0 | 14 | 2.53 | 16.74 | 17.80 | 0/0 | 10 | 0 | 0 | 0 | 1.62 | yes (yes) | 41.10 |
+| 13:58:46 | v4.8: opening example 13 words | quick yes | 4 | 0 | 8 | 1.97 | 15.46 | 16.78 | 0/0 | 6 | 0 | 0 | 0 | 1.62 | yes (yes) | 37.20 |
+| 13:58:46 | v4.8: opening example 13 words | slow thinker | 13 | 0 | 13 | 2.20 | 15.82 | 16.82 | 0/0 | 10 | 0 | 1 | 0 | 1.52 | yes (yes) | 51.70 |
+| 13:58:46 | v4.8: opening example 13 words | talks over | 13 | 0 | 13 | 2.34 | 14.31 | 14.94 | 0/0 | 6 | 0 | 0 | 0 | 1.63 | yes (yes) | 39.20 |
+| 13:58:46 | v4.8: opening example 13 words | another time | 15 | 0 | 15 | 2.57 | 12.55 | 12.86 | 0/0 | 6 | 0 | 0 | 0 | 1.56 | yes (other_time) | 31.20 |
+| 13:58:46 | v4.8: opening example 13 words | long rambling | 5 | 0 | 8 | 1.65 | 15.92 | 16.96 | 0/0 | 10 | 0 | 0 | 0 | 1.55 | yes (yes) | 55.20 |
+| 13:58:46 | v4.8: opening example 13 words | says no | 5 | 0 | 10 | 1.60 | 11.65 | 11.84 | 0/0 | 6 | 0 | 0 | 0 | 1.68 | yes (no) | 30.20 |
+| 13:58:46 | v4.8: opening example 13 words | silence | 5 | 0 | 6 | 1.43 | 9.04 | 10.50 | 0/0 | 6 | 0 | 0 | 0 | - | yes (none) | 27.70 |

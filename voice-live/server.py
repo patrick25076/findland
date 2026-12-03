@@ -20,6 +20,7 @@ from urllib.parse import parse_qs
 from zoneinfo import ZoneInfo
 
 import httpx
+import numpy as np
 from dotenv import load_dotenv
 from fastapi import FastAPI, Request, WebSocket
 from fastapi.responses import HTMLResponse, JSONResponse
@@ -71,7 +72,7 @@ STALL_S = 3.0
 HELLO_WAIT_S = 1.5
 SILENCE_S = 6.0
 # Turn taking on a phone line. One detector only: the model's own activity detection (no local VAD).
-END_OF_TURN_MS = int(os.getenv("VOICE_LIVE_END_MS", "850"))
+END_OF_TURN_MS = int(os.getenv("VOICE_LIVE_END_MS", "1000"))
 # While the assistant's audio is playing, and for a short guard after, the line is not listened to (the phone
 # sends the assistant's own voice back). Only clearly louder speech that lasts gets through as a barge-in.
 ECHO_GUARD_S = float(os.getenv("VOICE_LIVE_ECHO_GUARD_S", "0.15"))
@@ -86,6 +87,8 @@ SPEECH_RMS = 500
 NOISE_RATIO = float(os.getenv("VOICE_LIVE_NOISE_RATIO", "2.2"))
 NOISE_GATE_FROM = int(os.getenv("VOICE_LIVE_NOISE_GATE_FROM", "150"))
 NOISE_HANG_S = 0.5
+# Speech on the phone line is slowed by this factor, pitch unchanged. 1.0 turns it off.
+STRETCH = float(os.getenv("VOICE_LIVE_STRETCH", "1.22"))
 RING_SECONDS = 25
 MAX_CALL_SECONDS = 120
 OPEN_CALL_GAP_S = 15
@@ -162,7 +165,7 @@ HOW YOU SPEAK
 - Speak the language the person answers in. Allowed languages: English, Finnish, Romanian. No other language.
 
 HOW THE CALL GOES
-1. Opening. One short sentence that says you are an AI assistant calling for a customer and asks if you could make a booking, like "Hi, I'm an AI assistant calling for a customer. Could I make a booking?" Nothing else in the opening: no service, no day, no time, no number of people, no name, no Findland. Then listen.
+1. Opening. One short sentence that says you are an AI assistant calling for a customer and asks if you could make a booking, like "Hi, I'm an AI assistant calling for a customer. Could I book something?" Thirteen words at most. Nothing else in the opening: no service, no day, no time, no number of people, no name, no Findland. Then listen.
 2. They say "sure" or "what do you need?": say what it is in a few words, like "A northern lights tour, please." That "sure" is not the answer yet: they do not know the booking.
 3. They ask when: say the day and time, like "Tomorrow, Friday, at nine in the evening."
 4. They ask how many: say it, like "Two people."
@@ -423,12 +426,68 @@ class Session:
                 await self.say("(Still silent. Say only: Sorry, I can't hear you. Goodbye.)")
 
 
+class Stretch:
+    """Slows speech down without changing its pitch (overlap-add with waveform matching, 8 kHz mono).
+    The model speaks at about 3 words a second whatever it is told; the owner asked for slower."""
+
+    N = 240  # 30 ms window
+    HOP = 120  # output step, half a window
+    SEEK = 64  # 8 ms each way to find the piece that lines up best
+
+    def __init__(self, ratio: float):
+        self.step = self.HOP / ratio
+        self.window = np.hanning(self.N + 1)[: self.N].astype(np.float32)
+        self.reset()
+
+    def reset(self) -> None:
+        self.x = np.zeros(0, dtype=np.float32)
+        self.at = 0.0  # where the next piece is taken from, in input samples
+        self.prev = -1  # where the last piece started
+        self.tail = np.zeros(self.HOP, dtype=np.float32)
+
+    def feed(self, pcm: bytes) -> bytes:
+        self.x = np.concatenate([self.x, np.frombuffer(pcm, dtype=np.int16).astype(np.float32)])
+        out = []
+        while True:
+            nominal = int(self.at)
+            if nominal + self.SEEK + self.N > len(self.x):
+                break
+            lo = max(0, nominal - self.SEEK)
+            start = nominal
+            follow = self.prev + self.HOP
+            if self.prev >= 0 and follow + self.N <= len(self.x):
+                # The piece that continues the last one most naturally, near where we should be.
+                region = self.x[lo : nominal + self.SEEK + self.N]
+                start = lo + int(np.argmax(np.correlate(region, self.x[follow : follow + self.N], "valid")))
+            piece = self.x[start : start + self.N] * self.window
+            out.append(self.tail + piece[: self.HOP])
+            self.tail = piece[self.HOP :].copy()
+            self.prev = start
+            self.at += self.step
+            drop = min(start, int(self.at) - self.SEEK) - 1
+            if drop > 4000:
+                self.x = self.x[drop:]
+                self.at -= drop
+                self.prev -= drop
+        if not out:
+            return b""
+        return np.clip(np.concatenate(out), -32768, 32767).astype(np.int16).tobytes()
+
+    def flush(self) -> bytes:
+        """The end of a turn: push the rest out and start clean for the next one."""
+        if not len(self.x):
+            return b""
+        out = self.feed(bytes(2 * (self.N + self.SEEK + self.HOP)))
+        self.reset()
+        return out
+
+
 class Playout:
     """The last step before the phone's websocket. Audio for the line goes out as one 20 ms frame of 8 kHz
     mu-law every 20 ms, on a clock, whatever size and rhythm it arrives in. An interruption empties it."""
 
     FRAME = 160
-    START_BUFFER = 3 * 160  # 60 ms in hand before a turn starts, so a late packet does not leave a hole
+    START_BUFFER = 10 * 160  # 200 ms in hand before a turn starts, so a late packet does not leave a hole
 
     def __init__(self, ws: WebSocket):
         self.ws = ws
@@ -442,6 +501,7 @@ class Playout:
         self.max_gap_ms = 0
         self.bytes_in = 0
         self.cleared = 0
+        self.stretch = Stretch(STRETCH) if STRETCH > 1.01 else None
         self.task: asyncio.Task | None = None
         ws.send_text = self.intercept  # type: ignore[method-assign]
 
@@ -452,8 +512,11 @@ class Playout:
             event = {}
         if event.get("event") == "media":
             self.template = event
-            self.buf.extend(base64.b64decode(event["media"]["payload"]))
-            self.bytes_in += len(event["media"]["payload"]) * 3 // 4
+            audio = base64.b64decode(event["media"]["payload"])
+            if self.stretch:
+                audio = audioop.lin2ulaw(self.stretch.feed(audioop.ulaw2lin(audio, 2)), 2)
+            self.buf.extend(audio)
+            self.bytes_in += len(audio)
             self.last_in = time.perf_counter()
             if self.task is None:
                 self.task = asyncio.create_task(self.run())
@@ -461,10 +524,12 @@ class Playout:
         if event.get("event") == "clear":
             self.cleared += len(self.buf)
             self.buf.clear()
+            if self.stretch:
+                self.stretch.reset()
         await self.send(data)
 
     def playing(self) -> bool:
-        return len(self.buf) > 0
+        return len(self.buf) > 0 or bool(self.stretch and len(self.stretch.x))
 
     def report(self) -> dict:
         return {
@@ -482,7 +547,9 @@ class Playout:
             while True:
                 now = time.perf_counter()
                 if len(self.buf) < self.FRAME:
-                    if self.buf and now - self.last_in > 0.06:
+                    if self.stretch and len(self.stretch.x) and now - self.last_in > 0.06:
+                        self.buf.extend(audioop.lin2ulaw(self.stretch.flush(), 2))
+                    elif self.buf and now - self.last_in > 0.06:
                         self.buf.extend(b"\xff" * (self.FRAME - len(self.buf)))  # the last short piece of a turn
                     else:
                         nxt = None

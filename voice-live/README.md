@@ -16,9 +16,12 @@ timers, the store bridge and the pages were written during the event.
 - `POST /call {"bookingId": "..."}` phones `OWNER_TEST_PHONE` (the project owner's own mobile, never another
   number) through Twilio and connects the call's audio to `wss://talk.findland.app/ws`.
   `POST /calls {door, booking}` is the same thing in the shape the app's call channel sends.
-- The assistant says it is an AI in the first sentence, names the business, asks the one question, repeats
-  the time back, and calls one tool, `record_answer(answer: yes | no | other_time, other_time?)`.
-  The tool records once per call and once per booking. Then it says goodbye and hangs up.
+- The assistant phones like a customer booking for a friend (task voice4, after the owner's feedback on a real
+  call). It lets the person say hello, says in one short sentence that it is an AI assistant calling for a
+  customer and asks if it can book. Then one piece per turn, as the person asks: what, when, how many, the
+  guest's name if the booking has one. No fixed sentences, nothing recited. It calls one tool,
+  `record_answer(answer: yes | no | other_time, other_time?)`, once per call and once per booking, says
+  goodbye and hangs up after the phone has played the goodbye.
 - The answer and the two-sided transcript go onto the booking through `bridge.ts`, which runs the app's own
   booking flow and store. The shape is the same as the basic voice service writes (`voice/server.ts`):
   `ownerAnswer { kind, otherTime?, said, readBy }` and `transcript` with `Agent:` and `Owner:` lines.
@@ -29,6 +32,21 @@ timers, the store bridge and the pages were written during the event.
   15 seconds between calls, 25 seconds of ringing, 120 seconds per call.
 - Twilio: this service creates outbound calls and ends its own call. It reads the account's numbers to pick
   a caller id in the owner's country. It never buys a number and never changes a number's settings.
+
+## What reaches the phone (task voice4)
+
+The owner said the voice was too fast and stumbled. Measured, then fixed in `server.py`:
+
+- Pace. The model speaks at 2.9 to 3.1 words a second on the line and does not slow down when told to.
+  `Stretch` slows the speech by 1.22 with the pitch unchanged (`VOICE_LIVE_STRETCH`, 1.0 turns it off).
+  Measured after: 2.2 to 2.6 words a second.
+- Pacing. Pipecat handed the line audio in 137 ms lumps, sometimes 1.5 s of audio within 0.4 s. `Playout` is now
+  the last step before the websocket: one 20 ms frame of 8 kHz mu-law every 20 ms on a clock, 200 ms in hand
+  before a turn starts, emptied on an interruption. Holes over 120 ms per call: 0 in 27 simulated calls.
+- Noise. The room's noise level is tracked. Speech must be 2.2 times louder than the room, and in a loud room
+  the sound between the person's words is replaced by silence so the model can tell when they have finished.
+- The service's own clocks (echo gate, silence prompts, hanging up) follow the playout, not the model.
+- End of turn is 1000 ms (was 850).
 
 ## Turn taking (who speaks when)
 
