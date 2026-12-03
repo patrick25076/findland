@@ -1,13 +1,14 @@
-import { randomUUID } from "node:crypto";
 import { z } from "zod";
-import { BookingSchema, type Booking, type BookingStatus } from "@/contracts/booking";
+import type { Booking, BookingStatus } from "@/contracts/booking";
 import { BookingRequestSchema } from "@/contracts/booking-request";
 import type { Door, Weekday } from "@/contracts/door";
+import type { AnswerReader } from "@/contracts/answer-reader";
 import type { OwnerChannel } from "@/contracts/owner-channel";
 import type { Store } from "@/contracts/store";
 import type { WalletService } from "@/contracts/wallet-service";
 import type { DoorBuilder } from "@/contracts/door-builder";
 import { fakes } from "@/fakes/instances";
+import { createBookingFlow, FlowError } from "@/flow/booking-flow";
 
 // The five tools, as plain functions. The MCP route and the /chat page both call these.
 
@@ -15,10 +16,13 @@ export type ToolServices = {
   store: Store;
   wallet: WalletService;
   channel: OwnerChannel;
+  reader: AnswerReader;
   doorBuilder: DoorBuilder;
 };
 
 export const defaultServices = (): ToolServices => fakes;
+
+const flowFor = (s: ToolServices) => createBookingFlow(s);
 
 export const FindInput = z.object({
   query: z.string().min(1).describe('What the guest needs, e.g. "plumber leaking pipe" or "husky safari"'),
@@ -137,18 +141,6 @@ function bookingView(b: Booking) {
   };
 }
 
-async function save(s: ToolServices, b: Booking, status: BookingStatus, extra: Partial<Booking> = {}) {
-  const next = BookingSchema.parse({ ...b, ...extra, status, updatedAt: new Date().toISOString() });
-  await s.store.saveBooking(next);
-  await s.store.log({
-    kind: status === "refused" ? "refusal" : "booking",
-    doorId: next.doorId,
-    bookingId: next.id,
-    text: status === "refused" ? `refused: ${next.refusedReason}` : status,
-  });
-  return next;
-}
-
 function words(text: string) {
   return text.toLowerCase().split(/[^\p{L}\p{N}]+/u).filter((w) => w.length > 2);
 }
@@ -192,54 +184,26 @@ export async function getDoor(input: z.infer<typeof DoorIdInput>, s = defaultSer
 }
 
 export async function requestBooking(input: z.infer<typeof RequestInput>, s = defaultServices()) {
-  const req = BookingRequestSchema.parse(input);
-  const door = await s.store.getDoor(req.doorId);
-  if (!door) return { error: `No door with id ${req.doorId}. Use find_businesses first.` };
-
-  if (req.idempotencyKey) {
-    const same = (await s.store.listBookings(req.doorId)).find((b) => b.request.idempotencyKey === req.idempotencyKey);
-    if (same) return bookingView(same);
-  }
-
-  const now = new Date().toISOString();
-  let b = await save(
-    s,
-    { id: randomUUID(), doorId: req.doorId, request: req, status: "requested", createdAt: now, updatedAt: now },
-    "requested",
-  );
-  const why = await whyNotBookable(s, door, req.partySize, req.when);
-  if (why) return bookingView(await save(s, b, "refused", { refusedReason: why }));
-
-  try {
-    const t0 = Date.now();
-    const sent = await s.channel.send(door, b);
-    console.log(`ownerChannel send ${b.id} ${Date.now() - t0}ms ok ${sent.ref}`);
-    b = await save(s, b, "sent_to_owner");
-  } catch (e) {
-    console.log(`ownerChannel send ${b.id} error ${String(e)}`);
-    b = await save(s, b, "refused", { refusedReason: "The owner could not be reached. Contact them directly." });
-  }
+  const b = await flowFor(s).request(input);
+  if (b.status === "requested") return { ...bookingView(b), error: "The owner could not be reached. Contact them directly." };
   return bookingView(b);
+}
+
+async function withBooking(id: string, fn: (id: string) => Promise<Booking>) {
+  try {
+    return bookingView(await fn(id));
+  } catch (e) {
+    if (e instanceof FlowError) return { error: e.code === "not_found" ? `No booking with id ${id}.` : e.message };
+    throw e;
+  }
 }
 
 export async function getBooking(input: z.infer<typeof BookingIdInput>, s = defaultServices()) {
-  const b = await s.store.getBooking(input.bookingId);
-  if (!b) return { error: `No booking with id ${input.bookingId}.` };
-  return bookingView(b);
+  return withBooking(input.bookingId, flowFor(s).get);
 }
 
 export async function cancelBooking(input: z.infer<typeof BookingIdInput>, s = defaultServices()) {
-  const b = await s.store.getBooking(input.bookingId);
-  if (!b) return { error: `No booking with id ${input.bookingId}.` };
-  if (b.status === "cancelled") return bookingView(b);
-  if (["charged", "declined", "refused", "counter_offer"].includes(b.status)) {
-    return { ...bookingView(b), error: `Cannot cancel a booking that is ${b.status}.` };
-  }
-  if (b.status === "in_window" && b.windowEndsAt && Date.parse(b.windowEndsAt) < Date.now()) {
-    return { ...bookingView(b), error: "The cancel window has ended." };
-  }
-  await s.wallet.release(b.doorId, b.id);
-  return bookingView(await save(s, b, "cancelled"));
+  return withBooking(input.bookingId, flowFor(s).cancel);
 }
 
 export async function logToolCall(s: ToolServices, tool: string, args: unknown, ms: number, ok: boolean) {
