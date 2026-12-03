@@ -23,42 +23,63 @@ export function emailConfig(env: Record<string, string | undefined> = process.en
   };
 }
 
-// "Fri 4 Dec at 21:00" in Helsinki time. A time without an offset is already local.
-export function whenLabel(when: string): string {
+// "Fri 4 Dec" and "21:00" in Helsinki time. A time without an offset is already local.
+export function whenParts(when: string): { day: string; clock: string } {
   const local = !/(Z|[+-]\d{2}:?\d{2})$/.test(when);
   const d = new Date(local ? `${when}Z` : when);
-  if (Number.isNaN(d.getTime())) return when;
+  if (Number.isNaN(d.getTime())) return { day: when, clock: "" };
   const zone = local ? "UTC" : "Europe/Helsinki";
   const day = d.toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short", timeZone: zone });
-  const time = d.toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit", hour12: false, timeZone: zone });
-  return `${day.replace(",", "")} at ${time}`;
+  const clock = d.toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit", hour12: false, timeZone: zone });
+  return { day: day.replace(",", ""), clock };
+}
+
+export function whenLabel(when: string): string {
+  const { day, clock } = whenParts(when);
+  return clock ? `${day} at ${clock}` : day;
 }
 
 const escape = (s: string) => s.replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
+const SANS = "-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif";
+const SERIF = "Georgia,'Times New Roman',serif";
 
 export function emailFor(door: Door, booking: Booking, appUrl: string) {
   const r = booking.request;
   const when = whenLabel(r.when);
+  const { day, clock } = whenParts(r.when);
   const url = `${appUrl}/r/${encodeURIComponent(booking.id)}`;
-  const ask = `${r.guestName} would like ${r.what} for ${r.partySize} on ${when}.`;
-  const subject = `Booking request for ${door.name}: ${r.what}, ${when}, ${r.partySize} ${r.partySize === 1 ? "person" : "people"}`;
+  const people = `${r.partySize} ${r.partySize === 1 ? "person" : "people"}`;
+  const ask = `${r.guestName} would like ${r.what} for ${people}.`;
+  const subject = `Booking request for ${door.name}: ${r.what}, ${when}, ${people}`;
   const text = [
-    `Hello ${door.name},`,
+    `${door.name}`,
+    `${when}`,
     "",
     ask,
-    "Can you take it? Answer with one tap: yes, no, or another time.",
+    "Can you take it? Yes, no, or another time, with one tap:",
     url,
     "",
-    "FindLand sends this for the guest's AI assistant. The guest pays you as usual.",
-    "Demo: this email goes to the FindLand team's inbox, not to the business.",
+    "FindLand asks for the guest's AI assistant. The guest pays you as usual.",
   ].join("\n");
-  const html = `<div style="font:16px/1.5 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:#0B0F17;max-width:520px">
-<p>Hello ${escape(door.name)},</p>
-<p><b>${escape(ask)}</b></p>
-<p>Can you take it? Answer with one tap: yes, no, or another time.</p>
-<p><a href="${escape(url)}" style="display:inline-block;background:#2D5BD7;color:#fff;text-decoration:none;padding:12px 22px;border-radius:999px;font-weight:600">Answer the request</a></p>
-<p style="color:#6B7588;font-size:13px">FindLand sends this for the guest's AI assistant. The guest pays you as usual.<br>Demo: this email goes to the FindLand team's inbox, not to the business.</p>
-</div>`;
+  const place = [door.name, door.town].filter(Boolean).join(" · ");
+  const html = `<!doctype html><html><head><meta name="color-scheme" content="dark"><meta name="supported-color-schemes" content="dark"></head>
+<body style="margin:0;padding:0;background:#06080D">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#06080D;padding:28px 12px"><tr><td align="center">
+<table role="presentation" width="560" cellpadding="0" cellspacing="0" style="width:100%;max-width:560px;background:#0E131D;border-radius:22px;overflow:hidden;border:1px solid #1B2230">
+<tr><td style="padding:0"><img src="${appUrl}/brand/email-sky.png" width="560" alt="" style="display:block;width:100%;height:auto;border:0"></td></tr>
+<tr><td style="padding:18px 28px 0">
+<span style="font:300 60px/1 ${SERIF};color:#EEF2F6;letter-spacing:-1px">${escape(clock)}</span>
+<div style="font:700 17px/1.4 ${SANS};color:#EEF2F6;margin-top:10px">${escape(day)}</div>
+<div style="font:400 15px/1.4 ${SANS};color:#8A94A6">${escape(place)}</div>
+</td></tr>
+<tr><td style="padding:18px 28px 0;font:400 19px/1.5 ${SERIF};color:#DCE3EB">${escape(ask)}</td></tr>
+<tr><td style="padding:6px 28px 0;font:400 15px/1.5 ${SANS};color:#8A94A6">Can you take it? Yes, no, or another time, with one tap.</td></tr>
+<tr><td style="padding:22px 28px 8px"><a href="${escape(url)}" style="display:inline-block;background:#2D5BD7;color:#FFFFFF;text-decoration:none;padding:15px 28px;border-radius:999px;font:600 16px/1 ${SANS}">Answer the request</a></td></tr>
+<tr><td style="padding:26px 28px 24px">
+<img src="${appUrl}/brand/wordmark-frost.png" width="104" alt="FindLand" style="display:block;border:0;height:auto">
+<div style="font:400 12.5px/1.5 ${SANS};color:#6B7588;margin-top:10px">FindLand asks for the guest's AI assistant. The guest pays you as usual.</div>
+</td></tr>
+</table></td></tr></table></body></html>`;
   return { subject, text, html, url };
 }
 
