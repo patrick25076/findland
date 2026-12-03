@@ -113,7 +113,7 @@ async def samples() -> list[dict[str, Any]]:
     """Each sample: title, tool, card kind, arguments, the wire result, the text, and for a booking the answers its
     card gets when it follows itself."""
     fake = FakeUpstream()
-    app = FindLand(fake, clock=lambda: NOW, random=None)
+    app = FindLand(fake, clock=lambda: NOW)
     out: list[dict[str, Any]] = []
 
     async def take(title: str, tool: str, args: dict[str, Any]) -> dict[str, Any]:

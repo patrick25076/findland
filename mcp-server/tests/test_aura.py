@@ -31,19 +31,40 @@ def company(names: list[tuple[str, str]], **more: Any) -> dict[str, Any]:
 
 def test_a_register_entry_matches_its_own_or_a_trade_name_without_the_company_form() -> None:
     own = company_fact("Polar Lapland", "Rovaniemi", {"companies": [company([("Polar Lapland Oy", "1")])]}, READ)
-    assert own["value"] == "Registered as Polar Lapland Oy, Business ID 2261531-3, since 20 April 2009"
+    assert own["value"] == "Registered as Polar Lapland Oy, Business ID 2261531-3, since 20 Apr 2009"
     assert own["license"] == "CC BY 4.0" and own["source"].endswith("businessId=2261531-3")
     trade = company_fact("Pure Lapland", "Rovaniemi", {"companies": [company([("Husky Travels Oy", "1"), ("Pure Lapland", "3")])]}, READ)
     assert trade["value"].startswith("Registered as Husky Travels Oy (trade name Pure Lapland), Business ID 2261531-3")
 
 
-def test_no_match_is_said_plainly_and_a_closed_company_says_so() -> None:
-    other = company_fact("Huskypoint", "Rovaniemi", {"companies": [company([("Husky Point Holding Oy", "1")])]}, READ)
-    assert other["value"] == "No company named Huskypoint in Finland's trade register for Rovaniemi (sole traders are not listed there)"
+def test_a_near_miss_is_no_fact_at_all_only_a_marker() -> None:
+    near = company_fact("Lapland Safaris", "Rovaniemi", {"companies": [company([("Lapland Safaris Group Oy", "1")])]}, READ)
+    assert near == {"about": "register", "status": "not_found"} and "value" not in near
     bankrupt = company_fact(
         "Pure Lapland", "Rovaniemi", {"companies": [company([("Pure Lapland Oy", "1")], companySituations=[{"type": "KONK"}])]}, READ
     )
     assert bankrupt["value"].endswith(", bankrupt")
+
+
+def test_an_active_company_wins_over_an_ended_one_and_an_ended_one_is_never_shown() -> None:
+    ended = {**company([("Pure Lapland Oy", "1")]), "businessId": {"value": "1111111-1"}, "endDate": "2015-01-01"}
+    active = {**company([("Pure Lapland Oy", "1")]), "businessId": {"value": "2222222-2"}}
+    both = company_fact("Pure Lapland", "Rovaniemi", {"companies": [ended, active]}, READ)
+    assert "2222222-2" in both["value"]
+    assert company_fact("Pure Lapland", "Rovaniemi", {"companies": [ended]}, READ)["status"] == "not_found"
+
+
+async def test_a_not_found_register_is_never_said_on_the_card_or_in_the_text() -> None:
+    class Nothing(FakeContext):
+        async def company(self, name: str, town: str) -> dict[str, Any] | None:
+            return dict(aura.NOT_FOUND)
+
+    real = {**FakeUpstream().businesses["door-northwind-huskies"], "website": "https://northwind.fi"}
+    real["facts"] = [{**f, "source": "https://northwind.fi/"} for f in real["facts"]]
+    env = await FindLand(FakeUpstream([real]), clock=lambda: NOW, context=Nothing()).call("get_business", {"id": "door-northwind-huskies"})
+    assert env.data is not None and env.data["register"] == "not_found"
+    assert not [f for f in env.data["facts"] if f["about"] == "register"]
+    assert "No company" not in text_answer(env) and "register" not in "".join(p["text"] for p in env.data["prose"]).lower()
 
 
 def test_the_forecast_is_read_for_the_hour_asked_and_nothing_else() -> None:
@@ -59,6 +80,20 @@ def test_the_forecast_is_read_for_the_hour_asked_and_nothing_else() -> None:
     assert fact["license"] == "CC BY 4.0" and fact["via"] == "Aura"
     assert weather_fact("Rovaniemi", AT, {"rows": [{**rows[0], "value": float("nan")}]}) is None
     assert weather_fact("Rovaniemi", AT, {"rows": []}) is None
+
+
+def test_a_missing_sky_or_wind_leaves_out_only_that_part() -> None:
+    assert AT is not None
+    t = "2026-12-04T08:00:00Z"
+    rows = [
+        {"time": t, "parameter": "Temperature", "value": -5.55},
+        {"time": t, "parameter": "WeatherSymbol3", "value": float("nan")},
+        {"time": t, "parameter": "WindSpeedMS", "value": 2.1},
+    ]
+    fact = weather_fact("Rovaniemi", AT, {"rows": rows})
+    assert fact is not None and fact["value"] == "Forecast for Fri 4 Dec 10:00 in Rovaniemi: -6 °C, wind 2 m/s"
+    no_wind = weather_fact("Rovaniemi", AT, {"rows": [rows[0], {**rows[2], "value": float("inf")}]})
+    assert no_wind is not None and no_wind["value"] == "Forecast for Fri 4 Dec 10:00 in Rovaniemi: -6 °C"
 
 
 def scripted(prh: Any, aura_answer: Any, seen: list[httpx.Request]) -> httpx.MockTransport:
@@ -186,3 +221,53 @@ async def test_the_teams_demo_business_is_never_looked_up_in_the_register() -> N
     ctx = FakeContext()
     await FindLand(FakeUpstream([demo]), clock=lambda: NOW, context=ctx).call("get_business", {"id": "door-northwind-huskies"})
     assert ctx.calls == []
+
+
+async def test_one_lookup_failing_keeps_the_other() -> None:
+    class Half(FakeContext):
+        async def company(self, name: str, town: str) -> dict[str, Any] | None:
+            raise RuntimeError("broken")
+
+    real = {**FakeUpstream().businesses["door-northwind-huskies"], "website": "https://northwind.fi"}
+    real["facts"] = [{**f, "source": "https://northwind.fi/"} for f in real["facts"]]
+    env = await FindLand(FakeUpstream([real]), clock=lambda: NOW, context=Half()).call(
+        "get_business", {"id": "door-northwind-huskies", "when": "2026-12-04T10:00"}
+    )
+    assert env.data is not None and [f["about"] for f in env.data["facts"]][-1] == "weather"
+
+
+async def test_an_unreadable_answer_is_no_fact_not_an_error() -> None:
+    async def odd(request: httpx.Request) -> httpx.Response:
+        return httpx.Response(200, json={"companies": [{"names": [{"name": "Pure Lapland Oy", "type": "1"}], "businessId": "x"}]})
+
+    assert await OpenData(transport=scripted(odd, {"rows": "nope"}, [])).company("Pure Lapland", "Rovaniemi") is None
+
+
+async def test_a_search_and_the_business_opened_right_after_share_one_register_call() -> None:
+    seen: list[httpx.Request] = []
+
+    async def slow(request: httpx.Request) -> httpx.Response:
+        await asyncio.sleep(0.2)
+        return httpx.Response(200, json={"companies": [company([("Pure Lapland Oy", "1")])]})
+
+    o = OpenData(transport=scripted(slow, {}, seen))
+    a, b = await asyncio.gather(o.company("Pure Lapland", "Rovaniemi"), o.company("Pure Lapland", "Rovaniemi"))
+    assert a == b and a is not None and len(seen) == 1
+
+
+async def test_one_get_business_makes_one_forecast_call_and_made_up_businesses_none_to_the_register() -> None:
+    real = {**FakeUpstream().businesses["door-northwind-huskies"], "website": "https://northwind.fi"}
+    real["facts"] = [{**f, "source": "https://northwind.fi/"} for f in real["facts"]]
+    ctx = FakeContext()
+    f = FindLand(FakeUpstream([real]), clock=lambda: NOW, context=ctx)
+    await f.call("find_businesses", {"query": "husky safari", "town": "Rovaniemi"})
+    ctx.calls.clear()
+    await f.call("get_business", {"id": "door-northwind-huskies", "when": "2026-12-04T10:00"})
+    assert [c[0] for c in ctx.calls].count("weather") == 1
+    samples = FakeContext()
+    g = FindLand(FakeUpstream(), clock=lambda: NOW, context=samples)
+    await g.call("find_businesses", {"query": "husky safari", "town": "Rovaniemi"})
+    samples.calls.clear()
+    await g.call("get_business", {"id": "door-northwind-huskies", "when": "2026-12-04T10:00"})
+    await asyncio.sleep(0)
+    assert [c[0] for c in samples.calls] == ["weather"]  # no register lookup, and one forecast call

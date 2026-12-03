@@ -1,9 +1,9 @@
-"""The ranking: Patrick's rules kept, the reasons a card shows, the seeded shuffle."""
+"""The ranking: Patrick's rules kept, the reasons a card shows, ties in the FindLand app's own order."""
 
 from datetime import UTC, datetime
 from typing import Any
 
-from findland_mcp.rank import Ask, helsinki_time, normalise, rank, seed_for, suggest_times
+from findland_mcp.rank import Ask, helsinki_time, normalise, rank, suggest_times
 
 NOW = datetime(2026, 12, 3, 9, 30, tzinfo=UTC)
 FRI_9 = "2026-12-04T09:00"
@@ -34,19 +34,14 @@ def test_fits_then_bookable_then_reliability_then_ties() -> None:
         biz("slow", answerRate=0.2),
         biz("fast", answerRate=0.9),
     ]
-    assert order(businesses, Ask("plumber", when=FRI_9), random=lambda: 0.0) == ["fast", "slow", "facts", "closed"]
+    assert order(businesses, Ask("plumber", when=FRI_9)) == ["fast", "slow", "facts", "closed"]
 
 
-def test_ties_use_the_injected_random_source() -> None:
-    values = iter([0.9, 0.1, 0.5])
-    assert order([biz("a"), biz("b"), biz("c")], Ask("plumber"), random=lambda: next(values)) == ["b", "c", "a"]
-
-
-def test_the_seeded_shuffle_is_stable_for_a_request_and_ignores_input_order() -> None:
-    ask = Ask("plumber", town="Helsinki", when=FRI_9)
-    first = order([biz(x) for x in "abcdef"], ask)
-    assert order([biz(x) for x in "fedcba"], ask) == first[:5]
-    assert seed_for(ask, NOW.date()) != seed_for(Ask("electrician"), NOW.date())
+def test_ties_keep_the_findland_apps_order_its_search_relevance() -> None:
+    # The app found the aurora tour first for "Northern Lights"; a trekking firm that also matched stays after it.
+    found = [biz("aurora-tours"), biz("patagonia-treks"), biz("lake-cabins")]
+    assert order(found, Ask("Northern Lights", town="Rovaniemi")) == ["aurora-tours", "patagonia-treks", "lake-cabins"]
+    assert order(list(reversed(found)), Ask("Northern Lights", town="Rovaniemi")) == ["lake-cabins", "patagonia-treks", "aurora-tours"]
 
 
 def test_a_price_a_fee_or_a_wallet_never_moves_a_place() -> None:

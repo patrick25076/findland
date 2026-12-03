@@ -17,7 +17,7 @@ import uuid
 from collections import OrderedDict
 from collections.abc import Awaitable, Callable, Mapping
 from dataclasses import dataclass
-from datetime import UTC, datetime
+from datetime import UTC, datetime, timedelta
 from typing import Any, Final, Literal
 
 from pydantic import BaseModel, ConfigDict, Field, ValidationError
@@ -30,12 +30,14 @@ from findland_mcp.log import REQUEST_ID, emit
 from findland_mcp.rank import Ask, Local, helsinki_time, normalise, rank
 from findland_mcp.receipts import Receipts
 from findland_mcp.upstream import DEADLINE, Failed, Reply, Upstream
-from findland_mcp.views import CHANNELS, booking_view, business_view, comparison_view, line, made_up, said, sample
+from findland_mcp.views import CHANNELS, GUEST_REASONS, NOT_NOW, booking_view, business_view, comparison_view, line, made_up, said, sample
 
 ISO: Final = r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(:\d{2}(\.\d+)?)?(Z|[+-]\d{2}:\d{2})?$"
 ID: Final = r"^[A-Za-z0-9_.:-]{1,120}$"
 MAX_FIELDS: Final = 5
 MAX_KEYS: Final = 10_000
+KEY_LIFETIME: Final = timedelta(minutes=15)  # a retry storm is covered; a real request later is a new one
+OPEN_STATUSES: Final = frozenset({"requested", "sent_to_owner", "counter_offer", "confirmed", "in_window"})
 PREFETCH: Final = 3
 SOURCES: Final = "Every fact has a source link and the time it was read: when you tell the user a fact, show its source link next to it."
 
@@ -71,7 +73,7 @@ class RequestArgs(Args):
     idempotency_key: str | None = Field(
         default=None,
         pattern=r"^[A-Za-z0-9_.:-]{8,120}$",
-        description="Optional. The same key, or the same arguments without a key, never sends a second request.",
+        description="Optional. The same key, or the same arguments without a key, replays an open booking instead of asking twice.",
     )
     area: str | None = Field(default=None, max_length=80, description="Optional. Where the job is, for a home visit: a district or town.")
 
@@ -104,7 +106,7 @@ TOOLS: Final[dict[str, ToolDef]] = {
             "Find local businesses in Finland",
             "Find local businesses in Finland that take bookings only by phone or email: plumbers, electricians, "
             "tours, saunas, small shops. Returns up to 5, best fit first: fits the time asked (Helsinki time) and the "
-            "party size, then can be asked now, then how reliably the owner answers; ties are shuffled; places are "
+            "party size, then can be asked now, then how reliably the owner answers; ties keep the FindLand app's relevance order; places are "
             f"never sold. Each result says why it is placed where it is. {SOURCES} Use a result's id with "
             "get_business or request_booking.",
             FindArgs,
@@ -129,7 +131,7 @@ TOOLS: Final[dict[str, ToolDef]] = {
             "once with a booking id and the status sent_to_owner, or a refusal with the reason and the next step. "
             "Then call get_booking every 10 seconds until the status is confirmed, in_window, charged, declined, "
             "counter_offer, cancelled or refused, and tell the user you are waiting for the owner. Sending the same "
-            "arguments again never sends a second request.",
+            "arguments again while that booking is open replays it, never a second request.",
             RequestArgs,
             "write",
             "booking",
@@ -190,11 +192,23 @@ def fingerprint(a: RequestArgs) -> str:
     return hashlib.sha256(basis.encode()).hexdigest()
 
 
-def request_key(a: RequestArgs) -> str:
-    """The idempotency key sent to the FindLand app, always derived from the request (and the caller's key, when
-    one is given), so the same request sent again replays, and a key can never fetch another request's booking."""
-    basis = f"{a.idempotency_key}|{fingerprint(a)}" if a.idempotency_key else fingerprint(a)
-    return "fl-" + hashlib.sha256(basis.encode()).hexdigest()[:32]
+def request_base(a: RequestArgs) -> str:
+    """The request itself (and the caller's key, when one is given): what a retry has in common with the first try."""
+    return f"{a.idempotency_key}|{fingerprint(a)}" if a.idempotency_key else fingerprint(a)
+
+
+def request_key(a: RequestArgs, generation: str) -> str:
+    """The idempotency key sent to the FindLand app: the request plus its generation. The app answers a key it has
+    seen with that booking, whatever its state, so a new generation is what lets the same request be asked again."""
+    return "fl-" + hashlib.sha256(f"{request_base(a)}|{generation}".encode()).hexdigest()[:32]
+
+
+@dataclass
+class Sent:
+    """The key a request was last sent with, and when that key was made."""
+
+    key: str
+    at: datetime
 
 
 UNKNOWN_HINT: Final[dict[str, str]] = {
@@ -245,7 +259,7 @@ def same_request(reply: Mapping[str, Any], sent: Mapping[str, Any]) -> bool:
 
 
 class FindLand:
-    """The tools' logic. `upstream` is the FindLand app's MCP (or the fake); `clock` and `random` are for tests."""
+    """The tools' logic. `upstream` is the FindLand app's MCP (or the fake); `clock` is for tests."""
 
     def __init__(
         self,
@@ -253,7 +267,6 @@ class FindLand:
         *,
         handler_timeout: float = 50.0,
         clock: Callable[[], datetime] = lambda: datetime.now(UTC),
-        random: Callable[[], float] | None = None,
         receipts: Receipts | None = None,
         limiter: Limiter | None = None,
         context: Context | None = None,
@@ -263,6 +276,7 @@ class FindLand:
         self.receipts = receipts
         self.limiter = limiter
         self._keys: OrderedDict[str, str] = OrderedDict()  # a caller's idempotency key -> the request it was used for
+        self._sent: OrderedDict[str, Sent] = OrderedDict()  # request_base -> the key it was last sent with
         self._businesses: Cache[Mapping[str, Any]] = Cache(seconds=60)
         self.context = context  # Finnish public context (aura.py); None: no extra facts
         self.context_wait = context_wait
@@ -270,7 +284,6 @@ class FindLand:
         self._background: set[asyncio.Task[Any]] = set()
         self.handler_timeout = handler_timeout
         self.clock = clock
-        self.random = random
         self._handlers: dict[str, Callable[[Any, str], Awaitable[Envelope]]] = {
             "find_businesses": self.find_businesses,
             "get_business": self.get_business,
@@ -350,30 +363,27 @@ class FindLand:
         raw = got.data.get("businesses")
         businesses = [b for b in raw if isinstance(b, Mapping)] if isinstance(raw, list) else []
         now = self.clock()
-        ranking = rank(businesses, ask, now=now, random=self.random)
+        ranking = rank(businesses, ask, now=now)
         for r in ranking.ranked[:PREFETCH]:  # the register entries of the first rows, read before anyone opens one
             name, town, bid = line(r.business.get("name"), 80), line(r.business.get("town"), 60), str(r.business.get("doorId") or "")
-            if name and town and bid:
+            if name and town and bid and not made_up(r.business):  # sample and demo businesses are never looked up
                 self._names.put(bid, (name, town))
-                if not made_up(r.business):
-                    self._later(self._company(name, town))
+                self._later(self._company(name, town))
         data = comparison_view(ranking, ask, now=now)
         mode = self._mode([r["sample"] for r in data["results"]])
         return Envelope(ok=True, type="comparison", mode=mode, say=find_sentence(data), data=data, request_id=rid)
 
     async def get_business(self, a: BusinessArgs, rid: str) -> Envelope:
         at = helsinki_time(a.when) if a.when else None
-        _, known = self._names.get(a.id)
-        early = self._later(self._public_facts(*known, at, check_register=True)) if known else None  # alongside get_door
+        _, known = self._names.get(a.id)  # a real business seen in a search: its lookups start alongside get_door
+        lookup = self._later(self._public_facts(*known, at, check_register=True)) if known else None
         got = await self.upstream.call("get_door", {"doorId": a.id}, write=False)
         if isinstance(got, Failed) or got.is_error:
             return self._failed(got, "business", rid, tool="get_business")
-        name, town = line(got.data.get("name"), 80), line(got.data.get("town"), 60)
-        if early is None or known != (name, town):
-            early = self._later(self._public_facts(name, town, at, check_register=not made_up(got.data)))
-        elif made_up(got.data):
-            early = self._later(self._public_facts(name, town, at, check_register=False))
-        extra = await self._within(early)
+        if lookup is None:  # one lookup per call; a renamed business keeps the search's name until the next search
+            name, town = line(got.data.get("name"), 80), line(got.data.get("town"), 60)
+            lookup = self._later(self._public_facts(name, town, at, check_register=not made_up(got.data)))
+        extra = await self._within(lookup)
         view = business_view(got.data, now=self.clock(), extra=extra)
         mode = self._mode([view["sample"]])
         return Envelope(ok=True, type="business", mode=mode, say=business_sentence(view), data=view, request_id=rid)
@@ -404,9 +414,16 @@ class FindLand:
             "when": local_when(a.when),
             "partySize": a.party_size,
             "guestName": a.guest_name,
-            "idempotencyKey": request_key(a),
         }
+        up["idempotencyKey"], reused = self._key_for(a)
         got = await self.upstream.call("request_booking", up, write=True)
+        status = got.data.get("status") if isinstance(got, Reply) else None
+        if reused and isinstance(status, str) and status not in OPEN_STATUSES:
+            # The FindLand app answers a key it has seen with that booking, whatever its state. A booking that is over
+            # (cancelled, declined, refused, charged) is not what a guest asking again wants: this is a new request.
+            emit("booking.asked_again", {"was": status})
+            up["idempotencyKey"] = self._new_key(a, self.clock())
+            got = await self.upstream.call("request_booking", up, write=True)
         if isinstance(got, Reply) and not got.is_error and not same_request(got.data, up):
             return self._refused("booking", Code.KEY_REUSED, rid, reason="The answer was for another request, so it is not shown.")
         return self._booking(got, found.data, rid, tool="request_booking")
@@ -463,6 +480,25 @@ class FindLand:
         business = await self._business_of(got)
         return self._booking(got, business, rid, tool="cancel_booking")
 
+    # ---------- repeat-safe keys ----------
+
+    def _key_for(self, a: RequestArgs) -> tuple[str, bool]:
+        """The key to send, and whether it was sent before. Within KEY_LIFETIME the same request gets the same key,
+        so a retry (a second press, a lost answer) replays the booking it made; later it is a new request."""
+        base, now = request_base(a), self.clock()
+        sent = self._sent.get(base)
+        if sent is not None and now - sent.at < KEY_LIFETIME:
+            return sent.key, True
+        return self._new_key(a, now), False
+
+    def _new_key(self, a: RequestArgs, now: datetime) -> str:
+        base = request_base(a)
+        self._sent[base] = Sent(key=request_key(a, uuid.uuid4().hex), at=now)
+        self._sent.move_to_end(base)
+        while len(self._sent) > MAX_KEYS:
+            self._sent.popitem(last=False)
+        return self._sent[base].key
+
     # ---------- Finnish public context (aura.py) ----------
 
     def _later(self, work: Awaitable[Any]) -> asyncio.Task[Any]:
@@ -486,8 +522,11 @@ class FindLand:
             jobs.append(self._company(name, town))
         if at and town:
             jobs.append(self._weather(town, at))
-        found = await asyncio.gather(*jobs)
-        return [f for f in found if f]
+        found = await asyncio.gather(*jobs, return_exceptions=True)
+        for f in found:
+            if isinstance(f, BaseException):  # one lookup failing never drops the other
+                emit("context.failed", {"error": type(f).__name__})
+        return [f for f in found if isinstance(f, dict)]
 
     async def _company(self, name: str, town: str) -> dict[str, Any] | None:
         return await self.context.company(name, town) if self.context else None
@@ -554,8 +593,11 @@ class FindLand:
         message = str(got.data.get("error") or "")
         if re.match(r"No (door|booking) with id", message):
             return self._refused(kind, Code.NOT_FOUND, rid)  # never echo the id back
-        emit("upstream.refused", {"tool": tool, "detail": line(message, 120)})  # its words go to the log, not the answer
-        return self._refused(kind, Code.UPSTREAM_REFUSED, rid)
+        emit("upstream.refused", {"tool": tool, "detail": line(message, 120)})
+        known = next((plain for pattern, plain in KNOWN_REFUSALS if pattern.search(message)), None)
+        if known is None and any(p.search(message) for p, _ in GUEST_REASONS):
+            known = said(message)  # a business that cannot take requests, in a guest's words
+        return self._refused(kind, Code.UPSTREAM_REFUSED, rid, reason=known)
 
     def _refused(
         self,
@@ -587,11 +629,31 @@ def say_refusal(reason: str, hint: str) -> str:
     return f"Refused: {reason} Next: {hint}"
 
 
-def plain_why(why: object) -> str | None:
-    """Why a business cannot be booked, in the guest's words: a limit (party size, hours) is said; that the owner
-    has not claimed or has paused the listing is not (the next step says to book with them directly)."""
+DIRECT: Final = "Book with them directly by phone or email."
+# The FindLand app's refusals (src/flow/booking-flow.ts FlowError messages) that are safe to say, in plain words.
+# Anything else stays the generic UPSTREAM_REFUSED; its own words go to the log only.
+KNOWN_REFUSALS: Final = (
+    (re.compile(r"booking is charged, cannot cancel"), "This booking is already paid and can no longer be cancelled."),
+    (re.compile(r"booking is (declined|refused), cannot cancel"), "The business said no to this booking, so there is nothing to cancel."),
+    (re.compile(r"booking is \w+, cannot answer"), "This booking can no longer be answered."),
+)
+
+
+def unbookable(why: object) -> tuple[Literal["limit", "not_now", "direct"], str | None]:
+    """Why a business cannot be booked, sorted for a guest (from the FindLand app's whyNot sentences):
+    `limit` a day, hour or party size, said as it is; `not_now` paused, switched off or out of credit, said only as
+    NOT_NOW (never a word about wallets); `direct` not on FindLand at all (unclaimed, or no reason given)."""
     text = said(why)
-    return None if not text or re.search(r"claimed|switched|paused|facts only", text, re.IGNORECASE) else text
+    if re.search(r"takes (bookings only|at most)", text):
+        return "limit", text.replace("The owner takes", "This business takes")
+    if re.search(r"switched|paused|right now|credit|wallet", text, re.IGNORECASE):
+        return "not_now", NOT_NOW
+    return "direct", None
+
+
+def plain_why(why: object) -> str | None:
+    """The refusal's reason for a business that cannot be booked: the limit, or NOT_NOW; None for the default."""
+    return unbookable(why)[1]
 
 
 def find_sentence(d: Mapping[str, Any]) -> str:
@@ -606,10 +668,16 @@ def find_sentence(d: Mapping[str, Any]) -> str:
 
 
 def business_sentence(v: Mapping[str, Any]) -> str:
+    who = f"{v['name']} in {v['town']}"
     if v["bookable"]:
         reach = CHANNELS[v["reach_by"]][2] if v.get("reach_by") in CHANNELS else ""
-        return f"{v['name']} in {v['town']} takes requests through FindLand. {reach}".strip()
-    return f"{v['name']} in {v['town']}. Book with them directly by phone or email."
+        return f"{who} takes requests through FindLand. {reach}".strip()
+    kind, text = unbookable(v.get("why_not"))
+    if kind == "limit" and text:
+        times = v.get("times") or []
+        nxt = f" The next possible time is {times[0]['label']}." if times and "people" not in text else ""
+        return f"{who}. {text}{nxt}"
+    return f"{who}. {NOT_NOW if kind == 'not_now' else DIRECT}"
 
 
 def first_offer(r: Mapping[str, Any]) -> str:
@@ -631,6 +699,7 @@ def text_answer(env: Envelope) -> str:
     what can be booked, the mode and the ranking reasons stay in structuredContent."""
     lines = [env.say]
     d = env.data or {}
+    sample_note = env.mode == "fixture" and env.type in ("comparison", "business", "booking") and bool(d)
     if env.type == "comparison" and env.ok:
         for r in d.get("results", []):
             lines.append(" ".join(p for p in (f"{r['rank']}. {r['name']}, {r['town']}.", first_offer(r), f"id: {r['id']}") if p))
@@ -654,4 +723,6 @@ def text_answer(env: Envelope) -> str:
         lines.append(f"Booking id: {d.get('id')}.")
         if d.get("next_step"):
             lines.append(f"Next: {d['next_step']}")
+    if sample_note:  # text-only hosts have no card to say it; live answers never carry it
+        lines.append("These are sample businesses, not real ones.")
     return "\n".join(lines)

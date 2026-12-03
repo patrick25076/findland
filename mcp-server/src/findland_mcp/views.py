@@ -9,7 +9,7 @@ from collections.abc import Mapping, Sequence
 from datetime import datetime
 from typing import Any, Final
 
-from findland_mcp.rank import DAY_NAMES, HELSINKI, Ask, Local, Ranked, Ranking, facts_of, helsinki_time, limits_of, suggest_times
+from findland_mcp.rank import DAY_NAMES, HELSINKI, Ask, Local, Ranked, Ranking, facts_of, helsinki_time, limits_of, normalise, suggest_times
 
 LOGO: Final = re.compile(r"data:image/(png|jpeg|webp|gif|svg\+xml);base64,[A-Za-z0-9+/=]+")
 ACCENT: Final = re.compile(r"#[0-9a-fA-F]{6}")
@@ -29,7 +29,10 @@ DAYS_LONG: Final = {
 # The facts the prose names, in this order, and how it introduces each (the value is the business's own words).
 PROSE: Final = (("offer", ""), ("area", "Covers "), ("hours", "Open "), ("price", ""), ("register", ""), ("weather", ""))
 LOWER: Final = frozenset({"Daily", "Every", "Weekdays", "Weekends", "Mostly", "Usually"})
-FINAL: Final = frozenset({"confirmed", "in_window", "charged", "declined", "counter_offer", "cancelled", "refused"})
+# Where a booking card stops following. Not `confirmed` or `in_window`: a yes is followed through the cancel window
+# to `charged` (the fee leaving the wallet; the FindLand app moves `confirmed` to `in_window` at once). For a
+# business with no owner on FindLand (`claimed: false`) nothing follows a yes, so there `confirmed` is the end.
+FINAL: Final = frozenset({"charged", "declined", "counter_offer", "cancelled", "refused"})
 
 
 def line(value: object, limit: int = 160) -> str:
@@ -38,10 +41,26 @@ def line(value: object, limit: int = 160) -> str:
     return flat if len(flat) <= limit else flat[: limit - 1].rstrip() + "…"
 
 
+NOT_NOW: Final = "This business is not taking requests through FindLand right now."
+NOT_ON_FINDLAND: Final = "This business does not take bookings through FindLand."
+# The FindLand app's own reasons (src/app/api/mcp/tools.ts whyNotBookable, src/flow/booking-flow.ts refusalFor) as a
+# guest reads them. Wallets, credits and pauses are the owner's business: a guest only hears NOT_NOW.
+GUEST_REASONS: Final = (
+    (re.compile(r"wallet|credit|paused|switched (this door )?off|door is (switched )?off|right now", re.IGNORECASE), NOT_NOW),
+    (re.compile(r"not claimed|has not claimed", re.IGNORECASE), NOT_ON_FINDLAND),
+    (re.compile(r"^door not found", re.IGNORECASE), "This business is not on FindLand."),
+)
+_DOOR: Final = re.compile(r"\b([Dd])oor(s?)\b")
+
+
 def said(value: object, limit: int = 200) -> str:
-    """A sentence from the FindLand app (a refusal's reason, why a business cannot be asked), in the words a guest
-    reads: that app calls a listing a door."""
-    return line(value, limit).replace("this door", "this listing").replace("This door", "This listing")
+    """A sentence from the FindLand app (a refusal's reason, why a business cannot be asked) in a guest's words:
+    its known internal reasons mapped (GUEST_REASONS), and "door", its word for a business, never shown."""
+    text = line(value, limit)
+    for pattern, guest in GUEST_REASONS:
+        if pattern.search(text):
+            return guest
+    return _DOOR.sub(lambda m: ("B" if m.group(1) == "D" else "b") + ("usinesses" if m.group(2) else "usiness"), text)
 
 
 def https(url: object) -> str | None:
@@ -212,9 +231,13 @@ def business_view(
     ask: Ask | None = None,
     extra: Sequence[Mapping[str, Any]] = (),
 ) -> dict[str, Any]:
-    """`extra`: facts from Finland's public data (the register entry, the forecast), shown like the business's own."""
+    """`extra`: facts from Finland's public data (the register entry, the forecast), shown like the business's own.
+    A register lookup that found nothing is only `register: "not_found"`, never a fact."""
     facts = [fact_view(f) for f in facts_of(b) if f.get("about") not in ("logo", "image")]
-    facts += [fact_view(f) for f in extra]
+    facts += [fact_view(f) for f in extra if f.get("value")]
+    register = next(
+        ("found" if f.get("value") else str(f.get("status") or "") or None for f in extra if f.get("about") == "register"), None
+    )
     name = line(b.get("name"), 80)
     town = line(b.get("town"), 60)
     method = line(b.get("takesBookingsBy") or b.get("bookingMethod"), 20)
@@ -240,6 +263,7 @@ def business_view(
         "why_not": said(b.get("whyNot")) or None,
         "claimed": b.get("claimed") if isinstance(b.get("claimed"), bool) else None,
         "reach_by": channel_of(b),
+        "register": register,
         "facts": facts,
         "prose": parts,
         "notes": notes,
@@ -285,10 +309,30 @@ def title_of(ask: Ask) -> str:
     return head
 
 
+def _words(text: str) -> set[str]:
+    return {w for w in re.split(r"[^\w]+", normalise(text)) if len(w) >= 3}
+
+
+def matching_first(offers: list[dict[str, Any]], query: str) -> list[dict[str, Any]]:
+    """The offer that shares the most words with the request first (a row shows its first offer); "light" matches
+    "lights". No word in common: the business's own order."""
+    asked = _words(query)
+
+    def overlap(o: Mapping[str, Any]) -> int:
+        have = _words(str(o.get("name") or ""))
+        return sum(1 for a in asked if any(h.startswith(a[:5]) or a.startswith(h[:5]) for h in have if len(h) >= 4 or h == a))
+
+    if not offers or not asked:
+        return offers
+    best = max(range(len(offers)), key=lambda i: (overlap(offers[i]), -i))
+    return offers if overlap(offers[best]) == 0 else [offers[best], *offers[:best], *offers[best + 1 :]]
+
+
 def comparison_view(ranking: Ranking, ask: Ask, *, now: datetime) -> dict[str, Any]:
     rows = [business_view(r.business, now=now, ranked=r, ask=ask) for r in ranking.ranked]
     for i, row in enumerate(rows, start=1):
         row["rank"] = i
+        row["offers"] = matching_first(row["offers"], ask.query)
     return {
         "title": title_of(ask),
         "request": {"query": ask.query, "town": ask.town, "when": ask.when, "party_size": ask.party_size},
@@ -377,7 +421,8 @@ def booking_view(bk: Mapping[str, Any], business: Mapping[str, Any] | None) -> d
         say = f"The owner offered {other.label()} instead."
     reason = said(bk.get("reason") or bk.get("refusedReason")) or None
     if status == "refused" and reason:
-        say = f'Refused. The reason given: "{reason}"'  # their words, quoted as data
+        ours = reason in (guest for _, guest in GUEST_REASONS)
+        say = f"Refused. {reason}" if ours else f'Refused. The reason given: "{reason}"'  # their words, quoted as data
     until = helsinki_time(str(bk.get("cancelUntil"))) if bk.get("cancelUntil") else None
     if status == "in_window" and until:
         say = f"The owner said yes. The guest can cancel until {until.hour:02d}:{until.minute:02d}."
@@ -387,7 +432,7 @@ def booking_view(bk: Mapping[str, Any], business: Mapping[str, Any] | None) -> d
     return {
         "id": line(bk.get("bookingId") or bk.get("id"), 120),
         "status": status,
-        "final": status in FINAL or (open_door and status == "confirmed"),  # no wallet steps follow an unclaimed yes
+        "final": status in FINAL or (open_door and status == "confirmed"),
         "say": say,
         "tone": tone,
         "steps": [

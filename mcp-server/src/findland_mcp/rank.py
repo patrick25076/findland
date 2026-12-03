@@ -1,22 +1,21 @@
-"""FindLand's ranking, with the reasons a card can show. Pure functions: no I/O, the clock and the random source
-are arguments.
+"""FindLand's ranking, with the reasons a card can show. Pure functions: no I/O, the clock is an argument.
 
 Patrick's rules (findland `src/doors/find-and-rank.ts`), kept as they are:
 1. A business over its party limit is left out, with the reason.
 2. Order: fits the request (the time asked, read as Helsinki time, inside the owner's days and hours), then
-   bookable now, then how reliably the owner answers (no history counts as 0.5), then a shuffle of the ties.
+   bookable now, then how reliably the owner answers (no history counts as 0.5), then the FindLand app's own
+   order (its search relevance) for ties.
 3. Nothing here reads a price, a fee or a wallet balance: no position can be bought.
 
 Added here: the parts of each place as short chips (fits the time, in the area asked, bookable now, answers fast,
-facts with sources, facts read recently), and a seeded shuffle, so the same request on the same day gives the same
-order while ties still rotate across requests and days. Tests pass their own random source.
+facts with sources, facts read recently). Ties keep the order the FindLand app found them in: its search puts the
+best match for the words first (an aurora tour before a trekking firm for "Northern Lights"), and a shuffle would
+throw that away.
 """
 
-import hashlib
-import random as _random
 import re
 import unicodedata
-from collections.abc import Callable, Mapping, Sequence
+from collections.abc import Mapping, Sequence
 from dataclasses import dataclass, field
 from datetime import UTC, date, datetime, timedelta
 from typing import Any, Final
@@ -98,7 +97,7 @@ class Ranking:
     ranked: tuple[Ranked, ...]
     left_out: tuple[LeftOut, ...] = ()
     more: int = 0  # how many fitted past the cap
-    order: str = field(default="fits the time, then bookable now, then how reliably the owner answers, then a shuffle of ties")
+    order: str = field(default="fits the time, then bookable now, then how reliably the owner answers, then the search's own order")
 
 
 # ---------- reading the request ----------
@@ -242,28 +241,19 @@ def chips_of(why: Why, b: Mapping[str, Any], at: Local | None) -> tuple[dict[str
 # ---------- the order ----------
 
 
-def seed_for(ask: Ask, today: date) -> int:
-    """The same request on the same Helsinki day gets the same order of ties."""
-    key = "|".join([normalise(ask.query), normalise(ask.town or ""), ask.when or "", str(ask.party_size or ""), today.isoformat()])
-    return int.from_bytes(hashlib.sha256(key.encode()).digest()[:8], "big")
-
-
 def rank(
     businesses: Sequence[Mapping[str, Any]],
     ask: Ask,
     *,
     now: datetime,
-    random: Callable[[], float] | None = None,
     max_results: int = MAX_RESULTS,
 ) -> Ranking:
-    """Order the businesses the FindLand app found for `ask`. `random` breaks ties when given (tests); otherwise
-    each business's tie value comes from the request's seed and its own id, so input order does not matter."""
+    """Order the businesses the FindLand app found for `ask`, in the order it found them for ties."""
     at = helsinki_time(ask.when) if ask.when else None
-    seed = seed_for(ask, now.astimezone(HELSINKI).date())
     town = normalise(ask.town) if ask.town else None
-    scored: list[tuple[tuple[int, int, float, float], Ranked]] = []
+    scored: list[tuple[tuple[int, int, float, int], Ranked]] = []
     left: list[LeftOut] = []
-    for b in businesses:
+    for found_at, b in enumerate(businesses):
         bid = str(b.get("doorId") or b.get("id") or "")
         lim = limits_of(b)
         too_many = over_party(lim, ask.party_size)
@@ -284,8 +274,7 @@ def rank(
         )
         upstream_why = b.get("whyNot") if isinstance(b.get("whyNot"), str) else None
         why_not = None if bookable else (upstream_why or hours_why)
-        tie = random() if random is not None else _random.Random(f"{seed}:{bid}").random()  # noqa: S311  a fair tie order, not a secret
-        key = (0 if fits is not False else 1, 0 if bookable else 1, -why.reliability, tie)
+        key = (0 if fits is not False else 1, 0 if bookable else 1, -why.reliability, found_at)
         scored.append((key, Ranked(business=b, why=why, chips=chips_of(why, b, at), why_not=why_not)))
     scored.sort(key=lambda x: x[0])
     ranked = tuple(r for _, r in scored)

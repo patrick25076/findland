@@ -41,9 +41,11 @@ async def test_tools_cards_and_a_call_over_streamable_http() -> None:
             "cancel_booking",
         ]
         resources = (await c.list_resources()).resources
-        assert {str(r.uri) for r in resources} == {f"ui://findland/{k}-v1.html" for k in ("comparison", "business", "booking")}
-        read = await c.read_resource("ui://findland/comparison-v1.html")
+        assert {str(r.uri) for r in resources} == {f"ui://findland/{k}-v2.html" for k in ("comparison", "business", "booking")}
+        read = await c.read_resource("ui://findland/comparison-v2.html")
         assert read.contents[0].mime_type == "text/html;profile=mcp-app"
+        old = await c.read_resource("ui://findland/comparison-v1.html")  # a host that kept v1 gets today's card
+        assert old.contents[0].text == read.contents[0].text
         got = await c.call_tool("find_businesses", {"query": "leaking pipe", "town": "Helsinki"})
         assert got.structured_content is not None and got.structured_content["type"] == "comparison"
         assert got.content[0].text.startswith("Found") and "Mode:" not in got.content[0].text

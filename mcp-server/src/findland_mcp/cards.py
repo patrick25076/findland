@@ -23,7 +23,7 @@ from findland_mcp.contracts import Kind
 
 EXTENSION: Final = "io.modelcontextprotocol/ui"
 MIME: Final = "text/html;profile=mcp-app"
-VERSION: Final = 1
+VERSION: Final = 2
 KINDS: Final[tuple[Kind, ...]] = ("comparison", "business", "booking")
 OLD: Final = re.compile(r"ui://findland/(comparison|business|booking)-v\d+\.html")
 TEMPLATE: Final = (Path(__file__).parent / "card.html").read_text(encoding="utf-8")

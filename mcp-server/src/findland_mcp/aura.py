@@ -15,10 +15,10 @@ calls per minute for this process. One log line per outside call, like the FindL
 
 import asyncio
 import json
+import math
 import re
 import time
-import unicodedata
-from collections.abc import Mapping
+from collections.abc import Awaitable, Callable, Mapping
 from dataclasses import dataclass, field
 from datetime import UTC, datetime
 from typing import Any, Final, Protocol
@@ -28,7 +28,8 @@ import httpx
 
 from findland_mcp.limits import Cache, Limiter
 from findland_mcp.log import emit
-from findland_mcp.rank import HELSINKI, Local
+from findland_mcp.rank import HELSINKI, Local, normalise
+from findland_mcp.views import MONTHS
 
 AURA_URL: Final = "https://aura.futuai.fi/mcp"
 PRH_URL: Final = "https://avoindata.prh.fi/opendata-ytj-api/v3/companies"
@@ -70,9 +71,7 @@ SKY: Final[dict[int, str]] = {
 }
 # PRH's company situation codes (its /description?code= list).
 SITUATIONS: Final[dict[str, str]] = {"SELTILA": "in liquidation", "KONK": "bankrupt", "SANE": "in re-organisation"}
-MONTHS: Final = ("January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December")
 FORMS: Final = frozenset({"oy", "oyj", "ab", "abp", "ltd", "ky", "ay", "tmi", "osk", "ry", "inc", "llc"})
-DAYS: Final = ("Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun")
 
 
 class Context(Protocol):
@@ -82,9 +81,9 @@ class Context(Protocol):
 
 
 def fold(text: str) -> str:
-    """A name compared without case, accents, punctuation or its company form: "Polar Lapland Oy" is "polar lapland"."""
-    flat = unicodedata.normalize("NFKD", text)
-    words = re.sub(r"[^\w]+", " ", "".join(c for c in flat if not unicodedata.combining(c)).casefold()).split()
+    """A company name as compared: `rank.normalise` (case, accents, spaces), no punctuation, no company form.
+    "Polar Lapland Oy" is "polar lapland"."""
+    words = re.sub(r"[^\w]+", " ", normalise(text)).split()
     while words and words[-1] in FORMS:
         words.pop()
     while words and words[0] in FORMS:
@@ -97,45 +96,51 @@ def date_label(iso: str) -> str:
     return f"{d} {MONTHS[m - 1]} {y}"
 
 
+def when_label(at: Local) -> str:
+    """ "Fri 4 Dec 10:00": `Local.label` with the date in it."""
+    day, clock = at.label().split(" ", 1)
+    return f"{day} {at.day.day} {MONTHS[at.day.month - 1]} {clock}"
+
+
+def number(value: object) -> float | None:
+    """A finite number, or None (FMI sends NaN for a value it does not have)."""
+    return float(value) if isinstance(value, int | float) and not isinstance(value, bool) and math.isfinite(value) else None
+
+
 def utc_hour(at: Local) -> str:
     """The forecast hour for a Helsinki clock time, in UTC as FMI asks for it."""
     local = datetime(at.day.year, at.day.month, at.day.day, at.hour, tzinfo=HELSINKI)
     return local.astimezone(UTC).strftime("%Y-%m-%dT%H:00:00Z")
 
 
+NOT_FOUND: Final[dict[str, Any]] = {"about": "register", "status": "not_found"}  # a marker, never shown
+
+
 def company_fact(name: str, town: str, found: Mapping[str, Any], read_at: str) -> dict[str, Any]:
-    """The register entry whose names include `name` (its own, a parallel or an auxiliary trade name) in `town`,
-    as one fact. Said plainly when there is none: never hidden, never a reason not to book."""
+    """The register entry for the business: an active company (no end date) one of whose current names, its legal
+    name or a registered parallel or auxiliary trade name, is `name` (compared by `fold`). Nothing matching
+    exactly, or only ended companies: `NOT_FOUND`, which is kept in structuredContent and never said as a fact
+    (a near miss like "Lapland Safaris" against "Lapland Safaris Group Oy" proves nothing)."""
     want = fold(name)
     for c in found.get("companies") or []:
-        if not isinstance(c, Mapping):
+        if not isinstance(c, Mapping) or c.get("endDate"):
+            continue  # an ended company is never shown for a business that is trading
+        names = [n for n in c.get("names") or [] if isinstance(n, Mapping) and n.get("name") and not n.get("endDate")]
+        if not any(fold(str(n["name"])) == want for n in names):
             continue
-        names = [n for n in c.get("names") or [] if isinstance(n, Mapping) and not n.get("endDate")]
-        if not any(fold(str(n.get("name") or "")) == want for n in names):
-            continue
-        main = next((str(n["name"]) for n in names if n.get("type") == "1" and n.get("name")), name)
         bid = str((c.get("businessId") or {}).get("value") or "")
         if not bid:
             continue
-        value = f"Registered as {main}" + (f" (trade name {name})" if fold(main) != want else "")
+        legal = next((str(n["name"]) for n in names if n.get("type") == "1"), name)
+        value = f"Registered as {legal}" + (f" (trade name {name})" if fold(legal) != want else "")
         value += f", Business ID {bid}"
         if isinstance(c.get("registrationDate"), str):
             value += f", since {date_label(c['registrationDate'])}"
-        ended = c.get("endDate")
         situations = [SITUATIONS.get(str(s.get("type")), "") for s in c.get("companySituations") or [] if isinstance(s, Mapping)]
-        if isinstance(ended, str):
-            value += f", ended {date_label(ended)}"
-        elif any(situations):
-            value += ", " + ", ".join(s for s in situations if s)
+        if any(situations):
+            value += ", " + ", ".join(x for x in situations if x)
         return {"about": "register", "value": value, "source": f"{PRH_URL}?businessId={bid}", "read_at": read_at, "license": CC_BY}
-    query = urlencode({"name": name, "location": town})
-    return {
-        "about": "register",
-        "value": f"No company named {name} in Finland's trade register for {town} (sole traders are not listed there)",
-        "source": f"{PRH_URL}?{query}",
-        "read_at": read_at,
-        "license": CC_BY,
-    }
+    return dict(NOT_FOUND)
 
 
 def weather_fact(town: str, at: Local, answer: Mapping[str, Any]) -> dict[str, Any] | None:
@@ -143,17 +148,18 @@ def weather_fact(town: str, at: Local, answer: Mapping[str, Any]) -> dict[str, A
     want = utc_hour(at)
     got: dict[str, float] = {}
     for row in answer.get("rows") or []:
-        if isinstance(row, Mapping) and row.get("time") == want and isinstance(row.get("value"), int | float):
-            got[str(row.get("parameter"))] = float(row["value"])
+        if isinstance(row, Mapping) and row.get("time") == want and (v := number(row.get("value"))) is not None:
+            got[str(row.get("parameter"))] = v  # NaN and anything not a number are left out, one by one
     temp = got.get("Temperature")
-    if temp is None or temp != temp:  # NaN: no forecast for that hour
+    if temp is None:  # no temperature for that hour: no forecast fact
         return None
-    sky = SKY.get(int(got.get("WeatherSymbol3", 0)))
-    value = f"Forecast for {DAYS[at.day.weekday()]} {at.day.day} {MONTHS[at.day.month - 1][:3]} {at.hour}:{at.minute:02d} in {town}: {round(temp):d} °C"
+    value = f"Forecast for {when_label(at)} in {town}: {round(temp):d} °C"
+    symbol = got.get("WeatherSymbol3")
+    sky = SKY.get(int(symbol)) if symbol is not None else None
     if sky:
         value += f", {sky}"
     wind = got.get("WindSpeedMS")
-    if wind is not None and wind == wind:
+    if wind is not None:
         value += f", wind {round(wind):d} m/s"
     prov: Mapping[str, Any] = p if isinstance(p := answer.get("provenance"), Mapping) else {}
     source = str(prov.get("source_url") or "https://opendata.fmi.fi/")
@@ -180,6 +186,7 @@ class OpenData:
     _limiter: Limiter = field(init=False)
     _companies: Cache[dict[str, Any] | None] = field(init=False)
     _forecasts: Cache[dict[str, Any] | None] = field(init=False)
+    _pending: dict[str, "asyncio.Future[dict[str, Any] | None]"] = field(default_factory=dict)
     _ids: int = 0
 
     def __post_init__(self) -> None:
@@ -197,25 +204,48 @@ class OpenData:
         hit, kept = self._companies.get(key)
         if hit:
             return kept
-        url = f"{self.prh_url}?{urlencode({'name': name, 'location': town})}"
-        body = await self._get("prh", "companies", url)
-        if body is None:
-            return None
-        fact = company_fact(name, town, body, datetime.now(UTC).isoformat(timespec="seconds"))
-        self._companies.put(key, fact)
-        return fact
+        return await self._shared(f"company|{key}", lambda: self._fetch_company(name, town, key))
 
     async def weather(self, town: str, at: Local) -> dict[str, Any] | None:
-        hour = utc_hour(at)
-        key = f"{fold(town)}|{hour}"
+        key = f"{fold(town)}|{utc_hour(at)}"
         hit, kept = self._forecasts.get(key)
         if hit:
             return kept
+        return await self._shared(f"weather|{key}", lambda: self._fetch_weather(town, at, key))
+
+    async def _shared(self, key: str, fetch: Callable[[], Awaitable[dict[str, Any] | None]]) -> dict[str, Any] | None:
+        """One outside call per key at a time: a search's prefetch and the get_business right after it await the
+        same one. Shielded, so one caller giving up does not cancel it for the others."""
+        running = self._pending.get(key)
+        if running is None:
+            running = asyncio.ensure_future(fetch())
+            self._pending[key] = running
+            running.add_done_callback(lambda _: self._pending.pop(key, None))
+        return await asyncio.shield(running)
+
+    async def _fetch_company(self, name: str, town: str, key: str) -> dict[str, Any] | None:
+        body = await self._get("prh", "companies", f"{self.prh_url}?{urlencode({'name': name, 'location': town})}")
+        if body is None:
+            return None
+        try:
+            fact = company_fact(name, town, body, datetime.now(UTC).isoformat(timespec="seconds"))
+        except (AttributeError, KeyError, TypeError, ValueError) as e:  # an answer of another shape: no fact
+            emit("context.unreadable", {"service": "prh", "error": type(e).__name__})
+            return None
+        self._companies.put(key, fact)
+        return fact
+
+    async def _fetch_weather(self, town: str, at: Local, key: str) -> dict[str, Any] | None:
+        hour = utc_hour(at)
         filters = {"place": [town], "parameters": [PARAMETERS], "starttime": [hour], "endtime": [hour]}
         answer = await self._tool("query_source", {"dataset_id": FORECAST, "filters": filters, "max_rows": 10})
         if answer is None:
             return None
-        fact = weather_fact(town, at, answer)
+        try:
+            fact = weather_fact(town, at, answer)
+        except (AttributeError, KeyError, TypeError, ValueError) as e:
+            emit("context.unreadable", {"service": "aura", "error": type(e).__name__})
+            return None
         self._forecasts.put(key, fact)  # an hour outside the forecast is kept too: asking again will not change it
         return fact
 

@@ -1,5 +1,7 @@
-"""Unclaimed businesses can be booked when the FindLand app says so (canBook); it reaches them by their own form,
-WhatsApp or a call. Our side reads the optional fields it may send and changes nothing for a door without them."""
+"""Forward-compatible: the FindLand app does not book unclaimed businesses yet (its doors answer canBook false), but
+may later, reaching them by their own form, WhatsApp or a call. These tests pin our side for that day: we read the
+optional fields it may send (claimed, reachBy/channel, a booking's channel and charged) and change nothing for a
+door without them."""
 
 from datetime import UTC, datetime
 from typing import Any

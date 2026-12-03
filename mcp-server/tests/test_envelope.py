@@ -10,7 +10,7 @@ import pytest
 from findland_mcp.contracts import Code
 from findland_mcp.fixtures import FakeUpstream
 from findland_mcp.server import result
-from findland_mcp.tools import FindLand, RequestArgs, request_key
+from findland_mcp.tools import FindLand
 from findland_mcp.upstream import Failed, HttpUpstream
 
 NOW = datetime(2026, 12, 3, 9, 30, tzinfo=UTC)
@@ -81,9 +81,10 @@ async def test_a_booking_follows_the_owners_answer() -> None:
     bid = sent.data["id"]
     seen = [(await findland.call("get_booking", {"id": bid})).data["status"] for _ in range(3)]  # type: ignore[index]
     assert seen == ["confirmed", "in_window", "charged"]
-    again = await findland.call("request_booking", BOOK)  # the same request never asks twice
-    assert again.data is not None and again.data["id"] == bid
-    assert [c for c in fake.calls if c[0] == "request_booking"][0][1]["idempotencyKey"] == request_key(RequestArgs(**BOOK))
+    again = await findland.call("request_booking", BOOK)  # booked and paid: asking again is a new request
+    assert again.data is not None and again.data["id"] != bid and again.data["status"] == "sent_to_owner"
+    keys = [c[1]["idempotencyKey"] for c in fake.calls if c[0] == "request_booking"]
+    assert keys[0].startswith("fl-") and keys[0] == keys[1] != keys[2]  # replayed once, then sent with a new key
 
 
 async def test_a_refused_booking_still_draws_its_card() -> None:

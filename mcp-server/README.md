@@ -46,16 +46,20 @@ argument names the field, never its value. Next steps are this server's own word
 free text never becomes an instruction, and an owner's reason is quoted as their words.
 
 - Ranking (`rank.py`): over the party limit is left out; then fits the time asked (Helsinki), then bookable now,
-  then how reliably the owner answers, then a seeded shuffle of ties. Never by price, fee or wallet. Each result
+  then how reliably the owner answers, then the FindLand app's own order (its search relevance) for ties. Never by price, fee or wallet. Each result
   carries its reasons (fits the time, in the area, bookable now, answers fast, sourced facts, read how long ago).
 - Owner rules (`rules.py`) are checked before a request is sent: time readable and not past, party, days, hours,
   area. Nothing reaches the owner when one breaks.
 - Writes are never retried; a write whose answer was lost is `OUTCOME_UNKNOWN` with a next step per tool (send
-  the same request again, or check with `get_booking` after a lost cancel). The idempotency key is always derived
-  from the request written one way (Helsinki time to the minute, names case and accent folded), plus the caller's
-  key when given: the same request reworded replays, a reused key with other arguments is `KEY_REUSED`, and an
-  answer for another request is never shown. Reads retry once on a transport error, never after a timeout. Each
-  try is cut to what is left of the call's 50 s, and a write starts only with 8 s left.
+  the same request again, or check with `get_booking` after a lost cancel). The idempotency key is derived from
+  the request written one way (Helsinki time to the minute, names case and accent folded), plus the caller's key
+  when given, plus a generation. For 15 minutes the same request (a second press, a reworded time, a retry after a
+  lost answer) gets the same key and replays the booking it made while that booking is open. Once that booking is
+  over (cancelled, declined, refused, charged), or after 15 minutes, the same request is a new one with a new key:
+  the FindLand app answers any key it has seen with its old booking, so it is never reused for a fresh request.
+  A reused caller key with other arguments is `KEY_REUSED`, and an answer for another request is never shown.
+  Reads retry once on a transport error, never after a timeout. Each try is cut to what is left of the call's
+  50 s, and a write starts only with 8 s left.
 - Unclaimed businesses: whether a business can be booked is only the FindLand app's `canBook`. When it sends
   them, `claimed`, `reachBy`/`channel` (form, whatsapp, call, link) and a booking's `channel` and `charged` are
   read: an unclaimed door's booking card has three steps (Asked, Form sent / WhatsApp sent / Called, Yes) and says
@@ -75,15 +79,16 @@ free text never becomes an instruction, and an owner's reason is quoted as their
 `get_business` adds two facts from Finland's open data, each with its source, licence (CC BY 4.0) and read time,
 shown in the card's paragraph and numbered notes like the business's own facts:
 
-- The business register (PRH/YTJ): registered name, Business ID, registration date, and whether it has ended or
-  is in liquidation, bankruptcy or re-organisation. Looked up by the business's name and town; a name that is not
-  found is said plainly ("No company named ... in Finland's trade register for ..."), and never stops a booking.
+- The business register (PRH/YTJ): registered name, Business ID, registration date, and whether it is in
+  liquidation, bankruptcy or re-organisation. Looked up by the business's name and town; it matches only an
+  active company whose legal name or a registered trade name is that name (ignoring case, accents and "Oy").
+  No exact match shows nothing (only `register: "not_found"` in structuredContent), and never stops a booking.
   Company data only: sole traders are not in that register, and no person's data is read.
 - The weather forecast (Finnish Meteorological Institute) for the time asked (`when`): temperature, sky, wind.
 
 Only a business's name, its town and a time are sent; never anything about a guest. Each lookup waits at most 4 s
-(`FINDLAND_PUBLIC_DATA_WAIT`); slow or down means no extra facts, never an error. Answers are kept 30 minutes, and
-calls are capped per minute. A search with a town and a time reads the forecast alongside the FindLand app's
+(`FINDLAND_PUBLIC_DATA_WAIT`); slow or down means no extra facts, never an error. Answers are kept 30 minutes, the
+same lookup running twice at once is one call, and calls are capped per minute. A search with a town and a time reads the forecast alongside the FindLand app's
 search, and reads the register entries of the first three results, so opening one of them adds no wait. Sample
 businesses (`.example`) and the team's demo business on findland.app get the forecast but no register lookup. `FINDLAND_PUBLIC_DATA=0` turns it off; fixture
 mode uses a fake (`aura.FakeContext`).
@@ -98,7 +103,7 @@ Public transport routes (Digitransit) are not added: its API needs a key.
 
 One `card.html` draws three kinds from the envelope's `type`: `comparison` (find_businesses), `business`
 (get_business) and `booking` (request_booking, get_booking, answer_offer, cancel_booking), at
-`ui://findland/{kind}-v1.html`. A waiting booking card also follows itself by calling `get_booking` every 6 s (at
+`ui://findland/{kind}-v2.html` (an older version asked for gets the current card). A waiting booking card also follows itself by calling `get_booking` every 6 s (at
 most 10 minutes) when the host lets a card call tools. Card buttons send the person's own words with `ui/message`
 (the assistant confirms and calls the tool); nothing books from a card. Bump `VERSION` in `cards.py` on every card
 change, and re-add the connector in each host after a bump.

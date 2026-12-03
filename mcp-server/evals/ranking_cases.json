@@ -457,7 +457,7 @@
    }
   },
   {
-   "name": "ties keep one order for the same request on the same day",
+   "name": "ties keep the FindLand app's order (its search relevance)",
    "ask": {
     "query": "plumber",
     "when": "2026-12-04T09:00"
@@ -537,7 +537,7 @@
     }
    ],
    "expect": {
-    "tie_set": [
+    "order": [
      "a",
      "b",
      "c",
