@@ -40,6 +40,7 @@ profile updates on screen. (Keenable Monitor)
 ## Mocked right now
 
 (Every step that is faked is listed here. Remove the line when it becomes real.)
+- /live headline and map: 293 of the dots are OpenStreetMap places shown for information only (task osm1). `find_businesses` does not return them yet, it reads the 82 Keenable doors
 - Real or fake per service is set by USE_REAL_* env values and shown at /api/health. Live at 13:40: Keenable, CREEM (test mode), the Claude answer reader and the shared store are real. The MCP tools and owner pages use them since 13:07 (task h1)
 - Owner channel: the confirm page on the owner's phone. No message leaves the app
 - Voice call: built (voice/, task a4) and proven in a browser with typed replies. Off on Vercel until VOICE_AGENT_URL and USE_REAL_VOICE=1 are set; no Twilio keys yet, so no real phone call has been made
