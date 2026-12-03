@@ -1,5 +1,5 @@
-owner: Patrick's agents
-status: todo
+owner: Patrick's agent (h1)
+status: doing
 folders: tasks, DEMO.md, and small fixes on the demo path only
 on the demo path: this IS the demo path, checked for real
 
