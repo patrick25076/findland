@@ -21,6 +21,7 @@ export default function HankikoiraHuskyFarm() {
   return (
     <main className="hk">
       <header className="hk-hero">
+        <div className="hk-in">
         <p className="hk-kicker">Sinettä, Rovaniemi, Lapland</p>
         <h1>{HUSKY_NAME}</h1>
         <p className="hk-lead">
@@ -30,6 +31,7 @@ export default function HankikoiraHuskyFarm() {
         <a className="hk-jump" href="#book">
           Ask for a booking
         </a>
+        </div>
         <svg viewBox="0 0 1200 170" preserveAspectRatio="none" aria-hidden="true">
           <path
             fill="#0d1a2e"

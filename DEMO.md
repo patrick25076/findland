@@ -73,8 +73,8 @@ The amount is fixed per business at claim, from the prices found on its own site
    - Owner page: https://findland.app/claim/door-demo-aurora
 2. Koski Plumbing (Findland demo business). Ours, not a real company. A teammate plays the owner.
    - Door id: `door-demo-business`. Business page: https://findland.app/demo-business
-   - Found by `find_businesses` for "husky safari" and "plumber" in Rovaniemi, first in the
-     list, `canBook: true`. Offers: leak repair, drain cleaning, husky safari. No northern lights tour any more.
+   - Found by `find_businesses` for "plumber" in Rovaniemi, first in the list, `canBook: true`. Offers: leak
+     repair, drain cleaning. No northern lights tour and no husky safari any more: the husky farm (4) has those.
    - Fee: 3 credits per confirmed booking. Limits: up to 8 people, every day, 7:00 to 24:00.
    - The reset below also reads the page again, so a new offer on /demo-business is on the door after one reset.
    - Reset the wallet to 30 credits: open https://findland.app/demo-business/reset and press
@@ -116,7 +116,41 @@ The amount is fixed per business at claim, from the prices found on its own site
    - Found by `find_businesses` for "sauna repair" in Rovaniemi. Not in the results for "plumber".
    - Fee: 3 credits. Reset to 30 credits: https://findland.app/demo-business/reset, third block. Without a
      browser: `POST https://findland.app/api/demo/reset` with `{"credits": 30, "doorId": "door-demo-form"}`.
-   - Only this one form on `findland.app` can be filled. Any other door with the form switch on gets the confirm page.
+   - Only this form and the husky farm's form (4) can be filled. Any other door with the form switch on gets the confirm page.
+4. Hankikoira Husky Farm. Ours, not a real company: the last line of its page says the Findland team runs it
+   for demonstrations. Its only way in is the booking form on its own page.
+   - Door id: `door-demo-husky`. Business page and form: https://findland.app/hankikoira-husky-farm
+   - What arrived through the form: https://findland.app/hankikoira-husky-farm/received (the last 20 requests).
+   - The profile is built by the door builder: Keenable reads the farm's page live, like any other site. Offers:
+     husky safari 2 hours €95 per person, half-day safari €179 per person, kennel visit €35 per person. Open
+     8:00 to 18:00, up to 8 people.
+   - Found by `find_businesses` for "husky safari" and "husky farm" in Rovaniemi, first in the list, `canBook: true`.
+   - A booking request starts a browser on a boat cloud machine that types the request into the farm's form and
+     sends it once (`channel: "form"`). Open https://findland.app/live first to watch it (about 18 seconds).
+     The owner answers with the link inside the form message (`/r/<booking id>`).
+   - 5 free bookings: the farm is claimed and its wallet holds 15 credits, 3 per confirmed booking.
+   - How the guest pays: on arrival, card or cash. After the owner confirms, `get_booking` returns `pay`: for
+     "Husky safari, 2 hours" and 2 people the total is €190 (2 x €95, source: the farm's page), pay on
+     arrival, free cancellation up to 24 hours before the start. No payment is taken on the form or by us.
+   - RESET BEFORE EACH RUN: open https://findland.app/demo-business/reset and press "Set to 5 free bookings
+     (15 credits)" in the last block (Hankikoira Husky Farm). It reads the page again with Keenable, claims the
+     door, switches the form on, cancels its open bookings, empties the list of arrived requests and sets the wallet.
+     Without a browser: `POST https://findland.app/api/demo/reset` with `{"credits": 15, "doorId": "door-demo-husky"}`.
+   - Owner page: https://findland.app/claim/door-demo-husky
+
+## How the guest pays (task husky1)
+
+We never take the guest's money. The guest pays the business the way that business already takes payment.
+- The owner sets it on the claim page with one field: their own payment link (bank, MobilePay, invoice), or
+  "on arrival, card or cash". Empty means "the business will send payment details".
+- A confirmed booking carries one pay block (`pay` in `get_booking`, and on `/r/<booking id>` and the receipt
+  on `/earnings/<door id>`): what to pay, how to pay, and the cancellation sentence when the site states one.
+  The total is price per person times people, only when that price is on the business's own site. No price
+  on the site: no total.
+- The husky farm: pay on arrival, card or cash. Kuura Aurora Tours: a demo payment link,
+  https://findland.app/kuura-aurora-tours/pay, a page of ours that says "this is where the business's own
+  payment page would open" and that Findland does not process guest payments. Press the aurora reset once to
+  put the link on its door.
 
 ## Mocked right now
 

@@ -21,11 +21,19 @@
 .hk-hero {
   position: relative;
   overflow: hidden;
-  padding: clamp(56px, 10vw, 120px) clamp(22px, 6vw, 104px) clamp(120px, 16vw, 200px);
+  padding: clamp(56px, 10vw, 120px) 0 clamp(120px, 16vw, 200px);
   background:
     radial-gradient(90% 60% at 20% -10%, rgba(61, 255, 162, 0.3), transparent 60%),
     radial-gradient(70% 55% at 85% 0%, rgba(61, 123, 255, 0.28), transparent 65%),
     linear-gradient(180deg, #05070c 0%, #0a1426 100%);
+}
+.hk-in {
+  position: relative;
+  z-index: 1;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 clamp(22px, 6vw, 104px);
+  box-sizing: border-box;
 }
 .hk-hero svg {
   position: absolute;
@@ -71,6 +79,7 @@
   background: #fff;
 }
 .hk-body {
+  box-sizing: border-box;
   display: grid;
   gap: clamp(28px, 4vw, 56px);
   max-width: 1180px;
@@ -150,7 +159,7 @@
 .hk-row {
   display: grid;
   gap: 0 14px;
-  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(92px, 1fr));
 }
 .hk-card button {
   width: 100%;
@@ -168,6 +177,7 @@
   background: #fff;
 }
 .hk-foot {
+  box-sizing: border-box;
   max-width: 1180px;
   margin: 0 auto;
   padding: 8px clamp(22px, 6vw, 104px) 56px;
