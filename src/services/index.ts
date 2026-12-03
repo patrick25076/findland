@@ -8,7 +8,7 @@ import { KeenableDoorBuilder } from "@/doors/keenable-door-builder";
 import { fakes } from "@/fakes/instances";
 import { guard } from "@/services/guard";
 import { realStore } from "@/services/real-store";
-import { realVerda } from "@/services/real-verda";
+import { realReader } from "@/services/real-reader";
 import { realVoice } from "@/services/real-voice";
 
 export type Services = {
@@ -25,7 +25,7 @@ const SERVICES: Record<Name, { flag: string; keys: string[][]; timeoutMs: number
   doorBuilder: { flag: "USE_REAL_KEENABLE", keys: [["KEENABLE_API_KEY"]], timeoutMs: 60_000 },
   wallet: { flag: "USE_REAL_CREEM", keys: [["CREEM_TEST_API_KEY", "CREEM_WEBHOOK_SECRET"]], timeoutMs: 20_000 },
   channel: { flag: "USE_REAL_VOICE", keys: [["VOICE_AGENT_URL"]], timeoutMs: 20_000 },
-  reader: { flag: "USE_REAL_VERDA", keys: [["VERDA_API_KEY"]], timeoutMs: 20_000 },
+  reader: { flag: "USE_REAL_READER", keys: [["ANTHROPIC_API_KEY"]], timeoutMs: 20_000 },
   store: {
     flag: "USE_REAL_STORE",
     keys: [
@@ -40,7 +40,7 @@ const makeReal: { [N in Name]: () => Services[N] } = {
   doorBuilder: () => new KeenableDoorBuilder(),
   wallet: () => creemWallet,
   channel: realVoice,
-  reader: realVerda,
+  reader: realReader,
   store: realStore,
 };
 

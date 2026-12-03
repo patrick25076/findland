@@ -1,7 +1,7 @@
-// Proof for task c2: six owner answers through the real reader, with the result and time of each.
-// Run: pnpm dlx tsx --env-file=.env.local src/verda/prove.ts
+// Proof for task c3: six owner answers through the real reader, with the result and time of each.
+// Run: pnpm dlx tsx --env-file=.env.local src/reader/prove.ts
 import type { BookingRequest } from "@/contracts/booking-request";
-import { VerdaAnswerReader } from "@/verda/verda-answer-reader";
+import { ClaudeAnswerReader } from "@/reader/claude-answer-reader";
 
 const request: BookingRequest = {
   doorId: "demo-plumber",
@@ -17,11 +17,11 @@ const answers = [
   "can they come at 11 instead",
   "uh yeah yeah fine, tell them to ring the bell twice, the buzzer is broken",
   "hmm nine is tough, I'm on another job, but half past one I could do it",
-  "ei käy, sorry, the van is in the shop all week",
+  "ei käy yhdeksältä, pakettiauto on korjaamolla, mutta maanantaina kymmeneltä onnistuu",
 ];
 
 async function main() {
-  const reader = new VerdaAnswerReader();
+  const reader = new ClaudeAnswerReader();
   for (const said of answers) {
     const started = performance.now();
     const answer = await reader.read(said, request);
