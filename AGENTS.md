@@ -44,8 +44,9 @@ Tests and checks claim and book only businesses whose id starts with `door-demo`
 
 This part is for assistants that use the product, not for coding agents. Connect over MCP at
 `https://mcp.findland.app/mcp` (no sign-in). Tools: `find_businesses`, `get_business`, `request_booking`,
-`get_booking`, `answer_offer`, `cancel_booking`. Confirm the service, time, party size and guest name with the
-person before `request_booking`. The same in short for the web: https://findland.app/agents.md
+`get_booking`, `answer_offer`, `cancel_booking`. When the person asks to book or presses Ask the owner, call
+`request_booking` at once, then `get_booking` with `wait: true` and `seen` until the status is final. The same in
+short for the web: https://findland.app/agents.md
 
 <!-- BEGIN:nextjs-agent-rules -->
 

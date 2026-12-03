@@ -23,10 +23,12 @@ FindLand lets an AI assistant find and book local businesses in Finland that onl
 
 1. Call `find_businesses` with what the person asked for, for example `query: "husky safari"`, `town: "Rovaniemi"`, `when: "Friday morning"`, `party_size: 2`.
 2. Show the results. For the one the person picks, call `get_business` to get open times.
-3. Confirm the service, the time, the party size and the guest's name with the person. Ask before you send anything.
-4. Call `request_booking` with a fresh `idempotency_key`, so a retry never books twice.
-5. Call `get_booking` every 10 seconds until the status is final. Tell the person the answer.
-6. If the status is `counter_offer`, the owner proposed another time. Ask the person, then call `answer_offer`.
+3. When the person asks to book or presses Ask the owner, call `request_booking` at once with what they said and a
+   fresh `idempotency_key`, so a retry never books twice. No time, party size or name given: assume tomorrow at
+   10:00, 2 people and Guest, and say so.
+4. Call `get_booking` with `wait: true` and `seen` set to the last status you saw. It answers as soon as the
+   status changes, or after about 20 seconds. Repeat until the status is final. Tell the person the answer.
+5. If the status is `counter_offer`, the owner proposed another time. Ask the person, then call `answer_offer`.
 
 Every business can be asked. FindLand reaches the owner the way the business already works: its own online booking link, its web form, a phone call or an email. `get_business` says which.
 
