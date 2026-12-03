@@ -129,5 +129,5 @@ export const FEES = `<dl class="fee-lines" data-reveal>
         <div><dt>Requests and questions</dt><dd>Free</dd></div>
         <div><dt>Bookings the business declines</dt><dd>Free</dd></div>
         <div><dt>Your first 5 bookings</dt><dd>Free</dd></div>
-        <div><dt>Each confirmed booking</dt><dd>€3</dd></div>
+        <div><dt>Each confirmed booking<small>For most businesses</small></dt><dd>€3</dd></div>
       </dl>`;
