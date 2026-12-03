@@ -4,6 +4,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import type { Booking } from "@/contracts/booking";
 import type { Dot, LiveState, LogLine } from "@/app/live/live-state";
 import { TownMap } from "@/app/live/town-map";
+import { REGISTERED, registeredLine } from "@/register/line";
 import { TonightStrip } from "@/tonight/strip";
 import "@/app/live/live.css";
 
@@ -165,7 +166,8 @@ const FACT_LABEL: Record<string, string> = { bookingMethod: "booking", offer: "s
 function DoorCard({ focus }: { focus: LiveState["focus"] }) {
   if (!focus) return <section className="bg-[#0b0d10] p-6 text-xl text-zinc-500">No business in focus.</section>;
   const d = focus.door;
-  const facts = d.facts.filter((f) => f.about !== "logo");
+  const facts = d.facts.filter((f) => f.about !== "logo" && f.about !== REGISTERED);
+  const registered = registeredLine(d.facts);
   const bookable = d.status === "claimed";
   const demo = d.name.match(/^(.*?)\s*\(([^()]*demo business)\)$/i);
   const statusLine =
@@ -203,6 +205,14 @@ function DoorCard({ focus }: { focus: LiveState["focus"] }) {
         )}
         {d.hours && <p className="line-clamp-1 text-base text-zinc-300">{d.hours}</p>}
         <p className="line-clamp-1 text-base text-zinc-400">Today it takes bookings by {d.bookingMethod === "unknown" ? "unknown means" : d.bookingMethod}</p>
+        {registered && (
+          <p className="line-clamp-1 text-base text-zinc-400" data-trust="registered">
+            {registered.text}.{" "}
+            <a href={registered.url} target="_blank" rel="noreferrer" className="text-sky-400">
+              Business ID {registered.businessId}, company register (PRH)
+            </a>
+          </p>
+        )}
       </div>
       <ul className="min-h-0 flex-1 space-y-1 overflow-hidden text-base">
         {facts.slice(0, 8).map((f, i) => (

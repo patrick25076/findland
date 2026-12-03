@@ -46,6 +46,11 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 - Positions of doors that are not matched to an OpenStreetMap place: Nominatim search, data © OpenStreetMap
   contributors, ODbL 1.0.
 - Map background on /live: OpenFreeMap tiles, © OpenMapTiles, data © OpenStreetMap contributors.
+- "Registered company since YEAR, status active" on a business card: the Finnish Patent and Registration Office
+  (PRH) open data, YTJ company API v3, https://avoindata.prh.fi/opendata-ytj-api/v3, Creative Commons Attribution
+  4.0 (CC BY 4.0). Looked up only by a business ID (Y-tunnus) that the business prints on its own site, never by
+  name search. Each line links to the company's entry at https://tietopalvelu.ytj.fi. 11 of the 82 Rovaniemi
+  doors have it (3 December 2026); rerun with `pnpm dlx tsx --env-file-if-exists=.env.local scripts/town/registered.ts rovaniemi`.
 
 The "Tonight in Rovaniemi" strip (`/live`, `/chat`, JSON at `/api/tonight`) reads four open sources. No keys.
 Each line on screen names its source and the time it was fetched. Each source is cached for 10 minutes.

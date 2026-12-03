@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import type { Door } from "@/contracts/door";
 import type { Fact } from "@/contracts/fact";
+import { registeredLine } from "@/register/line";
 import { accentFromImage } from "./accent";
 import { removeListing } from "./actions";
 import { factsAbout, fallbackAccent, logoSrc, shortSource } from "./door-look";
@@ -30,6 +31,7 @@ export function DoorCard({ door, requestHref, onRequest, showRemove = true }: Pr
   const area = factsAbout(door, "area")[0];
   const hours = factsAbout(door, "hours")[0];
   const phone = factsAbout(door, "phone")[0];
+  const registered = registeredLine(door.facts);
   const claimed = door.status === "claimed";
   const removed = door.status === "off";
 
@@ -81,6 +83,21 @@ export function DoorCard({ door, requestHref, onRequest, showRemove = true }: Pr
         {area && <Labelled label="Area" fact={area} />}
         {hours && <Labelled label="Hours" fact={hours} />}
         {phone && <Labelled label="Phone" fact={phone} />}
+        {registered && (
+          <p className="flex flex-wrap items-baseline justify-between gap-x-2 text-sm text-zinc-600" data-trust="registered">
+            <span>
+              {registered.text}. Business ID {registered.businessId}
+            </span>
+            <a
+              href={registered.url}
+              target="_blank"
+              rel="noreferrer"
+              className="text-xs text-zinc-500 underline decoration-[var(--accent)]"
+            >
+              Finnish company register (PRH)
+            </a>
+          </p>
+        )}
 
         {removed ? (
           <p className="rounded-xl bg-zinc-100 px-3 py-2 text-center text-zinc-600">Listing removed by the business</p>

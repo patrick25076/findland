@@ -1,8 +1,9 @@
 import type { Fact } from "@/contracts/fact";
 import { findBusinessIds } from "@/register/business-id";
+import { REGISTERED } from "@/register/line";
 import { register, type Register, type RegisteredCompany } from "@/register/register";
 
-export const REGISTERED = "registered";
+export { REGISTERED };
 
 const COMPANY_FORMS = new Set([
   "oy", "oyj", "ab", "abp", "ky", "ay", "tmi", "osk", "ry", "rf", "ltd", "inc", "llc", "gmbh", "osakeyhtio",
@@ -27,7 +28,7 @@ function words(name: string): string[] {
 
 /**
  * Two names agree when one, written without spaces and company form, is the other or sits inside it,
- * and the shared part holds at least one word that is the business's own (5+ letters, not "Lapland Safaris").
+ * and the shared part is 5+ letters and more than one word every business in town uses ("Lapland", "Safaris").
  */
 export function namesAgree(a: string, b: string): boolean {
   const wa = words(a);
@@ -37,7 +38,7 @@ export function namesAgree(a: string, b: string): boolean {
   if (!ca || !cb) return false;
   const [short, long, shortWords] = ca.length <= cb.length ? [ca, cb, wa] : [cb, ca, wb];
   if (short.length < 5 || !long.includes(short)) return false;
-  return shortWords.some((w) => !COMMON.has(w)) || short === long;
+  return shortWords.some((w) => !COMMON.has(w)) || shortWords.length >= 2 || short === long;
 }
 
 /** The same name once spaces, capitals and the company form are gone: "jpvuokraus" is "JP Vuokraus Oy". */
@@ -106,6 +107,28 @@ export async function checkRegistered(
   return { idsOnSite, company: null, why: agreed.length > 1 ? "more than one company" : why };
 }
 
+/**
+ * The door with its registered-company fact added, when the register confirms one. Called once, when the
+ * door is built. Slow or failing register: the door comes back unchanged.
+ */
+export async function withRegistered<D extends { name: string; website?: string; facts: Fact[] }>(
+  door: D,
+  pageTexts: string[],
+  reg: Register = register(),
+): Promise<D> {
+  if (door.facts.some((f) => f.about === REGISTERED)) return door;
+  try {
+    const check = await Promise.race([
+      checkRegistered(door, pageTexts, reg),
+      new Promise<null>((resolve) => setTimeout(() => resolve(null), 6000)),
+    ]);
+    if (!check?.company) return door;
+    return { ...door, facts: [...door.facts, registeredFact(check.company)] };
+  } catch {
+    return door;
+  }
+}
+
 export function registeredFact(company: RegisteredCompany, readAt = new Date().toISOString()): Fact {
   return {
     about: REGISTERED,
@@ -113,11 +136,4 @@ export function registeredFact(company: RegisteredCompany, readAt = new Date().t
     sourceUrl: registerEntryUrl(company.businessId),
     readAt,
   };
-}
-
-/** The stored trust line of a door, split for the card. Null when the door has none. */
-export function registeredLine(facts: Fact[]): { text: string; businessId: string; url: string } | null {
-  const fact = facts.find((f) => f.about === REGISTERED);
-  const m = fact && /^(Registered company since \d{4}, status active)\. Business ID (\d{7}-\d)$/.exec(fact.value);
-  return m ? { text: m[1], businessId: m[2], url: fact.sourceUrl } : null;
 }

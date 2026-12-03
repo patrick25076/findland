@@ -3,6 +3,7 @@ import { DoorSchema, type BookingMethod, type Door, type Offer } from "@/contrac
 import type { DoorBuilder } from "@/contracts/door-builder";
 import type { Fact } from "@/contracts/fact";
 import { fetchWithSchema, search } from "@/keenable/client";
+import { withRegistered } from "@/register/registered-fact";
 
 const NOT_OWN_SITE = [
   "cards.keenable.ai", "findland.app", "findland-app.vercel.app",
@@ -160,7 +161,7 @@ export class KeenableDoorBuilder implements DoorBuilder {
       pages = usable(await fetchWithSchema(urls, SCHEMA));
     }
     if (pages.length === 0) throw new Error(`Keenable could not read ${domain}`);
-    return this.merge(origin, pages);
+    return withRegistered(this.merge(origin, pages), pages.map((p) => p.content ?? ""));
   }
 
   private merge(website: string, pages: Page[]): Door {
