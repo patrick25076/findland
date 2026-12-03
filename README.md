@@ -1,11 +1,6 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/brand/findland-wordmark-frost.svg">
-    <img src="docs/brand/findland-wordmark-night.svg" alt="FindLand" width="300">
-  </picture>
+  <img src="docs/readme/banner.png" alt="FindLand: any AI assistant can book a local business, even the ones that only answer the phone" width="100%">
 </p>
-
-<h3 align="center">Any AI assistant can book a local business that only answers the phone.</h3>
 
 <p align="center">
   The execution layer for the physical economy, starting with tours in Rovaniemi, Finland.
@@ -45,9 +40,27 @@ Today runs in demo mode: the call goes to our own phone, not to the farm, and pa
 No real business is contacted. If your network blocks the new domain, use
 [findland-app.vercel.app](https://findland-app.vercel.app).
 
+## In the chat
+
+The assistant answers with cards, in Claude and in ChatGPT: the best matches with **Ask the owner** on each, one
+business with every fact linked to its own page, and the booking moving from Asked to Credit as the owner answers.
+
 <p align="center">
-  <a href="https://findland.app/live"><img src="docs/screens/live-map.png" alt="The live map of Rovaniemi" width="100%"></a>
+  <img src="docs/readme/chat-cards.png" alt="FindLand cards in the chat: a ranked list with Ask the owner, a business with sourced facts and times, a booking that reached Credit" width="100%">
 </p>
+
+## The owner's side
+
+The owner's phone rings, and the same request arrives by email with one tap to answer: yes, no, or another time.
+Everything shows live on [findland.app/live](https://findland.app/live): the call with its transcript, the browser
+filling a web form, the cancel window and the fee leaving the CREEM wallet.
+
+<table>
+<tr>
+<td width="38%" valign="top"><img src="docs/readme/owner-email.png" alt="The request email: the time, the business, the guest, and one button to answer" width="100%"></td>
+<td width="62%" valign="top"><a href="https://findland.app/live"><img src="docs/screens/live-map.png" alt="The owner's live panel: the town map, what is happening, the booking timeline with the phone call" width="100%"></a></td>
+</tr>
+</table>
 
 ## How we use Keenable
 
