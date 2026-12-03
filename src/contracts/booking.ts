@@ -34,6 +34,11 @@ export const BookingSchema = z.object({
   // Receipt of what the business page said when the booking was made: Keenable monitor version.
   pageVersion: z.number().int().optional(),
   pageFetchedAt: z.iso.datetime({ offset: true }).optional(),
+  // What a confirmed booking used: one of the business's free bookings, or the fee in credits from its wallet.
+  paidBy: z.enum(["free", "credits"]).optional(),
+  // Demo mode (OUTREACH_MODE=demo): the request was answered by the Findland team, not sent to the business.
+  demoMode: z.boolean().optional(),
+  demoNote: z.string().optional(),
 });
 
 export type Booking = z.infer<typeof BookingSchema>;

@@ -66,7 +66,7 @@ test("plumber with no town answers from the town file, no live build", async () 
   assert.ok(out.businesses.some((b) => b.doorId === "door-putkimiesrovaniemi-fi"));
 });
 
-test("a claimed door with credits comes before the town file's information-only doors", async () => {
+test("a claimed door with credits comes before the town file's unclaimed doors", async () => {
   const { s, store, wallet } = setup();
   await wallet.topUp(HUSKY_FARM_ID, 3);
   await store.saveDoor(door("door-demo-business", "Koski Plumbing", { status: "claimed" }));
@@ -75,7 +75,11 @@ test("a claimed door with credits comes before the town file's information-only 
   const husky = await findBusinesses({ query: "husky safari", town: "Rovaniemi" }, s);
   assert.equal(husky.businesses[0].doorId, HUSKY_FARM_ID);
   assert.equal(husky.businesses[0].canBook, true);
-  assert.equal(husky.businesses[1].canBook, false);
+  // An unclaimed business that can be reached is bookable too: it has 5 free bookings.
+  const unclaimed = husky.businesses.find((b) => !b.claimed && b.canBook);
+  assert.ok(unclaimed, "an unclaimed, reachable business can be booked");
+  assert.equal(unclaimed.freeBookingsLeft, 5);
+  assert.equal(unclaimed.demoMode, true);
 
   const plumber = await findBusinesses({ query: "plumber" }, s);
   assert.equal(plumber.businesses[0].doorId, "door-demo-business");

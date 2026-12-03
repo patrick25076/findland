@@ -56,6 +56,8 @@ export const DoorSchema = z.object({
   creditsPerBooking: z.number().int().positive().optional(),
   feeReason: z.string().optional(),
   feeSourceUrl: z.url().optional(),
+  // Free confirmed bookings this business still has before it must claim and top up. Missing means 5.
+  freeBookingsLeft: z.number().int().min(0).optional(),
 });
 
 export type Door = z.infer<typeof DoorSchema>;

@@ -8,6 +8,9 @@ import { OwnerAnswerSchema, type OwnerAnswer } from "@/contracts/owner-answer";
 import type { OwnerChannel } from "@/contracts/owner-channel";
 import type { Store } from "@/contracts/store";
 import type { WalletService } from "@/contracts/wallet-service";
+import { claimMessage, FREE_BOOKINGS, freeBookingsLeft, heldReason } from "@/outreach/free-bookings";
+import { demoNote, isRedirected } from "@/outreach/mode";
+import { chooseChannel } from "@/owner-channel/router/choose-channel";
 
 export type FlowDeps = {
   store: Store;
@@ -60,7 +63,8 @@ function refusalFor(door: Door | null, req: BookingRequest): string | null {
   if (!door) return "door not found";
   if (door.status === "off") return "door is switched off";
   if (door.status === "paused") return "wallet empty: the door is paused until the owner tops up";
-  if (door.status === "unclaimed") return "door is not claimed by its owner yet";
+  // Unclaimed: bookable while it can be reached and has free bookings left. Checked in request().
+  if (door.status === "unclaimed") return null;
   const limits = door.limits;
   if (!limits) return null;
   if (req.partySize > limits.maxPartySize) {
@@ -117,18 +121,60 @@ export function createBookingFlow(deps: FlowDeps) {
     const refused = refusalFor(door, req);
     if (refused) return move(b, "refused", { refusedReason: refused }, refused);
 
-    const w = await wallet.balance(req.doorId);
-    if (w.credits - w.held <= 0) {
-      return move(b, "refused", { refusedReason: "wallet empty" }, "wallet empty");
+    if (door!.status === "unclaimed") {
+      const choice = chooseChannel(door!);
+      // A business with its own online booking gets nothing from us: the tool hands its link to the assistant.
+      if (choice.way === "none" && !choice.bookingLink) {
+        const reason = `cannot be reached through Findland yet: ${choice.reason}`;
+        return move(b, "refused", { refusedReason: reason }, reason);
+      }
+      if (choice.way !== "none" && freeBookingsLeft(door!) <= 0) return hold(b, door!);
+    } else {
+      const w = await wallet.balance(req.doorId);
+      if (w.credits - w.held <= 0) {
+        return move(b, "refused", { refusedReason: "wallet empty" }, "wallet empty");
+      }
+    }
+
+    // Nothing goes out for a business with its own online booking, so there is nothing to label.
+    const note = chooseChannel(door!).way === "none" ? undefined : demoNote(door!);
+    if (note) {
+      b = BookingSchema.parse({ ...b, demoMode: true, demoNote: note });
+      await store.saveBooking(b);
     }
 
     try {
       const { ref, way } = await channel.send(door!, b);
-      b = await move(b, "sent_to_owner", way ? { channel: way } : {}, `${way ?? door!.reachBy ?? "link"} ${ref}`);
+      b = await move(
+        b,
+        "sent_to_owner",
+        way ? { channel: way } : {},
+        `${way ?? door!.reachBy ?? "link"} ${ref}${note ? `. ${note}` : ""}`,
+      );
     } catch (e) {
       await log("error", b, `owner channel failed: ${(e as Error).message}`);
     }
     return b;
+  }
+
+  // The free bookings are used: the request is held (refused with a reason) and the owner gets the claim message.
+  async function hold(b: Booking, door: Door, extra: Partial<Booking> = {}): Promise<Booking> {
+    const sent = isRedirected(door)
+      ? "Demo mode: shown here, not sent to the business"
+      : "Shown here: sending this message is not built yet";
+    await log("owner", b, `Message for the owner of ${door.name}: "${claimMessage(door)}". ${sent}`);
+    const reason = heldReason(door);
+    return move(b, "refused", { ...extra, refusedReason: reason }, reason);
+  }
+
+  // One free booking is taken when the owner confirms. Read fresh, so two confirms cannot use the same one.
+  async function useFreeBooking(b: Booking): Promise<{ door: Door; left: number } | { door: Door | null; left: -1 }> {
+    const door = await store.getDoor(b.doorId);
+    if (!door) return { door, left: -1 };
+    const left = freeBookingsLeft(door);
+    if (left <= 0) return { door, left: -1 };
+    await store.saveDoor({ ...door, freeBookingsLeft: left - 1 });
+    return { door, left: left - 1 };
   }
 
   async function answer(id: string, input: OwnerAnswer): Promise<Booking> {
@@ -140,10 +186,23 @@ export function createBookingFlow(deps: FlowDeps) {
     if (ans.kind === "no") return move(b, "declined", { ownerAnswer: ans });
     if (ans.kind === "other_time") return move(b, "counter_offer", { ownerAnswer: ans }, ans.otherTime);
 
-    const held = await wallet.hold(b.doorId, b.id);
-    if (!held.ok) return move(b, "refused", { ownerAnswer: ans, refusedReason: "wallet empty" }, "wallet empty");
-    await log("wallet", b, "1 credit held");
-    const confirmed = await move(b, "confirmed", { ownerAnswer: ans });
+    const door = await store.getDoor(b.doorId);
+    let paidBy: "free" | "credits" = "credits";
+    if (door?.status === "unclaimed") {
+      const used = await useFreeBooking(b);
+      if (used.left < 0) return hold(b, door, { ownerAnswer: ans });
+      paidBy = "free";
+      await log(
+        "wallet",
+        b,
+        `free booking ${FREE_BOOKINGS - used.left} of ${FREE_BOOKINGS} used, nothing charged. ${used.left} free ${used.left === 1 ? "booking" : "bookings"} left`,
+      );
+    } else {
+      const held = await wallet.hold(b.doorId, b.id);
+      if (!held.ok) return move(b, "refused", { ownerAnswer: ans, refusedReason: "wallet empty" }, "wallet empty");
+      await log("wallet", b, "1 credit held");
+    }
+    const confirmed = await move(b, "confirmed", { ownerAnswer: ans, paidBy });
     const windowEndsAt = new Date(now().getTime() + windowMs).toISOString();
     return move(confirmed, "in_window", { windowEndsAt }, `window ends ${windowEndsAt}`);
   }
@@ -157,6 +216,15 @@ export function createBookingFlow(deps: FlowDeps) {
     const b = await settleIfDue(await load(id));
     if (b.status === "cancelled") return b;
     if (b.status === "in_window" || b.status === "confirmed") {
+      if (b.paidBy === "free") {
+        const door = await store.getDoor(b.doorId);
+        if (door?.status === "unclaimed") {
+          const left = Math.min(FREE_BOOKINGS, freeBookingsLeft(door) + 1);
+          await store.saveDoor({ ...door, freeBookingsLeft: left });
+          await log("wallet", b, `free booking given back, ${left} left`);
+        }
+        return move(b, "cancelled");
+      }
       await wallet.release(b.doorId, b.id);
       await log("wallet", b, "hold released, wallet unchanged");
       return move(b, "cancelled");
@@ -168,6 +236,10 @@ export function createBookingFlow(deps: FlowDeps) {
   async function settleIfDue(b: Booking): Promise<Booking> {
     if (b.status !== "in_window" || !b.windowEndsAt) return b;
     if (now().getTime() < new Date(b.windowEndsAt).getTime()) return b;
+    if (b.paidBy === "free") {
+      await log("wallet", b, "free booking kept: nothing charged");
+      return move(b, "charged", { chargeId: `free-${b.id}` }, "free booking, no fee");
+    }
     const charge = await wallet.charge(b.doorId, b.id);
     await log("wallet", b, charge.alreadyCharged ? `already charged ${charge.chargeId}` : `1 credit charged ${charge.chargeId}`);
     return move(b, "charged", { chargeId: charge.chargeId });

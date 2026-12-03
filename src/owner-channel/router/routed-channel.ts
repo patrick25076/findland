@@ -2,6 +2,7 @@ import type { Booking } from "@/contracts/booking";
 import type { Door } from "@/contracts/door";
 import type { OwnerChannel } from "@/contracts/owner-channel";
 import type { Store } from "@/contracts/store";
+import { outreachTarget } from "@/outreach/target";
 import { chooseChannel, type ChooseOptions } from "./choose-channel";
 
 export type RoutedChannelDeps = {
@@ -18,8 +19,11 @@ export function createRoutedChannel(deps: RoutedChannelDeps): OwnerChannel {
   const { store, link } = deps;
 
   return {
-    async send(door: Door, booking: Booking): Promise<{ ref: string }> {
-      const choice = chooseChannel(door, deps.options?.(door));
+    async send(real: Door, booking: Booking): Promise<{ ref: string }> {
+      // The way is chosen from what was found for the business. What the channels get is the outreach
+      // target: in demo mode that is the team's phone and form, never the business's own.
+      const choice = chooseChannel(real, deps.options?.(real));
+      const { door, redirected } = outreachTarget(real);
       const log = (kind: "owner" | "error", text: string) =>
         store.log({ kind, doorId: door.id, bookingId: booking.id, text });
 
@@ -32,12 +36,21 @@ export function createRoutedChannel(deps: RoutedChannelDeps): OwnerChannel {
       if (!chosen) {
         await log(
           "owner",
-          `Request reaches ${door.name} by link: ${choice.reason}, but ${choice.way} is not running, so the confirm page is used`,
+          redirected
+            ? `Request for ${door.name} would go by ${choice.way}: ${choice.reason}. Demo mode: the Findland team answers on the confirm page, nothing is sent to ${door.name}`
+            : `Request reaches ${door.name} by link: ${choice.reason}, but ${choice.way} is not running, so the confirm page is used`,
         );
         return link.send(door, booking);
       }
 
-      await log("owner", `Request reaches ${door.name} by ${choice.way}: ${choice.reason}`);
+      await log(
+        "owner",
+        redirected
+          ? `Request for ${door.name} goes by ${choice.way}: ${choice.reason}. Demo mode: ${
+              choice.way === "call" ? "the call goes to the Findland team's phone" : choice.way === "form" ? "the form is the Findland demo form" : "the Findland team answers on the confirm page"
+            }, nothing is sent to ${door.name}`
+          : `Request reaches ${door.name} by ${choice.way}: ${choice.reason}`,
+      );
       if (chosen === link) return link.send(door, booking);
       try {
         return await chosen.send(door, booking);

@@ -13,6 +13,9 @@ import { fastFind, type FindCache } from "@/find/fast-find";
 import { sharedStore } from "@/store/shared";
 import { steadyFor } from "@/keenable/time-machine/steady";
 import { chooseChannel } from "@/owner-channel/router/choose-channel";
+import { FREE_BOOKINGS, freeBookingsLeft, heldReason } from "@/outreach/free-bookings";
+import { isRedirected } from "@/outreach/mode";
+import { reachWays } from "@/outreach/reach";
 
 // The five tools, as plain functions. The MCP route and the /chat page both call these.
 
@@ -86,9 +89,16 @@ async function whyNotBookable(
   partySize?: number,
   when?: string,
 ): Promise<string | null> {
-  if (door.status === "unclaimed") return "The owner has not claimed this door yet. Facts only: contact them directly.";
   if (door.status === "off") return "The owner has switched this door off.";
   if (door.status === "paused") return "This business cannot take requests through us right now. Contact them directly.";
+  if (door.status === "unclaimed") {
+    // Not claimed: bookable while it can be reached and has free bookings left. No wallet is read.
+    const choice = chooseChannel(door);
+    if (choice.bookingLink) return "This business sells through its own online booking. Give the guest bookingLink. Nothing is sent and nothing is charged.";
+    if (choice.way === "none") return `Cannot be reached through Findland yet: ${choice.reason}. Contact them directly.`;
+    if (freeBookingsLeft(door) <= 0) return heldReason(door);
+    return null;
+  }
   const w = await s.wallet.balance(door.id);
   if (w.credits - w.held <= 0) return "This business cannot take requests through us right now. Contact them directly.";
   const lim = door.limits;
@@ -144,6 +154,16 @@ function doorView(door: Door) {
     // Same value under the name the connector's cards read.
     reachBy: reachOf(door),
     claimed: door.status === "claimed",
+    // What was found for reaching this business: call (phone), form, email, online (its own booking system).
+    reachableBy: reachWays(door),
+    // Free confirmed bookings left before the owner must claim and top up. Only while the profile is unclaimed.
+    freeBookingsLeft: door.status === "unclaimed" ? freeBookingsLeft(door) : undefined,
+    freeBookingsAtStart: door.status === "unclaimed" ? FREE_BOOKINGS : undefined,
+    // Demo mode: a request for this business is answered by the Findland team. Nothing reaches the business.
+    demoMode: isRedirected(door) || undefined,
+    demoNote: isRedirected(door)
+      ? `demo mode: requests for ${door.name} are answered by the Findland team, not sent to ${door.name}`
+      : undefined,
     // Only for a business that already has its own online booking: book there, we send nothing.
     bookingLink: chooseChannel(door).bookingLink,
     limits: door.limits,
@@ -161,7 +181,7 @@ const NEXT_STEP: Partial<Record<BookingStatus, string>> = {
   declined: "The owner said no. Offer to try another business from find_businesses.",
   counter_offer: "The owner proposed another time (ownerAnswer.otherTime). Ask the guest, then make a new request_booking.",
   cancelled: "Cancelled. Nothing more to do.",
-  refused: "Refused (see reason). Tell the guest and offer the business's own phone or email.",
+  refused: "Refused or held (see reason). Tell the guest why and offer the business's own phone or email.",
 };
 
 function bookingView(b: Booking) {
@@ -169,7 +189,12 @@ function bookingView(b: Booking) {
     bookingId: b.id,
     doorId: b.doorId,
     status: b.status,
-    charged: b.status === "charged",
+    charged: b.status === "charged" && b.paidBy !== "free",
+    // What the confirmed booking used: one of the business's free bookings, or credits from its wallet.
+    paidBy: b.paidBy,
+    // Demo mode: say this to the user. The request was answered by the Findland team, not by the business.
+    demoMode: b.demoMode,
+    demoNote: b.demoNote,
     // The way the request went, stored on the booking when it was sent. Missing when nothing was sent.
     channel: b.channel,
     request: b.request,
@@ -192,6 +217,8 @@ export async function findBusinesses(input: z.infer<typeof FindInput>, s = defau
     .sort(
       (a, b) =>
         Number(b.why === null) - Number(a.why === null) ||
+        // Among bookable ones, a business whose owner has claimed the profile answers for itself: it goes first.
+        Number(b.why === null && b.door.status === "claimed") - Number(a.why === null && a.door.status === "claimed") ||
         b.score - a.score ||
         Number(Boolean(steadyFor(b.door))) - Number(Boolean(steadyFor(a.door))),
     )

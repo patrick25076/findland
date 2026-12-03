@@ -18,7 +18,8 @@ export function appUrl(): string {
 // /api/form/fill answers at once and does the work after the response.
 export class BoatFormChannel implements OwnerChannel {
   async send(door: Door, booking: Booking): Promise<{ ref: string }> {
-    if (door.id !== DEMO_FORM_DOOR_ID || door.website !== DEMO_FORM_URL) {
+    // booking.demoMode: a request for a real business that demo mode redirected to our own form.
+    if (door.website !== DEMO_FORM_URL || (door.id !== DEMO_FORM_DOOR_ID && !booking.demoMode)) {
       throw new Error("the browser may only fill the Findland demo form");
     }
     // No pretend fill in the app: without the key the request goes to the confirm page, and the log says why.

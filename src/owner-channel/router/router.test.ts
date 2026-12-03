@@ -15,7 +15,8 @@ const fact = (about: string, value: string, path: string) => ({ about, value, so
 
 const base: Door = {
   ...huskyFarm,
-  id: "door-putki-virtanen",
+  // The id starts with door-demo: one of ours, so demo mode does not redirect it and the plain wording is tested.
+  id: "door-demo-putki-virtanen",
   name: "Putki Virtanen",
   website: site,
   status: "claimed",
@@ -87,15 +88,12 @@ test("none: already bookable online, with the link and its source", () => {
   assert.match(c.reason, /nothing sent, nothing charged/);
 });
 
-test("unclaimed is always none, information only", () => {
-  for (const bookingMethod of ["phone", "email", "form", "online", "unknown"] as const) {
-    const c = chooseChannel(door({ status: "unclaimed", bookingMethod, reachBy: "call" }), { formOn: true });
-    assert.equal(c.way, "none");
-    assert.match(c.reason, /information only/);
-    assert.equal(c.bookingLink, undefined);
-  }
-  assert.equal(chooseChannel({ ...formOnly, status: "unclaimed" }, { formOn: true }).way, "none");
-  assert.equal(reachLine(door({ status: "unclaimed" })), "Information only: no requests are sent");
+test("unclaimed: the way comes from what was found (more cases in src/outreach/outreach.test.ts)", () => {
+  assert.equal(chooseChannel(door({ status: "unclaimed" })).way, "call");
+  assert.equal(chooseChannel({ ...formOnly, status: "unclaimed" }).way, "form");
+  assert.equal(chooseChannel(door({ status: "unclaimed", bookingMethod: "unknown", phone: undefined, facts: [] })).way, "none");
+  assert.equal(chooseChannel(door({ status: "unclaimed", bookingMethod: "online" })).way, "none");
+  assert.equal(reachLine(door({ status: "unclaimed" })), "Requests reach this business by: call");
 });
 
 test("paused and off doors send nothing", () => {
@@ -144,12 +142,15 @@ test("routed channel falls back to the confirm page when the form fails or is no
   assert.ok(texts.some((t) => t.includes("call is not running")));
 });
 
-test("routed channel sends nothing for unclaimed and online doors", async () => {
+test("routed channel sends nothing for unreachable and online doors", async () => {
   const store = new FakeStore();
   let sent = 0;
   const count: OwnerChannel = { send: async () => ({ ref: String(++sent) }) };
   const channel = createRoutedChannel({ store, link: count, call: count, form: count });
-  await assert.rejects(channel.send(door({ status: "unclaimed" }), booking), /nothing sent/);
+  await assert.rejects(
+    channel.send(door({ status: "unclaimed", bookingMethod: "unknown", phone: undefined, facts: [] }), booking),
+    /nothing sent/,
+  );
   await assert.rejects(channel.send(door({ bookingMethod: "online" }), booking), /nothing sent/);
   assert.equal(sent, 0);
   assert.equal((await store.listLog()).length, 2);

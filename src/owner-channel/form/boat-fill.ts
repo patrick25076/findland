@@ -52,7 +52,9 @@ const save = (s: BoatFillState) => sharedStore.setCached(stateKey(s.bookingId), 
 export async function claimBoatFill(bookingId: string): Promise<"ok" | "not_found" | "not_allowed" | "already"> {
   const booking = await getServices().store.getBooking(bookingId);
   if (!booking) return "not_found";
-  if (booking.doorId !== DEMO_FORM_DOOR_ID || !["requested", "sent_to_owner"].includes(booking.status)) return "not_allowed";
+  // The browser only ever opens our own demo form: for the demo form door, and for a request that demo mode redirected.
+  const ours = booking.doorId === DEMO_FORM_DOOR_ID || booking.demoMode === true;
+  if (!ours || !["requested", "sent_to_owner"].includes(booking.status)) return "not_allowed";
   if (await sharedStore.seen(stateKey(bookingId))) return "already";
   await sharedStore.markSeen(stateKey(bookingId));
   await save({ bookingId, status: "starting", startedAt: new Date().toISOString(), files: [] });
@@ -64,13 +66,15 @@ export async function runBoatFill(bookingId: string): Promise<BoatFillState> {
   const { store } = getServices();
   const booking = await store.getBooking(bookingId);
   let state: BoatFillState = { bookingId, status: "starting", startedAt: new Date().toISOString(), files: [] };
-  if (!booking || booking.doorId !== DEMO_FORM_DOOR_ID) {
+  if (!booking || (booking.doorId !== DEMO_FORM_DOOR_ID && booking.demoMode !== true)) {
     state = { ...state, status: "error", reason: "not a booking of the demo form door" };
     await save(state);
     return state;
   }
   const log = (kind: "owner" | "error", text: string) => store.log({ kind, doorId: booking.doorId, bookingId, text });
-  await log("owner", "A browser on a boat cloud machine is opening the business's web form");
+  await log("owner", booking.demoMode
+      ? "Demo mode: a browser on a boat cloud machine is opening the Findland demo form, not the business's own form"
+      : "A browser on a boat cloud machine is opening the business's web form");
 
   const outcome = await fillFormOnBoat({
     booking,
@@ -109,7 +113,9 @@ export async function runBoatFill(bookingId: string): Promise<BoatFillState> {
   await save(state);
   const seconds = (outcome.ms / 1000).toFixed(1);
   if (outcome.status === "done") {
-    await log("owner", `The browser filled and sent the web form in ${seconds} s. The business has the request`);
+    await log("owner", booking.demoMode
+        ? `Demo mode: the browser filled and sent the Findland demo form in ${seconds} s. The Findland team has the request, the business does not`
+        : `The browser filled and sent the web form in ${seconds} s. The business has the request`);
   } else {
     await log(
       "error",
