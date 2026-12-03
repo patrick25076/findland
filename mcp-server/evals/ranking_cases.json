@@ -843,6 +843,194 @@
     "count": 5,
     "more": 2
    }
+  },
+  {
+   "name": "what was asked beats bookable: a sauna evening before a bookable sauna repair",
+   "ask": {
+    "query": "sauna evening for six",
+    "town": "Rovaniemi"
+   },
+   "businesses": [
+    {
+     "doorId": "sauna-repair",
+     "name": "Koski Sauna Repair (Findland demo business)",
+     "town": "Rovaniemi",
+     "canBook": true,
+     "offers": [
+      {
+       "name": "Sauna repair"
+      },
+      {
+       "name": "Sauna heater service"
+      }
+     ]
+    },
+    {
+     "doorId": "sauna-evening",
+     "name": "Arctic Sauna World",
+     "town": "Rovaniemi",
+     "canBook": false,
+     "offers": [
+      {
+       "name": "Private sauna evening"
+      },
+      {
+       "name": "Ice swimming"
+      }
+     ],
+     "whyNot": "The owner has not claimed this door yet. Facts only: contact them directly."
+    }
+   ],
+   "expect": {
+    "order": [
+     "sauna-evening",
+     "sauna-repair"
+    ]
+   }
+  },
+  {
+   "name": "bookable lifts a business within the matching tier: the demo's northern lights tour first",
+   "ask": {
+    "query": "northern lights",
+    "town": "Rovaniemi"
+   },
+   "businesses": [
+    {
+     "doorId": "aurora-a",
+     "name": "Aurora Hunters",
+     "town": "Rovaniemi",
+     "canBook": false,
+     "offers": [
+      {
+       "name": "Northern Lights photography tour"
+      }
+     ],
+     "whyNot": "The owner has not claimed this door yet. Facts only: contact them directly."
+    },
+    {
+     "doorId": "aurora-b",
+     "name": "Polar Night Tours",
+     "town": "Rovaniemi",
+     "canBook": false,
+     "offers": [
+      {
+       "name": "Northern lights by snowshoe"
+      }
+     ],
+     "whyNot": "The owner has not claimed this door yet. Facts only: contact them directly."
+    },
+    {
+     "doorId": "demo",
+     "name": "Koski Plumbing (Findland demo business)",
+     "town": "Rovaniemi",
+     "canBook": true,
+     "offers": [
+      {
+       "name": "Northern lights evening tour"
+      }
+     ]
+    }
+   ],
+   "expect": {
+    "order": [
+     "demo",
+     "aurora-a",
+     "aurora-b"
+    ]
+   }
+  },
+  {
+   "name": "a bookable door that offers what was asked stays first",
+   "ask": {
+    "query": "husky safari",
+    "town": "Rovaniemi",
+    "party_size": 2
+   },
+   "businesses": [
+    {
+     "doorId": "sleds",
+     "name": "Aurora Sleds",
+     "town": "Rovaniemi",
+     "canBook": false,
+     "offers": [
+      {
+       "name": "Husky sled ride"
+      }
+     ],
+     "whyNot": "The owner has not claimed this door yet. Facts only: contact them directly."
+    },
+    {
+     "doorId": "northwind",
+     "name": "Northwind Husky Farm",
+     "town": "Rovaniemi",
+     "canBook": true,
+     "offers": [
+      {
+       "name": "Husky safari, 2 hours"
+      },
+      {
+       "name": "Kennel visit"
+      }
+     ]
+    },
+    {
+     "doorId": "reindeer",
+     "name": "Reindeer Farm",
+     "town": "Rovaniemi",
+     "canBook": true,
+     "offers": [
+      {
+       "name": "Reindeer sleigh ride"
+      }
+     ]
+    }
+   ],
+   "expect": {
+    "order": [
+     "northwind",
+     "sleds",
+     "reindeer"
+    ]
+   }
+  },
+  {
+   "name": "the demo business does not crowd out real ones that match as well",
+   "ask": {
+    "query": "sauna evening for six",
+    "town": "Rovaniemi"
+   },
+   "businesses": [
+    {
+     "doorId": "demo-sauna",
+     "name": "Koski Sauna Repair (Findland demo business)",
+     "town": "Rovaniemi",
+     "canBook": true,
+     "website": "https://findland.app/demo-business",
+     "offers": [
+      {
+       "name": "Sauna stove repair"
+      }
+     ]
+    },
+    {
+     "doorId": "rafot",
+     "name": "Rafot",
+     "town": "Rovaniemi",
+     "canBook": false,
+     "whyNot": "Not claimed.",
+     "offers": [
+      {
+       "name": "Classic sauna session"
+      }
+     ]
+    }
+   ],
+   "expect": {
+    "order": [
+     "rafot",
+     "demo-sauna"
+    ]
+   }
   }
  ]
 }

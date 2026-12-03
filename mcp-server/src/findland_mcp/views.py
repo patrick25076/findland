@@ -9,7 +9,21 @@ from collections.abc import Mapping, Sequence
 from datetime import datetime
 from typing import Any, Final
 
-from findland_mcp.rank import DAY_NAMES, HELSINKI, Ask, Local, Ranked, Ranking, facts_of, helsinki_time, limits_of, normalise, suggest_times
+from findland_mcp.rank import (
+    DAY_NAMES,
+    HELSINKI,
+    Ask,
+    Local,
+    Ranked,
+    Ranking,
+    content_words,
+    demo_site,
+    facts_of,
+    helsinki_time,
+    limits_of,
+    matched,
+    suggest_times,
+)
 
 LOGO: Final = re.compile(r"data:image/(png|jpeg|webp|gif|svg\+xml);base64,[A-Za-z0-9+/=]+")
 ACCENT: Final = re.compile(r"#[0-9a-fA-F]{6}")
@@ -165,8 +179,7 @@ def sample(b: Mapping[str, Any]) -> bool:
 def made_up(b: Mapping[str, Any]) -> bool:
     """A business that is not a real company: sample data, or the team's own demo business on findland.app.
     Never looked up in the business register (a "not found" there would only be noise)."""
-    host = re.sub(r"^https?://", "", str(b.get("website") or "")).split("/")[0].lower()
-    return sample(b) or host == "findland.app" or host.endswith(".findland.app")
+    return sample(b) or demo_site(b)
 
 
 def fact_view(f: Mapping[str, Any]) -> dict[str, Any]:
@@ -219,8 +232,16 @@ def prose(facts: Sequence[Mapping[str, Any]], town: str, method: str) -> tuple[l
     return parts, notes
 
 
+def day_label(t: Local) -> str:
+    """ "Sat 6 Dec at 21:00": the words a card's Ask sends."""
+    return f"{DAY_NAMES[t.weekday]} {t.day.day} {MONTHS[t.day.month - 1]} at {t.hour}:{t.minute:02d}"
+
+
 def times_view(times: Sequence[Local]) -> list[dict[str, str]]:
-    return [{"at": t.iso(), "day": DAY_NAMES[t.weekday], "clock": f"{t.hour}:{t.minute:02d}", "label": t.label()} for t in times]
+    return [
+        {"at": t.iso(), "day": DAY_NAMES[t.weekday], "clock": f"{t.hour}:{t.minute:02d}", "label": t.label(), "when_label": day_label(t)}
+        for t in times
+    ]
 
 
 def business_view(
@@ -279,6 +300,7 @@ def business_view(
             "bookable_now": ranked.why.bookable_now,
             "answers_fast": ranked.why.answers_fast,
             "sourced_facts": ranked.why.sources,
+            "matches": ranked.why.matches,
             "oldest_fact_hours": None if ranked.why.fresh_hours is None else round(ranked.why.fresh_hours, 1),
         }
         view["why_not"] = said(ranked.why_not) or None
@@ -309,23 +331,15 @@ def title_of(ask: Ask) -> str:
     return head
 
 
-def _words(text: str) -> set[str]:
-    return {w for w in re.split(r"[^\w]+", normalise(text)) if len(w) >= 3}
-
-
 def matching_first(offers: list[dict[str, Any]], query: str) -> list[dict[str, Any]]:
-    """The offer that shares the most words with the request first (a row shows its first offer); "light" matches
-    "lights". No word in common: the business's own order."""
-    asked = _words(query)
-
-    def overlap(o: Mapping[str, Any]) -> int:
-        have = _words(str(o.get("name") or ""))
-        return sum(1 for a in asked if any(h.startswith(a[:5]) or a.startswith(h[:5]) for h in have if len(h) >= 4 or h == a))
-
+    """The offer that shares the most words with the request first (a row shows its first offer), by the ranking's
+    own matcher (`rank.matched`): "lights" matches "light". No word in common: the business's own order."""
+    asked = content_words(query)
     if not offers or not asked:
         return offers
-    best = max(range(len(offers)), key=lambda i: (overlap(offers[i]), -i))
-    return offers if overlap(offers[best]) == 0 else [offers[best], *offers[:best], *offers[best + 1 :]]
+    hits = [matched(asked, str(o.get("name") or "")) for o in offers]
+    best = max(range(len(offers)), key=lambda i: (hits[i], -i))
+    return offers if hits[best] == 0 else [offers[best], *offers[:best], *offers[best + 1 :]]
 
 
 def comparison_view(ranking: Ranking, ask: Ask, *, now: datetime) -> dict[str, Any]:
@@ -335,7 +349,13 @@ def comparison_view(ranking: Ranking, ask: Ask, *, now: datetime) -> dict[str, A
         row["offers"] = matching_first(row["offers"], ask.query)
     return {
         "title": title_of(ask),
-        "request": {"query": ask.query, "town": ask.town, "when": ask.when, "party_size": ask.party_size},
+        "request": {
+            "query": ask.query,
+            "town": ask.town,
+            "when": ask.when,
+            "when_label": day_label(at) if (at := helsinki_time(ask.when) if ask.when else None) else None,
+            "party_size": ask.party_size,
+        },
         "results": rows,
         "count": len(rows),
         "bookable": sum(1 for r in rows if r["bookable"]),
@@ -363,11 +383,17 @@ STATUS: Final[dict[str, tuple[int, str, str]]] = {
 
 
 # status -> what the assistant does next. Ours, never the FindLand app's free text (kit rule 6).
+# A card cannot always follow itself (a host may not let it call tools), so every answer that is not final tells the
+# assistant, in plain words with the id, to keep checking and to show the card each time.
+FOLLOW: Final = (
+    "Not final yet. Call get_booking with id {id} again in about 10 seconds and keep checking until it says booked, "
+    "declined or cancelled; show the card each time."
+)
 NEXT: Final[dict[str, str]] = {
-    "requested": "The owner has not been reached yet. Call get_booking again in a minute.",
-    "sent_to_owner": "Call get_booking every 10 seconds until the owner answers, and tell the user you are waiting.",
-    "confirmed": "Tell the user the owner said yes.",
-    "in_window": "Tell the user the owner said yes, and until when they can still cancel.",
+    "requested": "Not final yet: the owner has not been reached. Call get_booking with id {id} again in about a minute; show the card each time.",
+    "sent_to_owner": FOLLOW,
+    "confirmed": FOLLOW,
+    "in_window": "The owner said yes. The fee settles when the cancel window ends{at}; check again with get_booking (id {id}) then.",
     "charged": "Tell the user it is booked.",
     "declined": "Tell the user the owner said no, and offer other businesses from find_businesses.",
     "counter_offer": "Ask the user whether the other time suits them, then call answer_offer with their answer.",
@@ -382,7 +408,7 @@ CHANNELS: Final[dict[str, tuple[str, str, str]]] = {
     "form": ("Form sent", "Sent to {name} through their booking form.", "Requests reach them through their own booking form."),
     "whatsapp": ("WhatsApp sent", "Sent to {name} by WhatsApp.", "Requests reach them by WhatsApp."),
     "call": ("Called", "Called {name} with the request.", "Requests reach them by a phone call."),
-    "link": ("Sent", "Waiting for {name}.", "Requests go straight to the owner."),
+    "link": ("Sent", "Waiting for the owner.", "Requests go straight to the owner."),
 }
 UNCLAIMED_STEPS: Final = ("Asked", "Sent", "Yes")
 
@@ -397,9 +423,23 @@ def channel_of(*sources: Mapping[str, Any] | None) -> str | None:
     return None
 
 
-def unclaimed(business: Mapping[str, Any] | None) -> bool:
-    """Only when the FindLand app says so (`claimed: false`); a door without the field is treated as today."""
-    return business is not None and business.get("claimed") is False
+def unclaimed(business: Mapping[str, Any] | None, booking: Mapping[str, Any] | None = None) -> bool:
+    """A business with no owner on FindLand that can still be asked: `claimed: false` with `canBook: true`. Not a
+    paused one: the FindLand app also says `claimed: false` for a door whose wallet ran out (often right after the
+    charge this booking made), and that booking keeps its five steps. A door without the field is treated as today."""
+    if business is None or business.get("claimed") is not False or business.get("canBook") is not True:
+        return False
+    return not booking or (booking.get("status") not in ("in_window", "charged") and booking.get("charged") is not True)
+
+
+def next_step(status: str, bid: str, until: Local | None, open_door: bool) -> str | None:
+    text = NEXT.get(status)
+    if text is None:
+        return None
+    if open_door and status == "confirmed":
+        text = "Tell the user the business said yes."  # no wallet follows a yes from a business with no owner here
+    text = text.format(id=bid, at=f" at {until.hour:02d}:{until.minute:02d}" if until else "")
+    return text.replace("the owner", "the business") if open_door else text
 
 
 def booking_view(bk: Mapping[str, Any], business: Mapping[str, Any] | None) -> dict[str, Any]:
@@ -407,7 +447,7 @@ def booking_view(bk: Mapping[str, Any], business: Mapping[str, Any] | None) -> d
     lit, tone, say = STATUS.get(status, (1, "wait", "Status unknown."))
     channel = channel_of(bk, business)
     who = line((business or {}).get("name"), 80) or "the business"
-    open_door = unclaimed(business)
+    open_door = unclaimed(business, bk)
     if open_door:  # no owner in FindLand: the business itself answers, and no wallet steps follow a yes
         say = say.replace("the owner", who).replace("The owner", who)
     if status == "sent_to_owner" and channel:
@@ -459,6 +499,6 @@ def booking_view(bk: Mapping[str, Any], business: Mapping[str, Any] | None) -> d
         else None,
         "reason": reason,
         "cancel_until": str(bk.get("cancelUntil")) if bk.get("cancelUntil") else None,
-        "next_step": NEXT[status].replace("the owner", "the business") if open_door and status in NEXT else NEXT.get(status),
+        "next_step": next_step(status, line(bk.get("bookingId") or bk.get("id"), 120), until, open_door),
         "sample": bool(business and sample(business)),
     }

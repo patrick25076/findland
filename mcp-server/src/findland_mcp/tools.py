@@ -129,8 +129,8 @@ TOOLS: Final[dict[str, ToolDef]] = {
             "Ask the business owner for a booking. First confirm the service, the time, the party size and the "
             "guest's name with the user. The owner answers by phone or email within minutes, so this returns at "
             "once with a booking id and the status sent_to_owner, or a refusal with the reason and the next step. "
-            "Then call get_booking every 10 seconds until the status is confirmed, in_window, charged, declined, "
-            "counter_offer, cancelled or refused, and tell the user you are waiting for the owner. Sending the same "
+            "Then call get_booking every 10 seconds until the status is charged, declined, counter_offer, cancelled or "
+            "refused (a yes goes through a short cancel window before it is charged), showing the card each time. Sending the same "
             "arguments again while that booking is open replays it, never a second request.",
             RequestArgs,
             "write",

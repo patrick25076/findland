@@ -2,9 +2,10 @@
 
 Patrick's rules (findland `src/doors/find-and-rank.ts`), kept as they are:
 1. A business over its party limit is left out, with the reason.
-2. Order: fits the request (the time asked, read as Helsinki time, inside the owner's days and hours), then
-   bookable now, then how reliably the owner answers (no history counts as 0.5), then the FindLand app's own
-   order (its search relevance) for ties.
+2. Order: first how well a business matches the words asked (all of them in one offer, some, none), then fits the
+   request (the time asked, read as Helsinki time, inside the owner's days and hours), then bookable now, then how
+   reliably the owner answers (no history counts as 0.5), then the FindLand app's own score and order for ties.
+   Relevance comes first so a bookable business never outranks one that is what the guest asked for.
 3. Nothing here reads a price, a fee or a wallet balance: no position can be bought.
 
 Added here: the parts of each place as short chips (fits the time, in the area asked, bookable now, answers fast,
@@ -64,6 +65,7 @@ class Local:
 class Why:
     """The parts of one place, each true, false, or unknown (None), for the card's chips and for tests."""
 
+    matches: str  # "all" the words asked in one offer (or the name), "some", or "none"
     fits_time: bool | None
     in_area: bool | None
     bookable_now: bool
@@ -241,6 +243,72 @@ def chips_of(why: Why, b: Mapping[str, Any], at: Local | None) -> tuple[dict[str
 # ---------- the order ----------
 
 
+# ---------- relevance: the words asked against what a business offers ----------
+
+# Words that say nothing about what is wanted: English and Finnish glue, people and counts, days and times.
+STOPWORDS: Final = frozenset(
+    """a an the and or for with without in at on to of near by from me my our us we i you need want looking find book
+    booking please some any tonight today tomorrow week weekend morning afternoon people person persons guests guest adults
+    adult kids children child family group one two three four five six seven eight nine ten eleven twelve
+    mon tue wed thu fri sat sun monday tuesday wednesday thursday friday saturday sunday
+    ja tai seka varten kanssa lahella minulle meille huomenna tanaan henkea hengelle henkiloa henkilolle""".split()
+)
+TIERS: Final = {"all": 0, "some": 1, "none": 2}
+
+
+def stem(word: str) -> str:
+    """A simple plural fold: huskies is husky, lights is light, tours is tour."""
+    if word.endswith("ies") and len(word) > 4:
+        return word[:-3] + "y"
+    if word.endswith("s") and not word.endswith("ss") and len(word) > 3:
+        return word[:-1]
+    return word
+
+
+def content_words(text: str, *, drop: Sequence[str] = ()) -> set[str]:
+    """The words of a request that say what is wanted: normalised, stemmed, without glue words, numbers or the town."""
+    skip = set(STOPWORDS) | {stem(d) for d in drop} | set(drop)
+    words = {stem(w) for w in re.split(r"[^\w]+", normalise(text)) if len(w) >= 3 and not w.isdigit()}
+    return {w for w in words if w not in skip}
+
+
+def word_match(asked: str, have: str) -> bool:
+    """One word asked against one word a business uses: the same stem, or the same first five letters
+    ("evening" is not "event")."""
+    return asked == have or (len(asked) >= 4 and len(have) >= 4 and (have.startswith(asked[:5]) or asked.startswith(have[:5])))
+
+
+def matched(asked: set[str], text: str) -> int:
+    have = content_words(text)
+    return sum(1 for a in asked if any(word_match(a, h) for h in have))
+
+
+def relevance(b: Mapping[str, Any], asked: set[str]) -> str:
+    """ "all" when one offer (or the name and kind) holds every word asked, "some" when any does, else "none".
+    Nothing asked (only a town or a time): "all"."""
+    if not asked:
+        return "all"
+    offers = [str(o.get("name") or "") for o in (b.get("offers") or []) if isinstance(o, Mapping)]
+    named = " ".join(str(b.get(k) or "") for k in ("name", "kind", "category"))
+    best = max([matched(asked, t) for t in [*offers, named]] or [0])
+    return "all" if best == len(asked) else "some" if best else "none"
+
+
+def demo_site(b: Mapping[str, Any]) -> bool:
+    """The team's own demo business, on findland.app."""
+    host = re.sub(r"^https?://", "", str(b.get("website") or "")).split("/")[0].lower()
+    return host == "findland.app" or host.endswith(".findland.app")
+
+
+def score_of(b: Mapping[str, Any]) -> float:
+    """The FindLand app's own match score, when it sends one (`matchScore` or `score`); 0 when not."""
+    for key in ("matchScore", "score"):
+        value = b.get(key)
+        if isinstance(value, int | float) and not isinstance(value, bool) and value == value:
+            return float(value)
+    return 0.0
+
+
 def rank(
     businesses: Sequence[Mapping[str, Any]],
     ask: Ask,
@@ -251,7 +319,8 @@ def rank(
     """Order the businesses the FindLand app found for `ask`, in the order it found them for ties."""
     at = helsinki_time(ask.when) if ask.when else None
     town = normalise(ask.town) if ask.town else None
-    scored: list[tuple[tuple[int, int, float, int], Ranked]] = []
+    asked = content_words(ask.query, drop=normalise(ask.town or "").split())
+    scored: list[tuple[tuple[int, int, int, float, float, int], Ranked]] = []
     left: list[LeftOut] = []
     for found_at, b in enumerate(businesses):
         bid = str(b.get("doorId") or b.get("id") or "")
@@ -264,6 +333,7 @@ def rank(
         fits = None if at is None or lim is None else hours_why is None
         bookable = b.get("canBook") is True
         why = Why(
+            matches=relevance(b, asked),
             fits_time=fits,
             in_area=None if town is None else normalise(str(b.get("town") or "")) == town,
             bookable_now=bookable,
@@ -274,7 +344,11 @@ def rank(
         )
         upstream_why = b.get("whyNot") if isinstance(b.get("whyNot"), str) else None
         why_not = None if bookable else (upstream_why or hours_why)
-        key = (0 if fits is not False else 1, 0 if bookable else 1, -why.reliability, found_at)
+        # The team's demo business is lifted by being bookable only when it is exactly what was asked; otherwise it
+        # comes after the real businesses that match as well as it does.
+        stand_in = demo_site(b) and why.matches != "all"
+        lift = 2 if stand_in else 0 if bookable else 1
+        key = (TIERS[why.matches], 0 if fits is not False else 1, lift, -why.reliability, -score_of(b), found_at)
         scored.append((key, Ranked(business=b, why=why, chips=chips_of(why, b, at), why_not=why_not)))
     scored.sort(key=lambda x: x[0])
     ranked = tuple(r for _, r in scored)

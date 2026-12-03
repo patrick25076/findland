@@ -23,7 +23,7 @@ from findland_mcp.contracts import Kind
 
 EXTENSION: Final = "io.modelcontextprotocol/ui"
 MIME: Final = "text/html;profile=mcp-app"
-VERSION: Final = 2
+VERSION: Final = 3
 KINDS: Final[tuple[Kind, ...]] = ("comparison", "business", "booking")
 OLD: Final = re.compile(r"ui://findland/(comparison|business|booking)-v\d+\.html")
 TEMPLATE: Final = (Path(__file__).parent / "card.html").read_text(encoding="utf-8")
@@ -32,8 +32,8 @@ if TEMPLATE.count(SLOT) != 1:
     raise RuntimeError("card.html must hold exactly one findland-card slot")
 
 TITLES: Final[dict[str, tuple[str, str]]] = {
-    "comparison": ("Businesses that fit", "Up to five businesses in order of fit, each with why, and Ask on each one that can be asked."),
-    "business": ("One business", "Its facts in one paragraph with numbered sources, times that fit, and one action."),
+    "comparison": ("Businesses that fit", "Up to five businesses in order of fit, each with its matching offer and an Ask button."),
+    "business": ("One business", "Its facts in one paragraph with numbered sources, its offer with an Ask button, and times that fit."),
     "booking": ("The booking", "Where the request is: asked, sent, yes, window, credit; or why it was refused."),
 }
 WAITING: Final = {"comparison": "Finding businesses.", "business": "Reading the business.", "booking": "Asking the owner."}
@@ -43,10 +43,18 @@ def uri(kind: str) -> str:
     return f"ui://findland/{kind}-v{VERSION}.html"
 
 
-def tool_meta(kind: str | None) -> dict[str, Any] | None:
+def tool_meta(kind: str | None, *, card_calls: bool = False) -> dict[str, Any] | None:
+    """The card a tool's answers are drawn with. `card_calls`: the card itself calls this tool (get_booking, to follow
+    a booking), so it is said both ways a host reads it: MCP Apps `ui.visibility` including "app" (the spec's
+    default, written out) and ChatGPT's `openai/widgetAccessible` (which defaults to false)."""
     if kind is None:
         return None
-    return {"ui": {"resourceUri": uri(kind)}, "ui/resourceUri": uri(kind), "openai/outputTemplate": uri(kind)}
+    ui: dict[str, Any] = {"resourceUri": uri(kind)}
+    meta: dict[str, Any] = {"ui": ui, "ui/resourceUri": uri(kind), "openai/outputTemplate": uri(kind)}
+    if card_calls:
+        ui["visibility"] = ["model", "app"]
+        meta["openai/widgetAccessible"] = True
+    return meta
 
 
 CONTENT_META: Final = {"ui": {"prefersBorder": False}}

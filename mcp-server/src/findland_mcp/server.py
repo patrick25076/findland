@@ -78,7 +78,7 @@ def listed_tools() -> list[Tool]:
                 idempotent_hint=True,
                 open_world_hint=True,
             ),
-            _meta=cards.tool_meta(t.card),
+            _meta=cards.tool_meta(t.card, card_calls=t.name == "get_booking"),
         )
         for t in TOOLS.values()
     ]

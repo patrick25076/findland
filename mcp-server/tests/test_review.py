@@ -16,9 +16,9 @@ from findland_mcp.views import NOT_NOW, booking_view, matching_first, said
 NOW = datetime(2026, 12, 3, 9, 30, tzinfo=UTC)
 
 
-def test_cards_are_version_2_and_an_old_address_still_answers() -> None:
-    assert cards.uri("booking") == "ui://findland/booking-v2.html"
-    old, new = cards.read("ui://findland/booking-v1.html"), cards.read("ui://findland/booking-v2.html")
+def test_cards_are_version_3_and_an_old_address_still_answers() -> None:
+    assert cards.uri("booking") == "ui://findland/booking-v3.html"
+    old, new = cards.read("ui://findland/booking-v1.html"), cards.read("ui://findland/booking-v3.html")
     assert old is not None and new is not None and old[0] == new[0]
 
 

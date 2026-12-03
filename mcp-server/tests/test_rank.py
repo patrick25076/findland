@@ -90,3 +90,21 @@ def test_suggested_times_stay_inside_the_owners_days_and_hours() -> None:
     times = suggest_times(LIMITS, "2026-12-04T15:00", NOW)
     assert [t.label() for t in times] == ["Fri 15:00", "Mon 8:00", "Mon 10:00"]
     assert suggest_times(None, None, NOW) == []
+
+
+def test_the_words_asked_are_content_words_only() -> None:
+    from findland_mcp.rank import content_words
+
+    assert content_words("Sauna evening for six people in Rovaniemi on Friday", drop=["rovaniemi"]) == {"sauna", "evening"}
+    assert content_words("Northern Lights tours") == {"northern", "light", "tour"}
+    assert content_words("huskies") == {"husky"}
+
+
+def test_relevance_comes_before_bookable_and_a_score_breaks_ties_within_a_tier() -> None:
+    repair = biz("repair", offers=[{"name": "Sauna repair"}])
+    evening = biz("evening", canBook=False, whyNot="Not claimed.", offers=[{"name": "Private sauna evening"}])
+    assert order([repair, evening], Ask("sauna evening for six", town="Helsinki")) == ["evening", "repair"]
+    low = biz("low", offers=[{"name": "Sauna evening"}], matchScore=0.2)
+    high = biz("high", offers=[{"name": "Sauna evening"}], matchScore=0.9)
+    assert order([low, high], Ask("sauna evening")) == ["high", "low"]
+    assert order([biz("a"), biz("b")], Ask("sauna evening")) == ["a", "b"]  # no score, no offers: the app's order

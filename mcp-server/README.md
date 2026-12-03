@@ -45,9 +45,12 @@ text, and `structuredContent` (`{ok, type, mode, say, data, refusal, request_id}
 argument names the field, never its value. Next steps are this server's own words per status; the FindLand app's
 free text never becomes an instruction, and an owner's reason is quoted as their words.
 
-- Ranking (`rank.py`): over the party limit is left out; then fits the time asked (Helsinki), then bookable now,
-  then how reliably the owner answers, then the FindLand app's own order (its search relevance) for ties. Never by price, fee or wallet. Each result
-  carries its reasons (fits the time, in the area, bookable now, answers fast, sourced facts, read how long ago).
+- Ranking (`rank.py`): over the party limit is left out; then how well a business matches the words asked (all of
+  them in one offer or its name, some, none; glue words, counts, days and the town dropped, plurals folded), then
+  fits the time asked (Helsinki), then bookable now, then how reliably the owner answers, then the FindLand app's
+  own score (when it sends one) and order. The team's demo business is lifted by being bookable only when it
+  matches every word asked. Never by price, fee or wallet. Each result carries its reasons (matches, fits the
+  time, in the area, bookable now, answers fast, sourced facts, read how long ago).
 - Owner rules (`rules.py`) are checked before a request is sent: time readable and not past, party, days, hours,
   area. Nothing reaches the owner when one breaks.
 - Writes are never retried; a write whose answer was lost is `OUTCOME_UNKNOWN` with a next step per tool (send
@@ -103,7 +106,7 @@ Public transport routes (Digitransit) are not added: its API needs a key.
 
 One `card.html` draws three kinds from the envelope's `type`: `comparison` (find_businesses), `business`
 (get_business) and `booking` (request_booking, get_booking, answer_offer, cancel_booking), at
-`ui://findland/{kind}-v2.html` (an older version asked for gets the current card). A waiting booking card also follows itself by calling `get_booking` every 6 s (at
+`ui://findland/{kind}-v3.html` (an older version asked for gets the current card). A waiting booking card also follows itself by calling `get_booking` every 6 s (at
 most 10 minutes) when the host lets a card call tools. Card buttons send the person's own words with `ui/message`
 (the assistant confirms and calls the tool); nothing books from a card. Bump `VERSION` in `cards.py` on every card
 change, and re-add the connector in each host after a bump.
@@ -168,13 +171,16 @@ address). The address changes on every tunnel, so add the connector again each t
 Claude (web or desktop): Settings > Connectors > Add custom connector, paste the `/mcp` address, no auth. Open a new
 chat, enable the connector, then:
 
-- [ ] "Husky safari in Rovaniemi for 2 on Friday at 10": a comparison card, a numbered list, each row with its
-  first offer and price, an Ask button on rows that can be asked.
-- [ ] "Tell me about Northwind": a business card with its name large, the facts as one paragraph with numbered
-  sources and read times (with the business register entry and the forecast when known), three times inside the
-  owner's hours, Ask the owner in the business's colour.
-- [ ] Press Ask the owner: the chat gets a message from you; the assistant repeats the details and asks your name.
-- [ ] Say yes: a booking card with a big time, "Waiting for the owner.", two of five dots lit; it moves on its own.
+- [ ] "Husky safari in Rovaniemi for 2 on Friday at 10": a comparison card, a numbered list, each row with the
+  offer that matches the request and its price, and an Ask pill on every row.
+- [ ] Press Ask: the chat gets "Ask <name> for the <offer>, <day> at <time>, for 2." from you; the pill reads
+  Asked. The assistant books through FindLand, or gives the contact details of a business that cannot be asked.
+- [ ] "Tell me about Northwind": a business card with its name beside its mark, the facts as one paragraph with
+  numbered sources and read times (with the business register entry and the forecast when known), its offer with
+  an Ask pill, and times inside the owner's hours.
+- [ ] Say yes: a booking card with a big time, "Waiting for the owner.", two of five dots lit. It moves on its own
+  when the host lets a card call tools; otherwise a quiet "Check again" asks the assistant to check, and every
+  answer tells the assistant to keep checking until it is booked, declined or cancelled.
 - [ ] "Did they answer?": get_booking draws the same card with the current status.
 - [ ] A receipt link in the booking card's foot opens a page that says "Signature valid".
 - [ ] Screenshot each card.
