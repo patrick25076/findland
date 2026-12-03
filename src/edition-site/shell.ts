@@ -42,7 +42,7 @@ const LD = JSON.stringify({
       operatingSystem: "Web",
       description:
         "An MCP server that lets AI assistants find and book local businesses that only take bookings by phone. Owners answer from their phone and pay a fixed fee per confirmed booking.",
-      offers: { "@type": "Offer", price: "3", priceCurrency: "EUR", description: "3 euro per confirmed booking. The first 5 bookings are free. Nothing for requests, questions or declined bookings." },
+      offers: { "@type": "Offer", price: "3", priceCurrency: "EUR", description: "EUR 3 per confirmed booking. On bookings over EUR 150, 2% of the booking, up to EUR 8. You see the exact fee before you say yes. Your first 5 bookings are free. Nothing for requests, questions or bookings you decline." },
     },
   ],
 });
@@ -129,5 +129,6 @@ export const FEES = `<dl class="fee-lines" data-reveal>
         <div><dt>Requests and questions</dt><dd>Free</dd></div>
         <div><dt>Bookings the business declines</dt><dd>Free</dd></div>
         <div><dt>Your first 5 bookings</dt><dd>Free</dd></div>
-        <div><dt>Each confirmed booking<small>For most businesses</small></dt><dd>€3</dd></div>
+        <div><dt>Each confirmed booking<small>A €40 sauna evening, a €150 husky ride</small></dt><dd>€3</dd></div>
+        <div><dt>Bookings over €150<small>2% of the booking, up to €8. A €400 family ride: €8</small></dt><dd>2%</dd></div>
       </dl>`;

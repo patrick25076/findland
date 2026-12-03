@@ -335,3 +335,109 @@ body.edition::before,.owners-page::before{z-index:-3}
 footer{background:linear-gradient(180deg,#05070c66,#05070ccc)}
 /* React pages (owners) sit inside the root layout's light body: give the wrapper its own stacking context */
 .owners-page{position:relative;isolation:isolate;z-index:0;background:#05070c}
+
+/* Liquid glass: every block of text over the sky sits on frosted, blue-tinted glass so it stays readable */
+.edition{--glass:linear-gradient(160deg,rgba(22,34,60,.58),rgba(8,12,26,.5));--glass-edge:rgba(238,242,246,.13);--glass-shadow:inset 0 1px 0 rgba(255,255,255,.10),inset 0 -1px 0 rgba(255,255,255,.03),0 24px 60px -28px rgba(0,0,0,.7)}
+.benefits li,.roadmap li,.page-links a,.find-card,.how-steps li,.channels li,.asks li,.owner-lines,.connect-steps,.fee-lines,.owners-list,.card-host,.map-actions,.story-head .lede,.business-note .business-grid>div:first-child>p{
+  background:var(--glass);border:1px solid var(--glass-edge);border-radius:20px;box-shadow:var(--glass-shadow);
+  -webkit-backdrop-filter:blur(18px) saturate(1.35);backdrop-filter:blur(18px) saturate(1.35)}
+.benefits li:hover,.page-links a:hover,.find-card:hover{background:linear-gradient(160deg,rgba(34,52,90,.62),rgba(10,16,34,.55));border-color:rgba(169,193,255,.32)}
+/* steps and channels become a row of glass cards instead of ruled columns */
+.how-steps{gap:12px;border-top:0}
+.how-steps li,.how-steps li+li{padding:24px;border-left:1px solid var(--glass-edge)}
+.channels{gap:12px}
+.channels li{padding:22px;border-top:1px solid var(--glass-edge)}
+.asks{gap:12px}.asks li{padding:22px;border-top:1px solid var(--glass-edge)}
+.owner-lines,.connect-steps,.fee-lines,.owners-list{padding:6px 24px}
+.owner-lines li:first-child,.connect-steps li:first-child,.fee-lines div:first-child,.owners-list li:first-child{border-top:0}
+.owners-list li:last-child{border-bottom:0}
+.card-host{padding:18px}
+.story-head .lede,.business-note .business-grid>div:first-child>p{padding:18px 22px}
+.map-actions{display:inline-flex;padding:10px}
+@media(max-width:960px){.how-steps li:nth-child(n+3){margin-top:0}.how-steps li:nth-child(3){padding-left:24px;border-left:1px solid var(--glass-edge)}}
+@media(max-width:760px){.how-steps li,.how-steps li+li{padding:22px;margin-top:0;border-top:1px solid var(--glass-edge)}.owner-lines,.connect-steps,.fee-lines,.owners-list{padding:4px 18px}}
+body.edition,.owners-page{overflow-x:clip}
+
+/* Electric blue and a living green, throughout (Edition artifact palette, turned up) */
+.edition{--glacier:#7fa8ff;--electric:#3d7bff;--aurora-green:#3dffa2;--glass-edge:rgba(127,168,255,.16)}
+body.edition::before,.owners-page::before{background:radial-gradient(70% 45% at 30% 18%,#2eff8c26,transparent 70%),radial-gradient(55% 40% at 80% 30%,#3d7bff38,transparent 72%),linear-gradient(180deg,#02040c 0%,#04102a 40%,#0a2260 78%,#1640a8 100%)}
+.page-head::before,.businesses::before,.connect-note::before,.booking-spread::before,.story.travel::before{
+  background:radial-gradient(38% 46% at 18% 30%,#22e08a4a,transparent 70%),radial-gradient(30% 40% at 62% 12%,#3d7bff52,transparent 72%),radial-gradient(42% 36% at 88% 44%,#2eff8c3a,transparent 70%)}
+.step-n,.connect-steps li::before{color:var(--glacier);text-shadow:0 0 16px #3d7bffaa}
+.line-icon{color:#9fc0ff}
+.benefits .line-icon,.channels .line-icon,.how-steps .line-icon{color:var(--glacier);filter:drop-shadow(0 0 8px #3d7bff88)}
+.chip.on,.road-when.now{background:linear-gradient(90deg,#3dffa2,#7fa8ff);color:#04102a}
+.m-on{fill:#3dffa2}.k-open{background:#3dffa2}
+.benefits li:hover,.page-links a:hover,.find-card:hover,.roadmap li:hover{border-color:#3d7bff73;box-shadow:var(--glass-shadow),0 0 0 1px #3d7bff26,0 18px 50px -24px #3d7bff66}
+.find-box:focus-within{border-color:#3d7bff99;box-shadow:0 0 0 4px #3d7bff2e,0 0 40px -8px #3d7bff80}
+.nav-cta:hover,.button.bright:hover{box-shadow:0 0 0 1px #7fa8ff,0 0 28px -4px #3d7bffcc}
+.button.ghost:hover{border-color:#7fa8ff99;background:#3d7bff1f}
+.edition a:not(.button):not(.nav-cta):not(.brand-home):hover{color:#a9c8ff}
+.edition .nav-row nav a[aria-current="page"]{text-decoration-color:#3dffa2}
+.town-map{background:radial-gradient(120% 90% at 50% 40%,#0b2a66 0%,#06143a 55%,#05070c 100%)}
+
+/* No sideways scroll: the aurora glows reach past the edges, so their sections clip them */
+.page-head,.businesses,.connect-note,.booking-spread,.story,.business-note,.logo-strip{overflow-x:clip}
+html{overflow-x:clip;overscroll-behavior:none}
+body.edition,.owners-page{overscroll-behavior:none}
+.snowfall{width:auto;height:auto}
+/* Skip link: invisible until a keyboard user tabs to it, even when Safari bounces the page */
+.edition .skip{opacity:0;pointer-events:none;transform:translateY(-300%)}
+.edition .skip:focus{opacity:1;pointer-events:auto;transform:none}
+
+/* For owners: coverflow of businesses */
+.doors{padding:clamp(8px,2vw,24px) 0 clamp(56px,7vw,96px)}
+.doors-on .owners-results{display:none}
+.door-filters{display:flex;gap:10px;flex-wrap:wrap}
+.door-filters button{height:40px;padding:0 16px;border-radius:99px;border:1px solid var(--glass-edge);background:var(--glass);color:#dce3eb;font:500 .9rem var(--ui);cursor:pointer;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.door-filters button span{margin-left:6px;color:#8a94a6}
+.door-filters button[aria-pressed="true"]{background:#eef2f6;color:#05070c;border-color:transparent}
+.door-filters button[aria-pressed="true"] span{color:#4a5566}
+.door-stage{position:relative;height:420px;margin-top:12px;perspective:1600px;transform-style:preserve-3d;overflow:hidden;touch-action:pan-y;outline:none;
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.door-stage:focus-visible{box-shadow:inset 0 0 0 2px #7fa8ff80;border-radius:24px}
+.door-card{position:absolute;left:50%;top:50%;width:300px;min-height:330px;display:flex;flex-direction:column;gap:10px;padding:22px;border-radius:24px;cursor:pointer;
+  background:linear-gradient(160deg,rgba(30,46,84,.78),rgba(8,12,28,.82));border:1px solid var(--glass-edge);box-shadow:inset 0 1px 0 #ffffff1a,0 30px 70px -30px #000c;
+  -webkit-backdrop-filter:blur(16px) saturate(1.3);backdrop-filter:blur(16px) saturate(1.3);
+  transition:transform .55s cubic-bezier(.2,.8,.2,1),opacity .45s ease,box-shadow .3s;will-change:transform;user-select:none}
+.door-card.center{cursor:default;border-color:#7fa8ff59;box-shadow:inset 0 1px 0 #ffffff26,0 0 0 1px #3d7bff26,0 30px 80px -24px #3d7bff66}
+.dc-top{display:flex;justify-content:space-between;align-items:center}
+.dc-mono{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font:700 1rem var(--ui);color:#eef2f6;background:linear-gradient(145deg,#1f3a7a,#0e1a3c);border:1px solid #7fa8ff33}
+.dc-chip{font:600 .74rem/1 var(--ui);padding:7px 10px;border-radius:99px;border:1px solid #eef2f622;color:#c7d0dc;display:inline-flex;align-items:center;gap:6px}
+.dc-chip::before{content:"";width:6px;height:6px;border-radius:50%;background:#f2c46b}
+.dc-chip.claimed{color:#04102a;background:linear-gradient(90deg,#3dffa2,#7fa8ff);border-color:transparent}.dc-chip.claimed::before{background:#04102a}
+.dc-chip.off::before{background:#8a94a6}
+.dc-name{margin:14px 0 0;font:800 1.45rem/1.05 var(--display,inherit);letter-spacing:-.02em;color:#eef2f6;overflow-wrap:anywhere}
+.dc-meta{margin:0;font:400 .9rem/1.4 var(--ui);color:#9aa6b8;overflow-wrap:anywhere}
+.dc-offer{margin:4px 0 0;display:flex;justify-content:space-between;gap:12px;font:400 .9rem/1.4 var(--ui);color:#dce3eb;padding-top:12px;border-top:1px solid #eef2f614}
+.dc-offer b{font-weight:600;color:#a9c8ff;white-space:nowrap}
+.dc-acts{margin-top:auto;display:flex;gap:8px}
+.dc-acts .button{flex:1;justify-content:center}
+.door-nav{display:flex;align-items:center;justify-content:center;gap:18px;margin-top:8px}
+.door-nav button{width:48px;height:48px;border-radius:50%;border:1px solid var(--glass-edge);background:var(--glass);color:#eef2f6;font:400 1.5rem/1 var(--ui);cursor:pointer;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.door-nav button:hover:not(:disabled){border-color:#7fa8ff99;box-shadow:0 0 24px -6px #3d7bffaa}
+.door-nav button:disabled{opacity:.35;cursor:default}
+.door-count{font:500 .95rem var(--ui);color:#c7d0dc;min-width:96px;text-align:center;font-variant-numeric:tabular-nums}
+.door-status{text-align:center;color:#9aa6b8;font:400 .92rem var(--ui);min-height:1.4em;margin:12px 16px 0}
+@media(max-width:700px){.door-stage{height:380px}.door-card{width:250px;min-height:300px;padding:18px}.dc-name{font-size:1.25rem}}
+@media(prefers-reduced-motion:reduce){.door-card{transition:none}}
+
+/* Icons, numbers and hovers in frost white: the blue lives in the sky only */
+.line-icon,.benefits .line-icon,.channels .line-icon,.how-steps .line-icon{color:#eef2f6;filter:none}
+.step-n,.connect-steps li::before{color:#eef2f6;text-shadow:none}
+.page-links a:hover .line-icon:last-child{color:#fff}
+.benefits li:hover,.page-links a:hover,.find-card:hover,.roadmap li:hover{border-color:rgba(238,242,246,.32);background:linear-gradient(160deg,rgba(40,52,78,.62),rgba(12,16,30,.55));box-shadow:var(--glass-shadow)}
+.find-box:focus-within{border-color:rgba(238,242,246,.45);box-shadow:0 0 0 4px rgba(238,242,246,.08)}
+.nav-cta:hover,.button.bright:hover{box-shadow:0 0 0 1px #fff,0 0 24px -6px rgba(255,255,255,.55)}
+.button.ghost:hover{border-color:rgba(238,242,246,.5);background:rgba(238,242,246,.1)}
+.edition a:not(.button):not(.nav-cta):not(.brand-home):hover{color:#fff}
+.edition .nav-row nav a[aria-current="page"]{text-decoration-color:#eef2f6}
+.chip.on,.road-when.now,.dc-chip.claimed{background:#3dffa2;color:#04102a}
+.door-card.center{border-color:rgba(238,242,246,.3);box-shadow:inset 0 1px 0 #ffffff26,0 30px 80px -24px #000c}
+.dc-mono{background:rgba(238,242,246,.08);border-color:rgba(238,242,246,.18)}
+.dc-offer b{color:#eef2f6}
+.door-nav button:hover:not(:disabled){border-color:rgba(238,242,246,.5);box-shadow:none;background:rgba(238,242,246,.1)}
+.door-stage:focus-visible{box-shadow:inset 0 0 0 2px rgba(238,242,246,.5)}
+.edition{--glass-edge:rgba(238,242,246,.13)}
+/* The demo card sits straight on the sky: no glass panel behind it */
+.card-host{background:none;border:0;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none;padding:0;border-radius:0}

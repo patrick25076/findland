@@ -6,8 +6,8 @@ import type { Door } from "@/contracts/door";
 import { readTown, townSlug } from "@/app/live/town-file";
 import { getServices } from "@/services";
 import { FOOTER, nav } from "@/edition-site/shell";
-import { RING_SECTION } from "@/edition-site/ring";
 import { FEE_TEXT } from "@/pricing/fee";
+import { mergedDoors } from "@/landing/town-count";
 
 export const metadata: Metadata = {
   title: "For owners: find your business on FindLand",
@@ -51,7 +51,7 @@ export default function OwnersPage({ searchParams }: { searchParams: Query }) {
       <div dangerouslySetInnerHTML={{ __html: FOOTER }} />
       <script src="/edition/main.js" async />
       <script src="/edition/edition-sky.js" async />
-      <script src="/edition/ring.js" async />
+      <script src="/edition/doors.js" async />
       <script src="/edition/story.js" async />
       <script src="/edition/snow.js" async />
     </div>
@@ -105,6 +105,51 @@ async function Search({ searchParams }: { searchParams: Query }) {
     .sort((a, b) => a.door.name.localeCompare(b.door.name));
   const shown = rows.slice(0, MAX_ROWS);
 
+  // Every business for the coverflow (public/edition/doors.js); the list below stays for readers without JavaScript.
+  const merged = await mergedDoors().catch(() => null);
+  const everyone = (merged?.doors ?? doors ?? [])
+    .map((d) => ({ d, host: hostOf(d.website) }))
+    .filter(
+      ({ d, host }) =>
+        !host.endsWith(".example") && Boolean(d.name) && d.name.length <= 80,
+    )
+    .sort(
+      (a, b) =>
+        Number(b.d.status === "claimed") - Number(a.d.status === "claimed") ||
+        Number((b.d.offers?.length ?? 0) > 0) -
+          Number((a.d.offers?.length ?? 0) > 0) ||
+        a.d.name.localeCompare(b.d.name),
+    )
+    .map(({ d, host }) => ({
+      id: d.id,
+      name: d.name,
+      kind: (kinds.get(d.id) ?? (d as { kind?: string }).kind ?? "").slice(
+        0,
+        40,
+      ),
+      host,
+      status: d.status ?? "unclaimed",
+      offer: String(d.offers?.[0]?.name ?? "").slice(0, 70),
+      price: String(d.offers?.[0]?.price ?? "").slice(0, 24),
+    }));
+  const claimedCount = everyone.filter((r) => r.status === "claimed").length;
+  const payload = JSON.stringify({ removing, doors: everyone }).replace(
+    /</g,
+    "\\u003c",
+  );
+  // Plain HTML that React hands over once: public/edition/doors.js owns it after that.
+  const doorsHtml = `<section id="doors" class="doors" aria-label="Businesses on FindLand" hidden>
+    <div class="wrap"><div class="door-filters" role="group" aria-label="Show">
+      <button type="button" data-f="all" aria-pressed="true">All <span>${everyone.length}</span></button>
+      <button type="button" data-f="claimed" aria-pressed="false">Takes bookings <span>${claimedCount}</span></button>
+      <button type="button" data-f="found" aria-pressed="false">Read from their sites <span>${everyone.length - claimedCount}</span></button>
+    </div></div>
+    <div class="door-stage" tabindex="0" aria-label="Businesses. Use the arrow keys to move between them"></div>
+    <div class="door-nav"><button type="button" class="door-prev" aria-label="Previous business">‹</button><span class="door-count"></span><button type="button" class="door-next" aria-label="Next business">›</button></div>
+    <p class="door-status" aria-live="polite"></p>
+    <script id="doors-data" type="application/json">${payload}</script>
+  </section>`;
+
   return (
     <>
       <section className="page-head owners-head">
@@ -138,7 +183,7 @@ async function Search({ searchParams }: { searchParams: Query }) {
           </form>
         </div>
       </section>
-      <div dangerouslySetInnerHTML={{ __html: RING_SECTION }} />
+      <div dangerouslySetInnerHTML={{ __html: doorsHtml }} />
       <section className="owners-results">
         <div className="wrap">
           {doors === null ? (

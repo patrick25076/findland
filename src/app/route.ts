@@ -59,7 +59,7 @@ const BODY = `    <section class="hero" aria-labelledby="headline">
       <ul class="benefits">
         <li data-reveal>${icon("chat")}<p><b>New guests from AI assistants.</b> People who ask Claude or ChatGPT for a safari can now book yours.</p></li>
         <li data-reveal>${icon("phone")}<p><b>No new software.</b> Keep your phone, your inbox and your own website. Nothing to install.</p></li>
-        <li data-reveal>${icon("paid")}<p><b>Pay only for bookings.</b> €3 per confirmed booking. Your first 5 are free.</p></li>
+        <li data-reveal>${icon("paid")}<p><b>Pay only for bookings.</b> €3 per confirmed booking, up to €8 on big ones. Your first 5 are free.</p></li>
         <li data-reveal>${icon("answer")}<p><b>Your rules.</b> Largest group, days and hours. Requests outside them never reach you.</p></li>
         <li data-reveal>${icon("link")}<p><b>Answer your way.</b> A link on your phone, a short call, or your own web form.</p></li>
         <li data-reveal>${icon("watch")}<p><b>Always up to date.</b> Change your website and the listing follows, every fact with its source.</p></li>
@@ -69,7 +69,7 @@ const BODY = `    <section class="hero" aria-labelledby="headline">
     <section class="next-pages" aria-label="More about FindLand"><div class="wrap">
       <ul class="page-links">
         <li data-reveal><a href="/how-it-works">${icon("find")}<span><b>How it works</b>From a business’s own website to a confirmed booking.</span>${icon("arrow")}</a></li>
-        <li data-reveal><a href="/pricing">${icon("paid")}<span><b>Pricing</b>€3 per confirmed booking. Nothing else.</span>${icon("arrow")}</a></li>
+        <li data-reveal><a href="/pricing">${icon("paid")}<span><b>Pricing</b>€3 per confirmed booking. You see the exact fee first.</span>${icon("arrow")}</a></li>
         <li data-reveal><a href="/map">${icon("map")}<span><b>Live map</b>Every business in Rovaniemi, and which ones take bookings.</span>${icon("arrow")}</a></li>
       </ul>
     </div></section>

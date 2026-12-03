@@ -36,7 +36,7 @@ const BODY = `    <section class="page-head" aria-labelledby="vision-title"><div
         <li data-reveal>${icon("find")}<p><b>Facts with sources.</b> Every line on a listing links to the page it came from, with the time it was read.</p></li>
         <li data-reveal>${icon("answer")}<p><b>Owner rules first.</b> Group size, days and hours are checked before a request is sent.</p></li>
         <li data-reveal>${icon("link")}<p><b>Signed receipts.</b> Every change to a booking gets a receipt anyone can check.</p></li>
-        <li data-reveal>${icon("paid")}<p><b>Paid on outcome.</b> €3 once a confirmed booking passes its cancellation window. Nothing else.</p></li>
+        <li data-reveal>${icon("paid")}<p><b>Paid on outcome.</b> €3 per confirmed booking, up to €8 on big ones, charged after the cancellation window. The owner sees the exact fee first.</p></li>
         <li data-reveal>${icon("watch")}<p><b>Places are never sold.</b> Results are ordered by fit. No business pays to rank higher.</p></li>
         <li data-reveal>${icon("chat")}<p><b>The person decides.</b> The assistant asks before it books, cancels or sends anything.</p></li>
       </ul>

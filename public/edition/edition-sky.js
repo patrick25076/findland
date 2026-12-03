@@ -49,7 +49,7 @@
           float a=band*pow(curtains,1.55)*(1.12-fi*.20);
           green+=a;
         }
-        light+=green*.52;
+        light+=green*.64;
         float star=hash(px+13.);
         if(star>.998)light+=.31*(.65+.35*sin(t*.4+star*81.));
       }else{
@@ -64,9 +64,9 @@
       float q=floor(clamp(light,0.,1.)*9.+grain+.5)/9.;
       // Edition palette: glacier-blue light, the aurora's mist green, and a night that deepens to sea blue
       // towards the ice. Quantized like the light, so the blue stays in the same pixels.
-      vec3 tone=mix(vec3(.66,.76,1.),vec3(.45,.94,.68),smoothstep(.018,.58,green));
+      vec3 tone=mix(vec3(.40,.62,1.),vec3(.20,1.,.56),smoothstep(.018,.50,green));
       float sea=floor((1.-uv.y)*7.+grain*.9+.5)/7.;
-      vec3 night=mix(vec3(.008,.012,.035),vec3(.035,.085,.21),sea*sea);
+      vec3 night=mix(vec3(.006,.010,.040),vec3(.025,.105,.36),sea*sea);
       gl_FragColor=vec4(night+q*tone,1.);
     }`;
 

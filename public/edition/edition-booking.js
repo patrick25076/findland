@@ -100,16 +100,19 @@
     const suffix=party ? ', '+party+(party===1?' person':' people') : '';
     return business.times.find(t=>text==='Book '+business.name+' ('+business.id+') for '+t.label+suffix+'. Confirm the details with me first.');
   }
+  // Cards v3 send "Ask <name> for the <offer>, <when>, for <n>." from their "Ask the owner" buttons.
+  const askedFor=(text,b)=>typeof text==='string' && text.startsWith('Ask '+b.name);
+  const askedTime=(text,b)=>b.times.find(t=>t.when_label && text.includes(t.when_label)) || b.times.find(t=>t.label && text.includes(t.label));
   function onMessage(text) {
     if(stage==='comparison'){
       const party=story.comparison.data.request.party_size;
-      const business=story.comparison.data.results.find(b=>b.bookable && matchRequest(text,b,party));
+      const business=story.comparison.data.results.find(b=>(b.bookable && matchRequest(text,b,party)) || askedFor(text,b));
       if(!business)return false;
       details(business);
       return true;
     }
     if(stage==='business' && selected.bookable){
-      const chosen=matchRequest(text,selected,null);
+      const chosen=matchRequest(text,selected,null) || (askedFor(text,selected) ? (askedTime(text,selected) || selected.times.find(t=>story.journeys[selected.id]?.[t.at])) : null);
       if(!chosen || !story.journeys[selected.id]?.[chosen.at])return false;
       time=chosen;
       const count=story.comparison.data.request.party_size;
