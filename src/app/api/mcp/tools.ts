@@ -170,6 +170,8 @@ function bookingView(b: Booking) {
     doorId: b.doorId,
     status: b.status,
     charged: b.status === "charged",
+    // The way the request went, stored on the booking when it was sent. Missing when nothing was sent.
+    channel: b.channel,
     request: b.request,
     ownerAnswer: b.ownerAnswer,
     reason: b.refusedReason,
@@ -228,9 +230,8 @@ export async function requestBooking(input: z.infer<typeof RequestInput>, s = de
     }
     return { ...bookingView(b), error: "The owner could not be reached. Contact them directly." };
   }
-  const sentBy = b.status === "sent_to_owner" && door ? reachOf(door) : undefined;
-  // channel: the same value under the name the connector's cards read.
-  return { ...bookingView(b), sentBy, channel: sentBy };
+  const sentBy = b.status === "sent_to_owner" && door ? (b.channel ?? reachOf(door)) : undefined;
+  return { ...bookingView(b), sentBy };
 }
 
 async function withBooking(id: string, fn: (id: string) => Promise<Booking>) {

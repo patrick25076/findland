@@ -120,8 +120,8 @@ export function createBookingFlow(deps: FlowDeps) {
     }
 
     try {
-      const { ref } = await channel.send(door!, b);
-      b = await move(b, "sent_to_owner", {}, `${door!.reachBy ?? "link"} ${ref}`);
+      const { ref, way } = await channel.send(door!, b);
+      b = await move(b, "sent_to_owner", way ? { channel: way } : {}, `${way ?? door!.reachBy ?? "link"} ${ref}`);
     } catch (e) {
       await log("error", b, `owner channel failed: ${(e as Error).message}`);
     }

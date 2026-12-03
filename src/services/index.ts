@@ -65,10 +65,16 @@ function pick<N extends Name>(name: N): Services[N] {
 function routedChannel(): OwnerChannel {
   return createRoutedChannel({
     store: pick("store"),
-    link: fakes.channel,
-    call: isReal("channel") ? pick("channel") : undefined,
-    form: new BoatFormChannel(),
+    link: sentAs("link", fakes.channel),
+    call: isReal("channel") ? sentAs("call", pick("channel")) : undefined,
+    form: sentAs("form", new BoatFormChannel()),
   });
+}
+
+// Names the way on the result of the channel that really sent the request. The router returns that result
+// as it is, also after a fallback, so the booking can record "call" only when the call was started.
+function sentAs(way: "link" | "call" | "form", channel: OwnerChannel): OwnerChannel {
+  return { send: async (door, booking) => ({ ...(await channel.send(door, booking)), way }) };
 }
 
 export function getServices(): Services {

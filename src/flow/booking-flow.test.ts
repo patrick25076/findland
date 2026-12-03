@@ -127,3 +127,24 @@ test("owner declines or offers another time; same idempotency key returns the sa
   assert.equal(c.status, "counter_offer");
   assert.ok(c.ownerAnswer?.otherTime);
 });
+
+test("the way the request went is stored on the booking and survives the answer and the cancel", async () => {
+  const { store, wallet } = setup(3);
+  const called = { send: async () => ({ ref: "voice 1", way: "call" as const }) };
+  const flow = createBookingFlow({ store, wallet, channel: called, reader: new FakeAnswerReader(), windowMs: 20_000 });
+  const b = await flow.request(req());
+  assert.equal(b.channel, "call");
+  assert.equal((await flow.answerSaid(b.id, "Yes")).channel, "call");
+  assert.equal((await flow.get(b.id)).channel, "call");
+  assert.equal((await flow.cancel(b.id)).channel, "call");
+});
+
+test("no way is stored when the channel does not name one, or when nothing was sent", async () => {
+  const { flow, store, wallet } = setup(3);
+  assert.equal((await flow.request(req())).channel, undefined);
+  const down = { send: async () => Promise.reject(new Error("voice service is down")) };
+  const failing = createBookingFlow({ store, wallet, channel: down, reader: new FakeAnswerReader() });
+  const b = await failing.request(req());
+  assert.equal(b.status, "requested");
+  assert.equal(b.channel, undefined);
+});

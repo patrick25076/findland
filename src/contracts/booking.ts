@@ -26,6 +26,8 @@ export const BookingSchema = z.object({
   windowEndsAt: z.iso.datetime({ offset: true }).optional(),
   chargeId: z.string().optional(),
   refusedReason: z.string().optional(),
+  // The way the request really went to the owner, written once when it was sent. "call" only when a call was placed.
+  channel: z.enum(["link", "call", "form"]).optional(),
   transcript: z.string().optional(),
   // What the owner typed as the job's value, in euro cents. Never guessed from the page.
   jobValueCents: z.number().int().min(0).optional(),
