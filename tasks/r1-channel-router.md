@@ -1,5 +1,5 @@
-owner: Patrick's agents
-status: todo
+owner: Patrick's agent (agent-r1)
+status: doing
 folders: src/owner-channel/router
 on the demo path: step 2 (how a request reaches the owner)
 
