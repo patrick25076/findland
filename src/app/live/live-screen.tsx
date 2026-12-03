@@ -157,7 +157,10 @@ function FormBrowser({ form, now }: { form?: FormFillView; now: number }) {
               <figcaption className="text-base text-zinc-400">{k === "before" ? "Before sending: the form, filled in" : "After sending: what the business received"}</figcaption>
               {form[k] ? (
                 // eslint-disable-next-line @next/next/no-img-element
-                <img src={form[k]} alt={k} className="min-h-0 flex-1 rounded bg-white object-contain object-top" />
+                <div className="relative min-h-0 flex-1 overflow-hidden rounded bg-white">
+                  {/* The page sits in the middle third of a 1920 wide screenshot: zoom in on it. */}
+                  <img src={form[k]} alt={k} className="absolute left-1/2 top-0 w-[240%] max-w-none -translate-x-1/2" />
+                </div>
               ) : (
                 <div className="grid flex-1 place-items-center rounded bg-zinc-900 text-zinc-500">No screenshot</div>
               )}
