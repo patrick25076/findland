@@ -9,7 +9,7 @@ import type { OwnerChannel } from "@/contracts/owner-channel";
 import type { Store } from "@/contracts/store";
 import type { WalletService } from "@/contracts/wallet-service";
 import { claimMessage, FREE_BOOKINGS, freeBookingsLeft, heldReason } from "@/outreach/free-bookings";
-import { demoNote, isRedirected } from "@/outreach/mode";
+import { demoNote, isDemoCall, isRedirected } from "@/outreach/mode";
 import { chooseChannel } from "@/owner-channel/router/choose-channel";
 
 export type FlowDeps = {
@@ -61,6 +61,8 @@ function localDayHour(when: string): { day: Weekday; hour: number } {
 
 function refusalFor(door: Door | null, req: BookingRequest): string | null {
   if (!door) return "door not found";
+  // Demo mode: the team answers for every real business, so its status and limits do not refuse the request.
+  if (isDemoCall(door)) return null;
   if (door.status === "off") return "door is switched off";
   if (door.status === "paused") return "wallet empty: the door is paused until the owner tops up";
   // Unclaimed: bookable while it can be reached and has free bookings left. Checked in request().
@@ -110,6 +112,9 @@ export function createBookingFlow(deps: FlowDeps) {
       if (same) return same;
     }
     const at = now().toISOString();
+    // The business is read while the new booking is written: one wait less before the owner is reached.
+    const reading = store.getDoor(req.doorId);
+    reading.catch(() => {});
     let b = await move(
       { id: randomUUID(), doorId: req.doorId, request: req, status: "requested", createdAt: at, updatedAt: at },
       "requested",
@@ -117,11 +122,13 @@ export function createBookingFlow(deps: FlowDeps) {
       `${req.what}, ${req.partySize} people, ${req.when}`,
     );
 
-    const door = await store.getDoor(req.doorId);
+    const door = await reading;
     const refused = refusalFor(door, req);
     if (refused) return move(b, "refused", { refusedReason: refused }, refused);
 
-    if (door!.status === "unclaimed") {
+    if (isDemoCall(door!)) {
+      // Demo mode: never held or refused. Strangers press the button many times, the counter must not block the call.
+    } else if (door!.status === "unclaimed") {
       const choice = chooseChannel(door!);
       // A business with its own online booking gets nothing from us: the tool hands its link to the assistant.
       if (choice.way === "none" && !choice.bookingLink) {
@@ -138,9 +145,12 @@ export function createBookingFlow(deps: FlowDeps) {
 
     // Nothing goes out for a business with its own online booking, so there is nothing to label.
     const note = chooseChannel(door!).way === "none" ? undefined : demoNote(door!);
+    let labelled: Promise<void> | undefined;
     if (note) {
       b = BookingSchema.parse({ ...b, demoMode: true, demoNote: note });
-      await store.saveBooking(b);
+      // Saved while the owner is being reached. The move after the send writes the same fields again.
+      labelled = store.saveBooking(b);
+      labelled.catch(() => {});
     }
 
     try {
@@ -152,6 +162,7 @@ export function createBookingFlow(deps: FlowDeps) {
         `${way ?? door!.reachBy ?? "link"} ${ref}${note ? `. ${note}` : ""}`,
       );
     } catch (e) {
+      await labelled?.catch(() => {});
       await log("error", b, `owner channel failed: ${(e as Error).message}`);
     }
     return b;
@@ -189,7 +200,14 @@ export function createBookingFlow(deps: FlowDeps) {
 
     const door = await store.getDoor(b.doorId);
     let paidBy: "free" | "credits" = "credits";
-    if (door?.status === "unclaimed") {
+    if (door && isDemoCall(door)) {
+      // Demo mode: the team answered. Nothing is charged and nothing is held. The counter still runs for
+      // the card while free bookings are left, and never blocks.
+      paidBy = "free";
+      const left = freeBookingsLeft(door);
+      if (left > 0) await store.saveDoor({ ...door, freeBookingsLeft: left - 1 });
+      await log("wallet", b, "demo mode: answered by the Findland team, nothing charged");
+    } else if (door?.status === "unclaimed") {
       const used = await useFreeBooking(b);
       if (used.left < 0) return hold(b, door, { ownerAnswer: ans });
       paidBy = "free";

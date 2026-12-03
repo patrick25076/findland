@@ -2,6 +2,7 @@ import type { Door } from "@/contracts/door";
 import type { Wallet } from "@/contracts/wallet";
 import { chooseChannel } from "@/owner-channel/router/choose-channel";
 import { freeBookingsLeft } from "@/outreach/free-bookings";
+import { isDemoCall } from "@/outreach/mode";
 
 export type ReachWay = "online" | "call" | "form" | "email";
 
@@ -31,6 +32,8 @@ export function bookedBy(door: Door): "call" | "form" | "link" | "online" | "non
 // Can an assistant send a booking request now? Reachable, and either free bookings are left
 // (unclaimed) or the business is claimed and its wallet has credits.
 export function canBook(door: Door, wallet?: Pick<Wallet, "credits" | "held">): boolean {
+  // Demo mode: every real business can be asked, and the call goes to the team's phone.
+  if (isDemoCall(door)) return true;
   if (door.status === "off" || door.status === "paused") return false;
   if (chooseChannel(door).way === "none") return false;
   if (door.status === "unclaimed") return freeBookingsLeft(door) > 0;

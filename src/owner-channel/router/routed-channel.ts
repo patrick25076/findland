@@ -43,7 +43,8 @@ export function createRoutedChannel(deps: RoutedChannelDeps): OwnerChannel {
         return link.send(door, booking);
       }
 
-      await log(
+      // Not awaited before the send: the log line must not hold the call back.
+      const logged = log(
         "owner",
         redirected
           ? `Request for ${door.name} goes by ${choice.way}: ${choice.reason}. Demo mode: ${
@@ -51,10 +52,17 @@ export function createRoutedChannel(deps: RoutedChannelDeps): OwnerChannel {
             }, nothing is sent to ${door.name}`
           : `Request reaches ${door.name} by ${choice.way}: ${choice.reason}`,
       );
-      if (chosen === link) return link.send(door, booking);
+      logged.catch(() => {});
+      if (chosen === link) {
+        await logged.catch(() => {});
+        return link.send(door, booking);
+      }
       try {
-        return await chosen.send(door, booking);
+        const sent = await chosen.send(door, booking);
+        await logged.catch(() => {});
+        return sent;
       } catch (err) {
+        await logged.catch(() => {});
         await log("error", `${choice.way} failed (${(err as Error).message}), confirm page used instead`);
         return link.send(door, booking);
       }

@@ -2,6 +2,7 @@ import { z } from "zod";
 import type { Booking } from "@/contracts/booking";
 import type { Door } from "@/contracts/door";
 import type { OwnerChannel } from "@/contracts/owner-channel";
+import { sayWhen, spokenName } from "@/owner-channel/voice/call-script";
 
 const TIMEOUT_MS = 10_000;
 const CallStartedSchema = z.object({ ref: z.string(), url: z.string() });
@@ -43,7 +44,24 @@ export class VoiceOwnerChannel implements OwnerChannel {
       const res = await fetch(`${this.baseUrl}/calls`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ door, booking }),
+        // `call` is optional for the service: the facts it says, ready to speak, so it can start dialling
+        // without reading the booking from the store first. Same fields as voice-bridge/store.ts "get".
+        body: JSON.stringify({
+          door,
+          booking,
+          call: {
+            ok: true,
+            open: true,
+            status: booking.status,
+            doorId: door.id,
+            business: spokenName(door),
+            what: booking.request.what,
+            partySize: booking.request.partySize,
+            when: booking.request.when,
+            whenSpoken: sayWhen(booking.request.when),
+            guestName: booking.request.guestName,
+          },
+        }),
         signal: AbortSignal.timeout(TIMEOUT_MS),
       });
       if (!res.ok) throw new Error(`HTTP ${res.status} ${(await res.text()).slice(0, 200)}`);

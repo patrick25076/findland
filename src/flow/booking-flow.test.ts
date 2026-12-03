@@ -8,6 +8,10 @@ import { FakeWallet } from "@/fakes/fake-wallet";
 import { HUSKY_FARM_ID } from "@/fakes/husky-farm";
 import { createBookingFlow } from "@/flow/booking-flow";
 
+// These tests describe the rules of live mode, and of demo mode with DEMO_ALL_CALLS off. The all-calls rule
+// (on by default in demo mode since husky2) is tested in src/outreach/demo-all-calls.test.ts.
+process.env.DEMO_ALL_CALLS = "off";
+
 function setup(credits = 1) {
   let t = new Date("2026-12-03T12:00:00.000Z").getTime();
   const store = new FakeStore();

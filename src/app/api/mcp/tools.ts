@@ -15,9 +15,9 @@ import { huskyQuery, huskyRank, isHuskySearch } from "@/demo-husky/search";
 import { huskySpokenWhat } from "@/demo-husky/spoken";
 import { sharedStore } from "@/store/shared";
 import { steadyFor } from "@/keenable/time-machine/steady";
-import { chooseChannel } from "@/owner-channel/router/choose-channel";
+import { chooseChannel, foundChannel } from "@/owner-channel/router/choose-channel";
 import { FREE_BOOKINGS, freeBookingsLeft, heldReason } from "@/outreach/free-bookings";
-import { isRedirected } from "@/outreach/mode";
+import { isDemoCall, isRedirected } from "@/outreach/mode";
 import { reachWays } from "@/outreach/reach";
 import { howToPayView, payBlockFor, payTerms } from "@/payment/pay-block";
 
@@ -93,6 +93,8 @@ async function whyNotBookable(
   partySize?: number,
   when?: string,
 ): Promise<string | null> {
+  // Demo mode: every real business can be asked. The request is a call to the Findland team's phone.
+  if (isDemoCall(door)) return null;
   if (door.status === "off") return "The owner has switched this door off.";
   if (door.status === "paused") return "This business cannot take requests through us right now. Contact them directly.";
   if (door.status === "unclaimed") {
@@ -198,7 +200,7 @@ function doorView(door: Door) {
       ? `demo mode: requests for ${door.name} are answered by the Findland team, not sent to ${door.name}`
       : undefined,
     // Only for a business that already has its own online booking: book there, we send nothing.
-    bookingLink: chooseChannel(door).bookingLink,
+    bookingLink: foundChannel(door).bookingLink,
     limits: door.limits,
     // How the guest pays this business. Findland never takes the guest's money. Default: the business sends payment details.
     howToPay: howToPayView(door),

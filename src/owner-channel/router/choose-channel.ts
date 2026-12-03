@@ -1,4 +1,5 @@
 import type { Door } from "@/contracts/door";
+import { isDemoCall } from "@/outreach/mode";
 
 export type Way = "link" | "call" | "form" | "none";
 
@@ -56,7 +57,18 @@ function chooseUnclaimed(door: Door): ChannelChoice {
   return { way: "none", reason: "no phone, web form or email was found for this business" };
 }
 
+// ONE RULE for demo mode (DEMO_ALL_CALLS, src/outreach/mode.ts): a request for any real business is a phone
+// call. The call never reaches the business: the router hands the channel the outreach target, whose only
+// phone is OWNER_TEST_PHONE. What was found for the business stays in the reason.
 export function chooseChannel(door: Door, opts: ChooseOptions = {}): ChannelChoice {
+  if (!isDemoCall(door)) return foundChannel(door, opts);
+  const found = foundChannel(door, opts);
+  const what = found.way === "none" ? found.reason : `found for this business: ${found.way} (${found.reason})`;
+  return { way: "call", reason: `demo mode, every request is a call to the Findland team's phone; ${what}` };
+}
+
+/** The way picked from what was found for the business and what its owner chose. Live mode uses exactly this. */
+export function foundChannel(door: Door, opts: ChooseOptions = {}): ChannelChoice {
   if (door.status === "unclaimed") return chooseUnclaimed(door);
   if (door.status !== "claimed") {
     return { way: "none", reason: `information only: the door is ${door.status}` };

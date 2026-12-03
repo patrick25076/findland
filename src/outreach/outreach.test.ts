@@ -49,6 +49,10 @@ const real = (extra: Partial<Door> = {}): Door => ({
 const env = { ...process.env };
 beforeEach(() => {
   delete process.env.OUTREACH_MODE;
+  // This file tests the free bookings and the way picked from what was found: the rules of live mode, and of
+  // demo mode with DEMO_ALL_CALLS off. The all-calls rule (on by default in demo mode since husky2) has its
+  // own file with the same safety checks: src/outreach/demo-all-calls.test.ts.
+  process.env.DEMO_ALL_CALLS = "off";
   process.env.OWNER_TEST_PHONE = TEAM_PHONE;
   process.env.APP_URL = "https://findland.app";
 });

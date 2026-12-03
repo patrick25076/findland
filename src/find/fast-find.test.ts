@@ -11,6 +11,10 @@ import { FakeWallet } from "@/fakes/fake-wallet";
 import { HUSKY_FARM_ID } from "@/fakes/husky-farm";
 import { LIVE_CACHE_SECONDS, type FindCache } from "@/find/fast-find";
 
+// These tests describe the rules of live mode, and of demo mode with DEMO_ALL_CALLS off. The all-calls rule
+// (on by default in demo mode since husky2) is tested in src/outreach/demo-all-calls.test.ts.
+process.env.DEMO_ALL_CALLS = "off";
+
 const door = (id: string, name: string, extra: Partial<Door> = {}): Door => ({
   id,
   name,
