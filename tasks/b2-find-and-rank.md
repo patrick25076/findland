@@ -1,5 +1,5 @@
 owner: Patrick's agents
-status: doing
+status: done
 folders: src/doors
 on the demo path: step 2
 
@@ -14,3 +14,4 @@ Tests on fakes: a claimed door with credits comes before an unclaimed one; a doo
 left out; two equal doors swap places across repeated calls.
 
 ## Result
+findAndRank() in src/doors/find-and-rank.ts, 8 tests green on fakes (claimed-with-credits first, over party limit and full slot left out, outside hours ranked lower, more reliable owner first, equal doors swap); not yet called by find_businesses: src/app/api/mcp/tools.ts (not my folder) should swap its inline ranking for findAndRank.
