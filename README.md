@@ -46,3 +46,18 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 - Positions of doors that are not matched to an OpenStreetMap place: Nominatim search, data © OpenStreetMap
   contributors, ODbL 1.0.
 - Map background on /live: OpenFreeMap tiles, © OpenMapTiles, data © OpenStreetMap contributors.
+
+The "Tonight in Rovaniemi" strip (`/live`, `/chat`, JSON at `/api/tonight`) reads four open sources. No keys.
+Each line on screen names its source and the time it was fetched. Each source is cached for 10 minutes.
+When a source fails, its line is left out.
+
+| What | Source | Licence |
+|---|---|---|
+| Train arrivals at Rovaniemi (station ROI) | [Digitraffic rail API](https://www.digitraffic.fi/en/railway-traffic/), Fintraffic | CC BY 4.0 |
+| Cloud cover and temperature tonight | [Finnish Meteorological Institute open data](https://en.ilmatieteenlaitos.fi/open-data), Harmonie forecast | CC BY 4.0 |
+| Northern lights right now (R-index, nearest station) | Finnish Meteorological Institute, [R-index file](https://space.fmi.fi/MIRACLE/RWC/data/r_index_latest_fi.json) | CC BY 4.0 |
+| Northern lights forecast (planetary Kp) | [NOAA Space Weather Prediction Center](https://www.swpc.noaa.gov/) | US public data |
+
+Switch a source off with the env flag `TONIGHT_OFF` (for example `TONIGHT_OFF=trains,kp`; names: `trains`,
+`sky`, `kp`, `rindex`) or for one request with `/api/tonight?off=trains`. `TONIGHT_FAKE=1` shows a fixed
+sample, marked "sample", for work without a network.
