@@ -1,17 +1,24 @@
 owner: Patrick's agents
 status: todo
-folders: src/app/live, DEMO.md
-on the demo path: every step is shown here
+folders: src/app/live, src/app/town
+on the demo path: every step is shown here. This is the picture people remember.
 
 ## What
-One screen for the audience, `/live`: on the left the door card with its sources, in the middle the booking
-moving through its states with a countdown for the cancel window, on the right the wallet balance and a log
-of every tool call, charge and refusal. It must be readable from three metres.
-Then the words: the 90-second pitch and demo script, a 3-minute version, the 2-minute video (record at
-15:30 on the pinned version), and the README. Skills that help: `pitch-90`, `demo-check`, `no-ai-slop`.
+One screen, `/live`, readable from three metres, dark, calm, no decoration that does not carry information.
+- Centre: a map of the town (MapLibre GL with free tiles, no key). Every door from `data/towns/<town>.json` is
+  a dot. Grey = information only. Green = claimed and bookable. A dot pulses when an assistant asks about it
+  and turns bright while a booking is waiting for the owner.
+- Top line, big: "<N> businesses in <town> can now be found by AI assistants. <M> take bookings."
+- Right: the live log. Every tool call, owner answer, charge and refusal, newest on top, in plain words.
+- Bottom left: the business in focus as its card (logo, services, hours, each fact with its source).
+- Bottom right: its wallet: credits, held, and a countdown while the cancel window runs.
+- A "build a town" box: type a town, dots appear one by one as doors are built (uses `/api/town/build`).
+Use the `frontend-design` skill. Data comes only through `getServices()` and the town file. Poll every second.
+The pitch, video and README are Daniel's, not this task.
 
 ## Proof it works
-The whole demo path runs on `/live` three times in a row on the pinned address, timed under 90 seconds.
-The video is on YouTube and linked in the submission by 17:30.
+On the live address: the map shows the town's doors; one booking made from Claude or `/chat` moves across
+the screen (pulse, waiting, confirmed, countdown, credit taken) and an empty wallet shows the refusal.
+Screenshots at 1280 and 1920 wide. The whole demo path runs on `/live` three times in a row.
 
 ## Result

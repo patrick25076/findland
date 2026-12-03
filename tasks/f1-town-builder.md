@@ -1,0 +1,25 @@
+owner: Patrick's agents
+status: todo
+folders: src/town, scripts/town, data
+on the demo path: the opening picture. "We made a whole town reachable while you watched."
+
+## What
+Build every business of one town into doors, in bulk, instead of one link at a time.
+`pnpm town:build rovaniemi`: a list of about 15 kinds of business (husky safaris, reindeer farms, snowmobile
+tours, northern lights tours, saunas, restaurants, guesthouses, ski rental, taxis, plumbers, electricians,
+hairdressers, car repair, photographers, souvenir shops), one Keenable search per kind, own sites only
+(drop resellers and directories), then the existing DoorBuilder for each site. At most 3 doors at a time and
+never more than 8 Keenable requests per second in total (the team limit is 10). Each door also gets a place
+on the map: geocode its address with Nominatim (1 request per second, a clear User-Agent), and if that fails
+place it near the town centre.
+Write the result to `data/towns/rovaniemi.json` (doors with facts, sources, logo, lat, lng, how they take
+bookings) and commit it, so the map loads instantly and never depends on a live call. Also expose
+`POST /api/town/build` that streams progress events (door built, name, lat, lng) for a live run on stage
+with a small town.
+READ FIRST: `~/hack-kit/notes/keenable-door-findings.md` (recipe, duplicate-address trap, missing values).
+
+## Proof it works
+`data/towns/rovaniemi.json` holds at least 60 doors. Print: how many have a phone, an email, offers, and how
+many take bookings only by phone, email or form. A second, small town builds live in under 60 seconds.
+
+## Result

@@ -23,10 +23,17 @@ most small businesses have no booking system to plug into. We give each of them 
   page changes, task e1) and the owner's earnings screen with receipts (task e2).
 - Said in the pitch, not built: WhatsApp, replies in plain words that edit the profile, missed demand,
   competitor watch, filtering unidentified agents.
-- Time Machine is off for our account. "What the page said when the booking was made" uses the Monitor's
-  stored versions instead.
+- Time Machine is ON for our key since 11:30 (task t1). Old copies exist for most business home pages,
+  not for every deep page.
 - Before every Keenable fetch: strip trailing slashes and remove duplicate addresses. A duplicate makes the
   whole call fail with HTTP 400.
+
+## The picture people remember
+
+A map of the whole town. Every business is a dot, built from its own website by Keenable: grey when it is
+information only, green when its owner has claimed it and it takes bookings. The town is built in bulk
+(task f1) and stored in the repo, so the map is instant. A booking made in Claude moves across this screen:
+the dot pulses, the owner's phone gets the request, the countdown runs, one credit leaves the wallet.
 
 ## How it works, start to finish
 
@@ -105,8 +112,8 @@ and ship that change first.
 | Wave | Tasks that run at the same time | Needs |
 |---|---|---|
 | 1 (now) | a2 booking flow, a3 MCP server, b1 door builder, c1 CREEM wallet, d1 owner pages | a1, done |
-| 2 | a5 wire real services, b2 find and rank, d2 live screen, d3 own chat page, c2 Verda answer reader, e2 owner earnings and card, e1 kept true (stretch) | wave 1 shipped |
-| 3 | a4 voice call (hard stop 13:30), then only fixes on the demo path | a2 and d1 working |
+| 2 | s1 shared store (the live demo breaks without it), a5 wire real services, f1 town builder, d2 live map screen, b2 find and rank, d3 own chat page, c2 Verda answer reader, e2 owner earnings and card | wave 1 shipped |
+| 3 | a4 voice call (hard stop 13:30), e1 kept true, t1 Time Machine trust line and receipt, then only fixes on the demo path | a2 and d1 working |
 
 Shared shapes to write first (A, 30 minutes, then everyone builds against fakes):
 `Fact { value, sourceUrl, readAt }`, `Door { id, name, town, offers[], hours, phone, email, bookingMethod,
