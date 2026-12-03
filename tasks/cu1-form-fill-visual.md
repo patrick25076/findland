@@ -1,5 +1,5 @@
-owner: Patrick's agents
-status: todo
+owner: Patrick's agent (cu1)
+status: doing
 folders: browser/, src/owner-channel/form
 on the demo path: optional 10-second visual. Hard cap 90 minutes. Lowest priority of everything.
 
