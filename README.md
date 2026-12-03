@@ -1,41 +1,40 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Findland
 
-## Getting Started
+Any AI assistant can book a local business in Finland that only takes bookings by phone or email.
+The business pays a small fixed fee, only for bookings it confirms. The guest pays the business as today.
 
-First, run the development server:
+## Live
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- App, town map and owner pages: https://findland.app (map at [/live](https://findland.app/live), chat at [/chat](https://findland.app/chat))
+- Connector for Claude and ChatGPT: `https://mcp.findland.app/mcp`
+- Our demo business: https://findland.app/demo-business
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Connect an assistant
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+In Claude or ChatGPT, add a custom connector with the address `https://mcp.findland.app/mcp`.
+Then ask: "Find a northern lights tour in Rovaniemi tomorrow at 21:00 and book it for 2."
+The assistant finds businesses as ranked cards, sends the request to the owner, and returns a signed receipt.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## How CREEM and Keenable are used
 
-## Learn More
+- **CREEM**: each business has a prepaid wallet of credits, topped up through a CREEM checkout. A confirmed
+  booking holds credits, and they are taken once after the cancel window. An empty wallet closes the door.
+- **Keenable**: search and page fetch build each business profile from its own website, every fact with its
+  source. The town of Rovaniemi is built in bulk the same way. A Monitor updates a profile when the page
+  changes. Time Machine compares kept copies of a site, so a card can say what has stayed the same for months.
 
-To learn more about Next.js, take a look at the following resources:
+## What is real and what is demo
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- Real: Keenable search, fetch, Monitors and Time Machine; the CREEM wallet, checkout and webhook; the booking flow; both MCP servers.
+- Demo: payments run in CREEM test mode. One business can be booked: Koski Plumbing, our own demo business,
+  labelled as such everywhere. A teammate plays its owner. No request is sent to a real business.
+- `DEMO.md` lists every step that is still faked, under "Mocked right now".
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Before the event
 
-## Deploy on Vercel
+Nothing. The first commit of this repo is 3 December 2026, 10:31 Finnish time. The open-source libraries we use are listed in `package.json`.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
-
-## Data sources
+## Data sources and credits
 
 - Places on the town map: © OpenStreetMap contributors, Open Database License (ODbL) 1.0,
   https://www.openstreetmap.org/copyright. Fetched once through the Overpass API on 3 December 2026 and saved
