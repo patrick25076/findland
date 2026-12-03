@@ -90,10 +90,15 @@ What a presenter presses
   claimed limits): `src/outreach/outreach.test.ts`, `src/flow/booking-flow.test.ts`,
   `src/find/fast-find.test.ts`. They now set `DEMO_ALL_CALLS=off` at the top and are otherwise unchanged:
   they test live mode and the switch-off rules. Their owners should know.
-- NOT WORKING YET, needs bridge2: the voice bridge refuses a call for a door id that does not start with
-  `door-demo` (409, `voice-bridge/src/voicelab/bridge/app.py`). Until that check is lifted for demo mode, a
-  request for a real business falls back to the confirm page and says `channel: link`. Sent to bridge2 as a
-  message and as `tasks/NOTE-for-bridge-all-calls.md`. Not tested with a real request: each one rings the phone.
+- Live check at 16:25, searches only, no request sent: `find_businesses` on https://findland.app/api/mcp shows
+  `canBook: true` and `requestsReachBy: "call"` for Arctic Restaurant and Rafot (own online booking system,
+  their booking link still shown), for Suma Sauna (only an email found) and for Nro1 Tour (web form).
+  `door-demo-form` still says form.
+- The voice bridge refused calls for door ids outside `door-demo`. bridge2 lifted that for demo mode at 16:20
+  (c97231d, bridge restarted): any business's open booking now rings OWNER_TEST_PHONE, live mode unchanged.
+- NOT TESTED with a real request on a real business: each one rings the phone, and the one ring of this task
+  was already made. The first person who presses "Ask the owner" on a real business is the first real test.
+  If the call does not start, the request falls back to the confirm page and the booking says `channel: link`.
 
 7. Speed, request arriving to Twilio call created
 - Before, measured on the one real call: 2.6 s. The app 0.4 s (request 16:00:32.7, POST /calls about 33.1),
@@ -101,8 +106,10 @@ What a presenter presses
 - Removed on our side: the business is read while the booking is written, the "request reaches" log line
   and the demo label are no longer waited for before the call starts. About 0.15 s less by the count of
   store round trips. NOT MEASURED after: measuring needs a second ring.
-- The big wait is the bridge's 1.33 s. The app now sends the facts in the POST body (`call`), so the bridge
-  can dial without reading the store. That change is bridge2's (same note). With it: about 1.1 s.
+- The big wait was the bridge's 1.33 s. The app now sends the facts in the POST body (`call`), and since
+  16:20 the bridge uses them after one 0.2 s check that the stored booking says the same (bridge2 measured
+  194 to 240 ms). Expected now: about 1.4 s from request to Twilio call, down from 2.6 s. Counted from the
+  parts, not measured on a real ring.
 
 Demo mode for a stranger on the public connector
 - Read in the connector's code, not tested with a request on a real business (rule: test bookings only on
