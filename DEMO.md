@@ -38,7 +38,7 @@ profile updates on screen. (Keenable Monitor)
 - Answer reader: fake
 - Store: in memory
 - Earnings receipt: "page version" is the time the fact was read, until t1 stores the Time Machine copy
-- Owner pages: claiming a door has no code check yet; Top up adds 5 test credits while the wallet is fake
+- Owner pages: claiming a door has no code check yet; while the wallet is fake, a pack button adds its credits without a payment and the fake wallet takes 1 credit per booking whatever the door's fee
 
 ## Backups
 

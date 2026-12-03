@@ -56,6 +56,21 @@ async function shared(): Promise<Store> {
 async function main() {
   const [step, id, amount] = process.argv.slice(2);
 
+  // again <doorId> <bookingId>: charge an already charged booking twice more. Once through the shared store
+  // (the wallet sees the charge id on the booking) and once straight at CREEM (same repeat-safe key).
+  if (step === "again") {
+    const viaStore = new CreemWallet(await shared());
+    const before = (await viaStore.balance(id)).credits;
+    const a = await viaStore.charge(id, amount);
+    const blank = new FakeStore();
+    await blank.saveDoor(plumber(id, "claimed"));
+    const b = await new CreemWallet(blank).charge(id, amount);
+    const after = (await viaStore.balance(id)).credits;
+    console.log(`again ${amount}: before ${before}, after ${after}, charge ${a.chargeId} already=${a.alreadyCharged}, at CREEM ${b.chargeId} already=${b.alreadyCharged}`);
+    if (before !== after || !a.alreadyCharged || !b.alreadyCharged || a.chargeId !== b.chargeId) throw new Error("FAILED: second charge moved the wallet");
+    return;
+  }
+
   if (step === "seed" || step === "set" || step === "remove") {
     if (!id?.startsWith("p1-proof-")) throw new Error("proof door ids start with p1-proof-");
     const store = await shared();

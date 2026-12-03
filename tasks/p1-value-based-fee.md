@@ -1,5 +1,5 @@
 owner: Patrick's agent (p1)
-status: doing
+status: done
 folders: src/pricing, src/creem, and the claim page's wallet box
 on the demo path: step 3 (the fee) and the claim page
 
@@ -31,3 +31,4 @@ standard door (after the window: 27), charge the same booking again (still 27), 
 and a fee of 3 refuses the next request.
 
 ## Result
+Shipped: `feeFor(door)` in `src/pricing` (1, 3 or 6 credits from the median offer price, trades default 3; tests: sauna 1, tour 3, expedition 6, plumber 3), three CREEM packs (30, 75, 150) made from code, 5 free bookings granted once at claim, hold, charge and refusal by `door.creditsPerBooking`, the fee line on the claim and earnings pages, a "lower my level" link; old 10 pack removed. Proven on findland.app in CREEM test mode with `p1-proof-*` doors (removed after): fee 3 shown before claim and 15 free credits after, test card bought the 30 pack (wallet 30), confirmed booking after the window 27 (charge `cct_15gNMGd78IPO3MwAPTvP4T`), same booking charged again 27, a door at 2 credits with fee 3 refused the next request. Still open, not my folders: (1) the flow, `/live` and `/r` texts still say "1 credit" for every fee, and the flow's request check is `credits - held <= 0`, so the refusal at 2 credits comes from the wallet pausing the door ("door is paused"), (2) the fake wallet still takes 1 credit per booking, (3) a local dev server that shares the live store but runs the fake wallet settles live bookings without a CREEM charge (my first proof booking got `fake-charge-...` from the cu1 dev server): run local servers with `BOOKING_WINDOW_SECONDS` far above live or without the shared store.

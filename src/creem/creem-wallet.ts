@@ -7,19 +7,7 @@ import { creditsFor, FREE_BOOKINGS, PACK_SIZES, type PackSize } from "@/pricing/
 const BUCKET = "default";
 
 // 1 credit = 1 euro. Three packs, created from code on first use.
-// The first pack (10 credits). Still sold until the three new packs are proven on the live address.
-export const PACK = {
-  externalId: "findland-booking-credits-10",
-  name: "Findland booking credits (10)",
-  description: "10 confirmed bookings. One credit is used only when a booking is confirmed and not cancelled.",
-  credits: 10,
-  priceCents: 1000,
-} as const;
-
-type AnyPack = PackSize | typeof PACK.credits;
-
-export function packFor(credits: AnyPack) {
-  if (credits === PACK.credits) return PACK;
+export function packFor(credits: PackSize) {
   return {
     externalId: `findland-credits-${credits}`,
     name: `Findland credits (${credits})`,
@@ -29,9 +17,8 @@ export function packFor(credits: AnyPack) {
   };
 }
 
-export function packSize(value: unknown): AnyPack {
+export function packSize(value: unknown): PackSize {
   const n = Number(value);
-  if (n === PACK.credits) return PACK.credits;
   return PACK_SIZES.find((s) => s === n) ?? PACK_SIZES[0];
 }
 
@@ -56,14 +43,14 @@ export class CreemWallet implements WalletService {
   private ids = new Map<string, Ids>();
   private doorByCustomer = new Map<string, string>();
   private holds = new Map<string, Set<string>>();
-  private packIds = new Map<AnyPack, string>();
+  private packIds = new Map<PackSize, string>();
 
   constructor(
     private store?: Store,
     private appUrl = process.env.APP_URL ?? "https://findland-app.vercel.app",
   ) {}
 
-  async packProductId(credits: AnyPack): Promise<string> {
+  async packProductId(credits: PackSize): Promise<string> {
     const known = this.packIds.get(credits);
     if (known) return known;
     const pack = packFor(credits);
