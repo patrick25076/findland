@@ -233,6 +233,11 @@ async function route(req: IncomingMessage, res: ServerResponse) {
       return xml(res, twimlAsk(lines, heardUrl));
     }
     if (parts[2] === "heard") {
+      // Twilio also posts here when the owner hangs up while we listen.
+      if (params.get("CallStatus") === "completed") {
+        await couldNotReach(tc, "the call ended before an answer");
+        return xml(res, twimlSayAndHangUp("Goodbye."));
+      }
       const out = await hear(tc, params.get("SpeechResult") ?? "");
       return xml(res, out.done ? twimlSayAndHangUp(out.say) : twimlAsk([out.say], heardUrl));
     }

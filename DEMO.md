@@ -37,6 +37,29 @@ profile updates on screen. (Keenable Monitor)
    - Same step without a browser: `POST https://findland.app/api/demo/reset` with `{"credits": 30}` or `{"credits": 0}`.
    - Owner page: https://findland.app/claim/door-demo-business (wallet, limits, CREEM test checkout, card 4111 1111 1111 1111).
    - Do not press reset twice at the same moment: two resets at once add the credits twice.
+   - PHONE CALL (task call1, real since 3 December). Requests for this business go out as a real phone call:
+     its owner page says "reach by: call". The phone that rings is always OWNER_TEST_PHONE (Patrick's mobile),
+     the caller id is the account's Romanian number. The call says: "Hello, this is an AI assistant calling
+     Koski Plumbing on behalf of a customer, through Findland. Can you take a leak repair for 2 people on
+     Friday 4 December at 9 AM?" Say yes, no, or another time ("can you do eleven instead").
+     Reset before a run:
+     1. Open https://findland.app/demo-business/reset and press "Set wallet to 30 credits".
+     2. Open https://voice.findland.app/health. It must say `"phone":true`, `"wallet":"real"`, `"store":"redis"`.
+        If it does not load, start the voice service on the cloud machine, from the repo folder:
+        `tmux new-window -d -t hack -n voice -c "$PWD" "$PWD/voice/run.sh"` (needs the TWILIO_* values,
+        TWILIO_FROM_NUMBER, OWNER_TEST_PHONE and VOICE_PUBLIC_URL in `.env.local`).
+     3. Have the phone in your hand. It rings for 25 seconds. Not answered: the booking ends refused with
+        "could not reach the business by phone" and nothing is held.
+     Run, from the cloud machine (works today): in the repo folder
+     `USE_REAL_VOICE=1 node --env-file-if-exists=.env.local --import tsx voice/call-proof.ts yes`.
+     The phone rings within 3 seconds. It prints the booking, the transcript and the wallet before and after.
+     Run, from Claude or /chat on findland.app: works once `USE_REAL_VOICE=1` is set on Vercel and the app is
+     deployed again (until then the router logs "call is not running" and uses the confirm page). Then ask
+     for a booking at the demo business and the phone rings.
+     Back to the confirm page: on https://findland.app/claim/door-demo-business pick "link" and save, or
+     `node --env-file-if-exists=.env.local --import tsx voice/call-proof.ts reach link` (`reach call` turns
+     the call back on).
+     One phone call at a time, only for doors whose id starts with `door-demo`. Anything else gets the confirm page.
 2. Koski Sauna Repair (Findland demo business). Ours, not a real company. Its only way in is a web form.
    - Door id: `door-demo-form`. Its form: https://findland.app/demo-business/contact (the page still says Koski Plumbing).
    - A booking request to it starts a browser on a boat cloud machine that types the request into the form and
@@ -57,7 +80,10 @@ profile updates on screen. (Keenable Monitor)
 - Owner channel: one router picks link, call or form per door and logs why (task w1). Link is the confirm page
   on the owner's phone: no message leaves the app. Form is real for `door-demo-form` only (a boat browser fills
   our own demo form). Call falls back to the confirm page until the voice service is on
-- Voice call: built (voice/, task a4) and proven in a browser with typed replies. Off on Vercel until VOICE_AGENT_URL and USE_REAL_VOICE=1 are set; no Twilio keys yet, so no real phone call has been made
+- Voice call: real (task call1). Real calls through Twilio reached OWNER_TEST_PHONE on 3 December, with the
+  real store, the CREEM test wallet and the Claude reader. On findland.app the call is still off: the router
+  uses it only when `USE_REAL_VOICE=1` is set on Vercel, and it is not set. The voice service speaks English
+  only and calls only OWNER_TEST_PHONE, whatever number the business has
 - Earnings receipt: "page version" is the time the fact was read, until t1 stores the Time Machine copy
 - Steady line on the card and in get_door (task tm2): compared once at 14:00 on 3 December for the 82 doors of the town file and stored in the repo. A door built later has no line
 - Owner pages: a real business's door is claimed only with a 6 digit code for the phone or email on its own
