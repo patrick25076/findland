@@ -1,5 +1,5 @@
-owner: Patrick's agents
-status: todo
+owner: Patrick's agent (c1)
+status: doing
 folders: src/creem, src/app/api/creem
 on the demo path: steps 3 and 4
 
