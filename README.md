@@ -2,6 +2,8 @@
   <img src="docs/readme/banner.png" alt="FindLand: any AI assistant can book a local business, even the ones that only answer the phone" width="100%">
 </p>
 
+<p align="center"><a href="https://github.com/patrick25076/findland/releases/download/v1.0.0-film/findland-film.mp4"><b>▶ Watch the launch film (46 s)</b></a> · <a href="https://github.com/patrick25076/findland/releases/download/v1.0.0-film/findland-film-long.mp4">long version (58 s)</a> · <a href="https://github.com/patrick25076/findland/releases/tag/v1.0.0-film">source and credits</a></p>
+
 <p align="center">
   The execution layer for the physical economy, starting with tours in Rovaniemi, Finland.
 </p>
