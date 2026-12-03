@@ -2,6 +2,7 @@ import type { Booking } from "@/contracts/booking";
 import type { Door } from "@/contracts/door";
 import type { LogEvent } from "@/contracts/log-event";
 import type { Wallet } from "@/contracts/wallet";
+import type { FunnelWords, TownFunnel } from "@/town/funnel";
 
 export type Activity = "idle" | "asked" | "waiting" | "confirmed";
 
@@ -36,6 +37,8 @@ export type LiveState = {
   town: string;
   centre: [number, number] | null;
   dots: Dot[];
+  // Found, phone/email/form only, online system, claimed. Missing on an older server.
+  funnel?: TownFunnel & { words: FunnelWords };
   focus: { door: Door & { logo?: string }; wallet: Wallet; booking: Booking | null } | null;
   // The newest browser form fill, whatever business is in focus.
   form?: FormFillView;

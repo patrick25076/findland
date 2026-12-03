@@ -7,6 +7,7 @@ import type { FormFillView } from "@/app/live/live-state";
 import { liveServices } from "@/app/live/services";
 import { logoOf, placeDoor, readTown, townSlug, type MapDoor } from "@/app/live/town-file";
 import { withTownLine } from "@/register/town-lines";
+import { funnelWords, townFunnel } from "@/town/funnel";
 
 const ASKED_MS = 6_000;
 const WAITING = new Set<Booking["status"]>(["requested", "sent_to_owner", "counter_offer"]);
@@ -136,11 +137,14 @@ export async function GET(req: NextRequest) {
     }
   }
 
+  const townName = town.doors[0]?.town ?? slug.charAt(0).toUpperCase() + slug.slice(1);
+  const funnel = townFunnel(all);
   const state: LiveState = {
     now: new Date(now).toISOString(),
-    town: town.doors[0]?.town ?? slug.charAt(0).toUpperCase() + slug.slice(1),
+    town: townName,
     centre,
     dots,
+    funnel: { ...funnel, words: funnelWords(townName, funnel) },
     focus: focusDoor
       ? {
           door: { ...focusDoor, logo: logoOf(focusDoor) },

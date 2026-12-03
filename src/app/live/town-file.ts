@@ -45,17 +45,37 @@ async function townPath(slug: string): Promise<{ file: string; mtimeMs: number }
   }
 }
 
+// Tour and activity operators found with Keenable SELECT (task tours1, `scripts/tours/`). `doors` are
+// businesses the town file does not have. `updates` are fresher values for doors it has, by door id.
+async function toursFile(slug: string): Promise<{ mtimeMs: number; doors: unknown[]; updates: Record<string, object> }> {
+  const file = path.join(process.cwd(), "data", "towns", `${slug}.tours.json`);
+  try {
+    const { mtimeMs } = await stat(file);
+    const raw = JSON.parse(await readFile(file, "utf8"));
+    return { mtimeMs, doors: Array.isArray(raw?.doors) ? raw.doors : [], updates: raw?.updates ?? {} };
+  } catch {
+    return { mtimeMs: 0, doors: [], updates: {} };
+  }
+}
+
 export async function readTown(slug: string): Promise<TownOnMap> {
   const started = Date.now();
   try {
-    const { file, mtimeMs } = await townPath(slug);
+    const { file, mtimeMs: townMs } = await townPath(slug);
+    const tours = await toursFile(slug);
+    const mtimeMs = townMs + tours.mtimeMs;
     const hit = parsed.get(file);
     if (hit && hit.mtimeMs === mtimeMs) return hit.town;
     const raw = JSON.parse(await readFile(file, "utf8"));
     const items: unknown[] = Array.isArray(raw) ? raw : Array.isArray(raw?.doors) ? raw.doors : [];
-    const doors = items.flatMap((i) => {
-      const p = TownDoorSchema.safeParse(unwrap(i));
-      return p.success ? [p.data] : [];
+    const have = new Set<string>();
+    const doors = [...items, ...tours.doors].flatMap((i) => {
+      const item = unwrap(i) as { id?: string };
+      const update = item?.id ? tours.updates[item.id] : undefined;
+      const p = TownDoorSchema.safeParse(update ? { ...item, ...update } : item);
+      if (!p.success || have.has(p.data.id)) return [];
+      have.add(p.data.id);
+      return [p.data];
     });
     const centre =
       Array.isArray(raw?.centre) && raw.centre.length === 2

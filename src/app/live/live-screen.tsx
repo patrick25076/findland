@@ -69,14 +69,29 @@ export function LiveScreen() {
   const dots = showBuilt ? built.dots : (state?.dots ?? []);
   const townName = showBuilt ? built.town : (state?.town ?? "…");
   const bookable = dots.filter((d) => d.bookable).length;
+  // A town built live on stage has no funnel yet: it keeps the short sentence.
+  const funnel = showBuilt ? undefined : state?.funnel;
 
   return (
     <div className="fixed inset-0 grid grid-cols-[minmax(0,1fr)_minmax(360px,30vw)] grid-rows-[auto_auto_minmax(0,1fr)_minmax(220px,32vh)] gap-px bg-zinc-800 font-sans text-zinc-100">
       <header className="col-span-2 flex items-baseline justify-between gap-6 bg-[#0b0d10] px-8 py-5">
-        <h1 className="text-[clamp(1.5rem,2.6vw,3rem)] font-semibold leading-tight tracking-tight">
-          <span className="tabular-nums">{dots.length}</span> {dots.length === 1 ? "business" : "businesses"} in {townName} can now be found by AI
-          assistants. <span className="tabular-nums text-green-400">{bookable}</span> {bookable === 1 ? "takes" : "take"} bookings.
-        </h1>
+        {funnel ? (
+          <div>
+            <h1 className="text-[clamp(1.5rem,2.6vw,3rem)] font-semibold leading-tight tracking-tight">
+              <span className="tabular-nums">{funnel.found}</span> {funnel.found === 1 ? "business" : "businesses"} in {townName} can be found by AI
+              assistants. <span className="tabular-nums">{funnel.directOnly}</span> of them only take bookings by phone, email or a form.
+            </h1>
+            <p className="mt-2 text-sm text-zinc-400">
+              <span className="tabular-nums text-green-400">{funnel.claimed}</span> {funnel.words.claimed.replace(/^\d+ /, "")}{" "}
+              {funnel.words.online}
+            </p>
+          </div>
+        ) : (
+          <h1 className="text-[clamp(1.5rem,2.6vw,3rem)] font-semibold leading-tight tracking-tight">
+            <span className="tabular-nums">{dots.length}</span> {dots.length === 1 ? "business" : "businesses"} in {townName} can now be found by AI
+            assistants. <span className="tabular-nums text-green-400">{bookable}</span> {bookable === 1 ? "takes" : "take"} bookings.
+          </h1>
+        )}
         <span className={`shrink-0 text-sm ${offline ? "text-red-400" : "text-zinc-500"}`}>
           {offline ? "Connection lost, retrying" : "Live"}
         </span>
