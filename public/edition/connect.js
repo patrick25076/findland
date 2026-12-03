@@ -27,5 +27,6 @@
   document.querySelectorAll('[data-copy-mcp]').forEach((a) => a.addEventListener('click', () => {
     navigator.clipboard?.writeText(URL_MCP).catch(() => {});
     if (note) note.textContent = say[a.dataset.copyMcp] || '';
+    if (a.classList.contains('nav-cta')) { const t = a.textContent; a.textContent = 'Address copied'; setTimeout(() => { a.textContent = t; }, 3500); }
   }));
 })();

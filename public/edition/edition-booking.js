@@ -59,6 +59,9 @@
   function chooseStory(key) {
     if(!Object.hasOwn(editionFixtures,key))return;
     story=editionFixtures[key];
+    // The sample shows only businesses with a scripted owner reply, so every "Ask the owner" leads somewhere.
+    const r=story.comparison.data.results;
+    story.comparison.data.results=r.filter(b=>story.journeys[b.id]);
     selected=null;time=null;run=null;index=0;
     document.querySelector('.story-picks input[value="'+key+'"]').checked=true;
     document.getElementById('request-quote').textContent=storyCopy[key];

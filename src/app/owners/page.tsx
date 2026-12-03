@@ -53,6 +53,7 @@ export default function OwnersPage({ searchParams }: { searchParams: Query }) {
       <script src="/edition/main.js" async />
       <script src="/edition/edition-sky.js" async />
       <script src="/edition/doors.js" async />
+      <script src="/edition/connect.js" async />
       <script src="/edition/story.js" async />
       <script src="/edition/snow.js" async />
     </div>

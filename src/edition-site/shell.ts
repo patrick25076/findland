@@ -63,7 +63,7 @@ export function nav(path: string): string {
     <div class="wrap nav-row">
       <a class="brand-home" href="/" aria-label="FindLand home"><img class="nav-logo" src="/edition/assets/findland.svg" alt="FindLand" width="118" height="27"></a>
       <nav aria-label="Main navigation">${links.map(item).join("")}</nav>
-      <a class="nav-cta" href="${ADD_TO_CLAUDE}" target="_blank" rel="noopener">Add to Claude</a><button class="menu-button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button>
+      <a class="nav-cta" href="https://chatgpt.com/#settings/Connectors" target="_blank" rel="noopener" data-copy-mcp="chatgpt">Add to ChatGPT</a><button class="menu-button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button>
     </div>
     <nav id="mobile-menu" class="mobile-menu" aria-label="Mobile navigation" hidden>${links.map(item).join("")}<a href="/#connect">Connect</a></nav>
   </header>`;
@@ -75,7 +75,7 @@ export const FOOTER = `<footer><div class="wrap footer-row"><a href="/" aria-lab
 
 export function page(o: PageOptions): Response {
   const url = `${SITE}${o.path === "/" ? "/" : o.path}`;
-  const scripts = ["/edition/main.js", "/edition/edition-sky.js", ...(o.scripts ?? []).filter((x) => x !== "/edition/edition-sky.js"), "/edition/story.js", "/edition/snow.js"]
+  const scripts = ["/edition/main.js", "/edition/edition-sky.js", ...(o.scripts ?? []).filter((x) => x !== "/edition/edition-sky.js" && x !== "/edition/connect.js"), "/edition/connect.js", "/edition/story.js", "/edition/snow.js"]
     .map((s) => `<script defer src="${s}"></script>`)
     .join("");
   const html = `<!doctype html>
