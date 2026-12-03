@@ -208,7 +208,7 @@ test("the tools: find and get say canBook true and call, the booking carries the
 
     const asked = await requestBooking(req(door), s);
     assert.equal(asked.status, "sent_to_owner", shape);
-    assert.equal(asked.sentBy, "call", shape);
+    assert.equal("sentBy" in asked && asked.sentBy, "call", shape);
     assert.equal("error" in asked, false, shape);
     assert.match(asked.notice ?? "", /^DEMO MODE, NOT A REAL BOOKING/, shape);
     assert.match(asked.reason ?? "", /^Demo mode, not a real booking/, shape);
