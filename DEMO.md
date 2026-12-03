@@ -29,16 +29,42 @@ profile updates on screen. (Keenable Monitor)
 ## Mocked right now
 
 (Every step that is faked is listed here. Remove the line when it becomes real.)
-- Door builder: fake
-- Real or fake per service is set by USE_REAL_* env values and shown at /api/health. The MCP tools and owner pages still import the fakes directly until their owners switch to getServices() from src/services
-- Wallet: real CREEM test-mode code in src/creem, used when USE_REAL_CREEM=1; webhook secret not yet on Vercel
-- Real voice, Verda reader and store are slots in src/services (real-voice.ts, real-verda.ts, real-store.ts) that tasks a4, c2 and s1 fill in
+- Real or fake per service is set by USE_REAL_* env values and shown at /api/health. Live at 13:40: Keenable, CREEM (test mode), the Claude answer reader and the shared store are real. The MCP tools and owner pages use them since 13:07 (task h1)
+- Owner channel: the confirm page on the owner's phone. No message leaves the app
 - Voice call: built (voice/, task a4) and proven in a browser with typed replies. Off on Vercel until VOICE_AGENT_URL and USE_REAL_VOICE=1 are set; no Twilio keys yet, so no real phone call has been made
-- Owner channel: fake
-- Answer reader: fake
-- Store: in memory
 - Earnings receipt: "page version" is the time the fact was read, until t1 stores the Time Machine copy
 - Owner pages: claiming a door has no code check yet; while the wallet is fake, a pack button adds its credits without a payment and the fake wallet takes 1 credit per booking whatever the door's fee
+
+## Checked end to end at 13:40 on 3 December (task h1)
+
+On https://findland.app with real Keenable, the CREEM test wallet, the shared store and the Claude answer
+reader. Door used: Putkimies Rovaniemi (a real plumber, built from its own site, claimed by the tester, now
+switched off). Three runs, 6 small breaks found and fixed on the way. Run 3 passed all 12 steps. Run 2 passed
+too, apart from an unclear refusal reason (fixed before run 3). After run 3 one more break was fixed: the owner
+page showed 64 credits with 65 in CREEM. So there are not yet two runs in a row with nothing to fix.
+Seconds are from run 3. Screenshots: `docs/e2e/`.
+
+| # | Step | Result | Seconds | What a judge sees |
+|---|---|---|---|---|
+| 1 | `/api/health` | pass | 0.2 | Keenable, CREEM, reader and store say "real". The owner channel says "fake" (it is the confirm page) |
+| 2 | Town map `/live` | pass | 0.3 | "91 businesses in Rovaniemi can now be found by AI assistants", grey and green dots, a live log. `/town` does not exist (404) |
+| 3 | Build a door (plumber, tour operator) | pass | 13 and 12 on a first search, 0.4 after | Services, area, hours, phone, each with a link to the page it came from. The logo box on the plumber card is blank and there is no trust line on the card |
+| 4 | Claim, top up with the CREEM test card | pass | 30 | The CREEM test checkout, then back on the owner page with 30 more credits. The webhook line "CREEM: +30 credits" is in the live log within 1 second |
+| 5 | MCP: find_businesses, get_door, request_booking, get_booking | pass | 0.4 each | The bookable plumber is first in the list. The request comes back "sent_to_owner" at once |
+| 6 | Owner confirm page: confirm, decline, another time | pass | 11 for all three | "9:00" shows as 9:00. Each answer reaches get_booking within a second |
+| 7 | Window ends, one credit leaves, charge again | pass | 20 (the window) | Wallet 67 to 66 in the app and as a 1 credit debit in CREEM. Asking again 4 times: still 66 |
+| 8 | Cancel inside the window | pass | 0.5 | "cancelled", hold released, wallet stays at 67 |
+| 9 | Request on a door with 0 credits | pass | 0.2 | "refused: wallet empty: the door is paused until the owner tops up", in red on the map screen |
+| 10 | `/chat`: book by typing | pass | 5 to the request, 4 more after the owner confirms | Each tool call with its result, then "Putkimies Rovaniemi has confirmed your booking" with source links |
+| 11 | Earnings and receipt | pass | 2 | "4 confirmed jobs", fee paid with the CREEM charge id, "facts from putkimiesrovaniemi.fi, page version read 13:08" |
+| 12 | `mcp-server/`: `make check`, `make smoke` against the live app | pass | 2 and 1 | 85 tests pass. Smoke: 6 of 6 ok. In run 1 smoke failed: search took 20 s, its limit is 10 s |
+
+Still open after the check:
+- One booking in run 1 (d0908f85) was marked charged with a fake charge id and CREEM was not debited. Some
+  process that shares the live store but runs the fake wallet settled it. It did not happen again in runs 2 and 3.
+- Test data is still in the live store (the delete was not allowed for the agent): the claimed door
+  `door-putkimiesrovaniemi-fi` with 15 test bookings and 65 test credits, 4 refused test bookings on
+  `door-demo-business` and `voice-test-a4`, and `door-findland-app`, a second copy of the demo business.
 
 ## Backups
 
