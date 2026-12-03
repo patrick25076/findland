@@ -22,7 +22,18 @@ profile updates on screen. (Keenable Monitor)
 
 ## Prepared businesses (tested, with consent or played by a teammate)
 
-1. (fill in)
+1. Koski Plumbing (Findland demo business). Ours, not a real company. A teammate plays the owner.
+   - Door id: `door-demo-business`. Business page: https://findland.app/demo-business
+   - Found by `find_businesses` for "husky safari" in Rovaniemi and for "plumber" in Rovaniemi, first in the
+     list, `canBook: true`. Offers: leak repair, drain cleaning, husky safari.
+   - Fee: 3 credits per confirmed booking. Limits: up to 8 people, every day, 7:00 to 20:00.
+   - Reset the wallet to 30 credits: open https://findland.app/demo-business/reset and press
+     "Set wallet to 30 credits". It also cancels the door's open bookings and opens the door again.
+   - Empty the wallet (for the refusal): same page, "Empty the wallet". "Leave one booking" sets 3 credits,
+     so one booking is charged and the next is refused.
+   - Same step without a browser: `POST https://findland.app/api/demo/reset` with `{"credits": 30}` or `{"credits": 0}`.
+   - Owner page: https://findland.app/claim/door-demo-business (wallet, limits, CREEM test checkout, card 4111 1111 1111 1111).
+   - Do not press reset twice at the same moment: two resets at once add the credits twice.
 2. (fill in)
 3. (fill in)
 

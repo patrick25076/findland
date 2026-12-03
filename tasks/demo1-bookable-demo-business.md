@@ -1,5 +1,5 @@
 owner: Patrick's agent (demo1)
-status: doing
+status: done
 folders: src/app/demo-business, src/keenable/monitor, src/app/api/demo, DEMO.md, tasks
 on the demo path: steps 2, 3 and 4 need one business that can be booked, charged and emptied on demand
 
@@ -16,3 +16,4 @@ Rovaniemi both return the demo business with `canBook: true`. The reset call set
 asked for, checked in CREEM. `DEMO.md` lists the door id, the reset and the empty step under "Prepared businesses".
 
 ## Result
+Done on findland.app: door-demo-business ("Koski Plumbing (Findland demo business)") was rebuilt from /demo-business, claimed on the owner page, paid 30 credits through the CREEM test checkout with the test card (15 to 45), limits set, and is first with canBook true for "husky safari" and "plumber" in Rovaniemi; /demo-business/reset (or POST /api/demo/reset) sets the wallet to a known number or empties it, checked in CREEM (0, then 30). Not done: no lock on the reset, so two resets at the same moment add credits twice.

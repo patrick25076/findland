@@ -1,5 +1,5 @@
 owner: Patrick's agent (d2)
-status: doing
+status: done
 folders: src/app/live, src/app/town
 on the demo path: every step is shown here. This is the picture people remember.
 
@@ -22,4 +22,4 @@ the screen (pulse, waiting, confirmed, countdown, credit taken) and an empty wal
 Screenshots at 1280 and 1920 wide. The whole demo path runs on `/live` three times in a row.
 
 ## Result
-BLOCKED again (2026-12-03 10:25 UTC): /api/health now shows wallet, store and door builder real and /live reads the real CREEM wallet, but the MCP tools and owner pages still import the per-server FakeWallet (`fakes` in src/app/api/mcp/tools.ts line 23 and src/app/(owner)/services.ts line 7, not my folders), so on findland.app `request_booking` for door-northwind-huskies was accepted while its CREEM wallet shows 0 credits (booking 6c8ce2d5, cancelled after), meaning the refusal and the charge cannot be shown; fix for the a3/d1 owner: make `defaultServices()` return `getServices()` and use `getServices()` in (owner)/services.ts, then rerun this proof 3 times, nothing in /live has to change.
+Done (2026-12-03 11:45 UTC), proof 3 of 3 on findland.app with door-demo-business on the real CREEM test wallet: three bookings confirmed on the owner page each took the 3 credit fee exactly once (45, 42, 39, 36; repeat get_booking calls moved nothing), and three requests at 0 credits were each refused with "wallet empty: the door is paused until the owner tops up"; /live showed request, owner yes, hold, charge and refusal, screenshots in docs/live (1280 and 1920).
