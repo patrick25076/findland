@@ -1,5 +1,5 @@
 owner: Patrick's agent (cu1)
-status: doing
+status: done
 folders: browser/, src/owner-channel/form
 on the demo path: optional 10-second visual. Hard cap 90 minutes. Lowest priority of everything.
 
@@ -23,3 +23,4 @@ receiving page shows the right values, and the video file plays. If it is not wo
 write what is missing under Result and stop.
 
 ## Result
+Shipped: `browser/` service (POST /fill, /live, screenshots, video) and `FormOwnerChannel`; proven on this machine against https://findland.app/demo-business/contact with `browser/prove.ts`: 3 bookings filled and submitted in 5.2 to 5.6 s each, all 6 values on the receiving page, video decodes, repeat and same-moment sends submit once. Not wired yet (outside this task's folders): the service is not running behind a tunnel, no door has `bookingMethod: "form"`, `src/services` does not wrap the channel in `FormOwnerChannel`, and the app's `/live` does not embed the browser view (the service has its own `/live`). The form lives in the new `src/app/demo-business/contact/`; the monitored `/demo-business` page was not touched. Nothing is faked.
