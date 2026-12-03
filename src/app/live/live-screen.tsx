@@ -228,7 +228,7 @@ function WalletPanel({ focus, now }: { focus: LiveState["focus"]; now: number })
       <h2 className="text-sm uppercase tracking-widest text-zinc-500">Wallet (CREEM credits)</h2>
       <div className="flex items-end gap-6">
         <div>
-          <div className={`text-6xl font-semibold tabular-nums ${free <= 0 ? "text-red-400" : "text-zinc-50"}`}>
+          <div className={`text-[clamp(2.5rem,4.5vw,4rem)] font-semibold leading-none tabular-nums ${free <= 0 ? "text-red-400" : "text-zinc-50"}`}>
             {wallet.credits}
           </div>
           <div className="text-base text-zinc-400">credits</div>
@@ -248,13 +248,13 @@ function WalletPanel({ focus, now }: { focus: LiveState["focus"]; now: number })
             <div className="h-full bg-green-400 transition-[width] duration-200" style={{ width: `${(left / total) * 100}%` }} />
           </div>
         </div>
-      ) : booking ? (
+      ) : booking && !(free <= 0 && !refused) ? (
         <p className={`text-xl ${refused ? "text-red-400" : "text-zinc-200"}`}>
           {STATUS_LINE[booking.status]}
           {refused && booking.refusedReason ? `: ${booking.refusedReason}` : ""}
         </p>
       ) : null}
-      {free <= 0 && !ends && <p className="text-lg text-red-400">Wallet empty. The next request is refused.</p>}
+      {free <= 0 && !ends && !refused && <p className="text-xl text-red-400">Wallet empty. The next request is refused.</p>}
     </section>
   );
 }

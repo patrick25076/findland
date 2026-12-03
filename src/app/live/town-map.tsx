@@ -79,9 +79,17 @@ export function TownMap({
       fitted.current = fitKey;
       if (dots.length === 1) m.jumpTo({ center: [dots[0].lng, dots[0].lat], zoom: 13 });
       else {
-        const b = new maplibregl.LngLatBounds();
-        for (const d of dots) b.extend([d.lng, d.lat]);
-        m.fitBounds(b, { padding: 80, maxZoom: 14, duration: 800 });
+        const lats = dots.map((d) => d.lat).sort((a, b) => a - b);
+        const lngs = dots.map((d) => d.lng).sort((a, b) => a - b);
+        const lo = Math.floor(dots.length * 0.05);
+        const hi = Math.max(lo, Math.ceil(dots.length * 0.95) - 1);
+        m.fitBounds(
+          [
+            [lngs[lo], lats[lo]],
+            [lngs[hi], lats[hi]],
+          ],
+          { padding: 80, maxZoom: 14, duration: 800 },
+        );
       }
     } else if (fitted.current !== fitKey && centre) {
       m.jumpTo({ center: [centre[1], centre[0]], zoom: 12 });
