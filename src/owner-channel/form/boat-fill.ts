@@ -3,7 +3,7 @@ import { tmpdir } from "node:os";
 import path from "node:path";
 import { z } from "zod";
 import { fillFormOnBoat } from "../../../browser/boat/driver";
-import { DEMO_FORM_DOOR_ID } from "@/owner-channel/form/demo-form-door";
+import { formFor } from "@/owner-channel/form/allowed-forms";
 import { getServices } from "@/services";
 import { sharedStore } from "@/store/shared";
 
@@ -53,7 +53,7 @@ export async function claimBoatFill(bookingId: string): Promise<"ok" | "not_foun
   const booking = await getServices().store.getBooking(bookingId);
   if (!booking) return "not_found";
   // The browser only ever opens our own demo form: for the demo form door, and for a request that demo mode redirected.
-  const ours = booking.doorId === DEMO_FORM_DOOR_ID || booking.demoMode === true;
+  const ours = formFor(booking) !== null;
   if (!ours || !["requested", "sent_to_owner"].includes(booking.status)) return "not_allowed";
   if (await sharedStore.seen(stateKey(bookingId))) return "already";
   await sharedStore.markSeen(stateKey(bookingId));
@@ -66,7 +66,8 @@ export async function runBoatFill(bookingId: string): Promise<BoatFillState> {
   const { store } = getServices();
   const booking = await store.getBooking(bookingId);
   let state: BoatFillState = { bookingId, status: "starting", startedAt: new Date().toISOString(), files: [] };
-  if (!booking || (booking.doorId !== DEMO_FORM_DOOR_ID && booking.demoMode !== true)) {
+  const formUrl = booking ? formFor(booking) : null;
+  if (!booking || !formUrl) {
     state = { ...state, status: "error", reason: "not a booking of the demo form door" };
     await save(state);
     return state;
@@ -78,6 +79,7 @@ export async function runBoatFill(bookingId: string): Promise<BoatFillState> {
 
   const outcome = await fillFormOnBoat({
     booking,
+    url: formUrl,
     outDir: path.join(tmpdir(), "findland-form", bookingId),
     waitForViewerMs: WAIT_FOR_VIEWER_MS,
     onLive: (liveUrl) => {

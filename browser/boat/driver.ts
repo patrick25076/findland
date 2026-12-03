@@ -2,11 +2,13 @@ import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { z } from "zod";
 import type { Booking } from "@/contracts/booking";
+import { HUSKY_URL } from "@/demo-husky/farm";
 import { getBoat, type BoatMachines } from "./machines";
 
-// The only place this driver ever opens. Our own demo business, never a real one.
+// The only places this driver ever opens. Our own demo businesses, never a real one.
 const ALLOWED_HOST = "findland.app";
 export const DEMO_FORM_URL = "https://findland.app/demo-business/contact";
+const ALLOWED_FORMS = [DEMO_FORM_URL, HUSKY_URL];
 
 const REMOTE_DIR = "/home/user/fill";
 // Started from the repo root, like the other services (see prove.ts).
@@ -82,7 +84,7 @@ export async function fillFormOnBoat(input: FillInput): Promise<BoatFillOutcome>
 
   const out: BoatFillOutcome = { bookingId: booking.id, status: "error", submitted: false, ms: 0, files: {} };
   const end = (extra: Partial<BoatFillOutcome>) => ({ ...out, ...extra, ms: Date.now() - t0 });
-  if (hostOf(url) !== ALLOWED_HOST || !url.startsWith("https://")) return end({ status: "needs_human", reason: "host not on the allowlist" });
+  if (hostOf(url) !== ALLOWED_HOST || !ALLOWED_FORMS.includes(url)) return end({ status: "needs_human", reason: "host not on the allowlist" });
   const values = formValues(booking);
   if (!/AI assistant/.test(values.message)) return end({ reason: "the message must say an AI assistant sent it" });
 

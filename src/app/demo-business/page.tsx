@@ -4,7 +4,7 @@ import { getDemoPrice } from "@/keenable/monitor/demo-price";
 
 export const metadata: Metadata = {
   title: "Koski Plumbing, Rovaniemi (Findland demo business)",
-  description: "A demo business run by the Findland team. Plumber in Rovaniemi, and husky safaris in winter.",
+  description: "A demo business run by the Findland team. Plumber in Rovaniemi.",
 };
 
 // Blocking render: a crawler must get the price in the first HTML, not a streamed placeholder.
@@ -20,8 +20,7 @@ export default async function DemoBusiness() {
       </p>
       <h1>Koski Plumbing</h1>
       <p>
-        Plumber in Rovaniemi since 1998. We fix leaks and blocked drains in homes and small shops. In winter the
-        family farm also runs husky safaris.
+        Plumber in Rovaniemi since 1998. We fix leaks and blocked drains in homes and small shops.
       </p>
 
       <h2>Services and prices</h2>
@@ -34,10 +33,6 @@ export default async function DemoBusiness() {
           <tr>
             <td style={{ padding: "6px 0" }}>Drain cleaning</td>
             <td style={{ padding: "6px 0", textAlign: "right" }}>€120</td>
-          </tr>
-          <tr>
-            <td style={{ padding: "6px 0" }}>Husky safari, 2 hours, per person</td>
-            <td style={{ padding: "6px 0", textAlign: "right" }}>€95</td>
           </tr>
         </tbody>
       </table>

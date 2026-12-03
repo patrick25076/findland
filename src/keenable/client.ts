@@ -57,12 +57,17 @@ export function cleanUrls(urls: string[]): string[] {
   return out;
 }
 
-export async function fetchWithSchema(urls: string[], schema: Record<string, unknown>): Promise<Page[]> {
+export async function fetchWithSchema(
+  urls: string[],
+  schema: Record<string, unknown>,
+  opts: { live?: boolean } = {},
+): Promise<Page[]> {
   const clean = cleanUrls(urls);
   const started = performance.now();
   const what = `fetch ${clean.length} pages`;
   try {
-    const res = await keenable().fetch(clean, { schema, maxChars: 20_000 });
+    // live: read from the site now, never Keenable's stored copy.
+    const res = await keenable().fetch(clean, { schema, maxChars: 20_000, ...(opts.live ? { maxAgeHours: 0 } : {}) });
     const failed = res.results.filter((p) => p.error || p.answerError).length;
     logCall(what, started, true, `${clean.length - failed} read, ${failed} failed`);
     return res.results;

@@ -16,6 +16,7 @@ import { chooseChannel } from "@/owner-channel/router/choose-channel";
 import { FREE_BOOKINGS, freeBookingsLeft, heldReason } from "@/outreach/free-bookings";
 import { isRedirected } from "@/outreach/mode";
 import { reachWays } from "@/outreach/reach";
+import { howToPayView, payBlockFor, payTerms } from "@/payment/pay-block";
 
 // The five tools, as plain functions. The MCP route and the /chat page both call these.
 
@@ -167,6 +168,11 @@ function doorView(door: Door) {
     // Only for a business that already has its own online booking: book there, we send nothing.
     bookingLink: chooseChannel(door).bookingLink,
     limits: door.limits,
+    // How the guest pays this business. Findland never takes the guest's money. Default: the business sends payment details.
+    howToPay: howToPayView(door),
+    // Payment and cancellation sentences from the business's own pages, word for word, each with its source.
+    paymentTerms: payTerms(door).paymentTerms,
+    cancellation: payTerms(door).cancellation,
     steady: steadyView(door),
     facts: door.facts.map((f) => ({ about: f.about, value: f.value, source: f.sourceUrl, readAt: f.readAt })),
   };
@@ -184,7 +190,7 @@ const NEXT_STEP: Partial<Record<BookingStatus, string>> = {
   refused: "Refused or held (see reason). Tell the guest why and offer the business's own phone or email.",
 };
 
-function bookingView(b: Booking) {
+function bookingView(b: Booking, door?: Door | null) {
   return {
     bookingId: b.id,
     doorId: b.doorId,
@@ -201,6 +207,9 @@ function bookingView(b: Booking) {
     ownerAnswer: b.ownerAnswer,
     reason: b.refusedReason,
     cancelUntil: b.status === "in_window" ? b.windowEndsAt : undefined,
+    // Only on a confirmed booking: what the guest pays (a total only when the price is on the business's
+    // site), how, and the cancellation sentence if the site states one. Tell the guest all of it.
+    pay: payBlockFor(door, b),
     nextStep: NEXT_STEP[b.status],
   };
 }
@@ -250,20 +259,21 @@ export async function requestBooking(input: z.infer<typeof RequestInput>, s = de
   if (b.status === "requested") {
     if (choice?.bookingLink) {
       return {
-        ...bookingView(b),
+        ...bookingView(b, door),
         bookingLink: choice.bookingLink,
         error: "This business already takes bookings online. Nothing was sent. Give the guest the booking link.",
       };
     }
-    return { ...bookingView(b), error: "The owner could not be reached. Contact them directly." };
+    return { ...bookingView(b, door), error: "The owner could not be reached. Contact them directly." };
   }
   const sentBy = b.status === "sent_to_owner" && door ? (b.channel ?? reachOf(door)) : undefined;
-  return { ...bookingView(b), sentBy };
+  return { ...bookingView(b, door), sentBy };
 }
 
-async function withBooking(id: string, fn: (id: string) => Promise<Booking>) {
+async function withBooking(s: ToolServices, id: string, fn: (id: string) => Promise<Booking>) {
   try {
-    return bookingView(await fn(id));
+    const b = await fn(id);
+    return bookingView(b, await s.store.getDoor(b.doorId).catch(() => null));
   } catch (e) {
     if (e instanceof FlowError) return { error: e.code === "not_found" ? `No booking with id ${id}.` : e.message };
     throw e;
@@ -271,11 +281,11 @@ async function withBooking(id: string, fn: (id: string) => Promise<Booking>) {
 }
 
 export async function getBooking(input: z.infer<typeof BookingIdInput>, s = defaultServices()) {
-  return withBooking(input.bookingId, flowFor(s).get);
+  return withBooking(s, input.bookingId, flowFor(s).get);
 }
 
 export async function cancelBooking(input: z.infer<typeof BookingIdInput>, s = defaultServices()) {
-  return withBooking(input.bookingId, flowFor(s).cancel);
+  return withBooking(s, input.bookingId, flowFor(s).cancel);
 }
 
 export async function logToolCall(s: ToolServices, tool: string, args: unknown, ms: number, ok: boolean) {

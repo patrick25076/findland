@@ -6,6 +6,8 @@ export const AURORA_DOOR_ID = "door-demo-aurora";
 export const AURORA_NAME = "Kuura Aurora Tours";
 export const AURORA_URL = "https://findland.app/kuura-aurora-tours";
 export const AURORA_HOURS = "Every day 7:00 to 24:00";
+// A demo payment link: a page of ours that says where the business's own payment page would open.
+export const AURORA_PAY_URL = "https://findland.app/kuura-aurora-tours/pay";
 
 // The page and the door read the same list, so they cannot drift apart.
 export const AURORA_OFFERS: Offer[] = [
@@ -33,6 +35,7 @@ export function auroraDoor(readAt = new Date().toISOString()): Door {
     creditsPerBooking: 3,
     feeReason: "Your offers are mostly around 129 euro, source: findland.app/kuura-aurora-tours.",
     feeSourceUrl: AURORA_URL,
+    howToPay: { kind: "payment_link", url: AURORA_PAY_URL },
     facts: [
       fact("name", AURORA_NAME),
       ...AURORA_OFFERS.map((o) => fact("offer", `${o.name}, ${o.price}`)),

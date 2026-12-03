@@ -8,6 +8,7 @@ import { formatWhen, services } from "../../services";
 import { CODE_MINUTES, isDemoDoorId } from "@/claim/guard";
 import { FEE_TEXT, feeLine, FREE_BOOKINGS, LEVELS, lowerLevel, PACK_SIZES, shownFee } from "@/pricing/fee";
 import { askLowerLevel, claimDoor, saveSettings, sendTestRequest, setDoorOn, topUp } from "./actions";
+import { PaymentField } from "./payment-field";
 
 const DAYS: [Weekday, string][] = [
   ["mon", "Mon"],
@@ -204,6 +205,7 @@ async function Claim({
       </section>
 
       {!unclaimed && <Settings door={door} />}
+      {!unclaimed && <PaymentField door={door} />}
 
       <section className={card}>
         <h2 className="text-sm font-semibold uppercase text-zinc-500">What assistants read about you</h2>

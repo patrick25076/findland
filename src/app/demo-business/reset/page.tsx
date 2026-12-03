@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { connection } from "next/server";
 import { AURORA_DOOR_ID, AURORA_NAME } from "@/demo-aurora/door";
+import { HUSKY_DOOR_ID, HUSKY_FREE_CREDITS, HUSKY_NAME, HUSKY_PATH } from "@/demo-husky/farm";
 import { DEMO_DOOR_ID } from "@/keenable/monitor/demo-price";
 import { DEMO_FORM_DOOR_ID } from "@/owner-channel/form/demo-form-door";
 import { creditsFor, feeFor } from "@/pricing/fee";
@@ -13,7 +14,7 @@ export const instant = false;
 
 const button = { padding: "14px 20px", fontSize: 18, cursor: "pointer" } as const;
 
-async function DoorReset({ doorId, title, note }: { doorId: string; title: string; note: string }) {
+async function DoorReset({ doorId, title, note, free }: { doorId: string; title: string; note: string; free?: number }) {
   const { store, wallet } = getServices();
   const door = await store.getDoor(doorId);
   const balance = door ? await wallet.balance(doorId) : null;
@@ -29,7 +30,11 @@ async function DoorReset({ doorId, title, note }: { doorId: string; title: strin
       </p>
       <form action={resetWallet} style={{ display: "flex", gap: 12, flexWrap: "wrap" }}>
         <input type="hidden" name="doorId" value={doorId} />
-        <button name="credits" value="30" style={button}>Set wallet to 30 credits</button>
+        {free ? (
+          <button name="credits" value={free} style={button}>Set to 5 free bookings ({free} credits)</button>
+        ) : (
+          <button name="credits" value="30" style={button}>Set wallet to 30 credits</button>
+        )}
         <button name="credits" value={fee} style={button}>Leave one booking ({fee} credits)</button>
         <button name="credits" value="0" style={button}>Empty the wallet</button>
       </form>
@@ -62,6 +67,12 @@ export default async function ResetDemoBusiness() {
         doorId={DEMO_FORM_DOOR_ID}
         title="Koski Sauna Repair: requests go through its web form"
         note="A browser on a boat cloud machine fills the form at /demo-business/contact. Watch it on the live screen."
+      />
+      <DoorReset
+        doorId={HUSKY_DOOR_ID}
+        free={HUSKY_FREE_CREDITS}
+        title={`${HUSKY_NAME}: husky safaris, requests go through the booking form on its page`}
+        note={`Business page and form: ${HUSKY_PATH}. What arrived: ${HUSKY_PATH}/received. Each reset reads the page again with Keenable and empties the list of arrived requests. The guest pays on arrival, card or cash.`}
       />
     </main>
   );

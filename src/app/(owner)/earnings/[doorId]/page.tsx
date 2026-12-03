@@ -2,7 +2,10 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { DoorCard } from "@/doors/card/door-card";
+import type { PayBlock } from "@/contracts/pay-block";
 import { shortSource } from "@/doors/card/door-look";
+import { payBlock } from "@/payment/pay-block";
+import { PayBlockView } from "@/payment/pay-block-view";
 import { creditsFor, FEE_TEXT, feeLine } from "@/pricing/fee";
 import { AutoRefresh } from "../../auto-refresh";
 import { formatWhen, services } from "../../services";
@@ -69,7 +72,7 @@ async function Earnings({ params }: { params: Promise<{ doorId: string }> }) {
         {week.jobs.length === 0 && <p className="mt-1 text-zinc-500">No confirmed jobs this week yet.</p>}
         <ul className="mt-1 divide-y divide-zinc-100">
           {week.jobs.map((j) => (
-            <Job key={j.booking.id} job={j} />
+            <Job key={j.booking.id} job={j} pay={payBlock(door, j.booking.request)} />
           ))}
         </ul>
       </section>
@@ -85,7 +88,7 @@ async function Earnings({ params }: { params: Promise<{ doorId: string }> }) {
   );
 }
 
-function Job({ job }: { job: Receipt }) {
+function Job({ job, pay }: { job: Receipt; pay: PayBlock }) {
   const b = job.booking;
   return (
     <li className="flex flex-col gap-2 py-3" data-testid="receipt">
@@ -135,6 +138,7 @@ function Job({ job }: { job: Receipt }) {
           </>
         )}
       </p>
+      <PayBlockView pay={pay} compact />
     </li>
   );
 }

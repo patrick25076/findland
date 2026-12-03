@@ -53,10 +53,20 @@ const SCHEMA = {
       type: "string",
       description: "The sentence on the page that says how to book, copied word for word. Empty if none",
     },
+    payment_terms: {
+      type: "string",
+      description:
+        "The sentence on the page about how or when the customer pays (deposit, pay on site, card or cash, invoice), " +
+        "copied word for word. Empty if the page has none",
+    },
+    cancellation_terms: {
+      type: "string",
+      description: "The sentence on the page about cancelling a booking, copied word for word. Empty if the page has none",
+    },
   },
   required: [
     "business_name", "town", "offers", "opening_hours", "service_area", "phone", "email",
-    "booking_method", "booking_evidence",
+    "booking_method", "booking_evidence", "payment_terms", "cancellation_terms",
   ],
 };
 
@@ -164,6 +174,13 @@ export class KeenableDoorBuilder implements DoorBuilder {
     return withRegistered(this.merge(origin, pages), pages.map((p) => p.content ?? ""));
   }
 
+  /** A business whose whole site is one page: that page alone, read live. No search, no other page of the host. */
+  async buildFromPage(url: string): Promise<Door> {
+    const pages = usable(await fetchWithSchema([url], SCHEMA, { live: true }));
+    if (pages.length === 0) throw new Error(`Keenable could not read ${url}`);
+    return this.merge(url, pages);
+  }
+
   private merge(website: string, pages: Page[]): Door {
     const readAt = new Date().toISOString();
     const facts: Fact[] = [];
@@ -229,6 +246,12 @@ export class KeenableDoorBuilder implements DoorBuilder {
       const evidence = text(bookingPage.structured?.booking_evidence);
       add("bookingMethod", evidence ? `${bookingMethod}: ${evidence}` : bookingMethod, bookingPage);
     }
+
+    // What the business's own pages say about paying and cancelling, kept word for word with the page.
+    const payment = first("payment_terms");
+    if (payment) add("payment", payment.v, payment.page);
+    const cancellation = first("cancellation_terms");
+    if (cancellation) add("cancellation", cancellation.v, cancellation.page);
 
     const look = pages.find((p) => p.favicon || p.image);
     if (look?.favicon) add("logo", look.favicon, look);

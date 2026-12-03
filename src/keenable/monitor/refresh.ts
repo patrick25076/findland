@@ -116,7 +116,6 @@ export async function readDemoDoor(origin: string): Promise<Door> {
     offers = [
       { name: "Leak repair, call-out", price: `€${await getDemoPrice()}` },
       { name: "Drain cleaning", price: "€120" },
-      { name: "Husky safari, 2 hours, per person", price: "€95" },
     ];
   }
   // The label travels with the name, so every screen and every assistant sees it is ours.

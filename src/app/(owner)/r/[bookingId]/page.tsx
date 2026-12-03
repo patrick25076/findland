@@ -3,6 +3,8 @@ import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import type { Booking } from "@/contracts/booking";
 import { FREE_BOOKINGS, freeBookingsLeft } from "@/outreach/free-bookings";
+import { payBlockFor } from "@/payment/pay-block";
+import { PayBlockView } from "@/payment/pay-block-view";
 import { AutoRefresh } from "../../auto-refresh";
 import { formatWhen, services } from "../../services";
 import { confirmBooking, declineBooking, offerOtherTime } from "./actions";
@@ -32,6 +34,7 @@ async function Request({ params }: { params: Promise<{ bookingId: string }> }) {
   );
   const r = booking.request;
   const open = booking.status === "sent_to_owner" || booking.status === "requested";
+  const pay = payBlockFor(door, booking);
 
   return (
     <>
@@ -92,6 +95,8 @@ async function Request({ params }: { params: Promise<{ bookingId: string }> }) {
       ) : (
         <Answered booking={booking} />
       )}
+
+      {pay && <PayBlockView pay={pay} />}
 
       {others.length > 0 && (
         <section className="rounded-2xl bg-amber-50 p-4">
