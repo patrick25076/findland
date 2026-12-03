@@ -4,6 +4,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import type { Booking } from "@/contracts/booking";
 import type { Dot, LiveState, LogLine } from "@/app/live/live-state";
 import { TownMap } from "@/app/live/town-map";
+import { TonightStrip } from "@/tonight/strip";
 import "@/app/live/live.css";
 
 type Built = { town: string; dots: Dot[]; note: string; running: boolean };
@@ -65,7 +66,7 @@ export function LiveScreen() {
   const bookable = dots.filter((d) => d.bookable).length;
 
   return (
-    <div className="fixed inset-0 grid grid-cols-[minmax(0,1fr)_minmax(360px,30vw)] grid-rows-[auto_minmax(0,1fr)_minmax(220px,32vh)] gap-px bg-zinc-800 font-sans text-zinc-100">
+    <div className="fixed inset-0 grid grid-cols-[minmax(0,1fr)_minmax(360px,30vw)] grid-rows-[auto_auto_minmax(0,1fr)_minmax(220px,32vh)] gap-px bg-zinc-800 font-sans text-zinc-100">
       <header className="col-span-2 flex items-baseline justify-between gap-6 bg-[#0b0d10] px-8 py-5">
         <h1 className="text-[clamp(1.5rem,2.6vw,3rem)] font-semibold leading-tight tracking-tight">
           <span className="tabular-nums">{dots.length}</span> {dots.length === 1 ? "business" : "businesses"} in {townName} can now be found by AI
@@ -75,6 +76,10 @@ export function LiveScreen() {
           {offline ? "Connection lost, retrying" : "Live"}
         </span>
       </header>
+
+      <div className="col-span-2 bg-[#0b0d10]">
+        <TonightStrip />
+      </div>
 
       <section className="relative overflow-hidden bg-[#0b0d10]">
         <TownMap

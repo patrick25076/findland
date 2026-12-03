@@ -1,3 +1,4 @@
+import { TonightStrip } from "@/tonight/strip";
 import { ChatClient } from "./chat-client";
 
 export const metadata = { title: "Findland chat" };
@@ -12,6 +13,7 @@ export default function ChatPage() {
             Claude uses the same five Findland tools as the connector. Every tool call shows up here as it happens.
           </p>
         </header>
+        <TonightStrip tone="light" />
         <ChatClient />
       </main>
     </div>
