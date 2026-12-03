@@ -57,7 +57,7 @@ function localDayHour(when: string): { day: Weekday; hour: number } {
 function refusalFor(door: Door | null, req: BookingRequest): string | null {
   if (!door) return "door not found";
   if (door.status === "off") return "door is switched off";
-  if (door.status === "paused") return "door is paused";
+  if (door.status === "paused") return "wallet empty: the door is paused until the owner tops up";
   if (door.status === "unclaimed") return "door is not claimed by its owner yet";
   const limits = door.limits;
   if (!limits) return null;

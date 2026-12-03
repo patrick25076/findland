@@ -82,7 +82,8 @@ async function whyNotBookable(
   when?: string,
 ): Promise<string | null> {
   if (door.status === "unclaimed") return "The owner has not claimed this door yet. Facts only: contact them directly.";
-  if (door.status === "paused" || door.status === "off") return "The owner has switched this door off.";
+  if (door.status === "off") return "The owner has switched this door off.";
+  if (door.status === "paused") return "This business cannot take requests through us right now. Contact them directly.";
   const w = await s.wallet.balance(door.id);
   if (w.credits - w.held <= 0) return "This business cannot take requests through us right now. Contact them directly.";
   const lim = door.limits;
