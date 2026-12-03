@@ -335,8 +335,14 @@ function merge(town: { doors: TownDoor[]; centre: { lat: number; lng: number } }
   // The second pass (scripts/tours/booking-pass.ts): an answer with its sentence fills in "unknown", never anything else.
   for (const [id, a] of Object.entries(bookingAnswers())) {
     if (a.bookingMethod === "unknown" || !a.evidence || !a.sourceUrl) continue;
-    // "Online" needs a sentence that is about booking or buying, not a heading like "Contact us".
-    if (a.bookingMethod === "online" && !/book|varaa|varau|reserv|shop|kauppa|osta|buy|order|tilaa|cart|ticket|liput/i.test(a.evidence)) continue;
+    // The sentence has to be about that way of booking, not a heading like "Contact us".
+    const proof: Record<string, RegExp> = {
+      online: /book|varaa|varau|reserv|shop|kauppa|osta|buy|order|tilaa|cart|ticket|liput/i,
+      email: /@|e-?mail|sähköposti/i,
+      phone: /\d[\d ()-]{5,}|call|soita|puh|tel/i,
+      form: /form|lomake|tarjous|quote|enquir|inquir|request|yhteydenotto|booking/i,
+    };
+    if (!proof[a.bookingMethod]?.test(a.evidence)) continue;
     const fact: Fact = { about: "bookingMethod", value: `${a.bookingMethod}: ${a.evidence}`, sourceUrl: a.sourceUrl, readAt: a.at };
     const mine = doors.find((d) => d.id === id);
     if (mine) {

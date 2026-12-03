@@ -1,6 +1,6 @@
 {
  "credits": {
-  "searches": 78,
+  "searches": 137,
   "pages": 11
  },
  "doors": {
@@ -387,7 +387,318 @@
    "at": "2026-12-03T13:18:35.570Z",
    "bookingMethod": "unknown",
    "note": "the pages do not say"
+  },
+  "door-osm-node-13415615085": {
+   "at": "2026-12-03T13:45:24.624Z",
+   "bookingMethod": "unknown",
+   "note": "the pages do not say"
+  },
+  "door-osm-node-1693039986": {
+   "at": "2026-12-03T13:45:24.624Z",
+   "bookingMethod": "unknown",
+   "note": "the pages do not say"
+  },
+  "door-osm-way-772960441": {
+   "at": "2026-12-03T13:45:24.624Z",
+   "bookingMethod": "unknown",
+   "note": "the pages do not say"
+  },
+  "door-santasafaris-com": {
+   "at": "2026-12-03T13:45:24.625Z",
+   "bookingMethod": "unknown",
+   "note": "the pages do not say"
+  },
+  "door-santassleighflight-fi": {
+   "at": "2026-12-03T13:45:24.625Z",
+   "bookingMethod": "unknown",
+   "note": "the pages do not say"
+  },
+  "door-poropekanpirtti-com": {
+   "at": "2026-12-03T13:45:24.625Z",
+   "bookingMethod": "unknown",
+   "note": "the pages do not say"
+  },
+  "door-ukonloma-fi": {
+   "at": "2026-12-03T13:45:24.625Z",
+   "bookingMethod": "online",
+   "evidence": "Book now",
+   "sourceUrl": "https://ukonloma.fi/en/aimola.html"
+  },
+  "door-aurorapowertrains-com": {
+   "at": "2026-12-03T13:45:24.625Z",
+   "bookingMethod": "email",
+   "evidence": "If you have any questions or comments, please feel free to contact us.",
+   "sourceUrl": "https://www.aurorapowertrains.com/get-in-touch/"
+  },
+  "door-kotaoutdoors-com": {
+   "at": "2026-12-03T13:45:24.626Z",
+   "bookingMethod": "unknown",
+   "note": "the pages do not say"
+  },
+  "door-santaclaustaxi-fi": {
+   "at": "2026-12-03T13:45:24.626Z",
+   "bookingMethod": "form",
+   "evidence": "# Kysy tarjous ennakkoon!",
+   "sourceUrl": "https://www.santaclaustaxi.fi/taksikyyti/"
+  },
+  "door-explorethenorth-se": {
+   "at": "2026-12-03T13:45:24.626Z",
+   "bookingMethod": "email",
+   "evidence": "VARAA PÖYTÄ:",
+   "sourceUrl": "https://www.explorethenorth.se/files/lvl_special_offers/kml_summerevents2026_steaknight_fin.pdf"
+  },
+  "door-laplandwinteractivities-com": {
+   "at": "2026-12-03T13:45:24.626Z",
+   "bookingMethod": "online",
+   "evidence": "Find, compare and book winter activities across Rovaniemi, Levi, Saariselkä and beyond — one place, local operators, instant confirmation.",
+   "sourceUrl": "https://laplandwinteractivities.com/en",
+   "bookingUrl": "https://laplandwinteractivities.com/en/activities"
+  },
+  "door-nordiclightsadventures-com": {
+   "at": "2026-12-03T13:45:24.626Z",
+   "bookingMethod": "unknown",
+   "note": "no page could be read"
+  },
+  "door-laplanddeluxe-fi": {
+   "at": "2026-12-03T13:45:24.626Z",
+   "bookingMethod": "unknown",
+   "note": "no page could be read"
+  },
+  "door-reindeer-orbas-fi": {
+   "at": "2026-12-03T13:45:24.626Z",
+   "bookingMethod": "unknown",
+   "note": "no page could be read"
+  },
+  "door-rovaniemireindeer-com": {
+   "at": "2026-12-03T13:45:24.627Z",
+   "bookingMethod": "unknown",
+   "note": "no page could be read"
+  },
+  "door-app-advcollective-com": {
+   "at": "2026-12-03T13:45:24.627Z",
+   "bookingMethod": "unknown",
+   "note": "no page could be read"
+  },
+  "door-napapiirintaksijabussipalvelu-fi": {
+   "at": "2026-12-03T13:45:24.627Z",
+   "bookingMethod": "unknown",
+   "note": "no page could be read"
+  },
+  "door-reindeerstreet-com": {
+   "at": "2026-12-03T13:45:24.627Z",
+   "bookingMethod": "unknown",
+   "note": "no page could be read"
+  },
+  "door-visatupa-fi": {
+   "at": "2026-12-03T13:45:24.627Z",
+   "bookingMethod": "unknown",
+   "note": "no page could be read"
+  },
+  "door-auroraarcticadventures-com": {
+   "at": "2026-12-03T13:45:40.843Z",
+   "bookingMethod": "unknown",
+   "note": "the pages do not say"
+  },
+  "door-slowtourism-fi": {
+   "at": "2026-12-03T13:45:40.843Z",
+   "bookingMethod": "unknown",
+   "note": "the pages do not say"
+  },
+  "door-vekarit-com": {
+   "at": "2026-12-03T13:45:40.843Z",
+   "bookingMethod": "online",
+   "evidence": "[![Image 5](https://cdn.prod.website-files.com/651ea20ba20c5481959e9ca8/651ea20ba20c5481959e9d0d_bell.svg) RESERVATION](https://arctic-resort-oy.hotelrunner.com/bv3/search)",
+   "sourceUrl": "https://vekarit.com/en/contacts",
+   "bookingUrl": "https://arctic-resort-oy.hotelrunner.com/bv3/search"
+  },
+  "door-sampokeskus-fi": {
+   "at": "2026-12-03T13:45:40.843Z",
+   "bookingMethod": "online",
+   "evidence": "You can book an appointment at Oral Sampokeskus conveniently online at [oral.fi/sampokeskus](https://www.oral.fi/toimipisteet/rovaniemi/sampokeskus/) or by phone at 010 400 3400.",
+   "sourceUrl": "https://sampokeskus.fi/en/liike/oral-2/",
+   "bookingUrl": "https://www.oral.fi/toimipisteet/rovaniemi/sampokeskus/"
+  },
+  "door-perapohjolantaksi-com": {
+   "at": "2026-12-03T13:45:40.843Z",
+   "bookingMethod": "unknown",
+   "note": "the pages do not say"
+  },
+  "door-auroralodgerovaniemi-com": {
+   "at": "2026-12-03T13:45:40.843Z",
+   "bookingMethod": "unknown",
+   "note": "the pages do not say"
+  },
+  "door-nexttravelnordic-com": {
+   "at": "2026-12-03T13:45:40.844Z",
+   "bookingMethod": "email",
+   "evidence": "CONTACT US",
+   "sourceUrl": "https://nexttravelnordic.com/contacts"
+  },
+  "door-svtravel-rovaniemi-com": {
+   "at": "2026-12-03T13:45:40.844Z",
+   "bookingMethod": "form",
+   "evidence": "Booking",
+   "sourceUrl": "https://svtravel-rovaniemi.com/",
+   "bookingUrl": "https://wa.me/358469320402?text=Hello!%20I%20would%20like%20to%20book%20a%20transfer%3A%0ARovaniemi%20Airport%20%E2%86%92%20Rovaniemi%20city%20(hotel%20%2F%20apartment)%0ADate%3A%20to%20be%20agreed%0APassengers%3A%202%0APrice%20on%20website%3A%20%E2%82%AC60%0AWebsite%20language%3A%20English"
+  },
+  "door-vuokraakelkka-com": {
+   "at": "2026-12-03T13:45:40.844Z",
+   "bookingMethod": "unknown",
+   "note": "the pages do not say"
+  },
+  "door-laplandsnowmobile-com": {
+   "at": "2026-12-03T13:45:40.844Z",
+   "bookingMethod": "unknown",
+   "note": "the pages do not say"
+  },
+  "door-northernextreme-fi": {
+   "at": "2026-12-03T13:45:40.844Z",
+   "bookingMethod": "unknown",
+   "note": "the pages do not say"
+  },
+  "door-snowride-expedition-com": {
+   "at": "2026-12-03T13:45:40.844Z",
+   "bookingMethod": "unknown",
+   "note": "the pages do not say"
+  },
+  "door-wildlaplandadventures-com": {
+   "at": "2026-12-03T13:45:40.844Z",
+   "bookingMethod": "unknown",
+   "note": "no page could be read"
+  },
+  "door-polarlightsphotographytours-com": {
+   "at": "2026-12-03T13:45:40.844Z",
+   "bookingMethod": "unknown",
+   "note": "no page could be read"
+  },
+  "door-roimeloo-net": {
+   "at": "2026-12-03T13:45:40.844Z",
+   "bookingMethod": "unknown",
+   "note": "no page could be read"
+  },
+  "door-fishingfinland-fi": {
+   "at": "2026-12-03T13:45:40.844Z",
+   "bookingMethod": "unknown",
+   "note": "no page could be read"
+  },
+  "door-mslempi-fi": {
+   "at": "2026-12-03T13:45:40.844Z",
+   "bookingMethod": "unknown",
+   "note": "no page could be read"
+  },
+  "door-66arcticadventures-fi": {
+   "at": "2026-12-03T13:45:40.844Z",
+   "bookingMethod": "unknown",
+   "note": "no page could be read"
+  },
+  "door-ranuafinland-com": {
+   "at": "2026-12-03T13:45:40.845Z",
+   "bookingMethod": "unknown",
+   "note": "no page could be read"
+  },
+  "door-airporttransferarctic-com": {
+   "at": "2026-12-03T13:45:40.845Z",
+   "bookingMethod": "unknown",
+   "note": "no page could be read"
+  },
+  "door-monstertruckexperiences-com": {
+   "at": "2026-12-03T13:45:53.180Z",
+   "bookingMethod": "unknown",
+   "note": "the pages do not say"
+  },
+  "door-lumox-fi": {
+   "at": "2026-12-03T13:45:53.180Z",
+   "bookingMethod": "unknown",
+   "note": "the pages do not say"
+  },
+  "door-ascentatrack-com": {
+   "at": "2026-12-03T13:45:53.180Z",
+   "bookingMethod": "unknown",
+   "note": "the pages do not say"
+  },
+  "door-nordic-xwander-com": {
+   "at": "2026-12-03T13:45:53.180Z",
+   "bookingMethod": "unknown",
+   "note": "the pages do not say"
+  },
+  "door-luxuryaction-com": {
+   "at": "2026-12-03T13:45:53.180Z",
+   "bookingMethod": "email",
+   "evidence": "**BOOKINGS & INQUIRIES**",
+   "sourceUrl": "https://www.luxuryaction.com/aurora-radar-station/"
+  },
+  "door-31holidays-com": {
+   "at": "2026-12-03T13:45:53.180Z",
+   "bookingMethod": "unknown",
+   "note": "the pages do not say"
+  },
+  "door-hosalehto-fi": {
+   "at": "2026-12-03T13:45:53.181Z",
+   "bookingMethod": "unknown",
+   "note": "the pages do not say"
+  },
+  "door-wildandfree-com": {
+   "at": "2026-12-03T13:45:53.181Z",
+   "bookingMethod": "unknown",
+   "note": "the pages do not say"
+  },
+  "door-monitoimimies-fi": {
+   "at": "2026-12-03T13:45:53.181Z",
+   "bookingMethod": "unknown",
+   "note": "the pages do not say"
+  },
+  "door-ravintolafeenix-fi": {
+   "at": "2026-12-03T13:45:53.181Z",
+   "bookingMethod": "email",
+   "evidence": "# **YHTEYSTIEDOT**",
+   "sourceUrl": "https://ravintolafeenix.fi/yhteystiedot/"
+  },
+  "door-lemniskata-fi": {
+   "at": "2026-12-03T13:45:53.182Z",
+   "bookingMethod": "unknown",
+   "note": "the pages do not say"
+  },
+  "door-proboost-fi": {
+   "at": "2026-12-03T13:45:53.182Z",
+   "bookingMethod": "unknown",
+   "note": "the pages do not say"
+  },
+  "door-nakokolmio-fi": {
+   "at": "2026-12-03T13:45:53.182Z",
+   "bookingMethod": "unknown",
+   "note": "the pages do not say"
+  },
+  "door-rovaniemenmaster-fi": {
+   "at": "2026-12-03T13:45:53.182Z",
+   "bookingMethod": "email",
+   "evidence": "[ilkka.alaoja@rovaniemenmaster.inet.fi](mailto:ilkka.alaoja@rovaniemenmaster.inet.fi)",
+   "sourceUrl": "https://rovaniemenmaster.fi/yhteystiedot/"
+  },
+  "door-kuljetusjokela-com": {
+   "at": "2026-12-03T13:45:53.182Z",
+   "bookingMethod": "unknown",
+   "note": "the pages do not say"
+  },
+  "door-konepalvelukoukkula-com": {
+   "at": "2026-12-03T13:45:53.182Z",
+   "bookingMethod": "unknown",
+   "note": "the pages do not say"
+  },
+  "door-kuljetusollonqvist-fi": {
+   "at": "2026-12-03T13:45:53.182Z",
+   "bookingMethod": "unknown",
+   "note": "the pages do not say"
+  },
+  "door-marrent-fi": {
+   "at": "2026-12-03T13:45:53.182Z",
+   "bookingMethod": "unknown",
+   "note": "the pages do not say"
+  },
+  "door-arcticcherry-fi": {
+   "at": "2026-12-03T13:45:53.182Z",
+   "bookingMethod": "unknown",
+   "note": "the pages do not say"
   }
  },
- "selectQueries": 4
+ "selectQueries": 7
 }
