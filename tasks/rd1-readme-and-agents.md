@@ -1,5 +1,5 @@
 owner: Ioan's agent
-status: doing
+status: done
 folders: README.md, AGENTS.md (the part above the Next.js block), docs/brand
 on the demo path: the submission (judges read the README first)
 
@@ -13,4 +13,6 @@ FindLand, above the existing rules for coding agents. Logo files in docs/brand.
 README renders on GitHub with the logo in light and dark mode; every link answers; no fact from the old README lost.
 
 ## Result
-(filled when done)
+README rewritten: logo on top (light and dark through <picture>), the idea in one sentence, try it, how a booking
+works, what a business pays, what runs where, real and demo, run it, every data source and credit kept. AGENTS.md
+starts with a short part for assistants. Logo files in docs/brand. Every findland.app link answered 200.

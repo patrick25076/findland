@@ -1,4 +1,16 @@
-# Rules for every coding agent (Codex, Cursor, Kiro and others)
+# AGENTS.md
+
+## Assistants that book through FindLand
+
+- Connect over MCP (streamable HTTP, no sign-in): `https://mcp.findland.app/mcp`. The same in short for the web:
+  https://findland.app/agents.md
+- Tools: `find_businesses` (ranked, every fact with its source), `get_business`, `request_booking`, `get_booking`
+  (pass `wait: true` and `seen`: it answers when the status changes), `answer_offer`, `cancel_booking`.
+- Confirm the service, time, party size and guest name with the person before `request_booking`. Never book
+  without their yes. The guest pays the business directly; FindLand only charges the business.
+- Follow `next_step` in every answer. A refusal says why and what to do instead.
+
+## Coding agents in this repo (Codex, Cursor, Kiro and others)
 
 Read `CLAUDE.md` in this folder and follow it exactly. It is the single source of rules for this repo.
 
