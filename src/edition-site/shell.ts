@@ -49,11 +49,11 @@ const LD = JSON.stringify({
 
 export function nav(path: string): string {
   const links: [string, string][] = [
-    ["/vision", "Vision"],
     ["/how-it-works", "How it works"],
     ["/pricing", "Pricing"],
     ["/map", "Live map"],
     ["/owners", "For owners"],
+    ["/vision", "Vision"],
   ];
   const item = ([href, label]: [string, string]) => `<a href="${href}"${href === path ? ' aria-current="page"' : ""}>${label}</a>`;
   return `<header class="masthead">
@@ -67,7 +67,7 @@ export function nav(path: string): string {
 }
 
 export const FOOTER = `<footer><div class="wrap footer-row"><a href="/" aria-label="FindLand home"><img src="/edition/assets/findland.svg" alt="FindLand" width="110" height="25"></a>
-    <nav class="footer-links" aria-label="Footer"><a href="/vision">Vision</a><a href="/how-it-works">How it works</a><a href="/pricing">Pricing</a><a href="/map">Live map</a><a href="/live">Live screen</a><a href="/owners">For owners</a><a href="/llms.txt">llms.txt</a><a href="/agents.md">agents.md</a></nav>
+    <nav class="footer-links" aria-label="Footer"><a href="/how-it-works">How it works</a><a href="/pricing">Pricing</a><a href="/map">Live map</a><a href="/live">Live screen</a><a href="/owners">For owners</a><a href="/vision">Vision</a><a href="/llms.txt">llms.txt</a><a href="/agents.md">agents.md</a></nav>
     <button class="quiet-action" data-motion-control type="button">Pause motion</button></div></footer>`;
 
 export function page(o: PageOptions): Response {

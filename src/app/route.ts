@@ -33,6 +33,30 @@ const BODY = `    <section class="hero" aria-labelledby="headline">
       </div>
     </section>
 
+    <section id="in-chat" class="chat-spread" aria-labelledby="chat-title"><div class="wrap chat-grid">
+      <div class="chat-copy" data-reveal>
+        <h2 id="chat-title">Booked in a chat.</h2>
+        <p class="lede">Ask your assistant the way you would ask a friend. FindLand finds the places that fit, sends your request to the owner and brings the answer back.</p>
+        <ol class="chat-steps">
+          <li class="on"><span>9:02</span>You ask, in plain words.</li>
+          <li><span>9:02</span>FindLand finds who fits.</li>
+          <li><span>9:04</span>The owner says yes from their phone.</li>
+        </ol>
+        <a class="button ghost" href="#connect">Add FindLand to your assistant</a>
+      </div>
+      <div class="phone" role="img" aria-label="A chat on a phone. Someone asks for a husky safari for two in Rovaniemi on Friday morning. FindLand finds Northwind Husky Farm, the person asks the owner, and the owner confirms Friday at 9:00 for 2 people.">
+        <div class="phone-btn b1"></div><div class="phone-btn b2"></div><div class="phone-btn b3"></div><div class="phone-btn b4"></div>
+        <div class="phone-screen" id="phone-chat" aria-hidden="true">
+          <div class="pc-island"></div>
+          <div class="pc-status"><b>9:41</b><span class="pc-icons"><svg viewBox="0 0 18 12" width="18" height="12"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/></svg><svg viewBox="0 0 16 12" width="16" height="12"><path d="M8 11.5 5.6 9a3.4 3.4 0 0 1 4.8 0z"/><path d="M3.4 6.8a6.5 6.5 0 0 1 9.2 0l-1.3 1.3a4.7 4.7 0 0 0-6.6 0z"/><path d="M1.1 4.5a9.8 9.8 0 0 1 13.8 0l-1.3 1.3a8 8 0 0 0-11.2 0z"/></svg><i class="pc-battery"><i></i></i></span></div>
+          <div class="pc-top"><span class="pc-menu"></span><b>Assistant</b><span class="pc-new"></span></div>
+          <div class="pc-body"></div>
+          <div class="pc-compose"><span class="pc-plus">+</span><span class="pc-input"><span class="pc-text"></span><span class="pc-hint">Ask anything</span></span><span class="pc-send"></span></div>
+          <div class="pc-home"></div>
+        </div>
+      </div>
+    </div></section>
+
     <section id="product" class="booking-spread" aria-labelledby="booking-title"><div class="wrap spread-grid">
       <div class="booking-intro">
         <h2 id="booking-title">Try a booking.</h2>
@@ -66,14 +90,6 @@ const BODY = `    <section class="hero" aria-labelledby="headline">
       </ul>
     </div></section>
 
-    <section class="next-pages" aria-label="More about FindLand"><div class="wrap">
-      <ul class="page-links">
-        <li data-reveal><a href="/how-it-works">${icon("find")}<span><b>How it works</b>From a business’s own website to a confirmed booking.</span>${icon("arrow")}</a></li>
-        <li data-reveal><a href="/pricing">${icon("paid")}<span><b>Pricing</b>€3 per confirmed booking. You see the exact fee first.</span>${icon("arrow")}</a></li>
-        <li data-reveal><a href="/map">${icon("map")}<span><b>Live map</b>Every business in Rovaniemi, and which ones take bookings.</span>${icon("arrow")}</a></li>
-      </ul>
-    </div></section>
-
     <section id="connect" class="business-note connect-note" aria-labelledby="connect-title"><div class="wrap business-grid">
       <div data-reveal><h2 id="connect-title">Book for real<br> from your chat.</h2><p>Add FindLand to Claude. It finds real businesses, reads their own websites and sends your request to the owner.</p></div>
       <ol class="connect-steps" data-reveal>
@@ -92,6 +108,6 @@ export function GET() {
     description:
       "FindLand lets Claude, ChatGPT and other AI assistants book local businesses that only take bookings by phone. Owners answer from their phone and pay only for confirmed bookings.",
     body: BODY,
-    scripts: ["/edition/find.js", "/edition/edition-sky.js", "/edition/cards/fixtures.js", "/edition/edition-booking.js", "/edition/connect.js"],
+    scripts: ["/edition/find.js", "/edition/phone.js", "/edition/edition-sky.js", "/edition/cards/fixtures.js", "/edition/edition-booking.js", "/edition/connect.js"],
   });
 }

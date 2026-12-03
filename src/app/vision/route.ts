@@ -2,7 +2,7 @@
 import { CHANNELS, icon, page } from "@/edition-site/shell";
 
 const BODY = `    <section class="page-head" aria-labelledby="vision-title"><div class="wrap story-head">
-      <h1 id="vision-title">The execution layer for local business.</h1>
+      <h1 id="vision-title">The execution layer for the physical economy.</h1>
       <p class="lede">Assistants can read the whole web. They still cannot book a husky safari, a sauna evening or a plumber, because most small businesses run on a phone and an inbox. FindLand is how an assistant gets something done with any of them.</p>
     </div></section>
 
@@ -49,7 +49,7 @@ const BODY = `    <section class="page-head" aria-labelledby="vision-title"><div
 export function GET() {
   return page({
     path: "/vision",
-    title: "FindLand vision: the execution layer for local business",
+    title: "FindLand vision: the execution layer for the physical economy",
     description:
       "Assistants can read the web but cannot book a business that runs on a phone and an inbox. FindLand reads every business from its own site, gives any assistant one address, and gets the request to the owner through every channel.",
     body: BODY,
