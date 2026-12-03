@@ -19,6 +19,7 @@ export type LogLine = { at: string; kind: LogEvent["kind"]; text: string; count:
 // A browser filling the business's web form for the booking in focus (the form channel).
 export type FormFillView = {
   bookingId: string;
+  doorName: string;
   status: "starting" | "running" | "done" | "needs_human" | "error";
   startedAt: string;
   // The boat machine's desktop. Present only while the browser is working.
@@ -35,7 +36,9 @@ export type LiveState = {
   town: string;
   centre: [number, number] | null;
   dots: Dot[];
-  focus: { door: Door & { logo?: string }; wallet: Wallet; booking: Booking | null; form?: FormFillView } | null;
+  focus: { door: Door & { logo?: string }; wallet: Wallet; booking: Booking | null } | null;
+  // The newest browser form fill, whatever business is in focus.
+  form?: FormFillView;
   log: LogLine[];
 };
 

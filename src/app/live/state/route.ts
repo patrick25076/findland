@@ -111,13 +111,19 @@ export async function GET(req: NextRequest) {
       null)
     : null;
   let form: FormFillView | undefined;
-  if (focusDoor?.formOn && focusBooking) {
-    const fill = await getBoatFill(focusBooking.id).catch(() => null);
+  const formBooking = all
+    .filter((d) => d.formOn)
+    .map((d) => latest.get(d.id))
+    .filter((b): b is Booking => Boolean(b))
+    .sort((a, b) => b.createdAt.localeCompare(a.createdAt))[0];
+  if (formBooking) {
+    const fill = await getBoatFill(formBooking.id).catch(() => null);
     if (fill) {
       const shot = (kind: "before" | "after" | "video") =>
         fill.files.includes(kind) ? `/api/form/shot?bookingId=${encodeURIComponent(fill.bookingId)}&kind=${kind}` : undefined;
       form = {
         bookingId: fill.bookingId,
+        doorName: doors.get(formBooking.doorId)?.name ?? "",
         status: fill.status,
         startedAt: fill.startedAt,
         liveUrl: fill.status === "running" ? fill.liveUrl : undefined,
@@ -140,9 +146,9 @@ export async function GET(req: NextRequest) {
           door: { ...focusDoor, logo: logoOf(focusDoor) },
           wallet: await wallet.balance(focusDoor.id),
           booking: focusBooking,
-          form,
         }
       : null,
+    form,
     log,
   };
   return Response.json(state, { headers: { "cache-control": "no-store" } });

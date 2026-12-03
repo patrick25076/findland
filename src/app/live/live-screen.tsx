@@ -94,7 +94,7 @@ export function LiveScreen() {
         />
         <Legend />
         <BuildTown built={built} setBuilt={setBuilt} />
-        <FormBrowser key={state?.focus?.form?.bookingId ?? "none"} form={state?.focus?.form} name={state?.focus?.door.name ?? ""} now={clock + skew.current} />
+        <FormBrowser key={state?.form?.bookingId ?? "none"} form={state?.form} now={clock + skew.current} />
       </section>
 
       <LogPanel log={state?.log ?? []} />
@@ -109,7 +109,7 @@ const SHOW_PROOF_MS = 90_000;
 const BIG_PROOF_MS = 15_000;
 
 // The form channel on stage: the boat machine's desktop while the browser types, then the proof.
-function FormBrowser({ form, name, now }: { form?: FormFillView; name: string; now: number }) {
+function FormBrowser({ form, now }: { form?: FormFillView; now: number }) {
   const [closed, setClosed] = useState(false);
   // The live address carries a one-time token: keep the first one so the frame does not reload.
   const [liveUrl, setLiveUrl] = useState<string | null>(null);
@@ -118,9 +118,11 @@ function FormBrowser({ form, name, now }: { form?: FormFillView; name: string; n
   const working = form.status === "starting" || form.status === "running";
   const finishedAt = Date.parse(form.startedAt) + (form.seconds ?? 0) * 1000;
   if (!working && now - finishedAt > SHOW_PROOF_MS) return null;
+  // A fill that never reported back (the function died) must not sit on the screen for ever.
+  if (working && now - Date.parse(form.startedAt) > 120_000) return null;
   // Full screen while the browser works and for a moment after, then it moves into the map corner.
   const big = working || now - finishedAt < BIG_PROOF_MS;
-  const business = name.replace(/\s*\([^()]*\)$/, "");
+  const business = form.doorName.replace(/\s*\([^()]*\)$/, "");
   return (
     <div
       className={`${big ? "fixed inset-x-[5vw] inset-y-[5vh] z-50" : "absolute inset-3 z-20"} flex flex-col overflow-hidden rounded-lg bg-black ring-2 ring-sky-400`}
