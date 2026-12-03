@@ -21,3 +21,4 @@ On the live address: request a booking through `/api/mcp`, then open the confirm
 see it there, five times in a row.
 
 ## Result
+Code shipped, live proof blocked: Upstash Redis store in `src/store` (keys `findland:*`, 5 s timeout, one log line per call), used by every route through `fakes.store` and by `USE_REAL_STORE`; webhook "seen" ids moved into it; `/api/health/store` says redis or memory. Proof script `pnpm dlx tsx src/store/proof.ts` passes against a local REST stand-in (booking made via store A, read, answered and logged via store B). BLOCKED: no Upstash store is connected to the Vercel project yet (`/api/health/store` says `memory`), so the 5x live check has not run. Human: connect Upstash Redis in Vercel (Storage tab), redeploy, then run the proof and the live check. Also still per instance: the FakeWallet credits (fixed once `USE_REAL_CREEM` is on).
