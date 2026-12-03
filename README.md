@@ -133,6 +133,20 @@ market. The same rails work for any business that takes bookings by phone.
 - Real CREEM credits, checkout and webhooks, in test mode.
 - Demo mode: every request is answered by our team. No real business has been contacted.
 
+## Built with
+
+**Sponsors:** [Keenable](https://keenable.ai) (search, fetch, SELECT, Monitors, Time Machine) and
+[CREEM](https://creem.io) (credits, checkout, webhooks, test mode).
+
+**Models and services:** Gemini 4 Live for the phone voice, Claude for reading answers and for the coding agents
+that wrote most of the code, Twilio for the phone line, Next.js on Vercel, Upstash Redis, the MCP Python SDK on
+Railway, boat for the cloud browser, Resend for email. Open-source libraries are listed in
+[`package.json`](package.json) and [`mcp-server/pyproject.toml`](mcp-server/pyproject.toml).
+
+**Built during the event:** the first commit is 3 December 2026, 10:31 Finnish time. One part existed before:
+the voice bridge in [`voice-bridge/`](voice-bridge) is adapted from our own earlier voice work and reused with
+the organisers' permission. Its [README](voice-bridge/README.md) lists what was kept and what changed today.
+
 ## For engineers
 
 [The long version, with every number and file](docs/README-engineering.md) · [Architecture](docs/ARCHITECTURE.md) · [How four people and a team of coding agents built it in a day](docs/HOW-WE-BUILT-IT.md) · [Demo script](DEMO.md) · [Rules for coding agents](AGENTS.md)
