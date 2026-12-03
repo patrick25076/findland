@@ -8,6 +8,7 @@ import { liveServices } from "@/app/live/services";
 import { logoOf, placeDoor, readTown, townSlug, type MapDoor } from "@/app/live/town-file";
 import { withTownLine } from "@/register/town-lines";
 import { funnelWords, townFunnel } from "@/town/funnel";
+import { reachWords } from "@/outreach/words";
 
 const ASKED_MS = 6_000;
 const WAITING = new Set<Booking["status"]>(["requested", "sent_to_owner", "counter_offer"]);
@@ -65,7 +66,7 @@ export async function GET(req: NextRequest) {
         id: d.id,
         name: d.name,
         ...placeDoor(d, centre),
-        bookable: d.status === "claimed",
+        bookable: reachWords(d).bookable,
         activity: activity(d.id),
       }))
     : [];
@@ -150,6 +151,7 @@ export async function GET(req: NextRequest) {
           door: { ...focusDoor, logo: logoOf(focusDoor) },
           wallet: await wallet.balance(focusDoor.id),
           booking: focusBooking,
+          reach: reachWords(focusDoor),
         }
       : null,
     form,

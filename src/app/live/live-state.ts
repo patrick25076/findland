@@ -3,6 +3,7 @@ import type { Door } from "@/contracts/door";
 import type { LogEvent } from "@/contracts/log-event";
 import type { Wallet } from "@/contracts/wallet";
 import type { FunnelWords, TownFunnel } from "@/town/funnel";
+import type { ReachWords } from "@/outreach/words";
 
 export type Activity = "idle" | "asked" | "waiting" | "confirmed";
 
@@ -39,7 +40,8 @@ export type LiveState = {
   dots: Dot[];
   // Found, phone/email/form only, online system, claimed. Missing on an older server.
   funnel?: TownFunnel & { words: FunnelWords };
-  focus: { door: Door & { logo?: string }; wallet: Wallet; booking: Booking | null } | null;
+  // reach: how the business in focus is reached, its free bookings and the demo mode line. Missing on an older server.
+  focus: { door: Door & { logo?: string }; wallet: Wallet; booking: Booking | null; reach?: ReachWords } | null;
   // The newest browser form fill, whatever business is in focus.
   form?: FormFillView;
   log: LogLine[];
@@ -97,6 +99,9 @@ export function plainWords(e: LogEvent, doorName?: string): string {
       const [, status, note] = m;
       let extra = "";
       if (status === "refused" && note) extra = `: ${note}`;
+      if (status === "charged" && note?.startsWith("free booking")) return `Window over. Free booking, no fee taken${where}`;
+      const demo = status === "sent_to_owner" ? note?.match(/demo mode: .*$/) : null;
+      if (demo) extra = `. ${demo[0].charAt(0).toUpperCase()}${demo[0].slice(1)}`;
       if (status === "requested" && note) {
         extra = `: ${note.replace(/(\d{4}-\d{2}-\d{2}T[\d:.]+(?:Z|[+-]\d{2}:?\d{2})?)/, (t) => helsinkiTime(t))}`;
       }

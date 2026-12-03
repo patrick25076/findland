@@ -189,8 +189,8 @@ function bookingView(b: Booking) {
     bookingId: b.id,
     doorId: b.doorId,
     status: b.status,
-    charged: b.status === "charged" && b.paidBy !== "free",
-    // What the confirmed booking used: one of the business's free bookings, or credits from its wallet.
+    charged: b.status === "charged",
+    // When paidBy is "free" the booking is final and no fee was taken. What the confirmed booking used: one of the business's free bookings, or credits from its wallet.
     paidBy: b.paidBy,
     // Demo mode: say this to the user. The request was answered by the Findland team, not by the business.
     demoMode: b.demoMode,

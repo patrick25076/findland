@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import type { Booking } from "@/contracts/booking";
+import { FREE_BOOKINGS, freeBookingsLeft } from "@/outreach/free-bookings";
 import { AutoRefresh } from "../../auto-refresh";
 import { formatWhen, services } from "../../services";
 import { confirmBooking, declineBooking, offerOtherTime } from "./actions";
@@ -37,6 +38,11 @@ async function Request({ params }: { params: Promise<{ bookingId: string }> }) {
       <AutoRefresh />
       <header>
         <p className="text-sm text-zinc-500">New booking request</p>
+        {booking.demoMode && (
+          <p className="font-semibold text-amber-700">
+            Demo mode: this page is answered by the Findland team. Nothing was sent to {door?.name ?? "the business"}.
+          </p>
+        )}
         <h1 className="text-3xl font-bold">{door?.name ?? "Your business"}</h1>
       </header>
 
@@ -77,7 +83,11 @@ async function Request({ params }: { params: Promise<{ bookingId: string }> }) {
             </label>
             <button className={`${bigButton} bg-zinc-900 text-white`}>Offer this time</button>
           </form>
-          <p className="text-center text-sm text-zinc-500">1 credit is used only if you confirm and the guest keeps it.</p>
+          <p className="text-center text-sm text-zinc-500">
+            {door?.status === "unclaimed"
+              ? `Free booking: ${freeBookingsLeft(door)} of ${FREE_BOOKINGS} left. One is used only if you confirm and the guest keeps it.`
+              : "1 credit is used only if you confirm and the guest keeps it."}
+          </p>
         </div>
       ) : (
         <Answered booking={booking} />
@@ -111,7 +121,7 @@ function Answered({ booking }: { booking: Booking }) {
   const words: Partial<Record<Booking["status"], [string, string]>> = {
     confirmed: ["Confirmed", "bg-emerald-100 text-emerald-900"],
     in_window: ["Confirmed", "bg-emerald-100 text-emerald-900"],
-    charged: ["Confirmed, 1 credit paid", "bg-emerald-100 text-emerald-900"],
+    charged: [booking.paidBy === "free" ? "Confirmed, free booking, no fee" : "Confirmed, 1 credit paid", "bg-emerald-100 text-emerald-900"],
     declined: ["Declined", "bg-red-100 text-red-900"],
     counter_offer: ["You offered another time", "bg-amber-100 text-amber-900"],
     cancelled: ["Cancelled by the guest", "bg-zinc-200 text-zinc-800"],

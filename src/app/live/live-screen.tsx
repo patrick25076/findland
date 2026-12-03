@@ -196,10 +196,10 @@ function Legend() {
   return (
     <div className="pointer-events-none absolute left-4 top-4 flex gap-5 rounded-md bg-black/70 px-4 py-2 text-base text-zinc-300">
       <span className="flex items-center gap-2">
-        <i className="inline-block size-3 rounded-full bg-zinc-500" /> Information only
+        <i className="inline-block size-3 rounded-full bg-zinc-500" /> Found, no way to reach it yet
       </span>
       <span className="flex items-center gap-2">
-        <i className="inline-block size-3 rounded-full bg-green-500" /> Takes bookings
+        <i className="inline-block size-3 rounded-full bg-green-500" /> Can be booked
       </span>
       <span className="flex items-center gap-2">
         <i className="inline-block size-3 rounded-full bg-yellow-300" /> Waiting for the owner
@@ -259,16 +259,18 @@ function DoorCard({ focus }: { focus: LiveState["focus"] }) {
   const facts = d.facts.filter((f) => f.about !== "logo" && f.about !== REGISTERED);
   const registered = registeredLine(d.facts);
   const steady = steadyFor(d);
-  const bookable = d.status === "claimed";
+  const reach = focus.reach;
+  const bookable = reach ? reach.bookable : d.status === "claimed";
   const demo = d.name.match(/^(.*?)\s*\(([^()]*demo business)\)$/i);
-  const statusLine =
-    d.status === "claimed"
+  const statusLine = reach
+    ? reach.status
+    : d.status === "claimed"
       ? "Takes bookings from assistants"
       : d.status === "paused"
         ? "Claimed. Wallet empty, so requests are refused"
         : d.status === "off"
           ? "Claimed. Switched off by its owner"
-          : "Information only, not claimed yet";
+          : "Found, not claimed yet";
   return (
     <section className="flex min-h-0 gap-6 overflow-hidden bg-[#0b0d10] px-8 py-5">
       <div className="flex min-h-0 w-[38%] shrink-0 flex-col gap-2 overflow-hidden">
@@ -289,6 +291,7 @@ function DoorCard({ focus }: { focus: LiveState["focus"] }) {
             <p className={`text-base ${bookable ? "text-green-400" : d.status === "paused" ? "text-red-400" : "text-zinc-400"}`}>
               {statusLine}
             </p>
+            {reach?.demo && <p className="text-base text-amber-300">{reach.demo}</p>}
           </div>
         </div>
         {d.offers.length > 0 && (
@@ -351,20 +354,21 @@ const STATUS_LINE: Record<Booking["status"], string> = {
 function WalletPanel({ focus, now }: { focus: LiveState["focus"]; now: number }) {
   if (!focus) return <section className="bg-[#0b0d10]" />;
   const { wallet, booking } = focus;
-  const free = wallet.credits - wallet.held;
+  const freeBookings = focus.reach?.free;
+  const free = freeBookings ? freeBookings.left : wallet.credits - wallet.held;
   const ends = booking?.status === "in_window" && booking.windowEndsAt ? Date.parse(booking.windowEndsAt) : null;
   const left = ends ? Math.max(0, ends - now) : 0;
   const total = booking?.updatedAt && ends ? Math.max(1, ends - Date.parse(booking.updatedAt)) : 1;
   const refused = booking?.status === "refused";
   return (
     <section className="flex min-h-0 flex-col gap-3 bg-[#0b0d10] px-6 py-5">
-      <h2 className="text-sm uppercase tracking-widest text-zinc-500">Wallet (CREEM credits)</h2>
+      <h2 className="text-sm uppercase tracking-widest text-zinc-500">{freeBookings ? `Free bookings (first ${freeBookings.of}, no fee)` : "Wallet (CREEM credits)"}</h2>
       <div className="flex items-end gap-6">
         <div>
           <div className={`text-[clamp(2.5rem,4.5vw,4rem)] font-semibold leading-none tabular-nums ${free <= 0 ? "text-red-400" : "text-zinc-50"}`}>
-            {wallet.credits}
+            {freeBookings ? freeBookings.left : wallet.credits}
           </div>
-          <div className="text-base text-zinc-400">credits</div>
+          <div className="text-base text-zinc-400">{freeBookings ? `of ${freeBookings.of} left` : "credits"}</div>
         </div>
         <div>
           <div className="text-3xl tabular-nums text-yellow-200">{wallet.held}</div>
@@ -383,11 +387,15 @@ function WalletPanel({ focus, now }: { focus: LiveState["focus"]; now: number })
         </div>
       ) : booking && !(free <= 0 && !refused) ? (
         <p className={`text-xl ${refused ? "text-red-400" : "text-zinc-200"}`}>
-          {STATUS_LINE[booking.status]}
+          {booking.status === "charged" && booking.paidBy === "free" ? "Booked. Free booking, no fee taken" : STATUS_LINE[booking.status]}
           {refused && booking.refusedReason ? `: ${booking.refusedReason}` : ""}
         </p>
       ) : null}
-      {free <= 0 && !ends && !refused && <p className="text-xl text-red-400">Wallet empty. The next request is refused.</p>}
+      {free <= 0 && !ends && !refused && (
+        <p className="text-xl text-red-400">
+          {freeBookings ? "Free bookings used. The next request is held until the owner claims." : "Wallet empty. The next request is refused."}
+        </p>
+      )}
     </section>
   );
 }
