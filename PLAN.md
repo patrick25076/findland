@@ -35,6 +35,19 @@ information only, green when its owner has claimed it and it takes bookings. The
 (task f1) and stored in the repo, so the map is instant. A booking made in Claude moves across this screen:
 the dot pulses, the owner's phone gets the request, the countdown runs, one credit leaves the wallet.
 
+## Addresses (live)
+
+| What | Address |
+|---|---|
+| The app (map, chat, owner pages, health) | https://findland.app |
+| The app's own MCP endpoint (keep tool names and shapes stable) | https://findland.app/api/mcp |
+| The connector assistants add (ranking, cards, signed receipts; calls the app) | https://mcp.findland.app/mcp |
+| Voice service (runs on the cloud machine, port 8787, behind Caddy) | https://voice.findland.app |
+| Demo business and its reset page | https://findland.app/demo-business and /demo-business/reset |
+
+On Vercel `VOICE_AGENT_URL` is set to the voice address. `USE_REAL_VOICE` is NOT set: the channel router decides
+per business whether a request goes by link, call or form. Do not switch every business to voice.
+
 ## How it works, start to finish
 
 1. BUILD THE DOOR (Keenable). Someone names a business, or an assistant searches "husky safari Rovaniemi".
