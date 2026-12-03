@@ -14,7 +14,7 @@ import "./farm.css";
 export const metadata: Metadata = {
   title: `${HUSKY_NAME}, Rovaniemi: husky safaris and kennel visits`,
   description:
-    "A small family husky farm in Sinettä, 25 km from Rovaniemi. Husky safaris of 2 hours and half a day, and kennel visits. Book with the form on the page.",
+    "A small family husky farm in Sinettä, 25 km from Rovaniemi. Husky safaris of 2 hours and half a day, and kennel visits. Book by phone or with the form on the page.",
 };
 
 export default function HankikoiraHuskyFarm() {

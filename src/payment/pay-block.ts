@@ -13,8 +13,16 @@ const NOT_ONE_PRICE = /\bfrom\b|\bstarting\b|\balkaen\b|\d\s*[-–]\s*\d/i;
 
 export const euro = (n: number) => `€${Number.isInteger(n) ? n : n.toFixed(2)}`;
 
+// "a two hour husky safari" names the same offer as "Husky safari, 2 hours".
+const NUMBER_WORDS: Record<string, string> = { one: "1", two: "2", three: "3", four: "4", five: "5", six: "6" };
+const ARTICLES = new Set(["a", "an", "the"]);
+
 function words(text: string): string[] {
-  return text.toLowerCase().split(/[^\p{L}\p{N}]+/u).filter(Boolean);
+  return text
+    .toLowerCase()
+    .split(/[^\p{L}\p{N}]+/u)
+    .filter((w) => w && !ARTICLES.has(w))
+    .map((w) => NUMBER_WORDS[w] ?? w);
 }
 
 // "hour" and "hours", "safari" and "safaris" count as the same word. Numbers must be equal.

@@ -47,7 +47,7 @@ export async function resetDemoDoor(origin: string, credits: number, doorId: Dem
     // The form door is fixed data, written again on every reset: web form only, form switched on.
     door = DoorSchema.parse(demoFormDoor());
   } else if (doorId === HUSKY_DOOR_ID) {
-    // Built by the door builder from the farm's own page, then claimed with the form switch on.
+    // Built by the door builder from the farm's own page, then claimed. Every reset puts it back on "reach by: call".
     const built = await buildHuskyDoor();
     door = built.door;
     await clearHuskyInbox();

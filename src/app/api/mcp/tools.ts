@@ -10,6 +10,9 @@ import type { DoorBuilder } from "@/contracts/door-builder";
 import { getServices, isReal } from "@/services";
 import { createBookingFlow, FlowError } from "@/flow/booking-flow";
 import { fastFind, type FindCache } from "@/find/fast-find";
+import { HUSKY_DOOR_ID } from "@/demo-husky/farm";
+import { huskyQuery, huskyRank, isHuskySearch } from "@/demo-husky/search";
+import { huskySpokenWhat } from "@/demo-husky/spoken";
 import { sharedStore } from "@/store/shared";
 import { steadyFor } from "@/keenable/time-machine/steady";
 import { chooseChannel } from "@/owner-channel/router/choose-channel";
@@ -215,7 +218,15 @@ function bookingView(b: Booking, door?: Door | null) {
 }
 
 export async function findBusinesses(input: z.infer<typeof FindInput>, s = defaultServices()) {
-  const found = await fastFind(input, { store: s.store, doorBuilder: s.doorBuilder, cache: s.cache ?? sharedStore });
+  // Husky, sled dogs and dog sledding are one kind of business: the search runs on the husky words, and
+  // the businesses that run huskies lead the list, the team's demo farm first.
+  const husky = isHuskySearch(input.query);
+  const rank = (door: Door) => (husky ? huskyRank(door) : 0);
+  const found = await fastFind(husky ? { ...input, query: huskyQuery(input.query) } : input, {
+    store: s.store,
+    doorBuilder: s.doorBuilder,
+    cache: s.cache ?? sharedStore,
+  });
 
   // Doors the assistant can book come first, then the best match. Between equal matches the one whose
   // kept copies show the same phone or offers months apart goes first. Position cannot be bought.
@@ -225,6 +236,7 @@ export async function findBusinesses(input: z.infer<typeof FindInput>, s = defau
   const top = checked
     .sort(
       (a, b) =>
+        rank(b.door) - rank(a.door) ||
         Number(b.why === null) - Number(a.why === null) ||
         // Among bookable ones, a business whose owner has claimed the profile answers for itself: it goes first.
         Number(b.why === null && b.door.status === "claimed") - Number(a.why === null && a.door.status === "claimed") ||
@@ -253,7 +265,9 @@ export async function getDoor(input: z.infer<typeof DoorIdInput>, s = defaultSer
 }
 
 export async function requestBooking(input: z.infer<typeof RequestInput>, s = defaultServices()) {
-  const b = await flowFor(s).request(input);
+  // The farm's offers are stored the way a person asks for them, so the call says "a two hour husky safari".
+  const asked = input.doorId === HUSKY_DOOR_ID ? { ...input, what: huskySpokenWhat(input.what) } : input;
+  const b = await flowFor(s).request(asked);
   const door = await s.store.getDoor(b.doorId).catch(() => null);
   const choice = door ? chooseChannel(door) : undefined;
   if (b.status === "requested") {

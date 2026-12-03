@@ -1,6 +1,7 @@
 import type { Door, Offer } from "@/contracts/door";
 
-// Our third demo business: a husky farm whose only way in is the booking form on its own page.
+// The main demo business: a husky farm. Requests reach it by phone call (the default, it rings only
+// OWNER_TEST_PHONE) or through the booking form on its own page, when the presenter flips the switch.
 // Run by the Findland team, never a real company. The id starts with door-demo.
 export const HUSKY_DOOR_ID = "door-demo-husky";
 export const HUSKY_NAME = "Hankikoira Husky Farm";
@@ -18,15 +19,35 @@ export const HUSKY_HOURS = "Every day 8:00 to 18:00, from 1 December to 15 April
 export const HUSKY_WHERE = "Sinettä, 25 km north-west of Rovaniemi, 30 minutes by car from the town centre";
 export const HUSKY_PAYMENT = "Pay on arrival at the farm, by card or cash. No deposit.";
 export const HUSKY_CANCELLATION = "Free cancellation up to 24 hours before the start.";
-export const HUSKY_BOOKING = "Book with the form on this page. We answer every request ourselves, usually within the hour.";
+export const HUSKY_BOOKING = "Book by phone or with the form on this page. We answer every request ourselves, usually within the hour.";
 
 // A claimed business gets its 5 free bookings as credits: 5 bookings at 3 credits each.
 export const HUSKY_FREE_CREDITS = 15;
+// What every reset sets when no number is given.
+export const HUSKY_RESET_CREDITS = 30;
+
+export type HuskyReach = "call" | "form";
+
+// The router sends by call when the owner chose call, and by form only for a form business with the
+// switch on and no call chosen. So the two ways differ in exactly these fields.
+export function withHuskyReach(door: Door, reach: HuskyReach): Door {
+  const facts = door.facts.map((f) =>
+    f.about === "bookingMethod" ? { ...f, value: `${reach === "call" ? "phone" : "form"}: ${HUSKY_BOOKING}` } : f,
+  );
+  const { reachBy: _, ...rest } = door;
+  return reach === "call"
+    ? { ...rest, facts, bookingMethod: "phone", reachBy: "call", formOn: true }
+    : { ...rest, facts, bookingMethod: "form", formOn: true };
+}
+
+export function huskyReachOf(door: Pick<Door, "reachBy">): HuskyReach {
+  return door.reachBy === "call" ? "call" : "form";
+}
 
 /** The profile as the page states it. Used when Keenable cannot read the page, and for what the page cannot say. */
-export function huskyDoorFixed(readAt = new Date().toISOString()): Door {
+export function huskyDoorFixed(readAt = new Date().toISOString(), reach: HuskyReach = "call"): Door {
   const fact = (about: string, value: string) => ({ about, value, sourceUrl: HUSKY_URL, readAt });
-  return {
+  return withHuskyReach({
     id: HUSKY_DOOR_ID,
     name: HUSKY_NAME,
     town: "Rovaniemi",
@@ -51,5 +72,5 @@ export function huskyDoorFixed(readAt = new Date().toISOString()): Door {
       fact("payment", HUSKY_PAYMENT),
       fact("cancellation", HUSKY_CANCELLATION),
     ],
-  };
+  }, reach);
 }

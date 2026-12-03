@@ -1,13 +1,13 @@
-import { DoorSchema, type Door } from "@/contracts/door";
-import { HUSKY_NAME, HUSKY_URL, huskyDoorFixed } from "@/demo-husky/farm";
+import { DoorSchema, type Door, type Offer } from "@/contracts/door";
+import { HUSKY_DOOR_ID, HUSKY_NAME, HUSKY_URL, huskyDoorFixed, withHuskyReach, type HuskyReach } from "@/demo-husky/farm";
 import { HUSKY_INBOX_KEY } from "@/demo-husky/inbox";
 import { KeenableDoorBuilder } from "@/doors/keenable-door-builder";
-import { isReal } from "@/services";
+import { getServices, isReal } from "@/services";
 import { sharedStore } from "@/store/shared";
 
 /**
  * The farm's profile, built by the normal door builder: Keenable reads the farm's page like any other
- * site. What a page cannot say (our id, claimed, the form switch, limits, the fee, pay on arrival) is ours.
+ * site. What a page cannot say (our id, claimed, reached by call, limits, the fee, pay on arrival) is ours.
  * Page not readable: the same texts the page shows are used, and the log line says so.
  */
 export async function buildHuskyDoor(): Promise<{ door: Door; readBy: "keenable" | "fixed" }> {
@@ -23,15 +23,38 @@ export async function buildHuskyDoor(): Promise<{ door: Door; readBy: "keenable"
 
   // A fact the reader did not return is filled from the page's own text, so the profile always has it.
   const found = new Set(read.facts.map((f) => f.about));
-  const facts = [...read.facts.filter((f) => f.about !== "phone" && f.about !== "email"), ...fixed.facts.filter((f) => !found.has(f.about))];
+  const ours = new Set(["phone", "email", "bookingMethod"]);
+  found.delete("bookingMethod");
+  const facts = [...read.facts.filter((f) => !ours.has(f.about)), ...fixed.facts.filter((f) => !found.has(f.about))];
   const door = DoorSchema.parse({
     ...fixed,
     name: read.name.includes("Hankikoira") ? read.name : HUSKY_NAME,
-    offers: read.offers,
+    offers: twoHourSafariFirst(read.offers),
     hours: read.hours ?? fixed.hours,
     facts,
   });
   return { door, readBy: "keenable" };
+}
+
+// The 2 hour safari is the offer the stage booking asks for, so it leads the list whatever order the page was read in.
+export function twoHourSafariFirst(offers: Offer[]): Offer[] {
+  const lead = (o: Offer) => /safari/i.test(o.name) && /\b2\s*(h|hours?)\b/i.test(o.name) && !/half/i.test(o.name);
+  return [...offers.filter(lead), ...offers.filter((o) => !lead(o))];
+}
+
+/** The presenter's switch: the same farm reached by phone call or through its own web form. Nothing else changes. */
+export async function setHuskyReach(reach: HuskyReach): Promise<Door | null> {
+  const { store } = getServices();
+  const door = await store.getDoor(HUSKY_DOOR_ID);
+  if (!door) return null;
+  const next = DoorSchema.parse(withHuskyReach(door, reach));
+  await store.saveDoor(next);
+  await store.log({
+    kind: "door",
+    doorId: HUSKY_DOOR_ID,
+    text: `${next.name}: requests now reach it by ${reach === "call" ? "phone call" : "its own web form"}`,
+  });
+  return next;
 }
 
 export async function clearHuskyInbox(): Promise<void> {
