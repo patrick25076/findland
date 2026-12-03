@@ -8,16 +8,15 @@ Works (20) + CREEM and Keenable both central (20) + someone would pay and the pr
 original (20) + demo runs (20). Sales and traction score nothing on day 1. Only the main track decides the top 40.
 So: both sponsor tools visible in the demo, a price a judge believes, and a demo that cannot fail.
 
-## Roles (one owner per area, decided before 09:30)
+## Roles today
 
-| Who | Owns | Folder |
-|---|---|---|
-| A (Patrick) | Gateway and agent logic, integration, final say on scope | `src/gateway`, `src/contracts` |
-| B | Keenable: find businesses, extract facts, keep them fresh | `src/keenable` |
-| C | CREEM: pricing, checkout, credits, webhooks | `src/creem` |
-| D | What the judge sees: UI, demo script, video, pitch | `src/app`, `DEMO.md` |
+| Who | Does |
+|---|---|
+| Patrick | Runs the agents on the cloud machine that build everything. Final say on scope |
+| Ioan, Travis | Workshops with our questions, the three demo businesses, breaking the live demo after each checkpoint. Take a build task if you want one |
+| Daniel | Demo script, video, pitch, README, one real operator who agrees to be named |
 
-One person (D) stops building at 15:30 and owns video + pitch. The 2-minute YouTube video is mandatory.
+The 2-minute YouTube video is mandatory. Daniel records it at 15:30 on the pinned address.
 
 ## The day (Thursday, dev 09:30 to 18:00)
 

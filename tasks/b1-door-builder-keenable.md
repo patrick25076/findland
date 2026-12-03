@@ -1,4 +1,4 @@
-owner: Ioan
+owner: Patrick's agents
 status: todo
 folders: src/keenable, src/doors
 on the demo path: step 1

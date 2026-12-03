@@ -77,12 +77,18 @@ Claude (custom connector) ──> MCP server  /api/mcp        tools: find_busine
 
 ## Who builds what
 
-| Person | Area | Folder | First thing to ship |
-|---|---|---|---|
-| Patrick (A) | Booking flow, MCP server, voice call, all shared files | `src/flow`, `src/app/api/mcp`, `src/contracts`, `voice/` | Contracts + fakes, then MCP tools on fakes |
-| Ioan (B) | Door builder with Keenable, the business card | `src/keenable`, `src/doors` | Name in, door with sourced facts out, for 3 real businesses |
-| Travis (C) | CREEM wallet, Verda step | `src/creem`, `src/verda` | Top-up checkout, signed webhook, balance, hold and charge |
-| Daniel (D) | Owner pages, live log screen, demo, video, pitch | `src/app/(owner)`, `src/app/live`, `DEMO.md` | Claim page and confirm page on fakes |
+All code is built by Patrick's agents on the cloud machine, one agent per task file, each in its own work
+folder. The other three do what agents cannot: Travis and Ioan go to the CREEM (10:30), Keenable (11:30) and
+Verda (15:00) workshops with the questions from the plan, pick and test the three demo businesses, and try to
+break the live demo after each checkpoint. Daniel owns the story: demo script, video, pitch, README, and one
+real operator who agrees to be named. A teammate who wants a build task takes one: set `owner` to your name
+and ship that change first.
+
+| Wave | Tasks that run at the same time | Needs |
+|---|---|---|
+| 1 (now) | a2 booking flow, a3 MCP server, b1 door builder, c1 CREEM wallet, d1 owner pages | a1, done |
+| 2 | a5 wire real services, b2 find and rank, d2 live screen, d3 own chat page, c2 Verda answer reader | wave 1 shipped |
+| 3 | a4 voice call (hard stop 13:30), then only fixes on the demo path | a2 and d1 working |
 
 Shared shapes to write first (A, 30 minutes, then everyone builds against fakes):
 `Fact { value, sourceUrl, readAt }`, `Door { id, name, town, offers[], hours, phone, email, bookingMethod,

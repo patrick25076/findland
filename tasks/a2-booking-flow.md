@@ -1,4 +1,4 @@
-owner: Patrick
+owner: Patrick's agents
 status: todo
 folders: src/flow
 on the demo path: steps 2, 3, 4

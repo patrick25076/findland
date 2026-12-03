@@ -1,4 +1,4 @@
-owner: Travis
+owner: Patrick's agents
 status: todo
 folders: src/creem, src/app/api/creem
 on the demo path: steps 3 and 4

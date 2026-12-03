@@ -1,4 +1,4 @@
-owner: Travis
+owner: Patrick's agents
 status: todo
 folders: src/verda
 on the demo path: step 2 (reads the owner's answer). Also our entry for the Verda bounty.

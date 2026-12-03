@@ -1,4 +1,4 @@
-owner: Daniel
+owner: Patrick's agents
 status: todo
 folders: src/app/live, DEMO.md
 on the demo path: every step is shown here

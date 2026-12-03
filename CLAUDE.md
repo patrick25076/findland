@@ -10,7 +10,7 @@ If a task is off the path, say so in one line and stop.
 
 ## How work is split
 
-- Humans plan and hand out tasks. One file per task in `tasks/` (see `tasks/README.md`). Take only a task your
+- Humans plan and hand out tasks. Today most agents here are Patrick's: the task file, not the person, decides which folders you may touch. One file per task in `tasks/` (see `tasks/README.md`). Take only a task your
   human gave you: set `owner` and `status: doing` in its file and ship that change alone, first.
 - A task names the folders it may touch. Stay inside them. Each folder has one owner (see `TEAM-PLAYBOOK.md`).
 - Something broken in a folder you do not own: tell your human in one line. Never fix it yourself, never
@@ -19,8 +19,11 @@ If a task is off the path, say so in one line and stop.
   Changes there are additive only (new optional fields, new files). To change or remove a field, ask first.
 - One feature = one folder (`app/<feature>/`, `src/<area>/`). Never add to a shared list, registry or index
   file when a new file in your own folder can do the job. Shared files are where agents collide.
-- Dependencies, `package.json`, the lockfile, config files, the root layout and global CSS belong to person A.
-  Never run `pnpm add`. Ask your human, who asks A.
+- Dependencies: add one only when your task needs it. Add it, then ship `package.json` and the lockfile
+  alone, straight away, before any other work (`pnpm ship "deps: add <name>"`). Conflict in `pnpm-lock.yaml`
+  during a ship: run `git checkout origin/main -- pnpm-lock.yaml`, then `pnpm install`, `git add
+  pnpm-lock.yaml package.json`, and `pnpm ship` again. Config files, the root layout and global CSS: change
+  only if your task says so, and ship that change alone too.
 
 ## Git: your own worktree, one command to ship, main never breaks
 
