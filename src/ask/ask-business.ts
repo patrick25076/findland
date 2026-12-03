@@ -111,7 +111,7 @@ export const cacheKey = (doorId: string, question: string) => `ask:${doorId}|${f
 function sayNotStated(door: Door, contacts: AskContact[], pages: number): string {
   const how = contacts.map((c) => `${c.way} ${c.value}${c.sourceUrl ? ` (${c.sourceUrl})` : ""}`).join(", or ");
   const read = pages ? `We read ${pages} of their pages just now and none says.` : "We found no page of theirs about it.";
-  return `${door.name}'s own site does not say. ${read} ${how ? `Ask them: ${how}.` : "We have no phone or email for them."}`;
+  return `The website of ${door.name} does not say. ${read} ${how ? `Ask them: ${how}.` : "We have no phone or email for them."}`;
 }
 
 export async function askBusiness(input: z.infer<typeof AskInput>, deps: AskDeps = defaultDeps()): Promise<AskAnswer | { error: string }> {
@@ -191,7 +191,7 @@ export async function askBusiness(input: z.infer<typeof AskInput>, deps: AskDeps
     ...first,
     alsoOn: rest.length ? rest : undefined,
     pagesRead,
-    line: `${door.name}'s own page says: "${first.quote}" (${first.sourceUrl})`,
+    line: `The website of ${door.name} says: "${first.quote}" (${first.sourceUrl})`,
   });
 }
 
