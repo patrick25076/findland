@@ -1,5 +1,5 @@
-owner: Patrick's agents
-status: todo
+owner: Patrick's agent (a3)
+status: doing
 folders: src/app/api/mcp
 on the demo path: step 2
 
