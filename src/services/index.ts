@@ -66,7 +66,7 @@ function pick<N extends Name>(name: N): Services[N] {
 function routedChannel(): OwnerChannel {
   return createRoutedChannel({
     store: pick("store"),
-    link: sentAs("link", withEmail(fakes.channel)),
+    link: sentAs("link", fakes.channel),
     call: isReal("channel") ? sentAs("call", pick("channel")) : undefined,
     form: sentAs("form", new BoatFormChannel()),
   });
@@ -82,7 +82,7 @@ export function getServices(): Services {
   return {
     doorBuilder: pick("doorBuilder"),
     wallet: pick("wallet"),
-    channel: routedChannel(),
+    channel: withEmail(routedChannel()),
     reader: pick("reader"),
     store: pick("store"),
   };

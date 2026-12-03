@@ -95,8 +95,8 @@ export class EmailOwnerChannel implements OwnerChannel {
   }
 }
 
-// The confirm link, also sent by email when email is on. An email that fails is logged and never fails the
-// booking: the confirm page is there either way.
+// Whatever way a request goes (call, form or link), the owner also gets it by email with the confirm link, when
+// email is on. An email that fails is logged and never fails the booking: the confirm page is there either way.
 export function withEmail(link: OwnerChannel, config = emailConfig(), fetcher: typeof fetch = fetch): OwnerChannel {
   if (!config) return link;
   const email = new EmailOwnerChannel(config, fetcher);
