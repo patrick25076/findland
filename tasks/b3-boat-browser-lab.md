@@ -1,5 +1,5 @@
 owner: Patrick's agent (b3)
-status: doing
+status: done
 folders: browser/boat, docs/boat
 on the demo path: optional. A second driver for the form channel, on boat's cloud machines.
 
@@ -27,3 +27,4 @@ times, the live view address opening in a browser, and the recording playing. Al
 (show the list is empty).
 
 ## Result
+Part 1 done: `docs/boat/FINDINGS.md` (key works on the $100 plan, cold start 0.8 s, $0.036/h, whole lab cost $0.006, live view and MP4 recording work, all machines deleted, list empty). Part 2 shipped as `browser/boat/driver.ts` (Playwright inside the machine, no model): three fills on boat took 8.8 to 9.1 s each against a copy of our form inside the machine; the three fills on `findland.app` are NOT done because the form (task cu1) is not on main yet, the driver stops there with `needs_human (no_form)`; run `browser/boat/prove.ts` once the form is live. Nothing is wired into the app.
