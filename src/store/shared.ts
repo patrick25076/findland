@@ -5,7 +5,12 @@ import { RedisStore } from "@/store/redis-store";
 
 // The one Store every route uses. Upstash Redis when its env pair is set, so every Vercel instance
 // sees the same doors, bookings and log. Without it: one process's memory, fine only for local dev.
-export type SharedStore = Store & { seen(key: string): Promise<boolean>; markSeen(key: string): Promise<void> };
+export type SharedStore = Store & {
+  seen(key: string): Promise<boolean>;
+  markSeen(key: string): Promise<void>;
+  getCached(key: string): Promise<string | null>;
+  setCached(key: string, value: string, seconds: number): Promise<void>;
+};
 export type StoreStatus = { kind: "redis" | "memory"; shared: boolean; note: string };
 
 function build(): { store: SharedStore; status: StoreStatus } {

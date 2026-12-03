@@ -13,6 +13,7 @@ const K = {
   doorBookings: (doorId: string) => `${P}bookings:door:${doorId}`,
   log: `${P}log`,
   seen: (key: string) => `${P}seen:${key}`,
+  cache: (key: string) => `${P}cache:${key}`,
 };
 
 const LOG_KEEP = 2000;
@@ -118,6 +119,15 @@ export class RedisStore implements Store {
 
   seen(key: string) {
     return this.timed("seen", async () => (await this.r.get(K.seen(key))) !== null);
+  }
+
+  // Short-lived values (a live search result). Never doors or bookings: those have no expiry.
+  getCached(key: string) {
+    return this.timed("getCached", () => this.r.get(K.cache(key)));
+  }
+
+  async setCached(key: string, value: string, seconds: number) {
+    await this.timed("setCached", () => this.r.set(K.cache(key), value, { exSeconds: seconds }));
   }
 
   async markSeen(key: string) {
