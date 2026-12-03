@@ -5,6 +5,7 @@ import type { BookingStatus } from "@/contracts/booking";
 import type { Door, Weekday } from "@/contracts/door";
 import { AutoRefresh } from "../../auto-refresh";
 import { formatWhen, services } from "../../services";
+import { CODE_MINUTES, isDemoDoorId } from "@/claim/guard";
 import { feeLine, FREE_BOOKINGS, LEVELS, lowerLevel, PACK_SIZES, shownFee } from "@/pricing/fee";
 import { askLowerLevel, claimDoor, saveSettings, sendTestRequest, setDoorOn, topUp } from "./actions";
 
@@ -33,21 +34,33 @@ const STATUS_WORDS: Record<BookingStatus, string> = {
 const card = "rounded-2xl bg-white p-4 shadow-sm";
 const bigButton = "w-full rounded-xl px-4 py-4 text-xl font-semibold";
 
-export default function ClaimPage({ params }: PageProps<"/claim/[doorId]">) {
+export default function ClaimPage({ params, searchParams }: PageProps<"/claim/[doorId]">) {
   return (
     <Suspense fallback={<p className="text-zinc-500">Loading…</p>}>
-      <Claim params={params} />
+      <Claim params={params} searchParams={searchParams} />
     </Suspense>
   );
 }
 
-async function Claim({ params }: { params: Promise<{ doorId: string }> }) {
+async function Claim({
+  params,
+  searchParams,
+}: {
+  params: Promise<{ doorId: string }>;
+  searchParams: Promise<Record<string, string | string[] | undefined>>;
+}) {
   const { doorId } = await params;
+  const refused = (await searchParams).refused === "1";
   const { store, wallet, flow } = await services();
   const door = await store.getDoor(doorId);
   if (!door) notFound();
   await flow.settleDue();
-  const [balance, bookings] = await Promise.all([wallet.balance(door.id), store.listBookings(door.id)]);
+  const unclaimed = door.status === "unclaimed";
+  // An unclaimed door has no wallet: asking for its balance would open one in CREEM.
+  const [balance, bookings] = await Promise.all([
+    unclaimed ? { doorId: door.id, credits: 0, held: 0 } : wallet.balance(door.id),
+    store.listBookings(door.id),
+  ]);
   const free = balance.credits - balance.held;
   const fee = shownFee(door);
   const lower = door.status === "unclaimed" ? null : lowerLevel(fee.level);
@@ -69,6 +82,26 @@ async function Claim({ params }: { params: Promise<{ doorId: string }> }) {
           <p className="mb-3">
             AI assistants can already see this card. Claim it so they can send you bookings.
           </p>
+          {!isDemoDoorId(door.id) && (
+            <label className="mb-3 block" data-testid="claim-code">
+              We send a 6 digit code to the phone or email on your own site. It works for {CODE_MINUTES} minutes.
+              Only the owner can claim this business.
+              <input
+                name="code"
+                inputMode="numeric"
+                autoComplete="one-time-code"
+                maxLength={6}
+                required
+                placeholder="Code"
+                className="mt-2 w-full rounded-lg border border-zinc-300 px-3 py-3 text-2xl tracking-widest"
+              />
+            </label>
+          )}
+          {refused && (
+            <p className="mb-3 font-semibold text-red-700" data-testid="claim-refused">
+              Not claimed. That code is not right, or no code is open for this business.
+            </p>
+          )}
           <button className={`${bigButton} bg-emerald-600 text-white`}>This is my business</button>
         </form>
       ) : (
@@ -130,7 +163,7 @@ async function Claim({ params }: { params: Promise<{ doorId: string }> }) {
         {door.status !== "unclaimed" && free < fee.credits && (
           <p className="mt-2 font-semibold text-red-700">Not enough for one booking. New requests are refused.</p>
         )}
-        <form action={topUp} className="mt-3 grid grid-cols-3 gap-2">
+        <form action={topUp} className={unclaimed ? "hidden" : "mt-3 grid grid-cols-3 gap-2"}>
           <input type="hidden" name="doorId" value={door.id} />
           {PACK_SIZES.map((pack) => (
             <button
@@ -162,13 +195,13 @@ async function Claim({ params }: { params: Promise<{ doorId: string }> }) {
             </li>
           ))}
         </ul>
-        <form action={sendTestRequest} className="mt-2">
+        <form action={sendTestRequest} className={unclaimed ? "hidden" : "mt-2"}>
           <input type="hidden" name="doorId" value={door.id} />
           <button className="text-base text-zinc-600 underline">Send me a test request</button>
         </form>
       </section>
 
-      <Settings door={door} />
+      {!unclaimed && <Settings door={door} />}
 
       <section className={card}>
         <h2 className="text-sm font-semibold uppercase text-zinc-500">What assistants read about you</h2>

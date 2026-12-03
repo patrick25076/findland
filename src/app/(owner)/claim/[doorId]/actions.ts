@@ -5,7 +5,9 @@ import { redirect } from "next/navigation";
 import { DoorSchema, OwnerReachSchema, WeekdaySchema, type Door } from "@/contracts/door";
 import type { WalletService } from "@/contracts/wallet-service";
 import { creemWallet } from "@/creem/instance";
+import { mayClaim } from "@/claim/guard";
 import { feeFor, FREE_BOOKINGS, lowered, PACK_SIZES, withFee } from "@/pricing/fee";
+import { sharedStore } from "@/store/shared";
 import { services } from "../../services";
 
 async function loadDoor(formData: FormData) {
@@ -28,8 +30,13 @@ const isFake = (w: WalletService): w is FakeTopUp => "topUp" in w && typeof w.to
 export async function claimDoor(formData: FormData) {
   const door = await loadDoor(formData);
   if (door.status !== "unclaimed") return;
-  const fee = feeFor(door);
   const { wallet, store } = await services();
+  const allowed = await mayClaim(door, { code: String(formData.get("code") ?? "") }, sharedStore);
+  if (!allowed.ok) {
+    await store.log({ kind: "refusal", doorId: door.id, text: `Claim refused for ${door.name}: ${allowed.reason}` });
+    redirect(`/claim/${encodeURIComponent(door.id)}?refused=1`);
+  }
+  const fee = feeFor(door);
   // Credits first, so the door never opens with a wallet that cannot cover a booking.
   if (isFake(wallet)) {
     await wallet.topUp(door.id, FREE_BOOKINGS * fee.credits);
@@ -60,6 +67,7 @@ export async function setDoorOn(formData: FormData) {
 
 export async function saveSettings(formData: FormData) {
   const door = await loadDoor(formData);
+  if (door.status === "unclaimed") return;
   const limits = {
     maxPartySize: Number(formData.get("maxPartySize")),
     days: WeekdaySchema.array().parse(formData.getAll("days")),
@@ -76,6 +84,7 @@ export async function saveSettings(formData: FormData) {
 
 export async function topUp(formData: FormData) {
   const door = await loadDoor(formData);
+  if (door.status === "unclaimed") return;
   const { wallet, store } = await services();
   const asked = Number(formData.get("pack"));
   const pack = PACK_SIZES.find((p) => p === asked) ?? PACK_SIZES[0];
@@ -90,6 +99,7 @@ export async function topUp(formData: FormData) {
 
 export async function sendTestRequest(formData: FormData) {
   const door = await loadDoor(formData);
+  if (door.status === "unclaimed") return;
   const { flow } = await services();
   const when = new Date(Date.now() + 24 * 3600_000);
   when.setUTCHours(7, 0, 0, 0);
