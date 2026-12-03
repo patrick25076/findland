@@ -1,0 +1,190 @@
+import { randomUUID } from "node:crypto";
+import type { AnswerReader } from "@/contracts/answer-reader";
+import { BookingSchema, type Booking, type BookingStatus } from "@/contracts/booking";
+import { BookingRequestSchema, type BookingRequest } from "@/contracts/booking-request";
+import type { Door, Weekday } from "@/contracts/door";
+import type { LogKind } from "@/contracts/log-event";
+import { OwnerAnswerSchema, type OwnerAnswer } from "@/contracts/owner-answer";
+import type { OwnerChannel } from "@/contracts/owner-channel";
+import type { Store } from "@/contracts/store";
+import type { WalletService } from "@/contracts/wallet-service";
+
+export type FlowDeps = {
+  store: Store;
+  wallet: WalletService;
+  channel: OwnerChannel;
+  reader: AnswerReader;
+  windowMs?: number;
+  now?: () => Date;
+};
+
+export class FlowError extends Error {
+  constructor(
+    message: string,
+    readonly code: "not_found" | "bad_state",
+  ) {
+    super(message);
+  }
+}
+
+const OPEN: BookingStatus[] = ["requested", "sent_to_owner", "counter_offer"];
+const DAYS: Weekday[] = ["sun", "mon", "tue", "wed", "thu", "fri", "sat"];
+const TIME_ZONE = "Europe/Helsinki";
+
+export function windowMsFromEnv(): number {
+  const s = Number(process.env.BOOKING_WINDOW_SECONDS);
+  return Number.isFinite(s) && s >= 0 ? s * 1000 : 20_000;
+}
+
+// Day and hour of the booking as the business sees it. A time without an offset is already local.
+function localDayHour(when: string): { day: Weekday; hour: number } {
+  const hasOffset = /(Z|[+-]\d{2}:?\d{2})$/.test(when);
+  if (!hasOffset) {
+    const [date, time] = when.split("T");
+    const [y, m, d] = date.split("-").map(Number);
+    return { day: DAYS[new Date(Date.UTC(y, m - 1, d)).getUTCDay()], hour: Number(time.slice(0, 2)) };
+  }
+  const parts = new Intl.DateTimeFormat("en-US", {
+    timeZone: TIME_ZONE,
+    weekday: "short",
+    hour: "numeric",
+    hourCycle: "h23",
+  }).formatToParts(new Date(when));
+  const weekday = parts.find((p) => p.type === "weekday")!.value.toLowerCase().slice(0, 3) as Weekday;
+  return { day: weekday, hour: Number(parts.find((p) => p.type === "hour")!.value) };
+}
+
+function refusalFor(door: Door | null, req: BookingRequest): string | null {
+  if (!door) return "door not found";
+  if (door.status === "off") return "door is switched off";
+  if (door.status === "paused") return "door is paused";
+  if (door.status === "unclaimed") return "door is not claimed by its owner yet";
+  const limits = door.limits;
+  if (!limits) return null;
+  if (req.partySize > limits.maxPartySize) {
+    return `party of ${req.partySize} is larger than the limit of ${limits.maxPartySize}`;
+  }
+  const { day, hour } = localDayHour(req.when);
+  if (!limits.days.includes(day)) return `the owner does not take bookings on ${day}`;
+  if (hour < limits.fromHour || hour >= limits.toHour) {
+    return `${hour}:00 is outside the owner's hours (${limits.fromHour}:00 to ${limits.toHour}:00)`;
+  }
+  return null;
+}
+
+export function createBookingFlow(deps: FlowDeps) {
+  const { store, wallet, channel, reader } = deps;
+  const windowMs = deps.windowMs ?? windowMsFromEnv();
+  const now = deps.now ?? (() => new Date());
+
+  async function log(kind: LogKind, b: Booking, text: string) {
+    await store.log({ kind, doorId: b.doorId, bookingId: b.id, text });
+  }
+
+  async function move(b: Booking, status: BookingStatus, extra: Partial<Booking> = {}, note?: string) {
+    const next = BookingSchema.parse({ ...b, ...extra, status, updatedAt: now().toISOString() });
+    await store.saveBooking(next);
+    await log(status === "refused" ? "refusal" : "booking", next, note ? `${status}: ${note}` : status);
+    return next;
+  }
+
+  async function load(id: string): Promise<Booking> {
+    const b = await store.getBooking(id);
+    if (!b) throw new FlowError(`booking ${id} not found`, "not_found");
+    return b;
+  }
+
+  async function request(input: unknown): Promise<Booking> {
+    const req = BookingRequestSchema.parse(input);
+    if (req.idempotencyKey) {
+      const same = (await store.listBookings(req.doorId)).find(
+        (b) => b.request.idempotencyKey === req.idempotencyKey,
+      );
+      if (same) return same;
+    }
+    const at = now().toISOString();
+    let b = await move(
+      { id: randomUUID(), doorId: req.doorId, request: req, status: "requested", createdAt: at, updatedAt: at },
+      "requested",
+      {},
+      `${req.what}, ${req.partySize} people, ${req.when}`,
+    );
+
+    const door = await store.getDoor(req.doorId);
+    const refused = refusalFor(door, req);
+    if (refused) return move(b, "refused", { refusedReason: refused }, refused);
+
+    const w = await wallet.balance(req.doorId);
+    if (w.credits - w.held <= 0) {
+      return move(b, "refused", { refusedReason: "wallet empty" }, "wallet empty");
+    }
+
+    try {
+      const { ref } = await channel.send(door!, b);
+      b = await move(b, "sent_to_owner", {}, `${door!.reachBy ?? "link"} ${ref}`);
+    } catch (e) {
+      await log("error", b, `owner channel failed: ${(e as Error).message}`);
+    }
+    return b;
+  }
+
+  async function answer(id: string, input: OwnerAnswer): Promise<Booking> {
+    const ans = OwnerAnswerSchema.parse(input);
+    const b = await load(id);
+    if (!OPEN.includes(b.status)) throw new FlowError(`booking is ${b.status}, cannot answer`, "bad_state");
+    await log("owner", b, `owner said ${ans.kind}${ans.said ? `: "${ans.said}"` : ""}`);
+
+    if (ans.kind === "no") return move(b, "declined", { ownerAnswer: ans });
+    if (ans.kind === "other_time") return move(b, "counter_offer", { ownerAnswer: ans }, ans.otherTime);
+
+    const held = await wallet.hold(b.doorId, b.id);
+    if (!held.ok) return move(b, "refused", { ownerAnswer: ans, refusedReason: "wallet empty" }, "wallet empty");
+    await log("wallet", b, "1 credit held");
+    const confirmed = await move(b, "confirmed", { ownerAnswer: ans });
+    const windowEndsAt = new Date(now().getTime() + windowMs).toISOString();
+    return move(confirmed, "in_window", { windowEndsAt }, `window ends ${windowEndsAt}`);
+  }
+
+  async function answerSaid(id: string, said: string): Promise<Booking> {
+    const b = await load(id);
+    return answer(id, await reader.read(said, b.request));
+  }
+
+  async function cancel(id: string): Promise<Booking> {
+    const b = await settleIfDue(await load(id));
+    if (b.status === "cancelled") return b;
+    if (b.status === "in_window" || b.status === "confirmed") {
+      await wallet.release(b.doorId, b.id);
+      await log("wallet", b, "hold released, wallet unchanged");
+      return move(b, "cancelled");
+    }
+    if (OPEN.includes(b.status)) return move(b, "cancelled");
+    throw new FlowError(`booking is ${b.status}, cannot cancel`, "bad_state");
+  }
+
+  async function settleIfDue(b: Booking): Promise<Booking> {
+    if (b.status !== "in_window" || !b.windowEndsAt) return b;
+    if (now().getTime() < new Date(b.windowEndsAt).getTime()) return b;
+    const charge = await wallet.charge(b.doorId, b.id);
+    await log("wallet", b, charge.alreadyCharged ? `already charged ${charge.chargeId}` : `1 credit charged ${charge.chargeId}`);
+    return move(b, "charged", { chargeId: charge.chargeId });
+  }
+
+  async function settle(id: string): Promise<Booking> {
+    return settleIfDue(await load(id));
+  }
+
+  async function settleDue(): Promise<Booking[]> {
+    const open = (await store.listBookings()).filter((b) => b.status === "in_window");
+    return Promise.all(open.map(settleIfDue));
+  }
+
+  // Reading a booking also settles it when the window is over, so polling is enough on serverless.
+  async function get(id: string): Promise<Booking> {
+    return settleIfDue(await load(id));
+  }
+
+  return { request, answer, answerSaid, cancel, settle, settleDue, get };
+}
+
+export type BookingFlow = ReturnType<typeof createBookingFlow>;
