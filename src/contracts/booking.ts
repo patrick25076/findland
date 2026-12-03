@@ -27,6 +27,8 @@ export const BookingSchema = z.object({
   chargeId: z.string().optional(),
   refusedReason: z.string().optional(),
   transcript: z.string().optional(),
+  // What the owner typed as the job's value, in euro cents. Never guessed from the page.
+  jobValueCents: z.number().int().min(0).optional(),
 });
 
 export type Booking = z.infer<typeof BookingSchema>;
