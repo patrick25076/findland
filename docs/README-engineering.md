@@ -41,19 +41,19 @@ where the owner's limit is 8. There is no screen recording in the repo, only sti
 
 ## The numbers
 
-Counted on 3 December 2026 at 16:02 Finnish time. Refresh all of them with `node scripts/readme/count.mjs`
+Counted on 3 December 2026 at 16:32 Finnish time. Refresh all of them with `node scripts/readme/count.mjs`
 ([`scripts/readme/count.mjs`](../scripts/readme/count.mjs)).
 
 | What | Number | Where it comes from |
 |---|---|---|
-| Businesses found in Rovaniemi | 781 | the live map, [`/live/state`](https://findland.app/live/state) |
-| Can be booked through an assistant | 565: 164 by call, 66 by web form, 335 through their own online booking link | same. 16 more have only an email, and a request cannot go out by email yet |
-| Profiles stored in the repo | 754, with 9,338 facts | [`data/towns/`](../data/towns) |
-| Facts with a link to the page they came from | 9,338 of 9,338 | the schema refuses a fact without one: [`src/contracts/fact.ts`](../src/contracts/fact.ts) |
+| Businesses found in Rovaniemi | 873 | the live map, [`/live/state`](https://findland.app/live/state) |
+| Can be booked through an assistant | 634 with the contacts found for each: 183 by call, 85 by web form, 366 through their own online booking link. In demo mode the map counts all 873, because every request is answered by the Findland team | same. 17 more have only an email, and a request cannot go out by email yet |
+| Profiles stored in the repo | 846, with 10,400 facts | [`data/towns/`](../data/towns) |
+| Facts with a link to the page they came from | 10,400 of 10,400 | the schema refuses a fact without one: [`src/contracts/fact.ts`](../src/contracts/fact.ts) |
 | Price comparisons across the town | 4 tables, 60 rows (husky 16, northern lights 16, reindeer 15, sauna 13) | [`data/compare/`](../data/compare) |
-| Tasks | 53 task files: 46 done, 6 in progress, 1 cut | [`tasks/`](../tasks) |
-| Commits | 296 since the first one at 10:31, 0 reverts | `git log` |
-| Tests | 97 in the app (all pass), 154 pass and 1 skipped in the connector | `src/**/*.test.ts`, `make -C mcp-server check` |
+| Tasks | 53 task files: 50 done, 2 in progress, 1 cut | [`tasks/`](../tasks) |
+| Commits | 314 since the first one at 10:31, 0 reverts | `git log` |
+| Tests | 105 in the app (all pass), 154 pass and 1 skipped in the connector | `src/**/*.test.ts`, `make -C mcp-server check` |
 | End-to-end check on the live site | 12 of 12 steps passed on run 3 of 3, at 13:40. 6 breaks found and fixed on the way | the table in [`DEMO.md`](../DEMO.md) |
 | Building one profile from a name | 12 to 13 seconds the first time, 0.4 after | same check, step 3 |
 | A search (`find_businesses`) | 0.6 to 0.8 seconds on the app, 1.0 through the connector | timed with curl from the cloud machine at 16:02 |
@@ -198,10 +198,10 @@ The app's own endpoint has 8 tools: the same flow under its own names, plus `ask
   its own site ([`src/claim/guard.ts`](../src/claim/guard.ts)).
 - **Timeouts and one log line on every outside call.** [`src/services/guard.ts`](../src/services/guard.ts).
 - **A check on every push.** GitHub runs typecheck and a full build for the app, and lint, strict types, tests
-  and ranking cases for the connector ([`.github/workflows/`](../.github/workflows)). The app's 97 tests are run by
+  and ranking cases for the connector ([`.github/workflows/`](../.github/workflows)). The app's 105 tests are run by
   hand, they are not in that check.
 
-How four people and many coding agents shipped 296 commits to `main` in five and a half hours without a revert:
+How four people and many coding agents shipped 314 commits to `main` in six hours without a revert:
 [`docs/HOW-WE-BUILT-IT.md`](HOW-WE-BUILT-IT.md).
 
 ## What is real and what is not
