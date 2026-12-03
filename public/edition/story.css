@@ -441,3 +441,61 @@ body.edition,.owners-page{overscroll-behavior:none}
 .edition{--glass-edge:rgba(238,242,246,.13)}
 /* The demo card sits straight on the sky: no glass panel behind it */
 .card-host{background:none;border:0;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none;padding:0;border-radius:0}
+
+/* ===== Variation: not everything is a card. Glass stays only on working panels (connect, fees, demo, owners). ===== */
+.benefits li,.roadmap li,.page-links a,.how-steps li,.how-steps li+li,.channels li,.channels li+li,.asks li,.asks li+li,.owner-lines,.story-head .lede,.business-note .business-grid>div:first-child>p{
+  background:none;border:0;border-radius:0;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none}
+.story-head .lede,.business-note .business-grid>div:first-child>p{padding:0;text-shadow:0 1px 18px rgba(5,7,12,.9),0 0 3px rgba(5,7,12,.7)}
+.owner-lines{padding:0}
+
+/* Benefits: an open list with hairlines */
+.benefits{gap:0 44px}
+.benefits li{grid-template-columns:28px minmax(0,1fr);gap:18px;padding:24px 0;border-top:1px solid rgba(238,242,246,.14);transition:border-color .3s}
+.benefits li:hover{background:none;box-shadow:none;border-color:rgba(238,242,246,.5)}
+.benefits li .line-icon{margin-top:1px}
+
+/* Steps: a timeline, nodes on one line */
+.how-steps{position:relative;gap:0 32px;border:0}
+.how-steps::before{content:"";position:absolute;left:27px;right:0;top:27px;height:1px;background:linear-gradient(90deg,rgba(238,242,246,.55),rgba(238,242,246,.06))}
+.how-steps li,.how-steps li+li{position:relative;padding:0;margin:0;display:grid;gap:14px;align-content:start}
+.how-steps .line-icon{box-sizing:border-box;width:54px;height:54px;padding:14px;border-radius:50%;background:#05070c;border:1px solid rgba(238,242,246,.4);position:relative;z-index:1;transition:border-color .3s,box-shadow .3s}
+.how-steps li:hover .line-icon{border-color:#fff;box-shadow:0 0 0 6px rgba(238,242,246,.06)}
+@media(max-width:960px){
+  .how-steps,.vision-parts{grid-template-columns:1fr}
+  .how-steps::before{left:27px;right:auto;top:0;bottom:0;width:1px;height:auto;background:linear-gradient(180deg,rgba(238,242,246,.55),rgba(238,242,246,.06))}
+  .how-steps li,.how-steps li+li{grid-template-columns:54px minmax(0,1fr);column-gap:20px;padding:0 0 30px;border:0}
+  .how-steps li .line-icon{grid-row:span 2}
+}
+
+/* Channels: spec rows, name left, how right */
+.channels{display:grid;grid-template-columns:1fr;gap:0;border-top:1px solid rgba(238,242,246,.14)}
+.channels li,.channels li+li{display:grid;grid-template-columns:32px minmax(0,1fr);align-items:start;gap:24px;padding:24px 0;margin:0;border:0;border-bottom:1px solid rgba(238,242,246,.14)}
+.channels li p{margin:0;display:grid;grid-template-columns:minmax(170px,15em) minmax(0,1fr);gap:24px;max-width:none;font-size:1rem;line-height:1.55}
+.channels li b{font:700 1.2rem/1.2 var(--display,inherit);letter-spacing:-.01em;color:#eef2f6}
+@media(max-width:760px){.channels li p{grid-template-columns:1fr;gap:6px}}
+
+/* Roadmap: a vertical line, today lit in aurora green */
+.roadmap,.wide-benefits.roadmap{position:relative;grid-template-columns:1fr;gap:0;max-width:860px}
+.roadmap::before{content:"";position:absolute;left:7px;top:10px;bottom:30px;width:1px;background:linear-gradient(180deg,#3dffa2,rgba(238,242,246,.12) 40%)}
+.roadmap li{position:relative;display:grid;grid-template-columns:96px minmax(0,1fr);gap:20px;align-items:baseline;padding:0 0 36px 44px}
+.roadmap li::before{content:"";position:absolute;left:0;top:5px;width:15px;height:15px;border-radius:50%;background:#05070c;border:1px solid rgba(238,242,246,.5)}
+.roadmap li:first-child::before{background:#3dffa2;border-color:#3dffa2;box-shadow:0 0 0 6px rgba(61,255,162,.14),0 0 26px #3dffa2}
+.roadmap li:hover{background:none;box-shadow:none}
+.roadmap p{font-size:1rem}
+@media(max-width:760px){.roadmap li{grid-template-columns:1fr;gap:10px}}
+
+/* Page links: big type, an arrow that leans in */
+.page-links{grid-template-columns:1fr;gap:0;border-top:1px solid rgba(238,242,246,.14)}
+.page-links a{display:grid;grid-template-columns:36px minmax(0,1fr) 28px;align-items:center;gap:24px;padding:30px 0;border-bottom:1px solid rgba(238,242,246,.14)}
+.page-links a:hover{background:none;box-shadow:none;border-color:rgba(238,242,246,.14)}
+.page-links a span{color:#9aa6b8;font-size:1rem}
+.page-links a span b{display:block;margin-bottom:6px;font:800 clamp(1.9rem,4.2vw,3.2rem)/1 var(--display,inherit);letter-spacing:-.035em;color:#eef2f6;transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.page-links a .line-icon:last-child{width:28px;height:28px;transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.page-links a:hover span b{transform:translateX(12px)}
+.page-links a:hover .line-icon:last-child{transform:translateX(8px)}
+
+/* What people ask: chat bubbles */
+.asks{display:flex;flex-direction:column;align-items:flex-end;gap:14px;max-width:640px;margin-left:auto}
+.asks li,.asks li+li{max-width:min(100%,520px);padding:16px 20px 14px;margin:0;border-radius:22px 22px 6px 22px;background:#eef2f6;color:#05070c;font:400 1.15rem/1.4 var(--serif,Georgia,serif);box-shadow:0 20px 44px -22px #000}
+.asks small{display:block;margin-top:8px;font:600 .72rem/1 var(--ui);letter-spacing:.06em;text-transform:uppercase;color:#5b6778}
+@media(max-width:960px){.how-steps li:nth-child(n),.how-steps li:nth-child(3){padding-left:0;margin-top:0;border:0}}
