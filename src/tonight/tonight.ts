@@ -1,8 +1,7 @@
-import { readFile } from "node:fs/promises";
-import path from "node:path";
 import type { z } from "zod";
+import { readTown, type MapDoor } from "@/app/live/town-file";
+import { reachWords } from "@/outreach/words";
 import { sharedStore } from "@/store/shared";
-import { TownSchema } from "@/town/town";
 import { SAMPLE } from "@/tonight/sample";
 import { fetchKp, fetchRIndex, fetchSky, fetchTrains, km } from "@/tonight/sources";
 import {
@@ -96,27 +95,29 @@ function tonightWindow(now: Date): { from: Date; to: Date } {
 
 async function doors(): Promise<{ near: TonightDoor[]; inTown: TonightDoor[]; tours: TonightDoor[] } | null> {
   try {
-    const file = path.join(process.cwd(), "data", "towns", "rovaniemi.json");
-    const town = TownSchema.parse(JSON.parse(await readFile(file, "utf8")));
-    const stored = await sharedStore.listDoors().catch(() => []);
-    const claimed = new Set(stored.filter((d) => d.status === "claimed").map((d) => d.id));
-    const view = (d: (typeof town.doors)[number]): TonightDoor => ({
+    // The same doors and the same rule as the map and the headline: the whole town, the store's copy on top,
+    // bookable when the tools can send a request or hand over the business's own booking link.
+    const [town, stored] = await Promise.all([readTown("rovaniemi"), sharedStore.listDoors().catch(() => [])]);
+    const all = new Map<string, MapDoor>(town.doors.map((d) => [d.id, d]));
+    for (const d of stored) all.set(d.id, { ...all.get(d.id), ...d });
+    const list = [...all.values()];
+    const view = (d: MapDoor): TonightDoor => ({
       id: d.id,
       name: d.name,
       kind: d.kind,
-      bookable: claimed.has(d.id),
+      bookable: reachWords(d).bookable,
       website: d.website,
     });
     const bookableFirst = (a: TonightDoor, b: TonightDoor) => Number(b.bookable) - Number(a.bookable);
+    const placed = (d: MapDoor): d is MapDoor & { lat: number; lng: number } =>
+      (d.placed === "geocoded" || d.placed === "osm") && typeof d.lat === "number" && typeof d.lng === "number";
     return {
-      inTown: stored
-        .filter((d) => d.status === "claimed" && d.town.trim().toLowerCase() === "rovaniemi")
-        .map((d) => ({ id: d.id, name: d.name, bookable: true, website: d.website })),
-      near: town.doors
-        .filter((d) => d.placed === "geocoded" && km(STATION, d) <= NEAR_KM)
+      inTown: list.map(view).filter((d) => d.bookable),
+      near: list
+        .filter((d) => placed(d) && km(STATION, d) <= NEAR_KM)
         .map(view)
         .sort(bookableFirst),
-      tours: town.doors.filter((d) => d.kind === "northern lights tour").map(view).sort(bookableFirst),
+      tours: list.filter((d) => d.kind === "northern lights tour").map(view).sort(bookableFirst),
     };
   } catch (e) {
     console.log(`tonight town file error ${(e as Error).message}`);
@@ -233,19 +234,19 @@ export async function getTonight(off: Set<SourceName> = switchedOff()): Promise<
       line:
         n > 0
           ? `${head} ${n} ${n === 1 ? "business" : "businesses"} ${where} can take a booking request from ${clock(from)}.`
-          : `${head} ${town.near.length} businesses near the station are listed. None of them takes bookings from assistants yet.`,
+          : `${head} ${town.near.length} businesses near the station are listed. None of them can be reached by an assistant yet.`,
       trainArrives: arrives,
       from,
       nearStation: town.near.length,
       bookable,
-      rule: `Near the station means within ${NEAR_KM} km of it, for businesses with a geocoded address in the town file. A business counts when its owner has claimed it. When no claimed business has a known address near the station, the claimed businesses in the town are counted and the line says "in Rovaniemi". The time is one hour after arrival, rounded up to the full hour. The owner still confirms every request.`,
+      rule: `Near the station means within ${NEAR_KM} km of it, for businesses with a known position in the town file. A business counts when an assistant can book it: a request can go out by call or web form, or it has its own online booking link. When none near the station counts, the businesses in the town are counted and the line says "in Rovaniemi". The time is one hour after arrival, rounded up to the full hour. The owner still confirms every request.`,
     };
   }
 
   if (out.aurora?.good && town && town.tours.length > 0) {
     const n = town.tours.filter((d) => d.bookable).length;
     out.tours = {
-      line: `Northern lights tours tonight: ${town.tours.length} listed, ${n} ${n === 1 ? "takes" : "take"} bookings from assistants.`,
+      line: `Northern lights tours tonight: ${town.tours.length} listed, ${n} can be booked through assistants.`,
       doors: town.tours,
     };
   }

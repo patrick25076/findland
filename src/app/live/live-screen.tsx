@@ -81,7 +81,7 @@ export function LiveScreen() {
               booked through AI assistants.
             </h1>
             <p className="mt-2 text-sm text-zinc-400">
-              {funnel.words.reach} {funnel.words.found}
+              {funnel.words.reach} {funnel.words.email} {funnel.words.found}
             </p>
           </div>
         ) : (
@@ -108,7 +108,7 @@ export function LiveScreen() {
           fitKey={showBuilt ? `built:${built.town}:${built.dots.length}` : `town:${state?.town ?? ""}:${dots.length > 0}`}
           onPick={pick}
         />
-        <Legend />
+        <Legend bookable={funnel?.bookable} />
         <BuildTown built={built} setBuilt={setBuilt} />
         <ComparePanel
           focusId={state?.focus?.door.id ?? null}
@@ -192,14 +192,14 @@ function FormBrowser({ form, now }: { form?: FormFillView; now: number }) {
   );
 }
 
-function Legend() {
+function Legend({ bookable }: { bookable?: number }) {
   return (
     <div className="pointer-events-none absolute left-4 top-4 flex gap-5 rounded-md bg-black/70 px-4 py-2 text-base text-zinc-300">
       <span className="flex items-center gap-2">
         <i className="inline-block size-3 rounded-full bg-zinc-500" /> Found, no way to reach it yet
       </span>
       <span className="flex items-center gap-2">
-        <i className="inline-block size-3 rounded-full bg-green-500" /> Can be booked
+        <i className="inline-block size-3 rounded-full bg-green-500" /> Can be booked{bookable === undefined ? "" : `: ${bookable}`}
       </span>
       <span className="flex items-center gap-2">
         <i className="inline-block size-3 rounded-full bg-yellow-300" /> Waiting for the owner

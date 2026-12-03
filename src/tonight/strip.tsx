@@ -158,7 +158,7 @@ export function TonightStrip({ tone = "dark" }: { tone?: Tone }) {
                   href={d.website}
                   target="_blank"
                   rel="noreferrer"
-                  title={d.bookable ? "Takes bookings from assistants" : "Information only, not claimed yet"}
+                  title={d.bookable ? "Can be booked through assistants" : "Found, no way to reach it yet"}
                   className={`mr-1 inline-block rounded px-1.5 py-0.5 text-sm ${d.bookable ? t.on : t.chip}`}
                 >
                   {d.name}

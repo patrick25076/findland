@@ -3,12 +3,14 @@ import path from "node:path";
 import { z } from "zod";
 import { DoorSchema, type Door } from "@/contracts/door";
 
-export type MapDoor = Door & { lat?: number; lng?: number; logo?: string };
+export type MapDoor = Door & { lat?: number; lng?: number; logo?: string; kind?: string; placed?: string };
 
 const TownDoorSchema = DoorSchema.extend({
   lat: z.number().optional(),
   lng: z.number().optional(),
   logo: z.string().optional(),
+  kind: z.string().optional(),
+  placed: z.string().optional(),
 });
 
 const CENTRES: Record<string, [number, number]> = {
