@@ -2,13 +2,18 @@
 
 Work that is not on this path does not get built today. Full plan: `PLAN.md`.
 
-## The 90 seconds
+## The 90 seconds (one plumber, end to end)
 
-1. A business that takes bookings by phone. Name it, its door appears, every fact with its source. (Keenable)
-2. In Claude: "Book a husky safari for 2 on Friday at 10." The owner's phone rings, the owner says yes,
-   Claude shows the confirmed booking. (MCP tools, owner channel)
-3. The cancel window ends on screen. One credit leaves the wallet. (CREEM)
+1. A plumbing business that takes jobs by phone. Name it: its card appears with its own logo, services, area
+   and hours, every fact with its source. (Keenable)
+2. In Claude: "I have a leaking pipe, can someone come tomorrow at 9:00?" The owner's phone gets the request,
+   the owner confirms, Claude shows the appointment. (MCP tools, owner channel)
+3. The cancel window ends on screen. One credit leaves the wallet, and the owner's screen shows the job, the
+   fee and the receipt. (CREEM)
 4. The wallet is empty. The next request is refused.
+
+Only if task e1 passed its proof three times: between 3 and 4, change a price on a page we control, the
+profile updates on screen. (Keenable Monitor)
 
 ## Live address
 

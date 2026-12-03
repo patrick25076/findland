@@ -10,6 +10,24 @@ small fixed fee, only for bookings it confirms.
 The big story for the pitch: assistants can read the whole web but cannot act in the physical economy, because
 most small businesses have no booking system to plug into. We give each of them a door.
 
+## Scope, updated 11:00 (from the team's one-pager)
+
+- The product is for ANY business an assistant cannot book yet: plumbers and electricians, tours and venues,
+  small shops. The pitch is wide. The demo is one service, end to end: a plumber ("leaking pipe, tomorrow 9:00").
+- Plumbers do not print prices (checked on real sites), so the plumber card shows services, area and hours,
+  and the owner confirms the job. Nothing in the plumber demo depends on a price from the page.
+- Built today, in this order: found (profile from the website, with sources and the business's own logo),
+  bookable (request to the owner, confirm or decline or another time), billed on outcomes (one credit per
+  confirmed booking from the CREEM wallet), bounded (log, refusal when the wallet is empty or the door is off).
+- Stretch, only if the first four work by 13:30: kept true (a Keenable Monitor updates the profile when the
+  page changes, task e1) and the owner's earnings screen with receipts (task e2).
+- Said in the pitch, not built: WhatsApp, replies in plain words that edit the profile, missed demand,
+  competitor watch, filtering unidentified agents.
+- Time Machine is off for our account. "What the page said when the booking was made" uses the Monitor's
+  stored versions instead.
+- Before every Keenable fetch: strip trailing slashes and remove duplicate addresses. A duplicate makes the
+  whole call fail with HTTP 400.
+
 ## How it works, start to finish
 
 1. BUILD THE DOOR (Keenable). Someone names a business, or an assistant searches "husky safari Rovaniemi".
@@ -87,7 +105,7 @@ and ship that change first.
 | Wave | Tasks that run at the same time | Needs |
 |---|---|---|
 | 1 (now) | a2 booking flow, a3 MCP server, b1 door builder, c1 CREEM wallet, d1 owner pages | a1, done |
-| 2 | a5 wire real services, b2 find and rank, d2 live screen, d3 own chat page, c2 Verda answer reader | wave 1 shipped |
+| 2 | a5 wire real services, b2 find and rank, d2 live screen, d3 own chat page, c2 Verda answer reader, e2 owner earnings and card, e1 kept true (stretch) | wave 1 shipped |
 | 3 | a4 voice call (hard stop 13:30), then only fixes on the demo path | a2 and d1 working |
 
 Shared shapes to write first (A, 30 minutes, then everyone builds against fakes):
