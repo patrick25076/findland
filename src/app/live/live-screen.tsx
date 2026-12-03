@@ -68,7 +68,6 @@ export function LiveScreen() {
   const showBuilt = built && built.dots.length > 0;
   const dots = showBuilt ? built.dots : (state?.dots ?? []);
   const townName = showBuilt ? built.town : (state?.town ?? "…");
-  const bookable = dots.filter((d) => d.bookable).length;
   // A town built live on stage has no funnel yet: it keeps the short sentence.
   const funnel = showBuilt ? undefined : state?.funnel;
 
@@ -78,18 +77,17 @@ export function LiveScreen() {
         {funnel ? (
           <div>
             <h1 className="text-[clamp(1.5rem,2.6vw,3rem)] font-semibold leading-tight tracking-tight">
-              <span className="tabular-nums">{funnel.found}</span> {funnel.found === 1 ? "business" : "businesses"} in {townName} can be found by AI
-              assistants. <span className="tabular-nums">{funnel.directOnly}</span> of them only take bookings by phone, email or a form.
+              <span className="tabular-nums text-green-400">{funnel.bookable}</span> {funnel.bookable === 1 ? "business" : "businesses"} in {townName} can be
+              booked through AI assistants.
             </h1>
             <p className="mt-2 text-sm text-zinc-400">
-              <span className="tabular-nums text-green-400">{funnel.claimed}</span> {funnel.words.claimed.replace(/^\d+ /, "")}{" "}
-              {funnel.words.online}
+              {funnel.words.reach} {funnel.words.found}
             </p>
           </div>
         ) : (
           <h1 className="text-[clamp(1.5rem,2.6vw,3rem)] font-semibold leading-tight tracking-tight">
             <span className="tabular-nums">{dots.length}</span> {dots.length === 1 ? "business" : "businesses"} in {townName} can now be found by AI
-            assistants. <span className="tabular-nums text-green-400">{bookable}</span> {bookable === 1 ? "takes" : "take"} bookings.
+            assistants.
           </h1>
         )}
         <span className={`shrink-0 text-sm ${offline ? "text-red-400" : "text-zinc-500"}`}>

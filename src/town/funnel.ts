@@ -1,25 +1,47 @@
 import type { Door } from "@/contracts/door";
 
-// The honest picture of a town: who can be found, who has no online booking system (the businesses the
-// product is for), who already sells online (assistants get that link, nothing is charged), and who has
-// claimed their profile and can be booked through us now.
+// The picture of a town in numbers. A business can be booked through an assistant when there is a way to
+// reach it: its own online booking system (the assistant gets that link, nothing is charged), a web form,
+// a phone number or an email address. The rest are found, with facts and sources, and cannot be reached yet.
+export type Reach = "link" | "form" | "call" | "email";
+
 export type TownFunnel = {
   found: number;
+  // Reachable one way or another: link + form + call + email.
+  bookable: number;
+  reach: Record<Reach, number>;
+  // Found, but no phone, email, form or booking link on their own site.
+  noWayYet: number;
   // No online booking system seen on their own site: bookings only by phone, email or a form.
   directOnly: number;
   byWay: { phone: number; email: number; form: number };
   onlineSystem: number;
   // Their site does not say how they take bookings.
   notStated: number;
-  claimed: number;
-  // Claimed doors that are the team's own demo businesses (id starts with door-demo).
-  claimedDemo: number;
 };
 
-type Counted = Pick<Door, "id" | "bookingMethod" | "status">;
+type Counted = Pick<Door, "bookingMethod" | "phone" | "email" | "status">;
+
+/** The one way a request goes to this business: its online system first, then what its own site says, then what we have. */
+export function reachOf(d: Counted): Reach | undefined {
+  if (d.status === "off") return undefined;
+  if (d.bookingMethod === "online") return "link";
+  if (d.bookingMethod === "form") return "form";
+  if (d.bookingMethod === "phone" && d.phone) return "call";
+  if (d.bookingMethod === "email" && d.email) return "email";
+  if (d.phone) return "call";
+  if (d.email) return "email";
+  return undefined;
+}
 
 export function townFunnel(doors: Counted[]): TownFunnel {
   const n = (f: (d: Counted) => boolean) => doors.filter(f).length;
+  const reach: Record<Reach, number> = { link: 0, form: 0, call: 0, email: 0 };
+  for (const d of doors) {
+    const r = reachOf(d);
+    if (r) reach[r] += 1;
+  }
+  const bookable = reach.link + reach.form + reach.call + reach.email;
   const byWay = {
     phone: n((d) => d.bookingMethod === "phone"),
     email: n((d) => d.bookingMethod === "email"),
@@ -27,36 +49,27 @@ export function townFunnel(doors: Counted[]): TownFunnel {
   };
   return {
     found: doors.length,
+    bookable,
+    reach,
+    noWayYet: doors.length - bookable,
     directOnly: byWay.phone + byWay.email + byWay.form,
     byWay,
     onlineSystem: n((d) => d.bookingMethod === "online"),
     notStated: n((d) => d.bookingMethod === "unknown"),
-    claimed: n((d) => d.status === "claimed"),
-    claimedDemo: n((d) => d.status === "claimed" && d.id.startsWith("door-demo")),
   };
 }
 
 const s = (n: number, one: string, many: string) => (n === 1 ? one : many);
 
-export type FunnelWords = { headline: string; online: string; claimed: string; notStated: string };
+export type FunnelWords = { headline: string; reach: string; found: string };
 
 export function funnelWords(town: string, f: TownFunnel): FunnelWords {
-  const demo =
-    f.claimed > 0 && f.claimedDemo === f.claimed
-      ? ` (our demo ${s(f.claimed, "business", "businesses")})`
-      : f.claimedDemo > 0
-        ? ` (${f.claimedDemo} of them our demo ${s(f.claimedDemo, "business", "businesses")})`
-        : "";
   return {
-    headline:
-      `${f.found} ${s(f.found, "business", "businesses")} in ${town} can be found by AI assistants. ` +
-      `${f.directOnly} of them only take bookings by phone, email or a form.`,
-    online:
-      `${f.onlineSystem} already ${s(f.onlineSystem, "sells", "sell")} through an online booking system: ` +
-      `assistants get that link and we charge nothing.`,
-    claimed:
-      `${f.claimed} ${s(f.claimed, "is", "are")} claimed and can be booked through us now${demo}. ` +
-      `We never send a request to a business that has not agreed.`,
-    notStated: `${f.notStated} do not say on their site how they take bookings.`,
+    headline: `${f.bookable} ${s(f.bookable, "business", "businesses")} in ${town} can be booked through AI assistants.`,
+    reach:
+      `${f.reach.call} by call, ${f.reach.form} by web form, ${f.reach.email} by email, ` +
+      `${f.reach.link} through their own online booking link.`,
+    found:
+      `${f.found} found in all. ${f.directOnly} say on their own site that they take bookings only by phone, email or a form.`,
   };
 }
