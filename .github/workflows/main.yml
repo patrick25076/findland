@@ -1,0 +1,23 @@
+# The one check that sees everybody's work combined. Red here = fix within 5 minutes or revert.
+name: main
+on:
+  push:
+    branches: [main]
+concurrency:
+  group: main
+  cancel-in-progress: true
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      # pnpm version comes from the "packageManager" line in package.json. Do not also set it here.
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm check
+      - run: pnpm build

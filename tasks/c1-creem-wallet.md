@@ -1,0 +1,27 @@
+owner: Travis
+status: todo
+folders: src/creem, src/app/api/creem
+on the demo path: steps 3 and 4
+
+## What
+The real WalletService on CREEM test mode. A credit pack product created from code (10 booking credits).
+`topUpLink(doorId)` creates a checkout and returns its address. A webhook route checks the signature and
+handles a repeated delivery safely. `balance(doorId)` reads the credits from CREEM. `hold`, `charge(bookingId)`
+and `release`: the charge takes one credit in CREEM with the booking id as the repeat-safe key; holds are
+kept on our side. An empty wallet makes the door "paused".
+KEYS: build ONLY against a test key (it starts with `creem_test_`, server `https://test-api.creem.io`). The
+key named `CREEM_LIVE_API_KEY` is the real store: never use it in code or in a test. `CREEM_TEST_API_KEY` in
+`.env.local` is a working test store. Better: switch the CREEM dashboard to test mode, make a test key there
+and use that one, so the team can see the test payments in the dashboard.
+Full docs offline: `~/hack-kit/docs/creem/` (`llms-full.txt`, `openapi.json`, `SKILL.md`, 43 pages).
+Tested calls, the test card and one doc mistake to avoid: `~/hack-kit/notes/creem.md`. During development
+use `creem listen` to receive webhooks. Money amounts are whole cents, never decimals.
+Ask at the 10:30 workshop: is a fixed fee per confirmed booking from a prepaid wallet fine, and is there a
+built-in hold?
+
+## Proof it works
+On the live address in test mode: pay a top-up with the test card, the balance goes up by 10; charge one
+booking, it goes down by 1; charge the same booking again, it does not move; send the same webhook twice,
+credits are granted once.
+
+## Result

@@ -39,3 +39,14 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# hack kit
+node_modules
+.env
+.env.local
+.env.*.local
+.next
+.claude/worktrees/
+.claude/settings.local.json
+.playwright-mcp/
+!.env.example

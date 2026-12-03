@@ -1,0 +1,136 @@
+# Plan: Door
+
+The plan every person and every agent builds from. `DEMO.md` is the path, `tasks/` is the work.
+
+## One line
+
+Any AI assistant can book a local business that only takes bookings by phone or email. The business pays a
+small fixed fee, only for bookings it confirms.
+
+The big story for the pitch: assistants can read the whole web but cannot act in the physical economy, because
+most small businesses have no booking system to plug into. We give each of them a door.
+
+## How it works, start to finish
+
+1. BUILD THE DOOR (Keenable). Someone names a business, or an assistant searches "husky safari Rovaniemi".
+   Keenable searches and reads the business's own pages. We keep what it offers, prices, opening hours,
+   phone, email, and how it takes bookings today. Every fact keeps the address of the page it came from.
+   The door now exists as "unclaimed": visible, with sources, not bookable.
+2. THE OWNER CLAIMS IT (CREEM). The owner opens the claim link, proves it is theirs (code to the phone or
+   email found on their own site), sets limits (largest group, days, hours), picks how requests reach them
+   (link by SMS, or a phone call from our voice agent), and tops up a wallet through a CREEM checkout.
+   One credit = one confirmed booking.
+3. AN ASSISTANT ASKS (our MCP server). Inside Claude the assistant calls our tools: find businesses, read a
+   door, request a booking. Unclaimed or empty-wallet doors answer with facts only. Claimed doors accept.
+4. THE OWNER ANSWERS. The request reaches the owner the way they chose. They say yes, no, or another time.
+   With the voice agent this is a real phone call: "A guest wants a husky safari for 2 on Friday at 10. Can
+   you take it?" The answer goes back to the assistant.
+5. WE CHARGE AFTER A SHORT WINDOW (CREEM). A confirmed booking holds one credit. If it is not cancelled
+   within the window, the credit is taken, once, with the booking id as the repeat-safe key. Cancelled in
+   time: the hold is released and the wallet does not move.
+6. THE BOUNDARY HOLDS. Every tool call is logged and shown. Wallet empty, door switched off, or a request
+   outside the owner's limits: the next request is refused, visibly.
+
+## The decisions (made so nobody re-argues them at 14:00)
+
+| Question | Decision | Why |
+|---|---|---|
+| Who pays? | The business, a fixed fee per confirmed booking, from a prepaid CREEM wallet | Clear buyer, and the wallet is CREEM credits doing real work |
+| Percentage or fixed? | Fixed. Never a cut of the booking price | CREEM forbids marketplaces and merchant payouts. We sell software |
+| Does the guest pay us? | Never. The guest pays the business as today | Keeps the guest's money out of CREEM entirely |
+| Is being listed free? | Yes. Position can never be bought | Supply grows, and the assistant can trust the results |
+| First way to reach the owner | A confirm link on the owner's phone | Works on any network, done by 11:30 |
+| Showpiece way | Our voice agent phones the owner | Businesses that only have a phone can still answer |
+| Computer use | Not today. One line in the pitch as "next" | A third way to act is a third thing that can break |
+| Which assistant in the demo | Claude, through a custom connector. Own chat page as fallback | ChatGPT's rules for tools that act are unclear |
+| Verda | One real step runs on Verda Inference (reading the owner's spoken answer into yes / no / other time) | Open-weight model on European compute; Verda bounty rule: one Verda service runs the solution |
+| boat challenge | Skip | Does not count for the train |
+
+We sell booking software for a fixed fee per confirmed booking. The guest's money never passes through us.
+
+## The pieces
+
+```
+Claude (custom connector) ──> MCP server  /api/mcp        tools: find_businesses, get_door,
+                                   │                             request_booking, get_booking, cancel_booking
+                                   ▼
+                    Booking flow (one state machine)   requested → sent_to_owner → confirmed | declined |
+                      │            │           │       counter_offer → in_window → charged | cancelled | refused
+        ┌─────────────┘            │           └──────────────┐
+        ▼                          ▼                          ▼
+  Door builder (Keenable)    Wallet (CREEM)            Owner channel
+  search + read pages,       credit pack product,      1. confirm page on the phone
+  facts with sources,        checkout, signed          2. voice call (Twilio + voice agent)
+  how they take bookings     webhook, hold, charge,    answer read by a model on Verda
+                             refuse when empty
+        └──────────────── Live log: every tool call, wallet change and refusal, on one screen ──┘
+```
+
+- App: Next.js on Vercel (already rehearsed). One small store for doors, bookings and the log
+  (Upstash Redis or Neon through Vercel, whichever A gets running in 10 minutes; in-memory fake first).
+- The wallet's balance lives in CREEM (customer credits). Our side keeps only the holds.
+- MCP: `mcp-handler` in `src/app/api/mcp/route.ts`. A tool call must answer within 240 seconds, so
+  `request_booking` returns at once with a booking id and "pending", and the assistant polls `get_booking`.
+- Voice: a small separate service on the cloud machine behind `cloudflared`. Start from the smallest voice
+  piece (Patrick knows where). Code only, no customer names, say in the README what existed before.
+  If it does not talk in a browser by 13:30, the showpiece becomes a browser call or the confirm page.
+
+## Who builds what
+
+| Person | Area | Folder | First thing to ship |
+|---|---|---|---|
+| Patrick (A) | Booking flow, MCP server, voice call, all shared files | `src/flow`, `src/app/api/mcp`, `src/contracts`, `voice/` | Contracts + fakes, then MCP tools on fakes |
+| Ioan (B) | Door builder with Keenable, the business card | `src/keenable`, `src/doors` | Name in, door with sourced facts out, for 3 real businesses |
+| Travis (C) | CREEM wallet, Verda step | `src/creem`, `src/verda` | Top-up checkout, signed webhook, balance, hold and charge |
+| Daniel (D) | Owner pages, live log screen, demo, video, pitch | `src/app/(owner)`, `src/app/live`, `DEMO.md` | Claim page and confirm page on fakes |
+
+Shared shapes to write first (A, 30 minutes, then everyone builds against fakes):
+`Fact { value, sourceUrl, readAt }`, `Door { id, name, town, offers[], hours, phone, email, bookingMethod,
+status: unclaimed|claimed|paused|off, limits, facts[] }`, `BookingRequest { doorId, what, when, partySize,
+guestName }`, `Booking { id, doorId, request, status, ownerAnswer?, windowEndsAt?, chargeId? }`,
+`Wallet { doorId, credits, held }`, `LogEvent { at, kind, doorId?, bookingId?, text }`.
+
+Each outside service gets one small interface with a fake: `DoorBuilder`, `WalletService`, `OwnerChannel`,
+`AnswerReader`, `Store`.
+
+## The day
+
+| Time | Must be true |
+|---|---|
+| 10:00 | Repo exists, kit installed, empty page live on Vercel, contracts and fakes shipped |
+| 10:30 | Travis at the CREEM workshop. Ask the two CREEM questions below |
+| 11:30 | CHECKPOINT 1: in Claude (or our chat page), find, request, confirm on the phone page, charge, refuse. All on fakes, on the live address. Ioan at the Keenable workshop |
+| 13:30 | CHECKPOINT 2: real Keenable doors for 3 businesses, real CREEM test wallet. Voice agent talks in a browser |
+| 15:00 | Verda step in. Travis or Daniel at the Verda workshop for 15 minutes |
+| 15:30 | FREEZE. Pin the live address to the last good version. Demo runs 3 times in a row |
+| 16:30 | Video recorded and uploaded. README done (what it is, how both tools are used, what existed before, credits) |
+| 17:30 | Submitted. Pitch rehearsed twice with a timer |
+
+## The demo: four beats in 90 seconds
+
+1. (15 s) "This husky farm takes bookings by phone. No assistant can book it." Name it: its door appears,
+   every fact with its source. Keenable built it.
+2. (35 s) In Claude: "Book a husky safari for 2 on Friday at 10." A phone on the table rings. Our voice agent
+   asks the owner. "Yes." Claude shows the confirmed booking.
+3. (15 s) The window ends on screen. One credit leaves the wallet in CREEM.
+4. (20 s) The wallet is now empty. The next request is refused. "The business pays only for bookings it
+   confirms. When it stops paying, the door closes."
+
+Rules for the demo:
+- Three prepared businesses, tested ten times.
+- The "owner" is a teammate. The phone that rings is not a Finnish number (Twilio blocks automated calls to
+  Finland). Nothing is ever sent to a real business that has not claimed its door.
+- The voice agent says in its first sentence that it is an AI assistant.
+- Backup for every beat: the confirm page instead of the call, the 2-minute video instead of live.
+- The cancelled booking (wallet does not move) goes in the video and the 3-minute version.
+
+## What can go wrong, and the answer
+
+| Risk | Answer |
+|---|---|
+| The connector inside Claude does not work by 11:30 | Our own chat page calls the same tools. Decide at 11:30, not later |
+| Voice eats the afternoon | Hard stop 13:30. Confirm page is already the working path |
+| Keenable misses contact details | Read the contact page too. Prepared businesses for the demo |
+| CREEM webhook does not arrive on Vercel | `creem listen` against the dev machine first. Balance can also be read directly |
+| Venue Wi-Fi | Hotspot. Live address pinned at 15:30. Video as last resort |
+| Scope creep (computer use, WhatsApp, many towns) | Not today. Write it in `LATER.md` and move on |

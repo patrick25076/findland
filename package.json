@@ -6,7 +6,11 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "ship": "node scripts/ship.mjs",
+    "prepare": "node scripts/setup-git.mjs",
+    "typecheck": "next typegen && tsc --noEmit",
+    "check": "pnpm -s typecheck"
   },
   "dependencies": {
     "next": "16.4.6",

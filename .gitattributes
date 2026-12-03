@@ -1,0 +1,4 @@
+# Scripts and hooks must keep Unix line endings on every machine, or the push guard breaks on Windows.
+.githooks/* text eol=lf
+*.sh text eol=lf
+*.mjs text eol=lf

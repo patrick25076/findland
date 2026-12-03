@@ -1,0 +1,28 @@
+{
+  "mcpServers": {
+    "keenable": {
+      "type": "http",
+      "url": "https://api.keenable.ai/mcp"
+    },
+    "keenable-docs": {
+      "type": "http",
+      "url": "https://docs.keenable.ai/mcp"
+    },
+    "creem": {
+      "command": "npx",
+      "args": ["-y", "-p", "creem", "mcp", "start", "--server", "test", "--api-key", "${CREEM_TEST_API_KEY}"]
+    },
+    "creem-docs": {
+      "type": "http",
+      "url": "https://docs.creem.io/mcp"
+    },
+    "context7": {
+      "type": "http",
+      "url": "https://mcp.context7.com/mcp"
+    },
+    "playwright": {
+      "command": "npx",
+      "args": ["-y", "@playwright/mcp@latest", "--headless", "--isolated"]
+    }
+  }
+}
