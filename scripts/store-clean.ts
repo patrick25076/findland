@@ -157,14 +157,21 @@ async function main() {
   const resetIds = [...new Set([...RESET_REAL_DOORS, ...valuesOf("--reset")])];
   for (const id of resetIds) if (isDemoDoorId(id)) throw new Error(`${id} is a demo door: this script never changes it`);
 
-  const toReset = before.doors.filter((d) => resetIds.includes(d.id));
+  const creemOn = Boolean(process.env.CREEM_TEST_API_KEY);
+  const wallets = new Map<string, TestWallet | null>();
+  if (creemOn) for (const id of resetIds) wallets.set(id, await findWallet(id));
+  // A door already back to unclaimed, with no bookings and no credits, is left alone. (The app opens an
+  // empty CREEM customer for any door someone looks at, so an empty wallet alone is not test data.)
+  const creditsOf = (id: string) => (wallets.get(id)?.accounts ?? []).reduce((n, a) => n + a.balance, 0);
+  const toReset = before.doors.filter(
+    (d) =>
+      resetIds.includes(d.id) &&
+      (d.status !== "unclaimed" || creditsOf(d.id) > 0 || before.bookings.some((b) => b.doorId === d.id)),
+  );
   const toDelete = before.doors.filter((d) => !resetIds.includes(d.id) && !isDemoDoorId(d.id) && (isTestDoor(d) || isDemoCopy(d)));
   const emptied = new Set([...toReset, ...toDelete].map((d) => d.id));
   const bookingsGone = before.bookings.filter((b) => emptied.has(b.doorId) || isTestRefusal(b));
-  const logGone = before.log.filter((l) => resetIds.includes((JSON.parse(l) as { doorId?: string }).doorId ?? ""));
-  const creemOn = Boolean(process.env.CREEM_TEST_API_KEY);
-  const wallets = new Map<string, TestWallet | null>();
-  if (creemOn) for (const d of toReset) wallets.set(d.id, await findWallet(d.id));
+  const logGone = before.log.filter((l) => toReset.some((d) => d.id === (JSON.parse(l) as { doorId?: string }).doorId));
 
   const watch = [...new Set([...resetIds, ...toDelete.map((d) => d.id), "door-demo-business"])];
   console.log(`\nShared store: ${apply ? "APPLY" : "DRY RUN (nothing changes, add --apply)"}`);
@@ -173,7 +180,7 @@ async function main() {
   console.log("\nPLAN");
   for (const d of toReset) {
     const w = wallets.get(d.id);
-    const credits = w ? w.accounts.reduce((n, a) => n + a.balance, 0) : 0;
+    const credits = creditsOf(d.id);
     console.log(
       `  reset to unclaimed: ${d.id} "${d.name}" (now ${d.status}), keeps ${d.facts.length} facts and ${d.offers.length} offers` +
         (d.monitorId ? `, drops Keenable monitor ${d.monitorId} (stop it at Keenable by hand)` : "") +
@@ -185,7 +192,8 @@ async function main() {
   for (const b of bookingsGone) perDoor.set(b.doorId, (perDoor.get(b.doorId) ?? 0) + 1);
   for (const [doorId, n] of perDoor) console.log(`  delete ${n} bookings on ${doorId}`);
   for (const b of bookingsGone.filter(isTestRefusal)) console.log(`    refused E2E booking ${b.id} on ${b.doorId} (${b.request.guestName})`);
-  console.log(`  delete ${logGone.length} log lines of ${resetIds.join(", ")}`);
+  if (logGone.length) console.log(`  delete ${logGone.length} log lines of ${toReset.map((d) => d.id).join(", ")}`);
+  if (!toReset.length && !toDelete.length && !bookingsGone.length) console.log("  nothing to clean");
 
   if (!apply) return console.log("\nDry run: nothing was changed.");
 
