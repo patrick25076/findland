@@ -1,0 +1,92 @@
+import { DoorSchema, type Door, type DoorLimits } from "@/contracts/door";
+import { creem } from "@/creem/creem-api";
+import { creemWallet } from "@/creem/instance";
+import { createBookingFlow, FlowError } from "@/flow/booking-flow";
+import { DEMO_DOOR_ID } from "@/keenable/monitor/demo-price";
+import { buildDemoDoor, DEMO_LABEL } from "@/keenable/monitor/refresh";
+import { creditsFor, feeFor, withFee } from "@/pricing/fee";
+import { getServices, isReal } from "@/services";
+
+export const DEMO_LIMITS: DoorLimits = {
+  maxPartySize: 8,
+  days: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+  fromHour: 7,
+  toHour: 20,
+};
+
+const OPEN = new Set(["requested", "sent_to_owner", "counter_offer", "confirmed", "in_window"]);
+
+export type DemoReset = {
+  doorId: string;
+  name: string;
+  status: Door["status"];
+  credits: number;
+  held: number;
+  creditsPerBooking: number;
+  cancelledBookings: number;
+};
+
+type FakeTopUp = { topUp(doorId: string, credits: number): Promise<void> };
+
+/**
+ * Puts the demo business in a known state: claimed, limits set, no open bookings, and exactly `credits`
+ * in its wallet. 0 empties the wallet, so the next request is refused. Only ever touches the demo door.
+ */
+export async function resetDemoDoor(origin: string, credits: number): Promise<DemoReset> {
+  const { store, wallet, channel, reader } = getServices();
+  const doorId = DEMO_DOOR_ID;
+
+  let door = (await store.getDoor(doorId)) ?? (await buildDemoDoor(origin));
+  if (door.status === "unclaimed") door = withFee(door, feeFor(door));
+  const name = /demo business/i.test(door.name) ? door.name : `${door.name} (${DEMO_LABEL})`;
+  door = DoorSchema.parse({ ...door, name, status: "claimed", limits: door.limits ?? DEMO_LIMITS, reachBy: door.reachBy ?? "link" });
+  await store.saveDoor(door);
+
+  // Open bookings would hold credits or charge later, and the number would drift.
+  const flow = createBookingFlow({ store, wallet, channel, reader });
+  let cancelledBookings = 0;
+  for (const b of await store.listBookings(doorId)) {
+    if (!OPEN.has(b.status)) continue;
+    try {
+      await flow.cancel(b.id);
+      cancelledBookings += 1;
+    } catch (e) {
+      // Its window ended or the owner answered meanwhile: it is final now, which is all the reset needs.
+      if (!(e instanceof FlowError && e.code === "bad_state")) throw e;
+    }
+  }
+
+  const now = (await wallet.balance(doorId)).credits;
+  const diff = credits - now;
+  if (diff !== 0) {
+    if (isReal("wallet")) {
+      const { accountId } = await creemWallet.accountIds(doorId);
+      const key = `demo-reset-${doorId}-${Date.now()}`;
+      await creem("POST", `/v1/customer-credits/accounts/${accountId}/${diff > 0 ? "credit" : "debit"}`, {
+        amount: String(Math.abs(diff)),
+        reference: key,
+        idempotency_key: key,
+      });
+    } else {
+      await (wallet as unknown as FakeTopUp).topUp(doorId, diff);
+    }
+  }
+
+  // Reading the balance pauses the door when the wallet cannot cover a booking, and opens it when it can.
+  const after = await wallet.balance(doorId);
+  await store.log({
+    kind: "wallet",
+    doorId,
+    text: credits === 0 ? "Demo reset: wallet emptied" : `Demo reset: wallet set to ${after.credits} credits`,
+  });
+  const saved = (await store.getDoor(doorId)) ?? door;
+  return {
+    doorId,
+    name: saved.name,
+    status: saved.status,
+    credits: after.credits,
+    held: after.held,
+    creditsPerBooking: creditsFor(saved),
+    cancelledBookings,
+  };
+}
