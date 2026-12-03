@@ -8,7 +8,7 @@ import { huskySpokenWhat } from "@/demo-husky/spoken";
 import { FakeDoorBuilder } from "@/fakes/fake-door-builder";
 import { FakeStore } from "@/fakes/fake-store";
 import { FakeWallet } from "@/fakes/fake-wallet";
-import { demoNotice, findBusinesses, offersTheSearch } from "@/app/api/mcp/tools";
+import { demoNotice, demoReason, findBusinesses, offersTheSearch } from "@/app/api/mcp/tools";
 import { chooseChannel } from "@/owner-channel/router/choose-channel";
 import { sayWhen } from "@/owner-channel/voice/call-script";
 import { payBlock } from "@/payment/pay-block";
@@ -121,4 +121,9 @@ test("demo mode on a real business: the notice says it is not a real booking", (
   assert.match(n, /^DEMO MODE, NOT A REAL BOOKING/);
   assert.match(n, /answered by the Findland team, not by Polarised Tours/);
   assert.equal(demoNotice({ status: "in_window" }, { name: "Hankikoira Husky Farm" }), undefined);
+  const r = demoReason({ demoMode: true }, { name: "Lapland Welcome Safaris and Adventures Oy Ltd Rovaniemi" }) ?? "";
+  assert.ok(r.length <= 200, String(r.length));
+  assert.match(r, /^Demo mode, not a real booking/);
+  // Words the connector reads as "the business is paused" must not be in it.
+  assert.doesNotMatch(r, /wallet|credit|paused|right now|not claimed/i);
 });

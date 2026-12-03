@@ -10,7 +10,7 @@ import type { DoorBuilder } from "@/contracts/door-builder";
 import { getServices, isReal } from "@/services";
 import { createBookingFlow, FlowError } from "@/flow/booking-flow";
 import { fastFind, type FindCache } from "@/find/fast-find";
-import { HUSKY_DOOR_ID } from "@/demo-husky/farm";
+import { HUSKY_DOOR_ID, HUSKY_KIND } from "@/demo-husky/farm";
 import { huskyQuery, huskyRank, isHuskySearch } from "@/demo-husky/search";
 import { huskySpokenWhat } from "@/demo-husky/spoken";
 import { sharedStore } from "@/store/shared";
@@ -173,6 +173,8 @@ function doorView(door: Door) {
   return {
     doorId: door.id,
     name: door.name,
+    // Optional: the kind of business in a guest's search words. Today only the husky farm has one.
+    kind: door.id === HUSKY_DOOR_ID ? HUSKY_KIND : undefined,
     town: door.town,
     website: door.website,
     offers: door.offers,
@@ -231,6 +233,14 @@ export function demoNotice(b: Pick<Booking, "demoMode" | "status">, door?: Pick<
   );
 }
 
+// The same thing in under 200 characters, for the reason field: the public connector passes that field on
+// for every status and cuts it at 200.
+export function demoReason(b: Pick<Booking, "demoMode">, door?: Pick<Door, "name"> | null): string | undefined {
+  if (!b.demoMode) return undefined;
+  const name = (door?.name ?? "the business").slice(0, 40);
+  return `Demo mode, not a real booking: the Findland team answered, not ${name}. Nothing was sent to ${name}. Contact them directly to book.`;
+}
+
 function bookingView(b: Booking, door?: Door | null) {
   return {
     // Present only in demo mode on a real business. Say it to the user before anything else.
@@ -248,7 +258,7 @@ function bookingView(b: Booking, door?: Door | null) {
     channel: b.channel,
     request: b.request,
     ownerAnswer: b.ownerAnswer,
-    reason: b.refusedReason,
+    reason: b.refusedReason ?? demoReason(b, door),
     cancelUntil: b.status === "in_window" ? b.windowEndsAt : undefined,
     // Only on a confirmed booking: what the guest pays (a total only when the price is on the business's
     // site), how, and the cancellation sentence if the site states one. Tell the guest all of it.

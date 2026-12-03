@@ -15,6 +15,9 @@ export const HUSKY_OFFERS: Offer[] = [
   { name: "Half-day husky safari, 4 hours, with lunch by the fire", price: "€179 per person" },
   { name: "Kennel visit, 1 hour", price: "€35 per person" },
 ];
+// What kind of business it is, in the words guests search with. The connector matches a search against
+// the name, the offers and this line, so "dog sledding" and "sled dogs" find the farm too.
+export const HUSKY_KIND = "husky farm: husky safaris, dog sledding with sled dogs";
 export const HUSKY_HOURS = "Every day 8:00 to 18:00, from 1 December to 15 April";
 export const HUSKY_WHERE = "Sinettä, 25 km north-west of Rovaniemi, 30 minutes by car from the town centre";
 export const HUSKY_PAYMENT = "Pay on arrival at the farm, by card or cash. No deposit.";
