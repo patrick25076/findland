@@ -167,8 +167,14 @@ export async function askBusiness(input: z.infer<typeof AskInput>, deps: AskDeps
   const read = pages.filter((p) => !p.error);
   if (!read.length) return { error: `None of ${site}'s pages could be read right now. Try again in a moment.` };
 
+  // A page counts as read only when Keenable made an answer for it. No answer is not "does not say".
+  const answered = read.filter((p) => PageAnswerSchema.safeParse(p.structured).success && p.structured);
+  if (!answered.length) {
+    return { error: `Keenable read ${site} but could not answer from its pages right now. Try again in a moment.` };
+  }
+
   const answers: AskQuote[] = [];
-  for (const p of read) {
+  for (const p of answered) {
     const s = PageAnswerSchema.safeParse(p.structured);
     if (!s.success) continue;
     const { stated, answer, quote } = s.data;
@@ -181,9 +187,9 @@ export async function askBusiness(input: z.infer<typeof AskInput>, deps: AskDeps
     answers.push({ answer: answer!.trim(), quote: quote!.trim(), sourceUrl: p.url });
   }
 
-  const pagesRead = read.map((p) => p.url);
+  const pagesRead = answered.map((p) => p.url);
   if (!answers.length) {
-    return finish({ stated: false, askThem: contacts, pagesRead, line: sayNotStated(door, contacts, read.length) });
+    return finish({ stated: false, askThem: contacts, pagesRead, line: sayNotStated(door, contacts, answered.length) });
   }
   const [first, ...rest] = answers;
   return finish({
@@ -218,7 +224,11 @@ async function realFetchAnswers(urls: string[], prompt: string): Promise<Fetched
   try {
     const res = await client.fetch(clean, { prompt, schema: PAGE_SCHEMA, maxChars: 15_000 });
     const failed = res.results.filter((p) => p.error).length;
-    console.log(`[keenable] ask fetch ${clean.length} pages ${Math.round(performance.now() - started)}ms ok ${failed} failed`);
+    const noAnswer = res.results.filter((p) => !p.error && p.answerError).map((p) => p.answerError?.code ?? "?");
+    console.log(
+      `[keenable] ask fetch ${clean.length} pages ${Math.round(performance.now() - started)}ms ok ${failed} failed` +
+        (noAnswer.length ? ` ${noAnswer.length} without answer (${noAnswer.join(", ")})` : ""),
+    );
     return res.results.map((p) => ({
       url: p.url,
       content: p.content ?? "",

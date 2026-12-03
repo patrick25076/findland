@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import type { AskAnswer } from "@/contracts/ask-answer";
 import type { ChatEvent } from "./agent";
 
 type Item =
@@ -12,6 +13,7 @@ type Item =
 type Fact = { about: string; value: string; source: string };
 type Business = { doorId: string; name: string; town: string; canBook: boolean; whyNot?: string; facts?: Fact[] };
 type BookingOut = { bookingId?: string; status?: string; reason?: string; nextStep?: string; error?: string };
+type AskOut = Partial<AskAnswer> & { error?: string };
 
 const EXAMPLE = "Book a husky safari for 2 on Friday at 10";
 
@@ -58,6 +60,36 @@ function ToolResult({ name, output }: { name: string; output: unknown }) {
             {b.facts && <Facts facts={b.facts} />}
           </div>
         ))}
+      </div>
+    );
+  }
+  if (name === "ask_business") {
+    const a = output as AskOut;
+    if (a.error) return <p className="text-sm text-red-700">{a.error}</p>;
+    const link = (url: string) => (
+      <a href={url} target="_blank" rel="noreferrer" className="text-blue-700 underline">
+        source
+      </a>
+    );
+    if (!a.stated) {
+      return (
+        <div className="text-sm">
+          <p>Their website does not say. Read {a.pagesRead?.length ?? 0} of their pages just now.</p>
+          {a.askThem?.map((c) => (
+            <p key={c.way}>
+              <span className="text-zinc-500">Ask them by {c.way}:</span> {c.value} {c.sourceUrl && link(c.sourceUrl)}
+            </p>
+          ))}
+        </div>
+      );
+    }
+    return (
+      <div className="text-sm">
+        <p>{a.answer}</p>
+        <p className="text-zinc-500">
+          Their page says: &quot;{a.quote}&quot; {a.sourceUrl && link(a.sourceUrl)}
+          {a.cached ? " (read in the last 15 minutes)" : ""}
+        </p>
       </div>
     );
   }

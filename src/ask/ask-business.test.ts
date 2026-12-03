@@ -71,3 +71,10 @@ test("a failed read is an error, never 'does not say', and is not cached", async
   const b = await askBusiness({ doorId: "door-x", question: "x?" }, deps([{ url: "https://x.fi/faq", content: "", error: "404" }]));
   assert.ok("error" in b);
 });
+
+test("pages Keenable could not answer for give an error, not 'does not say'", async () => {
+  const d = deps([{ url: "https://x.fi/faq/", content: PAGE, structured: undefined }]);
+  const a = await askBusiness({ doorId: "door-x", question: "Is pickup included?" }, d);
+  assert.ok("error" in a);
+  assert.equal(d.cached.size, 0);
+});
