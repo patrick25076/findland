@@ -5,7 +5,7 @@ import type { Fact } from "@/contracts/fact";
 import { fetchWithSchema, search } from "@/keenable/client";
 
 const NOT_OWN_SITE = [
-  "cards.keenable.ai",
+  "cards.keenable.ai", "findland.app", "findland-app.vercel.app",
   "tripadvisor", "getyourguide", "viator", "visitrovaniemi", "visitfinland", "booking.com", "expedia",
   "klook", "trivago", "airbnb", "hotels.com", "agoda", "kayak", "lonelyplanet", "civitatis", "musement",
   "tiqets", "headout", "bokun", "fareharbor.com", "facebook.com", "instagram.com", "youtube.com",
@@ -127,15 +127,19 @@ export class KeenableDoorBuilder implements DoorBuilder {
       sites.push(r.url);
       if (sites.length >= max) break;
     }
-    const doors: Door[] = [];
-    for (const site of sites) {
-      try {
-        doors.push(await this.buildFromSite(site));
-      } catch (err) {
-        console.log(`[door] skipped ${site}: ${(err as Error).message}`);
-      }
-    }
-    return doors;
+    // Side by side, each start 300 ms after the last to stay under Keenable's rate limit.
+    const built = await Promise.all(
+      sites.map(async (site, i) => {
+        await sleep(i * 300);
+        try {
+          return await this.buildFromSite(site);
+        } catch (err) {
+          console.log(`[door] skipped ${site}: ${(err as Error).message}`);
+          return null;
+        }
+      }),
+    );
+    return built.filter((d): d is Door => d !== null);
   }
 
   async buildFromSite(foundUrl: string): Promise<Door> {
