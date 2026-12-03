@@ -1,0 +1,63 @@
+# Voice bridge
+
+The phone call for a booking request. An AI assistant phones the business, says in its first sentence that it
+is an AI assistant calling through Findland for a customer, asks one question, and records yes, no or another
+time on the booking with the transcript of both sides. One speech to speech model (Gemini Live) hears and
+speaks. Public address: https://call.findland.app
+
+## Where this code comes from
+
+This bridge is adapted from the team's own earlier production voice work, reused with the organisers'
+permission. It is the only part of the repo that existed before the event. The copy was reduced to what one
+call needs and every comment and note from the earlier work was removed.
+
+Kept from the earlier work (`src/voicelab/`):
+- `audio.py`: mu-law codec and the resampler between the phone's 8 kHz and the model's 16 and 24 kHz.
+- `carrier/`: the Twilio media stream leg and the browser leg (used by the self-test).
+- `lanes/direct.py`: the Gemini Live session.
+- `bridge/session.py`: the two audio pumps, barge-in, the energy gate, the playout clock, the silence rule.
+- `bridge/ladder.py`: the model fallback. `bridge/spec.py`, `bridge/runtime.py`, `tools/`: how a call is set up.
+- `harness/scorecard.py`, `trace.py`, `watchdog.py`: what is measured on every call.
+
+Changed today, 3 December:
+- Model `gemini-4-live` with thinking set to low, `gemini-3.8-live` as the fallback step.
+- New persona (`src/voicelab/findland.py`): the assistant that phones a business for a customer.
+- One tool, `record_answer(answer, other_time?)`, recorded once per call, written to the booking through the
+  app's own booking flow (`store.ts`), so the app sees the same shape as from `voice/` and `voice-live/`.
+- New small app (`src/voicelab/bridge/app.py`): `POST /call {bookingId}`, the Twilio leg, `/health`.
+- New self-test (`harness/simulate.py`, `harness/callers.py`): an AI owner answers the assistant's call.
+- Removed: every other carrier and model lane, all earlier personas, tests, pages and deploy files.
+
+## Run it
+
+```
+tmux new-window -d -t hack -n bridge -c "$PWD/voice-bridge" "$PWD/voice-bridge/run.sh"
+```
+
+Port 8789, log in `/tmp/bridge.log`. Check: https://call.findland.app/health. Restart after a code change:
+`pkill -f voicelab.bridge.app` (the loop starts the new code).
+
+Needs in `.env.local`: `GOOGLE_API_KEY`, `KV_REST_API_URL`, `KV_REST_API_TOKEN`, `TWILIO_ACCOUNT_SID`,
+`TWILIO_AUTH_TOKEN`, `OWNER_TEST_PHONE`.
+
+## The phone call
+
+`POST /call {"bookingId": "..."}` (the app sends `POST /calls {door, booking}`, same thing).
+- Rings `OWNER_TEST_PHONE` only, whatever number the business has. Never a Finnish number.
+- Only for an open booking on a demo business (`door-demo...`), one call at a time, one call per booking.
+- The caller id is a voice number the Twilio account already has (read from the account, nothing is changed).
+- The only things asked of Twilio: list the account's numbers, create one outbound call.
+- Nobody answers in 25 seconds, silence, or a voicemail: the booking ends refused with "could not reach".
+
+Turn it on in the app: on Vercel set `VOICE_ENGINE=bridge` and `VOICE_BRIDGE_URL=https://call.findland.app`
+(`USE_REAL_VOICE=1` must be set too, as for the other engines).
+
+## Self-test
+
+```
+cd voice-bridge && uv run python -m voicelab.harness.simulate all --note "what changed"
+```
+
+A second model plays the business owner over the same audio path: quick yes, slow thinker with pauses, talks
+over the assistant, offers another time, long rambling answer, silence. Each run adds a row to `TESTS.md`.
+A self-test call writes nothing to the store.
