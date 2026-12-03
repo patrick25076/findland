@@ -30,7 +30,7 @@ profile updates on screen. (Keenable Monitor)
 
 (Every step that is faked is listed here. Remove the line when it becomes real.)
 - Door builder: fake
-- Wallet: fake
+- Wallet: real CREEM test-mode code in src/creem, but the booking flow still uses the fake until a5 wires it; webhook secret not yet on Vercel
 - Owner channel: fake
 - Answer reader: fake
 - Store: in memory

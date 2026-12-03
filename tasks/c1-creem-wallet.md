@@ -1,5 +1,5 @@
 owner: Patrick's agent (c1)
-status: doing
+status: done
 folders: src/creem, src/app/api/creem
 on the demo path: steps 3 and 4
 
@@ -25,3 +25,4 @@ booking, it goes down by 1; charge the same booking again, it does not move; sen
 credits are granted once.
 
 ## Result
+Shipped `CreemWallet` in `src/creem` (CREEM test mode, 10-credit pack for €10, hold on our side, charge keyed by booking id) plus `/api/creem/top-up`, `/api/creem/wallet`, `/api/creem/webhook`; proven on findland.app with door `c1-proof-plumber` (test card top-up 0→10, charge 10→9, same charge again stays 9) and a real signed CREEM event replayed twice in `src/creem/proof.ts` (granted once, tampered body 401); still open: set `CREEM_WEBHOOK_SECRET` on Vercel and register the webhook to `https://findland.app/api/creem/webhook` (my agent has no Vercel access), and a5 must swap `FakeWallet` for `creemWallet` from `src/creem/instance.ts`.
