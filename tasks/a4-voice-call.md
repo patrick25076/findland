@@ -1,5 +1,5 @@
 owner: Patrick's agent (a4)
-status: doing
+status: done
 folders: voice/, src/owner-channel/voice
 on the demo path: step 2 (showpiece). Hard stop 13:30.
 
@@ -17,3 +17,4 @@ instead". After that: one real call to a teammate's phone ends with the booking 
 If the 13:30 proof fails, stop and keep the confirm page as the path.
 
 ## Result
+Shipped voice/ + src/owner-channel/voice: the 13:30 browser proof passed (yes, no, "11 instead" read by Claude, booking moved to in_window / declined / counter_offer with transcript in the shared store; replies typed into the call page, since a headless browser has no mic). Twilio call code is built but no real call was made: blocked on TWILIO_ACCOUNT_SID, TWILIO_AUTH_TOKEN, TWILIO_FROM_NUMBER, OWNER_TEST_PHONE, plus a long-running tunnel and VOICE_AGENT_URL + USE_REAL_VOICE=1 on Vercel.
