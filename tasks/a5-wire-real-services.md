@@ -1,5 +1,5 @@
 owner: Patrick's agent (a5)
-status: doing
+status: done
 folders: src/services
 on the demo path: every step (this is where fake becomes real)
 
@@ -17,3 +17,4 @@ Also a `/api/health` route that says, per service, real or fake and whether its 
 shows it changed. The demo path still runs end to end with everything on fake.
 
 ## Result
+getServices() in src/services picks real or fake per USE_REAL_* (default fake, real calls logged with timeout, no fallback); live /api/health lists all five; fake demo path and real Keenable both ran via src/services/prove.ts. Still to do by their owners: MCP tools, owner pages and creem routes switch from fakes/instances to getServices(); a4, c2, s1 fill real-voice.ts, real-verda.ts, real-store.ts.

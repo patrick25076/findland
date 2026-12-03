@@ -30,7 +30,9 @@ profile updates on screen. (Keenable Monitor)
 
 (Every step that is faked is listed here. Remove the line when it becomes real.)
 - Door builder: fake
-- Wallet: real CREEM test-mode code in src/creem, but the booking flow still uses the fake until a5 wires it; webhook secret not yet on Vercel
+- Real or fake per service is set by USE_REAL_* env values and shown at /api/health. The MCP tools and owner pages still import the fakes directly until their owners switch to getServices() from src/services
+- Wallet: real CREEM test-mode code in src/creem, used when USE_REAL_CREEM=1; webhook secret not yet on Vercel
+- Real voice, Verda reader and store are slots in src/services (real-voice.ts, real-verda.ts, real-store.ts) that tasks a4, c2 and s1 fill in
 - Owner channel: fake
 - Answer reader: fake
 - Store: in memory
