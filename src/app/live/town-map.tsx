@@ -99,6 +99,14 @@ export function TownMap({
   return (
     <div className="absolute inset-0">
       <div ref={box} className="h-full w-full" />
+      <a
+        href="https://www.openstreetmap.org/copyright"
+        target="_blank"
+        rel="noreferrer"
+        className="absolute bottom-11 right-2.5 rounded bg-black/70 px-2 py-1 text-sm text-zinc-200"
+      >
+        © OpenStreetMap contributors
+      </a>
     </div>
   );
 }

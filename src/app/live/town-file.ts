@@ -1,4 +1,4 @@
-import { readFile } from "node:fs/promises";
+import { readFile, stat } from "node:fs/promises";
 import path from "node:path";
 import { z } from "zod";
 import { DoorSchema, type Door } from "@/contracts/door";
@@ -30,10 +30,27 @@ function unwrap(item: unknown): unknown {
 
 const warned = new Set<string>();
 
-export async function readTown(slug: string): Promise<{ doors: MapDoor[]; centre: [number, number] | null }> {
+type TownOnMap = { doors: MapDoor[]; centre: [number, number] | null };
+const parsed = new Map<string, { mtimeMs: number; town: TownOnMap }>();
+
+// The map shows the merged town (Keenable doors plus OpenStreetMap places, built by `pnpm town:osm`)
+// when it exists, and the Keenable town file when it does not.
+async function townPath(slug: string): Promise<{ file: string; mtimeMs: number }> {
+  const merged = path.join(process.cwd(), "data", "towns", `${slug}.merged.json`);
+  try {
+    return { file: merged, mtimeMs: (await stat(merged)).mtimeMs };
+  } catch {
+    const file = path.join(process.cwd(), "data", "towns", `${slug}.json`);
+    return { file, mtimeMs: (await stat(file)).mtimeMs };
+  }
+}
+
+export async function readTown(slug: string): Promise<TownOnMap> {
   const started = Date.now();
   try {
-    const file = path.join(process.cwd(), "data", "towns", `${slug}.json`);
+    const { file, mtimeMs } = await townPath(slug);
+    const hit = parsed.get(file);
+    if (hit && hit.mtimeMs === mtimeMs) return hit.town;
     const raw = JSON.parse(await readFile(file, "utf8"));
     const items: unknown[] = Array.isArray(raw) ? raw : Array.isArray(raw?.doors) ? raw.doors : [];
     const doors = items.flatMap((i) => {
@@ -44,7 +61,9 @@ export async function readTown(slug: string): Promise<{ doors: MapDoor[]; centre
       Array.isArray(raw?.centre) && raw.centre.length === 2
         ? (raw.centre as [number, number])
         : (CENTRES[slug] ?? null);
-    return { doors, centre };
+    const town = { doors, centre };
+    parsed.set(file, { mtimeMs, town });
+    return town;
   } catch (e) {
     if (warned.has(slug)) return { doors: [], centre: CENTRES[slug] ?? null };
     warned.add(slug);

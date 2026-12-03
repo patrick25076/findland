@@ -34,3 +34,15 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+## Data sources
+
+- Places on the town map: © OpenStreetMap contributors, Open Database License (ODbL) 1.0,
+  https://www.openstreetmap.org/copyright. Fetched once through the Overpass API on 3 December 2026 and saved
+  in `data/osm/rovaniemi-osm-2026-12-03.json` (633 named places in Rovaniemi). `pnpm town:osm rovaniemi` turns
+  the business-like ones into information-only doors. Every fact links to its OpenStreetMap element.
+- The 82 richer doors in `data/towns/rovaniemi.json`: read from each business's own website with Keenable
+  search and page fetch. Every fact links to the page it was read from.
+- Positions of doors that are not matched to an OpenStreetMap place: Nominatim search, data © OpenStreetMap
+  contributors, ODbL 1.0.
+- Map background on /live: OpenFreeMap tiles, © OpenMapTiles, data © OpenStreetMap contributors.

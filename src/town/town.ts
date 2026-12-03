@@ -1,7 +1,7 @@
 import { z } from "zod";
 import { DoorSchema } from "@/contracts/door";
 
-export const PlacedSchema = z.enum(["geocoded", "near-centre"]);
+export const PlacedSchema = z.enum(["geocoded", "near-centre", "osm"]);
 
 export const TownDoorSchema = DoorSchema.extend({
   kind: z.string(),
@@ -9,6 +9,8 @@ export const TownDoorSchema = DoorSchema.extend({
   lng: z.number(),
   placed: PlacedSchema,
   logo: z.string().optional(),
+  // Where the door came from in a merged town file. Missing means Keenable.
+  source: z.enum(["keenable", "osm", "keenable+osm"]).optional(),
 });
 export type TownDoor = z.infer<typeof TownDoorSchema>;
 
