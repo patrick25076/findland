@@ -142,6 +142,33 @@ function reachOf(door: Door): "link" | "call" | "form" | undefined {
   return way === "call" && !isReal("channel") ? "link" : way;
 }
 
+// What was found for reaching the business, plus the way a request really goes when the owner chose one
+// the site does not show (a demo business reached by call has no phone number on its page).
+function reachableBy(door: Door) {
+  const found = reachWays(door);
+  const { way } = chooseChannel(door);
+  return way === "call" || way === "form" ? [way, ...found.filter((w) => w !== way)] : found;
+}
+
+function queryWords(text: string) {
+  return text.toLowerCase().split(/[^\p{L}\p{N}]+/u).filter((w) => w.length > 2);
+}
+
+/**
+ * Does this business offer what was searched? More than half of the search words (the town left out) must
+ * be in its name or its offers. "reindeer farm" is not a husky farm: one word of two is not enough.
+ */
+export function offersTheSearch(door: Pick<Door, "name" | "offers">, query: string, town?: string): boolean {
+  const townWords = new Set(queryWords(town ?? ""));
+  const all = queryWords(query);
+  const q = all.some((w) => !townWords.has(w)) ? all.filter((w) => !townWords.has(w)) : all;
+  if (q.length === 0) return false;
+  const hay = queryWords([door.name, ...door.offers.map((o) => o.name)].join(" "));
+  const same = (a: string, b: string) => a.startsWith(b) || b.startsWith(a) || (a.length > 5 && b.length > 5 && a.slice(0, 5) === b.slice(0, 5));
+  const hits = q.filter((w) => hay.some((h) => same(h, w))).length;
+  return hits * 2 > q.length;
+}
+
 function doorView(door: Door) {
   return {
     doorId: door.id,
@@ -159,7 +186,7 @@ function doorView(door: Door) {
     reachBy: reachOf(door),
     claimed: door.status === "claimed",
     // What was found for reaching this business: call (phone), form, email, online (its own booking system).
-    reachableBy: reachWays(door),
+    reachableBy: reachableBy(door),
     // Free confirmed bookings left before the owner must claim and top up. Only while the profile is unclaimed.
     freeBookingsLeft: door.status === "unclaimed" ? freeBookingsLeft(door) : undefined,
     freeBookingsAtStart: door.status === "unclaimed" ? FREE_BOOKINGS : undefined,
@@ -193,8 +220,21 @@ const NEXT_STEP: Partial<Record<BookingStatus, string>> = {
   refused: "Refused or held (see reason). Tell the guest why and offer the business's own phone or email.",
 };
 
+// Said first in the result of every tool that returns a booking on a real business while demo mode is on.
+export function demoNotice(b: Pick<Booking, "demoMode" | "status">, door?: Pick<Door, "name"> | null): string | undefined {
+  if (!b.demoMode) return undefined;
+  const name = door?.name ?? "the business";
+  return (
+    `DEMO MODE, NOT A REAL BOOKING. This request was answered by the Findland team, not by ${name}. ` +
+    `Nothing was sent to ${name} and ${name} does not know about it. Tell the user this first, in plain words, ` +
+    `and tell them to contact ${name} directly to really book.`
+  );
+}
+
 function bookingView(b: Booking, door?: Door | null) {
   return {
+    // Present only in demo mode on a real business. Say it to the user before anything else.
+    notice: demoNotice(b, door),
     bookingId: b.id,
     doorId: b.doorId,
     status: b.status,
@@ -233,13 +273,16 @@ export async function findBusinesses(input: z.infer<typeof FindInput>, s = defau
   const checked = await Promise.all(
     found.map(async (f) => ({ ...f, why: await whyNotBookable(s, f.door, input.partySize, input.when) })),
   );
+  const claimedMatch = (f: (typeof checked)[number]) =>
+    f.why === null && f.door.status === "claimed" && offersTheSearch(f.door, input.query, input.town);
   const top = checked
     .sort(
       (a, b) =>
         rank(b.door) - rank(a.door) ||
         Number(b.why === null) - Number(a.why === null) ||
-        // Among bookable ones, a business whose owner has claimed the profile answers for itself: it goes first.
-        Number(b.why === null && b.door.status === "claimed") - Number(a.why === null && a.door.status === "claimed") ||
+        // Among bookable ones, a business whose owner has claimed the profile answers for itself: it goes
+        // first, but only when it offers what was searched. A claimed husky farm does not lead "reindeer farm".
+        Number(claimedMatch(b)) - Number(claimedMatch(a)) ||
         b.score - a.score ||
         Number(Boolean(steadyFor(b.door))) - Number(Boolean(steadyFor(a.door))),
     )

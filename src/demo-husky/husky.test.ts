@@ -1,14 +1,14 @@
 // Run: pnpm dlx tsx --test src/demo-husky/husky.test.ts
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { twoHourSafariFirst } from "@/demo-husky/build";
+import { twoHourSafariFirst, withEuro } from "@/demo-husky/build";
 import { HUSKY_DOOR_ID, huskyDoorFixed, huskyReachOf, withHuskyReach } from "@/demo-husky/farm";
 import { huskyQuery, huskyRank, isHuskySearch } from "@/demo-husky/search";
 import { huskySpokenWhat } from "@/demo-husky/spoken";
 import { FakeDoorBuilder } from "@/fakes/fake-door-builder";
 import { FakeStore } from "@/fakes/fake-store";
 import { FakeWallet } from "@/fakes/fake-wallet";
-import { findBusinesses } from "@/app/api/mcp/tools";
+import { demoNotice, findBusinesses, offersTheSearch } from "@/app/api/mcp/tools";
 import { chooseChannel } from "@/owner-channel/router/choose-channel";
 import { sayWhen } from "@/owner-channel/voice/call-script";
 import { payBlock } from "@/payment/pay-block";
@@ -86,4 +86,39 @@ test("the spoken offer names still give the right total", () => {
   assert.equal(payBlock(farm, { what: "a two hour husky safari", partySize: 2 }).whatToPay.total, 190);
   assert.equal(payBlock(farm, { what: "a half-day husky safari", partySize: 2 }).whatToPay.total, 358);
   assert.equal(payBlock(farm, { what: "a one hour kennel visit", partySize: 3 }).whatToPay.total, 105);
+});
+
+test("a price read without its euro sign gets the page's own price text", () => {
+  const page = huskyDoorFixed().offers;
+  assert.equal(withEuro({ name: "Husky safari, 2 hours", price: "\u202f95 per person" }, page).price, "€95 per person");
+  assert.equal(withEuro({ name: "Night safari", price: "120 per person" }, page).price, "€120 per person");
+  assert.equal(withEuro({ name: "Husky safari, 2 hours", price: "€99 per person" }, page).price, "€99 per person");
+});
+
+test("a claimed business leads only a search it offers", () => {
+  const farm = huskyDoorFixed();
+  assert.equal(offersTheSearch(farm, "reindeer farm", "Rovaniemi"), false);
+  assert.equal(offersTheSearch(farm, "northern lights tour", "Rovaniemi"), false);
+  assert.equal(offersTheSearch(farm, "husky safari Rovaniemi", "Rovaniemi"), true);
+  assert.equal(offersTheSearch({ name: "Koski Plumbing (Findland demo business)", offers: [{ name: "Leak repair" }] }, "plumber"), true);
+  assert.equal(offersTheSearch({ name: "Kuura Aurora Tours", offers: [{ name: "Northern lights evening tour by minibus" }] }, "northern lights tour"), true);
+});
+
+test("find_businesses: the claimed farm is not first for reindeer farm or northern lights tour", async () => {
+  const store = new FakeStore();
+  await store.saveDoor(huskyDoorFixed());
+  const cache = { getCached: async () => null, setCached: async () => {} };
+  const s = { store, wallet: new FakeWallet(30), doorBuilder: new FakeDoorBuilder(), cache } as unknown as Parameters<typeof findBusinesses>[1];
+  for (const query of ["reindeer farm", "northern lights tour"]) {
+    const out = await findBusinesses({ query, town: "Rovaniemi" }, s);
+    assert.ok(out.businesses.length > 0, query);
+    assert.notEqual(out.businesses[0].doorId, HUSKY_DOOR_ID, query);
+  }
+});
+
+test("demo mode on a real business: the notice says it is not a real booking", () => {
+  const n = demoNotice({ demoMode: true, status: "in_window" }, { name: "Polarised Tours" }) ?? "";
+  assert.match(n, /^DEMO MODE, NOT A REAL BOOKING/);
+  assert.match(n, /answered by the Findland team, not by Polarised Tours/);
+  assert.equal(demoNotice({ status: "in_window" }, { name: "Hankikoira Husky Farm" }), undefined);
 });

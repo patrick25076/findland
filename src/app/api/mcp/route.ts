@@ -38,7 +38,8 @@ function run<I>(tool: string, fn: (input: I) => Promise<object>) {
       const out = await fn(input);
       await logToolCall(s, tool, input, Date.now() - t0, !("error" in out));
       return {
-        content: [{ type: "text" as const, text: JSON.stringify(out, null, 2) }],
+        // A demo mode notice leads the text, so an assistant that reads only the text says it first.
+        content: [{ type: "text" as const, text: `${"notice" in out && out.notice ? `${String(out.notice)}\n\n` : ""}${JSON.stringify(out, null, 2)}` }],
         structuredContent: out as Record<string, unknown>,
         isError: "error" in out,
       };

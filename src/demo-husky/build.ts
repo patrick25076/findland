@@ -29,11 +29,22 @@ export async function buildHuskyDoor(): Promise<{ door: Door; readBy: "keenable"
   const door = DoorSchema.parse({
     ...fixed,
     name: read.name.includes("Hankikoira") ? read.name : HUSKY_NAME,
-    offers: twoHourSafariFirst(read.offers),
+    offers: twoHourSafariFirst(read.offers.map((o) => withEuro(o, fixed.offers))),
     hours: read.hours ?? fixed.hours,
     facts,
   });
   return { door, readBy: "keenable" };
+}
+
+// The reader sometimes returns "95 per person" without the euro sign the page prints. A price without a
+// currency cannot be multiplied into a total, so the page's own price text is used for the same offer.
+export function withEuro(offer: Offer, onPage: Offer[]): Offer {
+  if (offer.price && /€|eur/i.test(offer.price)) return offer;
+  const key = (t: string) => t.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+  const same = onPage.find((p) => key(p.name) === key(offer.name));
+  if (same?.price) return { ...offer, price: same.price };
+  const bare = offer.price?.trim();
+  return bare && /^\d/.test(bare) ? { ...offer, price: `€${bare}` } : offer;
 }
 
 // The 2 hour safari is the offer the stage booking asks for, so it leads the list whatever order the page was read in.
