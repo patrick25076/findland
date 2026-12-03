@@ -1,5 +1,5 @@
-owner: Patrick's agents
-status: todo
+owner: Patrick's agent d3
+status: doing
 folders: src/app/chat
 on the demo path: step 2, as the fallback if the connector inside Claude does not work
 
