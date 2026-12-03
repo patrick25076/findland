@@ -27,8 +27,17 @@ Findland does the last step. It reaches the owner the way the owner already work
 into the chat.
 
 <p align="center">
-  <img src="docs/readme/flow.svg" alt="One booking: the guest asks their AI, Findland finds the farm, phones the owner, and the booking is confirmed" width="100%">
+  <img src="docs/readme/relay.png" alt="Your assistant asks FindLand. FindLand finds who fits, checks the owner's rules and reaches the owner by phone call, web form, email or booking link. The owner says yes, back in your chat with a receipt." width="100%">
 </p>
+
+**What happens when you press Ask the owner:**
+
+1. FindLand checks the owner's rules: opening hours, party size, how far ahead they take bookings.
+2. It reaches the owner the way they already work: a voice assistant phones them, a browser fills their web
+   form, or an email arrives with one tap to answer.
+3. The owner says yes, no, or offers another time. The answer comes back into your chat.
+4. On a yes, a short cancel window runs, then the fee leaves the business's CREEM wallet. You get a signed
+   receipt. You pay the business as usual.
 
 ## Try it
 
@@ -92,7 +101,7 @@ CREEM is the wallet. A booking cannot be confirmed without it.
 | **Empty wallet** | The business is paused and the assistant is told why. One top-up switches it back on |
 
 <p align="center">
-  <img src="docs/readme/pricing.svg" alt="The farm pays only when it says yes: 3 euro from prepaid credits. Requests, questions and declined bookings are free" width="100%">
+  <img src="docs/readme/creem-wallet.png" alt="The business's CREEM wallet: 30 credits, 1 credit is 1 euro, packs of 30, 75 or 150, the first 5 bookings free. Requests, questions and a no are free; a yes costs 3 euro; a booking over 150 euro costs 2%, up to 8 euro." width="100%">
 </p>
 
 ## The business model: pay for the outcome
