@@ -5,17 +5,21 @@
 //   ... store.ts transcript <bookingId>    stdin: { transcript }
 //   ... store.ts unreachable <bookingId>   stdin: { why, transcript }
 //   ... store.ts make door-demo-business   a waiting request on a demo business, for a proof call
+//   ... store.ts serve -                   stays up: one JSON line in { n, cmd, id, payload }, one line out
+//                                          { n, ...result }. Saves the start of a new process per write.
 // Prints one JSON line on stdout.
 import { OwnerAnswerSchema } from "@/contracts/owner-answer";
 import { createBookingFlow, FlowError } from "@/flow/booking-flow";
 import { sayWhen, spokenName } from "@/owner-channel/voice/call-script";
 import { getServices } from "@/services";
+import { createInterface } from "node:readline";
 import { z } from "zod";
 
 const OPEN = ["requested", "sent_to_owner"];
-const AnswerInput = z.object({ answer: OwnerAnswerSchema, transcript: z.string() });
+const AnswerInput = z.object({ answer: OwnerAnswerSchema, transcript: z.string().optional() });
 const TranscriptInput = z.object({ transcript: z.string() });
 const UnreachableInput = z.object({ why: z.string(), transcript: z.string() });
+const ServeInput = z.object({ n: z.number(), cmd: z.string(), id: z.string(), payload: z.unknown().optional() });
 
 async function stdin(): Promise<unknown> {
   let data = "";
@@ -23,10 +27,20 @@ async function stdin(): Promise<unknown> {
   return JSON.parse(data);
 }
 
-async function main(): Promise<unknown> {
-  const [cmd, id] = process.argv.slice(2);
-  if (!cmd || !id) throw new Error("usage: store.ts get|answer|transcript|unreachable|make <id>");
+async function run(cmd: string, id: string, input: () => Promise<unknown>): Promise<unknown> {
   const s = getServices();
+
+  if (cmd === "answer") {
+    // The flow reads the booking itself: no read before it, and the transcript is written after the call.
+    const { answer } = AnswerInput.parse(await input());
+    try {
+      const after = await createBookingFlow(s).answer(id, answer);
+      return { ok: true, status: after.status };
+    } catch (e) {
+      if (!(e instanceof FlowError)) throw e;
+      return { ok: false, error: e.message };
+    }
+  }
 
   if (cmd === "make") {
     if (!id.startsWith("door-demo")) throw new Error("proof requests are made only on demo businesses");
@@ -65,26 +79,14 @@ async function main(): Promise<unknown> {
     };
   }
 
-  if (cmd === "answer") {
-    const { answer, transcript } = AnswerInput.parse(await stdin());
-    await s.store.saveBooking({ ...booking, transcript });
-    try {
-      const after = await createBookingFlow(s).answer(id, answer);
-      return { ok: true, status: after.status };
-    } catch (e) {
-      if (!(e instanceof FlowError)) throw e;
-      return { ok: false, error: e.message };
-    }
-  }
-
   if (cmd === "transcript") {
-    const { transcript } = TranscriptInput.parse(await stdin());
+    const { transcript } = TranscriptInput.parse(await input());
     await s.store.saveBooking({ ...booking, transcript });
     return { ok: true, status: booking.status };
   }
 
   if (cmd === "unreachable") {
-    const { why, transcript } = UnreachableInput.parse(await stdin());
+    const { why, transcript } = UnreachableInput.parse(await input());
     if (!OPEN.includes(booking.status)) return { ok: true, status: booking.status };
     const reason = `could not reach the business by phone: ${why}`;
     await s.store.saveBooking({
@@ -99,6 +101,33 @@ async function main(): Promise<unknown> {
     return { ok: true, status: "refused" };
   }
   throw new Error(`unknown command ${cmd}`);
+}
+
+async function serve(): Promise<void> {
+  getServices();
+  console.log(JSON.stringify({ n: 0, ok: true, ready: true }));
+  for await (const line of createInterface({ input: process.stdin })) {
+    if (!line.trim()) continue;
+    let n: unknown = null;
+    try {
+      const req = ServeInput.parse(JSON.parse(line));
+      n = req.n;
+      const out = (await run(req.cmd, req.id, async () => req.payload ?? {})) as object;
+      console.log(JSON.stringify({ n, ...out }));
+    } catch (e) {
+      console.log(JSON.stringify({ n, ok: false, error: (e as Error).message }));
+    }
+  }
+}
+
+async function main(): Promise<unknown> {
+  const [cmd, id] = process.argv.slice(2);
+  if (!cmd || !id) throw new Error("usage: store.ts get|answer|transcript|unreachable|make|serve <id>");
+  if (cmd === "serve") {
+    await serve();
+    return { ok: true, ended: true };
+  }
+  return run(cmd, id, stdin);
 }
 
 main()

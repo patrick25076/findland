@@ -57,6 +57,20 @@ Changed after the real call, 15:50 to 16:02 Finnish time (self-tests only, no se
 - Next thing to try for the pace, not done: no setting for speech rate exists on this model, so it is the
   voice and the instruction only.
 
+Time around the call, 16:25 Finnish time (the project owner called the 16:17 call "so good", so persona,
+voice, turn-taking and audio are frozen from there). Measured on a test copy and on test bookings of
+`door-demo-business`, no phone rang:
+
+| step | before | after |
+|---|---|---|
+| request to ringing | 254 + 543 + 259 = 1056 ms (16:17 call) | caller id kept from start-up: the 543 ms is gone, about 510 ms expected |
+| answer on the booking, another time or no | 1921 ms (16:00 call, another time) | 1035 ms (a "no" on a test booking) |
+| answer on the booking, yes | 4197 ms (16:17 call) | not measured: about 1.1 s less expected, the rest is the booking flow's own work (wallet, log) |
+| transcript on the booking | 1089 and 1184 ms | 369 ms |
+
+The next real request shows the real numbers in `/tmp/bridge.log`: `[store] fast read`, `[twilio] POST
+Calls.json`, `[store] answer ... (warm)`.
+
 What was wrong at the start: the bridge's shell had `GOOGLE_API_KEY` set but empty and the loader kept the
 empty value; and the SDK's default API version (v1) answers 404 for live sessions (v1beta works). The fallback
 model gemini-3.8-live refused the thinking setting, so the fallback step could never start. All three fixed.

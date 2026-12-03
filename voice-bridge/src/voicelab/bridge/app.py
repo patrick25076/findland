@@ -49,6 +49,9 @@ OPEN_CALL_GAP_S = 15.0
 
 app = FastAPI()
 _from_number: str | None = None
+_from_at = 0.0
+_from_refresh: asyncio.Task[None] | None = None
+CALLER_ID_KEEP_S = 600.0
 _last_phone_call = 0.0
 _caller_ladder: Ladder | None = None
 
@@ -93,9 +96,22 @@ async def twilio(method: str, path: str, env: dict[str, str], data: dict[str, st
 
 
 async def caller_id(env: dict[str, str]) -> str:
-    """An existing voice number of the account. Read-only listing: nothing is bought or changed."""
-    global _from_number
+    """An existing voice number of the account, looked up at start-up and kept. Read-only listing."""
+    global _from_number, _from_at, _from_refresh
+    age = time.monotonic() - _from_at
+    if _from_number is not None and age > CALLER_ID_KEEP_S and (_from_refresh is None or _from_refresh.done()):
+        _from_refresh = asyncio.create_task(_look_up_caller_id(env))
     if _from_number is None:
+        await _look_up_caller_id(env)
+    if _from_number is None:
+        raise RuntimeError("the Twilio account has no voice number to call from")
+    return _from_number
+
+
+async def _look_up_caller_id(env: dict[str, str]) -> None:
+    global _from_number, _from_at
+    _from_at = time.monotonic()
+    try:
         listing = await twilio("GET", "IncomingPhoneNumbers.json?PageSize=20", env)
         numbers = [
             n["phone_number"]
@@ -106,7 +122,9 @@ async def caller_id(env: dict[str, str]) -> str:
             raise RuntimeError("the Twilio account has no voice number to call from")
         preset = (os.getenv("TWILIO_FROM_NUMBER") or "").replace(" ", "")
         _from_number = preset if preset in numbers else numbers[0]
-    return _from_number
+    except Exception:
+        if _from_number is None:
+            raise
 
 
 SENT_FIELDS = ("doorId", "business", "what", "partySize", "when", "whenSpoken", "guestName")
@@ -209,6 +227,23 @@ async def place_call(booking_id: str, sent: Any = None) -> tuple[int, dict[str, 
     call.result["sid"] = created.get("sid", "")
     logger.info("[call] ringing for booking %s (%s)", booking_id, info.get("business"))
     return 200, {"ref": created.get("sid") or booking_id, "url": f"{PUBLIC_URL}/health"}
+
+
+@app.on_event("startup")
+async def warm_up() -> None:
+    """What a call start would otherwise wait for: the caller id and the store script."""
+    env = twilio_env()
+    if env:
+        with contextlib.suppress(Exception):
+            await caller_id(env)
+    if os.getenv("BRIDGE_WARM_STORE", "1") != "0":
+        started = time.perf_counter()
+        try:
+            async with findland.WARM.lock:
+                await findland.WARM.start()
+            logger.info("[store] warm script ready %dms", _ms(started))
+        except Exception as exc:
+            logger.info("[store] warm script did not start: %s", type(exc).__name__)
 
 
 @app.get("/health")

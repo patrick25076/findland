@@ -8,6 +8,7 @@ app's own booking flow, so the app sees the same shape whichever engine made the
 from __future__ import annotations
 
 import asyncio
+import contextlib
 import json
 import logging
 import os
@@ -139,7 +140,72 @@ def other_time_iso(raw: str | None) -> str | None:
         return None
 
 
+class WarmStore:
+    """One store script that stays up, so a write does not wait for a new process to start (about 0.8 s)."""
+
+    def __init__(self) -> None:
+        self.proc: asyncio.subprocess.Process | None = None
+        self.lock = asyncio.Lock()
+        self.n = 0
+
+    async def _line(self, want: int, timeout: float) -> dict[str, Any]:
+        assert self.proc is not None and self.proc.stdout is not None
+        async with asyncio.timeout(timeout):
+            while True:
+                raw = await self.proc.stdout.readline()
+                if not raw:
+                    raise RuntimeError("the store script ended")
+                text = raw.decode(errors="replace").strip()
+                if text.startswith("{"):
+                    with contextlib.suppress(ValueError):
+                        out = json.loads(text)
+                        if out.get("n") == want:
+                            return out
+
+    async def start(self) -> None:
+        self.proc = await asyncio.create_subprocess_exec(
+            "node", *(f"--env-file={p}" for p in env_files()), "--import", "tsx", "voice-bridge/store.ts", "serve", "-",
+            cwd=REPO, stdin=asyncio.subprocess.PIPE, stdout=asyncio.subprocess.PIPE, stderr=asyncio.subprocess.DEVNULL,
+            limit=1 << 20,
+        )  # fmt: skip
+        await self._line(0, 20.0)
+
+    async def ask(self, cmd: str, booking_id: str, payload: dict[str, Any]) -> dict[str, Any]:
+        async with self.lock:
+            try:
+                if self.proc is None or self.proc.returncode is not None:
+                    await self.start()
+                assert self.proc is not None and self.proc.stdin is not None
+                self.n += 1
+                line = json.dumps({"n": self.n, "cmd": cmd, "id": booking_id, "payload": payload})
+                self.proc.stdin.write(line.encode() + b"\n")
+                await self.proc.stdin.drain()
+                return await self._line(self.n, 30.0)
+            except Exception:
+                if self.proc is not None and self.proc.returncode is None:
+                    self.proc.kill()
+                self.proc = None
+                raise
+
+
+WARM = WarmStore()
+WARM_CMDS = ("answer", "transcript", "unreachable")
+
+
 async def store(cmd: str, booking_id: str, payload: dict[str, Any] | None = None) -> dict[str, Any]:
+    started = time.perf_counter()
+    if cmd in WARM_CMDS and os.getenv("BRIDGE_WARM_STORE", "1") != "0":
+        try:
+            result = await WARM.ask(cmd, booking_id, payload or {})
+            ms = round((time.perf_counter() - started) * 1000)
+            logger.info("[store] %s %s %dms %s (warm)", cmd, booking_id, ms, "ok" if result.get("ok") else f"error {result.get('error')}")
+            return result
+        except Exception as exc:
+            if cmd == "answer" and not isinstance(exc, (BrokenPipeError, ConnectionError)) and "ended" not in str(exc):
+                # The answer may already be written: never send it a second time.
+                logger.info("[store] %s %s warm failed %s, not sent again", cmd, booking_id, type(exc).__name__)
+                return {"ok": False, "error": f"{type(exc).__name__}: {exc}"}
+            logger.info("[store] %s %s warm failed %s, using a new process", cmd, booking_id, type(exc).__name__)
     started = time.perf_counter()
     proc = await asyncio.create_subprocess_exec(
         "node", *(f"--env-file={p}" for p in env_files()), "--import", "tsx", "voice-bridge/store.ts", cmd, booking_id,

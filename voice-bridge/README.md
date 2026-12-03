@@ -62,6 +62,11 @@ Needs in `.env.local`: `GOOGLE_API_KEY`, `KV_REST_API_URL`, `KV_REST_API_TOKEN`,
 - Rings `OWNER_TEST_PHONE` only, whatever number the business has. Never a Finnish number.
 - Only for an open booking, one call at a time, one call per booking. In demo mode (`OUTREACH_MODE` not
   `live`) any business's request rings OWNER_TEST_PHONE. In live mode only demo businesses (`door-demo...`).
+- The caller id is looked up once at start-up and kept (refreshed in the background after 10 minutes), so a
+  call start is one booking read plus the request to Twilio.
+- The owner's answer is written the moment `record_answer` fires, through a store script that stays up
+  (`store.ts serve`), with no read or transcript write before it. The transcript follows after the call.
+  `BRIDGE_WARM_STORE=0` goes back to one new process per write.
 - The app may send the call's facts in the body (`call`). They are used only when the stored booking is open
   and says the same (one 0.2 s read); otherwise the booking is read the slow way (1.2 s).
 - The caller id is a voice number the Twilio account already has (read from the account, nothing is changed).
