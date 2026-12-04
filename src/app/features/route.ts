@@ -1,3 +1,4 @@
+import { TOOLS_ALL, TOOLS_PASS, TOOLS_PUBLIC } from "@/site/figures";
 // findland.app/features: the product, running. The top is Rovaniemi right now from two live tools (town_now and
 // aurora_outlook, read in the browser by /features/features.js), then the questions with their real cards, every
 // tool on a turning ring (/features/warp.js), the ways in for agents, and owners. Card pictures are FindLand's own cards, one light WebP each.
@@ -71,7 +72,7 @@ const BODY = `    <link rel="stylesheet" href="/features/features.css">
     <section class="page-head ft-hero" aria-labelledby="ft-title"><div class="wrap ft-hero-grid">
       <div class="ft-hero-copy">
         <h1 id="ft-title">Everything FindLand can do.</h1>
-        <p class="lede"><span data-tool-count>${TOOLS.length}</span> tools in your AI assistant, from a husky safari in Rovaniemi to the ski areas of Levi. The picture is one of them, running now.</p>
+        <p class="lede">${TOOLS_ALL} tools in your AI assistant (${TOOLS_PUBLIC} for everyone, ${TOOLS_PASS} for the Findland Pass and the team), from a husky safari in Rovaniemi to the ski areas of Levi. The picture is one of them, running now.</p>
         <div class="mcp-url"><code id="mcp-url">https://<wbr>mcp.findland.app/mcp</code><button class="button bright small" type="button" id="copy-mcp" aria-label="Copy the address">Copy</button></div>
         <div class="ft-cta"><a class="button bright" href="${ADD_TO_CLAUDE}" target="_blank" rel="noopener">Add to Claude</a><a class="button ghost" href="/connect">Add to ChatGPT</a></div>
       </div>
@@ -110,7 +111,7 @@ const BODY = `    <link rel="stylesheet" href="/features/features.css">
     </div></section>
 
     <section class="story ft-w-s" aria-labelledby="ft-tools">
-      <div class="wrap ft-tools-head"><h2 id="ft-tools"><span data-tool-count>${TOOLS.length}</span> tools, one address.</h2><p class="ft-legend"><span class="book">Find and book</span><span class="trip">Plan the trip</span></p></div>
+      <div class="wrap ft-tools-head"><h2 id="ft-tools">${TOOLS_ALL} tools, one address.</h2><p class="ft-legend"><span class="book">Find and book</span><span class="trip">Plan the trip</span></p></div>
       <div class="ft-w" data-warp tabindex="0" role="region" aria-roledescription="carousel" aria-label="FindLand tools. Use the arrow keys to turn.">
         <canvas aria-hidden="true"></canvas>
         <div class="ft-w-flat" aria-hidden="true"><b data-x="num">01</b><span data-x="flatlabel">${TOOLS[0][1]}</span></div>
@@ -161,9 +162,9 @@ const BODY = `    <link rel="stylesheet" href="/features/features.css">
 export function GET() {
   return page({
     path: "/features",
-    title: `FindLand features: ${TOOLS.length} tools to find, book and plan a stay in Rovaniemi from your AI assistant`,
+    title: `FindLand features: ${TOOLS_ALL} tools to find, book and plan a stay in Rovaniemi from your AI assistant`,
     description:
-      `Everything FindLand does, running live: Rovaniemi right now, the aurora tonight, the cards your assistant shows, all ${TOOLS.length} tools, and every way an agent can connect (MCP, OpenAPI, WebMCP, A2A, AG-UI).`,
+      `Everything FindLand does, running live: Rovaniemi right now, the aurora tonight, the cards your assistant shows, all ${TOOLS_ALL} tools, and every way an agent can connect (MCP, OpenAPI, WebMCP, A2A, AG-UI).`,
     body: BODY,
     scripts: ["/features/warp.js", "/features/features.js"],
   });

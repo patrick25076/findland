@@ -93,8 +93,11 @@ async function Search({ searchParams }: { searchParams: Query }) {
     town.doors.map((d) => [d.id, (d as { kind?: string }).kind ?? ""]),
   );
 
+  const merged = await mergedDoors().catch(() => null);
+  const inTownFiles = new Set((merged?.doors ?? []).map((d) => d.id));
   const needle = q.toLowerCase();
   const rows = (doors ?? [])
+    .filter((d) => !merged || inTownFiles.has(d.id))
     .map((d) => ({
       door: d,
       kind: kinds.get(d.id) ?? "",
@@ -110,7 +113,6 @@ async function Search({ searchParams }: { searchParams: Query }) {
   const shown = rows.slice(0, MAX_ROWS);
 
   // Every business for the coverflow (public/edition/doors.js); the list below stays for readers without JavaScript.
-  const merged = await mergedDoors().catch(() => null);
   const everyone = (merged?.doors ?? doors ?? [])
     .map((d) => ({ d, host: hostOf(d.website) }))
     .filter(

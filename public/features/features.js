@@ -214,7 +214,6 @@
       b.setAttribute('aria-label', t.label); b.textContent = String(i + 1).padStart(2, '0');
       li.append(b); index.append(li);
     });
-    document.querySelectorAll('[data-tool-count]').forEach((el) => { el.textContent = String(tools.length); });
   }
 
   function select(i) {

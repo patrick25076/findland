@@ -34,7 +34,9 @@ export async function mergedDoors(): Promise<{ town: string; centre: [number, nu
   const slug = townSlug(null);
   const [town, stored] = await Promise.all([readTown(slug), storedDoors()]);
   const doors = new Map<string, MapDoor>(town.doors.map((d) => [d.id, d]));
-  for (const d of stored) doors.set(d.id, { ...doors.get(d.id), ...d });
+  // Only the town file's own businesses: a stored door the town file does not have (a demo business, or something
+  // a stray search left behind) is not listed, counted or placed on the map. A stored copy of a file door still wins.
+  for (const d of stored) if (doors.has(d.id)) doors.set(d.id, { ...doors.get(d.id), ...d });
   return {
     town: town.doors[0]?.town ?? slug.charAt(0).toUpperCase() + slug.slice(1),
     centre: town.centre,

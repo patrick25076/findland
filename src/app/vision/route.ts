@@ -1,3 +1,4 @@
+import { TOOLS_ALL, TOWNS } from "@/site/figures";
 // findland.app/vision: why FindLand exists and where it goes. What runs today is marked Today; the rest is marked Next
 // and said plainly as not built yet. Page styles and the compass needle live in public/vision/.
 import { ADD_TO_CLAUDE, icon, page } from "@/edition-site/shell";
@@ -62,14 +63,14 @@ const TRUST: [string, string, string][] = [
 
 const BODY = `    <link rel="stylesheet" href="/vision/vision.css">
     <section class="page-head vz-hero" aria-labelledby="vision-title"><div class="wrap vz-hero-in">
-      <h1 id="vision-title" class="enter">The execution layer for the physical economy.</h1>
+      <h1 id="vision-title" class="enter">How assistants get things done in the physical economy.</h1>
       <div class="vz-hero-row">
         <p class="lede enter">Assistants can read the whole web. Most businesses still run on a phone and an inbox. FindLand lets any assistant get things done with them.</p>
         <div class="vz-cta enter"><a class="button bright" href="${ADD_TO_CLAUDE}" target="_blank" rel="noopener">Add FindLand to Claude</a><a class="button ghost" href="/features">See it running</a></div>
       </div>
       <ul class="vz-proof enter" aria-label="What runs today">
-        <li><b>20</b><span>Lapland towns live today</span></li>
-        <li><b data-tool-count>29</b><span>Tools in any assistant</span></li>
+        <li><b>${TOWNS}</b><span>Lapland towns live today</span></li>
+        <li><b>${TOOLS_ALL}</b><span>Tools in any assistant</span></li>
         <li><b>4</b><span>Ways to reach an owner</span></li>
         <li><b>€3</b><span>Per confirmed booking</span></li>
       </ul>
@@ -111,7 +112,7 @@ const BODY = `    <link rel="stylesheet" href="/vision/vision.css">
 export function GET() {
   return page({
     path: "/vision",
-    title: "FindLand vision: the execution layer for the physical economy",
+    title: "FindLand vision: how assistants get things done in the physical economy",
     description:
       "Assistants can read the web but cannot book a business that runs on a phone and an inbox. FindLand reads each business from its own site, gives any assistant one address, and gets the request to the owner. Live in Rovaniemi, then every town and every trade.",
     body: BODY,

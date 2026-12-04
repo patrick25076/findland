@@ -26,7 +26,6 @@
     .then((r) => (r.ok ? r.json() : null))
     .then((d) => {
       if (!d || !d.count) return;
-      document.querySelectorAll('[data-tool-count]').forEach((el) => { el.textContent = String(d.count); });
     })
     .catch(() => {});
 })();
