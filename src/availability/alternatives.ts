@@ -1,6 +1,7 @@
 import type { AvailabilityAlternative } from "@/contracts/availability";
 import { readBokun, type BokunDeps, type BokunRead } from "@/availability/bokun";
 import { fareharborOpenDays, fareharborPage, readFareharbor } from "@/availability/fareharbor";
+import { readJohku } from "@/availability/johku";
 import type { Operator, Product } from "@/availability/operators";
 
 // When the picked tour has no room on the asked day: what else the same operator has. The next two days of the
@@ -70,7 +71,7 @@ export async function findAlternatives(op: Operator, product: Product, date: str
   const offer = { id: String(product.id), name: product.title };
 
   // 1. The next two days of the same tour.
-  if (op.system === "bokun") {
+  if (op.system !== "fareharbor") {
     // Already in the month their calendar gave us: no extra request.
     const said: string[] = [];
     for (const d of nextDays) {
@@ -79,6 +80,9 @@ export async function findAlternatives(op: Operator, product: Product, date: str
       if (day.times.length > 0) {
         alternatives.push({ what: "another day", offer, date: d, times: day.times, total: day.total, currency: day.total !== undefined ? read.currency ?? "EUR" : undefined, bookingUrl: read.bookingUrl });
         said.push(`${d} free at ${day.times.slice(0, 4).join(", ")}${day.total !== undefined ? ` (€${day.total} for ${people})` : ""}`);
+      } else if (day.open) {
+        alternatives.push({ what: "another day", offer, date: d, times: [], note: `Open for ${people} that day. Times are on their page.`, bookingUrl: read.bookingUrl });
+        said.push(`${d} open for ${people} (times on their page)`);
       } else said.push(`${d} no room`);
     }
     if (said.length) parts.push(`The next days for this tour: ${said.join("; ")}.`);
@@ -106,7 +110,13 @@ export async function findAlternatives(op: Operator, product: Product, date: str
       notChecked.push(p.title);
       continue;
     }
-    const r = await (op.system === "bokun" ? readBokun(op, p, date, people, deps.reader) : readFareharbor(op, p, date, people, deps.reader, { price: false })).catch(() => null);
+    const r = await (
+      op.system === "bokun"
+        ? readBokun(op, p, date, people, deps.reader)
+        : op.system === "fareharbor"
+          ? readFareharbor(op, p, date, people, deps.reader, { price: false })
+          : readJohku(op, p, date, people, deps.reader, { price: false })
+    ).catch(() => null);
     if (!r) {
       notChecked.push(p.title);
       continue;

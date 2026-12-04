@@ -10,6 +10,7 @@ let stopped = 0;
 await p.route("**/*", (route) => {
   if (route.request().method() === "GET") return route.continue();
   stopped++;
+  console.log("STOPPED", route.request().method(), route.request().url().slice(0, 150), (route.request().postData() ?? "").slice(0, 200));
   return route.abort();
 });
 await p.goto(url, { waitUntil: "networkidle", timeout: 40000 }).catch((e) => console.log("goto", e.message));

@@ -21,11 +21,23 @@ const Slot = z.object({
   book_url: z.string().optional(),
 });
 const DaySchema = z.object({ availabilities: z.array(Slot).default([]) });
-const SlotDetail = z.object({ availability: z.object({ bookable_capacity: z.number().nullable().optional() }) });
-const Preview = z.object({
-  items: z.array(z.object({ id: z.number(), price: z.object({ low: z.number().nullable() }).nullable().optional() })).default([]),
-  details: z.object({ currency: z.string().optional(), currency_decimal_places: z.number().optional(), prices_include_taxes: z.boolean().optional() }).optional(),
+const SlotDetail = z.object({
+  availability: z.object({
+    bookable_capacity: z.number().nullable().optional(),
+    customer_type_rates: z
+      .array(z.object({ pk: z.number(), customer_prototype: z.object({ display_name: z.string().optional(), note: z.string().nullable().optional() }).optional() }))
+      .default([]),
+  }),
 });
+const Sheets = z.object({ effective_sheets: z.object({ total_sheet: z.object({ pk: z.number() }).nullable().optional() }) });
+const Pricing = z.object({
+  price_previews: z.object({
+    details: z.object({ include_taxes: z.boolean().optional() }).optional(),
+    customer_types: z.array(z.object({ customer_type_rate: z.number(), total: z.number(), booking_fee: z.number().optional() })).default([]),
+  }),
+});
+// One read inside a page view already opened takes about this long.
+const ONE_REQUEST_MS = 900;
 const OpenDays = z.object({ availabilities: z.array(z.object({ date: z.string(), status: z.string() })).default([]) });
 
 export const fareharborPage = (op: Pick<FareharborOperator, "shortname">, productId: number) =>
@@ -33,8 +45,10 @@ export const fareharborPage = (op: Pick<FareharborOperator, "shortname">, produc
 const slotPage = (op: Pick<FareharborOperator, "shortname">, productId: number, slot: number) =>
   `https://${HOST}/embeds/book/${op.shortname}/items/${productId}/availability/${slot}/book/?full-items=yes`;
 
-async function get<T>(deps: BokunDeps, what: string, path: string, schema: z.ZodType<T>): Promise<T> {
-  await deps.gate(HOST);
+// samePage: a read that belongs to the page view just opened (one time slot: its seats, its price list, its
+// prices). The 2 second turn is taken once per page view, as for a visitor whose browser loads them together.
+async function get<T>(deps: BokunDeps, what: string, path: string, schema: z.ZodType<T>, samePage = false): Promise<T> {
+  if (!samePage) await deps.gate(HOST);
   const t = Date.now();
   let outcome = "error";
   try {
@@ -70,9 +84,6 @@ export async function readFareharbor(op: FareharborOperator, product: Product, d
   const day = await get(deps, `day ${product.id} ${date}`, `${base}/availabilities/date/${date}/`, DaySchema);
   // The price is read only when something is open: with no room, the time goes to the operator's other tours.
   const anyOpen = day.availabilities.some((x) => x.is_bookable && !x.is_sold_out && !x.is_bookable_only_by_phone && !x.is_waitlist);
-  const preview = opts.price === false || !anyOpen ? null : await get(deps, `price ${product.id}`, `/api/embed/${op.shortname}/price-preview/per-item/v2/?item_pks=${product.id}`, Preview).catch(() => null);
-  const low = preview?.items.find((i) => i.id === product.id)?.price?.low;
-  const from = typeof low === "number" ? low / 10 ** (preview?.details?.currency_decimal_places ?? 2) : undefined;
 
   const hhmm = (s: string) => s.slice(11, 16);
   const openSlot = (x: z.infer<typeof Slot>) => Boolean(x.is_bookable) && !x.is_sold_out && !x.is_bookable_only_by_phone && !x.is_waitlist;
@@ -81,10 +92,54 @@ export async function readFareharbor(op: FareharborOperator, product: Product, d
   const seatsOf = new Map<number, number>();
   for (const x of day.availabilities) if (openSlot(x) && (x.approximate_available_capacity ?? 0) > 0) seatsOf.set(x.pk, x.approximate_available_capacity!);
   const firstOpen = day.availabilities.filter(openSlot).sort((a, b) => a.start_at.localeCompare(b.start_at))[0];
-  if (firstOpen && !seatsOf.has(firstOpen.pk) && opts.seats !== false) {
-    const detail = await get(deps, `slot ${firstOpen.pk}`, `${base}/availabilities/${firstOpen.pk}/`, SlotDetail).catch(() => null);
+  // The time's own read gives its seats and its ticket types.
+  let detail: z.infer<typeof SlotDetail> | null = null;
+  if (firstOpen && (opts.price !== false || (!seatsOf.has(firstOpen.pk) && opts.seats !== false))) {
+    detail = await get(deps, `slot ${firstOpen.pk}`, `${base}/availabilities/${firstOpen.pk}/`, SlotDetail).catch(() => null);
     const n = detail?.availability.bookable_capacity;
     if (typeof n === "number") seatsOf.set(firstOpen.pk, n);
+  }
+
+  // The prices their page lists for this time, per ticket type, taxes and fees in: two more reads the page
+  // itself makes (which price list applies, then the prices). The price list is kept for a day.
+  let pricePerPerson: number | undefined;
+  let total: number | undefined;
+  let priceNote: string | undefined;
+  if (firstOpen && detail && opts.price !== false) {
+    const left = () => deps.timeLeft?.() ?? Infinity;
+    // The price list changes with the season, so it is kept per day asked.
+    const key = `avail:fh:sheet:${op.shortname}:${product.id}:${date}`;
+    let sheet = Number(await deps.cache?.getCached(key).catch(() => null)) || undefined;
+    if (!sheet && left() > 2 * ONE_REQUEST_MS) {
+      const s = await get(deps, `price list ${firstOpen.pk}`, `/api/v1/companies/${op.shortname}/availabilities/${firstOpen.pk}/effective-sheets/?asn=undefined`, Sheets, true).catch(() => null);
+      sheet = s?.effective_sheets.total_sheet?.pk;
+      if (sheet) await deps.cache?.setCached(key, String(sheet), 24 * 3600).catch(() => {});
+    }
+    const pricing =
+      sheet && left() > ONE_REQUEST_MS
+        ? await get(deps, `prices ${firstOpen.pk}`, `/api/v1/companies/${op.shortname}/total-sheets/${sheet}/pricing/availabilities/${firstOpen.pk}/`, Pricing, true).catch(() => null)
+        : null;
+    if (pricing) {
+      const tickets = detail.availability.customer_type_rates
+        .map((r) => {
+          const p = pricing.price_previews.customer_types.find((c) => c.customer_type_rate === r.pk);
+          const name = [r.customer_prototype?.display_name, r.customer_prototype?.note ? `(${r.customer_prototype.note})` : ""].filter(Boolean).join(" ");
+          return p && name ? { name, plain: r.customer_prototype?.display_name ?? "", euros: (p.total + (p.booking_fee ?? 0)) / 100 } : null;
+        })
+        .filter((x): x is { name: string; plain: string; euros: number } => x !== null);
+      const taxes = pricing.price_previews.details?.include_taxes ? ", taxes and fees included" : "";
+      // A total only for a ticket sold per person. "Private tour" or "Sled" tickets are per group or per vehicle.
+      const person = tickets.find((x) => /^(adults?|persons?|people|guests?|participants?|travell?ers?|aikuinen)\b/i.test(x.plain.trim()));
+      const list = (xs: typeof tickets) => xs.map((x) => `${x.name} €${x.euros}`).join(", ");
+      if (person) {
+        pricePerPerson = person.euros;
+        total = Math.round(person.euros * people * 100) / 100;
+        const rest = tickets.filter((x) => x !== person);
+        priceNote = `Price for ${people} x ${person.name} at ${hhmm(firstOpen.start_at)}, as their page lists it${taxes}.${rest.length ? ` Other ticket types on their page: ${list(rest)}.` : ""}`;
+      } else if (tickets.length) {
+        priceNote = `Their page lists at ${hhmm(firstOpen.start_at)}: ${list(tickets)}${taxes}. These are not priced per person, so the total depends on the tickets you pick.`;
+      }
+    }
   }
   const sorted = day.availabilities
     .map((s, i) => {
@@ -143,13 +198,10 @@ export async function readFareharbor(op: FareharborOperator, product: Product, d
     offer: { id: String(product.id), name: product.title },
     available,
     times,
-    currency: from !== undefined ? (preview?.details?.currency ?? "EUR") : undefined,
-    priceNote:
-      from !== undefined
-        ? `From €${from} per person on their page${preview?.details?.prices_include_taxes ? ", taxes included" : ""}. The exact price for ${people} depends on ticket type and group size: it shows on their page before you pay.`
-        : opts.price === false || !anyOpen
-          ? undefined
-          : "Their page shows the price after you pick the tickets.",
+    pricePerPerson,
+    total,
+    currency: priceNote ? "EUR" : undefined,
+    priceNote: priceNote ?? (opts.price === false || !anyOpen ? undefined : "Their page shows the price after you pick the tickets."),
     otherFreeDates: [],
     sourceUrl: page,
     bookingUrl: first?.bookingUrl ?? page,

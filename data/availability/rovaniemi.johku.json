@@ -1,0 +1,333 @@
+{
+ "builtAt": "2026-12-04T10:04:10.974Z",
+ "operators": {
+  "door-reindeerfarmrovaniemi-fi": {
+   "doorId": "door-reindeerfarmrovaniemi-fi",
+   "name": "Reindeer Farm Porohaka",
+   "site": "reindeerfarmrovaniemi.fi",
+   "system": "johku",
+   "shop": "porohaka",
+   "origin": "https://porohaka.johku.com",
+   "channelSeenOn": "https://porohaka.johku.com/en_US",
+   "readAt": "2026-12-04T10:04:31.639Z",
+   "products": [
+    {
+     "id": 17,
+     "title": "Reindeer Farm Visit (2,5 h) including Snowmobile Sleigh Ride",
+     "fromPrice": 88,
+     "duration": null,
+     "path": "/en_US/activities/reindeer-farm-visit-3-h"
+    },
+    {
+     "id": 5,
+     "title": "Villa Vasa",
+     "fromPrice": 250,
+     "duration": null,
+     "path": "/en_US/accommodation/villavasa"
+    }
+   ]
+  },
+  "door-lupland-fi": {
+   "doorId": "door-lupland-fi",
+   "name": "Lupland",
+   "site": "lupland.fi",
+   "system": "johku",
+   "shop": "lupland",
+   "origin": "https://lupland.johku.com",
+   "channelSeenOn": "https://lupland.johku.com/en_US",
+   "readAt": "2026-12-04T10:07:00.815Z",
+   "products": [
+    {
+     "id": 68,
+     "title": "Aurora Activity Park from Rovaniemi",
+     "fromPrice": 199,
+     "duration": null,
+     "path": "/en_US/winter-and-spring-activities/lupland-aurora-activity-park-rovaniemi"
+    },
+    {
+     "id": 9,
+     "title": "Snowmobiling Adventure, 1h, at 13:00",
+     "fromPrice": 99,
+     "duration": null,
+     "path": "/en_US/winter-and-spring-activities/snowmobile-safari-1h"
+    },
+    {
+     "id": 31,
+     "title": "Ranua-Rovaniemi taxi transfer",
+     "fromPrice": 250,
+     "duration": null,
+     "path": "/en_US/taxi-ranua/ranua-rovaniemi-taxi"
+    },
+    {
+     "id": 30,
+     "title": "Rovaniemi-Ranua taxi transfer",
+     "fromPrice": 250,
+     "duration": null,
+     "path": "/en_US/taxi-ranua/rovaniemi-ranua-taxi"
+    },
+    {
+     "id": 38,
+     "title": "Ranua-Kittilä or Kittilä-Ranua taxi transfer",
+     "fromPrice": 450,
+     "duration": null,
+     "path": "/en_US/taxi-ranua/ranua-kittila-taxi"
+    },
+    {
+     "id": 106,
+     "title": "Lupland Aurora Lodge",
+     "fromPrice": 195,
+     "duration": null,
+     "path": "/en_US/accommodation-ranua/lupland-village"
+    },
+    {
+     "id": 94,
+     "title": "Lupland Summer Activity Park",
+     "fromPrice": 98,
+     "duration": null,
+     "path": "/en_US/kesa-ja-syysaktiviteetit/ranua-summer-activity-park"
+    },
+    {
+     "id": 20,
+     "title": "Guided canoeing trip, 3 hours",
+     "fromPrice": 90,
+     "duration": null,
+     "path": "/en_US/kesa-ja-syysaktiviteetit/opastettu-melontaretki-jarvelle-2-5h"
+    },
+    {
+     "id": 95,
+     "title": "Private Sauna & Swimming on a Lapland Wilderness Lake 5pm",
+     "fromPrice": 290,
+     "duration": null,
+     "path": "/en_US/kesa-ja-syysaktiviteetit/private-sauna-swimming"
+    },
+    {
+     "id": 63,
+     "title": "Experience Lapland Like a Local – 1-Day Lapland Adventure Package",
+     "fromPrice": 379,
+     "duration": null,
+     "path": "/en_US/packages/1-day-lapland"
+    },
+    {
+     "id": 7,
+     "title": "Lupland Activity Park",
+     "fromPrice": 119,
+     "duration": null,
+     "path": "/en_US/winter-and-spring-activities/lupland-activity-park"
+    },
+    {
+     "id": 39,
+     "title": "Lupland Aurora Activity Park",
+     "fromPrice": 159,
+     "duration": null,
+     "path": "/en_US/winter-and-spring-activities/lupland-aurora-activity-park"
+    },
+    {
+     "id": 67,
+     "title": "Lupland Activity Park from Rovaniemi",
+     "fromPrice": 159,
+     "duration": null,
+     "path": "/en_US/winter-and-spring-activities/lupland-activity-park-from-rovaniemi"
+    },
+    {
+     "id": 11,
+     "title": "Northern Lights hunting, 3-4h, at 20:00",
+     "fromPrice": 159,
+     "duration": null,
+     "path": "/en_US/winter-and-spring-activities/northern-lights-hunting"
+    },
+    {
+     "id": 12,
+     "title": "Extreme Northern Lights Hunting Expedition, 6-8h, at 7pm",
+     "fromPrice": 279,
+     "duration": null,
+     "path": "/en_US/winter-and-spring-activities/northern-lights-hunting-extreme"
+    },
+    {
+     "id": 88,
+     "title": "Northern lights snowmobile experience with dinner",
+     "fromPrice": 249,
+     "duration": null,
+     "path": "/en_US/winter-and-spring-activities/northern-lights-snowmobile"
+    },
+    {
+     "id": 10,
+     "title": "Snowmobiling Adventure, 2h, at 14:00",
+     "fromPrice": 159,
+     "duration": null,
+     "path": "/en_US/winter-and-spring-activities/snowmobile-safari-2h"
+    },
+    {
+     "id": 99,
+     "title": "Guided Snowmobile Safari, Ice Fishing & Campfire Dinner",
+     "fromPrice": 229,
+     "duration": null,
+     "path": "/en_US/winter-and-spring-activities/guided-snowmobile-ice-fishing"
+    },
+    {
+     "id": 5,
+     "title": "Guided snowshoeing 2,5h, at 10:00",
+     "fromPrice": 99,
+     "duration": null,
+     "path": "/en_US/winter-and-spring-activities/guided-snowshoeing"
+    },
+    {
+     "id": 34,
+     "title": "Private Sauna & Swimming Experience on a Lapland Wilderness Lake 5pm",
+     "fromPrice": 290,
+     "duration": null,
+     "path": "/en_US/winter-and-spring-activities/sauna-ice-bath"
+    },
+    {
+     "id": 17,
+     "title": "Campfire meal in connection with an activity",
+     "fromPrice": 30,
+     "duration": null,
+     "path": "/en_US/winter-and-spring-activities/campfire-dinner-with-activity"
+    },
+    {
+     "id": 13,
+     "title": "Scenic Expedition to Riisitunturi, 6h, at 10:00",
+     "fromPrice": 199,
+     "duration": null,
+     "path": "/en_US/winter-and-spring-activities/expedition-to-riisitunturi"
+    },
+    {
+     "id": 18,
+     "title": "Excursion to the icefalls in Korouoma 5h at 10:00",
+     "fromPrice": 199,
+     "duration": null,
+     "path": "/en_US/winter-and-spring-activities/icefalls-in-korouoma"
+    },
+    {
+     "id": 8,
+     "title": "Dinner excursion to the campfire, 2h, at 17:00",
+     "fromPrice": 89,
+     "duration": null,
+     "path": "/en_US/winter-and-spring-activities/campfire-dinner-excursion"
+    }
+   ]
+  },
+  "door-saunaborealis-fi": {
+   "doorId": "door-saunaborealis-fi",
+   "name": "Sauna Borealis",
+   "site": "saunaborealis.fi",
+   "system": "johku",
+   "shop": "saunaborealis",
+   "origin": "https://saunaborealis.johku.com",
+   "channelSeenOn": "https://saunaborealis.johku.com/en_US",
+   "readAt": "2026-12-04T10:07:15.672Z",
+   "products": [
+    {
+     "id": 6,
+     "title": "Winter Sauna & Spa",
+     "fromPrice": 325,
+     "duration": null,
+     "path": "/en_US/sauna/saunaelamys"
+    },
+    {
+     "id": 10,
+     "title": "Winter Sauna & Ice dip",
+     "fromPrice": 150,
+     "duration": null,
+     "path": "/en_US/sauna/saunaelamys-2"
+    }
+   ]
+  },
+  "door-olleroecolodge-com": {
+   "doorId": "door-olleroecolodge-com",
+   "name": "Ollero Eco Lodge",
+   "site": "olleroecolodge.com",
+   "system": "johku",
+   "shop": "olleroecolodge",
+   "origin": "https://olleroecolodge.johku.com",
+   "channelSeenOn": "https://olleroecolodge.johku.com/en_US",
+   "readAt": "2026-12-04T10:08:38.918Z",
+   "products": [
+    {
+     "id": 8,
+     "title": "Book your stay",
+     "fromPrice": 280,
+     "duration": null,
+     "path": "/en_US/accommodation/book"
+    },
+    {
+     "id": 6,
+     "title": "Igloo",
+     "fromPrice": null,
+     "duration": null,
+     "path": "/en_US/accommodation/igloo"
+    },
+    {
+     "id": 7,
+     "title": "Sleeping Cabin",
+     "fromPrice": null,
+     "duration": null,
+     "path": "/en_US/accommodation/sleepingcabin"
+    },
+    {
+     "id": 12,
+     "title": "Arctic Night Snowshoe Journey",
+     "fromPrice": 50,
+     "duration": null,
+     "path": "/en_US/activities/snowshoejourney"
+    },
+    {
+     "id": 34,
+     "title": "Fat Bikes",
+     "fromPrice": 60,
+     "duration": null,
+     "path": "/en_US/activities/fat-bikes"
+    },
+    {
+     "id": 33,
+     "title": "Panorama Sauna and Jacuzzi",
+     "fromPrice": 250,
+     "duration": null,
+     "path": "/en_US/activities/panorama-sauna-jacuzzi"
+    },
+    {
+     "id": 24,
+     "title": "Aurora Hunting",
+     "fromPrice": null,
+     "duration": null,
+     "path": "/en_US/free-activities/aurora-hunting"
+    },
+    {
+     "id": 30,
+     "title": "Canoeing",
+     "fromPrice": null,
+     "duration": null,
+     "path": "/en_US/free-activities/canoeing"
+    },
+    {
+     "id": 22,
+     "title": "Forest Walk",
+     "fromPrice": null,
+     "duration": null,
+     "path": "/en_US/free-activities/forestwalk"
+    },
+    {
+     "id": 23,
+     "title": "Sledding Hill",
+     "fromPrice": null,
+     "duration": null,
+     "path": "/en_US/free-activities/sledding-hill"
+    },
+    {
+     "id": 10,
+     "title": "Santa Claus Visit",
+     "fromPrice": 300,
+     "duration": null,
+     "path": "/en_US/activities/santaclausvisit"
+    },
+    {
+     "id": 11,
+     "title": "Smoke Sauna",
+     "fromPrice": 400,
+     "duration": null,
+     "path": "/en_US/activities/smokesauna"
+    }
+   ]
+  }
+ }
+}

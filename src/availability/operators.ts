@@ -1,26 +1,33 @@
 import bokun from "../../data/availability/rovaniemi.bokun.json";
 import fareharbor from "../../data/availability/rovaniemi.fareharbor.json";
+import johku from "../../data/availability/rovaniemi.johku.json";
 
 // Which booking system an operator uses and what it sells there. Built by scripts/availability/build-bokun.mjs
 // from the operator's own widget. When engine1's data/towns/rovaniemi.engines.json lands, it joins here.
-export type Product = { id: number; title: string; fromPrice: number | null; duration: string | null };
+export type Product = { id: number; title: string; fromPrice: number | null; duration: string | null; path?: string };
 type Base = { doorId: string; name: string; site: string; channelSeenOn: string; products: Product[] };
 export type BokunOperator = Base & { system: "bokun"; channel: string; vendorId: number; vendorName?: string };
 export type FareharborOperator = Base & { system: "fareharbor"; shortname: string };
-export type Operator = BokunOperator | FareharborOperator;
+// shortname repeats shop: code in other folders reads it on every operator that is not on Bokun.
+export type JohkuOperator = Base & { system: "johku"; shop: string; origin: string; shortname: string };
+export type Operator = BokunOperator | FareharborOperator | JohkuOperator;
 
 // Some operators also run tours in other resorts. This town's list leaves those out.
 const OTHER_TOWN = /(?<!\p{L})(levi|ylläs|yllas|saariselkä|saariselka|pyhä|pyha|luosto|ruka|kuusamo|helsinki|inari|kemi|ivalo|kittilä)(?!\p{L})/iu;
 
+const STAY = /villa|lodge|book your stay|igloo|cabin|accommodation|taxi|transfer/i;
+
 // A business found with both systems is read through Bokun.
 const ALL: Record<string, Operator> = {
+  ...Object.fromEntries(Object.entries((johku as unknown as { operators: Record<string, JohkuOperator> }).operators).map(([id, op]) => [id, { ...op, shortname: op.shop }])),
   ...(fareharbor as unknown as { operators: Record<string, Operator> }).operators,
   ...(bokun as unknown as { operators: Record<string, Operator> }).operators,
 };
 const OPERATORS: Record<string, Operator> = Object.fromEntries(
   Object.entries(ALL).map(([id, op]) => [
     id,
-    { ...op, products: op.products.filter((p) => !OTHER_TOWN.test(p.title)) },
+    // The Johku reader knows things sold by the hour. Nights in a villa or an igloo are sold another way.
+    { ...op, products: op.products.filter((p) => !OTHER_TOWN.test(p.title) && !(op.system === "johku" && STAY.test(p.title))) },
   ]),
 );
 

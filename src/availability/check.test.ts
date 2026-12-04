@@ -164,7 +164,15 @@ test("picks the plain tour for the traveller's words, and leaves other towns out
   assert.ok(op.products.every((p) => !/\bLevi\b|Ylläs|Saariselkä/.test(p.title)));
 });
 
-test("FareHarbor: times, seats of the first open time, a link that opens that time, and a from price that is not passed off as the total", async () => {
+// What FareHarbor's own page reads for one time: the time itself (seats, ticket types), which price list applies, the prices.
+const fhPage = (url: string, seats: number | null, tickets: [number, string, number][]) => {
+  if (url.includes("/effective-sheets/")) return Response.json({ effective_sheets: { total_sheet: { pk: 5 } } });
+  if (url.includes("/total-sheets/5/pricing/"))
+    return Response.json({ price_previews: { details: { include_taxes: true }, customer_types: tickets.map(([pk, , cents]) => ({ customer_type_rate: pk, total: cents, booking_fee: 0 })) } });
+  return Response.json({ availability: { bookable_capacity: seats, customer_type_rates: tickets.map(([pk, name]) => ({ pk, customer_prototype: { display_name: name, note: name === "Child" ? "Ages 3-12" : "" } })) } });
+};
+
+test("FareHarbor: times, seats, a link that opens that time, and the exact total for the group from the prices their page lists", async () => {
   const { d, calls } = deps([]);
   d.bokun.fetch = (async (url: string, init?: RequestInit) => {
     calls.push({ url, method: init?.method ?? "GET" });
@@ -176,7 +184,7 @@ test("FareHarbor: times, seats of the first open time, a link that opens that ti
           { pk: 13, start_at: "2026-12-06T15:00:00", is_bookable: true, is_bookable_only_by_phone: true },
         ],
       });
-    return Response.json({ items: [{ id: 748241, price: { low: 18500 } }], details: { currency: "EUR", currency_decimal_places: 2, prices_include_taxes: true } });
+    return fhPage(url, 6, [[91, "Adult", 18500], [92, "Child", 14500]]);
   }) as typeof fetch;
   const r = await checkAvailability({ businessId: "door-arcticattitude-com", date: "2026-12-06", people: 2, offer: "5km husky sledding tour" }, d);
   assert.equal(r.status, "done");
@@ -186,10 +194,24 @@ test("FareHarbor: times, seats of the first open time, a link that opens that ti
   assert.equal(r.times[0].seatsLeft, 6);
   assert.equal(r.bookingUrl, "https://fareharbor.com/embeds/book/arcticattitude/items/748241/availability/11/book/?full-items=yes");
   assert.match(r.bookingUrlOpens!, /already on 2026-12-06 at 08:45/);
+  assert.deepEqual([r.pricePerPerson, r.total], [185, 370]);
+  assert.match(r.priceNote!, /Price for 2 x Adult at 08:45, as their page lists it, taxes and fees included\. Other ticket types on their page: Child \(Ages 3-12\) €145/);
+  assert.equal(calls.length, 4);
+  for (const c of calls) {
+    assert.equal(c.method, "GET");
+    assert.ok(!/cart|\/book\/|bookings|queuing/.test(c.url));
+  }
+});
+
+test("FareHarbor: a ticket sold per group or per sled gets no total, the page's prices are quoted as they are", async () => {
+  const { d } = deps([]);
+  d.bokun.fetch = (async (url: string) => {
+    if (url.includes("/availabilities/date/")) return Response.json({ availabilities: [{ pk: 11, start_at: "2026-12-06T10:00:00", approximate_available_capacity: 4, is_bookable: true }] });
+    return fhPage(url, 4, [[91, "Private tour", 60000]]);
+  }) as typeof fetch;
+  const r = await checkAvailability({ businessId: "door-arcticattitude-com", date: "2026-12-06", people: 2, offer: "5km husky sledding tour" }, d);
   assert.equal(r.total, undefined);
-  assert.match(r.priceNote!, /From €185 per person/);
-  assert.equal(calls.length, 2);
-  for (const c of calls) assert.equal(c.method, "GET");
+  assert.match(r.priceNote!, /Their page lists at 10:00: Private tour €600.*not priced per person/);
 });
 
 test("FareHarbor: a group is told free only where the seats were read", async () => {
@@ -216,13 +238,49 @@ test("FareHarbor: 0 seats in the day list of an open time means not shown, so th
   d.bokun.fetch = (async (url: string) => {
     calls.push({ url, method: "GET" });
     if (url.includes("/availabilities/date/")) return Response.json({ availabilities: [{ pk: 11, start_at: "2026-12-06T10:00:00", approximate_available_capacity: 0, is_bookable: true }] });
-    if (url.includes("/availabilities/11/")) return Response.json({ availability: { bookable_capacity: 8 } });
-    return Response.json({ items: [] });
+    return fhPage(url, 8, []);
   }) as typeof fetch;
   const r = await checkAvailability({ businessId: "door-arcticattitude-com", date: "2026-12-06", people: 2, offer: "5km husky sledding tour" }, d);
   assert.equal(r.available, true);
   assert.equal(r.times[0].seatsLeft, 8);
   assert.doesNotMatch(r.note, /only 0 left/);
+});
+
+test("Johku: the three reads its own page makes, all GET, with times and the exact total for the group", async () => {
+  const { d, calls } = deps([]);
+  d.bokun.fetch = (async (url: string, init?: RequestInit) => {
+    calls.push({ url, method: init?.method ?? "GET" });
+    if (url.includes("/availabledates/")) return Response.json([[15, -1], [16, 0], [17, -1]]);
+    if (url.includes("/availabletimes/")) return Response.json({ starttimes: ["11.00"], endtimes: { "11.00": ["13.30"] } });
+    return Response.json({ prices: { pricetiers: [{ id: 1, name: "Adult", price: "95" }, { id: 2, name: "Children (5-14)", price: "80" }] }, finalpricetotal: 190 });
+  }) as typeof fetch;
+  const r = await checkAvailability({ businessId: "door-reindeerfarmrovaniemi-fi", date: "2026-12-16", people: 2, offer: "reindeer farm visit" }, d);
+  assert.equal(r.status, "done");
+  assert.equal(r.system, "Johku");
+  assert.equal(r.available, true);
+  assert.deepEqual(r.times.map((t) => t.time), ["11:00"]);
+  assert.deepEqual([r.pricePerPerson, r.total], [95, 190]);
+  assert.equal(calls.length, 3);
+  assert.match(calls[1].url, /availabletimes\/2026-12-16\.json\?count=2/);
+  // 16 December 00:00 in Finland.
+  assert.match(calls[2].url, /fullprices\.json\?date=1797372000&starttime=11\.00&endtime=13\.30&.*reservation_count=2&pricetier_1=2/);
+  for (const c of calls) {
+    assert.equal(c.method, "GET");
+    assert.ok(!/cart|reserv(e|ation)\b|order|checkout/i.test(c.url.replace("reservation_count", "")));
+  }
+});
+
+test("Johku: a day the calendar does not let you pick is not free, and the open days of the month are named", async () => {
+  const { d, calls } = deps([]);
+  d.bokun.fetch = (async (url: string) => {
+    calls.push({ url, method: "GET" });
+    return Response.json([[15, -1], [16, 0], [17, -1]]);
+  }) as typeof fetch;
+  d.now = () => new Date("2026-12-04T10:00:07Z");
+  const r = await checkAvailability({ businessId: "door-reindeerfarmrovaniemi-fi", date: "2026-12-15", people: 2, offer: "reindeer farm visit" }, d);
+  assert.equal(r.available, false);
+  assert.deepEqual(r.otherFreeDates, ["2026-12-16"]);
+  assert.match(r.note, /2026-12-16 open for 2/);
 });
 
 test("a refusal from their booking system does not start a browser", async () => {

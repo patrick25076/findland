@@ -5,6 +5,7 @@ import type { Door } from "@/contracts/door";
 import { findAlternatives } from "@/availability/alternatives";
 import { bokunPage, readBokun, type BokunDeps, type BokunRead } from "@/availability/bokun";
 import { fareharborPage, readFareharbor } from "@/availability/fareharbor";
+import { johkuPage, readJohku } from "@/availability/johku";
 import { sharedLimitStore, takeDailyCheck, waitForSite, type LimitStore } from "@/availability/limits";
 import { offerList, operatorFor, pickProduct, type Operator, type Product } from "@/availability/operators";
 import { appUrl } from "@/owner-channel/form/boat-channel";
@@ -28,13 +29,14 @@ export const CheckIdInput = z.object({ checkId: z.string().min(1).describe("chec
 
 export const CACHE_SECONDS = 15 * 60;
 // An answer should be back within 8 seconds: reads of other tours start only while there is time left.
-const ANSWER_MS = 7_500;
+const ANSWER_MS = 7_800;
 // A browser visit is cut off after 2 minutes. A "checking" answer older than that is dropped, so it cannot hang.
 export const PENDING_SECONDS = 150;
-const SYSTEM_NAME = { bokun: "Bokun", fareharbor: "FareHarbor" } as const;
+const SYSTEM_NAME = { bokun: "Bokun", fareharbor: "FareHarbor", johku: "Johku" } as const;
 
 /** The operator's own booking page for one tour, nothing filled in. */
-const tourPage = (op: Operator, product: Product) => (op.system === "bokun" ? bokunPage(op, product.id) : fareharborPage(op, product.id));
+const tourPage = (op: Operator, product: Product) =>
+  op.system === "bokun" ? bokunPage(op, product.id) : op.system === "fareharbor" ? fareharborPage(op, product.id) : johkuPage(op, product);
 
 export type CheckDeps = {
   getDoor(id: string): Promise<Door | null>;
@@ -107,6 +109,7 @@ export async function checkAvailability(input: z.infer<typeof CheckInput>, deps:
   }
 
   const checkId = checkIdFor(businessId, String(product.id), date, people);
+  const reader: BokunDeps = { ...deps.bokun, timeLeft: () => ANSWER_MS - (deps.now().getTime() - started) };
   const hit = await cached(deps.store, checkId);
   if (hit && hit.status === "checking") return hit;
   if (hit && hit.status === "done" && !(input.useBrowser && !hit.screenshotUrl)) return { ...hit, fromCache: true, seconds: (deps.now().getTime() - started) / 1000 };
@@ -148,7 +151,12 @@ export async function checkAvailability(input: z.infer<typeof CheckInput>, deps:
   }
 
   try {
-    const read = op.system === "bokun" ? await readBokun(op, product, date, people, deps.bokun) : await readFareharbor(op, product, date, people, deps.bokun);
+    const read =
+      op.system === "bokun"
+        ? await readBokun(op, product, date, people, reader)
+        : op.system === "fareharbor"
+          ? await readFareharbor(op, product, date, people, reader)
+          : await readJohku(op, product, date, people, reader);
     const done = (base: typeof common, r: BokunRead): Availability => ({
       ...base,
       status: "done",
@@ -179,7 +187,7 @@ export async function checkAvailability(input: z.infer<typeof CheckInput>, deps:
     if (read.available === false) {
       // No room: in the same answer, the next two days and this operator's other tours of the same kind.
       const alt = await findAlternatives(op, product, date, people, read, {
-        reader: deps.bokun,
+        reader,
         timeLeft: () => ANSWER_MS - (deps.now().getTime() - started),
         takeCheck: () => takeDailyCheck(deps.store, undefined, deps.now().getTime()),
         onRead: async (p, r) => {

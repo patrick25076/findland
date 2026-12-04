@@ -51,6 +51,8 @@ export type BokunDeps = {
   fetch: typeof fetch;
   /** Waits for this site's turn: one request every 2 seconds. */
   gate(site: string): Promise<unknown>;
+  /** Milliseconds left for this answer, when the caller keeps a clock. */
+  timeLeft?(): number;
   /** Keeps a tour's fixed facts (ticket types, rates) for a day, so the next read is one request. */
   cache?: { getCached(key: string): Promise<string | null>; setCached(key: string, value: string, seconds: number): Promise<void> };
 };
@@ -65,7 +67,7 @@ export type BokunRead = {
   priceNote?: string;
   otherFreeDates: string[];
   /** Every day their calendar showed, with the times that have room. */
-  days?: { date: string; times: string[]; total?: number }[];
+  days?: { date: string; times: string[]; total?: number; open?: boolean }[];
   sourceUrl: string;
   bookingUrl: string;
   bookingUrlOpens?: string;
