@@ -10,7 +10,7 @@ import { planArgsFor } from "@/recommend/for-traveller";
 import { recommend } from "@/recommend/recommend";
 import { stageOnCache } from "@/safe/stage-calls";
 
-const offCache = { getCached: async () => null, setCached: async () => {} };
+const offCache: ReturnType<typeof stageOnCache> = { getCached: async () => null, setCached: async () => {} };
 async function services(cache = offCache) {
   const store = new FakeStore();
   await store.saveDoor(huskyDoorFixed());
@@ -46,7 +46,8 @@ test("find_businesses with a traveller: five real businesses, one per operator, 
 });
 
 test("plan_weekend takes people, children, interests and budget from traveller, and what was set by hand wins", () => {
-  const a = planArgsFor({ arrival: "2026-12-05", departure: "2026-12-07", traveller: { adults: 2, children: [4, 9], budget: 90, interests: ["husky"] } });
+  const stay: { arrival: string; departure: string; people?: number; traveller?: Parameters<typeof planArgsFor>[0]["traveller"] } = { arrival: "2026-12-05", departure: "2026-12-07", traveller: { adults: 2, children: [4, 9], budget: 90, interests: ["husky"] } };
+  const a = planArgsFor(stay);
   assert.deepEqual(a, { arrival: "2026-12-05", departure: "2026-12-07", people: 4, childAges: [4, 9], interests: ["husky"], budget: "low" });
   const b = planArgsFor({ people: 6, budget: "high" as const, traveller: { adults: 2, budget: "low" } });
   assert.deepEqual(b, { people: 6, budget: "high", childAges: undefined, interests: undefined });
