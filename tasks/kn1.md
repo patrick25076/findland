@@ -1,5 +1,5 @@
 owner: Patrick agent kn1
-status: doing
+status: done
 folders: src/keenable, src/find, src/tags, src/openai, src/doors/keenable-door-builder.ts, src/town/rate-limit.ts, scripts/keenable, data/towns/rovaniemi.tags.json, src/app/api/mcp/tools.ts (one block), src/app/stats/route.ts (one block), tasks/kn1.md, tasks/NOTE-for-mcp-server-kn1.md
 on the demo path: step 2 (find_businesses), plus the connector answers strangers get on the train
 
@@ -247,4 +247,17 @@ Nothing new is needed on Vercel for what shipped.
 3. Whether to spend the next hour on per tour tags (better price and age filters) or on more towns.
 
 ## Result
-(filled after the live check)
+
+Shipped in three ships: cf12498 (step 1), 8a4a699 (step 2), 1ffd7c8 (steps 3 and 4).
+
+Live checks after the deploy of 1ffd7c8:
+- https://findland.app/api/mcp, the five queries (`scripts/keenable/find-check.mts`): the same answers as
+  the "after" column above. Restaurant search: 5 restaurants in 989 ms. Free outdoor: 0 businesses and 5 free
+  public places in 454 ms. Husky with pickup for a 4 year old: demo farm, then 4 operators with pickup stated.
+- The public connector https://mcp.findland.app/mcp, "restaurant with reindeer near the centre": Arctic
+  Restaurant, Monte Rosa (sautéed reindeer, 33 euro), Rakas Restaurant, and two more restaurants. No farms.
+  So strangers on the train get the fix now. The connector does not pass `tags` or `filterNote` on yet.
+- https://findland.app/stats shows the block "Read with Keenable, every business classified": 1,545 pages,
+  743 of 846 businesses, 2,668 facts, 1,738 answers thrown away, 694 decided by OpenAI.
+
+Nothing is faked. Nothing was sent to any business: pages were only read, through Keenable.
