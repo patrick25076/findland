@@ -1,4 +1,7 @@
 import { Keenable, type Page, type SearchResult } from "keenable";
+import { limitKeenable } from "@/keenable/limit";
+
+limitKeenable();
 
 const TIMEOUT_MS = 20_000;
 

@@ -2,7 +2,7 @@ import type { Page } from "keenable";
 import { DoorSchema, type BookingMethod, type Door, type Offer } from "@/contracts/door";
 import type { DoorBuilder } from "@/contracts/door-builder";
 import type { Fact } from "@/contracts/fact";
-import { fetchWithSchema, search } from "@/keenable/client";
+import { cleanUrls, fetchWithSchema, search } from "@/keenable/client";
 import { withRegistered } from "@/register/registered-fact";
 
 const NOT_OWN_SITE = [
@@ -16,6 +16,11 @@ const NOT_OWN_SITE = [
 ];
 
 const LEGAL_PAGE = /(privacy|tietosuoja|terms|ehdot|cookie|evaste|gdpr|rekisteriseloste)/i;
+
+const NO_FACTS_PAGE = /(privacy|tietosuoja|cookie|evaste|gdpr|rekisteriseloste|\/apply|careers|rekry)/i;
+const MAX_PAGES = 5;
+const ENOUGH = 3;
+const GRACE_MS = 400;
 
 const BOOKING_METHODS = ["phone", "email", "form", "online", "unknown"] as const;
 
@@ -138,32 +143,46 @@ export class KeenableDoorBuilder implements DoorBuilder {
       sites.push(r.url);
       if (sites.length >= max) break;
     }
-    // Side by side, each start 300 ms after the last to stay under Keenable's rate limit.
-    const built = await Promise.all(
-      sites.map(async (site, i) => {
-        await sleep(i * 300);
+    // Side by side. The one gate in src/keenable/limit.ts keeps the whole process under KEENABLE_RPS.
+    // The slowest site used to set the time for all. Now the answer goes out once ENOUGH businesses are
+    // built, plus a short wait for any that are nearly done. Search order is kept.
+    const built: (Door | null | undefined)[] = sites.map(() => undefined);
+    const inOrder = () => built.filter((d): d is Door => Boolean(d));
+    return new Promise<Door[]>((resolve) => {
+      let timer: ReturnType<typeof setTimeout> | undefined;
+      if (sites.length === 0) resolve([]);
+      sites.forEach(async (site, i) => {
         try {
-          return await this.buildFromSite(site);
+          built[i] = await this.buildFromSite(site);
         } catch (err) {
+          built[i] = null;
           console.log(`[door] skipped ${site}: ${(err as Error).message}`);
-          return null;
         }
-      }),
-    );
-    return built.filter((d): d is Door => d !== null);
+        if (built.every((d) => d !== undefined)) {
+          clearTimeout(timer);
+          resolve(inOrder());
+        } else if (inOrder().length >= ENOUGH && !timer) {
+          timer = setTimeout(() => resolve(inOrder()), GRACE_MS);
+        }
+      });
+    });
   }
 
   async buildFromSite(foundUrl: string): Promise<Door> {
     const origin = new URL(foundUrl).origin;
     const domain = hostOf(foundUrl);
-    const [contact, prices] = await Promise.all([
-      search("contact phone email address yhteystiedot puhelin", { site: domain, maxResults: 3 }),
-      search("prices services tours book hinnasto palvelut varaa", { site: domain, maxResults: 3 }),
-    ]);
-    // Order sets which page wins a field: found page, home, contact pages, then price pages.
-    const urls = [foundUrl, origin, ...contact.map((r) => r.url), ...prices.map((r) => r.url)]
-      .filter((u) => hostOf(u) === domain)
-      .slice(0, 8);
+    // One search inside the site, not two: five sites at once used to send 11 requests in the first second
+    // and hit the limit every time, which cost a full second of waiting.
+    const inside = await search("prices tours services book contact phone hinnasto palvelut varaa yhteystiedot", {
+      site: domain,
+      maxResults: 6,
+    });
+    // Order sets which page wins a field: found page, home, then the pages the site search found.
+    // Keenable's model reads each page against the schema and the slowest page sets the time. Five pages that
+    // can hold facts beat eight with privacy and cookie pages among them (measured in tasks/kn1.md).
+    const urls = cleanUrls([foundUrl, origin, ...inside.map((r) => r.url)])
+      .filter((u) => hostOf(u) === domain && !NO_FACTS_PAGE.test(u))
+      .slice(0, MAX_PAGES);
 
     let pages = usable(await fetchWithSchema(urls, SCHEMA));
     if (pages.length === 0) {
