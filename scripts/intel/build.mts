@@ -13,7 +13,7 @@ const arg = (name: string, fallback: number) => {
   return i > 0 ? Number(process.argv[i + 1]) : fallback;
 };
 const JOIN = arg("join", 0.86); // cosine at or above this: the same tip
-const JOIN_HARM = 0.62; // looser, only to ask "do two sites make the same serious claim about this business"
+const JOIN_HARM = 0.75; // a little looser than a join, only to ask "do two separate sites make the same serious claim about this business"
 
 type Page = { url: string; title: string; publishedAt?: string; acquiredAt?: string; readAt: string; lang: string; ok: boolean; content: string };
 type Source = { url: string; site: string; title: string; kind: string; lang: string; date?: string; dateIs?: "experience" | "page"; readAt: string; quote?: string };
@@ -82,6 +82,7 @@ function gramSet(text: string, n: number) {
 const COPY_RUN = 9; // nine words in a row that are also on the page: not our own words
 const PERSONAL = /\bu\/\w|(^|\s)@\w{3,}|\b(reviewer|user|blogger|author|guide|host|driver|owner) (named|called) |\b(Mr|Mrs|Ms|Dr)\.? [A-Z]/;
 const SERIOUS = /\b(unsafe|dangerous|injur\w*|accident|crash\w*|broken (rib|bone|arm|leg)\w*|hospital|scam\w*|fraud\w*|cheat\w*|stole\w*|theft|dishonest|lied|lying|rip-?off|abus\w*|cruel\w*|mistreat\w*|neglect\w*|starv\w*|malnourish\w*|beaten|beat the|illegal\w*|expired|food poisoning|harass\w*|racis\w*|assault\w*|drunk)\b/i;
+const NOT_A_TRAVELLER = /\b(former|ex|current)[- ](worker|employee|guide|staff)|\b(worker|employee|staff member|insider|competitor)s? (alleged|claimed|said|says|reported)|who (said they )?worked (for|at)|rumou?r|heard that\b/i;
 const cleanDate = (s: string | undefined): string | undefined => {
   const m = (s ?? "").match(/^(\d{4})(-\d{2})?(-\d{2})?/);
   if (!m) return undefined;
@@ -155,7 +156,7 @@ for (const f of listJson(join(CACHE, "extract"))) {
       doorId: door?.id,
       sentiment: t.sentiment as Raw["sentiment"],
       // The model marks serious claims. Words like these mark one too, in case the model missed it.
-      harm: !t.operator.trim() ? "none" : t.harm !== "none" ? t.harm : t.sentiment === "warning" && SERIOUS.test(text) ? "other_serious" : "none",
+      harm: !t.operator.trim() ? "none" : t.harm !== "none" ? t.harm : t.sentiment === "warning" && (SERIOUS.test(text) || NOT_A_TRAVELLER.test(text)) ? "other_serious" : "none",
       keywords: t.keywords.map((k) => k.toLowerCase().trim()).filter((k) => k.length > 1 && k.length < 30).slice(0, 6),
       source: {
         url: page.url,
@@ -268,7 +269,14 @@ for (const g of groups) {
     continue;
   }
   // Other pages that make a like claim about the same business, on another site.
-  const like = (seriousOf.get(lead.opKey) ?? []).filter((i) => cos(vec[g.lead], vec[i]) >= JOIN_HARM);
+  const harm = raw[g.members.find((i) => raw[i].harm !== "none")!].harm;
+  // Not a traveller's own experience (a worker, a competitor, hearsay): never shown, however many pages repeat it.
+  if (g.members.some((i) => NOT_A_TRAVELLER.test(raw[i].text))) {
+    drop("serious claim about a named business that is not a traveller's own experience", g.members.length);
+    continue;
+  }
+  // The same kind of harm, said in nearly the same way, about the same business, on another site.
+  const like = (seriousOf.get(lead.opKey) ?? []).filter((i) => raw[i].harm === harm && !NOT_A_TRAVELLER.test(raw[i].text) && cos(vec[g.lead], vec[i]) >= JOIN_HARM);
   if (sitesOf([...g.members, ...like]).size >= 2) {
     const members = [...new Set([...g.members, ...like])];
     if (keptGroups.some((k) => k.someReport && k.members.some((m) => members.includes(m)))) continue; // already shown once
