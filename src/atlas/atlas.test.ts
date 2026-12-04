@@ -8,7 +8,7 @@ import { feelsLike, parseForecast, wearLine } from "@/atlas/conditions";
 import { getThere, pickFlights } from "@/atlas/get-there";
 import { parseTrains, stationFor } from "@/atlas/ground";
 import { KiwiStop, type KiwiAnswer } from "@/atlas/kiwi";
-import { catalogue, pick, planWeekend, shortlist, tripDays } from "@/atlas/plan";
+import { catalogue, pick, planWeekend, shortlist, travelEstimate, tripDays } from "@/atlas/plan";
 import { daylight } from "@/atlas/sun";
 import { parseListings } from "@/atlas/wikivoyage";
 import type { Availability } from "@/contracts/availability";
@@ -136,4 +136,32 @@ test("plan_weekend: every line has a source, a checked line says free, the rest 
 test("plan_weekend: refuses a past arrival and a stay over 7 days", async () => {
   assert.ok("error" in (await planWeekend({ arrival: "2026-12-01", departure: "2026-12-03" }, { now: () => NOW })));
   assert.ok("error" in (await planWeekend({ arrival: "2026-12-05", departure: "2026-12-20" }, { now: () => NOW })));
+});
+
+test("travel: an estimate from the straight line, and a step too far to walk is flagged for a visitor with no car", async () => {
+  assert.deepEqual(travelEstimate(1), { straightLineKm: 1, estimatedKm: 1.4, onFootMinutes: 19, byCarMinutes: 7 });
+  assert.deepEqual(travelEstimate(6.8), { straightLineKm: 6.8, estimatedKm: 9.5, onFootMinutes: undefined, byCarMinutes: 21 });
+  const deps = {
+    now: () => NOW,
+    board: async () => null,
+    refresh: async () => null,
+    check: async () => { throw new Error("not used"); },
+    aurora: async () => ({ error: "not used in this test" }),
+    conditions: async () => ({ error: "not used in this test" }),
+    guide: async () => ({ listings: parseListings("* {{see\n| name=Santa Claus Village | hours=All year | lat=66.5436 | long=25.8473\n| content=Santa.\n}}\n* {{eat\n| name=Roka | hours=Daily 11:00–22:00 | lat=66.5035 | long=25.7300\n| content=Bistro.\n}}\n"), readAt: "2026-12-04T08:00:00.000Z", live: false }),
+    town: async () => ({ doors: [], centre: null }),
+    later: () => {},
+  };
+  const stay = { arrival: "2026-12-05T08:00", departure: "2026-12-05T23:00", people: 2, interests: ["santa"], budget: "low" as const };
+  const onFoot = await planWeekend(stay, deps);
+  assert.ok(!("error" in onFoot));
+  const village = onFoot.days[0].lines.find((l) => /Santa Claus Village/.test(l.what))!;
+  assert.equal(village.travel!.needsCarOrRide, true);
+  assert.match(village.travel!.line, /^From the town centre: about 9\.\d km \(6\.\d km in a straight line\), too far to walk in winter/);
+  assert.equal(onFoot.gettingAround.stepsThatNeedACarOrARide.length >= 1, true);
+  assert.ok(onFoot.assumed.some((a) => /assumes you have none/.test(a)));
+  const byCar = await planWeekend({ ...stay, hasCar: true }, deps);
+  assert.ok(!("error" in byCar));
+  assert.equal(byCar.days[0].lines.find((l) => /Santa Claus Village/.test(l.what))!.travel!.needsCarOrRide, false);
+  assert.deepEqual(byCar.gettingAround.stepsThatNeedACarOrARide, []);
 });

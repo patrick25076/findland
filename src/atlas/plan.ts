@@ -31,6 +31,7 @@ export const PlanInput = z.object({
     .optional()
     .describe('What they want, most wanted first, e.g. ["husky", "northern lights", "snowmobile", "reindeer", "santa", "sauna", "ice fishing", "snowshoe", "museum", "photography"]'),
   budget: z.enum(["low", "mid", "high"]).optional().describe("low: few paid things and the cheaper ones. mid: default. high: the dearer ones, private tours allowed"),
+  hasCar: z.boolean().optional().describe("true when the visitor has a car in Rovaniemi. Default: no car, and every step that is too far to walk is flagged"),
 });
 export type PlanArgs = z.infer<typeof PlanInput>;
 
@@ -259,6 +260,10 @@ type Line = {
   availability: { status: "free" | "full" | "not checked"; line: string; freeTimes?: string[]; readAt?: string };
   /** For sights and places to eat: what our sources say about the hours on that day. */
   opening?: { status: "open" | "open, times not stated" | "hours not checked"; line: string; sources: HoursSource[] };
+  /** Where the line is, when our data has a point for it. */
+  where?: { lat: number; lng: number; basis: string };
+  /** The way here from the line before (or from the town centre): an estimate from the straight line, not a route. */
+  travel?: { from: string; straightLineKm: number; estimatedKm: number; onFootMinutes?: number; byCarMinutes: number; needsCarOrRide: boolean; line: string };
   bookingUrl?: string;
   bookingUrlOpens?: string;
   notes: string[];
@@ -307,6 +312,19 @@ const defaults = (): PlanDeps => ({
   guide: rovaniemiGuide,
   town: () => readTown("rovaniemi"),
 });
+
+// Travel between two lines is an estimate, and the answer says so: the straight line times 1.4 for the
+// roads, 4.5 km/h on foot on winter paths, 35 km/h by car plus 5 minutes to park and walk in.
+export const TRAVEL = { roadFactor: 1.4, walkKmh: 4.5, carKmh: 35, carExtraMinutes: 5, walkMaxKm: 2.5, farKm: 12 };
+export function travelEstimate(straightKm: number) {
+  const estimatedKm = Math.round(straightKm * TRAVEL.roadFactor * 10) / 10;
+  return {
+    straightLineKm: Math.round(straightKm * 10) / 10,
+    estimatedKm,
+    onFootMinutes: estimatedKm <= TRAVEL.walkMaxKm ? Math.max(1, Math.round((estimatedKm / TRAVEL.walkKmh) * 60)) : undefined,
+    byCarMinutes: Math.round((estimatedKm / TRAVEL.carKmh) * 60) + TRAVEL.carExtraMinutes,
+  };
+}
 
 const CHANCE_RANK = ["unknown", "none", "very low", "low", "fair", "good", "very good"];
 const plainName = (s: string) => s.toLowerCase().normalize("NFD").replace(/[^a-z0-9]/g, "");
@@ -577,6 +595,7 @@ export async function planWeekend(input: PlanArgs, deps: Partial<PlanDeps> = {})
           ? { status: "free", line: `Room for ${people} on ${w.date}${usable.length ? ` at ${usable.slice(0, 6).join(", ")}` : ""}.${readLine || " Read from the operator's booking system."} Nothing is held: it can sell out.`, freeTimes: usable.slice(0, 8), readAt: a.readAt }
           : { status: "full", line: a.note, readAt: a.readAt }
         : { status: "not checked", line: !c.live ? "We cannot read this operator's calendar. Look at the date on its own page." : usableBoard ? "This tour's calendar is not among those we read ahead of time. Call check_availability with this doorId, date and people." : "The operator's calendar was not read in time for this answer. Call plan_weekend again in 20 seconds, or check_availability with this doorId, date and people." },
+      where: door?.lat !== undefined && door?.lng !== undefined ? { lat: door.lat, lng: door.lng, basis: "The operator's address in Findland's data. The tour may start somewhere else or include a pickup: not checked." } : undefined,
       bookingUrl: a?.bookingUrl ?? engine.bookUrl ?? door?.website ?? c.sourceUrl,
       bookingUrlOpens: a?.bookingUrlOpens ?? "The operator's own page. You book and pay there. Findland books nothing.",
       notes,
@@ -610,6 +629,7 @@ export async function planWeekend(input: PlanArgs, deps: Partial<PlanDeps> = {})
       why,
       priceBasis: l.price ? `as the guide writes it: ${l.price}` : "not stated in the guide",
       availability: { status: "not checked", line: "No booking needed as far as the guide says. Not checked for your day." },
+      where: l.lat !== undefined && l.lng !== undefined ? { lat: l.lat, lng: l.lng, basis: "The point the guide gives for this place." } : undefined,
       bookingUrl: l.url?.replace(/[?&](_ga|utm_[a-z]+)=[^&]*/g, "") ?? door?.website,
       notes,
       ...guideSource,
@@ -675,6 +695,8 @@ export async function planWeekend(input: PlanArgs, deps: Partial<PlanDeps> = {})
   };
 
   const wx = weather && !("error" in weather) ? weather : undefined;
+  const hasCar = input.hasCar === true;
+  const needRide: string[] = [];
   const outDays = days.map((day) => {
     const weekday = weekdayOf(day.date);
     const holiday = wx?.days.find((x) => x.date === day.date)?.holiday;
@@ -737,6 +759,35 @@ export async function planWeekend(input: PlanArgs, deps: Partial<PlanDeps> = {})
         lines[i].notes.unshift(`This overlaps with "${prev.what}" (${prev.time}, ${prev.durationMinutes} minutes). Pick another start time from freeTimes.`);
       }
     }
+    // The way from each line to the next. The day starts at the town centre: we do not know the hotel.
+    let at: { lat: number; lng: number; name: string } = { ...CENTRE, name: "the town centre" };
+    for (let i = 0; i < lines.length; i++) {
+      const l = lines[i];
+      if (!l.where) continue;
+      const here = { lat: l.where.lat, lng: l.where.lng, name: (l.with ?? l.what.split(":")[0]).slice(0, 60) };
+      const e = travelEstimate(km(at, here));
+      const tour = l.type === "activity" || (l.type === "northern lights" && Boolean(l.doorId));
+      const walk = e.onFootMinutes !== undefined;
+      const needs = !walk && !hasCar;
+      const how = walk
+        ? `about ${e.onFootMinutes} minutes on foot${hasCar ? ` or ${e.byCarMinutes} by car` : ""}`
+        : hasCar
+          ? `about ${e.byCarMinutes} minutes by car`
+          : tour
+            ? `too far to walk. Many operators pick guests up in town: not checked for this tour, ask before you book (ask_business). Without a pickup this step needs a car or a taxi, about ${e.byCarMinutes} minutes`
+            : e.estimatedKm > TRAVEL.farKm
+              ? `too far to walk and far from town: this step needs a car or a taxi, about ${e.byCarMinutes} minutes. Bus lines were not checked`
+              : `too far to walk in winter: without a car take a bus or a taxi, about ${e.byCarMinutes} minutes by road. Bus lines and times were not checked`;
+      l.travel = { from: at.name, ...e, needsCarOrRide: needs, line: `From ${at.name}: about ${e.estimatedKm} km (${e.straightLineKm} km in a straight line), ${how}. An estimate, not a route.` };
+      const prev = lines.slice(0, i).reverse().find((x) => x.where);
+      if (prev?.time && l.time) {
+        const gap = minutesAt(l.time) + (l.part === "night" && l.time < "12:00" ? 1440 : 0) - (minutesAt(prev.time) + (prev.durationMinutes ?? (prev.type === "food" ? 60 : 90)));
+        const need = walk && !hasCar ? e.onFootMinutes! : e.byCarMinutes;
+        if (gap >= 0 && gap < need) l.notes.unshift(`Tight: about ${need} minutes of travel from "${prev.what.slice(0, 40)}" and ${gap} minutes between the two. Move one of them.`);
+      }
+      if (needs) needRide.push(`${day.date} ${l.time ?? l.part}: to ${here.name}, about ${e.estimatedKm} km from ${at.name}`);
+      at = here;
+    }
     const w = wx?.days.find((x) => x.date === day.date);
     const hasWeather = w && "tempMinC" in w;
     return {
@@ -792,6 +843,8 @@ export async function planWeekend(input: PlanArgs, deps: Partial<PlanDeps> = {})
     assumed: [
       ...(arr.time ? [] : ["No arrival time was given: the plan assumes you are free from about 13:00 on the first day."]),
       ...(dep.time ? [] : ["No departure time was given: the plan assumes you leave around 15:00 on the last day."]),
+      "We do not know where you stay: each day starts at the town centre.",
+      ...(input.hasCar === undefined ? ["Nothing was said about a car: the plan assumes you have none."] : []),
     ],
     days: outDays,
     cost: {
@@ -799,6 +852,11 @@ export async function planWeekend(input: PlanArgs, deps: Partial<PlanDeps> = {})
       how: `Only the paid activities in the plan, for ${people} ${people === 1 ? "person" : "people"}. Low uses the cheaper alternative of each line, high the dearer one. ${liveCount} of ${paid.length} prices were read live for your date; the others are the operator's lowest or printed price and can be higher on your date.`,
       notIncluded: ["Travel to Rovaniemi (call get_there)", "A place to stay (call find_businesses)", "Meals: restaurant prices are given only as the guide writes them", "Buses and taxis in town", ...notInTotal],
       childPrices: kids.length > 0 ? "Not checked. The adult price is used for every person, so the real total is likely lower." : undefined,
+    },
+    gettingAround: {
+      how: `Each line's travel is an estimate from the straight line distance to the line before: times ${TRAVEL.roadFactor} for the roads, ${TRAVEL.walkKmh} km/h on foot, ${TRAVEL.carKmh} km/h by car plus ${TRAVEL.carExtraMinutes} minutes. No route, bus line or timetable was read. Up to ${TRAVEL.walkMaxKm} km counts as walkable.`,
+      hasCar,
+      stepsThatNeedACarOrARide: hasCar ? [] : needRide,
     },
     couldNotPlace: [
       ...noOffer.map((k) => `No ${k} tour in our data fits this group and season.`),
@@ -808,7 +866,7 @@ export async function planWeekend(input: PlanArgs, deps: Partial<PlanDeps> = {})
     notChecked: [
       "Opening hours of sights and places to eat come from OpenStreetMap and the guide, not from the places themselves. A line with no hours in our data says hours not checked. Hours on public holidays were not checked.",
       "Pickup places, age limits, child prices and what clothing each operator lends.",
-      "How to get between places: only straight-line distances from the town centre are given.",
+      "Routes, bus lines and timetables. Travel times are estimates from straight line distances (see gettingAround). Where a tour starts and whether the operator picks you up.",
       ...(liveCount < paid.length ? [`${paid.length - liveCount} of ${paid.length} tours: free places on your date. Call check_availability for those lines.`] : []),
     ],
     nextSteps: [
