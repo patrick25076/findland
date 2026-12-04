@@ -23,10 +23,11 @@ from starlette.requests import Request
 from starlette.responses import JSONResponse, Response
 from starlette.routing import Route
 
+from findland_mcp.agentui import A2UI_EXTENSION, A2UI_MEDIA, a2ui_of, route_text
 from findland_mcp.config import VERSION
 from findland_mcp.discovery import CORS, answer
 from findland_mcp.limits import client_ip
-from findland_mcp.tools import FindLand, text_answer
+from findland_mcp.tools import TOOLS, FindLand, text_answer
 
 PROTOCOL_VERSION: Final = "1.0"
 MAX_BODY: Final = 64 * 1024
@@ -54,7 +55,7 @@ PUSH: Final = frozenset(
         "DeleteTaskPushNotificationConfig",
     }
 )
-SKILLS: Final = ("find_businesses", "get_business")
+SKILLS: Final = tuple(name for name, t in TOOLS.items() if t.kind == "read")  # every read tool; bookings stay on MCP
 
 
 class _Error(Exception):
@@ -86,7 +87,7 @@ def ask_of(message: Any) -> tuple[str, dict[str, Any]]:
             data = dict(part["data"])
             skill = data.pop("skill")
             if skill not in SKILLS:
-                raise _Error(INVALID_PARAMS, "skill must be find_businesses or get_business")
+                raise _Error(INVALID_PARAMS, "skill must be one of the read tools in the agent card")
             return str(skill), data
         if isinstance(part.get("text"), str):
             text += " " + part["text"]
@@ -95,7 +96,7 @@ def ask_of(message: Any) -> tuple[str, dict[str, Any]]:
     query = " ".join(text.split())[:MAX_TEXT]
     if not query:
         raise _Error(INVALID_PARAMS, "send a text or a data part naming a skill")
-    return "find_businesses", {"query": query}
+    return route_text(query)
 
 
 async def read_capped(request: Request, limit: int) -> bytes | None:
@@ -128,27 +129,27 @@ class A2A:
         modes = ["text/plain", "application/json"]
         return {
             "name": "FindLand",
-            "description": "Finds local businesses in Finland that take bookings by phone or email, each fact with "
-            f"its source. Read-only; to book, use the MCP server at {self.base}/mcp.",
+            "description": "A travel agent for Rovaniemi, Finland: the aurora tonight, a plan for the stay, how to get "
+            "there, the weather, what travellers say, and local businesses, each fact with its source. Answers carry "
+            f"A2UI surfaces. Read-only; to book, use the MCP server at {self.base}/mcp.",
             "supportedInterfaces": [{"url": f"{self.base}/a2a", "protocolBinding": "JSONRPC", "protocolVersion": PROTOCOL_VERSION}],
             "version": VERSION,
-            "capabilities": {"streaming": False, "pushNotifications": False, "extendedAgentCard": False},
+            "capabilities": {
+                "streaming": False,
+                "pushNotifications": False,
+                "extendedAgentCard": False,
+                "extensions": [{"uri": A2UI_EXTENSION, "description": "Each answer also comes as A2UI messages.", "required": False}],
+            },
             "defaultInputModes": modes,
             "defaultOutputModes": modes,
             "skills": [
                 {
-                    "id": "find_businesses",
-                    "name": "Find businesses",
-                    "description": 'Up to five businesses in order of fit. Send a text, or a data part such as {"skill": '
-                    '"find_businesses", "query": "husky safari", "town": "Rovaniemi"}.',
-                    "tags": ["search", "read-only"],
-                },
-                {
-                    "id": "get_business",
-                    "name": "Read one business",
-                    "description": 'All facts about one business, each with its source. Data part: {"skill": "get_business", "id": "..."}.',
-                    "tags": ["facts", "read-only"],
-                },
+                    "id": name,
+                    "name": TOOLS[name].title,
+                    "description": f'{TOOLS[name].description[:300]} Data part: {{"skill": "{name}", ...arguments}}. Text is routed by plain word rules.',
+                    "tags": ["read-only", TOOLS[name].card or "text"],
+                }
+                for name in SKILLS
             ],
         }
 
@@ -213,6 +214,7 @@ class A2A:
                 "parts": [
                     {"text": text_answer(env)},
                     {"data": {"skill": skill, **env.model_dump(mode="json")}, "mediaType": "application/json"},
+                    *({"data": m, "mediaType": A2UI_MEDIA} for m in (a2ui_of(env) if env.ok else [])),
                 ],
             }
         }

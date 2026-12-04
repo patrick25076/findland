@@ -118,6 +118,8 @@ class Discovery:
                 f"- [AI Catalog]({u}/.well-known/ai-catalog.json): the cards above, as JSON",
                 f"- [OpenAPI]({u}/openapi.json): the read tools as plain HTTP, GET {u}/v1/<tool>",
                 f"- [server.json]({u}/server.json): this server as the MCP Registry lists it",
+                f"- [AG-UI]({u}/ag-ui): POST a RunAgentInput, get the run as AG-UI events with an A2UI surface",
+                f"- [Signed tool list]({u}/.well-known/findland-tools.json): a digest of each tool, signed with Ed25519",
                 f"- [Card preview]({u}/preview): every in-chat card, drawn the way a host draws it",
                 "",
             ]

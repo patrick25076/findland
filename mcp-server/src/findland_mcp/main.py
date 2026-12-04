@@ -21,6 +21,7 @@ from starlette.types import ASGIApp, Message, Receive, Scope, Send
 
 from findland_mcp import onboarding, preview
 from findland_mcp.a2a import A2A
+from findland_mcp.agentui import AgentUI
 from findland_mcp.aura import Context, FakeContext, OpenData
 from findland_mcp.config import VERSION, Settings, from_env
 from findland_mcp.discovery import Discovery
@@ -93,6 +94,7 @@ def app(settings: Settings | None = None, upstream: Upstream | None = None) -> S
     discovery = Discovery(cfg)
     a2a = A2A(findland, cfg.public_url)
     rest = Rest(findland, cfg.public_url)
+    agent_ui = AgentUI(findland, receipts.signer, cfg.public_url)
 
     async def healthz(request: Request) -> Response:
         return JSONResponse(
@@ -134,6 +136,7 @@ def app(settings: Settings | None = None, upstream: Upstream | None = None) -> S
         *discovery.routes(),
         *a2a.routes(),
         *rest.routes(),
+        *agent_ui.routes(),
         *receipts.routes(),
         *onboarding.routes(
             findland,
