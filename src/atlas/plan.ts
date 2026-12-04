@@ -732,9 +732,11 @@ export async function planWeekend(input: PlanArgs, deps: Partial<PlanDeps> = {})
     };
     // Where a paid line has a start time, a sight or a meal is put around it, not on top of it.
     const fixed = lines.filter((l) => l.time).map((l) => [minutesAt(l.time!), minutesAt(l.time!) + (l.durationMinutes ?? 150)] as [number, number]);
-    const clear = (from: number, minutes: number) => !fixed.some(([a, b]) => from < b + 30 && from + minutes + 30 > a);
+    const clear = (from: number, minutes: number) => !fixed.some(([a, b]) => from < b + 15 && from + minutes + 15 > a);
+    /** The first quarter hour in the window that is clear of the timed lines, then one just before the window. */
     const windowIn = (from: number, to: number, minutes: number) => {
       for (let t = from; t <= to; t += 15) if (clear(t, minutes)) return { from: t, to, minutes };
+      for (let t = from - 15; t >= from - 60; t -= 15) if (clear(t, minutes)) return { from: t, to: t, minutes };
       return { from, to, minutes };
     };
     for (const part of day.parts) {
@@ -743,7 +745,7 @@ export async function planWeekend(input: PlanArgs, deps: Partial<PlanDeps> = {})
         if (s) fromGuide(s, part, "sight", "A free half day in your stay. Picked from the guide's sights.");
       }
     }
-    const lunch = day.lunch ? nextOpen(eats, eaten, day.date, windowIn(12 * 60, 13 * 60 + 30, 60), true) : null;
+    const lunch = day.lunch ? nextOpen(eats, eaten, day.date, windowIn(12 * 60, 14 * 60, 60), true) : null;
     if (lunch) fromGuide(lunch, "meal", "food", `Lunch. The guide lists it as ${lunch.l.level}.`);
     const dinner = day.dinner ? nextOpen(eats, eaten, day.date, windowIn(17 * 60 + 30, 20 * 60 + 30, 75), true) : null;
     if (dinner) fromGuide(dinner, "evening", "food", `Dinner. The guide lists it as ${dinner.l.level}.`);

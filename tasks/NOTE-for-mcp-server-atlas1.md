@@ -79,7 +79,7 @@ Example: `local_conditions({ "days": 3 })`. The credit line "Weather data from M
 
 ## 3. plan_weekend
 
-`plan_weekend({ arrival: string, departure: string, people?: number, childAges?: number[], interests?: string[], budget?: "low"|"mid"|"high" })`
+`plan_weekend({ arrival: string, departure: string, people?: number, childAges?: number[], interests?: string[], budget?: "low"|"mid"|"high", hasCar?: boolean })`
 - `arrival`, `departure`: "2026-12-05" or "2026-12-05T14:30" (Finnish time). At most 7 days apart.
 - `people`: 1 to 12, default 2, children included. `childAges`: e.g. `[4]`.
 - `interests`: free words, most wanted first: husky, northern lights, snowmobile, reindeer, santa, sauna, ice fishing, snowshoe, museum, photography.
@@ -119,3 +119,22 @@ dinner from the guide and a northern lights tour at 20:00 with room for 2 at 69.
 For a card: one block per day, each line with its `when`, `what`, price, a coloured word for `availability.status`
 (free, full, not checked) and a button on `bookingUrl`. Please show `cost.how` under the total, and `credits` at the bottom:
 the Wikivoyage licence (CC BY-SA 4.0) asks for the credit and the link.
+
+## Round 2 (4 December, afternoon): new in plan_weekend
+
+One new argument, please pass it through: `hasCar?: boolean` (true when the visitor has a car; left out means no car).
+
+New in the answer, all optional for a card:
+- On a tour line: `tickets: [{ ticket, count, eachEur }]` when the group has children and the operator's booking
+  system states child tickets. `priceTotalEur` then uses them. `availability.line` now says when the calendar was
+  read ("Read from the operator's booking system at 12:25 Finnish time, 8 minutes ago").
+- On a sight or food line: `opening: { status: "open" | "open, times not stated" | "hours not checked", line, sources[] }`
+  and often a `time` (the meal time).
+- On most lines: `where: { lat, lng, basis }` and `travel: { from, straightLineKm, estimatedKm, onFootMinutes?,
+  byCarMinutes, needsCarOrRide, line }`. `travel.line` is one sentence ready to show. It is an estimate, please keep
+  the words "An estimate, not a route".
+- Top level: `gettingAround: { how, hasCar, stepsThatNeedACarOrARide[] }`, `tourCalendars: { line, toursRead,
+  oldestReadAt, newestReadAt }`, `builtInMs: { total, ... }`.
+
+The answer is fast now (under 0.5 s on the app), so "call again in 20 seconds" is only needed when
+`tourCalendars.toursRead` is 0.

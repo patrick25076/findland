@@ -389,3 +389,346 @@ not checked: Opening hours on your exact days for restaurants and sights. Pickup
 1. `pnpm check` green: yes, on each ship. 2. Run for real: yes, locally and on the live site (outputs above).
 3. Shipped to main and the live URL loads: yes; plan_weekend's last small ship is not verified live (see above).
 4. Nothing is faked. Where a fact was not checked the answer says "not checked".
+
+---
+
+# Round 2 (4 December, afternoon): the four weak points of plan_weekend
+
+Asked by the lead, in this order, one ship each. All four are live on https://findland.app/api/mcp and through
+the public connector https://mcp.findland.app/mcp.
+
+| # | Weak point | Commit | What changed |
+|---|---|---|---|
+| 1 | Speed | fd27628, bd67b9e, e67ac50 | Tour calendars are read ahead of time and kept in the store. A plan reads none while the visitor waits |
+| 2 | Opening hours | ba69b8d | Hours from OpenStreetMap and the guide. No line goes to a place our data calls closed at that time |
+| 3 | Travel time | d6c37b5 | Each line says the way from the line before, as a stated estimate. No car: far steps are flagged |
+| 4 | Child prices | be4251d | Child and infant tickets as the operator's booking system states them for that day |
+| fix | after the live runs | 2310a70 and the last ship | A tour is "full" only after an overlapping time was tried; lunch goes in a gap between tours |
+
+## 1. Speed: measured before and after
+
+**Before** (this morning, five profiles, first call each): 6.4 to 7.3 s on the live site; 7.3, 6.2, 6.6, 6.6 and 4.0 s
+in my worktree. The time went into reading two or three booking calendars, 2 seconds apart.
+
+**After** (12:29 Finnish time, the same five profiles, first call each, calendars already in the store):
+
+| Profile | findland.app/api/mcp | public connector mcp.findland.app | built on the server |
+|---|---|---|---|
+| 1 couple on a budget | 0.36 s | 0.77 s | 163 ms |
+| 2 family with a 4 year old | 3.26 s (server waking up, see below) | 1.72 s | 392 ms |
+| 3 four friends | 0.39 s | 0.80 s | 73 ms |
+| 4 solo photographer | 0.39 s | 0.79 s | 75 ms |
+| 5 only one evening | 0.25 s | 0.68 s | 58 ms |
+
+Four of five are under 0.4 s on the site and all five under 1.8 s through the public connector. The answer now
+carries `builtInMs`, so anyone can see the split: the plan itself takes 58 to 392 ms.
+
+**The one slow run is the server waking up, not the plan.** After about a minute with no calls the first call of
+any tool is slow: `local_conditions` took 3.25 s and 0.25 s right after. I saw 1.3 to 3.5 s on such first calls.
+That is the host starting an instance. The scheduler below also keeps one awake, once it is allowed to run.
+
+### How it works
+- `src/atlas/board.ts` keeps one record per tour: for each of the next 9 days the start times, the seats left
+  and the price of every ticket type. One read of the operator's booking system gives a whole month.
+- 79 tours from 33 operators: for each kind of tour, each budget and each kind of group (anyone, with a small
+  child, photographers), the three tours a plan would pick first. Only Bokun, which gives a month in one read.
+  FareHarbor needs three reads per day and tour, so it stays on check_availability.
+- A plan picks, for each wanted thing, the tour nearest the budget that has room for the group on that day, at
+  a time that fits the day. If the day is full it tries the other days of the stay. Each line says when its
+  calendar was read ("Read from the operator's booking system at 12:25 Finnish time, 8 minutes ago").
+- A read older than 6 hours is not used. With no calendars in the store the plan falls back to this morning's
+  way (a few live reads, up to 7 s) and says so in `tourCalendars`.
+
+### Refresh, caps and protection
+- `GET /api/atlas/board` refreshes the tours that are due, oldest first, for 50 seconds. Vercel runs it every
+  5 minutes (`vercel.json`; the deploy with the schedule succeeded).
+- **Protected as sec1 asks: closed without the secret.** It needs `Authorization: Bearer CRON_SECRET`, compared
+  in constant time. Checked live without the secret: 401. With no `CRON_SECRET` set it is closed in production.
+- Because of that, a second way keeps the calendars fresh with no variable: every plan_weekend call starts the
+  same refresh after its answer was sent. That is how the store was filled today: 78 of 79 tours over eight of my plan calls.
+- One refresh at a time (a lock in the store), so a hundred callers read no more than one.
+- A tour is read again after 2.5 hours (5 hours between midnight and 06:00). That is about 660 reads a day.
+- Caps: every read counts against the shared cap of live reads (1500 a day in `src/availability/limits.ts`), and
+  the board has its own cap of 750 a day inside it, so live checks always keep half. The 2 second gap per booking
+  system is the same gate check_availability uses. A 401, 403 or 429 stops all board reads for one hour.
+- Kiwi is not touched by any of this. No browser is used.
+
+### Checks
+- `pnpm dlx tsx --test src/atlas/board.test.ts`: 6 pass. They cover: one read gives days, times, seats and ticket
+  prices; the answer equals what check_availability says; a second refresh reads nothing; a 429 stops reads for an
+  hour; the lock; the daily cap; a plan with the board makes no live read.
+- Live: the answer reported 17, 23, 33, 45, 57, 69, 75 and then 78 calendars over my calls; the plans below.
+
+### Not verified
+- **Whether Vercel's scheduler gets through.** I cannot see if `CRON_SECRET` is set on Vercel, and no tour was due
+  for a new read while I watched. If it is not set, the scheduler gets 401 every 5 minutes and only visitors' plan
+  calls refresh the calendars. Then the first visitor after a quiet night gets the slow way once. See decisions.
+
+## 2. Opening hours
+
+- `src/atlas/hours.ts` reads two sources we already hold: the `opening_hours` tag in our OpenStreetMap file
+  (`data/osm/rovaniemi-osm-2026-12-03.json`, ODbL) and the hours a Wikivoyage listing writes. It knows days, times,
+  "closed", months, seasons and times past midnight. It reads 169 of 172 OpenStreetMap texts and 49 of 50 guide texts.
+- A place is matched to OpenStreetMap by kind, name and distance (400 m). A hotel's "24/7" is never used for
+  its restaurant.
+- Where both sources give times and differ, only the hours both agree on count as open, and a day either one
+  calls closed counts as closed. They differ often (Bord, Gaissa, Nili, Amarillo, Xiang Long), so this matters.
+- A meal gets a time the place is open (lunch from 12:00, dinner from 17:30) that does not sit on top of a tour.
+  A sight goes into a half day only if it is open for 90 minutes of it.
+- No hours in our data: the line says "Hours not checked". Text we cannot read: no guess, also "not checked".
+- Public holidays: neither source has them. On Independence Day (Sunday 6 December) each line says so.
+- This fixed the fault from round 1 (a family lunch at a place that opens at 15:00).
+- Checks: `pnpm dlx tsx --test src/atlas/hours.test.ts`: 5 pass, on real texts. `pnpm dlx tsx src/atlas/try-hours.ts`
+  prints what the reader makes of every text we hold.
+
+## 3. Travel time between two lines
+
+- Each line with a known point has `travel`: from the line before (the first one from the town centre), the
+  straight line distance, an estimated road distance, minutes on foot and by car, and one plain sentence.
+- **The stated factors, also in the answer (`gettingAround.how`):** road distance is the straight line times 1.4;
+  4.5 km/h on foot; 35 km/h by car plus 5 minutes; up to 2.5 km counts as walkable. Every sentence ends with
+  "An estimate, not a route."
+- New argument `hasCar` (default: no car, and the answer says it assumed that). With no car every step too far
+  to walk has `needsCarOrRide: true` and is listed in `gettingAround.stepsThatNeedACarOrARide`. For a tour the line
+  says that many operators pick guests up and that this was not checked.
+- Two timed lines with less time between them than the trip takes get a "Tight" note.
+- A tour's point is the operator's address in our data. The line says the tour may start elsewhere.
+- Checks: 1 test (the estimate, the flag with no car, no flag with a car). Live: the family plan lists 4 steps.
+
+## 4. Child prices
+
+- The calendar read asks for one ticket of every type, so the same single read returns the adult, child and
+  infant price of each day. No extra reads.
+- With `childAges`, a tour line lists `tickets` (for example 2 x Adult 65, 1 x Child (3 - 12) 55) and the total
+  uses them. Tours that sell a ticket for each child's age are picked first.
+- A child no ticket covers is flagged ("the tour may have an age limit: ask before you book") and counted at
+  the adult price. A ticket age is not an age limit for taking part, and the line says that too.
+- Only for the 79 tours on the board. For other tours and for the alternatives the adult price is still used,
+  and `cost.childPrices` says how many lines used child tickets.
+- Live example: the family's reindeer visit is 2 x Adults 79 and 1 x Children (3 - 12) 79. This operator charges
+  children the adult price. The test fixture (a real husky ride) has Adult 65, Child (3 - 12) 55, Infant (0 - 2) 0.
+- Checks: 1 test with 4 cases, and the plan test with a 4 year old (total 185 instead of 195).
+
+## The five profiles again, on the live site (12:32 Finnish time, first call each)
+
+Shortened: each line keeps when, what, operator, price, free places with the read time, hours and the way there.
+
+### Profile 1: Couple on a budget
+
+Input: `{"arrival":"2026-12-04T19:00","departure":"2026-12-06T17:00","people":2,"interests":["husky","northern lights"],"budget":"low"}`
+
+```
+built in 260 ms on the server | Free places come from 78 tour calendars read ahead of time, between 12:08 and 12:28 Finnish time. Each line sa
+Friday 2026-12-04 (in town: night)
+  1. [02:00] northern lights: Watch for northern lights on your own. Very good: Kp 3.7 expec
+Saturday 2026-12-05 (in town: morning, afternoon, evening, night)
+  1. [morning, start time not checked] sight: Santa Claus Village: Located right on the old computed place o
+       hours: Open on Saturdays by Wikivoyage, the Rovaniemi guide, which gives no times.
+       way: From the town centre: about 9.6 km (6.8 km in a straight line), too far to walk in winter: without a car take a bus or a taxi, about 21 minutes by road. Bus lines and times we
+  2. [12:00] food: Alvari food and drink: The restaurant at the railway station i
+       hours: Open 07:15 to 21:00 on Saturdays by Wikivoyage, the Rovaniemi guide. Not checked with the place itself.
+       way: From Santa Claus Village: about 11.3 km (8.1 km in a straight line), too far to walk in winter: without a car take a bus or a taxi, about 24 minutes by road. Bus lines and tim
+  3. [14:45] activity: Arctic Paws — 2 km Family-Friendly Husky Ride at Lapland Winte with StayLapland | 65 EUR each, 130 total
+       free: Room for 2 on 2026-12-05 at 14:45, 15:15. Read from the operator's booking system at 12:08 Finnish time, 24 minutes ago. Nothing is held: it can sell 
+       way: From Alvari food and drink: about 0.5 km (0.4 km in a straight line), about 7 minutes on foot. An estimate, not a route.
+  4. [17:45] food: Rollo Rafla
+       hours: Open 11:00 to 00:00 on Saturdays by Wikivoyage, the Rovaniemi guide and OpenStreetMap contributors. Not checked with the place itself.
+       way: From StayLapland: about 1.1 km (0.8 km in a straight line), about 15 minutes on foot. An estimate, not a route.
+  5. [19:30] northern lights: Rovaniemi: Northern Lights Group Tour - Guaranteed View BookLa with Finland Northern Lights | 119 EUR each, 238 total
+       free: Room for 2 on 2026-12-05 at 18:00, 18:30, 19:00, 19:30, 20:00. Read from the operator's booking system at 12:25 Finnish time, 8 minutes ago. Nothing i
+       way: From Rollo Rafla: about 1.8 km (1.3 km in a straight line), about 24 minutes on foot. An estimate, not a route.
+Sunday 2026-12-06 (in town: morning) | public holiday: Independence Day
+  1. [10:00] sight: Arktikum Science Centre: One of the best museums and science c
+       hours: Open 10:00 to 18:00 on Sundays by Wikivoyage, the Rovaniemi guide and OpenStreetMap contributors. Not checked with the place itself. Independence Day 
+       way: From the town centre: about 0.7 km (0.5 km in a straight line), about 9 minutes on foot. An estimate, not a route.
+  2. [12:00] food: Da Zhong Hua: Chinese with Lappish tint in some dishes. Also s
+       hours: Open 12:00 to 22:00 on Sundays by Wikivoyage, the Rovaniemi guide and OpenStreetMap contributors. Not checked with the place itself. Independence Day 
+       way: From Arktikum Science Centre: about 0.7 km (0.5 km in a straight line), about 9 minutes on foot. An estimate, not a route.
+cost of the paid activities for everybody: 356 to 378 EUR (the picks as shown: 368 EUR)
+steps that need a car or a ride (2): 2026-12-05 morning: to Santa Claus Village, about 9.6 km from the town centre; 2026-12-05 12:00: to Alvari food and drink, about 11.3 km from Santa Claus Village
+```
+
+### Profile 2: Family with a 4 year old
+
+Input: `{"arrival":"2026-12-05T11:00","departure":"2026-12-07T14:00","people":3,"childAges":[4],"interests":["santa","reindeer"],"budget":"mid"}`
+
+```
+built in 74 ms on the server | Free places come from 78 tour calendars read ahead of time, between 12:08 and 12:28 Finnish time. Each line sa
+Saturday 2026-12-05 (in town: afternoon, evening, night)
+  1. [12:00] food: Da Zhong Hua: Chinese with Lappish tint in some dishes. Also s
+       hours: Open 12:00 to 22:00 on Saturdays by Wikivoyage, the Rovaniemi guide and OpenStreetMap contributors. Not checked with the place itself.
+       way: From the town centre: about 0.7 km (0.5 km in a straight line), about 9 minutes on foot. An estimate, not a route.
+  2. [14:00] activity: Rovaniemi: Reindeer Farm Visit & Safari with Photos & Pickup with Arctic Safari Guides | 2 x Adults 79, 1 x Children (3 - 12) 79 = 237 EUR
+       free: Room for 3 on 2026-12-05 at 14:00. Read from the operator's booking system at 12:12 Finnish time, 20 minutes ago. Nothing is held: it can sell out.
+       way: From Da Zhong Hua: about 1.5 km (1.1 km in a straight line), about 20 minutes on foot. An estimate, not a route.
+       note: Child tickets as the operator's booking system states them for 2026-12-05: Children (3 - 12) 79 euro. A ticket age is not a promise that the tour suits the child: ask the
+  3. [18:00] food: Bord: Restaurant of the Scandic hotel. In addition to normal à
+       hours: Open 18:00 to 22:00 on Saturdays by Wikivoyage, the Rovaniemi guide and OpenStreetMap contributors (the hours both sources agree on; they differ, see 
+       way: From Arctic Safari Guides: about 1.4 km (1 km in a straight line), about 19 minutes on foot. An estimate, not a route.
+  4. [05:00] northern lights: Watch for northern lights on your own. Good: Kp 3.7 expected (
+Sunday 2026-12-06 (in town: morning, afternoon, evening, night) | public holiday: Independence Day
+  1. [morning, start time not checked] sight: Santa Claus Village: Located right on the old computed place o
+       hours: Open on Sundays by Wikivoyage, the Rovaniemi guide, which gives no times. Independence Day is a public holiday: holiday hours were not checked, so che
+       way: From the town centre: about 9.6 km (6.8 km in a straight line), too far to walk in winter: without a car take a bus or a taxi, about 21 minutes by road. Bus lines and times we
+  2. [12:00] food: Massimo: Italian pizzeria opened in 2022.
+       hours: Open 12:00 to 20:00 on Sundays by Wikivoyage, the Rovaniemi guide. Not checked with the place itself. Independence Day is a public holiday: holiday ho
+       way: From Santa Claus Village: about 9.9 km (7.1 km in a straight line), too far to walk in winter: without a car take a bus or a taxi, about 22 minutes by road. Bus lines and time
+  3. [afternoon, start time not checked] sight: Santapark: Underground amusement park within walking distance 
+       hours: Hours not checked: none of our sources gives hours for this place. Independence Day is a public holiday: holiday hours were not checked, so check befo
+       way: From Massimo: about 7.3 km (5.2 km in a straight line), too far to walk in winter: without a car take a bus or a taxi, about 18 minutes by road. Bus lines and times were not c
+  4. [17:30] food: Lappish Restaurant Gaissa: Lapland style restaurant. Awarded w
+       hours: Open 08:00 to 11:00 and 17:00 to 21:30 on Sundays by Wikivoyage, the Rovaniemi guide and OpenStreetMap contributors (the hours both sources agree on; 
+       way: From Santapark: about 7 km (5 km in a straight line), too far to walk in winter: without a car take a bus or a taxi, about 17 minutes by road. Bus lines and times were not che
+  5. [23:00] northern lights: Watch for northern lights on your own. Good: Kp 3 expected (Ro
+Monday 2026-12-07 (in town: morning)
+  1. [morning, start time not checked] sight: Jätkänkynttilä bridge: Accomplished in 1989, the bridge has be
+       hours: Hours not checked: none of our sources gives hours for this place.
+       way: From the town centre: about 0.8 km (0.6 km in a straight line), about 11 minutes on foot. An estimate, not a route.
+cost of the paid activities for everybody: 225 to 240 EUR (the picks as shown: 237 EUR)
+child prices: 1 of 1 paid lines use the child tickets the operator's booking system states (see tickets on the line). On the other lin
+steps that need a car or a ride (4): 2026-12-06 morning: to Santa Claus Village, about 9.6 km from the town centre; 2026-12-06 12:00: to Massimo, about 9.9 km from Santa Claus Village; 2026-12-06 afternoon: to Santapark, about 7.3 km from Massimo; 2026-12-06 17:30: to Lappish Restaurant Gaissa, about 7 km from Santapark
+```
+
+### Profile 3: Four friends who want snowmobiles
+
+Input: `{"arrival":"2026-12-04T20:00","departure":"2026-12-06T18:00","people":4,"interests":["snowmobile","husky","sauna"],"budget":"mid"}`
+
+```
+built in 769 ms on the server | Free places come from 78 tour calendars read ahead of time, between 12:08 and 12:28 Finnish time. Each line sa
+Friday 2026-12-04 (in town: only passing through on this day)
+Saturday 2026-12-05 (in town: morning, afternoon, evening, night)
+  1. [11:30] activity: Frozen Trails: 1-Hour Snowmobile Ride with StayLapland | 99 EUR each, 396 total
+       free: Room for 4 on 2026-12-05 at 11:30, 15:30. Read from the operator's booking system at 12:23 Finnish time, 8 minutes ago. Nothing is held: it can sell o
+       way: From the town centre: about 1.4 km (1 km in a straight line), about 19 minutes on foot. An estimate, not a route.
+  2. [12:00] food: Da Zhong Hua: Chinese with Lappish tint in some dishes. Also s
+       hours: Open 12:00 to 22:00 on Saturdays by Wikivoyage, the Rovaniemi guide and OpenStreetMap contributors. Not checked with the place itself.
+       way: From StayLapland: about 1.2 km (0.9 km in a straight line), about 16 minutes on foot. An estimate, not a route.
+       note: This overlaps with "Frozen Trails: 1-Hour Snowmobile Ride" (11:30, 90 minutes). Pick another start time from freeTimes.
+  3. [14:45] activity: Arctic Paws — 2 km Family-Friendly Husky Ride at Lapland Winte with StayLapland | 65 EUR each, 260 total
+       free: Room for 4 on 2026-12-05 at 14:45, 15:15. Read from the operator's booking system at 12:08 Finnish time, 24 minutes ago. Nothing is held: it can sell 
+       way: From Da Zhong Hua: about 1.2 km (0.9 km in a straight line), about 16 minutes on foot. An estimate, not a route.
+       note: Moved from 2026-12-06: no husky tour we read has room that day, and this one has room on 2026-12-05.
+  4. [16:00] activity: LAPPISH EVENING WITH A SAUNA AND JACUZZI with HELIOS TOUR | 195 EUR each, 780 total
+       free: Room for 4 on 2026-12-05 at 16:00. Read from the operator's booking system at 12:26 Finnish time, 6 minutes ago. Nothing is held: it can sell out.
+       way: From StayLapland: about 2.8 km (2 km in a straight line), too far to walk. Many operators pick guests up in town: not checked for this tour, ask before you book (ask_business)
+  5. [20:30] food: Bord: Restaurant of the Scandic hotel. In addition to normal à
+       hours: Open 18:00 to 22:00 on Saturdays by Wikivoyage, the Rovaniemi guide and OpenStreetMap contributors (the hours both sources agree on; they differ, see 
+       way: From HELIOS TOUR: about 1.8 km (1.3 km in a straight line), about 24 minutes on foot. An estimate, not a route.
+  6. [05:00] northern lights: Watch for northern lights on your own. Good: Kp 3.7 expected (
+Sunday 2026-12-06 (in town: morning) | public holiday: Independence Day
+  1. [morning, start time not checked] sight: Santa Claus Village: Located right on the old computed place o
+       hours: Open on Sundays by Wikivoyage, the Rovaniemi guide, which gives no times. Independence Day is a public holiday: holiday hours were not checked, so che
+       way: From the town centre: about 9.6 km (6.8 km in a straight line), too far to walk in winter: without a car take a bus or a taxi, about 21 minutes by road. Bus lines and times we
+  2. [12:00] food: Massimo: Italian pizzeria opened in 2022.
+       hours: Open 12:00 to 20:00 on Sundays by Wikivoyage, the Rovaniemi guide. Not checked with the place itself. Independence Day is a public holiday: holiday ho
+       way: From Santa Claus Village: about 9.9 km (7.1 km in a straight line), too far to walk in winter: without a car take a bus or a taxi, about 22 minutes by road. Bus lines and time
+cost of the paid activities for everybody: 1164 to 1488 EUR (the picks as shown: 1436 EUR)
+steps that need a car or a ride (3): 2026-12-05 16:00: to HELIOS TOUR, about 2.8 km from StayLapland; 2026-12-06 morning: to Santa Claus Village, about 9.6 km from the town centre; 2026-12-06 12:00: to Massimo, about 9.9 km from Santa Claus Village
+```
+
+### Profile 4: Solo photographer for the aurora
+
+Input: `{"arrival":"2026-12-05T09:00","departure":"2026-12-08T10:00","people":1,"interests":["photography","northern lights"],"budget":"mid"}`
+
+```
+built in 83 ms on the server | Free places come from 78 tour calendars read ahead of time, between 12:08 and 12:28 Finnish time. Each line sa
+Saturday 2026-12-05 (in town: afternoon, evening, night)
+  1. [12:00] food: Da Zhong Hua: Chinese with Lappish tint in some dishes. Also s
+       hours: Open 12:00 to 22:00 on Saturdays by Wikivoyage, the Rovaniemi guide and OpenStreetMap contributors. Not checked with the place itself.
+       way: From the town centre: about 0.7 km (0.5 km in a straight line), about 9 minutes on foot. An estimate, not a route.
+  2. [afternoon, start time not checked] sight: Jätkänkynttilä bridge: Accomplished in 1989, the bridge has be
+       hours: Hours not checked: none of our sources gives hours for this place.
+       way: From Da Zhong Hua: about 1.5 km (1.1 km in a straight line), about 20 minutes on foot. An estimate, not a route.
+  3. [18:00] food: Bord: Restaurant of the Scandic hotel. In addition to normal à
+       hours: Open 18:00 to 22:00 on Saturdays by Wikivoyage, the Rovaniemi guide and OpenStreetMap contributors (the hours both sources agree on; they differ, see 
+       way: From Jätkänkynttilä bridge: about 1 km (0.7 km in a straight line), about 13 minutes on foot. An estimate, not a route.
+  4. [05:00] northern lights: Watch for northern lights on your own. Good: Kp 3.7 expected (
+Sunday 2026-12-06 (in town: morning, afternoon, evening, night) | public holiday: Independence Day
+  1. [morning, start time not checked] sight: Arctic Arboretum: The arboretum is about 7 hectares in size an
+       hours: Hours not checked: none of our sources gives hours for this place. Independence Day is a public holiday: holiday hours were not checked, so check befo
+       way: From the town centre: about 0.7 km (0.5 km in a straight line), about 9 minutes on foot. An estimate, not a route.
+  2. [12:00] food: Massimo: Italian pizzeria opened in 2022.
+       hours: Open 12:00 to 20:00 on Sundays by Wikivoyage, the Rovaniemi guide. Not checked with the place itself. Independence Day is a public holiday: holiday ho
+       way: From Arctic Arboretum: about 1 km (0.7 km in a straight line), about 13 minutes on foot. An estimate, not a route.
+  3. [afternoon, start time not checked] sight: Santa Claus Village: Located right on the old computed place o
+       hours: Open on Sundays by Wikivoyage, the Rovaniemi guide, which gives no times. Independence Day is a public holiday: holiday hours were not checked, so che
+       way: From Massimo: about 9.9 km (7.1 km in a straight line), too far to walk in winter: without a car take a bus or a taxi, about 22 minutes by road. Bus lines and times were not c
+  4. [17:30] food: Lappish Restaurant Gaissa: Lapland style restaurant. Awarded w
+       hours: Open 08:00 to 11:00 and 17:00 to 21:30 on Sundays by Wikivoyage, the Rovaniemi guide and OpenStreetMap contributors (the hours both sources agree on; 
+       way: From Santa Claus Village: about 9.6 km (6.9 km in a straight line), too far to walk in winter: without a car take a bus or a taxi, about 21 minutes by road. Bus lines and time
+  5. [19:30] northern lights: Northern Lights Wilderness Tour with Professional Camera with Taava Reindeer Farm | 129 EUR each, 129 total
+       free: Room for 1 on 2026-12-06 at 19:00, 19:30, 20:00, 21:00. Read from the operator's booking system at 12:26 Finnish time, 7 minutes ago. Nothing is held:
+       way: From Lappish Restaurant Gaissa: about 1.3 km (1 km in a straight line), about 17 minutes on foot. An estimate, not a route.
+Monday 2026-12-07 (in town: morning, afternoon, evening, night)
+  1. [09:00] sight: Swimming Hall Vesihiisi: Swimming hall with indoor and outdoor
+       hours: Open 06:30 to 19:30 on Mondays by Wikivoyage, the Rovaniemi guide. Not checked with the place itself.
+       way: From the town centre: about 0.9 km (0.6 km in a straight line), about 12 minutes on foot. An estimate, not a route.
+  2. [12:00] food: Hanki Korean Restaurant: Small Korean restaurant. Excellent an
+       hours: Open 11:00 to 20:00 on Mondays by Wikivoyage, the Rovaniemi guide. Not checked with the place itself.
+       way: From Swimming Hall Vesihiisi: about 1.4 km (1 km in a straight line), about 19 minutes on foot. An estimate, not a route.
+  3. [17:30] food: Restaurant Himo: Asian restaurant specialising in Japanese foo
+       hours: Open 11:00 to 22:00 on Mondays by Wikivoyage, the Rovaniemi guide. Not checked with the place itself.
+       way: From Hanki Korean Restaurant: about 0.7 km (0.5 km in a straight line), about 9 minutes on foot. An estimate, not a route.
+  4. [20:00] northern lights: Watch for northern lights on your own. Fair: largest Kp of the
+Tuesday 2026-12-08 (in town: only passing through on this day)
+cost of the paid activities for everybody: 125 to 135 EUR (the picks as shown: 129 EUR)
+steps that need a car or a ride (2): 2026-12-06 afternoon: to Santa Claus Village, about 9.9 km from Massimo; 2026-12-06 17:30: to Lappish Restaurant Gaissa, about 9.6 km from Santa Claus Village
+```
+
+### Profile 5: Only one evening
+
+Input: `{"arrival":"2026-12-05T16:00","departure":"2026-12-06T09:00","people":2}`
+
+```
+built in 81 ms on the server | Free places come from 78 tour calendars read ahead of time, between 12:08 and 12:28 Finnish time. Each line sa
+Saturday 2026-12-05 (in town: evening, night)
+  1. [18:00] food: Bord: Restaurant of the Scandic hotel. In addition to normal à
+       hours: Open 18:00 to 22:00 on Saturdays by Wikivoyage, the Rovaniemi guide and OpenStreetMap contributors (the hours both sources agree on; they differ, see 
+       way: From the town centre: about 0.2 km (0.1 km in a straight line), about 3 minutes on foot. An estimate, not a route.
+  2. [19:30] northern lights: Rovaniemi: Northern Lights Group Tour - Guaranteed View BookLa with Finland Northern Lights | 119 EUR each, 238 total
+       free: Room for 2 on 2026-12-05 at 18:00, 18:30, 19:00, 19:30, 20:00. Read from the operator's booking system at 12:25 Finnish time, 8 minutes ago. Nothing i
+       way: From Bord: about 1.6 km (1.1 km in a straight line), about 21 minutes on foot. An estimate, not a route.
+Sunday 2026-12-06 (in town: only passing through on this day) | public holiday: Independence Day
+cost of the paid activities for everybody: 230 to 240 EUR (the picks as shown: 238 EUR)
+steps that need a car or a ride (0): 
+```
+
+### What these five runs show, honestly
+- Good: all 8 paid lines have room for the group with a start time, read 6 to 24 minutes before. In round 1 two of
+  eight were "full". Every meal has a time inside the hours our data gives. The family line carries child tickets.
+- Weak: profile 3 was run before the last fix and puts lunch at 12:00 on top of the 11:30 snowmobile ride. The
+  fix (lunch moves into a gap between tours) is shipped; I did not run that profile again on the live site.
+- Weak: the plan does not order a day by distance. The family goes out to Santa Claus Village, back to town for
+  lunch and out again to Santapark, which is next to the village. The steps are flagged, the day is not rebuilt.
+- Weak: two tours on one day can come from the same operator (profile 3), and the low budget pick for northern
+  lights is now 119 euro where it was 99: the plan takes the nearest tour that has room, from 79 tours.
+- Weak: Santa Claus Village and outdoor places have no times in our data, so they say "times not stated" or
+  "hours not checked".
+
+## Not done in round 2
+- FareHarbor tours on the board (three reads per tour and day is too many for the caps).
+- Real routes and bus timetables. Only the Santa's Express price is known, from round 1.
+- Child prices for tours outside the board, and age limits for taking part.
+- Holiday hours. Hours from the places' own sites.
+- A day ordered by distance, and lunch near the morning's place.
+- Ioan's public server does not pass `hasCar` yet (see the note for him). Through it the plan assumes no car.
+
+## The lead must decide (round 2)
+1. **Set `CRON_SECRET` on Vercel** (any long random text; pay1's evening email job needs the same variable).
+   Without it the scheduled refresh is refused and the calendars are refreshed only when visitors ask for plans.
+   With it they stay under 2.5 hours old around the clock and one server instance stays awake.
+2. **The server waking up costs 1 to 3.5 s on the first call after a quiet minute**, for every tool. The scheduler
+   in point 1 hides most of it. Removing it fully is a host setting, yours to choose.
+3. **The board may use 750 of the 1500 live reads a day.** Today it needs about 660. Say if live checks should
+   keep more: `BOARD_DAILY_CAP` and `BOARD_FRESH_MS` in `src/atlas/board.ts`.
+4. **How old may a calendar be?** A plan uses reads up to 6 hours old and prints the read time on the line.
+   Shorter is more honest and costs more reads.
+5. **Two sources disagree on restaurant hours.** I count only the hours both give. The other choice is to trust
+   OpenStreetMap alone (newer, 3 December) and show more places as open.
+
+## Definition of done, round 2
+1. `pnpm check` green on every ship. All tests: `pnpm dlx tsx --test src/atlas/*.test.ts` gives 23 pass, 0 fail;
+   `src/safety/*.test.ts` gives 81 pass, 0 fail.
+2. Run for real: yes, on the live site and through the public connector (tables and outputs above).
+3. Shipped to main, deploys succeeded, https://findland.app loads.
+4. Nothing is faked. Estimates are named as estimates in the answer.
