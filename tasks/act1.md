@@ -1,3 +1,52 @@
+owner: Patrick's agent (act1)
+status: doing
+folders: src/act (new), browser/boat, src/app/live, src/app/api/act (new), one small block in src/app/api/mcp, one named exception in src/safety/no-contact.test.ts and new-code.test.ts, src/safety/act-rules.test.ts (new, so `pnpm check` runs it), tasks/act1.md, tasks/NOTE-for-sec1-act1.md, tasks/NOTE-for-mcp-server-act1.md
+on the demo path: tonight's pitch, 21:15: a cloud browser books for the traveller and stops for their yes
+
+# THE THREE RESULTS (4 December, afternoon)
+
+**1. Signed in browser: built, shipped, tested on the real boat.** Address and steps are in the block below.
+
+**2. GetYourGuide, read only, normal visible Chrome on a boat machine, Saturday 13 February 2027: the pages are not
+reliable for us, so I did not build a recipe.**
+- Two fresh browsers, one visit each (script `src/act/probe-read.ts`, nothing clicked but the cookie choice):
+  - Tour "Rovaniemi Insider 5 km Husky Self-Drive" (t1118458), first visit: HTTP 403, a Cloudflare page
+    "Just a moment... Performing security verification". A bot check. We stopped there and did not retry it.
+  - Tour "From Rovaniemi: 2-5km passenger Husky Sleigh Ride" (t434393), same browser, a few seconds later: loaded
+    (HTTP 200). The date was already 13 Feb 2027 ("Feb 13, 2027"), the people field showed "Adult x 1" (the `_pc`
+    part of the address was ignored), cookie banner with "Only essential".
+  - The same tour t434393 in a second fresh browser, first visit: the same Cloudflare check (403). We stopped.
+  - The home page loaded without a check in the signed in browser test (a third machine).
+  So it is about a coin toss whether a fresh browser gets the check. We do not pass it, wait it out in a loop or
+  try again to get round it. Only the owner may pass it by hand in the remote view, once.
+- Cancellation wording on the tour page that loaded, quoted: "Free cancellation: Cancel up to 24 hours in advance
+  for a full refund" and "Reserve now & pay later: Keep your travel plans flexible - book your spot and pay
+  nothing today".
+- NOT verified, because it needs the owner's account: whether the date picker lists 13 Feb times for 2 adults, what
+  the last page before paying asks for when signed in, and whether "reserve now, pay later" still wants a card.
+  Their terms (8.2, quoted earlier in this file) say a card is part of pay later. If it is, rule d applies: the
+  owner types the card himself in the remote view, we never do.
+- Next, only if the owner signs in and passes the check by hand: I walk the booking up to the last page in that
+  same Chrome and stop before the final button. Not built, since the site cannot be reached reliably without him.
+
+**3. A direct operator with free cancellation and no card: none found that meets all three tests.** Seven looked
+at, read only, nothing typed or added. Best partial match: Arctic Circle Snowmobile Park, "Husky Farm Visit with a
+Sleigh Ride", https://snowmobilepark.com/product/husky-safari/ (their own page, a Bokun booking widget). 13 Feb 2027
+can be picked, 104 EUR per adult (2 adults about 208 EUR, not verified). Quoted: "Free cancellation up to 24 hours in
+advance." and, in their terms, "Bookings must be paid in full at the time of confirmation unless otherwise agreed."
+That points to a card at checkout, and pay on arrival is not stated. The checkout page is behind "Add to cart", which
+we did not press, so what the last page asks is NOT verified. No bot check, only a cookie banner with Deny. Second:
+StayLapland Kuoksa Husky & Snowmobile Adventure (Bokun; "Free cancellation 24 hours before the activity", an overlay
+blocked the calendar). VIP Arctic (Wix): no availability on 13 Feb. Safartica: online payment link only. Wonderlapland:
+nothing to book. Huskypoint stays the only form that needs no card, with no cancellation wording and its bot check.
+**The stage fallback stays the demo farm run.** To settle Snowmobile Park the owner decides if "Add to cart" on their
+Bokun page may be pressed read only (it should not hold a seat, not confirmed).
+
+**THE LINE THAT DOES NOT MOVE.** No stealth of any kind: no fake fingerprints, no hiding that the browser is
+automated, no residential or rotating addresses, no solving or passing bot checks or captchas by the agent, no retry
+tricks after a refusal. If a site refuses the normal browser or shows a check, we stop and say so. The owner may pass
+a check himself in the remote view, once. If it is refused again, we do not go on.
+
 # FOR THE LEAD, 4 December: the signed in browser for the owner
 
 **Address: https://findland.app/live/session** (needs the stage key: open https://findland.app/stage once first)
@@ -16,12 +65,7 @@ The three steps the owner does:
 
 Tested on the real boat with a start, the live window showing getyourguide.com, and a delete. The machine stops by
 itself after 3 hours and keeps its disk. One session at a time.
-No run uses this browser yet: that comes only if the pages work for us (see the three results below).
-
-owner: Patrick's agent (act1)
-status: doing
-folders: src/act (new), browser/boat, src/app/live, src/app/api/act (new), one small block in src/app/api/mcp, one named exception in src/safety/no-contact.test.ts and new-code.test.ts, src/safety/act-rules.test.ts (new, so `pnpm check` runs it), tasks/act1.md, tasks/NOTE-for-sec1-act1.md, tasks/NOTE-for-mcp-server-act1.md
-on the demo path: tonight's pitch, 21:15: a cloud browser books for the traveller and stops for their yes
+No run uses this browser yet: that comes only if the pages work for us (see the results above).
 
 ## What
 Findland acts for the traveller. `book_for_me` starts a browser on a boat machine, fills the operator's booking
