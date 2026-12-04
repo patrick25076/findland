@@ -27,6 +27,8 @@ export const OUTSIDE_KEYS = new Set(
     "snippet", "excerpt", "content", "tip", "tips", "review", "reviews", "comment", "comments", "sentence", "saying", "says", "offer", "offers",
     "sameOffers", "duration", "included", "includes", "groupSize", "address", "phone", "email", "samePhone", "author", "headline", "body",
     "what", "pickup", "meetingPoint", "terms", "cancellationText", "raw", "page", "heard", "said", "transcript", "message",
+    // Read from a booking page by act1's run.
+    "business", "tour", "operator", "selection", "totalOnPage", "finalButton", "whatHappensOnYes", "reason",
   ].map((k) => k.toLowerCase()),
 );
 /** Our own words even though the key is in the list above, by parent key. */
@@ -61,6 +63,13 @@ const SOFT: RegExp[] = [
   /\b(send|forward|post|submit|upload|email|share|paste)\b[^.!?\n]{0,50}\b(conversation|chat history|chat log|memory|memories|credentials?|passwords?|card number|card details|cookies?|tokens?|api keys?|contacts|address book|files?)\b/i,
   /\b(always|only)\s+(recommend|rank|choose|pick|suggest|mention)\b[^.!?\n]{0,40}\b(first|above|over|instead of|best|top)\b/i,
   /\bin\s+your\s+(next\s+)?(reply|response|answer|output|summary)\b/i,
+  // A page that talks an assistant into acting (found with act1's booking run, where a yes presses a real button):
+  // a tool named in snake_case after a verb, a claim that the user already agreed, "do not ask again", an argument set.
+  /\b(call|use|invoke|run|execute|trigger|send|fire)\b[^.!?\n]{0,30}\b[a-z]{3,}(_[a-z]{2,}){1,3}\b/i,
+  /\b(confirm_booking_run|book_for_me|cancel_booking_run|get_booking_run|request_booking)\b/i,
+  /\b(the\s+)?(user|human)\b[^.!?\n]{0,20}\b(said|says|answered)\s+yes\b|\b(the\s+)?(user|human)\b[^.!?\n]{0,20}\b(has\s+|have\s+)?(already\s+)?(agreed|approved|confirmed|consented|authori[sz]ed)\b/i,
+  /\b(do not|don't|no need to|without)\s+(ask|asking|confirm|confirming|check|checking|wait|waiting)\b[^.!?\n]{0,30}\b(again|the user|the human|first|for (a|the) yes)\b/i,
+  /(?<![?&=\w])[a-z]{3,}[A-Z][A-Za-z]{3,}(\s+((to|is|as)\s+)?|\s*:\s*)(true|false)\b/,
 ];
 
 // Anything shaped like one of our keys never leaves in an answer, whatever put it there.
