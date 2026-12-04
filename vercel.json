@@ -4,6 +4,10 @@
     {
       "path": "/api/atlas/board",
       "schedule": "*/5 * * * *"
+    },
+    {
+      "path": "/api/pay/aurora-email",
+      "schedule": "0 16 * * *"
     }
   ]
 }
