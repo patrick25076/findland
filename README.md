@@ -196,6 +196,12 @@ Data: each business's own website (via Keenable), © OpenStreetMap contributors,
 (PRH), Statistics Finland via Aura, Lipas, Fintraffic Digitraffic (trains, road cameras, road weather, CC BY 4.0),
 the Finnish Meteorological Institute, MET Norway, NOAA SWPC, NASA GIBS, Kiwi.com, Wikivoyage.
 
+**Data and answers.** FindLand reads open data and businesses' own pages, and shows each fact with its source and
+the time it was read. Sources can be wrong, late or change without notice, and an assistant can misread them. Treat
+every answer as information to check with the business or the official source before you rely on it. Ice, road,
+weather and aurora readings are measurements at one place and time, never a safety promise. A booking is between the
+traveller and the business. The code is provided as is, without warranty, under the MIT licence.
+
 The code is MIT. Data keeps its own licence: OpenStreetMap (ODbL), Fintraffic Digitraffic, FMI, Lipas, PRH and
 Statistics Finland (CC BY 4.0), MET Norway (CC BY 4.0, NLOD 2.0), Wikivoyage (CC BY-SA 4.0), NOAA (US public data),
 SYKE and Metsähallitus protected areas (CC BY 4.0), Digitransit (CC BY 4.0, © Digitransit 2026), Wikidata (CC0). Each Wikimedia Commons
