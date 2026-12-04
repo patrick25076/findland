@@ -257,6 +257,7 @@ const handler = createMcpHandler(
           "weather: what the stations in and around town measure now (FMI): temperature, wind, snow on the ground, visibility, cloud. This is a reading, not a forecast: for the forecast use local_conditions. " +
           "warnings: FMI weather warnings that name Rovaniemi, and Fintraffic accident, closure or animal announcements within 60 km (in Finnish). " +
           "airport: the airport's latest weather report and whether it is good for flying. Delays are not read: no open source exists. " +
+          "buses: the next city bus 8 times from the railway station to Santa Claus Village and back (timetable, not live positions). " +
           "Use it for 'is the road to the airport icy', 'how cold is it now', 'any warnings today'. For the northern lights call aurora_outlook. " +
           "If missing is not empty, say which source did not answer. A line that is not there does not mean all is well. " +
           SOURCES,

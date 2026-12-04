@@ -21,6 +21,11 @@ export type Source = {
 };
 
 export async function fetchText(source: Source): Promise<string> {
+  return (await fetchBody(source)).toString("utf8");
+}
+
+/** The body of one read, never more than 12 MB. */
+export async function fetchBody(source: Source): Promise<Buffer> {
   const started = Date.now();
   try {
     const res = await fetch(source.url, {
@@ -29,9 +34,10 @@ export async function fetchText(source: Source): Promise<string> {
       cache: "no-store",
     });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    const text = await res.text();
+    const body = Buffer.from(await res.arrayBuffer());
+    if (body.length > 12_000_000) throw new Error("answer too large");
     console.log(`live ${source.key} ${Date.now() - started}ms ok`);
-    return text;
+    return body;
   } catch (e) {
     console.log(`live ${source.key} ${Date.now() - started}ms error ${(e as Error).message}`);
     throw e;
@@ -39,7 +45,9 @@ export async function fetchText(source: Source): Promise<string> {
 }
 
 /** The parsed answer of a source, from the cache when it is young enough, else one counted read. Null when it cannot be had. */
-export async function readLive<T>(source: Source, parse: (text: string) => T): Promise<Read<T> | null> {
+export async function readLive<T>(source: Source, parse: (text: string) => T): Promise<Read<T> | null>;
+export async function readLive<T>(source: Source, parse: (body: Buffer) => T, binary: true): Promise<Read<T> | null>;
+export async function readLive<T>(source: Source, parse: (body: never) => T, binary?: boolean): Promise<Read<T> | null> {
   return cached<T>(`live:${source.key}`, source.ttl, async () => {
     const day = finnish(Date.now()).date;
     const used = await defaultCounter().incr(`findland:live:${source.key}:${day}`, 2 * 86_400).catch(() => source.cap + 1);
@@ -47,7 +55,7 @@ export async function readLive<T>(source: Source, parse: (text: string) => T): P
       console.log(`live ${source.key} not read: daily cap of ${source.cap} reached`);
       throw new Error("daily cap");
     }
-    return parse(await fetchText(source));
+    return binary ? (parse as (b: Buffer) => T)(await fetchBody(source)) : (parse as (t: string) => T)(await fetchText(source));
   });
 }
 

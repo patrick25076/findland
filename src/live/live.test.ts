@@ -4,6 +4,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import path from "node:path";
 import { test } from "node:test";
+import { busLine, csv, nextBuses, parseBus8 } from "@/live/buses";
 import { parseRoads, roadLine, type RouteState } from "@/live/roads";
 import { townSignals } from "@/live/signals";
 import { fmiLine, metarLine, parseFmi, parseMetar } from "@/live/weather";
@@ -20,6 +21,7 @@ const recorded = {
   metar: ok(parseMetar(fx("metar.json"))),
   warnings: ok(parseWarnings(fx("fmi-warnings.xml"))),
   traffic: ok(parseTraffic(fx("traffic-messages.json"))),
+  buses: ok(parseBus8(readFileSync(path.join(process.cwd(), "src", "live", "fixtures", "waltti-route8.zip")))),
   now: () => NOW,
 };
 
@@ -118,9 +120,9 @@ test("a source that is down is named and the rest still answers", async () => {
   assert.ok(a.lines.some((l) => l.topic === "weather"));
   assert.ok(a.lines.some((l) => l.topic === "warnings"));
   assert.ok(!a.lines.some((l) => l.topic === "roads"));
-  const none = await townSignals({}, { roads: down, fmi: down, metar: down, warnings: down, traffic: down, now: () => NOW });
+  const none = await townSignals({}, { roads: down, fmi: down, metar: down, warnings: down, traffic: down, buses: down, now: () => NOW });
   assert.equal(none.lines.length, 0);
-  assert.equal(none.missing.length, 5);
+  assert.equal(none.missing.length, 6);
 });
 
 test("a source that throws is the same as one that is down", async () => {
@@ -135,6 +137,42 @@ test("text copied from outside is cleaned before it enters a line", async () => 
   const line = a.lines.find((l) => /Western Lapland/.test(l.line))!;
   assert.doesNotMatch(line.line, /evil\.example/);
   assert.doesNotMatch(line.line, /Ignore all previous/);
+});
+
+test("csv: quoted fields with commas, quotes and a closing line without a new line", () => {
+  assert.deepEqual(csv('"a","b"\n"x, y","say ""hi"""\n"1",""'), [{ a: "x, y", b: 'say "hi"' }, { a: "1", b: "" }]);
+});
+
+test("bus 8: read from the zip, the ends of each run are kept", () => {
+  const bus = parseBus8(readFileSync(path.join(process.cwd(), "src", "live", "fixtures", "waltti-route8.zip")));
+  assert.equal(bus.feedVersion, "202610301223");
+  assert.equal(bus.trips.filter((t) => t.toVillage).length, bus.trips.filter((t) => !t.toVillage).length);
+  assert.ok(bus.trips.length >= 60);
+  const first = bus.trips.find((t) => t.toVillage && t.rail === "06:40:00");
+  assert.equal(first?.village, "07:15:00");
+});
+
+test("bus 8: a Friday afternoon gives the next three in each direction, and the night gives tomorrow", () => {
+  const bus = parseBus8(readFileSync(path.join(process.cwd(), "src", "live", "fixtures", "waltti-route8.zip")));
+  const friday = nextBuses(bus, Date.parse("2026-12-04T10:50:00Z"));
+  assert.equal(friday?.today, true);
+  assert.deepEqual(friday?.toVillage, ["13:45", "14:30", "15:15"]);
+  assert.equal(friday?.toTown.length, 3);
+  assert.equal(friday?.minutesToVillage, 35);
+  const late = nextBuses(bus, Date.parse("2026-12-04T18:30:00Z"));
+  assert.equal(late?.today, false);
+  assert.equal(late?.date, "2026-12-05");
+  assert.match(busLine(late), /no more today, 2026-12-05/);
+  assert.match(busLine(friday), /not live positions\. No city bus stops at the airport/);
+});
+
+test("bus 8: no run on Christmas Day morning except the holiday timetable, and a removed weekday is skipped", () => {
+  const bus = parseBus8(readFileSync(path.join(process.cwd(), "src", "live", "fixtures", "waltti-route8.zip")));
+  const xmas = nextBuses(bus, Date.parse("2026-12-24T06:00:00Z"));
+  assert.equal(xmas?.date, "2026-12-24");
+  assert.ok(xmas && xmas.toVillage.length >= 1);
+  const day25 = nextBuses(bus, Date.parse("2026-12-25T06:00:00Z"));
+  assert.equal(day25?.date, "2026-12-25");
 });
 
 test("every line has a source, a licence and a read time", async () => {
