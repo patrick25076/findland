@@ -12,7 +12,7 @@ const arg = (name: string) => (args.includes(name) ? args[args.indexOf(name) + 1
 const max = Number(arg("--max") ?? 60);
 const redo = arg("--redo");
 const only = arg("--only");
-const slug = "rovaniemi";
+const slug = arg("--town") ?? "rovaniemi";
 const OUT = `data/towns/${slug}.engines.json`;
 const UA = "FindlandBot/1.0 (+https://findland.app; reads public pages only, one page every 2 seconds)";
 const GAP_MS = 2100;
@@ -53,7 +53,8 @@ const KIND_ORDER = [
 
 function loadDoors(): TownDoor[] {
   const merged = JSON.parse(readFileSync(`data/towns/${slug}.merged.json`, "utf8"));
-  const tours = JSON.parse(readFileSync(`data/towns/${slug}.tours.json`, "utf8"));
+  const toursFile = `data/towns/${slug}.tours.json`;
+  const tours = existsSync(toursFile) ? JSON.parse(readFileSync(toursFile, "utf8")) : { updates: {}, doors: [] };
   const list: TownDoor[] = [...merged.doors.map((d: TownDoor) => ({ ...d, ...(tours.updates?.[d.id] ?? {}) })), ...tours.doors];
   const seen = new Set<string>();
   return list

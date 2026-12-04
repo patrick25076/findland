@@ -11,6 +11,8 @@ export const TownDoorSchema = DoorSchema.extend({
   logo: z.string().optional(),
   // Where the door came from in a merged town file. Missing means Keenable.
   source: z.enum(["keenable", "osm", "keenable+osm"]).optional(),
+  // The municipality of a Lapland resort ("Kittilä" for Levi).
+  municipality: z.string().optional(),
 });
 export type TownDoor = z.infer<typeof TownDoorSchema>;
 

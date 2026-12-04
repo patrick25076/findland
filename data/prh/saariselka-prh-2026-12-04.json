@@ -1,0 +1,654 @@
+{
+ "town": "saariselka",
+ "source": "Finnish Patent and Registration Office (PRH), open data of the Business Information System (YTJ), CC BY 4.0",
+ "sourceUrl": "https://avoindata.prh.fi/opendata-ytj-api/v3/companies?postCode=99830",
+ "readAt": "2026-12-04T12:49:04.803Z",
+ "listed": 195,
+ "inactive": 8,
+ "kept": 55,
+ "companies": [
+  {
+   "businessId": "0189342-9",
+   "name": "Raahen Tunturimaja Oy",
+   "line": "55201",
+   "lineText": "Hostels",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.raahenmaja.fi",
+   "address": "Vahtamantie 11, 99830 SAARISELKÄ",
+   "registered": "1978-03-15"
+  },
+  {
+   "businessId": "0193088-3",
+   "name": "Kakslauttanen Arctic Resort Oy",
+   "line": "55202",
+   "lineText": "Short-stay accommodation in apartments and rooms",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Kakslauttanen, 99830 SAARISELKÄ",
+   "registered": "1978-03-15"
+  },
+  {
+   "businessId": "0887005-1",
+   "name": "Lapin Kutsu Oy",
+   "tradeNames": [
+    "Saariselän Kiinteistönvälitys LKV",
+    "Saariselän LKV"
+   ],
+   "line": "55203",
+   "lineText": "Short-stay accommodation in holiday cottages and cabins",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.saariselka.fi/lapinkutsu",
+   "registered": "1992-05-19"
+  },
+  {
+   "businessId": "0942022-0",
+   "name": "Saariselän Tunturihotellit Oy",
+   "tradeNames": [
+    "Gielas",
+    "Day Spa Gielas",
+    "Santa's Hotel Tunturi",
+    "Hotel Tunturi"
+   ],
+   "line": "55100",
+   "lineText": "Hotels and similar accommodation",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.santashotels.fi",
+   "address": "Lutontie 16, 99830 SAARISELKÄ",
+   "registered": "1993-10-08"
+  },
+  {
+   "businessId": "0949700-9",
+   "name": "Mehtäjärvi Oy",
+   "tradeNames": [
+    "Skárr"
+   ],
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Tievapolku 9, 99830 SAARISELKÄ",
+   "registered": "1993-12-09"
+  },
+  {
+   "businessId": "0952055-5",
+   "name": "Laanilan Savotta Oy",
+   "line": "55201",
+   "lineText": "Hostels",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "LAANILA, 99830 SAARISELKÄ",
+   "registered": "1994-01-04"
+  },
+  {
+   "businessId": "1040299-4",
+   "name": "Lapin Ahkut Ky",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited partnership",
+   "formCode": "13",
+   "registered": "1996-03-11"
+  },
+  {
+   "businessId": "1107961-5",
+   "name": "O'Poro Oy",
+   "tradeNames": [
+    "Hotelli Laanihovi"
+   ],
+   "line": "93290",
+   "lineText": "Amusement and recreation activities n.e.c.",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "1997-12-01"
+  },
+  {
+   "businessId": "1490943-4",
+   "name": "Ravintola Petronella Oy",
+   "tradeNames": [
+    "Vanhan Kaupungin Ravintola"
+   ],
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "fieno.fi",
+   "registered": "1998-09-22"
+  },
+  {
+   "businessId": "1612131-7",
+   "name": "Eerikin Erätulet kommandiittiyhtiö",
+   "line": "93199",
+   "lineText": "Other sport activities n.e.c.",
+   "form": "Limited partnership",
+   "formCode": "13",
+   "website": "www.eerikineratulet.fi",
+   "registered": "2000-08-15"
+  },
+  {
+   "businessId": "1755823-8",
+   "name": "Reindeer's Travel's Oy",
+   "tradeNames": [
+    "Lapland Reindeer Travels",
+    "RT Lapland Reindeers",
+    "RT Lapland Snowmobiles",
+    "RT Reindeer Experience"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Poropaikantie 11, 99830 SAARISELKÄ",
+   "registered": "2002-03-22"
+  },
+  {
+   "businessId": "1834285-0",
+   "name": "Talviravintolat Oy",
+   "tradeNames": [
+    "Pirkon Pirtti"
+   ],
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2003-05-30"
+  },
+  {
+   "businessId": "1840261-4",
+   "name": "Lapin Luontolomat Oy",
+   "tradeNames": [
+    "Nord Pro-Safaris",
+    "LuontoLoma Adventure with Locals"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.lapinluontolomat.fi",
+   "address": "Lutontie 3, 99830 SAARISELKÄ",
+   "registered": "2003-07-07"
+  },
+  {
+   "businessId": "1923135-1",
+   "name": "Kaunispään Huippu Oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Kaunispääntie 260, 99830 SAARISELKÄ",
+   "registered": "2004-10-05"
+  },
+  {
+   "businessId": "2027847-2",
+   "name": "Ravintola Teerenpesä Oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2006-03-22"
+  },
+  {
+   "businessId": "2091059-7",
+   "name": "Saariselän Tunturipalvelut SATUPA Oy",
+   "tradeNames": [
+    "Saariselän majatalo",
+    "Saariselkä Inn",
+    "Gasthaus Saariselkä",
+    "Anne's Garden Grill"
+   ],
+   "line": "55202",
+   "lineText": "Short-stay accommodation in apartments and rooms",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Saariseläntie 10, 99830 SAARISELKÄ",
+   "registered": "2007-01-25"
+  },
+  {
+   "businessId": "2104848-4",
+   "name": "Raikunkenttä Oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "KOTAKEINO 6, 99830 SAARISELKÄ",
+   "registered": "2007-03-20"
+  },
+  {
+   "businessId": "2208491-1",
+   "name": "Action Park Ivalo Oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Rovaniementie 3222, 99830 SAARISELKÄ",
+   "registered": "2008-07-21"
+  },
+  {
+   "businessId": "2338566-0",
+   "name": "KPR-palvelut OY",
+   "line": "56112",
+   "lineText": "Fast food restaurants and kiosks",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.muossi.fi",
+   "address": "Saariseläntie 5, 99830 SAARISELKÄ",
+   "registered": "2010-05-26"
+  },
+  {
+   "businessId": "2434044-8",
+   "name": "Ivalojoen matkailupalvelut Ky",
+   "tradeNames": [
+    "Ivaloriver travelservices limited partnership"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited partnership",
+   "formCode": "13",
+   "website": "www.ivalojoenmatkailupalvelut.fi",
+   "address": "Kutturantie 2703, 99830 SAARISELKÄ",
+   "registered": "2011-10-07"
+  },
+  {
+   "businessId": "2511561-3",
+   "name": "Saariselän tapahtumaravintolat oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.laanilankievari.fi",
+   "address": "sateenkaarenpääntie 9, 99830 SAARISELKÄ",
+   "registered": "2012-11-15"
+  },
+  {
+   "businessId": "2542843-3",
+   "name": "Jalgadas Oy",
+   "tradeNames": [
+    "Jávri"
+   ],
+   "line": "55100",
+   "lineText": "Hotels and similar accommodation",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Tievapolku 9, 99830 SAARISELKÄ",
+   "registered": "2013-04-05"
+  },
+  {
+   "businessId": "2955570-4",
+   "name": "TEIMLAD HOODZ OY",
+   "line": "93290",
+   "lineText": "Amusement and recreation activities n.e.c.",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "seitapolku 6, 99830 SAARISELKÄ",
+   "registered": "2018-11-29"
+  },
+  {
+   "businessId": "3012611-4",
+   "name": "Saariselkä Bowling Oy",
+   "line": "93120",
+   "lineText": "Activities of sports clubs",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Honkapolku 5, 99830 SAARISELKÄ",
+   "registered": "2019-07-15"
+  },
+  {
+   "businessId": "3132083-2",
+   "name": "Northern Lights Village Rovaniemi Oy",
+   "tradeNames": [
+    "Northern Lights Village Rovaniemi Ltd"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "rovaniemi.northemlightsvillage.com",
+   "registered": "2020-04-20"
+  },
+  {
+   "businessId": "3143356-2",
+   "name": "EXIT OUT OY",
+   "line": "93111",
+   "lineText": "Skiing centre activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.exitout.fi",
+   "address": "Raitopolku 1, 99830 SAARISELKÄ",
+   "registered": "2020-06-23"
+  },
+  {
+   "businessId": "3207874-2",
+   "name": "Outdoor Expert Saariselkä Oy",
+   "line": "93120",
+   "lineText": "Activities of sports clubs",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.outdoorexpert.fi",
+   "address": "Kielapolku 18, 99830 SAARISELKÄ",
+   "registered": "2021-04-29"
+  },
+  {
+   "businessId": "3219901-8",
+   "name": "Finland DMC Oy",
+   "tradeNames": [
+    "DMC Central Finland"
+   ],
+   "line": "79110",
+   "lineText": "Travel agency activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.finland-dmc.com",
+   "registered": "2021-06-23"
+  },
+  {
+   "businessId": "3272467-9",
+   "name": "Snorri Oy",
+   "line": "55100",
+   "lineText": "Hotels and similar accommodation",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.aurachalets.fi",
+   "address": "Pihakatu 4, 99830 SAARISELKÄ",
+   "registered": "2022-03-04"
+  },
+  {
+   "businessId": "3291715-5",
+   "name": "Arctic Tours Oy",
+   "tradeNames": [
+    "LEVI TAXI AND SAFARIS",
+    "Saariselän Taksipalvelu",
+    "Booking Lapland Arctic Experiences & Transfers"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "arctictours.fi",
+   "address": "Jokostie 2, 99830 SAARISELKÄ",
+   "registered": "2022-06-02"
+  },
+  {
+   "businessId": "3292819-6",
+   "name": "upeeoutdoors oy",
+   "tradeNames": [
+    "retkipiste"
+   ],
+   "line": "93290",
+   "lineText": "Amusement and recreation activities n.e.c.",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "retkipiste.com",
+   "address": "Ruukintie 17, 07970 RUOTSINPYHTÄÄ",
+   "registered": "2022-06-07"
+  },
+  {
+   "businessId": "3338663-2",
+   "name": "Saimaa Trails Oy",
+   "line": "85510",
+   "lineText": "Sports and recreation education",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.saimaatrails.fi",
+   "registered": "2023-01-17"
+  },
+  {
+   "businessId": "3407926-3",
+   "name": "Arctic Cottages Saariselkä Oy",
+   "line": "55202",
+   "lineText": "Short-stay accommodation in apartments and rooms",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Suopunkitie 3, 99830 SAARISELKÄ",
+   "registered": "2023-11-23"
+  },
+  {
+   "businessId": "3410899-2",
+   "name": "Cowb Oy",
+   "line": "55202",
+   "lineText": "Short-stay accommodation in apartments and rooms",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Porokartanontie 6, 99830 SAARISELKÄ",
+   "registered": "2023-12-07"
+  },
+  {
+   "businessId": "3416851-4",
+   "name": "Oarsman Oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2024-01-05"
+  },
+  {
+   "businessId": "3433672-5",
+   "name": "Galdu Lapland Oy",
+   "line": "55100",
+   "lineText": "Hotels and similar accommodation",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.galdu.fi",
+   "address": "Viskitie 1, 99830 SAARISELKÄ",
+   "registered": "2024-03-10"
+  },
+  {
+   "businessId": "3467472-4",
+   "name": "Saariselän Giitu Oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2024-08-09"
+  },
+  {
+   "businessId": "3496403-5",
+   "name": "Arctic Luxury DMC oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "arcticluxury.fi",
+   "address": "Jokostie 2, 99830 SAARISELKÄ",
+   "registered": "2024-12-12"
+  },
+  {
+   "businessId": "3507539-5",
+   "name": "Pinecone Lapland Oy",
+   "line": "55202",
+   "lineText": "Short-stay accommodation in apartments and rooms",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2025-02-01"
+  },
+  {
+   "businessId": "3543868-6",
+   "name": "NorthSide Adventures Oy",
+   "tradeNames": [
+    "NorthSide Infra"
+   ],
+   "line": "55300",
+   "lineText": "Camping grounds and recreational vehicle parks",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "kakscaravan.fi",
+   "address": "Ivalontie 11776, 99830 SAARISELKÄ",
+   "registered": "2025-06-13"
+  },
+  {
+   "businessId": "3557905-9",
+   "name": "Born Wild Oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2025-08-18"
+  },
+  {
+   "businessId": "2568673-1",
+   "name": "Scanio Oy",
+   "line": "55202",
+   "lineText": "Short-stay accommodation in apartments and rooms",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.scanio.fi",
+   "address": "Sarvikuja 5, 99830 SAARISELKÄ",
+   "registered": "2013-09-05"
+  },
+  {
+   "businessId": "2613168-2",
+   "name": "Inari-Saariselkä vuokrahuoneistot Oy",
+   "tradeNames": [
+    "Finland Lapland Saariselkä accommodation",
+    "Saariselkä vuokramökit",
+    "Saariselkä mökkimajoitus",
+    "Inari-Saariselkä lomahuoneistot"
+   ],
+   "line": "55202",
+   "lineText": "Short-stay accommodation in apartments and rooms",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "https://www.majoituskuukkeli.fi",
+   "address": "Saariseläntie 1, 99830 SAARISELKÄ",
+   "registered": "2014-03-24"
+  },
+  {
+   "businessId": "2622355-2",
+   "name": "Saariselän Keilahalli Oy",
+   "line": "93120",
+   "lineText": "Activities of sports clubs",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Honkapolku 5, 99830 SAARISELKÄ",
+   "registered": "2014-05-19"
+  },
+  {
+   "businessId": "2692973-1",
+   "name": "Wilderness Safaris Saariselkä Oy",
+   "tradeNames": [
+    "Midnight sun village",
+    "Saariselkä Husky",
+    "Northern Lights Village",
+    "Northern Lights Village Pyhä"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.northernlightsvillage.com",
+   "address": "Rovaniementie 3222e, 99830 SAARISELKÄ",
+   "registered": "2015-05-27"
+  },
+  {
+   "businessId": "2734461-2",
+   "name": "Ravintola Onnenlintu Oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2015-12-30"
+  },
+  {
+   "businessId": "2779844-6",
+   "name": "Star Arctic Oy",
+   "tradeNames": [
+    "Star Safaris Saariselkä"
+   ],
+   "line": "55100",
+   "lineText": "Hotels and similar accommodation",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.stararctichotel.com",
+   "address": "Ylämajantie 1, 99830 SAARISELKÄ",
+   "registered": "2016-09-02"
+  },
+  {
+   "businessId": "2857789-9",
+   "name": "RingConcierge Oy",
+   "tradeNames": [
+    "Ringconcierge Ab",
+    "RingConcierge Ltd",
+    "Highlight Factory"
+   ],
+   "line": "79120",
+   "lineText": "Tour operator activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.frozenring.fi",
+   "registered": "2017-09-21"
+  },
+  {
+   "businessId": "2868588-1",
+   "name": "Arctic Aurora Invest Oy",
+   "line": "55100",
+   "lineText": "Hotels and similar accommodation",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "https://www.majoituskuukkeli.fi",
+   "registered": "2017-11-10"
+  },
+  {
+   "businessId": "3587895-6",
+   "name": "ARC4 Oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2025-12-18"
+  },
+  {
+   "businessId": "3603134-3",
+   "name": "ST World Finland Oy",
+   "line": "55100",
+   "lineText": "Hotels and similar accommodation",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "https://elkauroralodge.com",
+   "address": "Ruijankeino 2, 99830 SAARISELKÄ",
+   "registered": "2026-02-19"
+  },
+  {
+   "businessId": "3633478-2",
+   "name": "Lapland Travel Lapponia Oy",
+   "tradeNames": [
+    "Inaribooking",
+    "Lapponia Tours",
+    "LomaShop Saariselkä",
+    "North Village"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2026-06-17"
+  },
+  {
+   "businessId": "3642932-7",
+   "name": "by Roosa Oy",
+   "line": "56210",
+   "lineText": "Event catering activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2026-08-02"
+  },
+  {
+   "businessId": "3659138-3",
+   "name": "Rova Cafe Oy",
+   "line": "56302",
+   "lineText": "Coffee houses and other non-alcoholic beverage serving activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Saariseläntie 3, 99830 SAARISELKÄ",
+   "registered": "2026-09-30"
+  },
+  {
+   "businessId": "3661439-7",
+   "name": "Tundra Living Oy",
+   "line": "55100",
+   "lineText": "Hotels and similar accommodation",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2026-10-09"
+  }
+ ]
+}

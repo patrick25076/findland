@@ -126,6 +126,6 @@ test("fewer than three matches: builds live once, then answers from the 15 minut
   assert.equal(calls.length, 1);
   assert.equal(third.businesses.find((b) => b.doorId === "door-b")?.claimed, true, "a door claimed after the build is not hidden by the cache");
 
-  await findBusinesses({ query: "dentist", town: "Kemi" }, s);
+  await findBusinesses({ query: "dentist", town: "Tampere" }, s);
   assert.equal(calls.length, 2, "another town is another cache entry");
 });

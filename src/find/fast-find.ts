@@ -4,6 +4,8 @@ import type { Store } from "@/contracts/store";
 import { TOWN_KINDS } from "@/town/kinds";
 import { TownDoorSchema, type TownDoor } from "@/town/town";
 import rovaniemi from "../../data/towns/rovaniemi.json";
+import { LAPLAND_FILES, lapDoors } from "@/lapland/files";
+import { laplandTown, laplandTownInText } from "@/lapland/towns";
 
 // Where find_businesses gets its doors, fastest source first:
 // 1. the prebuilt town file, matched by kind of business and words in the query (no network),
@@ -25,7 +27,6 @@ export const MIN_BEFORE_LIVE = 3;
 export const LIVE_CACHE_SECONDS = 15 * 60;
 const LIVE_MAX = 5;
 
-const TOWN_FILES: Record<string, { doors: unknown[] }> = { rovaniemi };
 
 // Words a guest uses that the kind's own search words do not cover.
 const EXTRA_KIND_WORDS: Record<string, string> = {
@@ -56,10 +57,12 @@ function same(a: string, b: string) {
 
 const parsed = new Map<string, TownDoor[]>();
 
+// Rovaniemi has its own file; a Lapland town reads its file from src/lapland/files.ts.
 function townFile(slug: string): TownDoor[] {
+  if (slug !== "rovaniemi") return lapDoors(LAPLAND_FILES[slug]);
   let doors = parsed.get(slug);
   if (!doors) {
-    doors = (TOWN_FILES[slug]?.doors ?? []).flatMap((d) => {
+    doors = rovaniemi.doors.flatMap((d: unknown) => {
       const p = TownDoorSchema.safeParse(d);
       return p.success ? [p.data] : [];
     });
@@ -72,7 +75,7 @@ function townFile(slug: string): TownDoor[] {
 const plainDoor = (d: TownDoor): Door => DoorSchema.parse(d);
 
 export function townOf(town?: string) {
-  return town?.split(",")[0].trim().toLowerCase() || undefined;
+  return laplandTown(town)?.key ?? (town?.split(",")[0].trim().toLowerCase() || undefined);
 }
 
 export function liveCacheKey(query: string, town?: string) {
@@ -84,10 +87,13 @@ const message = (e: unknown) => (e instanceof Error ? e.message : String(e));
 // include: ids that belong in the list whatever the words say (kn1: businesses whose tags match the filters).
 export async function fastFind(input: { query: string; town?: string; include?: Set<string> }, deps: FastFindDeps): Promise<Found[]> {
   const started = performance.now();
-  const town = townOf(input.town);
+  // With no town given, a Lapland town named in the question is the town.
+  const town = townOf(input.town) ?? townOf(laplandTownInText(input.query)?.key);
+  const lapland = town !== undefined && town !== "rovaniemi" && laplandTown(town)?.key === town;
   const townWords = new Set(town ? words(town) : []);
+  const nameWords = (w: string) => townWords.has(w) || (lapland && laplandTown(w)?.key === town);
   const all = words(input.query);
-  const q = all.some((w) => !townWords.has(w)) ? all.filter((w) => !townWords.has(w)) : all;
+  const q = all.some((w) => !nameWords(w)) ? all.filter((w) => !nameWords(w)) : all;
 
   const kindHits = new Map<string, number>();
   for (const [kind, kw] of KIND_WORDS) {
@@ -103,7 +109,7 @@ export async function fastFind(input: { query: string; town?: string; include?: 
     return (kind ? (kindHits.get(kind) ?? 0) * 10 : 0) + q.filter(has).length * 2 + (kindWords.some(has) ? 1 : 0);
   };
 
-  const fromFile = (town ? [town] : Object.keys(TOWN_FILES)).flatMap(townFile);
+  const fromFile = townFile(town ?? "rovaniemi");
   const stored = await deps.store.listDoors().catch((e: unknown) => {
     console.log(`find store listDoors error ${message(e)}`);
     return [] as Door[];
@@ -117,14 +123,16 @@ export async function fastFind(input: { query: string; town?: string; include?: 
     if (s > 0) found.set(door.id, { door, score: s, inStore: storedById.has(t.id) });
   }
   for (const door of stored) {
-    if (found.has(door.id) || (town && door.town.toLowerCase() !== town)) continue;
+    if (found.has(door.id)) continue;
+    const doorKey = laplandTown(door.town)?.key;
+    if (town ? (lapland ? doorKey !== town : door.town.toLowerCase() !== town) : doorKey) continue;
     const s = score(door) || (input.include?.has(door.id) ? 1 : 0);
     if (s > 0) found.set(door.id, { door, score: s, inStore: true });
   }
   const fromFileAndStore = found.size;
 
   let live = "not needed";
-  if (found.size < MIN_BEFORE_LIVE) {
+  if (found.size < MIN_BEFORE_LIVE && !lapland) {
     const key = liveCacheKey(input.query, input.town);
     const cached = await deps.cache.getCached(key).catch(() => null);
     if (cached !== null) {

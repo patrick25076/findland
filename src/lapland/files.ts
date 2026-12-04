@@ -1,0 +1,45 @@
+// The per-town files of the Lapland towns, key -> parsed file. The lead adds one import line per town when
+// its file ships, for example:
+//   import levi from "../../data/towns/levi.merged.json";   ...   export const LAPLAND_FILES = { levi };
+import type { TownDoor } from "@/town/town";
+import { TownDoorSchema } from "@/town/town";
+
+export type LaplandFile = { doors: unknown[] };
+
+// One import pair per live town: its doors and its booking-engine read.
+import levi from "../../data/towns/levi.merged.json";
+import leviEngines from "../../data/towns/levi.engines.json";
+
+export const LAPLAND_FILES: Record<string, LaplandFile> = { levi };
+export const LAPLAND_ENGINES: { doors: unknown }[] = [leviEngines];
+
+/** For tests: put a fixture file in place of a town's file. Pass undefined to remove it again. */
+export function injectLaplandFile(key: string, file: LaplandFile | undefined) {
+  if (file) LAPLAND_FILES[key] = file;
+  else delete LAPLAND_FILES[key];
+}
+
+const parsed = new WeakMap<LaplandFile, TownDoor[]>();
+
+/** The valid doors of one town file (rows that fail the schema are left out). */
+export function lapDoors(file: LaplandFile | undefined): TownDoor[] {
+  if (!file) return [];
+  let doors = parsed.get(file);
+  if (!doors) {
+    doors = file.doors.flatMap((d) => {
+      const p = TownDoorSchema.safeParse(d);
+      return p.success ? [p.data] : [];
+    });
+    parsed.set(file, doors);
+  }
+  return doors;
+}
+
+/** The door with this id in any Lapland town file. */
+export function lapDoorById(id: string): TownDoor | undefined {
+  for (const file of Object.values(LAPLAND_FILES)) {
+    const d = lapDoors(file).find((x) => x.id === id);
+    if (d) return d;
+  }
+  return undefined;
+}

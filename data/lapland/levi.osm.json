@@ -1,0 +1,5703 @@
+{
+ "town": "Levi",
+ "centre": {
+  "lat": 67.8056,
+  "lng": 24.8027
+ },
+ "builtAt": "2026-12-04T12:45:23.862Z",
+ "doors": [
+  {
+   "id": "door-osm-node-7214281887",
+   "name": "Asia",
+   "town": "Levi",
+   "website": "https://www.hulluporo.fi/en/restaurants/asia/",
+   "offers": [],
+   "hours": "Feb 16-Apr 09 16:00-23:00; Apr 10-30 18:00-23:00",
+   "phone": "+358407148822",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Asia",
+     "sourceUrl": "https://www.openstreetmap.org/node/7214281887",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/7214281887",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8057986",
+     "sourceUrl": "https://www.openstreetmap.org/node/7214281887",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.807075",
+     "sourceUrl": "https://www.openstreetmap.org/node/7214281887",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.hulluporo.fi/en/restaurants/asia/",
+     "sourceUrl": "https://www.openstreetmap.org/node/7214281887",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358407148822",
+     "sourceUrl": "https://www.openstreetmap.org/node/7214281887",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Feb 16-Apr 09 16:00-23:00; Apr 10-30 18:00-23:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/7214281887",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 67.8057986,
+   "lng": 24.807075,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-way-1461352076",
+   "name": "AuroraLevi Utsuvaara Retreat",
+   "town": "Levi",
+   "website": "https://auroralevi.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "AuroraLevi Utsuvaara Retreat",
+     "sourceUrl": "https://www.openstreetmap.org/way/1461352076",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "guesthouse",
+     "sourceUrl": "https://www.openstreetmap.org/way/1461352076",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.7814966",
+     "sourceUrl": "https://www.openstreetmap.org/way/1461352076",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8800519",
+     "sourceUrl": "https://www.openstreetmap.org/way/1461352076",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://auroralevi.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/way/1461352076",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 67.7814966,
+   "lng": 24.8800519,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-10696774913",
+   "name": "Bar Alakerta",
+   "town": "Levi",
+   "website": "https://alakerta.bar/en/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Bar Alakerta",
+     "sourceUrl": "https://www.openstreetmap.org/node/10696774913",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "bar",
+     "sourceUrl": "https://www.openstreetmap.org/node/10696774913",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8046645",
+     "sourceUrl": "https://www.openstreetmap.org/node/10696774913",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8034422",
+     "sourceUrl": "https://www.openstreetmap.org/node/10696774913",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://alakerta.bar/en/",
+     "sourceUrl": "https://www.openstreetmap.org/node/10696774913",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "bar",
+   "lat": 67.8046645,
+   "lng": 24.8034422,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-303292366",
+   "name": "Bar Ihku",
+   "town": "Levi",
+   "website": "https://www.barihku.fi/ihkukaraokenightclub",
+   "offers": [],
+   "phone": "+358 400 21 31 31",
+   "email": "levi@ihkubar.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Bar Ihku",
+     "sourceUrl": "https://www.openstreetmap.org/node/303292366",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/303292366",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8046252",
+     "sourceUrl": "https://www.openstreetmap.org/node/303292366",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8041175",
+     "sourceUrl": "https://www.openstreetmap.org/node/303292366",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.barihku.fi/ihkukaraokenightclub",
+     "sourceUrl": "https://www.openstreetmap.org/node/303292366",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 400 21 31 31",
+     "sourceUrl": "https://www.openstreetmap.org/node/303292366",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "email",
+     "value": "levi@ihkubar.fi",
+     "sourceUrl": "https://www.openstreetmap.org/node/303292366",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 67.8046252,
+   "lng": 24.8041175,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-599688074",
+   "name": "Bar Karhu",
+   "town": "Levi",
+   "offers": [],
+   "phone": "+358 20 7960287",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Bar Karhu",
+     "sourceUrl": "https://www.openstreetmap.org/node/599688074",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "pub",
+     "sourceUrl": "https://www.openstreetmap.org/node/599688074",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.7683232",
+     "sourceUrl": "https://www.openstreetmap.org/node/599688074",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8589493",
+     "sourceUrl": "https://www.openstreetmap.org/node/599688074",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 20 7960287",
+     "sourceUrl": "https://www.openstreetmap.org/node/599688074",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "pub",
+   "lat": 67.7683232,
+   "lng": 24.8589493,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-1746818949",
+   "name": "BENE Finlandia",
+   "town": "Levi",
+   "website": "https://www.benefinlandia.fi/",
+   "offers": [],
+   "hours": "24/7",
+   "phone": "+358 4003 72990",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "BENE Finlandia",
+     "sourceUrl": "https://www.openstreetmap.org/node/1746818949",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "doctors",
+     "sourceUrl": "https://www.openstreetmap.org/node/1746818949",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8054429",
+     "sourceUrl": "https://www.openstreetmap.org/node/1746818949",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8045258",
+     "sourceUrl": "https://www.openstreetmap.org/node/1746818949",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.benefinlandia.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/1746818949",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 4003 72990",
+     "sourceUrl": "https://www.openstreetmap.org/node/1746818949",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "24/7",
+     "sourceUrl": "https://www.openstreetmap.org/node/1746818949",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "doctors",
+   "lat": 67.8054429,
+   "lng": 24.8045258,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-355640680",
+   "name": "Bistro",
+   "town": "Levi",
+   "website": "https://www.hulluporo.fi/en/restaurants/bistro/",
+   "offers": [],
+   "hours": "Feb 16-Apr 09 16:00-23:00; Apr 10-15 18:00-23:00",
+   "phone": "+358407148866",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Bistro",
+     "sourceUrl": "https://www.openstreetmap.org/node/355640680",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/355640680",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8058849",
+     "sourceUrl": "https://www.openstreetmap.org/node/355640680",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8075305",
+     "sourceUrl": "https://www.openstreetmap.org/node/355640680",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.hulluporo.fi/en/restaurants/bistro/",
+     "sourceUrl": "https://www.openstreetmap.org/node/355640680",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358407148866",
+     "sourceUrl": "https://www.openstreetmap.org/node/355640680",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Feb 16-Apr 09 16:00-23:00; Apr 10-15 18:00-23:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/355640680",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 67.8058849,
+   "lng": 24.8075305,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-9017629592",
+   "name": "Boneless LEVI South Point",
+   "town": "Levi",
+   "offers": [],
+   "hours": "Mo-Su 12:00-18:00",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Boneless LEVI South Point",
+     "sourceUrl": "https://www.openstreetmap.org/node/9017629592",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/9017629592",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.7688796",
+     "sourceUrl": "https://www.openstreetmap.org/node/9017629592",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8589385",
+     "sourceUrl": "https://www.openstreetmap.org/node/9017629592",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Su 12:00-18:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/9017629592",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 67.7688796,
+   "lng": 24.8589385,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-253942083",
+   "name": "Brand Store",
+   "town": "Levi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Brand Store",
+     "sourceUrl": "https://www.openstreetmap.org/node/253942083",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "sports shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/253942083",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8041263",
+     "sourceUrl": "https://www.openstreetmap.org/node/253942083",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8080422",
+     "sourceUrl": "https://www.openstreetmap.org/node/253942083",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "sports shop",
+   "lat": 67.8041263,
+   "lng": 24.8080422,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-3911131981",
+   "name": "Burger Xpress",
+   "town": "Levi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Burger Xpress",
+     "sourceUrl": "https://www.openstreetmap.org/node/3911131981",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "fast food",
+     "sourceUrl": "https://www.openstreetmap.org/node/3911131981",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.7885217",
+     "sourceUrl": "https://www.openstreetmap.org/node/3911131981",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8066429",
+     "sourceUrl": "https://www.openstreetmap.org/node/3911131981",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "fast food",
+   "lat": 67.7885217,
+   "lng": 24.8066429,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-6907975719",
+   "name": "Cafe Zero",
+   "town": "Levi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Cafe Zero",
+     "sourceUrl": "https://www.openstreetmap.org/node/6907975719",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "cafe",
+     "sourceUrl": "https://www.openstreetmap.org/node/6907975719",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8040747",
+     "sourceUrl": "https://www.openstreetmap.org/node/6907975719",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8085867",
+     "sourceUrl": "https://www.openstreetmap.org/node/6907975719",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "cafe",
+   "lat": 67.8040747,
+   "lng": 24.8085867,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-10696774910",
+   "name": "Chef's Burger",
+   "town": "Levi",
+   "website": "https://www.chefsburger.fi/",
+   "offers": [],
+   "phone": "+358 40 580 1573",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Chef's Burger",
+     "sourceUrl": "https://www.openstreetmap.org/node/10696774910",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "fast food",
+     "sourceUrl": "https://www.openstreetmap.org/node/10696774910",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8049911",
+     "sourceUrl": "https://www.openstreetmap.org/node/10696774910",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8055981",
+     "sourceUrl": "https://www.openstreetmap.org/node/10696774910",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.chefsburger.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/10696774910",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 580 1573",
+     "sourceUrl": "https://www.openstreetmap.org/node/10696774910",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "fast food",
+   "lat": 67.8049911,
+   "lng": 24.8055981,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-way-385245596",
+   "name": "Design Hotel Levi",
+   "town": "Levi",
+   "website": "https://www.hotellilevitunturi.fi/",
+   "offers": [],
+   "phone": "+358 16 646 301",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Design Hotel Levi",
+     "sourceUrl": "https://www.openstreetmap.org/way/385245596",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hotel",
+     "sourceUrl": "https://www.openstreetmap.org/way/385245596",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8038483",
+     "sourceUrl": "https://www.openstreetmap.org/way/385245596",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8009306",
+     "sourceUrl": "https://www.openstreetmap.org/way/385245596",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.hotellilevitunturi.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/way/385245596",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 16 646 301",
+     "sourceUrl": "https://www.openstreetmap.org/way/385245596",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "hotel",
+   "lat": 67.8038483,
+   "lng": 24.8009306,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-way-562230405",
+   "name": "DiscGolfPark",
+   "town": "Levi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "DiscGolfPark",
+     "sourceUrl": "https://www.openstreetmap.org/way/562230405",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "disc golf course",
+     "sourceUrl": "https://www.openstreetmap.org/way/562230405",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.7862806",
+     "sourceUrl": "https://www.openstreetmap.org/way/562230405",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8161878",
+     "sourceUrl": "https://www.openstreetmap.org/way/562230405",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "disc golf course",
+   "lat": 67.7862806,
+   "lng": 24.8161878,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-6801928681",
+   "name": "Discover Lapland",
+   "town": "Levi",
+   "website": "https://www.discoverlapland.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Discover Lapland",
+     "sourceUrl": "https://www.openstreetmap.org/node/6801928681",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "tour office",
+     "sourceUrl": "https://www.openstreetmap.org/node/6801928681",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8039575",
+     "sourceUrl": "https://www.openstreetmap.org/node/6801928681",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8092038",
+     "sourceUrl": "https://www.openstreetmap.org/node/6801928681",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.discoverlapland.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/6801928681",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "tour office",
+   "lat": 67.8039575,
+   "lng": 24.8092038,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-5556155487",
+   "name": "Elves Village - Tonttula",
+   "town": "Levi",
+   "website": "https://www.elvesvillage.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Elves Village - Tonttula",
+     "sourceUrl": "https://www.openstreetmap.org/node/5556155487",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "cafe",
+     "sourceUrl": "https://www.openstreetmap.org/node/5556155487",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8644017",
+     "sourceUrl": "https://www.openstreetmap.org/node/5556155487",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8606749",
+     "sourceUrl": "https://www.openstreetmap.org/node/5556155487",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.elvesvillage.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/5556155487",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "cafe",
+   "lat": 67.8644017,
+   "lng": 24.8606749,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-12234857895",
+   "name": "Ensilumenladun pysäköinti",
+   "town": "Levi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ensilumenladun pysäköinti",
+     "sourceUrl": "https://www.openstreetmap.org/node/12234857895",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "parking",
+     "sourceUrl": "https://www.openstreetmap.org/node/12234857895",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8060322",
+     "sourceUrl": "https://www.openstreetmap.org/node/12234857895",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8200496",
+     "sourceUrl": "https://www.openstreetmap.org/node/12234857895",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "parking",
+   "lat": 67.8060322,
+   "lng": 24.8200496,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-254382486",
+   "name": "Gondoliravintolat",
+   "town": "Levi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Gondoliravintolat",
+     "sourceUrl": "https://www.openstreetmap.org/node/254382486",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/254382486",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.7867381",
+     "sourceUrl": "https://www.openstreetmap.org/node/254382486",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8195576",
+     "sourceUrl": "https://www.openstreetmap.org/node/254382486",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 67.7867381,
+   "lng": 24.8195576,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-13449817483",
+   "name": "grill it!",
+   "town": "Levi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "grill it!",
+     "sourceUrl": "https://www.openstreetmap.org/node/13449817483",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/13449817483",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.805356",
+     "sourceUrl": "https://www.openstreetmap.org/node/13449817483",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8064634",
+     "sourceUrl": "https://www.openstreetmap.org/node/13449817483",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 67.805356,
+   "lng": 24.8064634,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-way-562230406",
+   "name": "Hiekkaleikkikenttä",
+   "town": "Levi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hiekkaleikkikenttä",
+     "sourceUrl": "https://www.openstreetmap.org/way/562230406",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "playground",
+     "sourceUrl": "https://www.openstreetmap.org/way/562230406",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.786693",
+     "sourceUrl": "https://www.openstreetmap.org/way/562230406",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8166429",
+     "sourceUrl": "https://www.openstreetmap.org/way/562230406",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "playground",
+   "lat": 67.786693,
+   "lng": 24.8166429,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-304300102",
+   "name": "Horizont",
+   "town": "Levi",
+   "website": "http://www.levirestaurants.fi/ravintolat/horizont.html",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Horizont",
+     "sourceUrl": "https://www.openstreetmap.org/node/304300102",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/304300102",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.7981449",
+     "sourceUrl": "https://www.openstreetmap.org/node/304300102",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.818498",
+     "sourceUrl": "https://www.openstreetmap.org/node/304300102",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "website",
+     "value": "http://www.levirestaurants.fi/ravintolat/horizont.html",
+     "sourceUrl": "https://www.openstreetmap.org/node/304300102",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 67.7981449,
+   "lng": 24.818498,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-way-170492640",
+   "name": "Hotel Levi Panorama",
+   "town": "Levi",
+   "website": "https://levipanorama.fi/en/info-de/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hotel Levi Panorama",
+     "sourceUrl": "https://www.openstreetmap.org/way/170492640",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hotel",
+     "sourceUrl": "https://www.openstreetmap.org/way/170492640",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.7994893",
+     "sourceUrl": "https://www.openstreetmap.org/way/170492640",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8121853",
+     "sourceUrl": "https://www.openstreetmap.org/way/170492640",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://levipanorama.fi/en/info-de/",
+     "sourceUrl": "https://www.openstreetmap.org/way/170492640",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "hotel",
+   "lat": 67.7994893,
+   "lng": 24.8121853,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-way-1297324615",
+   "name": "Hotel Lost in Levi",
+   "town": "Levi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hotel Lost in Levi",
+     "sourceUrl": "https://www.openstreetmap.org/way/1297324615",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hotel",
+     "sourceUrl": "https://www.openstreetmap.org/way/1297324615",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8095196",
+     "sourceUrl": "https://www.openstreetmap.org/way/1297324615",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8031597",
+     "sourceUrl": "https://www.openstreetmap.org/way/1297324615",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "hotel",
+   "lat": 67.8095196,
+   "lng": 24.8031597,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-304215230",
+   "name": "Hotelli Levitunturi Spa",
+   "town": "Levi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hotelli Levitunturi Spa",
+     "sourceUrl": "https://www.openstreetmap.org/node/304215230",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "water park",
+     "sourceUrl": "https://www.openstreetmap.org/node/304215230",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8039241",
+     "sourceUrl": "https://www.openstreetmap.org/node/304215230",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8030272",
+     "sourceUrl": "https://www.openstreetmap.org/node/304215230",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "water park",
+   "lat": 67.8039241,
+   "lng": 24.8030272,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-253949364",
+   "name": "Hullu Poro",
+   "town": "Levi",
+   "website": "https://www.hulluporo.fi/",
+   "offers": [],
+   "phone": "+358 16 6510 100",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hullu Poro",
+     "sourceUrl": "https://www.openstreetmap.org/node/253949364",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hotel",
+     "sourceUrl": "https://www.openstreetmap.org/node/253949364",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8081619",
+     "sourceUrl": "https://www.openstreetmap.org/node/253949364",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8098712",
+     "sourceUrl": "https://www.openstreetmap.org/node/253949364",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.hulluporo.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/253949364",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 16 6510 100",
+     "sourceUrl": "https://www.openstreetmap.org/node/253949364",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "hotel",
+   "lat": 67.8081619,
+   "lng": 24.8098712,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-10696745302",
+   "name": "Hölmöla",
+   "town": "Levi",
+   "website": "https://www.hulluporo.fi/ravintolat/pub-holmola/",
+   "offers": [],
+   "phone": "+358 40 7148811",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hölmöla",
+     "sourceUrl": "https://www.openstreetmap.org/node/10696745302",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "bar",
+     "sourceUrl": "https://www.openstreetmap.org/node/10696745302",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8056644",
+     "sourceUrl": "https://www.openstreetmap.org/node/10696745302",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8078286",
+     "sourceUrl": "https://www.openstreetmap.org/node/10696745302",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.hulluporo.fi/ravintolat/pub-holmola/",
+     "sourceUrl": "https://www.openstreetmap.org/node/10696745302",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 7148811",
+     "sourceUrl": "https://www.openstreetmap.org/node/10696745302",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "bar",
+   "lat": 67.8056644,
+   "lng": 24.8078286,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-355705966",
+   "name": "K5 Levi",
+   "town": "Levi",
+   "website": "https://www.k5levi.fi/",
+   "offers": [],
+   "phone": "+358 16 639 1100",
+   "email": "k5@kassiopeia.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "K5 Levi",
+     "sourceUrl": "https://www.openstreetmap.org/node/355705966",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hotel",
+     "sourceUrl": "https://www.openstreetmap.org/node/355705966",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.805306",
+     "sourceUrl": "https://www.openstreetmap.org/node/355705966",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.7966203",
+     "sourceUrl": "https://www.openstreetmap.org/node/355705966",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.k5levi.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/355705966",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 16 639 1100",
+     "sourceUrl": "https://www.openstreetmap.org/node/355705966",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "email",
+     "value": "k5@kassiopeia.fi",
+     "sourceUrl": "https://www.openstreetmap.org/node/355705966",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "hotel",
+   "lat": 67.805306,
+   "lng": 24.7966203,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-6729926414",
+   "name": "Káfet - Food & Café",
+   "town": "Levi",
+   "website": "https://www.kafet.fi/",
+   "offers": [],
+   "hours": "Mo-Su 11:00-17:00",
+   "phone": "+358 16 644560",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Káfet - Food & Café",
+     "sourceUrl": "https://www.openstreetmap.org/node/6729926414",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/6729926414",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8049495",
+     "sourceUrl": "https://www.openstreetmap.org/node/6729926414",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8054981",
+     "sourceUrl": "https://www.openstreetmap.org/node/6729926414",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.kafet.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/6729926414",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 16 644560",
+     "sourceUrl": "https://www.openstreetmap.org/node/6729926414",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Su 11:00-17:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/6729926414",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 67.8049495,
+   "lng": 24.8054981,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-way-122295171",
+   "name": "Kappeliaukio",
+   "town": "Levi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kappeliaukio",
+     "sourceUrl": "https://www.openstreetmap.org/way/122295171",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "marketplace",
+     "sourceUrl": "https://www.openstreetmap.org/way/122295171",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8046226",
+     "sourceUrl": "https://www.openstreetmap.org/way/122295171",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.80838",
+     "sourceUrl": "https://www.openstreetmap.org/way/122295171",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "marketplace",
+   "lat": 67.8046226,
+   "lng": 24.80838,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-10696774911",
+   "name": "Kelo Rental & Safaris",
+   "town": "Levi",
+   "website": "https://kelorental.fi/",
+   "offers": [],
+   "phone": "+358 46 921 2977",
+   "email": "levi@kelorental.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kelo Rental & Safaris",
+     "sourceUrl": "https://www.openstreetmap.org/node/10696774911",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "sports shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/10696774911",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8048712",
+     "sourceUrl": "https://www.openstreetmap.org/node/10696774911",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8056386",
+     "sourceUrl": "https://www.openstreetmap.org/node/10696774911",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://kelorental.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/10696774911",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 46 921 2977",
+     "sourceUrl": "https://www.openstreetmap.org/node/10696774911",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "email",
+     "value": "levi@kelorental.fi",
+     "sourceUrl": "https://www.openstreetmap.org/node/10696774911",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "sports shop",
+   "lat": 67.8048712,
+   "lng": 24.8056386,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-6771806205",
+   "name": "Kide Adventure",
+   "town": "Levi",
+   "website": "https://www.kideadventure.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kide Adventure",
+     "sourceUrl": "https://www.openstreetmap.org/node/6771806205",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "tour office",
+     "sourceUrl": "https://www.openstreetmap.org/node/6771806205",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8039314",
+     "sourceUrl": "https://www.openstreetmap.org/node/6771806205",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8090891",
+     "sourceUrl": "https://www.openstreetmap.org/node/6771806205",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.kideadventure.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/6771806205",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "tour office",
+   "lat": 67.8039314,
+   "lng": 24.8090891,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-10296884841",
+   "name": "Kiisa",
+   "town": "Levi",
+   "website": "https://www.raflaamo.fi/en/restaurant/kittila/kiisa",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kiisa",
+     "sourceUrl": "https://www.openstreetmap.org/node/10296884841",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/10296884841",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8057144",
+     "sourceUrl": "https://www.openstreetmap.org/node/10296884841",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8067225",
+     "sourceUrl": "https://www.openstreetmap.org/node/10296884841",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.raflaamo.fi/en/restaurant/kittila/kiisa",
+     "sourceUrl": "https://www.openstreetmap.org/node/10296884841",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 67.8057144,
+   "lng": 24.8067225,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-7214360085",
+   "name": "King Crab House",
+   "town": "Levi",
+   "website": "https://www.kingcrabhouse.fi/",
+   "offers": [],
+   "hours": "Mo-Su 12:00-23:00",
+   "phone": "+358 40 013 8333",
+   "email": "restaurant@kingcrabhouse.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "King Crab House",
+     "sourceUrl": "https://www.openstreetmap.org/node/7214360085",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/7214360085",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8051523",
+     "sourceUrl": "https://www.openstreetmap.org/node/7214360085",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8067589",
+     "sourceUrl": "https://www.openstreetmap.org/node/7214360085",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.kingcrabhouse.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/7214360085",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 013 8333",
+     "sourceUrl": "https://www.openstreetmap.org/node/7214360085",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "email",
+     "value": "restaurant@kingcrabhouse.fi",
+     "sourceUrl": "https://www.openstreetmap.org/node/7214360085",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Su 12:00-23:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/7214360085",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 67.8051523,
+   "lng": 24.8067589,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-way-857887393",
+   "name": "Kota Cafe",
+   "town": "Levi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kota Cafe",
+     "sourceUrl": "https://www.openstreetmap.org/way/857887393",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "cafe",
+     "sourceUrl": "https://www.openstreetmap.org/way/857887393",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.7823017",
+     "sourceUrl": "https://www.openstreetmap.org/way/857887393",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.9111815",
+     "sourceUrl": "https://www.openstreetmap.org/way/857887393",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "cafe",
+   "lat": 67.7823017,
+   "lng": 24.9111815,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-1746936069",
+   "name": "Kätkänlinna",
+   "town": "Levi",
+   "website": "http://www.katkanlinna.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kätkänlinna",
+     "sourceUrl": "https://www.openstreetmap.org/node/1746936069",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "guesthouse",
+     "sourceUrl": "https://www.openstreetmap.org/node/1746936069",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8068375",
+     "sourceUrl": "https://www.openstreetmap.org/node/1746936069",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.7884237",
+     "sourceUrl": "https://www.openstreetmap.org/node/1746936069",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "website",
+     "value": "http://www.katkanlinna.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/1746936069",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 67.8068375,
+   "lng": 24.7884237,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-11964973203",
+   "name": "Lapin koulutuskeskus REDU (Wellevi)",
+   "town": "Levi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lapin koulutuskeskus REDU (Wellevi)",
+     "sourceUrl": "https://www.openstreetmap.org/node/11964973203",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "school",
+     "sourceUrl": "https://www.openstreetmap.org/node/11964973203",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8238874",
+     "sourceUrl": "https://www.openstreetmap.org/node/11964973203",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8326153",
+     "sourceUrl": "https://www.openstreetmap.org/node/11964973203",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "school",
+   "lat": 67.8238874,
+   "lng": 24.8326153,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-6802267228",
+   "name": "Lapland Safaris Levi",
+   "town": "Levi",
+   "website": "https://www.fellsandoutdoors.com/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lapland Safaris Levi",
+     "sourceUrl": "https://www.openstreetmap.org/node/6802267228",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "tour office",
+     "sourceUrl": "https://www.openstreetmap.org/node/6802267228",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8108191",
+     "sourceUrl": "https://www.openstreetmap.org/node/6802267228",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8073718",
+     "sourceUrl": "https://www.openstreetmap.org/node/6802267228",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.fellsandoutdoors.com/",
+     "sourceUrl": "https://www.openstreetmap.org/node/6802267228",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "tour office",
+   "lat": 67.8108191,
+   "lng": 24.8073718,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-7810147876",
+   "name": "Lappi Shop",
+   "town": "Levi",
+   "offers": [],
+   "hours": "Mo-Fr 11:00-17:00; Sa-Su 11:00-15:00",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lappi Shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/7810147876",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "souvenir shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/7810147876",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8047552",
+     "sourceUrl": "https://www.openstreetmap.org/node/7810147876",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8047015",
+     "sourceUrl": "https://www.openstreetmap.org/node/7810147876",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 11:00-17:00; Sa-Su 11:00-15:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/7810147876",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "souvenir shop",
+   "lat": 67.8047552,
+   "lng": 24.8047015,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-way-562230403",
+   "name": "Lasten autorata",
+   "town": "Levi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lasten autorata",
+     "sourceUrl": "https://www.openstreetmap.org/way/562230403",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "playground",
+     "sourceUrl": "https://www.openstreetmap.org/way/562230403",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.7861624",
+     "sourceUrl": "https://www.openstreetmap.org/way/562230403",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8153398",
+     "sourceUrl": "https://www.openstreetmap.org/way/562230403",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "playground",
+   "lat": 67.7861624,
+   "lng": 24.8153398,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-way-583442647",
+   "name": "Lasten leikkimökki",
+   "town": "Levi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lasten leikkimökki",
+     "sourceUrl": "https://www.openstreetmap.org/way/583442647",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "playground",
+     "sourceUrl": "https://www.openstreetmap.org/way/583442647",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.7864457",
+     "sourceUrl": "https://www.openstreetmap.org/way/583442647",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8153186",
+     "sourceUrl": "https://www.openstreetmap.org/way/583442647",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "playground",
+   "lat": 67.7864457,
+   "lng": 24.8153186,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-relation-11095788",
+   "name": "Leppävuoman-Murtovuoman soidensuojelualue",
+   "town": "Levi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Leppävuoman-Murtovuoman soidensuojelualue",
+     "sourceUrl": "https://www.openstreetmap.org/relation/11095788",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "nature reserve",
+     "sourceUrl": "https://www.openstreetmap.org/relation/11095788",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8118133",
+     "sourceUrl": "https://www.openstreetmap.org/relation/11095788",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5697617",
+     "sourceUrl": "https://www.openstreetmap.org/relation/11095788",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "nature reserve",
+   "lat": 67.8118133,
+   "lng": 24.5697617,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-10696774905",
+   "name": "Levi Art Shop",
+   "town": "Levi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Levi Art Shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/10696774905",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "souvenir shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/10696774905",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8053191",
+     "sourceUrl": "https://www.openstreetmap.org/node/10696774905",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8075438",
+     "sourceUrl": "https://www.openstreetmap.org/node/10696774905",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "souvenir shop",
+   "lat": 67.8053191,
+   "lng": 24.8075438,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-relation-21143350",
+   "name": "Levi Bike Park",
+   "town": "Levi",
+   "website": "https://www.levi.fi/pyoraily/bike-park/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Levi Bike Park",
+     "sourceUrl": "https://www.openstreetmap.org/relation/21143350",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "bike park",
+     "sourceUrl": "https://www.openstreetmap.org/relation/21143350",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.7911869",
+     "sourceUrl": "https://www.openstreetmap.org/relation/21143350",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8297491",
+     "sourceUrl": "https://www.openstreetmap.org/relation/21143350",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.levi.fi/pyoraily/bike-park/",
+     "sourceUrl": "https://www.openstreetmap.org/relation/21143350",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "bike park",
+   "lat": 67.7911869,
+   "lng": 24.8297491,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-way-170492642",
+   "name": "Levi Chalets 1",
+   "town": "Levi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Levi Chalets 1",
+     "sourceUrl": "https://www.openstreetmap.org/way/170492642",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hotel",
+     "sourceUrl": "https://www.openstreetmap.org/way/170492642",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.7991537",
+     "sourceUrl": "https://www.openstreetmap.org/way/170492642",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8114601",
+     "sourceUrl": "https://www.openstreetmap.org/way/170492642",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "hotel",
+   "lat": 67.7991537,
+   "lng": 24.8114601,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-way-121915144",
+   "name": "Levi Golf",
+   "town": "Levi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Levi Golf",
+     "sourceUrl": "https://www.openstreetmap.org/way/121915144",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "golf course",
+     "sourceUrl": "https://www.openstreetmap.org/way/121915144",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.7976921",
+     "sourceUrl": "https://www.openstreetmap.org/way/121915144",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8943192",
+     "sourceUrl": "https://www.openstreetmap.org/way/121915144",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "golf course",
+   "lat": 67.7976921,
+   "lng": 24.8943192,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-2690339461",
+   "name": "Levi Ski Resort",
+   "town": "Levi",
+   "website": "https://www.levi.ski/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Levi Ski Resort",
+     "sourceUrl": "https://www.openstreetmap.org/node/2690339461",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "sports centre",
+     "sourceUrl": "https://www.openstreetmap.org/node/2690339461",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8037448",
+     "sourceUrl": "https://www.openstreetmap.org/node/2690339461",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8090814",
+     "sourceUrl": "https://www.openstreetmap.org/node/2690339461",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.levi.ski/",
+     "sourceUrl": "https://www.openstreetmap.org/node/2690339461",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "sports centre",
+   "lat": 67.8037448,
+   "lng": 24.8090814,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-way-162875875",
+   "name": "Levi Star",
+   "town": "Levi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Levi Star",
+     "sourceUrl": "https://www.openstreetmap.org/way/162875875",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hotel",
+     "sourceUrl": "https://www.openstreetmap.org/way/162875875",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8092586",
+     "sourceUrl": "https://www.openstreetmap.org/way/162875875",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8039664",
+     "sourceUrl": "https://www.openstreetmap.org/way/162875875",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "hotel",
+   "lat": 67.8092586,
+   "lng": 24.8039664,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-11341608111",
+   "name": "Levi Suites Levi Gold",
+   "town": "Levi",
+   "website": "https://levisuites.fi/en/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Levi Suites Levi Gold",
+     "sourceUrl": "https://www.openstreetmap.org/node/11341608111",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hotel",
+     "sourceUrl": "https://www.openstreetmap.org/node/11341608111",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8048107",
+     "sourceUrl": "https://www.openstreetmap.org/node/11341608111",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8079476",
+     "sourceUrl": "https://www.openstreetmap.org/node/11341608111",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://levisuites.fi/en/",
+     "sourceUrl": "https://www.openstreetmap.org/node/11341608111",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "hotel",
+   "lat": 67.8048107,
+   "lng": 24.8079476,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-1747051981",
+   "name": "Levi Summit",
+   "town": "Levi",
+   "website": "https://www.levisummit.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Levi Summit",
+     "sourceUrl": "https://www.openstreetmap.org/node/1747051981",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "cinema",
+     "sourceUrl": "https://www.openstreetmap.org/node/1747051981",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8002689",
+     "sourceUrl": "https://www.openstreetmap.org/node/1747051981",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.811167",
+     "sourceUrl": "https://www.openstreetmap.org/node/1747051981",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.levisummit.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/1747051981",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "cinema",
+   "lat": 67.8002689,
+   "lng": 24.811167,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-10696774915",
+   "name": "Levi Wellness Club",
+   "town": "Levi",
+   "website": "https://leviwellnessclub.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Levi Wellness Club",
+     "sourceUrl": "https://www.openstreetmap.org/node/10696774915",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "gym",
+     "sourceUrl": "https://www.openstreetmap.org/node/10696774915",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8036357",
+     "sourceUrl": "https://www.openstreetmap.org/node/10696774915",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8028979",
+     "sourceUrl": "https://www.openstreetmap.org/node/10696774915",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://leviwellnessclub.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/10696774915",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "gym",
+   "lat": 67.8036357,
+   "lng": 24.8028979,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-way-23448288",
+   "name": "Levi Zero Point parking",
+   "town": "Levi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Levi Zero Point parking",
+     "sourceUrl": "https://www.openstreetmap.org/way/23448288",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "parking",
+     "sourceUrl": "https://www.openstreetmap.org/way/23448288",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8044757",
+     "sourceUrl": "https://www.openstreetmap.org/way/23448288",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.811043",
+     "sourceUrl": "https://www.openstreetmap.org/way/23448288",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "parking",
+   "lat": 67.8044757,
+   "lng": 24.811043,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-way-603909467",
+   "name": "Levikaira Apartments 1-2",
+   "town": "Levi",
+   "website": "https://www.levikaira.fi/",
+   "offers": [],
+   "email": "info@levikaira.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Levikaira Apartments 1-2",
+     "sourceUrl": "https://www.openstreetmap.org/way/603909467",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "guesthouse",
+     "sourceUrl": "https://www.openstreetmap.org/way/603909467",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8091786",
+     "sourceUrl": "https://www.openstreetmap.org/way/603909467",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8152021",
+     "sourceUrl": "https://www.openstreetmap.org/way/603909467",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.levikaira.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/way/603909467",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "email",
+     "value": "info@levikaira.fi",
+     "sourceUrl": "https://www.openstreetmap.org/way/603909467",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 67.8091786,
+   "lng": 24.8152021,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-way-401726504",
+   "name": "Levikaira Apartments 11-12",
+   "town": "Levi",
+   "website": "https://www.levikaira.fi/",
+   "offers": [],
+   "email": "info@levikaira.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Levikaira Apartments 11-12",
+     "sourceUrl": "https://www.openstreetmap.org/way/401726504",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "guesthouse",
+     "sourceUrl": "https://www.openstreetmap.org/way/401726504",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8095612",
+     "sourceUrl": "https://www.openstreetmap.org/way/401726504",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.7946309",
+     "sourceUrl": "https://www.openstreetmap.org/way/401726504",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.levikaira.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/way/401726504",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "email",
+     "value": "info@levikaira.fi",
+     "sourceUrl": "https://www.openstreetmap.org/way/401726504",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 67.8095612,
+   "lng": 24.7946309,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-way-401726513",
+   "name": "Levikaira Apartments 13-14",
+   "town": "Levi",
+   "website": "https://www.levikaira.fi/",
+   "offers": [],
+   "email": "info@levikaira.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Levikaira Apartments 13-14",
+     "sourceUrl": "https://www.openstreetmap.org/way/401726513",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "guesthouse",
+     "sourceUrl": "https://www.openstreetmap.org/way/401726513",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8093425",
+     "sourceUrl": "https://www.openstreetmap.org/way/401726513",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.7943106",
+     "sourceUrl": "https://www.openstreetmap.org/way/401726513",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.levikaira.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/way/401726513",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "email",
+     "value": "info@levikaira.fi",
+     "sourceUrl": "https://www.openstreetmap.org/way/401726513",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 67.8093425,
+   "lng": 24.7943106,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-way-603909425",
+   "name": "Levikaira Apartments 17-18",
+   "town": "Levi",
+   "website": "https://www.levikaira.fi/",
+   "offers": [],
+   "email": "info@levikaira.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Levikaira Apartments 17-18",
+     "sourceUrl": "https://www.openstreetmap.org/way/603909425",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "guesthouse",
+     "sourceUrl": "https://www.openstreetmap.org/way/603909425",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8105776",
+     "sourceUrl": "https://www.openstreetmap.org/way/603909425",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8234097",
+     "sourceUrl": "https://www.openstreetmap.org/way/603909425",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.levikaira.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/way/603909425",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "email",
+     "value": "info@levikaira.fi",
+     "sourceUrl": "https://www.openstreetmap.org/way/603909425",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 67.8105776,
+   "lng": 24.8234097,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-way-603909419",
+   "name": "Levikaira Apartments 19-20",
+   "town": "Levi",
+   "website": "https://www.levikaira.fi/",
+   "offers": [],
+   "email": "info@levikaira.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Levikaira Apartments 19-20",
+     "sourceUrl": "https://www.openstreetmap.org/way/603909419",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "guesthouse",
+     "sourceUrl": "https://www.openstreetmap.org/way/603909419",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8110373",
+     "sourceUrl": "https://www.openstreetmap.org/way/603909419",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8243537",
+     "sourceUrl": "https://www.openstreetmap.org/way/603909419",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.levikaira.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/way/603909419",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "email",
+     "value": "info@levikaira.fi",
+     "sourceUrl": "https://www.openstreetmap.org/way/603909419",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 67.8110373,
+   "lng": 24.8243537,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-way-603909469",
+   "name": "Levikaira Apartments 3-4",
+   "town": "Levi",
+   "website": "https://www.levikaira.fi/",
+   "offers": [],
+   "email": "info@levikaira.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Levikaira Apartments 3-4",
+     "sourceUrl": "https://www.openstreetmap.org/way/603909469",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "guesthouse",
+     "sourceUrl": "https://www.openstreetmap.org/way/603909469",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8088412",
+     "sourceUrl": "https://www.openstreetmap.org/way/603909469",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8144133",
+     "sourceUrl": "https://www.openstreetmap.org/way/603909469",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.levikaira.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/way/603909469",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "email",
+     "value": "info@levikaira.fi",
+     "sourceUrl": "https://www.openstreetmap.org/way/603909469",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 67.8088412,
+   "lng": 24.8144133,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-way-603909470",
+   "name": "Levikaira Apartments 5-6",
+   "town": "Levi",
+   "website": "https://www.levikaira.fi/",
+   "offers": [],
+   "email": "info@levikaira.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Levikaira Apartments 5-6",
+     "sourceUrl": "https://www.openstreetmap.org/way/603909470",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "guesthouse",
+     "sourceUrl": "https://www.openstreetmap.org/way/603909470",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8085921",
+     "sourceUrl": "https://www.openstreetmap.org/way/603909470",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8146019",
+     "sourceUrl": "https://www.openstreetmap.org/way/603909470",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.levikaira.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/way/603909470",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "email",
+     "value": "info@levikaira.fi",
+     "sourceUrl": "https://www.openstreetmap.org/way/603909470",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 67.8085921,
+   "lng": 24.8146019,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-way-603909472",
+   "name": "Levikaira Apartments 7-8",
+   "town": "Levi",
+   "website": "https://www.levikaira.fi/",
+   "offers": [],
+   "email": "info@levikaira.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Levikaira Apartments 7-8",
+     "sourceUrl": "https://www.openstreetmap.org/way/603909472",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "guesthouse",
+     "sourceUrl": "https://www.openstreetmap.org/way/603909472",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8088465",
+     "sourceUrl": "https://www.openstreetmap.org/way/603909472",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8165635",
+     "sourceUrl": "https://www.openstreetmap.org/way/603909472",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.levikaira.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/way/603909472",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "email",
+     "value": "info@levikaira.fi",
+     "sourceUrl": "https://www.openstreetmap.org/way/603909472",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 67.8088465,
+   "lng": 24.8165635,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-way-401726530",
+   "name": "Levikaira Apartments 9-10",
+   "town": "Levi",
+   "website": "https://www.levikaira.fi/",
+   "offers": [],
+   "email": "info@levikaira.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Levikaira Apartments 9-10",
+     "sourceUrl": "https://www.openstreetmap.org/way/401726530",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "guesthouse",
+     "sourceUrl": "https://www.openstreetmap.org/way/401726530",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8097968",
+     "sourceUrl": "https://www.openstreetmap.org/way/401726530",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.7949705",
+     "sourceUrl": "https://www.openstreetmap.org/way/401726530",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.levikaira.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/way/401726530",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "email",
+     "value": "info@levikaira.fi",
+     "sourceUrl": "https://www.openstreetmap.org/way/401726530",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 67.8097968,
+   "lng": 24.7949705,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-way-27619244",
+   "name": "Levilehto apartments",
+   "town": "Levi",
+   "website": "http://www.levilehto.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Levilehto apartments",
+     "sourceUrl": "https://www.openstreetmap.org/way/27619244",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "campsite",
+     "sourceUrl": "https://www.openstreetmap.org/way/27619244",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8077255",
+     "sourceUrl": "https://www.openstreetmap.org/way/27619244",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.7989074",
+     "sourceUrl": "https://www.openstreetmap.org/way/27619244",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "website",
+     "value": "http://www.levilehto.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/way/27619244",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "campsite",
+   "lat": 67.8077255,
+   "lng": 24.7989074,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-355703801",
+   "name": "Levin apteekki",
+   "town": "Levi",
+   "website": "https://www.kittilanapteekki.fi/",
+   "offers": [],
+   "hours": "Mo-Fr 10:00-17:00; PH, Su off",
+   "phone": "+358 20 7738871",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Levin apteekki",
+     "sourceUrl": "https://www.openstreetmap.org/node/355703801",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "pharmacy",
+     "sourceUrl": "https://www.openstreetmap.org/node/355703801",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8054722",
+     "sourceUrl": "https://www.openstreetmap.org/node/355703801",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8027769",
+     "sourceUrl": "https://www.openstreetmap.org/node/355703801",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.kittilanapteekki.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/355703801",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 20 7738871",
+     "sourceUrl": "https://www.openstreetmap.org/node/355703801",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 10:00-17:00; PH, Su off",
+     "sourceUrl": "https://www.openstreetmap.org/node/355703801",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "pharmacy",
+   "lat": 67.8054722,
+   "lng": 24.8027769,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-way-1107815765",
+   "name": "Levin hiihtokeskus",
+   "town": "Levi",
+   "website": "https://www.levi.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Levin hiihtokeskus",
+     "sourceUrl": "https://www.openstreetmap.org/way/1107815765",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "sports centre",
+     "sourceUrl": "https://www.openstreetmap.org/way/1107815765",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.785512",
+     "sourceUrl": "https://www.openstreetmap.org/way/1107815765",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8558563",
+     "sourceUrl": "https://www.openstreetmap.org/way/1107815765",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.levi.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/way/1107815765",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "sports centre",
+   "lat": 67.785512,
+   "lng": 24.8558563,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-way-854978142",
+   "name": "Levin Iglut",
+   "town": "Levi",
+   "website": "https://leviniglut.net/",
+   "offers": [],
+   "phone": "+358 45 162 5606",
+   "email": "reception@leviniglut.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Levin Iglut",
+     "sourceUrl": "https://www.openstreetmap.org/way/854978142",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hotel",
+     "sourceUrl": "https://www.openstreetmap.org/way/854978142",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.7869975",
+     "sourceUrl": "https://www.openstreetmap.org/way/854978142",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8911865",
+     "sourceUrl": "https://www.openstreetmap.org/way/854978142",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://leviniglut.net/",
+     "sourceUrl": "https://www.openstreetmap.org/way/854978142",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 45 162 5606",
+     "sourceUrl": "https://www.openstreetmap.org/way/854978142",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "email",
+     "value": "reception@leviniglut.fi",
+     "sourceUrl": "https://www.openstreetmap.org/way/854978142",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "hotel",
+   "lat": 67.7869975,
+   "lng": 24.8911865,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-way-392940321",
+   "name": "Levin Kultarinne A",
+   "town": "Levi",
+   "website": "https://www.levikaira.fi/",
+   "offers": [],
+   "email": "info@levikaira.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Levin Kultarinne A",
+     "sourceUrl": "https://www.openstreetmap.org/way/392940321",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "guesthouse",
+     "sourceUrl": "https://www.openstreetmap.org/way/392940321",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8059813",
+     "sourceUrl": "https://www.openstreetmap.org/way/392940321",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8111077",
+     "sourceUrl": "https://www.openstreetmap.org/way/392940321",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.levikaira.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/way/392940321",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "email",
+     "value": "info@levikaira.fi",
+     "sourceUrl": "https://www.openstreetmap.org/way/392940321",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 67.8059813,
+   "lng": 24.8111077,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-way-392940308",
+   "name": "Levin Kultarinne B",
+   "town": "Levi",
+   "website": "https://www.levikaira.fi/",
+   "offers": [],
+   "email": "info@levikaira.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Levin Kultarinne B",
+     "sourceUrl": "https://www.openstreetmap.org/way/392940308",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "guesthouse",
+     "sourceUrl": "https://www.openstreetmap.org/way/392940308",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.805876",
+     "sourceUrl": "https://www.openstreetmap.org/way/392940308",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8106667",
+     "sourceUrl": "https://www.openstreetmap.org/way/392940308",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.levikaira.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/way/392940308",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "email",
+     "value": "info@levikaira.fi",
+     "sourceUrl": "https://www.openstreetmap.org/way/392940308",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 67.805876,
+   "lng": 24.8106667,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-way-642849627",
+   "name": "Levin paloasema",
+   "town": "Levi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Levin paloasema",
+     "sourceUrl": "https://www.openstreetmap.org/way/642849627",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "fire station",
+     "sourceUrl": "https://www.openstreetmap.org/way/642849627",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8137336",
+     "sourceUrl": "https://www.openstreetmap.org/way/642849627",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8144902",
+     "sourceUrl": "https://www.openstreetmap.org/way/642849627",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "fire station",
+   "lat": 67.8137336,
+   "lng": 24.8144902,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-way-485193603",
+   "name": "Levin puisto",
+   "town": "Levi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Levin puisto",
+     "sourceUrl": "https://www.openstreetmap.org/way/485193603",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "park",
+     "sourceUrl": "https://www.openstreetmap.org/way/485193603",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.786364",
+     "sourceUrl": "https://www.openstreetmap.org/way/485193603",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.814499",
+     "sourceUrl": "https://www.openstreetmap.org/way/485193603",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "park",
+   "lat": 67.786364,
+   "lng": 24.814499,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-way-1160842087",
+   "name": "Levin Vesihuolto Oy",
+   "town": "Levi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Levin Vesihuolto Oy",
+     "sourceUrl": "https://www.openstreetmap.org/way/1160842087",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "water utility",
+     "sourceUrl": "https://www.openstreetmap.org/way/1160842087",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8259907",
+     "sourceUrl": "https://www.openstreetmap.org/way/1160842087",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.749837",
+     "sourceUrl": "https://www.openstreetmap.org/way/1160842087",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "water utility",
+   "lat": 67.8259907,
+   "lng": 24.749837,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-10696774912",
+   "name": "Lift Après Ski & Night Club",
+   "town": "Levi",
+   "website": "https://www.levi.fi/en/services/lift-apres-ski-and-night-club",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lift Après Ski & Night Club",
+     "sourceUrl": "https://www.openstreetmap.org/node/10696774912",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "nightclub",
+     "sourceUrl": "https://www.openstreetmap.org/node/10696774912",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8045391",
+     "sourceUrl": "https://www.openstreetmap.org/node/10696774912",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8036113",
+     "sourceUrl": "https://www.openstreetmap.org/node/10696774912",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.levi.fi/en/services/lift-apres-ski-and-night-club",
+     "sourceUrl": "https://www.openstreetmap.org/node/10696774912",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "nightclub",
+   "lat": 67.8045391,
+   "lng": 24.8036113,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-4723999890",
+   "name": "Lomakurun Keidas",
+   "town": "Levi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lomakurun Keidas",
+     "sourceUrl": "https://www.openstreetmap.org/node/4723999890",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "cafe",
+     "sourceUrl": "https://www.openstreetmap.org/node/4723999890",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.7822898",
+     "sourceUrl": "https://www.openstreetmap.org/node/4723999890",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.9112007",
+     "sourceUrl": "https://www.openstreetmap.org/node/4723999890",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "cafe",
+   "lat": 67.7822898,
+   "lng": 24.9112007,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-way-857330792",
+   "name": "LUVATTUMAA - Restaurant",
+   "town": "Levi",
+   "website": "https://www.luvattumaa.fi/",
+   "offers": [],
+   "phone": "+358 40 410 6747",
+   "email": "info@luvattumaa.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "LUVATTUMAA - Restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/way/857330792",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/way/857330792",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8359071",
+     "sourceUrl": "https://www.openstreetmap.org/way/857330792",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8850876",
+     "sourceUrl": "https://www.openstreetmap.org/way/857330792",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.luvattumaa.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/way/857330792",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 410 6747",
+     "sourceUrl": "https://www.openstreetmap.org/way/857330792",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "email",
+     "value": "info@luvattumaa.fi",
+     "sourceUrl": "https://www.openstreetmap.org/way/857330792",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 67.8359071,
+   "lng": 24.8850876,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-way-392939441",
+   "name": "Marian kappeli",
+   "town": "Levi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Marian kappeli",
+     "sourceUrl": "https://www.openstreetmap.org/way/392939441",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "place of worship",
+     "sourceUrl": "https://www.openstreetmap.org/way/392939441",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8045412",
+     "sourceUrl": "https://www.openstreetmap.org/way/392939441",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8079007",
+     "sourceUrl": "https://www.openstreetmap.org/way/392939441",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "place of worship",
+   "lat": 67.8045412,
+   "lng": 24.8079007,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-5556155486",
+   "name": "Marja-Leena Latukahvila",
+   "town": "Levi",
+   "offers": [],
+   "hours": "Mo-Fr, Su 10:00-16:00; Sa 10:00-15:00",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Marja-Leena Latukahvila",
+     "sourceUrl": "https://www.openstreetmap.org/node/5556155486",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "cafe",
+     "sourceUrl": "https://www.openstreetmap.org/node/5556155486",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8501687",
+     "sourceUrl": "https://www.openstreetmap.org/node/5556155486",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8893938",
+     "sourceUrl": "https://www.openstreetmap.org/node/5556155486",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr, Su 10:00-16:00; Sa 10:00-15:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/5556155486",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "cafe",
+   "lat": 67.8501687,
+   "lng": 24.8893938,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-1746818960",
+   "name": "MediLappi",
+   "town": "Levi",
+   "website": "https://medilappi.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "MediLappi",
+     "sourceUrl": "https://www.openstreetmap.org/node/1746818960",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "doctors",
+     "sourceUrl": "https://www.openstreetmap.org/node/1746818960",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8075587",
+     "sourceUrl": "https://www.openstreetmap.org/node/1746818960",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.801639",
+     "sourceUrl": "https://www.openstreetmap.org/node/1746818960",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://medilappi.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/1746818960",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "doctors",
+   "lat": 67.8075587,
+   "lng": 24.801639,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-way-485193601",
+   "name": "Minigolfrata",
+   "town": "Levi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Minigolfrata",
+     "sourceUrl": "https://www.openstreetmap.org/way/485193601",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "miniature golf",
+     "sourceUrl": "https://www.openstreetmap.org/way/485193601",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.7862254",
+     "sourceUrl": "https://www.openstreetmap.org/way/485193601",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8145035",
+     "sourceUrl": "https://www.openstreetmap.org/way/485193601",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "miniature golf",
+   "lat": 67.7862254,
+   "lng": 24.8145035,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-355703800",
+   "name": "Moonlight Apartments",
+   "town": "Levi",
+   "website": "https://www.polarstartravel.fi/",
+   "offers": [],
+   "phone": "+358 10 3254040",
+   "email": "sales@polarstartravel.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Moonlight Apartments",
+     "sourceUrl": "https://www.openstreetmap.org/node/355703800",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "guesthouse",
+     "sourceUrl": "https://www.openstreetmap.org/node/355703800",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8082627",
+     "sourceUrl": "https://www.openstreetmap.org/node/355703800",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8064092",
+     "sourceUrl": "https://www.openstreetmap.org/node/355703800",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.polarstartravel.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/355703800",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 10 3254040",
+     "sourceUrl": "https://www.openstreetmap.org/node/355703800",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "email",
+     "value": "sales@polarstartravel.fi",
+     "sourceUrl": "https://www.openstreetmap.org/node/355703800",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 67.8082627,
+   "lng": 24.8064092,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-way-372325804",
+   "name": "Muumari",
+   "town": "Levi",
+   "website": "http://www.peak.fi/fi/majoitus_muumarinasuntovaunualue.html",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Muumari",
+     "sourceUrl": "https://www.openstreetmap.org/way/372325804",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "campsite",
+     "sourceUrl": "https://www.openstreetmap.org/way/372325804",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8037506",
+     "sourceUrl": "https://www.openstreetmap.org/way/372325804",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.7884324",
+     "sourceUrl": "https://www.openstreetmap.org/way/372325804",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "website",
+     "value": "http://www.peak.fi/fi/majoitus_muumarinasuntovaunualue.html",
+     "sourceUrl": "https://www.openstreetmap.org/way/372325804",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "campsite",
+   "lat": 67.8037506,
+   "lng": 24.7884324,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-3886003465",
+   "name": "Myllyn Äijä",
+   "town": "Levi",
+   "website": "https://myllynaija.fi/",
+   "offers": [],
+   "hours": "Mo-Su 12:00-23:00",
+   "email": "restaurantmyllynaija@gmail.com",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Myllyn Äijä",
+     "sourceUrl": "https://www.openstreetmap.org/node/3886003465",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/3886003465",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8047493",
+     "sourceUrl": "https://www.openstreetmap.org/node/3886003465",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.7990505",
+     "sourceUrl": "https://www.openstreetmap.org/node/3886003465",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://myllynaija.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/3886003465",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "email",
+     "value": "restaurantmyllynaija@gmail.com",
+     "sourceUrl": "https://www.openstreetmap.org/node/3886003465",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Su 12:00-23:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/3886003465",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 67.8047493,
+   "lng": 24.7990505,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-7214370286",
+   "name": "Old Mates",
+   "town": "Levi",
+   "website": "https://oldmates.fi/levi",
+   "offers": [],
+   "phone": "+358 400 919 192",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Old Mates",
+     "sourceUrl": "https://www.openstreetmap.org/node/7214370286",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "pub",
+     "sourceUrl": "https://www.openstreetmap.org/node/7214370286",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8051057",
+     "sourceUrl": "https://www.openstreetmap.org/node/7214370286",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.806019",
+     "sourceUrl": "https://www.openstreetmap.org/node/7214370286",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://oldmates.fi/levi",
+     "sourceUrl": "https://www.openstreetmap.org/node/7214370286",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 400 919 192",
+     "sourceUrl": "https://www.openstreetmap.org/node/7214370286",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "pub",
+   "lat": 67.8051057,
+   "lng": 24.806019,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-6731577427",
+   "name": "Origo Apartments",
+   "town": "Levi",
+   "website": "https://www.polarstartravel.fi/",
+   "offers": [],
+   "phone": "+358 10 3254040",
+   "email": "sales@polarstartravel.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Origo Apartments",
+     "sourceUrl": "https://www.openstreetmap.org/node/6731577427",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "guesthouse",
+     "sourceUrl": "https://www.openstreetmap.org/node/6731577427",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8050222",
+     "sourceUrl": "https://www.openstreetmap.org/node/6731577427",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.7985049",
+     "sourceUrl": "https://www.openstreetmap.org/node/6731577427",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.polarstartravel.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/6731577427",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 10 3254040",
+     "sourceUrl": "https://www.openstreetmap.org/node/6731577427",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "email",
+     "value": "sales@polarstartravel.fi",
+     "sourceUrl": "https://www.openstreetmap.org/node/6731577427",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 67.8050222,
+   "lng": 24.7985049,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-254282071",
+   "name": "Palovartija",
+   "town": "Levi",
+   "website": "http://www.levirestaurants.fi/ravintolat/palovartija.html",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Palovartija",
+     "sourceUrl": "https://www.openstreetmap.org/node/254282071",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "cafe",
+     "sourceUrl": "https://www.openstreetmap.org/node/254282071",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.7846246",
+     "sourceUrl": "https://www.openstreetmap.org/node/254282071",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8540174",
+     "sourceUrl": "https://www.openstreetmap.org/node/254282071",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "website",
+     "value": "http://www.levirestaurants.fi/ravintolat/palovartija.html",
+     "sourceUrl": "https://www.openstreetmap.org/node/254282071",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "cafe",
+   "lat": 67.7846246,
+   "lng": 24.8540174,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-355640697",
+   "name": "Panimo",
+   "town": "Levi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Panimo",
+     "sourceUrl": "https://www.openstreetmap.org/node/355640697",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "pub",
+     "sourceUrl": "https://www.openstreetmap.org/node/355640697",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8054167",
+     "sourceUrl": "https://www.openstreetmap.org/node/355640697",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.802829",
+     "sourceUrl": "https://www.openstreetmap.org/node/355640697",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "pub",
+   "lat": 67.8054167,
+   "lng": 24.802829,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-10689976505",
+   "name": "Pannukakkutalo",
+   "town": "Levi",
+   "website": "https://pannukakkutalo.fi/ravintolat/ravintola-levi/",
+   "offers": [],
+   "hours": "Mo-Su 12:00-20:00",
+   "email": "levi@pannukakkutalo.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Pannukakkutalo",
+     "sourceUrl": "https://www.openstreetmap.org/node/10689976505",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/10689976505",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8063418",
+     "sourceUrl": "https://www.openstreetmap.org/node/10689976505",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8062712",
+     "sourceUrl": "https://www.openstreetmap.org/node/10689976505",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://pannukakkutalo.fi/ravintolat/ravintola-levi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/10689976505",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "email",
+     "value": "levi@pannukakkutalo.fi",
+     "sourceUrl": "https://www.openstreetmap.org/node/10689976505",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Su 12:00-20:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/10689976505",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 67.8063418,
+   "lng": 24.8062712,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-8995458617",
+   "name": "Pihlajalinna Levi",
+   "town": "Levi",
+   "website": "https://www.pihlajalinna.fi/toimipisteet/pihlajalinna-levi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Pihlajalinna Levi",
+     "sourceUrl": "https://www.openstreetmap.org/node/8995458617",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "clinic",
+     "sourceUrl": "https://www.openstreetmap.org/node/8995458617",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8024814",
+     "sourceUrl": "https://www.openstreetmap.org/node/8995458617",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.7986775",
+     "sourceUrl": "https://www.openstreetmap.org/node/8995458617",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.pihlajalinna.fi/toimipisteet/pihlajalinna-levi",
+     "sourceUrl": "https://www.openstreetmap.org/node/8995458617",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "clinic",
+   "lat": 67.8024814,
+   "lng": 24.7986775,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-way-392937984",
+   "name": "Pihvipirtti",
+   "town": "Levi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Pihvipirtti",
+     "sourceUrl": "https://www.openstreetmap.org/way/392937984",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/way/392937984",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8067363",
+     "sourceUrl": "https://www.openstreetmap.org/way/392937984",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8115011",
+     "sourceUrl": "https://www.openstreetmap.org/way/392937984",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 67.8067363,
+   "lng": 24.8115011,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-2601598340",
+   "name": "Pizza Factory",
+   "town": "Levi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Pizza Factory",
+     "sourceUrl": "https://www.openstreetmap.org/node/2601598340",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "fast food",
+     "sourceUrl": "https://www.openstreetmap.org/node/2601598340",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8051968",
+     "sourceUrl": "https://www.openstreetmap.org/node/2601598340",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8039901",
+     "sourceUrl": "https://www.openstreetmap.org/node/2601598340",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "fast food",
+   "lat": 67.8051968,
+   "lng": 24.8039901,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-1746803029",
+   "name": "Polar Star Apartments",
+   "town": "Levi",
+   "website": "https://www.polarstartravel.fi/",
+   "offers": [],
+   "phone": "+358 10 3254040",
+   "email": "sales@polarstartravel.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Polar Star Apartments",
+     "sourceUrl": "https://www.openstreetmap.org/node/1746803029",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "guesthouse",
+     "sourceUrl": "https://www.openstreetmap.org/node/1746803029",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8064435",
+     "sourceUrl": "https://www.openstreetmap.org/node/1746803029",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.7997726",
+     "sourceUrl": "https://www.openstreetmap.org/node/1746803029",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.polarstartravel.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/1746803029",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 10 3254040",
+     "sourceUrl": "https://www.openstreetmap.org/node/1746803029",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "email",
+     "value": "sales@polarstartravel.fi",
+     "sourceUrl": "https://www.openstreetmap.org/node/1746803029",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 67.8064435,
+   "lng": 24.7997726,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-6299027795",
+   "name": "Polar Star Travel",
+   "town": "Levi",
+   "website": "https://polarstartravel.fi/",
+   "offers": [],
+   "hours": "Mo-Fr 09:00-17:00",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Polar Star Travel",
+     "sourceUrl": "https://www.openstreetmap.org/node/6299027795",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "guesthouse",
+     "sourceUrl": "https://www.openstreetmap.org/node/6299027795",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8063877",
+     "sourceUrl": "https://www.openstreetmap.org/node/6299027795",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.806172",
+     "sourceUrl": "https://www.openstreetmap.org/node/6299027795",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://polarstartravel.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/6299027795",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 09:00-17:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/6299027795",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 67.8063877,
+   "lng": 24.806172,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-3911131982",
+   "name": "Poron Bensis",
+   "town": "Levi",
+   "website": "https://www.hulluporo.fi/ravintolat/poron-bensis",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Poron Bensis",
+     "sourceUrl": "https://www.openstreetmap.org/node/3911131982",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "cafe",
+     "sourceUrl": "https://www.openstreetmap.org/node/3911131982",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.7882676",
+     "sourceUrl": "https://www.openstreetmap.org/node/3911131982",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8068978",
+     "sourceUrl": "https://www.openstreetmap.org/node/3911131982",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.hulluporo.fi/ravintolat/poron-bensis",
+     "sourceUrl": "https://www.openstreetmap.org/node/3911131982",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "cafe",
+   "lat": 67.7882676,
+   "lng": 24.8068978,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-way-1227996875",
+   "name": "Porsche Ice Driving Experience - Parking",
+   "town": "Levi",
+   "website": "https://experience.porsche.com/ice/ice-experience/about-ice-experience",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Porsche Ice Driving Experience - Parking",
+     "sourceUrl": "https://www.openstreetmap.org/way/1227996875",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "parking",
+     "sourceUrl": "https://www.openstreetmap.org/way/1227996875",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.7995293",
+     "sourceUrl": "https://www.openstreetmap.org/way/1227996875",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8113479",
+     "sourceUrl": "https://www.openstreetmap.org/way/1227996875",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://experience.porsche.com/ice/ice-experience/about-ice-experience",
+     "sourceUrl": "https://www.openstreetmap.org/way/1227996875",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "parking",
+   "lat": 67.7995293,
+   "lng": 24.8113479,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-254282095",
+   "name": "Ravintola Draivi",
+   "town": "Levi",
+   "offers": [],
+   "phone": "+358 20 7960283",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ravintola Draivi",
+     "sourceUrl": "https://www.openstreetmap.org/node/254282095",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/254282095",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.7991726",
+     "sourceUrl": "https://www.openstreetmap.org/node/254282095",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8741566",
+     "sourceUrl": "https://www.openstreetmap.org/node/254282095",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 20 7960283",
+     "sourceUrl": "https://www.openstreetmap.org/node/254282095",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 67.7991726,
+   "lng": 24.8741566,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-way-401726495",
+   "name": "Ravintola Messi",
+   "town": "Levi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ravintola Messi",
+     "sourceUrl": "https://www.openstreetmap.org/way/401726495",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/way/401726495",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8144072",
+     "sourceUrl": "https://www.openstreetmap.org/way/401726495",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.7840298",
+     "sourceUrl": "https://www.openstreetmap.org/way/401726495",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 67.8144072,
+   "lng": 24.7840298,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-355702906",
+   "name": "Ravintola Taivas",
+   "town": "Levi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ravintola Taivas",
+     "sourceUrl": "https://www.openstreetmap.org/node/355702906",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/355702906",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8082799",
+     "sourceUrl": "https://www.openstreetmap.org/node/355702906",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8091057",
+     "sourceUrl": "https://www.openstreetmap.org/node/355702906",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 67.8082799,
+   "lng": 24.8091057,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-253942053",
+   "name": "Ravintola V'inkkari",
+   "town": "Levi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ravintola V'inkkari",
+     "sourceUrl": "https://www.openstreetmap.org/node/253942053",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "bar",
+     "sourceUrl": "https://www.openstreetmap.org/node/253942053",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8038494",
+     "sourceUrl": "https://www.openstreetmap.org/node/253942053",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8063463",
+     "sourceUrl": "https://www.openstreetmap.org/node/253942053",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "bar",
+   "lat": 67.8038494,
+   "lng": 24.8063463,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-355702896",
+   "name": "Ravintola Ämmilä",
+   "town": "Levi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ravintola Ämmilä",
+     "sourceUrl": "https://www.openstreetmap.org/node/355702896",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/355702896",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8080101",
+     "sourceUrl": "https://www.openstreetmap.org/node/355702896",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8105836",
+     "sourceUrl": "https://www.openstreetmap.org/node/355702896",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 67.8080101,
+   "lng": 24.8105836,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-10296884840",
+   "name": "Renna Ristorante",
+   "town": "Levi",
+   "website": "https://www.hulluporo.fi/en/restaurants/ristorante-renna/",
+   "offers": [],
+   "hours": "Nov 1-Apr 30 12:00-22:00",
+   "phone": "+358 40 714 8889",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Renna Ristorante",
+     "sourceUrl": "https://www.openstreetmap.org/node/10296884840",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/10296884840",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8059817",
+     "sourceUrl": "https://www.openstreetmap.org/node/10296884840",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8066919",
+     "sourceUrl": "https://www.openstreetmap.org/node/10296884840",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.hulluporo.fi/en/restaurants/ristorante-renna/",
+     "sourceUrl": "https://www.openstreetmap.org/node/10296884840",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 714 8889",
+     "sourceUrl": "https://www.openstreetmap.org/node/10296884840",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Nov 1-Apr 30 12:00-22:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/10296884840",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 67.8059817,
+   "lng": 24.8066919,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-510118793",
+   "name": "Riihi",
+   "town": "Levi",
+   "website": "https://immelkartano.fi/riihi-restaurant",
+   "offers": [],
+   "hours": "Mo-Fr 10:00-16:00",
+   "phone": "+358 40 0394182",
+   "email": "info@immelkartano.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Riihi",
+     "sourceUrl": "https://www.openstreetmap.org/node/510118793",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/510118793",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.7910369",
+     "sourceUrl": "https://www.openstreetmap.org/node/510118793",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.7839722",
+     "sourceUrl": "https://www.openstreetmap.org/node/510118793",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://immelkartano.fi/riihi-restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/510118793",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 0394182",
+     "sourceUrl": "https://www.openstreetmap.org/node/510118793",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "email",
+     "value": "info@immelkartano.fi",
+     "sourceUrl": "https://www.openstreetmap.org/node/510118793",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 10:00-16:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/510118793",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 67.7910369,
+   "lng": 24.7839722,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-254282170",
+   "name": "Rinneravintola Sivakka",
+   "town": "Levi",
+   "website": "https://www.levirestaurants.fi/ravintolat/sivakka.html",
+   "offers": [],
+   "phone": "+358 20 7960287",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Rinneravintola Sivakka",
+     "sourceUrl": "https://www.openstreetmap.org/node/254282170",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/254282170",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.7682968",
+     "sourceUrl": "https://www.openstreetmap.org/node/254282170",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8586113",
+     "sourceUrl": "https://www.openstreetmap.org/node/254282170",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.levirestaurants.fi/ravintolat/sivakka.html",
+     "sourceUrl": "https://www.openstreetmap.org/node/254282170",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 20 7960287",
+     "sourceUrl": "https://www.openstreetmap.org/node/254282170",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 67.7682968,
+   "lng": 24.8586113,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-9751710392",
+   "name": "Saamen Kammi",
+   "town": "Levi",
+   "website": "https://www.kammi.fi/",
+   "offers": [],
+   "hours": "\"reservations\"",
+   "phone": "+358 16 639 1100",
+   "email": "bistrok5@kassiopeia.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Saamen Kammi",
+     "sourceUrl": "https://www.openstreetmap.org/node/9751710392",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/9751710392",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.805415",
+     "sourceUrl": "https://www.openstreetmap.org/node/9751710392",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.7964983",
+     "sourceUrl": "https://www.openstreetmap.org/node/9751710392",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.kammi.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/9751710392",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 16 639 1100",
+     "sourceUrl": "https://www.openstreetmap.org/node/9751710392",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "email",
+     "value": "bistrok5@kassiopeia.fi",
+     "sourceUrl": "https://www.openstreetmap.org/node/9751710392",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "\"reservations\"",
+     "sourceUrl": "https://www.openstreetmap.org/node/9751710392",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 67.805415,
+   "lng": 24.7964983,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-1636003424",
+   "name": "Sammuntupa",
+   "town": "Levi",
+   "website": "https://www.sammuntupa.fi/",
+   "offers": [],
+   "phone": "+358400925882",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Sammuntupa",
+     "sourceUrl": "https://www.openstreetmap.org/node/1636003424",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "cafe",
+     "sourceUrl": "https://www.openstreetmap.org/node/1636003424",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.7800303",
+     "sourceUrl": "https://www.openstreetmap.org/node/1636003424",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.9425697",
+     "sourceUrl": "https://www.openstreetmap.org/node/1636003424",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.sammuntupa.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/1636003424",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358400925882",
+     "sourceUrl": "https://www.openstreetmap.org/node/1636003424",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "cafe",
+   "lat": 67.7800303,
+   "lng": 24.9425697,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-603262169",
+   "name": "Sekatavarakauppa",
+   "town": "Levi",
+   "offers": [],
+   "hours": "Mo-Fr 10:00-20:00; Sa-Su 10:00-18:00",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Sekatavarakauppa",
+     "sourceUrl": "https://www.openstreetmap.org/node/603262169",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "souvenir shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/603262169",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.805523",
+     "sourceUrl": "https://www.openstreetmap.org/node/603262169",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.802511",
+     "sourceUrl": "https://www.openstreetmap.org/node/603262169",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 10:00-20:00; Sa-Su 10:00-18:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/603262169",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "souvenir shop",
+   "lat": 67.805523,
+   "lng": 24.802511,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-12473339602",
+   "name": "Sirkan Tähti",
+   "town": "Levi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Sirkan Tähti",
+     "sourceUrl": "https://www.openstreetmap.org/node/12473339602",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hotel",
+     "sourceUrl": "https://www.openstreetmap.org/node/12473339602",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8069476",
+     "sourceUrl": "https://www.openstreetmap.org/node/12473339602",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8048337",
+     "sourceUrl": "https://www.openstreetmap.org/node/12473339602",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "hotel",
+   "lat": 67.8069476,
+   "lng": 24.8048337,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-7810147878",
+   "name": "Sofia LKV",
+   "town": "Levi",
+   "website": "https://www.sofialkv.fi/",
+   "offers": [],
+   "phone": "+358 40 7098 700",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Sofia LKV",
+     "sourceUrl": "https://www.openstreetmap.org/node/7810147878",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "estate agent",
+     "sourceUrl": "https://www.openstreetmap.org/node/7810147878",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8049314",
+     "sourceUrl": "https://www.openstreetmap.org/node/7810147878",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8053582",
+     "sourceUrl": "https://www.openstreetmap.org/node/7810147878",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.sofialkv.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/7810147878",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 7098 700",
+     "sourceUrl": "https://www.openstreetmap.org/node/7810147878",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "estate agent",
+   "lat": 67.8049314,
+   "lng": 24.8053582,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-2627776427",
+   "name": "Sohva Public House",
+   "town": "Levi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Sohva Public House",
+     "sourceUrl": "https://www.openstreetmap.org/node/2627776427",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "pub",
+     "sourceUrl": "https://www.openstreetmap.org/node/2627776427",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8052564",
+     "sourceUrl": "https://www.openstreetmap.org/node/2627776427",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8039491",
+     "sourceUrl": "https://www.openstreetmap.org/node/2627776427",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "pub",
+   "lat": 67.8052564,
+   "lng": 24.8039491,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-10696774914",
+   "name": "Souvenirs",
+   "town": "Levi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Souvenirs",
+     "sourceUrl": "https://www.openstreetmap.org/node/10696774914",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "souvenir shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/10696774914",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8049844",
+     "sourceUrl": "https://www.openstreetmap.org/node/10696774914",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8036259",
+     "sourceUrl": "https://www.openstreetmap.org/node/10696774914",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "souvenir shop",
+   "lat": 67.8049844,
+   "lng": 24.8036259,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-2627779853",
+   "name": "Taika",
+   "town": "Levi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Taika",
+     "sourceUrl": "https://www.openstreetmap.org/node/2627779853",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "nightclub",
+     "sourceUrl": "https://www.openstreetmap.org/node/2627779853",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8037501",
+     "sourceUrl": "https://www.openstreetmap.org/node/2627779853",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8003999",
+     "sourceUrl": "https://www.openstreetmap.org/node/2627779853",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "nightclub",
+   "lat": 67.8037501,
+   "lng": 24.8003999,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-way-840645012",
+   "name": "Tokka Safaris",
+   "town": "Levi",
+   "website": "https://www.tokkasafaris.fi/",
+   "offers": [],
+   "phone": "+358 400 670 993",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Tokka Safaris",
+     "sourceUrl": "https://www.openstreetmap.org/way/840645012",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "tour office",
+     "sourceUrl": "https://www.openstreetmap.org/way/840645012",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8108938",
+     "sourceUrl": "https://www.openstreetmap.org/way/840645012",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8061116",
+     "sourceUrl": "https://www.openstreetmap.org/way/840645012",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.tokkasafaris.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/way/840645012",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 400 670 993",
+     "sourceUrl": "https://www.openstreetmap.org/way/840645012",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "tour office",
+   "lat": 67.8108938,
+   "lng": 24.8061116,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-355639661",
+   "name": "Toriparkki",
+   "town": "Levi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Toriparkki",
+     "sourceUrl": "https://www.openstreetmap.org/node/355639661",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "parking",
+     "sourceUrl": "https://www.openstreetmap.org/node/355639661",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8054841",
+     "sourceUrl": "https://www.openstreetmap.org/node/355639661",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.805987",
+     "sourceUrl": "https://www.openstreetmap.org/node/355639661",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "parking",
+   "lat": 67.8054841,
+   "lng": 24.805987,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-6734664272",
+   "name": "trash cans",
+   "town": "Levi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "trash cans",
+     "sourceUrl": "https://www.openstreetmap.org/node/6734664272",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "waste basket",
+     "sourceUrl": "https://www.openstreetmap.org/node/6734664272",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8060269",
+     "sourceUrl": "https://www.openstreetmap.org/node/6734664272",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8007789",
+     "sourceUrl": "https://www.openstreetmap.org/node/6734664272",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "waste basket",
+   "lat": 67.8060269,
+   "lng": 24.8007789,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-599681244",
+   "name": "TTY Center Oy Levi",
+   "town": "Levi",
+   "offers": [],
+   "phone": "+358 42 43325800",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "TTY Center Oy Levi",
+     "sourceUrl": "https://www.openstreetmap.org/node/599681244",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "electronics shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/599681244",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8044916",
+     "sourceUrl": "https://www.openstreetmap.org/node/599681244",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8041915",
+     "sourceUrl": "https://www.openstreetmap.org/node/599681244",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 42 43325800",
+     "sourceUrl": "https://www.openstreetmap.org/node/599681244",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "electronics shop",
+   "lat": 67.8044916,
+   "lng": 24.8041915,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-4727573321",
+   "name": "Tuikku",
+   "town": "Levi",
+   "website": "https://tuikku.fi/",
+   "offers": [],
+   "hours": "Mo-Su 10:00-17:00",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Tuikku",
+     "sourceUrl": "https://www.openstreetmap.org/node/4727573321",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/4727573321",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.7910875",
+     "sourceUrl": "https://www.openstreetmap.org/node/4727573321",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8465884",
+     "sourceUrl": "https://www.openstreetmap.org/node/4727573321",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://tuikku.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/4727573321",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Su 10:00-17:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/4727573321",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 67.7910875,
+   "lng": 24.8465884,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-12615906501",
+   "name": "Utsu",
+   "town": "Levi",
+   "website": "https://leviniglut.net/restaurant-utsu/",
+   "offers": [],
+   "phone": "+358 45 162 5606",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Utsu",
+     "sourceUrl": "https://www.openstreetmap.org/node/12615906501",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/12615906501",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.7870443",
+     "sourceUrl": "https://www.openstreetmap.org/node/12615906501",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8913863",
+     "sourceUrl": "https://www.openstreetmap.org/node/12615906501",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://leviniglut.net/restaurant-utsu/",
+     "sourceUrl": "https://www.openstreetmap.org/node/12615906501",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 45 162 5606",
+     "sourceUrl": "https://www.openstreetmap.org/node/12615906501",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 67.7870443,
+   "lng": 24.8913863,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-6259311044",
+   "name": "Vmax Rentals",
+   "town": "Levi",
+   "website": "https://www.vmaxrentals.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Vmax Rentals",
+     "sourceUrl": "https://www.openstreetmap.org/node/6259311044",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "snowmobile shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/6259311044",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.7735486",
+     "sourceUrl": "https://www.openstreetmap.org/node/6259311044",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8314925",
+     "sourceUrl": "https://www.openstreetmap.org/node/6259311044",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.vmaxrentals.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/6259311044",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "snowmobile shop",
+   "lat": 67.7735486,
+   "lng": 24.8314925,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-way-392938018",
+   "name": "Wanha Hullu Poro",
+   "town": "Levi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Wanha Hullu Poro",
+     "sourceUrl": "https://www.openstreetmap.org/way/392938018",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/way/392938018",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8080691",
+     "sourceUrl": "https://www.openstreetmap.org/way/392938018",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8124338",
+     "sourceUrl": "https://www.openstreetmap.org/way/392938018",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 67.8080691,
+   "lng": 24.8124338,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-10696774908",
+   "name": "Wood Jewel",
+   "town": "Levi",
+   "website": "https://www.woodjewel.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Wood Jewel",
+     "sourceUrl": "https://www.openstreetmap.org/node/10696774908",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "souvenir shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/10696774908",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8052359",
+     "sourceUrl": "https://www.openstreetmap.org/node/10696774908",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8079778",
+     "sourceUrl": "https://www.openstreetmap.org/node/10696774908",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.woodjewel.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/10696774908",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "souvenir shop",
+   "lat": 67.8052359,
+   "lng": 24.8079778,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-6907975720",
+   "name": "Zero Point Rental",
+   "town": "Levi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Zero Point Rental",
+     "sourceUrl": "https://www.openstreetmap.org/node/6907975720",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "rental",
+     "sourceUrl": "https://www.openstreetmap.org/node/6907975720",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8039815",
+     "sourceUrl": "https://www.openstreetmap.org/node/6907975720",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.808061",
+     "sourceUrl": "https://www.openstreetmap.org/node/6907975720",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "rental",
+   "lat": 67.8039815,
+   "lng": 24.808061,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  },
+  {
+   "id": "door-osm-node-10696774909",
+   "name": "Zippi & Suhaus",
+   "town": "Levi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Zippi & Suhaus",
+     "sourceUrl": "https://www.openstreetmap.org/node/10696774909",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "souvenir shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/10696774909",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.8048114",
+     "sourceUrl": "https://www.openstreetmap.org/node/10696774909",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.8085571",
+     "sourceUrl": "https://www.openstreetmap.org/node/10696774909",
+     "readAt": "2026-12-04T12:42:51.000Z"
+    }
+   ],
+   "kind": "souvenir shop",
+   "lat": 67.8048114,
+   "lng": 24.8085571,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kittilä"
+  }
+ ]
+}

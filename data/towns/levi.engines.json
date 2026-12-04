@@ -1,0 +1,1652 @@
+{
+ "town": "Rovaniemi",
+ "readBy": "FindlandBot/1.0 (+https://findland.app; reads public pages only, one page every 2 seconds)",
+ "updatedAt": "2026-12-04T12:49:00.991Z",
+ "doors": {
+  "door-levi-beyondarctic-voog-com": {
+   "name": "Beyond Arctic",
+   "kind": "husky safari",
+   "website": "https://beyondarctic.voog.com",
+   "readAt": "2026-12-04T12:48:25.361Z",
+   "engine": "bokun",
+   "engineName": "Bokun",
+   "bookUrl": "https://widgets.bokun.io/online-sales/05c75c5d-031d-4c35-9577-3fc9b5360573/experience-calendar/36152",
+   "ids": {
+    "channelUuid": "05c75c5d-031d-4c35-9577-3fc9b5360573",
+    "activityIds": [
+     "36152",
+     "641997",
+     "202685",
+     "156566",
+     "156682",
+     "156619",
+     "156630",
+     "121447",
+     "1212923",
+     "521148",
+     "162163",
+     "792489",
+     "1094460",
+     "146992",
+     "781628",
+     "645875",
+     "147006",
+     "143352",
+     "965727",
+     "121449",
+     "80684",
+     "768385",
+     "1008407",
+     "87909",
+     "22711",
+     "929081",
+     "156567",
+     "51661",
+     "1070785",
+     "223628",
+     "87908",
+     "121439",
+     "1200053",
+     "435317",
+     "929545",
+     "1045080",
+     "65177",
+     "87911",
+     "521547",
+     "526406",
+     "520462",
+     "757705",
+     "725816",
+     "382804",
+     "984233",
+     "1094570",
+     "984367",
+     "725109",
+     "725821",
+     "725786",
+     "725105",
+     "341057",
+     "1094487",
+     "1015893",
+     "381645",
+     "382907",
+     "1003200",
+     "73582",
+     "377149",
+     "22662",
+     "28321",
+     "22666",
+     "20738",
+     "592034",
+     "251697",
+     "790170"
+    ]
+   },
+   "evidence": "</div> </div> <button data-bokun-url=\"https://widgets.bokun.io/online-sales/05c75c5d-031d-4c35-9577-3fc9b5360573/experience-calendar/36152\" class=\"ba-btn ba-btn--mint js-ba-book\" type=\"button\"><span",
+   "sourceUrl": "https://beyondarctic.com/",
+   "pagesRead": [
+    "https://beyondarctic.com/"
+   ]
+  },
+  "door-levi-scandinavian-travel-group-com": {
+   "name": "Scandination Travel Group",
+   "kind": "husky safari",
+   "website": "https://scandinavian-travel-group.com",
+   "readAt": "2026-12-04T12:48:25.400Z",
+   "engine": "wix-bookings",
+   "engineName": "Wix Bookings",
+   "bookUrl": "https://www.scandinavian-travel-group.com/",
+   "evidence": "14756c3d-f10a-45fc-4df1-808f22aabe80\":{\"widgetUrl\":\"https://bookings.wixapps.net/_api/bookings-viewer/widget/index\",\"mobileUrl\":\"https://boo",
+   "sourceUrl": "https://www.scandinavian-travel-group.com/",
+   "pagesRead": [
+    "https://www.scandinavian-travel-group.com/"
+   ],
+   "also": [
+    {
+     "engine": "bokun",
+     "engineName": "Bokun",
+     "url": "https://stg.bokun.io/",
+     "evidence": "antic-classname=\"button\"><a data-testid=\"linkElement\" href=\"https://stg.bokun.io/\" target=\"_self\" rel=\"noreferrer noopener nofollow\" class=\"S",
+     "sourceUrl": "https://www.scandinavian-travel-group.com/"
+    },
+    {
+     "engine": "woocommerce",
+     "engineName": "own web shop (WooCommerce)",
+     "url": "https://www.scandinavian-travel-group.com/",
+     "evidence": "https://ecom.wix.com/storefront/add-to-cart\",\"tpaWidgetId\":\"add_to_cart_button\",\"appPage\":{},\"applicationId\":44,\"appDefinitionName\":\"Checkou",
+     "sourceUrl": "https://www.scandinavian-travel-group.com/"
+    }
+   ],
+   "note": "The site has Wix Bookings installed. We did not see the page where a guest uses it, so the link is the page we read."
+  },
+  "door-levi-beyondarctic-com": {
+   "name": "Beyond Arctic",
+   "kind": "reindeer farm",
+   "website": "https://beyondarctic.com",
+   "readAt": "2026-12-04T12:48:25.402Z",
+   "engine": "bokun",
+   "engineName": "Bokun",
+   "bookUrl": "https://widgets.bokun.io/online-sales/05c75c5d-031d-4c35-9577-3fc9b5360573/experience-calendar/36152",
+   "ids": {
+    "channelUuid": "05c75c5d-031d-4c35-9577-3fc9b5360573",
+    "activityIds": [
+     "36152",
+     "641997",
+     "202685",
+     "156566",
+     "156682",
+     "156619",
+     "156630",
+     "121447",
+     "1212923",
+     "521148",
+     "162163",
+     "792489",
+     "1094460",
+     "146992",
+     "781628",
+     "645875",
+     "147006",
+     "143352",
+     "965727",
+     "121449",
+     "80684",
+     "768385",
+     "1008407",
+     "87909",
+     "22711",
+     "929081",
+     "156567",
+     "51661",
+     "1070785",
+     "223628",
+     "87908",
+     "121439",
+     "1200053",
+     "435317",
+     "929545",
+     "1045080",
+     "65177",
+     "87911",
+     "521547",
+     "526406",
+     "520462",
+     "757705",
+     "725816",
+     "382804",
+     "984233",
+     "1094570",
+     "984367",
+     "725109",
+     "725821",
+     "725786",
+     "725105",
+     "341057",
+     "1094487",
+     "1015893",
+     "381645",
+     "382907",
+     "1003200",
+     "73582",
+     "377149",
+     "22662",
+     "28321",
+     "22666",
+     "20738",
+     "592034",
+     "251697",
+     "790170"
+    ]
+   },
+   "evidence": "</div> </div> <button data-bokun-url=\"https://widgets.bokun.io/online-sales/05c75c5d-031d-4c35-9577-3fc9b5360573/experience-calendar/36152\" class=\"ba-btn ba-btn--mint js-ba-book\" type=\"button\"><span",
+   "sourceUrl": "https://beyondarctic.com/",
+   "pagesRead": [
+    "https://beyondarctic.com/"
+   ]
+  },
+  "door-levi-osm-way-1461352076": {
+   "name": "AuroraLevi Utsuvaara Retreat",
+   "kind": "northern lights tour",
+   "website": "https://auroralevi.fi/",
+   "readAt": "2026-12-04T12:48:25.403Z",
+   "engine": "moder",
+   "engineName": "Moder (ModerBooking)",
+   "bookUrl": "https://app.moder.fi/auroralevi?children=0&lang=fi&flexible_date_search=7",
+   "evidence": "h\" data-astro-cid-jr7posx5>EN</a><a class=\"hdr__book\" href=\"https://app.moder.fi/auroralevi?children=0&lang=fi&flexible_date_search=7\" data-astro-cid-jr7posx5>Varaa</a><button class=\"hdr__toggl",
+   "sourceUrl": "https://auroralevi.fi/",
+   "pagesRead": [
+    "https://auroralevi.fi/"
+   ]
+  },
+  "door-levi-polarlightstours-fi": {
+   "name": "POLAR LIGHTS TOURS",
+   "kind": "husky safari",
+   "website": "https://polarlightstours.fi",
+   "readAt": "2026-12-04T12:48:25.398Z",
+   "engine": "fareharbor",
+   "engineName": "FareHarbor",
+   "bookUrl": "https://fareharbor.com/embeds/book/polarlightstours/?full-items=yes",
+   "ids": {
+    "shortname": "polarlightstours"
+   },
+   "evidence": "etch a\"}}]},\"eagerness\":\"conservative\"}]}</script> <a href=\"https://fareharbor.com/embeds/book/polarlightstours/?full-items=yes\" style=\"font-weight:600 !important;\" class=\"fh-hide--mobile",
+   "sourceUrl": "https://polarlightstours.fi/",
+   "pagesRead": [
+    "https://polarlightstours.fi/"
+   ]
+  },
+  "door-levi-huskysafari-fi": {
+   "name": "Tundra Huskies",
+   "kind": "husky safari",
+   "website": "https://huskysafari.fi",
+   "readAt": "2026-12-04T12:48:25.401Z",
+   "engine": "fareharbor",
+   "engineName": "FareHarbor",
+   "bookUrl": "https://fareharbor.com/embeds/book/huskysafari/?full-items=yes",
+   "ids": {
+    "shortname": "huskysafari"
+   },
+   "evidence": "/div></div></section></div><div class=\"section-10\"><a href=\"https://fareharbor.com/embeds/book/huskysafari/?full-items=yes\" class=\"w-inline-block\"><div data-w-id=\"c913eb77-cc8c-4f57-",
+   "sourceUrl": "https://www.huskysafari.fi/",
+   "pagesRead": [
+    "https://www.huskysafari.fi/"
+   ]
+  },
+  "door-levi-lappiland-com": {
+   "name": "LAPPILAND",
+   "kind": "husky safari",
+   "website": "https://lappiland.com",
+   "readAt": "2026-12-04T12:48:25.396Z",
+   "engine": "bokun",
+   "engineName": "Bokun",
+   "bookUrl": "https://widgets.bokun.io/online-sales/3750e2df-aece-4fe6-89cd-5aefddb6f23b/experience/1316290",
+   "ids": {
+    "channelUuid": "3750e2df-aece-4fe6-89cd-5aefddb6f23b",
+    "activityIds": [
+     "1316290"
+    ]
+   },
+   "evidence": "-true kt-btn-has-svg-true wp-block-kadence-singlebtn\" href=\"https://widgets.bokun.io/online-sales/3750e2df-aece-4fe6-89cd-5aefddb6f23b/experience/1316290\" rel=\"noopener\"><span class=\"kt-btn-inner-text\">Plan Your M",
+   "sourceUrl": "https://lappiland.com/",
+   "pagesRead": [
+    "https://lappiland.com/"
+   ]
+  },
+  "door-levi-levifoxfires-com": {
+   "name": "Foxfires",
+   "kind": "husky safari",
+   "website": "https://levifoxfires.com",
+   "readAt": "2026-12-04T12:48:25.393Z",
+   "engine": "wix-bookings",
+   "engineName": "Wix Bookings",
+   "bookUrl": "https://www.levifoxfires.com/",
+   "evidence": "14756c3d-f10a-45fc-4df1-808f22aabe80\":{\"widgetUrl\":\"https://bookings.wixapps.net/_api/bookings-viewer/widget/index\",\"mobileUrl\":\"https://boo",
+   "sourceUrl": "https://www.levifoxfires.com/",
+   "pagesRead": [
+    "https://www.levifoxfires.com/",
+    "https://www.levifoxfires.com/accommodation"
+   ],
+   "also": [
+    {
+     "engine": "moder",
+     "engineName": "Moder (ModerBooking)",
+     "url": "https://app.moder.fi/foxfires",
+     "evidence": "antic-classname=\"button\"><a data-testid=\"linkElement\" href=\"https://app.moder.fi/foxfires\" target=\"_self\" rel=\"noreferrer noopener\" class=\"StylableBu",
+     "sourceUrl": "https://www.levifoxfires.com/accommodation"
+    },
+    {
+     "engine": "woocommerce",
+     "engineName": "own web shop (WooCommerce)",
+     "url": "https://www.levifoxfires.com/",
+     "evidence": "https://ecom.wix.com/storefront/add-to-cart\",\"tpaWidgetId\":\"add_to_cart_button\",\"appPage\":{},\"applicationId\":11,\"appDefinitionName\":\"Checkou",
+     "sourceUrl": "https://www.levifoxfires.com/"
+    },
+    {
+     "engine": "booking-com",
+     "engineName": "Booking.com",
+     "url": "https://www.booking.com/hotel/fi/foxfires-home.en-gb.html",
+     "evidence": "rn lights viewing\", \"value\": true } ], \"sameAs\": [ \"https://www.booking.com/hotel/fi/foxfires-home.en-gb.html\", \"https://www.tripadvisor.com/Hotel_Review-g677549-d21",
+     "sourceUrl": "https://www.levifoxfires.com/"
+    }
+   ],
+   "note": "The site has Wix Bookings installed. We did not see the page where a guest uses it, so the link is the page we read."
+  },
+  "door-levi-polarstartravel-fi": {
+   "name": "Polar Star Travel",
+   "kind": "northern lights tour",
+   "website": "https://polarstartravel.fi",
+   "readAt": "2026-12-04T12:48:27.979Z",
+   "engine": "profitroom",
+   "engineName": "Profitroom",
+   "bookUrl": "https://www.polarstartravel.fi/",
+   "evidence": "Star Travel Apartments</title> <link rel=\"preconnect\" href=\"https://fonts.profitroom.com\" crossorigin> <link rel=\"preconnect\" href=\"https://wa-uploa",
+   "sourceUrl": "https://www.polarstartravel.fi/",
+   "pagesRead": [
+    "https://www.polarstartravel.fi/"
+   ],
+   "also": [
+    {
+     "engine": "fareharbor",
+     "engineName": "FareHarbor",
+     "url": "https://fareharbor.com/embeds/book/polarstartravel/items/724856/?full-items=yes&flow=1619567",
+     "evidence": "r-item-without-hover__btn site-btn site-btn--primary\" href=\"https://fareharbor.com/embeds/book/polarstartravel/items/724856/?full-items=yes&flow=1619567\"> <span class=\"u-sr-only\"> - </span> <span class=\"text\">Boo",
+     "sourceUrl": "https://www.polarstartravel.fi/"
+    }
+   ],
+   "note": "The Profitroom script is on this page. We did not see a direct booking address, so the link is the page itself."
+  },
+  "door-levi-vmaxrentals-fi": {
+   "name": "Vmax Rentals",
+   "kind": "snowmobile tour",
+   "website": "https://vmaxrentals.fi",
+   "readAt": "2026-12-04T12:48:28.164Z",
+   "engine": "wix-bookings",
+   "engineName": "Wix Bookings",
+   "bookUrl": "https://www.vmaxrentals.fi/",
+   "evidence": "14756c3d-f10a-45fc-4df1-808f22aabe80\":{\"widgetUrl\":\"https://bookings.wixapps.net/_api/bookings-viewer/widget/index\",\"mobileUrl\":\"https://boo",
+   "sourceUrl": "https://www.vmaxrentals.fi/",
+   "pagesRead": [
+    "https://www.vmaxrentals.fi/"
+   ],
+   "also": [
+    {
+     "engine": "bokun",
+     "engineName": "Bokun",
+     "url": "https://widgets.bokun.io/online-sales/bf08ffdd-2ebb-4517-acdd-d0bd8c90f7d2/product-list/84184",
+     "evidence": "jettisafari</a></li><li><a data-testid=\"linkElement\" href=\"https://widgets.bokun.io/online-sales/bf08ffdd-2ebb-4517-acdd-d0bd8c90f7d2/product-list/84184\" target=\"_blank\" rel=\"noreferrer noopener\" class=\"\" tabinde",
+     "sourceUrl": "https://www.vmaxrentals.fi/"
+    },
+    {
+     "engine": "woocommerce",
+     "engineName": "own web shop (WooCommerce)",
+     "url": "https://www.vmaxrentals.fi/",
+     "evidence": "https://ecom.wix.com/storefront/add-to-cart\",\"tpaWidgetId\":\"add_to_cart_button\",\"appPage\":{},\"applicationId\":9169,\"appDefinitionName\":\"Check",
+     "sourceUrl": "https://www.vmaxrentals.fi/"
+    }
+   ],
+   "note": "The site has Wix Bookings installed. We did not see the page where a guest uses it, so the link is the page we read."
+  },
+  "door-levi-alakerta-oy-3092646-1": {
+   "name": "Alakerta Oy",
+   "kind": "restaurant",
+   "website": "https://alakerta.bar",
+   "readAt": "2026-12-04T12:48:28.803Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://alakerta.bar",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (answer 500)."
+  },
+  "door-levi-kinossafaris-fi": {
+   "name": "Kinos Safaris",
+   "kind": "husky safari",
+   "website": "https://kinossafaris.fi",
+   "readAt": "2026-12-04T12:48:25.394Z",
+   "engine": "bokun",
+   "engineName": "Bokun",
+   "bookUrl": "https://kinossafaris.fi/fi/winter-daily-safaris/",
+   "ids": {
+    "channelUuid": "705ec1e5-0bc7-4fc3-b58b-b0a371d058e7",
+    "productListIds": [
+     "74455"
+    ]
+   },
+   "evidence": "k-module-inner\"> <script type=\"text/javascript\" src=\"https://widgets.bokun.io/assets/javascripts/apps/build/BokunWidgetsLoader.js?bookingChannelUUID=705ec1e5-0bc7-4fc3-b58b-b0a371d058e7\" async></script><div class=\"bokunWidget\" data-src=\"https://",
+   "sourceUrl": "https://kinossafaris.fi/fi/winter-daily-safaris/",
+   "pagesRead": [
+    "https://kinossafaris.fi/fi/",
+    "https://kinossafaris.fi/fi/winter-daily-safaris/"
+   ]
+  },
+  "door-levi-enonvene-com": {
+   "name": "Enonvene",
+   "kind": "husky safari",
+   "website": "https://enonvene.com",
+   "readAt": "2026-12-04T12:48:25.392Z",
+   "engine": "form",
+   "engineName": "enquiry form",
+   "bookUrl": "https://www.enonvene.com/yhteystiedot",
+   "evidence": "ee niin otamme sinuun yhteyttä mahdollisimman pian!</p><div class=\"w-form\"><form id=\"wf-form-Yhteydenottolomake\" name=\"wf-form-Yhteydenottol",
+   "sourceUrl": "https://www.enonvene.com/yhteystiedot",
+   "pagesRead": [
+    "https://www.enonvene.com/",
+    "https://www.enonvene.com/safarit/iltasafari",
+    "https://www.enonvene.com/yhteystiedot"
+   ],
+   "note": "No booking system seen on 3 pages read. The site has a form to fill in."
+  },
+  "door-levi-hillskirent-fi": {
+   "name": "HILL Ski Rent",
+   "kind": "northern lights tour",
+   "website": "https://hillskirent.fi",
+   "readAt": "2026-12-04T12:48:27.565Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:levi@hillskirent.fi",
+   "evidence": "rong></p> <a class=\"hle-button hle-inquiry\" href=\"mailto:levi@hillskirent.fi?subject=HILL%20Levi%20%E2%80%93%20E-fatbikeretki\" aria-labe",
+   "sourceUrl": "https://www.hillskirent.fi/levi/elamykset",
+   "pagesRead": [
+    "https://www.hillskirent.fi/",
+    "https://www.hillskirent.fi/levi/elamykset"
+   ],
+   "note": "No booking system seen on 2 pages read. The site gives an email address."
+  },
+  "door-levi-eananlevi-com": {
+   "name": "Eanan Levi Tours",
+   "kind": "husky safari",
+   "website": "https://eananlevi.com",
+   "readAt": "2026-12-04T12:48:25.391Z",
+   "engine": "bokun",
+   "engineName": "Bokun",
+   "bookUrl": "https://eananlevi.com/levi-reindeer-tours/",
+   "ids": {
+    "channelUuid": "12a5c96c-96bb-4f1b-9115-09cf3dcf100a",
+    "activityIds": [
+     "886365",
+     "1212881",
+     "942279",
+     "1212972",
+     "897892"
+    ]
+   },
+   "evidence": "lock-paragraph\"></p> <script type=\"text/javascript\" src=\"https://widgets.bokun.io/assets/javascripts/apps/build/BokunWidgetsLoader.js?bookingChannelUUID=12a5c96c-96bb-4f1b-9115-09cf3dcf100a\" async></script> <style> #bokun_b4222b2a_6aa3_4f88_a8",
+   "sourceUrl": "https://eananlevi.com/levi-reindeer-tours/",
+   "pagesRead": [
+    "https://eananlevi.com/",
+    "https://eananlevi.com/tours/",
+    "https://eananlevi.com/levi-reindeer-tours/"
+   ]
+  },
+  "door-levi-osm-node-10696774913": {
+   "name": "Bar Alakerta",
+   "kind": "restaurant",
+   "website": "https://alakerta.bar/en/",
+   "readAt": "2026-12-04T12:48:30.709Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://alakerta.bar/en/",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (answer 500)."
+  },
+  "door-levi-osm-node-7214281887": {
+   "name": "Asia",
+   "kind": "restaurant",
+   "website": "https://www.hulluporo.fi/en/restaurants/asia/",
+   "readAt": "2026-12-04T12:48:30.283Z",
+   "engine": "dinnerbooking",
+   "engineName": "DinnerBooking",
+   "bookUrl": "https://book.dinnerbooking.com/fi/en-US/book/group/268/2",
+   "evidence": "s fa-bed\"></i> Accommodation</a></li> <li><a href=\"https://book.dinnerbooking.com/fi/en-US/book/group/268/2\" target=\"_blank\" rel=\"noopener\"><i class=\"fas fa-utensils\">",
+   "sourceUrl": "https://www.hulluporo.fi/en/restaurants/asia/",
+   "pagesRead": [
+    "https://www.hulluporo.fi/en/restaurants/asia/"
+   ]
+  },
+  "door-levi-jukitours-com": {
+   "name": "Juki Tours",
+   "kind": "northern lights tour",
+   "website": "https://jukitours.com",
+   "readAt": "2026-12-04T12:48:27.698Z",
+   "engine": "form",
+   "engineName": "enquiry form",
+   "bookUrl": "https://jukitours.com/contact-us/",
+   "evidence": "ircle&quot;}\" data-widget_type=\"form.default\"> <form class=\"elementor-form\" method=\"post\" name=\"New Form\" aria-label=\"New Form\"> <in",
+   "sourceUrl": "https://jukitours.com/contact-us/",
+   "pagesRead": [
+    "https://jukitours.com/",
+    "https://jukitours.com/accommodations/",
+    "https://jukitours.com/contact-us/"
+   ],
+   "note": "No booking system seen on 3 pages read. The site has a form to fill in."
+  },
+  "door-levi-safartica-com": {
+   "name": "Safartica",
+   "kind": "husky safari",
+   "website": "https://safartica.com",
+   "readAt": "2026-12-04T12:48:25.399Z",
+   "engine": "form",
+   "engineName": "enquiry form",
+   "bookUrl": "https://www.safartica.com/contact-us/",
+   "evidence": "fs_default_wrap'><form data-form_id=\"24\" id=\"fluentform_24\" class=\"frm-fluent-form fluent_form_24 ff-el-form-top ff_form_instance_24_1 ff-form-loading ffs_default\" data-form_instance=\"ff_form_instance_24_1\" method=\"POST\" ><",
+   "sourceUrl": "https://www.safartica.com/contact-us/",
+   "pagesRead": [
+    "https://www.safartica.com/",
+    "https://www.safartica.com/tours-and-activities-in-finnish-lapland/",
+    "https://www.safartica.com/rovaniemi/activities-in-rovaniemi/?fid2_activity-category=120",
+    "https://www.safartica.com/contact-us/"
+   ],
+   "note": "No booking system seen on 4 pages read. The site has a form to fill in."
+  },
+  "door-levi-oloresort-fi": {
+   "name": "Olo Resort",
+   "kind": "husky safari",
+   "website": "https://oloresort.fi",
+   "readAt": "2026-12-04T12:48:25.397Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:levi@oloresort.fi",
+   "evidence": "ass=\"flex gap-2\"><dt class=\"sr-only\">Email</dt><dd><a href=\"mailto:levi@oloresort.fi\" class=\"inline-flex min-h-11 items-center py-2 transition-c",
+   "sourceUrl": "https://oloresort.fi/",
+   "pagesRead": [
+    "https://oloresort.fi/",
+    "https://oloresort.fi/sauna",
+    "https://oloresort.fi/activities",
+    "https://oloresort.fi/contact"
+   ],
+   "note": "No booking system seen on 4 pages read. The site gives an email address."
+  },
+  "door-levi-leviopas-fi": {
+   "name": "Leviopas",
+   "kind": "reindeer farm",
+   "website": "https://leviopas.fi",
+   "readAt": "2026-12-04T12:48:25.402Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://leviopas.fi/",
+   "pagesRead": [
+    "https://leviopas.fi/",
+    "https://leviopas.fi/shoppailu-levi/",
+    "https://leviopas.fi/activity-park-levi/",
+    "https://leviopas.fi/yhteystiedot/"
+   ],
+   "note": "No booking system seen on 4 pages read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-levi-osm-node-303292366": {
+   "name": "Bar Ihku",
+   "kind": "restaurant",
+   "website": "https://www.barihku.fi/ihkukaraokenightclub",
+   "readAt": "2026-12-04T12:48:31.473Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://www.barihku.fi/ihkukaraokenightclub",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (answer 404)."
+  },
+  "door-levi-osm-node-304300102": {
+   "name": "Horizont",
+   "kind": "restaurant",
+   "website": "http://www.levirestaurants.fi/ravintolat/horizont.html",
+   "readAt": "2026-12-04T12:48:32.493Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "http://www.levirestaurants.fi/ravintolat/horizont.html",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (answer 404)."
+  },
+  "door-levi-gostg-fi": {
+   "name": "Scandinavian Travel Group",
+   "kind": "reindeer farm",
+   "website": "https://gostg.fi",
+   "readAt": "2026-12-04T12:48:25.403Z",
+   "engine": "form",
+   "engineName": "enquiry form",
+   "bookUrl": "https://gostg.fi/contacts/",
+   "evidence": "</div> <div id=\"comp_e95c615dc3e66c2e6417c291b0b93d50\"> <form onsubmit=\"\" id=\"form\" class=\"b-contact-form\" name=\"iblock_add\" action=\"/contacts/\" method=\"post\" enctype=\"multipart/form-data\"><input type=\"hidden\" name=\"bxajaxid\" id=\"bxajaxid_e95c615dc3",
+   "sourceUrl": "https://gostg.fi/contacts/",
+   "pagesRead": [
+    "https://gostg.fi/",
+    "https://gostg.fi/catalog/accommodation/",
+    "https://gostg.fi/catalog/accommodation/city_hotels/",
+    "https://gostg.fi/contacts/"
+   ],
+   "note": "No booking system seen on 4 pages read. The site has a form to fill in."
+  },
+  "door-levi-arctic-feasts-oy-3012913-9": {
+   "name": "Arctic Feasts Oy",
+   "kind": "restaurant",
+   "website": "https://www.myllynaija.fi",
+   "readAt": "2026-12-04T12:48:29.894Z",
+   "engine": "form",
+   "engineName": "enquiry form",
+   "bookUrl": "https://myllynaija.fi/yhteystiedot/",
+   "evidence": "quot;circle&quot;}\" data-widget_type=\"form.default\"> <form class=\"elementor-form\" method=\"post\" id=\"Yhteydenottolomake\" name=\"Ota yhteyttä-lomake\" aria-label=\"Ota yhteyttä-lomake\"> <input type=\"hidden\" name=\"post_id\" value=\"469\"/> <in",
+   "sourceUrl": "https://myllynaija.fi/yhteystiedot/",
+   "pagesRead": [
+    "https://myllynaija.fi/",
+    "https://myllynaija.fi/yhteystiedot/"
+   ],
+   "note": "No booking system seen on 2 pages read. The site has a form to fill in."
+  },
+  "door-levi-osm-node-3886003465": {
+   "name": "Myllyn Äijä",
+   "kind": "restaurant",
+   "website": "https://www.myllynaija.fi",
+   "readAt": "2026-12-04T12:48:29.894Z",
+   "engine": "form",
+   "engineName": "enquiry form",
+   "bookUrl": "https://myllynaija.fi/yhteystiedot/",
+   "evidence": "quot;circle&quot;}\" data-widget_type=\"form.default\"> <form class=\"elementor-form\" method=\"post\" id=\"Yhteydenottolomake\" name=\"Ota yhteyttä-lomake\" aria-label=\"Ota yhteyttä-lomake\"> <input type=\"hidden\" name=\"post_id\" value=\"469\"/> <in",
+   "sourceUrl": "https://myllynaija.fi/yhteystiedot/",
+   "pagesRead": [
+    "https://myllynaija.fi/",
+    "https://myllynaija.fi/yhteystiedot/"
+   ],
+   "note": "No booking system seen on 2 pages read. The site has a form to fill in."
+  },
+  "door-levi-osm-node-7214360085": {
+   "name": "King Crab House",
+   "kind": "restaurant",
+   "website": "https://www.kingcrabhouse.fi/",
+   "readAt": "2026-12-04T12:48:33.751Z",
+   "engine": "tableonline",
+   "engineName": "TableOnline",
+   "bookUrl": "https://v2.tableonline.fi/instabook/bookings/W3iPzne",
+   "evidence": "e},{\"id\":\"843529860513002513\",\"title\":\"Book a Table\",\"url\":\"https://v2.tableonline.fi/instabook/bookings/W3iPzne\",\"target\":\"_blank\",\"nav_menu\":false,\"nonclickable\":false},{",
+   "sourceUrl": "https://www.kingcrabhouse.fi/",
+   "pagesRead": [
+    "https://www.kingcrabhouse.fi/"
+   ]
+  },
+  "door-levi-laplandsafaris-com": {
+   "name": "Lapland Safaris",
+   "kind": "husky safari",
+   "website": "https://laplandsafaris.com",
+   "readAt": "2026-12-04T12:48:25.395Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:info@laplandsafaris.fi",
+   "evidence": "ext-primary-ls-700 active:text-content-action-active\" href=\"mailto:info@laplandsafaris.fi\">info@laplandsafaris.fi</a></p></div><div class=\"hidden lg:",
+   "sourceUrl": "https://www.laplandsafaris.com/en/activities/excursions/electric-snowmobiles-and-fatbikes",
+   "pagesRead": [
+    "https://www.laplandsafaris.com/en",
+    "https://www.laplandsafaris.com/en/terms-and-conditions/booking-terms",
+    "https://www.laplandsafaris.com/en/activities/lapland-bucket-list-experiences",
+    "https://www.laplandsafaris.com/en/activities/excursions/electric-snowmobiles-and-fatbikes",
+    "https://www.laplandsafaris.com/en/about-us/contact-us"
+   ],
+   "note": "No booking system seen on 5 pages read. The site gives an email address."
+  },
+  "door-levi-osm-node-10689976505": {
+   "name": "Pannukakkutalo",
+   "kind": "restaurant",
+   "website": "https://pannukakkutalo.fi/ravintolat/ravintola-levi/",
+   "readAt": "2026-12-04T12:48:34.474Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://pannukakkutalo.fi/ravintolat/ravintola-levi/",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (answer 403)."
+  },
+  "door-levi-criquet-3196267-5": {
+   "name": "Criquet",
+   "kind": "restaurant",
+   "website": "https://www.losttacos.fi",
+   "readAt": "2026-12-04T12:48:31.921Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://www.losttacos.fi/",
+   "pagesRead": [
+    "https://www.losttacos.fi/"
+   ],
+   "note": "No booking system seen on 1 page read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-levi-lost-tacos-tampere-oy-3288620-5": {
+   "name": "Lost Tacos Tampere Oy",
+   "kind": "restaurant",
+   "website": "https://www.losttacos.fi",
+   "readAt": "2026-12-04T12:48:31.921Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://www.losttacos.fi/",
+   "pagesRead": [
+    "https://www.losttacos.fi/"
+   ],
+   "note": "No booking system seen on 1 page read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-levi-leviniglut-fi": {
+   "name": "Restaurant Utsu",
+   "kind": "restaurant",
+   "website": "https://leviniglut.fi",
+   "readAt": "2026-12-04T12:48:34.643Z",
+   "engine": "resdiary",
+   "engineName": "ResDiary",
+   "bookUrl": "https://booking.resdiary.com/widget/Standard/RestaurantUtsu/63576",
+   "evidence": "4%2e%66%69\");</script><noscript></noscript></a></p><a href=\"https://booking.resdiary.com/widget/Standard/RestaurantUtsu/63576\" target=\"_blank\" rel=\"noopener\" class=\"tt-btn tt-btn-primar",
+   "sourceUrl": "https://leviniglut.fi/",
+   "pagesRead": [
+    "https://leviniglut.fi/"
+   ],
+   "also": [
+    {
+     "engine": "mews",
+     "engineName": "Mews",
+     "url": "https://leviniglut.fi/",
+     "evidence": "'//o129483.ingest.sentry.io' /><link rel='preconnect' href='https://app.mews.com' /><link rel='preconnect' href='https://sentry.io' /><link",
+     "sourceUrl": "https://leviniglut.fi/"
+    }
+   ]
+  },
+  "door-levi-osm-node-4727573321": {
+   "name": "Tuikku",
+   "kind": "restaurant",
+   "website": "https://tuikku.fi/",
+   "readAt": "2026-12-04T12:48:35.004Z",
+   "engine": "bokun",
+   "engineName": "Bokun",
+   "bookUrl": "https://tuikku.fi/",
+   "ids": {
+    "channelUuid": "48de7594-5d32-41e9-bb37-1edc36fd4b9e",
+    "activityIds": [
+     "1233773"
+    ]
+   },
+   "evidence": "); </script> <script type=\"text/javascript\" src=\"https://widgets.bokun.io/assets/javascripts/apps/build/BokunWidgetsLoader.js?bookingChannelUUID=48de7594-5d32-41e9-bb37-1edc36fd4b9e\" async></script> <style> #bokun_b71d5605_a9e7_4174_a5",
+   "sourceUrl": "https://tuikku.fi/",
+   "pagesRead": [
+    "https://tuikku.fi/"
+   ]
+  },
+  "door-levi-peak-norway-2013517-2": {
+   "name": "Peak Norway",
+   "kind": "guesthouse",
+   "website": "https://tuikku.fi/",
+   "readAt": "2026-12-04T12:48:35.004Z",
+   "engine": "bokun",
+   "engineName": "Bokun",
+   "bookUrl": "https://tuikku.fi/",
+   "ids": {
+    "channelUuid": "48de7594-5d32-41e9-bb37-1edc36fd4b9e",
+    "activityIds": [
+     "1233773"
+    ]
+   },
+   "evidence": "); </script> <script type=\"text/javascript\" src=\"https://widgets.bokun.io/assets/javascripts/apps/build/BokunWidgetsLoader.js?bookingChannelUUID=48de7594-5d32-41e9-bb37-1edc36fd4b9e\" async></script> <style> #bokun_b71d5605_a9e7_4174_a5",
+   "sourceUrl": "https://tuikku.fi/",
+   "pagesRead": [
+    "https://tuikku.fi/"
+   ]
+  },
+  "door-levi-osm-node-9751710392": {
+   "name": "Saamen Kammi",
+   "kind": "restaurant",
+   "website": "https://www.kammi.fi/",
+   "readAt": "2026-12-04T12:48:34.697Z",
+   "engine": "tableonline",
+   "engineName": "TableOnline",
+   "bookUrl": "https://v2.tableonline.fi/instabook/bookings/Peu3D4v/selection",
+   "evidence": "ta-ksk-popup=\"true\" data-ksk-link-type=\"url\" data-ksk-link=\"https://v2.tableonline.fi/instabook/bookings/Peu3D4v/selection\" onclick=\"window.open('https://v2.tableonline.fi/instabook/",
+   "sourceUrl": "https://www.kammi.fi/",
+   "pagesRead": [
+    "https://www.kammi.fi/"
+   ],
+   "also": [
+    {
+     "engine": "quandoo",
+     "engineName": "Quandoo",
+     "url": "https://www.kammi.fi/",
+     "evidence": "le=\"\"><div id=\"quandoo-booking-widget\"> </div> <script src=\"https://booking-widget.quandoo.com/index.js\" data-merchant-id=\"98432\" data-theme=\"light\" data-primary-c",
+     "sourceUrl": "https://www.kammi.fi/"
+    }
+   ]
+  },
+  "door-levi-osm-node-6729926414": {
+   "name": "Káfet - Food & Café",
+   "kind": "restaurant",
+   "website": "https://www.kafet.fi/",
+   "readAt": "2026-12-04T12:48:32.957Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:info@kafet.fi",
+   "evidence": ":+35816644560\">+358 16 644 560</a> <a href=\"mailto:info@kafet.fi\">info@kafet.fi</a> </div> </div>",
+   "sourceUrl": "https://kafet.fi/poytavaraus",
+   "pagesRead": [
+    "https://kafet.fi/",
+    "https://kafet.fi/poytavaraus"
+   ],
+   "note": "No booking system seen on 2 pages read. The site gives an email address."
+  },
+  "door-levi-wildnordic-fi": {
+   "name": "Wild Nordic",
+   "kind": "snowmobile tour",
+   "website": "https://wildnordic.fi",
+   "readAt": "2026-12-04T12:48:28.601Z",
+   "engine": "fareharbor",
+   "engineName": "FareHarbor",
+   "bookUrl": "https://wildnordic.fi/",
+   "evidence": "script> <!-- FareHarbor plugin activated --><script src=\"https://fareharbor.com/embeds/api/v1/?autolightframe=yes\"></script><!-- Instagram Feed JS --> <script type=\"text/ja",
+   "sourceUrl": "https://wildnordic.fi/",
+   "pagesRead": [
+    "https://wildnordic.fi/",
+    "https://wildnordic.fi/destinations/rovaniemi/",
+    "https://wildnordic.fi/destinations/rovaniemi/snowmobile-tours-rovaniemi/",
+    "https://wildnordic.fi/about-us/contact-us/"
+   ],
+   "note": "The FareHarbor script is on this page. We did not see a direct booking address, so the link is the page itself."
+  },
+  "door-levi-osm-node-510118793": {
+   "name": "Riihi",
+   "kind": "restaurant",
+   "website": "https://immelkartano.fi/riihi-restaurant",
+   "readAt": "2026-12-04T12:48:34.695Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://immelkartano.fi/riihi-restaurant",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (answer 404)."
+  },
+  "door-levi-arctic-verge-oy-3542958-7": {
+   "name": "Arctic Verge OY",
+   "kind": "tour office",
+   "website": "https://www.arcticverge.com",
+   "readAt": "2026-12-04T12:48:35.503Z",
+   "engine": "sirvoy",
+   "engineName": "Sirvoy",
+   "bookUrl": "https://b3a074a0bf06f5b4.sirvoy.me/",
+   "evidence": "m de beschikbaarheid en prijzen te bekijken.</p><p><a href=\"https://b3a074a0bf06f5b4.sirvoy.me/\">Open het boekingsformulier rechtstreeks</a></p></div>'",
+   "sourceUrl": "https://arcticverge.com/",
+   "pagesRead": [
+    "https://arcticverge.com/"
+   ],
+   "also": [
+    {
+     "engine": "bokun",
+     "engineName": "Bokun",
+     "url": "https://widgets.bokun.io/online-sales/fdaa9ffa-eb14-4081-8136-b6767cea0545/experience/",
+     "evidence": "ck-details'; section.id='booking-details'; const bokun='https://widgets.bokun.io/online-sales/fdaa9ffa-eb14-4081-8136-b6767cea0545/experience/'; const booking='/book-the-aurorahut'+(lang==='nl'?'?lang",
+     "sourceUrl": "https://arcticverge.com/"
+    }
+   ]
+  },
+  "door-levi-osm-way-857330792": {
+   "name": "LUVATTUMAA - Restaurant",
+   "kind": "restaurant",
+   "website": "https://www.luvattumaa.fi/",
+   "readAt": "2026-12-04T12:48:34.059Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://luvattumaa.fi/",
+   "pagesRead": [
+    "https://luvattumaa.fi/"
+   ],
+   "note": "No booking system seen on 1 page read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-levi-lappi-travels-oy-3021710-4": {
+   "name": "Lappi Travels Oy",
+   "kind": "tour office",
+   "website": "https://lappitravels.fi",
+   "readAt": "2026-12-04T12:48:37.237Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://lappitravels.fi",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (ERR_TLS_CERT_ALTNAME_INVALID)."
+  },
+  "door-levi-personalhostingservice-fi": {
+   "name": "Joffes Service Oy",
+   "kind": "tour office",
+   "website": "https://personalhostingservice.fi",
+   "readAt": "2026-12-04T12:48:36.790Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:joffe@personalhostingservice.fi",
+   "evidence": "<li class=\"elementor-icon-list-item\"> <a href=\"mailto:joffe@personalhostingservice.fi\"> <span class=\"elementor-icon-list-icon\">",
+   "sourceUrl": "https://personalhostingservice.fi/en/",
+   "pagesRead": [
+    "https://personalhostingservice.fi/en/"
+   ],
+   "note": "No booking system seen on 1 page read. The site gives an email address."
+  },
+  "door-levi-raw-catering-oy-3285100-2": {
+   "name": "Raw Catering Oy",
+   "kind": "restaurant",
+   "website": "https://www.rawcatering.fi",
+   "readAt": "2026-12-04T12:48:34.584Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:joonas@rawcatering.fi",
+   "evidence": "ceholder=\"Yhteystiedot\"><div class=\"ci-mail\"><span><a href=\"mailto:joonas@rawcatering.fi\">joonas@rawcatering.fi</a></span></div><div class=\"ci-phone",
+   "sourceUrl": "https://www.rawcatering.fi/",
+   "pagesRead": [
+    "https://www.rawcatering.fi/",
+    "https://www.rawcatering.fi/contact/"
+   ],
+   "note": "No booking system seen on 2 pages read. The site gives an email address."
+  },
+  "door-levi-osm-node-10296884841": {
+   "name": "Kiisa",
+   "kind": "restaurant",
+   "website": "https://www.raflaamo.fi/en/restaurant/kittila/kiisa",
+   "readAt": "2026-12-04T12:48:33.216Z",
+   "engine": "raflaamo",
+   "engineName": "Raflaamo (S Group)",
+   "bookUrl": "https://www.raflaamo.fi/en/restaurant/kittila/kiisa",
+   "evidence": "n Lapland dining experiences.\"/><link rel=\"canonical\" href=\"https://www.raflaamo.fi/en/restaurant/kittila/kiisa\"/><link rel=\"alternate\" hrefLang=\"fi\" href=\"https://www.raf",
+   "sourceUrl": "https://www.raflaamo.fi/en/restaurant/kittila/kiisa",
+   "pagesRead": [
+    "https://www.raflaamo.fi/en/restaurant/kittila/kiisa",
+    "https://www.raflaamo.fi/en/restaurant/kittila/kiisa/menu/6999/breakfast",
+    "https://www.raflaamo.fi/en/restaurant/kittila/kiisa/menu/10170/events-buffet"
+   ],
+   "note": "The Raflaamo (S Group) script is on this page. We did not see a direct booking address, so the link is the page itself."
+  },
+  "door-levi-puuhomma-3149773-4": {
+   "name": "Puuhomma",
+   "kind": "tour office",
+   "website": "https://www.fishgu.fi",
+   "readAt": "2026-12-04T12:48:39.243Z",
+   "engine": "calendly",
+   "engineName": "Calendly",
+   "bookUrl": "https://calendly.com/adventuremarmot",
+   "evidence": "buttons-repeater wp-block-button__link\" aria-label=\"\" href=\"https://calendly.com/adventuremarmot\" rel=\"follow noopener\" target=\"_self\" role=\"button\"><div cl",
+   "sourceUrl": "https://adventuremarmot.fi/",
+   "pagesRead": [
+    "https://adventuremarmot.fi/"
+   ]
+  },
+  "door-levi-osm-node-11341608111": {
+   "name": "Levi Suites Levi Gold",
+   "kind": "hotel",
+   "website": "https://levisuites.fi/en/",
+   "readAt": "2026-12-04T12:48:39.389Z",
+   "engine": "hotellinx",
+   "engineName": "Hotellinx",
+   "bookUrl": "https://cloud.hotellinx.com/NetReservationsLeviSuites/Home/SetLanguage?lang=EN",
+   "evidence": "<div class=\"header-content-wrapper\"><a class=\"button\" href=\"https://cloud.hotellinx.com/NetReservationsLeviSuites/Home/SetLanguage?lang=EN\">Book accommodation</a> <hr /> <a href=\"tel:+358 207",
+   "sourceUrl": "https://levisuites.fi/en/",
+   "pagesRead": [
+    "https://levisuites.fi/en/"
+   ]
+  },
+  "door-levi-osm-node-355705966": {
+   "name": "K5 Levi",
+   "kind": "hotel",
+   "website": "https://www.k5levi.fi/",
+   "readAt": "2026-12-04T12:48:39.379Z",
+   "engine": "mews",
+   "engineName": "Mews",
+   "bookUrl": "https://app.mews.com/distributor/a96cd931-0e00-4bb1-abc9-b441008474b8?mewsRoute=rates&language=fi-FI",
+   "evidence": "ader-button\"><a class=\"btn-secondary\" target=\"_blank\" href=\"https://app.mews.com/distributor/a96cd931-0e00-4bb1-abc9-b441008474b8?mewsRoute=rates&language=fi-FI\">Varaa majoitus</a></div> <div",
+   "sourceUrl": "https://www.kassiopeia.fi/hotel-k5-levi/",
+   "pagesRead": [
+    "https://www.kassiopeia.fi/hotel-k5-levi/"
+   ],
+   "also": [
+    {
+     "engine": "bokun",
+     "engineName": "Bokun",
+     "url": "https://widgets.bokun.io/online-sales/9cddbeaf-2acc-46d9-827b-199a84d62115/product-list/115517%22%3E%3C/div%3E",
+     "evidence": "item-object-custom menu-item-3421\"><a target=\"_blank\" href=\"https://widgets.bokun.io/online-sales/9cddbeaf-2acc-46d9-827b-199a84d62115/product-list/115517%22%3E%3C/div%3E\">Varaa elämysretki</a></li> <li id=\"menu-item-3521\" class=",
+     "sourceUrl": "https://www.kassiopeia.fi/hotel-k5-levi/"
+    },
+    {
+     "engine": "moder",
+     "engineName": "Moder (ModerBooking)",
+     "url": "https://app.moder.fi/hotel-k5-levi/1534?",
+     "evidence": "n\"><a class=\"wp-block-button__link wp-element-button\" href=\"https://app.moder.fi/hotel-k5-levi/1534?\" target=\"_blank\" rel=\"noreferrer noopener\">Varaa nyt →</a><",
+     "sourceUrl": "https://www.kassiopeia.fi/hotel-k5-levi/"
+    }
+   ]
+  },
+  "door-levi-osm-node-6801928681": {
+   "name": "Discover Lapland",
+   "kind": "tour office",
+   "website": "https://www.discoverlapland.fi/",
+   "readAt": "2026-12-04T12:48:36.668Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:discoverlapland@gmail.com",
+   "evidence": "95.283-70.199z\"></path></svg><a class=\"contact-email\" href=\"mailto:discoverlapland@gmail.com\">discoverlapland@gmail.com</a></div><div class=\"contact-wit",
+   "sourceUrl": "https://www.discoverlapland.fi/",
+   "pagesRead": [
+    "https://www.discoverlapland.fi/",
+    "https://www.discoverlapland.fi/varaus-ja-peruutusehdot/"
+   ],
+   "note": "No booking system seen on 2 pages read. The site gives an email address."
+  },
+  "door-levi-levinalppitalot-fi": {
+   "name": "Levin Alppitalot Oy",
+   "kind": "tour office",
+   "website": "https://www.levinalppitalot.fi/",
+   "readAt": "2026-12-04T12:48:37.944Z",
+   "engine": "moder",
+   "engineName": "Moder (ModerBooking)",
+   "bookUrl": "https://app.moder.fi/levin-alppitalot/511",
+   "evidence": "-levi-column-child\"> <p class=\"wp-block-paragraph\"><a href=\"https://app.moder.fi/levin-alppitalot/511\" target=\"_blank\" rel=\"noreferrer noopener\"><u>Deluxe 59m2 |",
+   "sourceUrl": "https://www.levinalppitalot.fi/huoneistot/",
+   "pagesRead": [
+    "https://www.levinalppitalot.fi/",
+    "https://www.levinalppitalot.fi/huoneistot/"
+   ]
+  },
+  "door-levi-levin-pika-apu-1033390-9": {
+   "name": "Levin Pika-apu",
+   "kind": "tour office",
+   "website": "https://funaction.fi",
+   "readAt": "2026-12-04T12:48:38.179Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:JUHA@levi.fi",
+   "evidence": "ixui-rich-text__text\"><a data-auto-recognition=\"true\" href=\"mailto:JUHA@levi.fi\" class=\"wixui-rich-text__text\">JUHA@levi.fi</a></span></span",
+   "sourceUrl": "https://www.funaction.fi/contact",
+   "pagesRead": [
+    "https://www.funaction.fi/",
+    "https://www.funaction.fi/contact"
+   ],
+   "note": "No booking system seen on 2 pages read. The site gives an email address."
+  },
+  "door-levi-osm-way-854978142": {
+   "name": "Levin Iglut",
+   "kind": "hotel",
+   "website": "https://leviniglut.net/",
+   "readAt": "2026-12-04T12:48:40.568Z",
+   "engine": "resdiary",
+   "engineName": "ResDiary",
+   "bookUrl": "https://booking.resdiary.com/widget/Standard/RestaurantUtsu/63576",
+   "evidence": "4%2e%66%69\");</script><noscript></noscript></a></p><a href=\"https://booking.resdiary.com/widget/Standard/RestaurantUtsu/63576\" target=\"_blank\" rel=\"noopener\" class=\"tt-btn tt-btn-primar",
+   "sourceUrl": "https://leviniglut.fi/",
+   "pagesRead": [
+    "https://leviniglut.fi/"
+   ],
+   "also": [
+    {
+     "engine": "mews",
+     "engineName": "Mews",
+     "url": "https://leviniglut.fi/",
+     "evidence": "'//o129483.ingest.sentry.io' /><link rel='preconnect' href='https://app.mews.com' /><link rel='preconnect' href='https://sentry.io' /><link",
+     "sourceUrl": "https://leviniglut.fi/"
+    }
+   ]
+  },
+  "door-levi-metsapaahtimo-2836742-9": {
+   "name": "Metsäpaahtimo",
+   "kind": "restaurant",
+   "website": "https://www.metsapaahtimo.fi",
+   "readAt": "2026-12-04T12:48:34.425Z",
+   "engine": "woocommerce",
+   "engineName": "own web shop (WooCommerce)",
+   "bookUrl": "https://metsapaahtimo.fi/",
+   "evidence": "er\" id=\"wc-jquery-blockui-js\" src=\"https://metsapaahtimo.fi/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js?ver=2.7.0-wc.11.3.1\"></script> <script id=\"wc-add-to-cart-js-extra\"> var wc_add",
+   "sourceUrl": "https://metsapaahtimo.fi/",
+   "pagesRead": [
+    "https://metsapaahtimo.fi/",
+    "https://metsapaahtimo.fi/shop/",
+    "https://metsapaahtimo.fi/tuote/kestotilaus-kahvi-klubi/",
+    "https://metsapaahtimo.fi/yhteystiedot/"
+   ]
+  },
+  "door-levi-osm-node-10696774911": {
+   "name": "Kelo Rental & Safaris",
+   "kind": "tour office",
+   "website": "https://kelorental.fi/",
+   "readAt": "2026-12-04T12:48:36.824Z",
+   "engine": "bokun",
+   "engineName": "Bokun",
+   "bookUrl": "https://kelorental.fi/safarit-ja-elamykset/",
+   "ids": {
+    "channelUuid": "2766bf08-3815-4c99-9776-5a182a5d0305",
+    "productListIds": [
+     "115631",
+     "115633"
+    ]
+   },
+   "evidence": "widget-container\"> <script type=\"text/javascript\" src=\"https://widgets.bokun.io/assets/javascripts/apps/build/BokunWidgetsLoader.js?bookingChannelUUID=2766bf08-3815-4c99-9776-5a182a5d0305\" async></script> <div class=\"bokunWidget\" data-sr",
+   "sourceUrl": "https://kelorental.fi/safarit-ja-elamykset/",
+   "pagesRead": [
+    "https://kelorental.fi/",
+    "https://kelorental.fi/safarit-ja-elamykset/"
+   ]
+  },
+  "door-levi-destination-levi-0794875-0": {
+   "name": "Destination Levi",
+   "kind": "tour office",
+   "website": "https://www.levi.fi",
+   "readAt": "2026-12-04T12:48:36.464Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:info@visitlevi.fi",
+   "evidence": "nk-sc-9azb64-17 dbCLsn lmjFQO\">+358 16 639 3300</a><a href=\"mailto:info@visitlevi.fi\" class=\"Typographystyled__BaseLink-sc-9azb64-13 Typographys",
+   "sourceUrl": "https://www.levi.fi/",
+   "pagesRead": [
+    "https://www.levi.fi/",
+    "https://www.levi.fi/majoitu/",
+    "https://www.levi.fi/majoitu/majoitushaku/mokit/"
+   ],
+   "note": "No booking system seen on 3 pages read. The site gives an email address."
+  },
+  "door-levi-visit-levi-3015252-3": {
+   "name": "Visit Levi",
+   "kind": "tour office",
+   "website": "https://www.levi.fi",
+   "readAt": "2026-12-04T12:48:36.464Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:info@visitlevi.fi",
+   "evidence": "nk-sc-9azb64-17 dbCLsn lmjFQO\">+358 16 639 3300</a><a href=\"mailto:info@visitlevi.fi\" class=\"Typographystyled__BaseLink-sc-9azb64-13 Typographys",
+   "sourceUrl": "https://www.levi.fi/",
+   "pagesRead": [
+    "https://www.levi.fi/",
+    "https://www.levi.fi/majoitu/",
+    "https://www.levi.fi/majoitu/majoitushaku/mokit/"
+   ],
+   "note": "No booking system seen on 3 pages read. The site gives an email address."
+  },
+  "door-levi-lazy-santa-lapland-oy-3572016-3": {
+   "name": "Lazy Santa Lapland Oy",
+   "kind": "tour office",
+   "website": "https://www.lazysantasafaris.com",
+   "readAt": "2026-12-04T12:48:37.440Z",
+   "engine": "wix-bookings",
+   "engineName": "Wix Bookings",
+   "bookUrl": "https://www.lazysantasafaris.com/",
+   "evidence": "14756c3d-f10a-45fc-4df1-808f22aabe80\":{\"widgetUrl\":\"https://bookings.wixapps.net/_api/bookings-viewer/widget/index\",\"mobileUrl\":\"https://boo",
+   "sourceUrl": "https://www.lazysantasafaris.com/",
+   "pagesRead": [
+    "https://www.lazysantasafaris.com/",
+    "https://www.lazysantasafaris.com/experiences-levi",
+    "https://www.lazysantasafaris.com/northern-lights-levi"
+   ],
+   "also": [
+    {
+     "engine": "woocommerce",
+     "engineName": "own web shop (WooCommerce)",
+     "url": "https://www.lazysantasafaris.com/",
+     "evidence": "https://ecom.wix.com/storefront/add-to-cart\",\"tpaWidgetId\":\"add_to_cart_button\",\"appPage\":{},\"applicationId\":7193,\"appDefinitionName\":\"Check",
+     "sourceUrl": "https://www.lazysantasafaris.com/"
+    }
+   ],
+   "note": "The site has Wix Bookings installed. We did not see the page where a guest uses it, so the link is the page we read."
+  },
+  "door-levi-osm-node-6771806205": {
+   "name": "Kide Adventure",
+   "kind": "tour office",
+   "website": "https://www.kideadventure.fi/",
+   "readAt": "2026-12-04T12:48:37.234Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://www.kideadventure.fi/",
+   "pagesRead": [
+    "https://www.kideadventure.fi/",
+    "https://www.kideadventure.fi/raataloidyt-elamykset",
+    "https://www.kideadventure.fi/yhteystiedot"
+   ],
+   "note": "No booking system seen on 3 pages read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-levi-osm-way-170492640": {
+   "name": "Hotel Levi Panorama",
+   "kind": "guesthouse",
+   "website": "https://levipanorama.fi/en/info-de/",
+   "readAt": "2026-12-04T12:48:42.262Z",
+   "engine": "mews",
+   "engineName": "Mews",
+   "bookUrl": "https://app.mews.com/distributor/3e5b7df2-6d53-443f-aa6e-b4410085a177?mewsRoute=rates&language=en-EN",
+   "evidence": "ader-button\"><a class=\"btn-secondary\" target=\"_blank\" href=\"https://app.mews.com/distributor/3e5b7df2-6d53-443f-aa6e-b4410085a177?mewsRoute=rates&language=en-EN\">Book accommodation</a></div> <",
+   "sourceUrl": "https://www.kassiopeia.fi/hotel-levi-panorama/en/",
+   "pagesRead": [
+    "https://www.kassiopeia.fi/hotel-levi-panorama/en/"
+   ],
+   "also": [
+    {
+     "engine": "bokun",
+     "engineName": "Bokun",
+     "url": "https://widgets.bokun.io/online-sales/9cddbeaf-2acc-46d9-827b-199a84d62115/product-list/115517%22%3E%3C/div%3E",
+     "evidence": "item-object-custom menu-item-5103\"><a target=\"_blank\" href=\"https://widgets.bokun.io/online-sales/9cddbeaf-2acc-46d9-827b-199a84d62115/product-list/115517%22%3E%3C/div%3E\">Book Activities</a></li> <li id=\"menu-item-5042\" class=\"m",
+     "sourceUrl": "https://www.kassiopeia.fi/hotel-levi-panorama/en/"
+    },
+    {
+     "engine": "moder",
+     "engineName": "Moder (ModerBooking)",
+     "url": "https://app.moder.fi/hotel-levi-panorama/1531?lang=en&step=1",
+     "evidence": "n\"><a class=\"wp-block-button__link wp-element-button\" href=\"https://app.moder.fi/hotel-levi-panorama/1531?lang=en&step=1\" target=\"_blank\" rel=\"noreferrer noopener\">Book now</a></di",
+     "sourceUrl": "https://www.kassiopeia.fi/hotel-levi-panorama/en/"
+    }
+   ]
+  },
+  "door-levi-osm-node-1746936069": {
+   "name": "Kätkänlinna",
+   "kind": "guesthouse",
+   "website": "http://www.katkanlinna.fi/",
+   "readAt": "2026-12-04T12:48:42.708Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "http://www.katkanlinna.fi/",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (answer 404)."
+  },
+  "door-levi-immelmokit-com": {
+   "name": "Immelmökit",
+   "kind": "guesthouse",
+   "website": "https://immelmokit.com",
+   "readAt": "2026-12-04T12:48:42.585Z",
+   "engine": "johku",
+   "engineName": "Johku",
+   "bookUrl": "https://immelmokit.com/",
+   "ids": {
+    "shop": "https://app.johku.com"
+   },
+   "evidence": "ntal, lake, mökkivuokra</title><link rel=\"preconnect\" href=\"https://analytics.johku.com\"><link rel=\"preconnect\" href=\"https://cdn.johku.com\" data-h",
+   "sourceUrl": "https://immelmokit.com/",
+   "pagesRead": [
+    "https://immelmokit.com/"
+   ]
+  },
+  "door-levi-levi-ski-center-alpine-houses-3210087-4": {
+   "name": "Levi Ski Center Alpine Houses",
+   "kind": "guesthouse",
+   "website": "https://www.skicenteralpinehouses.com",
+   "readAt": "2026-12-04T12:48:43.190Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://www.skicenteralpinehouses.com",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (ENOTFOUND)."
+  },
+  "door-levi-osm-node-5556155487": {
+   "name": "Elves Village - Tonttula",
+   "kind": "guesthouse",
+   "website": "https://www.elvesvillage.fi/",
+   "readAt": "2026-12-04T12:48:42.186Z",
+   "engine": "hotellinx",
+   "engineName": "Hotellinx",
+   "bookUrl": "https://cloud.hotellinx.com/NetReservationsHulluPoro/Home/GiftCards?AccCaId=419&QrType=2&PfId=8",
+   "evidence": "sen Santa´s Visitor Centerin myymälästä tai tilata <a href=\"https://cloud.hotellinx.com/NetReservationsHulluPoro/Home/GiftCards?AccCaId=419&QrType=2&PfId=8\">www.hulluporo.fi/webshop</a></p> <span clas",
+   "sourceUrl": "https://elvesvillage.fi/",
+   "pagesRead": [
+    "https://elvesvillage.fi/"
+   ],
+   "also": [
+    {
+     "engine": "dinnerbooking",
+     "engineName": "DinnerBooking",
+     "url": "https://book.dinnerbooking.com/fi/fi-FI/book/table/pax/4321/2",
+     "evidence": "fas fa-bed\"></i> Huonevaraus</a></li> <li><a href=\"https://book.dinnerbooking.com/fi/fi-FI/book/table/pax/4321/2\" target=\"_blank\" rel=\"noopener\"><i class=\"fas fa-utensils\">",
+     "sourceUrl": "https://elvesvillage.fi/"
+    }
+   ]
+  },
+  "door-levi-levi-suites-oy-2425076-8": {
+   "name": "Levi Suites Oy",
+   "kind": "guesthouse",
+   "website": "https://www.levisuites.fi",
+   "readAt": "2026-12-04T12:48:44.055Z",
+   "engine": "hotellinx",
+   "engineName": "Hotellinx",
+   "bookUrl": "https://cloud.hotellinx.com/NetReservationsLeviSuites/Home/SetLanguage?lang=FI",
+   "evidence": "<div class=\"header-content-wrapper\"><a class=\"button\" href=\"https://cloud.hotellinx.com/NetReservationsLeviSuites/Home/SetLanguage?lang=FI\" target=\"\">Varaa majoitus</a> <hr /> <a href=\"tel:+35",
+   "sourceUrl": "https://levisuites.fi/",
+   "pagesRead": [
+    "https://levisuites.fi/"
+   ]
+  },
+  "door-levi-tokkasafaris-fi": {
+   "name": "Tokka Safaris",
+   "kind": "snowmobile tour",
+   "website": "https://tokkasafaris.fi",
+   "readAt": "2026-12-04T12:48:28.151Z",
+   "engine": "bokun",
+   "engineName": "Bokun",
+   "bookUrl": "https://www.tokkasafaris.fi/en/safaris/",
+   "ids": {
+    "channelUuid": "64e219ba-3256-4c92-8459-37d887d46f03",
+    "productListIds": [
+     "15726"
+    ]
+   },
+   "evidence": "widget-container\"> <script type=\"text/javascript\" src=\"https://widgets.bokun.io/assets/javascripts/apps/build/BokunWidgetsLoader.js?bookingChannelUUID=64e219ba-3256-4c92-8459-37d887d46f03\" async></script> <div class=\"bokunWidget\" data-",
+   "sourceUrl": "https://www.tokkasafaris.fi/en/safaris/",
+   "pagesRead": [
+    "https://www.tokkasafaris.fi/en/home/",
+    "https://www.tokkasafaris.fi/en/safaris/"
+   ]
+  },
+  "door-levi-levin-mokkimyynti-lkv-1792078-6": {
+   "name": "Levin Mökkimyynti lkv",
+   "kind": "guesthouse",
+   "website": "https://www.levip.fi",
+   "readAt": "2026-12-04T12:48:45.243Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://www.levip.fi/",
+   "pagesRead": [
+    "https://www.levip.fi/"
+   ],
+   "note": "No booking system seen on 1 page read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-levi-leville-net": {
+   "name": "Leville.net",
+   "kind": "guesthouse",
+   "website": "https://leville.net",
+   "readAt": "2026-12-04T12:48:45.180Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://leville.net",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (answer 403)."
+  },
+  "door-levi-asunto-oy-kittilan-lankelo-0981308-3": {
+   "name": "Asunto Oy Kittilän Länkelo",
+   "kind": "guesthouse",
+   "website": "https://www.kairanisannointi.fi",
+   "readAt": "2026-12-04T12:48:41.679Z",
+   "engine": "form",
+   "engineName": "enquiry form",
+   "bookUrl": "https://kairanisannointi.fi/",
+   "evidence": "us\" aria-live=\"polite\" aria-atomic=\"true\"> <ul></ul> </div> <form action=\"/#wpcf7-f41-o1\" method=\"post\" class=\"wpcf7-form init\" aria-label=\"Yhteydenottolomake\" novalidate=\"novalidate\" data-status=\"init\"> <div style=\"display: none;\"> <input type=\"hidden\" name=\"_wp",
+   "sourceUrl": "https://kairanisannointi.fi/",
+   "pagesRead": [
+    "https://kairanisannointi.fi/",
+    "https://kairanisannointi.fi/2025/06/10/dias-kauppa/"
+   ],
+   "note": "No booking system seen on 2 pages read. The site has a form to fill in."
+  },
+  "door-levi-arctic-hospitality-oy-2106542-8": {
+   "name": "Arctic Hospitality Oy",
+   "kind": "guesthouse",
+   "website": "https://www.thefell.fi",
+   "readAt": "2026-12-04T12:48:41.548Z",
+   "engine": "moder",
+   "engineName": "Moder (ModerBooking)",
+   "bookUrl": "https://app.moder.fi/the-fell/2920?lang=en",
+   "evidence": "nd=\"465\"><span style=\"text-decoration: underline;\"><a href=\"https://app.moder.fi/the-fell/2920?lang=en\" target=\"_blank\" rel=\"noopener\">Book only accommodation</a>",
+   "sourceUrl": "https://thefell.fi/book/",
+   "pagesRead": [
+    "https://thefell.fi/",
+    "https://thefell.fi/book/"
+   ]
+  },
+  "door-levi-hotel-halla-oy-3136315-4": {
+   "name": "Hotel Halla Oy",
+   "kind": "guesthouse",
+   "website": "https://www.thefell.fi",
+   "readAt": "2026-12-04T12:48:41.548Z",
+   "engine": "moder",
+   "engineName": "Moder (ModerBooking)",
+   "bookUrl": "https://app.moder.fi/the-fell/2920?lang=en",
+   "evidence": "nd=\"465\"><span style=\"text-decoration: underline;\"><a href=\"https://app.moder.fi/the-fell/2920?lang=en\" target=\"_blank\" rel=\"noopener\">Book only accommodation</a>",
+   "sourceUrl": "https://thefell.fi/book/",
+   "pagesRead": [
+    "https://thefell.fi/",
+    "https://thefell.fi/book/"
+   ]
+  },
+  "door-levi-the-fell-oy-3635558-3": {
+   "name": "The Fell Oy",
+   "kind": "guesthouse",
+   "website": "https://www.thefell.fi",
+   "readAt": "2026-12-04T12:48:41.548Z",
+   "engine": "moder",
+   "engineName": "Moder (ModerBooking)",
+   "bookUrl": "https://app.moder.fi/the-fell/2920?lang=en",
+   "evidence": "nd=\"465\"><span style=\"text-decoration: underline;\"><a href=\"https://app.moder.fi/the-fell/2920?lang=en\" target=\"_blank\" rel=\"noopener\">Book only accommodation</a>",
+   "sourceUrl": "https://thefell.fi/book/",
+   "pagesRead": [
+    "https://thefell.fi/",
+    "https://thefell.fi/book/"
+   ]
+  },
+  "door-levi-osm-way-372325804": {
+   "name": "Muumari",
+   "kind": "campsite",
+   "website": "http://www.peak.fi/fi/majoitus_muumarinasuntovaunualue.html",
+   "readAt": "2026-12-04T12:48:47.491Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "http://www.peak.fi/fi/majoitus_muumarinasuntovaunualue.html",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (answer 403)."
+  },
+  "door-levi-arctic-blueberry-oy-3518718-6": {
+   "name": "Arctic Blueberry Oy",
+   "kind": "guesthouse",
+   "website": "https://www.arcticblueberry.fi",
+   "readAt": "2026-12-04T12:48:40.708Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://www.arcticblueberry.fi/",
+   "pagesRead": [
+    "https://www.arcticblueberry.fi/",
+    "https://www.arcticblueberry.fi/varaus/",
+    "https://www.arcticblueberry.fi/huoneet/",
+    "https://www.arcticblueberry.fi/yhteydenotto/"
+   ],
+   "note": "No booking system seen on 4 pages read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-levi-breeze-of-the-north-oy-3560984-4": {
+   "name": "Breeze of the North Oy",
+   "kind": "tour office",
+   "website": "https://www.breezeofthenorth.com",
+   "readAt": "2026-12-04T12:48:36.371Z",
+   "engine": "form",
+   "engineName": "enquiry form",
+   "bookUrl": "https://breezeofthenorth.com/contact/",
+   "evidence": "-8500-ea6a5b58fdf3 wpforms-render-modern\" id=\"wpforms-1487\"><form id=\"wpforms-form-1487\" class=\"wpforms-validate wpforms-form wpforms-ajax-form\" data-formid=\"1487\" method=\"post\" enctype=\"multipart/form-data\" action=\"/contact/\" data-token=\"f7b5046e1eb4409a21c00d779e22588a\" data-token-time=\"1796388530\"><noscript class=\"wpforms-error-noscript\">Please enable Jav",
+   "sourceUrl": "https://breezeofthenorth.com/contact/",
+   "pagesRead": [
+    "https://breezeofthenorth.com/",
+    "https://breezeofthenorth.com/aktiviteetit/ice-fishing/",
+    "https://breezeofthenorth.com/aktiviteetit/northen-lights-trips/",
+    "https://breezeofthenorth.com/contact/"
+   ],
+   "note": "No booking system seen on 4 pages read. The site has a form to fill in."
+  },
+  "door-levi-osm-node-1636003424": {
+   "name": "Sammuntupa",
+   "kind": "cafe",
+   "website": "https://www.sammuntupa.fi/",
+   "readAt": "2026-12-04T12:48:48.492Z",
+   "engine": "johku",
+   "engineName": "Johku",
+   "bookUrl": "https://sammuntupa.fi/",
+   "ids": {
+    "shop": "https://app.johku.com",
+    "shopId": "sammuntupa"
+   },
+   "evidence": "le=1\"><title>Sammuntupa</title><link rel=\"preconnect\" href=\"https://analytics.johku.com\"><link rel=\"preconnect\" href=\"https://cdn.johku.com\" data-h",
+   "sourceUrl": "https://sammuntupa.fi/",
+   "pagesRead": [
+    "https://sammuntupa.fi/"
+   ]
+  },
+  "door-levi-sixty-eight-north-oy-3276634-2": {
+   "name": "Sixty Eight North Oy",
+   "kind": "guesthouse",
+   "website": "https://www.sixtyeightnorth.com",
+   "readAt": "2026-12-04T12:48:46.505Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:info@sixtyeightnorth.com",
+   "evidence": "6 py-3 min-h-[var(--tap)]\\\"}],[\\\"$\\\",\\\"a\\\",null,{\\\"href\\\":\\\"mailto:info@sixtyeightnorth.com\\\",\\\"children\\\":\\\"write to us\\\",\\\"ref\\\":null,\\\"className\\\":\\",
+   "sourceUrl": "https://sixtyeightnorth.com/",
+   "pagesRead": [
+    "https://sixtyeightnorth.com/",
+    "https://booking.sixtyeightnorth.com/",
+    "https://sixtyeightnorth.com/sauna/",
+    "https://booking.sixtyeightnorth.com/sauna-booking"
+   ],
+   "note": "No booking system seen on 4 pages read. The site gives an email address."
+  },
+  "door-levi-osm-way-385245596": {
+   "name": "Design Hotel Levi",
+   "kind": "guesthouse",
+   "website": "https://www.hotellilevitunturi.fi/",
+   "readAt": "2026-12-04T12:48:41.917Z",
+   "engine": "woocommerce",
+   "engineName": "own web shop (WooCommerce)",
+   "bookUrl": "https://www.levihotelspa.fi/",
+   "evidence": "id='wc-blocks-style-css' href='https://www.levihotelspa.fi/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks.css?ver=wc-11.0.1' media='all' /> <style id=\"global-styles-inline-css\"> :roo",
+   "sourceUrl": "https://www.levihotelspa.fi/",
+   "pagesRead": [
+    "https://www.levihotelspa.fi/",
+    "https://www.levihotelspa.fi/varaaminen/",
+    "https://www.levihotelspa.fi/huoneet/",
+    "https://www.levihotelspa.fi/aukioloajat/"
+   ]
+  },
+  "door-levi-levintaksi-fi": {
+   "name": "Levin Taksikuljetus",
+   "kind": "taxi",
+   "website": "https://levintaksi.fi",
+   "readAt": "2026-12-04T12:48:48.952Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://levintaksi.fi/",
+   "pagesRead": [
+    "https://levintaksi.fi/"
+   ],
+   "note": "No booking system seen on 1 page read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-levi-mokkitiimi-fi": {
+   "name": "Mökkitiimi",
+   "kind": "guesthouse",
+   "website": "https://mokkitiimi.fi",
+   "readAt": "2026-12-04T12:48:45.335Z",
+   "engine": "woocommerce",
+   "engineName": "own web shop (WooCommerce)",
+   "bookUrl": "https://mokkitiimi.fi/",
+   "evidence": ".add-to-cart-button-outer,.et-db #et-boc .et-l .et_pb_shop .add_to_cart_button,.et-db #et-boc .et-l .et_pb_shop .avia_cart_buttons,.et-db #e",
+   "sourceUrl": "https://mokkitiimi.fi/",
+   "pagesRead": [
+    "https://mokkitiimi.fi/",
+    "https://mokkitiimi.fi/mokit/",
+    "https://mokkitiimi.fi/yhteystiedot/"
+   ]
+  },
+  "door-levi-levihotelspa-fi": {
+   "name": "Levi Hotel Spa Resort",
+   "kind": "guesthouse",
+   "website": "https://levihotelspa.fi",
+   "readAt": "2026-12-04T12:48:43.142Z",
+   "engine": "woocommerce",
+   "engineName": "own web shop (WooCommerce)",
+   "bookUrl": "https://www.levihotelspa.fi/",
+   "evidence": "id='wc-blocks-style-css' href='https://www.levihotelspa.fi/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks.css?ver=wc-11.0.1' media='all' /> <style id=\"global-styles-inline-css\"> :roo",
+   "sourceUrl": "https://www.levihotelspa.fi/",
+   "pagesRead": [
+    "https://www.levihotelspa.fi/",
+    "https://www.levihotelspa.fi/varaaminen/",
+    "https://www.levihotelspa.fi/huoneet/",
+    "https://www.levihotelspa.fi/aukioloajat/"
+   ]
+  },
+  "door-levi-osm-way-27619244": {
+   "name": "Levilehto apartments",
+   "kind": "guesthouse",
+   "website": "http://www.levilehto.fi/",
+   "readAt": "2026-12-04T12:48:45.179Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:levilehto@levi.fi",
+   "evidence": "\" y=\"4\" width=\"20\" height=\"16\" rx=\"2\"></rect></svg><a href=\"mailto:levilehto@levi.fi\" class=\"transition-colors hover:text-primary\" data-ga-event",
+   "sourceUrl": "https://levilehto.fi/",
+   "pagesRead": [
+    "https://levilehto.fi/",
+    "https://levilehto.fi/info/varausehdot",
+    "https://levilehto.fi/huoneistot",
+    "https://levilehto.fi/yhteystiedot"
+   ],
+   "note": "No booking system seen on 4 pages read. The site gives an email address."
+  },
+  "door-levi-polarcrest-oy-3555622-8": {
+   "name": "PolarCrest Oy",
+   "kind": "guesthouse",
+   "website": "https://www.polarcrest.fi",
+   "readAt": "2026-12-04T12:48:45.874Z",
+   "engine": "form",
+   "engineName": "enquiry form",
+   "bookUrl": "https://polarcrest.fi/yhteystiedot/",
+   "evidence": "> <h2 class=\"section-title\">Lähetä viesti</h2> <form id=\"contactForm\" novalidate> <div class=\"form-row\"> <div class=\"form-g",
+   "sourceUrl": "https://polarcrest.fi/yhteystiedot/",
+   "pagesRead": [
+    "https://polarcrest.fi/",
+    "https://polarcrest.fi/varaa-majoitus/",
+    "https://polarcrest.fi/yhteystiedot/"
+   ],
+   "note": "No booking system seen on 3 pages read. The site has a form to fill in."
+  },
+  "door-levi-paalulla-com": {
+   "name": "Taxi Service",
+   "kind": "taxi",
+   "website": "https://paalulla.com",
+   "readAt": "2026-12-04T12:48:49.876Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:info@paalulla.com",
+   "evidence": "tact</h4><p class=\"\" style=\"white-space:pre-wrap;\"><a href=\"mailto:info@paalulla.com?\" target=\"_blank\">info@paalulla.com</a><br><a href=\"tel:+35",
+   "sourceUrl": "https://www.paalulla.com/",
+   "pagesRead": [
+    "https://www.paalulla.com/",
+    "https://www.paalulla.com/hinnasto"
+   ],
+   "note": "No booking system seen on 2 pages read. The site gives an email address."
+  },
+  "door-levi-levi-skiperformance-com": {
+   "name": "Levi Ski Resort Ltd",
+   "kind": "guesthouse",
+   "website": "https://levi.skiperformance.com",
+   "readAt": "2026-12-04T12:48:43.538Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://levi.skiperformance.com/fi/",
+   "pagesRead": [
+    "https://levi.skiperformance.com/fi/",
+    "https://levi.skiperformance.com/fi/store",
+    "https://levi.skiperformance.com/fi/Talvi/store",
+    "https://levi.skiperformance.com/fi/products/kausikortit-2026-2027/807",
+    "https://levi.skiperformance.com/fi/products/leevilandia-alueliput/4765"
+   ],
+   "note": "No booking system seen on 5 pages read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-levi-osm-node-7214370286": {
+   "name": "Old Mates",
+   "kind": "pub",
+   "website": "https://oldmates.fi/levi",
+   "readAt": "2026-12-04T12:48:48.897Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:levi@oldmates.fi",
+   "evidence": "r></strong>Tähtitie 4, Levi<br>+358 400 919 192<br><a href=\"mailto:levi@oldmates.fi\">levi@oldmates.fi</a></p></div> <style id=\"container-s",
+   "sourceUrl": "https://oldmates.fi/levi",
+   "pagesRead": [
+    "https://oldmates.fi/levi",
+    "https://oldmates.fi/levi-menu",
+    "https://oldmates.fi/levi-kids-menu-1"
+   ],
+   "note": "No booking system seen on 3 pages read. The site gives an email address."
+  },
+  "door-levi-room-service-levi-oy-3389910-4": {
+   "name": "Room Service Levi Oy",
+   "kind": "guesthouse",
+   "website": "https://www.levidelivery.fi",
+   "readAt": "2026-12-04T12:48:46.224Z",
+   "engine": "woocommerce",
+   "engineName": "own web shop (WooCommerce)",
+   "bookUrl": "https://levidelivery.fi/",
+   "evidence": "ommerce #reviews #respond input#submit:focus,.woocommerce a.add_to_cart_button:focus,.woocommerce .button.single_add_to_cart_button:focus,.w",
+   "sourceUrl": "https://levidelivery.fi/",
+   "pagesRead": [
+    "https://levidelivery.fi/",
+    "https://levidelivery.fi/shop/",
+    "https://levidelivery.fi/product-category/car-rental/",
+    "https://levidelivery.fi/product-category/santa-claus/"
+   ]
+  },
+  "door-levi-levi-safari-co-oy-3095099-8": {
+   "name": "Levi Safari & co Oy",
+   "kind": "tour office",
+   "website": "https://levisafari.com",
+   "readAt": "2026-12-04T12:48:37.773Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://levisafari.com",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (UND_ERR_CONNECT_TIMEOUT)."
+  },
+  "door-levi-osm-way-603909467": {
+   "name": "Levikaira Apartments 1-2",
+   "kind": "guesthouse",
+   "website": "https://www.levikaira.fi/",
+   "readAt": "2026-12-04T12:48:44.145Z",
+   "engine": "form",
+   "engineName": "enquiry form",
+   "bookUrl": "https://www.levikaira.fi/",
+   "evidence": "\" data-script-id=\"hdtbhw\" class=\"brxe-code datepicker-form\"><form id=\"booking-form\"> <div class=\"form-row form-title\"><p>Hinnat ja saatavuus</",
+   "sourceUrl": "https://www.levikaira.fi/",
+   "pagesRead": [
+    "https://www.levikaira.fi/",
+    "https://www.levikaira.fi/majoitus/",
+    "https://www.levikaira.fi/en/accommodation/",
+    "https://www.levikaira.fi/ota-yhteytta/"
+   ],
+   "note": "No booking system seen on 4 pages read. The site has a form to fill in."
+  }
+ }
+}

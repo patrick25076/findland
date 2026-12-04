@@ -28,6 +28,7 @@ import { PASS_ARG, PassInput, gated, passStatus, withConfirmed, withPassCaller }
 import { GetThereInput, getThere } from "./tools";
 import { ConditionsInput, localConditions } from "./tools";
 import { PlanInput, planWeekend } from "./tools";
+import { rovaniemiOnly } from "@/lapland/only-rovaniemi";
 import { TipsInput, localTips } from "./tools";
 import { RecommendInput, recommend, withRotationCaller } from "./tools";
 import { TRAVELLER_ARG, TRAVELLER_HELP, compareForTraveller, planArgsFor } from "./tools";
@@ -69,6 +70,10 @@ function withoutPass<I>(input: I): I {
   const { pass: _pass, ...rest } = input as I & { pass?: unknown };
   return rest as I;
 }
+
+// Tools that hold Rovaniemi data only say so for another Lapland town.
+const onlyHere = <I,>(fn: (input: I) => Promise<object>) =>
+  rovaniemiOnly(fn, async (id) => (await defaultServices().store.getDoor(id))?.town);
 
 function run<I>(tool: string, fn: (input: I) => Promise<object>) {
   return async (input: I) => {
@@ -207,10 +212,10 @@ const handler = createMcpHandler(
         inputSchema: CompareInput.extend(TRAVELLER_ARG),
         annotations: { readOnlyHint: true, destructiveHint: false, openWorldHint: true },
       },
-      run("compare_offers", async ({ traveller, ...input }: z.infer<typeof CompareInput> & { traveller?: Parameters<typeof compareForTraveller>[1] }) => {
+      run("compare_offers", onlyHere(async ({ traveller, ...input }: z.infer<typeof CompareInput> & { traveller?: Parameters<typeof compareForTraveller>[1] }) => {
         const out = await compareOffers(input, compareCanBook);
         return traveller && !("error" in out) ? compareForTraveller(out, traveller) : out;
-      }),
+      })),
     );
 
     server.registerTool(
@@ -285,7 +290,7 @@ const handler = createMcpHandler(
         annotations: { readOnlyHint: true, destructiveHint: false, openWorldHint: true },
       },
       (input: z.infer<typeof SpotInput>, ctx: { mcpReq?: { _meta?: Record<string, unknown> } }) =>
-        run("aurora_spot", (i: z.infer<typeof SpotInput>) => auroraSpot(i, hintFromMeta(ctx?.mcpReq?._meta)))(input),
+        run("aurora_spot", onlyHere((i: z.infer<typeof SpotInput>) => auroraSpot(i, hintFromMeta(ctx?.mcpReq?._meta))))(input),
     );
 
     // book1: live availability, read only.
@@ -302,7 +307,7 @@ const handler = createMcpHandler(
         inputSchema: CheckInput.extend(PASS_ARG),
         annotations: { readOnlyHint: true, destructiveHint: false, openWorldHint: true },
       },
-      run("check_availability", gated("check_availability", (input: z.infer<typeof CheckInput>) => checkAvailability(input))),
+      run("check_availability", onlyHere(gated("check_availability", (input: z.infer<typeof CheckInput>) => checkAvailability(input)))),
     );
 
     server.registerTool(
@@ -332,7 +337,7 @@ const handler = createMcpHandler(
         inputSchema: PriceOutlookInput.extend(PASS_ARG),
         annotations: { readOnlyHint: true, destructiveHint: false, openWorldHint: true },
       },
-      run("price_outlook", gated("price_outlook", (input: z.infer<typeof PriceOutlookInput>) => priceOutlookTool(input))),
+      run("price_outlook", onlyHere(gated("price_outlook", (input: z.infer<typeof PriceOutlookInput>) => priceOutlookTool(input)))),
     );
 
     // pay1: one block, the code is in src/pay.
@@ -406,7 +411,7 @@ const handler = createMcpHandler(
         inputSchema: PlanInput.extend(TRAVELLER_ARG),
         annotations: { readOnlyHint: true, destructiveHint: false, openWorldHint: true },
       },
-      run("plan_weekend", (input: z.infer<typeof PlanInput> & { traveller?: Parameters<typeof compareForTraveller>[1] }) => planWeekend(planArgsFor(input))),
+      run("plan_weekend", onlyHere((input: z.infer<typeof PlanInput> & { traveller?: Parameters<typeof compareForTraveller>[1] }) => planWeekend(planArgsFor(input)))),
     );
 
     // intel1: one block, the code is in src/intel.
@@ -426,7 +431,7 @@ const handler = createMcpHandler(
         inputSchema: TipsInput,
         annotations: { readOnlyHint: true, destructiveHint: false, openWorldHint: true },
       },
-      run("local_tips", (input: z.infer<typeof TipsInput>) => localTips(input)),
+      run("local_tips", onlyHere((input: z.infer<typeof TipsInput>) => localTips(input))),
     );
 
     // rank1: one block, the code is in src/recommend.
@@ -446,7 +451,7 @@ const handler = createMcpHandler(
         inputSchema: RecommendInput,
         annotations: { readOnlyHint: true, openWorldHint: true },
       },
-      run("recommend", (input: z.infer<typeof RecommendInput>) => recommend(input)),
+      run("recommend", onlyHere((input: z.infer<typeof RecommendInput>) => recommend(input))),
     );
 
     // act1: one block, the code is in src/act. Team only: without a team pass these four open and send nothing.

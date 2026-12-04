@@ -1,0 +1,5779 @@
+{
+ "enonvene.com": {
+  "door": {
+   "id": "door-enonvene-com",
+   "name": "Enonvene",
+   "town": "Levi",
+   "website": "https://enonvene.com",
+   "offers": [
+    {
+     "name": "Iltasafari"
+    },
+    {
+     "name": "Päivittäiset safarit"
+    },
+    {
+     "name": "Savottakämpän lounas"
+    },
+    {
+     "name": "Evening safari",
+     "price": "158€/person (1/snowmobile)"
+    },
+    {
+     "name": "Daily safaris",
+     "price": "104€ / person (2/snowmobile)"
+    },
+    {
+     "name": "Log cabin lunch",
+     "price": "185€/person (1/snowmobile)"
+    },
+    {
+     "name": "Airport safari",
+     "price": "195€ / person (1/snowmobile)"
+    },
+    {
+     "name": "Conquering Ylläs",
+     "price": "258€/person (1/snowmobile)"
+    },
+    {
+     "name": "Over and around Levi",
+     "price": "170€/person (1/snowmobile)"
+    },
+    {
+     "name": "Ice fishing by snowmobiles",
+     "price": "202€/person (1/snowmobile)"
+    },
+    {
+     "name": "Huskytrack",
+     "price": "325€ / person (1/snowmobile)"
+    },
+    {
+     "name": "The year of the reindeer",
+     "price": "224€/person (1/snowmobile)"
+    }
+   ],
+   "hours": "Every day at 10 am and 2 pm",
+   "phone": "+358 40 539 5693",
+   "email": "levi@enonvene.com",
+   "bookingMethod": "form",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Enonvene",
+     "sourceUrl": "https://www.enonvene.com/",
+     "readAt": "2026-12-04T12:46:09.813Z"
+    },
+    {
+     "about": "town",
+     "value": "Levi",
+     "sourceUrl": "https://www.enonvene.com/",
+     "readAt": "2026-12-04T12:46:09.813Z"
+    },
+    {
+     "about": "hours",
+     "value": "Every day at 10 am and 2 pm",
+     "sourceUrl": "https://www.enonvene.com/en/snowmobile-safaris-levi",
+     "readAt": "2026-12-04T12:46:09.813Z"
+    },
+    {
+     "about": "area",
+     "value": "Levillä",
+     "sourceUrl": "https://www.enonvene.com/",
+     "readAt": "2026-12-04T12:46:09.813Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 539 5693",
+     "sourceUrl": "https://www.enonvene.com/en/contact-us",
+     "readAt": "2026-12-04T12:46:09.813Z"
+    },
+    {
+     "about": "email",
+     "value": "levi@enonvene.com",
+     "sourceUrl": "https://www.enonvene.com/en/contact-us",
+     "readAt": "2026-12-04T12:46:09.813Z"
+    },
+    {
+     "about": "offer",
+     "value": "Iltasafari",
+     "sourceUrl": "https://www.enonvene.com/",
+     "readAt": "2026-12-04T12:46:09.813Z"
+    },
+    {
+     "about": "offer",
+     "value": "Päivittäiset safarit",
+     "sourceUrl": "https://www.enonvene.com/",
+     "readAt": "2026-12-04T12:46:09.813Z"
+    },
+    {
+     "about": "offer",
+     "value": "Savottakämpän lounas",
+     "sourceUrl": "https://www.enonvene.com/",
+     "readAt": "2026-12-04T12:46:09.813Z"
+    },
+    {
+     "about": "offer",
+     "value": "Evening safari, 158€/person (1/snowmobile)",
+     "sourceUrl": "https://www.enonvene.com/en/snowmobile-safaris-levi",
+     "readAt": "2026-12-04T12:46:09.813Z"
+    },
+    {
+     "about": "offer",
+     "value": "Daily safaris, 104€ / person (2/snowmobile)",
+     "sourceUrl": "https://www.enonvene.com/en/snowmobile-safaris-levi",
+     "readAt": "2026-12-04T12:46:09.813Z"
+    },
+    {
+     "about": "offer",
+     "value": "Log cabin lunch, 185€/person (1/snowmobile)",
+     "sourceUrl": "https://www.enonvene.com/en/snowmobile-safaris-levi",
+     "readAt": "2026-12-04T12:46:09.813Z"
+    },
+    {
+     "about": "offer",
+     "value": "Airport safari, 195€ / person (1/snowmobile)",
+     "sourceUrl": "https://www.enonvene.com/en/snowmobile-safaris-levi",
+     "readAt": "2026-12-04T12:46:09.813Z"
+    },
+    {
+     "about": "offer",
+     "value": "Conquering Ylläs, 258€/person (1/snowmobile)",
+     "sourceUrl": "https://www.enonvene.com/en/snowmobile-safaris-levi",
+     "readAt": "2026-12-04T12:46:09.813Z"
+    },
+    {
+     "about": "offer",
+     "value": "Over and around Levi, 170€/person (1/snowmobile)",
+     "sourceUrl": "https://www.enonvene.com/en/snowmobile-safaris-levi",
+     "readAt": "2026-12-04T12:46:09.813Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ice fishing by snowmobiles, 202€/person (1/snowmobile)",
+     "sourceUrl": "https://www.enonvene.com/en/snowmobile-safaris-levi",
+     "readAt": "2026-12-04T12:46:09.813Z"
+    },
+    {
+     "about": "offer",
+     "value": "Huskytrack, 325€ / person (1/snowmobile)",
+     "sourceUrl": "https://www.enonvene.com/en/snowmobile-safaris-levi",
+     "readAt": "2026-12-04T12:46:09.813Z"
+    },
+    {
+     "about": "offer",
+     "value": "The year of the reindeer, 224€/person (1/snowmobile)",
+     "sourceUrl": "https://www.enonvene.com/en/snowmobile-safaris-levi",
+     "readAt": "2026-12-04T12:46:09.813Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "form: Explore our delicately planned snowmobile safaris below or ask for a custom tailored safari to meet your specific needs.",
+     "sourceUrl": "https://www.enonvene.com/en/snowmobile-safaris-levi",
+     "readAt": "2026-12-04T12:46:09.813Z"
+    },
+    {
+     "about": "payment",
+     "value": "We accept cash and credit card payments (except for Amex).",
+     "sourceUrl": "https://www.enonvene.com/en/snowmobile-safaris-levi",
+     "readAt": "2026-12-04T12:46:09.813Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "Cancellations must be made by 4.00 pm on the preceding day.",
+     "sourceUrl": "https://www.enonvene.com/en/snowmobile-safaris-levi",
+     "readAt": "2026-12-04T12:46:09.813Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://www.enonvene.com/favicon.ico",
+     "sourceUrl": "https://www.enonvene.com/",
+     "readAt": "2026-12-04T12:46:09.813Z"
+    },
+    {
+     "about": "image",
+     "value": "https://cdn.prod.website-files.com/58380475d36bab225728c92a/6973123e8b3fbd4a10f8de1b_Enonvene_kelkkailu_openGraph%20copy.jpg",
+     "sourceUrl": "https://www.enonvene.com/",
+     "readAt": "2026-12-04T12:46:09.813Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "seed",
+   "moottorikelkkasafari Levi"
+  ],
+  "readAt": "2026-12-04T12:46:06.803Z"
+ },
+ "safartica.com": {
+  "door": {
+   "id": "door-safartica-com",
+   "name": "Safartica",
+   "town": "Rovaniemi",
+   "website": "https://safartica.com",
+   "offers": [
+    {
+     "name": "activities"
+    },
+    {
+     "name": "accommodation"
+    },
+    {
+     "name": "transfer services"
+    },
+    {
+     "name": "SnowVillage Visit with Snowmobiles",
+     "price": "144 €"
+    },
+    {
+     "name": "Snowshoe Delight",
+     "price": "60 €"
+    },
+    {
+     "name": "Cross-Country Ski Experience in Ylläs"
+    },
+    {
+     "name": "Wilderness Skiing in Ylläs"
+    },
+    {
+     "name": "Winter Escape – Snowmobile safari and campfire"
+    },
+    {
+     "name": "Easy Snowmobile Safari in Saariselkä"
+    },
+    {
+     "name": "Husky Experience – 5 km husky safari in Levi"
+    },
+    {
+     "name": "Husky Adventure – 16 km husky safari in Levi"
+    },
+    {
+     "name": "Vaattunki Quick Spin – 2 h snowmobile experience"
+    }
+   ],
+   "phone": "+358 16 311 485",
+   "email": "safartica@safartica.com",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Safartica",
+     "sourceUrl": "https://www.safartica.com/",
+     "readAt": "2026-12-04T12:46:11.838Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://www.safartica.com/",
+     "readAt": "2026-12-04T12:46:11.838Z"
+    },
+    {
+     "about": "area",
+     "value": "Rovaniemi, Levi, Ylläs, Saariselkä",
+     "sourceUrl": "https://www.safartica.com/",
+     "readAt": "2026-12-04T12:46:11.838Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 16 311 485",
+     "sourceUrl": "https://www.safartica.com/faq/",
+     "readAt": "2026-12-04T12:46:11.838Z"
+    },
+    {
+     "about": "email",
+     "value": "safartica@safartica.com",
+     "sourceUrl": "https://www.safartica.com/faq/",
+     "readAt": "2026-12-04T12:46:11.838Z"
+    },
+    {
+     "about": "offer",
+     "value": "activities",
+     "sourceUrl": "https://www.safartica.com/",
+     "readAt": "2026-12-04T12:46:11.838Z"
+    },
+    {
+     "about": "offer",
+     "value": "accommodation",
+     "sourceUrl": "https://www.safartica.com/",
+     "readAt": "2026-12-04T12:46:11.838Z"
+    },
+    {
+     "about": "offer",
+     "value": "transfer services",
+     "sourceUrl": "https://www.safartica.com/",
+     "readAt": "2026-12-04T12:46:11.838Z"
+    },
+    {
+     "about": "offer",
+     "value": "SnowVillage Visit with Snowmobiles, 144 €",
+     "sourceUrl": "https://safartica.com/people/simo-kaipainen",
+     "readAt": "2026-12-04T12:46:11.838Z"
+    },
+    {
+     "about": "offer",
+     "value": "Snowshoe Delight, 60 €",
+     "sourceUrl": "https://safartica.com/people/simo-kaipainen",
+     "readAt": "2026-12-04T12:46:11.838Z"
+    },
+    {
+     "about": "offer",
+     "value": "Cross-Country Ski Experience in Ylläs",
+     "sourceUrl": "https://www.safartica.com/experience/?activity_type&end_date=04-11-2026&location=Rovaniemi&start_date=24-08-2026",
+     "readAt": "2026-12-04T12:46:11.838Z"
+    },
+    {
+     "about": "offer",
+     "value": "Wilderness Skiing in Ylläs",
+     "sourceUrl": "https://www.safartica.com/experience/?activity_type&end_date=04-11-2026&location=Rovaniemi&start_date=24-08-2026",
+     "readAt": "2026-12-04T12:46:11.838Z"
+    },
+    {
+     "about": "offer",
+     "value": "Winter Escape – Snowmobile safari and campfire",
+     "sourceUrl": "https://www.safartica.com/experience/?activity_type&end_date=04-11-2026&location=Rovaniemi&start_date=24-08-2026",
+     "readAt": "2026-12-04T12:46:11.838Z"
+    },
+    {
+     "about": "offer",
+     "value": "Easy Snowmobile Safari in Saariselkä",
+     "sourceUrl": "https://www.safartica.com/experience/?activity_type&end_date=04-11-2026&location=Rovaniemi&start_date=24-08-2026",
+     "readAt": "2026-12-04T12:46:11.838Z"
+    },
+    {
+     "about": "offer",
+     "value": "Husky Experience – 5 km husky safari in Levi",
+     "sourceUrl": "https://www.safartica.com/experience/?activity_type&end_date=04-11-2026&location=Rovaniemi&start_date=24-08-2026",
+     "readAt": "2026-12-04T12:46:11.838Z"
+    },
+    {
+     "about": "offer",
+     "value": "Husky Adventure – 16 km husky safari in Levi",
+     "sourceUrl": "https://www.safartica.com/experience/?activity_type&end_date=04-11-2026&location=Rovaniemi&start_date=24-08-2026",
+     "readAt": "2026-12-04T12:46:11.838Z"
+    },
+    {
+     "about": "offer",
+     "value": "Vaattunki Quick Spin – 2 h snowmobile experience",
+     "sourceUrl": "https://www.safartica.com/experience/?activity_type&end_date=04-11-2026&location=Rovaniemi&start_date=24-08-2026",
+     "readAt": "2026-12-04T12:46:11.838Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: All of our safaris are possible to book directly from our website at minimum 24 hours prior to safari departure.",
+     "sourceUrl": "https://www.safartica.com/faq/",
+     "readAt": "2026-12-04T12:46:11.838Z"
+    },
+    {
+     "about": "payment",
+     "value": "Kindly note that all reservations must be paid in advance to be confirmed",
+     "sourceUrl": "https://www.safartica.com/faq/",
+     "readAt": "2026-12-04T12:46:11.838Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "Normal cancellation policy applies when illness has been mentioned as a reason for cancellation.",
+     "sourceUrl": "https://www.safartica.com/faq/",
+     "readAt": "2026-12-04T12:46:11.838Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://www.safartica.com/favicon.ico",
+     "sourceUrl": "https://www.safartica.com/",
+     "readAt": "2026-12-04T12:46:11.838Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "seed",
+   "husky safari Levi",
+   "snowmobile safari Levi",
+   "moottorikelkkasafari Levi"
+  ],
+  "readAt": "2026-12-04T12:46:06.804Z"
+ },
+ "kinossafaris.fi": {
+  "door": {
+   "id": "door-kinossafaris-fi",
+   "name": "Kinos Safaris",
+   "town": "Levi",
+   "website": "https://kinossafaris.fi",
+   "offers": [
+    {
+     "name": "moottorikelkkasafareilla"
+    },
+    {
+     "name": "pilkkiretkillä"
+    },
+    {
+     "name": "lumikenkäilyssä"
+    },
+    {
+     "name": "yksityisissä erämaakokemuksissa"
+    },
+    {
+     "name": "melontasafarille"
+    },
+    {
+     "name": "lauttaristeilystä"
+    },
+    {
+     "name": "Ferry Cruise"
+    },
+    {
+     "name": "Canoeing safari",
+     "price": "55€/adult, 38€/under 12 years old"
+    },
+    {
+     "name": "safari to the husky farm"
+    }
+   ],
+   "hours": "ympäri vuoden",
+   "phone": "+35850 403 2000",
+   "bookingMethod": "phone",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kinos Safaris",
+     "sourceUrl": "https://kinossafaris.fi/fi/",
+     "readAt": "2026-12-04T12:46:13.006Z"
+    },
+    {
+     "about": "town",
+     "value": "Levi",
+     "sourceUrl": "https://kinossafaris.fi/fi/",
+     "readAt": "2026-12-04T12:46:13.006Z"
+    },
+    {
+     "about": "hours",
+     "value": "ympäri vuoden",
+     "sourceUrl": "https://kinossafaris.fi/fi/",
+     "readAt": "2026-12-04T12:46:13.006Z"
+    },
+    {
+     "about": "area",
+     "value": "Levin",
+     "sourceUrl": "https://kinossafaris.fi/fi/",
+     "readAt": "2026-12-04T12:46:13.006Z"
+    },
+    {
+     "about": "phone",
+     "value": "+35850 403 2000",
+     "sourceUrl": "https://kinossafaris.fi/en/programmes-and-safaris/summer-programmes/lake-ferry-cruise-levi/",
+     "readAt": "2026-12-04T12:46:13.006Z"
+    },
+    {
+     "about": "offer",
+     "value": "moottorikelkkasafareilla",
+     "sourceUrl": "https://kinossafaris.fi/fi/",
+     "readAt": "2026-12-04T12:46:13.006Z"
+    },
+    {
+     "about": "offer",
+     "value": "pilkkiretkillä",
+     "sourceUrl": "https://kinossafaris.fi/fi/",
+     "readAt": "2026-12-04T12:46:13.006Z"
+    },
+    {
+     "about": "offer",
+     "value": "lumikenkäilyssä",
+     "sourceUrl": "https://kinossafaris.fi/fi/",
+     "readAt": "2026-12-04T12:46:13.006Z"
+    },
+    {
+     "about": "offer",
+     "value": "yksityisissä erämaakokemuksissa",
+     "sourceUrl": "https://kinossafaris.fi/fi/",
+     "readAt": "2026-12-04T12:46:13.006Z"
+    },
+    {
+     "about": "offer",
+     "value": "melontasafarille",
+     "sourceUrl": "https://kinossafaris.fi/fi/",
+     "readAt": "2026-12-04T12:46:13.006Z"
+    },
+    {
+     "about": "offer",
+     "value": "lauttaristeilystä",
+     "sourceUrl": "https://kinossafaris.fi/fi/",
+     "readAt": "2026-12-04T12:46:13.006Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ferry Cruise",
+     "sourceUrl": "https://kinossafaris.fi/en/programmes-and-safaris/summer-programmes/lake-ferry-cruise-levi/",
+     "readAt": "2026-12-04T12:46:13.006Z"
+    },
+    {
+     "about": "offer",
+     "value": "Canoeing safari, 55€/adult, 38€/under 12 years old",
+     "sourceUrl": "https://kinossafaris.fi/en/canoeing-safari/",
+     "readAt": "2026-12-04T12:46:13.006Z"
+    },
+    {
+     "about": "offer",
+     "value": "safari to the husky farm",
+     "sourceUrl": "https://kinossafaris.fi/en/how-much-does-a-husky-safari-cost-in-levi/",
+     "readAt": "2026-12-04T12:46:13.006Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "phone: +35850 403 2000 or write a safari request",
+     "sourceUrl": "https://kinossafaris.fi/en/programmes-and-safaris/summer-programmes/lake-ferry-cruise-levi/",
+     "readAt": "2026-12-04T12:46:13.006Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "21 days or less before departure: 20% of the price\n14 days or less before departure: 50% of the price\n7 days or less before departure: 100% of the price",
+     "sourceUrl": "https://kinossafaris.fi/en/before-you-book-a-snowmobile-safari-in-levi-rules-cancellation-terms-and-what-happens-on-the-day/",
+     "readAt": "2026-12-04T12:46:13.006Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://kinossafaris.fi/favicon.ico",
+     "sourceUrl": "https://kinossafaris.fi/fi/",
+     "readAt": "2026-12-04T12:46:13.006Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "seed",
+   "snowmobile safari Levi",
+   "snowmobile safari Levi"
+  ],
+  "readAt": "2026-12-04T12:46:09.819Z"
+ },
+ "wildnordic.fi": {
+  "door": {
+   "id": "door-wildnordic-fi",
+   "name": "Wild Nordic",
+   "town": "Rovaniemi",
+   "website": "https://wildnordic.fi",
+   "offers": [
+    {
+     "name": "Family Snowmobile Safari",
+     "price": "159,00 € / person"
+    },
+    {
+     "name": "Adults",
+     "price": "79 € per person"
+    },
+    {
+     "name": "Children",
+     "price": "79 € per person (3 – 12 years old)"
+    },
+    {
+     "name": "Family",
+     "price": "250 € (max. 5 people, 2 adults & 2 – 3 children)"
+    },
+    {
+     "name": "Adults: 126 € per person (if 2 on 1 snowmobile)",
+     "price": "126 €"
+    },
+    {
+     "name": "Single driving supplement: 55 € per person",
+     "price": "55 €"
+    },
+    {
+     "name": "Children (4 – 14 yr.): 89 € per person (seated in a sleigh)",
+     "price": "89 €"
+    }
+   ],
+   "hours": "December – March",
+   "phone": "+358 500 599 999",
+   "email": "info@wildnordic.fi",
+   "bookingMethod": "email",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Wild Nordic",
+     "sourceUrl": "https://wildnordic.fi/",
+     "readAt": "2026-12-04T12:46:16.052Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://wildnordic.fi/",
+     "readAt": "2026-12-04T12:46:16.052Z"
+    },
+    {
+     "about": "hours",
+     "value": "December – March",
+     "sourceUrl": "https://wildnordic.fi/family-snowmobile-safari/",
+     "readAt": "2026-12-04T12:46:16.052Z"
+    },
+    {
+     "about": "area",
+     "value": "Rovaniemi and Levi",
+     "sourceUrl": "https://wildnordic.fi/",
+     "readAt": "2026-12-04T12:46:16.052Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 500 599 999",
+     "sourceUrl": "https://wildnordic.fi/contact",
+     "readAt": "2026-12-04T12:46:16.052Z"
+    },
+    {
+     "about": "email",
+     "value": "info@wildnordic.fi",
+     "sourceUrl": "https://wildnordic.fi/family-snowmobile-safari/",
+     "readAt": "2026-12-04T12:46:16.052Z"
+    },
+    {
+     "about": "offer",
+     "value": "Family Snowmobile Safari, 159,00 € / person",
+     "sourceUrl": "https://wildnordic.fi/family-snowmobile-safari/",
+     "readAt": "2026-12-04T12:46:16.052Z"
+    },
+    {
+     "about": "offer",
+     "value": "Adults, 79 € per person",
+     "sourceUrl": "https://wildnordic.fi/santas-workshop-in-elves-village/",
+     "readAt": "2026-12-04T12:46:16.052Z"
+    },
+    {
+     "about": "offer",
+     "value": "Children, 79 € per person (3 – 12 years old)",
+     "sourceUrl": "https://wildnordic.fi/santas-workshop-in-elves-village/",
+     "readAt": "2026-12-04T12:46:16.052Z"
+    },
+    {
+     "about": "offer",
+     "value": "Family, 250 € (max. 5 people, 2 adults & 2 – 3 children)",
+     "sourceUrl": "https://wildnordic.fi/santas-workshop-in-elves-village/",
+     "readAt": "2026-12-04T12:46:16.052Z"
+    },
+    {
+     "about": "offer",
+     "value": "Adults: 126 € per person (if 2 on 1 snowmobile), 126 €",
+     "sourceUrl": "https://wildnordic.fi/2-hour-snowmobile-safari-to-the-levi-nature/",
+     "readAt": "2026-12-04T12:46:16.052Z"
+    },
+    {
+     "about": "offer",
+     "value": "Single driving supplement: 55 € per person, 55 €",
+     "sourceUrl": "https://wildnordic.fi/2-hour-snowmobile-safari-to-the-levi-nature/",
+     "readAt": "2026-12-04T12:46:16.052Z"
+    },
+    {
+     "about": "offer",
+     "value": "Children (4 – 14 yr.): 89 € per person (seated in a sleigh), 89 €",
+     "sourceUrl": "https://wildnordic.fi/2-hour-snowmobile-safari-to-the-levi-nature/",
+     "readAt": "2026-12-04T12:46:16.052Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "email: To request a private booking for this tour, please email us directly here.",
+     "sourceUrl": "https://wildnordic.fi/family-snowmobile-safari/",
+     "readAt": "2026-12-04T12:46:16.052Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "We will charge a cancellation fee of 100% if booking is cancelled 7 days or less before the event",
+     "sourceUrl": "https://wildnordic.fi/santas-workshop-in-elves-village/",
+     "readAt": "2026-12-04T12:46:16.052Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://wildnordic.fi/favicon.ico",
+     "sourceUrl": "https://wildnordic.fi/",
+     "readAt": "2026-12-04T12:46:16.052Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "seed",
+   "husky safari Levi",
+   "reindeer farm visit Levi",
+   "snowmobile safari Levi",
+   "ice fishing snowshoe fatbike tour Levi"
+  ],
+  "readAt": "2026-12-04T12:46:11.839Z"
+ },
+ "lappiland.com": {
+  "door": {
+   "id": "door-lappiland-com",
+   "name": "LAPPILAND",
+   "town": "Levi",
+   "website": "https://lappiland.com",
+   "offers": [
+    {
+     "name": "STANDARD NORTHERN LIGHTS"
+    },
+    {
+     "name": "10 km Husky Safari + Northern Lights Tour",
+     "price": "€410/Guest"
+    },
+    {
+     "name": "10 km Husky Safari + Photography Northern Lights Tour",
+     "price": "€449"
+    },
+    {
+     "name": "Private Husky Safari 10km + Private Aurora Tour",
+     "price": "€1920"
+    },
+    {
+     "name": "15 km Husky Safari + Northern Lights Tour",
+     "price": "€489"
+    },
+    {
+     "name": "15 km Husky Safari + Photography Northern Lights Tour",
+     "price": "€525"
+    },
+    {
+     "name": "Private Husky Safari 15km + Private Aurora Tour",
+     "price": "€2230"
+    },
+    {
+     "name": "2km Safari",
+     "price": "€90/guest"
+    },
+    {
+     "name": "4km Safari",
+     "price": "€110/guest"
+    },
+    {
+     "name": "Evening 4km Safari",
+     "price": "€150/guest"
+    },
+    {
+     "name": "Standard Northern Lights Tour",
+     "price": "99 euros"
+    },
+    {
+     "name": "2 km Husky Ride",
+     "price": "From €105 / person"
+    }
+   ],
+   "hours": "Available from December to April",
+   "phone": "+358403663904",
+   "email": "lappiland.finland@gmail.com",
+   "bookingMethod": "form",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "LAPPILAND",
+     "sourceUrl": "https://lappiland.com/",
+     "readAt": "2026-12-04T12:46:16.482Z"
+    },
+    {
+     "about": "town",
+     "value": "Levi",
+     "sourceUrl": "https://lappiland.com/",
+     "readAt": "2026-12-04T12:46:16.482Z"
+    },
+    {
+     "about": "hours",
+     "value": "Available from December to April",
+     "sourceUrl": "https://www.lappiland.com/service-page/private-husky-and-aurora-tour-bundle",
+     "readAt": "2026-12-04T12:46:16.482Z"
+    },
+    {
+     "about": "area",
+     "value": "Levi",
+     "sourceUrl": "https://lappiland.com/",
+     "readAt": "2026-12-04T12:46:16.482Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358403663904",
+     "sourceUrl": "https://www.lappiland.com/service-page/private-husky-and-aurora-tour-bundle",
+     "readAt": "2026-12-04T12:46:16.482Z"
+    },
+    {
+     "about": "email",
+     "value": "lappiland.finland@gmail.com",
+     "sourceUrl": "https://www.lappiland.com/service-page/private-husky-and-aurora-tour-bundle",
+     "readAt": "2026-12-04T12:46:16.482Z"
+    },
+    {
+     "about": "offer",
+     "value": "STANDARD NORTHERN LIGHTS",
+     "sourceUrl": "https://lappiland.com/",
+     "readAt": "2026-12-04T12:46:16.482Z"
+    },
+    {
+     "about": "offer",
+     "value": "10 km Husky Safari + Northern Lights Tour, €410/Guest",
+     "sourceUrl": "https://www.lappiland.com/service-page/private-husky-and-aurora-tour-bundle",
+     "readAt": "2026-12-04T12:46:16.482Z"
+    },
+    {
+     "about": "offer",
+     "value": "10 km Husky Safari + Photography Northern Lights Tour, €449",
+     "sourceUrl": "https://www.lappiland.com/service-page/private-husky-and-aurora-tour-bundle",
+     "readAt": "2026-12-04T12:46:16.482Z"
+    },
+    {
+     "about": "offer",
+     "value": "Private Husky Safari 10km + Private Aurora Tour, €1920",
+     "sourceUrl": "https://www.lappiland.com/service-page/private-husky-and-aurora-tour-bundle",
+     "readAt": "2026-12-04T12:46:16.482Z"
+    },
+    {
+     "about": "offer",
+     "value": "15 km Husky Safari + Northern Lights Tour, €489",
+     "sourceUrl": "https://www.lappiland.com/service-page/private-husky-and-aurora-tour-bundle",
+     "readAt": "2026-12-04T12:46:16.482Z"
+    },
+    {
+     "about": "offer",
+     "value": "15 km Husky Safari + Photography Northern Lights Tour, €525",
+     "sourceUrl": "https://www.lappiland.com/service-page/private-husky-and-aurora-tour-bundle",
+     "readAt": "2026-12-04T12:46:16.482Z"
+    },
+    {
+     "about": "offer",
+     "value": "Private Husky Safari 15km + Private Aurora Tour, €2230",
+     "sourceUrl": "https://www.lappiland.com/service-page/private-husky-and-aurora-tour-bundle",
+     "readAt": "2026-12-04T12:46:16.482Z"
+    },
+    {
+     "about": "offer",
+     "value": "2km Safari, €90/guest",
+     "sourceUrl": "https://www.lappiland.com/service-page/the-authentic-reindeer-safari",
+     "readAt": "2026-12-04T12:46:16.482Z"
+    },
+    {
+     "about": "offer",
+     "value": "4km Safari, €110/guest",
+     "sourceUrl": "https://www.lappiland.com/service-page/the-authentic-reindeer-safari",
+     "readAt": "2026-12-04T12:46:16.482Z"
+    },
+    {
+     "about": "offer",
+     "value": "Evening 4km Safari, €150/guest",
+     "sourceUrl": "https://www.lappiland.com/service-page/the-authentic-reindeer-safari",
+     "readAt": "2026-12-04T12:46:16.482Z"
+    },
+    {
+     "about": "offer",
+     "value": "Standard Northern Lights Tour, 99 euros",
+     "sourceUrl": "https://www.lappiland.com/service-page/standard-northern-lights-tour",
+     "readAt": "2026-12-04T12:46:16.482Z"
+    },
+    {
+     "about": "offer",
+     "value": "2 km Husky Ride, From €105 / person",
+     "sourceUrl": "https://lappiland.com/the-authentic-husky-experience/",
+     "readAt": "2026-12-04T12:46:16.482Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "form: Message us if you'd like to join!",
+     "sourceUrl": "https://lappiland.com/",
+     "readAt": "2026-12-04T12:46:16.482Z"
+    },
+    {
+     "about": "payment",
+     "value": "A deposit is required to confirm your booking and must be paid after confirmation of your booking.",
+     "sourceUrl": "https://www.lappiland.com/service-page/private-husky-and-aurora-tour-bundle",
+     "readAt": "2026-12-04T12:46:16.482Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "And if the Aurora doesn’t appear during your tour… You can reschedule your tour or receive a full refund. Included with every Aurora Tour.",
+     "sourceUrl": "https://lappiland.com/",
+     "readAt": "2026-12-04T12:46:16.482Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://lappiland.com/favicon.ico",
+     "sourceUrl": "https://lappiland.com/",
+     "readAt": "2026-12-04T12:46:16.482Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "seed",
+   "northern lights tour Levi"
+  ],
+  "readAt": "2026-12-04T12:46:13.006Z"
+ },
+ "levi-tours.com": {
+  "dropped": "no phone or email on its pages",
+  "foundBy": [
+   "seed",
+   "husky safari Levi",
+   "reindeer farm visit Levi",
+   "snowmobile safari Levi",
+   "snowmobile safari Levi",
+   "snowmobile safari Levi",
+   "northern lights tour Levi"
+  ],
+  "readAt": "2026-12-04T12:46:06.804Z"
+ },
+ "hillskirent.fi": {
+  "door": {
+   "id": "door-hillskirent-fi",
+   "name": "HILL Ski Rent",
+   "town": "Tahkovuori",
+   "website": "https://hillskirent.fi",
+   "offers": [
+    {
+     "name": "Snowmobile tour",
+     "price": "€170 per person"
+    },
+    {
+     "name": "Northern Lights Snowmobile Safari: See the Northern Lights on Snowmobiles",
+     "price": "€130 per driver + €50 per passenger"
+    },
+    {
+     "name": "Ice Fishing Trip by Snowmobile: An Easy Way to Get to the Fishing Spots",
+     "price": "€170 per person"
+    },
+    {
+     "name": "1-hour",
+     "price": "€10"
+    },
+    {
+     "name": "2-hour",
+     "price": "€15"
+    },
+    {
+     "name": "1 day",
+     "price": "€18"
+    },
+    {
+     "name": "2 days",
+     "price": "€35"
+    },
+    {
+     "name": "3 days",
+     "price": "€50"
+    },
+    {
+     "name": "4 days",
+     "price": "€65"
+    },
+    {
+     "name": "5 days",
+     "price": "€76"
+    },
+    {
+     "name": "6 days",
+     "price": "€87"
+    },
+    {
+     "name": "7 days",
+     "price": "€98"
+    }
+   ],
+   "hours": "23.11.–29.11.2026 9:30–19:00 Maanantai–lauantai",
+   "phone": "+358 40 450 3399.",
+   "email": "tahko@hillskirent.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "HILL Ski Rent",
+     "sourceUrl": "https://www.hillskirent.fi/",
+     "readAt": "2026-12-04T12:46:22.682Z"
+    },
+    {
+     "about": "town",
+     "value": "Tahkovuori",
+     "sourceUrl": "https://www.hillskirent.fi/en/tahko/palvelut",
+     "readAt": "2026-12-04T12:46:22.682Z"
+    },
+    {
+     "about": "hours",
+     "value": "23.11.–29.11.2026 9:30–19:00 Maanantai–lauantai",
+     "sourceUrl": "https://www.hillskirent.fi/ruka/vuokraamo",
+     "readAt": "2026-12-04T12:46:22.682Z"
+    },
+    {
+     "about": "area",
+     "value": "Levillä, Rukalla, Ylläksellä ja Tahkolla",
+     "sourceUrl": "https://www.hillskirent.fi/",
+     "readAt": "2026-12-04T12:46:22.682Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 450 3399.",
+     "sourceUrl": "https://www.hillskirent.fi/en/tahko/palvelut",
+     "readAt": "2026-12-04T12:46:22.682Z"
+    },
+    {
+     "about": "email",
+     "value": "tahko@hillskirent.fi",
+     "sourceUrl": "https://www.hillskirent.fi/en/tahko/palvelut",
+     "readAt": "2026-12-04T12:46:22.682Z"
+    },
+    {
+     "about": "offer",
+     "value": "Snowmobile tour, €170 per person",
+     "sourceUrl": "https://www.hillskirent.fi/en/tahko/palvelut",
+     "readAt": "2026-12-04T12:46:22.682Z"
+    },
+    {
+     "about": "offer",
+     "value": "Northern Lights Snowmobile Safari: See the Northern Lights on Snowmobiles, €130 per driver + €50 per passenger",
+     "sourceUrl": "https://www.hillskirent.fi/en/tahko/palvelut",
+     "readAt": "2026-12-04T12:46:22.682Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ice Fishing Trip by Snowmobile: An Easy Way to Get to the Fishing Spots, €170 per person",
+     "sourceUrl": "https://www.hillskirent.fi/en/tahko/palvelut",
+     "readAt": "2026-12-04T12:46:22.682Z"
+    },
+    {
+     "about": "offer",
+     "value": "1-hour, €10",
+     "sourceUrl": "https://www.hillskirent.fi/en/levi/palvelut",
+     "readAt": "2026-12-04T12:46:22.682Z"
+    },
+    {
+     "about": "offer",
+     "value": "2-hour, €15",
+     "sourceUrl": "https://www.hillskirent.fi/en/levi/palvelut",
+     "readAt": "2026-12-04T12:46:22.682Z"
+    },
+    {
+     "about": "offer",
+     "value": "1 day, €18",
+     "sourceUrl": "https://www.hillskirent.fi/en/levi/palvelut",
+     "readAt": "2026-12-04T12:46:22.682Z"
+    },
+    {
+     "about": "offer",
+     "value": "2 days, €35",
+     "sourceUrl": "https://www.hillskirent.fi/en/levi/palvelut",
+     "readAt": "2026-12-04T12:46:22.682Z"
+    },
+    {
+     "about": "offer",
+     "value": "3 days, €50",
+     "sourceUrl": "https://www.hillskirent.fi/en/levi/palvelut",
+     "readAt": "2026-12-04T12:46:22.682Z"
+    },
+    {
+     "about": "offer",
+     "value": "4 days, €65",
+     "sourceUrl": "https://www.hillskirent.fi/en/levi/palvelut",
+     "readAt": "2026-12-04T12:46:22.682Z"
+    },
+    {
+     "about": "offer",
+     "value": "5 days, €76",
+     "sourceUrl": "https://www.hillskirent.fi/en/levi/palvelut",
+     "readAt": "2026-12-04T12:46:22.682Z"
+    },
+    {
+     "about": "offer",
+     "value": "6 days, €87",
+     "sourceUrl": "https://www.hillskirent.fi/en/levi/palvelut",
+     "readAt": "2026-12-04T12:46:22.682Z"
+    },
+    {
+     "about": "offer",
+     "value": "7 days, €98",
+     "sourceUrl": "https://www.hillskirent.fi/en/levi/palvelut",
+     "readAt": "2026-12-04T12:46:22.682Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Online-varaus tekee välineiden noudosta sujuvaa erityisesti sesonkiaikoina.",
+     "sourceUrl": "https://www.hillskirent.fi/",
+     "readAt": "2026-12-04T12:46:22.682Z"
+    },
+    {
+     "about": "payment",
+     "value": "Snowmobiles must always be returned with a full tank of fuel – if you wish, we can refuel the snowmobile for you at the time of return for a fee.",
+     "sourceUrl": "https://www.hillskirent.fi/en/tahko/palvelut",
+     "readAt": "2026-12-04T12:46:22.682Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://www.hillskirent.fi/favicon.ico",
+     "sourceUrl": "https://www.hillskirent.fi/",
+     "readAt": "2026-12-04T12:46:22.682Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "seed",
+   "ice fishing snowshoe fatbike tour Levi",
+   "ski rental Levi",
+   "ski rental Levi"
+  ],
+  "readAt": "2026-12-04T12:46:16.484Z"
+ },
+ "polarstartravel.fi": {
+  "door": {
+   "id": "door-polarstartravel-fi",
+   "name": "Polar Star Travel",
+   "town": "Sirka",
+   "website": "https://polarstartravel.fi",
+   "offers": [
+    {
+     "name": "Bike Tours"
+    },
+    {
+     "name": "E-Fatbike Adventure to Find the Northern Lights",
+     "price": "From 135€"
+    },
+    {
+     "name": "Gravel bike Trip to Pallas-Yllästunturi national park",
+     "price": "139€"
+    },
+    {
+     "name": "Gravel cyclist's dream bike tour in Kittilä",
+     "price": "109€"
+    }
+   ],
+   "phone": "+358103254040",
+   "email": "sales@polarstartravel.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Polar Star Travel",
+     "sourceUrl": "https://www.polarstartravel.fi/",
+     "readAt": "2026-12-04T12:46:22.863Z"
+    },
+    {
+     "about": "town",
+     "value": "Sirka",
+     "sourceUrl": "https://www.polarstartravel.fi/",
+     "readAt": "2026-12-04T12:46:22.863Z"
+    },
+    {
+     "about": "area",
+     "value": "Kittilä",
+     "sourceUrl": "https://polarstartravel.fi/en/biking-products/gravel-bike-excursion-in-kittila/",
+     "readAt": "2026-12-04T12:46:22.863Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358103254040",
+     "sourceUrl": "https://polarstartravel.fi/experiences/fatbike-adventure-to-find-the-northern-lights",
+     "readAt": "2026-12-04T12:46:22.863Z"
+    },
+    {
+     "about": "email",
+     "value": "sales@polarstartravel.fi",
+     "sourceUrl": "https://polarstartravel.fi/experiences/fatbike-adventure-to-find-the-northern-lights",
+     "readAt": "2026-12-04T12:46:22.863Z"
+    },
+    {
+     "about": "offer",
+     "value": "Bike Tours",
+     "sourceUrl": "https://www.polarstartravel.fi/",
+     "readAt": "2026-12-04T12:46:22.863Z"
+    },
+    {
+     "about": "offer",
+     "value": "E-Fatbike Adventure to Find the Northern Lights, From 135€",
+     "sourceUrl": "https://polarstartravel.fi/experiences/fatbike-adventure-to-find-the-northern-lights",
+     "readAt": "2026-12-04T12:46:22.863Z"
+    },
+    {
+     "about": "offer",
+     "value": "Gravel bike Trip to Pallas-Yllästunturi national park, 139€",
+     "sourceUrl": "https://polarstartravel.fi/en/biking-products/gravel-bike-tour-to-pallas-yllastunturi-national-park/",
+     "readAt": "2026-12-04T12:46:22.863Z"
+    },
+    {
+     "about": "offer",
+     "value": "Gravel cyclist's dream bike tour in Kittilä, 109€",
+     "sourceUrl": "https://polarstartravel.fi/en/biking-products/gravel-bike-excursion-in-kittila/",
+     "readAt": "2026-12-04T12:46:22.863Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online",
+     "sourceUrl": "https://polarstartravel.fi/experiences/fatbike-adventure-to-find-the-northern-lights",
+     "readAt": "2026-12-04T12:46:22.863Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://www.polarstartravel.fi/favicon.ico",
+     "sourceUrl": "https://www.polarstartravel.fi/",
+     "readAt": "2026-12-04T12:46:22.863Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "seed",
+   "ice fishing snowshoe fatbike tour Levi",
+   "Levi Kittilä activities company Lapland"
+  ],
+  "readAt": "2026-12-04T12:46:16.053Z"
+ },
+ "saivoexperience.fi": {
+  "dropped": "its pages do not mention Levi or Kittilä",
+  "foundBy": [
+   "seed"
+  ],
+  "readAt": "2026-12-04T12:46:22.684Z"
+ },
+ "huskyranch.fi": {
+  "dropped": "its pages do not mention Levi or Kittilä",
+  "foundBy": [
+   "seed"
+  ],
+  "readAt": "2026-12-04T12:46:22.864Z"
+ },
+ "guossi.com": {
+  "dropped": "its pages do not mention Levi or Kittilä",
+  "foundBy": [
+   "seed"
+  ],
+  "readAt": "2026-12-04T12:46:18.913Z"
+ },
+ "ramishuskies.fi": {
+  "door": {
+   "id": "door-ramishuskies-fi",
+   "name": "Rami's Huskies",
+   "town": "Kallo",
+   "website": "https://ramishuskies.fi",
+   "offers": [
+    {
+     "name": "Private-safari",
+     "price": "1240 € koko seurueelle"
+    },
+    {
+     "name": "Premium-safari"
+    },
+    {
+     "name": "Oma ryhmä"
+    },
+    {
+     "name": "Private safari",
+     "price": "1240 € for the whole group"
+    },
+    {
+     "name": "Premium safari"
+    },
+    {
+     "name": "Your own group"
+    },
+    {
+     "name": "10km and 15km husky safaris"
+    },
+    {
+     "name": "Private husky safari near Ylläs and Levi – 1–4 people"
+    },
+    {
+     "name": "Premium safaris"
+    },
+    {
+     "name": "Northern Lights safaris with Lappiland"
+    },
+    {
+     "name": "10km ja 15 km huskysafarit Ylläksen läheisyydessä upeissa maisemissa"
+    },
+    {
+     "name": "Yksityinen huskysafari Ylläksen ja Levin lähellä – 1–4 henkeä"
+    }
+   ],
+   "hours": "Vain ennakkovarauksella.",
+   "email": "rami@ramishuskies.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Rami's Huskies",
+     "sourceUrl": "https://ramishuskies.fi/",
+     "readAt": "2026-12-04T12:46:28.586Z"
+    },
+    {
+     "about": "town",
+     "value": "Kallo",
+     "sourceUrl": "https://ramishuskies.fi/",
+     "readAt": "2026-12-04T12:46:28.586Z"
+    },
+    {
+     "about": "hours",
+     "value": "Vain ennakkovarauksella.",
+     "sourceUrl": "https://ramishuskies.fi/",
+     "readAt": "2026-12-04T12:46:28.586Z"
+    },
+    {
+     "about": "area",
+     "value": "Kallo",
+     "sourceUrl": "https://ramishuskies.fi/",
+     "readAt": "2026-12-04T12:46:28.586Z"
+    },
+    {
+     "about": "email",
+     "value": "rami@ramishuskies.fi",
+     "sourceUrl": "https://ramishuskies.fi/",
+     "readAt": "2026-12-04T12:46:28.586Z"
+    },
+    {
+     "about": "offer",
+     "value": "Private-safari, 1240 € koko seurueelle",
+     "sourceUrl": "https://ramishuskies.fi/",
+     "readAt": "2026-12-04T12:46:28.586Z"
+    },
+    {
+     "about": "offer",
+     "value": "Premium-safari",
+     "sourceUrl": "https://ramishuskies.fi/",
+     "readAt": "2026-12-04T12:46:28.586Z"
+    },
+    {
+     "about": "offer",
+     "value": "Oma ryhmä",
+     "sourceUrl": "https://ramishuskies.fi/",
+     "readAt": "2026-12-04T12:46:28.586Z"
+    },
+    {
+     "about": "offer",
+     "value": "Private safari, 1240 € for the whole group",
+     "sourceUrl": "https://ramishuskies.fi/index_en.html",
+     "readAt": "2026-12-04T12:46:28.586Z"
+    },
+    {
+     "about": "offer",
+     "value": "Premium safari",
+     "sourceUrl": "https://ramishuskies.fi/index_en.html",
+     "readAt": "2026-12-04T12:46:28.586Z"
+    },
+    {
+     "about": "offer",
+     "value": "Your own group",
+     "sourceUrl": "https://ramishuskies.fi/index_en.html",
+     "readAt": "2026-12-04T12:46:28.586Z"
+    },
+    {
+     "about": "offer",
+     "value": "10km and 15km husky safaris",
+     "sourceUrl": "https://ramishuskies.fi/en/book-safari",
+     "readAt": "2026-12-04T12:46:28.586Z"
+    },
+    {
+     "about": "offer",
+     "value": "Private husky safari near Ylläs and Levi – 1–4 people",
+     "sourceUrl": "https://ramishuskies.fi/en/book-safari",
+     "readAt": "2026-12-04T12:46:28.586Z"
+    },
+    {
+     "about": "offer",
+     "value": "Premium safaris",
+     "sourceUrl": "https://ramishuskies.fi/en/book-safari",
+     "readAt": "2026-12-04T12:46:28.586Z"
+    },
+    {
+     "about": "offer",
+     "value": "Northern Lights safaris with Lappiland",
+     "sourceUrl": "https://ramishuskies.fi/en/book-safari",
+     "readAt": "2026-12-04T12:46:28.586Z"
+    },
+    {
+     "about": "offer",
+     "value": "10km ja 15 km huskysafarit Ylläksen läheisyydessä upeissa maisemissa",
+     "sourceUrl": "https://ramishuskies.fi/varaa-safari",
+     "readAt": "2026-12-04T12:46:28.586Z"
+    },
+    {
+     "about": "offer",
+     "value": "Yksityinen huskysafari Ylläksen ja Levin lähellä – 1–4 henkeä",
+     "sourceUrl": "https://ramishuskies.fi/varaa-safari",
+     "readAt": "2026-12-04T12:46:28.586Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Hinta per henkilö – katso vapaat ajat ja varaa suoraan verkossa.",
+     "sourceUrl": "https://ramishuskies.fi/",
+     "readAt": "2026-12-04T12:46:28.586Z"
+    },
+    {
+     "about": "payment",
+     "value": "Rami's Huskiesin vastaanottama varaus katsotaan vahvistetuksi, kun varaus on maksettu ja Rami's Huskies on lähettänyt varausvahvistuksen kuluttajalle.",
+     "sourceUrl": "https://ramishuskies.fi/kayttoehdot",
+     "readAt": "2026-12-04T12:46:28.586Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "Pakkasen takia perutusta safarista saat täyden hyvityksen.",
+     "sourceUrl": "https://ramishuskies.fi/",
+     "readAt": "2026-12-04T12:46:28.586Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://ramishuskies.fi/favicon.ico",
+     "sourceUrl": "https://ramishuskies.fi/",
+     "readAt": "2026-12-04T12:46:28.586Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "seed"
+  ],
+  "readAt": "2026-12-04T12:46:24.387Z"
+ },
+ "scandinavian-travel-group.com": {
+  "door": {
+   "id": "door-scandinavian-travel-group-com",
+   "name": "Scandination Travel Group",
+   "town": "Sirkka",
+   "website": "https://scandinavian-travel-group.com",
+   "offers": [
+    {
+     "name": "Husky safaris"
+    },
+    {
+     "name": "reindeer farms"
+    },
+    {
+     "name": "Northern Lights"
+    },
+    {
+     "name": "Santa"
+    },
+    {
+     "name": "snowmobiling"
+    },
+    {
+     "name": "Kids snowmobiling"
+    },
+    {
+     "name": "igloo building"
+    },
+    {
+     "name": "authentic Santa"
+    },
+    {
+     "name": "Private Experiences"
+    },
+    {
+     "name": "Private Transfers"
+    },
+    {
+     "name": "Accommodation"
+    },
+    {
+     "name": "Complete Itinenary"
+    }
+   ],
+   "hours": "December to March",
+   "phone": "+358 400 514 530",
+   "email": "info@arcticlifestyle.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Scandination Travel Group",
+     "sourceUrl": "https://www.scandinavian-travel-group.com/",
+     "readAt": "2026-12-04T12:46:30.853Z"
+    },
+    {
+     "about": "town",
+     "value": "Sirkka",
+     "sourceUrl": "https://www.scandinavian-travel-group.com/",
+     "readAt": "2026-12-04T12:46:30.853Z"
+    },
+    {
+     "about": "hours",
+     "value": "December to March",
+     "sourceUrl": "https://www.scandinavian-travel-group.com/snowmobile-safari/snowmobile-safari-rovaniemi-%22warm-up%22",
+     "readAt": "2026-12-04T12:46:30.853Z"
+    },
+    {
+     "about": "area",
+     "value": "Levi and Rovaniemi",
+     "sourceUrl": "https://www.scandinavian-travel-group.com/",
+     "readAt": "2026-12-04T12:46:30.853Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 400 514 530",
+     "sourceUrl": "https://www.scandinavian-travel-group.com/christmas-theme-programs",
+     "readAt": "2026-12-04T12:46:30.853Z"
+    },
+    {
+     "about": "email",
+     "value": "info@arcticlifestyle.fi",
+     "sourceUrl": "https://www.scandinavian-travel-group.com/snowmobile-safari/snowmobile-safari-rovaniemi-%22warm-up%22",
+     "readAt": "2026-12-04T12:46:30.853Z"
+    },
+    {
+     "about": "offer",
+     "value": "Husky safaris",
+     "sourceUrl": "https://www.scandinavian-travel-group.com/",
+     "readAt": "2026-12-04T12:46:30.853Z"
+    },
+    {
+     "about": "offer",
+     "value": "reindeer farms",
+     "sourceUrl": "https://www.scandinavian-travel-group.com/",
+     "readAt": "2026-12-04T12:46:30.853Z"
+    },
+    {
+     "about": "offer",
+     "value": "Northern Lights",
+     "sourceUrl": "https://www.scandinavian-travel-group.com/",
+     "readAt": "2026-12-04T12:46:30.853Z"
+    },
+    {
+     "about": "offer",
+     "value": "Santa",
+     "sourceUrl": "https://www.scandinavian-travel-group.com/",
+     "readAt": "2026-12-04T12:46:30.853Z"
+    },
+    {
+     "about": "offer",
+     "value": "snowmobiling",
+     "sourceUrl": "https://www.scandinavian-travel-group.com/",
+     "readAt": "2026-12-04T12:46:30.853Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kids snowmobiling",
+     "sourceUrl": "https://www.scandinavian-travel-group.com/",
+     "readAt": "2026-12-04T12:46:30.853Z"
+    },
+    {
+     "about": "offer",
+     "value": "igloo building",
+     "sourceUrl": "https://www.scandinavian-travel-group.com/",
+     "readAt": "2026-12-04T12:46:30.853Z"
+    },
+    {
+     "about": "offer",
+     "value": "authentic Santa",
+     "sourceUrl": "https://www.scandinavian-travel-group.com/",
+     "readAt": "2026-12-04T12:46:30.853Z"
+    },
+    {
+     "about": "offer",
+     "value": "Private Experiences",
+     "sourceUrl": "https://www.scandinavian-travel-group.com/",
+     "readAt": "2026-12-04T12:46:30.853Z"
+    },
+    {
+     "about": "offer",
+     "value": "Private Transfers",
+     "sourceUrl": "https://www.scandinavian-travel-group.com/",
+     "readAt": "2026-12-04T12:46:30.853Z"
+    },
+    {
+     "about": "offer",
+     "value": "Accommodation",
+     "sourceUrl": "https://www.scandinavian-travel-group.com/",
+     "readAt": "2026-12-04T12:46:30.853Z"
+    },
+    {
+     "about": "offer",
+     "value": "Complete Itinenary",
+     "sourceUrl": "https://www.scandinavian-travel-group.com/",
+     "readAt": "2026-12-04T12:46:30.853Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Browse scheduled tours with dates, prices and online booking in Levi and Rovaniemi.",
+     "sourceUrl": "https://www.scandinavian-travel-group.com/",
+     "readAt": "2026-12-04T12:46:30.853Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "We will charge a cancellation fee of 100% if booking is cancelled 7 days or less before the event",
+     "sourceUrl": "https://www.scandinavian-travel-group.com/reindeer-safari-farm-visits/reindeer-farm-and-super-reindeer-safari-30-40-min%2C-rovaniemi",
+     "readAt": "2026-12-04T12:46:30.853Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://www.scandinavian-travel-group.com/favicon.ico",
+     "sourceUrl": "https://www.scandinavian-travel-group.com/",
+     "readAt": "2026-12-04T12:46:30.853Z"
+    },
+    {
+     "about": "image",
+     "value": "https://static.wixstatic.com/media/eea895_d83a3b298a0a4bd689afb46c9ead80c5~mv2.jpg/v1/fill/w_800,h_534,al_c/eea895_d83a3b298a0a4bd689afb46c9ead80c5~mv2.jpg",
+     "sourceUrl": "https://www.scandinavian-travel-group.com/",
+     "readAt": "2026-12-04T12:46:30.853Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "husky safari Levi",
+   "northern lights tour Levi",
+   "ice fishing snowshoe fatbike tour Levi"
+  ],
+  "readAt": "2026-12-04T12:46:28.587Z"
+ },
+ "huskysafari.fi": {
+  "door": {
+   "id": "door-huskysafari-fi",
+   "name": "Tundra Huskies",
+   "town": "Levi",
+   "website": "https://huskysafari.fi",
+   "offers": [
+    {
+     "name": "5 km Husky Safari"
+    },
+    {
+     "name": "10 km Husky Safari"
+    },
+    {
+     "name": "15 km Husky Safari"
+    },
+    {
+     "name": "husky safaris"
+    },
+    {
+     "name": "transfers"
+    },
+    {
+     "name": "Husky Safari"
+    },
+    {
+     "name": "Husky Farm Visit"
+    },
+    {
+     "name": "Meet Our Reindeer"
+    },
+    {
+     "name": "Professional Guidance"
+    },
+    {
+     "name": "Time with the Huskies"
+    }
+   ],
+   "hours": "Available daily",
+   "phone": "+358 500 878 474",
+   "email": "info@huskysafari.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Tundra Huskies",
+     "sourceUrl": "https://www.huskysafari.fi/",
+     "readAt": "2026-12-04T12:46:31.324Z"
+    },
+    {
+     "about": "town",
+     "value": "Levi",
+     "sourceUrl": "https://www.huskysafari.fi/",
+     "readAt": "2026-12-04T12:46:31.324Z"
+    },
+    {
+     "about": "hours",
+     "value": "Available daily",
+     "sourceUrl": "https://www.huskysafari.fi/husky-safaris",
+     "readAt": "2026-12-04T12:46:31.324Z"
+    },
+    {
+     "about": "area",
+     "value": "Levi",
+     "sourceUrl": "https://www.huskysafari.fi/husky-safaris",
+     "readAt": "2026-12-04T12:46:31.324Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 500 878 474",
+     "sourceUrl": "https://www.huskysafari.fi/contact-us",
+     "readAt": "2026-12-04T12:46:31.324Z"
+    },
+    {
+     "about": "email",
+     "value": "info@huskysafari.fi",
+     "sourceUrl": "https://www.huskysafari.fi/contact-us",
+     "readAt": "2026-12-04T12:46:31.324Z"
+    },
+    {
+     "about": "offer",
+     "value": "5 km Husky Safari",
+     "sourceUrl": "https://www.huskysafari.fi/",
+     "readAt": "2026-12-04T12:46:31.324Z"
+    },
+    {
+     "about": "offer",
+     "value": "10 km Husky Safari",
+     "sourceUrl": "https://www.huskysafari.fi/",
+     "readAt": "2026-12-04T12:46:31.324Z"
+    },
+    {
+     "about": "offer",
+     "value": "15 km Husky Safari",
+     "sourceUrl": "https://www.huskysafari.fi/",
+     "readAt": "2026-12-04T12:46:31.324Z"
+    },
+    {
+     "about": "offer",
+     "value": "husky safaris",
+     "sourceUrl": "https://www.huskysafari.fi/contact-us",
+     "readAt": "2026-12-04T12:46:31.324Z"
+    },
+    {
+     "about": "offer",
+     "value": "transfers",
+     "sourceUrl": "https://www.huskysafari.fi/contact-us",
+     "readAt": "2026-12-04T12:46:31.324Z"
+    },
+    {
+     "about": "offer",
+     "value": "Husky Safari",
+     "sourceUrl": "https://www.huskysafari.fi/husky-safaris",
+     "readAt": "2026-12-04T12:46:31.324Z"
+    },
+    {
+     "about": "offer",
+     "value": "Husky Farm Visit",
+     "sourceUrl": "https://www.huskysafari.fi/husky-safaris",
+     "readAt": "2026-12-04T12:46:31.324Z"
+    },
+    {
+     "about": "offer",
+     "value": "Meet Our Reindeer",
+     "sourceUrl": "https://www.huskysafari.fi/husky-safaris",
+     "readAt": "2026-12-04T12:46:31.324Z"
+    },
+    {
+     "about": "offer",
+     "value": "Professional Guidance",
+     "sourceUrl": "https://www.huskysafari.fi/husky-safaris",
+     "readAt": "2026-12-04T12:46:31.324Z"
+    },
+    {
+     "about": "offer",
+     "value": "Time with the Huskies",
+     "sourceUrl": "https://www.huskysafari.fi/husky-safaris",
+     "readAt": "2026-12-04T12:46:31.324Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Choose the experience that suits you and book your husky safari online.",
+     "sourceUrl": "https://www.huskysafari.fi/",
+     "readAt": "2026-12-04T12:46:31.324Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://www.huskysafari.fi/favicon.ico",
+     "sourceUrl": "https://www.huskysafari.fi/",
+     "readAt": "2026-12-04T12:46:31.324Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "husky safari Levi",
+   "husky safari Levi"
+  ],
+  "readAt": "2026-12-04T12:46:25.596Z"
+ },
+ "nordicodyssey.net": {
+  "dropped": "its pages do not mention Levi or Kittilä",
+  "foundBy": [
+   "husky safari Levi"
+  ],
+  "readAt": "2026-12-04T12:46:25.755Z"
+ },
+ "eananlevi.com": {
+  "door": {
+   "id": "door-eananlevi-com",
+   "name": "Eanan Levi Tours",
+   "town": "Levi",
+   "website": "https://eananlevi.com",
+   "offers": [
+    {
+     "name": "VIP Husky Adventure",
+     "price": "1270€"
+    },
+    {
+     "name": "VIP Evening Reindeer Feeding and Snowshoe Experience",
+     "price": "1200€"
+    },
+    {
+     "name": "Reindeer Feeding & Farm Visit",
+     "price": "90€ Adult / 70€ Child"
+    },
+    {
+     "name": "Reindeer Forest Walk",
+     "price": "110€ Adult / 80€ Child"
+    },
+    {
+     "name": "Jaakko’s Husky Adventure 4 km",
+     "price": "158€ Adult / 108€ Child"
+    }
+   ],
+   "phone": "+358 40 755 5542",
+   "email": "info@eananlevi.com",
+   "bookingMethod": "email",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Eanan Levi Tours",
+     "sourceUrl": "https://eananlevi.com/",
+     "readAt": "2026-12-04T12:46:35.204Z"
+    },
+    {
+     "about": "town",
+     "value": "Levi",
+     "sourceUrl": "https://eananlevi.com/levi-reindeer-tours/",
+     "readAt": "2026-12-04T12:46:35.204Z"
+    },
+    {
+     "about": "area",
+     "value": "Lapland",
+     "sourceUrl": "https://eananlevi.com/vip/",
+     "readAt": "2026-12-04T12:46:35.204Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 755 5542",
+     "sourceUrl": "https://eananlevi.com/contact/",
+     "readAt": "2026-12-04T12:46:35.204Z"
+    },
+    {
+     "about": "email",
+     "value": "info@eananlevi.com",
+     "sourceUrl": "https://eananlevi.com/vip/",
+     "readAt": "2026-12-04T12:46:35.204Z"
+    },
+    {
+     "about": "offer",
+     "value": "VIP Husky Adventure, 1270€",
+     "sourceUrl": "https://eananlevi.com/vip/",
+     "readAt": "2026-12-04T12:46:35.204Z"
+    },
+    {
+     "about": "offer",
+     "value": "VIP Evening Reindeer Feeding and Snowshoe Experience, 1200€",
+     "sourceUrl": "https://eananlevi.com/vip/",
+     "readAt": "2026-12-04T12:46:35.204Z"
+    },
+    {
+     "about": "offer",
+     "value": "Reindeer Feeding & Farm Visit, 90€ Adult / 70€ Child",
+     "sourceUrl": "https://eananlevi.com/levi-reindeer-tours/",
+     "readAt": "2026-12-04T12:46:35.204Z"
+    },
+    {
+     "about": "offer",
+     "value": "Reindeer Forest Walk, 110€ Adult / 80€ Child",
+     "sourceUrl": "https://eananlevi.com/levi-reindeer-tours/",
+     "readAt": "2026-12-04T12:46:35.204Z"
+    },
+    {
+     "about": "offer",
+     "value": "Jaakko’s Husky Adventure 4 km, 158€ Adult / 108€ Child",
+     "sourceUrl": "https://eananlevi.com/husky/",
+     "readAt": "2026-12-04T12:46:35.204Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "email: For booking contact info@eananlevi.com.",
+     "sourceUrl": "https://eananlevi.com/vip/",
+     "readAt": "2026-12-04T12:46:35.204Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://eananlevi.com/favicon.ico",
+     "sourceUrl": "https://eananlevi.com/",
+     "readAt": "2026-12-04T12:46:35.204Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "reindeer farm visit Levi"
+  ],
+  "readAt": "2026-12-04T12:46:32.253Z"
+ },
+ "polarlightstours.fi": {
+  "door": {
+   "id": "door-polarlightstours-fi",
+   "name": "POLAR LIGHTS TOURS",
+   "town": "Levi",
+   "website": "https://polarlightstours.fi",
+   "offers": [
+    {
+     "name": "Lapland husky tours"
+    },
+    {
+     "name": "reindeer sleigh rides"
+    },
+    {
+     "name": "horseback adventures"
+    },
+    {
+     "name": "Irtotunnit",
+     "price": "50 €"
+    },
+    {
+     "name": "Yksityistunti",
+     "price": "70 €"
+    },
+    {
+     "name": "10 kerran kortti",
+     "price": "400 €"
+    },
+    {
+     "name": "Talutusratsastus",
+     "price": "40 €"
+    },
+    {
+     "name": "husky experiences"
+    },
+    {
+     "name": "horseback riding"
+    },
+    {
+     "name": "accommodation"
+    },
+    {
+     "name": "huskysafareista"
+    },
+    {
+     "name": "revontuliretkistä"
+    }
+   ],
+   "hours": "Monday to Friday 10AM – 4PM",
+   "phone": "+358 40 413 9248",
+   "email": "info@polarlightstours.fi",
+   "bookingMethod": "phone",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "POLAR LIGHTS TOURS",
+     "sourceUrl": "https://polarlightstours.fi/",
+     "readAt": "2026-12-04T12:46:36.318Z"
+    },
+    {
+     "about": "town",
+     "value": "Levi",
+     "sourceUrl": "https://polarlightstours.fi/",
+     "readAt": "2026-12-04T12:46:36.318Z"
+    },
+    {
+     "about": "hours",
+     "value": "Monday to Friday 10AM – 4PM",
+     "sourceUrl": "https://polarlightstours.fi/",
+     "readAt": "2026-12-04T12:46:36.318Z"
+    },
+    {
+     "about": "area",
+     "value": "Levi and Posio, Finnish Lapland",
+     "sourceUrl": "https://polarlightstours.fi/",
+     "readAt": "2026-12-04T12:46:36.318Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 413 9248",
+     "sourceUrl": "https://polarlightstours.fi/",
+     "readAt": "2026-12-04T12:46:36.318Z"
+    },
+    {
+     "about": "email",
+     "value": "info@polarlightstours.fi",
+     "sourceUrl": "https://polarlightstours.fi/",
+     "readAt": "2026-12-04T12:46:36.318Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lapland husky tours",
+     "sourceUrl": "https://polarlightstours.fi/",
+     "readAt": "2026-12-04T12:46:36.318Z"
+    },
+    {
+     "about": "offer",
+     "value": "reindeer sleigh rides",
+     "sourceUrl": "https://polarlightstours.fi/",
+     "readAt": "2026-12-04T12:46:36.318Z"
+    },
+    {
+     "about": "offer",
+     "value": "horseback adventures",
+     "sourceUrl": "https://polarlightstours.fi/",
+     "readAt": "2026-12-04T12:46:36.318Z"
+    },
+    {
+     "about": "offer",
+     "value": "Irtotunnit, 50 €",
+     "sourceUrl": "https://polarlightstours.fi/fi/ratsastustunnit/",
+     "readAt": "2026-12-04T12:46:36.318Z"
+    },
+    {
+     "about": "offer",
+     "value": "Yksityistunti, 70 €",
+     "sourceUrl": "https://polarlightstours.fi/fi/ratsastustunnit/",
+     "readAt": "2026-12-04T12:46:36.318Z"
+    },
+    {
+     "about": "offer",
+     "value": "10 kerran kortti, 400 €",
+     "sourceUrl": "https://polarlightstours.fi/fi/ratsastustunnit/",
+     "readAt": "2026-12-04T12:46:36.318Z"
+    },
+    {
+     "about": "offer",
+     "value": "Talutusratsastus, 40 €",
+     "sourceUrl": "https://polarlightstours.fi/fi/ratsastustunnit/",
+     "readAt": "2026-12-04T12:46:36.318Z"
+    },
+    {
+     "about": "offer",
+     "value": "husky experiences",
+     "sourceUrl": "https://polarlightstours.fi/contact/",
+     "readAt": "2026-12-04T12:46:36.318Z"
+    },
+    {
+     "about": "offer",
+     "value": "horseback riding",
+     "sourceUrl": "https://polarlightstours.fi/contact/",
+     "readAt": "2026-12-04T12:46:36.318Z"
+    },
+    {
+     "about": "offer",
+     "value": "accommodation",
+     "sourceUrl": "https://polarlightstours.fi/contact/",
+     "readAt": "2026-12-04T12:46:36.318Z"
+    },
+    {
+     "about": "offer",
+     "value": "huskysafareista",
+     "sourceUrl": "https://polarlightstours.fi/fi/yhteystiedot/",
+     "readAt": "2026-12-04T12:46:36.318Z"
+    },
+    {
+     "about": "offer",
+     "value": "revontuliretkistä",
+     "sourceUrl": "https://polarlightstours.fi/fi/yhteystiedot/",
+     "readAt": "2026-12-04T12:46:36.318Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "phone: Soita ja varaa oma yksityistuntisi tai tule muiden mukaan ryhmätunneille.",
+     "sourceUrl": "https://polarlightstours.fi/fi/ratsastustunnit/",
+     "readAt": "2026-12-04T12:46:36.318Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://polarlightstours.fi/favicon.ico",
+     "sourceUrl": "https://polarlightstours.fi/",
+     "readAt": "2026-12-04T12:46:36.318Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "husky safari Levi"
+  ],
+  "readAt": "2026-12-04T12:46:31.326Z"
+ },
+ "gostg.fi": {
+  "door": {
+   "id": "door-gostg-fi",
+   "name": "Scandinavian Travel Group",
+   "town": "Levi",
+   "website": "https://gostg.fi",
+   "offers": [
+    {
+     "name": "Levi Fells E-Fatbike Tour, 2-3 hours",
+     "price": "115 EUR"
+    },
+    {
+     "name": "Hiking trip by foot to mountainside & picnic, Levi",
+     "price": "110 EUR"
+    },
+    {
+     "name": "Reindeer Search by E-Fatbike with Wilderness Hut Lunch, Levi",
+     "price": "220 EUR"
+    },
+    {
+     "name": "Foraging trip for berries and mushrooms, Levi",
+     "price": "90 EUR"
+    },
+    {
+     "name": "Levi Wilderness E-Fatbike Tour with Campfire, 3-4 hrs",
+     "price": "155 EUR"
+    },
+    {
+     "name": "Visit to Arctic Snow Hotel & Castle (afternoon)",
+     "price": "85 EUR"
+    },
+    {
+     "name": "Visit to Arctic Snow Hotel & Castle (morning)",
+     "price": "85 EUR"
+    },
+    {
+     "name": "Visit to Arctic Snow Hotel & Castle with Dinner in Ice Restaurant",
+     "price": "165 EUR"
+    },
+    {
+     "name": "Visit to Arctic Snow Hotel & Castle with Dinner in Lappish Kota Restaurant",
+     "price": "145 EUR"
+    },
+    {
+     "name": "Excursion to Santa Claus Village and Santa Park, Rovaniemi",
+     "price": "145 EUR"
+    },
+    {
+     "name": "Excursion to Santa Claus Village, Rovaniemi",
+     "price": "85 EUR"
+    },
+    {
+     "name": "Finnish Christmas with Santa Claus (Private), Rovaniemi",
+     "price": "390 EUR"
+    }
+   ],
+   "hours": "Open daily Dec 25 – Mar 31, subject to construction completion.",
+   "phone": "+358 400 514 530",
+   "email": "incoming@gostg.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Scandinavian Travel Group",
+     "sourceUrl": "https://gostg.fi/",
+     "readAt": "2026-12-04T12:46:37.716Z"
+    },
+    {
+     "about": "town",
+     "value": "Levi",
+     "sourceUrl": "https://gostg.fi/",
+     "readAt": "2026-12-04T12:46:37.716Z"
+    },
+    {
+     "about": "hours",
+     "value": "Open daily Dec 25 – Mar 31, subject to construction completion.",
+     "sourceUrl": "https://gostg.fi/catalog/product/1239799/",
+     "readAt": "2026-12-04T12:46:37.716Z"
+    },
+    {
+     "about": "area",
+     "value": "Levi",
+     "sourceUrl": "https://gostg.fi/",
+     "readAt": "2026-12-04T12:46:37.716Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 400 514 530",
+     "sourceUrl": "https://gostg.fi/",
+     "readAt": "2026-12-04T12:46:37.716Z"
+    },
+    {
+     "about": "email",
+     "value": "incoming@gostg.fi",
+     "sourceUrl": "https://gostg.fi/",
+     "readAt": "2026-12-04T12:46:37.716Z"
+    },
+    {
+     "about": "offer",
+     "value": "Levi Fells E-Fatbike Tour, 2-3 hours, 115 EUR",
+     "sourceUrl": "https://gostg.fi/",
+     "readAt": "2026-12-04T12:46:37.716Z"
+    },
+    {
+     "about": "offer",
+     "value": "Hiking trip by foot to mountainside & picnic, Levi, 110 EUR",
+     "sourceUrl": "https://gostg.fi/",
+     "readAt": "2026-12-04T12:46:37.716Z"
+    },
+    {
+     "about": "offer",
+     "value": "Reindeer Search by E-Fatbike with Wilderness Hut Lunch, Levi, 220 EUR",
+     "sourceUrl": "https://gostg.fi/",
+     "readAt": "2026-12-04T12:46:37.716Z"
+    },
+    {
+     "about": "offer",
+     "value": "Foraging trip for berries and mushrooms, Levi, 90 EUR",
+     "sourceUrl": "https://gostg.fi/",
+     "readAt": "2026-12-04T12:46:37.716Z"
+    },
+    {
+     "about": "offer",
+     "value": "Levi Wilderness E-Fatbike Tour with Campfire, 3-4 hrs, 155 EUR",
+     "sourceUrl": "https://gostg.fi/",
+     "readAt": "2026-12-04T12:46:37.716Z"
+    },
+    {
+     "about": "offer",
+     "value": "Visit to Arctic Snow Hotel & Castle (afternoon), 85 EUR",
+     "sourceUrl": "https://gostg.fi/catalog/activities/snow_hotels_castles/rovaniemi_lapland_finland_snowhotels/",
+     "readAt": "2026-12-04T12:46:37.716Z"
+    },
+    {
+     "about": "offer",
+     "value": "Visit to Arctic Snow Hotel & Castle (morning), 85 EUR",
+     "sourceUrl": "https://gostg.fi/catalog/activities/snow_hotels_castles/rovaniemi_lapland_finland_snowhotels/",
+     "readAt": "2026-12-04T12:46:37.716Z"
+    },
+    {
+     "about": "offer",
+     "value": "Visit to Arctic Snow Hotel & Castle with Dinner in Ice Restaurant, 165 EUR",
+     "sourceUrl": "https://gostg.fi/catalog/activities/snow_hotels_castles/rovaniemi_lapland_finland_snowhotels/",
+     "readAt": "2026-12-04T12:46:37.716Z"
+    },
+    {
+     "about": "offer",
+     "value": "Visit to Arctic Snow Hotel & Castle with Dinner in Lappish Kota Restaurant, 145 EUR",
+     "sourceUrl": "https://gostg.fi/catalog/activities/snow_hotels_castles/rovaniemi_lapland_finland_snowhotels/",
+     "readAt": "2026-12-04T12:46:37.716Z"
+    },
+    {
+     "about": "offer",
+     "value": "Excursion to Santa Claus Village and Santa Park, Rovaniemi, 145 EUR",
+     "sourceUrl": "https://gostg.fi/catalog/activities/santa_claus/rovaniemi_finland_lapland_activities_santaclaus/",
+     "readAt": "2026-12-04T12:46:37.716Z"
+    },
+    {
+     "about": "offer",
+     "value": "Excursion to Santa Claus Village, Rovaniemi, 85 EUR",
+     "sourceUrl": "https://gostg.fi/catalog/activities/santa_claus/rovaniemi_finland_lapland_activities_santaclaus/",
+     "readAt": "2026-12-04T12:46:37.716Z"
+    },
+    {
+     "about": "offer",
+     "value": "Finnish Christmas with Santa Claus (Private), Rovaniemi, 390 EUR",
+     "sourceUrl": "https://gostg.fi/catalog/activities/santa_claus/rovaniemi_finland_lapland_activities_santaclaus/",
+     "readAt": "2026-12-04T12:46:37.716Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: The easier way to plan your snow and ice adventure in Rovaniemi is to book online.",
+     "sourceUrl": "https://gostg.fi/catalog/activities/snow_hotels_castles/rovaniemi_lapland_finland_snowhotels/",
+     "readAt": "2026-12-04T12:46:37.716Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "We will charge a cancellation fee of 100% if booking is cancelled 30 days or less before the event",
+     "sourceUrl": "https://gostg.fi/catalog/product/1239799/",
+     "readAt": "2026-12-04T12:46:37.716Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://gostg.fi/favicon.ico",
+     "sourceUrl": "https://gostg.fi/",
+     "readAt": "2026-12-04T12:46:37.716Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "husky safari Levi",
+   "reindeer farm visit Levi",
+   "ice fishing snowshoe fatbike tour Levi"
+  ],
+  "readAt": "2026-12-04T12:46:30.859Z"
+ },
+ "northern-lights-tour.com": {
+  "dropped": "its pages do not mention Levi or Kittilä",
+  "foundBy": [
+   "northern lights tour Levi"
+  ],
+  "readAt": "2026-12-04T12:46:36.319Z"
+ },
+ "jukitours.com": {
+  "door": {
+   "id": "door-jukitours-com",
+   "name": "Juki Tours",
+   "town": "Levi",
+   "website": "https://jukitours.com",
+   "offers": [
+    {
+     "name": "Aurora Hunting Expedition",
+     "price": "€170 per person"
+    },
+    {
+     "name": "Private tour",
+     "price": "999€"
+    },
+    {
+     "name": "The Aurora Dream in Levi",
+     "price": "From €2950 per person"
+    },
+    {
+     "name": "Nature & Silence",
+     "price": "From €3600 per person"
+    },
+    {
+     "name": "Family Adventure",
+     "price": "From €4100 per person"
+    },
+    {
+     "name": "Levi High End",
+     "price": "From €11950 per person"
+    },
+    {
+     "name": "Arctic Capital",
+     "price": "From €3400 per person"
+    },
+    {
+     "name": "Invisible Forest Retreat",
+     "price": "From €2200 per person"
+    },
+    {
+     "name": "Pyhä Wilderness Retreat",
+     "price": "From €1700 per person"
+    },
+    {
+     "name": "Land of the Sámi",
+     "price": "From €1800 per person"
+    },
+    {
+     "name": "Arctic Animals & Auroras",
+     "price": "From €2050 per person"
+    },
+    {
+     "name": "Ylläs Aurora Escape",
+     "price": "From €1700 per person"
+    }
+   ],
+   "phone": "+358 45 651 8054",
+   "email": "info@jukitours.com",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Juki Tours",
+     "sourceUrl": "https://jukitours.com/",
+     "readAt": "2026-12-04T12:46:42.012Z"
+    },
+    {
+     "about": "town",
+     "value": "Levi",
+     "sourceUrl": "https://jukitours.com/northern-lights-tours-levi",
+     "readAt": "2026-12-04T12:46:42.012Z"
+    },
+    {
+     "about": "area",
+     "value": "Levi, Rovaniemi, Inari and beyond",
+     "sourceUrl": "https://jukitours.com/",
+     "readAt": "2026-12-04T12:46:42.012Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 45 651 8054",
+     "sourceUrl": "https://jukitours.com/northern-lights-tours-levi",
+     "readAt": "2026-12-04T12:46:42.012Z"
+    },
+    {
+     "about": "email",
+     "value": "info@jukitours.com",
+     "sourceUrl": "https://jukitours.com/contact-us/",
+     "readAt": "2026-12-04T12:46:42.012Z"
+    },
+    {
+     "about": "offer",
+     "value": "Aurora Hunting Expedition, €170 per person",
+     "sourceUrl": "https://jukitours.com/northern-lights-tours-levi",
+     "readAt": "2026-12-04T12:46:42.012Z"
+    },
+    {
+     "about": "offer",
+     "value": "Private tour, 999€",
+     "sourceUrl": "https://jukitours.com/northern-lights-tours-levi",
+     "readAt": "2026-12-04T12:46:42.012Z"
+    },
+    {
+     "about": "offer",
+     "value": "The Aurora Dream in Levi, From €2950 per person",
+     "sourceUrl": "https://jukitours.com/levi-lapland-holiday-packages/",
+     "readAt": "2026-12-04T12:46:42.012Z"
+    },
+    {
+     "about": "offer",
+     "value": "Nature & Silence, From €3600 per person",
+     "sourceUrl": "https://jukitours.com/levi-lapland-holiday-packages/",
+     "readAt": "2026-12-04T12:46:42.012Z"
+    },
+    {
+     "about": "offer",
+     "value": "Family Adventure, From €4100 per person",
+     "sourceUrl": "https://jukitours.com/levi-lapland-holiday-packages/",
+     "readAt": "2026-12-04T12:46:42.012Z"
+    },
+    {
+     "about": "offer",
+     "value": "Levi High End, From €11950 per person",
+     "sourceUrl": "https://jukitours.com/levi-lapland-holiday-packages/",
+     "readAt": "2026-12-04T12:46:42.012Z"
+    },
+    {
+     "about": "offer",
+     "value": "Arctic Capital, From €3400 per person",
+     "sourceUrl": "https://jukitours.com/levi-lapland-holiday-packages/",
+     "readAt": "2026-12-04T12:46:42.012Z"
+    },
+    {
+     "about": "offer",
+     "value": "Invisible Forest Retreat, From €2200 per person",
+     "sourceUrl": "https://jukitours.com/levi-lapland-holiday-packages/",
+     "readAt": "2026-12-04T12:46:42.012Z"
+    },
+    {
+     "about": "offer",
+     "value": "Pyhä Wilderness Retreat, From €1700 per person",
+     "sourceUrl": "https://jukitours.com/levi-lapland-holiday-packages/",
+     "readAt": "2026-12-04T12:46:42.012Z"
+    },
+    {
+     "about": "offer",
+     "value": "Land of the Sámi, From €1800 per person",
+     "sourceUrl": "https://jukitours.com/levi-lapland-holiday-packages/",
+     "readAt": "2026-12-04T12:46:42.012Z"
+    },
+    {
+     "about": "offer",
+     "value": "Arctic Animals & Auroras, From €2050 per person",
+     "sourceUrl": "https://jukitours.com/levi-lapland-holiday-packages/",
+     "readAt": "2026-12-04T12:46:42.012Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ylläs Aurora Escape, From €1700 per person",
+     "sourceUrl": "https://jukitours.com/levi-lapland-holiday-packages/",
+     "readAt": "2026-12-04T12:46:42.012Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Book online now.",
+     "sourceUrl": "https://jukitours.com/northern-lights-tours-levi",
+     "readAt": "2026-12-04T12:46:42.012Z"
+    },
+    {
+     "about": "payment",
+     "value": "Book your holiday now with only 20% deposit.",
+     "sourceUrl": "https://jukitours.com/levi-lapland-holiday-packages/",
+     "readAt": "2026-12-04T12:46:42.012Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://jukitours.com/favicon.ico",
+     "sourceUrl": "https://jukitours.com/",
+     "readAt": "2026-12-04T12:46:42.012Z"
+    },
+    {
+     "about": "image",
+     "value": "https://jukitours.com/wp-content/uploads/2026/03/aurora-tour-main-photo.webp",
+     "sourceUrl": "https://jukitours.com/",
+     "readAt": "2026-12-04T12:46:42.012Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "northern lights tour Levi"
+  ],
+  "readAt": "2026-12-04T12:46:37.718Z"
+ },
+ "northernlights.travel": {
+  "dropped": "no phone or email on its pages",
+  "foundBy": [
+   "northern lights tour Levi"
+  ],
+  "readAt": "2026-12-04T12:46:40.076Z"
+ },
+ "beyondarctic.com": {
+  "door": {
+   "id": "door-beyondarctic-com",
+   "name": "Beyond Arctic",
+   "town": "Rovaniemi",
+   "website": "https://beyondarctic.com",
+   "offers": [
+    {
+     "name": "Authentic Reindeer Farm Experience"
+    },
+    {
+     "name": "Riisitunturi National Park Adventure"
+    },
+    {
+     "name": "Ice Fishing on a Frozen Lake"
+    },
+    {
+     "name": "Ranua Wildlife Park Photography Tour"
+    },
+    {
+     "name": "Photoshoot in Nature Location"
+    },
+    {
+     "name": "Backcountry Skiing Adventure"
+    },
+    {
+     "name": "Arctic Waters Fishing Adventure",
+     "price": "145 € / adult"
+    },
+    {
+     "name": "Korouoma Frozen Waterfalls Adventure"
+    },
+    {
+     "name": "Wilderness Snowshoe Adventure"
+    },
+    {
+     "name": "Arctic Family Nature Hike with Picnic"
+    },
+    {
+     "name": "Korouoma Canyon and Auttiköngäs Waterfalls Adventure"
+    },
+    {
+     "name": "Auttiköngäs Canyon and Waterfall Adventure"
+    }
+   ],
+   "hours": "1st June – 31st August",
+   "phone": "+358 50 323 1090",
+   "email": "contact@beyondarctic.com",
+   "bookingMethod": "email",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Beyond Arctic",
+     "sourceUrl": "https://beyondarctic.com/",
+     "readAt": "2026-12-04T12:46:43.297Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://beyondarctic.com/",
+     "readAt": "2026-12-04T12:46:43.297Z"
+    },
+    {
+     "about": "hours",
+     "value": "1st June – 31st August",
+     "sourceUrl": "https://beyondarctic.com/tour/arctic-waters-fishing-adventure/",
+     "readAt": "2026-12-04T12:46:43.297Z"
+    },
+    {
+     "about": "area",
+     "value": "Rovaniemi, Levi and Pyhä-Luosto",
+     "sourceUrl": "https://beyondarctic.com/",
+     "readAt": "2026-12-04T12:46:43.297Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 50 323 1090",
+     "sourceUrl": "https://beyondarctic.com/tour/arctic-waters-fishing-adventure/",
+     "readAt": "2026-12-04T12:46:43.297Z"
+    },
+    {
+     "about": "email",
+     "value": "contact@beyondarctic.com",
+     "sourceUrl": "https://beyondarctic.com/tour/arctic-waters-fishing-adventure/",
+     "readAt": "2026-12-04T12:46:43.297Z"
+    },
+    {
+     "about": "offer",
+     "value": "Authentic Reindeer Farm Experience",
+     "sourceUrl": "https://beyondarctic.com/tours/rovaniemi/",
+     "readAt": "2026-12-04T12:46:43.297Z"
+    },
+    {
+     "about": "offer",
+     "value": "Riisitunturi National Park Adventure",
+     "sourceUrl": "https://beyondarctic.com/tours/rovaniemi/",
+     "readAt": "2026-12-04T12:46:43.297Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ice Fishing on a Frozen Lake",
+     "sourceUrl": "https://beyondarctic.com/tours/rovaniemi/",
+     "readAt": "2026-12-04T12:46:43.297Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ranua Wildlife Park Photography Tour",
+     "sourceUrl": "https://beyondarctic.com/tours/rovaniemi/",
+     "readAt": "2026-12-04T12:46:43.297Z"
+    },
+    {
+     "about": "offer",
+     "value": "Photoshoot in Nature Location",
+     "sourceUrl": "https://beyondarctic.com/tours/rovaniemi/",
+     "readAt": "2026-12-04T12:46:43.297Z"
+    },
+    {
+     "about": "offer",
+     "value": "Backcountry Skiing Adventure",
+     "sourceUrl": "https://beyondarctic.com/tours/rovaniemi/",
+     "readAt": "2026-12-04T12:46:43.297Z"
+    },
+    {
+     "about": "offer",
+     "value": "Arctic Waters Fishing Adventure, 145 € / adult",
+     "sourceUrl": "https://beyondarctic.com/tour/arctic-waters-fishing-adventure/",
+     "readAt": "2026-12-04T12:46:43.297Z"
+    },
+    {
+     "about": "offer",
+     "value": "Korouoma Frozen Waterfalls Adventure",
+     "sourceUrl": "https://beyondarctic.com/tours/rovaniemi/nature/",
+     "readAt": "2026-12-04T12:46:43.297Z"
+    },
+    {
+     "about": "offer",
+     "value": "Wilderness Snowshoe Adventure",
+     "sourceUrl": "https://beyondarctic.com/tours/rovaniemi/nature/",
+     "readAt": "2026-12-04T12:46:43.297Z"
+    },
+    {
+     "about": "offer",
+     "value": "Arctic Family Nature Hike with Picnic",
+     "sourceUrl": "https://beyondarctic.com/tours/rovaniemi/nature/",
+     "readAt": "2026-12-04T12:46:43.297Z"
+    },
+    {
+     "about": "offer",
+     "value": "Korouoma Canyon and Auttiköngäs Waterfalls Adventure",
+     "sourceUrl": "https://beyondarctic.com/tours/rovaniemi/nature/",
+     "readAt": "2026-12-04T12:46:43.297Z"
+    },
+    {
+     "about": "offer",
+     "value": "Auttiköngäs Canyon and Waterfall Adventure",
+     "sourceUrl": "https://beyondarctic.com/tours/rovaniemi/nature/",
+     "readAt": "2026-12-04T12:46:43.297Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "email: Request a booking by email at contact@beyondarctic.com or by phone at +358 50 323 1090.",
+     "sourceUrl": "https://beyondarctic.com/tour/arctic-waters-fishing-adventure/",
+     "readAt": "2026-12-04T12:46:43.297Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://beyondarctic.com/favicon.ico",
+     "sourceUrl": "https://beyondarctic.com/",
+     "readAt": "2026-12-04T12:46:43.297Z"
+    },
+    {
+     "about": "image",
+     "value": "https://beyondarctic.com/wp-content/themes/beyond-arctic/assets/img/hero-header-5.jpg",
+     "sourceUrl": "https://beyondarctic.com/",
+     "readAt": "2026-12-04T12:46:43.297Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "snowmobile safari Levi",
+   "northern lights tour Levi"
+  ],
+  "readAt": "2026-12-04T12:46:35.206Z"
+ },
+ "paalulla.com": {
+  "door": {
+   "id": "door-paalulla-com",
+   "name": "Taxi Service",
+   "town": "Kittilä",
+   "website": "https://paalulla.com",
+   "offers": [
+    {
+     "name": "Lähtömaksu 06:00-22:00 :",
+     "price": "10€"
+    },
+    {
+     "name": "22:00-06:00 :",
+     "price": "12€"
+    },
+    {
+     "name": "Ajomatka (1–4 henkilöä):",
+     "price": "1.80€/km"
+    },
+    {
+     "name": "Aika:",
+     "price": "1.30€/min"
+    },
+    {
+     "name": "Ennakkotilauslisä:",
+     "price": "8€"
+    },
+    {
+     "name": "Lentokenttälisä:",
+     "price": "4€"
+    },
+    {
+     "name": "Matkatavaralisä:",
+     "price": "4€"
+    }
+   ],
+   "phone": "+358 50 312 2421",
+   "email": "info@paalulla.com",
+   "bookingMethod": "phone",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Taxi Service",
+     "sourceUrl": "https://www.paalulla.com/",
+     "readAt": "2026-12-04T12:46:48.068Z"
+    },
+    {
+     "about": "town",
+     "value": "Kittilä",
+     "sourceUrl": "https://www.paalulla.com/",
+     "readAt": "2026-12-04T12:46:48.068Z"
+    },
+    {
+     "about": "area",
+     "value": "Levi / Kittilä",
+     "sourceUrl": "https://www.paalulla.com/",
+     "readAt": "2026-12-04T12:46:48.068Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 50 312 2421",
+     "sourceUrl": "https://www.paalulla.com/",
+     "readAt": "2026-12-04T12:46:48.068Z"
+    },
+    {
+     "about": "email",
+     "value": "info@paalulla.com",
+     "sourceUrl": "https://www.paalulla.com/",
+     "readAt": "2026-12-04T12:46:48.068Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lähtömaksu 06:00-22:00 :, 10€",
+     "sourceUrl": "https://www.paalulla.com/hinnasto",
+     "readAt": "2026-12-04T12:46:48.068Z"
+    },
+    {
+     "about": "offer",
+     "value": "22:00-06:00 :, 12€",
+     "sourceUrl": "https://www.paalulla.com/hinnasto",
+     "readAt": "2026-12-04T12:46:48.068Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ajomatka (1–4 henkilöä):, 1.80€/km",
+     "sourceUrl": "https://www.paalulla.com/hinnasto",
+     "readAt": "2026-12-04T12:46:48.068Z"
+    },
+    {
+     "about": "offer",
+     "value": "Aika:, 1.30€/min",
+     "sourceUrl": "https://www.paalulla.com/hinnasto",
+     "readAt": "2026-12-04T12:46:48.068Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ennakkotilauslisä:, 8€",
+     "sourceUrl": "https://www.paalulla.com/hinnasto",
+     "readAt": "2026-12-04T12:46:48.068Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lentokenttälisä:, 4€",
+     "sourceUrl": "https://www.paalulla.com/hinnasto",
+     "readAt": "2026-12-04T12:46:48.068Z"
+    },
+    {
+     "about": "offer",
+     "value": "Matkatavaralisä:, 4€",
+     "sourceUrl": "https://www.paalulla.com/hinnasto",
+     "readAt": "2026-12-04T12:46:48.068Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "phone: Book easily by phone, WhatsApp or email",
+     "sourceUrl": "https://www.paalulla.com/",
+     "readAt": "2026-12-04T12:46:48.068Z"
+    },
+    {
+     "about": "payment",
+     "value": "Maksutavat: Käteinen, pankki- ja luottokortit.",
+     "sourceUrl": "https://www.paalulla.com/hinnasto",
+     "readAt": "2026-12-04T12:46:48.068Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://www.paalulla.com/favicon.ico",
+     "sourceUrl": "https://www.paalulla.com/",
+     "readAt": "2026-12-04T12:46:48.068Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "taxi airport transfer Levi"
+  ],
+  "readAt": "2026-12-04T12:46:43.301Z"
+ },
+ "beyondarctic.voog.com": {
+  "door": {
+   "id": "door-beyondarctic-voog-com",
+   "name": "Beyond Arctic",
+   "town": "Rovaniemi",
+   "website": "https://beyondarctic.voog.com",
+   "offers": [
+    {
+     "name": "The Best and Original Northern Lights Experience with Pro Photographer"
+    },
+    {
+     "name": "Authentic Reindeer Farm Experience"
+    },
+    {
+     "name": "Local Husky Experience with Sled Ride and Photographer"
+    },
+    {
+     "name": "Korouoma Frozen Waterfalls Adventure"
+    },
+    {
+     "name": "Private Northern Lights Experience with Pro Photographer"
+    },
+    {
+     "name": "Riisitunturi National Park Adventure"
+    },
+    {
+     "name": "Ice Fishing on a Frozen Lake"
+    },
+    {
+     "name": "Ranua Wildlife Park Photography Tour"
+    },
+    {
+     "name": "Photoshoot in Nature Location"
+    },
+    {
+     "name": "Autumn Husky Experience with Cart Ride and Photographer"
+    },
+    {
+     "name": "Backcountry Skiing Adventure"
+    },
+    {
+     "name": "Family Husky Adventure with 6–10 km Sled Ride"
+    }
+   ],
+   "hours": "1st June – 31st August",
+   "phone": "+358 50 323 1090",
+   "email": "contact@beyondarctic.com",
+   "bookingMethod": "email",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Beyond Arctic",
+     "sourceUrl": "https://beyondarctic.com/",
+     "readAt": "2026-12-04T12:46:49.682Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://beyondarctic.com/",
+     "readAt": "2026-12-04T12:46:49.682Z"
+    },
+    {
+     "about": "hours",
+     "value": "1st June – 31st August",
+     "sourceUrl": "https://beyondarctic.voog.com/tours-and-adventures/summer-and-autumn-tours/arctic-waters-fishing-adventure",
+     "readAt": "2026-12-04T12:46:49.682Z"
+    },
+    {
+     "about": "area",
+     "value": "Rovaniemi, Levi and Pyhä-Luosto area",
+     "sourceUrl": "https://beyondarctic.com/",
+     "readAt": "2026-12-04T12:46:49.682Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 50 323 1090",
+     "sourceUrl": "https://beyondarctic.voog.com/tours-and-adventures/summer-and-autumn-tours/arctic-waters-fishing-adventure",
+     "readAt": "2026-12-04T12:46:49.682Z"
+    },
+    {
+     "about": "email",
+     "value": "contact@beyondarctic.com",
+     "sourceUrl": "https://beyondarctic.voog.com/tours-and-adventures/summer-and-autumn-tours/arctic-waters-fishing-adventure",
+     "readAt": "2026-12-04T12:46:49.682Z"
+    },
+    {
+     "about": "offer",
+     "value": "The Best and Original Northern Lights Experience with Pro Photographer",
+     "sourceUrl": "https://beyondarctic.com/tours/rovaniemi/",
+     "readAt": "2026-12-04T12:46:49.682Z"
+    },
+    {
+     "about": "offer",
+     "value": "Authentic Reindeer Farm Experience",
+     "sourceUrl": "https://beyondarctic.com/tours/rovaniemi/",
+     "readAt": "2026-12-04T12:46:49.682Z"
+    },
+    {
+     "about": "offer",
+     "value": "Local Husky Experience with Sled Ride and Photographer",
+     "sourceUrl": "https://beyondarctic.com/tours/rovaniemi/",
+     "readAt": "2026-12-04T12:46:49.682Z"
+    },
+    {
+     "about": "offer",
+     "value": "Korouoma Frozen Waterfalls Adventure",
+     "sourceUrl": "https://beyondarctic.com/tours/rovaniemi/",
+     "readAt": "2026-12-04T12:46:49.682Z"
+    },
+    {
+     "about": "offer",
+     "value": "Private Northern Lights Experience with Pro Photographer",
+     "sourceUrl": "https://beyondarctic.com/tours/rovaniemi/",
+     "readAt": "2026-12-04T12:46:49.682Z"
+    },
+    {
+     "about": "offer",
+     "value": "Riisitunturi National Park Adventure",
+     "sourceUrl": "https://beyondarctic.com/tours/rovaniemi/",
+     "readAt": "2026-12-04T12:46:49.682Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ice Fishing on a Frozen Lake",
+     "sourceUrl": "https://beyondarctic.com/tours/rovaniemi/",
+     "readAt": "2026-12-04T12:46:49.682Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ranua Wildlife Park Photography Tour",
+     "sourceUrl": "https://beyondarctic.com/tours/rovaniemi/",
+     "readAt": "2026-12-04T12:46:49.682Z"
+    },
+    {
+     "about": "offer",
+     "value": "Photoshoot in Nature Location",
+     "sourceUrl": "https://beyondarctic.com/tours/rovaniemi/",
+     "readAt": "2026-12-04T12:46:49.682Z"
+    },
+    {
+     "about": "offer",
+     "value": "Autumn Husky Experience with Cart Ride and Photographer",
+     "sourceUrl": "https://beyondarctic.com/tours/rovaniemi/",
+     "readAt": "2026-12-04T12:46:49.682Z"
+    },
+    {
+     "about": "offer",
+     "value": "Backcountry Skiing Adventure",
+     "sourceUrl": "https://beyondarctic.com/tours/rovaniemi/",
+     "readAt": "2026-12-04T12:46:49.682Z"
+    },
+    {
+     "about": "offer",
+     "value": "Family Husky Adventure with 6–10 km Sled Ride",
+     "sourceUrl": "https://beyondarctic.com/tours/rovaniemi/",
+     "readAt": "2026-12-04T12:46:49.682Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "email: PLEASE CONTACT US FOR a BOOKING REQUEST:",
+     "sourceUrl": "https://beyondarctic.voog.com/tours-and-adventures/summer-and-autumn-tours/arctic-waters-fishing-adventure",
+     "readAt": "2026-12-04T12:46:49.682Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://beyondarctic.com/favicon.ico",
+     "sourceUrl": "https://beyondarctic.com/",
+     "readAt": "2026-12-04T12:46:49.682Z"
+    },
+    {
+     "about": "image",
+     "value": "https://beyondarctic.com/wp-content/themes/beyond-arctic/assets/img/hero-header-5.jpg",
+     "sourceUrl": "https://beyondarctic.com/",
+     "readAt": "2026-12-04T12:46:49.682Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "ice fishing snowshoe fatbike tour Levi"
+  ],
+  "readAt": "2026-12-04T12:46:42.014Z"
+ },
+ "laplandsafaris.com": {
+  "door": {
+   "id": "door-laplandsafaris-com",
+   "name": "Lapland Safaris",
+   "town": "Rovaniemi",
+   "website": "https://laplandsafaris.com",
+   "offers": [
+    {
+     "name": "Husky and Reindeer tours"
+    },
+    {
+     "name": "Northern lights hunting"
+    },
+    {
+     "name": "Iltaretki Lumikylään (Levi)",
+     "price": "Alk.108 €"
+    },
+    {
+     "name": "Illallinen lumikylässä (Levi)",
+     "price": "Alk.183 €"
+    },
+    {
+     "name": "Retki lumikylään (Levi)",
+     "price": "Alk.102 €"
+    },
+    {
+     "name": "Retki liukulumikengillä (Levi)",
+     "price": "Alk.115 €"
+    },
+    {
+     "name": "Pilkkisafari (Levi)",
+     "price": "Alk.215 €"
+    },
+    {
+     "name": "Kelkkasafari porotilalle (Levi)",
+     "price": "Alk.183 €215 €"
+    },
+    {
+     "name": "Huskysafari 10 km (Levi)",
+     "price": "Alk.247 €"
+    },
+    {
+     "name": "Retki porotilalle (Levi)",
+     "price": "Alk.159 €"
+    },
+    {
+     "name": "Revontulisafari kelkoilla PE-SU (Levi)",
+     "price": "Alk.146 €182 €"
+    },
+    {
+     "name": "Revontuliretki lumikengillä (Levi)",
+     "price": "Alk.81 €101 €"
+    }
+   ],
+   "hours": "23.11.2026 - 4.4.2027\n- Toimisto; Ma-Su 8-18 (poikkeus 24.12. klo 8-16)\n- Puhelinlinjat: Ma-Su 8-21 (poikkeus 31.12. klo 8-22)",
+   "phone": "tel:+358 16 33 11 200",
+   "email": "info@laplandsafaris.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lapland Safaris",
+     "sourceUrl": "https://www.laplandsafaris.com/en",
+     "readAt": "2026-12-04T12:46:49.979Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://www.laplandsafaris.com/en",
+     "readAt": "2026-12-04T12:46:49.979Z"
+    },
+    {
+     "about": "hours",
+     "value": "23.11.2026 - 4.4.2027\n- Toimisto; Ma-Su 8-18 (poikkeus 24.12. klo 8-16)\n- Puhelinlinjat: Ma-Su 8-21 (poikkeus 31.12. klo 8-22)",
+     "sourceUrl": "https://www.laplandsafaris.com/fi/about-us/contact-us",
+     "readAt": "2026-12-04T12:46:49.979Z"
+    },
+    {
+     "about": "area",
+     "value": "Rovaniemi, Levi, Ylläs, Luosto and Saariselkä",
+     "sourceUrl": "https://www.laplandsafaris.com/en",
+     "readAt": "2026-12-04T12:46:49.979Z"
+    },
+    {
+     "about": "phone",
+     "value": "tel:+358 16 33 11 200",
+     "sourceUrl": "https://www.laplandsafaris.com/fi/about-us/contact-us",
+     "readAt": "2026-12-04T12:46:49.979Z"
+    },
+    {
+     "about": "email",
+     "value": "info@laplandsafaris.fi",
+     "sourceUrl": "https://www.laplandsafaris.com/fi/about-us/contact-us",
+     "readAt": "2026-12-04T12:46:49.979Z"
+    },
+    {
+     "about": "offer",
+     "value": "Husky and Reindeer tours",
+     "sourceUrl": "https://www.laplandsafaris.com/en",
+     "readAt": "2026-12-04T12:46:49.979Z"
+    },
+    {
+     "about": "offer",
+     "value": "Northern lights hunting",
+     "sourceUrl": "https://www.laplandsafaris.com/en",
+     "readAt": "2026-12-04T12:46:49.979Z"
+    },
+    {
+     "about": "offer",
+     "value": "Iltaretki Lumikylään (Levi), Alk.108 €",
+     "sourceUrl": "https://www.laplandsafaris.com/fi/activity-search/levi?start-date=2026-12-03&end-date=2026-12-31",
+     "readAt": "2026-12-04T12:46:49.979Z"
+    },
+    {
+     "about": "offer",
+     "value": "Illallinen lumikylässä (Levi), Alk.183 €",
+     "sourceUrl": "https://www.laplandsafaris.com/fi/activity-search/levi?start-date=2026-12-03&end-date=2026-12-31",
+     "readAt": "2026-12-04T12:46:49.979Z"
+    },
+    {
+     "about": "offer",
+     "value": "Retki lumikylään (Levi), Alk.102 €",
+     "sourceUrl": "https://www.laplandsafaris.com/fi/activity-search/levi?start-date=2026-12-03&end-date=2026-12-31",
+     "readAt": "2026-12-04T12:46:49.979Z"
+    },
+    {
+     "about": "offer",
+     "value": "Retki liukulumikengillä (Levi), Alk.115 €",
+     "sourceUrl": "https://www.laplandsafaris.com/fi/activity-search/levi?start-date=2026-12-03&end-date=2026-12-31",
+     "readAt": "2026-12-04T12:46:49.979Z"
+    },
+    {
+     "about": "offer",
+     "value": "Pilkkisafari (Levi), Alk.215 €",
+     "sourceUrl": "https://www.laplandsafaris.com/fi/activity-search/levi?start-date=2026-12-03&end-date=2026-12-31",
+     "readAt": "2026-12-04T12:46:49.979Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kelkkasafari porotilalle (Levi), Alk.183 €215 €",
+     "sourceUrl": "https://www.laplandsafaris.com/fi/activity-search/levi?start-date=2026-12-03&end-date=2026-12-31",
+     "readAt": "2026-12-04T12:46:49.979Z"
+    },
+    {
+     "about": "offer",
+     "value": "Huskysafari 10 km (Levi), Alk.247 €",
+     "sourceUrl": "https://www.laplandsafaris.com/fi/activity-search/levi?start-date=2026-12-03&end-date=2026-12-31",
+     "readAt": "2026-12-04T12:46:49.979Z"
+    },
+    {
+     "about": "offer",
+     "value": "Retki porotilalle (Levi), Alk.159 €",
+     "sourceUrl": "https://www.laplandsafaris.com/fi/activity-search/levi?start-date=2026-12-03&end-date=2026-12-31",
+     "readAt": "2026-12-04T12:46:49.979Z"
+    },
+    {
+     "about": "offer",
+     "value": "Revontulisafari kelkoilla PE-SU (Levi), Alk.146 €182 €",
+     "sourceUrl": "https://www.laplandsafaris.com/fi/activity-search/levi?start-date=2026-12-03&end-date=2026-12-31",
+     "readAt": "2026-12-04T12:46:49.979Z"
+    },
+    {
+     "about": "offer",
+     "value": "Revontuliretki lumikengillä (Levi), Alk.81 €101 €",
+     "sourceUrl": "https://www.laplandsafaris.com/fi/activity-search/levi?start-date=2026-12-03&end-date=2026-12-31",
+     "readAt": "2026-12-04T12:46:49.979Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online",
+     "sourceUrl": "https://www.laplandsafaris.com/en/terms-and-conditions/booking-terms",
+     "readAt": "2026-12-04T12:46:49.979Z"
+    },
+    {
+     "about": "payment",
+     "value": "Payment options will be presented in our webstore, or in case of reservations made on the spot, during the booking process.",
+     "sourceUrl": "https://www.laplandsafaris.com/en/terms-and-conditions/booking-terms",
+     "readAt": "2026-12-04T12:46:49.979Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "- 72 hours or more before the excursion departure: cancellation fee 25,00 eur\n- 71 hours or less before the excursion departure or no show: 100% of the value of the Order Confirmation",
+     "sourceUrl": "https://www.laplandsafaris.com/en/terms-and-conditions/booking-terms",
+     "readAt": "2026-12-04T12:46:49.979Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://www.laplandsafaris.com/favicon.ico",
+     "sourceUrl": "https://www.laplandsafaris.com/en",
+     "readAt": "2026-12-04T12:46:49.979Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2010, status active. Business ID 2320997-4",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2320997-4",
+     "readAt": "2026-12-04T12:46:50.131Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "ice fishing snowshoe fatbike tour Levi"
+  ],
+  "readAt": "2026-12-04T12:46:42.353Z"
+ },
+ "levintaksi.fi": {
+  "door": {
+   "id": "door-levintaksi-fi",
+   "name": "Levin Taksikuljetus",
+   "town": "Levi",
+   "website": "https://levintaksi.fi",
+   "offers": [
+    {
+     "name": "Aloitusmaksu"
+    },
+    {
+     "name": "1-4 hlöä",
+     "price": "1,60 €/km"
+    },
+    {
+     "name": "5-8 hlöä",
+     "price": "2,00 €/km"
+    },
+    {
+     "name": "+ aika",
+     "price": "0,95 €/min"
+    },
+    {
+     "name": "Odotustaksa",
+     "price": "57 €/h"
+    },
+    {
+     "name": "Ennakkotilauslisä",
+     "price": "8,00 €"
+    },
+    {
+     "name": "Tavaralisä",
+     "price": "3,80 €"
+    },
+    {
+     "name": "Etukäteen tilattavissa lasten turvaistuin",
+     "price": "10 €"
+    },
+    {
+     "name": "Lentokenttäkuljetus",
+     "price": "51 €"
+    },
+    {
+     "name": "Initial charge"
+    },
+    {
+     "name": "Travel fee 1-4 pers",
+     "price": "1,60 €/km"
+    },
+    {
+     "name": "Travel fee 5-8 pers",
+     "price": "2,00 €/km"
+    }
+   ],
+   "phone": "+358 400 407 704",
+   "email": "taksilevi@gmail.com",
+   "bookingMethod": "phone",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Levin Taksikuljetus",
+     "sourceUrl": "https://levintaksi.fi/",
+     "readAt": "2026-12-04T12:46:51.852Z"
+    },
+    {
+     "about": "town",
+     "value": "Levi",
+     "sourceUrl": "https://levintaksi.fi/",
+     "readAt": "2026-12-04T12:46:51.852Z"
+    },
+    {
+     "about": "area",
+     "value": "Levillä tai Lapissa",
+     "sourceUrl": "https://levintaksi.fi/",
+     "readAt": "2026-12-04T12:46:51.852Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 400 407 704",
+     "sourceUrl": "https://levintaksi.fi/",
+     "readAt": "2026-12-04T12:46:51.852Z"
+    },
+    {
+     "about": "email",
+     "value": "taksilevi@gmail.com",
+     "sourceUrl": "https://levintaksi.fi/",
+     "readAt": "2026-12-04T12:46:51.852Z"
+    },
+    {
+     "about": "offer",
+     "value": "Aloitusmaksu",
+     "sourceUrl": "https://levintaksi.fi/",
+     "readAt": "2026-12-04T12:46:51.852Z"
+    },
+    {
+     "about": "offer",
+     "value": "1-4 hlöä, 1,60 €/km",
+     "sourceUrl": "https://levintaksi.fi/",
+     "readAt": "2026-12-04T12:46:51.852Z"
+    },
+    {
+     "about": "offer",
+     "value": "5-8 hlöä, 2,00 €/km",
+     "sourceUrl": "https://levintaksi.fi/",
+     "readAt": "2026-12-04T12:46:51.852Z"
+    },
+    {
+     "about": "offer",
+     "value": "+ aika, 0,95 €/min",
+     "sourceUrl": "https://levintaksi.fi/",
+     "readAt": "2026-12-04T12:46:51.852Z"
+    },
+    {
+     "about": "offer",
+     "value": "Odotustaksa, 57 €/h",
+     "sourceUrl": "https://levintaksi.fi/",
+     "readAt": "2026-12-04T12:46:51.852Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ennakkotilauslisä, 8,00 €",
+     "sourceUrl": "https://levintaksi.fi/",
+     "readAt": "2026-12-04T12:46:51.852Z"
+    },
+    {
+     "about": "offer",
+     "value": "Tavaralisä, 3,80 €",
+     "sourceUrl": "https://levintaksi.fi/",
+     "readAt": "2026-12-04T12:46:51.852Z"
+    },
+    {
+     "about": "offer",
+     "value": "Etukäteen tilattavissa lasten turvaistuin, 10 €",
+     "sourceUrl": "https://levintaksi.fi/",
+     "readAt": "2026-12-04T12:46:51.852Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lentokenttäkuljetus, 51 €",
+     "sourceUrl": "https://levintaksi.fi/",
+     "readAt": "2026-12-04T12:46:51.852Z"
+    },
+    {
+     "about": "offer",
+     "value": "Initial charge",
+     "sourceUrl": "https://levintaksi.fi/?lang=en",
+     "readAt": "2026-12-04T12:46:51.852Z"
+    },
+    {
+     "about": "offer",
+     "value": "Travel fee 1-4 pers, 1,60 €/km",
+     "sourceUrl": "https://levintaksi.fi/?lang=en",
+     "readAt": "2026-12-04T12:46:51.852Z"
+    },
+    {
+     "about": "offer",
+     "value": "Travel fee 5-8 pers, 2,00 €/km",
+     "sourceUrl": "https://levintaksi.fi/?lang=en",
+     "readAt": "2026-12-04T12:46:51.852Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "phone: Mikäli haluat varata kyydin jo ennakkoon, ota yhteyttä sähköpostitse taksilevi@gmail.com tai puhelimitse +358 400 407 704.",
+     "sourceUrl": "https://levintaksi.fi/",
+     "readAt": "2026-12-04T12:46:51.852Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://levintaksi.fi/favicon.ico",
+     "sourceUrl": "https://levintaksi.fi/",
+     "readAt": "2026-12-04T12:46:51.852Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "taxi airport transfer Levi"
+  ],
+  "readAt": "2026-12-04T12:46:48.069Z"
+ },
+ "flf.fi": {
+  "dropped": "its pages do not mention Levi or Kittilä",
+  "foundBy": [
+   "taxi airport transfer Levi"
+  ],
+  "readAt": "2026-12-04T12:46:49.684Z"
+ },
+ "taxijessica.fi": {
+  "door": {
+   "id": "door-taxijessica-fi",
+   "name": "Taxi Jessica",
+   "town": "Hanko",
+   "website": "https://taxijessica.fi",
+   "offers": [
+    {
+     "name": "tilauskyyti"
+    },
+    {
+     "name": "sopimustaksi"
+    },
+    {
+     "name": "Kelataksi"
+    },
+    {
+     "name": "Biletaxi"
+    },
+    {
+     "name": "Levi-Tromssa, Norja-Levi",
+     "price": "120€ / henkilö / suunta"
+    },
+    {
+     "name": "Tilataksi",
+     "price": "60€"
+    },
+    {
+     "name": "Henkilöauto",
+     "price": "55€"
+    },
+    {
+     "name": "1-4 hlö",
+     "price": "11€+1,80€/km+1,40€/min"
+    },
+    {
+     "name": "Minimiveloitus 1-4 hlö",
+     "price": "15€"
+    },
+    {
+     "name": "5-8 hlö",
+     "price": "11€+2,20€/km+1,40€/min"
+    },
+    {
+     "name": "Minimiveloitus 5-8 hlö",
+     "price": "20€"
+    },
+    {
+     "name": "Ennakkovarausmaksu",
+     "price": "0€"
+    }
+   ],
+   "hours": "olemme tavoitettavissa kellon ympäri ja ympäri vuoden.",
+   "phone": "+358400610113",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Taxi Jessica",
+     "sourceUrl": "https://taxijessica.fi/",
+     "readAt": "2026-12-04T12:46:55.551Z"
+    },
+    {
+     "about": "town",
+     "value": "Hanko",
+     "sourceUrl": "https://taxijessica.fi/",
+     "readAt": "2026-12-04T12:46:55.551Z"
+    },
+    {
+     "about": "hours",
+     "value": "olemme tavoitettavissa kellon ympäri ja ympäri vuoden.",
+     "sourceUrl": "https://taxijessica.fi/taksipalvelut-kittila-levi/",
+     "readAt": "2026-12-04T12:46:55.551Z"
+    },
+    {
+     "about": "area",
+     "value": "Hangosta- Utsjoelle",
+     "sourceUrl": "https://taxijessica.fi/",
+     "readAt": "2026-12-04T12:46:55.551Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358400610113",
+     "sourceUrl": "https://taxijessica.fi/taksipalvelut-kittila-levi/",
+     "readAt": "2026-12-04T12:46:55.551Z"
+    },
+    {
+     "about": "offer",
+     "value": "tilauskyyti",
+     "sourceUrl": "https://taxijessica.fi/",
+     "readAt": "2026-12-04T12:46:55.551Z"
+    },
+    {
+     "about": "offer",
+     "value": "sopimustaksi",
+     "sourceUrl": "https://taxijessica.fi/",
+     "readAt": "2026-12-04T12:46:55.551Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kelataksi",
+     "sourceUrl": "https://taxijessica.fi/",
+     "readAt": "2026-12-04T12:46:55.551Z"
+    },
+    {
+     "about": "offer",
+     "value": "Biletaxi",
+     "sourceUrl": "https://taxijessica.fi/",
+     "readAt": "2026-12-04T12:46:55.551Z"
+    },
+    {
+     "about": "offer",
+     "value": "Levi-Tromssa, Norja-Levi, 120€ / henkilö / suunta",
+     "sourceUrl": "https://taxijessica.fi/taksipalvelut-kittila-levi/",
+     "readAt": "2026-12-04T12:46:55.551Z"
+    },
+    {
+     "about": "offer",
+     "value": "Tilataksi, 60€",
+     "sourceUrl": "https://taxijessica.fi/taksipalvelut-kittila-levi/",
+     "readAt": "2026-12-04T12:46:55.551Z"
+    },
+    {
+     "about": "offer",
+     "value": "Henkilöauto, 55€",
+     "sourceUrl": "https://taxijessica.fi/taksipalvelut-kittila-levi/",
+     "readAt": "2026-12-04T12:46:55.551Z"
+    },
+    {
+     "about": "offer",
+     "value": "1-4 hlö, 11€+1,80€/km+1,40€/min",
+     "sourceUrl": "https://taxijessica.fi/taksipalvelut-kittila-levi/",
+     "readAt": "2026-12-04T12:46:55.551Z"
+    },
+    {
+     "about": "offer",
+     "value": "Minimiveloitus 1-4 hlö, 15€",
+     "sourceUrl": "https://taxijessica.fi/taksipalvelut-kittila-levi/",
+     "readAt": "2026-12-04T12:46:55.551Z"
+    },
+    {
+     "about": "offer",
+     "value": "5-8 hlö, 11€+2,20€/km+1,40€/min",
+     "sourceUrl": "https://taxijessica.fi/taksipalvelut-kittila-levi/",
+     "readAt": "2026-12-04T12:46:55.551Z"
+    },
+    {
+     "about": "offer",
+     "value": "Minimiveloitus 5-8 hlö, 20€",
+     "sourceUrl": "https://taxijessica.fi/taksipalvelut-kittila-levi/",
+     "readAt": "2026-12-04T12:46:55.551Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ennakkovarausmaksu, 0€",
+     "sourceUrl": "https://taxijessica.fi/taksipalvelut-kittila-levi/",
+     "readAt": "2026-12-04T12:46:55.551Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Käytäthän sähköistä ennakkotilauspalveluamme.",
+     "sourceUrl": "https://taxijessica.fi/",
+     "readAt": "2026-12-04T12:46:55.551Z"
+    },
+    {
+     "about": "payment",
+     "value": "You can pay in the car with all the most common means of payment: cash, debit and credit cards",
+     "sourceUrl": "https://taxijessica.fi/en/taxi-services-kittila-levi/",
+     "readAt": "2026-12-04T12:46:55.551Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://taxijessica.fi/favicon.ico",
+     "sourceUrl": "https://taxijessica.fi/",
+     "readAt": "2026-12-04T12:46:55.551Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "taxi airport transfer Levi"
+  ],
+  "readAt": "2026-12-04T12:46:50.132Z"
+ },
+ "lahitaksi.fi": {
+  "dropped": "its pages do not mention Levi or Kittilä",
+  "foundBy": [
+   "taxi airport transfer Levi"
+  ],
+  "readAt": "2026-12-04T12:46:51.853Z"
+ },
+ "levifoxfires.com": {
+  "door": {
+   "id": "door-levifoxfires-com",
+   "name": "Foxfires",
+   "town": "Levi",
+   "website": "https://levifoxfires.com",
+   "offers": [
+    {
+     "name": "guesthouse rooms"
+    },
+    {
+     "name": "private cabins"
+    },
+    {
+     "name": "Arctic Spa"
+    },
+    {
+     "name": "Private Traditional Finnish Sauna Experience in Levi Lapland"
+    },
+    {
+     "name": "Winter guide to Levi Lapland"
+    },
+    {
+     "name": "Finn Spa"
+    },
+    {
+     "name": "Lux Spa"
+    },
+    {
+     "name": "Northern Lights"
+    },
+    {
+     "name": "Husky safari"
+    },
+    {
+     "name": "Reindeer experience"
+    },
+    {
+     "name": "Traditional Finnish sauna"
+    },
+    {
+     "name": "Alpine skiing"
+    }
+   ],
+   "phone": "+358401289182",
+   "email": "info@levifoxfires.com",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Foxfires",
+     "sourceUrl": "https://www.levifoxfires.com/",
+     "readAt": "2026-12-04T12:46:57.567Z"
+    },
+    {
+     "about": "town",
+     "value": "Levi",
+     "sourceUrl": "https://www.levifoxfires.com/termsandconditions",
+     "readAt": "2026-12-04T12:46:57.567Z"
+    },
+    {
+     "about": "area",
+     "value": "Levi Lapland",
+     "sourceUrl": "https://www.levifoxfires.com/levi-foxfires-sauna-hottub-fire",
+     "readAt": "2026-12-04T12:46:57.567Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358401289182",
+     "sourceUrl": "https://www.levifoxfires.com/termsandconditions",
+     "readAt": "2026-12-04T12:46:57.567Z"
+    },
+    {
+     "about": "email",
+     "value": "info@levifoxfires.com",
+     "sourceUrl": "https://www.levifoxfires.com/termsandconditions",
+     "readAt": "2026-12-04T12:46:57.567Z"
+    },
+    {
+     "about": "offer",
+     "value": "guesthouse rooms",
+     "sourceUrl": "https://www.levifoxfires.com/",
+     "readAt": "2026-12-04T12:46:57.567Z"
+    },
+    {
+     "about": "offer",
+     "value": "private cabins",
+     "sourceUrl": "https://www.levifoxfires.com/",
+     "readAt": "2026-12-04T12:46:57.567Z"
+    },
+    {
+     "about": "offer",
+     "value": "Arctic Spa",
+     "sourceUrl": "https://www.levifoxfires.com/",
+     "readAt": "2026-12-04T12:46:57.567Z"
+    },
+    {
+     "about": "offer",
+     "value": "Private Traditional Finnish Sauna Experience in Levi Lapland",
+     "sourceUrl": "https://www.levifoxfires.com/levi-foxfires-sauna-hottub-fire",
+     "readAt": "2026-12-04T12:46:57.567Z"
+    },
+    {
+     "about": "offer",
+     "value": "Winter guide to Levi Lapland",
+     "sourceUrl": "https://www.levifoxfires.com/faq",
+     "readAt": "2026-12-04T12:46:57.567Z"
+    },
+    {
+     "about": "offer",
+     "value": "Finn Spa",
+     "sourceUrl": "https://www.levifoxfires.com/faq",
+     "readAt": "2026-12-04T12:46:57.567Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lux Spa",
+     "sourceUrl": "https://www.levifoxfires.com/faq",
+     "readAt": "2026-12-04T12:46:57.567Z"
+    },
+    {
+     "about": "offer",
+     "value": "Northern Lights",
+     "sourceUrl": "https://www.levifoxfires.com/faq",
+     "readAt": "2026-12-04T12:46:57.567Z"
+    },
+    {
+     "about": "offer",
+     "value": "Husky safari",
+     "sourceUrl": "https://www.levifoxfires.com/faq",
+     "readAt": "2026-12-04T12:46:57.567Z"
+    },
+    {
+     "about": "offer",
+     "value": "Reindeer experience",
+     "sourceUrl": "https://www.levifoxfires.com/faq",
+     "readAt": "2026-12-04T12:46:57.567Z"
+    },
+    {
+     "about": "offer",
+     "value": "Traditional Finnish sauna",
+     "sourceUrl": "https://www.levifoxfires.com/faq",
+     "readAt": "2026-12-04T12:46:57.567Z"
+    },
+    {
+     "about": "offer",
+     "value": "Alpine skiing",
+     "sourceUrl": "https://www.levifoxfires.com/faq",
+     "readAt": "2026-12-04T12:46:57.567Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: You can book a room via our website and you can book the Arctic Spa experience via our website too.",
+     "sourceUrl": "https://www.levifoxfires.com/faq",
+     "readAt": "2026-12-04T12:46:57.567Z"
+    },
+    {
+     "about": "payment",
+     "value": "Reservations are confirmed once payment has been made in full in advance and you receive a confirmation email.",
+     "sourceUrl": "https://www.levifoxfires.com/termsandconditions",
+     "readAt": "2026-12-04T12:46:57.567Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "Accommodation bookings are non-refundable and cannot be cancelled, changed or transferred to another date or season.",
+     "sourceUrl": "https://www.levifoxfires.com/termsandconditions",
+     "readAt": "2026-12-04T12:46:57.567Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://www.levifoxfires.com/favicon.ico",
+     "sourceUrl": "https://www.levifoxfires.com/",
+     "readAt": "2026-12-04T12:46:57.567Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "sauna Levi"
+  ],
+  "readAt": "2026-12-04T12:46:55.636Z"
+ },
+ "levihotelspa.fi": {
+  "door": {
+   "id": "door-levihotelspa-fi",
+   "name": "Levi Hotel Spa Resort",
+   "town": "LEVI",
+   "website": "https://levihotelspa.fi",
+   "offers": [
+    {
+     "name": "Naava"
+    },
+    {
+     "name": "Aakenus ja Lainio"
+    },
+    {
+     "name": "Adults",
+     "price": "22€"
+    },
+    {
+     "name": "Children 6-14 yo",
+     "price": "14€"
+    },
+    {
+     "name": "Children under 6",
+     "price": "0€"
+    },
+    {
+     "name": "Morning swim (Tue-Sun)",
+     "price": "6€ /person"
+    },
+    {
+     "name": "Swimsuit",
+     "price": "7€"
+    },
+    {
+     "name": "Towel",
+     "price": "5€"
+    },
+    {
+     "name": "Standard Family",
+     "price": "10 €/day"
+    },
+    {
+     "name": "Junior suite",
+     "price": "20 €/day"
+    },
+    {
+     "name": "Parking",
+     "price": "EUR 1.50/hour"
+    },
+    {
+     "name": "Electric car charging",
+     "price": "10 €"
+    }
+   ],
+   "hours": "11-21",
+   "phone": "+358 16 646 301",
+   "email": "hotelli@levihotelspa.fi",
+   "bookingMethod": "phone",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Levi Hotel Spa Resort",
+     "sourceUrl": "https://www.levihotelspa.fi/",
+     "readAt": "2026-12-04T12:46:59.065Z"
+    },
+    {
+     "about": "town",
+     "value": "LEVI",
+     "sourceUrl": "https://levihotelspa.fi/en/yhteystiedot",
+     "readAt": "2026-12-04T12:46:59.065Z"
+    },
+    {
+     "about": "hours",
+     "value": "11-21",
+     "sourceUrl": "https://levihotelspa.fi/en/spa-wellness",
+     "readAt": "2026-12-04T12:46:59.065Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 16 646 301",
+     "sourceUrl": "https://levihotelspa.fi/en/yhteystiedot",
+     "readAt": "2026-12-04T12:46:59.065Z"
+    },
+    {
+     "about": "email",
+     "value": "hotelli@levihotelspa.fi",
+     "sourceUrl": "https://levihotelspa.fi/en/yhteystiedot",
+     "readAt": "2026-12-04T12:46:59.065Z"
+    },
+    {
+     "about": "offer",
+     "value": "Naava",
+     "sourceUrl": "https://levihotelspa.fi/en/groups-meetings",
+     "readAt": "2026-12-04T12:46:59.065Z"
+    },
+    {
+     "about": "offer",
+     "value": "Aakenus ja Lainio",
+     "sourceUrl": "https://levihotelspa.fi/en/groups-meetings",
+     "readAt": "2026-12-04T12:46:59.065Z"
+    },
+    {
+     "about": "offer",
+     "value": "Adults, 22€",
+     "sourceUrl": "https://levihotelspa.fi/en/spa-wellness",
+     "readAt": "2026-12-04T12:46:59.065Z"
+    },
+    {
+     "about": "offer",
+     "value": "Children 6-14 yo, 14€",
+     "sourceUrl": "https://levihotelspa.fi/en/spa-wellness",
+     "readAt": "2026-12-04T12:46:59.065Z"
+    },
+    {
+     "about": "offer",
+     "value": "Children under 6, 0€",
+     "sourceUrl": "https://levihotelspa.fi/en/spa-wellness",
+     "readAt": "2026-12-04T12:46:59.065Z"
+    },
+    {
+     "about": "offer",
+     "value": "Morning swim (Tue-Sun), 6€ /person",
+     "sourceUrl": "https://levihotelspa.fi/en/spa-wellness",
+     "readAt": "2026-12-04T12:46:59.065Z"
+    },
+    {
+     "about": "offer",
+     "value": "Swimsuit, 7€",
+     "sourceUrl": "https://levihotelspa.fi/en/spa-wellness",
+     "readAt": "2026-12-04T12:46:59.065Z"
+    },
+    {
+     "about": "offer",
+     "value": "Towel, 5€",
+     "sourceUrl": "https://levihotelspa.fi/en/spa-wellness",
+     "readAt": "2026-12-04T12:46:59.065Z"
+    },
+    {
+     "about": "offer",
+     "value": "Standard Family, 10 €/day",
+     "sourceUrl": "https://www.levihotelspa.fi/en/opening-hours-and-pricelist/",
+     "readAt": "2026-12-04T12:46:59.065Z"
+    },
+    {
+     "about": "offer",
+     "value": "Junior suite, 20 €/day",
+     "sourceUrl": "https://www.levihotelspa.fi/en/opening-hours-and-pricelist/",
+     "readAt": "2026-12-04T12:46:59.065Z"
+    },
+    {
+     "about": "offer",
+     "value": "Parking, EUR 1.50/hour",
+     "sourceUrl": "https://www.levihotelspa.fi/en/opening-hours-and-pricelist/",
+     "readAt": "2026-12-04T12:46:59.065Z"
+    },
+    {
+     "about": "offer",
+     "value": "Electric car charging, 10 €",
+     "sourceUrl": "https://www.levihotelspa.fi/en/opening-hours-and-pricelist/",
+     "readAt": "2026-12-04T12:46:59.065Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "phone",
+     "sourceUrl": "https://levihotelspa.fi/en/yhteystiedot",
+     "readAt": "2026-12-04T12:46:59.065Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://www.levihotelspa.fi/favicon.ico",
+     "sourceUrl": "https://www.levihotelspa.fi/",
+     "readAt": "2026-12-04T12:46:59.065Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "sauna Levi"
+  ],
+  "readAt": "2026-12-04T12:46:55.553Z"
+ },
+ "laplandtripplanner.com": {
+  "dropped": "its pages do not mention Levi or Kittilä",
+  "foundBy": [
+   "taxi airport transfer Levi"
+  ],
+  "readAt": "2026-12-04T12:46:52.907Z"
+ },
+ "leviguide.com": {
+  "door": {
+   "id": "door-leviguide-com",
+   "name": "Levi Guide",
+   "town": "Levi",
+   "website": "https://leviguide.com",
+   "offers": [
+    {
+     "name": "Adults",
+     "price": "€25"
+    },
+    {
+     "name": "Children 4–14",
+     "price": "€17"
+    },
+    {
+     "name": "Under 4",
+     "price": "Free"
+    },
+    {
+     "name": "Towel hire",
+     "price": "€6.10"
+    },
+    {
+     "name": "swimwear hire",
+     "price": "€8.15"
+    },
+    {
+     "name": "10-visit pass",
+     "price": "€115"
+    },
+    {
+     "name": "Morning swim",
+     "price": "€11"
+    },
+    {
+     "name": "Crêpe",
+     "price": "€8"
+    },
+    {
+     "name": "sausage",
+     "price": "€4"
+    },
+    {
+     "name": "marshmallow",
+     "price": "€3"
+    },
+    {
+     "name": "coffee or tea",
+     "price": "€4"
+    },
+    {
+     "name": "hot chocolate",
+     "price": "€4"
+    }
+   ],
+   "hours": "Daily 12:00–20:00 (last admission 19:00). Christmas Eve, 24 Dec: 10:00–16:00. No time limit during opening hours.",
+   "phone": "+358 16 646 301",
+   "email": "sales@kassiopeia.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Levi Guide",
+     "sourceUrl": "https://leviguide.com/",
+     "readAt": "2026-12-04T12:47:02.489Z"
+    },
+    {
+     "about": "town",
+     "value": "Levi",
+     "sourceUrl": "https://leviguide.com/",
+     "readAt": "2026-12-04T12:47:02.489Z"
+    },
+    {
+     "about": "hours",
+     "value": "Daily 12:00–20:00 (last admission 19:00). Christmas Eve, 24 Dec: 10:00–16:00. No time limit during opening hours.",
+     "sourceUrl": "https://leviguide.com/water-world-levi-aqua-park-guide-2026/",
+     "readAt": "2026-12-04T12:47:02.489Z"
+    },
+    {
+     "about": "area",
+     "value": "Levi, Finnish Lapland",
+     "sourceUrl": "https://leviguide.com/",
+     "readAt": "2026-12-04T12:47:02.489Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 16 646 301",
+     "sourceUrl": "https://leviguide.com/water-world-levi-aqua-park-guide-2026/",
+     "readAt": "2026-12-04T12:47:02.489Z"
+    },
+    {
+     "about": "email",
+     "value": "sales@kassiopeia.fi",
+     "sourceUrl": "https://leviguide.com/wp-json/wp/v2/pages/429",
+     "readAt": "2026-12-04T12:47:02.489Z"
+    },
+    {
+     "about": "offer",
+     "value": "Adults, €25",
+     "sourceUrl": "https://leviguide.com/water-world-levi-aqua-park-guide-2026/",
+     "readAt": "2026-12-04T12:47:02.489Z"
+    },
+    {
+     "about": "offer",
+     "value": "Children 4–14, €17",
+     "sourceUrl": "https://leviguide.com/water-world-levi-aqua-park-guide-2026/",
+     "readAt": "2026-12-04T12:47:02.489Z"
+    },
+    {
+     "about": "offer",
+     "value": "Under 4, Free",
+     "sourceUrl": "https://leviguide.com/water-world-levi-aqua-park-guide-2026/",
+     "readAt": "2026-12-04T12:47:02.489Z"
+    },
+    {
+     "about": "offer",
+     "value": "Towel hire, €6.10",
+     "sourceUrl": "https://leviguide.com/water-world-levi-aqua-park-guide-2026/",
+     "readAt": "2026-12-04T12:47:02.489Z"
+    },
+    {
+     "about": "offer",
+     "value": "swimwear hire, €8.15",
+     "sourceUrl": "https://leviguide.com/water-world-levi-aqua-park-guide-2026/",
+     "readAt": "2026-12-04T12:47:02.489Z"
+    },
+    {
+     "about": "offer",
+     "value": "10-visit pass, €115",
+     "sourceUrl": "https://leviguide.com/water-world-levi-aqua-park-guide-2026/",
+     "readAt": "2026-12-04T12:47:02.489Z"
+    },
+    {
+     "about": "offer",
+     "value": "Morning swim, €11",
+     "sourceUrl": "https://leviguide.com/water-world-levi-aqua-park-guide-2026/",
+     "readAt": "2026-12-04T12:47:02.489Z"
+    },
+    {
+     "about": "offer",
+     "value": "Crêpe, €8",
+     "sourceUrl": "https://leviguide.com/wp-json/wp/v2/pages/429",
+     "readAt": "2026-12-04T12:47:02.489Z"
+    },
+    {
+     "about": "offer",
+     "value": "sausage, €4",
+     "sourceUrl": "https://leviguide.com/wp-json/wp/v2/pages/429",
+     "readAt": "2026-12-04T12:47:02.489Z"
+    },
+    {
+     "about": "offer",
+     "value": "marshmallow, €3",
+     "sourceUrl": "https://leviguide.com/wp-json/wp/v2/pages/429",
+     "readAt": "2026-12-04T12:47:02.489Z"
+    },
+    {
+     "about": "offer",
+     "value": "coffee or tea, €4",
+     "sourceUrl": "https://leviguide.com/wp-json/wp/v2/pages/429",
+     "readAt": "2026-12-04T12:47:02.489Z"
+    },
+    {
+     "about": "offer",
+     "value": "hot chocolate, €4",
+     "sourceUrl": "https://leviguide.com/wp-json/wp/v2/pages/429",
+     "readAt": "2026-12-04T12:47:02.489Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Book through the levi.fi webstore: group courses at least 2 days ahead, private lessons at least 3 days ahead.",
+     "sourceUrl": "https://leviguide.com/ski-lessons-levi/",
+     "readAt": "2026-12-04T12:47:02.489Z"
+    },
+    {
+     "about": "payment",
+     "value": "Debit and credit cards, cash, ePassi, Edenred and other employee benefit vouchers.",
+     "sourceUrl": "https://leviguide.com/water-world-levi-aqua-park-guide-2026/",
+     "readAt": "2026-12-04T12:47:02.489Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://leviguide.com/favicon.ico",
+     "sourceUrl": "https://leviguide.com/",
+     "readAt": "2026-12-04T12:47:02.489Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "ski rental Levi"
+  ],
+  "readAt": "2026-12-04T12:46:57.569Z"
+ },
+ "igloohotels.com": {
+  "dropped": "its pages do not mention Levi or Kittilä",
+  "foundBy": [
+   "glass igloo cabins accommodation Levi"
+  ],
+  "readAt": "2026-12-04T12:47:02.491Z"
+ },
+ "oloresort.fi": {
+  "door": {
+   "id": "door-oloresort-fi",
+   "name": "Olo Resort",
+   "town": "Levi",
+   "website": "https://oloresort.fi",
+   "offers": [
+    {
+     "name": "glass igloo"
+    },
+    {
+     "name": "Snowmobile Safaris",
+     "price": "€100–€250 per person"
+    },
+    {
+     "name": "Husky Safaris",
+     "price": "€80–€200 per person"
+    },
+    {
+     "name": "Reindeer Sleigh Rides",
+     "price": "€50–€150 per person"
+    },
+    {
+     "name": "Northern Lights Tours",
+     "price": "€80–€300 per person"
+    },
+    {
+     "name": "Ice Fishing and Winter Picnics",
+     "price": "€50–€150 per person"
+    },
+    {
+     "name": "Oloresort Private Suite"
+    }
+   ],
+   "hours": "The winter season is open!",
+   "phone": "+358 44 901 4162",
+   "email": "levi@oloresort.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Olo Resort",
+     "sourceUrl": "https://oloresort.fi/",
+     "readAt": "2026-12-04T12:47:07.254Z"
+    },
+    {
+     "about": "town",
+     "value": "Levi",
+     "sourceUrl": "https://oloresort.fi/",
+     "readAt": "2026-12-04T12:47:07.254Z"
+    },
+    {
+     "about": "hours",
+     "value": "The winter season is open!",
+     "sourceUrl": "https://oloresort.fi/",
+     "readAt": "2026-12-04T12:47:07.254Z"
+    },
+    {
+     "about": "area",
+     "value": "Lapland",
+     "sourceUrl": "https://oloresort.fi/",
+     "readAt": "2026-12-04T12:47:07.254Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 44 901 4162",
+     "sourceUrl": "https://oloresort.fi/lapland-day-trip",
+     "readAt": "2026-12-04T12:47:07.254Z"
+    },
+    {
+     "about": "email",
+     "value": "levi@oloresort.fi",
+     "sourceUrl": "https://oloresort.fi/lapland-day-trip",
+     "readAt": "2026-12-04T12:47:07.254Z"
+    },
+    {
+     "about": "offer",
+     "value": "glass igloo",
+     "sourceUrl": "https://oloresort.fi/",
+     "readAt": "2026-12-04T12:47:07.254Z"
+    },
+    {
+     "about": "offer",
+     "value": "Snowmobile Safaris, €100–€250 per person",
+     "sourceUrl": "https://oloresort.fi/lapland-day-trip",
+     "readAt": "2026-12-04T12:47:07.254Z"
+    },
+    {
+     "about": "offer",
+     "value": "Husky Safaris, €80–€200 per person",
+     "sourceUrl": "https://oloresort.fi/lapland-day-trip",
+     "readAt": "2026-12-04T12:47:07.254Z"
+    },
+    {
+     "about": "offer",
+     "value": "Reindeer Sleigh Rides, €50–€150 per person",
+     "sourceUrl": "https://oloresort.fi/lapland-day-trip",
+     "readAt": "2026-12-04T12:47:07.254Z"
+    },
+    {
+     "about": "offer",
+     "value": "Northern Lights Tours, €80–€300 per person",
+     "sourceUrl": "https://oloresort.fi/lapland-day-trip",
+     "readAt": "2026-12-04T12:47:07.254Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ice Fishing and Winter Picnics, €50–€150 per person",
+     "sourceUrl": "https://oloresort.fi/lapland-day-trip",
+     "readAt": "2026-12-04T12:47:07.254Z"
+    },
+    {
+     "about": "offer",
+     "value": "Oloresort Private Suite",
+     "sourceUrl": "https://oloresort.fi/levi-accommodation",
+     "readAt": "2026-12-04T12:47:07.254Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Book direct for our best rates.",
+     "sourceUrl": "https://oloresort.fi/",
+     "readAt": "2026-12-04T12:47:07.254Z"
+    },
+    {
+     "about": "payment",
+     "value": "The Standard rate saves your card and charges nothing until the free cancellation period ends.",
+     "sourceUrl": "https://oloresort.fi/",
+     "readAt": "2026-12-04T12:47:07.254Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "The Standard rate saves your card and charges nothing until the free cancellation period ends.",
+     "sourceUrl": "https://oloresort.fi/",
+     "readAt": "2026-12-04T12:47:07.254Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://oloresort.fi/favicon.ico",
+     "sourceUrl": "https://oloresort.fi/",
+     "readAt": "2026-12-04T12:47:07.254Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "glass igloo cabins accommodation Levi",
+   "glass igloo cabins accommodation Levi"
+  ],
+  "readAt": "2026-12-04T12:47:04.395Z"
+ },
+ "colorblindstore.com": {
+  "door": {
+   "id": "door-colorblindstore-com",
+   "name": "Colorblind Store",
+   "town": "Sirkka",
+   "website": "https://colorblindstore.com",
+   "offers": [
+    {
+     "name": "Beyond Medals - X jacket Taped 3L — Dark Red",
+     "price": "$552.00 USD"
+    },
+    {
+     "name": "Beyond Medals - Cargo Pants 2L Ripstop — Black",
+     "price": "$309.00 USD"
+    },
+    {
+     "name": "Beyond Medals - Pro Tech Jacket 3L — Brown",
+     "price": "$496.00 USD"
+    },
+    {
+     "name": "Beyond Medals - Park Jacket 2L — Light Blue",
+     "price": "$254.00 USD"
+    },
+    {
+     "name": "Salomon - Huck Knife",
+     "price": "$552.00 USD"
+    },
+    {
+     "name": "Salomon - No Drama",
+     "price": "$552.00 USD"
+    },
+    {
+     "name": "Salomon - XA Supermatic Black bindings",
+     "price": "$497.00 USD"
+    },
+    {
+     "name": "Forum - Devun Walsh Legend Series Snowboard",
+     "price": "$661.00 USD"
+    },
+    {
+     "name": "Forum - Roost Snowboard",
+     "price": "$661.00 USD"
+    },
+    {
+     "name": "Beyond Medals - Cargo Pants 2L Black",
+     "price": "$309.00"
+    },
+    {
+     "name": "Beyond Medals - The Jacket Black",
+     "price": "$133.00"
+    },
+    {
+     "name": "Beyond Medals - Nostalgia Jacket 2L Black",
+     "price": "$172.00"
+    }
+   ],
+   "hours": "every day during the winter season from 9:00–20:00",
+   "phone": "+358 50 5177167",
+   "email": "info@colorblindstore.com",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Colorblind Store",
+     "sourceUrl": "https://colorblindstore.com/",
+     "readAt": "2026-12-04T12:47:09.945Z"
+    },
+    {
+     "about": "town",
+     "value": "Sirkka",
+     "sourceUrl": "https://colorblindstore.com/",
+     "readAt": "2026-12-04T12:47:09.945Z"
+    },
+    {
+     "about": "hours",
+     "value": "every day during the winter season from 9:00–20:00",
+     "sourceUrl": "https://colorblindstore.com/pages/ski-snowboard-rental-levi",
+     "readAt": "2026-12-04T12:47:09.945Z"
+    },
+    {
+     "about": "area",
+     "value": "Levi",
+     "sourceUrl": "https://colorblindstore.com/pages/ski-snowboard-rental-levi",
+     "readAt": "2026-12-04T12:47:09.945Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 50 5177167",
+     "sourceUrl": "https://colorblindstore.com/",
+     "readAt": "2026-12-04T12:47:09.945Z"
+    },
+    {
+     "about": "email",
+     "value": "info@colorblindstore.com",
+     "sourceUrl": "https://colorblindstore.com/",
+     "readAt": "2026-12-04T12:47:09.945Z"
+    },
+    {
+     "about": "offer",
+     "value": "Beyond Medals - X jacket Taped 3L — Dark Red, $552.00 USD",
+     "sourceUrl": "https://colorblindstore.com/",
+     "readAt": "2026-12-04T12:47:09.945Z"
+    },
+    {
+     "about": "offer",
+     "value": "Beyond Medals - Cargo Pants 2L Ripstop — Black, $309.00 USD",
+     "sourceUrl": "https://colorblindstore.com/",
+     "readAt": "2026-12-04T12:47:09.945Z"
+    },
+    {
+     "about": "offer",
+     "value": "Beyond Medals - Pro Tech Jacket 3L — Brown, $496.00 USD",
+     "sourceUrl": "https://colorblindstore.com/",
+     "readAt": "2026-12-04T12:47:09.945Z"
+    },
+    {
+     "about": "offer",
+     "value": "Beyond Medals - Park Jacket 2L — Light Blue, $254.00 USD",
+     "sourceUrl": "https://colorblindstore.com/",
+     "readAt": "2026-12-04T12:47:09.945Z"
+    },
+    {
+     "about": "offer",
+     "value": "Salomon - Huck Knife, $552.00 USD",
+     "sourceUrl": "https://colorblindstore.com/",
+     "readAt": "2026-12-04T12:47:09.945Z"
+    },
+    {
+     "about": "offer",
+     "value": "Salomon - No Drama, $552.00 USD",
+     "sourceUrl": "https://colorblindstore.com/",
+     "readAt": "2026-12-04T12:47:09.945Z"
+    },
+    {
+     "about": "offer",
+     "value": "Salomon - XA Supermatic Black bindings, $497.00 USD",
+     "sourceUrl": "https://colorblindstore.com/",
+     "readAt": "2026-12-04T12:47:09.945Z"
+    },
+    {
+     "about": "offer",
+     "value": "Forum - Devun Walsh Legend Series Snowboard, $661.00 USD",
+     "sourceUrl": "https://colorblindstore.com/",
+     "readAt": "2026-12-04T12:47:09.945Z"
+    },
+    {
+     "about": "offer",
+     "value": "Forum - Roost Snowboard, $661.00 USD",
+     "sourceUrl": "https://colorblindstore.com/",
+     "readAt": "2026-12-04T12:47:09.945Z"
+    },
+    {
+     "about": "offer",
+     "value": "Beyond Medals - Cargo Pants 2L Black, $309.00",
+     "sourceUrl": "https://colorblindstore.com/",
+     "readAt": "2026-12-04T12:47:09.945Z"
+    },
+    {
+     "about": "offer",
+     "value": "Beyond Medals - The Jacket Black, $133.00",
+     "sourceUrl": "https://colorblindstore.com/",
+     "readAt": "2026-12-04T12:47:09.945Z"
+    },
+    {
+     "about": "offer",
+     "value": "Beyond Medals - Nostalgia Jacket 2L Black, $172.00",
+     "sourceUrl": "https://colorblindstore.com/",
+     "readAt": "2026-12-04T12:47:09.945Z"
+    },
+    {
+     "about": "payment",
+     "value": "If approved, you’ll be automatically refunded on your original payment method within 10 business days.",
+     "sourceUrl": "https://colorblindstore.com/policies/refund-policy",
+     "readAt": "2026-12-04T12:47:09.945Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "We have a 14-day return policy, which means you have 14 days after receiving your item to request a return.",
+     "sourceUrl": "https://colorblindstore.com/policies/refund-policy",
+     "readAt": "2026-12-04T12:47:09.945Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://colorblindstore.com/favicon.ico",
+     "sourceUrl": "https://colorblindstore.com/",
+     "readAt": "2026-12-04T12:47:09.945Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "ski rental Levi"
+  ],
+  "readAt": "2026-12-04T12:47:00.965Z"
+ },
+ "levi.skiperformance.com": {
+  "door": {
+   "id": "door-levi-skiperformance-com",
+   "name": "Levi Ski Resort Ltd",
+   "town": "Levi",
+   "website": "https://levi.skiperformance.com",
+   "offers": [
+    {
+     "name": "3 tuntia"
+    },
+    {
+     "name": "1 päivä"
+    },
+    {
+     "name": "2 päivää"
+    },
+    {
+     "name": "3 päivää"
+    },
+    {
+     "name": "4 päivää"
+    },
+    {
+     "name": "5 päivää"
+    },
+    {
+     "name": "5/7 päivää"
+    },
+    {
+     "name": "6 päivää"
+    },
+    {
+     "name": "7 päivää"
+    },
+    {
+     "name": "8 päivää"
+    },
+    {
+     "name": "9 päivää"
+    },
+    {
+     "name": "10 päivää"
+    }
+   ],
+   "hours": "open daily at Zero Point lobby during winter season 9 AM–5 PM",
+   "phone": "+358 20 7960 200",
+   "email": "ski.info@levi.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Levi Ski Resort Ltd",
+     "sourceUrl": "https://levi.skiperformance.com/",
+     "readAt": "2026-12-04T12:47:11.066Z"
+    },
+    {
+     "about": "town",
+     "value": "Levi",
+     "sourceUrl": "https://levi.skiperformance.com/",
+     "readAt": "2026-12-04T12:47:11.066Z"
+    },
+    {
+     "about": "hours",
+     "value": "open daily at Zero Point lobby during winter season 9 AM–5 PM",
+     "sourceUrl": "https://levi.skiperformance.com/en/product/ski-school-private-lessons/private-lesson-1-5h-alpine-south-slopes/4242/20380",
+     "readAt": "2026-12-04T12:47:11.066Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 20 7960 200",
+     "sourceUrl": "https://levi.skiperformance.com/",
+     "readAt": "2026-12-04T12:47:11.066Z"
+    },
+    {
+     "about": "email",
+     "value": "ski.info@levi.fi",
+     "sourceUrl": "https://levi.skiperformance.com/",
+     "readAt": "2026-12-04T12:47:11.066Z"
+    },
+    {
+     "about": "offer",
+     "value": "3 tuntia",
+     "sourceUrl": "https://levi.skiperformance.com/",
+     "readAt": "2026-12-04T12:47:11.066Z"
+    },
+    {
+     "about": "offer",
+     "value": "1 päivä",
+     "sourceUrl": "https://levi.skiperformance.com/",
+     "readAt": "2026-12-04T12:47:11.066Z"
+    },
+    {
+     "about": "offer",
+     "value": "2 päivää",
+     "sourceUrl": "https://levi.skiperformance.com/",
+     "readAt": "2026-12-04T12:47:11.066Z"
+    },
+    {
+     "about": "offer",
+     "value": "3 päivää",
+     "sourceUrl": "https://levi.skiperformance.com/",
+     "readAt": "2026-12-04T12:47:11.066Z"
+    },
+    {
+     "about": "offer",
+     "value": "4 päivää",
+     "sourceUrl": "https://levi.skiperformance.com/",
+     "readAt": "2026-12-04T12:47:11.066Z"
+    },
+    {
+     "about": "offer",
+     "value": "5 päivää",
+     "sourceUrl": "https://levi.skiperformance.com/",
+     "readAt": "2026-12-04T12:47:11.066Z"
+    },
+    {
+     "about": "offer",
+     "value": "5/7 päivää",
+     "sourceUrl": "https://levi.skiperformance.com/",
+     "readAt": "2026-12-04T12:47:11.066Z"
+    },
+    {
+     "about": "offer",
+     "value": "6 päivää",
+     "sourceUrl": "https://levi.skiperformance.com/",
+     "readAt": "2026-12-04T12:47:11.066Z"
+    },
+    {
+     "about": "offer",
+     "value": "7 päivää",
+     "sourceUrl": "https://levi.skiperformance.com/",
+     "readAt": "2026-12-04T12:47:11.066Z"
+    },
+    {
+     "about": "offer",
+     "value": "8 päivää",
+     "sourceUrl": "https://levi.skiperformance.com/",
+     "readAt": "2026-12-04T12:47:11.066Z"
+    },
+    {
+     "about": "offer",
+     "value": "9 päivää",
+     "sourceUrl": "https://levi.skiperformance.com/",
+     "readAt": "2026-12-04T12:47:11.066Z"
+    },
+    {
+     "about": "offer",
+     "value": "10 päivää",
+     "sourceUrl": "https://levi.skiperformance.com/",
+     "readAt": "2026-12-04T12:47:11.066Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Osta liput ennakkoon verkkokaupasta – säästä 2–5%!",
+     "sourceUrl": "https://levi.skiperformance.com/",
+     "readAt": "2026-12-04T12:47:11.066Z"
+    },
+    {
+     "about": "payment",
+     "value": "Voit maksaa ostoksesi kokonaan Avioksilla tai käyttää ostoksiin rahan ja Avioksien yhdistelmää.",
+     "sourceUrl": "https://levi.skiperformance.com/",
+     "readAt": "2026-12-04T12:47:11.066Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "Cancellation terms include: fully refundable 14 days before the date, less than 14 days before the date, 50% of the price paid, less than 24 hours before the date, no refund.",
+     "sourceUrl": "https://levi.skiperformance.com/en/product/ski-school-private-lessons/private-lesson-1-5h-alpine-south-slopes/4242/20380",
+     "readAt": "2026-12-04T12:47:11.066Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://levi.skiperformance.com/favicon.ico",
+     "sourceUrl": "https://levi.skiperformance.com/",
+     "readAt": "2026-12-04T12:47:11.066Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 1977, status active. Business ID 0235780-4",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/0235780-4",
+     "readAt": "2026-12-04T12:47:11.353Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "ski rental Levi"
+  ],
+  "readAt": "2026-12-04T12:46:59.067Z"
+ },
+ "leviniglut.fi": {
+  "door": {
+   "id": "door-leviniglut-fi",
+   "name": "Restaurant Utsu",
+   "town": "Levi",
+   "website": "https://leviniglut.fi",
+   "offers": [],
+   "phone": "+358 45 162 5606",
+   "bookingMethod": "phone",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Restaurant Utsu",
+     "sourceUrl": "https://leviniglut.fi/",
+     "readAt": "2026-12-04T12:47:11.404Z"
+    },
+    {
+     "about": "town",
+     "value": "Levi",
+     "sourceUrl": "https://leviniglut.fi/",
+     "readAt": "2026-12-04T12:47:11.404Z"
+    },
+    {
+     "about": "area",
+     "value": "Lapland",
+     "sourceUrl": "https://leviniglut.fi/events/corporate",
+     "readAt": "2026-12-04T12:47:11.404Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 45 162 5606",
+     "sourceUrl": "https://leviniglut.fi/fi/elamykset/palvelumme",
+     "readAt": "2026-12-04T12:47:11.404Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "phone: Tiedustelut, räätälöidyt paketit ja varaukset: +358 45 162 5606,",
+     "sourceUrl": "https://leviniglut.fi/fi/tapahtumat/yritystilaisuudet",
+     "readAt": "2026-12-04T12:47:11.404Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://leviniglut.fi/favicon.ico",
+     "sourceUrl": "https://leviniglut.fi/",
+     "readAt": "2026-12-04T12:47:11.404Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "glass igloo cabins accommodation Levi"
+  ],
+  "readAt": "2026-12-04T12:47:09.947Z"
+ },
+ "audleytravel.com": {
+  "dropped": "its pages do not mention Levi or Kittilä",
+  "foundBy": [
+   "glass igloo cabins accommodation Levi"
+  ],
+  "readAt": "2026-12-04T12:47:07.257Z"
+ },
+ "explore-lapland.com": {
+  "dropped": "no phone or email on its pages",
+  "foundBy": [
+   "glass igloo cabins accommodation Levi"
+  ],
+  "readAt": "2026-12-04T12:47:11.355Z"
+ },
+ "levinorthernlightshuts.com": {
+  "dropped": "no phone or email on its pages",
+  "foundBy": [
+   "glass igloo cabins accommodation Levi"
+  ],
+  "readAt": "2026-12-04T12:47:13.893Z"
+ },
+ "o-nord.com": {
+  "dropped": "its pages do not mention Levi or Kittilä",
+  "foundBy": [
+   "glass igloo cabins accommodation Levi"
+  ],
+  "readAt": "2026-12-04T12:47:11.406Z"
+ },
+ "laplandsactivities.fi": {
+  "dropped": "its pages do not mention Levi or Kittilä",
+  "foundBy": [
+   "Levi Kittilä activities company Lapland"
+  ],
+  "readAt": "2026-12-04T12:47:16.198Z"
+ },
+ "evendo.com": {
+  "dropped": "its pages do not mention Levi or Kittilä",
+  "foundBy": [
+   "Levi Kittilä activities company Lapland"
+  ],
+  "readAt": "2026-12-04T12:47:15.734Z"
+ },
+ "elamyslahjat.fi": {
+  "dropped": "its pages do not mention Levi or Kittilä",
+  "foundBy": [
+   "moottorikelkkasafari Levi"
+  ],
+  "readAt": "2026-12-04T12:47:18.578Z"
+ },
+ "tokkasafaris.fi": {
+  "door": {
+   "id": "door-tokkasafaris-fi",
+   "name": "Tokka Safaris",
+   "town": "Kittilä",
+   "website": "https://tokkasafaris.fi",
+   "offers": [
+    {
+     "name": "Levitunturin kierto"
+    },
+    {
+     "name": "Perhesafari ja lasten kelkkailu"
+    },
+    {
+     "name": "Kumputunturin valloitus"
+    },
+    {
+     "name": "Yksityinen Real Deal safari"
+    },
+    {
+     "name": "Kahden tunnin yksityinen kelkkasafari",
+     "price": "125€ / aikuinen jaetussa kelkassa"
+    },
+    {
+     "name": "Kätkätunturin erämaasafari ja lounas",
+     "price": "185€ / aikuinen jaetussa kelkassa"
+    },
+    {
+     "name": "Yksityinen pilkkiretki Pallas–Yllästunturin maisemissa",
+     "price": "250€ / henkilö"
+    },
+    {
+     "name": "Real Deal - koko päivän kelkkasafari",
+     "price": "550€ / aikuinen 1-hengen kelkalla"
+    },
+    {
+     "name": "Lentokentältä suoraan kelkkareitille",
+     "price": "185€ / aikuinen jaetussa kelkassa"
+    },
+    {
+     "name": "Kelkkasafari ja lappilainen illallinen",
+     "price": "220€ / aikuinen jaetussa kelkassa"
+    },
+    {
+     "name": "Private Pulju Wilderness snowmobile overnight safari",
+     "price": "1 500€ / adult in single snowmobile"
+    },
+    {
+     "name": "Private exploring of Lappish villages with snowmobiles",
+     "price": "2 550€ / adult in single snowmobile"
+    }
+   ],
+   "phone": "+358 400 670 993",
+   "email": "info@tokkasafaris.fi",
+   "bookingMethod": "email",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Tokka Safaris",
+     "sourceUrl": "https://www.tokkasafaris.fi/",
+     "readAt": "2026-12-04T12:47:24.873Z"
+    },
+    {
+     "about": "town",
+     "value": "Kittilä",
+     "sourceUrl": "https://www.tokkasafaris.fi/",
+     "readAt": "2026-12-04T12:47:24.873Z"
+    },
+    {
+     "about": "area",
+     "value": "Levillä",
+     "sourceUrl": "https://www.tokkasafaris.fi/",
+     "readAt": "2026-12-04T12:47:24.873Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 400 670 993",
+     "sourceUrl": "https://www.tokkasafaris.fi/",
+     "readAt": "2026-12-04T12:47:24.873Z"
+    },
+    {
+     "about": "email",
+     "value": "info@tokkasafaris.fi",
+     "sourceUrl": "https://www.tokkasafaris.fi/",
+     "readAt": "2026-12-04T12:47:24.873Z"
+    },
+    {
+     "about": "offer",
+     "value": "Levitunturin kierto",
+     "sourceUrl": "https://www.tokkasafaris.fi/",
+     "readAt": "2026-12-04T12:47:24.873Z"
+    },
+    {
+     "about": "offer",
+     "value": "Perhesafari ja lasten kelkkailu",
+     "sourceUrl": "https://www.tokkasafaris.fi/",
+     "readAt": "2026-12-04T12:47:24.873Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kumputunturin valloitus",
+     "sourceUrl": "https://www.tokkasafaris.fi/",
+     "readAt": "2026-12-04T12:47:24.873Z"
+    },
+    {
+     "about": "offer",
+     "value": "Yksityinen Real Deal safari",
+     "sourceUrl": "https://www.tokkasafaris.fi/",
+     "readAt": "2026-12-04T12:47:24.873Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kahden tunnin yksityinen kelkkasafari, 125€ / aikuinen jaetussa kelkassa",
+     "sourceUrl": "https://www.tokkasafaris.fi/safarit/yksityissafarit/",
+     "readAt": "2026-12-04T12:47:24.873Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kätkätunturin erämaasafari ja lounas, 185€ / aikuinen jaetussa kelkassa",
+     "sourceUrl": "https://www.tokkasafaris.fi/safarit/yksityissafarit/",
+     "readAt": "2026-12-04T12:47:24.873Z"
+    },
+    {
+     "about": "offer",
+     "value": "Yksityinen pilkkiretki Pallas–Yllästunturin maisemissa, 250€ / henkilö",
+     "sourceUrl": "https://www.tokkasafaris.fi/safarit/yksityissafarit/",
+     "readAt": "2026-12-04T12:47:24.873Z"
+    },
+    {
+     "about": "offer",
+     "value": "Real Deal - koko päivän kelkkasafari, 550€ / aikuinen 1-hengen kelkalla",
+     "sourceUrl": "https://www.tokkasafaris.fi/safarit/yksityissafarit/",
+     "readAt": "2026-12-04T12:47:24.873Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lentokentältä suoraan kelkkareitille, 185€ / aikuinen jaetussa kelkassa",
+     "sourceUrl": "https://www.tokkasafaris.fi/safarit/yksityissafarit/",
+     "readAt": "2026-12-04T12:47:24.873Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kelkkasafari ja lappilainen illallinen, 220€ / aikuinen jaetussa kelkassa",
+     "sourceUrl": "https://www.tokkasafaris.fi/safarit/yksityissafarit/",
+     "readAt": "2026-12-04T12:47:24.873Z"
+    },
+    {
+     "about": "offer",
+     "value": "Private Pulju Wilderness snowmobile overnight safari, 1 500€ / adult in single snowmobile",
+     "sourceUrl": "https://www.tokkasafaris.fi/en/safaris/multi-day-snowmobile-safaris/",
+     "readAt": "2026-12-04T12:47:24.873Z"
+    },
+    {
+     "about": "offer",
+     "value": "Private exploring of Lappish villages with snowmobiles, 2 550€ / adult in single snowmobile",
+     "sourceUrl": "https://www.tokkasafaris.fi/en/safaris/multi-day-snowmobile-safaris/",
+     "readAt": "2026-12-04T12:47:24.873Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "email: Tutustu valmiisiin yksityissafareihimme tai ota yhteyttä, jos mielessäsi on jotain muuta.",
+     "sourceUrl": "https://www.tokkasafaris.fi/safarit/yksityissafarit/",
+     "readAt": "2026-12-04T12:47:24.873Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://www.tokkasafaris.fi/favicon.ico",
+     "sourceUrl": "https://www.tokkasafaris.fi/",
+     "readAt": "2026-12-04T12:47:24.873Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "moottorikelkkasafari Levi",
+   "moottorikelkkasafari Levi",
+   "moottorikelkkasafari Levi",
+   "moottorikelkkasafari Levi"
+  ],
+  "readAt": "2026-12-04T12:47:17.283Z"
+ },
+ "vmaxrentals.fi": {
+  "door": {
+   "id": "door-vmaxrentals-fi",
+   "name": "Vmax Rentals",
+   "town": "Helsinki",
+   "website": "https://vmaxrentals.fi",
+   "offers": [
+    {
+     "name": "JETTIVUOKRAUS"
+    },
+    {
+     "name": "VENEVUOKRAUS"
+    },
+    {
+     "name": "YACHT CHARTER"
+    },
+    {
+     "name": "TAPAHTUMAT SAARISTOSSA"
+    },
+    {
+     "name": "MOOTTORIKELKKAVUOKRAUS"
+    },
+    {
+     "name": "MOOTTORIKELKKASAFARIT"
+    },
+    {
+     "name": "MOOTTORIKELKAT LAPSILLE JA NUORILLE"
+    },
+    {
+     "name": "Minisafari (1 tunti)",
+     "price": "4 henkeä 530€\n\n8 henkeä 810€"
+    },
+    {
+     "name": "Minisafari Iltaversio UUTTA!",
+     "price": "4 henkeä 630€\n\n8 henkeä 910€"
+    },
+    {
+     "name": "Vauhdikas Venom-safari",
+     "price": "209€ / henkilö"
+    },
+    {
+     "name": "Opastettu safari"
+    },
+    {
+     "name": "Minisafari (1 hour)"
+    }
+   ],
+   "email": "myynti@vmax.fi",
+   "bookingMethod": "email",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Vmax Rentals",
+     "sourceUrl": "https://www.vmaxrentals.fi/",
+     "readAt": "2026-12-04T12:47:24.892Z"
+    },
+    {
+     "about": "town",
+     "value": "Helsinki",
+     "sourceUrl": "https://www.vmaxrentals.fi/",
+     "readAt": "2026-12-04T12:47:24.892Z"
+    },
+    {
+     "about": "area",
+     "value": "Helsinki, Levi, Lapland",
+     "sourceUrl": "https://www.vmaxrentals.fi/",
+     "readAt": "2026-12-04T12:47:24.892Z"
+    },
+    {
+     "about": "email",
+     "value": "myynti@vmax.fi",
+     "sourceUrl": "https://www.vmaxrentals.fi/",
+     "readAt": "2026-12-04T12:47:24.892Z"
+    },
+    {
+     "about": "offer",
+     "value": "JETTIVUOKRAUS",
+     "sourceUrl": "https://www.vmaxrentals.fi/",
+     "readAt": "2026-12-04T12:47:24.892Z"
+    },
+    {
+     "about": "offer",
+     "value": "VENEVUOKRAUS",
+     "sourceUrl": "https://www.vmaxrentals.fi/",
+     "readAt": "2026-12-04T12:47:24.892Z"
+    },
+    {
+     "about": "offer",
+     "value": "YACHT CHARTER",
+     "sourceUrl": "https://www.vmaxrentals.fi/",
+     "readAt": "2026-12-04T12:47:24.892Z"
+    },
+    {
+     "about": "offer",
+     "value": "TAPAHTUMAT SAARISTOSSA",
+     "sourceUrl": "https://www.vmaxrentals.fi/",
+     "readAt": "2026-12-04T12:47:24.892Z"
+    },
+    {
+     "about": "offer",
+     "value": "MOOTTORIKELKKAVUOKRAUS",
+     "sourceUrl": "https://www.vmaxrentals.fi/",
+     "readAt": "2026-12-04T12:47:24.892Z"
+    },
+    {
+     "about": "offer",
+     "value": "MOOTTORIKELKKASAFARIT",
+     "sourceUrl": "https://www.vmaxrentals.fi/",
+     "readAt": "2026-12-04T12:47:24.892Z"
+    },
+    {
+     "about": "offer",
+     "value": "MOOTTORIKELKAT LAPSILLE JA NUORILLE",
+     "sourceUrl": "https://www.vmaxrentals.fi/",
+     "readAt": "2026-12-04T12:47:24.892Z"
+    },
+    {
+     "about": "offer",
+     "value": "Minisafari (1 tunti), 4 henkeä 530€\n\n8 henkeä 810€",
+     "sourceUrl": "https://www.vmaxrentals.fi/moottorikelkkasafarit",
+     "readAt": "2026-12-04T12:47:24.892Z"
+    },
+    {
+     "about": "offer",
+     "value": "Minisafari Iltaversio UUTTA!, 4 henkeä 630€\n\n8 henkeä 910€",
+     "sourceUrl": "https://www.vmaxrentals.fi/moottorikelkkasafarit",
+     "readAt": "2026-12-04T12:47:24.892Z"
+    },
+    {
+     "about": "offer",
+     "value": "Vauhdikas Venom-safari, 209€ / henkilö",
+     "sourceUrl": "https://www.vmaxrentals.fi/moottorikelkkasafarit",
+     "readAt": "2026-12-04T12:47:24.892Z"
+    },
+    {
+     "about": "offer",
+     "value": "Opastettu safari",
+     "sourceUrl": "https://www.vmaxrentals.fi/moottorikelkkasafarit",
+     "readAt": "2026-12-04T12:47:24.892Z"
+    },
+    {
+     "about": "offer",
+     "value": "Minisafari (1 hour)",
+     "sourceUrl": "https://www.vmaxrentals.fi/en/moottorikelkkasafarit",
+     "readAt": "2026-12-04T12:47:24.892Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "email: Yhteydenotot: rentals@vmax.fi",
+     "sourceUrl": "https://www.vmaxrentals.fi/moottorikelkkasafarit",
+     "readAt": "2026-12-04T12:47:24.892Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://www.vmaxrentals.fi/favicon.ico",
+     "sourceUrl": "https://www.vmaxrentals.fi/",
+     "readAt": "2026-12-04T12:47:24.892Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "moottorikelkkasafari Levi"
+  ],
+  "readAt": "2026-12-04T12:47:21.478Z"
+ },
+ "leviopas.fi": {
+  "door": {
+   "id": "door-leviopas-fi",
+   "name": "Leviopas",
+   "town": "Levi",
+   "website": "https://leviopas.fi",
+   "offers": [
+    {
+     "name": "Laskettelu"
+    },
+    {
+     "name": "Revontulet"
+    },
+    {
+     "name": "Murtomaahiihto"
+    },
+    {
+     "name": "Moottorikelkkailu"
+    },
+    {
+     "name": "Poroajelu"
+    },
+    {
+     "name": "2 km (lyhyt tutustuminen)"
+    },
+    {
+     "name": "40 km (koko päivä)"
+    },
+    {
+     "name": "5–10 km"
+    },
+    {
+     "name": "Safarit",
+     "price": "Alkaen ~150 € / henkilö"
+    },
+    {
+     "name": "Vuokraus (itsenäinen)",
+     "price": "Alkaen ~70 €/h"
+    },
+    {
+     "name": "Lapland Safaris"
+    },
+    {
+     "name": "Enonvene Safarit"
+    }
+   ],
+   "hours": "Marraskuun loppu – huhtikuun alku",
+   "phone": "+358 16 643 861",
+   "email": "hotelli@levihotelspa.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Leviopas",
+     "sourceUrl": "https://leviopas.fi/",
+     "readAt": "2026-12-04T12:47:26.826Z"
+    },
+    {
+     "about": "town",
+     "value": "Levi",
+     "sourceUrl": "https://leviopas.fi/",
+     "readAt": "2026-12-04T12:47:26.826Z"
+    },
+    {
+     "about": "hours",
+     "value": "Marraskuun loppu – huhtikuun alku",
+     "sourceUrl": "https://leviopas.fi/husky-safari-levi/",
+     "readAt": "2026-12-04T12:47:26.826Z"
+    },
+    {
+     "about": "area",
+     "value": "Levi",
+     "sourceUrl": "https://leviopas.fi/",
+     "readAt": "2026-12-04T12:47:26.826Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 16 643 861",
+     "sourceUrl": "https://leviopas.fi/husky-safari-levi/",
+     "readAt": "2026-12-04T12:47:26.826Z"
+    },
+    {
+     "about": "email",
+     "value": "hotelli@levihotelspa.fi",
+     "sourceUrl": "https://leviopas.fi/kylpyla-levi/",
+     "readAt": "2026-12-04T12:47:26.826Z"
+    },
+    {
+     "about": "offer",
+     "value": "Laskettelu",
+     "sourceUrl": "https://leviopas.fi/",
+     "readAt": "2026-12-04T12:47:26.826Z"
+    },
+    {
+     "about": "offer",
+     "value": "Revontulet",
+     "sourceUrl": "https://leviopas.fi/",
+     "readAt": "2026-12-04T12:47:26.826Z"
+    },
+    {
+     "about": "offer",
+     "value": "Murtomaahiihto",
+     "sourceUrl": "https://leviopas.fi/",
+     "readAt": "2026-12-04T12:47:26.826Z"
+    },
+    {
+     "about": "offer",
+     "value": "Moottorikelkkailu",
+     "sourceUrl": "https://leviopas.fi/",
+     "readAt": "2026-12-04T12:47:26.826Z"
+    },
+    {
+     "about": "offer",
+     "value": "Poroajelu",
+     "sourceUrl": "https://leviopas.fi/",
+     "readAt": "2026-12-04T12:47:26.826Z"
+    },
+    {
+     "about": "offer",
+     "value": "2 km (lyhyt tutustuminen)",
+     "sourceUrl": "https://leviopas.fi/husky-safari-levi/",
+     "readAt": "2026-12-04T12:47:26.826Z"
+    },
+    {
+     "about": "offer",
+     "value": "40 km (koko päivä)",
+     "sourceUrl": "https://leviopas.fi/husky-safari-levi/",
+     "readAt": "2026-12-04T12:47:26.826Z"
+    },
+    {
+     "about": "offer",
+     "value": "5–10 km",
+     "sourceUrl": "https://leviopas.fi/husky-safari-levi/",
+     "readAt": "2026-12-04T12:47:26.826Z"
+    },
+    {
+     "about": "offer",
+     "value": "Safarit, Alkaen ~150 € / henkilö",
+     "sourceUrl": "https://leviopas.fi/moottorikelkka-levi/",
+     "readAt": "2026-12-04T12:47:26.826Z"
+    },
+    {
+     "about": "offer",
+     "value": "Vuokraus (itsenäinen), Alkaen ~70 €/h",
+     "sourceUrl": "https://leviopas.fi/moottorikelkka-levi/",
+     "readAt": "2026-12-04T12:47:26.826Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lapland Safaris",
+     "sourceUrl": "https://leviopas.fi/moottorikelkka-levi/",
+     "readAt": "2026-12-04T12:47:26.826Z"
+    },
+    {
+     "about": "offer",
+     "value": "Enonvene Safarit",
+     "sourceUrl": "https://leviopas.fi/moottorikelkka-levi/",
+     "readAt": "2026-12-04T12:47:26.826Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://leviopas.fi/favicon.ico",
+     "sourceUrl": "https://leviopas.fi/",
+     "readAt": "2026-12-04T12:47:26.826Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "moottorikelkkasafari Levi"
+  ],
+  "readAt": "2026-12-04T12:47:23.150Z"
+ },
+ "kotireitti.fi": {
+  "dropped": "no phone or email on its pages",
+  "foundBy": [
+   "majoitus mökit Levi"
+  ],
+  "readAt": "2026-12-04T12:47:24.894Z"
+ },
+ "vuokrattavat.fi": {
+  "dropped": "its pages do not mention Levi or Kittilä",
+  "foundBy": [
+   "majoitus mökit Levi"
+  ],
+  "readAt": "2026-12-04T12:47:26.828Z"
+ },
+ "mokkitiimi.fi": {
+  "door": {
+   "id": "door-mokkitiimi-fi",
+   "name": "Mökkitiimi",
+   "town": "Levi",
+   "website": "https://mokkitiimi.fi",
+   "offers": [
+    {
+     "name": "Hukka",
+     "price": "190 €"
+    },
+    {
+     "name": "Lumikuksa A",
+     "price": "390 €"
+    },
+    {
+     "name": "Levitori 1",
+     "price": "300 €"
+    },
+    {
+     "name": "Cottages"
+    },
+    {
+     "name": "Cottage services"
+    },
+    {
+     "name": "Mökkien huolinta"
+    },
+    {
+     "name": "Avainpalvelu"
+    },
+    {
+     "name": "Tarkastukset"
+    },
+    {
+     "name": "Siivoukset"
+    },
+    {
+     "name": "Liinavaatevuokraus"
+    },
+    {
+     "name": "Vuokravälitys"
+    },
+    {
+     "name": "Ohjelma- ja catering-palvelut"
+    }
+   ],
+   "phone": "0400 610 085",
+   "email": "info@mokkitiimi.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Mökkitiimi",
+     "sourceUrl": "https://mokkitiimi.fi/",
+     "readAt": "2026-12-04T12:47:30.197Z"
+    },
+    {
+     "about": "town",
+     "value": "Levi",
+     "sourceUrl": "https://mokkitiimi.fi/",
+     "readAt": "2026-12-04T12:47:30.197Z"
+    },
+    {
+     "about": "area",
+     "value": "Levi",
+     "sourceUrl": "https://mokkitiimi.fi/",
+     "readAt": "2026-12-04T12:47:30.197Z"
+    },
+    {
+     "about": "phone",
+     "value": "0400 610 085",
+     "sourceUrl": "https://mokkitiimi.fi/",
+     "readAt": "2026-12-04T12:47:30.197Z"
+    },
+    {
+     "about": "email",
+     "value": "info@mokkitiimi.fi",
+     "sourceUrl": "https://mokkitiimi.fi/en/contact/",
+     "readAt": "2026-12-04T12:47:30.197Z"
+    },
+    {
+     "about": "offer",
+     "value": "Hukka, 190 €",
+     "sourceUrl": "https://mokkitiimi.fi/",
+     "readAt": "2026-12-04T12:47:30.197Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lumikuksa A, 390 €",
+     "sourceUrl": "https://mokkitiimi.fi/",
+     "readAt": "2026-12-04T12:47:30.197Z"
+    },
+    {
+     "about": "offer",
+     "value": "Levitori 1, 300 €",
+     "sourceUrl": "https://mokkitiimi.fi/",
+     "readAt": "2026-12-04T12:47:30.197Z"
+    },
+    {
+     "about": "offer",
+     "value": "Cottages",
+     "sourceUrl": "https://mokkitiimi.fi/en/contact/",
+     "readAt": "2026-12-04T12:47:30.197Z"
+    },
+    {
+     "about": "offer",
+     "value": "Cottage services",
+     "sourceUrl": "https://mokkitiimi.fi/en/contact/",
+     "readAt": "2026-12-04T12:47:30.197Z"
+    },
+    {
+     "about": "offer",
+     "value": "Mökkien huolinta",
+     "sourceUrl": "https://mokkitiimi.fi/mokkipalvelut/",
+     "readAt": "2026-12-04T12:47:30.197Z"
+    },
+    {
+     "about": "offer",
+     "value": "Avainpalvelu",
+     "sourceUrl": "https://mokkitiimi.fi/mokkipalvelut/",
+     "readAt": "2026-12-04T12:47:30.197Z"
+    },
+    {
+     "about": "offer",
+     "value": "Tarkastukset",
+     "sourceUrl": "https://mokkitiimi.fi/mokkipalvelut/",
+     "readAt": "2026-12-04T12:47:30.197Z"
+    },
+    {
+     "about": "offer",
+     "value": "Siivoukset",
+     "sourceUrl": "https://mokkitiimi.fi/mokkipalvelut/",
+     "readAt": "2026-12-04T12:47:30.197Z"
+    },
+    {
+     "about": "offer",
+     "value": "Liinavaatevuokraus",
+     "sourceUrl": "https://mokkitiimi.fi/mokkipalvelut/",
+     "readAt": "2026-12-04T12:47:30.197Z"
+    },
+    {
+     "about": "offer",
+     "value": "Vuokravälitys",
+     "sourceUrl": "https://mokkitiimi.fi/mokkipalvelut/",
+     "readAt": "2026-12-04T12:47:30.197Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ohjelma- ja catering-palvelut",
+     "sourceUrl": "https://mokkitiimi.fi/mokkipalvelut/",
+     "readAt": "2026-12-04T12:47:30.197Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Valitse mökki, katso vapaat päivät ja varaa suoraan verkossa.",
+     "sourceUrl": "https://mokkitiimi.fi/",
+     "readAt": "2026-12-04T12:47:30.197Z"
+    },
+    {
+     "about": "payment",
+     "value": "Maksu hoituu turvallisesti verkossa.",
+     "sourceUrl": "https://mokkitiimi.fi/mokit/",
+     "readAt": "2026-12-04T12:47:30.197Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://mokkitiimi.fi/favicon.ico",
+     "sourceUrl": "https://mokkitiimi.fi/",
+     "readAt": "2026-12-04T12:47:30.197Z"
+    },
+    {
+     "about": "image",
+     "value": "https://mokkitiimi.fi/wp-content/uploads/2026/10/mokkitiimi-hero-lumikuksa-talvi-ilta.jpg",
+     "sourceUrl": "https://mokkitiimi.fi/",
+     "readAt": "2026-12-04T12:47:30.197Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "majoitus mökit Levi",
+   "majoitus mökit Levi"
+  ],
+  "readAt": "2026-12-04T12:47:24.875Z"
+ },
+ "immelmokit.com": {
+  "door": {
+   "id": "door-immelmokit-com",
+   "name": "Immelmökit",
+   "town": "Kittilä",
+   "website": "https://immelmokit.com",
+   "offers": [
+    {
+     "name": "Sup-board"
+    },
+    {
+     "name": "Cabin on the shore 90m²"
+    },
+    {
+     "name": "Boat rent"
+    }
+   ],
+   "phone": "+358 400 940 163",
+   "email": "immelmokit@levi.fi",
+   "bookingMethod": "phone",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Immelmökit",
+     "sourceUrl": "https://immelmokit.com/",
+     "readAt": "2026-12-04T12:47:31.688Z"
+    },
+    {
+     "about": "town",
+     "value": "Kittilä",
+     "sourceUrl": "https://immelmokit.com/en_US/rantamaja-90m2",
+     "readAt": "2026-12-04T12:47:31.688Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 400 940 163",
+     "sourceUrl": "https://immelmokit.com/",
+     "readAt": "2026-12-04T12:47:31.688Z"
+    },
+    {
+     "about": "email",
+     "value": "immelmokit@levi.fi",
+     "sourceUrl": "https://immelmokit.com/",
+     "readAt": "2026-12-04T12:47:31.688Z"
+    },
+    {
+     "about": "offer",
+     "value": "Sup-board",
+     "sourceUrl": "https://immelmokit.com/en_US/aktiviteetit/sup-lauta",
+     "readAt": "2026-12-04T12:47:31.688Z"
+    },
+    {
+     "about": "offer",
+     "value": "Cabin on the shore 90m²",
+     "sourceUrl": "https://immelmokit.com/en_US/rantamaja-90m2",
+     "readAt": "2026-12-04T12:47:31.688Z"
+    },
+    {
+     "about": "offer",
+     "value": "Boat rent",
+     "sourceUrl": "https://immelmokit.com/en_US/aktiviteetit/vene",
+     "readAt": "2026-12-04T12:47:31.688Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "phone: Tällä hetkellä otamme varauksia vastaan vain puhelimitse +358 400 940 163 ja sähköpostitse immelmokit@levi.fi",
+     "sourceUrl": "https://immelmokit.com/",
+     "readAt": "2026-12-04T12:47:31.688Z"
+    },
+    {
+     "about": "payment",
+     "value": "The advance deposit is 30% payment of the accommodation price.",
+     "sourceUrl": "https://immelmokit.com/en_US/mokit/varausehdot",
+     "readAt": "2026-12-04T12:47:31.688Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "Should you want to cancel your booking, you must ALWAYS do so in writing (email or letter) to Immelmokit Cabins Ltd.",
+     "sourceUrl": "https://immelmokit.com/en_US/mokit/varausehdot",
+     "readAt": "2026-12-04T12:47:31.688Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://immelmokit.com/favicon.ico",
+     "sourceUrl": "https://immelmokit.com/",
+     "readAt": "2026-12-04T12:47:31.688Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 1984, status active. Business ID 0581436-1",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/0581436-1",
+     "readAt": "2026-12-04T12:47:31.833Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "majoitus mökit Levi"
+  ],
+  "readAt": "2026-12-04T12:47:30.137Z"
+ },
+ "lomahaku.fi": {
+  "dropped": "its pages do not mention Levi or Kittilä",
+  "foundBy": [
+   "majoitus mökit Levi"
+  ],
+  "readAt": "2026-12-04T12:47:28.828Z"
+ },
+ "leville.net": {
+  "door": {
+   "id": "door-leville-net",
+   "name": "Leville.net",
+   "town": "Levi",
+   "website": "https://leville.net",
+   "offers": [
+    {
+     "name": "studiohuoneisto kahdelle hengelle",
+     "price": "70–150 €/yö"
+    },
+    {
+     "name": "perheasunto 4–6 hengelle",
+     "price": "120–250 €/yö"
+    },
+    {
+     "name": "tilava mökki 8–14 hengelle",
+     "price": "200–500 €/yö"
+    },
+    {
+     "name": "Apartments & Villas"
+    },
+    {
+     "name": "Majoitukset"
+    },
+    {
+     "name": "Äkkilähdöt"
+    },
+    {
+     "name": "Majoitus Levillä – katso kaikki kohteet"
+    },
+    {
+     "name": "Mökit Levillä"
+    },
+    {
+     "name": "Levi Golf -kierrokset",
+     "price": "25 € / kierros"
+    },
+    {
+     "name": "Liinavaatteet",
+     "price": "19–23 €"
+    }
+   ],
+   "hours": "Mon-Fri 9:00-17:00 Sat-Sun 10:00-16:00",
+   "phone": "+358 44 13 13 13",
+   "email": "info@leville.net",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Leville.net",
+     "sourceUrl": "https://leville.net/",
+     "readAt": "2026-12-04T12:47:39.894Z"
+    },
+    {
+     "about": "town",
+     "value": "Levi",
+     "sourceUrl": "https://leville.net/",
+     "readAt": "2026-12-04T12:47:39.894Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mon-Fri 9:00-17:00 Sat-Sun 10:00-16:00",
+     "sourceUrl": "https://leville.net/en/contact",
+     "readAt": "2026-12-04T12:47:39.894Z"
+    },
+    {
+     "about": "area",
+     "value": "Levin keskusta",
+     "sourceUrl": "https://leville.net/",
+     "readAt": "2026-12-04T12:47:39.894Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 44 13 13 13",
+     "sourceUrl": "https://leville.net/en/contact",
+     "readAt": "2026-12-04T12:47:39.894Z"
+    },
+    {
+     "about": "email",
+     "value": "info@leville.net",
+     "sourceUrl": "https://leville.net/en/levi/faq",
+     "readAt": "2026-12-04T12:47:39.894Z"
+    },
+    {
+     "about": "offer",
+     "value": "studiohuoneisto kahdelle hengelle, 70–150 €/yö",
+     "sourceUrl": "https://leville.net/",
+     "readAt": "2026-12-04T12:47:39.894Z"
+    },
+    {
+     "about": "offer",
+     "value": "perheasunto 4–6 hengelle, 120–250 €/yö",
+     "sourceUrl": "https://leville.net/",
+     "readAt": "2026-12-04T12:47:39.894Z"
+    },
+    {
+     "about": "offer",
+     "value": "tilava mökki 8–14 hengelle, 200–500 €/yö",
+     "sourceUrl": "https://leville.net/",
+     "readAt": "2026-12-04T12:47:39.894Z"
+    },
+    {
+     "about": "offer",
+     "value": "Apartments & Villas",
+     "sourceUrl": "https://leville.net/en/contact",
+     "readAt": "2026-12-04T12:47:39.894Z"
+    },
+    {
+     "about": "offer",
+     "value": "Majoitukset",
+     "sourceUrl": "https://leville.net/en/levi/faq",
+     "readAt": "2026-12-04T12:47:39.894Z"
+    },
+    {
+     "about": "offer",
+     "value": "Äkkilähdöt",
+     "sourceUrl": "https://leville.net/en/levi/faq",
+     "readAt": "2026-12-04T12:47:39.894Z"
+    },
+    {
+     "about": "offer",
+     "value": "Majoitus Levillä – katso kaikki kohteet",
+     "sourceUrl": "https://leville.net/en/levi/faq",
+     "readAt": "2026-12-04T12:47:39.894Z"
+    },
+    {
+     "about": "offer",
+     "value": "Mökit Levillä",
+     "sourceUrl": "https://leville.net/en/levi/faq",
+     "readAt": "2026-12-04T12:47:39.894Z"
+    },
+    {
+     "about": "offer",
+     "value": "Levi Golf -kierrokset, 25 € / kierros",
+     "sourceUrl": "https://leville.net/vuokramokit/skistar-levi",
+     "readAt": "2026-12-04T12:47:39.894Z"
+    },
+    {
+     "about": "offer",
+     "value": "Liinavaatteet, 19–23 €",
+     "sourceUrl": "https://leville.net/vuokramokit/skistar-levi",
+     "readAt": "2026-12-04T12:47:39.894Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Varaaminen käy suoraan meiltä ilman välittäjää: valitset päivämäärät, näet vapaat kohteet ja teet varauksen.",
+     "sourceUrl": "https://leville.net/",
+     "readAt": "2026-12-04T12:47:39.894Z"
+    },
+    {
+     "about": "payment",
+     "value": "Maksaminen tapahtuu turvallisesti Paytrailin kautta.",
+     "sourceUrl": "https://leville.net/",
+     "readAt": "2026-12-04T12:47:39.894Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "Perusehtomme on 60 päivän peruutusaika ennen saapumista.",
+     "sourceUrl": "https://leville.net/",
+     "readAt": "2026-12-04T12:47:39.894Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://leville.net/favicon.ico",
+     "sourceUrl": "https://leville.net/",
+     "readAt": "2026-12-04T12:47:39.894Z"
+    },
+    {
+     "about": "image",
+     "value": "https://leville.net/og-image.png",
+     "sourceUrl": "https://leville.net/",
+     "readAt": "2026-12-04T12:47:39.894Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "majoitus mökit Levi"
+  ],
+  "readAt": "2026-12-04T12:47:30.199Z"
+ }
+}

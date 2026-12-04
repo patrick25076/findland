@@ -1,0 +1,927 @@
+{
+ "town": "yllas",
+ "source": "Finnish Patent and Registration Office (PRH), open data of the Business Information System (YTJ), CC BY 4.0",
+ "sourceUrl": "https://avoindata.prh.fi/opendata-ytj-api/v3/companies?postCode=95970,95999,95900",
+ "readAt": "2026-12-04T12:49:08.089Z",
+ "listed": 417,
+ "inactive": 11,
+ "kept": 78,
+ "companies": [
+  {
+   "businessId": "0426724-7",
+   "name": "SK Real estate & investments Oy",
+   "tradeNames": [
+    "Sammon Luxury Travels",
+    "Sammon Hideout",
+    "Sammon Majoitus",
+    "Sammon Budget Travels"
+   ],
+   "line": "79120",
+   "lineText": "Tour operator activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Konijänkäntie 1, 95970 ÄKÄSLOMPOLO",
+   "registered": "1981-09-21"
+  },
+  {
+   "businessId": "0581469-5",
+   "name": "Lomakiekerö Oy",
+   "line": "55202",
+   "lineText": "Short-stay accommodation in apartments and rooms",
+   "form": "Limited partnership",
+   "formCode": "13",
+   "registered": "1985-02-04"
+  },
+  {
+   "businessId": "0652697-8",
+   "name": "Äkästupa Oy",
+   "line": "55203",
+   "lineText": "Short-stay accommodation in holiday cottages and cabins",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.tunturilapinisannointipalvelu.fi",
+   "address": "Kievarintie 2, 95970 ÄKÄSLOMPOLO",
+   "registered": "1987-04-03"
+  },
+  {
+   "businessId": "0660578-0",
+   "name": "Oy Raitismaja Ab",
+   "line": "55900",
+   "lineText": "Other accommodation",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.raitismaja.fi",
+   "address": "Ollintie 2, 95970 ÄKÄSLOMPOLO",
+   "registered": "1987-06-05"
+  },
+  {
+   "businessId": "0698626-1",
+   "name": "Ylläksen Matkailu Oy",
+   "tradeNames": [
+    "Ylläksen matkailupalvelujen verkkovaraamo",
+    "Ylläksen on-line varaamo",
+    "Ylläksen verkkokauppa"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.yllaksenmatkailu.fi",
+   "address": "Sannanrannantie 3, 95970 ÄKÄSLOMPOLO",
+   "registered": "1988-04-28"
+  },
+  {
+   "businessId": "0702078-4",
+   "name": "Joutoaika Ky",
+   "line": "55100",
+   "lineText": "Hotels and similar accommodation",
+   "form": "Limited partnership",
+   "formCode": "13",
+   "registered": "1988-05-24"
+  },
+  {
+   "businessId": "0735682-7",
+   "name": "Tuohtanen Oy",
+   "line": "55201",
+   "lineText": "Hostels",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "1989-03-23"
+  },
+  {
+   "businessId": "0746484-4",
+   "name": "Ylläskieppi Ky",
+   "line": "55202",
+   "lineText": "Short-stay accommodation in apartments and rooms",
+   "form": "Limited partnership",
+   "formCode": "13",
+   "address": "Koulutie 6, 95970 ÄKÄSLOMPOLO",
+   "registered": "1989-06-01"
+  },
+  {
+   "businessId": "0787517-6",
+   "name": "Joensuun Kongressi- ja Matkailupalvelu Oy/Joensuu Congress Service Ltd",
+   "tradeNames": [
+    "East Express",
+    "Karjalan Ohjelmapalvelut, Karelian Experience",
+    "LM Kulttuuri- ja Luostarimatkat",
+    "LM Culture- and Monasterytours"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "1990-03-08"
+  },
+  {
+   "businessId": "0873617-8",
+   "name": "Velhonkota Oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.velhonkota.fi",
+   "registered": "1992-02-04"
+  },
+  {
+   "businessId": "0884870-0",
+   "name": "Destination Lapland Oy",
+   "tradeNames": [
+    "Tornio-Muonio -River Salmon Fishing",
+    "Destination Lapland Real Estates",
+    "Ylläksen alueen keskusvaraamo",
+    "Ylläs Accommodation Services"
+   ],
+   "line": "55202",
+   "lineText": "Short-stay accommodation in apartments and rooms",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Sivulantie 6, 95970 ÄKÄSLOMPOLO",
+   "registered": "1992-05-04"
+  },
+  {
+   "businessId": "0916168-7",
+   "name": "Humina-Loma Oy",
+   "tradeNames": [
+    "Ylläshumina"
+   ],
+   "line": "55100",
+   "lineText": "Hotels and similar accommodation",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "1993-02-05"
+  },
+  {
+   "businessId": "0918164-5",
+   "name": "Ylläksen Loma Oy",
+   "tradeNames": [
+    "Lomakeskus Seita",
+    "Hotelli Seita",
+    "Seitamajat"
+   ],
+   "line": "55100",
+   "lineText": "Hotels and similar accommodation",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.seitahotelli.fi",
+   "address": "Tiurajärventie 36, 95970 ÄKÄSLOMPOLO",
+   "registered": "1993-02-25"
+  },
+  {
+   "businessId": "0918328-8",
+   "name": "Kuuhvitar Oy",
+   "tradeNames": [
+    "Ylläs X-Country",
+    "Lomakylä Puulaveden Muikku",
+    "Saimaa Canoe Service-Saimaan Melontapalvelut",
+    "Ajan Kielain"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Ahonkuruntie 11, 95970 ÄKÄSLOMPOLO",
+   "registered": "1993-03-01"
+  },
+  {
+   "businessId": "0949849-0",
+   "name": "J. Sillantie Oy",
+   "tradeNames": [
+    "Wirbelsturm Safarit",
+    "Wirbelsturm Tours"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "KEURUUNTIE, 35990 KOLHO",
+   "registered": "1993-12-10"
+  },
+  {
+   "businessId": "0979367-6",
+   "name": "Isäntä ja Pikkupiika Ky",
+   "line": "55100",
+   "lineText": "Hotels and similar accommodation",
+   "form": "Limited partnership",
+   "formCode": "13",
+   "registered": "1994-10-03"
+  },
+  {
+   "businessId": "0993760-9",
+   "name": "Mäkelän Mökki- ja Talomajoitus Oy",
+   "line": "55202",
+   "lineText": "Short-stay accommodation in apartments and rooms",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "1995-02-03"
+  },
+  {
+   "businessId": "1025457-3",
+   "name": "Majoituspalvelu Juhani Hytönen Oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "1995-10-26"
+  },
+  {
+   "businessId": "1025501-5",
+   "name": "Ylläksen Lyhty Ky",
+   "tradeNames": [
+    "Ylläksen Lyhty Caravan",
+    "Ylläksen Ykkös Caravan"
+   ],
+   "line": "55300",
+   "lineText": "Camping grounds and recreational vehicle parks",
+   "form": "Limited partnership",
+   "formCode": "13",
+   "registered": "1995-10-26"
+  },
+  {
+   "businessId": "0105680-7",
+   "name": "Stenan Majat Oy",
+   "tradeNames": [
+    "Stena Cabins Ltd"
+   ],
+   "line": "55203",
+   "lineText": "Short-stay accommodation in holiday cottages and cabins",
+   "form": "Limited partnership",
+   "formCode": "13",
+   "website": "www.stena.net",
+   "address": "Stenantie 7, 95970 ÄKÄSLOMPOLO",
+   "registered": "1978-03-15"
+  },
+  {
+   "businessId": "1725093-8",
+   "name": "Lapin Vaellushevoset Oy",
+   "tradeNames": [
+    "Studio Equus",
+    "Trekking Horses Lapland Ltd"
+   ],
+   "line": "85510",
+   "lineText": "Sports and recreation education",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.lapinvaellushevoset.fi",
+   "address": "Kuerlinkantie 2, 95970 ÄKÄSLOMPOLO",
+   "registered": "2001-09-26"
+  },
+  {
+   "businessId": "1912722-0",
+   "name": "Jawati Oy",
+   "line": "55203",
+   "lineText": "Short-stay accommodation in holiday cottages and cabins",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Tunturintie 16, 95970 ÄKÄSLOMPOLO",
+   "registered": "2004-08-20"
+  },
+  {
+   "businessId": "1927549-3",
+   "name": "Kurun Pojat Oy",
+   "tradeNames": [
+    "Jokerikuppila",
+    "Kesängin Keidas"
+   ],
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2004-11-02"
+  },
+  {
+   "businessId": "1931686-5",
+   "name": "Scandinavian Adventures Ky",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited partnership",
+   "formCode": "13",
+   "address": "Sivulantie 16, 95970 ÄKÄSLOMPOLO",
+   "registered": "2004-11-24"
+  },
+  {
+   "businessId": "2109974-0",
+   "name": "Kuopan tila Oy",
+   "tradeNames": [
+    "Cafe & Butik Kuopan Tila"
+   ],
+   "line": "55202",
+   "lineText": "Short-stay accommodation in apartments and rooms",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Kiljaanintie 3, 95970 ÄKÄSLOMPOLO",
+   "registered": "2007-04-12"
+  },
+  {
+   "businessId": "2149913-8",
+   "name": "Ylläsavain Oy",
+   "tradeNames": [
+    "Ylläskey ltd"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.yllasavain.fi",
+   "address": "Tunturintie 16, 95970 ÄKÄSLOMPOLO",
+   "registered": "2007-10-18"
+  },
+  {
+   "businessId": "2189493-9",
+   "name": "Ylläksen Yöpuu Oy",
+   "line": "55202",
+   "lineText": "Short-stay accommodation in apartments and rooms",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2008-04-11"
+  },
+  {
+   "businessId": "2199743-6",
+   "name": "Ylläs-Ski Oy",
+   "tradeNames": [
+    "Ylläs-Ski, Finland",
+    "Y-Ykkönen",
+    "Y-Kymppi",
+    "Hiihtokeskus Ylläs-Ski"
+   ],
+   "line": "93111",
+   "lineText": "Skiing centre activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Tunturintie 56, 95970 ÄKÄSLOMPOLO",
+   "registered": "2008-06-02"
+  },
+  {
+   "businessId": "2209789-4",
+   "name": "SELVÄ PYY RAVINTOLAT OY",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Sivulantie 1, 95970 ÄKÄSLOMPOLO",
+   "registered": "2008-07-31"
+  },
+  {
+   "businessId": "2225756-0",
+   "name": "Äkäslompolo Ravintolat Oy",
+   "tradeNames": [
+    "ÄKÄSLOMPOLO OLUT"
+   ],
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Sivulantie 12, 95970 ÄKÄSLOMPOLO",
+   "registered": "2008-10-14"
+  },
+  {
+   "businessId": "2406013-9",
+   "name": "Skafferiet Catering Oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "Rohkiravintola.fi",
+   "address": "Tunturintie 16, 95970 ÄKÄSLOMPOLO",
+   "registered": "2011-05-02"
+  },
+  {
+   "businessId": "2418321-9",
+   "name": "Q5 Veisaa Oy",
+   "line": "93290",
+   "lineText": "Amusement and recreation activities n.e.c.",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.q5safaris.com",
+   "registered": "2011-07-12"
+  },
+  {
+   "businessId": "2468937-5",
+   "name": "Woodpecker Restaurants Oy",
+   "tradeNames": [
+    "Revontuliravintola Poro - Aurorarestaurant Poro",
+    "Äkäslompolon Santa's House-Joulupukintalo",
+    "Puula Canoeing Centre-Puulan Melontakeskus"
+   ],
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Sivulantie 12, 95970 ÄKÄSLOMPOLO",
+   "registered": "2012-03-16"
+  },
+  {
+   "businessId": "2506882-9",
+   "name": "Hillankukka Oy",
+   "line": "55203",
+   "lineText": "Short-stay accommodation in holiday cottages and cabins",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.hillankukka.com",
+   "address": "Ollintie 14, 95970 ÄKÄSLOMPOLO",
+   "registered": "2012-10-25"
+  },
+  {
+   "businessId": "2457721-8",
+   "name": "Elämänluukku Ylläs oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Metsäkummuntie 1, 95970 ÄKÄSLOMPOLO",
+   "registered": "2012-01-27"
+  },
+  {
+   "businessId": "2579988-3",
+   "name": "Rouhe Ravintolat Oy",
+   "tradeNames": [
+    "Ravintola Poro",
+    "Ravintola Rouhe"
+   ],
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Lompolontie 3, 95970 ÄKÄSLOMPOLO",
+   "registered": "2013-10-28"
+  },
+  {
+   "businessId": "2627882-8",
+   "name": "Ylläs Lodge Oy",
+   "line": "55100",
+   "lineText": "Hotels and similar accommodation",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.yllaslodge.com",
+   "address": "Äkäsentie 6, 95970 ÄKÄSLOMPOLO",
+   "registered": "2014-06-23"
+  },
+  {
+   "businessId": "2669081-2",
+   "name": "Samikka Oy",
+   "tradeNames": [
+    "Karilan Navettagalleria",
+    "Karilan Navettagalleria"
+   ],
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Partnership",
+   "formCode": "5",
+   "website": "https://karilantila.fi",
+   "address": "Karilantie 31, 95970 ÄKÄSLOMPOLO",
+   "registered": "2015-01-22"
+  },
+  {
+   "businessId": "2677204-1",
+   "name": "J. Pusa Oy",
+   "tradeNames": [
+    "Ylläs Outdoors"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Helukanlenkki 12, 95970 ÄKÄSLOMPOLO",
+   "registered": "2015-02-20"
+  },
+  {
+   "businessId": "2699514-9",
+   "name": "Escape to Lapland avoin yhtiö",
+   "tradeNames": [
+    "Tunturioravat"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Partnership",
+   "formCode": "5",
+   "website": "www.escapetolapland.fi",
+   "address": "Asentopaikka 14, 95970 ÄKÄSLOMPOLO",
+   "registered": "2015-07-03"
+  },
+  {
+   "businessId": "2772378-6",
+   "name": "Seven Fells Up Oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.sevenfellsup.com",
+   "address": "Sivulantie 8, 95970 ÄKÄSLOMPOLO",
+   "registered": "2016-07-15"
+  },
+  {
+   "businessId": "2775007-1",
+   "name": "Aurora Adventures Oy",
+   "tradeNames": [
+    "Due North"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2016-08-09"
+  },
+  {
+   "businessId": "2778184-7",
+   "name": "Kuerkievari Kuerhotel Kuerhostel Oy",
+   "tradeNames": [
+    "Arctic Secrets"
+   ],
+   "line": "55100",
+   "lineText": "Hotels and similar accommodation",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Kievarintie 5, 95970 ÄKÄSLOMPOLO",
+   "registered": "2016-08-27"
+  },
+  {
+   "businessId": "2867482-4",
+   "name": "Sisu Outdoor Oy",
+   "line": "93290",
+   "lineText": "Amusement and recreation activities n.e.c.",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.sisuoutdoor.com",
+   "address": "Sivulantie 1, 95970 ÄKÄSLOMPOLO",
+   "registered": "2017-11-07"
+  },
+  {
+   "businessId": "2921162-9",
+   "name": "B&B Adventures Oy",
+   "line": "93290",
+   "lineText": "Amusement and recreation activities n.e.c.",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.b-b-adventures.nl",
+   "address": "Sivulantie 5, 95970 ÄKÄSLOMPOLO",
+   "registered": "2018-06-13"
+  },
+  {
+   "businessId": "2995776-2",
+   "name": "Arctic Nights Äkäslompolo Oy",
+   "tradeNames": [
+    "Äkäslompolo Luxury Log Hotel",
+    "Brew & Hotel Äkäslompolo",
+    "Äkäslompolo Trees & Dreams"
+   ],
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Tunturitie 16, 95970 ÄKÄSLOMPOLO",
+   "registered": "2019-04-15"
+  },
+  {
+   "businessId": "2997134-5",
+   "name": "Arctic Skylight Lodge Oy",
+   "line": "55100",
+   "lineText": "Hotels and similar accommodation",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.arcticskylightlodge.com",
+   "address": "Äkäslompolontie 2748, 95970 ÄKÄSLOMPOLO",
+   "registered": "2019-04-23"
+  },
+  {
+   "businessId": "3013661-1",
+   "name": "JAV Holdings Oy",
+   "line": "55202",
+   "lineText": "Short-stay accommodation in apartments and rooms",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2019-07-21"
+  },
+  {
+   "businessId": "3090445-7",
+   "name": "Ylläksen Eväskori Oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "https://www.evaskori.fi/",
+   "registered": "2019-09-25"
+  },
+  {
+   "businessId": "3096943-7",
+   "name": "One Holiday Please Oy",
+   "line": "55202",
+   "lineText": "Short-stay accommodation in apartments and rooms",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2019-11-01"
+  },
+  {
+   "businessId": "3154206-4",
+   "name": "Willow Grouse Oy",
+   "line": "55202",
+   "lineText": "Short-stay accommodation in apartments and rooms",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "https://riekkolodge.com/",
+   "address": "Kukastie 6, 95970 ÄKÄSLOMPOLO",
+   "registered": "2020-08-26"
+  },
+  {
+   "businessId": "3172143-3",
+   "name": "Arctic Home Experience Oy",
+   "line": "55100",
+   "lineText": "Hotels and similar accommodation",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Sivulantie 5, 95970 ÄKÄSLOMPOLO",
+   "registered": "2020-11-19"
+  },
+  {
+   "businessId": "3176991-2",
+   "name": "RiLii Oy",
+   "tradeNames": [
+    "Kaamos Rent"
+   ],
+   "line": "56112",
+   "lineText": "Fast food restaurants and kiosks",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "sivulantie 2, 95970 ÄKÄSLOMPOLO",
+   "registered": "2020-12-13"
+  },
+  {
+   "businessId": "3191597-5",
+   "name": "Tunturin Henget Oy",
+   "line": "56302",
+   "lineText": "Coffee houses and other non-alcoholic beverage serving activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Metsävelhonpolku 1, 95970 ÄKÄSLOMPOLO",
+   "registered": "2021-02-16"
+  },
+  {
+   "businessId": "3214816-5",
+   "name": "Terioe Oy",
+   "tradeNames": [
+    "Fysiteriö"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Hanhenpolku 30, 95970 ÄKÄSLOMPOLO",
+   "registered": "2021-05-31"
+  },
+  {
+   "businessId": "3216901-1",
+   "name": "Ylläs Experiences Oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.yllasexperiences.com",
+   "address": "Sannanrannantie 3, 95970 ÄKÄSLOMPOLO",
+   "registered": "2021-06-08"
+  },
+  {
+   "businessId": "3280121-6",
+   "name": "Lompolo Cafe & Restaurant Oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Sannanrannantie 3, 95970 ÄKÄSLOMPOLO",
+   "registered": "2022-04-10"
+  },
+  {
+   "businessId": "3280477-5",
+   "name": "Destination Lapland Muonio Oy",
+   "tradeNames": [
+    "Nivunki Village",
+    "Best Aurora Sauna"
+   ],
+   "line": "55100",
+   "lineText": "Hotels and similar accommodation",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2022-04-12"
+  },
+  {
+   "businessId": "3398968-7",
+   "name": "Los Pois Oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "sivulantie 5, 95970 ÄKÄSLOMPOLO",
+   "registered": "2023-10-24"
+  },
+  {
+   "businessId": "3402506-2",
+   "name": "Fin Ventures Oy",
+   "tradeNames": [
+    "Fin Ventures Ltd"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.arcticescapades.com",
+   "registered": "2023-10-31"
+  },
+  {
+   "businessId": "3465227-7",
+   "name": "Gonebikefishing Adventures Oy",
+   "line": "79120",
+   "lineText": "Tour operator activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2024-07-29"
+  },
+  {
+   "businessId": "3581536-5",
+   "name": "Move with Nature Oy",
+   "line": "79120",
+   "lineText": "Tour operator activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2025-11-23"
+  },
+  {
+   "businessId": "3602685-1",
+   "name": "Crystal Times Adventures Oy",
+   "line": "93290",
+   "lineText": "Amusement and recreation activities n.e.c.",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2026-02-20"
+  },
+  {
+   "businessId": "3654377-9",
+   "name": "Arktis Cafe and Breakfast in Lapland Oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2026-09-10"
+  },
+  {
+   "businessId": "0750006-7",
+   "name": "Kylmämaan Ohjelmat Oy",
+   "tradeNames": [
+    "KYLMÄMAA M&M&M",
+    "Lappean Loma",
+    "Kylmämaa Tours",
+    "Tunturilapin Matkat/Ohjelmat"
+   ],
+   "line": "79110",
+   "lineText": "Travel agency activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "1989-07-06"
+  },
+  {
+   "businessId": "0795805-1",
+   "name": "Ylläksen Sinimarja Oy",
+   "line": "55203",
+   "lineText": "Short-stay accommodation in holiday cottages and cabins",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "YLLÄSRINNE, 95900 KOLARI",
+   "registered": "1990-05-04"
+  },
+  {
+   "businessId": "0925579-8",
+   "name": "Oy Kolarin Länsiväylä Ab",
+   "tradeNames": [
+    "Hotelli Kolari"
+   ],
+   "line": "55100",
+   "lineText": "Hotels and similar accommodation",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "http://www.hotellikolari.fi",
+   "address": "Muoniontie 1, 95900 KOLARI",
+   "registered": "1993-05-03"
+  },
+  {
+   "businessId": "0985318-1",
+   "name": "Pääkkölän Tiimi Oy",
+   "line": "56210",
+   "lineText": "Event catering activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "1994-11-24"
+  },
+  {
+   "businessId": "1070123-0",
+   "name": "Kielas Oy",
+   "line": "55202",
+   "lineText": "Short-stay accommodation in apartments and rooms",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Rajankuja 2, 95900 KOLARI",
+   "registered": "1996-12-12"
+  },
+  {
+   "businessId": "2008109-8",
+   "name": "JOELKA Ky",
+   "line": "55100",
+   "lineText": "Hotels and similar accommodation",
+   "form": "Limited partnership",
+   "formCode": "13",
+   "registered": "2005-12-20"
+  },
+  {
+   "businessId": "2205982-0",
+   "name": "Lapin Linna Oy",
+   "line": "55100",
+   "lineText": "Hotels and similar accommodation",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.lapin-linna.fi",
+   "address": "Muoniontie 150, 95930 ÄKÄSJOENSUU",
+   "registered": "2008-07-04"
+  },
+  {
+   "businessId": "2416755-0",
+   "name": "A. Väliaho Ky",
+   "tradeNames": [
+    "Cafe Pub 65"
+   ],
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited partnership",
+   "formCode": "13",
+   "registered": "2011-06-30"
+  },
+  {
+   "businessId": "3136660-3",
+   "name": "Powerun Oy",
+   "tradeNames": [
+    "Powerpaw Products"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.powerun.fi",
+   "address": "Luosuntie 77, 95900 KOLARI",
+   "registered": "2020-05-18"
+  },
+  {
+   "businessId": "2693948-9",
+   "name": "Ylläskammi Oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Vaeltajantie 2, 95980 YLLÄSJÄRVI",
+   "registered": "2015-06-01"
+  },
+  {
+   "businessId": "2753041-5",
+   "name": "Rönölä Ky",
+   "tradeNames": [
+    "Rönölä Kb",
+    "Rönölä Limited Partnership"
+   ],
+   "line": "93290",
+   "lineText": "Amusement and recreation activities n.e.c.",
+   "form": "Limited partnership",
+   "formCode": "13",
+   "website": "www.rönölä.fi",
+   "address": "Rönöläntie 2, 95900 KOLARI",
+   "registered": "2016-03-18"
+  },
+  {
+   "businessId": "3149238-6",
+   "name": "Silver Fox Rental Oy",
+   "line": "77210",
+   "lineText": "Rental and leasing of recreational and sports goods",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.silverfoxrental.com",
+   "address": "Iso-Ylläksentie 13, 95980 YLLÄSJÄRVI",
+   "registered": "2020-07-28"
+  },
+  {
+   "businessId": "3361517-5",
+   "name": "Salmela Fishing&Hunting oy",
+   "tradeNames": [
+    "Salmelan Kiinteistö- ja Siivoushuolto"
+   ],
+   "line": "93290",
+   "lineText": "Amusement and recreation activities n.e.c.",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Isopalontie 1, 95900 KOLARI",
+   "registered": "2023-04-27"
+  },
+  {
+   "businessId": "3528039-9",
+   "name": "Tuomas Olli Oy",
+   "line": "93199",
+   "lineText": "Other sport activities n.e.c.",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Haavistontie 4, 95900 KOLARI",
+   "registered": "2025-04-16"
+  }
+ ]
+}

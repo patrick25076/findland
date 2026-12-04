@@ -1,4 +1,5 @@
 import file from "../../data/towns/rovaniemi.engines.json";
+import { LAPLAND_ENGINES } from "@/lapland/files";
 
 // Which booking system a business's own website uses and where a guest books. Read from the site's page
 // source by `scripts/engines/scan.ts` (task engine1). Every row keeps the piece of source it rests on.
@@ -14,7 +15,7 @@ type Row = {
   note?: string;
 };
 
-const rows = file.doors as unknown as Record<string, Row>;
+const rows = Object.assign({}, file.doors, ...LAPLAND_ENGINES.map((f) => f.doors)) as unknown as Record<string, Row>;
 const NOT_A_SYSTEM = new Set(["unknown", "unreadable"]);
 const safeUrl = (u?: string) => (u && /^(https:\/\/|http:\/\/|mailto:|tel:)/i.test(u) ? u : undefined);
 

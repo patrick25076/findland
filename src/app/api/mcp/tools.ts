@@ -1,7 +1,8 @@
 import { z } from "zod";
 import type { Booking, BookingStatus } from "@/contracts/booking";
 import { BookingRequestSchema } from "@/contracts/booking-request";
-import type { Door, Weekday } from "@/contracts/door";
+import { DoorSchema, type Door, type Weekday } from "@/contracts/door";
+import { lapDoorById } from "@/lapland/files";
 import type { AnswerReader } from "@/contracts/answer-reader";
 import type { OwnerChannel } from "@/contracts/owner-channel";
 import type { Store } from "@/contracts/store";
@@ -393,7 +394,15 @@ export async function findBusinesses(input: z.infer<typeof FindInput>, s = defau
 }
 
 export async function getDoor(input: z.infer<typeof DoorIdInput>, s = defaultServices()) {
-  const door = await s.store.getDoor(input.doorId);
+  let door = await s.store.getDoor(input.doorId);
+  if (!door) {
+    // A Lapland town's door that no search has put in the store yet: read it from the town file.
+    const fromFile = lapDoorById(input.doorId);
+    if (fromFile) {
+      door = DoorSchema.parse(fromFile);
+      await s.store.saveDoor(door).catch((e: unknown) => console.log(`get_door saveDoor ${door?.id} error ${String(e)}`));
+    }
+  }
   if (!door) return { error: `No door with id ${input.doorId}. Use find_businesses first.` };
   const why = await whyNotBookable(s, door);
   // intel1: what travellers wrote about this business on public pages. Missing when we hold nothing.

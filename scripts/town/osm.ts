@@ -2,8 +2,9 @@
 // Keenable-built town file. Reads data/osm/<town>-osm-*.json (never a live Overpass call) and
 // data/towns/<town>.json, writes data/towns/<town>.merged.json.
 // Run: pnpm town:osm rovaniemi
-import { readdirSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import type { Fact } from "@/contracts/fact";
+import { laplandTown } from "@/lapland/towns";
 import { TownSchema, type TownDoor } from "@/town/town";
 
 type Element = {
@@ -21,6 +22,7 @@ if (!/^[a-z0-9-]{1,40}$/.test(slug)) {
   process.exit(1);
 }
 
+const LAP_TOWN = Boolean(laplandTown(slug));
 const NAME_MATCH_METRES = 150;
 const SAME_PLACE_METRES = 1000;
 
@@ -120,6 +122,8 @@ function isBusiness(e: Element): boolean {
   if (/^(public|government)$/.test(t["operator:type"] ?? "")) return false;
   if (t.tourism === "attraction" && t.historic) return false;
   // An animal farm or a company drawn as a sight is a business even with no contact on the map.
+  // Lapland towns: a single private cabin is left out unless a business with a website rents it.
+  if (LAP_TOWN && /^(chalet|apartment|guest_house|holiday_house|cabin)$/.test(t.tourism ?? "") && !websiteOf(t)) return false;
   const contact = Boolean(websiteOf(t) || phoneOf(t) || t.attraction === "animal" || /\b(oy|kennel|husky|safari)/i.test(t.name));
   for (const [key, re] of Object.entries(NEEDS_CONTACT)) if (t[key] && re.test(t[key]) && !contact) return false;
   return true;
@@ -194,7 +198,11 @@ const osm = JSON.parse(readFileSync(`data/osm/${osmFile}`, "utf8")) as {
   elements: Element[];
 };
 const readAt = new Date(osm.osm3s?.timestamp_osm_base ?? Date.now()).toISOString();
-const town = TownSchema.parse(JSON.parse(readFileSync(`data/towns/${slug}.json`, "utf8")));
+// A Lapland town has no Keenable-built file: it starts from an empty town at the registry's centre.
+const lap = laplandTown(slug);
+const town = existsSync(`data/towns/${slug}.json`)
+  ? TownSchema.parse(JSON.parse(readFileSync(`data/towns/${slug}.json`, "utf8")))
+  : TownSchema.parse({ town: lap?.name ?? slug, centre: lap?.centre ?? { lat: 0, lng: 0 }, builtAt: new Date().toISOString(), doors: [] });
 
 const dropped = { notBusiness: 0, noPosition: 0, sameAsAnother: 0 };
 const osmDoors: TownDoor[] = [];
@@ -241,6 +249,7 @@ for (const e of osm.elements) {
       ...fact("hours", hours),
     ],
     kind,
+    ...(lap ? { municipality: lap.municipality } : {}),
     lat,
     lng,
     placed: "osm",
@@ -311,7 +320,7 @@ const keenable: TownDoor[] = town.doors.map((k) => {
 
 const osmOnly = unique.filter((o) => !taken.has(o.id)).sort((a, b) => a.name.localeCompare(b.name, "fi"));
 const merged = TownSchema.parse({ ...town, builtAt: new Date().toISOString(), doors: [...keenable, ...osmOnly] });
-const out = `data/towns/${slug}.merged.json`;
+const out = lap ? `data/lapland/${slug}.osm.json` : `data/towns/${slug}.merged.json`;
 writeFileSync(out, JSON.stringify(merged, null, 1) + "\n");
 
 const has = (f: (d: TownDoor) => unknown) => osmOnly.filter(f).length;

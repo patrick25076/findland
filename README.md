@@ -202,6 +202,11 @@ every answer as information to check with the business or the official source be
 weather and aurora readings are measurements at one place and time, never a safety promise. A booking is between the
 traveller and the business. The code is provided as is, without warranty, under the MIT licence.
 
+The business files for the Lapland towns outside Rovaniemi (`data/towns/<town>.merged.json`) are built from
+OpenStreetMap contributors (ODbL), the Finnish Patent and Registration Office company register (PRH, CC BY 4.0) and
+each business's own website. The resort and town guides were used only to find names and websites; none of their text
+or photos is copied.
+
 The code is MIT. Data keeps its own licence: OpenStreetMap (ODbL), Fintraffic Digitraffic, FMI, Lipas, PRH and
 Statistics Finland (CC BY 4.0), MET Norway (CC BY 4.0, NLOD 2.0), Wikivoyage (CC BY-SA 4.0), NOAA (US public data),
 SYKE and Metsähallitus protected areas (CC BY 4.0), Digitransit (CC BY 4.0, © Digitransit 2026), Wikidata (CC0). Each Wikimedia Commons
