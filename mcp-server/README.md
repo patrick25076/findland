@@ -42,13 +42,24 @@ Every FindLand tool, at one address (`/mcp/server-card` lists them all). One que
 | Find and book | `find_businesses`, `get_business`, `recommend`, `compare_offers`, `ask_business`, `check_availability`, `get_availability`, `price_outlook`, `request_booking`, `get_booking`, `answer_offer`, `cancel_booking` |
 | Booked for you in a cloud browser (team pass) | `book_for_me`, `get_booking_run`, `confirm_booking_run`, `cancel_booking_run` |
 | A trip | `plan_weekend`, `get_there`, `local_conditions`, `local_tips` |
-| The town now (any of 20 Lapland towns) | `town_now`, `town_signals`, `aurora_outlook`, `aurora_spot`, `town_busy` |
+| The town now | `town_now`, `town_busy`, `town_signals`, `aurora_outlook`, `aurora_spot` |
 | Out and about | `find_outdoor_places`, `whats_on`, `sights_near`, `nature_near`, `ski_areas`, `ice_near` |
 | Getting around | `bus_route` (Rovaniemi city buses), `coach_route` (coaches and trains between Lapland towns) |
 
 `towns.py` lists 20 towns and resorts (Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ivalo, Luosto, Pyhä, Sodankylä,
 Kemi, Tornio, Kemijärvi, Muonio, Hetta, Kilpisjärvi, Utsjoki, Salla, Ranua, Pello, Posio) with their Finnish, Sámi
-and Swedish spellings, nearest station, road camera and weather station. A tool that takes a town takes any of them.
+and Swedish spellings, nearest station, road camera and weather station.
+
+Where each tool works today (checked with a Levi question to every tool, 4 December):
+
+- **Any of the 20 towns:** `find_businesses`, `get_business`, `request_booking`, `town_now`, `local_conditions`,
+  `town_busy`, `coach_route`, `sights_near`, `nature_near`, `ski_areas`, `ice_near`. `whats_on` reads Visit
+  Rovaniemi's calendar and links any other town to its own events page.
+- **Rovaniemi only for now:** `recommend`, `compare_offers`, `price_outlook`, `plan_weekend`, `get_there`,
+  `local_tips`, `aurora_outlook`, `aurora_spot`, `town_signals`, `find_outdoor_places`, `bus_route` (city buses).
+  Asked about another town, each says so in its first sentence ("FindLand holds this for Rovaniemi only for now, not
+  Levi."), never a Rovaniemi answer passed off as the other town. A place argument a tool has no field for is read
+  from the tool's own schema, so an app tool that gains a `town` field later is covered with no change here.
 
 The connector reads some open data itself (`townnow.py`, `fmi.py`, `events.py`, `sights.py`, `nature.py`,
 `transit.py`, `coaches.py`, `ice.py`, `ski.py`, `stats.py`, bundled in `feeds.py`); the rest comes from the FindLand app's MCP. An app tool this server has no
