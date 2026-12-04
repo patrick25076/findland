@@ -24,6 +24,7 @@ import { CheckIdInput, CheckInput, checkAvailability, getAvailability } from "./
 import { PASS_ARG, PassInput, gated, passStatus, withConfirmed, withPassCaller } from "./tools";
 import { GetThereInput, getThere } from "./tools";
 import { ConditionsInput, localConditions } from "./tools";
+import { PlanInput, planWeekend } from "./tools";
 
 
 // Whether a row of the compare table can be booked: the full check, and a quick one used when that is slow.
@@ -295,6 +296,25 @@ const handler = createMcpHandler(
         annotations: { readOnlyHint: true, openWorldHint: true },
       },
       run("local_conditions", (input: z.infer<typeof ConditionsInput>) => localConditions(input)),
+    );
+
+    server.registerTool(
+      "plan_weekend",
+      {
+        title: "A day by day plan for Rovaniemi from checked facts",
+        description:
+          "Builds a day by day plan for a stay in Rovaniemi (up to 7 days) from an arrival and a departure, the number of people, children's ages, interests and a budget level. " +
+          "Every line is a real thing with its source: tours from real operators with the price, free start times read live from the operator's own booking system where we can read it, and the operator's own booking link; " +
+          "the northern lights outlook for each night with the tour on the best night; weather, what to wear and daylight for each day; sights and places to eat from the Wikivoyage guide with hours and prices as the guide writes them; public holidays. " +
+          "No line is invented and no model writes the plan. Each line has availability.status: free, full or not checked. Say plainly what was not checked (notChecked) and never fill a gap by guessing. " +
+          "cost.activitiesForEverybodyEur is a range for the paid activities only: read cost.how and cost.notIncluded to the user. " +
+          "A line that says the calendar was not read in time: call plan_weekend again with the same input in 20 seconds. " +
+          "Nothing is booked and nobody is contacted: to book, the user opens the line's bookingUrl and pays the operator directly. Tour prices are per adult unless the line says otherwise. " +
+          SOURCES,
+        inputSchema: PlanInput,
+        annotations: { readOnlyHint: true, openWorldHint: true },
+      },
+      run("plan_weekend", (input: z.infer<typeof PlanInput>) => planWeekend(input)),
     );
   },
   {

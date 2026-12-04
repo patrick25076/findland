@@ -457,3 +457,4 @@ export { withConfirmed } from "@/pay/listing";
 // atlas1: getting to Rovaniemi. The code lives in src/atlas, this block only passes it on.
 export { GetThereInput, getThere } from "@/atlas/get-there";
 export { ConditionsInput, localConditions } from "@/atlas/conditions";
+export { PlanInput, planWeekend } from "@/atlas/plan";

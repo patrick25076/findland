@@ -1,0 +1,661 @@
+import { after } from "next/server";
+import { z } from "zod";
+import { readTown, type MapDoor } from "@/app/live/town-file";
+import { km } from "@/aurora/sources";
+import { auroraOutlook } from "@/aurora/tool";
+import { checkAvailability, defaultDeps } from "@/availability/check";
+import { allOperators } from "@/availability/operators";
+import type { Availability } from "@/contracts/availability";
+import { engineView } from "@/engines/engines";
+import { localConditions } from "@/atlas/conditions";
+import { airportBus } from "@/atlas/ground";
+import { addDays, finnish, isIsoDate, weekdayOf } from "@/atlas/net";
+import { WIKIVOYAGE, rovaniemiGuide, type Listing } from "@/atlas/wikivoyage";
+import priceFile from "../../data/towns/rovaniemi.prices.json";
+
+// plan_weekend: a day by day plan for Rovaniemi. The shape (days, typed items with a time, a cost and a
+// note, a total) comes from lib/plan.ts of the owner's Atlas project. There a model wrote the plan. Here
+// no model writes anything: every line is picked by rules from data Findland holds or reads right now,
+// names its source, and says "not checked" where nothing was checked.
+
+export const PlanInput = z.object({
+  arrival: z.string().describe('When the visitor arrives in Rovaniemi: "2026-12-05" or with a time "2026-12-05T14:30" (Finnish time)'),
+  departure: z.string().describe('When the visitor leaves: "2026-12-07" or "2026-12-07T11:00". At most 7 days after arrival'),
+  people: z.number().int().min(1).max(12).optional().describe("How many people, children included. Default 2"),
+  childAges: z.array(z.number().int().min(0).max(17)).max(8).optional().describe("Ages of the children in the group, e.g. [4]"),
+  interests: z
+    .array(z.string().max(40))
+    .max(8)
+    .optional()
+    .describe('What they want, most wanted first, e.g. ["husky", "northern lights", "snowmobile", "reindeer", "santa", "sauna", "ice fishing", "snowshoe", "museum", "photography"]'),
+  budget: z.enum(["low", "mid", "high"]).optional().describe("low: few paid things and the cheaper ones. mid: default. high: the dearer ones, private tours allowed"),
+});
+export type PlanArgs = z.infer<typeof PlanInput>;
+
+type Kind = "husky" | "reindeer" | "snowmobile" | "aurora" | "sauna" | "ice fishing" | "snowshoe" | "ice floating";
+const KINDS: { kind: Kind; title: RegExp; asked: RegExp }[] = [
+  { kind: "husky", title: /husk|sled ?dog|mushing/i, asked: /husk|dog|mush/i },
+  { kind: "reindeer", title: /reindeer/i, asked: /reindeer/i },
+  { kind: "snowmobile", title: /snowmobil/i, asked: /snowmobil|snow mobil|skidoo/i },
+  { kind: "aurora", title: /aurora|northern light/i, asked: /aurora|northern|lights/i },
+  { kind: "sauna", title: /sauna/i, asked: /sauna/i },
+  { kind: "ice fishing", title: /ice ?fishing/i, asked: /fish/i },
+  { kind: "snowshoe", title: /snowshoe/i, asked: /snowshoe|hik|walk/i },
+  { kind: "ice floating", title: /ice floating|arctic floating|floating/i, asked: /float/i },
+];
+const SUMMER = /summer|autumn|midnight sun|canoe|kayak|\bsup\b|berr|mushroom|fatbike|quad|on wheels|cart ride|\bkart\b/i;
+const WINTER_ONLY = /snowmobil|snowshoe|ice |sleigh|winter|frozen/i;
+const NOT_A_TOUR = /rental|clothing|gift ?card|transfer|workshop|photoshoot|wedding|proposal|elope|shuttle|deposit/i;
+const PRIVATE = /private|vip|exclusive|charter|luxury/i;
+const FOR_FAMILIES = /family|kid|child|mini|short/i;
+
+type Candidate = {
+  kind: Kind;
+  doorId: string;
+  business: string;
+  title: string;
+  priceEur: number | null;
+  priceBasis: string;
+  durationMinutes: number | null;
+  live: boolean;
+  sourceUrl: string;
+  readAt?: string;
+};
+
+function minutesOf(text: string | null | undefined): number | null {
+  if (!text) return null;
+  const h = text.match(/(\d+(?:\.\d+)?)\s*h/i);
+  const m = text.match(/(\d+)\s*min/i);
+  const total = (h ? Number(h[1]) * 60 : 0) + (m ? Number(m[1]) : 0);
+  return total > 0 ? Math.round(total) : null;
+}
+
+const kindsOf = (title: string) => KINDS.filter((k) => k.title.test(title)).map((k) => k.kind);
+
+type PriceOffer = { doorId?: string; business: string; product: string; kind: string; sourceUrl: string; points: { date: string; price: number; sourceUrl?: string }[] };
+const PRICE_KIND: Record<string, Kind> = { husky: "husky", "northern lights": "aurora", reindeer: "reindeer", snowmobile: "snowmobile", "ice fishing": "ice fishing" };
+
+/** Everything bookable we hold, one row per tour. Tours that mix two kinds are left out so a pick is what was asked. */
+export function catalogue(today: string): Candidate[] {
+  const out: Candidate[] = [];
+  const liveDoors = new Set<string>();
+  for (const op of allOperators()) {
+    for (const p of op.products) {
+      const kinds = kindsOf(p.title);
+      if (kinds.length !== 1 || NOT_A_TOUR.test(p.title)) continue;
+      liveDoors.add(`${op.doorId}|${kinds[0]}`);
+      out.push({
+        kind: kinds[0],
+        doorId: op.doorId,
+        business: op.name,
+        title: p.title.replace(/\s+/g, " ").trim(),
+        priceEur: p.fromPrice,
+        priceBasis: "the lowest price in the operator's own booking system",
+        durationMinutes: minutesOf(p.duration),
+        live: true,
+        sourceUrl: op.channelSeenOn,
+        readAt: (op as { readAt?: string }).readAt,
+      });
+    }
+  }
+  const oldest = addDays(today, -60);
+  for (const o of (priceFile as { offers: PriceOffer[] }).offers) {
+    const kind = PRICE_KIND[o.kind];
+    const last = o.points.at(-1);
+    if (!kind || !o.doorId || !last || last.date < oldest || liveDoors.has(`${o.doorId}|${kind}`) || NOT_A_TOUR.test(o.product)) continue;
+    out.push({
+      kind,
+      doorId: o.doorId,
+      business: o.business,
+      title: o.product,
+      priceEur: last.price,
+      priceBasis: "the price per adult printed on the operator's own page",
+      durationMinutes: minutesOf(o.product),
+      live: false,
+      sourceUrl: last.sourceUrl ?? o.sourceUrl,
+      readAt: `${last.date}T00:00:00Z`,
+    });
+  }
+  return out;
+}
+
+type Budget = "low" | "mid" | "high";
+const SHARE: Record<Budget, number> = { low: 0.15, mid: 0.5, high: 0.85 };
+
+/** The tours of one kind that fit this group, cheapest first. */
+export function shortlist(all: Candidate[], kind: Kind, o: { budget: Budget; winter: boolean; smallChild: boolean; photo: boolean }): Candidate[] {
+  const fits = all.filter(
+    (c) =>
+      c.kind === kind &&
+      (o.winter ? !SUMMER.test(c.title) : !WINTER_ONLY.test(c.title)) &&
+      (o.budget === "high" || !PRIVATE.test(c.title)) &&
+      (c.durationMinutes === null || c.durationMinutes <= 360) &&
+      (c.priceEur === null || o.budget === "high" || c.priceEur <= 600),
+  );
+  const withPrice = fits.filter((c) => c.priceEur !== null).sort((a, b) => a.priceEur! - b.priceEur!);
+  // A price far under the middle of its kind is usually a deposit or an add-on, not the tour: left out.
+  const middle = withPrice[Math.floor(withPrice.length / 2)]?.priceEur ?? 0;
+  const priced = withPrice.filter((c) => c.priceEur! >= middle * 0.4);
+  let list = (priced.length > 0 ? priced : fits).sort((a, b) => (a.priceEur ?? 0) - (b.priceEur ?? 0) || Number(b.live) - Number(a.live));
+  const prefer = (re: RegExp) => {
+    const liked = list.filter((c) => re.test(c.title));
+    if (liked.length >= 2) list = liked;
+  };
+  if (o.smallChild) prefer(FOR_FAMILIES);
+  if (o.photo && kind === "aurora") prefer(/photograph[yi]|photo tour|camera/i);
+  return list;
+}
+
+/** The pick for a budget: low is near the cheap end, mid the middle, high near the dear end. An operator is used once if possible. */
+export function pick(list: Candidate[], budget: Budget, used: Set<string>): { chosen: Candidate; cheaper?: Candidate; dearer?: Candidate } | null {
+  if (list.length === 0) return null;
+  // Tours we can check live go first when the price is the same class: half of the list around the target.
+  const target = Math.round((list.length - 1) * SHARE[budget]);
+  const order = list.map((_, i) => i).sort((a, b) => Math.abs(a - target) - Math.abs(b - target));
+  const near = order.slice(0, Math.max(3, Math.ceil(list.length / 4)));
+  const at = near.find((i) => list[i].live && !used.has(list[i].doorId)) ?? near.find((i) => !used.has(list[i].doorId)) ?? target;
+  const chosen = list[at];
+  const other = (c: Candidate) => c.doorId !== chosen.doorId && c.priceEur !== null && c.priceEur !== chosen.priceEur;
+  return { chosen, cheaper: list.slice(0, at).reverse().find(other), dearer: list.slice(at + 1).find(other) };
+}
+
+const DAYS3 = ["mon", "tue", "wed", "thu", "fri", "sat", "sun"];
+/** Does the guide's hours text say the place is open on this weekday? null when the text does not say. */
+export function openOn(hours: string | undefined, weekday: string): boolean | null {
+  if (!hours) return null;
+  const day = DAYS3.indexOf(weekday.slice(0, 3).toLowerCase());
+  const open = new Set<number>();
+  const closed = new Set<number>();
+  for (const piece of hours.toLowerCase().split(/[;,]/)) {
+    const into = /closed/.test(piece) ? closed : open;
+    for (const m of piece.matchAll(/\b(mon|tue|wed|thu|fri|sat|sun)[a-z]*\.?(?:\s*[–-]\s*(mon|tue|wed|thu|fri|sat|sun))?/g)) {
+      const from = DAYS3.indexOf(m[1]);
+      const to = m[2] ? DAYS3.indexOf(m[2]) : from;
+      for (let i = from; ; i = (i + 1) % 7) {
+        into.add(i);
+        if (i === to) break;
+      }
+    }
+  }
+  if (closed.has(day)) return false;
+  if (open.has(day)) return true;
+  if (open.size > 0) return false;
+  return /daily|every day|24 ?hr/.test(hours.toLowerCase()) ? true : null;
+}
+
+type Part = "morning" | "afternoon" | "evening" | "night";
+const PART: Record<Part, { from: string; to: string; order: number }> = {
+  morning: { from: "09:00", to: "12:30", order: 0 },
+  afternoon: { from: "13:00", to: "17:00", order: 1 },
+  evening: { from: "17:30", to: "20:00", order: 2 },
+  night: { from: "20:00", to: "24:00", order: 3 },
+};
+
+const clock = (minutes: number) => `${String(Math.floor(minutes / 60)).padStart(2, "0")}:${String(minutes % 60).padStart(2, "0")}`;
+const minutesAt = (hhmm: string) => Number(hhmm.slice(0, 2)) * 60 + Number(hhmm.slice(3, 5));
+
+function parseWhen(s: string): { date: string; time?: string } | null {
+  const m = s.trim().match(/^(\d{4}-\d{2}-\d{2})(?:[T ](\d{2}:\d{2}))?/);
+  return m && isIsoDate(m[1]) ? { date: m[1], time: m[2] } : null;
+}
+
+/** Which parts of each day the visitor is in town for. */
+export function tripDays(arr: { date: string; time?: string }, dep: { date: string; time?: string }) {
+  const days: { date: string; parts: Part[]; lunch: boolean; dinner: boolean; sleeps: boolean }[] = [];
+  for (let date = arr.date; date <= dep.date; date = addDays(date, 1)) {
+    const from = date === arr.date ? minutesAt(arr.time ?? "11:30") + 90 : 0;
+    const until = date === dep.date ? minutesAt(dep.time ?? "15:00") - 150 : 24 * 60;
+    const sleeps = date < dep.date;
+    const parts = (Object.keys(PART) as Part[]).filter((p) => {
+      if (p === "night") return sleeps && from <= 21 * 60;
+      if (p === "evening") return from <= 18 * 60 && until >= minutesAt(PART.evening.to);
+      return from <= minutesAt(PART[p].from) + 30 && until >= minutesAt(PART[p].to);
+    });
+    days.push({
+      date,
+      parts,
+      lunch: from <= 12 * 60 + 30 && until >= 13 * 60 + 30,
+      dinner: from <= 19 * 60 + 30 && until >= 19 * 60 + 30,
+      sleeps,
+    });
+  }
+  return days;
+}
+
+type Line = {
+  part: Part | "meal";
+  time?: string;
+  type: "activity" | "sight" | "northern lights" | "food";
+  what: string;
+  with?: string;
+  doorId?: string;
+  why: string;
+  durationMinutes?: number;
+  pricePerPersonEur?: number;
+  priceTotalEur?: number;
+  priceBasis?: string;
+  availability: { status: "free" | "full" | "not checked"; line: string; freeTimes?: string[]; readAt?: string };
+  bookingUrl?: string;
+  bookingUrlOpens?: string;
+  notes: string[];
+  alternatives?: { what: string; with: string; doorId: string; pricePerPersonEur: number | null; sourceUrl: string }[];
+  source: string;
+  sourceUrl?: string;
+  readAt?: string;
+};
+
+export type PlanDeps = {
+  now: () => number;
+  check: (input: { businessId: string; date: string; people: number; offer: string }) => Promise<Availability>;
+  aurora: (nights: number) => ReturnType<typeof auroraOutlook>;
+  /** Keeps a read going after the answer was sent, so the next call finds it in the 15 minute cache. */
+  later: (work: Promise<unknown>) => void;
+  conditions: typeof localConditions;
+  guide: typeof rovaniemiGuide;
+  town: () => Promise<{ doors: MapDoor[]; centre: [number, number] | null }>;
+};
+
+// Operators on the same booking system are read one after the other, 2 seconds apart, so a plan waits for
+// a few checks only. What is not read in time says "not checked".
+const CHECK_MS = 6500;
+const MAX_CHECKS = 6;
+
+const defaults = (): PlanDeps => ({
+  now: () => Date.now(),
+  // No browser is started from a plan: only the quick read of the operator's booking system.
+  check: (input) => checkAvailability(input, { ...defaultDeps(), startBrowser: undefined }),
+  aurora: (nights) => auroraOutlook({ nights }, { places: async () => ({ status: "none" as const, line: "Not read for the plan." }) }),
+  later: (work) => {
+    try {
+      after(() => work);
+    } catch {
+      // Outside a request (a script or a test) the read simply goes on.
+    }
+  },
+  conditions: localConditions,
+  guide: rovaniemiGuide,
+  town: () => readTown("rovaniemi"),
+});
+
+const CHANCE_RANK = ["unknown", "none", "very low", "low", "fair", "good", "very good"];
+const plainName = (s: string) => s.toLowerCase().normalize("NFD").replace(/[^a-z0-9]/g, "");
+const CENTRE = { lat: 66.5039, lng: 25.7294 };
+
+// Read-only. A day by day plan built only from facts Findland holds or reads now.
+export async function planWeekend(input: PlanArgs, deps: Partial<PlanDeps> = {}) {
+  const d = { ...defaults(), ...deps };
+  const nowMs = d.now();
+  const today = finnish(nowMs).date;
+  const arr = parseWhen(input.arrival);
+  const dep = parseWhen(input.departure);
+  if (!arr || !dep) return { error: 'arrival and departure must look like "2026-12-05" or "2026-12-05T14:30".' };
+  if (arr.date < today) return { error: `${arr.date} is in the past. Today is ${today} in Finland.` };
+  if (dep.date < arr.date || (dep.date === arr.date && (dep.time ?? "23:59") <= (arr.time ?? "00:00"))) return { error: "departure must be after arrival." };
+  if (dep.date > addDays(arr.date, 7)) return { error: "This tool plans up to 7 days. Give a shorter stay." };
+
+  const people = input.people ?? 2;
+  const budget: Budget = input.budget ?? "mid";
+  const kids = input.childAges ?? [];
+  const smallChild = kids.some((a) => a < 7);
+  const words = (input.interests ?? []).map((w) => w.toLowerCase());
+  const photo = words.some((w) => /photo|camera/.test(w));
+  const wantsSanta = words.some((w) => /santa|christmas/.test(w)) || (words.length === 0 && kids.length > 0);
+  const wantsMuseum = words.some((w) => /museum|culture|art|science/.test(w));
+  const asked: Kind[] = [];
+  for (const w of words) for (const k of KINDS) if (k.asked.test(w) && !asked.includes(k.kind)) asked.push(k.kind);
+  if (photo && !asked.includes("aurora")) asked.push("aurora");
+  const month = Number(arr.date.slice(5, 7));
+  const winter = month >= 11 || month <= 4;
+  const auroraSeason = month >= 9 || month <= 3;
+
+  const days = tripDays(arr, dep);
+  const nightDates = days.filter((x) => x.parts.includes("night")).map((x) => x.date);
+  const nightsAhead = nightDates.length > 0 ? Math.round((Date.parse(nightDates.at(-1)!) - Date.parse(today)) / 86_400_000) + 1 : 0;
+  const daysAhead = Math.round((Date.parse(arr.date) - Date.parse(today)) / 86_400_000);
+
+  const [outlook, weather, guide, town, bus] = await Promise.all([
+    nightsAhead >= 1 && nightsAhead <= 7 ? d.aurora(nightsAhead).catch(() => null) : null,
+    daysAhead <= 9 ? d.conditions({ date: arr.date, days: Math.min(9, days.length) }).catch(() => null) : null,
+    d.guide().catch(() => null),
+    d.town().catch(() => ({ doors: [] as MapDoor[], centre: null })),
+    airportBus().catch(() => null),
+  ]);
+  const doorOf = new Map(town.doors.map((x) => [x.id, x]));
+  const auroraNights = outlook && !("error" in outlook) ? outlook.nights : [];
+  const nightOf = (date: string) => auroraNights.find((n) => n.night === date);
+
+  // 1. Which paid things go where.
+  const all = catalogue(today);
+  const pickOpts = { budget, winter, smallChild, photo };
+  const used = new Set<string>();
+  const dayKinds: Kind[] = asked.filter((k) => k !== "aurora" && k !== "sauna");
+  const fill: Kind[] = budget === "low" ? [] : (["husky", "reindeer", "snowmobile"] as Kind[]).filter((k) => !dayKinds.includes(k) && !(smallChild && k === "snowmobile"));
+  const perDay = budget === "low" ? 1 : 2;
+  type Slot = { date: string; part: Part; kind?: Kind; why: string };
+  const slots: Slot[] = days.flatMap((day) => day.parts.filter((p) => p === "morning" || p === "afternoon").map((part) => ({ date: day.date, part, why: "" })));
+  const queue: { kind: Kind; why: string; asked: boolean }[] = [
+    ...dayKinds.map((kind) => ({ kind, asked: true, why: `You asked for ${kind}.` })),
+    ...(words.length === 0 ? fill.map((kind) => ({ kind, asked: false, why: `You named no interests, so a ${kind} tour fills this half day. Swap it freely.` })) : []),
+  ];
+  const paidOn = new Map<string, number>();
+  // The asked things spread over the days first, then a second one per day when the budget allows.
+  for (let round = 1; round <= perDay && queue.length > 0; round++) {
+    for (const s of slots) {
+      if (queue.length === 0) break;
+      if (s.kind || (paidOn.get(s.date) ?? 0) >= round) continue;
+      const next = queue.shift()!;
+      s.kind = next.kind;
+      s.why = next.why;
+      paidOn.set(s.date, (paidOn.get(s.date) ?? 0) + 1);
+    }
+  }
+  const unplaced = queue.filter((q) => q.asked).map((q) => q.kind);
+
+  const wantAurora = auroraSeason && nightDates.length > 0 && (asked.includes("aurora") || words.length === 0);
+  // Ready on the first day: 90 minutes after arrival. A tour is not put on a night that starts before that.
+  const readyAt = clock(Math.min(23 * 60 + 59, minutesAt(arr.time ?? "11:30") + 90));
+  const cloudOf = (date: string) => nightOf(date)?.numbers?.cloudPercent ?? 100;
+  const ranked = [...nightDates].sort(
+    (a, b) => CHANCE_RANK.indexOf(nightOf(b)?.chance ?? "unknown") - CHANCE_RANK.indexOf(nightOf(a)?.chance ?? "unknown") || cloudOf(a) - cloudOf(b) || a.localeCompare(b),
+  );
+  const tourNight = wantAurora && (budget !== "low" || asked.includes("aurora")) ? (ranked.find((n) => n !== arr.date || readyAt <= "19:00") ?? ranked[0]) : undefined;
+  const saunaDay = asked.includes("sauna") ? days.find((x) => x.parts.includes("evening") && x.date !== tourNight)?.date ?? days.find((x) => x.parts.includes("evening"))?.date : undefined;
+
+  type Want = { date: string; part: Part; kind: Kind; why: string; choice: NonNullable<ReturnType<typeof pick>>; list: Candidate[] };
+  const wants: Want[] = [];
+  const noOffer: string[] = [];
+  const want = (date: string, part: Part, kind: Kind, why: string) => {
+    const list = shortlist(all, kind, pickOpts);
+    const choice = pick(list, budget, used);
+    if (!choice) return void noOffer.push(kind);
+    used.add(choice.chosen.doorId);
+    wants.push({ date, part, kind, why, choice, list });
+  };
+  for (const s of slots) if (s.kind) want(s.date, s.part, s.kind, s.why);
+  if (tourNight) {
+    const n = nightOf(tourNight);
+    want(tourNight, "night", "aurora", n ? `The best night of your stay for northern lights by the outlook: ${n.chanceLine}` : "A northern lights tour on your first night. The outlook does not reach this night yet.");
+  }
+  if (saunaDay) want(saunaDay, "evening", "sauna", "You asked for sauna.");
+
+  // 2. Live availability for the picks we can read, a few at a time.
+  let checksLeft = MAX_CHECKS;
+  const deadline = Date.now() + CHECK_MS;
+  let line: Promise<unknown> = Promise.resolve();
+  const readAvail = async (c: Candidate, date: string): Promise<Availability | null> => {
+    const left = deadline - Date.now();
+    if (!c.live || checksLeft <= 0 || left < 1500) return null;
+    checksLeft--;
+    const timeout = new Promise<null>((resolve) => setTimeout(() => resolve(null), left));
+    // One after the other, in the order asked: the booking systems allow one read every 2 seconds, so reads
+    // side by side would all finish late. This way the first lines are read in time.
+    const read = line.then(() => d.check({ businessId: c.doorId, date, people, offer: c.title }).catch(() => null));
+    line = read;
+    d.later(read);
+    return Promise.race([read, timeout]);
+  };
+  const checked = await Promise.all(
+    wants.map(async (w) => {
+      let c = w.choice.chosen;
+      let a = await readAvail(c, w.date);
+      // Full on that day: up to two more tries with the next tours of the same kind from other operators.
+      const tried = new Set([c.doorId]);
+      for (let i = 0; i < 2 && a?.status === "done" && a.available === false; i++) {
+        const next = w.list.find((x) => x.live && !tried.has(x.doorId) && !used.has(x.doorId));
+        if (!next) break;
+        tried.add(next.doorId);
+        const other = await readAvail(next, w.date);
+        if (other?.status === "done" && other.available) {
+          used.add(next.doorId);
+          c = next;
+          a = other;
+        }
+      }
+      return { ...w, c, a };
+    }),
+  );
+
+  const partOfTime = (t: string): Part => (t < "12:30" ? "morning" : t < "17:00" ? "afternoon" : t < "19:30" ? "evening" : "night");
+  const lineFor = (w: (typeof checked)[number]): Line => {
+    const { c, a } = w;
+    const door = doorOf.get(c.doorId);
+    const engine = engineView(c.doorId);
+    const done = a?.status === "done";
+    const free = done ? a.times.filter((t) => t.free && /^\d\d:\d\d$/.test(t.time)).map((t) => t.time) : [];
+    const today0 = w.date === today ? finnish(nowMs).time : "00:00";
+    const ready0 = w.date === arr.date ? readyAt : "00:00";
+    const usable = free.filter((t) => t > today0 && t >= ready0);
+    const time = usable.find((t) => partOfTime(t) === w.part) ?? usable[0];
+    const perPerson = done && a.pricePerPerson !== undefined ? a.pricePerPerson : (c.priceEur ?? undefined);
+    const notes: string[] = [];
+    if (kids.length > 0) notes.push(`Age limits and child prices were not checked for children aged ${kids.join(", ")}: ask the operator (ask_business) before you book. The total uses the adult price for everyone.`);
+    if (c.kind === "snowmobile") notes.push("Who may drive a snowmobile (age, driving licence) was not checked: ask the operator.");
+    notes.push("Pickup place and what clothing is lent were not checked: ask_business answers from the operator's own site.");
+    if (free.length > 0 && usable.length === 0) notes.unshift(`The free start times (${free.slice(0, 4).join(", ")}) are before you are ready on this day (about ${ready0}).`);
+    if (done && a.available === false) notes.unshift("No room on this day by the operator's calendar. Look at the alternatives on this line, or call check_availability for another day.");
+    if (time && partOfTime(time) !== w.part) notes.push(`The free start time is in the ${partOfTime(time)}, not in the ${w.part} as first planned.`);
+    const alternatives = [w.choice.cheaper, w.choice.dearer]
+      .filter((x): x is Candidate => Boolean(x) && x!.doorId !== c.doorId)
+      .map((x) => ({ what: x.title, with: x.business, doorId: x.doorId, pricePerPersonEur: x.priceEur, sourceUrl: x.sourceUrl }));
+    return {
+      part: time ? partOfTime(time) : w.part,
+      time,
+      type: c.kind === "aurora" ? "northern lights" : "activity",
+      what: c.title,
+      with: c.business,
+      doorId: c.doorId,
+      why: w.why,
+      durationMinutes: c.durationMinutes ?? minutesOf(a?.offer?.duration) ?? undefined,
+      pricePerPersonEur: perPerson,
+      priceTotalEur: done && a.total !== undefined ? a.total : perPerson !== undefined ? Math.round(perPerson * people * 100) / 100 : undefined,
+      priceBasis: done && a.pricePerPerson !== undefined ? `read live from the operator's booking system for ${people} on ${w.date}` : perPerson !== undefined ? `${c.priceBasis}; the price for your date can be higher` : "not checked",
+      availability: done
+        ? a.available
+          ? { status: "free", line: `Room for ${people} on ${w.date}${usable.length ? ` at ${usable.slice(0, 6).join(", ")}` : ""}. Read from the operator's booking system. Nothing is held: it can sell out.`, freeTimes: usable.slice(0, 8), readAt: a.readAt }
+          : { status: "full", line: `${a.note}${a.otherFreeDates?.length ? ` Other days with room this month: ${a.otherFreeDates.slice(0, 5).join(", ")}.` : ""}`, readAt: a.readAt }
+        : { status: "not checked", line: c.live ? "The operator's calendar was not read in time for this answer. Call plan_weekend again in 20 seconds, or check_availability with this doorId, date and people." : "We cannot read this operator's calendar. Look at the date on its own page." },
+      bookingUrl: a?.bookingUrl ?? engine.bookUrl ?? door?.website ?? c.sourceUrl,
+      bookingUrlOpens: a?.bookingUrlOpens ?? "The operator's own page. You book and pay there. Findland books nothing.",
+      notes,
+      alternatives: alternatives.length > 0 ? alternatives : undefined,
+      source: done ? `${c.business}'s booking system (${a.system ?? "online booking"})` : `${c.business}: ${c.priceBasis}`,
+      sourceUrl: (done ? a.sourceUrl : undefined) ?? c.sourceUrl,
+      readAt: (done ? a.readAt : undefined) ?? c.readAt,
+    };
+  };
+  const paid = checked.map((w) => ({ date: w.date, line: lineFor(w), w }));
+
+  // 3. Free things, food and the nights, from the guide and the outlook.
+  const listings = guide?.listings ?? [];
+  const guideSource = { source: `${WIKIVOYAGE.source} (${WIKIVOYAGE.licence})`, sourceUrl: WIKIVOYAGE.sourceUrl, readAt: guide?.readAt };
+  const GUIDE_NOTE = "From a guide written by travellers: hours and prices can be out of date. Opening on your day was not checked.";
+  const kmFromCentre = (l: { lat?: number; lng?: number }) => (l.lat !== undefined && l.lng !== undefined ? Math.round(km(CENTRE, { lat: l.lat, lng: l.lng }) * 10) / 10 : undefined);
+  const doorNamed = (name: string) => town.doors.find((x) => plainName(x.name).length > 4 && (plainName(x.name).includes(plainName(name)) || plainName(name).includes(plainName(x.name))));
+  const guideLine = (l: Listing, part: Line["part"], type: Line["type"], why: string): Line => {
+    const dist = kmFromCentre(l);
+    const door = doorNamed(l.name);
+    const notes = [GUIDE_NOTE];
+    if (dist !== undefined) notes.push(`${dist} km from the town centre in a straight line.${l.directions ? ` The guide says: ${l.directions}.` : ""}`);
+    if (l.hours) notes.push(`Hours as the guide writes them: ${l.hours}.`);
+    if (door?.hours) notes.push(`Hours on the business's own site, as Findland read them: ${door.hours.replace(/\s+/g, " ").slice(0, 160)}.`);
+    if (/santa claus village/i.test(l.name) && bus?.santasExpressAdultEur) notes.push(`The Santa's Express bus runs between the railway station, the centre and Santa Claus Village: ${bus.santasExpressAdultEur} euro one way for an adult, as the operator's ticket shop lists it (${bus.priceSource}, read ${bus.priceReadAt.slice(0, 10)}). Its timetable was not checked.`);
+    return {
+      part,
+      type,
+      what: `${l.name}${l.about ? `: ${l.about}` : ""}`,
+      doorId: door?.id,
+      why,
+      priceBasis: l.price ? `as the guide writes it: ${l.price}` : "not stated in the guide",
+      availability: { status: "not checked", line: "No booking needed as far as the guide says. Not checked for your day." },
+      bookingUrl: l.url ?? door?.website,
+      notes,
+      ...guideSource,
+    };
+  };
+  const named = (re: RegExp) => listings.find((l) => !l.deadLink && (l.kind === "see" || l.kind === "do") && re.test(l.name));
+  const freeOrder = [
+    ...(wantsSanta || smallChild ? [/santa claus village/i, /santapark/i] : []),
+    ...(wantsMuseum ? [/arktikum/i, /korundi/i] : []),
+    ...(photo ? [/jätkänkynttilä/i, /ounasvaara nature trail/i, /arctic arboretum/i] : []),
+    /santa claus village/i,
+    /arktikum/i,
+    /jätkänkynttilä/i,
+    /ounasvaara nature trail/i,
+    /korundi/i,
+    /swimming hall/i,
+  ];
+  const sights = [...new Set(freeOrder.map((re) => named(re)).filter((l): l is Listing => Boolean(l)))];
+  const level = budget === "low" ? ["budget", "mid-range"] : budget === "high" ? ["splurge", "mid-range"] : ["mid-range", "budget"];
+  const eats = listings
+    .filter((l) => l.kind === "eat" && !l.deadLink && l.level && level.includes(l.level) && (kmFromCentre(l) ?? 99) <= 4)
+    .sort((a, b) => level.indexOf(a.level!) - level.indexOf(b.level!) || Number(Boolean(b.hours)) - Number(Boolean(a.hours)));
+  const eaten = new Set<string>();
+  const seen = new Set<string>();
+  /** The next place not used yet whose hours in the guide do not rule the day out. Places the guide says are open go first. */
+  const nextOpen = (from: Listing[], taken: Set<string>, weekday: string) => {
+    const l = from.find((x) => !taken.has(x.name) && openOn(x.hours, weekday) !== false);
+    if (l) taken.add(l.name);
+    return l;
+  };
+  const dayNote = (l: Listing, weekday: string, holiday?: string) =>
+    `${openOn(l.hours, weekday) === true ? `The guide's hours include ${weekday}s.` : "The guide does not say which days it is open."}${holiday ? ` ${holiday} is a public holiday: hours can differ, check before you go.` : ""}`;
+
+  const wx = weather && !("error" in weather) ? weather : undefined;
+  const outDays = days.map((day) => {
+    const weekday = weekdayOf(day.date);
+    const holiday = wx?.days.find((x) => x.date === day.date)?.holiday;
+    const lines: Line[] = paid.filter((p) => p.date === day.date).map((p) => p.line);
+    const busy = new Set(lines.map((l) => l.part));
+    const fromGuide = (l: Listing, part: Line["part"], type: Line["type"], why: string) => {
+      const line = guideLine(l, part, type, why);
+      line.notes.splice(1, 0, dayNote(l, weekday, holiday));
+      lines.push(line);
+    };
+    for (const part of day.parts) {
+      if ((part === "morning" || part === "afternoon") && !busy.has(part)) {
+        const s = nextOpen(sights, seen, weekday);
+        if (s) fromGuide(s, part, "sight", "A free half day in your stay. Picked from the guide's sights.");
+      }
+    }
+    const lunch = day.lunch ? nextOpen(eats, eaten, weekday) : undefined;
+    if (lunch) fromGuide(lunch, "meal", "food", `Lunch. The guide lists it as ${lunch.level}.`);
+    const dinner = day.dinner ? nextOpen(eats, eaten, weekday) : undefined;
+    if (dinner) fromGuide(dinner, "evening", "food", `Dinner. The guide lists it as ${dinner.level}.`);
+    if (day.parts.includes("night") && !lines.some((l) => l.type === "northern lights")) {
+      const n = nightOf(day.date);
+      const spot = outlook && !("error" in outlook) ? (outlook.darkSpots.spots[0] as { name: string; kmFromCentre: number; direction: string; map?: string; sourceUrl?: string } | undefined) : undefined;
+      if (auroraSeason) {
+        lines.push({
+          part: "night",
+          time: n?.bestHours?.from,
+          type: "northern lights",
+          what: n ? `Watch for northern lights on your own. ${n.chanceLine}${n.bestHours ? ` Best hours ${n.bestHours.from} to ${n.bestHours.to}.` : ""}` : "Watch for northern lights on your own. The outlook does not reach this night yet: call aurora_outlook closer to the day.",
+          why: tourNight ? `The tour is on ${tourNight}, the better night. This night costs nothing.` : "Free. A tour was left out to keep the cost down or because you did not ask for one.",
+          priceBasis: "free",
+          pricePerPersonEur: 0,
+          priceTotalEur: 0,
+          availability: { status: "not checked", line: "No booking. A forecast, not a promise." },
+          notes: [
+            ...(n?.rough ? ["This far ahead the outlook is rough."] : []),
+            ...(spot ? [`A dark place away from the town lights: ${spot.name}, ${spot.kmFromCentre} km ${spot.direction}. How to get there without a car was not checked.`] : []),
+            ...(n?.advice ? [n.advice] : []),
+          ],
+          bookingUrl: spot?.map,
+          source: n ? "Findland aurora_outlook: NOAA Space Weather Prediction Center and the Finnish Meteorological Institute" : "not checked",
+          sourceUrl: n?.kpSource?.sourceUrl,
+          readAt: n?.kpSource?.readAt,
+        });
+      }
+    }
+    const order = (l: Line) => (l.time ? minutesAt(l.time) + (l.part === "night" && l.time < "12:00" ? 24 * 60 : 0) : l.part === "meal" ? 12 * 60 + 45 : minutesAt(PART[l.part].from) + (l.type === "food" ? 60 : 0));
+    lines.sort((a, b) => order(a) - order(b));
+    for (let i = 1; i < lines.length; i++) {
+      const prev = lines[i - 1];
+      if (prev.time && prev.durationMinutes && lines[i].time && order(prev) + prev.durationMinutes > order(lines[i])) {
+        lines[i].notes.unshift(`This overlaps with "${prev.what}" (${prev.time}, ${prev.durationMinutes} minutes). Pick another start time from freeTimes.`);
+      }
+    }
+    const w = wx?.days.find((x) => x.date === day.date);
+    const hasWeather = w && "tempMinC" in w;
+    return {
+      date: day.date,
+      weekday,
+      inTown: day.parts.length > 0 ? day.parts.join(", ") : "only passing through on this day",
+      weather: hasWeather
+        ? {
+            line: `${w.tempMinC} to ${w.tempMaxC} C, feels like ${w.feelsLikeColdestC} C at the coldest, wind up to ${w.windMaxMs} m/s, ${w.snowOrRainMm} mm of snow or rain.`,
+            wear: w.wear,
+            source: "MET Norway (CC BY 4.0), through local_conditions",
+            sourceUrl: wx?.weather.sourceUrl,
+            readAt: wx && "readAt" in wx.weather ? wx.weather.readAt : undefined,
+          }
+        : { line: "not checked: the weather forecast reaches about 9 days ahead. Call local_conditions closer to the day." },
+      daylight: w?.daylight.line,
+      holiday: w?.holiday,
+      closures: w?.closures?.line,
+      lines: lines.map((l, i) => ({ n: i + 1, when: l.time ?? (l.part === "meal" ? "lunch" : `${l.part}, start time not checked`), ...l })),
+    };
+  });
+
+  // 4. The cost range: the paid picks, with the cheaper and the dearer alternative of each.
+  let low = 0;
+  let high = 0;
+  const notInTotal: string[] = [];
+  for (const p of paid) {
+    const price = p.line.pricePerPersonEur;
+    if (price === undefined) {
+      notInTotal.push(`${p.line.what}: price not checked`);
+      continue;
+    }
+    const alts = (p.line.alternatives ?? []).map((a) => a.pricePerPersonEur).filter((x): x is number => x !== null);
+    low += Math.min(price, ...alts) * people;
+    high += Math.max(price, ...alts) * people;
+  }
+  const chosenTotal = paid.reduce((s, p) => s + (p.line.priceTotalEur ?? 0), 0);
+  const liveCount = paid.filter((p) => p.line.availability.status !== "not checked").length;
+
+  return {
+    notice: "A plan, not a booking. Findland booked nothing and contacted nobody. Each line says where its facts come from and what was not checked.",
+    town: "Rovaniemi",
+    arrival: input.arrival,
+    departure: input.departure,
+    people,
+    childAges: kids.length > 0 ? kids : undefined,
+    budget,
+    interests: words.length > 0 ? words : "none given: a first-visit mix was used",
+    assumed: [
+      ...(arr.time ? [] : ["No arrival time was given: the plan assumes you are free from about 13:00 on the first day."]),
+      ...(dep.time ? [] : ["No departure time was given: the plan assumes you leave around 15:00 on the last day."]),
+    ],
+    days: outDays,
+    cost: {
+      activitiesForEverybodyEur: { low: Math.round(low), high: Math.round(high), ofThePicksAsShown: Math.round(chosenTotal) },
+      how: `Only the paid activities in the plan, for ${people} ${people === 1 ? "person" : "people"}. Low uses the cheaper alternative of each line, high the dearer one. ${liveCount} of ${paid.length} prices were read live for your date; the others are the operator's lowest or printed price and can be higher on your date.`,
+      notIncluded: ["Travel to Rovaniemi (call get_there)", "A place to stay (call find_businesses)", "Meals: restaurant prices are given only as the guide writes them", "Buses and taxis in town", ...notInTotal],
+      childPrices: kids.length > 0 ? "Not checked. The adult price is used for every person, so the real total is likely lower." : undefined,
+    },
+    couldNotPlace: [
+      ...noOffer.map((k) => `No ${k} tour in our data fits this group and season.`),
+      ...unplaced.map((k) => `No free half day left for ${k}. Stay longer or drop something.`),
+      ...(asked.includes("aurora") && !auroraSeason ? ["Northern lights are not visible in the bright months (April to August)."] : []),
+    ],
+    notChecked: [
+      "Opening hours on your exact days for restaurants and sights.",
+      "Pickup places, age limits, child prices and what clothing each operator lends.",
+      "How to get between places: only straight-line distances from the town centre are given.",
+      ...(liveCount < paid.length ? [`${paid.length - liveCount} of ${paid.length} tours: free places on your date. Call check_availability for those lines.`] : []),
+    ],
+    nextSteps: [
+      "Tell the user nothing is booked. To book a line, open its bookingUrl: they book and pay the operator directly.",
+      "A question about one operator (pickup, children, clothing): ask_business with the line's doorId.",
+      "Another start time or date: check_availability with the line's doorId.",
+      "The way to Rovaniemi and its cost: get_there.",
+    ],
+    credits: [
+      "Tours, prices and free places: each operator's own page or booking system, named on the line.",
+      `Sights and places to eat: ${WIKIVOYAGE.source}, licence ${WIKIVOYAGE.licence} (${WIKIVOYAGE.licenceUrl}). Text shortened.`,
+      "Weather: MET Norway, CC BY 4.0. Northern lights: NOAA SWPC and the Finnish Meteorological Institute (CC BY 4.0).",
+    ],
+    builtAt: new Date(nowMs).toISOString(),
+  };
+}

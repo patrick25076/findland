@@ -9,6 +9,7 @@ async function main() {
   let out: unknown;
   if (tool === "get_there") out = await (await import("@/atlas/get-there")).getThere(input);
   else if (tool === "local_conditions") out = await (await import("@/atlas/conditions")).localConditions(input);
+  else if (tool === "plan_weekend") out = await (await import("@/atlas/plan")).planWeekend(input);
   else throw new Error("tool must be get_there, local_conditions or plan_weekend");
   console.log(JSON.stringify(out, null, 2));
   console.error(`${tool} ${Date.now() - t0}ms`);

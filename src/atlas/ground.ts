@@ -101,7 +101,7 @@ const BUS_PRODUCTS = "https://www.airportbus.fi/products.json?limit=20";
 const Products = z.object({ products: z.array(z.object({ title: z.string(), variants: z.array(z.object({ price: z.string() })).min(1) })) });
 
 // Read from the operator's pages on 4 December 2026. Used when the live read of the ticket list fails.
-const BUS_KEPT = { adult: 8, child: 4, readAt: "2026-12-04T08:40:00Z" };
+const BUS_KEPT = { adult: 8, child: 4, santa: 4, readAt: "2026-12-04T08:40:00Z" };
 
 export async function airportBus() {
   const live = await cached("airportbus:prices", 12 * 3600, async () => {
@@ -110,7 +110,8 @@ export async function airportBus() {
     const adult = price(/airport express one way.*adult/i);
     const child = price(/airport express one way.*child/i);
     if (!Number.isFinite(adult)) throw new Error("no adult ticket in the list");
-    return { adult, child: Number.isFinite(child) ? child : undefined };
+    const santa = price(/santa'?s express one way.*adult/i);
+    return { adult, child: Number.isFinite(child) ? child : undefined, santa: Number.isFinite(santa) ? santa : undefined };
   });
   const p = live ? { ...live.value, readAt: live.readAt } : BUS_KEPT;
   return {
@@ -118,6 +119,7 @@ export async function airportBus() {
     route: "Rovaniemi airport, Santa Claus Village, city centre, railway station",
     priceAdultEur: p.adult,
     priceChild4to12Eur: p.child,
+    santasExpressAdultEur: p.santa,
     priceSource: BUS_SHOP,
     priceReadAt: p.readAt,
     priceIsLive: Boolean(live),
