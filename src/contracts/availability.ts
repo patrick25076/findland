@@ -9,7 +9,26 @@ export const AvailabilityTimeSchema = z.object({
   note: z.string().optional(),
 });
 
+export const AvailabilityAlternativeSchema = z.object({
+  what: z.enum(["another day", "another tour"]),
+  offer: z.object({ id: z.string(), name: z.string() }),
+  date: z.string(),
+  times: z.array(z.string()).describe("Times with room for the asked number of people. Empty when only the day is known to be open"),
+  seatsLeft: z.number().optional(),
+  pricePerPerson: z.number().optional(),
+  total: z.number().optional(),
+  currency: z.string().optional(),
+  note: z.string().optional(),
+  bookingUrl: z.string(),
+});
+export type AvailabilityAlternative = z.infer<typeof AvailabilityAlternativeSchema>;
+
 export const AvailabilitySchema = z.object({
+  alternatives: z
+    .array(AvailabilityAlternativeSchema)
+    .optional()
+    .describe("When the asked tour has no room: the same business's next two days and other tours of the same kind that do, read live in the same answer"),
+  notChecked: z.array(z.string()).optional().describe("Other tours of the same kind this business sells that were not read, for lack of time. Ask again with one as offer"),
   status: z.enum(["done", "checking", "choose_offer", "could_not_read", "no_live_check", "limit"]),
   checkId: z.string().optional(),
   businessId: z.string(),

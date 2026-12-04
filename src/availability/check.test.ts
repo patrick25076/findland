@@ -84,6 +84,30 @@ test("not free: says why and names other days, never guesses", async () => {
   assert.deepEqual(r.otherFreeDates, ["2026-12-07"]);
 });
 
+test("no room on the asked day: the same answer has the next day and the operator's other tours of the same kind", async () => {
+  const { d, calls } = deps([slot("20:00", 1)]);
+  const r = await checkAvailability(ask, d);
+  assert.equal(r.available, false);
+  const day = r.alternatives?.find((a) => a.what === "another day");
+  assert.deepEqual([day?.date, day?.times, day?.total], ["2026-12-07", ["20:00"], 290]);
+  assert.match(r.note, /The next days for this tour: 2026-12-07 free at 20:00 \(€290 for 2\)/);
+  // Other northern lights tours of the same operator were read too, at most 3, all with GET or the month read.
+  assert.match(r.note, /We also read /);
+  assert.ok(calls.length > 2 && calls.length <= 8);
+  for (const c of calls) assert.ok(!/cart|checkout|booking/i.test(c.url));
+});
+
+test("no time left: other tours are named as not read, and nothing more is requested", async () => {
+  const { d, calls } = deps([slot("20:00", 1)]);
+  let clock = Date.parse("2026-12-04T10:00:00Z");
+  d.now = () => new Date((clock += 2000));
+  const r = await checkAvailability(ask, d);
+  assert.equal(r.available, false);
+  assert.equal(calls.length, 2);
+  assert.ok((r.notChecked?.length ?? 0) > 0);
+  assert.match(r.note, /not read yet/);
+});
+
 test("a tour sold only to groups says how many people it needs, not sold out", async () => {
   const group = { ...slot("11:30", 40, "NOT_ENOUGH_PAX"), activityAvailability: { startTime: "11:30", availabilityStatus: "NOT_ENOUGH_PAX", minParticipants: 10, minParticipantsToBookNow: 10 } };
   const { d } = deps([group]);
@@ -147,12 +171,11 @@ test("FareHarbor: times, seats of the first open time, a link that opens that ti
     if (url.includes("/availabilities/date/"))
       return Response.json({
         availabilities: [
-          { pk: 11, start_at: "2026-12-06T08:45:00", is_bookable: true, is_sold_out: false, book_url: "/x/" },
+          { pk: 11, start_at: "2026-12-06T08:45:00", approximate_available_capacity: 6, is_bookable: true, is_sold_out: false, book_url: "/x/" },
           { pk: 12, start_at: "2026-12-06T13:00:00", is_bookable: false, is_sold_out: true },
           { pk: 13, start_at: "2026-12-06T15:00:00", is_bookable: true, is_bookable_only_by_phone: true },
         ],
       });
-    if (url.includes("/availabilities/11/")) return Response.json({ availability: { bookable_capacity: 6 } });
     return Response.json({ items: [{ id: 748241, price: { low: 18500 } }], details: { currency: "EUR", currency_decimal_places: 2, prices_include_taxes: true } });
   }) as typeof fetch;
   const r = await checkAvailability({ businessId: "door-arcticattitude-com", date: "2026-12-06", people: 2, offer: "5km husky sledding tour" }, d);
@@ -165,7 +188,7 @@ test("FareHarbor: times, seats of the first open time, a link that opens that ti
   assert.match(r.bookingUrlOpens!, /already on 2026-12-06 at 08:45/);
   assert.equal(r.total, undefined);
   assert.match(r.priceNote!, /From €185 per person/);
-  assert.equal(calls.length, 3);
+  assert.equal(calls.length, 2);
   for (const c of calls) assert.equal(c.method, "GET");
 });
 
@@ -175,11 +198,10 @@ test("FareHarbor: a group is told free only where the seats were read", async ()
     if (url.includes("/availabilities/date/"))
       return Response.json({
         availabilities: [
-          { pk: 11, start_at: "2026-12-06T08:45:00", is_bookable: true },
+          { pk: 11, start_at: "2026-12-06T08:45:00", approximate_available_capacity: 2, is_bookable: true },
           { pk: 12, start_at: "2026-12-06T13:00:00", is_bookable: true },
         ],
       });
-    if (url.includes("/availabilities/11/")) return Response.json({ availability: { bookable_capacity: 2 } });
     return Response.json({ items: [] });
   }) as typeof fetch;
   const r = await checkAvailability({ businessId: "door-arcticattitude-com", date: "2026-12-06", people: 6, offer: "5km husky sledding tour" }, d);

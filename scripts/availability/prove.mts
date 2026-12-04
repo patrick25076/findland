@@ -21,6 +21,13 @@ const SETS: Record<string, [string, string][]> = {
     ["door-accesslapland-com", "snowmobile safari"],
     ["door-66arcticadventures-fi", "snowmobile"],
   ],
+  full: [
+    ["door-santaclausreindeer-fi", "reindeer sleigh ride"],
+    ["door-sieriporo-com", "reindeer safari ice fishing"],
+    ["door-souloflapland-com", "northern lights"],
+    ["door-arcticattitude-com", "5km husky sledding tour"],
+    ["door-accesslapland-com", "snowmobile safari 2 hours"],
+  ],
   more: [
     ["door-santaclausreindeer-fi", "reindeer sleigh ride"],
     ["door-huskypark-fi", "husky park visit"],

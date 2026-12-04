@@ -51,6 +51,8 @@ export type BokunDeps = {
   fetch: typeof fetch;
   /** Waits for this site's turn: one request every 2 seconds. */
   gate(site: string): Promise<unknown>;
+  /** Keeps a tour's fixed facts (ticket types, rates) for a day, so the next read is one request. */
+  cache?: { getCached(key: string): Promise<string | null>; setCached(key: string, value: string, seconds: number): Promise<void> };
 };
 
 export type BokunRead = {
@@ -62,6 +64,8 @@ export type BokunRead = {
   currency?: string;
   priceNote?: string;
   otherFreeDates: string[];
+  /** Every day their calendar showed, with the times that have room. */
+  days?: { date: string; times: string[]; total?: number }[];
   sourceUrl: string;
   bookingUrl: string;
   bookingUrlOpens?: string;
@@ -111,7 +115,19 @@ const adultOf = (activity: z.infer<typeof Activity>["activity"]) =>
 
 export async function readBokun(op: Operator, product: Product, date: string, people: number, deps: BokunDeps): Promise<BokunRead> {
   const base = `https://${HOST}/widgets/${op.channel}`;
-  const tour = await call(deps, `tour ${product.id}`, `${base}/activity/${product.id}?availabilityRequired=1&currency=EUR&lang=en_GB`, Activity);
+  const key = `avail:tour:${op.channel}:${product.id}`;
+  let tour: z.infer<typeof Activity> | null = null;
+  const kept: unknown = await deps.cache?.getCached(key).catch(() => null);
+  if (kept) {
+    try {
+      const parsed = Activity.safeParse(typeof kept === "string" ? JSON.parse(kept) : kept);
+      if (parsed.success) tour = parsed.data;
+    } catch {}
+  }
+  if (!tour) {
+    tour = await call(deps, `tour ${product.id}`, `${base}/activity/${product.id}?availabilityRequired=1&currency=EUR&lang=en_GB`, Activity);
+    await deps.cache?.setCached(key, JSON.stringify(tour), 24 * 3600).catch(() => {});
+  }
   const adult = adultOf(tour.activity);
   const [year, month] = [Number(date.slice(0, 4)), Number(date.slice(5, 7))];
   const cal = await call(
@@ -187,6 +203,15 @@ function summarizeBokun(op: Operator, product: Product, date: string, people: nu
         .slice(0, 5)
         .sort();
 
+  const roomAt = (s: z.infer<typeof Slot>) => fits(s) && people >= (s.activityAvailability.minParticipantsToBookNow ?? 1);
+  const daysSeen = days.map((d) => {
+    const r = d.totalPriceByRate.find((x) => x.rateId === activity.defaultRateId) ?? d.totalPriceByRate[0];
+    return {
+      date: isoDay(d.dateObj),
+      times: d.availabilities.filter(roomAt).map((s) => s.activityAvailability.startTime ?? "any time").sort(),
+      total: r?.priceDetails?.amount,
+    };
+  });
   const freeTimes = times.filter((t) => t.free).map((t) => t.time);
   let note: string;
   if (!day) note = `Their calendar does not show ${date}.`;
@@ -207,6 +232,7 @@ function summarizeBokun(op: Operator, product: Product, date: string, people: nu
     currency: rate?.priceDetails?.currency,
     priceNote,
     otherFreeDates,
+    days: daysSeen,
     sourceUrl: bokunPage(op, product.id),
     bookingUrl: bokunPage(op, product.id),
     note,

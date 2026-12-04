@@ -2,7 +2,8 @@ import { createHash } from "node:crypto";
 import { z } from "zod";
 import { AvailabilitySchema, type Availability } from "@/contracts/availability";
 import type { Door } from "@/contracts/door";
-import { bokunPage, readBokun, type BokunDeps } from "@/availability/bokun";
+import { findAlternatives } from "@/availability/alternatives";
+import { bokunPage, readBokun, type BokunDeps, type BokunRead } from "@/availability/bokun";
 import { fareharborPage, readFareharbor } from "@/availability/fareharbor";
 import { sharedLimitStore, takeDailyCheck, waitForSite, type LimitStore } from "@/availability/limits";
 import { offerList, operatorFor, pickProduct, type Operator, type Product } from "@/availability/operators";
@@ -26,6 +27,8 @@ export const CheckInput = z.object({
 export const CheckIdInput = z.object({ checkId: z.string().min(1).describe("checkId from check_availability") });
 
 export const CACHE_SECONDS = 15 * 60;
+// An answer should be back within 8 seconds: reads of other tours start only while there is time left.
+const ANSWER_MS = 7_500;
 // A browser visit is cut off after 2 minutes. A "checking" answer older than that is dropped, so it cannot hang.
 export const PENDING_SECONDS = 150;
 const SYSTEM_NAME = { bokun: "Bokun", fareharbor: "FareHarbor" } as const;
@@ -146,32 +149,59 @@ export async function checkAvailability(input: z.infer<typeof CheckInput>, deps:
 
   try {
     const read = op.system === "bokun" ? await readBokun(op, product, date, people, deps.bokun) : await readFareharbor(op, product, date, people, deps.bokun);
-    const out: Availability = {
-      ...common,
+    const done = (base: typeof common, r: BokunRead): Availability => ({
+      ...base,
       status: "done",
-      offer: read.offer,
-      available: read.available,
-      times: read.times,
-      pricePerPerson: read.pricePerPerson,
-      total: read.total,
-      currency: read.currency,
-      priceNote: read.priceNote,
-      otherFreeDates: read.otherFreeDates.length ? read.otherFreeDates : undefined,
-      bookingUrl: read.bookingUrl,
+      offer: r.offer,
+      available: r.available,
+      times: r.times,
+      pricePerPerson: r.pricePerPerson,
+      total: r.total,
+      currency: r.currency,
+      priceNote: r.priceNote,
+      otherFreeDates: r.otherFreeDates.length ? r.otherFreeDates : undefined,
+      bookingUrl: r.bookingUrl,
       bookingUrlOpens:
-        read.bookingUrlOpens ?? `${name}'s own booking page for this tour. Pick ${date} and ${people} ${people === 1 ? "person" : "people"} there, then pay ${name} directly. Findland takes no money.`,
-      sourceUrl: read.sourceUrl,
+        r.bookingUrlOpens ?? `${name}'s own booking page for this tour. Pick ${date} and ${people} ${people === 1 ? "person" : "people"} there, then pay ${name} directly. Findland takes no money.`,
+      sourceUrl: r.sourceUrl,
       readAt: deps.now().toISOString(),
       readBy: "booking system address",
       fromCache: false,
       seconds: (deps.now().getTime() - started) / 1000,
-      note: read.note,
-      nextStep: read.available
+      note: r.note,
+      nextStep: r.available
         ? "Give the traveller the times, the price and bookingUrl. Seats are not held: say when it was read."
-        : read.available === null
+        : r.available === null
           ? "Say the times are open online but room for the group is not confirmed, and give bookingUrl to see the seats."
           : "Offer another date from otherFreeDates, or another business.",
-    };
+    });
+    let out = done(common, read);
+    if (read.available === false) {
+      // No room: in the same answer, the next two days and this operator's other tours of the same kind.
+      const alt = await findAlternatives(op, product, date, people, read, {
+        reader: deps.bokun,
+        timeLeft: () => ANSWER_MS - (deps.now().getTime() - started),
+        takeCheck: () => takeDailyCheck(deps.store, undefined, deps.now().getTime()),
+        onRead: async (p, r) => {
+          const id = checkIdFor(businessId, String(p.id), date, people);
+          await keep(deps.store, done({ ...common, checkId: id, offer: { id: String(p.id), name: p.title, duration: p.duration ?? undefined } }, r));
+        },
+      }).catch(() => null);
+      if (alt && (alt.alternatives.length || alt.note)) {
+        out = {
+          ...out,
+          alternatives: alt.alternatives.length ? alt.alternatives : undefined,
+          notChecked: alt.notChecked.length ? alt.notChecked : undefined,
+          note: `${out.note} ${alt.note}`.trim(),
+          seconds: (deps.now().getTime() - started) / 1000,
+          nextStep: alt.alternatives.length
+            ? "Tell the traveller the asked tour has no room, then offer what is in alternatives, each with its own bookingUrl. Seats are not held: say when it was read."
+            : alt.notChecked.length
+              ? "Tell the traveller there is no room. To read one of the tours in notChecked, call check_availability again with it as offer. Or offer another business."
+              : out.nextStep,
+        };
+      }
+    }
     await keep(deps.store, out);
     return out;
   } catch (e) {
@@ -234,7 +264,7 @@ export function defaultDeps(): CheckDeps {
   return {
     getDoor: (id) => sharedStore.getDoor(id),
     store: sharedLimitStore(),
-    bokun: { fetch, gate: (site) => waitForSite(sharedLimitStore(), site) },
+    bokun: { fetch, gate: (site) => waitForSite(sharedLimitStore(), site), cache: sharedLimitStore() },
     now: () => new Date(),
     startBrowser: startBrowserVisit,
   };
