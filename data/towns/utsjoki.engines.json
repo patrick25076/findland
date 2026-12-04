@@ -1,0 +1,166 @@
+{
+ "town": "Rovaniemi",
+ "readBy": "FindlandBot/1.0 (+https://findland.app; reads public pages only, one page every 2 seconds)",
+ "updatedAt": "2026-12-04T13:05:36.786Z",
+ "doors": {
+  "door-utsjoki-aurora-travel-services-2300935-8": {
+   "name": "Aurora Travel Services",
+   "kind": "northern lights tour",
+   "website": "https://www.auroralaplandtravel.fi",
+   "readAt": "2026-12-04T13:05:28.738Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://www.auroralaplandtravel.fi",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (ECONNRESET)."
+  },
+  "door-utsjoki-lohi-aslakinlomamokit-fi": {
+   "name": "Lohi-Aslakin lomamökit",
+   "kind": "northern lights tour",
+   "website": "https://lohi-aslakinlomamokit.fi",
+   "readAt": "2026-12-04T13:05:28.745Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:info@lohi-aslakinlomamokit.fi",
+   "evidence": "sh/\">Info in english here</a></p> <p></p> <p><a href=\"mailto:info@lohi-aslakinlomamokit.fi\">info@lohi-aslakinlomamokit.fi</a></p> <p></p> </div><!",
+   "sourceUrl": "https://lohi-aslakinlomamokit.fi/",
+   "pagesRead": [
+    "https://lohi-aslakinlomamokit.fi/"
+   ],
+   "note": "No booking system seen on 1 page read. The site gives an email address."
+  },
+  "door-utsjoki-tenon-tunturituvat-ky-1012012-9": {
+   "name": "Tenon Tunturituvat Ky",
+   "kind": "tour office",
+   "website": "https://www.tenojoki.fi/tenontunturituvat",
+   "readAt": "2026-12-04T13:05:28.756Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://www.tenojoki.fi/tenontunturituvat",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (EAI_AGAIN)."
+  },
+  "door-utsjoki-utsjokiresort-fi": {
+   "name": "Utsjoki Arctic Resort",
+   "kind": "igloo",
+   "website": "https://utsjokiresort.fi",
+   "readAt": "2026-12-04T13:05:28.758Z",
+   "engine": "fareharbor",
+   "engineName": "FareHarbor",
+   "bookUrl": "https://utsjokiresort.fi/",
+   "evidence": "})(jQuery);</script> <script src=\"https://fareharbor.com/embeds/api/v1/?autolightframe=yes\"></script> <style id=\"wpml-ls-menu-a11y-css\">.wpml-ls-subme",
+   "sourceUrl": "https://utsjokiresort.fi/",
+   "pagesRead": [
+    "https://utsjokiresort.fi/"
+   ],
+   "also": [
+    {
+     "engine": "profitroom",
+     "engineName": "Profitroom",
+     "url": "https://wis.upperbooking.com/kakslauttanenutsjokiarcticresort/be-panel?locale=en",
+     "evidence": "-color\" content=\"#ffffff\"> <script id=\"booking-script\" src=\"https://wis.upperbooking.com/kakslauttanenutsjokiarcticresort/be-panel?locale=en\" async></script> <script src=\"https://apps.elfsight.com/p/p",
+     "sourceUrl": "https://utsjokiresort.fi/"
+    }
+   ],
+   "note": "The FareHarbor script is on this page. We did not see a direct booking address, so the link is the page itself."
+  },
+  "door-utsjoki-osm-way-163145289": {
+   "name": "Villa Kinos",
+   "kind": "guesthouse",
+   "website": "https://www.booking.com/hotel/fi/villa-kinos.en-gb.html",
+   "readAt": "2026-12-04T13:05:28.761Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://www.booking.com/hotel/fi/villa-kinos.en-gb.html",
+   "pagesRead": [
+    "https://www.booking.com/hotel/fi/villa-kinos.en-gb.html"
+   ],
+   "note": "No booking system seen on 1 page read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-utsjoki-osm-node-2168864742": {
+   "name": "Pub Rastigaisa",
+   "kind": "restaurant",
+   "website": "https://www.rastigaisa.net/PUB_RASTIGAISA.html",
+   "readAt": "2026-12-04T13:05:28.749Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:myynti@hotelliutsjoki.fi",
+   "evidence": "uilta\" onmouseover=\"IMmouseover('shapeimage_4', '0');\" alt=\"mailto:myynti@hotelliutsjoki.fi?subject=Postia%20kotisivuilta\" onmouseout=\"IMmouseout('shap",
+   "sourceUrl": "https://rastigaisa.net/PUB_RASTIGAISA.html",
+   "pagesRead": [
+    "https://rastigaisa.net/PUB_RASTIGAISA.html"
+   ],
+   "note": "No booking system seen on 1 page read. The site gives an email address."
+  },
+  "door-utsjoki-tenon-lohituvat-ky-1843666-2": {
+   "name": "Tenon Lohituvat ky",
+   "kind": "guesthouse",
+   "website": "https://www.tenonlohituvat.fi",
+   "readAt": "2026-12-04T13:05:28.761Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:maritta@tenonlohituvat.fi",
+   "evidence": "<p><span class=\"icon\">✉</span> <a href=\"mailto:maritta@tenonlohituvat.fi\">maritta@tenonlohituvat.fi</a></p> </div>",
+   "sourceUrl": "https://www.tenonlohituvat.fi/",
+   "pagesRead": [
+    "https://www.tenonlohituvat.fi/",
+    "https://www.tenonlohituvat.fi/vanha/index.php"
+   ],
+   "note": "No booking system seen on 2 pages read. The site gives an email address."
+  },
+  "door-utsjoki-autentic-boreal-oy-3373096-6": {
+   "name": "Autentic Boreal Oy",
+   "kind": "tour office",
+   "website": "https://www.autenticboreal.fi",
+   "readAt": "2026-12-04T13:05:28.751Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:info@autenticboreal.com",
+   "evidence": "\"socialHubInnerDiv \" data-auto=\"social-hub-inner\"> <a href=\"mailto:info@autenticboreal.com\" dm_dont_rewrite_url=\"true\" aria-label=\"email\" onclick=\"dm_",
+   "sourceUrl": "https://www.autenticboreal.com/",
+   "pagesRead": [
+    "https://www.autenticboreal.com/",
+    "https://www.autenticboreal.com/accommodation-in-lapland-finland",
+    "https://www.autenticboreal.com/contact-and-info"
+   ],
+   "note": "No booking system seen on 3 pages read. The site gives an email address."
+  },
+  "door-utsjoki-arcticwildriver-com": {
+   "name": "Arctic Wild River",
+   "kind": "taxi",
+   "website": "https://arcticwildriver.com",
+   "readAt": "2026-12-04T13:05:30.872Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:info@arcticwildriver.com",
+   "evidence": "mary themeButtonClass White primary themeButtonClass\" href=\"mailto:info@arcticwildriver.com\" data-id=\"email\" data-type=\"stickyButton.email\" aria-label=",
+   "sourceUrl": "https://arcticwildriver.com/",
+   "pagesRead": [
+    "https://arcticwildriver.com/",
+    "https://arcticwildriver.com/fi/maksuehdot"
+   ],
+   "note": "No booking system seen on 2 pages read. The site gives an email address."
+  },
+  "door-utsjoki-utsjoki-tours-oy-3352967-2": {
+   "name": "Utsjoki Tours OY",
+   "kind": "tour office",
+   "website": "https://www.utsjokitours.fi",
+   "readAt": "2026-12-04T13:05:28.757Z",
+   "engine": "bokun",
+   "engineName": "Bokun",
+   "bookUrl": "https://www.utsjokitours.fi/aurora-chasing/",
+   "ids": {
+    "channelUuid": "3e8a2ac9-0007-4d44-9a45-788c731eb67b",
+    "activityIds": [
+     "754800"
+    ]
+   },
+   "evidence": "/figure> </figure> <script type=\"text/javascript\" src=\"https://widgets.bokun.io/assets/javascripts/apps/build/BokunWidgetsLoader.js?bookingChannelUUID=3e8a2ac9-0007-4d44-9a45-788c731eb67b\" async></script> <div class=\"bokunWidget\" data-sr",
+   "sourceUrl": "https://www.utsjokitours.fi/aurora-chasing/",
+   "pagesRead": [
+    "https://www.utsjokitours.fi/",
+    "https://www.utsjokitours.fi/aurora-chasing/"
+   ]
+  }
+ }
+}

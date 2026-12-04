@@ -4,7 +4,7 @@
   "lat": 65.8481,
   "lng": 24.1466
  },
- "builtAt": "2026-12-04T13:04:44.430Z",
+ "builtAt": "2026-12-04T13:05:37.808Z",
  "doors": [
   {
    "id": "door-tornio-osm-node-12728666003",
@@ -923,7 +923,7 @@
    "town": "Tornio",
    "website": "https://capeeast.se/",
    "offers": [],
-   "bookingMethod": "unknown",
+   "bookingMethod": "online",
    "status": "unclaimed",
    "facts": [
     {
@@ -1191,7 +1191,7 @@
    "town": "Tornio",
    "website": "https://www.ecity.fi",
    "offers": [],
-   "bookingMethod": "unknown",
+   "bookingMethod": "online",
    "status": "unclaimed",
    "facts": [
     {
@@ -1725,7 +1725,7 @@
    "offers": [],
    "hours": "Mo 11:00-20:00; Tu-Fr 11:00-22:00; Sa 12:00-22:00; Su 12:00-21:00",
    "phone": "+358 16 481384",
-   "bookingMethod": "unknown",
+   "bookingMethod": "phone",
    "status": "unclaimed",
    "facts": [
     {
@@ -2471,7 +2471,7 @@
    "website": "https://www.sushiochindiskt.se/",
    "offers": [],
    "phone": "+46 70 2750411",
-   "bookingMethod": "unknown",
+   "bookingMethod": "phone",
    "status": "unclaimed",
    "facts": [
     {
@@ -2559,7 +2559,7 @@
    "hours": "Tors 17.12 kl. 12–16\n Fre 18.12 kl. 12–16\n Lör 19.12 kl. 12–16\n Sön 20.12 kl. 12–16\n Mån 21.12 stängt\n Tis 22.12 kl. 12–16\n\n23–26.12 stängt\n\nSön 27.12 kl. 12–17\n Mån 28.12 kl. 12–17\n Tis 29.12 kl. 12–17\n Ons 30.12 kl. 12–17\n Nyårsafton, tors 31.12 kl. 12–16\n Nyårsdagen, fre 1.1 kl. 12–16\n Lör 2.1 kl. 12–16\n Sön 3.1 kl. 12–16\n Mån 4.1 kl. 12–16\n Tis 5.1 kl. 12–16\n Trettondagen, ons 6.1 kl. 12–16",
    "phone": "+358 400 419 902",
    "email": "info@haparandatornio.com",
-   "bookingMethod": "online",
+   "bookingMethod": "email",
    "status": "unclaimed",
    "facts": [
     {
@@ -2877,7 +2877,7 @@
    "hours": "Mo-Fr 06:30-22:00; Sa 08:00-22:00; Su 08:00-20:00",
    "phone": "+358 40 0105800",
    "email": "hotel@mustapartahotels.fi",
-   "bookingMethod": "unknown",
+   "bookingMethod": "email",
    "status": "unclaimed",
    "facts": [
     {
@@ -3103,7 +3103,7 @@
    "website": "https://www.ikea.com/se/sv/stores/haparandatornio/",
    "offers": [],
    "hours": "Mo-Su 10:00-17:00",
-   "bookingMethod": "unknown",
+   "bookingMethod": "email",
    "status": "unclaimed",
    "facts": [
     {
@@ -5239,7 +5239,7 @@
    "hours": "Yleisövuorot: to–pe klo 16–22, la klo 14–22",
    "phone": "+358 400 164 445",
    "email": "sales@laplandlagoon.com",
-   "bookingMethod": "online",
+   "bookingMethod": "email",
    "status": "unclaimed",
    "facts": [
     {
@@ -5460,7 +5460,7 @@
    ],
    "phone": "+358 46 579 5155",
    "email": "experiences@lappone.com",
-   "bookingMethod": "email",
+   "bookingMethod": "online",
    "status": "unclaimed",
    "facts": [
     {
@@ -6222,7 +6222,7 @@
    "town": "Tornio",
    "website": "https://www.turkinpippuritornio.fi/",
    "offers": [],
-   "bookingMethod": "unknown",
+   "bookingMethod": "phone",
    "status": "unclaimed",
    "facts": [
     {
@@ -6312,7 +6312,7 @@
    "hours": "Meeting points are open on request",
    "phone": "+358 400 692 301",
    "email": "info@nordicsafaris.com",
-   "bookingMethod": "unknown",
+   "bookingMethod": "online",
    "status": "unclaimed",
    "facts": [
     {
@@ -6792,7 +6792,7 @@
    "hours": "vuoden ympäri",
    "phone": "0465795155",
    "email": "simona@oldpinehusky.com",
-   "bookingMethod": "email",
+   "bookingMethod": "online",
    "status": "unclaimed",
    "facts": [
     {
@@ -7368,7 +7368,7 @@
    "offers": [],
    "hours": "Mo-Fr 10:30-14:00",
    "email": "info@ravintolamakia.fi",
-   "bookingMethod": "unknown",
+   "bookingMethod": "email",
    "status": "unclaimed",
    "facts": [
     {
@@ -7879,7 +7879,7 @@
    "website": "http://www.restaurangleilani.com/",
    "offers": [],
    "hours": "Mo 10:00-21:00; Tu-Fr 10:00-22:00; Sa 12:00-22:00; Su 12:00-21:00",
-   "bookingMethod": "unknown",
+   "bookingMethod": "email",
    "status": "unclaimed",
    "facts": [
     {
@@ -9187,7 +9187,7 @@
    "offers": [],
    "hours": "Mo-Fr 10:30-18:00",
    "phone": "+358 40 1280 407",
-   "bookingMethod": "unknown",
+   "bookingMethod": "phone",
    "status": "unclaimed",
    "facts": [
     {

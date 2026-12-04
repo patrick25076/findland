@@ -1,0 +1,509 @@
+{
+ "town": "muonio",
+ "source": "Finnish Patent and Registration Office (PRH), open data of the Business Information System (YTJ), CC BY 4.0",
+ "sourceUrl": "https://avoindata.prh.fi/opendata-ytj-api/v3/companies?postCode=99300",
+ "readAt": "2026-12-04T13:05:09.760Z",
+ "listed": 262,
+ "inactive": 9,
+ "kept": 44,
+ "companies": [
+  {
+   "businessId": "0511442-9",
+   "name": "Harriniva Oy",
+   "tradeNames": [
+    "Arctic Sauna World Pyhä",
+    "Arcora Boutique Hotel",
+    "Arctic Sauna World Muonio",
+    "Arctic Sauna World Kilpisjärvi"
+   ],
+   "line": "55100",
+   "lineText": "Hotels and similar accommodation",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "1983-05-17"
+  },
+  {
+   "businessId": "0601891-4",
+   "name": "Lomamaja Pekonen Oy",
+   "line": "55100",
+   "lineText": "Hotels and similar accommodation",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Lahenrannantie 10, 99300 MUONIO",
+   "registered": "1985-10-17"
+  },
+  {
+   "businessId": "0702724-9",
+   "name": "Riekkoparvi Oy",
+   "tradeNames": [
+    "Riekonlinna",
+    "Riekonkieppi",
+    "Riekko-Hotellit",
+    "Saariselkä Areena"
+   ],
+   "line": "55100",
+   "lineText": "Hotels and similar accommodation",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Yrjö Kokontie 4, 99300 MUONIO",
+   "registered": "1988-06-01"
+  },
+  {
+   "businessId": "0740075-2",
+   "name": "Tunturi-Lapin Leirikoulu Oy",
+   "line": "55202",
+   "lineText": "Short-stay accommodation in apartments and rooms",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "1989-04-17"
+  },
+  {
+   "businessId": "0760491-5",
+   "name": "Äijäkosken Lomakylä Oy",
+   "tradeNames": [
+    "Äijäkosken Monitoimi"
+   ],
+   "line": "55202",
+   "lineText": "Short-stay accommodation in apartments and rooms",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "1989-10-06"
+  },
+  {
+   "businessId": "0951998-4",
+   "name": "Äkäskero Nature Resort Oy",
+   "line": "55100",
+   "lineText": "Hotels and similar accommodation",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Puthaanrannantie 2, 99300 MUONIO",
+   "registered": "1994-01-03"
+  },
+  {
+   "businessId": "1065423-5",
+   "name": "Äkäskero Sleddogcenter Oy",
+   "line": "55100",
+   "lineText": "Hotels and similar accommodation",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Puthaanrannantie 2, 99300 MUONIO",
+   "registered": "1996-10-22"
+  },
+  {
+   "businessId": "1092043-3",
+   "name": "Olosworld Oy",
+   "line": "93120",
+   "lineText": "Activities of sports clubs",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "1997-07-08"
+  },
+  {
+   "businessId": "1109543-9",
+   "name": "Muonion Paanat ry",
+   "tradeNames": [
+    "Muonion Paanat Ry"
+   ],
+   "line": "93290",
+   "lineText": "Amusement and recreation activities n.e.c.",
+   "form": "Non-profit association",
+   "formCode": "6",
+   "registered": "1997-12-15"
+  },
+  {
+   "businessId": "1598739-7",
+   "name": "Kiinteistö Oy Ylläs Kantokelo",
+   "line": "55203",
+   "lineText": "Short-stay accommodation in holiday cottages and cabins",
+   "form": "Mutual real estate limited company",
+   "formCode": "10",
+   "address": "Yrjö Kokon tie 2, 99300 MUONIO",
+   "registered": "2000-05-10"
+  },
+  {
+   "businessId": "1796834-1",
+   "name": "Wintertestcenter Service Oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Yrjö Kokontie 4, 99300 MUONIO",
+   "registered": "2002-11-25"
+  },
+  {
+   "businessId": "1865125-8",
+   "name": "Wintertestcenter Oy",
+   "line": "93290",
+   "lineText": "Amusement and recreation activities n.e.c.",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Yrjö Kokon tie 4, 99300 MUONIO",
+   "registered": "2003-11-21"
+  },
+  {
+   "businessId": "1866246-7",
+   "name": "Polar Events Oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2003-11-21"
+  },
+  {
+   "businessId": "1716198-6",
+   "name": "Eräniesta Oy",
+   "line": "93290",
+   "lineText": "Amusement and recreation activities n.e.c.",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2001-08-03"
+  },
+  {
+   "businessId": "1970691-9",
+   "name": "Ounasvaaran Hiihtokeskus Oy",
+   "tradeNames": [
+    "Ounasvaara Ski School",
+    "Ounasvaaran Hissit",
+    "Ounasvaara Caravan",
+    "Ounasvaara Ski Shop"
+   ],
+   "line": "93111",
+   "lineText": "Skiing centre activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.ounasvaara.fi",
+   "address": "Taunontie 14, 96600 ROVANIEMI",
+   "registered": "2005-06-13"
+  },
+  {
+   "businessId": "1985272-1",
+   "name": "Medigo Oy",
+   "tradeNames": [
+    "Napapiirin Metsäkartano",
+    "Café Restaurant Aurora",
+    "Jouluravintola"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2005-09-09"
+  },
+  {
+   "businessId": "2021799-5",
+   "name": "Särkijärven Majat Oy",
+   "line": "55202",
+   "lineText": "Short-stay accommodation in apartments and rooms",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Särkijärventie 40, 99300 MUONIO",
+   "registered": "2006-02-22"
+  },
+  {
+   "businessId": "2028421-5",
+   "name": "True North Oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Yrjö Kokon tie 4, 99300 MUONIO",
+   "registered": "2006-03-24"
+  },
+  {
+   "businessId": "2091493-4",
+   "name": "Asunto-osakeyhtiö Rovaniemen Rovala 3",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2007-01-26"
+  },
+  {
+   "businessId": "2199743-6",
+   "name": "Ylläs-Ski Oy",
+   "tradeNames": [
+    "Ylläs-Ski, Finland",
+    "Y-Ykkönen",
+    "Y-Kymppi",
+    "Hiihtokeskus Ylläs-Ski"
+   ],
+   "line": "93111",
+   "lineText": "Skiing centre activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Tunturintie 56, 95970 ÄKÄSLOMPOLO",
+   "registered": "2008-06-02"
+  },
+  {
+   "businessId": "2199747-9",
+   "name": "Lapland Hotels Lappi Oy",
+   "tradeNames": [
+    "Kilpis Club",
+    "Kuntoutumiskeskus Ylläs Saaga",
+    "Olos Club",
+    "Lapland Restaurant Pallas"
+   ],
+   "line": "55100",
+   "lineText": "Hotels and similar accommodation",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Yrjö Kokontie 4, 99300 MUONIO",
+   "registered": "2008-06-02"
+  },
+  {
+   "businessId": "2448061-9",
+   "name": "Lapland Ski Resorts Oy",
+   "tradeNames": [
+    "Ski Resort Luosto",
+    "Lapland Ski Resort Luosto",
+    "Lapland Ski Resort Ounasvaara"
+   ],
+   "line": "93111",
+   "lineText": "Skiing centre activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.laplandhotels.com",
+   "registered": "2011-12-14"
+  },
+  {
+   "businessId": "2473136-9",
+   "name": "Lapland Snowman Oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2012-04-13"
+  },
+  {
+   "businessId": "2963191-4",
+   "name": "Arctic Anglers Oy",
+   "line": "93290",
+   "lineText": "Amusement and recreation activities n.e.c.",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Koppelonpolku 15, 99300 MUONIO",
+   "registered": "2019-01-06"
+  },
+  {
+   "businessId": "3135931-5",
+   "name": "Maamieli Oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.maamieli.fi",
+   "address": "Torassiepintie 271, 99300 MUONIO",
+   "registered": "2020-05-13"
+  },
+  {
+   "businessId": "2710045-8",
+   "name": "Termis Oy",
+   "line": "55100",
+   "lineText": "Hotels and similar accommodation",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2015-09-09"
+  },
+  {
+   "businessId": "2725700-9",
+   "name": "Even Paari Oy",
+   "tradeNames": [
+    "Muonion Shoppi"
+   ],
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Lahenrannantie 5, 99300 MUONIO",
+   "registered": "2015-11-18"
+  },
+  {
+   "businessId": "2827801-2",
+   "name": "Kapustarinnan Kammari Oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Kapustarinnantie 1, 99300 MUONIO",
+   "registered": "2017-04-11"
+  },
+  {
+   "businessId": "2835858-1",
+   "name": "Husky Center Ylläsjärvi Oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2017-05-23"
+  },
+  {
+   "businessId": "2848971-7",
+   "name": "Safartica Ylläs Oy",
+   "line": "55100",
+   "lineText": "Hotels and similar accommodation",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2017-08-10"
+  },
+  {
+   "businessId": "2901383-3",
+   "name": "Lapland Dream Villas Oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Kerässiepintie 197, 99300 MUONIO",
+   "registered": "2018-03-06"
+  },
+  {
+   "businessId": "2909587-5",
+   "name": "Boreal Services Oy",
+   "tradeNames": [
+    "Boreal Photo Tours",
+    "Pike River Lodge"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Puthaanrannantie 48, 99300 MUONIO",
+   "registered": "2018-04-13"
+  },
+  {
+   "businessId": "3211980-7",
+   "name": "TuliLappi Oy",
+   "tradeNames": [
+    "TuliLappi Ltd",
+    "TuliLappi Ab"
+   ],
+   "line": "55100",
+   "lineText": "Hotels and similar accommodation",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "Polarisvillas.fi",
+   "address": "Jerispolku 5, 99300 MUONIO",
+   "registered": "2021-05-19"
+  },
+  {
+   "businessId": "3272944-5",
+   "name": "OutaService Oy",
+   "tradeNames": [
+    "Lapin Taksipalvelu MB"
+   ],
+   "line": "77210",
+   "lineText": "Rental and leasing of recreational and sports goods",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2022-03-07"
+  },
+  {
+   "businessId": "3432129-1",
+   "name": "Lapland Hotels City Oy",
+   "tradeNames": [
+    "Ravintola Kulta",
+    "Ravintola Oula",
+    "Ravintola Dabbal",
+    "Lapland Hotels Bulevardi Helsinki"
+   ],
+   "line": "55100",
+   "lineText": "Hotels and similar accommodation",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2024-02-28"
+  },
+  {
+   "businessId": "3439760-8",
+   "name": "Lapland Hotels Group Oy",
+   "line": "55100",
+   "lineText": "Hotels and similar accommodation",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2024-04-05"
+  },
+  {
+   "businessId": "3454757-3",
+   "name": "Oiki Oy",
+   "line": "55202",
+   "lineText": "Short-stay accommodation in apartments and rooms",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2024-06-05"
+  },
+  {
+   "businessId": "3472640-8",
+   "name": "Oloksen keskusvaraamo Oy",
+   "tradeNames": [
+    "Käsivarren keskusvaraamo",
+    "NorthwestX",
+    "Olos Booking Centre Ltd"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2024-09-02"
+  },
+  {
+   "businessId": "3547596-2",
+   "name": "Koiramäen Huskys Oy",
+   "tradeNames": [
+    "Doghill Huskys Ltd"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2025-06-30"
+  },
+  {
+   "businessId": "3573427-4",
+   "name": "Taival ja Verstas Oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2025-10-20"
+  },
+  {
+   "businessId": "3627051-2",
+   "name": "Esiyok Oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Torniontie 110, 99300 MUONIO",
+   "registered": "2026-05-23"
+  },
+  {
+   "businessId": "3655437-1",
+   "name": "WSV Arctic Oy",
+   "line": "55203",
+   "lineText": "Short-stay accommodation in holiday cottages and cabins",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2026-09-15"
+  },
+  {
+   "businessId": "3667723-2",
+   "name": "8 Wild Seasons Lapland Oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2026-11-03"
+  },
+  {
+   "businessId": "3672074-7",
+   "name": "Catjacca Oy",
+   "tradeNames": [
+    "Cafè Aamu"
+   ],
+   "line": "56120",
+   "lineText": "Mobile food service activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Rovaniementie 1513, 99300 MUONIO",
+   "registered": "2026-11-23"
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "town": "utsjoki",
+ "businesses": 28,
+ "byKind": {
+  "northern lights tour": 4,
+  "tour office": 4,
+  "guesthouse": 3,
+  "restaurant": 2,
+  "government": 2,
+  "fast food": 1,
+  "taxi": 1,
+  "campsite": 1,
+  "cinema": 1,
+  "jewelry shop": 1,
+  "snowmobile tour": 1,
+  "hotel": 1,
+  "carpenter": 1,
+  "research": 1,
+  "bathing place": 1,
+  "husky safari": 1,
+  "business": 1,
+  "igloo": 1
+ },
+ "website": 20,
+ "phone": 13,
+ "email": 10,
+ "bookingMethodKnown": 8,
+ "sourcedFact": 28,
+ "dropped": {
+  "OpenStreetMap place is not a traveller business (waste basket)": 2,
+  "OpenStreetMap place is not a traveller business (social facility)": 1,
+  "OpenStreetMap place is not a traveller business (car repair)": 1,
+  "OpenStreetMap place is not a traveller business (parking)": 2,
+  "OpenStreetMap place is not a traveller business (community centre)": 1,
+  "OpenStreetMap place is not a traveller business (toilets)": 1,
+  "OpenStreetMap place is not a traveller business (nature reserve)": 1,
+  "OpenStreetMap place is not a traveller business (library)": 1,
+  "OpenStreetMap place is not a traveller business (place of worship)": 1,
+  "OpenStreetMap place is not a traveller business (townhall)": 1,
+  "OpenStreetMap place is not a traveller business (fire station)": 1,
+  "OpenStreetMap place is not a traveller business (clinic)": 1,
+  "OpenStreetMap place is not a traveller business (disc golf course)": 1,
+  "register company with no website, phone or email we can source": 9
+ },
+ "joined": {
+  "osmToSite": 4,
+  "registerToDoor": 6,
+  "registerOnly": 6
+ }
+}

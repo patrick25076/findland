@@ -1,0 +1,430 @@
+{
+ "town": "Rovaniemi",
+ "readBy": "FindlandBot/1.0 (+https://findland.app; reads public pages only, one page every 2 seconds)",
+ "updatedAt": "2026-12-04T13:05:06.484Z",
+ "doors": {
+  "door-tornio-osm-node-4899646360": {
+   "name": "Ravintola Pirttihirmu",
+   "kind": "restaurant",
+   "website": "https://www.facebook.com/ravintolapirttihirmu/",
+   "readAt": "2026-12-04T13:04:44.661Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://www.facebook.com/robots.txt",
+   "pagesRead": [],
+   "note": "The site's robots.txt asks robots not to read it, so we did not."
+  },
+  "door-tornio-nicoburger-oy-0895608-2": {
+   "name": "Nicoburger Oy",
+   "kind": "restaurant",
+   "website": "https://www.hesburger.fi",
+   "readAt": "2026-12-04T13:04:44.660Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://www.hesburger.fi/",
+   "pagesRead": [
+    "https://www.hesburger.fi/"
+   ],
+   "note": "No booking system seen on 1 page read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-tornio-osm-node-1311805863": {
+   "name": "Minerva",
+   "kind": "restaurant",
+   "website": "https://minerva.svefi.net/",
+   "readAt": "2026-12-04T13:04:44.659Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://svefi.net/restaurang/",
+   "pagesRead": [
+    "https://svefi.net/restaurang/"
+   ],
+   "note": "No booking system seen on 1 page read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-tornio-osm-node-588079874": {
+   "name": "Restaurang Leilani",
+   "kind": "restaurant",
+   "website": "http://www.restaurangleilani.com/",
+   "readAt": "2026-12-04T13:04:44.662Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:info@restaurangleilani.com",
+   "evidence": "s=\"footer-rubrik\">Kontakt, karta & info</span><br> <a href=\"mailto:info@restaurangleilani.com\">info@restaurangleilani.com</a><br><br> 0922 &ndash; 107 17",
+   "sourceUrl": "http://restaurangleilani.com/",
+   "pagesRead": [
+    "http://restaurangleilani.com/"
+   ],
+   "note": "No booking system seen on 1 page read. The site gives an email address."
+  },
+  "door-tornio-osm-node-13194329601": {
+   "name": "Pitopalvelu Makia Oy",
+   "kind": "restaurant",
+   "website": "https://ravintolamakia.fi/",
+   "readAt": "2026-12-04T13:04:44.661Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:info@ravintolamakia.fi",
+   "evidence": "\">044 342 3200</a><br>Tarjouspyynnöt ja tilaukset: <a href=\"mailto:info@ravintolamakia.fi\">info@ravintolamakia.fi</a></p><div class=\"wp-block-kadence",
+   "sourceUrl": "https://ravintolamakia.fi/",
+   "pagesRead": [
+    "https://ravintolamakia.fi/"
+   ],
+   "note": "No booking system seen on 1 page read. The site gives an email address."
+  },
+  "door-tornio-turkinpippuritornio-fi": {
+   "name": "nopea pizza kebab oy",
+   "kind": "restaurant",
+   "website": "https://www.turkinpippuritornio.fi/",
+   "readAt": "2026-12-04T13:04:44.660Z",
+   "engine": "phone",
+   "engineName": "phone only",
+   "bookUrl": "tel:+358413254647",
+   "evidence": "<div class=\"header-contact\"> <a class=\"header-phone\" href=\"tel:+358413254647\">☎ &nbsp;041 325 4647</a> <a class=\"header-whatsapp\"",
+   "sourceUrl": "https://www.turkinpippuritornio.fi/",
+   "pagesRead": [
+    "https://www.turkinpippuritornio.fi/"
+   ],
+   "note": "No booking system seen on 1 page read. The site gives a phone number."
+  },
+  "door-tornio-osm-node-13016949629": {
+   "name": "Tornio Thai Restaurant",
+   "kind": "restaurant",
+   "website": "https://www.torniothairestaurant.fi/",
+   "readAt": "2026-12-04T13:04:44.662Z",
+   "engine": "phone",
+   "engineName": "phone only",
+   "bookUrl": "tel:040280407",
+   "evidence": "t-builder-button-size-sm\"><a class=\"ast-custom-button-link\" href=\"tel:040280407\" target=\"_blank\" role=\"button\" aria-label=\"Soita & tilaa\" >",
+   "sourceUrl": "https://www.torniothairestaurant.fi/",
+   "pagesRead": [
+    "https://www.torniothairestaurant.fi/"
+   ],
+   "note": "No booking system seen on 1 page read. The site gives a phone number."
+  },
+  "door-tornio-arcticnightsky-com": {
+   "name": "Arctic Night Sky Saunas",
+   "kind": "sauna",
+   "website": "https://arcticnightsky.com",
+   "readAt": "2026-12-04T13:04:44.649Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://arcticnightsky.com/",
+   "pagesRead": [
+    "https://arcticnightsky.com/"
+   ],
+   "note": "No booking system seen on 1 page read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-tornio-osm-way-1090887198": {
+   "name": "Haparanda Sushi & Indiskt",
+   "kind": "restaurant",
+   "website": "https://www.sushiochindiskt.se/",
+   "readAt": "2026-12-04T13:04:44.656Z",
+   "engine": "phone",
+   "engineName": "phone only",
+   "bookUrl": "tel:092210100",
+   "evidence": "<p> <a href=\"tel:092210100\">0922-10 100</a> </p>",
+   "sourceUrl": "https://www.sushiochindiskt.se/",
+   "pagesRead": [
+    "https://www.sushiochindiskt.se/"
+   ],
+   "note": "No booking system seen on 1 page read. The site gives a phone number."
+  },
+  "door-tornio-originallapland-johku-com": {
+   "name": "KJ-Experience",
+   "kind": "sauna",
+   "website": "https://originallapland.johku.com",
+   "readAt": "2026-12-04T13:04:44.650Z",
+   "engine": "johku",
+   "engineName": "Johku",
+   "bookUrl": "https://originallapland.johku.com/#organization",
+   "ids": {
+    "shop": "https://originallapland.johku.com"
+   },
+   "evidence": "rl\":\"https://originallapland.johku.com\",\"publisher\":{\"@id\":\"https://originallapland.johku.com/#organization\"}}</script><script type=\"application/ld+json\">{\"@context\":\"",
+   "sourceUrl": "https://originallapland.johku.com/",
+   "pagesRead": [
+    "https://originallapland.johku.com/"
+   ]
+  },
+  "door-tornio-originallapland-com": {
+   "name": "Original Lapland",
+   "kind": "husky safari",
+   "website": "https://originallapland.com",
+   "readAt": "2026-12-04T13:04:44.618Z",
+   "engine": "johku",
+   "engineName": "Johku",
+   "bookUrl": "https://originallapland.johku.com/",
+   "ids": {
+    "shop": "https://originallapland.johku.com"
+   },
+   "evidence": "-item-9935\"><a target=\"_blank\" class=\"mega-menu-link\" href=\"https://originallapland.johku.com/\">OSTA</a></li><li class=\"mega-menu-item mega-wpml-ls-slot-7",
+   "sourceUrl": "https://originallapland.com/",
+   "pagesRead": [
+    "https://originallapland.com/"
+   ]
+  },
+  "door-tornio-osm-node-2836530402": {
+   "name": "River Motell vandrarhem",
+   "kind": "hotel",
+   "website": "https://www.rivermotell.com/",
+   "readAt": "2026-12-04T13:04:47.308Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://www.rivermotell.com/",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (ENOTFOUND)."
+  },
+  "door-tornio-nordicsafaris-com": {
+   "name": "Nordic Safaris",
+   "kind": "tour office",
+   "website": "https://nordicsafaris.com",
+   "readAt": "2026-12-04T13:04:47.254Z",
+   "engine": "fareharbor",
+   "engineName": "FareHarbor",
+   "bookUrl": "https://fareharbor.com/embeds/book/nordicsafaris/?full-items=yes",
+   "ids": {
+    "shortname": "nordicsafaris"
+   },
+   "evidence": "<a href=\"https://fareharbor.com/embeds/book/nordicsafaris/?full-items=yes\" class=\"hero__content__buttons__bt",
+   "sourceUrl": "https://nordicsafaris.com/",
+   "pagesRead": [
+    "https://nordicsafaris.com/"
+   ]
+  },
+  "door-tornio-osm-way-154387449": {
+   "name": "E-City Bed and Breakfast",
+   "kind": "hostel",
+   "website": "http://www.ecitybedandbreakfast.com/",
+   "readAt": "2026-12-04T13:04:47.383Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "http://www.ecitybedandbreakfast.com/",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (ENOTFOUND)."
+  },
+  "door-tornio-osm-way-44723000": {
+   "name": "Haparanda Camping",
+   "kind": "campsite",
+   "website": "https://www.haparandacamping.se/",
+   "readAt": "2026-12-04T13:04:47.521Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://www.haparandacamping.se/",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (ENOTFOUND)."
+  },
+  "door-tornio-osm-node-561243464": {
+   "name": "Hevi's deli & café",
+   "kind": "cafe",
+   "website": "http://www.hevisdelicafe.fi/",
+   "readAt": "2026-12-04T13:04:48.463Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "http://www.hevisdelicafe.fi/",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (ENOTFOUND)."
+  },
+  "door-tornio-osm-node-923981516": {
+   "name": "Cafe Aine",
+   "kind": "cafe",
+   "website": "https://www.tornio.fi/CafeAine",
+   "readAt": "2026-12-04T13:04:47.578Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://www.tornio.fi/CafeAine",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (answer 404)."
+  },
+  "door-tornio-osm-node-431824664": {
+   "name": "Cape East",
+   "kind": "campsite",
+   "website": "https://capeeast.se/",
+   "readAt": "2026-12-04T13:04:47.518Z",
+   "engine": "bookvisit",
+   "engineName": "BookVisit",
+   "bookUrl": "https://restapi.bookvisit.com",
+   "evidence": "\"/_next/static/chunks/223q_0oo_m5za.css\\\",\\\"style\\\"]\\n:HC[\\\"https://restapi.bookvisit.com\\\",\\\"\\\"]\\n1b:[[\\\"children\\\",{\\\"s\\\":\\\"__PAGE__\\\",\\\"d\\\":{\\\"r\\\"",
+   "sourceUrl": "https://booking.capeeast.se/en/package/list?_gl=1*1uribur*_ga*MTgzNDQ4NDIuMTY2MzMzMDkyNw..*_ga_H2XBXJY0BJ*MTcwNDE5ODIwMS4xOC4xLjE3MDQxOTk3OTYuMjguMC4w",
+   "pagesRead": [
+    "https://capeeast.se/",
+    "https://booking.capeeast.se/en/package/list?_gl=1*1uribur*_ga*MTgzNDQ4NDIuMTY2MzMzMDkyNw..*_ga_H2XBXJY0BJ*MTcwNDE5ODIwMS4xOC4xLjE3MDQxOTk3OTYuMjguMC4w"
+   ]
+  },
+  "door-tornio-osm-node-600423099": {
+   "name": "Pitoporras",
+   "kind": "cafe",
+   "website": "http://www.pitoporras.fi/",
+   "readAt": "2026-12-04T13:04:49.414Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "http://www.pitoporras.fi/",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (ENOTFOUND)."
+  },
+  "door-tornio-osm-node-1311784022": {
+   "name": "LaGrotta",
+   "kind": "bar",
+   "website": "https://svefi.net/lagrotta.html",
+   "readAt": "2026-12-04T13:04:49.538Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://svefi.net/lagrotta.html",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (answer 404)."
+  },
+  "door-tornio-laplandlagoon-com": {
+   "name": "Lapland Lagoon",
+   "kind": "sauna",
+   "website": "https://laplandlagoon.com",
+   "readAt": "2026-12-04T13:04:44.651Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:sales@laplandlagoon.com",
+   "evidence": "ss=\"hover:text-ember\">+358 400 164 445</a></li><li><a href=\"mailto:sales@laplandlagoon.com\" class=\"hover:text-ember\">sales@laplandlagoon.com</a></li><",
+   "sourceUrl": "https://laplandlagoon.com/",
+   "pagesRead": [
+    "https://laplandlagoon.com/",
+    "https://laplandlagoon.com/sauna-world",
+    "https://booking.laplandlagoon.com/?product=ahti-private&locale=fi",
+    "https://laplandlagoon.com/contact"
+   ],
+   "note": "No booking system seen on 4 pages read. The site gives an email address."
+  },
+  "door-tornio-haparandatornio-com": {
+   "name": "HaparandaTornio",
+   "kind": "tour office",
+   "website": "https://haparandatornio.com",
+   "readAt": "2026-12-04T13:04:45.129Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:info@haparandatornio.com",
+   "evidence": "HaparandaTornio Tourist information</strong><br /> <a href=\"mailto:info@haparandatornio.com\">info@haparandatornio.com</a></p>",
+   "sourceUrl": "https://haparandatornio.com/",
+   "pagesRead": [
+    "https://haparandatornio.com/",
+    "https://haparandatornio.com/see-do/shopping/",
+    "https://haparandatornio.com/see-do/adventure-activities/"
+   ],
+   "note": "No booking system seen on 3 pages read. The site gives an email address."
+  },
+  "door-tornio-campingtornio-com": {
+   "name": "Tervetuloa!",
+   "kind": "guesthouse",
+   "website": "https://campingtornio.com",
+   "readAt": "2026-12-04T13:04:47.365Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://www.campingtornio.com/",
+   "pagesRead": [
+    "https://www.campingtornio.com/",
+    "https://www.campingtornio.com/ota-yhteytta/"
+   ],
+   "note": "No booking system seen on 2 pages read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-tornio-e-city-landscape-art-2069895-2": {
+   "name": "E-City Landscape & Art",
+   "kind": "guesthouse",
+   "website": "https://www.ecity.fi",
+   "readAt": "2026-12-04T13:04:47.320Z",
+   "engine": "booking-com",
+   "engineName": "Booking.com",
+   "bookUrl": "http://www.booking.com/hotel/fi/e-city-b-amp-b.html?aid=330843;lang=fi",
+   "evidence": "om -sivuilta</strong>:</p> <p class=\"leipis\"><a href=\"http://www.booking.com/hotel/fi/e-city-b-amp-b.html?aid=330843;lang=fi\" target=\"_blank\"><img src=\"http://aff.bstatic.com/images/af",
+   "sourceUrl": "https://www.ecity.fi/",
+   "pagesRead": [
+    "https://www.ecity.fi/",
+    "https://www.ecity.fi/huoneet.html",
+    "https://www.ecity.fi/yhteys.html"
+   ],
+   "note": "Only a link to Booking.com was seen. No booking system of its own on 3 pages read."
+  },
+  "door-tornio-toranda-fi": {
+   "name": "Toranda",
+   "kind": "sauna",
+   "website": "https://toranda.fi",
+   "readAt": "2026-12-04T13:04:44.654Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:sales@torandaevents.com",
+   "evidence": "ground hover:opacity-70 block\">+358 400 164 445</a><a href=\"mailto:sales@torandaevents.com\" class=\"text-muted-foreground hover:opacity-70 block\">sales",
+   "sourceUrl": "https://toranda.fi/",
+   "pagesRead": [
+    "https://toranda.fi/",
+    "https://toranda.fi/tilat/saunat",
+    "https://toranda.fi/tilauspalvelut/aktiviteetit",
+    "https://toranda.fi/yhteystiedot"
+   ],
+   "note": "No booking system seen on 4 pages read. The site gives an email address."
+  },
+  "door-tornio-osm-node-13704926501": {
+   "name": "IKEA Restaurang",
+   "kind": "restaurant",
+   "website": "https://www.ikea.com/se/sv/stores/haparandatornio/",
+   "readAt": "2026-12-04T13:04:44.657Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:buss470@ikea.com",
+   "evidence": ";\\n&lt;p&gt;Du föranmäler ditt besök till &lt;a href=\\&quot;mailto:buss470@ikea.com\\&quot; class=\\&quot;pub__\\&quot;&gt;buss470@ikea.com&lt;/a&",
+   "sourceUrl": "https://www.ikea.com/se/sv/stores/haparandatornio/",
+   "pagesRead": [
+    "https://www.ikea.com/se/sv/stores/haparandatornio/",
+    "https://www.ikea.com/se/sv/customer-service/spare-parts/",
+    "https://www.ikea.com/se/sv/stores/",
+    "https://www.ikea.com/se/sv/cat/produkter-products/",
+    "https://www.ikea.com/se/sv/customer-service/shopping-at-ikea/"
+   ],
+   "note": "No booking system seen on 5 pages read. The site gives an email address."
+  },
+  "door-tornio-lappone-com": {
+   "name": "LappOne",
+   "kind": "sauna",
+   "website": "https://lappone.com",
+   "readAt": "2026-12-04T13:04:44.652Z",
+   "engine": "wp-travel-engine",
+   "engineName": "own web shop (WP Travel Engine)",
+   "bookUrl": "https://www.lappone.com/it/home/",
+   "evidence": "t'\" id='wp-travel-engine-css' href='https://www.lappone.com/wp-content/plugins/wp-travel-engine/dist/public/wte-public.css' media='all' /> <link rel='stylesheet' id='wptravelengine-c",
+   "sourceUrl": "https://www.lappone.com/it/home/",
+   "pagesRead": [
+    "https://www.lappone.com/it/home/",
+    "https://www.lappone.com/it/tour/avvento-in-lapponia/",
+    "https://www.lappone.com/it/tour/immacolata-in-lapponia/",
+    "https://www.lappone.com/en/contact-us/"
+   ]
+  },
+  "door-tornio-osm-node-538062221": {
+   "name": "Golden Flower",
+   "kind": "restaurant",
+   "website": "https://www.goldenflower.fi/",
+   "readAt": "2026-12-04T13:04:44.655Z",
+   "engine": "phone",
+   "engineName": "phone only",
+   "bookUrl": "tel:016481384",
+   "evidence": "-widget-container\"> <p><a style=\"font-size: 16px;\" href=\"tel:016-481384\">016-481384</a></p><p>Eliaksenkatu 8<br />95400 Tornio</p>",
+   "sourceUrl": "https://goldenflower.fi/en/restaurant-golden-flower/",
+   "pagesRead": [
+    "https://goldenflower.fi/en/restaurant-golden-flower/",
+    "https://goldenflower.fi/menu/",
+    "https://goldenflower.fi/off-the-menu/"
+   ],
+   "note": "No booking system seen on 3 pages read. The site gives a phone number."
+  },
+  "door-tornio-osm-node-4901745160": {
+   "name": "Hotelli Mustaparta",
+   "kind": "hotel",
+   "website": "https://www.mustapartahotels.fi/",
+   "readAt": "2026-12-04T13:04:47.295Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:hotel@mustapartahotels.fi",
+   "evidence": "6</a><br>95400 Tornio<br>Tel. +358 400 105 800<br><a href=\"mailto:hotel@mustapartahotels.fi\">hotel@mustapartahotels.fi</a></p> </section> </aside>",
+   "sourceUrl": "https://www.mustapartahotels.fi/",
+   "pagesRead": [
+    "https://www.mustapartahotels.fi/",
+    "https://book.mustapartahotels.fi/reserve",
+    "https://www.mustapartahotels.fi/hotelli-ja-huoneet/",
+    "https://www.mustapartahotels.fi/yhteystiedot/"
+   ],
+   "note": "No booking system seen on 4 pages read. The site gives an email address."
+  }
+ }
+}

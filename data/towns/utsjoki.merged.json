@@ -1,0 +1,2414 @@
+{
+ "town": "Utsjoki",
+ "centre": {
+  "lat": 69.9075,
+  "lng": 27.0286
+ },
+ "builtAt": "2026-12-04T13:05:28.363Z",
+ "doors": [
+  {
+   "id": "door-utsjoki-osm-node-1676021152",
+   "name": "Annukan grilli",
+   "town": "Utsjoki",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Annukan grilli",
+     "sourceUrl": "https://www.openstreetmap.org/node/1676021152",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "fast food",
+     "sourceUrl": "https://www.openstreetmap.org/node/1676021152",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.9069635",
+     "sourceUrl": "https://www.openstreetmap.org/node/1676021152",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0262078",
+     "sourceUrl": "https://www.openstreetmap.org/node/1676021152",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    }
+   ],
+   "kind": "fast food",
+   "lat": 69.9069635,
+   "lng": 27.0262078,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Utsjoki"
+  },
+  {
+   "id": "door-utsjoki-arcticwildriver-com",
+   "name": "Arctic Wild River",
+   "town": "Utsjoki",
+   "website": "https://arcticwildriver.com",
+   "offers": [
+    {
+     "name": "Riverboat cruise (Utsjoki)"
+    },
+    {
+     "name": "Midnight Sun Adventurer",
+     "price": "€1,150 - €1,450 per person"
+    },
+    {
+     "name": "Angler’s Edge Fishing Week",
+     "price": "€1,375 - €1,900 per person"
+    },
+    {
+     "name": "Guided boat transfers to selected fishing spots"
+    },
+    {
+     "name": "Guided Ice Fishing Trip",
+     "price": "€650 - €900"
+    },
+    {
+     "name": "Customized riverboat tours"
+    },
+    {
+     "name": "guided fishing trips"
+    },
+    {
+     "name": "Private and customized toursfor individuals, families, groups, and companies"
+    },
+    {
+     "name": "Guided fishing tripswith our large riverboat"
+    },
+    {
+     "name": "Full-day guided ice fishing trip",
+     "price": "€650/2 people"
+    },
+    {
+     "name": "Fishing, tourism and transportation services in the Teno River Valley Area"
+    },
+    {
+     "name": "Accommodation"
+    }
+   ],
+   "hours": "1.6.-30.9.2026",
+   "phone": "+358 40 838 8617",
+   "email": "info@arcticwildriver.com",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Arctic Wild River",
+     "sourceUrl": "https://arcticwildriver.com/",
+     "readAt": "2026-12-04T13:04:42.549Z"
+    },
+    {
+     "about": "town",
+     "value": "Utsjoki",
+     "sourceUrl": "https://arcticwildriver.com/",
+     "readAt": "2026-12-04T13:04:42.549Z"
+    },
+    {
+     "about": "hours",
+     "value": "1.6.-30.9.2026",
+     "sourceUrl": "https://arcticwildriver.com/en/riverboat-cruise",
+     "readAt": "2026-12-04T13:04:42.549Z"
+    },
+    {
+     "about": "area",
+     "value": "Utsjoki",
+     "sourceUrl": "https://arcticwildriver.com/",
+     "readAt": "2026-12-04T13:04:42.549Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 838 8617",
+     "sourceUrl": "https://arcticwildriver.com/en/riverboat-cruise",
+     "readAt": "2026-12-04T13:04:42.549Z"
+    },
+    {
+     "about": "email",
+     "value": "info@arcticwildriver.com",
+     "sourceUrl": "https://arcticwildriver.com/",
+     "readAt": "2026-12-04T13:04:42.549Z"
+    },
+    {
+     "about": "offer",
+     "value": "Riverboat cruise (Utsjoki)",
+     "sourceUrl": "https://arcticwildriver.com/",
+     "readAt": "2026-12-04T13:04:42.549Z"
+    },
+    {
+     "about": "offer",
+     "value": "Midnight Sun Adventurer, €1,150 - €1,450 per person",
+     "sourceUrl": "https://arcticwildriver.com/",
+     "readAt": "2026-12-04T13:04:42.549Z"
+    },
+    {
+     "about": "offer",
+     "value": "Angler’s Edge Fishing Week, €1,375 - €1,900 per person",
+     "sourceUrl": "https://arcticwildriver.com/",
+     "readAt": "2026-12-04T13:04:42.549Z"
+    },
+    {
+     "about": "offer",
+     "value": "Guided boat transfers to selected fishing spots",
+     "sourceUrl": "https://arcticwildriver.com/",
+     "readAt": "2026-12-04T13:04:42.549Z"
+    },
+    {
+     "about": "offer",
+     "value": "Guided Ice Fishing Trip, €650 - €900",
+     "sourceUrl": "https://arcticwildriver.com/",
+     "readAt": "2026-12-04T13:04:42.549Z"
+    },
+    {
+     "about": "offer",
+     "value": "Customized riverboat tours",
+     "sourceUrl": "https://arcticwildriver.com/en/riverboat-cruise",
+     "readAt": "2026-12-04T13:04:42.549Z"
+    },
+    {
+     "about": "offer",
+     "value": "guided fishing trips",
+     "sourceUrl": "https://arcticwildriver.com/en/riverboat-cruise",
+     "readAt": "2026-12-04T13:04:42.549Z"
+    },
+    {
+     "about": "offer",
+     "value": "Private and customized toursfor individuals, families, groups, and companies",
+     "sourceUrl": "https://arcticwildriver.com/en/riverboat-cruise",
+     "readAt": "2026-12-04T13:04:42.549Z"
+    },
+    {
+     "about": "offer",
+     "value": "Guided fishing tripswith our large riverboat",
+     "sourceUrl": "https://arcticwildriver.com/en/riverboat-cruise",
+     "readAt": "2026-12-04T13:04:42.549Z"
+    },
+    {
+     "about": "offer",
+     "value": "Full-day guided ice fishing trip, €650/2 people",
+     "sourceUrl": "https://arcticwildriver.com/en/ice-fishing-utsjoki",
+     "readAt": "2026-12-04T13:04:42.549Z"
+    },
+    {
+     "about": "offer",
+     "value": "Fishing, tourism and transportation services in the Teno River Valley Area",
+     "sourceUrl": "https://arcticwildriver.com/en/vetsikko-utsjoki",
+     "readAt": "2026-12-04T13:04:42.549Z"
+    },
+    {
+     "about": "offer",
+     "value": "Accommodation",
+     "sourceUrl": "https://arcticwildriver.com/en/vetsikko-utsjoki",
+     "readAt": "2026-12-04T13:04:42.549Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Didn't have time to book your riverboat tour? Contact us – there may still be places available!",
+     "sourceUrl": "https://arcticwildriver.com/en/riverboat-cruise",
+     "readAt": "2026-12-04T13:04:42.549Z"
+    },
+    {
+     "about": "payment",
+     "value": "Riverboat tours booked through the booking system on our website are paid at the time of booking using an available debit or credit card or another payment method offered by the booking system, such as Google Pay or Klarna.",
+     "sourceUrl": "https://arcticwildriver.com/en/riverboat-cruise",
+     "readAt": "2026-12-04T13:04:42.549Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "Bookings made through our website booking system may be cancelled free of charge up to 12 hours before the scheduled departure time.",
+     "sourceUrl": "https://arcticwildriver.com/en/riverboat-cruise",
+     "readAt": "2026-12-04T13:04:42.549Z"
+    }
+   ],
+   "kind": "taxi",
+   "lat": 69.90786565182086,
+   "lng": 27.019931364183247,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Utsjoki"
+  },
+  {
+   "id": "door-utsjoki-auroraholidays-net",
+   "name": "Aurora Holidays",
+   "town": "Utsjoki",
+   "website": "https://auroraholidays.net",
+   "offers": [
+    {
+     "name": "Northern Lights Experience in Utsjoki Lapland",
+     "price": "140€ per person"
+    },
+    {
+     "name": "Päiväretki Pykeijaan",
+     "price": "295 € / henkilö"
+    },
+    {
+     "name": "SNOWSHOE ADVENTURE",
+     "price": "75€ for our guests, 85€ for others"
+    },
+    {
+     "name": "UTSJOKI VILLAGE TOUR",
+     "price": "No extra charge for our guests, 15€ for others"
+    },
+    {
+     "name": "VISIT THE REINDEER",
+     "price": "40 € for our guests, 50 € for others"
+    },
+    {
+     "name": "HUSKY ADVENTURE AND A VISIT TO TANA BRU, NORWAY",
+     "price": "225€ for our guests, 235€ for others"
+    },
+    {
+     "name": "SNOWMOBILE TRIP UP TO THE FELLS",
+     "price": "175€ per person"
+    },
+    {
+     "name": "NORTHERN LIGHTS CHASING",
+     "price": "140€ per person"
+    },
+    {
+     "name": "Autumn Northern Lights holiday",
+     "price": "2100 €"
+    }
+   ],
+   "hours": "September – March",
+   "phone": "+358 40 7625005",
+   "email": "contact@auroraholidays.net",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Aurora Holidays",
+     "sourceUrl": "https://auroraholidays.net/",
+     "readAt": "2026-12-04T13:04:29.382Z"
+    },
+    {
+     "about": "town",
+     "value": "Utsjoki",
+     "sourceUrl": "https://auroraholidays.net/",
+     "readAt": "2026-12-04T13:04:29.382Z"
+    },
+    {
+     "about": "hours",
+     "value": "September – March",
+     "sourceUrl": "https://auroraholidays.net/activities/northern-lights-chasing-utsjoki/",
+     "readAt": "2026-12-04T13:04:29.382Z"
+    },
+    {
+     "about": "area",
+     "value": "far north of Finnish Lapland and Northern Norway",
+     "sourceUrl": "https://auroraholidays.net/",
+     "readAt": "2026-12-04T13:04:29.382Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 7625005",
+     "sourceUrl": "https://auroraholidays.net/",
+     "readAt": "2026-12-04T13:04:29.382Z"
+    },
+    {
+     "about": "email",
+     "value": "contact@auroraholidays.net",
+     "sourceUrl": "https://auroraholidays.net/",
+     "readAt": "2026-12-04T13:04:29.382Z"
+    },
+    {
+     "about": "offer",
+     "value": "Northern Lights Experience in Utsjoki Lapland, 140€ per person",
+     "sourceUrl": "https://auroraholidays.net/activities/northern-lights-chasing-utsjoki/",
+     "readAt": "2026-12-04T13:04:29.382Z"
+    },
+    {
+     "about": "offer",
+     "value": "Päiväretki Pykeijaan, 295 € / henkilö",
+     "sourceUrl": "https://auroraholidays.net/fi/pohjois-norjan-aarteet-kuningasrapusafari-lounas-jaameri-uinti-sauna/",
+     "readAt": "2026-12-04T13:04:29.382Z"
+    },
+    {
+     "about": "offer",
+     "value": "SNOWSHOE ADVENTURE, 75€ for our guests, 85€ for others",
+     "sourceUrl": "https://auroraholidays.net/winter-activities",
+     "readAt": "2026-12-04T13:04:29.382Z"
+    },
+    {
+     "about": "offer",
+     "value": "UTSJOKI VILLAGE TOUR, No extra charge for our guests, 15€ for others",
+     "sourceUrl": "https://auroraholidays.net/winter-activities",
+     "readAt": "2026-12-04T13:04:29.382Z"
+    },
+    {
+     "about": "offer",
+     "value": "VISIT THE REINDEER, 40 € for our guests, 50 € for others",
+     "sourceUrl": "https://auroraholidays.net/winter-activities",
+     "readAt": "2026-12-04T13:04:29.382Z"
+    },
+    {
+     "about": "offer",
+     "value": "HUSKY ADVENTURE AND A VISIT TO TANA BRU, NORWAY, 225€ for our guests, 235€ for others",
+     "sourceUrl": "https://auroraholidays.net/winter-activities",
+     "readAt": "2026-12-04T13:04:29.382Z"
+    },
+    {
+     "about": "offer",
+     "value": "SNOWMOBILE TRIP UP TO THE FELLS, 175€ per person",
+     "sourceUrl": "https://auroraholidays.net/winter-activities",
+     "readAt": "2026-12-04T13:04:29.382Z"
+    },
+    {
+     "about": "offer",
+     "value": "NORTHERN LIGHTS CHASING, 140€ per person",
+     "sourceUrl": "https://auroraholidays.net/winter-activities",
+     "readAt": "2026-12-04T13:04:29.382Z"
+    },
+    {
+     "about": "offer",
+     "value": "Autumn Northern Lights holiday, 2100 €",
+     "sourceUrl": "https://auroraholidays.net/autumn-holiday-package/",
+     "readAt": "2026-12-04T13:04:29.382Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: To book this deal, select the Autumn Northern Lights holiday from our booking menu, select your dates from the avalable dates on the calendar and use code : 100 at booking.",
+     "sourceUrl": "https://auroraholidays.net/",
+     "readAt": "2026-12-04T13:04:29.382Z"
+    },
+    {
+     "about": "payment",
+     "value": "The activities will be paid by the end of your holiday.",
+     "sourceUrl": "https://auroraholidays.net/winter-activities",
+     "readAt": "2026-12-04T13:04:29.382Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "We might have to cancel driving due to weather conditions.",
+     "sourceUrl": "https://auroraholidays.net/winter-activities",
+     "readAt": "2026-12-04T13:04:29.382Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2021, status active. Business ID 3241477-7",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3241477-7",
+     "readAt": "2026-12-04T13:02:53.129Z"
+    },
+    {
+     "about": "address",
+     "value": "Nuorgamintie 815, 99980 UTSJOKI",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3241477-7",
+     "readAt": "2026-12-04T13:02:53.129Z"
+    }
+   ],
+   "kind": "northern lights tour",
+   "lat": 69.90782260254267,
+   "lng": 27.031180053412147,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Utsjoki"
+  },
+  {
+   "id": "door-utsjoki-osm-node-12498117989",
+   "name": "Aurora Service Tours",
+   "town": "Utsjoki",
+   "website": "https://tours.aurora-service.eu/",
+   "offers": [],
+   "phone": "+358 41 4763366",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Aurora Service Tours",
+     "sourceUrl": "https://www.openstreetmap.org/node/12498117989",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "tour office",
+     "sourceUrl": "https://www.openstreetmap.org/node/12498117989",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.8880359",
+     "sourceUrl": "https://www.openstreetmap.org/node/12498117989",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0213911",
+     "sourceUrl": "https://www.openstreetmap.org/node/12498117989",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://tours.aurora-service.eu/",
+     "sourceUrl": "https://www.openstreetmap.org/node/12498117989",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 41 4763366",
+     "sourceUrl": "https://www.openstreetmap.org/node/12498117989",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2015, status active. Business ID 2696568-7",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2696568-7",
+     "readAt": "2026-12-04T13:02:53.129Z"
+    }
+   ],
+   "kind": "tour office",
+   "lat": 69.8880359,
+   "lng": 27.0213911,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Utsjoki"
+  },
+  {
+   "id": "door-utsjoki-aurora-travel-services-2300935-8",
+   "name": "Aurora Travel Services",
+   "town": "Utsjoki",
+   "website": "https://www.auroralaplandtravel.fi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Aurora Travel Services",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2300935-8",
+     "readAt": "2026-12-04T13:02:53.129Z"
+    },
+    {
+     "about": "kind",
+     "value": "Tour operator activities",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2300935-8",
+     "readAt": "2026-12-04T13:02:53.129Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.auroralaplandtravel.fi",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2300935-8",
+     "readAt": "2026-12-04T13:02:53.129Z"
+    },
+    {
+     "about": "address",
+     "value": "Seitatie 16, 99980 UTSJOKI",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2300935-8",
+     "readAt": "2026-12-04T13:02:53.129Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2009, status active. Business ID 2300935-8",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2300935-8",
+     "readAt": "2026-12-04T13:02:53.129Z"
+    }
+   ],
+   "kind": "northern lights tour",
+   "lat": 69.902569140508,
+   "lng": 27.027344255778193,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Utsjoki"
+  },
+  {
+   "id": "door-utsjoki-autentic-boreal-oy-3373096-6",
+   "name": "Autentic Boreal Oy",
+   "town": "Utsjoki",
+   "website": "https://www.autenticboreal.fi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Autentic Boreal Oy",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3373096-6",
+     "readAt": "2026-12-04T13:02:53.129Z"
+    },
+    {
+     "about": "kind",
+     "value": "Tour operator activities",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3373096-6",
+     "readAt": "2026-12-04T13:02:53.129Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.autenticboreal.fi",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3373096-6",
+     "readAt": "2026-12-04T13:02:53.129Z"
+    },
+    {
+     "about": "address",
+     "value": "Ailigaslammentie 28, 99980 UTSJOKI",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3373096-6",
+     "readAt": "2026-12-04T13:02:53.129Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2023, status active. Business ID 3373096-6",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3373096-6",
+     "readAt": "2026-12-04T13:02:53.129Z"
+    }
+   ],
+   "kind": "tour office",
+   "lat": 69.9096494681788,
+   "lng": 27.025273158095846,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Utsjoki"
+  },
+  {
+   "id": "door-utsjoki-osm-node-12912116901",
+   "name": "Camping Lapinkylä Utsjoki Oy",
+   "town": "Utsjoki",
+   "offers": [],
+   "phone": "+35840 5591542",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Camping Lapinkylä Utsjoki Oy",
+     "sourceUrl": "https://www.openstreetmap.org/node/12912116901",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "campsite",
+     "sourceUrl": "https://www.openstreetmap.org/node/12912116901",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.905089",
+     "sourceUrl": "https://www.openstreetmap.org/node/12912116901",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0202278",
+     "sourceUrl": "https://www.openstreetmap.org/node/12912116901",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+35840 5591542",
+     "sourceUrl": "https://www.openstreetmap.org/node/12912116901",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2002, status active. Business ID 1767765-9",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1767765-9",
+     "readAt": "2026-12-04T13:02:53.129Z"
+    },
+    {
+     "about": "address",
+     "value": "Ringinvatro 14, 99980 UTSJOKI",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1767765-9",
+     "readAt": "2026-12-04T13:02:53.129Z"
+    }
+   ],
+   "kind": "campsite",
+   "lat": 69.905089,
+   "lng": 27.0202278,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Utsjoki"
+  },
+  {
+   "id": "door-utsjoki-osm-node-12645235687",
+   "name": "Davvenásti",
+   "town": "Utsjoki",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Davvenásti",
+     "sourceUrl": "https://www.openstreetmap.org/node/12645235687",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "cinema",
+     "sourceUrl": "https://www.openstreetmap.org/node/12645235687",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.8946228",
+     "sourceUrl": "https://www.openstreetmap.org/node/12645235687",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0137556",
+     "sourceUrl": "https://www.openstreetmap.org/node/12645235687",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    }
+   ],
+   "kind": "cinema",
+   "lat": 69.8946228,
+   "lng": 27.0137556,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Utsjoki"
+  },
+  {
+   "id": "door-utsjoki-osm-node-6118871718",
+   "name": "Deatnu",
+   "town": "Utsjoki",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Deatnu",
+     "sourceUrl": "https://www.openstreetmap.org/node/6118871718",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/6118871718",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.9263389",
+     "sourceUrl": "https://www.openstreetmap.org/node/6118871718",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.998948",
+     "sourceUrl": "https://www.openstreetmap.org/node/6118871718",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 69.9263389,
+   "lng": 26.998948,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Utsjoki"
+  },
+  {
+   "id": "door-utsjoki-osm-node-12498117988",
+   "name": "Haraldin Paja",
+   "town": "Utsjoki",
+   "offers": [],
+   "phone": "+358 40 7240406",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Haraldin Paja",
+     "sourceUrl": "https://www.openstreetmap.org/node/12498117988",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "jewelry shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/12498117988",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.8898291",
+     "sourceUrl": "https://www.openstreetmap.org/node/12498117988",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0203304",
+     "sourceUrl": "https://www.openstreetmap.org/node/12498117988",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 7240406",
+     "sourceUrl": "https://www.openstreetmap.org/node/12498117988",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    }
+   ],
+   "kind": "jewelry shop",
+   "lat": 69.8898291,
+   "lng": 27.0203304,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Utsjoki"
+  },
+  {
+   "id": "door-utsjoki-holidayvillagevalle-fi",
+   "name": "Holiday Village Valle",
+   "town": "Utsjoki",
+   "website": "https://holidayvillagevalle.fi",
+   "offers": [
+    {
+     "name": "joenvarsimökki"
+    },
+    {
+     "name": "luhtihotelli"
+    },
+    {
+     "name": "Vallen talo"
+    },
+    {
+     "name": "Goahti"
+    },
+    {
+     "name": "Joulupaketti & Uudenvuoden paketti 2026"
+    },
+    {
+     "name": "hotellihuoneissa, mökeissä, Vallen talossa ja Goahtissa"
+    },
+    {
+     "name": "luhtihotellihuone"
+    },
+    {
+     "name": "Vallen-talo"
+    },
+    {
+     "name": "Snowmobile safari",
+     "price": "225€ / person when 2 persons driving one snowmobile"
+    },
+    {
+     "name": "Hotel room",
+     "price": "590 euros"
+    },
+    {
+     "name": "Extra day",
+     "price": "120 euros"
+    },
+    {
+     "name": "A riverside Cabin",
+     "price": "750 euros"
+    }
+   ],
+   "hours": "À la carte: Monday to Saturday 16:00 – 21:00\nLunch: Monday to Friday 12:00-14:00\nBreakfast: Monday to Saturday 8:00-10:00",
+   "phone": "+358400948210",
+   "email": "info@holidayvillagevalle.fi",
+   "bookingMethod": "phone",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Holiday Village Valle",
+     "sourceUrl": "https://www.holidayvillagevalle.fi/",
+     "readAt": "2026-12-04T13:04:24.336Z"
+    },
+    {
+     "about": "town",
+     "value": "Utsjoki",
+     "sourceUrl": "https://www.holidayvillagevalle.fi/",
+     "readAt": "2026-12-04T13:04:24.336Z"
+    },
+    {
+     "about": "hours",
+     "value": "À la carte: Monday to Saturday 16:00 – 21:00\nLunch: Monday to Friday 12:00-14:00\nBreakfast: Monday to Saturday 8:00-10:00",
+     "sourceUrl": "https://www.holidayvillagevalle.fi/en/",
+     "readAt": "2026-12-04T13:04:24.336Z"
+    },
+    {
+     "about": "area",
+     "value": "Utsjoella",
+     "sourceUrl": "https://www.holidayvillagevalle.fi/",
+     "readAt": "2026-12-04T13:04:24.336Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358400948210",
+     "sourceUrl": "https://www.holidayvillagevalle.fi/en/project/snowmobile-safari/",
+     "readAt": "2026-12-04T13:04:24.336Z"
+    },
+    {
+     "about": "email",
+     "value": "info@holidayvillagevalle.fi",
+     "sourceUrl": "https://www.holidayvillagevalle.fi/en/project/snowmobile-safari/",
+     "readAt": "2026-12-04T13:04:24.336Z"
+    },
+    {
+     "about": "offer",
+     "value": "joenvarsimökki",
+     "sourceUrl": "https://www.holidayvillagevalle.fi/",
+     "readAt": "2026-12-04T13:04:24.336Z"
+    },
+    {
+     "about": "offer",
+     "value": "luhtihotelli",
+     "sourceUrl": "https://www.holidayvillagevalle.fi/",
+     "readAt": "2026-12-04T13:04:24.336Z"
+    },
+    {
+     "about": "offer",
+     "value": "Vallen talo",
+     "sourceUrl": "https://www.holidayvillagevalle.fi/",
+     "readAt": "2026-12-04T13:04:24.336Z"
+    },
+    {
+     "about": "offer",
+     "value": "Goahti",
+     "sourceUrl": "https://www.holidayvillagevalle.fi/",
+     "readAt": "2026-12-04T13:04:24.336Z"
+    },
+    {
+     "about": "offer",
+     "value": "Joulupaketti & Uudenvuoden paketti 2026",
+     "sourceUrl": "https://www.holidayvillagevalle.fi/",
+     "readAt": "2026-12-04T13:04:24.336Z"
+    },
+    {
+     "about": "offer",
+     "value": "hotellihuoneissa, mökeissä, Vallen talossa ja Goahtissa",
+     "sourceUrl": "https://www.holidayvillagevalle.fi/",
+     "readAt": "2026-12-04T13:04:24.336Z"
+    },
+    {
+     "about": "offer",
+     "value": "luhtihotellihuone",
+     "sourceUrl": "https://www.holidayvillagevalle.fi/",
+     "readAt": "2026-12-04T13:04:24.336Z"
+    },
+    {
+     "about": "offer",
+     "value": "Vallen-talo",
+     "sourceUrl": "https://www.holidayvillagevalle.fi/",
+     "readAt": "2026-12-04T13:04:24.336Z"
+    },
+    {
+     "about": "offer",
+     "value": "Snowmobile safari, 225€ / person when 2 persons driving one snowmobile",
+     "sourceUrl": "https://www.holidayvillagevalle.fi/en/project/snowmobile-safari/",
+     "readAt": "2026-12-04T13:04:24.336Z"
+    },
+    {
+     "about": "offer",
+     "value": "Hotel room, 590 euros",
+     "sourceUrl": "https://www.holidayvillagevalle.fi/en/",
+     "readAt": "2026-12-04T13:04:24.336Z"
+    },
+    {
+     "about": "offer",
+     "value": "Extra day, 120 euros",
+     "sourceUrl": "https://www.holidayvillagevalle.fi/en/",
+     "readAt": "2026-12-04T13:04:24.336Z"
+    },
+    {
+     "about": "offer",
+     "value": "A riverside Cabin, 750 euros",
+     "sourceUrl": "https://www.holidayvillagevalle.fi/en/",
+     "readAt": "2026-12-04T13:04:24.336Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "phone: Bookings +358400948210 or info@holidayvillagevalle.fi",
+     "sourceUrl": "https://www.holidayvillagevalle.fi/en/project/snowmobile-safari/",
+     "readAt": "2026-12-04T13:04:24.336Z"
+    }
+   ],
+   "kind": "snowmobile tour",
+   "lat": 69.9059453547652,
+   "lng": 27.02301158217018,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Utsjoki"
+  },
+  {
+   "id": "door-utsjoki-osm-node-3426879993",
+   "name": "Hotel Utsjoki",
+   "town": "Utsjoki",
+   "website": "https://www.hotelutsjoki.fi/",
+   "offers": [],
+   "phone": "+358 40 580 1770",
+   "email": "hotel@hotelutsjoki.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hotel Utsjoki",
+     "sourceUrl": "https://www.openstreetmap.org/node/3426879993",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hotel",
+     "sourceUrl": "https://www.openstreetmap.org/node/3426879993",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.9059381",
+     "sourceUrl": "https://www.openstreetmap.org/node/3426879993",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0351152",
+     "sourceUrl": "https://www.openstreetmap.org/node/3426879993",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.hotelutsjoki.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/3426879993",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 580 1770",
+     "sourceUrl": "https://www.openstreetmap.org/node/3426879993",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "email",
+     "value": "hotel@hotelutsjoki.fi",
+     "sourceUrl": "https://www.openstreetmap.org/node/3426879993",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    }
+   ],
+   "kind": "hotel",
+   "lat": 69.9059381,
+   "lng": 27.0351152,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Utsjoki"
+  },
+  {
+   "id": "door-utsjoki-guossi-com",
+   "name": "Hotelli Guossi",
+   "town": "Utsjoki",
+   "website": "https://guossi.com",
+   "offers": [
+    {
+     "name": "Liukulumikenkien vuokraus"
+    },
+    {
+     "name": "Revontulien metsästys retki"
+    },
+    {
+     "name": "Pilkkiretki läheiselle järvelle"
+    },
+    {
+     "name": "eFatbike vuokraus"
+    },
+    {
+     "name": "Veneretki Tenolla"
+    },
+    {
+     "name": "Ice Fishing",
+     "price": "€90 per person"
+    },
+    {
+     "name": "Snowshoe",
+     "price": "€80/hour per person"
+    },
+    {
+     "name": "Winter overalls",
+     "price": "€90/day per person"
+    },
+    {
+     "name": "Fat bikes",
+     "price": "€100 per person"
+    },
+    {
+     "name": "Aurora hunting",
+     "price": "€90 per person"
+    },
+    {
+     "name": "Dog sledding",
+     "price": "150 € per person"
+    },
+    {
+     "name": "child",
+     "price": "99 €"
+    }
+   ],
+   "hours": "vuoden ympäri",
+   "phone": "+358 404196742",
+   "email": "toimisto@guossi.com",
+   "bookingMethod": "email",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hotelli Guossi",
+     "sourceUrl": "https://guossi.com/",
+     "readAt": "2026-12-04T13:04:33.117Z"
+    },
+    {
+     "about": "town",
+     "value": "Utsjoki",
+     "sourceUrl": "https://guossi.com/",
+     "readAt": "2026-12-04T13:04:33.117Z"
+    },
+    {
+     "about": "hours",
+     "value": "vuoden ympäri",
+     "sourceUrl": "https://guossi.com/yhteystiedot/",
+     "readAt": "2026-12-04T13:04:33.117Z"
+    },
+    {
+     "about": "area",
+     "value": "Northern Lapland",
+     "sourceUrl": "https://guossi.com/en/lapland-adventures/",
+     "readAt": "2026-12-04T13:04:33.117Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 404196742",
+     "sourceUrl": "https://guossi.com/en/lapland-adventures/",
+     "readAt": "2026-12-04T13:04:33.117Z"
+    },
+    {
+     "about": "email",
+     "value": "toimisto@guossi.com",
+     "sourceUrl": "https://guossi.com/en/lapland-adventures/",
+     "readAt": "2026-12-04T13:04:33.117Z"
+    },
+    {
+     "about": "offer",
+     "value": "Liukulumikenkien vuokraus",
+     "sourceUrl": "https://guossi.com/",
+     "readAt": "2026-12-04T13:04:33.117Z"
+    },
+    {
+     "about": "offer",
+     "value": "Revontulien metsästys retki",
+     "sourceUrl": "https://guossi.com/",
+     "readAt": "2026-12-04T13:04:33.117Z"
+    },
+    {
+     "about": "offer",
+     "value": "Pilkkiretki läheiselle järvelle",
+     "sourceUrl": "https://guossi.com/",
+     "readAt": "2026-12-04T13:04:33.117Z"
+    },
+    {
+     "about": "offer",
+     "value": "eFatbike vuokraus",
+     "sourceUrl": "https://guossi.com/",
+     "readAt": "2026-12-04T13:04:33.117Z"
+    },
+    {
+     "about": "offer",
+     "value": "Veneretki Tenolla",
+     "sourceUrl": "https://guossi.com/",
+     "readAt": "2026-12-04T13:04:33.117Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ice Fishing, €90 per person",
+     "sourceUrl": "https://guossi.com/en/lapland-adventures/",
+     "readAt": "2026-12-04T13:04:33.117Z"
+    },
+    {
+     "about": "offer",
+     "value": "Snowshoe, €80/hour per person",
+     "sourceUrl": "https://guossi.com/en/lapland-adventures/",
+     "readAt": "2026-12-04T13:04:33.117Z"
+    },
+    {
+     "about": "offer",
+     "value": "Winter overalls, €90/day per person",
+     "sourceUrl": "https://guossi.com/en/lapland-adventures/",
+     "readAt": "2026-12-04T13:04:33.117Z"
+    },
+    {
+     "about": "offer",
+     "value": "Fat bikes, €100 per person",
+     "sourceUrl": "https://guossi.com/en/lapland-adventures/",
+     "readAt": "2026-12-04T13:04:33.117Z"
+    },
+    {
+     "about": "offer",
+     "value": "Aurora hunting, €90 per person",
+     "sourceUrl": "https://guossi.com/en/lapland-adventures/",
+     "readAt": "2026-12-04T13:04:33.117Z"
+    },
+    {
+     "about": "offer",
+     "value": "Dog sledding, 150 € per person",
+     "sourceUrl": "https://guossi.com/en/lapland-adventures/",
+     "readAt": "2026-12-04T13:04:33.117Z"
+    },
+    {
+     "about": "offer",
+     "value": "child, 99 €",
+     "sourceUrl": "https://guossi.com/en/activities/boat-tour-in-teno/",
+     "readAt": "2026-12-04T13:04:33.117Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "email: Interested in a reindeer sleigh ride? Contact Emma directly to get an offer!",
+     "sourceUrl": "https://guossi.com/en/lapland-adventures/",
+     "readAt": "2026-12-04T13:04:33.117Z"
+    }
+   ],
+   "kind": "northern lights tour",
+   "lat": 69.90656440961129,
+   "lng": 27.026232578515625,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Utsjoki"
+  },
+  {
+   "id": "door-utsjoki-osm-node-12498117991",
+   "name": "Jyri Kiuru Design",
+   "town": "Utsjoki",
+   "website": "https://www.jyrikiuru.fi/",
+   "offers": [],
+   "phone": "+358 40 0740040",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Jyri Kiuru Design",
+     "sourceUrl": "https://www.openstreetmap.org/node/12498117991",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "carpenter",
+     "sourceUrl": "https://www.openstreetmap.org/node/12498117991",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.889373",
+     "sourceUrl": "https://www.openstreetmap.org/node/12498117991",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.030281",
+     "sourceUrl": "https://www.openstreetmap.org/node/12498117991",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.jyrikiuru.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/12498117991",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 0740040",
+     "sourceUrl": "https://www.openstreetmap.org/node/12498117991",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    }
+   ],
+   "kind": "carpenter",
+   "lat": 69.889373,
+   "lng": 27.030281,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Utsjoki"
+  },
+  {
+   "id": "door-utsjoki-lohi-aslakinlomamokit-fi",
+   "name": "Lohi-Aslakin lomamökit",
+   "town": "Utsjoki",
+   "website": "https://lohi-aslakinlomamokit.fi",
+   "offers": [
+    {
+     "name": "mökkiä"
+    },
+    {
+     "name": "omakotitalo"
+    },
+    {
+     "name": "höylähirsimökki"
+    },
+    {
+     "name": "soutupalvelua"
+    },
+    {
+     "name": "soutu -ja kalastustarvikkeiden vuokrausta"
+    },
+    {
+     "name": "Cottages with 1-3 bedrooms, kitchen, sauna and living room",
+     "price": "60-160€/night"
+    },
+    {
+     "name": "Watch northern lights"
+    },
+    {
+     "name": "Ice fishing"
+    },
+    {
+     "name": "Winter swimming in a ice hole in a lake"
+    },
+    {
+     "name": "See the arctic tundra snow desert"
+    },
+    {
+     "name": "See the midnight sun"
+    },
+    {
+     "name": "Fish salmon in river or other arctic fishes in the tundra lakes"
+    }
+   ],
+   "hours": "vuoden ympäri",
+   "phone": "+358 400 632 714",
+   "email": "info@lohi-aslakinlomamokit.fi",
+   "bookingMethod": "phone",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lohi-Aslakin lomamökit",
+     "sourceUrl": "https://lohi-aslakinlomamokit.fi/",
+     "readAt": "2026-12-04T13:05:14.768Z"
+    },
+    {
+     "about": "town",
+     "value": "Utsjoki",
+     "sourceUrl": "https://lohi-aslakinlomamokit.fi/yritys/",
+     "readAt": "2026-12-04T13:05:14.768Z"
+    },
+    {
+     "about": "hours",
+     "value": "vuoden ympäri",
+     "sourceUrl": "https://lohi-aslakinlomamokit.fi/yritys/",
+     "readAt": "2026-12-04T13:05:14.768Z"
+    },
+    {
+     "about": "area",
+     "value": "Tenojoen rannalla n. 8 km Utsjoen keskustasta Karigasniemeen päin",
+     "sourceUrl": "https://lohi-aslakinlomamokit.fi/yritys/",
+     "readAt": "2026-12-04T13:05:14.768Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 400 632 714",
+     "sourceUrl": "https://lohi-aslakinlomamokit.fi/",
+     "readAt": "2026-12-04T13:05:14.768Z"
+    },
+    {
+     "about": "email",
+     "value": "info@lohi-aslakinlomamokit.fi",
+     "sourceUrl": "https://lohi-aslakinlomamokit.fi/",
+     "readAt": "2026-12-04T13:05:14.768Z"
+    },
+    {
+     "about": "offer",
+     "value": "mökkiä",
+     "sourceUrl": "https://lohi-aslakinlomamokit.fi/yritys/",
+     "readAt": "2026-12-04T13:05:14.768Z"
+    },
+    {
+     "about": "offer",
+     "value": "omakotitalo",
+     "sourceUrl": "https://lohi-aslakinlomamokit.fi/yritys/",
+     "readAt": "2026-12-04T13:05:14.768Z"
+    },
+    {
+     "about": "offer",
+     "value": "höylähirsimökki",
+     "sourceUrl": "https://lohi-aslakinlomamokit.fi/yritys/",
+     "readAt": "2026-12-04T13:05:14.768Z"
+    },
+    {
+     "about": "offer",
+     "value": "soutupalvelua",
+     "sourceUrl": "https://lohi-aslakinlomamokit.fi/yritys/",
+     "readAt": "2026-12-04T13:05:14.768Z"
+    },
+    {
+     "about": "offer",
+     "value": "soutu -ja kalastustarvikkeiden vuokrausta",
+     "sourceUrl": "https://lohi-aslakinlomamokit.fi/yritys/",
+     "readAt": "2026-12-04T13:05:14.768Z"
+    },
+    {
+     "about": "offer",
+     "value": "Cottages with 1-3 bedrooms, kitchen, sauna and living room, 60-160€/night",
+     "sourceUrl": "https://lohi-aslakinlomamokit.fi/in-english/",
+     "readAt": "2026-12-04T13:05:14.768Z"
+    },
+    {
+     "about": "offer",
+     "value": "Watch northern lights",
+     "sourceUrl": "https://lohi-aslakinlomamokit.fi/in-english/",
+     "readAt": "2026-12-04T13:05:14.768Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ice fishing",
+     "sourceUrl": "https://lohi-aslakinlomamokit.fi/in-english/",
+     "readAt": "2026-12-04T13:05:14.768Z"
+    },
+    {
+     "about": "offer",
+     "value": "Winter swimming in a ice hole in a lake",
+     "sourceUrl": "https://lohi-aslakinlomamokit.fi/in-english/",
+     "readAt": "2026-12-04T13:05:14.768Z"
+    },
+    {
+     "about": "offer",
+     "value": "See the arctic tundra snow desert",
+     "sourceUrl": "https://lohi-aslakinlomamokit.fi/in-english/",
+     "readAt": "2026-12-04T13:05:14.768Z"
+    },
+    {
+     "about": "offer",
+     "value": "See the midnight sun",
+     "sourceUrl": "https://lohi-aslakinlomamokit.fi/in-english/",
+     "readAt": "2026-12-04T13:05:14.768Z"
+    },
+    {
+     "about": "offer",
+     "value": "Fish salmon in river or other arctic fishes in the tundra lakes",
+     "sourceUrl": "https://lohi-aslakinlomamokit.fi/in-english/",
+     "readAt": "2026-12-04T13:05:14.768Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "phone",
+     "sourceUrl": "https://lohi-aslakinlomamokit.fi/",
+     "readAt": "2026-12-04T13:05:14.768Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 1989, status active. Business ID 0742213-4",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/0742213-4",
+     "readAt": "2026-12-04T13:02:53.129Z"
+    },
+    {
+     "about": "address",
+     "value": "JUNTTIJOKI, 99980 UTSJOKI",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/0742213-4",
+     "readAt": "2026-12-04T13:02:53.129Z"
+    }
+   ],
+   "kind": "northern lights tour",
+   "lat": 69.90733918977617,
+   "lng": 27.028649199495792,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Utsjoki"
+  },
+  {
+   "id": "door-utsjoki-lomatarppi-fi",
+   "name": "Lomatärppi",
+   "town": "Utsjoki",
+   "website": "https://lomatarppi.fi",
+   "offers": [
+    {
+     "name": "MÖKIT"
+    },
+    {
+     "name": "AKTIVITEETIT"
+    },
+    {
+     "name": "1 henkilö mökissä",
+     "price": "117 €"
+    },
+    {
+     "name": "2 henkilöä mökissä",
+     "price": "137 €"
+    },
+    {
+     "name": "3 henkilöä mökissä",
+     "price": "156 €"
+    },
+    {
+     "name": "4 henkilöä mökissä",
+     "price": "176 €"
+    },
+    {
+     "name": "Mökki 6 Ilves",
+     "price": "270 €"
+    },
+    {
+     "name": "Mökki 7 Kettu",
+     "price": "270 €"
+    },
+    {
+     "name": "Mökki 8 Kärppä",
+     "price": "210 €"
+    },
+    {
+     "name": "Mökki 9 Pikkuorava",
+     "price": "210 €"
+    },
+    {
+     "name": "Mökki 10 Huuhkaja",
+     "price": "210 €"
+    },
+    {
+     "name": "Lynx 600",
+     "price": "150 €"
+    }
+   ],
+   "phone": "040 529 6627",
+   "email": "varaukset@lomatarppi.fi",
+   "bookingMethod": "form",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lomatärppi",
+     "sourceUrl": "https://lomatarppi.fi/",
+     "readAt": "2026-12-04T13:05:22.014Z"
+    },
+    {
+     "about": "town",
+     "value": "Utsjoki",
+     "sourceUrl": "https://lomatarppi.fi/",
+     "readAt": "2026-12-04T13:05:22.014Z"
+    },
+    {
+     "about": "area",
+     "value": "Utsjoki",
+     "sourceUrl": "https://lomatarppi.fi/",
+     "readAt": "2026-12-04T13:05:22.014Z"
+    },
+    {
+     "about": "phone",
+     "value": "040 529 6627",
+     "sourceUrl": "https://lomatarppi.fi/yhteydenotto-ja-varaukset/",
+     "readAt": "2026-12-04T13:05:22.014Z"
+    },
+    {
+     "about": "email",
+     "value": "varaukset@lomatarppi.fi",
+     "sourceUrl": "https://lomatarppi.fi/yhteydenotto-ja-varaukset/",
+     "readAt": "2026-12-04T13:05:22.014Z"
+    },
+    {
+     "about": "offer",
+     "value": "MÖKIT",
+     "sourceUrl": "https://lomatarppi.fi/",
+     "readAt": "2026-12-04T13:05:22.014Z"
+    },
+    {
+     "about": "offer",
+     "value": "AKTIVITEETIT",
+     "sourceUrl": "https://lomatarppi.fi/",
+     "readAt": "2026-12-04T13:05:22.014Z"
+    },
+    {
+     "about": "offer",
+     "value": "1 henkilö mökissä, 117 €",
+     "sourceUrl": "https://lomatarppi.fi/hinnasto/",
+     "readAt": "2026-12-04T13:05:22.014Z"
+    },
+    {
+     "about": "offer",
+     "value": "2 henkilöä mökissä, 137 €",
+     "sourceUrl": "https://lomatarppi.fi/hinnasto/",
+     "readAt": "2026-12-04T13:05:22.014Z"
+    },
+    {
+     "about": "offer",
+     "value": "3 henkilöä mökissä, 156 €",
+     "sourceUrl": "https://lomatarppi.fi/hinnasto/",
+     "readAt": "2026-12-04T13:05:22.014Z"
+    },
+    {
+     "about": "offer",
+     "value": "4 henkilöä mökissä, 176 €",
+     "sourceUrl": "https://lomatarppi.fi/hinnasto/",
+     "readAt": "2026-12-04T13:05:22.014Z"
+    },
+    {
+     "about": "offer",
+     "value": "Mökki 6 Ilves, 270 €",
+     "sourceUrl": "https://lomatarppi.fi/hinnasto/",
+     "readAt": "2026-12-04T13:05:22.014Z"
+    },
+    {
+     "about": "offer",
+     "value": "Mökki 7 Kettu, 270 €",
+     "sourceUrl": "https://lomatarppi.fi/hinnasto/",
+     "readAt": "2026-12-04T13:05:22.014Z"
+    },
+    {
+     "about": "offer",
+     "value": "Mökki 8 Kärppä, 210 €",
+     "sourceUrl": "https://lomatarppi.fi/hinnasto/",
+     "readAt": "2026-12-04T13:05:22.014Z"
+    },
+    {
+     "about": "offer",
+     "value": "Mökki 9 Pikkuorava, 210 €",
+     "sourceUrl": "https://lomatarppi.fi/hinnasto/",
+     "readAt": "2026-12-04T13:05:22.014Z"
+    },
+    {
+     "about": "offer",
+     "value": "Mökki 10 Huuhkaja, 210 €",
+     "sourceUrl": "https://lomatarppi.fi/hinnasto/",
+     "readAt": "2026-12-04T13:05:22.014Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lynx 600, 150 €",
+     "sourceUrl": "https://lomatarppi.fi/hinnasto/",
+     "readAt": "2026-12-04T13:05:22.014Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "form: Lomakkeella voit tiedustella mökkien varaustilannetta, tehdä varauksia sekä esittää kysymyksiä.",
+     "sourceUrl": "https://lomatarppi.fi/yhteydenotto-ja-varaukset/",
+     "readAt": "2026-12-04T13:05:22.014Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2000, status active. Business ID 1614160-9",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1614160-9",
+     "readAt": "2026-12-04T13:05:22.093Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2000, status active. Business ID 1614160-9",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1614160-9",
+     "readAt": "2026-12-04T13:02:53.129Z"
+    },
+    {
+     "about": "address",
+     "value": "Rievanradnu 6, 99980 UTSJOKI",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1614160-9",
+     "readAt": "2026-12-04T13:02:53.129Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 69.90638300531519,
+   "lng": 27.025233018715866,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Utsjoki"
+  },
+  {
+   "id": "door-utsjoki-osm-node-13522699237",
+   "name": "Luonnonvarakeskus",
+   "town": "Utsjoki",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Luonnonvarakeskus",
+     "sourceUrl": "https://www.openstreetmap.org/node/13522699237",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "research",
+     "sourceUrl": "https://www.openstreetmap.org/node/13522699237",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.9095994",
+     "sourceUrl": "https://www.openstreetmap.org/node/13522699237",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0443287",
+     "sourceUrl": "https://www.openstreetmap.org/node/13522699237",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    }
+   ],
+   "kind": "research",
+   "lat": 69.9095994,
+   "lng": 27.0443287,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Utsjoki"
+  },
+  {
+   "id": "door-utsjoki-osm-way-1350908644",
+   "name": "Nisulammen uimapaikka",
+   "town": "Utsjoki",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Nisulammen uimapaikka",
+     "sourceUrl": "https://www.openstreetmap.org/way/1350908644",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "bathing place",
+     "sourceUrl": "https://www.openstreetmap.org/way/1350908644",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.8865402",
+     "sourceUrl": "https://www.openstreetmap.org/way/1350908644",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0265967",
+     "sourceUrl": "https://www.openstreetmap.org/way/1350908644",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    }
+   ],
+   "kind": "bathing place",
+   "lat": 69.8865402,
+   "lng": 27.0265967,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Utsjoki"
+  },
+  {
+   "id": "door-utsjoki-osm-node-2168864742",
+   "name": "Pub Rastigaisa",
+   "town": "Utsjoki",
+   "website": "https://www.rastigaisa.net/PUB_RASTIGAISA.html",
+   "offers": [],
+   "hours": "Mo-Th 08:00-21:00; Fr 08:00-02:00; Sa 14:00-02:00; Su 14:00-21:00",
+   "phone": "+358 40 7008154",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Pub Rastigaisa",
+     "sourceUrl": "https://www.openstreetmap.org/node/2168864742",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/2168864742",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.9069847",
+     "sourceUrl": "https://www.openstreetmap.org/node/2168864742",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0242875",
+     "sourceUrl": "https://www.openstreetmap.org/node/2168864742",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.rastigaisa.net/PUB_RASTIGAISA.html",
+     "sourceUrl": "https://www.openstreetmap.org/node/2168864742",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 7008154",
+     "sourceUrl": "https://www.openstreetmap.org/node/2168864742",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Th 08:00-21:00; Fr 08:00-02:00; Sa 14:00-02:00; Su 14:00-21:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/2168864742",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 69.9069847,
+   "lng": 27.0242875,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Utsjoki"
+  },
+  {
+   "id": "door-utsjoki-osm-node-8596229099",
+   "name": "Sámediggi",
+   "town": "Utsjoki",
+   "website": "https://www.samediggi.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Sámediggi",
+     "sourceUrl": "https://www.openstreetmap.org/node/8596229099",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "government",
+     "sourceUrl": "https://www.openstreetmap.org/node/8596229099",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.9078097",
+     "sourceUrl": "https://www.openstreetmap.org/node/8596229099",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0282528",
+     "sourceUrl": "https://www.openstreetmap.org/node/8596229099",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.samediggi.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/8596229099",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    }
+   ],
+   "kind": "government",
+   "lat": 69.9078097,
+   "lng": 27.0282528,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Utsjoki"
+  },
+  {
+   "id": "door-utsjoki-tenon-lohituvat-ky-1843666-2",
+   "name": "Tenon Lohituvat ky",
+   "town": "Utsjoki",
+   "website": "https://www.tenonlohituvat.fi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Tenon Lohituvat ky",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1843666-2",
+     "readAt": "2026-12-04T13:02:53.129Z"
+    },
+    {
+     "about": "kind",
+     "value": "Short-stay accommodation in apartments and rooms",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1843666-2",
+     "readAt": "2026-12-04T13:02:53.129Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.tenonlohituvat.fi",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1843666-2",
+     "readAt": "2026-12-04T13:02:53.129Z"
+    },
+    {
+     "about": "address",
+     "value": "Nuorgamintie 245, 99980 UTSJOKI",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1843666-2",
+     "readAt": "2026-12-04T13:02:53.129Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2003, status active. Business ID 1843666-2",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1843666-2",
+     "readAt": "2026-12-04T13:02:53.129Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 69.90831092574086,
+   "lng": 27.03173251714623,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Utsjoki"
+  },
+  {
+   "id": "door-utsjoki-tenon-tunturituvat-ky-1012012-9",
+   "name": "Tenon Tunturituvat Ky",
+   "town": "Utsjoki",
+   "website": "https://www.tenojoki.fi/tenontunturituvat",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Tenon Tunturituvat Ky",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1012012-9",
+     "readAt": "2026-12-04T13:02:53.129Z"
+    },
+    {
+     "about": "kind",
+     "value": "Other reservation service and related activities",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1012012-9",
+     "readAt": "2026-12-04T13:02:53.129Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.tenojoki.fi/tenontunturituvat",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1012012-9",
+     "readAt": "2026-12-04T13:02:53.129Z"
+    },
+    {
+     "about": "address",
+     "value": "Tenontie 2673, 99980 UTSJOKI",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1012012-9",
+     "readAt": "2026-12-04T13:02:53.129Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 1995, status active. Business ID 1012012-9",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1012012-9",
+     "readAt": "2026-12-04T13:02:53.129Z"
+    }
+   ],
+   "kind": "tour office",
+   "lat": 69.90798578848378,
+   "lng": 27.032952090878325,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Utsjoki"
+  },
+  {
+   "id": "door-utsjoki-travelutsjoki-com",
+   "name": "TRAVEL UTSJOKI",
+   "town": "Utsjoki",
+   "website": "https://travelutsjoki.com",
+   "offers": [
+    {
+     "name": "Snowshoeing"
+    },
+    {
+     "name": "Reindeer"
+    },
+    {
+     "name": "Paistunturi wilderness area"
+    },
+    {
+     "name": "Guided hikes"
+    },
+    {
+     "name": "Fishing"
+    },
+    {
+     "name": "Northern lights"
+    },
+    {
+     "name": "Cultural tours"
+    },
+    {
+     "name": "Arctic Sea"
+    },
+    {
+     "name": "Husky activities"
+    },
+    {
+     "name": "Water activities"
+    },
+    {
+     "name": "Accommodation"
+    },
+    {
+     "name": "Sauna"
+    }
+   ],
+   "hours": "year-round",
+   "email": "arctic@travelutsjoki.com",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "TRAVEL UTSJOKI",
+     "sourceUrl": "https://www.travelutsjoki.com/",
+     "readAt": "2026-12-04T13:04:17.227Z"
+    },
+    {
+     "about": "town",
+     "value": "Utsjoki",
+     "sourceUrl": "https://www.travelutsjoki.com/",
+     "readAt": "2026-12-04T13:04:17.227Z"
+    },
+    {
+     "about": "hours",
+     "value": "year-round",
+     "sourceUrl": "https://www.travelutsjoki.com/",
+     "readAt": "2026-12-04T13:04:17.227Z"
+    },
+    {
+     "about": "area",
+     "value": "Utsjoki region, in Northernmost Finnish Lapland",
+     "sourceUrl": "https://www.travelutsjoki.com/",
+     "readAt": "2026-12-04T13:04:17.227Z"
+    },
+    {
+     "about": "email",
+     "value": "arctic@travelutsjoki.com",
+     "sourceUrl": "https://www.travelutsjoki.com/",
+     "readAt": "2026-12-04T13:04:17.227Z"
+    },
+    {
+     "about": "offer",
+     "value": "Snowshoeing",
+     "sourceUrl": "https://www.travelutsjoki.com/",
+     "readAt": "2026-12-04T13:04:17.227Z"
+    },
+    {
+     "about": "offer",
+     "value": "Reindeer",
+     "sourceUrl": "https://www.travelutsjoki.com/",
+     "readAt": "2026-12-04T13:04:17.227Z"
+    },
+    {
+     "about": "offer",
+     "value": "Paistunturi wilderness area",
+     "sourceUrl": "https://www.travelutsjoki.com/",
+     "readAt": "2026-12-04T13:04:17.227Z"
+    },
+    {
+     "about": "offer",
+     "value": "Guided hikes",
+     "sourceUrl": "https://www.travelutsjoki.com/",
+     "readAt": "2026-12-04T13:04:17.227Z"
+    },
+    {
+     "about": "offer",
+     "value": "Fishing",
+     "sourceUrl": "https://www.travelutsjoki.com/",
+     "readAt": "2026-12-04T13:04:17.227Z"
+    },
+    {
+     "about": "offer",
+     "value": "Northern lights",
+     "sourceUrl": "https://www.travelutsjoki.com/",
+     "readAt": "2026-12-04T13:04:17.227Z"
+    },
+    {
+     "about": "offer",
+     "value": "Cultural tours",
+     "sourceUrl": "https://www.travelutsjoki.com/",
+     "readAt": "2026-12-04T13:04:17.227Z"
+    },
+    {
+     "about": "offer",
+     "value": "Arctic Sea",
+     "sourceUrl": "https://www.travelutsjoki.com/",
+     "readAt": "2026-12-04T13:04:17.227Z"
+    },
+    {
+     "about": "offer",
+     "value": "Husky activities",
+     "sourceUrl": "https://www.travelutsjoki.com/",
+     "readAt": "2026-12-04T13:04:17.227Z"
+    },
+    {
+     "about": "offer",
+     "value": "Water activities",
+     "sourceUrl": "https://www.travelutsjoki.com/",
+     "readAt": "2026-12-04T13:04:17.227Z"
+    },
+    {
+     "about": "offer",
+     "value": "Accommodation",
+     "sourceUrl": "https://www.travelutsjoki.com/",
+     "readAt": "2026-12-04T13:04:17.227Z"
+    },
+    {
+     "about": "offer",
+     "value": "Sauna",
+     "sourceUrl": "https://www.travelutsjoki.com/",
+     "readAt": "2026-12-04T13:04:17.227Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: You can reserve directly online or send us email for other availability or tailored tours.",
+     "sourceUrl": "https://www.travelutsjoki.com/",
+     "readAt": "2026-12-04T13:04:17.227Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "If tour is cancelled because of weather conditions or if you are unable to participate according to the new schedule, you always get a 100% refund!",
+     "sourceUrl": "https://travelutsjoki.com/arctic-tundra-safari",
+     "readAt": "2026-12-04T13:04:17.227Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2023, status active. Business ID 3415495-6",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3415495-6",
+     "readAt": "2026-12-04T13:02:53.129Z"
+    }
+   ],
+   "kind": "husky safari",
+   "lat": 69.9075137522827,
+   "lng": 27.028315161269255,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Utsjoki"
+  },
+  {
+   "id": "door-utsjoki-utsjoen-lvi-palvelu-0687845-5",
+   "name": "Utsjoen LVI palvelu",
+   "town": "Utsjoki",
+   "website": "https://www.ulvip.fi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Utsjoen LVI palvelu",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/0687845-5",
+     "readAt": "2026-12-04T13:02:53.129Z"
+    },
+    {
+     "about": "kind",
+     "value": "Specialised retail sale of clothing and accessories",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/0687845-5",
+     "readAt": "2026-12-04T13:02:53.129Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.ulvip.fi",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/0687845-5",
+     "readAt": "2026-12-04T13:02:53.129Z"
+    },
+    {
+     "about": "address",
+     "value": "Utsjoentie 15, 99980 UTSJOKI",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/0687845-5",
+     "readAt": "2026-12-04T13:02:53.129Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 1988, status active. Business ID 0687845-5",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/0687845-5",
+     "readAt": "2026-12-04T13:02:53.129Z"
+    }
+   ],
+   "kind": "business",
+   "lat": 69.90764475157594,
+   "lng": 27.03462568397847,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Utsjoki"
+  },
+  {
+   "id": "door-utsjoki-utsjokiresort-fi",
+   "name": "Utsjoki Arctic Resort",
+   "town": "Utsjoki",
+   "website": "https://utsjokiresort.fi",
+   "offers": [
+    {
+     "name": "Kelo Lasi-Iglu"
+    },
+    {
+     "name": "Luxury Kelo-Iglu"
+    },
+    {
+     "name": "Superior Teno Huoneet"
+    },
+    {
+     "name": "Deluxe Teno Sviitti"
+    },
+    {
+     "name": "Kelo-Glass Igloo"
+    },
+    {
+     "name": "Luxury Kelo-Glass Igloo"
+    },
+    {
+     "name": "Superior Teno Room"
+    },
+    {
+     "name": "Deluxe Teno Suite"
+    }
+   ],
+   "phone": "+358 16 667100",
+   "email": "hotel@utsjokiresort.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Utsjoki Arctic Resort",
+     "sourceUrl": "https://utsjokiresort.fi/",
+     "readAt": "2026-12-04T13:05:01.590Z"
+    },
+    {
+     "about": "town",
+     "value": "Utsjoki",
+     "sourceUrl": "https://utsjokiresort.fi/",
+     "readAt": "2026-12-04T13:05:01.590Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 16 667100",
+     "sourceUrl": "https://utsjokiresort.fi/contact",
+     "readAt": "2026-12-04T13:05:01.590Z"
+    },
+    {
+     "about": "email",
+     "value": "hotel@utsjokiresort.fi",
+     "sourceUrl": "https://utsjokiresort.fi/contact",
+     "readAt": "2026-12-04T13:05:01.590Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kelo Lasi-Iglu",
+     "sourceUrl": "https://utsjokiresort.fi/fi/majoitus/",
+     "readAt": "2026-12-04T13:05:01.590Z"
+    },
+    {
+     "about": "offer",
+     "value": "Luxury Kelo-Iglu",
+     "sourceUrl": "https://utsjokiresort.fi/fi/majoitus/",
+     "readAt": "2026-12-04T13:05:01.590Z"
+    },
+    {
+     "about": "offer",
+     "value": "Superior Teno Huoneet",
+     "sourceUrl": "https://utsjokiresort.fi/fi/majoitus/",
+     "readAt": "2026-12-04T13:05:01.590Z"
+    },
+    {
+     "about": "offer",
+     "value": "Deluxe Teno Sviitti",
+     "sourceUrl": "https://utsjokiresort.fi/fi/majoitus/",
+     "readAt": "2026-12-04T13:05:01.590Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kelo-Glass Igloo",
+     "sourceUrl": "https://utsjokiresort.fi/accommodation/",
+     "readAt": "2026-12-04T13:05:01.590Z"
+    },
+    {
+     "about": "offer",
+     "value": "Luxury Kelo-Glass Igloo",
+     "sourceUrl": "https://utsjokiresort.fi/accommodation/",
+     "readAt": "2026-12-04T13:05:01.590Z"
+    },
+    {
+     "about": "offer",
+     "value": "Superior Teno Room",
+     "sourceUrl": "https://utsjokiresort.fi/accommodation/",
+     "readAt": "2026-12-04T13:05:01.590Z"
+    },
+    {
+     "about": "offer",
+     "value": "Deluxe Teno Suite",
+     "sourceUrl": "https://utsjokiresort.fi/accommodation/",
+     "readAt": "2026-12-04T13:05:01.590Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online",
+     "sourceUrl": "https://utsjokiresort.fi/contact",
+     "readAt": "2026-12-04T13:05:01.590Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.9101945",
+     "sourceUrl": "https://www.openstreetmap.org/way/1473694967",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0528114",
+     "sourceUrl": "https://www.openstreetmap.org/way/1473694967",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.909743",
+     "sourceUrl": "https://www.openstreetmap.org/node/13520230094",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0508071",
+     "sourceUrl": "https://www.openstreetmap.org/node/13520230094",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.9099914",
+     "sourceUrl": "https://www.openstreetmap.org/node/12809657019",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0507989",
+     "sourceUrl": "https://www.openstreetmap.org/node/12809657019",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.9100741",
+     "sourceUrl": "https://www.openstreetmap.org/way/1473694984",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0531149",
+     "sourceUrl": "https://www.openstreetmap.org/way/1473694984",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    }
+   ],
+   "kind": "igloo",
+   "lat": 69.9100741,
+   "lng": 27.0531149,
+   "placed": "osm",
+   "source": "keenable+osm",
+   "municipality": "Utsjoki"
+  },
+  {
+   "id": "door-utsjoki-utsjoki-tours-oy-3352967-2",
+   "name": "Utsjoki Tours OY",
+   "town": "Utsjoki",
+   "website": "https://www.utsjokitours.fi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Utsjoki Tours OY",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3352967-2",
+     "readAt": "2026-12-04T13:02:53.129Z"
+    },
+    {
+     "about": "kind",
+     "value": "Other reservation service and related activities",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3352967-2",
+     "readAt": "2026-12-04T13:02:53.129Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.utsjokitours.fi",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3352967-2",
+     "readAt": "2026-12-04T13:02:53.129Z"
+    },
+    {
+     "about": "address",
+     "value": "Rievanrádnu 5, 99980 UTSJOKI",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3352967-2",
+     "readAt": "2026-12-04T13:02:53.129Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2023, status active. Business ID 3352967-2",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3352967-2",
+     "readAt": "2026-12-04T13:02:53.129Z"
+    }
+   ],
+   "kind": "tour office",
+   "lat": 69.90549634117355,
+   "lng": 27.021649164306194,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Utsjoki"
+  },
+  {
+   "id": "door-utsjoki-osm-way-163145289",
+   "name": "Villa Kinos",
+   "town": "Utsjoki",
+   "website": "https://www.booking.com/hotel/fi/villa-kinos.en-gb.html",
+   "offers": [],
+   "email": "villakinos@gmail.com",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Villa Kinos",
+     "sourceUrl": "https://www.openstreetmap.org/way/163145289",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "guesthouse",
+     "sourceUrl": "https://www.openstreetmap.org/way/163145289",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.9125616",
+     "sourceUrl": "https://www.openstreetmap.org/way/163145289",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0566842",
+     "sourceUrl": "https://www.openstreetmap.org/way/163145289",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.booking.com/hotel/fi/villa-kinos.en-gb.html",
+     "sourceUrl": "https://www.openstreetmap.org/way/163145289",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "email",
+     "value": "villakinos@gmail.com",
+     "sourceUrl": "https://www.openstreetmap.org/way/163145289",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 69.9125616,
+   "lng": 27.0566842,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Utsjoki"
+  },
+  {
+   "id": "door-utsjoki-osm-node-12500301440",
+   "name": "Yhteispalvelupiste",
+   "town": "Utsjoki",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Yhteispalvelupiste",
+     "sourceUrl": "https://www.openstreetmap.org/node/12500301440",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "government",
+     "sourceUrl": "https://www.openstreetmap.org/node/12500301440",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.908142",
+     "sourceUrl": "https://www.openstreetmap.org/node/12500301440",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0279972",
+     "sourceUrl": "https://www.openstreetmap.org/node/12500301440",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    }
+   ],
+   "kind": "government",
+   "lat": 69.908142,
+   "lng": 27.0279972,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Utsjoki"
+  }
+ ]
+}
