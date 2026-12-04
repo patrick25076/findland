@@ -12,7 +12,7 @@
 ## Connect
 
 - [MCP server](https://mcp.findland.app/mcp): Streamable HTTP, no sign in. 29 tools, plus 5 for the team pass and the Findland Pass (34 in all). Find and book: find_businesses, recommend, get_business, ask_business, check_availability, get_availability, request_booking, get_booking, answer_offer, cancel_booking. Plan a trip: plan_weekend, get_there, coach_route, bus_route, aurora_outlook, aurora_spot, local_conditions, town_now, town_signals, town_busy, whats_on, sights_near, nature_near, ski_areas, ice_near, find_outdoor_places, compare_offers, price_outlook, local_tips.
-- Where: businesses, the town right now, sights, nature, ski areas, ice and coaches work for Rovaniemi and 19 more Lapland towns and resorts (Levi, Ylläs, Saariselkä, Inari, Ivalo, Kemi, Tornio and more). recommend, compare_offers, price_outlook, check_availability, plan_weekend, local_tips and aurora_spot hold Rovaniemi data only for now and say so for another town.
+- Where: find_businesses, get_business, town_now, local_conditions, aurora_outlook, town_busy, coach_route, sights_near, nature_near, ski_areas and ice_near work for Rovaniemi and 19 more Lapland towns and resorts (Levi, Ylläs, Saariselkä, Inari, Ivalo, Kemi, Tornio and more); whats_on links another town to its own events page. recommend, compare_offers, price_outlook, check_availability, plan_weekend, local_tips, aurora_spot, get_there, town_signals, find_outdoor_places and bus_route (city buses) hold Rovaniemi data only for now and say so for another town.
 - [MCP server llms.txt](https://mcp.findland.app/llms.txt): tool details for agents
 - Cards: the tools that show something return MCP Apps cards (ranked list, business, booking, recommendation, aurora map, outdoor places map, Rovaniemi right now, trip, plan, tips, weather).
 - [Plain HTTP](https://mcp.findland.app/openapi.json): GET https://mcp.findland.app/v1/{tool}?arg=value for every read tool, OpenAPI 3.1, open CORS.
@@ -38,7 +38,7 @@
 - [How it works](https://findland.app/how-it-works): the four steps and every channel
 - [Features](https://findland.app/features): everything FindLand does, every tool, protocol and data source
 - [Pricing](https://findland.app/pricing): 3 euro per confirmed booking, first 5 free
-- [Live map](https://findland.app/map): every business in Rovaniemi, and which ones take bookings
+- [Live map](https://findland.app/map): every business in 20 Lapland towns and resorts (about 2,000), and which ones take bookings
 - [For owners](https://findland.app/owners): find your business and claim it
 - [Live screen](https://findland.app/live): bookings moving through the system
 
