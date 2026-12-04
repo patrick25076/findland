@@ -1,0 +1,2580 @@
+{
+ "town": "Saariselkä",
+ "centre": {
+  "lat": 68.4166,
+  "lng": 27.41
+ },
+ "builtAt": "2026-12-04T12:52:51.684Z",
+ "doors": [
+  {
+   "id": "door-osm-way-237482040",
+   "name": "Action Park",
+   "town": "Saariselkä",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Action Park",
+     "sourceUrl": "https://www.openstreetmap.org/way/237482040",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/way/237482040",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.4197931",
+     "sourceUrl": "https://www.openstreetmap.org/way/237482040",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4006944",
+     "sourceUrl": "https://www.openstreetmap.org/way/237482040",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 68.4197931,
+   "lng": 27.4006944,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-way-150212886",
+   "name": "Apartment Kuukkeli- 1 and 2A",
+   "town": "Saariselkä",
+   "website": "https://www.accommodationkuukkeli.com/accommodation/apartments-kuukkeli/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Apartment Kuukkeli- 1 and 2A",
+     "sourceUrl": "https://www.openstreetmap.org/way/150212886",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "guesthouse",
+     "sourceUrl": "https://www.openstreetmap.org/way/150212886",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.4203592",
+     "sourceUrl": "https://www.openstreetmap.org/way/150212886",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.410914",
+     "sourceUrl": "https://www.openstreetmap.org/way/150212886",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.accommodationkuukkeli.com/accommodation/apartments-kuukkeli/",
+     "sourceUrl": "https://www.openstreetmap.org/way/150212886",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 68.4203592,
+   "lng": 27.410914,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-way-150212885",
+   "name": "Apartments Kuukkeli: 3-5 / 22-26",
+   "town": "Saariselkä",
+   "website": "https://www.accommodationkuukkeli.com/accommodation/apartments-kuukkeli/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Apartments Kuukkeli: 3-5 / 22-26",
+     "sourceUrl": "https://www.openstreetmap.org/way/150212885",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "guesthouse",
+     "sourceUrl": "https://www.openstreetmap.org/way/150212885",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.4202765",
+     "sourceUrl": "https://www.openstreetmap.org/way/150212885",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4116881",
+     "sourceUrl": "https://www.openstreetmap.org/way/150212885",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.accommodationkuukkeli.com/accommodation/apartments-kuukkeli/",
+     "sourceUrl": "https://www.openstreetmap.org/way/150212885",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 68.4202765,
+   "lng": 27.4116881,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-13618554801",
+   "name": "Gastropub Giitu",
+   "town": "Saariselkä",
+   "offers": [],
+   "hours": "Mo-Su 12:00-00:00",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Gastropub Giitu",
+     "sourceUrl": "https://www.openstreetmap.org/node/13618554801",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "pub",
+     "sourceUrl": "https://www.openstreetmap.org/node/13618554801",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.4202814",
+     "sourceUrl": "https://www.openstreetmap.org/node/13618554801",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4250142",
+     "sourceUrl": "https://www.openstreetmap.org/node/13618554801",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Su 12:00-00:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/13618554801",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    }
+   ],
+   "kind": "pub",
+   "lat": 68.4202814,
+   "lng": 27.4250142,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-242121272",
+   "name": "Huippu",
+   "town": "Saariselkä",
+   "website": "https://kaunispaanhuippu.fi/",
+   "offers": [],
+   "phone": "+358 16 668 803",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Huippu",
+     "sourceUrl": "https://www.openstreetmap.org/node/242121272",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "cafe",
+     "sourceUrl": "https://www.openstreetmap.org/node/242121272",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.4335449",
+     "sourceUrl": "https://www.openstreetmap.org/node/242121272",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4433015",
+     "sourceUrl": "https://www.openstreetmap.org/node/242121272",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://kaunispaanhuippu.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/242121272",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 16 668 803",
+     "sourceUrl": "https://www.openstreetmap.org/node/242121272",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    }
+   ],
+   "kind": "cafe",
+   "lat": 68.4335449,
+   "lng": 27.4433015,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-9393884515",
+   "name": "Husky & Co.",
+   "town": "Saariselkä",
+   "website": "https://www.huskyco.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Husky & Co.",
+     "sourceUrl": "https://www.openstreetmap.org/node/9393884515",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "tour office",
+     "sourceUrl": "https://www.openstreetmap.org/node/9393884515",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.4195251",
+     "sourceUrl": "https://www.openstreetmap.org/node/9393884515",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4185457",
+     "sourceUrl": "https://www.openstreetmap.org/node/9393884515",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.huskyco.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/9393884515",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    }
+   ],
+   "kind": "tour office",
+   "lat": 68.4195251,
+   "lng": 27.4185457,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-1662899979",
+   "name": "Kaltio",
+   "town": "Saariselkä",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kaltio",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662899979",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662899979",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.4212868",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662899979",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.427589",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662899979",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 68.4212868,
+   "lng": 27.427589,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-way-237486519",
+   "name": "Kaunispää",
+   "town": "Saariselkä",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kaunispää",
+     "sourceUrl": "https://www.openstreetmap.org/way/237486519",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "parking",
+     "sourceUrl": "https://www.openstreetmap.org/way/237486519",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.4338111",
+     "sourceUrl": "https://www.openstreetmap.org/way/237486519",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4427151",
+     "sourceUrl": "https://www.openstreetmap.org/way/237486519",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    }
+   ],
+   "kind": "parking",
+   "lat": 68.4338111,
+   "lng": 27.4427151,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-2453796967",
+   "name": "Kaunispään Huippu",
+   "town": "Saariselkä",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kaunispään Huippu",
+     "sourceUrl": "https://www.openstreetmap.org/node/2453796967",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "souvenir shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/2453796967",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.4337658",
+     "sourceUrl": "https://www.openstreetmap.org/node/2453796967",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4429583",
+     "sourceUrl": "https://www.openstreetmap.org/node/2453796967",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    }
+   ],
+   "kind": "souvenir shop",
+   "lat": 68.4337658,
+   "lng": 27.4429583,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-1666293917",
+   "name": "Kieppi Kitchen & Bar",
+   "town": "Saariselkä",
+   "website": "https://www.annesgardengrill.fi/annes-garden/",
+   "offers": [],
+   "hours": "Mo-Su 09:00-22:30",
+   "phone": "+358 50 325 9492",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kieppi Kitchen & Bar",
+     "sourceUrl": "https://www.openstreetmap.org/node/1666293917",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "bar",
+     "sourceUrl": "https://www.openstreetmap.org/node/1666293917",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.4193619",
+     "sourceUrl": "https://www.openstreetmap.org/node/1666293917",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4199246",
+     "sourceUrl": "https://www.openstreetmap.org/node/1666293917",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.annesgardengrill.fi/annes-garden/",
+     "sourceUrl": "https://www.openstreetmap.org/node/1666293917",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 50 325 9492",
+     "sourceUrl": "https://www.openstreetmap.org/node/1666293917",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Su 09:00-22:30",
+     "sourceUrl": "https://www.openstreetmap.org/node/1666293917",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    }
+   ],
+   "kind": "bar",
+   "lat": 68.4193619,
+   "lng": 27.4199246,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-1662899985",
+   "name": "Kota",
+   "town": "Saariselkä",
+   "website": "http://www.tunturihotelli.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kota",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662899985",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "pub",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662899985",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.4190805",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662899985",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4252618",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662899985",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "website",
+     "value": "http://www.tunturihotelli.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662899985",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    }
+   ],
+   "kind": "pub",
+   "lat": 68.4190805,
+   "lng": 27.4252618,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-12691021120",
+   "name": "Kuksa",
+   "town": "Saariselkä",
+   "website": "https://north-frontier.fi/",
+   "offers": [],
+   "hours": "Mo-Su 17:30-21:00",
+   "phone": "+358 442396547",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kuksa",
+     "sourceUrl": "https://www.openstreetmap.org/node/12691021120",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/12691021120",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.3942295",
+     "sourceUrl": "https://www.openstreetmap.org/node/12691021120",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.3998106",
+     "sourceUrl": "https://www.openstreetmap.org/node/12691021120",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://north-frontier.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/12691021120",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 442396547",
+     "sourceUrl": "https://www.openstreetmap.org/node/12691021120",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Su 17:30-21:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/12691021120",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 68.3942295,
+   "lng": 27.3998106,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-1659440691",
+   "name": "Laanihovi",
+   "town": "Saariselkä",
+   "website": "https://www.laanihovi.fi/",
+   "offers": [],
+   "hours": "12:00-22:00",
+   "phone": "+358 45 6525 818",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Laanihovi",
+     "sourceUrl": "https://www.openstreetmap.org/node/1659440691",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/1659440691",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.392099",
+     "sourceUrl": "https://www.openstreetmap.org/node/1659440691",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.3988272",
+     "sourceUrl": "https://www.openstreetmap.org/node/1659440691",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.laanihovi.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/1659440691",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 45 6525 818",
+     "sourceUrl": "https://www.openstreetmap.org/node/1659440691",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "12:00-22:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/1659440691",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 68.392099,
+   "lng": 27.3988272,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-3202745537",
+   "name": "Laanilan Kievari",
+   "town": "Saariselkä",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Laanilan Kievari",
+     "sourceUrl": "https://www.openstreetmap.org/node/3202745537",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/3202745537",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.4027121",
+     "sourceUrl": "https://www.openstreetmap.org/node/3202745537",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.3925685",
+     "sourceUrl": "https://www.openstreetmap.org/node/3202745537",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 68.4027121,
+   "lng": 27.3925685,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-242121894",
+   "name": "Laanilan Savottakahvila",
+   "town": "Saariselkä",
+   "website": "http://www.savottakahvila.fi/",
+   "offers": [],
+   "hours": "Mo-Su 09:00-20:00",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Laanilan Savottakahvila",
+     "sourceUrl": "https://www.openstreetmap.org/node/242121894",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "cafe",
+     "sourceUrl": "https://www.openstreetmap.org/node/242121894",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.3911294",
+     "sourceUrl": "https://www.openstreetmap.org/node/242121894",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.3997638",
+     "sourceUrl": "https://www.openstreetmap.org/node/242121894",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "website",
+     "value": "http://www.savottakahvila.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/242121894",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Su 09:00-20:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/242121894",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    }
+   ],
+   "kind": "cafe",
+   "lat": 68.3911294,
+   "lng": 27.3997638,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-way-150212880",
+   "name": "Lapland Hotel Riekonlinna",
+   "town": "Saariselkä",
+   "website": "https://www.laplandhotels.com/FI/hotellit-ja-ravintolat/saariselka/lapland-hotel-riekonlinna.html",
+   "offers": [],
+   "phone": "+358 16 5594455",
+   "email": "riekonlinna@laplandhotels.com",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lapland Hotel Riekonlinna",
+     "sourceUrl": "https://www.openstreetmap.org/way/150212880",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hotel",
+     "sourceUrl": "https://www.openstreetmap.org/way/150212880",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.4213951",
+     "sourceUrl": "https://www.openstreetmap.org/way/150212880",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4255663",
+     "sourceUrl": "https://www.openstreetmap.org/way/150212880",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.laplandhotels.com/FI/hotellit-ja-ravintolat/saariselka/lapland-hotel-riekonlinna.html",
+     "sourceUrl": "https://www.openstreetmap.org/way/150212880",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 16 5594455",
+     "sourceUrl": "https://www.openstreetmap.org/way/150212880",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "email",
+     "value": "riekonlinna@laplandhotels.com",
+     "sourceUrl": "https://www.openstreetmap.org/way/150212880",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    }
+   ],
+   "kind": "hotel",
+   "lat": 68.4213951,
+   "lng": 27.4255663,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-13618559101",
+   "name": "Lapland Safaris North / Lapland Safaris Saariselkä",
+   "town": "Saariselkä",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lapland Safaris North / Lapland Safaris Saariselkä",
+     "sourceUrl": "https://www.openstreetmap.org/node/13618559101",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "tour office",
+     "sourceUrl": "https://www.openstreetmap.org/node/13618559101",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.4208977",
+     "sourceUrl": "https://www.openstreetmap.org/node/13618559101",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4252859",
+     "sourceUrl": "https://www.openstreetmap.org/node/13618559101",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    }
+   ],
+   "kind": "tour office",
+   "lat": 68.4208977,
+   "lng": 27.4252859,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-2453828053",
+   "name": "Lieggâ Láávu",
+   "town": "Saariselkä",
+   "website": "https://skisaariselka.com/fi/ravintola/",
+   "offers": [],
+   "phone": "+358 16 668 882",
+   "email": "info@skisaariselka.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lieggâ Láávu",
+     "sourceUrl": "https://www.openstreetmap.org/node/2453828053",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/2453828053",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.4253308",
+     "sourceUrl": "https://www.openstreetmap.org/node/2453828053",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4513799",
+     "sourceUrl": "https://www.openstreetmap.org/node/2453828053",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://skisaariselka.com/fi/ravintola/",
+     "sourceUrl": "https://www.openstreetmap.org/node/2453828053",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 16 668 882",
+     "sourceUrl": "https://www.openstreetmap.org/node/2453828053",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "email",
+     "value": "info@skisaariselka.fi",
+     "sourceUrl": "https://www.openstreetmap.org/node/2453828053",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 68.4253308,
+   "lng": 27.4513799,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-1662899995",
+   "name": "Linnanvintti",
+   "town": "Saariselkä",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Linnanvintti",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662899995",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "pub",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662899995",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.4215629",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662899995",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4264753",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662899995",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    }
+   ],
+   "kind": "pub",
+   "lat": 68.4215629,
+   "lng": 27.4264753,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-1662900023",
+   "name": "Local Pub Panimo",
+   "town": "Saariselkä",
+   "website": "https://www.annesgardengrill.fi/local-pub-panimo/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Local Pub Panimo",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662900023",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "pub",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662900023",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.4195102",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662900023",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4176811",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662900023",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.annesgardengrill.fi/local-pub-panimo/",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662900023",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    }
+   ],
+   "kind": "pub",
+   "lat": 68.4195102,
+   "lng": 27.4176811,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-1662900000",
+   "name": "Lutto",
+   "town": "Saariselkä",
+   "website": "http://www.tunturihotelli.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lutto",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662900000",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "pub",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662900000",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.4196547",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662900000",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4270253",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662900000",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "website",
+     "value": "http://www.tunturihotelli.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662900000",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    }
+   ],
+   "kind": "pub",
+   "lat": 68.4196547,
+   "lng": 27.4270253,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-way-150362782",
+   "name": "Majatalo Kuukkeli Teerenpesä",
+   "town": "Saariselkä",
+   "website": "https://www.accommodationkuukkeli.com/accommodation/apartment-teerenpesa-inn/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Majatalo Kuukkeli Teerenpesä",
+     "sourceUrl": "https://www.openstreetmap.org/way/150362782",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "guesthouse",
+     "sourceUrl": "https://www.openstreetmap.org/way/150362782",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.420838",
+     "sourceUrl": "https://www.openstreetmap.org/way/150362782",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4161948",
+     "sourceUrl": "https://www.openstreetmap.org/way/150362782",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.accommodationkuukkeli.com/accommodation/apartment-teerenpesa-inn/",
+     "sourceUrl": "https://www.openstreetmap.org/way/150362782",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 68.420838,
+   "lng": 27.4161948,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-1659440839",
+   "name": "Mettäbaari Checkpoint",
+   "town": "Saariselkä",
+   "website": "http://www.saariselka.fi/huskyco/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Mettäbaari Checkpoint",
+     "sourceUrl": "https://www.openstreetmap.org/node/1659440839",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "pub",
+     "sourceUrl": "https://www.openstreetmap.org/node/1659440839",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.4056305",
+     "sourceUrl": "https://www.openstreetmap.org/node/1659440839",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4197277",
+     "sourceUrl": "https://www.openstreetmap.org/node/1659440839",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "website",
+     "value": "http://www.saariselka.fi/huskyco/",
+     "sourceUrl": "https://www.openstreetmap.org/node/1659440839",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    }
+   ],
+   "kind": "pub",
+   "lat": 68.4056305,
+   "lng": 27.4197277,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-1662166294",
+   "name": "Muossi Grilli",
+   "town": "Saariselkä",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Muossi Grilli",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662166294",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "fast food",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662166294",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.4199762",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662166294",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.417078",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662166294",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    }
+   ],
+   "kind": "fast food",
+   "lat": 68.4199762,
+   "lng": 27.417078,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-6571848628",
+   "name": "Northern Lights Village",
+   "town": "Saariselkä",
+   "website": "https://www.northernlightsvillage.com/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Northern Lights Village",
+     "sourceUrl": "https://www.openstreetmap.org/node/6571848628",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hotel",
+     "sourceUrl": "https://www.openstreetmap.org/node/6571848628",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.4240187",
+     "sourceUrl": "https://www.openstreetmap.org/node/6571848628",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4027268",
+     "sourceUrl": "https://www.openstreetmap.org/node/6571848628",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.northernlightsvillage.com/",
+     "sourceUrl": "https://www.openstreetmap.org/node/6571848628",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    }
+   ],
+   "kind": "hotel",
+   "lat": 68.4240187,
+   "lng": 27.4027268,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-3202994922",
+   "name": "Pentik",
+   "town": "Saariselkä",
+   "website": "https://www.pentik.com/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Pentik",
+     "sourceUrl": "https://www.openstreetmap.org/node/3202994922",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "souvenir shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/3202994922",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.4199723",
+     "sourceUrl": "https://www.openstreetmap.org/node/3202994922",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4141505",
+     "sourceUrl": "https://www.openstreetmap.org/node/3202994922",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.pentik.com/",
+     "sourceUrl": "https://www.openstreetmap.org/node/3202994922",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    }
+   ],
+   "kind": "souvenir shop",
+   "lat": 68.4199723,
+   "lng": 27.4141505,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-1659440748",
+   "name": "Petronella",
+   "town": "Saariselkä",
+   "website": "https://ravintolapetronella.fi/",
+   "offers": [],
+   "phone": "+358 16 668930",
+   "email": "petronella@ravintolapetronella.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Petronella",
+     "sourceUrl": "https://www.openstreetmap.org/node/1659440748",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/1659440748",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.4208734",
+     "sourceUrl": "https://www.openstreetmap.org/node/1659440748",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4102886",
+     "sourceUrl": "https://www.openstreetmap.org/node/1659440748",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://ravintolapetronella.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/1659440748",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 16 668930",
+     "sourceUrl": "https://www.openstreetmap.org/node/1659440748",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "email",
+     "value": "petronella@ravintolapetronella.fi",
+     "sourceUrl": "https://www.openstreetmap.org/node/1659440748",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 68.4208734,
+   "lng": 27.4102886,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-1662166320",
+   "name": "Pirkon Pirtti",
+   "town": "Saariselkä",
+   "website": "https://www.pirkonpirtti.fi/",
+   "offers": [],
+   "hours": "Mo-Su 15:00-23:00",
+   "phone": "+358 16 668050",
+   "email": "mail@pirkonpirtti.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Pirkon Pirtti",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662166320",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662166320",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.420358",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662166320",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4084277",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662166320",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.pirkonpirtti.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662166320",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 16 668050",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662166320",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "email",
+     "value": "mail@pirkonpirtti.fi",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662166320",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Su 15:00-23:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662166320",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 68.420358,
+   "lng": 27.4084277,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-242162928",
+   "name": "Pirtti",
+   "town": "Saariselkä",
+   "website": "http://www.tunturihotelli.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Pirtti",
+     "sourceUrl": "https://www.openstreetmap.org/node/242162928",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/242162928",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.4200704",
+     "sourceUrl": "https://www.openstreetmap.org/node/242162928",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4274714",
+     "sourceUrl": "https://www.openstreetmap.org/node/242162928",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "website",
+     "value": "http://www.tunturihotelli.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/242162928",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 68.4200704,
+   "lng": 27.4274714,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-1662053659",
+   "name": "Raiku",
+   "town": "Saariselkä",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Raiku",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662053659",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "pub",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662053659",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.4199373",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662053659",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4199776",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662053659",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    }
+   ],
+   "kind": "pub",
+   "lat": 68.4199373,
+   "lng": 27.4199776,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-1669849854",
+   "name": "Rakka",
+   "town": "Saariselkä",
+   "website": "https://www.holidayclubresorts.com/",
+   "offers": [],
+   "hours": "Mo-Su 16:00-21:30",
+   "phone": "+358 3 06866322",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Rakka",
+     "sourceUrl": "https://www.openstreetmap.org/node/1669849854",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/1669849854",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.4200768",
+     "sourceUrl": "https://www.openstreetmap.org/node/1669849854",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4191473",
+     "sourceUrl": "https://www.openstreetmap.org/node/1669849854",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.holidayclubresorts.com/",
+     "sourceUrl": "https://www.openstreetmap.org/node/1669849854",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 3 06866322",
+     "sourceUrl": "https://www.openstreetmap.org/node/1669849854",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Su 16:00-21:30",
+     "sourceUrl": "https://www.openstreetmap.org/node/1669849854",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 68.4200768,
+   "lng": 27.4191473,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-10211592950",
+   "name": "Restaurant & Pizzeria Fieno",
+   "town": "Saariselkä",
+   "website": "https://www.fieno.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Restaurant & Pizzeria Fieno",
+     "sourceUrl": "https://www.openstreetmap.org/node/10211592950",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/10211592950",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.4195421",
+     "sourceUrl": "https://www.openstreetmap.org/node/10211592950",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4069929",
+     "sourceUrl": "https://www.openstreetmap.org/node/10211592950",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.fieno.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/10211592950",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 68.4195421,
+   "lng": 27.4069929,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-11473495861",
+   "name": "Restaurant Kaunis",
+   "town": "Saariselkä",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Restaurant Kaunis",
+     "sourceUrl": "https://www.openstreetmap.org/node/11473495861",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/11473495861",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.4326765",
+     "sourceUrl": "https://www.openstreetmap.org/node/11473495861",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4383314",
+     "sourceUrl": "https://www.openstreetmap.org/node/11473495861",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 68.4326765,
+   "lng": 27.4383314,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-relation-21240134",
+   "name": "Saariselkä Bike Park",
+   "town": "Saariselkä",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Saariselkä Bike Park",
+     "sourceUrl": "https://www.openstreetmap.org/relation/21240134",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "bike park",
+     "sourceUrl": "https://www.openstreetmap.org/relation/21240134",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.4232612",
+     "sourceUrl": "https://www.openstreetmap.org/relation/21240134",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4569956",
+     "sourceUrl": "https://www.openstreetmap.org/relation/21240134",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    }
+   ],
+   "kind": "bike park",
+   "lat": 68.4232612,
+   "lng": 27.4569956,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-1659440968",
+   "name": "Saariselkä Booking / Saariselän Keskusvaraamo",
+   "town": "Saariselkä",
+   "website": "https://saariselka.com/",
+   "offers": [],
+   "phone": "+358 16 554 0500",
+   "email": "booking@saariselka.com",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Saariselkä Booking / Saariselän Keskusvaraamo",
+     "sourceUrl": "https://www.openstreetmap.org/node/1659440968",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "guesthouse",
+     "sourceUrl": "https://www.openstreetmap.org/node/1659440968",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.4204538",
+     "sourceUrl": "https://www.openstreetmap.org/node/1659440968",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4087104",
+     "sourceUrl": "https://www.openstreetmap.org/node/1659440968",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://saariselka.com/",
+     "sourceUrl": "https://www.openstreetmap.org/node/1659440968",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 16 554 0500",
+     "sourceUrl": "https://www.openstreetmap.org/node/1659440968",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "email",
+     "value": "booking@saariselka.com",
+     "sourceUrl": "https://www.openstreetmap.org/node/1659440968",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 68.4204538,
+   "lng": 27.4087104,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-12128176962",
+   "name": "Saariselkä DiscGolfPark Kaunispää Climb",
+   "town": "Saariselkä",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Saariselkä DiscGolfPark Kaunispää Climb",
+     "sourceUrl": "https://www.openstreetmap.org/node/12128176962",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "disc golf course",
+     "sourceUrl": "https://www.openstreetmap.org/node/12128176962",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.4253798",
+     "sourceUrl": "https://www.openstreetmap.org/node/12128176962",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4485558",
+     "sourceUrl": "https://www.openstreetmap.org/node/12128176962",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    }
+   ],
+   "kind": "disc golf course",
+   "lat": 68.4253798,
+   "lng": 27.4485558,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-1662053599",
+   "name": "Saariselkä Inn",
+   "town": "Saariselkä",
+   "website": "http://www.netti.fi/~panimo/majatalo.htm",
+   "offers": [],
+   "phone": "+358 16 675 6500",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Saariselkä Inn",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662053599",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "guesthouse",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662053599",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.419232",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662053599",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.417382",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662053599",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "website",
+     "value": "http://www.netti.fi/~panimo/majatalo.htm",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662053599",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 16 675 6500",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662053599",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 68.419232,
+   "lng": 27.417382,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-way-237481212",
+   "name": "Saariselän paloasema",
+   "town": "Saariselkä",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Saariselän paloasema",
+     "sourceUrl": "https://www.openstreetmap.org/way/237481212",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "fire station",
+     "sourceUrl": "https://www.openstreetmap.org/way/237481212",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.4156686",
+     "sourceUrl": "https://www.openstreetmap.org/way/237481212",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4052591",
+     "sourceUrl": "https://www.openstreetmap.org/way/237481212",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    }
+   ],
+   "kind": "fire station",
+   "lat": 68.4156686,
+   "lng": 27.4052591,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-way-222890142",
+   "name": "Saariselän tunturikappeli",
+   "town": "Saariselkä",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Saariselän tunturikappeli",
+     "sourceUrl": "https://www.openstreetmap.org/way/222890142",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "place of worship",
+     "sourceUrl": "https://www.openstreetmap.org/way/222890142",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.4221317",
+     "sourceUrl": "https://www.openstreetmap.org/way/222890142",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4289746",
+     "sourceUrl": "https://www.openstreetmap.org/way/222890142",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    }
+   ],
+   "kind": "place of worship",
+   "lat": 68.4221317,
+   "lng": 27.4289746,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-way-152306710",
+   "name": "Santa's Hotel Tunturi",
+   "town": "Saariselkä",
+   "website": "http://www.tunturihotelli.fi/",
+   "offers": [],
+   "phone": "+358 16 681501",
+   "email": "saariselka@santashotels.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Santa's Hotel Tunturi",
+     "sourceUrl": "https://www.openstreetmap.org/way/152306710",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hotel",
+     "sourceUrl": "https://www.openstreetmap.org/way/152306710",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.4199552",
+     "sourceUrl": "https://www.openstreetmap.org/way/152306710",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4272062",
+     "sourceUrl": "https://www.openstreetmap.org/way/152306710",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "website",
+     "value": "http://www.tunturihotelli.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/way/152306710",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 16 681501",
+     "sourceUrl": "https://www.openstreetmap.org/way/152306710",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "email",
+     "value": "saariselka@santashotels.fi",
+     "sourceUrl": "https://www.openstreetmap.org/way/152306710",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    }
+   ],
+   "kind": "hotel",
+   "lat": 68.4199552,
+   "lng": 27.4272062,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-1659441135",
+   "name": "Savottakahvila",
+   "town": "Saariselkä",
+   "website": "http://www.savottakahvila.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Savottakahvila",
+     "sourceUrl": "https://www.openstreetmap.org/node/1659441135",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hostel",
+     "sourceUrl": "https://www.openstreetmap.org/node/1659441135",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.3913878",
+     "sourceUrl": "https://www.openstreetmap.org/node/1659441135",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4007275",
+     "sourceUrl": "https://www.openstreetmap.org/node/1659441135",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "website",
+     "value": "http://www.savottakahvila.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/1659441135",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    }
+   ],
+   "kind": "hostel",
+   "lat": 68.3913878,
+   "lng": 27.4007275,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-11473495862",
+   "name": "Star Arctic Hotel",
+   "town": "Saariselkä",
+   "website": "https://stararctichotel.com/",
+   "offers": [],
+   "phone": "+358 44 4194000",
+   "email": "reception@stararctichotel.com",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Star Arctic Hotel",
+     "sourceUrl": "https://www.openstreetmap.org/node/11473495862",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hotel",
+     "sourceUrl": "https://www.openstreetmap.org/node/11473495862",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.4326216",
+     "sourceUrl": "https://www.openstreetmap.org/node/11473495862",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.438189",
+     "sourceUrl": "https://www.openstreetmap.org/node/11473495862",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://stararctichotel.com/",
+     "sourceUrl": "https://www.openstreetmap.org/node/11473495862",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 44 4194000",
+     "sourceUrl": "https://www.openstreetmap.org/node/11473495862",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "email",
+     "value": "reception@stararctichotel.com",
+     "sourceUrl": "https://www.openstreetmap.org/node/11473495862",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    }
+   ],
+   "kind": "hotel",
+   "lat": 68.4326216,
+   "lng": 27.438189,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-1660741390",
+   "name": "Teerenpesä",
+   "town": "Saariselkä",
+   "website": "https://teerenpesa.fi/",
+   "offers": [],
+   "hours": "Mo-Su 12:00-23:00",
+   "phone": "+358 16 668 001",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Teerenpesä",
+     "sourceUrl": "https://www.openstreetmap.org/node/1660741390",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/1660741390",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.4201045",
+     "sourceUrl": "https://www.openstreetmap.org/node/1660741390",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4138335",
+     "sourceUrl": "https://www.openstreetmap.org/node/1660741390",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://teerenpesa.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/1660741390",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 16 668 001",
+     "sourceUrl": "https://www.openstreetmap.org/node/1660741390",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Su 12:00-23:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/1660741390",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 68.4201045,
+   "lng": 27.4138335,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-11473503209",
+   "name": "Top Star",
+   "town": "Saariselkä",
+   "website": "https://www.topstar.fi/",
+   "offers": [],
+   "phone": "+358 500 643 351",
+   "email": "sales@topstar.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Top Star",
+     "sourceUrl": "https://www.openstreetmap.org/node/11473503209",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "resort",
+     "sourceUrl": "https://www.openstreetmap.org/node/11473503209",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.4312524",
+     "sourceUrl": "https://www.openstreetmap.org/node/11473503209",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4389987",
+     "sourceUrl": "https://www.openstreetmap.org/node/11473503209",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.topstar.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/11473503209",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 500 643 351",
+     "sourceUrl": "https://www.openstreetmap.org/node/11473503209",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "email",
+     "value": "sales@topstar.fi",
+     "sourceUrl": "https://www.openstreetmap.org/node/11473503209",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    }
+   ],
+   "kind": "resort",
+   "lat": 68.4312524,
+   "lng": 27.4389987,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-way-150208542",
+   "name": "Tunturimaja Boahtteáigi",
+   "town": "Saariselkä",
+   "website": "https://intra.tuni.fi/fi/kumppanuudet-ja-kansainvalisyys/lahjoittaminen-ja-varainhankinta/tampereen-teknillisen-yliopiston-tukisaatio",
+   "offers": [],
+   "phone": "+358 40 553 2344",
+   "email": "tekniikantukisaatio@tuni.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Tunturimaja Boahtteáigi",
+     "sourceUrl": "https://www.openstreetmap.org/way/150208542",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "guesthouse",
+     "sourceUrl": "https://www.openstreetmap.org/way/150208542",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.4280193",
+     "sourceUrl": "https://www.openstreetmap.org/way/150208542",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4136341",
+     "sourceUrl": "https://www.openstreetmap.org/way/150208542",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://intra.tuni.fi/fi/kumppanuudet-ja-kansainvalisyys/lahjoittaminen-ja-varainhankinta/tampereen-teknillisen-yliopiston-tukisaatio",
+     "sourceUrl": "https://www.openstreetmap.org/way/150208542",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 553 2344",
+     "sourceUrl": "https://www.openstreetmap.org/way/150208542",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "email",
+     "value": "tekniikantukisaatio@tuni.fi",
+     "sourceUrl": "https://www.openstreetmap.org/way/150208542",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 68.4280193,
+   "lng": 27.4136341,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-way-1238837807",
+   "name": "Urkinpuisto",
+   "town": "Saariselkä",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Urkinpuisto",
+     "sourceUrl": "https://www.openstreetmap.org/way/1238837807",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "playground",
+     "sourceUrl": "https://www.openstreetmap.org/way/1238837807",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.4146844",
+     "sourceUrl": "https://www.openstreetmap.org/way/1238837807",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4118787",
+     "sourceUrl": "https://www.openstreetmap.org/way/1238837807",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    }
+   ],
+   "kind": "playground",
+   "lat": 68.4146844,
+   "lng": 27.4118787,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-1662166317",
+   "name": "Village Pub Teerenpesä",
+   "town": "Saariselkä",
+   "offers": [],
+   "hours": "Mo-Su 12:00-04:00",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Village Pub Teerenpesä",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662166317",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "pub",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662166317",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.4202391",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662166317",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4136687",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662166317",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Su 12:00-04:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662166317",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    }
+   ],
+   "kind": "pub",
+   "lat": 68.4202391,
+   "lng": 27.4136687,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-9393763253",
+   "name": "Wilderness Hotel Kieppi 1",
+   "town": "Saariselkä",
+   "website": "https://wildernesshotels.fi/wilderness-hotel-kieppi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Wilderness Hotel Kieppi 1",
+     "sourceUrl": "https://www.openstreetmap.org/node/9393763253",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "guesthouse",
+     "sourceUrl": "https://www.openstreetmap.org/node/9393763253",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.4191697",
+     "sourceUrl": "https://www.openstreetmap.org/node/9393763253",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4204405",
+     "sourceUrl": "https://www.openstreetmap.org/node/9393763253",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://wildernesshotels.fi/wilderness-hotel-kieppi",
+     "sourceUrl": "https://www.openstreetmap.org/node/9393763253",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 68.4191697,
+   "lng": 27.4204405,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-9393907818",
+   "name": "Wilderness Hotel Kieppi 2",
+   "town": "Saariselkä",
+   "website": "https://wildernesshotels.fi/wilderness-hotel-kieppi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Wilderness Hotel Kieppi 2",
+     "sourceUrl": "https://www.openstreetmap.org/node/9393907818",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "guesthouse",
+     "sourceUrl": "https://www.openstreetmap.org/node/9393907818",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.4190098",
+     "sourceUrl": "https://www.openstreetmap.org/node/9393907818",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4211356",
+     "sourceUrl": "https://www.openstreetmap.org/node/9393907818",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://wildernesshotels.fi/wilderness-hotel-kieppi",
+     "sourceUrl": "https://www.openstreetmap.org/node/9393907818",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 68.4190098,
+   "lng": 27.4211356,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-9393907817",
+   "name": "Wilderness Hotel Kieppi 3",
+   "town": "Saariselkä",
+   "website": "https://wildernesshotels.fi/wilderness-hotel-kieppi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Wilderness Hotel Kieppi 3",
+     "sourceUrl": "https://www.openstreetmap.org/node/9393907817",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "guesthouse",
+     "sourceUrl": "https://www.openstreetmap.org/node/9393907817",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.4189066",
+     "sourceUrl": "https://www.openstreetmap.org/node/9393907817",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4200281",
+     "sourceUrl": "https://www.openstreetmap.org/node/9393907817",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://wildernesshotels.fi/wilderness-hotel-kieppi",
+     "sourceUrl": "https://www.openstreetmap.org/node/9393907817",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 68.4189066,
+   "lng": 27.4200281,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-9393907819",
+   "name": "Wilderness Hotel Kieppi 4",
+   "town": "Saariselkä",
+   "website": "https://wildernesshotels.fi/wilderness-hotel-kieppi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Wilderness Hotel Kieppi 4",
+     "sourceUrl": "https://www.openstreetmap.org/node/9393907819",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "guesthouse",
+     "sourceUrl": "https://www.openstreetmap.org/node/9393907819",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.418739",
+     "sourceUrl": "https://www.openstreetmap.org/node/9393907819",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4208481",
+     "sourceUrl": "https://www.openstreetmap.org/node/9393907819",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://wildernesshotels.fi/wilderness-hotel-kieppi",
+     "sourceUrl": "https://www.openstreetmap.org/node/9393907819",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 68.418739,
+   "lng": 27.4208481,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-9393884514",
+   "name": "Wilderness Hotel Kieppi Reception",
+   "town": "Saariselkä",
+   "website": "https://wildernesshotels.fi/wilderness-hotel-kieppi",
+   "offers": [],
+   "hours": "07:00-23:00",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Wilderness Hotel Kieppi Reception",
+     "sourceUrl": "https://www.openstreetmap.org/node/9393884514",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "guesthouse",
+     "sourceUrl": "https://www.openstreetmap.org/node/9393884514",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.4192254",
+     "sourceUrl": "https://www.openstreetmap.org/node/9393884514",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4196294",
+     "sourceUrl": "https://www.openstreetmap.org/node/9393884514",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://wildernesshotels.fi/wilderness-hotel-kieppi",
+     "sourceUrl": "https://www.openstreetmap.org/node/9393884514",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "07:00-23:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/9393884514",
+     "readAt": "2026-12-04T12:51:05.000Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 68.4192254,
+   "lng": 27.4196294,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  }
+ ]
+}

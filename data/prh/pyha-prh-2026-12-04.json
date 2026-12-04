@@ -1,0 +1,360 @@
+{
+ "town": "pyha",
+ "source": "Finnish Patent and Registration Office (PRH), open data of the Business Information System (YTJ), CC BY 4.0",
+ "sourceUrl": "https://avoindata.prh.fi/opendata-ytj-api/v3/companies?postCode=98530",
+ "readAt": "2026-12-04T12:53:00.145Z",
+ "listed": 83,
+ "inactive": 5,
+ "kept": 28,
+ "companies": [
+  {
+   "businessId": "0703038-4",
+   "name": "Pyhähippu Oy",
+   "tradeNames": [
+    "Hippu-Tupa",
+    "Ukonhippu",
+    "Lomahippu",
+    "Keskusvaraamo Pyhähippu"
+   ],
+   "line": "55202",
+   "lineText": "Short-stay accommodation in apartments and rooms",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.hippurental.fi",
+   "address": "Ukonhattu 1, 98530 PYHÄTUNTURI",
+   "registered": "1988-06-06"
+  },
+  {
+   "businessId": "0726785-9",
+   "name": "Pyhätunturi Oy",
+   "tradeNames": [
+    "Pyhäkeskus",
+    "Pyhä Tunturifestivaali",
+    "Pyhän Superhaku",
+    "Tanssiravintola Racca"
+   ],
+   "line": "93111",
+   "lineText": "Skiing centre activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "http://www.pyha.fi",
+   "address": "Kultakeronkatu 21, 98530 PYHÄTUNTURI",
+   "registered": "1989-01-16"
+  },
+  {
+   "businessId": "1025996-4",
+   "name": "Asuste-Kenkä Pesonen ky",
+   "line": "47712",
+   "lineText": "Retail sale of clothing without specialisation on any specific product group",
+   "form": "Partnership",
+   "formCode": "5",
+   "website": "www.kaikkienilona.fi",
+   "address": "Kultakeronkatu 2, 98530 PYHÄTUNTURI",
+   "registered": "1995-11-02"
+  },
+  {
+   "businessId": "1907940-9",
+   "name": "TT Haikoset Oy",
+   "tradeNames": [
+    "PYHÄSAFARIT",
+    "Taksipalvelu Haikonen",
+    "Snow Safaris Pyhä",
+    "Northern Waters"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.pyhasafaris.com",
+   "address": "Sädetie 1, 98530 PYHÄTUNTURI",
+   "registered": "2004-07-13"
+  },
+  {
+   "businessId": "2108873-4",
+   "name": "Scandinavian Seasons Oy",
+   "line": "55202",
+   "lineText": "Short-stay accommodation in apartments and rooms",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Kenttäläntie 1, 98530 PYHÄTUNTURI",
+   "registered": "2007-04-04"
+  },
+  {
+   "businessId": "2292981-4",
+   "name": "Pyhätunturin Ravintolat Oy",
+   "tradeNames": [
+    "Ravintola Vaisko",
+    "Pub Hippu",
+    "Hööri"
+   ],
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.eatlappi.fi",
+   "address": "Ukonhattu 1, 98530 PYHÄTUNTURI",
+   "registered": "2009-10-19"
+  },
+  {
+   "businessId": "3011820-2",
+   "name": "Herkku Torvi Oy",
+   "tradeNames": [
+    "Mokkatupa"
+   ],
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.mokkatupa.fi",
+   "address": "Kuusiranta 3, 98530 PYHÄTUNTURI",
+   "registered": "2019-07-10"
+  },
+  {
+   "businessId": "3103387-6",
+   "name": "Valkea Homes Oy",
+   "line": "55203",
+   "lineText": "Short-stay accommodation in holiday cottages and cabins",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.valkeahomes.fi",
+   "address": "Kultakeronkatu 4, 98530 PYHÄTUNTURI",
+   "registered": "2019-12-04"
+  },
+  {
+   "businessId": "3134252-1",
+   "name": "Outdoor Artisans Oy",
+   "tradeNames": [
+    "Pyhä-Luoston melontakeskus",
+    "Outdoor Artisans Ltd",
+    "Outdoor Artisans Ab"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.outdoorartisans.fi",
+   "address": "Pyhäntie 1294, 98530 PYHÄTUNTURI",
+   "registered": "2020-05-05"
+  },
+  {
+   "businessId": "3150889-4",
+   "name": "Backcountry Magic Oy",
+   "line": "55202",
+   "lineText": "Short-stay accommodation in apartments and rooms",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2020-08-07"
+  },
+  {
+   "businessId": "3156754-4",
+   "name": "Neidon Sydän Oy",
+   "line": "56220",
+   "lineText": "Contract catering service activities and other food service activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.neidonsydan.fi",
+   "address": "Kultakeronkatu 4, 98530 PYHÄTUNTURI",
+   "registered": "2020-09-08"
+  },
+  {
+   "businessId": "3212315-2",
+   "name": "Suomen Lumiturvallisuuskeskus Oy",
+   "tradeNames": [
+    "Luoston Lumiturvallisuuskeskus",
+    "Pyhä Avalanche Center",
+    "Luosto Avalanche Center",
+    "Pyhän Lumiturvallisuuskeskus"
+   ],
+   "line": "85510",
+   "lineText": "Sports and recreation education",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "lumiturvallisuuskeskus.fi",
+   "registered": "2021-05-20"
+  },
+  {
+   "businessId": "3270742-2",
+   "name": "Pyhä Ski Hostel Oy",
+   "line": "55100",
+   "lineText": "Hotels and similar accommodation",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Rahkatie 6, 98530 PYHÄTUNTURI",
+   "registered": "2022-02-24"
+  },
+  {
+   "businessId": "3282401-2",
+   "name": "Kairankutsu Oy",
+   "tradeNames": [
+    "Kairankartano",
+    "Kairankummut",
+    "Pyhä Husky Farm"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2022-04-20"
+  },
+  {
+   "businessId": "3309166-6",
+   "name": "Koy Pyhän Luppo",
+   "line": "55203",
+   "lineText": "Short-stay accommodation in holiday cottages and cabins",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2022-09-01"
+  },
+  {
+   "businessId": "3348304-5",
+   "name": "Pyhän Popolo Oy",
+   "tradeNames": [
+    "Ravintola Popolo"
+   ],
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.ravintolapopolo.fi",
+   "address": "Kultakeronkatu 21, 98530 PYHÄTUNTURI",
+   "registered": "2023-02-27"
+  },
+  {
+   "businessId": "3405609-6",
+   "name": "Metsä Heidi Oy",
+   "tradeNames": [
+    "Pyhä Dreams",
+    "Slow Travel Pyhä",
+    "Forest Heidi Ltd"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2023-11-14"
+  },
+  {
+   "businessId": "3408211-2",
+   "name": "Suonmukka Oy",
+   "line": "56302",
+   "lineText": "Coffee houses and other non-alcoholic beverage serving activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Soutajanlammentie 218, 98530 PYHÄTUNTURI",
+   "registered": "2023-11-25"
+  },
+  {
+   "businessId": "3417072-9",
+   "name": "Fellscape Oy",
+   "line": "93199",
+   "lineText": "Other sport activities n.e.c.",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.fellscape.fi",
+   "registered": "2024-01-07"
+  },
+  {
+   "businessId": "3455413-2",
+   "name": "Lux Company Oy",
+   "tradeNames": [
+    "TunnEscape",
+    "Seikkailupuisto Pyhäkuru",
+    "Hyvvää yrittää"
+   ],
+   "line": "93210",
+   "lineText": "Activities of amusement parks and theme parks",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Kultakeronkatu 21, 98530 PYHÄTUNTURI",
+   "registered": "2024-06-07"
+  },
+  {
+   "businessId": "3462313-4",
+   "name": "Northern Echoes Oy",
+   "tradeNames": [
+    "Revonkajo Mökkipalvelut"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.northernechoes.fi",
+   "address": "Närhipalonkuja 2, 98530 PYHÄTUNTURI",
+   "registered": "2024-07-11"
+  },
+  {
+   "businessId": "2560196-1",
+   "name": "Pyhän Sportti Oy",
+   "line": "55202",
+   "lineText": "Short-stay accommodation in apartments and rooms",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Vuonnoksenpalontie 3, 98530 PYHÄTUNTURI",
+   "registered": "2013-07-19"
+  },
+  {
+   "businessId": "2565484-4",
+   "name": "Oonika Oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.cafeloimu.fi",
+   "address": "Luontotie 1, 98530 PYHÄTUNTURI",
+   "registered": "2013-08-23"
+  },
+  {
+   "businessId": "2644586-8",
+   "name": "Bliss Adventure Oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.blissadventure.fi",
+   "address": "Kultakeronkatu 4, 98530 PYHÄTUNTURI",
+   "registered": "2014-09-29"
+  },
+  {
+   "businessId": "2689283-6",
+   "name": "Lucky Ranch Oy",
+   "tradeNames": [
+    "Elämysosaajat"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Partnership",
+   "formCode": "5",
+   "website": "www.luckyranch.fi",
+   "address": "Pyhäntie 1210, 98530 PYHÄTUNTURI",
+   "registered": "2015-05-05"
+  },
+  {
+   "businessId": "2783538-2",
+   "name": "EFI Outdoor Access Consulting Oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2016-09-22"
+  },
+  {
+   "businessId": "3612865-5",
+   "name": "Arctic Immersion Oy",
+   "line": "79110",
+   "lineText": "Travel agency activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.arcticimmersiontravel.com",
+   "registered": "2026-03-30"
+  },
+  {
+   "businessId": "3655011-9",
+   "name": "Ari Laitinen Sleddogs Oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2026-09-09"
+  }
+ ]
+}

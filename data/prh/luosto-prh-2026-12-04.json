@@ -1,0 +1,182 @@
+{
+ "town": "luosto",
+ "source": "Finnish Patent and Registration Office (PRH), open data of the Business Information System (YTJ), CC BY 4.0",
+ "sourceUrl": "https://avoindata.prh.fi/opendata-ytj-api/v3/companies?postCode=99555",
+ "readAt": "2026-12-04T12:52:59.231Z",
+ "listed": 41,
+ "inactive": 5,
+ "kept": 14,
+ "companies": [
+  {
+   "businessId": "0670321-7",
+   "name": "A-Ri Oy",
+   "tradeNames": [
+    "Tunturikauppa Tupasvilla"
+   ],
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "HARTSUTIE 1, 99555 LUOSTO",
+   "registered": "1987-10-07"
+  },
+  {
+   "businessId": "1515200-7",
+   "name": "Hotelli Luostotunturi Oy",
+   "line": "55100",
+   "lineText": "Hotels and similar accommodation",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "1999-02-02"
+  },
+  {
+   "businessId": "1761846-4",
+   "name": "A La Carte Lapland Oy",
+   "tradeNames": [
+    "Ravintola Luoston Hovi",
+    "Hotelli Karhu",
+    "Napapiirin Hotelli",
+    "Suomu Lomat"
+   ],
+   "line": "79110",
+   "lineText": "Travel agency activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Ellitsantie 6, 99555 LUOSTO",
+   "registered": "2002-04-25"
+  },
+  {
+   "businessId": "1871193-5",
+   "name": "Hotel Aurora Oy",
+   "tradeNames": [
+    "Hotel Aurora Borealis",
+    "Aurora Chalet",
+    "Restaurant Aurora Borealis",
+    "Santa's Hotel Aurora"
+   ],
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.santashotels.fi",
+   "address": "Luppokeino 1, 99555 LUOSTO",
+   "registered": "2003-12-30"
+  },
+  {
+   "businessId": "3004267-4",
+   "name": "Supersopulit Oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.dreamteambbq.ee",
+   "registered": "2019-06-03"
+  },
+  {
+   "businessId": "3171496-2",
+   "name": "Karu Lodge Oy",
+   "line": "55203",
+   "lineText": "Short-stay accommodation in holiday cottages and cabins",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Yli-Luostontie 358, 99555 LUOSTO",
+   "registered": "2020-11-17"
+  },
+  {
+   "businessId": "3229901-9",
+   "name": "Aarni Catering Oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Kerotie 10, 99555 LUOSTO",
+   "registered": "2021-08-18"
+  },
+  {
+   "businessId": "3262548-6",
+   "name": "Pyhä-Luosto Travel Oy",
+   "tradeNames": [
+    "Pyhä-Luosto Taxi",
+    "Pyhä-Luosto Matkailu",
+    "Ihana Putiikki - LuostoDecora"
+   ],
+   "line": "55202",
+   "lineText": "Short-stay accommodation in apartments and rooms",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2022-01-20"
+  },
+  {
+   "businessId": "3422476-6",
+   "name": "Amor Chalet In Luosto Oy",
+   "tradeNames": [
+    "Northern Lights Luosto",
+    "Amor Houses Luosto"
+   ],
+   "line": "55202",
+   "lineText": "Short-stay accommodation in apartments and rooms",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2024-01-25"
+  },
+  {
+   "businessId": "3492563-4",
+   "name": "P&P Cafeteria Oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2024-11-26"
+  },
+  {
+   "businessId": "2563596-9",
+   "name": "Luoston Taksipalvelu Oy",
+   "tradeNames": [
+    "LTP-Rahti",
+    "LTP-Charter"
+   ],
+   "line": "49320",
+   "lineText": "Non-scheduled passenger transport by road",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Saukkokaarre 3, 99555 LUOSTO",
+   "registered": "2013-08-13"
+  },
+  {
+   "businessId": "2617533-5",
+   "name": "Punainen Kettu Oy",
+   "tradeNames": [
+    "Punaisen ketun tupa"
+   ],
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.punakettu.fi",
+   "address": "Luostontie 4, 99555 LUOSTO",
+   "registered": "2014-04-17"
+  },
+  {
+   "businessId": "2764319-6",
+   "name": "Luoston Porosafarit Oy",
+   "tradeNames": [
+    "Café Uksakka",
+    "Café Uksakka"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2016-05-25"
+  },
+  {
+   "businessId": "3664847-4",
+   "name": "Lapland Out There Oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2026-10-22"
+  }
+ ]
+}

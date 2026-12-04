@@ -1,0 +1,271 @@
+{
+ "town": "inari",
+ "source": "Finnish Patent and Registration Office (PRH), open data of the Business Information System (YTJ), CC BY 4.0",
+ "sourceUrl": "https://avoindata.prh.fi/opendata-ytj-api/v3/companies?postCode=99870",
+ "readAt": "2026-12-04T12:52:53.225Z",
+ "listed": 92,
+ "inactive": 7,
+ "kept": 23,
+ "companies": [
+  {
+   "businessId": "0235779-1",
+   "name": "Lomakylä Vapaavuoret, kommandiittiyhtiö",
+   "line": "55202",
+   "lineText": "Short-stay accommodation in apartments and rooms",
+   "form": "Limited partnership",
+   "formCode": "13",
+   "registered": "1978-11-28"
+  },
+  {
+   "businessId": "0666302-4",
+   "name": "Vyelikuoska Oy",
+   "line": "55100",
+   "lineText": "Hotels and similar accommodation",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "1987-08-18"
+  },
+  {
+   "businessId": "0888448-8",
+   "name": "Uruniemi Camping Ky",
+   "line": "55300",
+   "lineText": "Camping grounds and recreational vehicle parks",
+   "form": "Limited partnership",
+   "formCode": "13",
+   "address": "URUNIEMENTIE 7, 99870 INARI",
+   "registered": "1992-06-01"
+  },
+  {
+   "businessId": "1092447-7",
+   "name": "Outo Lintu Oy",
+   "line": "93290",
+   "lineText": "Amusement and recreation activities n.e.c.",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "1997-07-14"
+  },
+  {
+   "businessId": "1837110-9",
+   "name": "Nuoriso- ja luontomatkailukeskus Inari Oy",
+   "tradeNames": [
+    "Nuorisokeskus Inari",
+    "Nuorisokeskus Vasatokka",
+    "Youth Centre Vasatokka"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.vasatokka.fi",
+   "address": "Angelintie 696, 99870 INARI",
+   "registered": "2003-06-17"
+  },
+  {
+   "businessId": "1872277-3",
+   "name": "Saariselän loma- ja ohjelmapalvelu Ky",
+   "tradeNames": [
+    "Lapland Delight"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited partnership",
+   "formCode": "13",
+   "website": "www.laplanddelight.fi",
+   "registered": "2004-01-07"
+  },
+  {
+   "businessId": "1875426-5",
+   "name": "Ravintola Sarrit Ky",
+   "tradeNames": [
+    "Palvelu Sarrit"
+   ],
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Partnership",
+   "formCode": "5",
+   "website": "www.siida.fi/palvelut/ravintola.htm",
+   "address": "Saamelaismuseo_Siida, 99870 INARI",
+   "registered": "2004-01-21"
+  },
+  {
+   "businessId": "2008962-0",
+   "name": "Vaskon Hiljainen Oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Sotkaniementie 401, 99870 INARI",
+   "registered": "2005-12-23"
+  },
+  {
+   "businessId": "2030186-3",
+   "name": "IMN KY",
+   "line": "93120",
+   "lineText": "Activities of sports clubs",
+   "form": "Limited partnership",
+   "formCode": "13",
+   "registered": "2006-04-03"
+  },
+  {
+   "businessId": "2488903-5",
+   "name": "ZELDA OY",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Inarintie 47, 99870 INARI",
+   "registered": "2012-07-18"
+  },
+  {
+   "businessId": "2962047-3",
+   "name": "Oy Luontopalvelut AT Nature Services Ltd",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Terstontie 123, 99870 INARI",
+   "registered": "2019-01-02"
+  },
+  {
+   "businessId": "3107325-3",
+   "name": "Renniina - Reindeer Family and Workshop Oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.reindeerworkshop.fi",
+   "address": "Itkosentie 4, 99870 INARI",
+   "registered": "2019-12-25"
+  },
+  {
+   "businessId": "3153377-4",
+   "name": "Taigausko Oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.taigausko.com",
+   "address": "Terstontie 643, 99870 INARI",
+   "registered": "2020-08-23"
+  },
+  {
+   "businessId": "3409756-8",
+   "name": "Hotelli Lakewiev Inari Oy",
+   "tradeNames": [
+    "Hotelli Lakewiev Inari Ltd"
+   ],
+   "line": "55100",
+   "lineText": "Hotels and similar accommodation",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "siulatie 5, 99870 INARI",
+   "registered": "2023-12-01"
+  },
+  {
+   "businessId": "3409943-2",
+   "name": "FeelSápmi Oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Uruvaarantie 21, 99870 INARI",
+   "registered": "2023-12-02"
+  },
+  {
+   "businessId": "3428212-2",
+   "name": "Inari Campfire Oy",
+   "line": "55300",
+   "lineText": "Camping grounds and recreational vehicle parks",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2024-02-16"
+  },
+  {
+   "businessId": "3442670-4",
+   "name": "SatoMato Oy",
+   "tradeNames": [
+    "GuestHouse Sleeping Bear"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2024-04-17"
+  },
+  {
+   "businessId": "3495603-5",
+   "name": "ReindeerRáidu Oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2024-12-09"
+  },
+  {
+   "businessId": "3546347-8",
+   "name": "Oula's Reindeer & Adventure Oy",
+   "line": "93290",
+   "lineText": "Amusement and recreation activities n.e.c.",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Inarintie 3, 99870 INARI",
+   "registered": "2025-06-24"
+  },
+  {
+   "businessId": "2702265-6",
+   "name": "Visit Inari Oy",
+   "tradeNames": [
+    "Visit Lapland Inari",
+    "Inari Igloos",
+    "Hotelli Inari",
+    "Inari Lake Hotel"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.visitinari.fi",
+   "address": "Inarintie 40, 99870 INARI",
+   "registered": "2015-07-27"
+  },
+  {
+   "businessId": "2843935-7",
+   "name": "Galddoaivi Safaris Ky",
+   "tradeNames": [
+    "Kalastusopas Inari",
+    "Fishing Guide Inari"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited partnership",
+   "formCode": "13",
+   "website": "www.galddoaivi.com",
+   "address": "Sarviniementie 114, 99870 INARI",
+   "registered": "2017-07-06"
+  },
+  {
+   "businessId": "2850829-5",
+   "name": "Esko Adventures Oy",
+   "tradeNames": [
+    "Mobile Cabins Finland"
+   ],
+   "line": "79120",
+   "lineText": "Tour operator activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.lakeinari.com",
+   "address": "Sarviniementie 114, 99870 INARI",
+   "registered": "2017-08-16"
+  },
+  {
+   "businessId": "2890862-7",
+   "name": "Kaamas Husky Oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Angelintie 6600, 99870 INARI",
+   "registered": "2018-02-06"
+  }
+ ]
+}

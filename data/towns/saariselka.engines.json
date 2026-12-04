@@ -1,0 +1,1136 @@
+{
+ "town": "Rovaniemi",
+ "readBy": "FindlandBot/1.0 (+https://findland.app; reads public pages only, one page every 2 seconds)",
+ "updatedAt": "2026-12-04T12:53:25.584Z",
+ "doors": {
+  "door-saariselka-northern-lights-village-rovaniemi-ltd-3132083-2": {
+   "name": "Northern Lights Village Rovaniemi Ltd",
+   "kind": "northern lights tour",
+   "website": "https://rovaniemi.northemlightsvillage.com",
+   "readAt": "2026-12-04T12:52:52.344Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://rovaniemi.northemlightsvillage.com",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (ENOTFOUND)."
+  },
+  "door-saariselka-north-frontier-fi": {
+   "name": "North Frontier",
+   "kind": "snowmobile tour",
+   "website": "https://north-frontier.fi",
+   "readAt": "2026-12-04T12:52:52.346Z",
+   "engine": "wix-bookings",
+   "engineName": "Wix Bookings",
+   "bookUrl": "https://www.north-frontier.fi/book-online",
+   "evidence": "es-husky-dog-sledding\":{\"type\":\"Static\",\"pageId\":\"czm4i\"},\"./book-online\":{\"type\":\"Static\",\"pageId\":\"gkokd\"},\"./kota\":{\"type\":\"Static\",\"page",
+   "sourceUrl": "https://www.north-frontier.fi/",
+   "pagesRead": [
+    "https://www.north-frontier.fi/"
+   ],
+   "also": [
+    {
+     "engine": "quandoo",
+     "engineName": "Quandoo",
+     "url": "https://www.quandoo.fi/fi/checkout-widget/widget?merchantId=109200&primaryColor=d8a980&theme=light&aid=146&utm_source=quandoo-partner&utm_medium=widget-link",
+     "evidence": "antic-classname=\"button\"><a data-testid=\"linkElement\" href=\"https://www.quandoo.fi/fi/checkout-widget/widget?merchantId=109200&primaryColor=d8a980&theme=light&aid=146&utm_source=quandoo-partner&utm_medium=widget-link\" target=\"_blank\" rel=\"noreferrer noopener\" class=\"StylableB",
+     "sourceUrl": "https://www.north-frontier.fi/"
+    },
+    {
+     "engine": "woocommerce",
+     "engineName": "own web shop (WooCommerce)",
+     "url": "https://www.north-frontier.fi/",
+     "evidence": "https://ecom.wix.com/storefront/add-to-cart\",\"tpaWidgetId\":\"add_to_cart_button\",\"appPage\":{},\"applicationId\":9,\"appDefinitionName\":\"Checkout",
+     "sourceUrl": "https://www.north-frontier.fi/"
+    }
+   ]
+  },
+  "door-saariselka-arcticlogcabins-fi": {
+   "name": "ARCTIC LOG CABINS",
+   "kind": "husky safari",
+   "website": "https://arcticlogcabins.fi",
+   "readAt": "2026-12-04T12:52:52.291Z",
+   "engine": "cloudbeds",
+   "engineName": "Cloudbeds",
+   "bookUrl": "https://hotels.cloudbeds.com/en/reservation/NRYUKo",
+   "evidence": "eserveAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://hotels.cloudbeds.com/en/reservation/NRYUKo\",\"inLanguage\":\"en\",\"actionPlatform\":[\"https://schema.org/De",
+   "sourceUrl": "https://www.arcticlogcabins.fi/en/",
+   "pagesRead": [
+    "https://www.arcticlogcabins.fi/en/"
+   ]
+  },
+  "door-saariselka-auroracollectionresort-com": {
+   "name": "Aurora Collection",
+   "kind": "northern lights tour",
+   "website": "https://auroracollectionresort.com",
+   "readAt": "2026-12-04T12:52:52.340Z",
+   "engine": "profitroom",
+   "engineName": "Profitroom",
+   "bookUrl": "https://booking.profitroom.com/en/auroracollectionresort/home?no-cache=&currency=EUR",
+   "evidence": "eserveAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://booking.profitroom.com/en/auroracollectionresort/home?no-cache=&currency=EUR\"}}},{\"@type\":\"WebSite\",\"@id\":\"https://auroracollectionresor",
+   "sourceUrl": "https://auroracollectionresort.com/home",
+   "pagesRead": [
+    "https://auroracollectionresort.com/home"
+   ]
+  },
+  "door-saariselka-northernpolar-com": {
+   "name": "Northern Polar",
+   "kind": "northern lights tour",
+   "website": "https://northernpolar.com",
+   "readAt": "2026-12-04T12:52:52.345Z",
+   "engine": "bokun",
+   "engineName": "Bokun",
+   "bookUrl": "https://northernpolar.com/",
+   "ids": {
+    "channelUuid": "4961e5e1-5ea2-400e-8fd4-b1660e9183ef",
+    "productListIds": [
+     "71428"
+    ]
+   },
+   "evidence": "ring check-out!</h4> <script type=\"text/javascript\" src=\"https://widgets.bokun.io/assets/javascripts/apps/build/BokunWidgetsLoader.js?bookingChannelUUID=4961e5e1-5ea2-400e-8fd4-b1660e9183ef\" async></script> <div class=\"bokunWidget\" data-sr",
+   "sourceUrl": "https://northernpolar.com/",
+   "pagesRead": [
+    "https://northernpolar.com/"
+   ]
+  },
+  "door-saariselka-auroraqueenresort-fi": {
+   "name": "Aurora Queen Resort",
+   "kind": "northern lights tour",
+   "website": "https://auroraqueenresort.fi",
+   "readAt": "2026-12-04T12:52:52.341Z",
+   "engine": "moder",
+   "engineName": "Moder (ModerBooking)",
+   "bookUrl": "https://app.moder.fi/aurora-queen-resort?options",
+   "evidence": "<a href=\"https://app.moder.fi/aurora-queen-resort?options\" target=\"_blank\" class=\"book-now bg-whi",
+   "sourceUrl": "https://auroraqueenresort.fi/",
+   "pagesRead": [
+    "https://auroraqueenresort.fi/"
+   ]
+  },
+  "door-saariselka-polarcreek-fi": {
+   "name": "polar creek",
+   "kind": "snowmobile tour",
+   "website": "https://polarcreek.fi",
+   "readAt": "2026-12-04T12:52:52.347Z",
+   "engine": "fareharbor",
+   "engineName": "FareHarbor",
+   "bookUrl": "https://fareharbor.com/embeds/book/polarcreek/items/?flow=1112334&full-items=yes",
+   "ids": {
+    "shortname": "polarcreek"
+   },
+   "evidence": "<li class=\"\"><a href=\"https://fareharbor.com/embeds/book/polarcreek/items/?flow=1112334&full-items=yes\" >Online booking</a></li>",
+   "sourceUrl": "https://polarcreek.fi/",
+   "pagesRead": [
+    "https://polarcreek.fi/"
+   ]
+  },
+  "door-saariselka-stararctichotel-com": {
+   "name": "Star Arctic Hotel",
+   "kind": "northern lights tour",
+   "website": "https://stararctichotel.com",
+   "readAt": "2026-12-04T12:52:52.346Z",
+   "engine": "mews",
+   "engineName": "Mews",
+   "bookUrl": "https://app.mews.com/distributor/536b0c57-bd79-4a90-b967-b141009e285a",
+   "evidence": "entor-button elementor-button-link elementor-size-sm\" href=\"https://app.mews.com/distributor/536b0c57-bd79-4a90-b967-b141009e285a\"> <span class=\"elementor-button-content-wrapper\">",
+   "sourceUrl": "https://stararctichotel.com/",
+   "pagesRead": [
+    "https://stararctichotel.com/"
+   ],
+   "also": [
+    {
+     "engine": "fareharbor",
+     "engineName": "FareHarbor",
+     "url": "https://stararctichotel.com/",
+     "evidence": "on> </div><!-- FareHarbor plugin activated --><script src=\"https://fareharbor.com/embeds/api/v1/?autolightframe=yes\"></script> <script> ( () => { const lazyloadRunO",
+     "sourceUrl": "https://stararctichotel.com/"
+    }
+   ]
+  },
+  "door-saariselka-laplandwelcome-fi": {
+   "name": "Lapland Welcome",
+   "kind": "northern lights tour",
+   "website": "https://laplandwelcome.fi",
+   "readAt": "2026-12-04T12:52:52.342Z",
+   "engine": "fareharbor",
+   "engineName": "FareHarbor",
+   "bookUrl": "https://fareharbor.com/embeds/book/laplandwelcome/?full-items=yes&flow=1644781",
+   "ids": {
+    "shortname": "laplandwelcome"
+   },
+   "evidence": "tem menu-item-type-custom menu-item-object-custom\"><a href=\"https://fareharbor.com/embeds/book/laplandwelcome/?full-items=yes&flow=1644781\">Rovaniemi</a></li> <li class=\"menu-item menu-item-type-c",
+   "sourceUrl": "https://www.laplandwelcome.fi/",
+   "pagesRead": [
+    "https://www.laplandwelcome.fi/"
+   ]
+  },
+  "door-saariselka-kiilopaa-fi": {
+   "name": "Suomen Latu Kiilopää",
+   "kind": "sauna",
+   "website": "https://kiilopaa.fi",
+   "readAt": "2026-12-04T12:52:54.859Z",
+   "engine": "johku",
+   "engineName": "Johku",
+   "bookUrl": "https://kiilopaa.johku.com/fi_FI/pyorat",
+   "ids": {
+    "shop": "https://kiilopaa.johku.com"
+   },
+   "evidence": "le\"> <div class=\"image\"> <a href=\"https://kiilopaa.johku.com/fi_FI/pyorat\" class=\"global-link\" aria-hidden=\"true\" tabindex=\"-1\"></a>",
+   "sourceUrl": "https://www.kiilopaa.fi/",
+   "pagesRead": [
+    "https://www.kiilopaa.fi/"
+   ]
+  },
+  "door-saariselka-kiilopaa-johku-com": {
+   "name": "Kiilopää Adventures",
+   "kind": "sauna",
+   "website": "https://kiilopaa.johku.com",
+   "readAt": "2026-12-04T12:52:54.453Z",
+   "engine": "johku",
+   "engineName": "Johku",
+   "bookUrl": "https://kiilopaa.johku.com/#organization",
+   "ids": {
+    "shop": "https://kiilopaa.johku.com"
+   },
+   "evidence": "pää\",\"url\":\"https://kiilopaa.johku.com\",\"publisher\":{\"@id\":\"https://kiilopaa.johku.com/#organization\"}}</script><script type=\"application/ld+json\">{\"@context\":\"",
+   "sourceUrl": "https://kiilopaa.johku.com/",
+   "pagesRead": [
+    "https://kiilopaa.johku.com/"
+   ]
+  },
+  "door-saariselka-osm-node-1659440691": {
+   "name": "Laanihovi",
+   "kind": "restaurant",
+   "website": "https://www.laanihovi.fi/",
+   "readAt": "2026-12-04T12:52:55.115Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://www.laanihovi.fi/",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (ERR_TLS_CERT_ALTNAME_INVALID)."
+  },
+  "door-saariselka-osm-node-1659440748": {
+   "name": "Petronella",
+   "kind": "restaurant",
+   "website": "https://ravintolapetronella.fi/",
+   "readAt": "2026-12-04T12:52:55.204Z",
+   "engine": "dinnerbooking",
+   "engineName": "DinnerBooking",
+   "bookUrl": "https://book.dinnerbooking.com/fi/fi-FI/book/index/3690/2",
+   "evidence": "s=\"et_pb_button et_pb_button_0 et_pb_bg_layout_light\" href=\"https://book.dinnerbooking.com/fi/fi-FI/book/index/3690/2\" target=_blank>PÖYTÄVARAUS</a> </div> </div> </div><div cla",
+   "sourceUrl": "https://ravintolapetronella.fi/",
+   "pagesRead": [
+    "https://ravintolapetronella.fi/"
+   ]
+  },
+  "door-saariselka-osm-node-1662166320": {
+   "name": "Pirkon Pirtti",
+   "kind": "restaurant",
+   "website": "https://www.pirkonpirtti.fi/",
+   "readAt": "2026-12-04T12:52:55.522Z",
+   "engine": "tableonline",
+   "engineName": "TableOnline",
+   "bookUrl": "https://v2.tableonline.fi/instabook/bookings/gkxYf8A/selection",
+   "evidence": "enu\":\"https://pirkonpirtti.fi/menu/\",\"acceptsReservations\":\"https://v2.tableonline.fi/instabook/bookings/gkxYf8A/selection\"}]}</script> <!-- / Yoast SEO plugin. --> <link rel='dns",
+   "sourceUrl": "https://pirkonpirtti.fi/",
+   "pagesRead": [
+    "https://pirkonpirtti.fi/"
+   ]
+  },
+  "door-saariselka-saariselkatourism-com": {
+   "name": "Saariselkä Tourism",
+   "kind": "snowmobile tour",
+   "website": "https://saariselkatourism.com",
+   "readAt": "2026-12-04T12:52:52.347Z",
+   "engine": "getyourguide",
+   "engineName": "GetYourGuide",
+   "bookUrl": "https://www.getyourguide.com/en-us/saariselka-l181615/saariselka-aurora-hunting-tour-with-northern-lights-experts-t826892/?partner_id=B0910&psrc=partner_api&currency=EUR&cmp=saariselkatourism&mkt_cmp=true",
+   "evidence": "3\"><article class=\"sa-pick\"><a class=\"sa-pick__media\" href=\"https://www.getyourguide.com/en-us/saariselka-l181615/saariselka-aurora-hunting-tour-with-northern-lights-experts-t826892/?partner_id=B0910&psrc=partner_api&currency=EUR&cmp=saariselkatourism&mkt_cmp=true\" target=\"_blank\" rel=\"sponsored noopener\" tabindex=\"-1\" ari",
+   "sourceUrl": "https://www.saariselkatourism.com/",
+   "pagesRead": [
+    "https://www.saariselkatourism.com/",
+    "https://www.saariselkatourism.com/husky-sledding/",
+    "https://www.saariselkatourism.com/northern-lights/"
+   ],
+   "also": [
+    {
+     "engine": "viator",
+     "engineName": "Viator",
+     "url": "https://www.viator.com/tours/Saariselka/Lapland-Reindeer-Safari-From-Saariselka/d50501-13975P14?mcid=42383&campaign=saariselkatourism&pid=P00038884&medium=api&api_version=2.0",
+     "evidence": "le><article class=\"sa-pick\"><a class=\"sa-pick__media\" href=\"https://www.viator.com/tours/Saariselka/Lapland-Reindeer-Safari-From-Saariselka/d50501-13975P14?mcid=42383&campaign=saariselkatourism&pid=P00038884&medium=api&api_version=2.0\" target=\"_blank\" rel=\"sponsored noopener\" tabindex=\"-1\" ari",
+     "sourceUrl": "https://www.saariselkatourism.com/"
+    }
+   ],
+   "note": "Only a link to GetYourGuide was seen. No booking system of its own on 3 pages read."
+  },
+  "door-saariselka-kpr-palvelut-oy-2338566-0": {
+   "name": "KPR-palvelut OY",
+   "kind": "restaurant",
+   "website": "https://www.muossi.fi",
+   "readAt": "2026-12-04T12:52:55.006Z",
+   "engine": "form",
+   "engineName": "enquiry form",
+   "bookUrl": "https://www.muossi.fi/yhteystiedot/",
+   "evidence": "fault\"> <div class=\"elementor-widget-container\"> <form class=\"elementor-form\" method=\"post\" name=\"Yhteydenotto\" aria-label=\"Yhteydenotto\"> <input type=\"hidden\" name=\"post_id\" value=\"215\"/> <in",
+   "sourceUrl": "https://www.muossi.fi/yhteystiedot/",
+   "pagesRead": [
+    "https://www.muossi.fi/",
+    "https://www.muossi.fi/yhteystiedot/"
+   ],
+   "note": "No booking system seen on 2 pages read. The site has a form to fill in."
+  },
+  "door-saariselka-osm-node-10211592950": {
+   "name": "Restaurant & Pizzeria Fieno",
+   "kind": "restaurant",
+   "website": "https://www.fieno.fi/",
+   "readAt": "2026-12-04T12:52:57.028Z",
+   "engine": "tableonline",
+   "engineName": "TableOnline",
+   "bookUrl": "https://v2.tableonline.fi/instabook/bookings/Y1zUQEv",
+   "evidence": "pe-custom menu-item-object-custom\"><a target=\"_blank\" href=\"https://v2.tableonline.fi/instabook/bookings/Y1zUQEv\"><span>Pöytävaraus</span></a></li> <li id=\"menu-item-164\" c",
+   "sourceUrl": "https://fieno.fi/",
+   "pagesRead": [
+    "https://fieno.fi/"
+   ],
+   "also": [
+    {
+     "engine": "woocommerce",
+     "engineName": "own web shop (WooCommerce)",
+     "url": "https://fieno.fi/",
+     "evidence": "on\"]:hover{background-color:#cb955c}.button-default .single_add_to_cart_button,.button-flat .single_add_to_cart_button,.button-round .single",
+     "sourceUrl": "https://fieno.fi/"
+    }
+   ]
+  },
+  "door-saariselka-saariselan-tapahtumaravintolat-oy-2511561-3": {
+   "name": "Saariselän tapahtumaravintolat oy",
+   "kind": "restaurant",
+   "website": "https://www.laanilankievari.fi",
+   "readAt": "2026-12-04T12:52:57.235Z",
+   "engine": "wix-bookings",
+   "engineName": "Wix Bookings",
+   "bookUrl": "https://www.laanilankievari.fi/",
+   "evidence": "ta-testid=\"linkElement\" href=\"https://www.laanilankievari.fi/book-online\" target=\"_self\" class=\"twJknM wixui-button ZhVEJq\" aria-disabled=\"f",
+   "sourceUrl": "https://www.laanilankievari.fi/",
+   "pagesRead": [
+    "https://www.laanilankievari.fi/"
+   ],
+   "also": [
+    {
+     "engine": "tableonline",
+     "engineName": "TableOnline",
+     "url": "https://v2.tableonline.fi/instabook/bookings/qc3IEJ4/selection",
+     "evidence": "3\" aria-disabled=\"false\"><a data-testid=\"linkElement\" href=\"https://v2.tableonline.fi/instabook/bookings/qc3IEJ4/selection\" target=\"_blank\" rel=\"noreferrer noopener\" class=\"twJknM wi",
+     "sourceUrl": "https://www.laanilankievari.fi/"
+    },
+    {
+     "engine": "woocommerce",
+     "engineName": "own web shop (WooCommerce)",
+     "url": "https://www.laanilankievari.fi/",
+     "evidence": "https://ecom.wix.com/storefront/add-to-cart\",\"tpaWidgetId\":\"add_to_cart_button\",\"appPage\":{},\"applicationId\":21,\"appDefinitionName\":\"Checkou",
+     "sourceUrl": "https://www.laanilankievari.fi/"
+    }
+   ],
+   "note": "The site has Wix Bookings installed. We did not see the page where a guest uses it, so the link is the page we read."
+  },
+  "door-saariselka-lapinluontolomat-fi": {
+   "name": "Saariselkä Aktiviteetit",
+   "kind": "husky safari",
+   "website": "https://lapinluontolomat.fi",
+   "readAt": "2026-12-04T12:52:52.334Z",
+   "engine": "bokun",
+   "engineName": "Bokun",
+   "bookUrl": "https://www.lapinluontolomat.fi/en/ice-fishing-with-snowmobiles/",
+   "ids": {
+    "channelUuid": "8c805df8-121c-453c-a7b2-2e2dc73983c0",
+    "activityIds": [
+     "43360"
+    ]
+   },
+   "evidence": "<div class=\"b-c\"> <script type=\"text/javascript\" src=\"https://widgets.bokun.io/assets/javascripts/apps/build/BokunWidgetsLoader.js?bookingChannelUUID=8c805df8-121c-453c-a7b2-2e2dc73983c0\" async=\"\"></script> <div class=\"bokunWidget\" data",
+   "sourceUrl": "https://www.lapinluontolomat.fi/en/ice-fishing-with-snowmobiles/",
+   "pagesRead": [
+    "https://www.lapinluontolomat.fi/en/",
+    "https://www.lapinluontolomat.fi/en/winter-activities/",
+    "https://www.lapinluontolomat.fi/en/ice-fishing-with-snowmobiles/"
+   ]
+  },
+  "door-saariselka-nord-pro-safaris-1840261-4": {
+   "name": "Nord Pro-Safaris",
+   "kind": "tour office",
+   "website": "https://lapinluontolomat.fi",
+   "readAt": "2026-12-04T12:52:52.334Z",
+   "engine": "bokun",
+   "engineName": "Bokun",
+   "bookUrl": "https://www.lapinluontolomat.fi/en/ice-fishing-with-snowmobiles/",
+   "ids": {
+    "channelUuid": "8c805df8-121c-453c-a7b2-2e2dc73983c0",
+    "activityIds": [
+     "43360"
+    ]
+   },
+   "evidence": "<div class=\"b-c\"> <script type=\"text/javascript\" src=\"https://widgets.bokun.io/assets/javascripts/apps/build/BokunWidgetsLoader.js?bookingChannelUUID=8c805df8-121c-453c-a7b2-2e2dc73983c0\" async=\"\"></script> <div class=\"bokunWidget\" data",
+   "sourceUrl": "https://www.lapinluontolomat.fi/en/ice-fishing-with-snowmobiles/",
+   "pagesRead": [
+    "https://www.lapinluontolomat.fi/en/",
+    "https://www.lapinluontolomat.fi/en/winter-activities/",
+    "https://www.lapinluontolomat.fi/en/ice-fishing-with-snowmobiles/"
+   ]
+  },
+  "door-saariselka-saariselkavillas-fi": {
+   "name": "Saariselkä Villas",
+   "kind": "sauna",
+   "website": "https://saariselkavillas.fi",
+   "readAt": "2026-12-04T12:52:54.640Z",
+   "engine": "moder",
+   "engineName": "Moder (ModerBooking)",
+   "bookUrl": "https://app.moder.fi/saariselka-villas?lang=en",
+   "evidence": "r\"> <div class=\"b-btn-c i-a\"> <a class=\"b-btn-l\" href=\"https://app.moder.fi/saariselka-villas?lang=en\" target=\"_blank\"> <span class=\"b-btn-t\">BOOK VILLA HERE",
+   "sourceUrl": "https://www.saariselkavillas.fi/en/",
+   "pagesRead": [
+    "https://www.saariselkavillas.fi/en/"
+   ]
+  },
+  "door-saariselka-saariselkahuskysafari-com": {
+   "name": "Saariselkä husky safari",
+   "kind": "husky safari",
+   "website": "https://saariselkahuskysafari.com",
+   "readAt": "2026-12-04T12:52:52.335Z",
+   "engine": "getyourguide",
+   "engineName": "GetYourGuide",
+   "bookUrl": "https://saariselkahuskysafari.com/",
+   "evidence": "20.webp\" fetchpriority=\"high\"> <link rel=\"preconnect\" href=\"https://cdn.getyourguide.com\"> <link rel=\"dns-prefetch\" href=\"https://www.getyourguide.c",
+   "sourceUrl": "https://saariselkahuskysafari.com/",
+   "pagesRead": [
+    "https://saariselkahuskysafari.com/",
+    "https://saariselkahuskysafari.com/husky-farm-saariselka/",
+    "https://saariselkahuskysafari.com/de/huskyfarm-saariselka/",
+    "https://saariselkahuskysafari.com/contact/"
+   ],
+   "note": "Only a link to GetYourGuide was seen. No booking system of its own on 4 pages read. The GetYourGuide script is on this page. We did not see a direct booking address, so the link is the page itself."
+  },
+  "door-saariselka-skisaariselka-com": {
+   "name": "Saariselkä Ski & Sport Resort",
+   "kind": "sauna",
+   "website": "https://skisaariselka.com",
+   "readAt": "2026-12-04T12:52:54.591Z",
+   "engine": "fareharbor",
+   "engineName": "FareHarbor",
+   "bookUrl": "https://skisaariselka.com/",
+   "evidence": "</script> <!-- FareHarbor plugin activated --><script src=\"https://fareharbor.com/embeds/api/v1/?autolightframe=yes\"></script> <script> _tpt.R.fonts.domFonts = {\"Titillium+Web",
+   "sourceUrl": "https://skisaariselka.com/",
+   "pagesRead": [
+    "https://skisaariselka.com/",
+    "https://skisaariselka.com/lift-tickets/",
+    "https://skisaariselka.com/activities/"
+   ],
+   "also": [
+    {
+     "engine": "bokun",
+     "engineName": "Bokun",
+     "url": "https://skisaariselka.com/activities/",
+     "evidence": "lass=\"et_pb_code_inner\"><script type=\"text/javascript\" src=\"https://widgets.bokun.io/assets/javascripts/apps/build/BokunWidgetsLoader.js?bookingChannelUUID=9a6b3db4-be08-49b6-96ac-fbc8fec7f807\" async></script><div class=\"bokunWidget\" data-src=\"https://",
+     "sourceUrl": "https://skisaariselka.com/activities/"
+    }
+   ],
+   "note": "The FareHarbor script is on this page. We did not see a direct booking address, so the link is the page itself."
+  },
+  "door-saariselka-safartica-com": {
+   "name": "Safartica",
+   "kind": "husky safari",
+   "website": "https://safartica.com",
+   "readAt": "2026-12-04T12:52:52.336Z",
+   "engine": "form",
+   "engineName": "enquiry form",
+   "bookUrl": "https://www.safartica.com/contact-us/",
+   "evidence": "fs_default_wrap'><form data-form_id=\"24\" id=\"fluentform_24\" class=\"frm-fluent-form fluent_form_24 ff-el-form-top ff_form_instance_24_1 ff-form-loading ffs_default\" data-form_instance=\"ff_form_instance_24_1\" method=\"POST\" ><",
+   "sourceUrl": "https://www.safartica.com/contact-us/",
+   "pagesRead": [
+    "https://www.safartica.com/",
+    "https://www.safartica.com/tours-and-activities-in-finnish-lapland/",
+    "https://www.safartica.com/rovaniemi/activities-in-rovaniemi/?fid2_activity-category=120",
+    "https://www.safartica.com/contact-us/"
+   ],
+   "note": "No booking system seen on 4 pages read. The site has a form to fill in."
+  },
+  "door-saariselka-saariselkamajoitus-fi": {
+   "name": "Saariselkämajoitus",
+   "kind": "reindeer farm",
+   "website": "https://saariselkamajoitus.fi",
+   "readAt": "2026-12-04T12:52:52.340Z",
+   "engine": "lomarengas",
+   "engineName": "Lomarengas",
+   "bookUrl": "https://www.lomarengas.fi/mokkihaku?ownerNumber=16085",
+   "evidence": "ynti@lomarengas.fi\">myynti@lomarengas.fi</a><br /> <a href=\"https://www.lomarengas.fi/mokkihaku?ownerNumber=16085\" target=\"_blank\" rel=\"noopener\">www.lomarengas.fi</a><br />",
+   "sourceUrl": "https://www.saariselkamajoitus.fi/",
+   "pagesRead": [
+    "https://www.saariselkamajoitus.fi/",
+    "https://www.saariselkamajoitus.fi/loma-asunnot/",
+    "https://www.saariselkamajoitus.fi/majoitus-2-hengelle/",
+    "https://www.saariselkamajoitus.fi/majoitus-12-hengelle/",
+    "https://www.saariselkamajoitus.fi/yhteystiedot/"
+   ],
+   "note": "Only a link to Lomarengas was seen. No booking system of its own on 5 pages read."
+  },
+  "door-saariselka-laplandsafaris-com": {
+   "name": "Lapland Safaris",
+   "kind": "reindeer farm",
+   "website": "https://laplandsafaris.com",
+   "readAt": "2026-12-04T12:52:52.338Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:info@laplandsafaris.fi",
+   "evidence": "ext-primary-ls-700 active:text-content-action-active\" href=\"mailto:info@laplandsafaris.fi\">info@laplandsafaris.fi</a></p></div><div class=\"hidden lg:",
+   "sourceUrl": "https://www.laplandsafaris.com/en/activities/excursions/electric-snowmobiles-and-fatbikes",
+   "pagesRead": [
+    "https://www.laplandsafaris.com/en",
+    "https://www.laplandsafaris.com/en/terms-and-conditions/booking-terms",
+    "https://www.laplandsafaris.com/en/activities/lapland-bucket-list-experiences",
+    "https://www.laplandsafaris.com/en/activities/excursions/electric-snowmobiles-and-fatbikes",
+    "https://www.laplandsafaris.com/en/about-us/contact-us"
+   ],
+   "note": "No booking system seen on 5 pages read. The site gives an email address."
+  },
+  "door-saariselka-osm-way-150212880": {
+   "name": "Lapland Hotel Riekonlinna",
+   "kind": "hotel",
+   "website": "https://www.laplandhotels.com/FI/hotellit-ja-ravintolat/saariselka/lapland-hotel-riekonlinna.html",
+   "readAt": "2026-12-04T12:53:01.474Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://www.laplandhotels.com/FI/hotellit-ja-ravintolat/saariselka/lapland-hotel-riekonlinna.html",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (answer 429)."
+  },
+  "door-saariselka-osm-way-150212886": {
+   "name": "Apartment Kuukkeli- 1 and 2A",
+   "kind": "guesthouse",
+   "website": "https://www.accommodationkuukkeli.com/accommodation/apartments-kuukkeli/",
+   "readAt": "2026-12-04T12:53:01.969Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://www.accommodationkuukkeli.com/accommodation/apartments-kuukkeli/",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (answer 404)."
+  },
+  "door-saariselka-osm-node-6571848628": {
+   "name": "Northern Lights Village",
+   "kind": "hotel",
+   "website": "https://www.northernlightsvillage.com/",
+   "readAt": "2026-12-04T12:53:01.641Z",
+   "engine": "profitroom",
+   "engineName": "Profitroom",
+   "bookUrl": "https://www.northernlightsvillage.com/",
+   "evidence": "n Lights Village Group</title> <link rel=\"preconnect\" href=\"https://fonts.profitroom.com\" crossorigin> <link rel=\"preconnect\" href=\"https://wa-uploa",
+   "sourceUrl": "https://www.northernlightsvillage.com/",
+   "pagesRead": [
+    "https://www.northernlightsvillage.com/"
+   ],
+   "also": [
+    {
+     "engine": "fareharbor",
+     "engineName": "FareHarbor",
+     "url": "https://www.northernlightsvillage.com/",
+     "evidence": "yncCookiebotToLocalStorage); })(); </script> <script src=\"https://fareharbor.com/embeds/api/v1/?autolightframe=yes\"></script> <script type=\"text/javascript\"> (function () {",
+     "sourceUrl": "https://www.northernlightsvillage.com/"
+    }
+   ],
+   "note": "The Profitroom script is on this page. We did not see a direct booking address, so the link is the page itself."
+  },
+  "door-saariselka-wildernesshotels-fi": {
+   "name": "Wilderness Hotels",
+   "kind": "snowmobile tour",
+   "website": "https://wildernesshotels.fi",
+   "readAt": "2026-12-04T12:52:52.348Z",
+   "engine": "profitroom",
+   "engineName": "Profitroom",
+   "bookUrl": "https://wildernesshotels.fi/",
+   "evidence": "ces in Finnish Lapland</title> <link rel=\"preconnect\" href=\"https://fonts.profitroom.com\" crossorigin> <link rel=\"preconnect\" href=\"https://wa-uploa",
+   "sourceUrl": "https://wildernesshotels.fi/",
+   "pagesRead": [
+    "https://wildernesshotels.fi/",
+    "https://wildernesshotels.fi/booking-and-cancellation-terms",
+    "https://wildernesshotels.fi/arctic-log-villas/activities",
+    "https://wildernesshotels.fi/arctic-log-villas/fr/activites",
+    "https://wildernesshotels.fi/contact-us"
+   ],
+   "also": [
+    {
+     "engine": "fareharbor",
+     "engineName": "FareHarbor",
+     "url": "https://wildernesshotels.fi/",
+     "evidence": "reHarbor\",\"category\":\"functional\",\"gvlId\":null,\"policyUrl\":\"https://fareharbor.com/legal/privacy/\",\"isRequired\":false,\"purposes\":[1,3,4,8,9,10]}],\"purposes\":",
+     "sourceUrl": "https://wildernesshotels.fi/"
+    }
+   ],
+   "note": "The Profitroom script is on this page. We did not see a direct booking address, so the link is the page itself."
+  },
+  "door-saariselka-osm-node-9393884515": {
+   "name": "Husky & Co.",
+   "kind": "tour office",
+   "website": "https://www.huskyco.fi/",
+   "readAt": "2026-12-04T12:52:59.374Z",
+   "engine": "fareharbor",
+   "engineName": "FareHarbor",
+   "bookUrl": "https://activitybookingsaariselka.fi/winter-activities/northern-lights-adventures/",
+   "ids": {
+    "shortname": "wildernesshotel-kieppi",
+    "itemIds": [
+     "680368",
+     "674524",
+     "757274",
+     "680633",
+     "699133",
+     "631255",
+     "631254",
+     "631259",
+     "631257"
+    ]
+   },
+   "evidence": "v class=\"fh-footer\"> <div class=\"top-row\"> <a href=\"https://fareharbor.com\" target=\"_blank\" rel=\"nofollow\"> <svg class=\"powere",
+   "sourceUrl": "https://activitybookingsaariselka.fi/winter-activities/northern-lights-adventures/",
+   "pagesRead": [
+    "https://activitybookingsaariselka.fi/",
+    "https://activitybookingsaariselka.fi/winter-activities/northern-lights-adventures/"
+   ]
+  },
+  "door-saariselka-osm-node-1660741390": {
+   "name": "Teerenpesä",
+   "kind": "restaurant",
+   "website": "https://teerenpesa.fi/",
+   "readAt": "2026-12-04T12:52:57.327Z",
+   "engine": "form",
+   "engineName": "enquiry form",
+   "bookUrl": "https://teerenpesa.fi/yhteystiedot/",
+   "evidence": "entform_wrapper_3'><form data-form_id=\"3\" id=\"fluentform_3\" class=\"frm-fluent-form fluent_form_3 ff-el-form-top ff_form_instance_3_1 ff-form-loading ffs_inherit_theme\" data-form_instance=\"ff_form_instance_3_1\" method=\"POST\" ><f",
+   "sourceUrl": "https://teerenpesa.fi/yhteystiedot/",
+   "pagesRead": [
+    "https://teerenpesa.fi/",
+    "https://teerenpesa.fi/yhteystiedot/",
+    "https://teerenpesa.fi/yhteystiedot/"
+   ],
+   "note": "No booking system seen on 3 pages read. The site has a form to fill in."
+  },
+  "door-saariselka-saariselka-com": {
+   "name": "Lapponia Tours",
+   "kind": "tour office",
+   "website": "https://saariselka.com",
+   "readAt": "2026-12-04T12:52:59.463Z",
+   "engine": "fareharbor",
+   "engineName": "FareHarbor",
+   "bookUrl": "https://fareharbor.com/embeds/book/saariselkabooking/items/?flow=1738528&language=fi&full-items=yes",
+   "ids": {
+    "shortname": "saariselkabooking"
+   },
+   "evidence": "\" id=\"mega-menu-item-20162\"><a class=\"mega-menu-link\" href=\"https://fareharbor.com/embeds/book/saariselkabooking/items/?flow=1738528&language=fi&full-items=yes\">Kuljetukset</a></li><li class=\"mega-menu-item mega-menu-it",
+   "sourceUrl": "https://saariselka.com/",
+   "pagesRead": [
+    "https://saariselka.com/"
+   ],
+   "also": [
+    {
+     "engine": "moder",
+     "engineName": "Moder (ModerBooking)",
+     "url": "https://app.moder.fi/majoitus-kuukkeli",
+     "evidence": "\" id=\"mega-menu-item-20161\"><a class=\"mega-menu-link\" href=\"https://app.moder.fi/majoitus-kuukkeli\">Majoitus · Lomapaketit</a></li><li class=\"mega-menu-item m",
+     "sourceUrl": "https://saariselka.com/"
+    },
+    {
+     "engine": "lomarengas",
+     "engineName": "Lomarengas",
+     "url": "https://www.lomarengas.fi/mokkihaku/lappi/hiihtokeskus/saariselka?utm_source=saariselkacom_fi&utm_medium=organic",
+     "evidence": "ule et_pb_image et_pb_image_2_tb_header lomareng\"> <a href=\"https://www.lomarengas.fi/mokkihaku/lappi/hiihtokeskus/saariselka?utm_source=saariselkacom_fi&utm_medium=organic\"><span class=\"et_pb_image_wrap \"><img decoding=\"async\" widt",
+     "sourceUrl": "https://saariselka.com/"
+    }
+   ]
+  },
+  "door-saariselka-dmc-central-finland-3219901-8": {
+   "name": "DMC Central Finland",
+   "kind": "tour office",
+   "website": "https://www.finland-dmc.com",
+   "readAt": "2026-12-04T12:52:57.843Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:sales@finland-dmc.com",
+   "evidence": "\"> <h3>Finland DMC</h3> <p><a class=\"normal-link \" href=\"mailto:sales@finland-dmc.com\">sales@finland-dmc.com</a></p> </div> </div>",
+   "sourceUrl": "https://www.finland-dmc.com/",
+   "pagesRead": [
+    "https://www.finland-dmc.com/",
+    "https://www.finland-dmc.com/northern-lapland-20860",
+    "https://www.finland-dmc.com/contact"
+   ],
+   "note": "No booking system seen on 3 pages read. The site gives an email address."
+  },
+  "door-saariselka-ivaloriver-travelservices-limited-partnership-2434044-8": {
+   "name": "Ivaloriver travelservices limited partnership",
+   "kind": "tour office",
+   "website": "https://www.ivalojoenmatkailupalvelut.fi",
+   "readAt": "2026-12-04T12:52:59.412Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:ivalojoen.matkailupalvelut@gmail.com",
+   "evidence": "955 0 004.032 0v-9.046h3.006\"></path></g></svg></a><a href=\"mailto:ivalojoen.matkailupalvelut@gmail.com\" target=\"_blank\" style=\"width:24px;height:24px\" aria-label=",
+   "sourceUrl": "https://www.ivalojoenmatkailupalvelut.fi/",
+   "pagesRead": [
+    "https://www.ivalojoenmatkailupalvelut.fi/",
+    "https://www.ivalojoenmatkailupalvelut.fi/448498326/449479879",
+    "https://www.ivalojoenmatkailupalvelut.fi/448498353/"
+   ],
+   "note": "No booking system seen on 3 pages read. The site gives an email address."
+  },
+  "door-saariselka-ringconcierge-ab-2857789-9": {
+   "name": "Ringconcierge Ab",
+   "kind": "tour office",
+   "website": "https://www.frozenring.fi",
+   "readAt": "2026-12-04T12:53:00.447Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:booking@frozenring.fi",
+   "evidence": "pener\" aria-label=\"WhatsApp\"></a></li> <li><a href=\"mailto:booking@frozenring.fi\">booking@frozenring.fi</a></li> <li><a href=\"https:",
+   "sourceUrl": "https://www.frozenring.fi/",
+   "pagesRead": [
+    "https://www.frozenring.fi/"
+   ],
+   "note": "No booking system seen on 1 page read. The site gives an email address."
+  },
+  "door-saariselka-galdu-lapland-oy-3433672-5": {
+   "name": "Galdu Lapland Oy",
+   "kind": "guesthouse",
+   "website": "https://www.galdu.fi",
+   "readAt": "2026-12-04T12:53:03.658Z",
+   "engine": "mews",
+   "engineName": "Mews",
+   "bookUrl": "https://app.mews.com/distributor/3a29ea78-8342-4141-bead-b4d000cd3ef9",
+   "evidence": "entor-button elementor-button-link elementor-size-sm\" href=\"https://app.mews.com/distributor/3a29ea78-8342-4141-bead-b4d000cd3ef9\" target=\"_blank\"> <span class=\"elementor-button-conte",
+   "sourceUrl": "https://galdu.fi/",
+   "pagesRead": [
+    "https://galdu.fi/"
+   ]
+  },
+  "door-saariselka-northside-infra-3543868-6": {
+   "name": "NorthSide Infra",
+   "kind": "guesthouse",
+   "website": "https://kakscaravan.fi",
+   "readAt": "2026-12-04T12:53:04.292Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://kakscaravan.fi",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (ERR_TLS_CERT_ALTNAME_INVALID)."
+  },
+  "door-saariselka-arctic-luxury-dmc-oy-3496403-5": {
+   "name": "Arctic Luxury DMC oy",
+   "kind": "tour office",
+   "website": "https://arcticluxury.fi",
+   "readAt": "2026-12-04T12:52:57.814Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:sales@arcticluxury.fi",
+   "evidence": "384.37,295.56,382.88,322Z'></path></svg></span></a><a href=\"mailto:sales@arcticluxury.fi\" aria-label=\"Email\" style=\"--color: #ea4335; --background-",
+   "sourceUrl": "https://www.arcticluxury.fi/",
+   "pagesRead": [
+    "https://www.arcticluxury.fi/",
+    "https://www.arcticluxury.fi/contact/",
+    "https://www.arcticluxury.fi/contact/"
+   ],
+   "note": "No booking system seen on 3 pages read. The site gives an email address."
+  },
+  "door-saariselka-osm-node-1669849854": {
+   "name": "Rakka",
+   "kind": "restaurant",
+   "website": "https://www.holidayclubresorts.com/",
+   "readAt": "2026-12-04T12:52:55.646Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:esittelyvaraukset@holidayclub.fi",
+   "evidence": "esittelyyn, ilmoita siit&auml; mahdollisimman pian <a href=\"mailto:esittelyvaraukset@holidayclub.fi\">esittelyvaraukset@holidayclub.fi</a>, niin etsit&auml;&aum",
+   "sourceUrl": "https://www.holidayclubresorts.com/fi/omistaminen/tervetuloa-esittelyyn/varaa-lomaesittely/",
+   "pagesRead": [
+    "https://www.holidayclubresorts.com/",
+    "https://www.holidayclubresorts.com/fi/omistaminen/tervetuloa-esittelyyn/varaa-lomaesittely/",
+    "https://www.holidayclubresorts.com/fi/store/tilaa-lahjakortti/",
+    "https://www.holidayclubresorts.com/fi/kylpylahotellit-resortit/katinkulta/majoitus/",
+    "https://www.holidayclubresorts.com/fi/kokoukset-ja-juhlat/kokoukset/varaa-kokoustila/"
+   ],
+   "note": "No booking system seen on 5 pages read. The site gives an email address."
+  },
+  "door-saariselka-saariselan-kiinteistonvalitys-lkv-0887005-1": {
+   "name": "Saariselän Kiinteistönvälitys LKV",
+   "kind": "guesthouse",
+   "website": "https://www.saariselka.fi/lapinkutsu",
+   "readAt": "2026-12-04T12:53:05.092Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://www.saariselka.fi/lapinkutsu",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (answer 404)."
+  },
+  "door-saariselka-majoituskuukkeli-fi": {
+   "name": "Finland Lapland Saariselkä accommodation",
+   "kind": "guesthouse",
+   "website": "https://www.majoituskuukkeli.fi",
+   "readAt": "2026-12-04T12:53:03.317Z",
+   "engine": "moder",
+   "engineName": "Moder (ModerBooking)",
+   "bookUrl": "https://app.moder.fi/majoitus-kuukkeli?filters_types=&filters_amenities=&filters_sort=&filters_places=",
+   "evidence": "lse wp-block-kadence-singlebtn kb-preset--theme-base\" href=\"https://app.moder.fi/majoitus-kuukkeli?filters_types=&filters_amenities=&filters_sort=&filters_places=\" target=\"_blank\" rel=\"noreferrer noopener\"><span class=\"kt-",
+   "sourceUrl": "https://majoituskuukkeli.fi/majoitus/",
+   "pagesRead": [
+    "https://majoituskuukkeli.fi/",
+    "https://majoituskuukkeli.fi/majoitus/"
+   ]
+  },
+  "door-saariselka-castillo-fi": {
+   "name": "Castillo Chalets",
+   "kind": "guesthouse",
+   "website": "https://castillo.fi",
+   "readAt": "2026-12-04T12:53:02.978Z",
+   "engine": "form",
+   "engineName": "enquiry form",
+   "bookUrl": "https://castillo.fi/yhteydenotto/",
+   "evidence": "aria-live=\"polite\" aria-atomic=\"true\"></p> <ul></ul></div> <form action=\"/yhteydenotto/#wpcf7-f87888-p87877-o1\" method=\"post\" class=\"wpcf7-form init input-background\" aria-label=\"Yhteydenottolomake\" novalidate=\"novalidate\" data-status=\"init\"> <fieldset class=\"hidden-fields-container\"><input type=\"hidd",
+   "sourceUrl": "https://castillo.fi/yhteydenotto/",
+   "pagesRead": [
+    "https://castillo.fi/",
+    "https://castillo.fi/yhteydenotto/"
+   ],
+   "note": "No booking system seen on 2 pages read. The site has a form to fill in."
+  },
+  "door-saariselka-scanio-oy-2568673-1": {
+   "name": "Scanio Oy",
+   "kind": "guesthouse",
+   "website": "https://www.scanio.fi",
+   "readAt": "2026-12-04T12:53:05.382Z",
+   "engine": "smoobu",
+   "engineName": "Smoobu",
+   "bookUrl": "https://booking.smoobu.com/9A1286253",
+   "evidence": "entor-button elementor-button-link elementor-size-sm\" href=\"https://booking.smoobu.com/9A1286253\" target=\"_blank\"> <span class=\"elementor-button-conte",
+   "sourceUrl": "https://scanio.fi/en/home/",
+   "pagesRead": [
+    "https://scanio.fi/en/home/"
+   ]
+  },
+  "door-saariselka-osm-way-150208542": {
+   "name": "Tunturimaja Boahtteáigi",
+   "kind": "guesthouse",
+   "website": "https://intra.tuni.fi/fi/kumppanuudet-ja-kansainvalisyys/lahjoittaminen-ja-varainhankinta/tampereen-teknillisen-yliopiston-tukisaatio",
+   "readAt": "2026-12-04T12:53:05.943Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://intra.tuni.fi/fi/kumppanuudet-ja-kansainvalisyys/lahjoittaminen-ja-varainhankinta/tampereen-teknillisen-yliopiston-tukisaatio",
+   "pagesRead": [
+    "https://intra.tuni.fi/fi/kumppanuudet-ja-kansainvalisyys/lahjoittaminen-ja-varainhankinta/tampereen-teknillisen-yliopiston-tukisaatio"
+   ],
+   "note": "No booking system seen on 1 page read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-saariselka-osm-node-242121894": {
+   "name": "Laanilan Savottakahvila",
+   "kind": "cafe",
+   "website": "http://www.savottakahvila.fi/",
+   "readAt": "2026-12-04T12:53:07.336Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "http://www.savottakahvila.fi/",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (ENOTFOUND)."
+  },
+  "door-saariselka-osm-node-1662899985": {
+   "name": "Kota",
+   "kind": "pub",
+   "website": "http://www.tunturihotelli.fi/",
+   "readAt": "2026-12-04T12:53:07.361Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "http://www.tunturihotelli.fi/",
+   "pagesRead": [
+    "http://www.tunturihotelli.fi/"
+   ],
+   "note": "No booking system seen on 1 page read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-saariselka-retkipiste-3292819-6": {
+   "name": "retkipiste",
+   "kind": "tour office",
+   "website": "https://retkipiste.com",
+   "readAt": "2026-12-04T12:52:59.575Z",
+   "engine": "johku",
+   "engineName": "Johku",
+   "bookUrl": "https://www.retkipiste.com/",
+   "evidence": "\"€€\", \"currenciesAccepted\": \"EUR\" } </script><script src=\"https://johku.com/widget.js\"></script><script>Static.COOKIE_BANNER_CAPABLE = true;</scr",
+   "sourceUrl": "https://www.retkipiste.com/",
+   "pagesRead": [
+    "https://www.retkipiste.com/",
+    "https://www.retkipiste.com/elamyskauppa",
+    "https://www.retkipiste.com/aktiviteettiohjelmat-ryhmille",
+    "https://www.retkipiste.com/koskenlaskua-kymijoen-kuohuvilla-koskilla"
+   ],
+   "note": "The Johku script is on this page. We did not see a direct booking address, so the link is the page itself."
+  },
+  "door-saariselka-arctictours-fi": {
+   "name": "Arctic Tours",
+   "kind": "taxi",
+   "website": "https://arctictours.fi",
+   "readAt": "2026-12-04T12:53:07.861Z",
+   "engine": "wix-bookings",
+   "engineName": "Wix Bookings",
+   "bookUrl": "https://www.arctictours.fi/book-online",
+   "evidence": "kh2\"},\"./summer-tours\":{\"type\":\"Static\",\"pageId\":\"adbhs\"},\"./book-online\":{\"type\":\"Static\",\"pageId\":\"xm4k9\"},\"./ice-fishing-inari\":{\"type\":\"",
+   "sourceUrl": "https://www.arctictours.fi/",
+   "pagesRead": [
+    "https://www.arctictours.fi/"
+   ],
+   "also": [
+    {
+     "engine": "fareharbor",
+     "engineName": "FareHarbor",
+     "url": "https://fareharbor.com/embeds/book/artic-tours/?full-items=yes",
+     "evidence": ">window.GoogleAnalyticsObject = \\\"ga\\\";</script>\\n<a href=\\\"https://fareharbor.com/embeds/book/artic-tours/?full-items=yes\\\" class=\\\"fh-fixed--bottom fh-icon--calendar-check fh-butto",
+     "sourceUrl": "https://www.arctictours.fi/"
+    },
+    {
+     "engine": "woocommerce",
+     "engineName": "own web shop (WooCommerce)",
+     "url": "https://www.arctictours.fi/",
+     "evidence": "https://ecom.wix.com/storefront/add-to-cart\",\"tpaWidgetId\":\"add_to_cart_button\",\"appPage\":{},\"applicationId\":21,\"appDefinitionName\":\"Checkou",
+     "sourceUrl": "https://www.arctictours.fi/"
+    }
+   ]
+  },
+  "door-saariselka-osm-node-1666293917": {
+   "name": "Kieppi Kitchen & Bar",
+   "kind": "bar",
+   "website": "https://www.annesgardengrill.fi/annes-garden/",
+   "readAt": "2026-12-04T12:53:07.780Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://www.annesgardengrill.fi/annes-garden/",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (answer 404)."
+  },
+  "door-saariselka-ivalotaksi-com": {
+   "name": "Ivalo Taxi",
+   "kind": "taxi",
+   "website": "https://ivalotaksi.com",
+   "readAt": "2026-12-04T12:53:08.521Z",
+   "engine": "fareharbor",
+   "engineName": "FareHarbor",
+   "bookUrl": "https://fareharbor.com/embeds/book/artic-tours/?full-items=yes&from-ssl=yes&g4=no&cp=no&csp=no",
+   "ids": {
+    "shortname": "artic-tours",
+    "itemIds": [
+     "747205",
+     "748336",
+     "500913"
+    ]
+   },
+   "evidence": "st</a> <a class=\"btn btn-gold btn-sm fh-link\" href=\"https://fareharbor.com/embeds/book/artic-tours/?full-items=yes&from-ssl=yes&g4=no&cp=no&csp=no\" target=\"_blank\" rel=\"noopener\" data-track=\"book_now\">Book",
+   "sourceUrl": "https://ivalotaksi.com/",
+   "pagesRead": [
+    "https://ivalotaksi.com/"
+   ]
+  },
+  "door-saariselka-osm-node-11473503209": {
+   "name": "Top Star",
+   "kind": "resort",
+   "website": "https://www.topstar.fi/",
+   "readAt": "2026-12-04T12:53:01.075Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://www.topstar.fi/",
+   "pagesRead": [
+    "https://www.topstar.fi/",
+    "https://www.topstar.fi/aktiviteetit/",
+    "https://www.topstar.fi/en/activities/"
+   ],
+   "note": "No booking system seen on 3 pages read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-saariselka-osm-node-1659440839": {
+   "name": "Mettäbaari Checkpoint",
+   "kind": "pub",
+   "website": "http://www.saariselka.fi/huskyco/",
+   "readAt": "2026-12-04T12:53:07.741Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "http://www.saariselka.fi/huskyco/",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (answer 404)."
+  },
+  "door-saariselka-saariselkataxi-fi": {
+   "name": "Saariselkä Taxi",
+   "kind": "taxi",
+   "website": "https://saariselkataxi.fi",
+   "readAt": "2026-12-04T12:53:09.451Z",
+   "engine": "fareharbor",
+   "engineName": "FareHarbor",
+   "bookUrl": "https://fareharbor.com/embeds/book/artic-tours/?full-items=yes&from-ssl=yes&g4=no&cp=no&csp=no",
+   "ids": {
+    "shortname": "artic-tours",
+    "itemIds": [
+     "747205",
+     "748336",
+     "500913"
+    ]
+   },
+   "evidence": "st</a> <a class=\"btn btn-gold btn-sm fh-link\" href=\"https://fareharbor.com/embeds/book/artic-tours/?full-items=yes&from-ssl=yes&g4=no&cp=no&csp=no\" target=\"_blank\" rel=\"noopener\" data-track=\"book_now\">Book",
+   "sourceUrl": "https://saariselkataxi.fi/",
+   "pagesRead": [
+    "https://saariselkataxi.fi/"
+   ],
+   "also": [
+    {
+     "engine": "getyourguide",
+     "engineName": "GetYourGuide",
+     "url": "https://www.getyourguide.com/saariselka-l181615/saariselka-kakslauttanen-aurora-hunting-photography-tour-t849027/",
+     "evidence": "i and transfer services.</p> <a class=\"rv-src-link\" href=\"https://www.getyourguide.com/saariselka-l181615/saariselka-kakslauttanen-aurora-hunting-photography-tour-t849027/\" target=\"_blank\" rel=\"noopener\"><span>Read Reviews on GetYo",
+     "sourceUrl": "https://saariselkataxi.fi/"
+    }
+   ]
+  },
+  "door-saariselka-snorri-oy-3272467-9": {
+   "name": "Snorri Oy",
+   "kind": "guesthouse",
+   "website": "https://www.aurachalets.fi",
+   "readAt": "2026-12-04T12:53:05.474Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:sales@aurachalets.fi",
+   "evidence": "on-colors duration-500\" href=\"/contact\">Contact</a><a href=\"mailto:sales@aurachalets.fi\" class=\"text-[12px] text-foreground/65 hover:text-foregroun",
+   "sourceUrl": "https://aurachalets.fi/",
+   "pagesRead": [
+    "https://aurachalets.fi/",
+    "https://aurachalets.fi/booking",
+    "https://aurachalets.fi/experiences",
+    "https://aurachalets.fi/contact"
+   ],
+   "note": "No booking system seen on 4 pages read. The site gives an email address."
+  },
+  "door-saariselka-gielas-0942022-0": {
+   "name": "Gielas",
+   "kind": "guesthouse",
+   "website": "https://www.santashotels.fi",
+   "readAt": "2026-12-04T12:53:04.176Z",
+   "engine": "form",
+   "engineName": "enquiry form",
+   "bookUrl": "https://bookings.santashotels.fi/fi/search-rates",
+   "evidence": "<div class=\"widget-form\"> <form id=\"search-component\" search-component action=\"https://bookings.santashotels.fi/fi/rates-room1\" target=\"_top\" class=\"d-lg-block\" name=\"booking-widget-banner\"> <div class=\"bw\" v-cloak> <d",
+   "sourceUrl": "https://bookings.santashotels.fi/fi/search-rates",
+   "pagesRead": [
+    "https://santashotels.fi/",
+    "https://bookings.santashotels.fi/fi/giftvouchers?_gl=1*9gqpva*_gcl_au*MTAwMTU1MDIyLjE3NzU1NDMyMzQ",
+    "https://santashotels.fi/hotelli/aurora-luosto/",
+    "https://bookings.santashotels.fi/fi/search-rates",
+    "https://santashotels.fi/yhteystiedot/"
+   ],
+   "note": "No booking system seen on 5 pages read. The site has a form to fill in."
+  },
+  "door-saariselka-laplandtripplanner-com": {
+   "name": "A Finn's guide to Lapland",
+   "kind": "taxi",
+   "website": "https://laplandtripplanner.com",
+   "readAt": "2026-12-04T12:53:07.815Z",
+   "engine": "getyourguide",
+   "engineName": "GetYourGuide",
+   "bookUrl": "https://www.getyourguide.com/s?q=husky%20safari%20Lapland&partner_id=EIR19Q3&utm_medium=online_publisher&cmp=laplandtripplanner-xmas_husky_safari_lapland",
+   "evidence": "is a present you can print and put under the tree. <a href=\"https://www.getyourguide.com/s?q=husky%20safari%20Lapland&partner_id=EIR19Q3&utm_medium=online_publisher&cmp=laplandtripplanner-xmas_husky_safari_lapland\" target=\"_blank\" rel=\"sponsored nofollow noopener\" style=\"f",
+   "sourceUrl": "https://laplandtripplanner.com/husky-safari-lapland/",
+   "pagesRead": [
+    "https://laplandtripplanner.com/",
+    "https://laplandtripplanner.com/booking-cabin-lapland/",
+    "https://laplandtripplanner.com/husky-safari-lapland/",
+    "https://laplandtripplanner.com/booking-activities-lapland/"
+   ],
+   "also": [
+    {
+     "engine": "lomarengas",
+     "engineName": "Lomarengas",
+     "url": "https://www.lomarengas.fi/en",
+     "evidence": "ernational marketing.</p> <h3>Lomarengas</h3> <p><a href=\"https://www.lomarengas.fi/en\" target=\"_blank\" rel=\"noopener\">Lomarengas</a> is Finland&#",
+     "sourceUrl": "https://laplandtripplanner.com/booking-cabin-lapland/"
+    }
+   ],
+   "note": "Only a link to GetYourGuide was seen. No booking system of its own on 4 pages read."
+  },
+  "door-saariselka-raahen-tunturimaja-oy-0189342-9": {
+   "name": "Raahen Tunturimaja Oy",
+   "kind": "guesthouse",
+   "website": "https://www.raahenmaja.fi",
+   "readAt": "2026-12-04T12:53:04.301Z",
+   "engine": "woocommerce",
+   "engineName": "own web shop (WooCommerce)",
+   "bookUrl": "https://raahenmaja.fi/",
+   "evidence": "=\"fl-\"]):not(hestia-scroll-to-top):not(.navbar-toggle):not(.add_to_cart_button):not(.product_type_grouped):not(.product_type_external),div.w",
+   "sourceUrl": "https://raahenmaja.fi/",
+   "pagesRead": [
+    "https://raahenmaja.fi/",
+    "https://raahenmaja.fi/hinnasto_ja_varausehdot/",
+    "https://raahenmaja.fi/yhteystiedot/"
+   ]
+  },
+  "door-saariselka-osm-node-242121272": {
+   "name": "Huippu",
+   "kind": "cafe",
+   "website": "https://kaunispaanhuippu.fi/",
+   "readAt": "2026-12-04T12:53:06.438Z",
+   "engine": "fareharbor",
+   "engineName": "FareHarbor",
+   "bookUrl": "https://fareharbor.com/embeds/book/wildernesshotel-kieppi/items/757274/?full-items=yes&flow=1608474",
+   "ids": {
+    "shortname": "wildernesshotel-kieppi",
+    "itemIds": [
+     "757274"
+    ]
+   },
+   "evidence": "entor-button elementor-button-link elementor-size-sm\" href=\"https://fareharbor.com/embeds/book/wildernesshotel-kieppi/items/757274/?full-items=yes&flow=1608474\"> <span class=\"elementor-button-content-wrapper\">",
+   "sourceUrl": "https://www.kaunispaanhuippu.fi/northern-lights-lounge/",
+   "pagesRead": [
+    "https://www.kaunispaanhuippu.fi/",
+    "https://www.kaunispaanhuippu.fi/billing-sales-terms/",
+    "https://www.kaunispaanhuippu.fi/souvenir-shop/",
+    "https://www.kaunispaanhuippu.fi/northern-lights-lounge/"
+   ]
+  },
+  "door-saariselka-elkauroralodge-com": {
+   "name": "ST World Finland Oy",
+   "kind": "guesthouse",
+   "website": "https://elkauroralodge.com",
+   "readAt": "2026-12-04T12:53:05.869Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://elkauroralodge.com/",
+   "pagesRead": [
+    "https://elkauroralodge.com/",
+    "https://elkauroralodge.com/booking/",
+    "https://elkauroralodge.com/room/",
+    "https://elkauroralodge.com/room/forest-suite/"
+   ],
+   "note": "No booking system seen on 4 pages read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-saariselka-northhike-fi": {
+   "name": "Outdoor gear rental in Saariselkä & Kiilopää, Lapland",
+   "kind": "ski rental",
+   "website": "https://northhike.fi",
+   "readAt": "2026-12-04T12:53:06.224Z",
+   "engine": "woocommerce",
+   "engineName": "own web shop (WooCommerce)",
+   "bookUrl": "https://www.northhike.fi/",
+   "evidence": "id='woocommerce-layout-css' href='https://www.northhike.fi/wp-content/plugins/woocommerce/assets/css/woocommerce-layout.css?ver=11.2.2' media='all' /> <link rel='stylesheet' id='woocommerce-smal",
+   "sourceUrl": "https://www.northhike.fi/",
+   "pagesRead": [
+    "https://www.northhike.fi/",
+    "https://www.northhike.fi/vuokraamo/",
+    "https://www.northhike.fi/rental-shop-saariselka/",
+    "https://www.northhike.fi/tuote-osasto/tuote-osasto-bike-rental-e-fatbike-rental/efatbikes-kiilopaa/",
+    "https://www.northhike.fi/ski-touring-package-saariselka/"
+   ]
+  },
+  "door-saariselka-osm-node-1662053599": {
+   "name": "Saariselkä Inn",
+   "kind": "guesthouse",
+   "website": "http://www.netti.fi/~panimo/majatalo.htm",
+   "readAt": "2026-12-04T12:53:04.708Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "http://www.netti.fi/~panimo/majatalo.htm",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (UND_ERR_CONNECT_TIMEOUT)."
+  }
+ }
+}

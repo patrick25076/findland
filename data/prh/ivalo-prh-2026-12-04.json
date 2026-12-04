@@ -1,0 +1,1036 @@
+{
+ "town": "ivalo",
+ "source": "Finnish Patent and Registration Office (PRH), open data of the Business Information System (YTJ), CC BY 4.0",
+ "sourceUrl": "https://avoindata.prh.fi/opendata-ytj-api/v3/companies?postCode=99800",
+ "readAt": "2026-12-04T12:52:58.388Z",
+ "listed": 446,
+ "inactive": 16,
+ "kept": 93,
+ "companies": [
+  {
+   "businessId": "0189342-9",
+   "name": "Raahen Tunturimaja Oy",
+   "line": "55201",
+   "lineText": "Hostels",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.raahenmaja.fi",
+   "address": "Vahtamantie 11, 99830 SAARISELKÄ",
+   "registered": "1978-03-15"
+  },
+  {
+   "businessId": "0210406-5",
+   "name": "Kattajärven mökit Oy",
+   "line": "55202",
+   "lineText": "Short-stay accommodation in apartments and rooms",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Ukonjärventie 141, 99800 IVALO",
+   "registered": "1978-06-30"
+  },
+  {
+   "businessId": "0562432-2",
+   "name": "Polar Aurora Cabins Oy",
+   "tradeNames": [
+    "Polar Aurora Cabins & Safaris",
+    "Polar Aurora Lodge"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Tahkotörmäntie 75, 99800 IVALO",
+   "registered": "1984-07-09"
+  },
+  {
+   "businessId": "0651213-8",
+   "name": "Joutava Keino Oy",
+   "tradeNames": [
+    "Laanilan Kievari"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Leiritie 33, 99800 IVALO",
+   "registered": "1987-03-20"
+  },
+  {
+   "businessId": "0692705-0",
+   "name": "Lomakulta Ky",
+   "line": "55109",
+   "lineText": "Motels, guest houses and similar accommodation",
+   "form": "Limited partnership",
+   "formCode": "13",
+   "registered": "1988-03-17"
+  },
+  {
+   "businessId": "0781589-4",
+   "name": "MatkaKukkola Ky",
+   "line": "79120",
+   "lineText": "Tour operator activities",
+   "form": "Limited partnership",
+   "formCode": "13",
+   "registered": "1990-02-06"
+  },
+  {
+   "businessId": "0795980-4",
+   "name": "North Fundament Oy",
+   "tradeNames": [
+    "North Frontier"
+   ],
+   "line": "55100",
+   "lineText": "Hotels and similar accommodation",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Alatörmäsentie 41, 99800 IVALO",
+   "registered": "1990-05-07"
+  },
+  {
+   "businessId": "0923166-5",
+   "name": "Lapland North Destinations Oy",
+   "tradeNames": [
+    "Inari-Saariselkä Matkailumarkkinointi",
+    "Saariselän Markkinointi",
+    "Inari-Saariselkä Matkailu",
+    "Inari-Saariselkä Tourism"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.inarisaariselka.fi",
+   "registered": "1993-04-13"
+  },
+  {
+   "businessId": "0947745-4",
+   "name": "Saariselän Panimo Oy",
+   "tradeNames": [
+    "Tuhansien tähtien hotelli",
+    "Luppoloma",
+    "Saariselän Tähtihotelli",
+    "Virtaniemen Majatalo"
+   ],
+   "line": "55100",
+   "lineText": "Hotels and similar accommodation",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Mulkujärventie 123, 99800 IVALO",
+   "registered": "1993-11-23"
+  },
+  {
+   "businessId": "0950551-5",
+   "name": "T&L Koivisto Oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.kuttura.fi",
+   "registered": "1993-12-16"
+  },
+  {
+   "businessId": "0975246-0",
+   "name": "Ylävaulo Oy",
+   "tradeNames": [
+    "LapinSampo"
+   ],
+   "line": "55202",
+   "lineText": "Short-stay accommodation in apartments and rooms",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Leiritie 33, 99800 IVALO",
+   "registered": "1994-09-12"
+  },
+  {
+   "businessId": "1017351-1",
+   "name": "Satcom Oy",
+   "tradeNames": [
+    "Ivalo Trek Lapland",
+    "Lapland DMC"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Kalottikuja 1, 99800 IVALO",
+   "registered": "1995-09-01"
+  },
+  {
+   "businessId": "1462498-1",
+   "name": "Hotelli Ivalo Oy",
+   "line": "55100",
+   "lineText": "Hotels and similar accommodation",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "1998-04-21"
+  },
+  {
+   "businessId": "1873718-2",
+   "name": "Nellim Wilderness Hotels & Safaris Oy",
+   "tradeNames": [
+    "Wilderness Hotel Sodankylä",
+    "Wilderness Hotel Muotka",
+    "Wilderness Hotel Lake Inari",
+    "Wilderness Hotel Hetta"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Kirkkokuja 17, 99800 IVALO",
+   "registered": "2004-01-12"
+  },
+  {
+   "businessId": "1901353-0",
+   "name": "Ohjelmapalvelut Ivalonjoki Ky",
+   "tradeNames": [
+    "Wildrivertours",
+    "Lapin Lahja",
+    "Lappish Gifts"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited partnership",
+   "formCode": "13",
+   "address": "Ivalontie 34, 99800 IVALO",
+   "registered": "2004-06-01"
+  },
+  {
+   "businessId": "1923135-1",
+   "name": "Kaunispään Huippu Oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Kaunispääntie 260, 99830 SAARISELKÄ",
+   "registered": "2004-10-05"
+  },
+  {
+   "businessId": "2005159-3",
+   "name": "Kaijan Kukka Oy",
+   "tradeNames": [
+    "Ivalon Kukkakauppa ja Hautaustoimi"
+   ],
+   "line": "47761",
+   "lineText": "Retail sale of flowers and ornamental plants",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.kaijankukka.com",
+   "address": "Ivalontie 9, 99800 IVALO",
+   "registered": "2005-12-05"
+  },
+  {
+   "businessId": "2091059-7",
+   "name": "Saariselän Tunturipalvelut SATUPA Oy",
+   "tradeNames": [
+    "Saariselän majatalo",
+    "Saariselkä Inn",
+    "Gasthaus Saariselkä",
+    "Anne's Garden Grill"
+   ],
+   "line": "55202",
+   "lineText": "Short-stay accommodation in apartments and rooms",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Saariseläntie 10, 99830 SAARISELKÄ",
+   "registered": "2007-01-25"
+  },
+  {
+   "businessId": "2159334-3",
+   "name": "Oy gymicom Ab",
+   "tradeNames": [
+    "Ilonka"
+   ],
+   "line": "93210",
+   "lineText": "Activities of amusement parks and theme parks",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.ilonka.fi",
+   "address": "Rovaniementie 915, 99800 IVALO",
+   "registered": "2007-11-23"
+  },
+  {
+   "businessId": "2187710-0",
+   "name": "Lapin Vuokrapalvelu ky",
+   "line": "55202",
+   "lineText": "Short-stay accommodation in apartments and rooms",
+   "form": "Limited partnership",
+   "formCode": "13",
+   "address": "Nillantie 22, 99800 IVALO",
+   "registered": "2008-04-03"
+  },
+  {
+   "businessId": "2196195-1",
+   "name": "Lenje avoin yhtiö",
+   "tradeNames": [
+    "Ivalo Safaris",
+    "Ivalo Holidays"
+   ],
+   "line": "55202",
+   "lineText": "Short-stay accommodation in apartments and rooms",
+   "form": "Partnership",
+   "formCode": "5",
+   "registered": "2008-05-15"
+  },
+  {
+   "businessId": "2200631-5",
+   "name": "PäMä Oy",
+   "line": "55202",
+   "lineText": "Short-stay accommodation in apartments and rooms",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2008-06-05"
+  },
+  {
+   "businessId": "2205715-5",
+   "name": "Ivalon Pubi Oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Ivalontie 12, 99800 IVALO",
+   "registered": "2008-07-03"
+  },
+  {
+   "businessId": "1031003-7",
+   "name": "Lumisafarit Siivikko Ky",
+   "line": "77120",
+   "lineText": "Rental and leasing of trucks",
+   "form": "Limited partnership",
+   "formCode": "13",
+   "registered": "1995-12-18"
+  },
+  {
+   "businessId": "2309267-3",
+   "name": "Pitopalvelu ja Lounaskahvila NUTUKAS Oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Ivalontie, 99800 IVALO",
+   "registered": "2010-01-07"
+  },
+  {
+   "businessId": "2332651-3",
+   "name": "Sovintovaaran Huippu Oy",
+   "line": "56302",
+   "lineText": "Coffee houses and other non-alcoholic beverage serving activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "sovintovaaranhuippu.fi",
+   "address": "Ukonjärventie 20, 99800 IVALO",
+   "registered": "2010-04-26"
+  },
+  {
+   "businessId": "2335536-5",
+   "name": "Matkahuolto-kahvila Kuuputti Ky",
+   "line": "56302",
+   "lineText": "Coffee houses and other non-alcoholic beverage serving activities",
+   "form": "Limited partnership",
+   "formCode": "13",
+   "registered": "2010-05-10"
+  },
+  {
+   "businessId": "2336698-8",
+   "name": "Guesthouse Husky Oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Piiskuntie 3, 99800 IVALO",
+   "registered": "2010-05-17"
+  },
+  {
+   "businessId": "2395127-1",
+   "name": "Lapin Kaira Express Oy",
+   "tradeNames": [
+    "Lapland Kaira Express Ltd",
+    "Lappland Kaira Express GmbH"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2011-03-04"
+  },
+  {
+   "businessId": "2471650-5",
+   "name": "Extreme Huskies Ky",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited partnership",
+   "formCode": "13",
+   "website": "www.extremehuskies.com",
+   "registered": "2012-04-03"
+  },
+  {
+   "businessId": "2488524-5",
+   "name": "SoFresh Finland Oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Kirkkokuja 11, 99800 IVALO",
+   "registered": "2012-07-13"
+  },
+  {
+   "businessId": "2953060-3",
+   "name": "Hotelli Korpikartano Oy",
+   "tradeNames": [
+    "Hotel Korpikartano Oy Ltd"
+   ],
+   "line": "55100",
+   "lineText": "Hotels and similar accommodation",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "http://www.korpikartano.fi",
+   "address": "Meneskartanontie 71, 99800 IVALO",
+   "registered": "2018-11-15"
+  },
+  {
+   "businessId": "2964619-8",
+   "name": "Arctic Lapland Investment Oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Kirkkokuja 17, 99800 IVALO",
+   "registered": "2019-01-09"
+  },
+  {
+   "businessId": "2969449-9",
+   "name": "Loue Living Oy",
+   "line": "55202",
+   "lineText": "Short-stay accommodation in apartments and rooms",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Vävyniementie 9, 99800 IVALO",
+   "registered": "2019-01-21"
+  },
+  {
+   "businessId": "2975406-8",
+   "name": "LAR Holding oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2019-02-01"
+  },
+  {
+   "businessId": "2977222-3",
+   "name": "Polaris Point Horses Ky",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited partnership",
+   "formCode": "13",
+   "website": "www.polarispointhorses.com",
+   "address": "Auskottivaarantie 60, 99800 IVALO",
+   "registered": "2019-02-04"
+  },
+  {
+   "businessId": "3096871-7",
+   "name": "North Ravintolat Oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Venevalkamantie 1, 99800 IVALO",
+   "registered": "2019-11-01"
+  },
+  {
+   "businessId": "3101872-1",
+   "name": "The Moment Of Ivalo Oy",
+   "tradeNames": [
+    "2Fells"
+   ],
+   "line": "55202",
+   "lineText": "Short-stay accommodation in apartments and rooms",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2019-11-28"
+  },
+  {
+   "businessId": "2454279-5",
+   "name": "Pohjois-Lapin Keskusvaraamo Oy",
+   "tradeNames": [
+    "Inari Event Lapland",
+    "Inarin Matkailu"
+   ],
+   "line": "79110",
+   "lineText": "Travel agency activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Leiritie 33, 99800 IVALO",
+   "registered": "2012-01-16"
+  },
+  {
+   "businessId": "2648376-8",
+   "name": "Polar Creek Oy",
+   "tradeNames": [
+    "Black house Rahajarvi",
+    "Rahajarvi Lodge"
+   ],
+   "line": "55203",
+   "lineText": "Short-stay accommodation in holiday cottages and cabins",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "https://polarcreek.fi",
+   "address": "Eemintie 40, 99800 IVALO",
+   "registered": "2014-10-15"
+  },
+  {
+   "businessId": "2657082-9",
+   "name": "Arctic Adventures DMC Oy",
+   "tradeNames": [
+    "Snowstorm huskies"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.arcticadventures.eu",
+   "address": "Veskoniementie 530, 99800 IVALO",
+   "registered": "2014-11-28"
+  },
+  {
+   "businessId": "2748571-4",
+   "name": "Grand Dom Oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Kenkäniementie 385a, 99800 IVALO",
+   "registered": "2016-02-24"
+  },
+  {
+   "businessId": "2756328-4",
+   "name": "Aurora Village Oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.auroravillage.fi",
+   "address": "Aurorakuja 38, 99800 IVALO",
+   "registered": "2016-04-08"
+  },
+  {
+   "businessId": "2788290-4",
+   "name": "Primitif Aventure Oy",
+   "tradeNames": [
+    "Lapland Crepes"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.primitifaventure.fi",
+   "address": "Inarijärventie 402, 99800 IVALO",
+   "registered": "2016-10-13"
+  },
+  {
+   "businessId": "2789162-4",
+   "name": "Extreme Huskysafaris Oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.extremehuskies.com",
+   "address": "Laanapääntie 308, 99800 IVALO",
+   "registered": "2016-10-19"
+  },
+  {
+   "businessId": "2801113-1",
+   "name": "Itä-Lapin Kaamos Ky",
+   "line": "55202",
+   "lineText": "Short-stay accommodation in apartments and rooms",
+   "form": "Limited partnership",
+   "formCode": "13",
+   "registered": "2016-12-15"
+  },
+  {
+   "businessId": "2803428-8",
+   "name": "Catering Mestarit Ivalo Oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2016-12-29"
+  },
+  {
+   "businessId": "2832677-4",
+   "name": "HOTELLI UJEVAARA OY",
+   "line": "55100",
+   "lineText": "Hotels and similar accommodation",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Inarinjärventie 480, 99800 IVALO",
+   "registered": "2017-05-08"
+  },
+  {
+   "businessId": "2857088-1",
+   "name": "Northern Lights Riders Oy",
+   "tradeNames": [
+    "Aurora Ivalo",
+    "Aurora Inari"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.northernlightsriders.fi",
+   "address": "Piiskuntie 7, 99800 IVALO",
+   "registered": "2017-09-19"
+  },
+  {
+   "businessId": "2861036-1",
+   "name": "True Arctic Saariselkä Lapland Oy",
+   "line": "93290",
+   "lineText": "Amusement and recreation activities n.e.c.",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Piiskuntie 5, 99800 IVALO",
+   "registered": "2017-10-06"
+  },
+  {
+   "businessId": "2914782-3",
+   "name": "Moneylake Oy",
+   "line": "55202",
+   "lineText": "Short-stay accommodation in apartments and rooms",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2018-05-09"
+  },
+  {
+   "businessId": "3118614-3",
+   "name": "Nomadic Naali Oy",
+   "line": "55202",
+   "lineText": "Short-stay accommodation in apartments and rooms",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.naalitours.com",
+   "address": "Koppelontie 379, 99800 IVALO",
+   "registered": "2020-02-10"
+  },
+  {
+   "businessId": "3120474-3",
+   "name": "Aurora Premium Oy",
+   "line": "55100",
+   "lineText": "Hotels and similar accommodation",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2020-02-19"
+  },
+  {
+   "businessId": "3156374-6",
+   "name": "Arctic sky avoin yhtiö",
+   "tradeNames": [
+    "Kiilopää Rental"
+   ],
+   "line": "93290",
+   "lineText": "Amusement and recreation activities n.e.c.",
+   "form": "Partnership",
+   "formCode": "5",
+   "registered": "2020-09-04"
+  },
+  {
+   "businessId": "3171319-3",
+   "name": "Taivo Productions Oy",
+   "tradeNames": [
+    "Taivo Planetarium",
+    "Taivo Astro Tours"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.taivo.fi",
+   "registered": "2020-11-16"
+  },
+  {
+   "businessId": "3211369-1",
+   "name": "Finnaali Oy",
+   "line": "55202",
+   "lineText": "Short-stay accommodation in apartments and rooms",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.finnaali.fi",
+   "registered": "2021-05-12"
+  },
+  {
+   "businessId": "3215739-5",
+   "name": "pubi.fi Ivalo Oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Ivalontie 12, 99800 IVALO",
+   "registered": "2021-06-03"
+  },
+  {
+   "businessId": "3238082-9",
+   "name": "Hanjan Pizza Oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Ivalontie 12, 99800 IVALO",
+   "registered": "2021-09-26"
+  },
+  {
+   "businessId": "3273926-4",
+   "name": "Arctic Exposure Oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2022-03-11"
+  },
+  {
+   "businessId": "3302466-6",
+   "name": "Nangu Arctic Retreat Oy",
+   "line": "55202",
+   "lineText": "Short-stay accommodation in apartments and rooms",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.villanangu.com",
+   "address": "Romovaarantie 296, 99800 IVALO",
+   "registered": "2022-07-30"
+  },
+  {
+   "businessId": "3318273-6",
+   "name": "Mirestate Oy",
+   "line": "55202",
+   "lineText": "Short-stay accommodation in apartments and rooms",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Peuratie 3, 99800 IVALO",
+   "registered": "2022-10-13"
+  },
+  {
+   "businessId": "3321034-6",
+   "name": "Arctic River Resort Oy",
+   "line": "55202",
+   "lineText": "Short-stay accommodation in apartments and rooms",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.arcticriverresort.fi",
+   "address": "Tahkotörmäntie 75, 99800 IVALO",
+   "registered": "2022-10-26"
+  },
+  {
+   "businessId": "3370456-5",
+   "name": "Inarin Saariselän Saajopolku 4 Oy",
+   "line": "55202",
+   "lineText": "Short-stay accommodation in apartments and rooms",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Saajopolku 4, 99800 IVALO",
+   "registered": "2023-06-07"
+  },
+  {
+   "businessId": "3397238-3",
+   "name": "Bells Fast Food Oy",
+   "tradeNames": [
+    "Pizza House Ivalo"
+   ],
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Ivalontie 13, 99800 IVALO",
+   "registered": "2023-10-16"
+  },
+  {
+   "businessId": "3420026-2",
+   "name": "Xwander Oy",
+   "tradeNames": [
+    "Xwander Productions"
+   ],
+   "line": "79120",
+   "lineText": "Tour operator activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2024-01-17"
+  },
+  {
+   "businessId": "3430109-8",
+   "name": "Villa Bearmound Oy",
+   "line": "55203",
+   "lineText": "Short-stay accommodation in holiday cottages and cabins",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "villakarhukumpu.fi",
+   "registered": "2024-02-25"
+  },
+  {
+   "businessId": "3433672-5",
+   "name": "Galdu Lapland Oy",
+   "line": "55100",
+   "lineText": "Hotels and similar accommodation",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.galdu.fi",
+   "address": "Viskitie 1, 99830 SAARISELKÄ",
+   "registered": "2024-03-10"
+  },
+  {
+   "businessId": "3435671-8",
+   "name": "Ivalo Experiences Oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2024-03-18"
+  },
+  {
+   "businessId": "3437389-2",
+   "name": "High Hill Horses Oy",
+   "line": "93290",
+   "lineText": "Amusement and recreation activities n.e.c.",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Rovaniementie 915, 99800 IVALO",
+   "registered": "2024-03-25"
+  },
+  {
+   "businessId": "3438525-2",
+   "name": "Arctic Chalet Rentals Oy",
+   "line": "55202",
+   "lineText": "Short-stay accommodation in apartments and rooms",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2024-03-31"
+  },
+  {
+   "businessId": "3450572-8",
+   "name": "Otikka Oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2024-05-20"
+  },
+  {
+   "businessId": "3459647-1",
+   "name": "ARCTIC GUIDES Oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2024-06-28"
+  },
+  {
+   "businessId": "3470987-8",
+   "name": "Frozen Lake Husky Oy",
+   "tradeNames": [
+    "Frozen Land Husky"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.frozenlakehusky.com",
+   "address": "Auskottivaarantie 161, 99800 IVALO",
+   "registered": "2024-08-26"
+  },
+  {
+   "businessId": "3488233-9",
+   "name": "Alttojärvi Oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2024-11-06"
+  },
+  {
+   "businessId": "3495494-5",
+   "name": "Authentic Aurora Oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2024-12-09"
+  },
+  {
+   "businessId": "3533876-5",
+   "name": "Moosehead OY",
+   "line": "55203",
+   "lineText": "Short-stay accommodation in holiday cottages and cabins",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Sipolanniementie 144, 99800 IVALO",
+   "registered": "2025-05-08"
+  },
+  {
+   "businessId": "3536397-9",
+   "name": "Happy Huskies Oy",
+   "line": "79120",
+   "lineText": "Tour operator activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.happyhuskies.fi",
+   "address": "Alatörmäsentie 29b, 99800 IVALO",
+   "registered": "2025-05-17"
+  },
+  {
+   "businessId": "3542920-2",
+   "name": "Norcota Oy",
+   "line": "55202",
+   "lineText": "Short-stay accommodation in apartments and rooms",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.norcota.com",
+   "address": "Savukuja 2, 99800 IVALO",
+   "registered": "2025-06-09"
+  },
+  {
+   "businessId": "3555406-2",
+   "name": "Out Of Course Oy",
+   "tradeNames": [
+    "Beanie by Saana"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2025-08-07"
+  },
+  {
+   "businessId": "3574636-3",
+   "name": "Mirva Lassila Oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2025-10-26"
+  },
+  {
+   "businessId": "3582707-5",
+   "name": "Piilokaira Oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Tolosentie 1050, 99800 IVALO",
+   "registered": "2025-11-27"
+  },
+  {
+   "businessId": "3611831-8",
+   "name": "All Seasons Lapland Oy",
+   "line": "79120",
+   "lineText": "Tour operator activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2026-03-25"
+  },
+  {
+   "businessId": "3612018-6",
+   "name": "DD North Capital Oy",
+   "line": "55203",
+   "lineText": "Short-stay accommodation in holiday cottages and cabins",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Peuratie 3, 99800 IVALO",
+   "registered": "2026-03-26"
+  },
+  {
+   "businessId": "3616611-7",
+   "name": "ThaiWokKitchen Oy",
+   "line": "56120",
+   "lineText": "Mobile food service activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Tuulentie 4, 99800 IVALO",
+   "registered": "2026-04-13"
+  },
+  {
+   "businessId": "3623090-8",
+   "name": "Ainoa Outdoors Oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2026-05-07"
+  },
+  {
+   "businessId": "3633737-7",
+   "name": "Northwild Oy",
+   "line": "79120",
+   "lineText": "Tour operator activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2026-06-18"
+  },
+  {
+   "businessId": "3636375-1",
+   "name": "Selkä Gym Oy",
+   "line": "93112",
+   "lineText": "Operation of other sports facilities",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2026-06-30"
+  },
+  {
+   "businessId": "3643084-6",
+   "name": "Sylvenmaa Oy",
+   "line": "55300",
+   "lineText": "Camping grounds and recreational vehicle parks",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2026-08-03"
+  },
+  {
+   "businessId": "3647989-3",
+   "name": "Riverside Arctic Experience Oy",
+   "tradeNames": [
+    "Ivalo River Village",
+    "Ivalo River Camping"
+   ],
+   "line": "55100",
+   "lineText": "Hotels and similar accommodation",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2026-08-18"
+  },
+  {
+   "businessId": "3657216-6",
+   "name": "Aistia Experiences Oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2026-09-22"
+  },
+  {
+   "businessId": "3657491-1",
+   "name": "LUONTU Oy",
+   "line": "85510",
+   "lineText": "Sports and recreation education",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2026-09-23"
+  },
+  {
+   "businessId": "3659138-3",
+   "name": "Rova Cafe Oy",
+   "line": "56302",
+   "lineText": "Coffee houses and other non-alcoholic beverage serving activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Saariseläntie 3, 99830 SAARISELKÄ",
+   "registered": "2026-09-30"
+  },
+  {
+   "businessId": "3663361-9",
+   "name": "Wilderness Hotels & Resorts Oy",
+   "tradeNames": [
+    "Wilderness Hotels & Resorts Ltd"
+   ],
+   "line": "55100",
+   "lineText": "Hotels and similar accommodation",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2026-10-16"
+  }
+ ]
+}

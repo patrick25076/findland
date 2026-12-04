@@ -1,0 +1,44 @@
+{
+ "town": "saariselka",
+ "businesses": 80,
+ "byKind": {
+  "guesthouse": 13,
+  "restaurant": 12,
+  "tour office": 9,
+  "northern lights tour": 6,
+  "pub": 6,
+  "business": 5,
+  "taxi": 4,
+  "husky safari": 4,
+  "sauna": 4,
+  "snowmobile tour": 4,
+  "cafe": 2,
+  "souvenir shop": 2,
+  "hotel": 2,
+  "reindeer farm": 2,
+  "bar": 1,
+  "fast food": 1,
+  "ski rental": 1,
+  "bike park": 1,
+  "resort": 1
+ },
+ "website": 68,
+ "phone": 39,
+ "email": 27,
+ "bookingMethodKnown": 49,
+ "sourcedFact": 80,
+ "dropped": {
+  "its own address is in Helsinki, not Saariselkä": 1,
+  "OpenStreetMap place is not a traveller business (parking)": 1,
+  "OpenStreetMap place is not a traveller business (disc golf course)": 1,
+  "OpenStreetMap place is not a traveller business (fire station)": 1,
+  "OpenStreetMap place is not a traveller business (place of worship)": 1,
+  "OpenStreetMap place is not a traveller business (playground)": 1,
+  "register company with no website, phone or email we can source": 23
+ },
+ "joined": {
+  "osmToSite": 16,
+  "registerToDoor": 10,
+  "registerOnly": 22
+ }
+}

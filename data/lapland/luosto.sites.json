@@ -1,0 +1,2394 @@
+{
+ "blissadventure.fi": {
+  "door": {
+   "id": "door-blissadventure-fi",
+   "name": "Bliss Adventure",
+   "town": "Pyhä-Luosto",
+   "website": "https://blissadventure.fi",
+   "offers": [
+    {
+     "name": "ice climbing"
+    },
+    {
+     "name": "fatbiking"
+    },
+    {
+     "name": "Aurora Borealis photography"
+    },
+    {
+     "name": "wilderness skiing"
+    },
+    {
+     "name": "Arctic survival skills"
+    },
+    {
+     "name": "Bliss Adventure Gift Card"
+    },
+    {
+     "name": "1 PAX",
+     "price": "€219 per person"
+    },
+    {
+     "name": "2-12 PAX",
+     "price": "€129 per person"
+    },
+    {
+     "name": "Kurula's Resort",
+     "price": "€20 per person"
+    },
+    {
+     "name": "Northern Lights Village Pyhä (at the front of the restaurant)",
+     "price": "€20 per person"
+    },
+    {
+     "name": "Sunday Morning Resort",
+     "price": "€20 per person"
+    },
+    {
+     "name": "Lucky Ranch – Saloon (at the front of the restaurant)",
+     "price": "€20 per person"
+    }
+   ],
+   "hours": "March 2026",
+   "phone": "+358 40 530 2206",
+   "email": "info@blissadventure.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Bliss Adventure",
+     "sourceUrl": "https://blissadventure.fi/",
+     "readAt": "2026-12-04T12:53:11.278Z"
+    },
+    {
+     "about": "town",
+     "value": "Pyhä-Luosto",
+     "sourceUrl": "https://blissadventure.fi/",
+     "readAt": "2026-12-04T12:53:11.278Z"
+    },
+    {
+     "about": "hours",
+     "value": "March 2026",
+     "sourceUrl": "https://blissadventure.fi/activity/hunt-norways-finest-backcountry-powder-from-a-military-truck/",
+     "readAt": "2026-12-04T12:53:11.278Z"
+    },
+    {
+     "about": "area",
+     "value": "Pyhä-Luosto Area North of The Arctic Circle",
+     "sourceUrl": "https://blissadventure.fi/",
+     "readAt": "2026-12-04T12:53:11.278Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 530 2206",
+     "sourceUrl": "https://blissadventure.fi/activity/electric-fatbike-tour-to-pyha-luosto-national-park-private/",
+     "readAt": "2026-12-04T12:53:11.278Z"
+    },
+    {
+     "about": "email",
+     "value": "info@blissadventure.fi",
+     "sourceUrl": "https://blissadventure.fi/activity/electric-fatbike-tour-to-pyha-luosto-national-park-private/",
+     "readAt": "2026-12-04T12:53:11.278Z"
+    },
+    {
+     "about": "offer",
+     "value": "ice climbing",
+     "sourceUrl": "https://blissadventure.fi/",
+     "readAt": "2026-12-04T12:53:11.278Z"
+    },
+    {
+     "about": "offer",
+     "value": "fatbiking",
+     "sourceUrl": "https://blissadventure.fi/",
+     "readAt": "2026-12-04T12:53:11.278Z"
+    },
+    {
+     "about": "offer",
+     "value": "Aurora Borealis photography",
+     "sourceUrl": "https://blissadventure.fi/",
+     "readAt": "2026-12-04T12:53:11.278Z"
+    },
+    {
+     "about": "offer",
+     "value": "wilderness skiing",
+     "sourceUrl": "https://blissadventure.fi/",
+     "readAt": "2026-12-04T12:53:11.278Z"
+    },
+    {
+     "about": "offer",
+     "value": "Arctic survival skills",
+     "sourceUrl": "https://blissadventure.fi/",
+     "readAt": "2026-12-04T12:53:11.278Z"
+    },
+    {
+     "about": "offer",
+     "value": "Bliss Adventure Gift Card",
+     "sourceUrl": "https://blissadventure.fi/",
+     "readAt": "2026-12-04T12:53:11.278Z"
+    },
+    {
+     "about": "offer",
+     "value": "1 PAX, €219 per person",
+     "sourceUrl": "https://blissadventure.fi/activity/electric-fatbike-tour-to-pyha-luosto-national-park-private/",
+     "readAt": "2026-12-04T12:53:11.278Z"
+    },
+    {
+     "about": "offer",
+     "value": "2-12 PAX, €129 per person",
+     "sourceUrl": "https://blissadventure.fi/activity/electric-fatbike-tour-to-pyha-luosto-national-park-private/",
+     "readAt": "2026-12-04T12:53:11.278Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kurula's Resort, €20 per person",
+     "sourceUrl": "https://blissadventure.fi/activity/electric-fatbike-tour-to-pyha-luosto-national-park-private/",
+     "readAt": "2026-12-04T12:53:11.278Z"
+    },
+    {
+     "about": "offer",
+     "value": "Northern Lights Village Pyhä (at the front of the restaurant), €20 per person",
+     "sourceUrl": "https://blissadventure.fi/activity/electric-fatbike-tour-to-pyha-luosto-national-park-private/",
+     "readAt": "2026-12-04T12:53:11.278Z"
+    },
+    {
+     "about": "offer",
+     "value": "Sunday Morning Resort, €20 per person",
+     "sourceUrl": "https://blissadventure.fi/activity/electric-fatbike-tour-to-pyha-luosto-national-park-private/",
+     "readAt": "2026-12-04T12:53:11.278Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lucky Ranch – Saloon (at the front of the restaurant), €20 per person",
+     "sourceUrl": "https://blissadventure.fi/activity/electric-fatbike-tour-to-pyha-luosto-national-park-private/",
+     "readAt": "2026-12-04T12:53:11.278Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: You can select your preferred pick-up option during the booking process.",
+     "sourceUrl": "https://blissadventure.fi/activity/electric-fatbike-tour-to-pyha-luosto-national-park-private/",
+     "readAt": "2026-12-04T12:53:11.278Z"
+    },
+    {
+     "about": "payment",
+     "value": "Refunds will only be issued to the card used to purchase the tour.",
+     "sourceUrl": "https://blissadventure.fi/activity/electric-fatbike-tour-to-pyha-luosto-national-park-private/",
+     "readAt": "2026-12-04T12:53:11.278Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "We will charge a cancellation fee of 100% if booking is cancelled 7 days or less before event.",
+     "sourceUrl": "https://blissadventure.fi/activity/electric-fatbike-tour-to-pyha-luosto-national-park-private/",
+     "readAt": "2026-12-04T12:53:11.278Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://blissadventure.fi/favicon.ico",
+     "sourceUrl": "https://blissadventure.fi/",
+     "readAt": "2026-12-04T12:53:11.278Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "reindeer farm visit Luosto",
+   "husky safari Luosto",
+   "husky safari Luosto",
+   "snowmobile safari Luosto",
+   "Luosto Sodankylä activities company Lapland"
+  ],
+  "readAt": "2026-12-04T12:53:07.546Z"
+ },
+ "jaakkolareindeerfarm.johku.com": {
+  "dropped": "no phone or email on its pages",
+  "foundBy": [
+   "reindeer farm visit Luosto"
+  ],
+  "readAt": "2026-12-04T12:53:07.546Z"
+ },
+ "luosto.fi": {
+  "door": {
+   "id": "door-luosto-fi",
+   "name": "Luosto",
+   "town": "Seipäjärvi",
+   "website": "https://luosto.fi",
+   "offers": [
+    {
+     "name": "Visit an Authentic Reindeer Farm in Seipäjärvi",
+     "price": "From 129.00€"
+    },
+    {
+     "name": "Kosatus - 2 hour private tour with reindeer",
+     "price": "100.00€"
+    },
+    {
+     "name": "Taking a silent walk at Seipäjärvi with our hostess",
+     "price": "From 129.00€"
+    },
+    {
+     "name": "Private Fishing Adventure on Lake Pyhäjärvi (3 h)",
+     "price": "From 325.00€"
+    },
+    {
+     "name": "Private Float Tube Fishing Experience (3–4 hours)"
+    }
+   ],
+   "hours": "Bookable from December to April. Tours are held on Fridays at 11 am.",
+   "phone": "+358 40 716 1329",
+   "email": "virve@feelispalvelut.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Luosto",
+     "sourceUrl": "https://www.luosto.fi/fi",
+     "readAt": "2026-12-04T12:53:12.183Z"
+    },
+    {
+     "about": "town",
+     "value": "Seipäjärvi",
+     "sourceUrl": "https://www.luosto.fi/en/events/visit-authentic-reindeer-farm-seipajarvi",
+     "readAt": "2026-12-04T12:53:12.183Z"
+    },
+    {
+     "about": "hours",
+     "value": "Bookable from December to April. Tours are held on Fridays at 11 am.",
+     "sourceUrl": "https://www.luosto.fi/en/events/visit-authentic-reindeer-farm-seipajarvi",
+     "readAt": "2026-12-04T12:53:12.183Z"
+    },
+    {
+     "about": "area",
+     "value": "Seipäjärvi",
+     "sourceUrl": "https://www.luosto.fi/en/events/visit-authentic-reindeer-farm-seipajarvi",
+     "readAt": "2026-12-04T12:53:12.183Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 716 1329",
+     "sourceUrl": "https://www.luosto.fi/en/events/visit-authentic-reindeer-farm-seipajarvi",
+     "readAt": "2026-12-04T12:53:12.183Z"
+    },
+    {
+     "about": "email",
+     "value": "virve@feelispalvelut.fi",
+     "sourceUrl": "https://www.luosto.fi/en/events/visit-authentic-reindeer-farm-seipajarvi",
+     "readAt": "2026-12-04T12:53:12.183Z"
+    },
+    {
+     "about": "offer",
+     "value": "Visit an Authentic Reindeer Farm in Seipäjärvi, From 129.00€",
+     "sourceUrl": "https://www.luosto.fi/en/events/visit-authentic-reindeer-farm-seipajarvi",
+     "readAt": "2026-12-04T12:53:12.183Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kosatus - 2 hour private tour with reindeer, 100.00€",
+     "sourceUrl": "https://www.luosto.fi/en/events/kosatus-2-hour-private-tour-reindeer",
+     "readAt": "2026-12-04T12:53:12.183Z"
+    },
+    {
+     "about": "offer",
+     "value": "Taking a silent walk at Seipäjärvi with our hostess, From 129.00€",
+     "sourceUrl": "https://www.luosto.fi/en/events/silence-presence-slow-walk-seipajarvi-host",
+     "readAt": "2026-12-04T12:53:12.183Z"
+    },
+    {
+     "about": "offer",
+     "value": "Private Fishing Adventure on Lake Pyhäjärvi (3 h), From 325.00€",
+     "sourceUrl": "https://www.luosto.fi/en/events/private-fishing-adventure-lake-pyhajarvi-3-h",
+     "readAt": "2026-12-04T12:53:12.183Z"
+    },
+    {
+     "about": "offer",
+     "value": "Private Float Tube Fishing Experience (3–4 hours)",
+     "sourceUrl": "https://www.luosto.fi/en/events/private-fishing-adventure-lake-pyhajarvi-3-h",
+     "readAt": "2026-12-04T12:53:12.183Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: More information and bookings either by phone +358405671094, by email to info@pyhasafaris.com or through our webshop: www.pyhasafaris.com",
+     "sourceUrl": "https://www.luosto.fi/en/events/private-fishing-adventure-lake-pyhajarvi-3-h",
+     "readAt": "2026-12-04T12:53:12.183Z"
+    },
+    {
+     "about": "payment",
+     "value": "Please note that the payment is non-refundable.",
+     "sourceUrl": "https://www.luosto.fi/en/events/visit-authentic-reindeer-farm-seipajarvi",
+     "readAt": "2026-12-04T12:53:12.183Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "Binding reservations and cancellations must be made 2 days in advance.",
+     "sourceUrl": "https://www.luosto.fi/en/events/visit-authentic-reindeer-farm-seipajarvi",
+     "readAt": "2026-12-04T12:53:12.183Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://www.luosto.fi/favicon.ico",
+     "sourceUrl": "https://www.luosto.fi/fi",
+     "readAt": "2026-12-04T12:53:12.183Z"
+    },
+    {
+     "about": "image",
+     "value": "https://www.luosto.fi/themes/custom/ski_valley_luosto/logo.png",
+     "sourceUrl": "https://www.luosto.fi/fi",
+     "readAt": "2026-12-04T12:53:12.183Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "reindeer farm visit Luosto",
+   "reindeer farm visit Luosto",
+   "reindeer farm visit Luosto",
+   "reindeer farm visit Luosto",
+   "reindeer farm visit Luosto",
+   "reindeer farm visit Luosto",
+   "reindeer farm visit Luosto",
+   "reindeer farm visit Luosto",
+   "husky safari Luosto",
+   "husky safari Luosto",
+   "husky safari Luosto",
+   "northern lights tour Luosto",
+   "northern lights tour Luosto",
+   "northern lights tour Luosto",
+   "northern lights tour Luosto",
+   "northern lights tour Luosto",
+   "northern lights tour Luosto",
+   "northern lights tour Luosto",
+   "snowmobile safari Luosto",
+   "snowmobile safari Luosto",
+   "snowmobile safari Luosto",
+   "snowmobile safari Luosto",
+   "snowmobile safari Luosto",
+   "sauna Luosto",
+   "sauna Luosto",
+   "sauna Luosto",
+   "sauna Luosto",
+   "sauna Luosto",
+   "sauna Luosto",
+   "ski rental Luosto",
+   "ski rental Luosto",
+   "ski rental Luosto",
+   "ski rental Luosto",
+   "ski rental Luosto",
+   "ice fishing snowshoe fatbike tour Luosto",
+   "ice fishing snowshoe fatbike tour Luosto",
+   "taxi airport transfer Luosto",
+   "glass igloo cabins accommodation Luosto",
+   "moottorikelkkasafari Luosto",
+   "moottorikelkkasafari Luosto",
+   "moottorikelkkasafari Luosto",
+   "moottorikelkkasafari Luosto",
+   "moottorikelkkasafari Luosto",
+   "moottorikelkkasafari Luosto",
+   "moottorikelkkasafari Luosto",
+   "Luosto Sodankylä activities company Lapland",
+   "Luosto Sodankylä activities company Lapland",
+   "Luosto Sodankylä activities company Lapland"
+  ],
+  "readAt": "2026-12-04T12:53:07.545Z"
+ },
+ "laplandhandbook.com": {
+  "dropped": "its pages do not mention Luosto or Sodankylä",
+  "foundBy": [
+   "husky safari Luosto",
+   "ice fishing snowshoe fatbike tour Luosto",
+   "Luosto Sodankylä activities company Lapland"
+  ],
+  "readAt": "2026-12-04T12:53:11.796Z"
+ },
+ "nordicodyssey.net": {
+  "dropped": "its pages do not mention Luosto or Sodankylä",
+  "foundBy": [
+   "husky safari Luosto",
+   "snowmobile safari Luosto",
+   "ice fishing snowshoe fatbike tour Luosto"
+  ],
+  "readAt": "2026-12-04T12:53:12.183Z"
+ },
+ "q5safaris.com": {
+  "dropped": "its pages do not mention Luosto or Sodankylä",
+  "foundBy": [
+   "husky safari Luosto"
+  ],
+  "readAt": "2026-12-04T12:53:11.285Z"
+ },
+ "luostosafaris.fi": {
+  "door": {
+   "id": "door-luostosafaris-fi",
+   "name": "Luosto Safaris",
+   "town": "Luosto",
+   "website": "https://luostosafaris.fi",
+   "offers": [
+    {
+     "name": "sähköisiä fatbikejä"
+    },
+    {
+     "name": "suppilautoja"
+    },
+    {
+     "name": "lastenrattaat"
+    },
+    {
+     "name": "pihapelejä"
+    },
+    {
+     "name": "liukulumikenkiä"
+    },
+    {
+     "name": "VUOKRAAMO"
+    },
+    {
+     "name": "LIIKE"
+    },
+    {
+     "name": "KULJETUS"
+    },
+    {
+     "name": "OPASTETUT RETKET"
+    },
+    {
+     "name": "RYHMILLE JA YRITYKSILLE"
+    },
+    {
+     "name": "LENTOKENTTÄ-KULJETUKSET"
+    },
+    {
+     "name": "CAR: 3h",
+     "price": "140€/person"
+    }
+   ],
+   "hours": "Mon - Fri 9-17 Sat 9-17 Sun 9-17",
+   "phone": "041 325 22 52",
+   "email": "info@luostosafaris.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Luosto Safaris",
+     "sourceUrl": "https://www.luostosafaris.fi/",
+     "readAt": "2026-12-04T12:53:18.305Z"
+    },
+    {
+     "about": "town",
+     "value": "Luosto",
+     "sourceUrl": "https://www.luostosafaris.fi/",
+     "readAt": "2026-12-04T12:53:18.305Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mon - Fri 9-17 Sat 9-17 Sun 9-17",
+     "sourceUrl": "https://www.luostosafaris.fi/en/yhteydenotto/",
+     "readAt": "2026-12-04T12:53:18.305Z"
+    },
+    {
+     "about": "area",
+     "value": "LUOSTO | PYHÄ | SODANKYLÄ",
+     "sourceUrl": "https://www.luostosafaris.fi/",
+     "readAt": "2026-12-04T12:53:18.305Z"
+    },
+    {
+     "about": "phone",
+     "value": "041 325 22 52",
+     "sourceUrl": "https://www.luostosafaris.fi/en/yhteydenotto/",
+     "readAt": "2026-12-04T12:53:18.305Z"
+    },
+    {
+     "about": "email",
+     "value": "info@luostosafaris.fi",
+     "sourceUrl": "https://www.luostosafaris.fi/en/yhteydenotto/",
+     "readAt": "2026-12-04T12:53:18.305Z"
+    },
+    {
+     "about": "offer",
+     "value": "sähköisiä fatbikejä",
+     "sourceUrl": "https://www.luostosafaris.fi/",
+     "readAt": "2026-12-04T12:53:18.305Z"
+    },
+    {
+     "about": "offer",
+     "value": "suppilautoja",
+     "sourceUrl": "https://www.luostosafaris.fi/",
+     "readAt": "2026-12-04T12:53:18.305Z"
+    },
+    {
+     "about": "offer",
+     "value": "lastenrattaat",
+     "sourceUrl": "https://www.luostosafaris.fi/",
+     "readAt": "2026-12-04T12:53:18.305Z"
+    },
+    {
+     "about": "offer",
+     "value": "pihapelejä",
+     "sourceUrl": "https://www.luostosafaris.fi/",
+     "readAt": "2026-12-04T12:53:18.305Z"
+    },
+    {
+     "about": "offer",
+     "value": "liukulumikenkiä",
+     "sourceUrl": "https://www.luostosafaris.fi/",
+     "readAt": "2026-12-04T12:53:18.305Z"
+    },
+    {
+     "about": "offer",
+     "value": "VUOKRAAMO",
+     "sourceUrl": "https://www.luostosafaris.fi/",
+     "readAt": "2026-12-04T12:53:18.305Z"
+    },
+    {
+     "about": "offer",
+     "value": "LIIKE",
+     "sourceUrl": "https://www.luostosafaris.fi/",
+     "readAt": "2026-12-04T12:53:18.305Z"
+    },
+    {
+     "about": "offer",
+     "value": "KULJETUS",
+     "sourceUrl": "https://www.luostosafaris.fi/",
+     "readAt": "2026-12-04T12:53:18.305Z"
+    },
+    {
+     "about": "offer",
+     "value": "OPASTETUT RETKET",
+     "sourceUrl": "https://www.luostosafaris.fi/",
+     "readAt": "2026-12-04T12:53:18.305Z"
+    },
+    {
+     "about": "offer",
+     "value": "RYHMILLE JA YRITYKSILLE",
+     "sourceUrl": "https://www.luostosafaris.fi/",
+     "readAt": "2026-12-04T12:53:18.305Z"
+    },
+    {
+     "about": "offer",
+     "value": "LENTOKENTTÄ-KULJETUKSET",
+     "sourceUrl": "https://www.luostosafaris.fi/",
+     "readAt": "2026-12-04T12:53:18.305Z"
+    },
+    {
+     "about": "offer",
+     "value": "CAR: 3h, 140€/person",
+     "sourceUrl": "https://www.luostosafaris.fi/aurorahunt/",
+     "readAt": "2026-12-04T12:53:18.305Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Voit tehdä varaukset helposti verkossa tai suoraan liikkeessämme Luostontiellä!",
+     "sourceUrl": "https://www.luostosafaris.fi/",
+     "readAt": "2026-12-04T12:53:18.305Z"
+    },
+    {
+     "about": "payment",
+     "value": "Jos haluat maksaa käteisellä tai liikuntaedulla (ePassi & Edenred) - tee varaus suoraan liikkeessämme tai ottamalla meihin yhteyttä.",
+     "sourceUrl": "https://www.luostosafaris.fi/",
+     "readAt": "2026-12-04T12:53:18.305Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://www.luostosafaris.fi/favicon.ico",
+     "sourceUrl": "https://www.luostosafaris.fi/",
+     "readAt": "2026-12-04T12:53:18.305Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "northern lights tour Luosto",
+   "ice fishing snowshoe fatbike tour Luosto"
+  ],
+  "readAt": "2026-12-04T12:53:15.020Z"
+ },
+ "elamyssuomi.com": {
+  "door": {
+   "id": "door-elamyssuomi-com",
+   "name": "Elämysmatkat",
+   "town": "Pyhätunturi",
+   "website": "https://elamyssuomi.com",
+   "offers": [
+    {
+     "name": "Valioliiga-matkat"
+    },
+    {
+     "name": "Formula 1 -matkat"
+    },
+    {
+     "name": "2 Days 1 Night Altai Ski Touring in Pyhä-Luosto"
+    },
+    {
+     "name": "1-2 PAX",
+     "price": "939 € per person"
+    },
+    {
+     "name": "3 PAX",
+     "price": "659 € per person"
+    },
+    {
+     "name": "4 PAX",
+     "price": "509 € per person"
+    },
+    {
+     "name": "5-6 PAX",
+     "price": "449 € per person"
+    },
+    {
+     "name": "Capturing Auroras photography workshop"
+    },
+    {
+     "name": "A Fisherman's day in Linnansaari National Park",
+     "price": "250 €/ person/ solo rider or 175 €/ person/ when two are sharing the snowmobile."
+    },
+    {
+     "name": "Rafting Juuma – Jyrävä (3h)",
+     "price": "90 € / person"
+    },
+    {
+     "name": "Rafting Juuma – Jelestimä (6-7h)",
+     "price": "125 €/person"
+    },
+    {
+     "name": "Sunset Seal Safari",
+     "price": "EUR 79.00"
+    }
+   ],
+   "hours": "January-March (depending on the snow and ice conditions)",
+   "phone": "+358 40 530 2206",
+   "email": "info@blissadventure.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Elämysmatkat",
+     "sourceUrl": "https://elamysmatkat.com/",
+     "readAt": "2026-12-04T12:53:21.407Z"
+    },
+    {
+     "about": "town",
+     "value": "Pyhätunturi",
+     "sourceUrl": "https://elamyssuomi.com/en/activity/2-days-1-night-altai-ski-touring-in-pyh%C3%A4-luosto/",
+     "readAt": "2026-12-04T12:53:21.407Z"
+    },
+    {
+     "about": "hours",
+     "value": "January-March (depending on the snow and ice conditions)",
+     "sourceUrl": "https://elamyssuomi.com/en/activity/a-fishermans-day-in-linnansaari-national-park/",
+     "readAt": "2026-12-04T12:53:21.407Z"
+    },
+    {
+     "about": "area",
+     "value": "Pyhä-Luosto National Park",
+     "sourceUrl": "https://elamyssuomi.com/en/activity/2-days-1-night-altai-ski-touring-in-pyh%C3%A4-luosto/",
+     "readAt": "2026-12-04T12:53:21.407Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 530 2206",
+     "sourceUrl": "https://elamyssuomi.com/en/activity/2-days-1-night-altai-ski-touring-in-pyh%C3%A4-luosto/",
+     "readAt": "2026-12-04T12:53:21.407Z"
+    },
+    {
+     "about": "email",
+     "value": "info@blissadventure.fi",
+     "sourceUrl": "https://elamyssuomi.com/en/activity/2-days-1-night-altai-ski-touring-in-pyh%C3%A4-luosto/",
+     "readAt": "2026-12-04T12:53:21.407Z"
+    },
+    {
+     "about": "offer",
+     "value": "Valioliiga-matkat",
+     "sourceUrl": "https://elamysmatkat.com/",
+     "readAt": "2026-12-04T12:53:21.407Z"
+    },
+    {
+     "about": "offer",
+     "value": "Formula 1 -matkat",
+     "sourceUrl": "https://elamysmatkat.com/",
+     "readAt": "2026-12-04T12:53:21.407Z"
+    },
+    {
+     "about": "offer",
+     "value": "2 Days 1 Night Altai Ski Touring in Pyhä-Luosto",
+     "sourceUrl": "https://elamyssuomi.com/en/activity/2-days-1-night-altai-ski-touring-in-pyh%C3%A4-luosto/",
+     "readAt": "2026-12-04T12:53:21.407Z"
+    },
+    {
+     "about": "offer",
+     "value": "1-2 PAX, 939 € per person",
+     "sourceUrl": "https://elamyssuomi.com/en/activity/2-days-1-night-altai-ski-touring-in-pyh%C3%A4-luosto/",
+     "readAt": "2026-12-04T12:53:21.407Z"
+    },
+    {
+     "about": "offer",
+     "value": "3 PAX, 659 € per person",
+     "sourceUrl": "https://elamyssuomi.com/en/activity/2-days-1-night-altai-ski-touring-in-pyh%C3%A4-luosto/",
+     "readAt": "2026-12-04T12:53:21.407Z"
+    },
+    {
+     "about": "offer",
+     "value": "4 PAX, 509 € per person",
+     "sourceUrl": "https://elamyssuomi.com/en/activity/2-days-1-night-altai-ski-touring-in-pyh%C3%A4-luosto/",
+     "readAt": "2026-12-04T12:53:21.407Z"
+    },
+    {
+     "about": "offer",
+     "value": "5-6 PAX, 449 € per person",
+     "sourceUrl": "https://elamyssuomi.com/en/activity/2-days-1-night-altai-ski-touring-in-pyh%C3%A4-luosto/",
+     "readAt": "2026-12-04T12:53:21.407Z"
+    },
+    {
+     "about": "offer",
+     "value": "Capturing Auroras photography workshop",
+     "sourceUrl": "https://elamyssuomi.com/en/activity/2-days-1-night-altai-ski-touring-in-pyh%C3%A4-luosto/",
+     "readAt": "2026-12-04T12:53:21.407Z"
+    },
+    {
+     "about": "offer",
+     "value": "A Fisherman's day in Linnansaari National Park, 250 €/ person/ solo rider or 175 €/ person/ when two are sharing the snowmobile.",
+     "sourceUrl": "https://elamyssuomi.com/en/activity/a-fishermans-day-in-linnansaari-national-park/",
+     "readAt": "2026-12-04T12:53:21.407Z"
+    },
+    {
+     "about": "offer",
+     "value": "Rafting Juuma – Jyrävä (3h), 90 € / person",
+     "sourceUrl": "https://elamyssuomi.com/en/activity/river-rafting-through-the-national-park/",
+     "readAt": "2026-12-04T12:53:21.407Z"
+    },
+    {
+     "about": "offer",
+     "value": "Rafting Juuma – Jelestimä (6-7h), 125 €/person",
+     "sourceUrl": "https://elamyssuomi.com/en/activity/river-rafting-through-the-national-park/",
+     "readAt": "2026-12-04T12:53:21.407Z"
+    },
+    {
+     "about": "offer",
+     "value": "Sunset Seal Safari, EUR 79.00",
+     "sourceUrl": "https://elamyssuomi.com/en/activity/sunset-seal-safari/",
+     "readAt": "2026-12-04T12:53:21.407Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Check the calendar for departure times and book your place on this unforgettable sunset adventure!",
+     "sourceUrl": "https://elamyssuomi.com/en/activity/sunset-seal-safari/",
+     "readAt": "2026-12-04T12:53:21.407Z"
+    },
+    {
+     "about": "payment",
+     "value": "Refunds will only be issued to the card used to purchase the tour.",
+     "sourceUrl": "https://elamyssuomi.com/en/activity/2-days-1-night-altai-ski-touring-in-pyh%C3%A4-luosto/",
+     "readAt": "2026-12-04T12:53:21.407Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "Kindly note that 10% of the price of your tour is non-refundable.",
+     "sourceUrl": "https://elamyssuomi.com/en/activity/2-days-1-night-altai-ski-touring-in-pyh%C3%A4-luosto/",
+     "readAt": "2026-12-04T12:53:21.407Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://elamysmatkat.com/favicon.ico",
+     "sourceUrl": "https://elamysmatkat.com/",
+     "readAt": "2026-12-04T12:53:21.407Z"
+    },
+    {
+     "about": "image",
+     "value": "https://elamys-group2.imgix.net/elamysmatkat/Untitled-design-90.png?auto=compress%2Cformat&ixlib=php-3.3.1&s=a47b5937428e54523dc5e78f746e3e29",
+     "sourceUrl": "https://elamysmatkat.com/",
+     "readAt": "2026-12-04T12:53:21.407Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "northern lights tour Luosto"
+  ],
+  "readAt": "2026-12-04T12:53:18.306Z"
+ },
+ "beyondarctic.com": {
+  "door": {
+   "id": "door-beyondarctic-com",
+   "name": "Beyond Arctic",
+   "town": "Rovaniemi",
+   "website": "https://beyondarctic.com",
+   "offers": [
+    {
+     "name": "The Best and Original Northern Lights Experience with Pro Photographer"
+    },
+    {
+     "name": "Authentic Reindeer Farm Experience"
+    },
+    {
+     "name": "Local Husky Experience with Sled Ride and Photographer"
+    },
+    {
+     "name": "Korouoma Frozen Waterfalls Adventure"
+    },
+    {
+     "name": "Private Northern Lights Experience with Pro Photographer"
+    },
+    {
+     "name": "Riisitunturi National Park Adventure"
+    },
+    {
+     "name": "Ice Fishing on a Frozen Lake"
+    },
+    {
+     "name": "Ranua Wildlife Park Photography Tour"
+    },
+    {
+     "name": "Photoshoot in Nature Location"
+    },
+    {
+     "name": "Autumn Husky Experience with Cart Ride and Photographer"
+    },
+    {
+     "name": "Backcountry Skiing Adventure"
+    },
+    {
+     "name": "Family Husky Adventure with 6–10 km Sled Ride"
+    }
+   ],
+   "hours": "1st June – 31st August",
+   "phone": "+358 50 323 1090",
+   "email": "contact@beyondarctic.com",
+   "bookingMethod": "email",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Beyond Arctic",
+     "sourceUrl": "https://beyondarctic.com/",
+     "readAt": "2026-12-04T12:53:21.964Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://beyondarctic.com/",
+     "readAt": "2026-12-04T12:53:21.964Z"
+    },
+    {
+     "about": "hours",
+     "value": "1st June – 31st August",
+     "sourceUrl": "https://beyondarctic.com/tour/arctic-waters-fishing-adventure/",
+     "readAt": "2026-12-04T12:53:21.964Z"
+    },
+    {
+     "about": "area",
+     "value": "Rovaniemi, Levi and Pyhä-Luosto area",
+     "sourceUrl": "https://beyondarctic.com/",
+     "readAt": "2026-12-04T12:53:21.964Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 50 323 1090",
+     "sourceUrl": "https://beyondarctic.com/tour/arctic-waters-fishing-adventure/",
+     "readAt": "2026-12-04T12:53:21.964Z"
+    },
+    {
+     "about": "email",
+     "value": "contact@beyondarctic.com",
+     "sourceUrl": "https://beyondarctic.com/tour/arctic-waters-fishing-adventure/",
+     "readAt": "2026-12-04T12:53:21.964Z"
+    },
+    {
+     "about": "offer",
+     "value": "The Best and Original Northern Lights Experience with Pro Photographer",
+     "sourceUrl": "https://beyondarctic.com/tours/rovaniemi/",
+     "readAt": "2026-12-04T12:53:21.964Z"
+    },
+    {
+     "about": "offer",
+     "value": "Authentic Reindeer Farm Experience",
+     "sourceUrl": "https://beyondarctic.com/tours/rovaniemi/",
+     "readAt": "2026-12-04T12:53:21.964Z"
+    },
+    {
+     "about": "offer",
+     "value": "Local Husky Experience with Sled Ride and Photographer",
+     "sourceUrl": "https://beyondarctic.com/tours/rovaniemi/",
+     "readAt": "2026-12-04T12:53:21.964Z"
+    },
+    {
+     "about": "offer",
+     "value": "Korouoma Frozen Waterfalls Adventure",
+     "sourceUrl": "https://beyondarctic.com/tours/rovaniemi/",
+     "readAt": "2026-12-04T12:53:21.964Z"
+    },
+    {
+     "about": "offer",
+     "value": "Private Northern Lights Experience with Pro Photographer",
+     "sourceUrl": "https://beyondarctic.com/tours/rovaniemi/",
+     "readAt": "2026-12-04T12:53:21.964Z"
+    },
+    {
+     "about": "offer",
+     "value": "Riisitunturi National Park Adventure",
+     "sourceUrl": "https://beyondarctic.com/tours/rovaniemi/",
+     "readAt": "2026-12-04T12:53:21.964Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ice Fishing on a Frozen Lake",
+     "sourceUrl": "https://beyondarctic.com/tours/rovaniemi/",
+     "readAt": "2026-12-04T12:53:21.964Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ranua Wildlife Park Photography Tour",
+     "sourceUrl": "https://beyondarctic.com/tours/rovaniemi/",
+     "readAt": "2026-12-04T12:53:21.964Z"
+    },
+    {
+     "about": "offer",
+     "value": "Photoshoot in Nature Location",
+     "sourceUrl": "https://beyondarctic.com/tours/rovaniemi/",
+     "readAt": "2026-12-04T12:53:21.964Z"
+    },
+    {
+     "about": "offer",
+     "value": "Autumn Husky Experience with Cart Ride and Photographer",
+     "sourceUrl": "https://beyondarctic.com/tours/rovaniemi/",
+     "readAt": "2026-12-04T12:53:21.964Z"
+    },
+    {
+     "about": "offer",
+     "value": "Backcountry Skiing Adventure",
+     "sourceUrl": "https://beyondarctic.com/tours/rovaniemi/",
+     "readAt": "2026-12-04T12:53:21.964Z"
+    },
+    {
+     "about": "offer",
+     "value": "Family Husky Adventure with 6–10 km Sled Ride",
+     "sourceUrl": "https://beyondarctic.com/tours/rovaniemi/",
+     "readAt": "2026-12-04T12:53:21.964Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "email: Request a booking by email at contact@beyondarctic.com or by phone at +358 50 323 1090.",
+     "sourceUrl": "https://beyondarctic.com/tour/arctic-waters-fishing-adventure/",
+     "readAt": "2026-12-04T12:53:21.964Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://beyondarctic.com/favicon.ico",
+     "sourceUrl": "https://beyondarctic.com/",
+     "readAt": "2026-12-04T12:53:21.964Z"
+    },
+    {
+     "about": "image",
+     "value": "https://beyondarctic.com/wp-content/themes/beyond-arctic/assets/img/hero-header-5.jpg",
+     "sourceUrl": "https://beyondarctic.com/",
+     "readAt": "2026-12-04T12:53:21.964Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "husky safari Luosto",
+   "ice fishing snowshoe fatbike tour Luosto"
+  ],
+  "readAt": "2026-12-04T12:53:14.211Z"
+ },
+ "sightseeing.com": {
+  "dropped": "its pages do not mention Luosto or Sodankylä",
+  "foundBy": [
+   "northern lights tour Luosto",
+   "snowmobile safari Luosto"
+  ],
+  "readAt": "2026-12-04T12:53:16.471Z"
+ },
+ "karulodge.fi": {
+  "door": {
+   "id": "door-karulodge-fi",
+   "name": "Karu Lodge Oy",
+   "town": "Luosto",
+   "website": "https://karulodge.fi",
+   "offers": [
+    {
+     "name": "Stay at the Foot of the Fell"
+    },
+    {
+     "name": "Relax in Smoke Sauna Susi"
+    },
+    {
+     "name": "Karu Lodge Experiences"
+    }
+   ],
+   "phone": "+358 40 745 3766",
+   "email": "kaija@karulodge.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Karu Lodge Oy",
+     "sourceUrl": "https://karulodge.fi/",
+     "readAt": "2026-12-04T12:53:23.980Z"
+    },
+    {
+     "about": "town",
+     "value": "Luosto",
+     "sourceUrl": "https://karulodge.fi/",
+     "readAt": "2026-12-04T12:53:23.980Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 745 3766",
+     "sourceUrl": "https://karulodge.fi/",
+     "readAt": "2026-12-04T12:53:23.980Z"
+    },
+    {
+     "about": "email",
+     "value": "kaija@karulodge.fi",
+     "sourceUrl": "https://karulodge.fi/",
+     "readAt": "2026-12-04T12:53:23.980Z"
+    },
+    {
+     "about": "offer",
+     "value": "Stay at the Foot of the Fell",
+     "sourceUrl": "https://karulodge.fi/en/",
+     "readAt": "2026-12-04T12:53:23.980Z"
+    },
+    {
+     "about": "offer",
+     "value": "Relax in Smoke Sauna Susi",
+     "sourceUrl": "https://karulodge.fi/en/",
+     "readAt": "2026-12-04T12:53:23.980Z"
+    },
+    {
+     "about": "offer",
+     "value": "Karu Lodge Experiences",
+     "sourceUrl": "https://karulodge.fi/en/",
+     "readAt": "2026-12-04T12:53:23.980Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Varauksen voi tehdä suoraan Karu Lodge Oy:ltä tai kolmannen osapuolen varaus- tai myyntikanavan, kuten Bókunin, GetYourGuiden tai muun valtuutetun yhteistyökumppanin kautta.",
+     "sourceUrl": "https://karulodge.fi/",
+     "readAt": "2026-12-04T12:53:23.980Z"
+    },
+    {
+     "about": "payment",
+     "value": "Verkkomaksuja voidaan käsitellä Stripen tai muun maksupalveluntarjoajan kautta.",
+     "sourceUrl": "https://karulodge.fi/",
+     "readAt": "2026-12-04T12:53:23.980Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "Jos asiakas peruuttaa majoitusvarauksen myöhemmin kuin 65 vuorokautta ennen majoituksen alkua, peritään koko varauksen hinta.",
+     "sourceUrl": "https://karulodge.fi/sopimus-ja-varausehdot/",
+     "readAt": "2026-12-04T12:53:23.980Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://karulodge.fi/favicon.ico",
+     "sourceUrl": "https://karulodge.fi/",
+     "readAt": "2026-12-04T12:53:23.980Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2020, status active. Business ID 3171496-2",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3171496-2",
+     "readAt": "2026-12-04T12:53:24.087Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "sauna Luosto",
+   "sauna Luosto",
+   "sauna Luosto",
+   "Luosto Sodankylä activities company Lapland"
+  ],
+  "readAt": "2026-12-04T12:53:21.966Z"
+ },
+ "narvi.fi": {
+  "dropped": "its pages do not mention Luosto or Sodankylä",
+  "foundBy": [
+   "sauna Luosto"
+  ],
+  "readAt": "2026-12-04T12:53:21.408Z"
+ },
+ "a.storyblok.com": {
+  "dropped": "its pages do not mention Luosto or Sodankylä",
+  "foundBy": [
+   "ski rental Luosto"
+  ],
+  "readAt": "2026-12-04T12:53:22.934Z"
+ },
+ "laplandhotels.com": {
+  "dropped": "its pages do not mention Luosto or Sodankylä",
+  "foundBy": [
+   "ski rental Luosto",
+   "ski rental Luosto"
+  ],
+  "readAt": "2026-12-04T12:53:24.958Z"
+ },
+ "ounasvaara.fi": {
+  "dropped": "its pages do not mention Luosto or Sodankylä",
+  "foundBy": [
+   "ski rental Luosto"
+  ],
+  "readAt": "2026-12-04T12:53:24.087Z"
+ },
+ "pyha.fi": {
+  "door": {
+   "id": "door-pyha-fi",
+   "name": "Pyhä",
+   "town": "Pyhätunturi",
+   "website": "https://pyha.fi",
+   "offers": [
+    {
+     "name": "Huttuhipun Bingo torstaisin klo 21.00"
+    },
+    {
+     "name": "Lapin kamariorkesterin kynttiläkonsertti In Memoriam",
+     "price": "Alkaen 15.00€"
+    },
+    {
+     "name": "Pyhän itsenäisyyspäivän viikonloppu"
+    },
+    {
+     "name": "Pyhä Free'kend Film Festival"
+    },
+    {
+     "name": "Suonmukka's Northern Lights Taxi",
+     "price": "From 30.00€"
+    },
+    {
+     "name": "70 eur / adult/ person",
+     "price": "70 eur / adult/ person"
+    },
+    {
+     "name": "Children (under 15 years): 30 eur / person",
+     "price": "30 eur / person"
+    },
+    {
+     "name": "Groups (at least 4 people): 60 eur / person",
+     "price": "60 eur / person"
+    },
+    {
+     "name": "2 h",
+     "price": "Alkaen 30.00€"
+    },
+    {
+     "name": "Visit to a reindeer park and a 1 hour reindeer safari",
+     "price": "130 € for an adult"
+    },
+    {
+     "name": "Private Fishing Adventure on Lake Pyhäjärvi (3 h)",
+     "price": "325.00€"
+    },
+    {
+     "name": "Private Float Tube Fishing Experience (3–4 hours)",
+     "price": "299.00€"
+    }
+   ],
+   "hours": "01.09.2026 - 30.04.2027",
+   "phone": "+358 400 542248",
+   "email": "info@pyhasafaris.com",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Pyhä",
+     "sourceUrl": "https://www.pyha.fi/fi",
+     "readAt": "2026-12-04T12:53:28.688Z"
+    },
+    {
+     "about": "town",
+     "value": "Pyhätunturi",
+     "sourceUrl": "https://www.pyha.fi/en/suonmukkas-northern-lights-taxi",
+     "readAt": "2026-12-04T12:53:28.688Z"
+    },
+    {
+     "about": "hours",
+     "value": "01.09.2026 - 30.04.2027",
+     "sourceUrl": "https://www.pyha.fi/en/suonmukkas-northern-lights-taxi",
+     "readAt": "2026-12-04T12:53:28.688Z"
+    },
+    {
+     "about": "area",
+     "value": "Pyhä-Luosto",
+     "sourceUrl": "https://www.pyha.fi/en/suonmukkas-northern-lights-taxi",
+     "readAt": "2026-12-04T12:53:28.688Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 400 542248",
+     "sourceUrl": "https://www.pyha.fi/en/suonmukkas-northern-lights-taxi",
+     "readAt": "2026-12-04T12:53:28.688Z"
+    },
+    {
+     "about": "email",
+     "value": "info@pyhasafaris.com",
+     "sourceUrl": "https://www.pyha.fi/fi/node/1506",
+     "readAt": "2026-12-04T12:53:28.688Z"
+    },
+    {
+     "about": "offer",
+     "value": "Huttuhipun Bingo torstaisin klo 21.00",
+     "sourceUrl": "https://www.pyha.fi/fi",
+     "readAt": "2026-12-04T12:53:28.688Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lapin kamariorkesterin kynttiläkonsertti In Memoriam, Alkaen 15.00€",
+     "sourceUrl": "https://www.pyha.fi/fi",
+     "readAt": "2026-12-04T12:53:28.688Z"
+    },
+    {
+     "about": "offer",
+     "value": "Pyhän itsenäisyyspäivän viikonloppu",
+     "sourceUrl": "https://www.pyha.fi/fi",
+     "readAt": "2026-12-04T12:53:28.688Z"
+    },
+    {
+     "about": "offer",
+     "value": "Pyhä Free'kend Film Festival",
+     "sourceUrl": "https://www.pyha.fi/fi",
+     "readAt": "2026-12-04T12:53:28.688Z"
+    },
+    {
+     "about": "offer",
+     "value": "Suonmukka's Northern Lights Taxi, From 30.00€",
+     "sourceUrl": "https://www.pyha.fi/en/suonmukkas-northern-lights-taxi",
+     "readAt": "2026-12-04T12:53:28.688Z"
+    },
+    {
+     "about": "offer",
+     "value": "70 eur / adult/ person, 70 eur / adult/ person",
+     "sourceUrl": "https://www.pyha.fi/en/suonmukkas-northern-lights-taxi",
+     "readAt": "2026-12-04T12:53:28.688Z"
+    },
+    {
+     "about": "offer",
+     "value": "Children (under 15 years): 30 eur / person, 30 eur / person",
+     "sourceUrl": "https://www.pyha.fi/en/suonmukkas-northern-lights-taxi",
+     "readAt": "2026-12-04T12:53:28.688Z"
+    },
+    {
+     "about": "offer",
+     "value": "Groups (at least 4 people): 60 eur / person, 60 eur / person",
+     "sourceUrl": "https://www.pyha.fi/en/suonmukkas-northern-lights-taxi",
+     "readAt": "2026-12-04T12:53:28.688Z"
+    },
+    {
+     "about": "offer",
+     "value": "2 h, Alkaen 30.00€",
+     "sourceUrl": "https://www.pyha.fi/fi/suonmukan-revontulitaksi",
+     "readAt": "2026-12-04T12:53:28.688Z"
+    },
+    {
+     "about": "offer",
+     "value": "Visit to a reindeer park and a 1 hour reindeer safari, 130 € for an adult",
+     "sourceUrl": "https://www.pyha.fi/fi/node/1506",
+     "readAt": "2026-12-04T12:53:28.688Z"
+    },
+    {
+     "about": "offer",
+     "value": "Private Fishing Adventure on Lake Pyhäjärvi (3 h), 325.00€",
+     "sourceUrl": "https://www.pyha.fi/en/events/private-fishing-adventure-lake-pyhajarvi-3-h",
+     "readAt": "2026-12-04T12:53:28.688Z"
+    },
+    {
+     "about": "offer",
+     "value": "Private Float Tube Fishing Experience (3–4 hours), 299.00€",
+     "sourceUrl": "https://www.pyha.fi/en/events/private-fishing-adventure-lake-pyhajarvi-3-h",
+     "readAt": "2026-12-04T12:53:28.688Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online",
+     "sourceUrl": "https://www.pyha.fi/fi/node/1506",
+     "readAt": "2026-12-04T12:53:28.688Z"
+    },
+    {
+     "about": "payment",
+     "value": "Debit and credit cards are accepted as payment methods. For cash payments, exact change is appreciated.",
+     "sourceUrl": "https://www.pyha.fi/en/suonmukkas-northern-lights-taxi",
+     "readAt": "2026-12-04T12:53:28.688Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://www.pyha.fi/favicon.ico",
+     "sourceUrl": "https://www.pyha.fi/fi",
+     "readAt": "2026-12-04T12:53:28.688Z"
+    },
+    {
+     "about": "image",
+     "value": "https://www.pyha.fi/themes/custom/ski_valley_pyha/logo.png",
+     "sourceUrl": "https://www.pyha.fi/fi",
+     "readAt": "2026-12-04T12:53:28.688Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "ski rental Luosto",
+   "moottorikelkkasafari Luosto"
+  ],
+  "readAt": "2026-12-04T12:53:26.044Z"
+ },
+ "top10adventures.com": {
+  "dropped": "its pages do not mention Luosto or Sodankylä",
+  "foundBy": [
+   "ice fishing snowshoe fatbike tour Luosto"
+  ],
+  "readAt": "2026-12-04T12:53:28.100Z"
+ },
+ "guossi.com": {
+  "dropped": "its pages do not mention Luosto or Sodankylä",
+  "foundBy": [
+   "ice fishing snowshoe fatbike tour Luosto"
+  ],
+  "readAt": "2026-12-04T12:53:27.854Z"
+ },
+ "laplandsafaris.com": {
+  "door": {
+   "id": "door-laplandsafaris-com",
+   "name": "Lapland Safaris",
+   "town": "Rovaniemi",
+   "website": "https://laplandsafaris.com",
+   "offers": [
+    {
+     "name": "Husky and Reindeer tours in Lapland"
+    },
+    {
+     "name": "Northern lights hunting and other arctic experiences in Lapland"
+    },
+    {
+     "name": "Iltaretki Lumikylään (Levi)",
+     "price": "108 €"
+    },
+    {
+     "name": "Illallinen lumikylässä (Levi)",
+     "price": "183 €"
+    },
+    {
+     "name": "Retki lumikylään (Levi)",
+     "price": "102 €"
+    },
+    {
+     "name": "Retki liukulumikengillä (Levi)",
+     "price": "115 €"
+    },
+    {
+     "name": "Pilkkisafari (Levi)",
+     "price": "215 €"
+    },
+    {
+     "name": "Kelkkasafari porotilalle (Levi)",
+     "price": "183 €"
+    },
+    {
+     "name": "Huskysafari 10 km (Levi)",
+     "price": "247 €"
+    },
+    {
+     "name": "Retki porotilalle (Levi)",
+     "price": "159 €"
+    },
+    {
+     "name": "Revontulisafari kelkoilla PE-SU (Levi)",
+     "price": "146 €"
+    },
+    {
+     "name": "Revontuliretki lumikengillä (Levi)",
+     "price": "81 €"
+    }
+   ],
+   "hours": "23.11.2026 - 4.4.2027\n- Toimisto; Ma-Su 8-18 (poikkeus 24.12. klo 8-16)\n- Puhelinlinjat: Ma-Su 8-21 (poikkeus 31.12. klo 8-22)",
+   "phone": "+358 16 33 11 200",
+   "email": "info@laplandsafaris.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lapland Safaris",
+     "sourceUrl": "https://www.laplandsafaris.com/en",
+     "readAt": "2026-12-04T12:53:36.080Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://www.laplandsafaris.com/en",
+     "readAt": "2026-12-04T12:53:36.080Z"
+    },
+    {
+     "about": "hours",
+     "value": "23.11.2026 - 4.4.2027\n- Toimisto; Ma-Su 8-18 (poikkeus 24.12. klo 8-16)\n- Puhelinlinjat: Ma-Su 8-21 (poikkeus 31.12. klo 8-22)",
+     "sourceUrl": "https://www.laplandsafaris.com/fi/about-us/contact-us",
+     "readAt": "2026-12-04T12:53:36.080Z"
+    },
+    {
+     "about": "area",
+     "value": "Rovaniemi, Levi, Ylläs, Luosto and Saariselkä",
+     "sourceUrl": "https://www.laplandsafaris.com/en",
+     "readAt": "2026-12-04T12:53:36.080Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 16 33 11 200",
+     "sourceUrl": "https://www.laplandsafaris.com/fi/about-us/contact-us",
+     "readAt": "2026-12-04T12:53:36.080Z"
+    },
+    {
+     "about": "email",
+     "value": "info@laplandsafaris.fi",
+     "sourceUrl": "https://www.laplandsafaris.com/fi/about-us/contact-us",
+     "readAt": "2026-12-04T12:53:36.080Z"
+    },
+    {
+     "about": "offer",
+     "value": "Husky and Reindeer tours in Lapland",
+     "sourceUrl": "https://www.laplandsafaris.com/en",
+     "readAt": "2026-12-04T12:53:36.080Z"
+    },
+    {
+     "about": "offer",
+     "value": "Northern lights hunting and other arctic experiences in Lapland",
+     "sourceUrl": "https://www.laplandsafaris.com/en",
+     "readAt": "2026-12-04T12:53:36.080Z"
+    },
+    {
+     "about": "offer",
+     "value": "Iltaretki Lumikylään (Levi), 108 €",
+     "sourceUrl": "https://www.laplandsafaris.com/fi/activity-search/levi?start-date=2026-12-03&end-date=2026-12-31",
+     "readAt": "2026-12-04T12:53:36.080Z"
+    },
+    {
+     "about": "offer",
+     "value": "Illallinen lumikylässä (Levi), 183 €",
+     "sourceUrl": "https://www.laplandsafaris.com/fi/activity-search/levi?start-date=2026-12-03&end-date=2026-12-31",
+     "readAt": "2026-12-04T12:53:36.080Z"
+    },
+    {
+     "about": "offer",
+     "value": "Retki lumikylään (Levi), 102 €",
+     "sourceUrl": "https://www.laplandsafaris.com/fi/activity-search/levi?start-date=2026-12-03&end-date=2026-12-31",
+     "readAt": "2026-12-04T12:53:36.080Z"
+    },
+    {
+     "about": "offer",
+     "value": "Retki liukulumikengillä (Levi), 115 €",
+     "sourceUrl": "https://www.laplandsafaris.com/fi/activity-search/levi?start-date=2026-12-03&end-date=2026-12-31",
+     "readAt": "2026-12-04T12:53:36.080Z"
+    },
+    {
+     "about": "offer",
+     "value": "Pilkkisafari (Levi), 215 €",
+     "sourceUrl": "https://www.laplandsafaris.com/fi/activity-search/levi?start-date=2026-12-03&end-date=2026-12-31",
+     "readAt": "2026-12-04T12:53:36.080Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kelkkasafari porotilalle (Levi), 183 €",
+     "sourceUrl": "https://www.laplandsafaris.com/fi/activity-search/levi?start-date=2026-12-03&end-date=2026-12-31",
+     "readAt": "2026-12-04T12:53:36.080Z"
+    },
+    {
+     "about": "offer",
+     "value": "Huskysafari 10 km (Levi), 247 €",
+     "sourceUrl": "https://www.laplandsafaris.com/fi/activity-search/levi?start-date=2026-12-03&end-date=2026-12-31",
+     "readAt": "2026-12-04T12:53:36.080Z"
+    },
+    {
+     "about": "offer",
+     "value": "Retki porotilalle (Levi), 159 €",
+     "sourceUrl": "https://www.laplandsafaris.com/fi/activity-search/levi?start-date=2026-12-03&end-date=2026-12-31",
+     "readAt": "2026-12-04T12:53:36.080Z"
+    },
+    {
+     "about": "offer",
+     "value": "Revontulisafari kelkoilla PE-SU (Levi), 146 €",
+     "sourceUrl": "https://www.laplandsafaris.com/fi/activity-search/levi?start-date=2026-12-03&end-date=2026-12-31",
+     "readAt": "2026-12-04T12:53:36.080Z"
+    },
+    {
+     "about": "offer",
+     "value": "Revontuliretki lumikengillä (Levi), 81 €",
+     "sourceUrl": "https://www.laplandsafaris.com/fi/activity-search/levi?start-date=2026-12-03&end-date=2026-12-31",
+     "readAt": "2026-12-04T12:53:36.080Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online",
+     "sourceUrl": "https://www.laplandsafaris.com/en/terms-and-conditions/booking-terms",
+     "readAt": "2026-12-04T12:53:36.080Z"
+    },
+    {
+     "about": "payment",
+     "value": "Payment options will be presented in our webstore, or in case of reservations made on the spot, during the booking process.",
+     "sourceUrl": "https://www.laplandsafaris.com/en/terms-and-conditions/booking-terms",
+     "readAt": "2026-12-04T12:53:36.080Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "- 72 hours or more before the excursion departure: cancellation fee 25,00 eur\n- 71 hours or less before the excursion departure or no show: 100% of the value of the Order Confirmation",
+     "sourceUrl": "https://www.laplandsafaris.com/en/terms-and-conditions/booking-terms",
+     "readAt": "2026-12-04T12:53:36.080Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://www.laplandsafaris.com/favicon.ico",
+     "sourceUrl": "https://www.laplandsafaris.com/en",
+     "readAt": "2026-12-04T12:53:36.080Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2010, status active. Business ID 2320997-4",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2320997-4",
+     "readAt": "2026-12-04T12:53:36.243Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "ice fishing snowshoe fatbike tour Luosto",
+   "Luosto Sodankylä activities company Lapland"
+  ],
+  "readAt": "2026-12-04T12:53:28.689Z"
+ },
+ "flf.fi": {
+  "dropped": "its pages do not mention Luosto or Sodankylä",
+  "foundBy": [
+   "taxi airport transfer Luosto",
+   "taxi airport transfer Luosto"
+  ],
+  "readAt": "2026-12-04T12:53:33.906Z"
+ },
+ "laplandstory.com": {
+  "dropped": "its pages do not mention Luosto or Sodankylä",
+  "foundBy": [
+   "taxi airport transfer Luosto"
+  ],
+  "readAt": "2026-12-04T12:53:37.082Z"
+ },
+ "nordveillapland.com": {
+  "door": {
+   "id": "door-nordveillapland-com",
+   "name": "Nordveil",
+   "town": "Kemijärvi",
+   "website": "https://nordveillapland.com",
+   "offers": [
+    {
+     "name": "Lentokenttäkuljetus"
+    },
+    {
+     "name": "Taivaan tulet ja tähtitaivas"
+    },
+    {
+     "name": "Yksityinen päiväretki"
+    },
+    {
+     "name": "yksityisiä lentokenttäkuljetuksia"
+    },
+    {
+     "name": "päiväretkiä"
+    },
+    {
+     "name": "muita elämyksiä"
+    },
+    {
+     "name": "private airport transfers"
+    },
+    {
+     "name": "day trips"
+    },
+    {
+     "name": "other experiences"
+    },
+    {
+     "name": "Rovaniemi Airport – Pyhä",
+     "price": "€295"
+    },
+    {
+     "name": "Rovaniemi Airport – Luosto",
+     "price": "€295"
+    },
+    {
+     "name": "Rovaniemi Airport – Suomutunturi",
+     "price": "€320"
+    }
+   ],
+   "phone": "+358 400 153 209",
+   "email": "sales@nordveillapland.com",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Nordveil",
+     "sourceUrl": "https://nordveillapland.com/",
+     "readAt": "2026-12-04T12:53:41.022Z"
+    },
+    {
+     "about": "town",
+     "value": "Kemijärvi",
+     "sourceUrl": "https://nordveillapland.com/en/transport-and-experiences/",
+     "readAt": "2026-12-04T12:53:41.022Z"
+    },
+    {
+     "about": "area",
+     "value": "Itä-Lapissa",
+     "sourceUrl": "https://nordveillapland.com/",
+     "readAt": "2026-12-04T12:53:41.022Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 400 153 209",
+     "sourceUrl": "https://nordveillapland.com/yhteystiedot/",
+     "readAt": "2026-12-04T12:53:41.022Z"
+    },
+    {
+     "about": "email",
+     "value": "sales@nordveillapland.com",
+     "sourceUrl": "https://nordveillapland.com/yhteystiedot/",
+     "readAt": "2026-12-04T12:53:41.022Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lentokenttäkuljetus",
+     "sourceUrl": "https://nordveillapland.com/",
+     "readAt": "2026-12-04T12:53:41.022Z"
+    },
+    {
+     "about": "offer",
+     "value": "Taivaan tulet ja tähtitaivas",
+     "sourceUrl": "https://nordveillapland.com/",
+     "readAt": "2026-12-04T12:53:41.022Z"
+    },
+    {
+     "about": "offer",
+     "value": "Yksityinen päiväretki",
+     "sourceUrl": "https://nordveillapland.com/",
+     "readAt": "2026-12-04T12:53:41.022Z"
+    },
+    {
+     "about": "offer",
+     "value": "yksityisiä lentokenttäkuljetuksia",
+     "sourceUrl": "https://nordveillapland.com/yhteystiedot/",
+     "readAt": "2026-12-04T12:53:41.022Z"
+    },
+    {
+     "about": "offer",
+     "value": "päiväretkiä",
+     "sourceUrl": "https://nordveillapland.com/yhteystiedot/",
+     "readAt": "2026-12-04T12:53:41.022Z"
+    },
+    {
+     "about": "offer",
+     "value": "muita elämyksiä",
+     "sourceUrl": "https://nordveillapland.com/yhteystiedot/",
+     "readAt": "2026-12-04T12:53:41.022Z"
+    },
+    {
+     "about": "offer",
+     "value": "private airport transfers",
+     "sourceUrl": "https://nordveillapland.com/en/contact-us/",
+     "readAt": "2026-12-04T12:53:41.022Z"
+    },
+    {
+     "about": "offer",
+     "value": "day trips",
+     "sourceUrl": "https://nordveillapland.com/en/contact-us/",
+     "readAt": "2026-12-04T12:53:41.022Z"
+    },
+    {
+     "about": "offer",
+     "value": "other experiences",
+     "sourceUrl": "https://nordveillapland.com/en/contact-us/",
+     "readAt": "2026-12-04T12:53:41.022Z"
+    },
+    {
+     "about": "offer",
+     "value": "Rovaniemi Airport – Pyhä, €295",
+     "sourceUrl": "https://nordveillapland.com/en/transport-and-experiences/",
+     "readAt": "2026-12-04T12:53:41.022Z"
+    },
+    {
+     "about": "offer",
+     "value": "Rovaniemi Airport – Luosto, €295",
+     "sourceUrl": "https://nordveillapland.com/en/transport-and-experiences/",
+     "readAt": "2026-12-04T12:53:41.022Z"
+    },
+    {
+     "about": "offer",
+     "value": "Rovaniemi Airport – Suomutunturi, €320",
+     "sourceUrl": "https://nordveillapland.com/en/transport-and-experiences/",
+     "readAt": "2026-12-04T12:53:41.022Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Ajanvaraus",
+     "sourceUrl": "https://nordveillapland.com/yhteystiedot/",
+     "readAt": "2026-12-04T12:53:41.022Z"
+    },
+    {
+     "about": "payment",
+     "value": "No advance payment is required at the time of booking, but cancellation fees may apply (see Section 6).",
+     "sourceUrl": "https://nordveillapland.com/en/booking-and-cancellation/",
+     "readAt": "2026-12-04T12:53:41.022Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "Cancellations must be submitted in writing as early as possible via email to sales@nordveillapland.com.",
+     "sourceUrl": "https://nordveillapland.com/en/booking-and-cancellation/",
+     "readAt": "2026-12-04T12:53:41.022Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://nordveillapland.com/favicon.ico",
+     "sourceUrl": "https://nordveillapland.com/",
+     "readAt": "2026-12-04T12:53:41.022Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2023, status active. Business ID 3362893-7",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3362893-7",
+     "readAt": "2026-12-04T12:53:41.102Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "taxi airport transfer Luosto"
+  ],
+  "readAt": "2026-12-04T12:53:36.244Z"
+ },
+ "hoteltaxi.com": {
+  "dropped": "its pages do not mention Luosto or Sodankylä",
+  "foundBy": [
+   "taxi airport transfer Luosto"
+  ],
+  "readAt": "2026-12-04T12:53:40.283Z"
+ },
+ "welcomepickups.com": {
+  "dropped": "its pages do not mention Luosto or Sodankylä",
+  "foundBy": [
+   "taxi airport transfer Luosto"
+  ],
+  "readAt": "2026-12-04T12:53:34.764Z"
+ },
+ "etaxi.one": {
+  "dropped": "its pages do not mention Luosto or Sodankylä",
+  "foundBy": [
+   "taxi airport transfer Luosto"
+  ],
+  "readAt": "2026-12-04T12:53:41.103Z"
+ },
+ "igloohotels.com": {
+  "dropped": "its pages do not mention Luosto or Sodankylä",
+  "foundBy": [
+   "glass igloo cabins accommodation Luosto"
+  ],
+  "readAt": "2026-12-04T12:53:42.572Z"
+ },
+ "online.santashotels.fi": {
+  "dropped": "its pages do not mention Luosto or Sodankylä",
+  "foundBy": [
+   "glass igloo cabins accommodation Luosto"
+  ],
+  "readAt": "2026-12-04T12:53:42.202Z"
+ },
+ "santashotels.fi": {
+  "dropped": "its pages do not mention Luosto or Sodankylä",
+  "foundBy": [
+   "glass igloo cabins accommodation Luosto",
+   "glass igloo cabins accommodation Luosto"
+  ],
+  "readAt": "2026-12-04T12:53:43.660Z"
+ },
+ "glass-igloos.com": {
+  "dropped": "its pages do not mention Luosto or Sodankylä",
+  "foundBy": [
+   "glass igloo cabins accommodation Luosto"
+  ],
+  "readAt": "2026-12-04T12:53:45.721Z"
+ },
+ "alacartelapland.com": {
+  "dropped": "no phone or email on its pages",
+  "foundBy": [
+   "Luosto Sodankylä activities company Lapland"
+  ],
+  "readAt": "2026-12-04T12:53:48.614Z"
+ },
+ "o-nord.com": {
+  "dropped": "its pages do not mention Luosto or Sodankylä",
+  "foundBy": [
+   "glass igloo cabins accommodation Luosto"
+  ],
+  "readAt": "2026-12-04T12:53:44.370Z"
+ },
+ "arcticriverresort.fi": {
+  "dropped": "its pages do not mention Luosto or Sodankylä",
+  "foundBy": [
+   "moottorikelkkasafari Luosto"
+  ],
+  "readAt": "2026-12-04T12:53:48.046Z"
+ },
+ "woikoskifeeling.fi": {
+  "dropped": "its pages do not mention Luosto or Sodankylä",
+  "foundBy": [
+   "majoitus mökit Luosto"
+  ],
+  "readAt": "2026-12-04T12:53:51.736Z"
+ },
+ "experiences.classictic.com": {
+  "dropped": "its pages do not mention Luosto or Sodankylä",
+  "foundBy": [
+   "Luosto Sodankylä activities company Lapland"
+  ],
+  "readAt": "2026-12-04T12:53:51.370Z"
+ },
+ "laplandway.com": {
+  "door": {
+   "id": "door-laplandway-com",
+   "name": "Laplandway",
+   "town": "Luosto",
+   "website": "https://laplandway.com",
+   "offers": [
+    {
+     "name": "Mökit ja huoneistot",
+     "price": "55€/vrk"
+    },
+    {
+     "name": "Aarnikelo – 12 henkilön kelolaatua Luostolla"
+    },
+    {
+     "name": "Ruska Lodge – 8 henkilön kelomökki Luostolla"
+    },
+    {
+     "name": "Arctic Lodge – Eksklusiivinen kokonaisuus 20 henkilölle"
+    },
+    {
+     "name": "Lumikuru – 10 henkilön huvila Ylläksellä"
+    },
+    {
+     "name": "Lumikelo & Viimakelo – Laadukasta kelotunnelmaa Luostolla (5 hlö)",
+     "price": "80€\n/yö"
+    },
+    {
+     "name": "Halla Lodge – Upea kelohuoneisto Suomulla (4–5 hlö)",
+     "price": "80€\n/yö"
+    },
+    {
+     "name": "Kuurakelo & Hankikelo – Helppoa kelotunnelmaa Luostolla (4 hlö)",
+     "price": "65€\n/yö"
+    },
+    {
+     "name": "Korpikelo & Naavakelo – Kodikas kelomaja Luostolla (4 hlö)",
+     "price": "55€\n/yö"
+    },
+    {
+     "name": "Saariselän huoneistot (2–6 hlö)",
+     "price": "50€\n/yö"
+    },
+    {
+     "name": "Ylläksen huoneistot, Helukka (4–5 hlö)",
+     "price": "60€\n/yö"
+    },
+    {
+     "name": "Suomun Kuiske – Huoneisto Suomulla (5 hlö)",
+     "price": "60€\n/yö"
+    }
+   ],
+   "phone": "+35850 917 9686",
+   "email": "info@laplandway.com",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Laplandway",
+     "sourceUrl": "https://laplandway.com/",
+     "readAt": "2026-12-04T12:53:55.654Z"
+    },
+    {
+     "about": "town",
+     "value": "Luosto",
+     "sourceUrl": "https://laplandway.com/kokousmokki-lapissa/",
+     "readAt": "2026-12-04T12:53:55.654Z"
+    },
+    {
+     "about": "area",
+     "value": "Ylläs, Luosto, Suomu, Saariselkä",
+     "sourceUrl": "https://laplandway.com/",
+     "readAt": "2026-12-04T12:53:55.654Z"
+    },
+    {
+     "about": "phone",
+     "value": "+35850 917 9686",
+     "sourceUrl": "https://laplandway.com/wp-content/uploads/2023/08/laplandway_varausehdot3.pdf",
+     "readAt": "2026-12-04T12:53:55.654Z"
+    },
+    {
+     "about": "email",
+     "value": "info@laplandway.com",
+     "sourceUrl": "https://laplandway.com/usein-kysytyt-kysymykset/",
+     "readAt": "2026-12-04T12:53:55.654Z"
+    },
+    {
+     "about": "offer",
+     "value": "Mökit ja huoneistot, 55€/vrk",
+     "sourceUrl": "https://laplandway.com/",
+     "readAt": "2026-12-04T12:53:55.654Z"
+    },
+    {
+     "about": "offer",
+     "value": "Aarnikelo – 12 henkilön kelolaatua Luostolla",
+     "sourceUrl": "https://laplandway.com/",
+     "readAt": "2026-12-04T12:53:55.654Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ruska Lodge – 8 henkilön kelomökki Luostolla",
+     "sourceUrl": "https://laplandway.com/",
+     "readAt": "2026-12-04T12:53:55.654Z"
+    },
+    {
+     "about": "offer",
+     "value": "Arctic Lodge – Eksklusiivinen kokonaisuus 20 henkilölle",
+     "sourceUrl": "https://laplandway.com/",
+     "readAt": "2026-12-04T12:53:55.654Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lumikuru – 10 henkilön huvila Ylläksellä",
+     "sourceUrl": "https://laplandway.com/",
+     "readAt": "2026-12-04T12:53:55.654Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lumikelo & Viimakelo – Laadukasta kelotunnelmaa Luostolla (5 hlö), 80€\n/yö",
+     "sourceUrl": "https://laplandway.com/",
+     "readAt": "2026-12-04T12:53:55.654Z"
+    },
+    {
+     "about": "offer",
+     "value": "Halla Lodge – Upea kelohuoneisto Suomulla (4–5 hlö), 80€\n/yö",
+     "sourceUrl": "https://laplandway.com/",
+     "readAt": "2026-12-04T12:53:55.654Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kuurakelo & Hankikelo – Helppoa kelotunnelmaa Luostolla (4 hlö), 65€\n/yö",
+     "sourceUrl": "https://laplandway.com/",
+     "readAt": "2026-12-04T12:53:55.654Z"
+    },
+    {
+     "about": "offer",
+     "value": "Korpikelo & Naavakelo – Kodikas kelomaja Luostolla (4 hlö), 55€\n/yö",
+     "sourceUrl": "https://laplandway.com/",
+     "readAt": "2026-12-04T12:53:55.654Z"
+    },
+    {
+     "about": "offer",
+     "value": "Saariselän huoneistot (2–6 hlö), 50€\n/yö",
+     "sourceUrl": "https://laplandway.com/",
+     "readAt": "2026-12-04T12:53:55.654Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ylläksen huoneistot, Helukka (4–5 hlö), 60€\n/yö",
+     "sourceUrl": "https://laplandway.com/",
+     "readAt": "2026-12-04T12:53:55.654Z"
+    },
+    {
+     "about": "offer",
+     "value": "Suomun Kuiske – Huoneisto Suomulla (5 hlö), 60€\n/yö",
+     "sourceUrl": "https://laplandway.com/",
+     "readAt": "2026-12-04T12:53:55.654Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online",
+     "sourceUrl": "https://laplandway.com/",
+     "readAt": "2026-12-04T12:53:55.654Z"
+    },
+    {
+     "about": "payment",
+     "value": "Varausta tehdessään asiakas suorittaa joko koko vuokramaksun kerralla verkkomaksuna tai jos varauksen alkuun on aikaa yli 30 vuorokautta, on mahdollista maksaa 30% ennakkomaksu varauksen yhteydessä ja loppuosa tulee maksettavaksi viimeistään 30 vuorokautta ennen vuokrausajan alkua.",
+     "sourceUrl": "https://laplandway.com/wp-content/uploads/2023/08/laplandway_varausehdot3.pdf",
+     "readAt": "2026-12-04T12:53:55.654Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "Mikäli asiakas haluaa peruuttaa varauksen, tulee siitä ilmoittaa välittömästi sähköpostitse (info@laplandway.com) tai puhelimitse (+35850 917 9686).",
+     "sourceUrl": "https://laplandway.com/wp-content/uploads/2023/08/laplandway_varausehdot3.pdf",
+     "readAt": "2026-12-04T12:53:55.654Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://laplandway.com/favicon.ico",
+     "sourceUrl": "https://laplandway.com/",
+     "readAt": "2026-12-04T12:53:55.654Z"
+    },
+    {
+     "about": "image",
+     "value": "https://laplandway.com/wp-content/uploads/2025/02/laplandway-logo.png",
+     "sourceUrl": "https://laplandway.com/",
+     "readAt": "2026-12-04T12:53:55.654Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "Luosto Sodankylä activities company Lapland"
+  ],
+  "readAt": "2026-12-04T12:53:50.999Z"
+ },
+ "lepopirtit.fi": {
+  "dropped": "no phone or email on its pages",
+  "foundBy": [
+   "majoitus mökit Luosto"
+  ],
+  "readAt": "2026-12-04T12:53:55.655Z"
+ },
+ "pyhahippu.fi": {
+  "dropped": "its pages do not mention Luosto or Sodankylä",
+  "foundBy": [
+   "majoitus mökit Luosto",
+   "majoitus mökit Luosto"
+  ],
+  "readAt": "2026-12-04T12:53:55.533Z"
+ },
+ "kaarimatkat.fi": {
+  "door": {
+   "id": "door-kaarimatkat-fi",
+   "name": "Kaari-Matkat Oy",
+   "town": "Pori",
+   "website": "https://kaarimatkat.fi",
+   "offers": [
+    {
+     "name": "Syyskuun hinta puolihoidolla + Eckerö Buffee meno- ja paluumatkalla",
+     "price": "690 €"
+    },
+    {
+     "name": "Lokakuun hinta puolihoidolla + Eckerö Buffee meno- ja paluumatkalla",
+     "price": "640 €"
+    },
+    {
+     "name": "Marraskuun hinta puolihoidolla + Eckerö Buffee meno- ja paluumatkalla",
+     "price": "620 €"
+    },
+    {
+     "name": "Liinavaatteita ja pyyhkeitä",
+     "price": "20 € / setti"
+    },
+    {
+     "name": "16 - 60 paikkaisia"
+    }
+   ],
+   "hours": "Ma- Pe klo 09:00 -16:30, La ja Su suljettu",
+   "phone": "0400 599 309",
+   "email": "myynti@kaarimatkat.fi",
+   "bookingMethod": "phone",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kaari-Matkat Oy",
+     "sourceUrl": "https://kaarimatkat.fi/",
+     "readAt": "2026-12-04T12:54:00.380Z"
+    },
+    {
+     "about": "town",
+     "value": "Pori",
+     "sourceUrl": "https://kaarimatkat.fi/yhteystiedot-myynti-ostolaskut",
+     "readAt": "2026-12-04T12:54:00.380Z"
+    },
+    {
+     "about": "hours",
+     "value": "Ma- Pe klo 09:00 -16:30, La ja Su suljettu",
+     "sourceUrl": "https://kaarimatkat.fi/vuokrataan-mokki-luostolla",
+     "readAt": "2026-12-04T12:54:00.380Z"
+    },
+    {
+     "about": "area",
+     "value": "Luosto",
+     "sourceUrl": "https://kaarimatkat.fi/vuokrataan-mokki-luostolla",
+     "readAt": "2026-12-04T12:54:00.380Z"
+    },
+    {
+     "about": "phone",
+     "value": "0400 599 309",
+     "sourceUrl": "https://kaarimatkat.fi/",
+     "readAt": "2026-12-04T12:54:00.380Z"
+    },
+    {
+     "about": "email",
+     "value": "myynti@kaarimatkat.fi",
+     "sourceUrl": "https://kaarimatkat.fi/",
+     "readAt": "2026-12-04T12:54:00.380Z"
+    },
+    {
+     "about": "offer",
+     "value": "Syyskuun hinta puolihoidolla + Eckerö Buffee meno- ja paluumatkalla, 690 €",
+     "sourceUrl": "https://kaarimatkat.fi/matkat/kylpylaloma-virossa/parnun-kylpylamatkat",
+     "readAt": "2026-12-04T12:54:00.380Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lokakuun hinta puolihoidolla + Eckerö Buffee meno- ja paluumatkalla, 640 €",
+     "sourceUrl": "https://kaarimatkat.fi/matkat/kylpylaloma-virossa/parnun-kylpylamatkat",
+     "readAt": "2026-12-04T12:54:00.380Z"
+    },
+    {
+     "about": "offer",
+     "value": "Marraskuun hinta puolihoidolla + Eckerö Buffee meno- ja paluumatkalla, 620 €",
+     "sourceUrl": "https://kaarimatkat.fi/matkat/kylpylaloma-virossa/parnun-kylpylamatkat",
+     "readAt": "2026-12-04T12:54:00.380Z"
+    },
+    {
+     "about": "offer",
+     "value": "Liinavaatteita ja pyyhkeitä, 20 € / setti",
+     "sourceUrl": "https://kaarimatkat.fi/vuokrataan-mokki-luostolla",
+     "readAt": "2026-12-04T12:54:00.380Z"
+    },
+    {
+     "about": "offer",
+     "value": "16 - 60 paikkaisia",
+     "sourceUrl": "https://kaarimatkat.fi/tilausajo",
+     "readAt": "2026-12-04T12:54:00.380Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "phone: Meiltä voitte varata matkan joko soittamalla numeroon 0400 599 309, laittamalla sähköpostia myynti@kaarimatkat.fi taikka lähettämällä tekstiviestin numeroon 0400 599 309.",
+     "sourceUrl": "https://kaarimatkat.fi/",
+     "readAt": "2026-12-04T12:54:00.380Z"
+    },
+    {
+     "about": "payment",
+     "value": "voit maksaa kylpylämatkasi saavuttuamme Pärnuun.",
+     "sourceUrl": "https://kaarimatkat.fi/",
+     "readAt": "2026-12-04T12:54:00.380Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "mikäli asiakas peruuttaa matkansa, laskutamme valmismatka ehtojen mukaiset kulut asiakkaalta.",
+     "sourceUrl": "https://kaarimatkat.fi/",
+     "readAt": "2026-12-04T12:54:00.380Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://kaarimatkat.fi/favicon.ico",
+     "sourceUrl": "https://kaarimatkat.fi/",
+     "readAt": "2026-12-04T12:54:00.380Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 1998, status active. Business ID 1464490-7",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1464490-7",
+     "readAt": "2026-12-04T12:54:00.458Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "majoitus mökit Luosto"
+  ],
+  "readAt": "2026-12-04T12:53:57.562Z"
+ },
+ "welcome.comein.fi": {
+  "dropped": "its pages do not mention Luosto or Sodankylä",
+  "foundBy": [
+   "majoitus mökit Luosto"
+  ],
+  "readAt": "2026-12-04T12:53:56.941Z"
+ },
+ "nettimokki.com": {
+  "door": {
+   "id": "door-nettimokki-com",
+   "name": "Nettimökki",
+   "town": "LUOSTO",
+   "website": "https://nettimokki.com",
+   "offers": [
+    {
+     "name": "Luksusmökit ja huvilat"
+    },
+    {
+     "name": "Mökit hiihtokeskuksissa"
+    },
+    {
+     "name": "Mökit meren rannalla"
+    },
+    {
+     "name": "Mökit järven rannalla"
+    },
+    {
+     "name": "Mökit porealtaalla, paljulla tai uima-altaalla"
+    },
+    {
+     "name": "Saunamökit"
+    },
+    {
+     "name": "Perheystävälliset mökit"
+    },
+    {
+     "name": "Lemmikkiystävälliset mökit – Mökit koiran tai kissan kanssa"
+    },
+    {
+     "name": "Toukokuu – Kesäkuun alku",
+     "price": "350 €/vko, 50 €/vrk"
+    },
+    {
+     "name": "Elokuvafestivaalit 10.-14.6.",
+     "price": "80 €/vrk, minimi 3 vrk"
+    },
+    {
+     "name": "Kesäkuun loppu - Elokuu",
+     "price": "60€/vrk, minimi 2vrk"
+    },
+    {
+     "name": "Ruskaviikot (viikot 37–38)",
+     "price": "420 €/vko tai 60 €/vrk"
+    }
+   ],
+   "hours": "During the summer season only weekly rental (Mon 12 — Sun 4 pm).",
+   "phone": "050 917 9686",
+   "email": "muotiaistenlomamokit@gmail.com",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Nettimökki",
+     "sourceUrl": "https://www.nettimokki.com/",
+     "readAt": "2026-12-04T12:54:10.494Z"
+    },
+    {
+     "about": "town",
+     "value": "LUOSTO",
+     "sourceUrl": "https://www.nettimokki.com/luosto/laplandway-naavakelo-mokki-4-henkilolle/59858/",
+     "readAt": "2026-12-04T12:54:10.494Z"
+    },
+    {
+     "about": "hours",
+     "value": "During the summer season only weekly rental (Mon 12 — Sun 4 pm).",
+     "sourceUrl": "https://www.nettimokki.com/en/karhe/villa-karhentimantti/52269/",
+     "readAt": "2026-12-04T12:54:10.494Z"
+    },
+    {
+     "about": "area",
+     "value": "Suomen",
+     "sourceUrl": "https://www.nettimokki.com/",
+     "readAt": "2026-12-04T12:54:10.494Z"
+    },
+    {
+     "about": "phone",
+     "value": "050 917 9686",
+     "sourceUrl": "https://www.nettimokki.com/luosto/laplandway-naavakelo-mokki-4-henkilolle/59858/",
+     "readAt": "2026-12-04T12:54:10.494Z"
+    },
+    {
+     "about": "email",
+     "value": "muotiaistenlomamokit@gmail.com",
+     "sourceUrl": "https://www.nettimokki.com/en/karhe/villa-karhentimantti/52269/",
+     "readAt": "2026-12-04T12:54:10.494Z"
+    },
+    {
+     "about": "offer",
+     "value": "Luksusmökit ja huvilat",
+     "sourceUrl": "https://www.nettimokki.com/",
+     "readAt": "2026-12-04T12:54:10.494Z"
+    },
+    {
+     "about": "offer",
+     "value": "Mökit hiihtokeskuksissa",
+     "sourceUrl": "https://www.nettimokki.com/",
+     "readAt": "2026-12-04T12:54:10.494Z"
+    },
+    {
+     "about": "offer",
+     "value": "Mökit meren rannalla",
+     "sourceUrl": "https://www.nettimokki.com/",
+     "readAt": "2026-12-04T12:54:10.494Z"
+    },
+    {
+     "about": "offer",
+     "value": "Mökit järven rannalla",
+     "sourceUrl": "https://www.nettimokki.com/",
+     "readAt": "2026-12-04T12:54:10.494Z"
+    },
+    {
+     "about": "offer",
+     "value": "Mökit porealtaalla, paljulla tai uima-altaalla",
+     "sourceUrl": "https://www.nettimokki.com/",
+     "readAt": "2026-12-04T12:54:10.494Z"
+    },
+    {
+     "about": "offer",
+     "value": "Saunamökit",
+     "sourceUrl": "https://www.nettimokki.com/",
+     "readAt": "2026-12-04T12:54:10.494Z"
+    },
+    {
+     "about": "offer",
+     "value": "Perheystävälliset mökit",
+     "sourceUrl": "https://www.nettimokki.com/",
+     "readAt": "2026-12-04T12:54:10.494Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lemmikkiystävälliset mökit – Mökit koiran tai kissan kanssa",
+     "sourceUrl": "https://www.nettimokki.com/",
+     "readAt": "2026-12-04T12:54:10.494Z"
+    },
+    {
+     "about": "offer",
+     "value": "Toukokuu – Kesäkuun alku, 350 €/vko, 50 €/vrk",
+     "sourceUrl": "https://www.nettimokki.com/luosto/laplandway-naavakelo-mokki-4-henkilolle/59858/",
+     "readAt": "2026-12-04T12:54:10.494Z"
+    },
+    {
+     "about": "offer",
+     "value": "Elokuvafestivaalit 10.-14.6., 80 €/vrk, minimi 3 vrk",
+     "sourceUrl": "https://www.nettimokki.com/luosto/laplandway-naavakelo-mokki-4-henkilolle/59858/",
+     "readAt": "2026-12-04T12:54:10.494Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kesäkuun loppu - Elokuu, 60€/vrk, minimi 2vrk",
+     "sourceUrl": "https://www.nettimokki.com/luosto/laplandway-naavakelo-mokki-4-henkilolle/59858/",
+     "readAt": "2026-12-04T12:54:10.494Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ruskaviikot (viikot 37–38), 420 €/vko tai 60 €/vrk",
+     "sourceUrl": "https://www.nettimokki.com/luosto/laplandway-naavakelo-mokki-4-henkilolle/59858/",
+     "readAt": "2026-12-04T12:54:10.494Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Varaa lomasi helposti suoraan verkkosivuiltamme:👉 Naavakelo – Laplandway",
+     "sourceUrl": "https://www.nettimokki.com/luosto/laplandway-naavakelo-mokki-4-henkilolle/59858/",
+     "readAt": "2026-12-04T12:54:10.494Z"
+    },
+    {
+     "about": "payment",
+     "value": "Varausmaksu on 30 % kokonaissummasta ja maksetaan varauksen yhteydessä. Loppuosa 70 % maksetaan viimeistään 30 päivää ennen saapumista.",
+     "sourceUrl": "https://www.nettimokki.com/luosto/laplandway-naavakelo-mokki-4-henkilolle/59858/",
+     "readAt": "2026-12-04T12:54:10.494Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "Tarkemmat varausehdot ja peruutusehdot saa viestikentän kautta, tai e-maililla.",
+     "sourceUrl": "https://www.nettimokki.com/aho/siniranta-karstula-keski-suomi/50032/",
+     "readAt": "2026-12-04T12:54:10.494Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://www.nettimokki.com/favicon.ico",
+     "sourceUrl": "https://www.nettimokki.com/",
+     "readAt": "2026-12-04T12:54:10.494Z"
+    },
+    {
+     "about": "image",
+     "value": "https://www.nettimokki.com/build/images/og_nettimokki.png",
+     "sourceUrl": "https://www.nettimokki.com/",
+     "readAt": "2026-12-04T12:54:10.494Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "majoitus mökit Luosto",
+   "majoitus mökit Luosto",
+   "majoitus mökit Luosto"
+  ],
+  "readAt": "2026-12-04T12:53:54.663Z"
+ }
+}

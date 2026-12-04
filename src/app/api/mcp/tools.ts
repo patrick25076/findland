@@ -3,6 +3,7 @@ import type { Booking, BookingStatus } from "@/contracts/booking";
 import { BookingRequestSchema } from "@/contracts/booking-request";
 import { DoorSchema, type Door, type Weekday } from "@/contracts/door";
 import { lapDoorById } from "@/lapland/files";
+import { laplandTown } from "@/lapland/towns";
 import type { AnswerReader } from "@/contracts/answer-reader";
 import type { OwnerChannel } from "@/contracts/owner-channel";
 import type { Store } from "@/contracts/store";
@@ -318,7 +319,11 @@ export async function findBusinesses(input: z.infer<typeof FindInput>, s = defau
     { ...input, query: husky ? huskyQuery(asked) : asked, include: tagged.include },
     { store: s.store, doorBuilder: s.doorBuilder, cache: s.cache ?? sharedStore },
   );
-  const kept = tagged.keep(everyone);
+  // The tag filters read tag files that exist for Rovaniemi only. A Lapland business has no tags, so a place filter
+  // ("restaurant") would drop all of them: they are ranked by the words and the kind instead.
+  const isLapland = (f: (typeof everyone)[number]) => Boolean(laplandTown(f.door.town));
+  const keptRov = new Set(tagged.keep(everyone.filter((f) => !isLapland(f))).map((f) => f.door.id));
+  const kept = everyone.filter((f) => (isLapland(f) ? true : keptRov.has(f.door.id)));
 
   // The stage switch is read once, and only when one of the team's demo businesses is in the list.
   const stageOn = kept.some((f) => isOurs(f.door)) ? await stageCallsOn(cacheOf(s)) : false;

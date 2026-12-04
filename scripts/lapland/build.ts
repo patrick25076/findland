@@ -33,7 +33,7 @@ const drop = (why: string) => (dropped[why] = (dropped[why] ?? 0) + 1);
 
 // Places OpenStreetMap draws that a traveller does not book or visit as a business.
 const NOT_FOR_TRAVELLERS =
-  /^(parking|playground|doctors|school|nature reserve|park|water utility|place of worship|fire station|waste basket|pharmacy|clinic|estate agent|marketplace|disc golf course|dentist|hairdresser|car repair|plumber|bank|atm|post office|kindergarten|library|townhall|veterinary|social facility|community centre|police|toilets|bench|recycling|charging station|bicycle parking|fuel|car wash|lawyer|accountant|office|company|insurance|funeral directors|coworking|childcare|bus station|shelter|picnic site|information|viewpoint|artwork)$/i;
+  /^(parking|playground|doctors|school|nature reserve|park|water utility|place of worship|fire station|waste basket|pharmacy|clinic|estate agent|marketplace|disc golf course|dentist|hairdresser|car repair|plumber|bank|atm|post office|kindergarten|library|townhall|veterinary|social facility|community centre|police|toilets|bench|recycling|charging station|bicycle parking|fuel|car wash|lawyer|accountant|office|company|insurance|funeral directors|coworking|childcare|bus station|shelter|picnic site|information|viewpoint|artwork|newspaper|parking space|slipway|dog parking|pet grooming shop|theatre|kiosk|supermarket|convenience)$/i;
 
 const hostOf = (u?: string) => {
   try {
@@ -237,6 +237,17 @@ for (const w of doors.values()) {
   const e = engines[w.door.id];
   if (!e || e.engine === "unknown" || e.engine === "unreadable") continue;
   w.door.bookingMethod = METHOD[e.engine] ?? "online";
+}
+
+// Public bodies and the park service are not businesses a guest books.
+for (const [id, w] of [...doors]) {
+  if (/metsähallitus|metsahallitus|kaupunki|kunta\b|seurakunta/i.test(w.door.name) || /(^|\.)(metsa\.fi|nationalparks\.fi)$/.test(hostOf(w.door.website) ?? "")) {
+    doors.delete(id);
+    drop("a public body, not a business");
+  } else if (NOT_FOR_TRAVELLERS.test(w.door.kind)) {
+    doors.delete(id);
+    drop(`not a traveller business (${w.door.kind})`);
+  }
 }
 
 const all = [...doors.values()].map((w) => w.door).sort((a, b) => a.name.localeCompare(b.name, "fi"));

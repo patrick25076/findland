@@ -1,0 +1,1701 @@
+{
+ "town": "Rovaniemi",
+ "readBy": "FindlandBot/1.0 (+https://findland.app; reads public pages only, one page every 2 seconds)",
+ "updatedAt": "2026-12-04T12:53:36.279Z",
+ "doors": {
+  "door-yllas-osm-node-2257853353": {
+   "name": "Aurinkoravintola",
+   "kind": "restaurant",
+   "website": "https://www.facebook.com/aurinkoravintola/",
+   "readAt": "2026-12-04T12:52:51.599Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://www.facebook.com/robots.txt",
+   "pagesRead": [],
+   "note": "The site's robots.txt asks robots not to read it, so we did not."
+  },
+  "door-yllas-auroracottage-com": {
+   "name": "auroracottage.com",
+   "kind": "northern lights tour",
+   "website": "https://auroracottage.com",
+   "readAt": "2026-12-04T12:52:51.591Z",
+   "engine": "planyo",
+   "engineName": "Planyo",
+   "bookUrl": "https://www.planyo.com/schemes/?calendar=30205&detect_mobile=auto&sel=scheme_css",
+   "evidence": "yo.min.css' type='text/css' /> <link rel='stylesheet' href='https://www.planyo.com/schemes/?calendar=30205&detect_mobile=auto&sel=scheme_css' type='text/css' /> <style type='text/css'> .horizontal-w",
+   "sourceUrl": "https://auroracottage.com/",
+   "pagesRead": [
+    "https://auroracottage.com/"
+   ]
+  },
+  "door-yllas-yllaksenyopuu-com": {
+   "name": "Ylläksen Yöpuu",
+   "kind": "sauna",
+   "website": "https://yllaksenyopuu.com",
+   "readAt": "2026-12-04T12:52:51.598Z",
+   "engine": "moder",
+   "engineName": "Moder (ModerBooking)",
+   "bookUrl": "https://app.moder.fi/yopuu",
+   "evidence": "-creative-button--ujarak eael-cb-icon-position-right\" href=\"https://app.moder.fi/yopuu\" target=\"_blank\" data-text=\"Go!\">",
+   "sourceUrl": "https://yllaksenyopuu.com/",
+   "pagesRead": [
+    "https://yllaksenyopuu.com/"
+   ]
+  },
+  "door-yllas-yllasexperience-com": {
+   "name": "Ylläs Experiences",
+   "kind": "snowmobile tour",
+   "website": "https://yllasexperience.com",
+   "readAt": "2026-12-04T12:52:51.597Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://yllasexperiences.com/",
+   "pagesRead": [
+    "https://yllasexperiences.com/"
+   ],
+   "note": "No booking system seen on 1 page read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-yllas-arcticmidnightgroup-com": {
+   "name": "Arctic Midnight Group",
+   "kind": "snowmobile tour",
+   "website": "https://arcticmidnightgroup.com",
+   "readAt": "2026-12-04T12:52:51.593Z",
+   "engine": "bokun",
+   "engineName": "Bokun",
+   "bookUrl": "https://arcticmidnightgroup.com/",
+   "ids": {
+    "channelUuid": "50e3778c-ba77-44c3-ba01-33817bc06c79",
+    "productListIds": [
+     "91236",
+     "101590"
+    ]
+   },
+   "evidence": "Levi Adventures</h2> <script type=\"text/javascript\" src=\"https://widgets.bokun.io/assets/javascripts/apps/build/BokunWidgetsLoader.js?bookingChannelUUID=50e3778c-ba77-44c3-ba01-33817bc06c79\" async></script> <div class=\"bokunWidget\" data-sr",
+   "sourceUrl": "https://arcticmidnightgroup.com/",
+   "pagesRead": [
+    "https://arcticmidnightgroup.com/"
+   ]
+  },
+  "door-yllas-northwindlapland-com": {
+   "name": "NORTH WIND LAPLAND",
+   "kind": "snowmobile tour",
+   "website": "https://northwindlapland.com",
+   "readAt": "2026-12-04T12:52:51.595Z",
+   "engine": "bokun",
+   "engineName": "Bokun",
+   "bookUrl": "https://widgets.bokun.io/online-sales/",
+   "ids": {
+    "channelUuid": "9743c26d-fa97-45be-ad2a-73851e35cb92",
+    "productListIds": [
+     "107474"
+    ]
+   },
+   "evidence": "k+'</a>';} else if(!preview&&bokunReady()){const src='https://widgets.bokun.io/online-sales/'+NWL_CONFIG.bokunChannelUUID+'/experience/'+p.id+'?lang='+N",
+   "sourceUrl": "https://northwindlapland.com/",
+   "pagesRead": [
+    "https://northwindlapland.com/"
+   ],
+   "also": [
+    {
+     "engine": "manawa",
+     "engineName": "Manawa",
+     "url": "https://www.manawa.com/en/providers/13568-north-wind-lapland",
+     "evidence": "574901399233\",\"https://www.tiktok.com/@north.wind.lapland\",\"https://www.manawa.com/en/providers/13568-north-wind-lapland\"],\"email\":\"info@northwindlapland.com\",\"address\":{\"@type\":\"P",
+     "sourceUrl": "https://northwindlapland.com/"
+    }
+   ]
+  },
+  "door-yllas-arcticskylightlodge-com": {
+   "name": "Arctic Skylight Lodge",
+   "kind": "sauna",
+   "website": "https://arcticskylightlodge.com",
+   "readAt": "2026-12-04T12:52:51.597Z",
+   "engine": "hotellinx",
+   "engineName": "Hotellinx",
+   "bookUrl": "https://cloud.hotellinx.com/NetReservationsASL",
+   "evidence": "-item-type-custom menu-item-object-custom narrow\"><a href=\"https://cloud.hotellinx.com/NetReservationsASL\" class=\"\"><span class=\"item_inner\"><span class=\"menu_icon_w",
+   "sourceUrl": "https://arcticskylightlodge.com/",
+   "pagesRead": [
+    "https://arcticskylightlodge.com/"
+   ],
+   "also": [
+    {
+     "engine": "woocommerce",
+     "engineName": "own web shop (WooCommerce)",
+     "url": "https://arcticskylightlodge.com/",
+     "evidence": "\"wc-jquery-blockui-js\" src=\"https://arcticskylightlodge.com/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js?ver=2.7.0-wc.11.3.1\"></script> <script id=\"wc-add-to-cart-js-extra\"> var wc_add",
+     "sourceUrl": "https://arcticskylightlodge.com/"
+    }
+   ]
+  },
+  "door-yllas-osm-node-13313421781": {
+   "name": "Bistro Riekko",
+   "kind": "restaurant",
+   "website": "https://riekkolodge.com/#restaurant",
+   "readAt": "2026-12-04T12:52:52.299Z",
+   "engine": "dinnerbooking",
+   "engineName": "DinnerBooking",
+   "bookUrl": "https://book.dinnerbooking.com/fi/fi-FI/book/index/4222/2",
+   "evidence": "entor-button elementor-button-link elementor-size-sm\" href=\"https://book.dinnerbooking.com/fi/fi-FI/book/index/4222/2\" target=\"_blank\"> <span class=\"elementor-button-conte",
+   "sourceUrl": "https://riekkolodge.com/",
+   "pagesRead": [
+    "https://riekkolodge.com/"
+   ],
+   "also": [
+    {
+     "engine": "mews",
+     "engineName": "Mews",
+     "url": "https://riekkolodge.com/",
+     "evidence": ")[0];t.parentNode.insertBefore(c,t);}) (document,'script','https://app.mews.com/distributor/distributor.min.js',[['e863bfb6-8b94-48d0-9fdd-b43b00d9d305']]);</script> <!-",
+     "sourceUrl": "https://riekkolodge.com/"
+    },
+    {
+     "engine": "moder",
+     "engineName": "Moder (ModerBooking)",
+     "url": "https://app.moder.fi/bistro-riekko",
+     "evidence": "<a style=\"color: #121212;\" title=\"Book Bistro Riekko\" href=\"https://app.moder.fi/bistro-riekko\" target=\"_blank\" rel=\"noopener\">Christmas’s & New Year’s Fe",
+     "sourceUrl": "https://riekkolodge.com/"
+    }
+   ]
+  },
+  "door-yllas-osm-node-11919849336": {
+   "name": "Los Lompolo's Grill & Chill",
+   "kind": "restaurant",
+   "website": "https://www.instagram.com/los_lompolos/",
+   "readAt": "2026-12-04T12:52:55.400Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://www.instagram.com/robots.txt",
+   "pagesRead": [],
+   "note": "The site's robots.txt asks robots not to read it, so we did not."
+  },
+  "door-yllas-konijankka-fi": {
+   "name": "Konijänkkä",
+   "kind": "husky safari",
+   "website": "https://konijankka.fi",
+   "readAt": "2026-12-04T12:52:51.586Z",
+   "engine": "bokun",
+   "engineName": "Bokun",
+   "bookUrl": "https://widgets.bokun.io/online-sales/4a28da3a-1e5d-404b-bf8a-55be8454845c/experience/396319",
+   "ids": {
+    "channelUuid": "4a28da3a-1e5d-404b-bf8a-55be8454845c",
+    "activityIds": [
+     "396319",
+     "199874",
+     "1020948",
+     "1136639"
+    ]
+   },
+   "evidence": "flex\"> <a data-spectra-id=\"spectra-meqz41cu-6z9x2c\" href=\"https://widgets.bokun.io/online-sales/4a28da3a-1e5d-404b-bf8a-55be8454845c/experience/396319\" target=\"_self\" aria-label=\"Varaa tilavierailu!\" style=\"--s",
+   "sourceUrl": "https://konijankka.fi/",
+   "pagesRead": [
+    "https://konijankka.fi/"
+   ]
+  },
+  "door-yllas-osm-node-8245190272": {
+   "name": "Bistrohissi",
+   "kind": "restaurant",
+   "website": "https://bistrohissi.fi/",
+   "readAt": "2026-12-04T12:52:54.102Z",
+   "engine": "form",
+   "engineName": "enquiry form",
+   "bookUrl": "https://bistrohissi.fi/",
+   "evidence": "> <div class=\"elementor-widget-container\"> <form class=\"elementor-form\" method=\"post\" name=\"Reservation\" aria-label=\"Reservation\">",
+   "sourceUrl": "https://bistrohissi.fi/",
+   "pagesRead": [
+    "https://bistrohissi.fi/"
+   ],
+   "note": "No booking system seen on 1 page read. The site has a form to fill in."
+  },
+  "door-yllas-osm-node-4130546010": {
+   "name": "Kotaravintola Sarakka",
+   "kind": "restaurant",
+   "website": "https://www.pihvikeisariyllas.com/kotaravintola-sarakka",
+   "readAt": "2026-12-04T12:52:55.257Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://www.pihvikeisariyllas.com/kotaravintola-sarakka",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (ENOTFOUND)."
+  },
+  "door-yllas-osm-node-13183413604": {
+   "name": "Jänkä Resort",
+   "kind": "restaurant",
+   "website": "https://jankaresort.com/resort/",
+   "readAt": "2026-12-04T12:52:54.657Z",
+   "engine": "mews",
+   "engineName": "Mews",
+   "bookUrl": "https://jankaresort.com/resort-yllas",
+   "evidence": "click is lost. (function (w, d) { var SRC = 'https://app.mews.com/distributor/distributor.min.js'; var CONFIG = ['712fdd11-472a-4195-a6b1-b20400e3d1",
+   "sourceUrl": "https://jankaresort.com/resort-yllas",
+   "pagesRead": [
+    "https://jankaresort.com/resort-yllas"
+   ],
+   "note": "The Mews script is on this page. We did not see a direct booking address, so the link is the page itself. Mews is the room booking system of the site this place belongs to. No table booking of its own was seen."
+  },
+  "door-yllas-osm-node-12596538578": {
+   "name": "Ravintola Elsa",
+   "kind": "restaurant",
+   "website": "https://restaurantelsa.fi/",
+   "readAt": "2026-12-04T12:52:55.494Z",
+   "engine": "dinnerbooking",
+   "engineName": "DinnerBooking",
+   "bookUrl": "https://book.dinnerbooking.com/fi/fi-FI/book/index/3597/2",
+   "evidence": "ansform:uppercase\"> <a href=\"/en\" class=\"n\">EN</a> <a href=\"https://book.dinnerbooking.com/fi/fi-FI/book/index/3597/2\" style=\"display:inline-flex;align-items:center;min-height:4",
+   "sourceUrl": "https://restaurantelsa.fi/",
+   "pagesRead": [
+    "https://restaurantelsa.fi/"
+   ]
+  },
+  "door-yllas-osm-node-12813584619": {
+   "name": "Loimu Resort",
+   "kind": "restaurant",
+   "website": "https://loimuresort.fi/",
+   "readAt": "2026-12-04T12:52:55.304Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://loimuresort.fi/",
+   "pagesRead": [
+    "https://loimuresort.fi/"
+   ],
+   "note": "No booking system seen on 1 page read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-yllas-osm-node-13020715611": {
+   "name": "Panoraamasauna",
+   "kind": "sauna",
+   "website": "https://www.ronola.fi/",
+   "readAt": "2026-12-04T12:52:51.598Z",
+   "engine": "varaaheti",
+   "engineName": "Varaaheti",
+   "bookUrl": "https://www.varaaheti.fi/aavalapland/",
+   "evidence": "br /> Varaukset: AAVA Laplandin varauskalenterista <a href=\"https://www.varaaheti.fi/aavalapland/\">www.varaaheti.fi/aavalapland</a></p> </div> </div><div sty",
+   "sourceUrl": "https://www.ronola.fi/viikkoaktiviteetit/",
+   "pagesRead": [
+    "https://www.ronola.fi/",
+    "https://www.ronola.fi/yhteys/",
+    "https://www.ronola.fi/viikkoaktiviteetit/"
+   ]
+  },
+  "door-yllas-osm-node-2239828452": {
+   "name": "Ravintola Tunturikettu",
+   "kind": "restaurant",
+   "website": "https://www.tunturikettu.fi/",
+   "readAt": "2026-12-04T12:52:57.569Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://www.tunturikettu.fi/",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (answer 410)."
+  },
+  "door-yllas-osm-node-12921353613": {
+   "name": "Kota Bistro",
+   "kind": "restaurant",
+   "website": "https://jouninkauppa.com/kota-bistro/",
+   "readAt": "2026-12-04T12:52:55.079Z",
+   "engine": "lomarengas",
+   "engineName": "Lomarengas",
+   "bookUrl": "https://jouninkauppa.com/kauppakeskus/",
+   "evidence": "iv> <div class=\"oew-brands-item\"> <a href=\"https://lomarengas.fi\" target=\"_blank\" class=\"oew-brands-link\" rel=\"noopener\">",
+   "sourceUrl": "https://jouninkauppa.com/kauppakeskus/",
+   "pagesRead": [
+    "https://jouninkauppa.com/kota-bistro/",
+    "https://jouninkauppa.com/kauppakeskus/"
+   ],
+   "note": "Only a link to Lomarengas was seen. No booking system of its own on 2 pages read. The Lomarengas script is on this page. We did not see a direct booking address, so the link is the page itself."
+  },
+  "door-yllas-osm-node-599238877": {
+   "name": "Well - Kitchen & northern café",
+   "kind": "restaurant",
+   "website": "https://www.kitchenwell.fi/",
+   "readAt": "2026-12-04T12:52:59.991Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://www.kitchenwell.fi/",
+   "pagesRead": [
+    "https://www.kitchenwell.fi/"
+   ],
+   "note": "No booking system seen on 1 page read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-yllas-laplandsafaris-com": {
+   "name": "Lapland Safaris",
+   "kind": "reindeer farm",
+   "website": "https://laplandsafaris.com",
+   "readAt": "2026-12-04T12:52:51.589Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:info@laplandsafaris.fi",
+   "evidence": "ext-primary-ls-700 active:text-content-action-active\" href=\"mailto:info@laplandsafaris.fi\">info@laplandsafaris.fi</a></p></div><div class=\"hidden lg:",
+   "sourceUrl": "https://www.laplandsafaris.com/en/activities/excursions/electric-snowmobiles-and-fatbikes",
+   "pagesRead": [
+    "https://www.laplandsafaris.com/en",
+    "https://www.laplandsafaris.com/en/terms-and-conditions/booking-terms",
+    "https://www.laplandsafaris.com/en/activities/lapland-bucket-list-experiences",
+    "https://www.laplandsafaris.com/en/activities/excursions/electric-snowmobiles-and-fatbikes",
+    "https://www.laplandsafaris.com/en/about-us/contact-us"
+   ],
+   "note": "No booking system seen on 5 pages read. The site gives an email address."
+  },
+  "door-yllas-osm-node-8396144916": {
+   "name": "Restaurant Manan",
+   "kind": "restaurant",
+   "website": "https://www.manan.fi/",
+   "readAt": "2026-12-04T12:52:57.970Z",
+   "engine": "woocommerce",
+   "engineName": "own web shop (WooCommerce)",
+   "bookUrl": "https://www.manan.fi/",
+   "evidence": "=\"fl-\"]):not(hestia-scroll-to-top):not(.navbar-toggle):not(.add_to_cart_button):not(.product_type_grouped):not(.product_type_external),div.w",
+   "sourceUrl": "https://www.manan.fi/",
+   "pagesRead": [
+    "https://www.manan.fi/",
+    "https://www.manan.fi/menu-akaslompolo/"
+   ]
+  },
+  "door-yllas-osm-node-11156224994": {
+   "name": "Rohki Bistro",
+   "kind": "restaurant",
+   "website": "https://rohkiravintola.fi/",
+   "readAt": "2026-12-04T12:52:58.295Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:info@rohkiravintola.fi",
+   "evidence": "4357</a><br /> Sähköposti: <a style=\"color: #ffffff;\" href=\"mailto:info@rohkiravintola.fi\">info@rohkiravintola.fi</a><br /> </span></p> </div><div cl",
+   "sourceUrl": "https://rohkiravintola.fi/",
+   "pagesRead": [
+    "https://rohkiravintola.fi/",
+    "https://rohkiravintola.fi/restaurant-home-refactor/ota-yhteytta/"
+   ],
+   "note": "No booking system seen on 2 pages read. The site gives an email address."
+  },
+  "door-yllas-skafferiet-catering-oy-2406013-9": {
+   "name": "Skafferiet Catering Oy",
+   "kind": "restaurant",
+   "website": "https://rohkiravintola.fi/",
+   "readAt": "2026-12-04T12:52:58.295Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:info@rohkiravintola.fi",
+   "evidence": "4357</a><br /> Sähköposti: <a style=\"color: #ffffff;\" href=\"mailto:info@rohkiravintola.fi\">info@rohkiravintola.fi</a><br /> </span></p> </div><div cl",
+   "sourceUrl": "https://rohkiravintola.fi/",
+   "pagesRead": [
+    "https://rohkiravintola.fi/",
+    "https://rohkiravintola.fi/restaurant-home-refactor/ota-yhteytta/"
+   ],
+   "note": "No booking system seen on 2 pages read. The site gives an email address."
+  },
+  "door-yllas-duenorthsafaris-com": {
+   "name": "Due North Safaris",
+   "kind": "husky safari",
+   "website": "https://duenorthsafaris.com",
+   "readAt": "2026-12-04T12:52:51.552Z",
+   "engine": "form",
+   "engineName": "enquiry form",
+   "bookUrl": "https://duenorthsafaris.com/contact/",
+   "evidence": "=\"button outline\" href=\"/my-trip/\">Build My Trip ↗</a></div><form id=\"contact-form\" class=\"enquiry-form\"><h2>Every great adventure starts with a hello.</h2><p class=",
+   "sourceUrl": "https://duenorthsafaris.com/contact/",
+   "pagesRead": [
+    "https://duenorthsafaris.com/",
+    "https://duenorthsafaris.com/terms/",
+    "https://duenorthsafaris.com/safaris/scenic-cruise/",
+    "https://duenorthsafaris.com/de/safaris/scenic-cruise/",
+    "https://duenorthsafaris.com/contact/"
+   ],
+   "note": "No booking system seen on 5 pages read. The site has a form to fill in."
+  },
+  "door-yllas-yllasravintolat-fi": {
+   "name": "Ravintola Ylläskammi",
+   "kind": "northern lights tour",
+   "website": "https://yllasravintolat.fi",
+   "readAt": "2026-12-04T12:52:51.592Z",
+   "engine": "shopify",
+   "engineName": "own web shop (Shopify)",
+   "bookUrl": "https://yllasravintolat.fi/",
+   "evidence": "\\\"cc-banner-logo\\\" height=\\\"30\\\" width=\\\"30\\\" src=\\\"https://cdn.shopify.com/s/files/1/0773/7776/5701/t/4/assets/pandectes-logo.png?v=1701366053\\\" alt=\\\"Ylläsravintolat.fi\\\" />\"},\"window\":\"<div role=\\\"dial",
+   "sourceUrl": "https://yllasravintolat.fi/",
+   "pagesRead": [
+    "https://yllasravintolat.fi/",
+    "https://yllasravintolat.fi/collections/saunapalvelut",
+    "https://yllasravintolat.fi/pages/contact",
+    "https://yllasravintolat.fi/pages/usein-kysytyt-kysymykset",
+    "https://yllasravintolat.fi/policies/contact-information"
+   ]
+  },
+  "door-yllas-powerun-fi": {
+   "name": "Powerun Adventures",
+   "kind": "husky safari",
+   "website": "https://powerun.fi",
+   "readAt": "2026-12-04T12:52:51.587Z",
+   "engine": "form",
+   "engineName": "enquiry form",
+   "bookUrl": "https://powerun.fi/contact-us/",
+   "evidence": "fault\"> <div class=\"elementor-widget-container\"> <form class=\"elementor-form\" method=\"post\" name=\"Reservation request\" aria-label=\"Reservation request\"> <input type=\"hidden\" name=\"post_id\" value=\"3060\"/> <i",
+   "sourceUrl": "https://powerun.fi/contact-us/",
+   "pagesRead": [
+    "https://powerun.fi/",
+    "https://powerun.fi/safaris/",
+    "https://powerun.fi/summer-and-autumn-activities/",
+    "https://powerun.fi/contact-us/",
+    "https://powerun.fi/contact-us/"
+   ],
+   "note": "No booking system seen on 5 pages read. The site has a form to fill in."
+  },
+  "door-yllas-powerpaw-products-3136660-3": {
+   "name": "Powerpaw Products",
+   "kind": "tour office",
+   "website": "https://powerun.fi",
+   "readAt": "2026-12-04T12:52:51.587Z",
+   "engine": "form",
+   "engineName": "enquiry form",
+   "bookUrl": "https://powerun.fi/contact-us/",
+   "evidence": "fault\"> <div class=\"elementor-widget-container\"> <form class=\"elementor-form\" method=\"post\" name=\"Reservation request\" aria-label=\"Reservation request\"> <input type=\"hidden\" name=\"post_id\" value=\"3060\"/> <i",
+   "sourceUrl": "https://powerun.fi/contact-us/",
+   "pagesRead": [
+    "https://powerun.fi/",
+    "https://powerun.fi/safaris/",
+    "https://powerun.fi/summer-and-autumn-activities/",
+    "https://powerun.fi/contact-us/",
+    "https://powerun.fi/contact-us/"
+   ],
+   "note": "No booking system seen on 5 pages read. The site has a form to fill in."
+  },
+  "door-yllas-snowfunsafaris-com": {
+   "name": "Snow Fun Safaris",
+   "kind": "snowmobile tour",
+   "website": "https://snowfunsafaris.com",
+   "readAt": "2026-12-04T12:52:51.596Z",
+   "engine": "form",
+   "engineName": "enquiry form",
+   "bookUrl": "https://snowfunsafaris.com/contact-us/",
+   "evidence": "ffs_default_wrap'><form data-form_id=\"8\" id=\"fluentform_8\" class=\"frm-fluent-form fluent_form_8 ff-el-form-top ff_form_instance_8_1 ff-form-loading ffs_default\" data-form_instance=\"ff_form_instance_8_1\" method=\"POST\" ><f",
+   "sourceUrl": "https://snowfunsafaris.com/contact-us/",
+   "pagesRead": [
+    "https://snowfunsafaris.com/",
+    "https://snowfunsafaris.com/safaris-and-services/private-safaris-tours/",
+    "https://snowfunsafaris.com/safaris-and-services/snowmobile-renting/",
+    "https://snowfunsafaris.com/safaris-and-services/reindeer-husky-tours/",
+    "https://snowfunsafaris.com/contact-us/"
+   ],
+   "note": "No booking system seen on 5 pages read. The site has a form to fill in."
+  },
+  "door-yllas-ramishuskies-fi": {
+   "name": "Rami's Huskies",
+   "kind": "husky safari",
+   "website": "https://ramishuskies.fi",
+   "readAt": "2026-12-04T12:52:51.588Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://ramishuskies.fi/",
+   "pagesRead": [
+    "https://ramishuskies.fi/",
+    "https://ramishuskies.fi/en/book-safari",
+    "https://ramishuskies.fi/en/contact",
+    "https://ramishuskies.fi/de/kontakt",
+    "https://ramishuskies.fi/fr/contact"
+   ],
+   "note": "No booking system seen on 5 pages read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-yllas-q5safaris-com": {
+   "name": "Q5Safaris",
+   "kind": "reindeer farm",
+   "website": "https://q5safaris.com",
+   "readAt": "2026-12-04T12:52:51.590Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://q5safaris.com/",
+   "pagesRead": [
+    "https://q5safaris.com/",
+    "https://q5safaris.com/ski-rental-skishop",
+    "https://q5safaris.com/experiences",
+    "https://q5safaris.com/private-group-safaris",
+    "https://q5safaris.com/contact"
+   ],
+   "note": "No booking system seen on 5 pages read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-yllas-osm-node-6159456804": {
+   "name": "Ylläs Humina",
+   "kind": "restaurant",
+   "website": "https://www.yllashumina.com/",
+   "readAt": "2026-12-04T12:53:02.261Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://yllashumina.com/",
+   "pagesRead": [
+    "https://yllashumina.com/"
+   ],
+   "note": "No booking system seen on 1 page read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-yllas-osm-node-1647055073": {
+   "name": "Ravintola Poro",
+   "kind": "restaurant",
+   "website": "https://ravintolaporo.fi/",
+   "readAt": "2026-12-04T12:52:56.820Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:poro@ravintolaporo.fi",
+   "evidence": "k-text-center\" uk-scrollspy-class><a class=\"uk-link-reset\" \"mailto:poro@ravintolaporo.fi\">poro@ravintolaporo.fi</a></div>",
+   "sourceUrl": "https://ravintolaporo.fi/en/home/",
+   "pagesRead": [
+    "https://ravintolaporo.fi/en/home/",
+    "https://ravintolaporo.fi/en/table-reservation/",
+    "https://ravintolaporo.fi/en/winemakers-dinner-en/",
+    "https://ravintolaporo.fi/en/contacts/"
+   ],
+   "note": "No booking system seen on 4 pages read. The site gives an email address."
+  },
+  "door-yllas-yllaksen-matkailupalvelujen-verkkovaraamo-0698626-1": {
+   "name": "Ylläksen matkailupalvelujen verkkovaraamo",
+   "kind": "tour office",
+   "website": "https://www.yllaksenmatkailu.fi",
+   "readAt": "2026-12-04T12:53:03.994Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://www.yllaksenmatkailu.fi",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (ERR_TLS_CERT_ALTNAME_INVALID)."
+  },
+  "door-yllas-osm-node-254282283": {
+   "name": "Y1 food garden",
+   "kind": "restaurant",
+   "website": "https://ski.yllas.fi/palvelut/rinneravintolat/",
+   "readAt": "2026-12-04T12:53:01.326Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:south@yllasskiresort.fi",
+   "evidence": "=\"tel:+358165103500\">+358 (0)16 510 3500</a><br /> <a href=\"mailto:south@yllasskiresort.fi\">south@yllasskiresort.fi</a></p> <p>Myös Bike Parkia koskev",
+   "sourceUrl": "https://ski.yllas.fi/yllas/yhteystiedot/",
+   "pagesRead": [
+    "https://ski.yllas.fi/palvelut/rinneravintolat/",
+    "https://ski.yllas.fi/yllas/yhteystiedot/"
+   ],
+   "note": "No booking system seen on 2 pages read. The site gives an email address."
+  },
+  "door-yllas-osm-node-5515162543": {
+   "name": "Y1 Cafe Express",
+   "kind": "cafe",
+   "website": "https://ski.yllas.fi/palvelut/rinneravintolat/",
+   "readAt": "2026-12-04T12:53:01.326Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:south@yllasskiresort.fi",
+   "evidence": "=\"tel:+358165103500\">+358 (0)16 510 3500</a><br /> <a href=\"mailto:south@yllasskiresort.fi\">south@yllasskiresort.fi</a></p> <p>Myös Bike Parkia koskev",
+   "sourceUrl": "https://ski.yllas.fi/yllas/yhteystiedot/",
+   "pagesRead": [
+    "https://ski.yllas.fi/palvelut/rinneravintolat/",
+    "https://ski.yllas.fi/yllas/yhteystiedot/"
+   ],
+   "note": "No booking system seen on 2 pages read. The site gives an email address."
+  },
+  "door-yllas-osm-node-9055452794": {
+   "name": "Y1 SkiPub",
+   "kind": "pub",
+   "website": "https://ski.yllas.fi/palvelut/rinneravintolat/",
+   "readAt": "2026-12-04T12:53:01.326Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:south@yllasskiresort.fi",
+   "evidence": "=\"tel:+358165103500\">+358 (0)16 510 3500</a><br /> <a href=\"mailto:south@yllasskiresort.fi\">south@yllasskiresort.fi</a></p> <p>Myös Bike Parkia koskev",
+   "sourceUrl": "https://ski.yllas.fi/yllas/yhteystiedot/",
+   "pagesRead": [
+    "https://ski.yllas.fi/palvelut/rinneravintolat/",
+    "https://ski.yllas.fi/yllas/yhteystiedot/"
+   ],
+   "note": "No booking system seen on 2 pages read. The site gives an email address."
+  },
+  "door-yllas-osm-node-9803878257": {
+   "name": "Ravintola Pirtukirkko",
+   "kind": "restaurant",
+   "website": "https://yllas.fi/ravintolat/ravintola-pirtukirkko/",
+   "readAt": "2026-12-04T12:52:56.253Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:info@yllas.fi",
+   "evidence": "p class=\"has-text-align-center wp-block-paragraph\"><a href=\"mailto:info@yllas.fi\">info@yllas.fi</a> <br><br><a href=\"tel:+358405502424\" data",
+   "sourceUrl": "https://yllas.fi/ravintolat/ravintola-pirtukirkko/",
+   "pagesRead": [
+    "https://yllas.fi/ravintolat/ravintola-pirtukirkko/",
+    "https://yllas.fi/retkikauppa/",
+    "https://yllas.fi/majoitus/haku/",
+    "https://yllas.fi/vuokraamot/"
+   ],
+   "note": "No booking system seen on 4 pages read. The site gives an email address."
+  },
+  "door-yllas-osm-relation-3423626": {
+   "name": "Lapland Hotel Saaga",
+   "kind": "hotel",
+   "website": "https://www.laplandhotels.com/FI/lapin-hotellit/yllas/lapland-hotel-saaga",
+   "readAt": "2026-12-04T12:53:05.515Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://www.laplandhotels.com/FI/lapin-hotellit/yllas/lapland-hotel-saaga",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (answer 429)."
+  },
+  "door-yllas-osm-way-407965928": {
+   "name": "Luxury Lodge L7",
+   "kind": "hotel",
+   "website": "https://www.luxurylodge.fi/",
+   "readAt": "2026-12-04T12:53:06.101Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://luxurylodge.fi/",
+   "pagesRead": [
+    "https://luxurylodge.fi/"
+   ],
+   "note": "No booking system seen on 1 page read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-yllas-osm-node-8440291371": {
+   "name": "Via Tribunali Äkäslompolo",
+   "kind": "restaurant",
+   "website": "https://viatribunali.fi/ravintolat/akaslompolo/",
+   "readAt": "2026-12-04T12:52:59.862Z",
+   "engine": "woocommerce",
+   "engineName": "own web shop (WooCommerce)",
+   "bookUrl": "https://viatribunali.fi/akaslompolo/",
+   "evidence": "' id='woocommerce-layout-css' href='https://viatribunali.fi/wp-content/plugins/woocommerce/assets/css/woocommerce-layout.css?ver=11.3.1' media='all' /> <link rel='stylesheet' id='woocommerce-smal",
+   "sourceUrl": "https://viatribunali.fi/akaslompolo/",
+   "pagesRead": [
+    "https://viatribunali.fi/akaslompolo/",
+    "https://lahjakortti.viatribunali.fi/",
+    "https://viatribunali.fi/menu/",
+    "https://viatribunali.fi/varausehdot/",
+    "https://viatribunali.fi/yhteystiedot/"
+   ]
+  },
+  "door-yllas-osm-node-599238858": {
+   "name": "Ravintola Otso",
+   "kind": "restaurant",
+   "website": "https://www.ravintolaotso.fi/",
+   "readAt": "2026-12-04T12:52:55.767Z",
+   "engine": "form",
+   "engineName": "enquiry form",
+   "bookUrl": "https://www.ravintolaotso.fi/poytavaraus/",
+   "evidence": "lock-3b621235-2a6d-4420-9b4c-ec59f30a4035\" id=\"wpforms-500\"><form id=\"wpforms-form-500\" class=\"wpforms-validate wpforms-form wpforms-ajax-form\" data-formid=\"500\" method=\"post\" enctype=\"multipart/form-data\" action=\"/poytavaraus/\" data-token=\"f61b52b7861b2f4e97e951db6f887ac2\" data-token-time=\"1796388781\"><noscript class=\"wpforms-error-noscript\">Please enable J",
+   "sourceUrl": "https://www.ravintolaotso.fi/poytavaraus/",
+   "pagesRead": [
+    "https://www.ravintolaotso.fi/",
+    "https://www.ravintolaotso.fi/poytavaraus/",
+    "https://www.ravintolaotso.fi/menu/",
+    "https://www.ravintolaotso.fi/menu-otso/",
+    "https://www.ravintolaotso.fi/yhteystiedot/"
+   ],
+   "note": "No booking system seen on 5 pages read. The site has a form to fill in."
+  },
+  "door-yllas-osm-node-13313543004": {
+   "name": "Borealis Village Ylläs",
+   "kind": "hotel",
+   "website": "https://lapellandvillage.fi/borealis-village/",
+   "readAt": "2026-12-04T12:53:04.405Z",
+   "engine": "bokun",
+   "engineName": "Bokun",
+   "bookUrl": "https://lapellandvillage.fi/aktiviteetit-yllas-levi/",
+   "ids": {
+    "channelUuid": "01b0ea19-f83f-47df-9b5d-b5070eb9af5d",
+    "productListIds": [
+     "98114",
+     "97808"
+    ]
+   },
+   "evidence": "age.fi/wp-content/cache/min/1/assets/javascripts/apps/build/BokunWidgetsLoader.js?ver=1790531508\" async></script><div class=\"bokunWidget\" data-src=\"https://",
+   "sourceUrl": "https://lapellandvillage.fi/aktiviteetit-yllas-levi/",
+   "pagesRead": [
+    "https://lapellandvillage.fi/borealis-village/",
+    "https://lapellandvillage.fi/aktiviteetit-yllas-levi/"
+   ]
+  },
+  "door-yllas-osm-node-1647055069": {
+   "name": "Destination Lapland",
+   "kind": "tour office",
+   "website": "https://destinationlapland.com/",
+   "readAt": "2026-12-04T12:53:02.471Z",
+   "engine": "form",
+   "engineName": "enquiry form",
+   "bookUrl": "https://destinationlapland.com/",
+   "evidence": "ss\",\"form.wpforms-form\",function(t){var r=e(t.target).attr(\"data-formid\");s(\"wpforms\",r,t.target)}),e(document).on(\"forminator:form:submit:success\",function(t){var r=e(t.target).find('input[name=\"form_id\"]').val();s(\"forminator\",r,",
+   "sourceUrl": "https://destinationlapland.com/",
+   "pagesRead": [
+    "https://destinationlapland.com/",
+    "https://shop.destinationlapland.com/cottageSearch/search",
+    "https://shop.destinationlapland.com/onlineCart/view",
+    "https://destinationlapland.com/ohjelmapalvelut/talvi/huskysafarit/",
+    "https://shop.destinationlapland.com/cottageSearch/search?CottageSearch%5BcotOnSale%5D=1"
+   ],
+   "note": "No booking system seen on 5 pages read. The site has a form to fill in."
+  },
+  "door-yllas-osm-node-7172890685": {
+   "name": "Kontiki Reisen",
+   "kind": "tour office",
+   "website": "https://www.kontiki.ch/",
+   "readAt": "2026-12-04T12:53:02.739Z",
+   "engine": "phone",
+   "engineName": "phone only",
+   "bookUrl": "tel:+41562036666",
+   "evidence": "<div class=\"meta-phone-item\"><a href=\"tel:+41562036666\"><span>+41 (0)56 203 66 66</span></a></div>",
+   "sourceUrl": "https://www.kontiki.ch/",
+   "pagesRead": [
+    "https://www.kontiki.ch/",
+    "https://www.kontiki.ch/faszination/aurora-borealis",
+    "https://www.kontiki.ch/faszination/aurora-borealis/ueber-goldigem-herbstzauber"
+   ],
+   "note": "No booking system seen on 3 pages read. The site gives a phone number."
+  },
+  "door-yllas-osm-way-274508649": {
+   "name": "Kylmämaa Tours",
+   "kind": "tour office",
+   "website": "https://kylmamaa.fi/",
+   "readAt": "2026-12-04T12:53:02.844Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:marika.kylmamaa@kylmamaa.fi",
+   "evidence": "href=\"tel:+358400397484\">+358 400 397 484</a><br /><a href=\"mailto:marika.kylmamaa@kylmamaa.fi\">marika.kylmamaa@kylmamaa.fi</a></p></div></div><style type",
+   "sourceUrl": "https://kylmamaa.fi/en/",
+   "pagesRead": [
+    "https://kylmamaa.fi/en/",
+    "https://kylmamaa.fi/en/activities",
+    "https://kylmamaa.fi/en/contact-us"
+   ],
+   "note": "No booking system seen on 3 pages read. The site gives an email address."
+  },
+  "door-yllas-tunturioravat-2699514-9": {
+   "name": "Tunturioravat",
+   "kind": "tour office",
+   "website": "https://www.escapetolapland.fi",
+   "readAt": "2026-12-04T12:53:03.788Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://www.escapetolapland.fi/",
+   "pagesRead": [
+    "https://www.escapetolapland.fi/",
+    "https://www.escapetolapland.fi/winter-activities/"
+   ],
+   "note": "No booking system seen on 2 pages read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-yllas-sportresortyllas-com": {
+   "name": "Ylläs",
+   "kind": "tour office",
+   "website": "https://sportresortyllas.com",
+   "readAt": "2026-12-04T12:53:04.335Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:south@yllasskiresort.fi",
+   "evidence": "=\"tel:+358165103500\">+358 (0)16 510 3500</a><br /> <a href=\"mailto:south@yllasskiresort.fi\">south@yllasskiresort.fi</a></p> <p>Myös Bike Parkia koskev",
+   "sourceUrl": "https://ski.yllas.fi/yllas/yhteystiedot/",
+   "pagesRead": [
+    "https://ski.yllas.fi/",
+    "https://ski.yllas.fi/hissiliput/yllas-70v-juhlavuoden-erikoiskausikortti/",
+    "https://ski.yllas.fi/yllas/yhteystiedot/"
+   ],
+   "note": "No booking system seen on 3 pages read. The site gives an email address."
+  },
+  "door-yllas-seven-fells-up-oy-2772378-6": {
+   "name": "Seven Fells Up Oy",
+   "kind": "tour office",
+   "website": "https://www.sevenfellsup.com",
+   "readAt": "2026-12-04T12:53:03.308Z",
+   "engine": "form",
+   "engineName": "enquiry form",
+   "bookUrl": "https://sevenfellsup.com/book-now/",
+   "evidence": "aria-live=\"polite\" aria-atomic=\"true\"></p> <ul></ul></div> <form action=\"/book-now/#wpcf7-f2006-p2004-o1\" method=\"post\" class=\"wpcf7-form init default\" aria-label=\"Contact form\" novalidate=\"novalidate\" data-status=\"init\"> <fieldset class=\"hidden-fields-container\"><input type=\"hidd",
+   "sourceUrl": "https://sevenfellsup.com/book-now/",
+   "pagesRead": [
+    "https://sevenfellsup.com/",
+    "https://sevenfellsup.com/book-now/",
+    "https://sevenfellsup.com/adventures/northern-lights-snowshoeing/"
+   ],
+   "note": "No booking system seen on 3 pages read. The site has a form to fill in."
+  },
+  "door-yllas-hillankukka-oy-2506882-9": {
+   "name": "Hillankukka Oy",
+   "kind": "guesthouse",
+   "website": "https://www.hillankukka.com",
+   "readAt": "2026-12-04T12:53:09.815Z",
+   "engine": "booking-com",
+   "engineName": "Booking.com",
+   "bookUrl": "https://www.booking.com/hotel/fi/hillankukka.html",
+   "evidence": "ame\": \"Pesukone\", \"value\": true} ], \"sameAs\": [ \"https://www.booking.com/hotel/fi/hillankukka.html\" ] } </script><link rel=\"icon\" href=\"https://hillankuk",
+   "sourceUrl": "https://hillankukka.com/",
+   "pagesRead": [
+    "https://hillankukka.com/"
+   ],
+   "note": "Only a link to Booking.com was seen. No booking system of its own on 1 pages read."
+  },
+  "door-yllas-osm-way-407992894": {
+   "name": "Karhumaja",
+   "kind": "guesthouse",
+   "website": "https://karhumaja.fi/",
+   "readAt": "2026-12-04T12:53:10.877Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://karhumaja.fi/",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (ENOTFOUND)."
+  },
+  "door-yllas-osm-node-3352862961": {
+   "name": "Ravintola Rouhe",
+   "kind": "restaurant",
+   "website": "https://www.ravintolarouhe.fi/",
+   "readAt": "2026-12-04T12:52:57.366Z",
+   "engine": "tableonline",
+   "engineName": "TableOnline",
+   "bookUrl": "https://v2.tableonline.fi/instabook/bookings/NDzAZNm",
+   "evidence": "entor-button elementor-button-link elementor-size-sm\" href=\"https://v2.tableonline.fi/instabook/bookings/NDzAZNm\" target=\"_blank\"> <span class=\"elementor-button-conte",
+   "sourceUrl": "https://www.ravintolarouhe.fi/yhteys/",
+   "pagesRead": [
+    "https://www.ravintolarouhe.fi/",
+    "https://www.ravintolarouhe.fi/poytavaraukset/",
+    "https://www.ravintolarouhe.fi/menu/",
+    "https://www.ravintolarouhe.fi/poytavaraukset/",
+    "https://www.ravintolarouhe.fi/yhteys/"
+   ]
+  },
+  "door-yllas-osm-node-648233522": {
+   "name": "Hotelli Ylläsrinne",
+   "kind": "hotel",
+   "website": "https://www.safartica.com/",
+   "readAt": "2026-12-04T12:53:04.787Z",
+   "engine": "form",
+   "engineName": "enquiry form",
+   "bookUrl": "https://www.safartica.com/contact-us/",
+   "evidence": "fs_default_wrap'><form data-form_id=\"24\" id=\"fluentform_24\" class=\"frm-fluent-form fluent_form_24 ff-el-form-top ff_form_instance_24_1 ff-form-loading ffs_default\" data-form_instance=\"ff_form_instance_24_1\" method=\"POST\" ><",
+   "sourceUrl": "https://www.safartica.com/contact-us/",
+   "pagesRead": [
+    "https://www.safartica.com/",
+    "https://www.safartica.com/tours-and-activities-in-finnish-lapland/",
+    "https://www.safartica.com/rovaniemi/activities-in-rovaniemi/?fid2_activity-category=120",
+    "https://www.safartica.com/contact-us/"
+   ],
+   "note": "No booking system seen on 4 pages read. The site has a form to fill in."
+  },
+  "door-yllas-osm-way-408314500": {
+   "name": "Aamuaurinko",
+   "kind": "guesthouse",
+   "website": "https://shop.destinationlapland.com/cottageDetail/1625",
+   "readAt": "2026-12-04T12:53:06.675Z",
+   "engine": "form",
+   "engineName": "enquiry form",
+   "bookUrl": "https://destinationlapland.com/online-varaamo/varausehdot/",
+   "evidence": "ss\",\"form.wpforms-form\",function(e){var t=r(e.target).attr(\"data-formid\");a(\"wpforms\",t,e.target)}),r(document).on(\"forminator:form:submit:success\",function(e){var t=r(e.target).find('input[name=\"form_id\"]').val();a(\"forminator\",t,",
+   "sourceUrl": "https://destinationlapland.com/online-varaamo/varausehdot/",
+   "pagesRead": [
+    "https://shop.destinationlapland.com/cottageSearch/search",
+    "https://destinationlapland.com/online-varaamo/varausehdot/",
+    "https://destinationlapland.com/"
+   ],
+   "note": "No booking system seen on 3 pages read. The site has a form to fill in."
+  },
+  "door-yllas-osm-way-329038064": {
+   "name": "Kruununmaja",
+   "kind": "guesthouse",
+   "website": "http://www.kruununmaja.fi/",
+   "readAt": "2026-12-04T12:53:12.132Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "http://www.kruununmaja.fi/",
+   "pagesRead": [
+    "http://www.kruununmaja.fi/"
+   ],
+   "note": "No booking system seen on 1 page read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-yllas-lapin-linna-oy-2205982-0": {
+   "name": "Lapin Linna Oy",
+   "kind": "guesthouse",
+   "website": "https://www.lapin-linna.fi",
+   "readAt": "2026-12-04T12:53:13.003Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://www.lapin-linna.fi",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (ERR_TLS_CERT_ALTNAME_INVALID)."
+  },
+  "door-yllas-hotellikolari-fi": {
+   "name": "Hotelli Kolari",
+   "kind": "guesthouse",
+   "website": "http://www.hotellikolari.fi",
+   "readAt": "2026-12-04T12:53:10.615Z",
+   "engine": "form",
+   "engineName": "enquiry form",
+   "bookUrl": "https://hotellikolari.fi/",
+   "evidence": "bk-contactform contactform widget__contactform\"> <form class=\"form contactform__form js-form\" aria-live=\"polite\" aria-busy=\"false\"> <fieldset class=\"fieldset contactform__fi",
+   "sourceUrl": "https://hotellikolari.fi/",
+   "pagesRead": [
+    "https://hotellikolari.fi/",
+    "https://hotellikolari.fi/huoneet"
+   ],
+   "note": "No booking system seen on 2 pages read. The site has a form to fill in."
+  },
+  "door-yllas-osm-node-11932171148": {
+   "name": "Korpi",
+   "kind": "guesthouse",
+   "website": "https://hohkahalla.com/korpi",
+   "readAt": "2026-12-04T12:53:12.003Z",
+   "engine": "johku",
+   "engineName": "Johku",
+   "bookUrl": "https://hohkahalla.com/korpi",
+   "ids": {
+    "shop": "https://app.johku.com"
+   },
+   "evidence": "itle>Korpi - Hohkahalla</title><link rel=\"preconnect\" href=\"https://analytics.johku.com\"><link rel=\"preconnect\" href=\"https://cdn.johku.com\" data-h",
+   "sourceUrl": "https://hohkahalla.com/korpi",
+   "pagesRead": [
+    "https://hohkahalla.com/korpi"
+   ]
+  },
+  "door-yllas-osm-node-10962255811": {
+   "name": "Kelovalkea",
+   "kind": "guesthouse",
+   "website": "https://www.kelovalkea.fi/",
+   "readAt": "2026-12-04T12:53:11.067Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:info@kelovalkea.fi",
+   "evidence": "><h2 class=\"wp-block-heading has-normal-font-size\"><a href=\"mailto:info@kelovalkea.fi\">info@kelovalkea.fi</a></h2><p> <strong><a rel=\"noreferrer",
+   "sourceUrl": "https://www.kelovalkea.fi/",
+   "pagesRead": [
+    "https://www.kelovalkea.fi/"
+   ],
+   "note": "No booking system seen on 1 page read. The site gives an email address."
+  },
+  "door-yllas-osm-node-13112397217": {
+   "name": "Lapland Fellas & Villa Fellas",
+   "kind": "guesthouse",
+   "website": "https://fellas.fi/",
+   "readAt": "2026-12-04T12:53:13.679Z",
+   "engine": "moder",
+   "engineName": "Moder (ModerBooking)",
+   "bookUrl": "https://app.moder.fi/lapland-fellas-akaslompolo",
+   "evidence": "entor-button elementor-button-link elementor-size-sm\" href=\"https://app.moder.fi/lapland-fellas-akaslompolo\" target=\"_blank\"> <span class=\"elementor-button-content-wra",
+   "sourceUrl": "https://laplandfellas.fi/",
+   "pagesRead": [
+    "https://laplandfellas.fi/"
+   ]
+  },
+  "door-yllas-osm-way-305229538": {
+   "name": "Lodge 67° N",
+   "kind": "guesthouse",
+   "website": "https://www.yllaslodge.com/",
+   "readAt": "2026-12-04T12:53:14.040Z",
+   "engine": "cloudbeds",
+   "engineName": "Cloudbeds",
+   "bookUrl": "https://hotels.cloudbeds.com/reservation/1rfZCc",
+   "evidence": "div class=\"navbar-item\"> <a class=\"button is-primary\" href=\"https://hotels.cloudbeds.com/reservation/1rfZCc\" target=\"_blank\" rel=\"noopener noreferrer\" id=\"reserve\"> Va",
+   "sourceUrl": "https://yllaslodge.com/",
+   "pagesRead": [
+    "https://yllaslodge.com/"
+   ]
+  },
+  "door-yllas-yllas-lodge-oy-2627882-8": {
+   "name": "Ylläs Lodge Oy",
+   "kind": "guesthouse",
+   "website": "https://www.yllaslodge.com/",
+   "readAt": "2026-12-04T12:53:14.040Z",
+   "engine": "cloudbeds",
+   "engineName": "Cloudbeds",
+   "bookUrl": "https://hotels.cloudbeds.com/reservation/1rfZCc",
+   "evidence": "div class=\"navbar-item\"> <a class=\"button is-primary\" href=\"https://hotels.cloudbeds.com/reservation/1rfZCc\" target=\"_blank\" rel=\"noopener noreferrer\" id=\"reserve\"> Va",
+   "sourceUrl": "https://yllaslodge.com/",
+   "pagesRead": [
+    "https://yllaslodge.com/"
+   ]
+  },
+  "door-yllas-osm-way-329411560": {
+   "name": "Eriklinna",
+   "kind": "guesthouse",
+   "website": "https://www.eriklinna.fi/",
+   "readAt": "2026-12-04T12:53:08.881Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://www.eriklinna.fi/",
+   "pagesRead": [
+    "https://www.eriklinna.fi/",
+    "https://www.eriklinna.fi/varaus",
+    "https://www.eriklinna.fi/yhteys"
+   ],
+   "note": "No booking system seen on 3 pages read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-yllas-osm-way-328724143": {
+   "name": "Luppola",
+   "kind": "guesthouse",
+   "website": "https://www.yllascottages.com/en/yllas-luppola/",
+   "readAt": "2026-12-04T12:53:15.129Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://www.yllascottages.com/en/yllas-luppola/",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (ENOTFOUND)."
+  },
+  "door-yllas-osm-way-331284254": {
+   "name": "Lapland Senses",
+   "kind": "guesthouse",
+   "website": "https://www.laplandsenses.fi/",
+   "readAt": "2026-12-04T12:53:13.837Z",
+   "engine": "form",
+   "engineName": "enquiry form",
+   "bookUrl": "https://www.laplandsenses.fi/en-home/",
+   "evidence": "> <form action=\"/en-home/#wpcf7-f815-p707-o1\" method=\"post\" class=\"wpcf7-form cf7_custom_style_1\" novalidate=\"novalidate\"> <div style=\"display: none;\"> <inpu",
+   "sourceUrl": "https://www.laplandsenses.fi/en-home/",
+   "pagesRead": [
+    "https://www.laplandsenses.fi/en-home/"
+   ],
+   "note": "No booking system seen on 1 page read. The site has a form to fill in."
+  },
+  "door-yllas-osm-way-1210070744": {
+   "name": "Arctic Home Experience",
+   "kind": "guesthouse",
+   "website": "https://www.arctichomeexperience.nl/",
+   "readAt": "2026-12-04T12:53:07.663Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:info@arctichomeexperience.com",
+   "evidence": "<li class=\"footer-link-clickable\"> <a href=\"mailto:info@arctichomeexperience.com\"> <label>Email: info<span class=\"blockspa",
+   "sourceUrl": "https://www.arctichomeexperience.nl/",
+   "pagesRead": [
+    "https://www.arctichomeexperience.nl/",
+    "https://www.arctichomeexperience.nl/arrangementen-en-activiteiten",
+    "https://www.arctichomeexperience.nl/en/arrangementen-en-activiteiten",
+    "https://www.arctichomeexperience.nl/contact"
+   ],
+   "note": "No booking system seen on 4 pages read. The site gives an email address."
+  },
+  "door-yllas-oy-raitismaja-ab-0660578-0": {
+   "name": "Oy Raitismaja Ab",
+   "kind": "guesthouse",
+   "website": "https://www.raitismaja.fi",
+   "readAt": "2026-12-04T12:53:15.341Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://www.raitismaja.fi",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (answer 403)."
+  },
+  "door-yllas-osm-way-854993962": {
+   "name": "Villa Kero",
+   "kind": "guesthouse",
+   "website": "https://www.villakero.fi/",
+   "readAt": "2026-12-04T12:53:16.370Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://www.villakero.fi/",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (ENOTFOUND)."
+  },
+  "door-yllas-osm-node-11210253537": {
+   "name": "Annelika",
+   "kind": "guesthouse",
+   "website": "https://www.lomarengas.fi/mokit/kolari-akaslompolo-annelika-15697",
+   "readAt": "2026-12-04T12:53:07.396Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:myynti@lomarengas.fi",
+   "evidence": "er-column-p font-size-small font-weight-bold mb-1\"><a href=\"mailto:myynti@lomarengas.fi\">myynti@lomarengas.fi</a><br><a href=\"https://www.lomarenga",
+   "sourceUrl": "https://www.lomarengas.fi/mokit/kolari-akaslompolo-annelika-15697",
+   "pagesRead": [
+    "https://www.lomarengas.fi/mokit/kolari-akaslompolo-annelika-15697",
+    "https://www.lomarengas.fi/i/asiakaspalvelu/usein-kysyttya/varausehdot",
+    "https://www.lomarengas.fi/i/omistajalle/materiaalit/mokkikansio-matkustajailmoitus-ja-huoneentaulu",
+    "https://www.lomarengas.fi/i/asiakaspalvelu/anna-palautetta",
+    "https://www.lomarengas.fi/i/asiakaspalvelu"
+   ],
+   "note": "No booking system seen on 5 pages read. The site gives an email address."
+  },
+  "door-yllas-osm-way-331127896": {
+   "name": "Villa Ahmola",
+   "kind": "guesthouse",
+   "website": "https://villa-ahmola.business.site/",
+   "readAt": "2026-12-04T12:53:16.209Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://villa-ahmola.business.site/",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (answer 404)."
+  },
+  "door-yllas-osm-node-13257421333": {
+   "name": "Villa Kuusi",
+   "kind": "guesthouse",
+   "website": "https://booking.hiyllas.fi/fi/villa-kuusi-by-hi-yllas",
+   "readAt": "2026-12-04T12:53:17.264Z",
+   "engine": "lodgify",
+   "engineName": "Lodgify",
+   "bookUrl": "https://checkout.lodgify.com/fi/hiyllas/645227/reservation?currency=EUR",
+   "evidence": "ary lg css-ri3eq3\" type=\"button\" data-testid=\"button\" href=\"https://checkout.lodgify.com/fi/hiyllas/645227/reservation?currency=EUR\">Varaa nyt</a></div></div><style data-emotion=\"css 1daizu3\"",
+   "sourceUrl": "https://booking.hiyllas.fi/fi/villa-kuusi-by-hi-yllas",
+   "pagesRead": [
+    "https://booking.hiyllas.fi/fi/villa-kuusi-by-hi-yllas"
+   ]
+  },
+  "door-yllas-osm-way-971605795": {
+   "name": "B&B Adventures",
+   "kind": "guesthouse",
+   "website": "https://www.b-b-adventures.nl/",
+   "readAt": "2026-12-04T12:53:08.663Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:bea@b-b-adventures.nl",
+   "evidence": "ba_big_chat \"> {{txt.bnb_email_prompt}} <a href=\"mailto:bea@b-b-adventures.nl\">bea@b&#8209;b&#8209;adventures.nl</a> </div> <div",
+   "sourceUrl": "https://www.b-b-adventures.nl/",
+   "pagesRead": [
+    "https://www.b-b-adventures.nl/",
+    "https://www.b-b-adventures.nl/%7B%7Btxt.bio_facebook%7D%7D",
+    "https://www.b-b-adventures.nl/flights",
+    "https://www.b-b-adventures.nl/activity/%7B%7B.%7D%7D",
+    "https://www.b-b-adventures.nl/activity/%7B%7Btxt.bio_facebook%7D%7D"
+   ],
+   "note": "No booking system seen on 5 pages read. The site gives an email address."
+  },
+  "door-yllas-osm-node-10961991117": {
+   "name": "Ylläs Villa Iiris",
+   "kind": "guesthouse",
+   "website": "https://www.booking.com/hotel/fi/villa-iiris.fi.html",
+   "readAt": "2026-12-04T12:53:17.287Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://www.booking.com/hotel/fi/villa-iiris.fi.html",
+   "pagesRead": [
+    "https://www.booking.com/hotel/fi/villa-iiris.fi.html"
+   ],
+   "note": "No booking system seen on 1 page read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-yllas-osm-node-8598854816": {
+   "name": "Ylläs-Niiles",
+   "kind": "guesthouse",
+   "website": "https://www.yllasniiles.fi/",
+   "readAt": "2026-12-04T12:53:17.302Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:pirkko.pudas@yllasniiles.fi",
+   "evidence": "+358400898519\">0400-898 519</a> / Veijo Pudas<br /><a href=\"mailto:pirkko.pudas@yllasniiles.fi\">pirkko.pudas@yllasniiles.fi</a></p> </div> </di",
+   "sourceUrl": "https://www.yllasniiles.fi/",
+   "pagesRead": [
+    "https://www.yllasniiles.fi/"
+   ],
+   "note": "No booking system seen on 1 page read. The site gives an email address."
+  },
+  "door-yllas-osm-way-408328930": {
+   "name": "Porokota",
+   "kind": "guesthouse",
+   "website": "https://www.kotamatti.fi/",
+   "readAt": "2026-12-04T12:53:15.564Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:jussi.hyoty@gmail.com",
+   "evidence": "on button_2 u_1164421305 flexButtonIcon\" file=\"false\" href=\"mailto:jussi.hyoty@gmail.com\" data-element-type=\"dButtonLinkId\" id=\"1164421305\" data-bin",
+   "sourceUrl": "https://www.kotamatti.fi/",
+   "pagesRead": [
+    "https://www.kotamatti.fi/",
+    "https://www.kotamatti.fi/yhteystiedot"
+   ],
+   "note": "No booking system seen on 2 pages read. The site gives an email address."
+  },
+  "door-yllas-lomakeskus-seita-0918164-5": {
+   "name": "Lomakeskus Seita",
+   "kind": "guesthouse",
+   "website": "https://www.seitahotelli.fi",
+   "readAt": "2026-12-04T12:53:14.503Z",
+   "engine": "sirvoy",
+   "engineName": "Sirvoy",
+   "bookUrl": "https://seitahotelli.fi/",
+   "evidence": "tainer\"> <div class=\"textwidget\"><script async src=\"https://secured.sirvoy.com/widget/sirvoy.js\" data-form-id=\"bc3aa9968849970a\" data-lang=\"en\" data-wp-plu",
+   "sourceUrl": "https://seitahotelli.fi/",
+   "pagesRead": [
+    "https://seitahotelli.fi/",
+    "https://seitahotelli.fi/majoitus/",
+    "https://seitahotelli.fi/yhteystiedot-2/"
+   ],
+   "note": "The Sirvoy script is on this page. We did not see a direct booking address, so the link is the page itself."
+  },
+  "door-yllas-osm-way-407945018": {
+   "name": "Kuerkaltio Resort",
+   "kind": "guesthouse",
+   "website": "https://www.kuerkaltio.fi/",
+   "readAt": "2026-12-04T12:53:12.938Z",
+   "engine": "form",
+   "engineName": "enquiry form",
+   "bookUrl": "https://kuerkaltio.fi/varausehdot/",
+   "evidence": "fault\"> <div class=\"elementor-widget-container\"> <form class=\"elementor-form\" method=\"post\" id=\"ota_meihin_yhteytta\" name=\"Yhteydenottolomake\" aria-label=\"Yhteydenottolomake\"> <input type=\"hidden\" name=\"post_id\" value=\"271\"/> <in",
+   "sourceUrl": "https://kuerkaltio.fi/varausehdot/",
+   "pagesRead": [
+    "https://kuerkaltio.fi/",
+    "https://kuerkaltio.fi/varausehdot/",
+    "https://kuerkaltio.fi/majoitus/paritalot/"
+   ],
+   "note": "No booking system seen on 3 pages read. The site has a form to fill in."
+  },
+  "door-yllas-osm-node-14118870381": {
+   "name": "Hostel Ylläs",
+   "kind": "hostel",
+   "website": "https://lodgefinland.com/",
+   "readAt": "2026-12-04T12:53:18.672Z",
+   "engine": "moder",
+   "engineName": "Moder (ModerBooking)",
+   "bookUrl": "https://app.moder.fi/lodge-hostel-yllas",
+   "evidence": "ios locales y las rutas al aire libre.\\\"},\\\"booking_url\\\":\\\"https://app.moder.fi/lodge-hostel-yllas\\\",\\\"image\\\":\\\"/api/media/file/hostel-yllas-piha-kuoppa-siis",
+   "sourceUrl": "https://lodgefinland.fi/",
+   "pagesRead": [
+    "https://lodgefinland.fi/"
+   ]
+  },
+  "door-yllas-osm-node-12433397102": {
+   "name": "Kevät riekko",
+   "kind": "guesthouse",
+   "website": "https://www.nettimokki.com/akaslompolo/suvitie-5-kevatriekko/52337/",
+   "readAt": "2026-12-04T12:53:11.401Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:asiakaspalvelu@nettimokki.com",
+   "evidence": "rel=\"noopener noreferrer\">Palautelomake</a></p> <p><a href=\"mailto:asiakaspalvelu@nettimokki.com\">asiakaspalvelu@nettimokki.com</a></p> <p><strong>Nettim&ou",
+   "sourceUrl": "https://www.nettimokki.com/yhteystiedot",
+   "pagesRead": [
+    "https://www.nettimokki.com/akaslompolo/kevatriekko-suvitie-5-akaslompolo/52337/",
+    "https://www.nettimokki.com/vuokramokit/pohjois-pohjanmaa/kalajoki/",
+    "https://www.nettimokki.com/vuokramokit/pohjois-pohjanmaa/pudasjarvi/",
+    "https://www.nettimokki.com/yhteystiedot"
+   ],
+   "note": "No booking system seen on 4 pages read. The site gives an email address."
+  },
+  "door-yllas-osm-node-13957014684": {
+   "name": "Kesänginranta by Sport Corner Ylläs",
+   "kind": "rental",
+   "website": "https://www.sportcorneryllas.fi/",
+   "readAt": "2026-12-04T12:53:19.696Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:vuokraamo@sportcorneryllas.fi",
+   "evidence": "ng\"><p class=\"text-align-left m-text-align-center\"><a href=\"mailto:vuokraamo@sportcorneryllas.fi\" target=\"_blank\" style=\"display: initial;\">vuokraamo@sportc",
+   "sourceUrl": "https://www.sportcorneryllas.fi/",
+   "pagesRead": [
+    "https://www.sportcorneryllas.fi/"
+   ],
+   "note": "No booking system seen on 1 page read. The site gives an email address."
+  },
+  "door-yllas-osm-node-8431172676": {
+   "name": "Ski rental",
+   "kind": "rental",
+   "website": "https://rentle.shop/yllasski/yllasskiresort",
+   "readAt": "2026-12-04T12:53:19.734Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://rentle.shop/yllasski/yllasskiresort",
+   "pagesRead": [
+    "https://rentle.shop/yllasski/yllasskiresort"
+   ],
+   "note": "No booking system seen on 1 page read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-yllas-osm-way-788872206": {
+   "name": "Jokerikuppila",
+   "kind": "cafe",
+   "website": "https://www.facebook.com/Jokerikuppila/",
+   "readAt": "2026-12-04T12:53:22.085Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://www.facebook.com/robots.txt",
+   "pagesRead": [],
+   "note": "The site's robots.txt asks robots not to read it, so we did not."
+  },
+  "door-yllas-fin-ventures-ltd-3402506-2": {
+   "name": "Fin Ventures Ltd",
+   "kind": "tour office",
+   "website": "https://www.arcticescapades.com",
+   "readAt": "2026-12-04T12:53:02.508Z",
+   "engine": "form",
+   "engineName": "enquiry form",
+   "bookUrl": "https://arcticescapades.com/contactus/",
+   "evidence": "-945a-a0bb1364e4bb wpforms-render-modern\" id=\"wpforms-2267\"><form id=\"wpforms-form-2267\" class=\"wpforms-validate wpforms-form wpforms-ajax-form\" data-formid=\"2267\" method=\"post\" enctype=\"multipart/form-data\" action=\"/contactus/\" data-token=\"da9a32bdf1297544a81b087fae22bcf3\" data-token-time=\"1796388802\"><noscript class=\"wpforms-error-noscript\">Please enable J",
+   "sourceUrl": "https://arcticescapades.com/contactus/",
+   "pagesRead": [
+    "https://arcticescapades.com/",
+    "https://arcticescapades.com/dmc-lapland/",
+    "https://arcticescapades.com/contactus/"
+   ],
+   "note": "No booking system seen on 3 pages read. The site has a form to fill in."
+  },
+  "door-yllas-osm-node-600401816": {
+   "name": "Cafe & Bar Routa",
+   "kind": "cafe",
+   "website": "https://routa.net/",
+   "readAt": "2026-12-04T12:53:20.051Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://routa.net/",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (answer 525)."
+  },
+  "door-yllas-akastupa-oy-0652697-8": {
+   "name": "Äkästupa Oy",
+   "kind": "guesthouse",
+   "website": "https://www.tunturilapinisannointipalvelu.fi",
+   "readAt": "2026-12-04T12:53:18.510Z",
+   "engine": "form",
+   "engineName": "enquiry form",
+   "bookUrl": "https://tunturilapinisannointipalvelu.fi/yhteystiedot",
+   "evidence": "ot;style&quot;:{&quot;fontWeight&quot;:&quot;bold&quot;}}}\" class=\"w-form-wrapper\"><form class=\"w-form ui-contact-form ui-contact-form--light",
+   "sourceUrl": "https://tunturilapinisannointipalvelu.fi/yhteystiedot",
+   "pagesRead": [
+    "https://tunturilapinisannointipalvelu.fi/",
+    "https://tunturilapinisannointipalvelu.fi/yhteystiedot"
+   ],
+   "note": "No booking system seen on 2 pages read. The site has a form to fill in."
+  },
+  "door-yllas-osm-node-2792486989": {
+   "name": "Cafe Pasila",
+   "kind": "cafe",
+   "website": "https://cafepasila.fi/",
+   "readAt": "2026-12-04T12:53:21.433Z",
+   "engine": "form",
+   "engineName": "enquiry form",
+   "bookUrl": "https://cafepasila.fi/",
+   "evidence": "> <div class=\"elementor-widget-container\"> <form class=\"elementor-form\" method=\"post\" id=\"safarit_yhteyslomake\" name=\"Safarit Ota Y",
+   "sourceUrl": "https://cafepasila.fi/",
+   "pagesRead": [
+    "https://cafepasila.fi/"
+   ],
+   "note": "No booking system seen on 1 page read. The site has a form to fill in."
+  },
+  "door-yllas-osm-way-407689580": {
+   "name": "Cafe Solmu",
+   "kind": "cafe",
+   "website": "https://cafesolmu.fi/",
+   "readAt": "2026-12-04T12:53:21.554Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://cafesolmu.fi/",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (ENOTFOUND)."
+  },
+  "door-yllas-osm-way-401288580": {
+   "name": "Savottakahvila Elämänluukku",
+   "kind": "cafe",
+   "website": "https://www.elamanluukku.fi/",
+   "readAt": "2026-12-04T12:53:22.876Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://www.elamanluukku.fi/",
+   "pagesRead": [
+    "https://www.elamanluukku.fi/"
+   ],
+   "note": "No booking system seen on 1 page read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-yllas-osm-way-854993929": {
+   "name": "Ettomies II",
+   "kind": "guesthouse",
+   "website": "https://www.akaslompolosportshop.fi/fi/mokkivuokraus-2/",
+   "readAt": "2026-12-04T12:53:09.679Z",
+   "engine": "woocommerce",
+   "engineName": "own web shop (WooCommerce)",
+   "bookUrl": "https://www.akaslompolosportshop.fi/fi/mokkivuokraus-2/",
+   "evidence": "='photoswipe-css' href='https://www.akaslompolosportshop.fi/wp-content/plugins/woocommerce/assets/css/photoswipe/photoswipe.min.css?ver=11.2.2' media='all' /> <link rel='stylesheet' id='photoswipe-defau",
+   "sourceUrl": "https://www.akaslompolosportshop.fi/fi/mokkivuokraus-2/",
+   "pagesRead": [
+    "https://www.akaslompolosportshop.fi/fi/mokkivuokraus-2/",
+    "https://vuokraamo.akaslompolosportshop.fi/shop?page=1",
+    "https://www.akaslompolosportshop.fi/fi/tuoteryhma/naiset/naisten-takit/",
+    "https://www.akaslompolosportshop.fi/en/product-category/women/womens-jackets/",
+    "https://www.akaslompolosportshop.fi/fi/yhteydenotto/"
+   ]
+  },
+  "door-yllas-osm-node-13316326274": {
+   "name": "Silver Fox Rental",
+   "kind": "rental",
+   "website": "https://www.silverfoxrental.com/",
+   "readAt": "2026-12-04T12:53:19.732Z",
+   "engine": "wix-bookings",
+   "engineName": "Wix Bookings",
+   "bookUrl": "https://www.silverfoxrental.com/",
+   "evidence": "14756c3d-f10a-45fc-4df1-808f22aabe80\":{\"widgetUrl\":\"https://bookings.wixapps.net/_api/bookings-viewer/widget/index\",\"mobileUrl\":\"https://boo",
+   "sourceUrl": "https://www.silverfoxrental.com/",
+   "pagesRead": [
+    "https://www.silverfoxrental.com/",
+    "https://www.silverfoxrental.com/book-your-bike",
+    "https://www.silverfoxrental.com/contact"
+   ],
+   "also": [
+    {
+     "engine": "woocommerce",
+     "engineName": "own web shop (WooCommerce)",
+     "url": "https://www.silverfoxrental.com/",
+     "evidence": "https://ecom.wix.com/storefront/add-to-cart\",\"tpaWidgetId\":\"add_to_cart_button\",\"appPage\":{},\"applicationId\":12430,\"appDefinitionName\":\"Chec",
+     "sourceUrl": "https://www.silverfoxrental.com/"
+    }
+   ],
+   "note": "The site has Wix Bookings installed. We did not see the page where a guest uses it, so the link is the page we read."
+  },
+  "door-yllas-osm-way-331127854": {
+   "name": "Ylläshilla",
+   "kind": "guesthouse",
+   "website": "https://yllashilla.com/",
+   "readAt": "2026-12-04T12:53:17.514Z",
+   "engine": "booking-com",
+   "engineName": "Booking.com",
+   "bookUrl": "https://www.booking.com/hotel/fi/yllashilla.html",
+   "evidence": "<div class=\"textwidget\"><table> <tbody> <tr> <td><a href=\"https://www.booking.com/hotel/fi/yllashilla.html\"><img decoding=\"async\" src=\"http://yllashilla.com/wp-conten",
+   "sourceUrl": "https://yllashilla.com/",
+   "pagesRead": [
+    "https://yllashilla.com/",
+    "https://yllashilla.com/price-list/",
+    "https://yllashilla.com/contact-info/"
+   ],
+   "note": "Only a link to Booking.com was seen. No booking system of its own on 3 pages read."
+  },
+  "door-yllas-osm-way-255690575": {
+   "name": "Ylläs Ski Resort Ylläsjärvi asuntovaunualue",
+   "kind": "campsite",
+   "website": "https://ski.yllas.fi/",
+   "readAt": "2026-12-04T12:53:18.674Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:south@yllasskiresort.fi",
+   "evidence": "=\"tel:+358165103500\">+358 (0)16 510 3500</a><br /> <a href=\"mailto:south@yllasskiresort.fi\">south@yllasskiresort.fi</a></p> <p>Myös Bike Parkia koskev",
+   "sourceUrl": "https://ski.yllas.fi/yllas/yhteystiedot/",
+   "pagesRead": [
+    "https://ski.yllas.fi/",
+    "https://ski.yllas.fi/hissiliput/yllas-70v-juhlavuoden-erikoiskausikortti/",
+    "https://ski.yllas.fi/yllas/yhteystiedot/"
+   ],
+   "note": "No booking system seen on 3 pages read. The site gives an email address."
+  },
+  "door-yllas-stena-cabins-ltd-0105680-7": {
+   "name": "Stena Cabins Ltd",
+   "kind": "guesthouse",
+   "website": "https://www.stena.net",
+   "readAt": "2026-12-04T12:53:15.827Z",
+   "engine": "form",
+   "engineName": "enquiry form",
+   "bookUrl": "https://stena.net/booking-2/",
+   "evidence": "ublish hentry\"> <form class=\"booking\" action=\"https://stena.net/booking-2/\" method=\"post\"> <div class=\"row\"> <div class=\"col-md-12",
+   "sourceUrl": "https://stena.net/booking-2/",
+   "pagesRead": [
+    "https://stena.net/",
+    "https://stena.net/booking-2/",
+    "https://stena.net/room/lillstugan/",
+    "https://stena.net/room/trefjallsstugan/",
+    "https://stena.net/contact-2/"
+   ],
+   "note": "No booking system seen on 5 pages read. The site has a form to fill in."
+  },
+  "door-yllas-osm-node-12596538577": {
+   "name": "Ulda",
+   "kind": "cafe",
+   "website": "https://www.ulda.eu/",
+   "readAt": "2026-12-04T12:53:23.086Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:debi@sirly.fi",
+   "evidence": "<li class=\"elementor-icon-list-item\"> <a href=\"mailto:debi@sirly.fi\" target=\"_blank\"> <span class=\"elementor-icon-",
+   "sourceUrl": "https://www.ulda.eu/",
+   "pagesRead": [
+    "https://www.ulda.eu/"
+   ],
+   "note": "No booking system seen on 1 page read. The site gives an email address."
+  },
+  "door-yllas-osm-node-600878035": {
+   "name": "Joikupub",
+   "kind": "pub",
+   "website": "https://www.evaskori.fi/joikupub.html",
+   "readAt": "2026-12-04T12:53:25.395Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://www.evaskori.fi/joikupub.html",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (answer 404)."
+  },
+  "door-yllas-osm-node-13183365019": {
+   "name": "Ylläksen kalakauppa",
+   "kind": "cafe",
+   "website": "https://martinmaki.net/",
+   "readAt": "2026-12-04T12:53:23.677Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:jorma@jormamartinmaki.com",
+   "evidence": "nmäki</strong><br>yrittäjä<br>040&nbsp;866 8658<br><a href=\"mailto:jorma@jormamartinmaki.com\">jorma@jormamartinmaki.com</a></p> </div> </div> </div>",
+   "sourceUrl": "https://martinmaki.net/yhteystiedot/",
+   "pagesRead": [
+    "https://martinmaki.net/",
+    "https://martinmaki.net/kahden-tunturin-kalakauppa/",
+    "https://martinmaki.net/yhteystiedot/"
+   ],
+   "note": "No booking system seen on 3 pages read. The site gives an email address."
+  },
+  "door-yllas-osm-node-600392934": {
+   "name": "Lyhtykahvila",
+   "kind": "cafe",
+   "website": "https://yllaksenykkoscaravan.fi/kahvila/",
+   "readAt": "2026-12-04T12:53:22.136Z",
+   "engine": "lodgify",
+   "engineName": "Lodgify",
+   "bookUrl": "https://lyhtymajoitus.lodgify.com/fi/kaikki-kiinteistot",
+   "evidence": "=\"595841\" data-language-code=\"fi\" data-search-page-url='https://lyhtymajoitus.lodgify.com/fi/kaikki-kiinteistot' data-dates-check-in-label='Saapuminen' data-dates-c",
+   "sourceUrl": "https://www.yllaksenykkoscaravan.fi/majoitus/",
+   "pagesRead": [
+    "https://www.yllaksenykkoscaravan.fi/kahvila/",
+    "https://www.yllaksenykkoscaravan.fi/majoitus/"
+   ],
+   "note": "Lodgify is the room booking system of the site this place belongs to. No table booking of its own was seen."
+  },
+  "door-yllas-osm-node-13301750232": {
+   "name": "Cafe & Butik Kuopan Tila",
+   "kind": "cafe",
+   "website": "https://kuopantila.fi/",
+   "readAt": "2026-12-04T12:53:21.199Z",
+   "engine": "woocommerce",
+   "engineName": "own web shop (WooCommerce)",
+   "bookUrl": "https://kuopantila.fi/",
+   "evidence": "et' id='woocommerce-layout-css' href='https://kuopantila.fi/wp-content/plugins/woocommerce/assets/css/woocommerce-layout.css?ver=11.2.1' media='all' /> <link rel='stylesheet' id='woocommerce-smal",
+   "sourceUrl": "https://kuopantila.fi/",
+   "pagesRead": [
+    "https://kuopantila.fi/",
+    "https://kuopantila.fi/kauppa/",
+    "https://kuopantila.fi/majoituspalvelut/",
+    "https://kuopantila.fi/en/accommodation-in-yllas/"
+   ],
+   "also": [
+    {
+     "engine": "airbnb",
+     "engineName": "Airbnb",
+     "url": "https://www.airbnb.fi/rooms/45265296?guests=1&adults=1&s=67&unique_share_id=bf34a87e-6dd4-4c1a-9823-557fe9162f78",
+     "evidence": "entor-button elementor-button-link elementor-size-sm\" href=\"https://www.airbnb.fi/rooms/45265296?guests=1&adults=1&s=67&unique_share_id=bf34a87e-6dd4-4c1a-9823-557fe9162f78\" target=\"_blank\"> <span class=\"elementor-button-conte",
+     "sourceUrl": "https://kuopantila.fi/majoituspalvelut/"
+    }
+   ]
+  },
+  "door-yllas-osm-node-8338282586": {
+   "name": "Tunturiflow",
+   "kind": "rental",
+   "website": "https://tunturiflow.fi/",
+   "readAt": "2026-12-04T12:53:19.763Z",
+   "engine": "phone",
+   "engineName": "phone only",
+   "bookUrl": "tel:+358207639880",
+   "evidence": "/b></ul> <ul> <li style=\"list-style-type: none;\"> <ul><a href=\"tel:+358207639880\">Soita +358 20 763 9880</a></ul> <ul><a href=\"https://wa.m",
+   "sourceUrl": "https://tunturiflow.fi/",
+   "pagesRead": [
+    "https://tunturiflow.fi/",
+    "https://tunturiflow.fi/kauppa/",
+    "https://tunturiflow.fi/kesa/",
+    "https://tunturiflow.fi/yhteystiedot/"
+   ],
+   "note": "No booking system seen on 4 pages read. The site gives a phone number."
+  },
+  "door-yllas-osm-node-2610855903": {
+   "name": "Café Lippuluukku",
+   "kind": "cafe",
+   "website": "https://yllas.fi/ravintolat/cafe-lippuluukku/",
+   "readAt": "2026-12-04T12:53:21.272Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:info@yllas.fi",
+   "evidence": "p class=\"has-text-align-center wp-block-paragraph\"><a href=\"mailto:info@yllas.fi\">info@yllas.fi</a> <br><br><a href=\"tel:+358405502424\" data",
+   "sourceUrl": "https://yllas.fi/ravintolat/cafe-lippuluukku/",
+   "pagesRead": [
+    "https://yllas.fi/ravintolat/cafe-lippuluukku/",
+    "https://yllas.fi/retkikauppa/",
+    "https://yllas.fi/majoitus/haku/",
+    "https://yllas.fi/vuokraamot/"
+   ],
+   "note": "No booking system seen on 4 pages read. The site gives an email address."
+  },
+  "door-yllas-yllasexpress-fi": {
+   "name": "Ylläs Express",
+   "kind": "taxi",
+   "website": "https://yllasexpress.fi",
+   "readAt": "2026-12-04T12:53:26.293Z",
+   "engine": "woocommerce",
+   "engineName": "own web shop (WooCommerce)",
+   "bookUrl": "https://yllasexpress.fi/",
+   "evidence": "' id='woocommerce-layout-css' href='https://yllasexpress.fi/wp-content/plugins/woocommerce/assets/css/woocommerce-layout.css?ver=11.3.1' media='all' /> <link rel='stylesheet' id='woocommerce-smal",
+   "sourceUrl": "https://yllasexpress.fi/",
+   "pagesRead": [
+    "https://yllasexpress.fi/",
+    "https://yllasexpress.fi/yhteystiedot/"
+   ],
+   "also": [
+    {
+     "engine": "woocommerce-bookings",
+     "engineName": "own web shop (WooCommerce Bookings)",
+     "url": "https://yllasexpress.fi/",
+     "evidence": "eet' id='jquery-ui-style-css' href='https://yllasexpress.fi/wp-content/plugins/woocommerce-bookings/dist/jquery-ui-styles.css?ver=1.11.4-wc-bookings.3.18.0' media='all' /> <link rel='stylesheet' id='wc-bookings-styl",
+     "sourceUrl": "https://yllasexpress.fi/"
+    }
+   ]
+  },
+  "door-yllas-osm-node-600401814": {
+   "name": "Public House Selvä Pyy",
+   "kind": "pub",
+   "website": "https://www.selvapyy.fi/",
+   "readAt": "2026-12-04T12:53:25.697Z",
+   "engine": "woocommerce",
+   "engineName": "own web shop (WooCommerce)",
+   "bookUrl": "https://selvapyy.fi/tuote/stepa-eevil-stoo/",
+   "evidence": "endor/respond.min.js\"></script> <![endif]--> </head> <body class=\"wp-singular product-template-default single single-product postid-2935 wp-theme-selvapyy preload no-billboard-image theme-selvapyy woocommerce woocommerce-page woocommerce-no-js\" data-burst_id=\"2935\" data-burst_type=\"product\"> <div id=\"h",
+   "sourceUrl": "https://selvapyy.fi/tuote/stepa-eevil-stoo/",
+   "pagesRead": [
+    "https://selvapyy.fi/",
+    "https://selvapyy.fi/tuote/stepa-eevil-stoo/",
+    "https://selvapyy.fi/yhteystiedot/"
+   ]
+  },
+  "door-yllas-osm-node-648234162": {
+   "name": "Kesängin Keidas",
+   "kind": "cafe",
+   "website": "https://yllas.fi/ravintolat/kesangin-keidas/",
+   "readAt": "2026-12-04T12:53:22.134Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:info@yllas.fi",
+   "evidence": "p class=\"has-text-align-center wp-block-paragraph\"><a href=\"mailto:info@yllas.fi\">info@yllas.fi</a> <br><br><a href=\"tel:+358405502424\" data",
+   "sourceUrl": "https://yllas.fi/ravintolat/kesangin-keidas/",
+   "pagesRead": [
+    "https://yllas.fi/ravintolat/kesangin-keidas/",
+    "https://yllas.fi/retkikauppa/",
+    "https://yllas.fi/majoitus/haku/",
+    "https://yllas.fi/vuokraamot/"
+   ],
+   "note": "No booking system seen on 4 pages read. The site gives an email address."
+  },
+  "door-yllas-osm-node-648233320": {
+   "name": "Velhonkota",
+   "kind": "cafe",
+   "website": "https://www.velhonkota.fi/",
+   "readAt": "2026-12-04T12:53:23.630Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://velhonkota.fi/",
+   "pagesRead": [
+    "https://velhonkota.fi/"
+   ],
+   "note": "No booking system seen on 1 page read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-yllas-osm-node-652720891": {
+   "name": "Navettagalleria",
+   "kind": "cafe",
+   "website": "https://karilantila.fi/",
+   "readAt": "2026-12-04T12:53:22.639Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:navettagalleria@gmail.com",
+   "evidence": "1<br /> 95970 Äkäslompolo<br /> 0400 589 638<br /> <a href=\"mailto:navettagalleria@gmail.com\">navettagalleria</a></p> <p>Samikka Oy<br /> Y-tunnus: 2669",
+   "sourceUrl": "https://karilantila.fi/",
+   "pagesRead": [
+    "https://karilantila.fi/",
+    "https://karilantila.fi/elamyksia-kaikille/talvipuuhaa/",
+    "https://karilantila.fi/elamyksia-kaikille/maanpiirileiri/",
+    "https://karilantila.fi/yhteystiedot/tietosuojaseloste/",
+    "https://karilantila.fi/yhteystiedot/"
+   ],
+   "note": "No booking system seen on 5 pages read. The site gives an email address."
+  },
+  "door-yllas-osm-node-13316307398": {
+   "name": "Ria-majat",
+   "kind": "guesthouse",
+   "website": "https://riamajat.fi/",
+   "readAt": "2026-12-04T12:53:15.582Z",
+   "engine": "wp-booking-plugin",
+   "engineName": "own booking calendar (WordPress plugin)",
+   "bookUrl": "https://riamajat.fi/",
+   "evidence": "tylesheet' id='vbo-sys-style-css' href='https://riamajat.fi/wp-content/plugins/vikbooking/admin/resources/css/system.css?ver=1.8.23' media='all' /> <link rel='stylesheet' id='355c3421169284e4",
+   "sourceUrl": "https://riamajat.fi/",
+   "pagesRead": [
+    "https://riamajat.fi/",
+    "https://riamajat.fi/majoitus/varaus-ja-maksuehdot/",
+    "https://riamajat.fi/majoitus/turvallinen-loma-ria-majoilla/",
+    "https://riamajat.fi/yhteystiedot/hallitus/",
+    "https://riamajat.fi/yhteystiedot/"
+   ]
+  }
+ }
+}

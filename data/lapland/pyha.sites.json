@@ -1,0 +1,2848 @@
+{
+ "blissadventure.fi": {
+  "door": {
+   "id": "door-blissadventure-fi",
+   "name": "Bliss Adventure",
+   "town": "Pyhä-Luosto",
+   "website": "https://blissadventure.fi",
+   "offers": [
+    {
+     "name": "ice climbing"
+    },
+    {
+     "name": "fatbiking"
+    },
+    {
+     "name": "Aurora Borealis photography"
+    },
+    {
+     "name": "wilderness skiing"
+    },
+    {
+     "name": "Arctic survival skills"
+    },
+    {
+     "name": "Bliss Adventure Gift Card"
+    },
+    {
+     "name": "1 PAX",
+     "price": "€219 per person"
+    },
+    {
+     "name": "2-12 PAX",
+     "price": "€129 per person"
+    },
+    {
+     "name": "Kurula's Resort",
+     "price": "€20 per person"
+    },
+    {
+     "name": "Northern Lights Village Pyhä (at the front of the restaurant)",
+     "price": "€20 per person"
+    },
+    {
+     "name": "Sunday Morning Resort",
+     "price": "€20 per person"
+    },
+    {
+     "name": "Lucky Ranch – Saloon (at the front of the restaurant)",
+     "price": "€20 per person"
+    }
+   ],
+   "hours": "March 2026 tour departures available on request only",
+   "phone": "+358 40 530 2206",
+   "email": "info@blissadventure.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Bliss Adventure",
+     "sourceUrl": "https://blissadventure.fi/",
+     "readAt": "2026-12-04T12:53:11.644Z"
+    },
+    {
+     "about": "town",
+     "value": "Pyhä-Luosto",
+     "sourceUrl": "https://blissadventure.fi/",
+     "readAt": "2026-12-04T12:53:11.644Z"
+    },
+    {
+     "about": "hours",
+     "value": "March 2026 tour departures available on request only",
+     "sourceUrl": "https://blissadventure.fi/activity/hunt-norways-finest-backcountry-powder-from-a-military-truck/",
+     "readAt": "2026-12-04T12:53:11.644Z"
+    },
+    {
+     "about": "area",
+     "value": "Pyhä-Luosto Area North of The Arctic Circle",
+     "sourceUrl": "https://blissadventure.fi/",
+     "readAt": "2026-12-04T12:53:11.644Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 530 2206",
+     "sourceUrl": "https://blissadventure.fi/activity/electric-fatbike-tour-to-pyha-luosto-national-park-private/",
+     "readAt": "2026-12-04T12:53:11.644Z"
+    },
+    {
+     "about": "email",
+     "value": "info@blissadventure.fi",
+     "sourceUrl": "https://blissadventure.fi/activity/electric-fatbike-tour-to-pyha-luosto-national-park-private/",
+     "readAt": "2026-12-04T12:53:11.644Z"
+    },
+    {
+     "about": "offer",
+     "value": "ice climbing",
+     "sourceUrl": "https://blissadventure.fi/",
+     "readAt": "2026-12-04T12:53:11.644Z"
+    },
+    {
+     "about": "offer",
+     "value": "fatbiking",
+     "sourceUrl": "https://blissadventure.fi/",
+     "readAt": "2026-12-04T12:53:11.644Z"
+    },
+    {
+     "about": "offer",
+     "value": "Aurora Borealis photography",
+     "sourceUrl": "https://blissadventure.fi/",
+     "readAt": "2026-12-04T12:53:11.644Z"
+    },
+    {
+     "about": "offer",
+     "value": "wilderness skiing",
+     "sourceUrl": "https://blissadventure.fi/",
+     "readAt": "2026-12-04T12:53:11.644Z"
+    },
+    {
+     "about": "offer",
+     "value": "Arctic survival skills",
+     "sourceUrl": "https://blissadventure.fi/",
+     "readAt": "2026-12-04T12:53:11.644Z"
+    },
+    {
+     "about": "offer",
+     "value": "Bliss Adventure Gift Card",
+     "sourceUrl": "https://blissadventure.fi/",
+     "readAt": "2026-12-04T12:53:11.644Z"
+    },
+    {
+     "about": "offer",
+     "value": "1 PAX, €219 per person",
+     "sourceUrl": "https://blissadventure.fi/activity/electric-fatbike-tour-to-pyha-luosto-national-park-private/",
+     "readAt": "2026-12-04T12:53:11.644Z"
+    },
+    {
+     "about": "offer",
+     "value": "2-12 PAX, €129 per person",
+     "sourceUrl": "https://blissadventure.fi/activity/electric-fatbike-tour-to-pyha-luosto-national-park-private/",
+     "readAt": "2026-12-04T12:53:11.644Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kurula's Resort, €20 per person",
+     "sourceUrl": "https://blissadventure.fi/activity/electric-fatbike-tour-to-pyha-luosto-national-park-private/",
+     "readAt": "2026-12-04T12:53:11.644Z"
+    },
+    {
+     "about": "offer",
+     "value": "Northern Lights Village Pyhä (at the front of the restaurant), €20 per person",
+     "sourceUrl": "https://blissadventure.fi/activity/electric-fatbike-tour-to-pyha-luosto-national-park-private/",
+     "readAt": "2026-12-04T12:53:11.644Z"
+    },
+    {
+     "about": "offer",
+     "value": "Sunday Morning Resort, €20 per person",
+     "sourceUrl": "https://blissadventure.fi/activity/electric-fatbike-tour-to-pyha-luosto-national-park-private/",
+     "readAt": "2026-12-04T12:53:11.644Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lucky Ranch – Saloon (at the front of the restaurant), €20 per person",
+     "sourceUrl": "https://blissadventure.fi/activity/electric-fatbike-tour-to-pyha-luosto-national-park-private/",
+     "readAt": "2026-12-04T12:53:11.644Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: You can select your preferred pick-up option during the booking process.",
+     "sourceUrl": "https://blissadventure.fi/activity/electric-fatbike-tour-to-pyha-luosto-national-park-private/",
+     "readAt": "2026-12-04T12:53:11.644Z"
+    },
+    {
+     "about": "payment",
+     "value": "Refunds will only be issued to the card used to purchase the tour.",
+     "sourceUrl": "https://blissadventure.fi/activity/electric-fatbike-tour-to-pyha-luosto-national-park-private/",
+     "readAt": "2026-12-04T12:53:11.644Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "We will charge a cancellation fee of 100% if booking is cancelled 7 days or less before event.",
+     "sourceUrl": "https://blissadventure.fi/activity/electric-fatbike-tour-to-pyha-luosto-national-park-private/",
+     "readAt": "2026-12-04T12:53:11.644Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://blissadventure.fi/favicon.ico",
+     "sourceUrl": "https://blissadventure.fi/",
+     "readAt": "2026-12-04T12:53:11.644Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "snowmobile safari Pyhä",
+   "northern lights tour Pyhä",
+   "ski rental Pyhä",
+   "Pyhä Pelkosenniemi activities company Lapland"
+  ],
+  "readAt": "2026-12-04T12:53:07.564Z"
+ },
+ "luckyranch.fi": {
+  "door": {
+   "id": "door-luckyranch-fi",
+   "name": "Lucky Ranch",
+   "town": "Pyhätunturi",
+   "website": "https://luckyranch.fi",
+   "offers": [
+    {
+     "name": "Electric Fatbike Tour to Pyhä-Luosto National Park – Private"
+    },
+    {
+     "name": "Amethyst Mine Tour by Electric Fatbike"
+    },
+    {
+     "name": "Kurula's Resort",
+     "price": "€20 per person"
+    },
+    {
+     "name": "Northern Lights Village Pyhä (at the front of the restaurant)",
+     "price": "€20 per person"
+    },
+    {
+     "name": "Sunday Morning Resort",
+     "price": "€20 per person"
+    },
+    {
+     "name": "Lucky Ranch - Saloon (at the front of the restaurant)",
+     "price": "€20 per person"
+    },
+    {
+     "name": "Visit Pyhä Cabins",
+     "price": "€20 per person"
+    },
+    {
+     "name": "Amethyst Shop in Luosto",
+     "price": "€35 per person"
+    },
+    {
+     "name": "Moottorikelkkaretket"
+    },
+    {
+     "name": "Revontuliretket"
+    },
+    {
+     "name": "Hevoset"
+    },
+    {
+     "name": "Sauna ja avantouinti"
+    }
+   ],
+   "phone": "+358 40 530 2206",
+   "email": "info@blissadventure.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lucky Ranch",
+     "sourceUrl": "https://www.luckyranch.fi/fi",
+     "readAt": "2026-12-04T12:53:12.497Z"
+    },
+    {
+     "about": "town",
+     "value": "Pyhätunturi",
+     "sourceUrl": "https://www.luckyranch.fi/fi/aktiviteetit/kumppaneiden-talviaktiviteetit/electric-fatbike-tour-to-pyha-luosto-national-park-private",
+     "readAt": "2026-12-04T12:53:12.497Z"
+    },
+    {
+     "about": "area",
+     "value": "Pyhä-Luosto National Park",
+     "sourceUrl": "https://www.luckyranch.fi/fi/aktiviteetit/kumppaneiden-talviaktiviteetit/electric-fatbike-tour-to-pyha-luosto-national-park-private",
+     "readAt": "2026-12-04T12:53:12.497Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 530 2206",
+     "sourceUrl": "https://www.luckyranch.fi/fi/aktiviteetit/kumppaneiden-talviaktiviteetit/electric-fatbike-tour-to-pyha-luosto-national-park-private",
+     "readAt": "2026-12-04T12:53:12.497Z"
+    },
+    {
+     "about": "email",
+     "value": "info@blissadventure.fi",
+     "sourceUrl": "https://www.luckyranch.fi/fi/aktiviteetit/kumppaneiden-talviaktiviteetit/electric-fatbike-tour-to-pyha-luosto-national-park-private",
+     "readAt": "2026-12-04T12:53:12.497Z"
+    },
+    {
+     "about": "offer",
+     "value": "Electric Fatbike Tour to Pyhä-Luosto National Park – Private",
+     "sourceUrl": "https://www.luckyranch.fi/fi/aktiviteetit/kumppaneiden-talviaktiviteetit/electric-fatbike-tour-to-pyha-luosto-national-park-private",
+     "readAt": "2026-12-04T12:53:12.497Z"
+    },
+    {
+     "about": "offer",
+     "value": "Amethyst Mine Tour by Electric Fatbike",
+     "sourceUrl": "https://www.luckyranch.fi/fi/aktiviteetit/kumppaneiden-talviaktiviteetit/electric-fatbike-tour-to-pyha-luosto-national-park-private",
+     "readAt": "2026-12-04T12:53:12.497Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kurula's Resort, €20 per person",
+     "sourceUrl": "https://www.luckyranch.fi/fi/aktiviteetit/kumppaneiden-talviaktiviteetit/electric-fatbike-tour-to-pyha-luosto-national-park-private",
+     "readAt": "2026-12-04T12:53:12.497Z"
+    },
+    {
+     "about": "offer",
+     "value": "Northern Lights Village Pyhä (at the front of the restaurant), €20 per person",
+     "sourceUrl": "https://www.luckyranch.fi/fi/aktiviteetit/kumppaneiden-talviaktiviteetit/electric-fatbike-tour-to-pyha-luosto-national-park-private",
+     "readAt": "2026-12-04T12:53:12.497Z"
+    },
+    {
+     "about": "offer",
+     "value": "Sunday Morning Resort, €20 per person",
+     "sourceUrl": "https://www.luckyranch.fi/fi/aktiviteetit/kumppaneiden-talviaktiviteetit/electric-fatbike-tour-to-pyha-luosto-national-park-private",
+     "readAt": "2026-12-04T12:53:12.497Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lucky Ranch - Saloon (at the front of the restaurant), €20 per person",
+     "sourceUrl": "https://www.luckyranch.fi/fi/aktiviteetit/kumppaneiden-talviaktiviteetit/electric-fatbike-tour-to-pyha-luosto-national-park-private",
+     "readAt": "2026-12-04T12:53:12.497Z"
+    },
+    {
+     "about": "offer",
+     "value": "Visit Pyhä Cabins, €20 per person",
+     "sourceUrl": "https://www.luckyranch.fi/fi/aktiviteetit/kumppaneiden-talviaktiviteetit/electric-fatbike-tour-to-pyha-luosto-national-park-private",
+     "readAt": "2026-12-04T12:53:12.497Z"
+    },
+    {
+     "about": "offer",
+     "value": "Amethyst Shop in Luosto, €35 per person",
+     "sourceUrl": "https://www.luckyranch.fi/fi/aktiviteetit/kumppaneiden-talviaktiviteetit/electric-fatbike-tour-to-pyha-luosto-national-park-private",
+     "readAt": "2026-12-04T12:53:12.497Z"
+    },
+    {
+     "about": "offer",
+     "value": "Moottorikelkkaretket",
+     "sourceUrl": "https://luckyranch.fi/activities/luckyranch-activities",
+     "readAt": "2026-12-04T12:53:12.497Z"
+    },
+    {
+     "about": "offer",
+     "value": "Revontuliretket",
+     "sourceUrl": "https://luckyranch.fi/activities/luckyranch-activities",
+     "readAt": "2026-12-04T12:53:12.497Z"
+    },
+    {
+     "about": "offer",
+     "value": "Hevoset",
+     "sourceUrl": "https://luckyranch.fi/activities/luckyranch-activities",
+     "readAt": "2026-12-04T12:53:12.497Z"
+    },
+    {
+     "about": "offer",
+     "value": "Sauna ja avantouinti",
+     "sourceUrl": "https://luckyranch.fi/activities/luckyranch-activities",
+     "readAt": "2026-12-04T12:53:12.497Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: You can select your preferred pick-up option during the booking process.",
+     "sourceUrl": "https://www.luckyranch.fi/fi/aktiviteetit/kumppaneiden-talviaktiviteetit/electric-fatbike-tour-to-pyha-luosto-national-park-private",
+     "readAt": "2026-12-04T12:53:12.497Z"
+    },
+    {
+     "about": "payment",
+     "value": "Refunds will only be issued to the card used to purchase the tour.",
+     "sourceUrl": "https://www.luckyranch.fi/fi/aktiviteetit/kumppaneiden-talviaktiviteetit/electric-fatbike-tour-to-pyha-luosto-national-park-private",
+     "readAt": "2026-12-04T12:53:12.497Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "Kindly note that 10% of the price of your tour is non-refundable.",
+     "sourceUrl": "https://www.luckyranch.fi/fi/aktiviteetit/kumppaneiden-talviaktiviteetit/electric-fatbike-tour-to-pyha-luosto-national-park-private",
+     "readAt": "2026-12-04T12:53:12.497Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://www.luckyranch.fi/favicon.ico",
+     "sourceUrl": "https://www.luckyranch.fi/fi",
+     "readAt": "2026-12-04T12:53:12.497Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "snowmobile safari Pyhä",
+   "husky safari Pyhä",
+   "husky safari Pyhä",
+   "reindeer farm visit Pyhä",
+   "northern lights tour Pyhä",
+   "Pyhä Pelkosenniemi activities company Lapland",
+   "majoitus mökit Pyhä"
+  ],
+  "readAt": "2026-12-04T12:53:07.564Z"
+ },
+ "pyha.fi": {
+  "door": {
+   "id": "door-pyha-fi",
+   "name": "Pyhä-Luosto",
+   "town": "Pyhätunturi",
+   "website": "https://pyha.fi",
+   "offers": [
+    {
+     "name": "Huttuhipun Bingo torstaisin klo 21.00"
+    },
+    {
+     "name": "Lapin kamariorkesterin kynttiläkonsertti In Memoriam",
+     "price": "15.00€"
+    },
+    {
+     "name": "Pyhän itsenäisyyspäivän viikonloppu"
+    },
+    {
+     "name": "Pyhä Free'kend Film Festival"
+    },
+    {
+     "name": "70 eur / adult/ person",
+     "price": "70 eur"
+    },
+    {
+     "name": "Children (under 15 years): 30 eur / person",
+     "price": "30 eur"
+    },
+    {
+     "name": "Groups (at least 4 people): 60 eur / person",
+     "price": "60 eur"
+    },
+    {
+     "name": "2 h",
+     "price": "Alkaen 30.00€"
+    },
+    {
+     "name": "130 € for an adult",
+     "price": "130 €"
+    },
+    {
+     "name": "80 € for a child between 3.- 12 years old.",
+     "price": "80 €"
+    },
+    {
+     "name": "Private Fishing Adventure on Lake Pyhäjärvi (3 h)",
+     "price": "From 325.00€"
+    },
+    {
+     "name": "Private Float Tube Fishing Experience (3–4 hours)",
+     "price": "From 299.00€"
+    }
+   ],
+   "hours": "01.09.2026 - 30.04.2027",
+   "phone": "+358 400 542248",
+   "email": "info@pyhasafaris.com",
+   "bookingMethod": "phone",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Pyhä-Luosto",
+     "sourceUrl": "https://www.pyha.fi/fi",
+     "readAt": "2026-12-04T12:53:14.302Z"
+    },
+    {
+     "about": "town",
+     "value": "Pyhätunturi",
+     "sourceUrl": "https://www.pyha.fi/en/suonmukkas-northern-lights-taxi",
+     "readAt": "2026-12-04T12:53:14.302Z"
+    },
+    {
+     "about": "hours",
+     "value": "01.09.2026 - 30.04.2027",
+     "sourceUrl": "https://www.pyha.fi/en/suonmukkas-northern-lights-taxi",
+     "readAt": "2026-12-04T12:53:14.302Z"
+    },
+    {
+     "about": "area",
+     "value": "Pyhä-Luosto",
+     "sourceUrl": "https://www.pyha.fi/en/suonmukkas-northern-lights-taxi",
+     "readAt": "2026-12-04T12:53:14.302Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 400 542248",
+     "sourceUrl": "https://www.pyha.fi/en/suonmukkas-northern-lights-taxi",
+     "readAt": "2026-12-04T12:53:14.302Z"
+    },
+    {
+     "about": "email",
+     "value": "info@pyhasafaris.com",
+     "sourceUrl": "https://www.pyha.fi/fi/node/1506",
+     "readAt": "2026-12-04T12:53:14.302Z"
+    },
+    {
+     "about": "offer",
+     "value": "Huttuhipun Bingo torstaisin klo 21.00",
+     "sourceUrl": "https://www.pyha.fi/fi",
+     "readAt": "2026-12-04T12:53:14.302Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lapin kamariorkesterin kynttiläkonsertti In Memoriam, 15.00€",
+     "sourceUrl": "https://www.pyha.fi/fi",
+     "readAt": "2026-12-04T12:53:14.302Z"
+    },
+    {
+     "about": "offer",
+     "value": "Pyhän itsenäisyyspäivän viikonloppu",
+     "sourceUrl": "https://www.pyha.fi/fi",
+     "readAt": "2026-12-04T12:53:14.302Z"
+    },
+    {
+     "about": "offer",
+     "value": "Pyhä Free'kend Film Festival",
+     "sourceUrl": "https://www.pyha.fi/fi",
+     "readAt": "2026-12-04T12:53:14.302Z"
+    },
+    {
+     "about": "offer",
+     "value": "70 eur / adult/ person, 70 eur",
+     "sourceUrl": "https://www.pyha.fi/en/suonmukkas-northern-lights-taxi",
+     "readAt": "2026-12-04T12:53:14.302Z"
+    },
+    {
+     "about": "offer",
+     "value": "Children (under 15 years): 30 eur / person, 30 eur",
+     "sourceUrl": "https://www.pyha.fi/en/suonmukkas-northern-lights-taxi",
+     "readAt": "2026-12-04T12:53:14.302Z"
+    },
+    {
+     "about": "offer",
+     "value": "Groups (at least 4 people): 60 eur / person, 60 eur",
+     "sourceUrl": "https://www.pyha.fi/en/suonmukkas-northern-lights-taxi",
+     "readAt": "2026-12-04T12:53:14.302Z"
+    },
+    {
+     "about": "offer",
+     "value": "2 h, Alkaen 30.00€",
+     "sourceUrl": "https://www.pyha.fi/fi/suonmukan-revontulitaksi",
+     "readAt": "2026-12-04T12:53:14.302Z"
+    },
+    {
+     "about": "offer",
+     "value": "130 € for an adult, 130 €",
+     "sourceUrl": "https://www.pyha.fi/fi/node/1506",
+     "readAt": "2026-12-04T12:53:14.302Z"
+    },
+    {
+     "about": "offer",
+     "value": "80 € for a child between 3.- 12 years old., 80 €",
+     "sourceUrl": "https://www.pyha.fi/fi/node/1506",
+     "readAt": "2026-12-04T12:53:14.302Z"
+    },
+    {
+     "about": "offer",
+     "value": "Private Fishing Adventure on Lake Pyhäjärvi (3 h), From 325.00€",
+     "sourceUrl": "https://www.pyha.fi/en/events/private-fishing-adventure-lake-pyhajarvi-3-h",
+     "readAt": "2026-12-04T12:53:14.302Z"
+    },
+    {
+     "about": "offer",
+     "value": "Private Float Tube Fishing Experience (3–4 hours), From 299.00€",
+     "sourceUrl": "https://www.pyha.fi/en/events/private-fishing-adventure-lake-pyhajarvi-3-h",
+     "readAt": "2026-12-04T12:53:14.302Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "phone: Reservations are made in advance by phone with Mr. Pertti Pääkkö at +358 400 542248 or Mrs. Susanna Pääkkö at +358 50 597347.",
+     "sourceUrl": "https://www.pyha.fi/en/suonmukkas-northern-lights-taxi",
+     "readAt": "2026-12-04T12:53:14.302Z"
+    },
+    {
+     "about": "payment",
+     "value": "Debit and credit cards are accepted as payment methods. For cash payments, exact change is appreciated.",
+     "sourceUrl": "https://www.pyha.fi/en/suonmukkas-northern-lights-taxi",
+     "readAt": "2026-12-04T12:53:14.302Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://www.pyha.fi/favicon.ico",
+     "sourceUrl": "https://www.pyha.fi/fi",
+     "readAt": "2026-12-04T12:53:14.302Z"
+    },
+    {
+     "about": "image",
+     "value": "https://www.pyha.fi/themes/custom/ski_valley_pyha/logo.png",
+     "sourceUrl": "https://www.pyha.fi/fi",
+     "readAt": "2026-12-04T12:53:14.302Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "snowmobile safari Pyhä",
+   "snowmobile safari Pyhä",
+   "snowmobile safari Pyhä",
+   "snowmobile safari Pyhä",
+   "snowmobile safari Pyhä",
+   "snowmobile safari Pyhä",
+   "snowmobile safari Pyhä",
+   "husky safari Pyhä",
+   "husky safari Pyhä",
+   "husky safari Pyhä",
+   "reindeer farm visit Pyhä",
+   "reindeer farm visit Pyhä",
+   "reindeer farm visit Pyhä",
+   "reindeer farm visit Pyhä",
+   "reindeer farm visit Pyhä",
+   "northern lights tour Pyhä",
+   "northern lights tour Pyhä",
+   "northern lights tour Pyhä",
+   "northern lights tour Pyhä",
+   "ski rental Pyhä",
+   "ski rental Pyhä",
+   "ski rental Pyhä",
+   "ski rental Pyhä",
+   "ski rental Pyhä",
+   "ski rental Pyhä",
+   "ice fishing snowshoe fatbike tour Pyhä",
+   "taxi airport transfer Pyhä",
+   "sauna Pyhä",
+   "sauna Pyhä",
+   "sauna Pyhä",
+   "sauna Pyhä",
+   "sauna Pyhä",
+   "sauna Pyhä",
+   "sauna Pyhä",
+   "sauna Pyhä",
+   "sauna Pyhä",
+   "sauna Pyhä",
+   "Pyhä Pelkosenniemi activities company Lapland",
+   "moottorikelkkasafari Pyhä",
+   "moottorikelkkasafari Pyhä",
+   "moottorikelkkasafari Pyhä",
+   "moottorikelkkasafari Pyhä",
+   "moottorikelkkasafari Pyhä",
+   "moottorikelkkasafari Pyhä",
+   "moottorikelkkasafari Pyhä",
+   "moottorikelkkasafari Pyhä",
+   "moottorikelkkasafari Pyhä",
+   "majoitus mökit Pyhä",
+   "glass igloo cabins accommodation Pyhä"
+  ],
+  "readAt": "2026-12-04T12:53:07.563Z"
+ },
+ "nordicodyssey.net": {
+  "dropped": "its pages do not mention Pyhä or Pelkosenniemi",
+  "foundBy": [
+   "husky safari Pyhä",
+   "reindeer farm visit Pyhä",
+   "ice fishing snowshoe fatbike tour Pyhä"
+  ],
+  "readAt": "2026-12-04T12:53:12.498Z"
+ },
+ "pyhasafaris.com": {
+  "door": {
+   "id": "door-pyhasafaris-com",
+   "name": "Pyhä Safaris",
+   "town": "Pyhätunturi",
+   "website": "https://pyhasafaris.com",
+   "offers": [
+    {
+     "name": "moottorikelkka- sekä talvivarustevuokraus"
+    },
+    {
+     "name": "opastetut moottorikelkkasafarit"
+    },
+    {
+     "name": "pilkkiretket"
+    },
+    {
+     "name": "jääkarting -kilpailut"
+    },
+    {
+     "name": "poro- ja huskysafarit"
+    },
+    {
+     "name": "veneretket"
+    },
+    {
+     "name": "kalastusretket"
+    },
+    {
+     "name": "sähköfatbikeretket ja -vuokraus"
+    },
+    {
+     "name": "Jääkarting viikkokisa",
+     "price": "85 € / osallistuja"
+    },
+    {
+     "name": "Katsojan hinta",
+     "price": "15 € / henkilö"
+    },
+    {
+     "name": "Jääkarting Pidennetty Kisa Privaatisti",
+     "price": "990 € / ryhmä jossa 2 – 8 henkeä, ja 1490 € ryhmä jossa 9 – 16 henkeä."
+    },
+    {
+     "name": "Lynx Xtrim/adventure 600 ACE 3,5h (9-12:30 / 13-16:30)",
+     "price": "190 €"
+    }
+   ],
+   "hours": "Toimistomme on auki talvella 1.12–10.4 välisenä aikana, maanantaista lauantaihin klo 10–16. Kesäisin olemme auki 9.6 – 30.9 välisenä aikana tiistaista lauantaihin, klo 10-16.",
+   "phone": "0407789106",
+   "email": "info@pyhasafaris.com",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Pyhä Safaris",
+     "sourceUrl": "https://pyhasafaris.com/fi/etusivu/",
+     "readAt": "2026-12-04T12:53:15.237Z"
+    },
+    {
+     "about": "town",
+     "value": "Pyhätunturi",
+     "sourceUrl": "https://pyhasafaris.com/fi/etusivu/",
+     "readAt": "2026-12-04T12:53:15.237Z"
+    },
+    {
+     "about": "hours",
+     "value": "Toimistomme on auki talvella 1.12–10.4 välisenä aikana, maanantaista lauantaihin klo 10–16. Kesäisin olemme auki 9.6 – 30.9 välisenä aikana tiistaista lauantaihin, klo 10-16.",
+     "sourceUrl": "https://pyhasafaris.com/fi/etusivu/",
+     "readAt": "2026-12-04T12:53:15.237Z"
+    },
+    {
+     "about": "area",
+     "value": "Pyhätunturin välittömässä läheisyydessä",
+     "sourceUrl": "https://pyhasafaris.com/fi/jaakarting/",
+     "readAt": "2026-12-04T12:53:15.237Z"
+    },
+    {
+     "about": "phone",
+     "value": "0407789106",
+     "sourceUrl": "https://pyhasafaris.com/fi/etusivu/",
+     "readAt": "2026-12-04T12:53:15.237Z"
+    },
+    {
+     "about": "email",
+     "value": "info@pyhasafaris.com",
+     "sourceUrl": "https://pyhasafaris.com/fi/jaakarting/",
+     "readAt": "2026-12-04T12:53:15.237Z"
+    },
+    {
+     "about": "offer",
+     "value": "moottorikelkka- sekä talvivarustevuokraus",
+     "sourceUrl": "https://pyhasafaris.com/fi/etusivu/",
+     "readAt": "2026-12-04T12:53:15.237Z"
+    },
+    {
+     "about": "offer",
+     "value": "opastetut moottorikelkkasafarit",
+     "sourceUrl": "https://pyhasafaris.com/fi/etusivu/",
+     "readAt": "2026-12-04T12:53:15.237Z"
+    },
+    {
+     "about": "offer",
+     "value": "pilkkiretket",
+     "sourceUrl": "https://pyhasafaris.com/fi/etusivu/",
+     "readAt": "2026-12-04T12:53:15.237Z"
+    },
+    {
+     "about": "offer",
+     "value": "jääkarting -kilpailut",
+     "sourceUrl": "https://pyhasafaris.com/fi/etusivu/",
+     "readAt": "2026-12-04T12:53:15.237Z"
+    },
+    {
+     "about": "offer",
+     "value": "poro- ja huskysafarit",
+     "sourceUrl": "https://pyhasafaris.com/fi/etusivu/",
+     "readAt": "2026-12-04T12:53:15.237Z"
+    },
+    {
+     "about": "offer",
+     "value": "veneretket",
+     "sourceUrl": "https://pyhasafaris.com/fi/etusivu/",
+     "readAt": "2026-12-04T12:53:15.237Z"
+    },
+    {
+     "about": "offer",
+     "value": "kalastusretket",
+     "sourceUrl": "https://pyhasafaris.com/fi/etusivu/",
+     "readAt": "2026-12-04T12:53:15.237Z"
+    },
+    {
+     "about": "offer",
+     "value": "sähköfatbikeretket ja -vuokraus",
+     "sourceUrl": "https://pyhasafaris.com/fi/etusivu/",
+     "readAt": "2026-12-04T12:53:15.237Z"
+    },
+    {
+     "about": "offer",
+     "value": "Jääkarting viikkokisa, 85 € / osallistuja",
+     "sourceUrl": "https://pyhasafaris.com/fi/jaakarting/",
+     "readAt": "2026-12-04T12:53:15.237Z"
+    },
+    {
+     "about": "offer",
+     "value": "Katsojan hinta, 15 € / henkilö",
+     "sourceUrl": "https://pyhasafaris.com/fi/jaakarting/",
+     "readAt": "2026-12-04T12:53:15.237Z"
+    },
+    {
+     "about": "offer",
+     "value": "Jääkarting Pidennetty Kisa Privaatisti, 990 € / ryhmä jossa 2 – 8 henkeä, ja 1490 € ryhmä jossa 9 – 16 henkeä.",
+     "sourceUrl": "https://pyhasafaris.com/fi/jaakarting/",
+     "readAt": "2026-12-04T12:53:15.237Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lynx Xtrim/adventure 600 ACE 3,5h (9-12:30 / 13-16:30), 190 €",
+     "sourceUrl": "https://pyhasafaris.com/en/rentals/",
+     "readAt": "2026-12-04T12:53:15.237Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: [Varaa Nyt](https://fareharbor.com/embeds/book/pyhasafaris/items/441843/?full-items=yes&flow=902888)",
+     "sourceUrl": "https://pyhasafaris.com/fi/jaakarting/",
+     "readAt": "2026-12-04T12:53:15.237Z"
+    },
+    {
+     "about": "payment",
+     "value": "**Huomioithan:** verkkosivujemme/verkkokauppamme kautta tehdyistä varauksista peritään erillinen varausmaksu, joka kattaa verkkomaksujen käsittely- ja palvelukulut.",
+     "sourceUrl": "https://pyhasafaris.com/fi/jaakarting/",
+     "readAt": "2026-12-04T12:53:15.237Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://pyhasafaris.com/favicon.ico",
+     "sourceUrl": "https://pyhasafaris.com/fi/etusivu/",
+     "readAt": "2026-12-04T12:53:15.237Z"
+    },
+    {
+     "about": "image",
+     "value": "https://pyhasafaris.com/wp-content/uploads/2024/11/pyha-safaris-logo-24v2-1.jpg",
+     "sourceUrl": "https://pyhasafaris.com/fi/etusivu/",
+     "readAt": "2026-12-04T12:53:15.237Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "snowmobile safari Pyhä",
+   "ice fishing snowshoe fatbike tour Pyhä",
+   "ice fishing snowshoe fatbike tour Pyhä",
+   "ice fishing snowshoe fatbike tour Pyhä",
+   "moottorikelkkasafari Pyhä",
+   "glass igloo cabins accommodation Pyhä"
+  ],
+  "readAt": "2026-12-04T12:53:11.651Z"
+ },
+ "laplandhandbook.com": {
+  "dropped": "its pages do not mention Pyhä or Pelkosenniemi",
+  "foundBy": [
+   "husky safari Pyhä"
+  ],
+  "readAt": "2026-12-04T12:53:14.303Z"
+ },
+ "beyondarctic.com": {
+  "door": {
+   "id": "door-beyondarctic-com",
+   "name": "Beyond Arctic",
+   "town": "Rovaniemi",
+   "website": "https://beyondarctic.com",
+   "offers": [
+    {
+     "name": "Authentic Reindeer Farm Experience"
+    },
+    {
+     "name": "Riisitunturi National Park Adventure"
+    },
+    {
+     "name": "Ice Fishing on a Frozen Lake"
+    },
+    {
+     "name": "Ranua Wildlife Park Photography Tour"
+    },
+    {
+     "name": "Photoshoot in Nature Location"
+    },
+    {
+     "name": "Backcountry Skiing Adventure"
+    },
+    {
+     "name": "Arctic Waters Fishing Adventure",
+     "price": "145 € / person"
+    },
+    {
+     "name": "Korouoma Frozen Waterfalls Adventure"
+    },
+    {
+     "name": "Wilderness Snowshoe Adventure"
+    },
+    {
+     "name": "Arctic Family Nature Hike with Picnic"
+    },
+    {
+     "name": "Korouoma Canyon and Auttiköngäs Waterfalls Adventure"
+    },
+    {
+     "name": "Auttiköngäs Canyon and Waterfall Adventure"
+    }
+   ],
+   "hours": "1st June – 31st August",
+   "phone": "+358 50 323 1090",
+   "email": "contact@beyondarctic.com",
+   "bookingMethod": "email",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Beyond Arctic",
+     "sourceUrl": "https://beyondarctic.com/",
+     "readAt": "2026-12-04T12:53:22.624Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://beyondarctic.com/",
+     "readAt": "2026-12-04T12:53:22.624Z"
+    },
+    {
+     "about": "hours",
+     "value": "1st June – 31st August",
+     "sourceUrl": "https://beyondarctic.com/tour/arctic-waters-fishing-adventure/",
+     "readAt": "2026-12-04T12:53:22.624Z"
+    },
+    {
+     "about": "area",
+     "value": "Rovaniemi, Levi and Pyhä-Luosto area",
+     "sourceUrl": "https://beyondarctic.com/",
+     "readAt": "2026-12-04T12:53:22.624Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 50 323 1090",
+     "sourceUrl": "https://beyondarctic.com/tour/arctic-waters-fishing-adventure/",
+     "readAt": "2026-12-04T12:53:22.624Z"
+    },
+    {
+     "about": "email",
+     "value": "contact@beyondarctic.com",
+     "sourceUrl": "https://beyondarctic.com/tour/arctic-waters-fishing-adventure/",
+     "readAt": "2026-12-04T12:53:22.624Z"
+    },
+    {
+     "about": "offer",
+     "value": "Authentic Reindeer Farm Experience",
+     "sourceUrl": "https://beyondarctic.com/tours/rovaniemi/",
+     "readAt": "2026-12-04T12:53:22.624Z"
+    },
+    {
+     "about": "offer",
+     "value": "Riisitunturi National Park Adventure",
+     "sourceUrl": "https://beyondarctic.com/tours/rovaniemi/",
+     "readAt": "2026-12-04T12:53:22.624Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ice Fishing on a Frozen Lake",
+     "sourceUrl": "https://beyondarctic.com/tours/rovaniemi/",
+     "readAt": "2026-12-04T12:53:22.624Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ranua Wildlife Park Photography Tour",
+     "sourceUrl": "https://beyondarctic.com/tours/rovaniemi/",
+     "readAt": "2026-12-04T12:53:22.624Z"
+    },
+    {
+     "about": "offer",
+     "value": "Photoshoot in Nature Location",
+     "sourceUrl": "https://beyondarctic.com/tours/rovaniemi/",
+     "readAt": "2026-12-04T12:53:22.624Z"
+    },
+    {
+     "about": "offer",
+     "value": "Backcountry Skiing Adventure",
+     "sourceUrl": "https://beyondarctic.com/tours/rovaniemi/",
+     "readAt": "2026-12-04T12:53:22.624Z"
+    },
+    {
+     "about": "offer",
+     "value": "Arctic Waters Fishing Adventure, 145 € / person",
+     "sourceUrl": "https://beyondarctic.com/tour/arctic-waters-fishing-adventure/",
+     "readAt": "2026-12-04T12:53:22.624Z"
+    },
+    {
+     "about": "offer",
+     "value": "Korouoma Frozen Waterfalls Adventure",
+     "sourceUrl": "https://beyondarctic.com/tours/rovaniemi/nature/",
+     "readAt": "2026-12-04T12:53:22.624Z"
+    },
+    {
+     "about": "offer",
+     "value": "Wilderness Snowshoe Adventure",
+     "sourceUrl": "https://beyondarctic.com/tours/rovaniemi/nature/",
+     "readAt": "2026-12-04T12:53:22.624Z"
+    },
+    {
+     "about": "offer",
+     "value": "Arctic Family Nature Hike with Picnic",
+     "sourceUrl": "https://beyondarctic.com/tours/rovaniemi/nature/",
+     "readAt": "2026-12-04T12:53:22.624Z"
+    },
+    {
+     "about": "offer",
+     "value": "Korouoma Canyon and Auttiköngäs Waterfalls Adventure",
+     "sourceUrl": "https://beyondarctic.com/tours/rovaniemi/nature/",
+     "readAt": "2026-12-04T12:53:22.624Z"
+    },
+    {
+     "about": "offer",
+     "value": "Auttiköngäs Canyon and Waterfall Adventure",
+     "sourceUrl": "https://beyondarctic.com/tours/rovaniemi/nature/",
+     "readAt": "2026-12-04T12:53:22.624Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "email: Request a booking by email at contact@beyondarctic.com or by phone at +358 50 323 1090.",
+     "sourceUrl": "https://beyondarctic.com/tour/arctic-waters-fishing-adventure/",
+     "readAt": "2026-12-04T12:53:22.624Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://beyondarctic.com/favicon.ico",
+     "sourceUrl": "https://beyondarctic.com/",
+     "readAt": "2026-12-04T12:53:22.624Z"
+    },
+    {
+     "about": "image",
+     "value": "https://beyondarctic.com/wp-content/themes/beyond-arctic/assets/img/hero-header-5.jpg",
+     "sourceUrl": "https://beyondarctic.com/",
+     "readAt": "2026-12-04T12:53:22.624Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "reindeer farm visit Pyhä"
+  ],
+  "readAt": "2026-12-04T12:53:15.238Z"
+ },
+ "beyondarctic.voog.com": {
+  "door": {
+   "id": "door-beyondarctic-voog-com",
+   "name": "Beyond Arctic",
+   "town": "Rovaniemi",
+   "website": "https://beyondarctic.voog.com",
+   "offers": [
+    {
+     "name": "Authentic Reindeer Farm Experience"
+    },
+    {
+     "name": "Riisitunturi National Park Adventure"
+    },
+    {
+     "name": "Ice Fishing on a Frozen Lake"
+    },
+    {
+     "name": "Ranua Wildlife Park Photography Tour"
+    },
+    {
+     "name": "Photoshoot in Nature Location"
+    },
+    {
+     "name": "Backcountry Skiing Adventure"
+    },
+    {
+     "name": "145 € / adult",
+     "price": "145 €"
+    },
+    {
+     "name": "105 € / Child",
+     "price": "105 €"
+    },
+    {
+     "name": "Korouoma Frozen Waterfalls Adventure"
+    },
+    {
+     "name": "Wilderness Snowshoe Adventure"
+    },
+    {
+     "name": "Arctic Family Nature Hike with Picnic"
+    },
+    {
+     "name": "Korouoma Canyon and Auttiköngäs Waterfalls Adventure"
+    }
+   ],
+   "hours": "1st June – 31st August",
+   "phone": "+358 50 323 1090",
+   "email": "contact@beyondarctic.com",
+   "bookingMethod": "email",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Beyond Arctic",
+     "sourceUrl": "https://beyondarctic.com/",
+     "readAt": "2026-12-04T12:53:24.705Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://beyondarctic.com/",
+     "readAt": "2026-12-04T12:53:24.705Z"
+    },
+    {
+     "about": "hours",
+     "value": "1st June – 31st August",
+     "sourceUrl": "https://beyondarctic.voog.com/tours-and-adventures/summer-and-autumn-tours/arctic-waters-fishing-adventure",
+     "readAt": "2026-12-04T12:53:24.705Z"
+    },
+    {
+     "about": "area",
+     "value": "Rovaniemi, Levi and Pyhä-Luosto area",
+     "sourceUrl": "https://beyondarctic.com/",
+     "readAt": "2026-12-04T12:53:24.705Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 50 323 1090",
+     "sourceUrl": "https://beyondarctic.voog.com/tours-and-adventures/summer-and-autumn-tours/arctic-waters-fishing-adventure",
+     "readAt": "2026-12-04T12:53:24.705Z"
+    },
+    {
+     "about": "email",
+     "value": "contact@beyondarctic.com",
+     "sourceUrl": "https://beyondarctic.voog.com/tours-and-adventures/summer-and-autumn-tours/arctic-waters-fishing-adventure",
+     "readAt": "2026-12-04T12:53:24.705Z"
+    },
+    {
+     "about": "offer",
+     "value": "Authentic Reindeer Farm Experience",
+     "sourceUrl": "https://beyondarctic.com/tours/rovaniemi/",
+     "readAt": "2026-12-04T12:53:24.705Z"
+    },
+    {
+     "about": "offer",
+     "value": "Riisitunturi National Park Adventure",
+     "sourceUrl": "https://beyondarctic.com/tours/rovaniemi/",
+     "readAt": "2026-12-04T12:53:24.705Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ice Fishing on a Frozen Lake",
+     "sourceUrl": "https://beyondarctic.com/tours/rovaniemi/",
+     "readAt": "2026-12-04T12:53:24.705Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ranua Wildlife Park Photography Tour",
+     "sourceUrl": "https://beyondarctic.com/tours/rovaniemi/",
+     "readAt": "2026-12-04T12:53:24.705Z"
+    },
+    {
+     "about": "offer",
+     "value": "Photoshoot in Nature Location",
+     "sourceUrl": "https://beyondarctic.com/tours/rovaniemi/",
+     "readAt": "2026-12-04T12:53:24.705Z"
+    },
+    {
+     "about": "offer",
+     "value": "Backcountry Skiing Adventure",
+     "sourceUrl": "https://beyondarctic.com/tours/rovaniemi/",
+     "readAt": "2026-12-04T12:53:24.705Z"
+    },
+    {
+     "about": "offer",
+     "value": "145 € / adult, 145 €",
+     "sourceUrl": "https://beyondarctic.voog.com/tours-and-adventures/summer-and-autumn-tours/arctic-waters-fishing-adventure",
+     "readAt": "2026-12-04T12:53:24.705Z"
+    },
+    {
+     "about": "offer",
+     "value": "105 € / Child, 105 €",
+     "sourceUrl": "https://beyondarctic.voog.com/tours-and-adventures/summer-and-autumn-tours/arctic-waters-fishing-adventure",
+     "readAt": "2026-12-04T12:53:24.705Z"
+    },
+    {
+     "about": "offer",
+     "value": "Korouoma Frozen Waterfalls Adventure",
+     "sourceUrl": "https://beyondarctic.com/tours/rovaniemi/nature/",
+     "readAt": "2026-12-04T12:53:24.705Z"
+    },
+    {
+     "about": "offer",
+     "value": "Wilderness Snowshoe Adventure",
+     "sourceUrl": "https://beyondarctic.com/tours/rovaniemi/nature/",
+     "readAt": "2026-12-04T12:53:24.705Z"
+    },
+    {
+     "about": "offer",
+     "value": "Arctic Family Nature Hike with Picnic",
+     "sourceUrl": "https://beyondarctic.com/tours/rovaniemi/nature/",
+     "readAt": "2026-12-04T12:53:24.705Z"
+    },
+    {
+     "about": "offer",
+     "value": "Korouoma Canyon and Auttiköngäs Waterfalls Adventure",
+     "sourceUrl": "https://beyondarctic.com/tours/rovaniemi/nature/",
+     "readAt": "2026-12-04T12:53:24.705Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "email: PLEASE CONTACT US FOR a BOOKING REQUEST:",
+     "sourceUrl": "https://beyondarctic.voog.com/tours-and-adventures/summer-and-autumn-tours/arctic-waters-fishing-adventure",
+     "readAt": "2026-12-04T12:53:24.705Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://beyondarctic.com/favicon.ico",
+     "sourceUrl": "https://beyondarctic.com/",
+     "readAt": "2026-12-04T12:53:24.705Z"
+    },
+    {
+     "about": "image",
+     "value": "https://beyondarctic.com/wp-content/themes/beyond-arctic/assets/img/hero-header-5.jpg",
+     "sourceUrl": "https://beyondarctic.com/",
+     "readAt": "2026-12-04T12:53:24.705Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "reindeer farm visit Pyhä"
+  ],
+  "readAt": "2026-12-04T12:53:17.718Z"
+ },
+ "htg.com.au": {
+  "dropped": "its pages do not mention Pyhä or Pelkosenniemi",
+  "foundBy": [
+   "northern lights tour Pyhä"
+  ],
+  "readAt": "2026-12-04T12:53:22.625Z"
+ },
+ "webshop.pyha.fi": {
+  "door": {
+   "id": "door-webshop-pyha-fi",
+   "name": "Pyhä",
+   "town": "Pyhä",
+   "website": "https://webshop.pyha.fi",
+   "offers": [
+    {
+     "name": "Laskettelu"
+    },
+    {
+     "name": "Lumilautailu"
+    },
+    {
+     "name": "Maastohiihto"
+    },
+    {
+     "name": "Vapaalasku"
+    },
+    {
+     "name": "Varusteet ja muut välineet"
+    },
+    {
+     "name": "lift tickets"
+    },
+    {
+     "name": "Premium Laskettelusukset",
+     "price": "32.00 € / 3 tuntia"
+    },
+    {
+     "name": "Premium Lautasetti",
+     "price": "44.50 € / 3 tuntia"
+    },
+    {
+     "name": "Vapaalaskusukset",
+     "price": "39.00 €"
+    },
+    {
+     "name": "Lumilauta",
+     "price": "26.50 €"
+    },
+    {
+     "name": "Splitboard",
+     "price": "43.00 €"
+    },
+    {
+     "name": "Premium lumilauta",
+     "price": "32.00 €"
+    }
+   ],
+   "hours": "All days",
+   "phone": "+358400101665",
+   "email": "kultakero.vuokraamo@pyha.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Pyhä",
+     "sourceUrl": "https://webshop.pyha.fi/home",
+     "readAt": "2026-12-04T12:53:29.175Z"
+    },
+    {
+     "about": "town",
+     "value": "Pyhä",
+     "sourceUrl": "https://webshop.pyha.fi/home",
+     "readAt": "2026-12-04T12:53:29.175Z"
+    },
+    {
+     "about": "hours",
+     "value": "All days",
+     "sourceUrl": "https://webshop.pyha.fi/about",
+     "readAt": "2026-12-04T12:53:29.175Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358400101665",
+     "sourceUrl": "https://webshop.pyha.fi/about",
+     "readAt": "2026-12-04T12:53:29.175Z"
+    },
+    {
+     "about": "email",
+     "value": "kultakero.vuokraamo@pyha.fi",
+     "sourceUrl": "https://webshop.pyha.fi/about",
+     "readAt": "2026-12-04T12:53:29.175Z"
+    },
+    {
+     "about": "offer",
+     "value": "Laskettelu",
+     "sourceUrl": "https://webshop.pyha.fi/home",
+     "readAt": "2026-12-04T12:53:29.175Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lumilautailu",
+     "sourceUrl": "https://webshop.pyha.fi/home",
+     "readAt": "2026-12-04T12:53:29.175Z"
+    },
+    {
+     "about": "offer",
+     "value": "Maastohiihto",
+     "sourceUrl": "https://webshop.pyha.fi/home",
+     "readAt": "2026-12-04T12:53:29.175Z"
+    },
+    {
+     "about": "offer",
+     "value": "Vapaalasku",
+     "sourceUrl": "https://webshop.pyha.fi/home",
+     "readAt": "2026-12-04T12:53:29.175Z"
+    },
+    {
+     "about": "offer",
+     "value": "Varusteet ja muut välineet",
+     "sourceUrl": "https://webshop.pyha.fi/home",
+     "readAt": "2026-12-04T12:53:29.175Z"
+    },
+    {
+     "about": "offer",
+     "value": "lift tickets",
+     "sourceUrl": "https://webshop.pyha.fi/about",
+     "readAt": "2026-12-04T12:53:29.175Z"
+    },
+    {
+     "about": "offer",
+     "value": "Premium Laskettelusukset, 32.00 € / 3 tuntia",
+     "sourceUrl": "https://webshop.pyha.fi/products/premium-laskettelusukset",
+     "readAt": "2026-12-04T12:53:29.175Z"
+    },
+    {
+     "about": "offer",
+     "value": "Premium Lautasetti, 44.50 € / 3 tuntia",
+     "sourceUrl": "https://webshop.pyha.fi/products/premium-lautasetti",
+     "readAt": "2026-12-04T12:53:29.175Z"
+    },
+    {
+     "about": "offer",
+     "value": "Vapaalaskusukset, 39.00 €",
+     "sourceUrl": "https://webshop.pyha.fi/shop/valineet/sukset-ja-laudat?page=1",
+     "readAt": "2026-12-04T12:53:29.175Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lumilauta, 26.50 €",
+     "sourceUrl": "https://webshop.pyha.fi/shop/valineet/sukset-ja-laudat?page=1",
+     "readAt": "2026-12-04T12:53:29.175Z"
+    },
+    {
+     "about": "offer",
+     "value": "Splitboard, 43.00 €",
+     "sourceUrl": "https://webshop.pyha.fi/shop/valineet/sukset-ja-laudat?page=1",
+     "readAt": "2026-12-04T12:53:29.175Z"
+    },
+    {
+     "about": "offer",
+     "value": "Premium lumilauta, 32.00 €",
+     "sourceUrl": "https://webshop.pyha.fi/shop/valineet/sukset-ja-laudat?page=1",
+     "readAt": "2026-12-04T12:53:29.175Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online",
+     "sourceUrl": "https://webshop.pyha.fi/home",
+     "readAt": "2026-12-04T12:53:29.175Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://webshop.pyha.fi/favicon.ico",
+     "sourceUrl": "https://webshop.pyha.fi/home",
+     "readAt": "2026-12-04T12:53:29.175Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "ski rental Pyhä"
+  ],
+  "readAt": "2026-12-04T12:53:24.706Z"
+ },
+ "manawa.com": {
+  "dropped": "no phone or email on its pages",
+  "foundBy": [
+   "husky safari Pyhä",
+   "reindeer farm visit Pyhä",
+   "northern lights tour Pyhä",
+   "ice fishing snowshoe fatbike tour Pyhä"
+  ],
+  "readAt": "2026-12-04T12:53:15.020Z"
+ },
+ "laskettelu.fi": {
+  "dropped": "its pages do not mention Pyhä or Pelkosenniemi",
+  "foundBy": [
+   "ski rental Pyhä"
+  ],
+  "readAt": "2026-12-04T12:53:29.176Z"
+ },
+ "caranva.app": {
+  "dropped": "its pages do not mention Pyhä or Pelkosenniemi",
+  "foundBy": [
+   "ski rental Pyhä"
+  ],
+  "readAt": "2026-12-04T12:53:26.388Z"
+ },
+ "luosto.fi": {
+  "door": {
+   "id": "door-luosto-fi",
+   "name": "Luostolle",
+   "town": "Seipäjärvi",
+   "website": "https://luosto.fi",
+   "offers": [
+    {
+     "name": "Visit an Authentic Reindeer Farm in Seipäjärvi",
+     "price": "From 129.00€"
+    },
+    {
+     "name": "Kosatus - 2 hour private tour with reindeer",
+     "price": "100.00€"
+    },
+    {
+     "name": "Taking a silent walk at Seipäjärvi with our hostess",
+     "price": "From 129.00€"
+    },
+    {
+     "name": "Private Fishing Adventure on Lake Pyhäjärvi (3 h)",
+     "price": "From 325.00€"
+    },
+    {
+     "name": "Private Float Tube Fishing Experience (3–4 hours)"
+    }
+   ],
+   "hours": "Bookable from December to April. Tours are held on Fridays at 11 am.",
+   "phone": "+358 40 716 1329",
+   "email": "virve@feelispalvelut.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Luostolle",
+     "sourceUrl": "https://www.luosto.fi/fi",
+     "readAt": "2026-12-04T12:53:34.879Z"
+    },
+    {
+     "about": "town",
+     "value": "Seipäjärvi",
+     "sourceUrl": "https://www.luosto.fi/en/events/visit-authentic-reindeer-farm-seipajarvi",
+     "readAt": "2026-12-04T12:53:34.879Z"
+    },
+    {
+     "about": "hours",
+     "value": "Bookable from December to April. Tours are held on Fridays at 11 am.",
+     "sourceUrl": "https://www.luosto.fi/en/events/visit-authentic-reindeer-farm-seipajarvi",
+     "readAt": "2026-12-04T12:53:34.879Z"
+    },
+    {
+     "about": "area",
+     "value": "Seipäjärvi",
+     "sourceUrl": "https://www.luosto.fi/en/events/silence-presence-slow-walk-seipajarvi-host",
+     "readAt": "2026-12-04T12:53:34.879Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 716 1329",
+     "sourceUrl": "https://www.luosto.fi/en/events/visit-authentic-reindeer-farm-seipajarvi",
+     "readAt": "2026-12-04T12:53:34.879Z"
+    },
+    {
+     "about": "email",
+     "value": "virve@feelispalvelut.fi",
+     "sourceUrl": "https://www.luosto.fi/en/events/visit-authentic-reindeer-farm-seipajarvi",
+     "readAt": "2026-12-04T12:53:34.879Z"
+    },
+    {
+     "about": "offer",
+     "value": "Visit an Authentic Reindeer Farm in Seipäjärvi, From 129.00€",
+     "sourceUrl": "https://www.luosto.fi/en/events/visit-authentic-reindeer-farm-seipajarvi",
+     "readAt": "2026-12-04T12:53:34.879Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kosatus - 2 hour private tour with reindeer, 100.00€",
+     "sourceUrl": "https://www.luosto.fi/en/events/kosatus-2-hour-private-tour-reindeer",
+     "readAt": "2026-12-04T12:53:34.879Z"
+    },
+    {
+     "about": "offer",
+     "value": "Taking a silent walk at Seipäjärvi with our hostess, From 129.00€",
+     "sourceUrl": "https://www.luosto.fi/en/events/silence-presence-slow-walk-seipajarvi-host",
+     "readAt": "2026-12-04T12:53:34.879Z"
+    },
+    {
+     "about": "offer",
+     "value": "Private Fishing Adventure on Lake Pyhäjärvi (3 h), From 325.00€",
+     "sourceUrl": "https://www.luosto.fi/en/events/private-fishing-adventure-lake-pyhajarvi-3-h",
+     "readAt": "2026-12-04T12:53:34.879Z"
+    },
+    {
+     "about": "offer",
+     "value": "Private Float Tube Fishing Experience (3–4 hours)",
+     "sourceUrl": "https://www.luosto.fi/en/events/private-fishing-adventure-lake-pyhajarvi-3-h",
+     "readAt": "2026-12-04T12:53:34.879Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: More information and bookings either by phone +358405671094, by email to info@pyhasafaris.com or through our webshop: www.pyhasafaris.com",
+     "sourceUrl": "https://www.luosto.fi/en/events/private-fishing-adventure-lake-pyhajarvi-3-h",
+     "readAt": "2026-12-04T12:53:34.879Z"
+    },
+    {
+     "about": "payment",
+     "value": "Please note that the payment is non-refundable.",
+     "sourceUrl": "https://www.luosto.fi/en/events/visit-authentic-reindeer-farm-seipajarvi",
+     "readAt": "2026-12-04T12:53:34.879Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "Binding reservations and cancellations must be made 2 days in advance.",
+     "sourceUrl": "https://www.luosto.fi/en/events/visit-authentic-reindeer-farm-seipajarvi",
+     "readAt": "2026-12-04T12:53:34.879Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://www.luosto.fi/favicon.ico",
+     "sourceUrl": "https://www.luosto.fi/fi",
+     "readAt": "2026-12-04T12:53:34.879Z"
+    },
+    {
+     "about": "image",
+     "value": "https://www.luosto.fi/themes/custom/ski_valley_luosto/logo.png",
+     "sourceUrl": "https://www.luosto.fi/fi",
+     "readAt": "2026-12-04T12:53:34.879Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "ice fishing snowshoe fatbike tour Pyhä",
+   "glass igloo cabins accommodation Pyhä"
+  ],
+  "readAt": "2026-12-04T12:53:32.852Z"
+ },
+ "experiencepyha.fi": {
+  "door": {
+   "id": "door-experiencepyha-fi",
+   "name": "Authentic Lapland, Made Easy",
+   "town": "Pyhä",
+   "website": "https://experiencepyha.fi",
+   "offers": [
+    {
+     "name": "Arctic Winter Holiday Package"
+    },
+    {
+     "name": "Journey to Christmas Package"
+    },
+    {
+     "name": "Cozy Christmas Package at Parkside Pyhä"
+    },
+    {
+     "name": "Ready-made or customised packages"
+    },
+    {
+     "name": "Signature 6-Course Chef’s Menu",
+     "price": "116€ / Guest"
+    },
+    {
+     "name": "4-Course Daily Chef’s Menu",
+     "price": "85€ / Guest"
+    },
+    {
+     "name": "Classic Wine Package",
+     "price": "83€ / Guest"
+    },
+    {
+     "name": "Signature Wine Package",
+     "price": "109€ / Guest"
+    },
+    {
+     "name": "6-ruokalajin Chef’s Signature Menu",
+     "price": "116€ / hlö"
+    },
+    {
+     "name": "4-ruokalajin Daily Chef’s Menu",
+     "price": "85€ / hlö"
+    },
+    {
+     "name": "Klassinen viinipaketti (4 viiniä)",
+     "price": "83€ / hlö"
+    },
+    {
+     "name": "Signature-viinipaketti (6 viiniä)",
+     "price": "109€ / hlö"
+    }
+   ],
+   "hours": "Mon-Fri: 09:00 - 17:00",
+   "phone": "+358 50 543 6627",
+   "email": "sales@experiencepyha.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Authentic Lapland, Made Easy",
+     "sourceUrl": "https://sundaymorning.fi/",
+     "readAt": "2026-12-04T12:53:35.355Z"
+    },
+    {
+     "about": "town",
+     "value": "Pyhä",
+     "sourceUrl": "https://sundaymorning.fi/",
+     "readAt": "2026-12-04T12:53:35.355Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mon-Fri: 09:00 - 17:00",
+     "sourceUrl": "https://sundaymorning.fi/contact",
+     "readAt": "2026-12-04T12:53:35.355Z"
+    },
+    {
+     "about": "area",
+     "value": "Pyhä-Luosto National Park",
+     "sourceUrl": "https://sundaymorning.fi/contact",
+     "readAt": "2026-12-04T12:53:35.355Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 50 543 6627",
+     "sourceUrl": "https://sundaymorning.fi/offers/private-events",
+     "readAt": "2026-12-04T12:53:35.355Z"
+    },
+    {
+     "about": "email",
+     "value": "sales@experiencepyha.fi",
+     "sourceUrl": "https://sundaymorning.fi/offers/private-events",
+     "readAt": "2026-12-04T12:53:35.355Z"
+    },
+    {
+     "about": "offer",
+     "value": "Arctic Winter Holiday Package",
+     "sourceUrl": "https://sundaymorning.fi/",
+     "readAt": "2026-12-04T12:53:35.355Z"
+    },
+    {
+     "about": "offer",
+     "value": "Journey to Christmas Package",
+     "sourceUrl": "https://sundaymorning.fi/",
+     "readAt": "2026-12-04T12:53:35.355Z"
+    },
+    {
+     "about": "offer",
+     "value": "Cozy Christmas Package at Parkside Pyhä",
+     "sourceUrl": "https://sundaymorning.fi/",
+     "readAt": "2026-12-04T12:53:35.355Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ready-made or customised packages",
+     "sourceUrl": "https://sundaymorning.fi/offers/private-events",
+     "readAt": "2026-12-04T12:53:35.355Z"
+    },
+    {
+     "about": "offer",
+     "value": "Signature 6-Course Chef’s Menu, 116€ / Guest",
+     "sourceUrl": "https://sundaymorning.fi/restaurant-aihki",
+     "readAt": "2026-12-04T12:53:35.355Z"
+    },
+    {
+     "about": "offer",
+     "value": "4-Course Daily Chef’s Menu, 85€ / Guest",
+     "sourceUrl": "https://sundaymorning.fi/restaurant-aihki",
+     "readAt": "2026-12-04T12:53:35.355Z"
+    },
+    {
+     "about": "offer",
+     "value": "Classic Wine Package, 83€ / Guest",
+     "sourceUrl": "https://sundaymorning.fi/restaurant-aihki",
+     "readAt": "2026-12-04T12:53:35.355Z"
+    },
+    {
+     "about": "offer",
+     "value": "Signature Wine Package, 109€ / Guest",
+     "sourceUrl": "https://sundaymorning.fi/restaurant-aihki",
+     "readAt": "2026-12-04T12:53:35.355Z"
+    },
+    {
+     "about": "offer",
+     "value": "6-ruokalajin Chef’s Signature Menu, 116€ / hlö",
+     "sourceUrl": "https://sundaymorning.fi/fi/ravintola-aihki",
+     "readAt": "2026-12-04T12:53:35.355Z"
+    },
+    {
+     "about": "offer",
+     "value": "4-ruokalajin Daily Chef’s Menu, 85€ / hlö",
+     "sourceUrl": "https://sundaymorning.fi/fi/ravintola-aihki",
+     "readAt": "2026-12-04T12:53:35.355Z"
+    },
+    {
+     "about": "offer",
+     "value": "Klassinen viinipaketti (4 viiniä), 83€ / hlö",
+     "sourceUrl": "https://sundaymorning.fi/fi/ravintola-aihki",
+     "readAt": "2026-12-04T12:53:35.355Z"
+    },
+    {
+     "about": "offer",
+     "value": "Signature-viinipaketti (6 viiniä), 109€ / hlö",
+     "sourceUrl": "https://sundaymorning.fi/fi/ravintola-aihki",
+     "readAt": "2026-12-04T12:53:35.355Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: or through our online booking system.",
+     "sourceUrl": "https://sundaymorning.fi/restaurant-aihki",
+     "readAt": "2026-12-04T12:53:35.355Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://sundaymorning.fi/favicon.ico",
+     "sourceUrl": "https://sundaymorning.fi/",
+     "readAt": "2026-12-04T12:53:35.355Z"
+    },
+    {
+     "about": "image",
+     "value": "https://r.profitroom.pl/no_image.png",
+     "sourceUrl": "https://sundaymorning.fi/",
+     "readAt": "2026-12-04T12:53:35.355Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "ice fishing snowshoe fatbike tour Pyhä"
+  ],
+  "readAt": "2026-12-04T12:53:31.329Z"
+ },
+ "flf.fi": {
+  "dropped": "its pages do not mention Pyhä or Pelkosenniemi",
+  "foundBy": [
+   "taxi airport transfer Pyhä",
+   "taxi airport transfer Pyhä"
+  ],
+  "readAt": "2026-12-04T12:53:35.356Z"
+ },
+ "getexperience.com": {
+  "dropped": "its pages do not mention Pyhä or Pelkosenniemi",
+  "foundBy": [
+   "ice fishing snowshoe fatbike tour Pyhä"
+  ],
+  "readAt": "2026-12-04T12:53:31.509Z"
+ },
+ "fiftydegreesnorth.com": {
+  "dropped": "its pages do not mention Pyhä or Pelkosenniemi",
+  "foundBy": [
+   "ice fishing snowshoe fatbike tour Pyhä"
+  ],
+  "readAt": "2026-12-04T12:53:34.880Z"
+ },
+ "laplandstory.com": {
+  "dropped": "no phone or email on its pages",
+  "foundBy": [
+   "taxi airport transfer Pyhä"
+  ],
+  "readAt": "2026-12-04T12:53:38.346Z"
+ },
+ "taksiparoni.fi": {
+  "dropped": "its pages do not mention Pyhä or Pelkosenniemi",
+  "foundBy": [
+   "taxi airport transfer Pyhä"
+  ],
+  "readAt": "2026-12-04T12:53:37.834Z"
+ },
+ "mytransfers.com": {
+  "dropped": "its pages do not mention Pyhä or Pelkosenniemi",
+  "foundBy": [
+   "taxi airport transfer Pyhä"
+  ],
+  "readAt": "2026-12-04T12:53:37.973Z"
+ },
+ "hoteltaxi.com": {
+  "door": {
+   "id": "door-hoteltaxi-com",
+   "name": "HotelTaxi",
+   "town": "London",
+   "website": "https://hoteltaxi.com",
+   "offers": [
+    {
+     "name": "Minivan",
+     "price": "€135"
+    },
+    {
+     "name": "Business sedan",
+     "price": "€110"
+    },
+    {
+     "name": "Fast Track at the airport"
+    },
+    {
+     "name": "Child seats"
+    },
+    {
+     "name": "Extra waiting time"
+    },
+    {
+     "name": "Welcome touches"
+    },
+    {
+     "name": "Rovaniemi Airport (RVN) → Santa Claus Village & Rovaniemi centre"
+    },
+    {
+     "name": "Rovaniemi Airport (RVN) → Ranua"
+    },
+    {
+     "name": "Rovaniemi Airport (RVN) → Luosto"
+    },
+    {
+     "name": "Rovaniemi Airport (RVN) → Pyhä"
+    },
+    {
+     "name": "Rovaniemi Airport (RVN) → Kemi"
+    },
+    {
+     "name": "Rovaniemi Airport (RVN) → Levi"
+    }
+   ],
+   "phone": "+44 333 444 4465",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "HotelTaxi",
+     "sourceUrl": "https://hoteltaxi.com/",
+     "readAt": "2026-12-04T12:53:45.211Z"
+    },
+    {
+     "about": "town",
+     "value": "London",
+     "sourceUrl": "https://hoteltaxi.com/",
+     "readAt": "2026-12-04T12:53:45.211Z"
+    },
+    {
+     "about": "area",
+     "value": "Finnish Lapland",
+     "sourceUrl": "https://hoteltaxi.com/en/airport-transfers/rovaniemi-airport-transfer",
+     "readAt": "2026-12-04T12:53:45.211Z"
+    },
+    {
+     "about": "phone",
+     "value": "+44 333 444 4465",
+     "sourceUrl": "https://hoteltaxi.com/en/contact",
+     "readAt": "2026-12-04T12:53:45.211Z"
+    },
+    {
+     "about": "offer",
+     "value": "Minivan, €135",
+     "sourceUrl": "https://hoteltaxi.com/",
+     "readAt": "2026-12-04T12:53:45.211Z"
+    },
+    {
+     "about": "offer",
+     "value": "Business sedan, €110",
+     "sourceUrl": "https://hoteltaxi.com/",
+     "readAt": "2026-12-04T12:53:45.211Z"
+    },
+    {
+     "about": "offer",
+     "value": "Fast Track at the airport",
+     "sourceUrl": "https://hoteltaxi.com/",
+     "readAt": "2026-12-04T12:53:45.211Z"
+    },
+    {
+     "about": "offer",
+     "value": "Child seats",
+     "sourceUrl": "https://hoteltaxi.com/",
+     "readAt": "2026-12-04T12:53:45.211Z"
+    },
+    {
+     "about": "offer",
+     "value": "Extra waiting time",
+     "sourceUrl": "https://hoteltaxi.com/",
+     "readAt": "2026-12-04T12:53:45.211Z"
+    },
+    {
+     "about": "offer",
+     "value": "Welcome touches",
+     "sourceUrl": "https://hoteltaxi.com/",
+     "readAt": "2026-12-04T12:53:45.211Z"
+    },
+    {
+     "about": "offer",
+     "value": "Rovaniemi Airport (RVN) → Santa Claus Village & Rovaniemi centre",
+     "sourceUrl": "https://hoteltaxi.com/en/airport-transfers/rovaniemi-airport-transfer",
+     "readAt": "2026-12-04T12:53:45.211Z"
+    },
+    {
+     "about": "offer",
+     "value": "Rovaniemi Airport (RVN) → Ranua",
+     "sourceUrl": "https://hoteltaxi.com/en/airport-transfers/rovaniemi-airport-transfer",
+     "readAt": "2026-12-04T12:53:45.211Z"
+    },
+    {
+     "about": "offer",
+     "value": "Rovaniemi Airport (RVN) → Luosto",
+     "sourceUrl": "https://hoteltaxi.com/en/airport-transfers/rovaniemi-airport-transfer",
+     "readAt": "2026-12-04T12:53:45.211Z"
+    },
+    {
+     "about": "offer",
+     "value": "Rovaniemi Airport (RVN) → Pyhä",
+     "sourceUrl": "https://hoteltaxi.com/en/airport-transfers/rovaniemi-airport-transfer",
+     "readAt": "2026-12-04T12:53:45.211Z"
+    },
+    {
+     "about": "offer",
+     "value": "Rovaniemi Airport (RVN) → Kemi",
+     "sourceUrl": "https://hoteltaxi.com/en/airport-transfers/rovaniemi-airport-transfer",
+     "readAt": "2026-12-04T12:53:45.211Z"
+    },
+    {
+     "about": "offer",
+     "value": "Rovaniemi Airport (RVN) → Levi",
+     "sourceUrl": "https://hoteltaxi.com/en/airport-transfers/rovaniemi-airport-transfer",
+     "readAt": "2026-12-04T12:53:45.211Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: You can book entirely in WhatsApp, or use the online form on a computer.",
+     "sourceUrl": "https://hoteltaxi.com/",
+     "readAt": "2026-12-04T12:53:45.211Z"
+    },
+    {
+     "about": "payment",
+     "value": "Card details are entered on the payment provider’s secure page.",
+     "sourceUrl": "https://hoteltaxi.com/",
+     "readAt": "2026-12-04T12:53:45.211Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://hoteltaxi.com/favicon.ico",
+     "sourceUrl": "https://hoteltaxi.com/",
+     "readAt": "2026-12-04T12:53:45.211Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "taxi airport transfer Pyhä"
+  ],
+  "readAt": "2026-12-04T12:53:43.326Z"
+ },
+ "nordveillapland.com": {
+  "door": {
+   "id": "door-nordveillapland-com",
+   "name": "Nordveil",
+   "town": "Kemijärvi",
+   "website": "https://nordveillapland.com",
+   "offers": [
+    {
+     "name": "Lentokenttäkuljetus"
+    },
+    {
+     "name": "Taivaan tulet ja tähtitaivas"
+    },
+    {
+     "name": "Yksityinen päiväretki"
+    },
+    {
+     "name": "yksityisiä lentokenttäkuljetuksia"
+    },
+    {
+     "name": "päiväretkiä"
+    },
+    {
+     "name": "muita elämyksiä"
+    },
+    {
+     "name": "private airport transfers"
+    },
+    {
+     "name": "day trips"
+    },
+    {
+     "name": "other experiences"
+    },
+    {
+     "name": "Rovaniemi Airport – Pyhä",
+     "price": "€295"
+    },
+    {
+     "name": "Rovaniemi Airport – Luosto",
+     "price": "€295"
+    },
+    {
+     "name": "Rovaniemi Airport – Suomutunturi",
+     "price": "€320"
+    }
+   ],
+   "phone": "+358 400 153 209",
+   "email": "sales@nordveillapland.com",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Nordveil",
+     "sourceUrl": "https://nordveillapland.com/",
+     "readAt": "2026-12-04T12:53:45.221Z"
+    },
+    {
+     "about": "town",
+     "value": "Kemijärvi",
+     "sourceUrl": "https://nordveillapland.com/en/transport-and-experiences/",
+     "readAt": "2026-12-04T12:53:45.221Z"
+    },
+    {
+     "about": "area",
+     "value": "Itä-Lapissa",
+     "sourceUrl": "https://nordveillapland.com/",
+     "readAt": "2026-12-04T12:53:45.221Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 400 153 209",
+     "sourceUrl": "https://nordveillapland.com/yhteystiedot/",
+     "readAt": "2026-12-04T12:53:45.221Z"
+    },
+    {
+     "about": "email",
+     "value": "sales@nordveillapland.com",
+     "sourceUrl": "https://nordveillapland.com/yhteystiedot/",
+     "readAt": "2026-12-04T12:53:45.221Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lentokenttäkuljetus",
+     "sourceUrl": "https://nordveillapland.com/",
+     "readAt": "2026-12-04T12:53:45.221Z"
+    },
+    {
+     "about": "offer",
+     "value": "Taivaan tulet ja tähtitaivas",
+     "sourceUrl": "https://nordveillapland.com/",
+     "readAt": "2026-12-04T12:53:45.221Z"
+    },
+    {
+     "about": "offer",
+     "value": "Yksityinen päiväretki",
+     "sourceUrl": "https://nordveillapland.com/",
+     "readAt": "2026-12-04T12:53:45.221Z"
+    },
+    {
+     "about": "offer",
+     "value": "yksityisiä lentokenttäkuljetuksia",
+     "sourceUrl": "https://nordveillapland.com/yhteystiedot/",
+     "readAt": "2026-12-04T12:53:45.221Z"
+    },
+    {
+     "about": "offer",
+     "value": "päiväretkiä",
+     "sourceUrl": "https://nordveillapland.com/yhteystiedot/",
+     "readAt": "2026-12-04T12:53:45.221Z"
+    },
+    {
+     "about": "offer",
+     "value": "muita elämyksiä",
+     "sourceUrl": "https://nordveillapland.com/yhteystiedot/",
+     "readAt": "2026-12-04T12:53:45.221Z"
+    },
+    {
+     "about": "offer",
+     "value": "private airport transfers",
+     "sourceUrl": "https://nordveillapland.com/en/contact-us/",
+     "readAt": "2026-12-04T12:53:45.221Z"
+    },
+    {
+     "about": "offer",
+     "value": "day trips",
+     "sourceUrl": "https://nordveillapland.com/en/contact-us/",
+     "readAt": "2026-12-04T12:53:45.221Z"
+    },
+    {
+     "about": "offer",
+     "value": "other experiences",
+     "sourceUrl": "https://nordveillapland.com/en/contact-us/",
+     "readAt": "2026-12-04T12:53:45.221Z"
+    },
+    {
+     "about": "offer",
+     "value": "Rovaniemi Airport – Pyhä, €295",
+     "sourceUrl": "https://nordveillapland.com/en/transport-and-experiences/",
+     "readAt": "2026-12-04T12:53:45.221Z"
+    },
+    {
+     "about": "offer",
+     "value": "Rovaniemi Airport – Luosto, €295",
+     "sourceUrl": "https://nordveillapland.com/en/transport-and-experiences/",
+     "readAt": "2026-12-04T12:53:45.221Z"
+    },
+    {
+     "about": "offer",
+     "value": "Rovaniemi Airport – Suomutunturi, €320",
+     "sourceUrl": "https://nordveillapland.com/en/transport-and-experiences/",
+     "readAt": "2026-12-04T12:53:45.221Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Ajanvaraus",
+     "sourceUrl": "https://nordveillapland.com/yhteystiedot/",
+     "readAt": "2026-12-04T12:53:45.221Z"
+    },
+    {
+     "about": "payment",
+     "value": "No advance payment is required at the time of booking, but cancellation fees may apply (see Section 6).",
+     "sourceUrl": "https://nordveillapland.com/en/booking-and-cancellation/",
+     "readAt": "2026-12-04T12:53:45.221Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "Cancellations must be submitted in writing as early as possible via email to sales@nordveillapland.com.",
+     "sourceUrl": "https://nordveillapland.com/en/booking-and-cancellation/",
+     "readAt": "2026-12-04T12:53:45.221Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://nordveillapland.com/favicon.ico",
+     "sourceUrl": "https://nordveillapland.com/",
+     "readAt": "2026-12-04T12:53:45.221Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2023, status active. Business ID 3362893-7",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3362893-7",
+     "readAt": "2026-12-04T12:53:45.303Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "taxi airport transfer Pyhä"
+  ],
+  "readAt": "2026-12-04T12:53:41.997Z"
+ },
+ "uptransfers.com": {
+  "dropped": "its pages do not mention Pyhä or Pelkosenniemi",
+  "foundBy": [
+   "taxi airport transfer Pyhä"
+  ],
+  "readAt": "2026-12-04T12:53:44.524Z"
+ },
+ "laplandsactivities.fi": {
+  "dropped": "its pages do not mention Pyhä or Pelkosenniemi",
+  "foundBy": [
+   "Pyhä Pelkosenniemi activities company Lapland"
+  ],
+  "readAt": "2026-12-04T12:53:45.303Z"
+ },
+ "us.j2ski.com": {
+  "dropped": "its pages do not mention Pyhä or Pelkosenniemi",
+  "foundBy": [
+   "taxi airport transfer Pyhä"
+  ],
+  "readAt": "2026-12-04T12:53:45.212Z"
+ },
+ "outdoorartisans.fi": {
+  "door": {
+   "id": "door-outdoorartisans-fi",
+   "name": "Outdoor Artisans",
+   "town": "Pyhätunturi",
+   "website": "https://outdoorartisans.fi",
+   "offers": [
+    {
+     "name": "Half day",
+     "price": "On request"
+    },
+    {
+     "name": "Full day",
+     "price": "On request"
+    },
+    {
+     "name": "Winter classic",
+     "price": "On request"
+    },
+    {
+     "name": "Two days",
+     "price": "On request"
+    },
+    {
+     "name": "Arctic Water Rescue",
+     "price": "€1675.0"
+    },
+    {
+     "name": "Adventures"
+    },
+    {
+     "name": "Weekly Program"
+    },
+    {
+     "name": "Day Adventures"
+    },
+    {
+     "name": "Hikes & Skills"
+    },
+    {
+     "name": "Arctic Winter Fishing",
+     "price": "€136.00"
+    }
+   ],
+   "phone": "+358 50 495 6414",
+   "email": "info@outdoorartisans.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Outdoor Artisans",
+     "sourceUrl": "https://outdoorartisans.fi/",
+     "readAt": "2026-12-04T12:53:51.165Z"
+    },
+    {
+     "about": "town",
+     "value": "Pyhätunturi",
+     "sourceUrl": "https://outdoorartisans.fi/",
+     "readAt": "2026-12-04T12:53:51.165Z"
+    },
+    {
+     "about": "area",
+     "value": "Pyhätunturi, Finnish Lapland",
+     "sourceUrl": "https://outdoorartisans.fi/",
+     "readAt": "2026-12-04T12:53:51.165Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 50 495 6414",
+     "sourceUrl": "https://outdoorartisans.fi/contact",
+     "readAt": "2026-12-04T12:53:51.165Z"
+    },
+    {
+     "about": "email",
+     "value": "info@outdoorartisans.fi",
+     "sourceUrl": "https://outdoorartisans.fi/contact",
+     "readAt": "2026-12-04T12:53:51.165Z"
+    },
+    {
+     "about": "offer",
+     "value": "Half day, On request",
+     "sourceUrl": "https://outdoorartisans.fi/corporate",
+     "readAt": "2026-12-04T12:53:51.165Z"
+    },
+    {
+     "about": "offer",
+     "value": "Full day, On request",
+     "sourceUrl": "https://outdoorartisans.fi/corporate",
+     "readAt": "2026-12-04T12:53:51.165Z"
+    },
+    {
+     "about": "offer",
+     "value": "Winter classic, On request",
+     "sourceUrl": "https://outdoorartisans.fi/corporate",
+     "readAt": "2026-12-04T12:53:51.165Z"
+    },
+    {
+     "about": "offer",
+     "value": "Two days, On request",
+     "sourceUrl": "https://outdoorartisans.fi/corporate",
+     "readAt": "2026-12-04T12:53:51.165Z"
+    },
+    {
+     "about": "offer",
+     "value": "Arctic Water Rescue, €1675.0",
+     "sourceUrl": "https://outdoorartisans.fi/fi/activities/arctic-water-rescue",
+     "readAt": "2026-12-04T12:53:51.165Z"
+    },
+    {
+     "about": "offer",
+     "value": "Adventures",
+     "sourceUrl": "https://outdoorartisans.fi/contact",
+     "readAt": "2026-12-04T12:53:51.165Z"
+    },
+    {
+     "about": "offer",
+     "value": "Weekly Program",
+     "sourceUrl": "https://outdoorartisans.fi/contact",
+     "readAt": "2026-12-04T12:53:51.165Z"
+    },
+    {
+     "about": "offer",
+     "value": "Day Adventures",
+     "sourceUrl": "https://outdoorartisans.fi/contact",
+     "readAt": "2026-12-04T12:53:51.165Z"
+    },
+    {
+     "about": "offer",
+     "value": "Hikes & Skills",
+     "sourceUrl": "https://outdoorartisans.fi/contact",
+     "readAt": "2026-12-04T12:53:51.165Z"
+    },
+    {
+     "about": "offer",
+     "value": "Arctic Winter Fishing, €136.00",
+     "sourceUrl": "https://outdoorartisans.fi/activities/arctic-winter-fishing",
+     "readAt": "2026-12-04T12:53:51.165Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online",
+     "sourceUrl": "https://outdoorartisans.fi/contact",
+     "readAt": "2026-12-04T12:53:51.165Z"
+    },
+    {
+     "about": "payment",
+     "value": "We invoice companies, and prefer e-invoicing.",
+     "sourceUrl": "https://outdoorartisans.fi/corporate",
+     "readAt": "2026-12-04T12:53:51.165Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "Free cancellation up to 24h",
+     "sourceUrl": "https://outdoorartisans.fi/",
+     "readAt": "2026-12-04T12:53:51.165Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://outdoorartisans.fi/favicon.ico",
+     "sourceUrl": "https://outdoorartisans.fi/",
+     "readAt": "2026-12-04T12:53:51.165Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2020, status active. Business ID 3134252-1",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3134252-1",
+     "readAt": "2026-12-04T12:53:51.262Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "Pyhä Pelkosenniemi activities company Lapland"
+  ],
+  "readAt": "2026-12-04T12:53:46.981Z"
+ },
+ "pyhahippu.fi": {
+  "door": {
+   "id": "door-pyhahippu-fi",
+   "name": "PYHÄHIPPU",
+   "town": "Pyhätunturi",
+   "website": "https://pyhahippu.fi",
+   "offers": [
+    {
+     "name": "mobile Wi-Fi device",
+     "price": "€45 per week"
+    },
+    {
+     "name": "syöttötuoli",
+     "price": "10€"
+    },
+    {
+     "name": "matkasänky",
+     "price": "15€"
+    },
+    {
+     "name": "Liinavaatesetti (sis. aluslakana, pussilakana, tyynyliina sekä kylpy -ja kasvopyyhe, pefletti)",
+     "price": "20e / setti"
+    },
+    {
+     "name": "matkamokkula",
+     "price": "45 €/viikko"
+    },
+    {
+     "name": "Fatbikes"
+    },
+    {
+     "name": "E-fatbikes"
+    },
+    {
+     "name": "Mountain bikes"
+    },
+    {
+     "name": "Full Suspension E-Mountain Bikes"
+    }
+   ],
+   "hours": "In June 2026 we will be open Mon-Fri 10-16",
+   "phone": "+358 16 882 820",
+   "email": "info@pyhahippu.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "PYHÄHIPPU",
+     "sourceUrl": "https://pyhahippu.fi/",
+     "readAt": "2026-12-04T12:53:53.225Z"
+    },
+    {
+     "about": "town",
+     "value": "Pyhätunturi",
+     "sourceUrl": "https://pyhahippu.fi/",
+     "readAt": "2026-12-04T12:53:53.225Z"
+    },
+    {
+     "about": "hours",
+     "value": "In June 2026 we will be open Mon-Fri 10-16",
+     "sourceUrl": "https://pyhahippu.fi/en/bikeandequipment-rental/",
+     "readAt": "2026-12-04T12:53:53.225Z"
+    },
+    {
+     "about": "area",
+     "value": "Pyhä, Pyhätunturi",
+     "sourceUrl": "https://pyhahippu.fi/usein-kysytyt-kysymykset/",
+     "readAt": "2026-12-04T12:53:53.225Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 16 882 820",
+     "sourceUrl": "https://pyhahippu.fi/en/frequently-asked-questions/",
+     "readAt": "2026-12-04T12:53:53.225Z"
+    },
+    {
+     "about": "email",
+     "value": "info@pyhahippu.fi",
+     "sourceUrl": "https://pyhahippu.fi/en/frequently-asked-questions/",
+     "readAt": "2026-12-04T12:53:53.225Z"
+    },
+    {
+     "about": "offer",
+     "value": "mobile Wi-Fi device, €45 per week",
+     "sourceUrl": "https://pyhahippu.fi/en/frequently-asked-questions/",
+     "readAt": "2026-12-04T12:53:53.225Z"
+    },
+    {
+     "about": "offer",
+     "value": "syöttötuoli, 10€",
+     "sourceUrl": "https://pyhahippu.fi/usein-kysytyt-kysymykset/",
+     "readAt": "2026-12-04T12:53:53.225Z"
+    },
+    {
+     "about": "offer",
+     "value": "matkasänky, 15€",
+     "sourceUrl": "https://pyhahippu.fi/usein-kysytyt-kysymykset/",
+     "readAt": "2026-12-04T12:53:53.225Z"
+    },
+    {
+     "about": "offer",
+     "value": "Liinavaatesetti (sis. aluslakana, pussilakana, tyynyliina sekä kylpy -ja kasvopyyhe, pefletti), 20e / setti",
+     "sourceUrl": "https://pyhahippu.fi/usein-kysytyt-kysymykset/",
+     "readAt": "2026-12-04T12:53:53.225Z"
+    },
+    {
+     "about": "offer",
+     "value": "matkamokkula, 45 €/viikko",
+     "sourceUrl": "https://pyhahippu.fi/usein-kysytyt-kysymykset/",
+     "readAt": "2026-12-04T12:53:53.225Z"
+    },
+    {
+     "about": "offer",
+     "value": "Fatbikes",
+     "sourceUrl": "https://pyhahippu.fi/en/bikeandequipment-rental/",
+     "readAt": "2026-12-04T12:53:53.225Z"
+    },
+    {
+     "about": "offer",
+     "value": "E-fatbikes",
+     "sourceUrl": "https://pyhahippu.fi/en/bikeandequipment-rental/",
+     "readAt": "2026-12-04T12:53:53.225Z"
+    },
+    {
+     "about": "offer",
+     "value": "Mountain bikes",
+     "sourceUrl": "https://pyhahippu.fi/en/bikeandequipment-rental/",
+     "readAt": "2026-12-04T12:53:53.225Z"
+    },
+    {
+     "about": "offer",
+     "value": "Full Suspension E-Mountain Bikes",
+     "sourceUrl": "https://pyhahippu.fi/en/bikeandequipment-rental/",
+     "readAt": "2026-12-04T12:53:53.225Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: You can book online any dates shown as free in the calendar.",
+     "sourceUrl": "https://pyhahippu.fi/en/frequently-asked-questions/",
+     "readAt": "2026-12-04T12:53:53.225Z"
+    },
+    {
+     "about": "payment",
+     "value": "Online bookings are paid by card when you book.",
+     "sourceUrl": "https://pyhahippu.fi/en/frequently-asked-questions/",
+     "readAt": "2026-12-04T12:53:53.225Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "Whether you get a refund depends on when you cancel.",
+     "sourceUrl": "https://pyhahippu.fi/en/frequently-asked-questions/",
+     "readAt": "2026-12-04T12:53:53.225Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://pyhahippu.fi/favicon.ico",
+     "sourceUrl": "https://pyhahippu.fi/",
+     "readAt": "2026-12-04T12:53:53.225Z"
+    },
+    {
+     "about": "image",
+     "value": "https://pyhahippu.fi/source/pyhahippu-og-1200x630.jpg",
+     "sourceUrl": "https://pyhahippu.fi/",
+     "readAt": "2026-12-04T12:53:53.225Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "majoitus mökit Pyhä",
+   "majoitus mökit Pyhä",
+   "majoitus mökit Pyhä",
+   "majoitus mökit Pyhä"
+  ],
+  "readAt": "2026-12-04T12:53:51.263Z"
+ },
+ "evendo.com": {
+  "dropped": "its pages do not mention Pyhä or Pelkosenniemi",
+  "foundBy": [
+   "Pyhä Pelkosenniemi activities company Lapland"
+  ],
+  "readAt": "2026-12-04T12:53:47.984Z"
+ },
+ "huts.fi": {
+  "dropped": "its pages do not mention Pyhä or Pelkosenniemi",
+  "foundBy": [
+   "Pyhä Pelkosenniemi activities company Lapland"
+  ],
+  "readAt": "2026-12-04T12:53:47.618Z"
+ },
+ "valkeahomes.fi": {
+  "door": {
+   "id": "door-valkeahomes-fi",
+   "name": "Valkea Homes",
+   "town": "Helsinki",
+   "website": "https://valkeahomes.fi",
+   "offers": [],
+   "hours": "Monday to Friday 08:30-17:00 and Saturday 10:00-18:00",
+   "phone": "+358 10 299 3033",
+   "email": "info@valkeahomes.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Valkea Homes",
+     "sourceUrl": "https://valkeahomes.fi/en",
+     "readAt": "2026-12-04T12:53:56.422Z"
+    },
+    {
+     "about": "town",
+     "value": "Helsinki",
+     "sourceUrl": "https://valkeahomes.fi/fi/booking-terms",
+     "readAt": "2026-12-04T12:53:56.422Z"
+    },
+    {
+     "about": "hours",
+     "value": "Monday to Friday 08:30-17:00 and Saturday 10:00-18:00",
+     "sourceUrl": "https://valkeahomes.fi/en/faq",
+     "readAt": "2026-12-04T12:53:56.422Z"
+    },
+    {
+     "about": "area",
+     "value": "Pyhätunturi, Luosto and Äkäslompolo in the Ylläs area",
+     "sourceUrl": "https://valkeahomes.fi/en",
+     "readAt": "2026-12-04T12:53:56.422Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 10 299 3033",
+     "sourceUrl": "https://valkeahomes.fi/en/faq",
+     "readAt": "2026-12-04T12:53:56.422Z"
+    },
+    {
+     "about": "email",
+     "value": "info@valkeahomes.fi",
+     "sourceUrl": "https://valkeahomes.fi/en/faq",
+     "readAt": "2026-12-04T12:53:56.422Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: You book online at valkeahomes.fi.",
+     "sourceUrl": "https://valkeahomes.fi/en/faq",
+     "readAt": "2026-12-04T12:53:56.422Z"
+    },
+    {
+     "about": "payment",
+     "value": "You pay when you book, in full, on our own checkout page.",
+     "sourceUrl": "https://valkeahomes.fi/en/faq",
+     "readAt": "2026-12-04T12:53:56.422Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "Bookings cancelled 28 days or more before the arrival date are refunded in full, automatically.",
+     "sourceUrl": "https://valkeahomes.fi/en/faq",
+     "readAt": "2026-12-04T12:53:56.422Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://valkeahomes.fi/favicon.ico",
+     "sourceUrl": "https://valkeahomes.fi/en",
+     "readAt": "2026-12-04T12:53:56.422Z"
+    },
+    {
+     "about": "image",
+     "value": "https://images.valkeahomes.fi/kultarinne-01-edited-0a70e67d-40ba-4df4-a8f8-bec9c4b71ee7.jpg?social=og",
+     "sourceUrl": "https://valkeahomes.fi/en",
+     "readAt": "2026-12-04T12:53:56.422Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "majoitus mökit Pyhä"
+  ],
+  "readAt": "2026-12-04T12:53:54.434Z"
+ },
+ "mokkivuokraamo.fi": {
+  "dropped": "its pages do not mention Pyhä or Pelkosenniemi",
+  "foundBy": [
+   "majoitus mökit Pyhä"
+  ],
+  "readAt": "2026-12-04T12:53:53.307Z"
+ },
+ "pyhaigloos.com": {
+  "dropped": "no phone or email on its pages",
+  "foundBy": [
+   "glass igloo cabins accommodation Pyhä",
+   "glass igloo cabins accommodation Pyhä"
+  ],
+  "readAt": "2026-12-04T12:53:56.424Z"
+ },
+ "kotitunturi.fi": {
+  "door": {
+   "id": "door-kotitunturi-fi",
+   "name": "Elinkeinoyhtymä Kotitunturi",
+   "town": "Pyhä-Luosto",
+   "website": "https://kotitunturi.fi",
+   "offers": [
+    {
+     "name": "Hukka"
+    },
+    {
+     "name": "Karhunkainalo"
+    },
+    {
+     "name": "Karhunmarja"
+    },
+    {
+     "name": "Kuurankukka"
+    },
+    {
+     "name": "Tunturin taika"
+    },
+    {
+     "name": "Tunturin tuuli"
+    },
+    {
+     "name": "Tunturin tähti"
+    },
+    {
+     "name": "Lomamökkimme sijaitsevat Pyhätunturilla Uusipalon ja Näätäharjun alueella sekä Hukka-mökki Luostolla Uittoluoston alueella."
+    },
+    {
+     "name": "kesä, syksy ja alkutalvi: 2025: 26.4.2025 - 28.11.2025",
+     "price": "750 e/viikko"
+    },
+    {
+     "name": "joulu - uusivuosi: 29.11.2025 - 9.1.2026",
+     "price": "980 e/viikko"
+    },
+    {
+     "name": "alkuvuosi 2026: 10.1.2026 - 13.2.2026",
+     "price": "750 e/viikko"
+    },
+    {
+     "name": "talvisesonki 2026: 14.2.2026 - 17.4.2026",
+     "price": "980 e/viikko"
+    }
+   ],
+   "phone": "0400 590 237",
+   "bookingMethod": "phone",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Elinkeinoyhtymä Kotitunturi",
+     "sourceUrl": "https://www.kotitunturi.fi/",
+     "readAt": "2026-12-04T12:53:58.415Z"
+    },
+    {
+     "about": "town",
+     "value": "Pyhä-Luosto",
+     "sourceUrl": "https://www.kotitunturi.fi/yhteystiedot",
+     "readAt": "2026-12-04T12:53:58.415Z"
+    },
+    {
+     "about": "area",
+     "value": "Pyhä-Luosto",
+     "sourceUrl": "https://www.kotitunturi.fi/",
+     "readAt": "2026-12-04T12:53:58.415Z"
+    },
+    {
+     "about": "phone",
+     "value": "0400 590 237",
+     "sourceUrl": "https://www.kotitunturi.fi/yhteystiedot",
+     "readAt": "2026-12-04T12:53:58.415Z"
+    },
+    {
+     "about": "offer",
+     "value": "Hukka",
+     "sourceUrl": "https://www.kotitunturi.fi/",
+     "readAt": "2026-12-04T12:53:58.415Z"
+    },
+    {
+     "about": "offer",
+     "value": "Karhunkainalo",
+     "sourceUrl": "https://www.kotitunturi.fi/",
+     "readAt": "2026-12-04T12:53:58.415Z"
+    },
+    {
+     "about": "offer",
+     "value": "Karhunmarja",
+     "sourceUrl": "https://www.kotitunturi.fi/",
+     "readAt": "2026-12-04T12:53:58.415Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kuurankukka",
+     "sourceUrl": "https://www.kotitunturi.fi/",
+     "readAt": "2026-12-04T12:53:58.415Z"
+    },
+    {
+     "about": "offer",
+     "value": "Tunturin taika",
+     "sourceUrl": "https://www.kotitunturi.fi/",
+     "readAt": "2026-12-04T12:53:58.415Z"
+    },
+    {
+     "about": "offer",
+     "value": "Tunturin tuuli",
+     "sourceUrl": "https://www.kotitunturi.fi/",
+     "readAt": "2026-12-04T12:53:58.415Z"
+    },
+    {
+     "about": "offer",
+     "value": "Tunturin tähti",
+     "sourceUrl": "https://www.kotitunturi.fi/",
+     "readAt": "2026-12-04T12:53:58.415Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lomamökkimme sijaitsevat Pyhätunturilla Uusipalon ja Näätäharjun alueella sekä Hukka-mökki Luostolla Uittoluoston alueella.",
+     "sourceUrl": "https://www.kotitunturi.fi/yhteystiedot",
+     "readAt": "2026-12-04T12:53:58.415Z"
+    },
+    {
+     "about": "offer",
+     "value": "kesä, syksy ja alkutalvi: 2025: 26.4.2025 - 28.11.2025, 750 e/viikko",
+     "sourceUrl": "https://www.kotitunturi.fi/mokit/tunturin-taika",
+     "readAt": "2026-12-04T12:53:58.415Z"
+    },
+    {
+     "about": "offer",
+     "value": "joulu - uusivuosi: 29.11.2025 - 9.1.2026, 980 e/viikko",
+     "sourceUrl": "https://www.kotitunturi.fi/mokit/tunturin-taika",
+     "readAt": "2026-12-04T12:53:58.415Z"
+    },
+    {
+     "about": "offer",
+     "value": "alkuvuosi 2026: 10.1.2026 - 13.2.2026, 750 e/viikko",
+     "sourceUrl": "https://www.kotitunturi.fi/mokit/tunturin-taika",
+     "readAt": "2026-12-04T12:53:58.415Z"
+    },
+    {
+     "about": "offer",
+     "value": "talvisesonki 2026: 14.2.2026 - 17.4.2026, 980 e/viikko",
+     "sourceUrl": "https://www.kotitunturi.fi/mokit/tunturin-taika",
+     "readAt": "2026-12-04T12:53:58.415Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "phone: Varauksen voit tehdä kätevästi suoraan mökkien omistajilta soittamalla tai yhteydenottolomakkeen kautta.",
+     "sourceUrl": "https://www.kotitunturi.fi/",
+     "readAt": "2026-12-04T12:53:58.415Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://www.kotitunturi.fi/favicon.ico",
+     "sourceUrl": "https://www.kotitunturi.fi/",
+     "readAt": "2026-12-04T12:53:58.415Z"
+    },
+    {
+     "about": "image",
+     "value": "https://www.kotitunturi.fi/media/tiedostot/kuvituskuvat/cache/elinkeinoyhtyma-cc-88-kotitunturi_aarnilampi-ukko-luosto1-1200x627,q=85.jpg",
+     "sourceUrl": "https://www.kotitunturi.fi/",
+     "readAt": "2026-12-04T12:53:58.415Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "majoitus mökit Pyhä",
+   "majoitus mökit Pyhä"
+  ],
+  "readAt": "2026-12-04T12:53:54.284Z"
+ },
+ "igloohotels.com": {
+  "dropped": "its pages do not mention Pyhä or Pelkosenniemi",
+  "foundBy": [
+   "glass igloo cabins accommodation Pyhä",
+   "glass igloo cabins accommodation Pyhä"
+  ],
+  "readAt": "2026-12-04T12:53:56.874Z"
+ },
+ "santashotels.fi": {
+  "dropped": "its pages do not mention Pyhä or Pelkosenniemi",
+  "foundBy": [
+   "glass igloo cabins accommodation Pyhä"
+  ],
+  "readAt": "2026-12-04T12:53:58.416Z"
+ },
+ "glass-igloos.com": {
+  "dropped": "its pages do not mention Pyhä or Pelkosenniemi",
+  "foundBy": [
+   "glass igloo cabins accommodation Pyhä"
+  ],
+  "readAt": "2026-12-04T12:53:58.107Z"
+ }
+}
