@@ -3,6 +3,35 @@ status: doing
 folders: src/act (new), browser/boat, src/app/live, src/app/api/act (new), one small block in src/app/api/mcp, one named exception in src/safety/no-contact.test.ts and new-code.test.ts, src/safety/act-rules.test.ts (new, so `pnpm check` runs it), tasks/act1.md, tasks/NOTE-for-sec1-act1.md, tasks/NOTE-for-mcp-server-act1.md
 on the demo path: tonight's pitch, 21:15: a cloud browser books for the traveller and stops for their yes
 
+# LIVE PROGRESS: the walk on GetYourGuide in the owner's signed in Chrome (4 December, afternoon)
+
+**1. His sign in is saved.** The Chrome profile is on the machine's disk (`/home/user/session-profile`, 47 cookies of
+getyourguide.com are kept on disk, the file was written 30 seconds before I looked), boat takes a snapshot of that
+disk every minute and at every stop and keeps it at least 14 days, so "Save and stop" then "Open it again" brings the
+browser back signed in (a cookie the site marks "this visit only" is lost, then he signs in once more). I took no
+saved snapshot: boat does not need one, and a copy would be a second long-lived place holding his sign in. I read
+only file names, sizes and the number of cookies per site, never a cookie, token or password. His browser was not
+closed or touched: my steps run in a tab of their own.
+
+**2. The walk, one page at a time, nothing typed, signed in as the new account** (pictures with every input painted
+over: `/tmp/act-walk/` on the lead's machine, not published):
+1. Tour page "From Rovaniemi: 2-5km passenger Husky Sleigh Ride" (t434393), Saturday 13 Feb 2027: loaded, no bot check.
+2. Adults set to 2, Apply: "1 option available", starting time **10:30 AM**, **EUR 340.00** for 2 (2 x EUR 170.00,
+   "All taxes and fees included"), "Reserve now & pay later", "Cancel for free until Feb 12". The date picker took the
+   date from the address.
+3. Continue: https://www.getyourguide.com/checkout?skipCart=true, "Checkout: Customer Information", step 1 of 2
+   (Contact, then Payment). **"We'll hold your spot for 29:59 minutes."** (started at about 13:27 Finnish time).
+
+**3. What the page says so far, quoted:** "Pay nothing today. Book now and pay later." and "Free cancellation. Until 10:30 AM
+on February 12." Total "EUR 340.00, All taxes and fees included". Guest details it wants on this page: FULL NAME
+(empty), EMAIL (filled from his account), COUNTRY CODE (filled), MOBILE PHONE NUMBER (empty). No card field is on this
+page. Button: "Go to payment". Whether the next page asks for a card is not yet known.
+
+**WAITING FOR THE OWNER:** I may not type guest details he has not given in this chat. He types his own full name and
+mobile number in the checkout tab of that window (the tab "Checkout: Customer Information"), and says nothing else.
+I only check whether those two fields are filled (yes or no, never what is in them), then press "Go to payment" and
+read the next page. The hold runs out at about 13:57 Finnish time. I never press a final button.
+
 # THE THREE RESULTS (4 December, afternoon)
 
 **1. Signed in browser: built, shipped, tested on the real boat.** Address and steps are in the block below.
