@@ -1,4 +1,4 @@
-"""The ranking: Patrick's rules kept, the reasons a card shows, ties in the FindLand app's own order."""
+"""The ranking: the FindLand app's order kept, the party limit, the demo lock and the reasons a card shows."""
 
 from datetime import UTC, datetime
 from typing import Any
@@ -27,14 +27,19 @@ def test_a_party_over_the_limit_is_left_out_with_the_reason() -> None:
     assert "at most 4 people" in got.left_out[0].reason
 
 
-def test_fits_then_bookable_then_reliability_then_ties() -> None:
+def test_the_order_is_the_apps_whatever_fits_or_is_bookable() -> None:
     businesses = [
         biz("closed", limits={**LIMITS, "fromHour": 10}),  # 9:00 is outside its hours
         biz("facts", canBook=False, whyNot="Not claimed."),
         biz("slow", answerRate=0.2),
         biz("fast", answerRate=0.9),
     ]
-    assert order(businesses, Ask("plumber", when=FRI_9)) == ["fast", "slow", "facts", "closed"]
+    assert order(businesses, Ask("plumber", when=FRI_9)) == ["closed", "facts", "slow", "fast"]
+
+
+def test_a_demo_business_shows_only_when_the_app_marked_it() -> None:
+    found = [biz("door-demo-aurora"), biz("door-demo-husky", demoBusiness=True), biz("real")]
+    assert order(found, Ask("husky safari")) == ["door-demo-husky", "real"]
 
 
 def test_ties_keep_the_findland_apps_order_its_search_relevance() -> None:
@@ -98,16 +103,6 @@ def test_the_words_asked_are_content_words_only() -> None:
     assert content_words("Sauna evening for six people in Rovaniemi on Friday", drop=["rovaniemi"]) == {"sauna", "evening"}
     assert content_words("Northern Lights tours") == {"aurora"}
     assert content_words("huskies") == {"husky"}
-
-
-def test_relevance_comes_before_bookable_and_a_score_breaks_ties_within_a_tier() -> None:
-    repair = biz("repair", offers=[{"name": "Sauna repair"}])
-    evening = biz("evening", canBook=False, whyNot="Not claimed.", offers=[{"name": "Private sauna evening"}])
-    assert order([repair, evening], Ask("sauna evening for six", town="Helsinki")) == ["evening", "repair"]
-    low = biz("low", offers=[{"name": "Sauna evening"}], matchScore=0.2)
-    high = biz("high", offers=[{"name": "Sauna evening"}], matchScore=0.9)
-    assert order([low, high], Ask("sauna evening")) == ["high", "low"]
-    assert order([biz("a"), biz("b")], Ask("sauna evening")) == ["a", "b"]  # no score, no offers: the app's order
 
 
 def test_the_northern_lights_have_one_name_and_glue_words_drop() -> None:

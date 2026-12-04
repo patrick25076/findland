@@ -297,6 +297,10 @@ html[data-mode=fullscreen] .map,html[data-mode=fullscreen] .map.wide{height:min(
   }
   function notify(method, params) { post({ method: method, params: params || {} }); }
 
+  window.addEventListener("openai:set_globals", function (e) {  // ChatGPT says when its display mode changes
+    var g = e && e.detail && e.detail.globals;
+    if (g && typeof g.displayMode === "string") context({ displayMode: g.displayMode });
+  }, { passive: true });
   window.addEventListener("message", function (e) {
     if (e.source !== window.parent) return;
     var m = e.data;
@@ -770,11 +774,13 @@ html[data-mode=fullscreen] .map,html[data-mode=fullscreen] .map.wide{height:min(
     var full = MODE === "fullscreen", b = el("button", "go x", full ? "Close" : "Expand");
     b.type = "button";
     b.addEventListener("click", function () {
-      var want = full ? "inline" : "fullscreen";
-      request("ui/request-display-mode", { mode: want }, function (r) {
-        if (r) return;
-        try { if (window.openai && window.openai.requestDisplayMode) window.openai.requestDisplayMode({ mode: want }); } catch (e) {}
-      }, 4000);
+      var want = full ? "inline" : "fullscreen", oa = window.openai;
+      function granted(r) { var m = r && str(r.mode); if (m) context({ displayMode: m }); }
+      if (oa && typeof oa.requestDisplayMode === "function") {  // ChatGPT: its own call, then the mode it granted
+        try { Promise.resolve(oa.requestDisplayMode({ mode: want })).then(granted, function () {}); } catch (e) {}
+        return;
+      }
+      request("ui/request-display-mode", { mode: want }, granted, 4000);
     });
     return b;
   }
@@ -867,7 +873,7 @@ html[data-mode=fullscreen] .map,html[data-mode=fullscreen] .map.wide{height:min(
       var m = tileMap(s, { box: { north: 71.5, south: 63.5, west: 14, east: 36 } }, "wide");
       heat(m, oval);
       m.mark({ lat: d.lat, lng: d.lng, name: str(d.place) }, 0);
-      add(m.box, add(el("span", "chip"), el("i", "g"), document.createTextNode("Aurora now" + (str(oval.at) ? " · " + str(oval.at) : ""))));
+      add(m.box, add(el("span", "chip"), el("i", "g"), document.createTextNode(oval.estimate ? "Tonight at Kp " + (typeof oval.kp === "number" ? oval.kp.toFixed(1) : "") + " · estimate" : "Aurora now" + (str(oval.at) ? " · " + str(oval.at) : ""))));
       var x = expandButton();
       if (x) add(m.box, x);
     }

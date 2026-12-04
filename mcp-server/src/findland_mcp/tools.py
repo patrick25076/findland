@@ -29,7 +29,7 @@ from findland_mcp.limits import Cache, Limiter
 from findland_mcp.log import REQUEST_ID, emit
 from findland_mcp.rank import Ask, Local, helsinki_time, normalise, rank
 from findland_mcp.receipts import Receipts
-from findland_mcp.townnow import FakeLive, Live, Sky
+from findland_mcp.townnow import SEEN, FakeLive, Live, Sky, kp_oval, lapland_peak
 from findland_mcp.upstream import ASSISTANT, CALLER, DEADLINE, Failed, Reply, Upstream, assistant_of, caller_mark
 from findland_mcp.views import (
     CHANNELS,
@@ -123,10 +123,12 @@ class AuroraArgs(Args):
 
 
 class PlacesArgs(Args):
-    query: str = Field(
+    query: str | None = Field(
+        default=None,
         min_length=2,
         max_length=80,
-        description='What to do outdoors, e.g. "ski track", "hiking trail", "lean-to", "ice rink", "viewpoint".',
+        description='Only the one kind the person named, e.g. "ski track" or "lean-to". Leave it out when they ask in '
+        "general what they can do: one call then returns a mix of kinds on one map.",
     )
     town: str | None = Field(default=None, max_length=80, description="Town in Finland. Default Rovaniemi.")
     limit: int | None = Field(default=None, ge=1, le=20, description="How many places, 1 to 20. Default 10.")
@@ -381,8 +383,9 @@ TOOLS: Final[dict[str, ToolDef]] = {
             "find_outdoor_places",
             "Free outdoor places",
             "Free public outdoor places from Finland's national register (Lipas), on a map with the distance from the "
-            "centre: ski tracks, trails, lean-tos with a fireplace, ice rinks, viewpoints. Call it when the person asks for "
-            "one of these, or asks in general what they can do there; query only the kind they asked for. They are not "
+            "centre: ski tracks, trails, lean-tos with a fireplace, ice rinks, viewpoints. Call it ONCE per question: with "
+            "query for the one kind the person named, or without query when they ask in general what they can do (a mix "
+            "of kinds on one map). Never one call per kind. They are not "
             f"businesses and cannot be booked. {QUESTION} {SOURCES}",
             PlacesArgs,
             "read",
@@ -741,7 +744,7 @@ class FindLand:
             if name == "aurora_outlook":
                 data = without_tours(data)  # a question about the sky shows no businesses and no prices
                 if oval is not None:
-                    data["oval"] = await oval
+                    data["oval"] = tonight_band(await oval, data)
         finally:
             if oval is not None and not oval.done():
                 oval.cancel()
@@ -1056,6 +1059,19 @@ class FindLand:
 
 
 # ---------- the sentences ----------
+
+
+def tonight_band(now: dict[str, Any] | None, data: Mapping[str, Any]) -> dict[str, Any] | None:
+    """NOAA's grid when it shows something over Lapland; else (by day) tonight's band estimated from the Kp forecast."""
+    if lapland_peak(now) >= SEEN:
+        return now
+    nights = data.get("nights")
+    first = nights[0] if isinstance(nights, list) and nights and isinstance(nights[0], Mapping) else {}
+    numbers = first.get("numbers")
+    kp = numbers.get("kp") if isinstance(numbers, Mapping) else None
+    if isinstance(kp, int | float) and not isinstance(kp, bool):
+        return kp_oval(float(kp))
+    return now
 
 
 def without_tours(d: Mapping[str, Any]) -> dict[str, Any]:

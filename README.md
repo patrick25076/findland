@@ -63,7 +63,7 @@ shows only what was asked.
 
 | Ask about | The card shows |
 |---|---|
-| The northern lights | Tonight's chance, best hours, Kp, cloud and moon, NOAA's live aurora oval as a heat map over Lapland, dark spots, "Find a tour for tonight" |
+| The northern lights | Tonight's chance, best hours, Kp, cloud and moon, NOAA's live aurora oval as a heat map over Lapland (by day, tonight's band estimated from the Kp forecast), dark spots, "Find a tour for tonight" |
 | A stay | A plan day by day: tours with live prices and free places from each operator's own booking system, food, weather, the total, Book on each line |
 | Getting there | The cheapest and fastest flight with price and Book, the direct trains from Helsinki, the airport bus |
 | Right now | The road camera at Santa Claus Village, air and road temperature, daylight, the next trains in with their delay |

@@ -8,6 +8,7 @@ error, never a wait past `timeout`. Answers are kept 60 seconds. One log line pe
 import asyncio
 import math
 import time
+from collections.abc import Mapping
 from datetime import UTC, date, datetime, timedelta
 from typing import Any, Final, Protocol
 
@@ -255,6 +256,38 @@ def oval_view(raw: object) -> dict[str, Any] | None:
         "at": clock(raw.get("Forecast Time")) if isinstance(raw, dict) else None,
         "source": OVATION_SOURCE,
     }
+
+
+LAPLAND: Final = {"south": 65, "north": 70, "west": 20, "east": 30}  # where the card's map looks
+SEEN: Final = 10  # below this chance (%) everywhere over Lapland, NOAA's "now" has nothing to show there
+
+
+def lapland_peak(oval: Mapping[str, Any] | None) -> int:
+    """The highest chance in NOAA's grid over Lapland; 0 when there is no grid."""
+    if not oval or not isinstance(oval.get("rows"), list):
+        return 0
+    north, west = int(oval["north"]), int(oval["west"])
+    best = 0
+    for i, row in enumerate(oval["rows"]):
+        lat = north - i
+        if LAPLAND["south"] <= lat <= LAPLAND["north"] and isinstance(row, list):
+            best = max([best, *(int(v) for j, v in enumerate(row) if LAPLAND["west"] <= west + j <= LAPLAND["east"])])
+    return best
+
+
+def kp_oval(kp: float) -> dict[str, Any]:
+    """Tonight's band, estimated from the Kp forecast when NOAA's "now" grid is empty over Lapland (by day the oval is
+    on the night side of the Earth). A plain model, labelled as an estimate on the card: the band's southern edge at
+    magnetic midnight sits near 66 - 2 Kp degrees magnetic latitude (the same rule as "Kp needed overhead"), its middle
+    3.5 degrees north of that, and here magnetic latitude is about 3.2 degrees below the map's."""
+    kp = max(0.0, min(9.0, kp))
+    middle, width, peak = 66.0 - 2.0 * kp + 3.5, 1.8 + 0.2 * kp, min(60.0, 10.0 + 10.0 * kp)
+
+    def chance(lat: int) -> int:
+        return round(peak * math.exp(-((((lat - 3.2) - middle) / width) ** 2)))
+
+    rows = [[chance(lat)] * (BOX["east"] - BOX["west"] + 1) for lat in range(BOX["north"], BOX["south"] - 1, -1)]
+    return {**BOX, "rows": rows, "here": chance(round(LAT)), "at": None, "estimate": True, "kp": round(kp, 1), "source": OVATION_SOURCE}
 
 
 class Sky(Protocol):

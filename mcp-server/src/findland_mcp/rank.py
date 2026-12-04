@@ -1,17 +1,14 @@
 """FindLand's ranking, with the reasons a card can show. Pure functions: no I/O, the clock is an argument.
 
-Patrick's rules (findland `src/doors/find-and-rank.ts`), kept as they are:
+The order is the FindLand app's, always (the lead's decision, 4 December; tasks/NOTE-for-mcp-server-rank1.md): it
+ranks by the words asked, then its evidence score, then turns equal results per caller. Nothing here sorts again.
 1. A business over its party limit is left out, with the reason.
-2. Order: first how well a business matches the words asked (all of them in one offer, some, none), then fits the
-   request (the time asked, read as Helsinki time, inside the owner's days and hours), then bookable now, then how
-   reliably the owner answers (no history counts as 0.5), then the FindLand app's own score and order for ties.
-   Relevance comes first so a bookable business never outranks one that is what the guest asked for.
+2. A team demo business (id `door-demo...`) is shown only when the app marked it `demoBusiness: true` itself, which it
+   does only while stage calls are on or when it was asked for by id. A second lock: a demo never appears by mistake.
 3. Nothing here reads a price, a fee or a wallet balance: no position can be bought.
 
 Added here: the parts of each place as short chips (fits the time, in the area asked, bookable now, answers fast,
-facts with sources, facts read recently). Ties keep the order the FindLand app found them in: its search puts the
-best match for the words first (an aurora tour before a trekking firm for "Northern Lights"), and a shuffle would
-throw that away.
+facts with sources, facts read recently), so a card can say why without changing the order.
 """
 
 import re
@@ -99,7 +96,7 @@ class Ranking:
     ranked: tuple[Ranked, ...]
     left_out: tuple[LeftOut, ...] = ()
     more: int = 0  # how many fitted past the cap
-    order: str = field(default="fits the time, then bookable now, then how reliably the owner answers, then the search's own order")
+    order: str = field(default="the FindLand app's order: the words asked, then its evidence score; equal results take turns")
 
 
 # ---------- reading the request ----------
@@ -256,7 +253,6 @@ STOPWORDS: Final = frozenset(
 )
 # One name for one thing: the northern lights in English, Latin and Finnish all read as "aurora".
 SAME: Final = ((re.compile(r"\b(northern\s+lights?|aurora\s+borealis|borealis|revontul\w*)\b"), "aurora"),)
-TIERS: Final = {"all": 0, "some": 1, "none": 2}
 
 
 def stem(word: str) -> str:
@@ -306,15 +302,6 @@ def demo_site(b: Mapping[str, Any]) -> bool:
     return host == "findland.app" or host.endswith(".findland.app")
 
 
-def score_of(b: Mapping[str, Any]) -> float:
-    """The FindLand app's own match score, when it sends one (`matchScore` or `score`); 0 when not."""
-    for key in ("matchScore", "score"):
-        value = b.get(key)
-        if isinstance(value, int | float) and not isinstance(value, bool) and value == value:
-            return float(value)
-    return 0.0
-
-
 def rank(
     businesses: Sequence[Mapping[str, Any]],
     ask: Ask,
@@ -322,14 +309,16 @@ def rank(
     now: datetime,
     max_results: int = MAX_RESULTS,
 ) -> Ranking:
-    """Order the businesses the FindLand app found for `ask`, in the order it found them for ties."""
+    """The businesses the FindLand app found for `ask`, in its order, each with the reasons a card shows."""
     at = helsinki_time(ask.when) if ask.when else None
     town = normalise(ask.town) if ask.town else None
     asked = content_words(ask.query, drop=normalise(ask.town or "").split())
-    scored: list[tuple[tuple[int, int, int, float, float, int], Ranked]] = []
+    kept: list[Ranked] = []
     left: list[LeftOut] = []
-    for found_at, b in enumerate(businesses):
+    for b in businesses:
         bid = str(b.get("doorId") or b.get("id") or "")
+        if bid.startswith("door-demo") and b.get("demoBusiness") is not True:
+            continue
         lim = limits_of(b)
         too_many = over_party(lim, ask.party_size)
         if too_many:
@@ -350,14 +339,8 @@ def rank(
         )
         upstream_why = b.get("whyNot") if isinstance(b.get("whyNot"), str) else None
         why_not = None if bookable else (upstream_why or hours_why)
-        # The team's demo business is lifted by being bookable only when it is exactly what was asked; otherwise it
-        # comes after the real businesses that match as well as it does.
-        stand_in = demo_site(b) and why.matches != "all"
-        lift = 2 if stand_in else 0 if bookable else 1
-        key = (TIERS[why.matches], 0 if fits is not False else 1, lift, -why.reliability, -score_of(b), found_at)
-        scored.append((key, Ranked(business=b, why=why, chips=chips_of(why, b, at), why_not=why_not)))
-    scored.sort(key=lambda x: x[0])
-    ranked = tuple(r for _, r in scored)
+        kept.append(Ranked(business=b, why=why, chips=chips_of(why, b, at), why_not=why_not))
+    ranked = tuple(kept)
     return Ranking(ranked=ranked[:max_results], left_out=tuple(left), more=max(0, len(ranked) - max_results))
 
 

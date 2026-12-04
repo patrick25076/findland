@@ -92,3 +92,18 @@ def test_west_of_greenwich_is_read_from_noaas_0_to_359_longitudes() -> None:
     coords = [[lng, lat, 20 if (lng, lat) == (357, 70) else 0] for lng in range(360) for lat in range(-90, 91)]
     o = oval_view({"coordinates": coords})
     assert o is not None and o["rows"][BOX["north"] - 70][-3 - BOX["west"]] == 20
+
+
+def test_by_day_the_card_shows_tonights_band_from_the_kp_forecast() -> None:
+    from findland_mcp.tools import tonight_band
+    from findland_mcp.townnow import kp_oval, lapland_peak
+
+    empty = {**kp_oval(0.0), "rows": [[0] * 61 for _ in range(23)], "estimate": False}
+    data = {"nights": [{"numbers": {"kp": 3.7}}]}
+    band = tonight_band(empty, data)
+    assert band is not None and band["estimate"] is True and band["kp"] == 3.7
+    assert lapland_peak(band) >= 40 and band["here"] >= 30  # a clear band over Lapland at Kp 3.7
+    assert lapland_peak(kp_oval(0.0)) < lapland_peak(kp_oval(3.0))
+    live = {**empty, "rows": [[40] * 61 for _ in range(23)]}
+    assert tonight_band(live, data) is live  # NOAA's own "now" wins when it shows something
+    assert tonight_band(empty, {"nights": []}) is empty
