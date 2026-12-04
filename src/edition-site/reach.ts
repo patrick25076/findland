@@ -1,7 +1,7 @@
 // How an assistant reaches each business on the map: its own booking link, a web form, a call or an email.
 import { mergedDoors, townCount } from "@/landing/town-count";
 import { placeDoor, readTown } from "@/app/live/town-file";
-import { LAPLAND_TOWNS } from "@/lapland/towns";
+import { LAPLAND_TOWNS, laplandTown } from "@/lapland/towns";
 import { reachOf, type Reach } from "@/town/funnel";
 
 export type ReachDot = { id: string; name: string; x: number; y: number; reach: Reach | null; lat?: number; lng?: number };
@@ -28,11 +28,13 @@ export async function townReach(): Promise<TownReach> {
   const byId = new Map(
     doors.map((d) => {
       const at = centre ? placeDoor(d, centre) : undefined;
-      return [d.id, { reach: reachOf(d) ?? null, name: String(d.name ?? "").slice(0, 60), at }];
+      // A stored business from another Lapland town is counted with that town below, not with this one.
+      const away = Boolean(laplandTown(typeof d.town === "string" ? d.town : undefined));
+      return [d.id, { reach: reachOf(d) ?? null, name: String(d.name ?? "").slice(0, 60), at, away }];
     }),
   );
   const counts: Record<Reach, number> = { call: 0, form: 0, email: 0, link: 0 };
-  const list = dots.map((d) => {
+  const list = dots.filter((d) => !byId.get(d.id)?.away).map((d) => {
     const one = byId.get(d.id);
     const reach = one?.reach ?? null;
     if (reach) counts[reach] += 1;

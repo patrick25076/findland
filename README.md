@@ -161,6 +161,22 @@ market. The same rails work for any business that takes bookings by phone.
   road cameras, MET Norway and FMI weather, Kiwi.com flight prices, operators' own booking calendars.
 - Demo mode: every request is answered by our team. No real business has been contacted.
 
+## Search pages
+
+Travellers ask a search engine before they ask an assistant. FindLand answers those questions with one page per
+question, written from the data it already holds, so every number on the page carries its source and the time it was read.
+
+| Step | How |
+|---|---|
+| **Pick a question** | The words people type ("husky safari Rovaniemi price"), one page each, at `/rovaniemi/<topic>` |
+| **Fill it from our data** | Prices from the operators' own pages, tags with the sentence they came from, traveller tips with their links |
+| **Hold a floor** | A page with fewer than 5 sourced facts is not published |
+| **Check** | One command per page: `node scripts/seo/check-page.mjs /rovaniemi/<topic>` |
+| **Publish** | A new page is one new folder. It is built with the deploy, and the sitemap lists it by itself |
+
+Live: [Husky safari in Rovaniemi](https://findland.app/rovaniemi/husky-safaris), 15 tours from 10 operators, each price read on the operator's own page.
+The page kit is `src/seo/kit.ts` and the rules are in [docs/SEO-PAGES.md](docs/SEO-PAGES.md).
+
 ## Built with
 
 **Sponsors:** [Keenable](https://keenable.ai) (search, fetch, SELECT, Monitors, Time Machine) and
