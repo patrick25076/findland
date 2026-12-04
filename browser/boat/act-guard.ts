@@ -92,5 +92,5 @@ export function withoutGuest(text: string, guestValues: string[]): string {
 
 /** True when a button's words say it sends, pays or confirms. A model may never choose such a button. */
 export function riskyClick(words: string): boolean {
-  return /\b(pay|buy|purchase|confirm|complete|place order|order now|book now|book|reserve|send|submit|checkout|check out|sign in|log in|maksa|osta|tilaa|vahvista|lähetä|varaa|kirjaudu)\b/i.test(words);
+  return /(^|[^\p{L}])(pay|buy|purchase|confirm|complete|place order|order now|book now|book|reserve|send|submit|checkout|check out|sign in|log in|maksa|osta|tilaa|vahvista|lähetä|varaa|kirjaudu)([^\p{L}]|$)/iu.test(words);
 }

@@ -1,0 +1,218 @@
+.run {
+  --night: #05070c;
+  --ink: #f3f4f1;
+  --quiet: #adb2ae;
+  --line: #cbd2ce29;
+  --aurora: #bdefd9;
+  --glacier: #7fa8ff;
+  --glass: linear-gradient(160deg, rgba(22, 34, 60, 0.58), rgba(8, 12, 26, 0.5));
+  --glass-edge: rgba(238, 242, 246, 0.13);
+  min-height: 100vh;
+  padding: 28px clamp(18px, 3vw, 44px) 40px;
+  background: var(--night);
+  color: var(--ink);
+  font-family: var(--font-geist-sans), Geist, Arial, sans-serif;
+  line-height: 1.5;
+}
+.run h1 {
+  margin: 4px 0 2px;
+  font-size: clamp(1.9rem, 3.2vw, 3rem);
+  font-weight: 800;
+  letter-spacing: -0.035em;
+  line-height: 1;
+}
+.run h2 {
+  margin: 0 0 8px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--quiet);
+}
+.run p {
+  margin: 0 0 8px;
+}
+.run-kicker {
+  color: var(--aurora);
+  font-size: 0.8rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+.run-what {
+  color: #cdd3cd;
+  font-size: 1.1rem;
+}
+.run-soft {
+  color: #8f9aa3;
+  font-size: 0.82rem;
+}
+.run-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+.run-status {
+  margin: 0;
+  padding: 10px 20px;
+  border: 1px solid var(--glass-edge);
+  border-radius: 100px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.run-status[data-status="working"],
+.run-status[data-status="confirming"] {
+  color: var(--glacier);
+  animation: run-breathe 1.4s ease-in-out infinite;
+}
+.run-status[data-status="needs_your_yes"] {
+  color: #ecd9a6;
+  border-color: #d9b96a66;
+}
+.run-status[data-status="booked"] {
+  color: #101419;
+  background: var(--aurora);
+  border-color: var(--aurora);
+}
+@keyframes run-breathe {
+  50% {
+    opacity: 0.55;
+  }
+}
+.run-body {
+  display: grid;
+  grid-template-columns: minmax(0, 2.1fr) minmax(300px, 1fr);
+  gap: 18px;
+  align-items: start;
+}
+@media (max-width: 980px) {
+  .run-body {
+    grid-template-columns: 1fr;
+  }
+}
+.run-frame {
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border: 1px solid var(--glass-edge);
+  border-radius: 18px;
+  background: #0b0f17;
+}
+.run-frame iframe,
+.run-frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  object-fit: contain;
+}
+.run-view .run-soft {
+  margin-top: 8px;
+}
+.run-replay {
+  margin-left: 12px;
+  min-height: 32px;
+  padding: 4px 14px;
+  border: 1px solid #e4efe42b;
+  border-radius: 100px;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  cursor: pointer;
+}
+.run-replay:focus-visible {
+  outline: 2px solid #b8d1ff;
+  outline-offset: 4px;
+}
+.run-side {
+  display: grid;
+  gap: 14px;
+}
+.run-card {
+  padding: 18px 20px;
+  border: 1px solid var(--glass-edge);
+  border-radius: 18px;
+  background: var(--glass);
+}
+.run-yes {
+  border-color: #d9b96a66;
+}
+.run-yes h2 {
+  color: #ecd9a6;
+}
+.run-done {
+  border-color: #bdefd966;
+}
+.run-done h2 {
+  color: var(--aurora);
+  font-size: 1.05rem;
+  letter-spacing: 0;
+  text-transform: none;
+}
+.run-stop h2 {
+  color: #ecd9a6;
+}
+.run dl {
+  margin: 10px 0;
+}
+.run dt {
+  margin-top: 8px;
+  color: var(--quiet);
+  font-size: 0.78rem;
+}
+.run dd {
+  margin: 0;
+}
+.run q {
+  display: block;
+  color: var(--aurora);
+}
+.run-warn {
+  display: block;
+  color: #ecd9a6 !important;
+}
+.run-ask {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 12px !important;
+  font-weight: 600;
+}
+.run-ask span {
+  color: #ecd9a6;
+  font-variant-numeric: tabular-nums;
+}
+.run-pre {
+  white-space: pre-line;
+  color: #cdd3cd;
+  font-size: 0.86rem;
+}
+.run-log {
+  max-height: 300px;
+  margin: 0;
+  padding: 0;
+  overflow-y: auto;
+  list-style: none;
+  font-size: 0.92rem;
+}
+.run-log li {
+  display: flex;
+  gap: 12px;
+  padding: 5px 0;
+  border-top: 1px solid var(--line);
+}
+.run-log li:first-child {
+  border-top: 0;
+}
+.run-log span {
+  flex: none;
+  width: 3.4em;
+  color: #8f9aa3;
+  font-variant-numeric: tabular-nums;
+}
+.run-credit strong {
+  color: var(--aurora);
+  font-size: 1.6rem;
+  font-weight: 800;
+}

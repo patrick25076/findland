@@ -1,6 +1,6 @@
 import { actRemoteScript, type ActJob, type ActRemoteState } from "../../browser/boat/act-remote";
 import { getBoat, type BoatMachines } from "../../browser/boat/machines";
-import { sharedLimitStore } from "@/availability/limits";
+import { sharedLimitStore, type LimitStore } from "@/availability/limits";
 import { chargeRunCredit } from "@/act/credit";
 import { fakeActMachines } from "@/act/fake-machine";
 import type { Target } from "@/act/recipes";
@@ -62,7 +62,7 @@ export function jobFor(meta: RunMeta, target: Target, guest: Guest, v: RunValues
 }
 
 /** Starts the machine and the browser for a run. Returns when the machine script is running. */
-export async function startMachine(meta: RunMeta, job: ActJob, machines = actMachines()): Promise<RunMeta> {
+export async function startMachine(meta: RunMeta, job: ActJob, machines = actMachines(), limits: LimitStore = sharedLimitStore()): Promise<RunMeta> {
   const t = Date.now();
   let id: string | undefined;
   try {
@@ -80,7 +80,7 @@ export async function startMachine(meta: RunMeta, job: ActJob, machines = actMac
     console.log(`[act] start ${meta.id} ${Date.now() - t}ms error ${(e as Error).message.split("\n")[0].slice(0, 200)}`);
     meta = { ...meta, machineId: id, failedToStart: "The cloud browser did not start. Nothing was sent. Try again in a minute." };
     await saveMeta(meta);
-    await finish(meta, machines);
+    await finish(meta, machines, limits);
     return meta;
   }
 }
@@ -124,7 +124,7 @@ export async function tick(meta: RunMeta, machines = actMachines(), guest: strin
 }
 
 /** Reads the machine every second until the run leaves the given statuses, or the time is up. */
-export async function watch(id: string, whileIn: string[], maxMs: number, machines = actMachines(), guest: string[] = []): Promise<void> {
+export async function watch(id: string, whileIn: string[], maxMs: number, machines = actMachines(), guest: string[] = [], limits: LimitStore = sharedLimitStore()): Promise<void> {
   const until = Date.now() + maxMs;
   while (Date.now() < until) {
     const meta = await getMeta(id);
@@ -132,7 +132,7 @@ export async function watch(id: string, whileIn: string[], maxMs: number, machin
     const t = Date.now();
     const remote = await tick(meta, machines, guest);
     const status = statusOf(meta, remote);
-    if (TERMINAL.has(status)) return void (await finish(meta, machines));
+    if (TERMINAL.has(status)) return void (await finish(meta, machines, limits));
     if (remote && !whileIn.includes(status)) {
       if (status === "needs_your_yes") await saveLastGood(meta.key, meta.id).catch(() => {});
       return;
@@ -142,10 +142,10 @@ export async function watch(id: string, whileIn: string[], maxMs: number, machin
 }
 
 /** The whole first half of a run: start, then watch until the browser stopped on the last page or gave up. */
-export async function driveToTheStop(meta: RunMeta, target: Target, guest: Guest, values: RunValues, machines = actMachines()): Promise<void> {
-  const started = await startMachine(meta, jobFor(meta, target, guest, values), machines);
+export async function driveToTheStop(meta: RunMeta, target: Target, guest: Guest, values: RunValues, machines = actMachines(), limits: LimitStore = sharedLimitStore()): Promise<void> {
+  const started = await startMachine(meta, jobFor(meta, target, guest, values), machines, limits);
   if (started.failedToStart) return;
-  await watch(meta.id, ["working"], (DRIVE_SECONDS + 20) * 1000, machines, guestStrings(guest));
+  await watch(meta.id, ["working"], (DRIVE_SECONDS + 20) * 1000, machines, guestStrings(guest), limits);
 }
 
 export async function sendCmd(meta: RunMeta, cmd: { do: "confirm"; token: string; acceptNoFreeCancellation: boolean } | { do: "cancel" }, machines = actMachines()): Promise<void> {
@@ -154,7 +154,7 @@ export async function sendCmd(meta: RunMeta, cmd: { do: "confirm"; token: string
 }
 
 /** The end of a run, once: the credit for a booking, the machine deleted, the lock given back. */
-export async function finish(meta: RunMeta, machines = actMachines()): Promise<void> {
+export async function finish(meta: RunMeta, machines = actMachines(), limits: LimitStore = sharedLimitStore()): Promise<void> {
   if (!(await once(`act:ended:${meta.id}`))) return;
   const remote = await getRemote(meta.id);
   let next: RunMeta = { ...((await getMeta(meta.id)) ?? meta), ended: true };
@@ -166,7 +166,7 @@ export async function finish(meta: RunMeta, machines = actMachines()): Promise<v
   if (meta.machineId) {
     await machines.remove(meta.machineId).catch((err: Error) => console.log(`[act] MACHINE LEFT RUNNING ${meta.machineId}: ${err.message.split("\n")[0]}`));
   }
-  await sharedLimitStore().release(LOCK_KEY).catch(() => {});
+  await limits.release(LOCK_KEY).catch(() => {});
   console.log(`[act] end ${meta.id} ${remote?.status ?? "no state"}`);
 }
 

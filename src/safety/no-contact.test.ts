@@ -20,6 +20,8 @@ import { DoorSchema, type Door } from "@/contracts/door";
 import { setStageCalls, stageCallsOn } from "@/safe/stage-calls";
 import { getServices } from "@/services";
 import { doorId } from "@/doors/keenable-door-builder";
+import { bookForMe, defaultDeps } from "@/act/tool";
+import { siteVerdict } from "@/act/rules";
 
 const town = JSON.parse(readFileSync("data/towns/rovaniemi.json", "utf8")) as { doors: unknown[] };
 const realDoors: Door[] = town.doors.map((d) => DoorSchema.safeParse(d)).flatMap((p) => (p.success && !p.data.id.startsWith("door-demo") ? [p.data] : []));
@@ -116,8 +118,14 @@ const SENDERS: Record<string, string> = {
   "src/owner-channel/form/boat-fill.ts": "the form fill itself. Refuses any booking that is not an open one of a demo form business",
   "src/owner-channel/email/email-channel.ts": "the owner email. Added only for demo businesses, sent only to OWNER_TEST_EMAIL",
   "src/pay/aurora-email.ts": "the northern lights email to a pass buyer who ticked the box. Never to a business",
+  // THE ONE EXCEPTION (act1, 4 December, decided by the project owner): a booking run may press the final button on a
+  // real business's own booking page. It is not behind src/safe/gate.ts. Its guards: a team pass, the owner's approved
+  // list of sites (ACT_ALLOWED_SITES, empty by default), a stop before the final button until confirm_booking_run for
+  // that run, never a card or a password, one run at a time and 12 a day. Each has a test in act-rules.test.ts, and
+  // the two tests below hold it here. Do not add a second exception.
+  "src/act/drive.ts": "THE ONE EXCEPTION: the booking run of book_for_me. Guards in src/act/rules.ts, tested in src/safety/act-rules.test.ts",
 };
-const SENDER_MARKS = /api\.resend\.com|api\.twilio\.com|from "twilio"|\/calls`|sendgrid|mailgun|smtp:\/\/|nodemailer|api\.telegram\.org|graph\.facebook\.com|\/fill`|remote-fill/i;
+const SENDER_MARKS = /api\.resend\.com|api\.twilio\.com|from "twilio"|\/calls`|sendgrid|mailgun|smtp:\/\/|nodemailer|api\.telegram\.org|graph\.facebook\.com|\/fill`|remote-fill|actRemoteScript\(/i;
 
 function files(dir: string): string[] {
   return readdirSync(dir).flatMap((name) => {
@@ -141,4 +149,51 @@ test("the wiring still puts the call and the form behind the gate, and the email
   assert.match(wiring, /isOurs\(door\) \? mailed : routed/);
   const gate = readFileSync("src/safe/gate.ts", "utf8");
   assert.match(gate, /if \(!isOurs\(door\)\) \{[\s\S]{0,200}throw new Error/);
+});
+
+// The one exception, held to its guards with the same spy: book_for_me for every real business of the town.
+const actGuest = { name: "Test Guest", email: "guest@team.test", phone: "+358 40 000 0000" };
+const actAsk = (door: Door, pass?: string) => ({ business: door.id, date: "2027-01-09", time: "14:00", people: 2, guest: actGuest, pass });
+
+test("the one exception, book_for_me: with the approved list empty no real business gets a browser or any network request, with or without a team pass", async () => {
+  sent.length = 0;
+  delete process.env.ACT_ALLOWED_SITES;
+  const env = { ...process.env, TEAM_PASSES: "team-pass-no-contact-1" };
+  const deps = { ...defaultDeps(), env, store: { getDoor: async (id: string) => realDoors.find((d) => d.id === id) ?? null, listDoors: async () => realDoors, log: async (e: { text: string }) => ({ ...e, at: "" }) } };
+  let tried = 0;
+  for (const door of realDoors) {
+    for (const pass of [undefined, "wrong-pass-000000", "team-pass-no-contact-1"]) {
+      tried++;
+      const out = (await bookForMe(actAsk(door, pass), deps as never)) as { status?: string; runId?: string };
+      assert.ok(out.status === "private_testing" || out.status === "refused", `${door.id} with pass ${pass ? "given" : "missing"} answered ${JSON.stringify(out).slice(0, 200)}`);
+      assert.equal(out.runId, undefined);
+      if (sent.length > 0) assert.fail(`book_for_me for the real business ${door.id} reached the network: ${sent[0].url}`);
+    }
+    if (door.website) assert.equal(siteVerdict(door.website, {}).ok, false, `${door.website} is allowed with an empty list`);
+  }
+  assert.ok(tried > 150, `only ${tried} calls tried`);
+});
+
+test("the one exception: even with a site on the approved list, no team pass means no network request", async () => {
+  sent.length = 0;
+  const door = realDoors.find((d) => d.website?.startsWith("https://"))!;
+  const host = new URL(door.website!).hostname.replace(/^www\./, "");
+  const env = { ...process.env, TEAM_PASSES: "team-pass-no-contact-1", ACT_ALLOWED_SITES: host };
+  const deps = { ...defaultDeps(), env, store: { getDoor: async () => door, listDoors: async () => [door], log: async (e: { text: string }) => ({ ...e, at: "" }) } };
+  for (const pass of [undefined, "", "wrong-pass-000000"]) {
+    const out = (await bookForMe(actAsk(door, pass), deps as never)) as { status?: string };
+    assert.equal(out.status, "private_testing");
+  }
+  assert.equal(sent.length, 0, sent.map((x) => x.url).join(", "));
+});
+
+test("the one exception stays one: the approved list is read from one setting and nothing in the code fills it", () => {
+  const rules = readFileSync("src/act/rules.ts", "utf8");
+  assert.match(rules, /return \(env\.ACT_ALLOWED_SITES \?\? ""\)/);
+  assert.equal(rules.match(/ACT_ALLOWED_SITES/g)?.length, 2, "ACT_ALLOWED_SITES is read or set in a new place");
+  const found = files("src").filter((f) => /ACT_ALLOWED_SITES/.test(readFileSync(f, "utf8")) && !f.startsWith("src/safety/"));
+  assert.deepEqual(found, ["src/act/rules.ts"]);
+  const tool = readFileSync("src/act/tool.ts", "utf8");
+  assert.ok(tool.indexOf("if (!teamOnly(input.pass, deps.env))") < tool.indexOf("await findDoor("), "the team pass must be the first check of book_for_me");
+  assert.ok(tool.indexOf("const site = siteVerdict(target.url, deps.env);") < tool.indexOf("await deps.kick("), "the approved list must be checked before a run starts");
 });

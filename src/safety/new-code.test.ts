@@ -11,6 +11,7 @@ const KNOWN: Record<string, string> = {
   "src/app/(owner)/claim/[doorId]/payment-action.ts": "stage key",
   "src/app/(owner)/earnings/actions.ts": "stage key",
   "src/app/(owner)/r/[bookingId]/actions.ts": "stage key",
+  "src/app/api/act/run/route.ts": "act1: starts only a run book_for_me made a moment ago (team pass, approved list, limits), with that run's secret, once",
   "src/app/api/availability/browse/route.ts": "only a stored check in state checking, once; daily cap and browser slots",
   "src/app/api/availability/route.ts": "limits per caller, daily cap of live checks",
   "src/app/api/creem/webhook/route.ts": "signature in constant time, secret per mode",
