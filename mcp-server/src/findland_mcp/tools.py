@@ -583,7 +583,7 @@ class FindLand:
         token = REQUEST_ID.set(request_id)  # every log line of this call, upstream ones too, carries it
         deadline = DEADLINE.set(started + self.handler_timeout - 1)  # each upstream try fits inside the handler's time
         assistant = ASSISTANT.set(assistant_of(client))
-        mark = CALLER.set(caller_mark(person or caller, client))  # ChatGPT's id for the person when given, else the address
+        mark = CALLER.set(caller_mark(person, client))  # only ChatGPT's id for the person, never an address
         tool = TOOLS[name]
         env: Envelope | None = None
         field: str | None = None

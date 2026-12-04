@@ -4,8 +4,9 @@ folders: mcp-server/ (upstream, config, tools, server, card.html, townnow), src/
 on the demo path: yes (every call to the app)
 
 ## What
-- Each call to the app carries x-findland-caller: 32 hex of SHA-256 over ChatGPT's anonymous person id when it
-  sends one (openai/subject), else the caller's address, plus the client name. Never the address itself.
+- A call carries x-findland-caller (32 hex of SHA-256) only when ChatGPT sends its anonymous person id
+  (openai/subject). Never from an address: Claude and ChatGPT call from shared servers, so an address mark would put
+  every Claude user, the stage demo included, under one person's 10 bookings a day.
 - x-findland-proxy-key from FINDLAND_PROXY_KEY on Railway, when set. Order: set it on Railway first, deploy,
   then the lead sets MCP_PROXY_KEY on Vercel to the same value.
 - In the app: get_booking and get_availability (a card waiting on an answer) do not count in a person's minute.

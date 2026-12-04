@@ -41,15 +41,16 @@ DEADLINE: ContextVar[float | None] = ContextVar("deadline", default=None)
 SLOW: Final = {"plan_weekend": 25.0, "get_there": 20.0}
 # The assistant the person uses, as one word, passed on so the app's usage counts can tell ChatGPT and Claude apart.
 ASSISTANT: ContextVar[str | None] = ContextVar("assistant", default=None)
-# A one-way mark of the person calling (sec1): the app then gives each person their own limits and can count
-# people, never seeing an address. 32 hex characters of SHA-256 over the address and the client's name.
+# A one-way mark of the person calling (sec1), so the app gives each person their own limits and can count
+# people. Only from an id that is one person (ChatGPT's openai/subject): ChatGPT and Claude call from their own
+# servers, so an address is many people, and marking it would put all of them under one person's limits.
 CALLER: ContextVar[str | None] = ContextVar("caller", default=None)
 
 
-def caller_mark(address: str | None, client: str | None) -> str | None:
-    if not address or address == "unknown":
+def caller_mark(person: str | None, client: str | None) -> str | None:
+    if not person:
         return None
-    return hashlib.sha256(f"findland|{address}|{client or ''}".encode()).hexdigest()[:32]
+    return hashlib.sha256(f"findland|{person}|{client or ''}".encode()).hexdigest()[:32]
 
 
 def assistant_of(user_agent: str | None) -> str | None:

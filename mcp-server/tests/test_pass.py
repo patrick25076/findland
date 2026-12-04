@@ -63,7 +63,7 @@ async def test_a_failed_read_is_a_refusal_never_an_empty_answer() -> None:
     assert not env.ok and env.type == "aurora" and env.refusal is not None
 
 
-async def test_the_app_is_told_which_assistant_calls_and_a_one_way_mark_of_who() -> None:
+async def test_the_app_is_told_which_assistant_calls_and_no_mark_without_a_person_id() -> None:
     import httpx
 
     from findland_mcp.upstream import HttpUpstream
@@ -79,8 +79,7 @@ async def test_the_app_is_told_which_assistant_calls_and_a_one_way_mark_of_who()
     await f.call("aurora_outlook", {}, client="Claude-User", caller="203.0.113.8")
     await f.call("aurora_outlook", {}, client="curl/8", caller="203.0.113.9")
     assert [h.get("x-findland-client") for h in seen] == ["ChatGPT", "Claude", None]
-    marks = [h.get("x-findland-caller") for h in seen]
-    assert all(m and len(m) == 32 and "203.0.113" not in m for m in marks) and len(set(marks)) == 3  # never the address
+    assert all("x-findland-caller" not in h for h in seen)  # an address is many people: no mark without a person id
     assert all(h["user-agent"].startswith("findland-mcp/") and "x-findland-proxy-key" not in h for h in seen)
 
 
