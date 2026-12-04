@@ -128,9 +128,13 @@ export function ShareScreen() {
         <section className="run-view">
           <div className="run-frame">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={`/api/act/share/${token}/shot?t=${live ? tick : 0}`} alt="What the cloud browser shows" />
+            <img
+              key={live ? Math.floor(tick / 270) : "still"}
+              src={live ? `/api/act/share/${token}/stream` : `/api/act/share/${token}/shot?t=0`}
+              alt="What the cloud browser shows"
+            />
           </div>
-          <p className="run-soft">A real Chrome on a cloud machine, on {run.site}. A picture every second. The payment step is hidden on purpose.</p>
+          <p className="run-soft">A real Chrome on a cloud machine, on {run.site}. Several pictures a second. The card and the contact details are hidden on purpose.</p>
         </section>
         <aside className="run-side">
           {run.status === "needs_your_yes" ? (

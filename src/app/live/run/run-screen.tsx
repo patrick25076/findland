@@ -221,8 +221,10 @@ export function RunScreen() {
       <div className="run-body">
         <section className="run-view">
           <div className="run-frame">
-            {live && liveUrl && replay === null ? (
-              <iframe src={liveUrl} title="The cloud browser, live" allow="autoplay; fullscreen; clipboard-read; clipboard-write" />
+            {live && replay === null ? (
+              // The moving picture: a new frame several times a second, each one already checked on the machine.
+              // eslint-disable-next-line @next/next/no-img-element
+              <img key={Math.floor(tick / 270)} src={`/api/act/stream?id=${run.runId}`} alt="What the cloud browser shows, live" />
             ) : (
               // eslint-disable-next-line @next/next/no-img-element
               <img src={still} alt="What the cloud browser shows" />
@@ -234,11 +236,9 @@ export function RunScreen() {
             </p>
           ) : null}
           <p className="run-soft">
-            {live && liveUrl
-              ? `A real Chrome on a boat cloud machine, on ${run.site}. You can click and type in it yourself.`
-              : live
-                ? `A real Chrome on a boat cloud machine, on ${run.site}. One picture a second.`
-                : `The browser is closed and the machine is deleted. This is a picture it took on ${run.site}.`}
+            {live
+              ? `LIVE: a real Chrome on a cloud machine, on ${run.site}. A new picture several times a second. The card and the contact details are hidden on purpose.`
+              : `The run is over and the browser is closed. This is a picture it took on ${run.site}.`}
             {!live && shots.length > 1 ? (
               <button type="button" className="run-replay" onClick={() => setReplay(0)}>
                 {replay === null ? "Play the run again" : `Step ${replay + 1} of ${shots.length}`}

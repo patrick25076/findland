@@ -97,10 +97,63 @@ export function actRemoteScript(): string {
 }
 
 
-// The payment area is painted over ON the machine, inside the page itself, before any live frame or picture can show it:
-// this panel covers the whole tab on the pages that hold the guest's contact details, the card and the confirmation.
-// It ignores the mouse, so the run still clicks through it. Nothing is read from the card frames.
-const COVER_SCRIPT = "(function(){if(window.top!==window)return;var rx=/\\/(pay|checkout|booking|confirmation)/;var known=/primer\\.io|getyourguide\\.com|pay\\.google|usercentrics|recaptcha|about:blank/;var id='__findland_cover';var sid='__findland_cover_style';var A='html{background:#0b0f17!important}body{opacity:0!important}';var B='html{background:#0b0f17!important}body{visibility:hidden!important}iframe:not([src*=\"primer.io\"]):not([src*=\"getyourguide\"]):not([src*=\"pay.google\"]){visibility:visible!important}';function tick(){var on=rx.test(location.pathname)||location.pathname==='/bank-step';var d=document.getElementById(id);var st=document.getElementById(sid);var root=document.documentElement;if(on&&root){var bank=false;var fr=document.querySelectorAll('iframe');for(var i=0;i<fr.length;i++){var u=fr[i].src||'';if(u&&!known.test(u))bank=true;}if(!st){st=document.createElement('style');st.id=sid;root.appendChild(st);}var css=bank?B:A;if(st.textContent!==css)st.textContent=css;if(!d){d=document.createElement('div');d.id=id;d.style.cssText='position:fixed;left:0;top:0;right:0;bottom:0;z-index:2147483647;background:#0b0f17;color:#f3f4f1;font:600 38px system-ui,sans-serif;display:flex;align-items:center;justify-content:center;pointer-events:none';d.textContent='Payment step, hidden';root.appendChild(d);}d.style.display=bank?'none':'flex';}else if(!on){if(d)d.remove();if(st)st.remove();}}setInterval(tick,30);tick();})();";
+// The card is hidden ON the machine, inside the page itself, before it is typed and before any picture or live frame can show
+// it: the four card fields (the payment provider's frames and the name field) are made invisible and a small "card hidden"
+// label sits in their place, and the guest's email and phone are made invisible wherever they show. The rest of the page,
+// the tour, the date, the people, the total, Pay later, the cancellation words and the button, stays as the room should see it.
+// The page script never reads a field's value and never sends anything out. window.__flHidden() says whether it holds.
+const COVER_SCRIPT = String.raw`(function(){
+  if (window.top !== window) return;
+  var sid = "__findland_cover_style";
+  var CSS = 'iframe[src*="hosted-input"]{opacity:0!important}' +
+    '*:has(> iframe[src*="hosted-input"]){position:relative!important}' +
+    '*:has(> iframe[src*="hosted-input"])::after{content:"card hidden";position:absolute;left:0;top:0;right:0;bottom:0;z-index:5;background:#0b0f17;color:#f3f4f1;font:600 14px system-ui,sans-serif;display:flex;align-items:center;padding-left:12px;pointer-events:none}' +
+    'input[id*="cardholder"],input[autocomplete^="cc-"]{color:transparent!important;-webkit-text-security:disc!important;caret-color:transparent!important;background:#0b0f17!important}' +
+    'input[type="email"],input[type="tel"]{color:transparent!important;background:#0b0f17!important}' +
+    '[data-fl-hide]{color:transparent!important;background:#0b0f17!important;text-shadow:none!important;border-color:transparent!important}';
+  var sensitive = function () { return /\/(pay|checkout|booking|confirmation)/.test(location.pathname); };
+  var re = /[\w.+-]+@[\w-]+\.[\w.-]+|\+?\d[\d ()-]{6,}\d/;
+  function scan() {
+    var left = 0;
+    if (!document.body) return left;
+    var all = document.body.getElementsByTagName("*");
+    for (var i = 0; i < all.length; i++) {
+      var e = all[i];
+      if (e.childElementCount === 0 && !e.hasAttribute("data-fl-hide")) {
+        var t = e.textContent;
+        if (t && t.length < 90 && re.test(t)) e.setAttribute("data-fl-hide", "1");
+      }
+    }
+    return left;
+  }
+  function tick() {
+    var root = document.documentElement;
+    var st = document.getElementById(sid);
+    if (sensitive() && root) {
+      if (!st) { st = document.createElement("style"); st.id = sid; st.textContent = CSS; root.appendChild(st); }
+      scan();
+    } else if (st) {
+      st.remove();
+    }
+  }
+  window.__flHidden = function () {
+    if (!sensitive()) return true;
+    if (!document.getElementById(sid)) return false;
+    scan();
+    var fr = document.querySelectorAll('iframe[src*="hosted-input"]');
+    for (var i = 0; i < fr.length; i++) if (getComputedStyle(fr[i]).opacity !== "0") return false;
+    var ins = document.querySelectorAll('input[id*="cardholder"],input[autocomplete^="cc-"],input[type="email"],input[type="tel"]');
+    for (var j = 0; j < ins.length; j++) if (getComputedStyle(ins[j]).color !== "rgba(0, 0, 0, 0)") return false;
+    var all = document.body ? document.body.getElementsByTagName("*") : [];
+    for (var k = 0; k < all.length; k++) {
+      var e = all[k];
+      if (e.childElementCount === 0 && !e.hasAttribute("data-fl-hide")) { var t = e.textContent; if (t && t.length < 90 && re.test(t)) return false; }
+    }
+    return true;
+  };
+  setInterval(tick, 40);
+  tick();
+})();`;
 
 // No template literals in here: this text is sent as it is.
 const REMOTE_MAIN = String.raw`
@@ -149,19 +202,39 @@ let joined = null;
 let page = null;
 let shooting = false;
 const bankFrame = () => page.frames().some((f) => { const u = f.url(); return u && !/getyourguide\.com|primer\.io|pay\.google|usercentrics|recaptcha|about:blank/.test(u); });
+let panelJpeg = null;
+// The plain "Payment step, hidden" picture, used for a frame whose hiding cannot be confirmed.
+async function makePanel() {
+  try {
+    const tmp = await ctx.newPage();
+    await tmp.setContent('<body style="margin:0;background:#0b0f17;color:#f3f4f1;font:600 44px system-ui,sans-serif;display:flex;align-items:center;justify-content:center;height:100vh">Payment step, hidden</body>');
+    panelJpeg = await tmp.screenshot({ type: "jpeg", quality: 60 });
+    await tmp.close();
+  } catch {}
+}
 const shot = async (name, quality) => {
   if (!page || shooting) return false;
   // The bank's own approval step may show card details: no picture is taken while it is on the page.
   if (bankFrame()) return false;
   shooting = true;
   try {
-    await page.screenshot({ path: dir + "/" + name + ".tmp.jpg", type: "jpeg", quality: quality || 50, timeout: 3000, mask: masks(), maskColor: "#1b2430" });
+    const path = new URL(page.url()).pathname;
+    const sensitive = /\/(pay|checkout|booking|confirmation)/.test(path);
+    // Before a frame of a payment page leaves the machine, the page must confirm that the card and the contact details are hidden.
+    // If that cannot be confirmed, this one frame is the plain panel.
+    const safe = !sensitive || job.card !== true || (await page.evaluate(() => (typeof window.__flHidden === "function" ? window.__flHidden() : false)).catch(() => false)) === true;
+    if (!safe) {
+      if (!panelJpeg) return false;
+      writeFileSync(dir + "/" + name + ".tmp.jpg", panelJpeg);
+    } else {
+      await page.screenshot({ path: dir + "/" + name + ".tmp.jpg", type: "jpeg", quality: quality || 50, timeout: 3000, mask: masks(), maskColor: "#1b2430" });
+    }
     renameSync(dir + "/" + name + ".tmp.jpg", dir + "/" + name + ".jpg");
     if (name === "latest") { S.shotAt = Date.now(); save(); }
     return true;
   } catch { return false; } finally { shooting = false; }
 };
-const ticker = setInterval(() => { void shot("latest", 45); }, 1000);
+const ticker = setInterval(() => { void shot("latest", 55); }, 250);
 
 async function say(text) {
   const n = S.steps.length + 1;
@@ -293,6 +366,13 @@ async function typeCard(step) {
   let c = null;
   try { c = JSON.parse(readFileSync(job.cardFile || "/home/user/card/card.json", "utf8")); } catch {}
   if (!c || !c.number) throw new Stop("failed", "No card is saved on this machine. The owner saves one with Card for tonight. Nothing was sent");
+  // The card fields must be invisible on the page before the first digit goes in. If that cannot be confirmed, nothing is typed.
+  let hidden = false;
+  for (let i = 0; i < 30 && !hidden; i++) {
+    hidden = (await page.evaluate(() => (typeof window.__flHidden === "function" ? window.__flHidden() : false)).catch(() => false)) === true;
+    if (!hidden) await sleep(100);
+  }
+  if (!hidden) { c = null; throw new Stop("failed", "The card fields could not be hidden on the page, so nothing was typed. Nothing was sent"); }
   for (const k of ["number", "expiry", "cvc", "name"]) guestValues.push(String(c[k] || ""));
   const frameFor = (word) => page.frames().find((f) => {
     if (!/primer\.io\/.*hosted-input/.test(f.url())) return false;
@@ -505,6 +585,7 @@ try {
     if (r.isNavigationRequest() && r.frame() === page.mainFrame() && r.url().startsWith("http") && !allowed(r.url())) return route.abort();
     return route.continue();
   });
+  if (job.card) await makePanel();
   if (!job.ownTab) ctx.on("page", (p) => { if (p !== page) p.close().catch(() => {}); });
 
   for (let i = 0; i < recipe.steps.length; i++) await runStep(recipe.steps[i], i);

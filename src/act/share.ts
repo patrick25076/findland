@@ -44,6 +44,7 @@ export async function shareOk(token: string): Promise<Share | null> {
 }
 
 /** The run the share shows: the one running now, else the last one started. */
+export const shownRunIdFor = () => shownRunId();
 async function shownRunId(): Promise<string | null> {
   const now = await sharedLimitStore().getCached("act:current").catch(() => null);
   return now ? String(now) : null;

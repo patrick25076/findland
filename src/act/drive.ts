@@ -130,6 +130,13 @@ export async function startMachine(meta: RunMeta, job: ActJob, machines = actMac
   }
 }
 
+/** The newest picture the machine took (it takes about four a second), straight from the machine and not through the store. */
+export async function latestFrame(meta: RunMeta, machines: BoatMachines = actMachines()): Promise<Buffer | null> {
+  if (!meta.machineId || meta.ended) return null;
+  const data = await machines.download(meta.machineId, `${DIR}/latest.jpg`).catch(() => null);
+  return data && data.length > 200 ? data : null;
+}
+
 async function keepShot(meta: RunMeta, name: string, machines: BoatMachines, always = false): Promise<void> {
   if (!meta.machineId) return;
   if (!always && !(await once(`act:has:${meta.id}:${name}`))) return;
