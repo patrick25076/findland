@@ -1,3 +1,5 @@
+**17:12 Finnish: BOT CHECK on GetYourGuide again, run stopped by itself after 12 s through the live book_for_me (run_94b6d109468a3020e4672f1a6a6c64ab, cancelled by me, nothing pressed). I do not retry. The owner clicks the check once in the window at /live/session; then say 'passed' and I do the ONE recording run (with the search start), no more.**
+
 **17:10 Finnish: recording build shipped (screen recording on the machine, card hidden at the source, search start for the recording only). Real run for the recording comes next, through the live book_for_me.**
 
 **LIVE VIEW + CARD ONLY HIDDEN (15:50 Finnish time), shipped, two parts.**
