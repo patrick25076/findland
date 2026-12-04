@@ -1,0 +1,1569 @@
+{
+ "town": "Pello",
+ "centre": {
+  "lat": 66.7753,
+  "lng": 23.9611
+ },
+ "builtAt": "2026-12-04T13:08:08.628Z",
+ "doors": [
+  {
+   "id": "door-osm-node-12083811879",
+   "name": "Ammattiopisto Lappia, Pello",
+   "town": "Pello",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ammattiopisto Lappia, Pello",
+     "sourceUrl": "https://www.openstreetmap.org/node/12083811879",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "school",
+     "sourceUrl": "https://www.openstreetmap.org/node/12083811879",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7901024",
+     "sourceUrl": "https://www.openstreetmap.org/node/12083811879",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.9924735",
+     "sourceUrl": "https://www.openstreetmap.org/node/12083811879",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    }
+   ],
+   "kind": "school",
+   "lat": 66.7901024,
+   "lng": 23.9924735,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-osm-node-11913631852",
+   "name": "Bar Cafe Soikka",
+   "town": "Pello",
+   "offers": [],
+   "hours": "Fr-Sa 22:00-04:00",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Bar Cafe Soikka",
+     "sourceUrl": "https://www.openstreetmap.org/node/11913631852",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "pub",
+     "sourceUrl": "https://www.openstreetmap.org/node/11913631852",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7728768",
+     "sourceUrl": "https://www.openstreetmap.org/node/11913631852",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.9643593",
+     "sourceUrl": "https://www.openstreetmap.org/node/11913631852",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Fr-Sa 22:00-04:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/11913631852",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    }
+   ],
+   "kind": "pub",
+   "lat": 66.7728768,
+   "lng": 23.9643593,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-osm-node-11970909394",
+   "name": "Feelment",
+   "town": "Pello",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Feelment",
+     "sourceUrl": "https://www.openstreetmap.org/node/11970909394",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/11970909394",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7745325",
+     "sourceUrl": "https://www.openstreetmap.org/node/11970909394",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.9643589",
+     "sourceUrl": "https://www.openstreetmap.org/node/11970909394",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    }
+   ],
+   "kind": "shop",
+   "lat": 66.7745325,
+   "lng": 23.9643589,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-osm-way-207912843",
+   "name": "Färjevallen",
+   "town": "Pello",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Färjevallen",
+     "sourceUrl": "https://www.openstreetmap.org/way/207912843",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "pitch",
+     "sourceUrl": "https://www.openstreetmap.org/way/207912843",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.8016922",
+     "sourceUrl": "https://www.openstreetmap.org/way/207912843",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.9735736",
+     "sourceUrl": "https://www.openstreetmap.org/way/207912843",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    }
+   ],
+   "kind": "pitch",
+   "lat": 66.8016922,
+   "lng": 23.9735736,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-osm-node-3309161707",
+   "name": "Granni",
+   "town": "Pello",
+   "website": "https://www.granni.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Granni",
+     "sourceUrl": "https://www.openstreetmap.org/node/3309161707",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/3309161707",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.8087601",
+     "sourceUrl": "https://www.openstreetmap.org/node/3309161707",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.9953607",
+     "sourceUrl": "https://www.openstreetmap.org/node/3309161707",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.granni.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/3309161707",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 66.8087601,
+   "lng": 23.9953607,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-osm-node-450523980",
+   "name": "Hotelli Pellonhovi",
+   "town": "Pello",
+   "website": "http://pellonhovi.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hotelli Pellonhovi",
+     "sourceUrl": "https://www.openstreetmap.org/node/450523980",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hotel",
+     "sourceUrl": "https://www.openstreetmap.org/node/450523980",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7737543",
+     "sourceUrl": "https://www.openstreetmap.org/node/450523980",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.9662854",
+     "sourceUrl": "https://www.openstreetmap.org/node/450523980",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "http://pellonhovi.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/450523980",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    }
+   ],
+   "kind": "hotel",
+   "lat": 66.7737543,
+   "lng": 23.9662854,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-osm-node-3789494890",
+   "name": "Janin grilli",
+   "town": "Pello",
+   "offers": [],
+   "hours": "We-Mo 11:00-00:00",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Janin grilli",
+     "sourceUrl": "https://www.openstreetmap.org/node/3789494890",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "fast food",
+     "sourceUrl": "https://www.openstreetmap.org/node/3789494890",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.770425",
+     "sourceUrl": "https://www.openstreetmap.org/node/3789494890",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.9653179",
+     "sourceUrl": "https://www.openstreetmap.org/node/3789494890",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "We-Mo 11:00-00:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/3789494890",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    }
+   ],
+   "kind": "fast food",
+   "lat": 66.770425,
+   "lng": 23.9653179,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-osm-way-415841397",
+   "name": "Jolmanputaan uimaranta",
+   "town": "Pello",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Jolmanputaan uimaranta",
+     "sourceUrl": "https://www.openstreetmap.org/way/415841397",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "bathing place",
+     "sourceUrl": "https://www.openstreetmap.org/way/415841397",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7753158",
+     "sourceUrl": "https://www.openstreetmap.org/way/415841397",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.9746361",
+     "sourceUrl": "https://www.openstreetmap.org/way/415841397",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    }
+   ],
+   "kind": "bathing place",
+   "lat": 66.7753158,
+   "lng": 23.9746361,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-osm-way-415816691",
+   "name": "Joppari",
+   "town": "Pello",
+   "offers": [],
+   "hours": "Mo-Fr 07:00-20:00; Sa, Su 09:00-20:00",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Joppari",
+     "sourceUrl": "https://www.openstreetmap.org/way/415816691",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "cafe",
+     "sourceUrl": "https://www.openstreetmap.org/way/415816691",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7760384",
+     "sourceUrl": "https://www.openstreetmap.org/way/415816691",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.9648898",
+     "sourceUrl": "https://www.openstreetmap.org/way/415816691",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 07:00-20:00; Sa, Su 09:00-20:00",
+     "sourceUrl": "https://www.openstreetmap.org/way/415816691",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    }
+   ],
+   "kind": "cafe",
+   "lat": 66.7760384,
+   "lng": 23.9648898,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-osm-node-3790166666",
+   "name": "Kaira Outdoors",
+   "town": "Pello",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kaira Outdoors",
+     "sourceUrl": "https://www.openstreetmap.org/node/3790166666",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "outdoor shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/3790166666",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.8088782",
+     "sourceUrl": "https://www.openstreetmap.org/node/3790166666",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.9959177",
+     "sourceUrl": "https://www.openstreetmap.org/node/3790166666",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    }
+   ],
+   "kind": "outdoor shop",
+   "lat": 66.8088782,
+   "lng": 23.9959177,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-osm-node-11913737036",
+   "name": "Kalasaaga",
+   "town": "Pello",
+   "offers": [],
+   "hours": "Mo-Fr 10:00-17:00; Sa 10:00-16:00",
+   "phone": "+358 45 6429081",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kalasaaga",
+     "sourceUrl": "https://www.openstreetmap.org/node/11913737036",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "outdoor shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/11913737036",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7783179",
+     "sourceUrl": "https://www.openstreetmap.org/node/11913737036",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.971391",
+     "sourceUrl": "https://www.openstreetmap.org/node/11913737036",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 45 6429081",
+     "sourceUrl": "https://www.openstreetmap.org/node/11913737036",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 10:00-17:00; Sa 10:00-16:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/11913737036",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    }
+   ],
+   "kind": "outdoor shop",
+   "lat": 66.7783179,
+   "lng": 23.971391,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-osm-way-751823321",
+   "name": "Kuusitien leikkipuisto",
+   "town": "Pello",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kuusitien leikkipuisto",
+     "sourceUrl": "https://www.openstreetmap.org/way/751823321",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "playground",
+     "sourceUrl": "https://www.openstreetmap.org/way/751823321",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7839113",
+     "sourceUrl": "https://www.openstreetmap.org/way/751823321",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.9354553",
+     "sourceUrl": "https://www.openstreetmap.org/way/751823321",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    }
+   ],
+   "kind": "playground",
+   "lat": 66.7839113,
+   "lng": 23.9354553,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-osm-node-3789494889",
+   "name": "Lapin Savi",
+   "town": "Pello",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lapin Savi",
+     "sourceUrl": "https://www.openstreetmap.org/node/3789494889",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "souvenir shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/3789494889",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.770004",
+     "sourceUrl": "https://www.openstreetmap.org/node/3789494889",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.9653179",
+     "sourceUrl": "https://www.openstreetmap.org/node/3789494889",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    }
+   ],
+   "kind": "souvenir shop",
+   "lat": 66.770004,
+   "lng": 23.9653179,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-osm-node-3307978114",
+   "name": "Lounaspaikka Helmi",
+   "town": "Pello",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lounaspaikka Helmi",
+     "sourceUrl": "https://www.openstreetmap.org/node/3307978114",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/3307978114",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.76986",
+     "sourceUrl": "https://www.openstreetmap.org/node/3307978114",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.9652861",
+     "sourceUrl": "https://www.openstreetmap.org/node/3307978114",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 66.76986,
+   "lng": 23.9652861,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-osm-node-3790166683",
+   "name": "Lumi Mari",
+   "town": "Pello",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lumi Mari",
+     "sourceUrl": "https://www.openstreetmap.org/node/3790166683",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "souvenir shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/3790166683",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.8087768",
+     "sourceUrl": "https://www.openstreetmap.org/node/3790166683",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.9955637",
+     "sourceUrl": "https://www.openstreetmap.org/node/3790166683",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    }
+   ],
+   "kind": "souvenir shop",
+   "lat": 66.8087768,
+   "lng": 23.9955637,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-osm-node-12083811878",
+   "name": "Meän Opinahjo",
+   "town": "Pello",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Meän Opinahjo",
+     "sourceUrl": "https://www.openstreetmap.org/node/12083811878",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "school",
+     "sourceUrl": "https://www.openstreetmap.org/node/12083811878",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7899308",
+     "sourceUrl": "https://www.openstreetmap.org/node/12083811878",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.9924735",
+     "sourceUrl": "https://www.openstreetmap.org/node/12083811878",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    }
+   ],
+   "kind": "school",
+   "lat": 66.7899308,
+   "lng": 23.9924735,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-osm-way-751828595",
+   "name": "Nivanpään kenttä",
+   "town": "Pello",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Nivanpään kenttä",
+     "sourceUrl": "https://www.openstreetmap.org/way/751828595",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "pitch",
+     "sourceUrl": "https://www.openstreetmap.org/way/751828595",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7851807",
+     "sourceUrl": "https://www.openstreetmap.org/way/751828595",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.9320423",
+     "sourceUrl": "https://www.openstreetmap.org/way/751828595",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    }
+   ],
+   "kind": "pitch",
+   "lat": 66.7851807,
+   "lng": 23.9320423,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-osm-node-3711081646",
+   "name": "Nivanpään Telaranta",
+   "town": "Pello",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Nivanpään Telaranta",
+     "sourceUrl": "https://www.openstreetmap.org/node/3711081646",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "slipway",
+     "sourceUrl": "https://www.openstreetmap.org/node/3711081646",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7861801",
+     "sourceUrl": "https://www.openstreetmap.org/node/3711081646",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.9422106",
+     "sourceUrl": "https://www.openstreetmap.org/node/3711081646",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    }
+   ],
+   "kind": "slipway",
+   "lat": 66.7861801,
+   "lng": 23.9422106,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-osm-way-1063807147",
+   "name": "Pello Basecamp",
+   "town": "Pello",
+   "website": "https://pellobasecamp.com/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Pello Basecamp",
+     "sourceUrl": "https://www.openstreetmap.org/way/1063807147",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "guesthouse",
+     "sourceUrl": "https://www.openstreetmap.org/way/1063807147",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7806266",
+     "sourceUrl": "https://www.openstreetmap.org/way/1063807147",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.9561494",
+     "sourceUrl": "https://www.openstreetmap.org/way/1063807147",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://pellobasecamp.com/",
+     "sourceUrl": "https://www.openstreetmap.org/way/1063807147",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 66.7806266,
+   "lng": 23.9561494,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-osm-way-326215885",
+   "name": "Pello församlingshem",
+   "town": "Pello",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Pello församlingshem",
+     "sourceUrl": "https://www.openstreetmap.org/way/326215885",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "religion",
+     "sourceUrl": "https://www.openstreetmap.org/way/326215885",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.8041663",
+     "sourceUrl": "https://www.openstreetmap.org/way/326215885",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.9821575",
+     "sourceUrl": "https://www.openstreetmap.org/way/326215885",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    }
+   ],
+   "kind": "religion",
+   "lat": 66.8041663,
+   "lng": 23.9821575,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-osm-node-3308010764",
+   "name": "Pellon Apteekki",
+   "town": "Pello",
+   "website": "https://pellonapteekki.fi/",
+   "offers": [],
+   "hours": "Mo-Fr 09:00-17:00; Sa 09:00-14:00",
+   "phone": "+358400531164",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Pellon Apteekki",
+     "sourceUrl": "https://www.openstreetmap.org/node/3308010764",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "pharmacy",
+     "sourceUrl": "https://www.openstreetmap.org/node/3308010764",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7752967",
+     "sourceUrl": "https://www.openstreetmap.org/node/3308010764",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.9673082",
+     "sourceUrl": "https://www.openstreetmap.org/node/3308010764",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://pellonapteekki.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/3308010764",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358400531164",
+     "sourceUrl": "https://www.openstreetmap.org/node/3308010764",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 09:00-17:00; Sa 09:00-14:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/3308010764",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    }
+   ],
+   "kind": "pharmacy",
+   "lat": 66.7752967,
+   "lng": 23.9673082,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-osm-way-415841389",
+   "name": "Pellon helluntaiseurakunta",
+   "town": "Pello",
+   "website": "https://www.pellonhelluntaiseurakunta.fi/",
+   "offers": [],
+   "phone": "+358 40 0394757",
+   "email": "pellonhelluntaisrk@gmail.com",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Pellon helluntaiseurakunta",
+     "sourceUrl": "https://www.openstreetmap.org/way/415841389",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "place of worship",
+     "sourceUrl": "https://www.openstreetmap.org/way/415841389",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7728657",
+     "sourceUrl": "https://www.openstreetmap.org/way/415841389",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.969185",
+     "sourceUrl": "https://www.openstreetmap.org/way/415841389",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.pellonhelluntaiseurakunta.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/way/415841389",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 0394757",
+     "sourceUrl": "https://www.openstreetmap.org/way/415841389",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "email",
+     "value": "pellonhelluntaisrk@gmail.com",
+     "sourceUrl": "https://www.openstreetmap.org/way/415841389",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    }
+   ],
+   "kind": "place of worship",
+   "lat": 66.7728657,
+   "lng": 23.969185,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-osm-node-4168144989",
+   "name": "Pellon Huonekalu",
+   "town": "Pello",
+   "offers": [],
+   "hours": "Mo-Fr 10:00-17:00",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Pellon Huonekalu",
+     "sourceUrl": "https://www.openstreetmap.org/node/4168144989",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "furniture shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/4168144989",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7781454",
+     "sourceUrl": "https://www.openstreetmap.org/node/4168144989",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.9711516",
+     "sourceUrl": "https://www.openstreetmap.org/node/4168144989",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 10:00-17:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/4168144989",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    }
+   ],
+   "kind": "furniture shop",
+   "lat": 66.7781454,
+   "lng": 23.9711516,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-osm-way-375668384",
+   "name": "Pellon kirkko",
+   "town": "Pello",
+   "website": "https://www.pellonseurakunta.fi/kirkot-ja-tilat/pellon-kirkko1",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Pellon kirkko",
+     "sourceUrl": "https://www.openstreetmap.org/way/375668384",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "place of worship",
+     "sourceUrl": "https://www.openstreetmap.org/way/375668384",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7969669",
+     "sourceUrl": "https://www.openstreetmap.org/way/375668384",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.9905049",
+     "sourceUrl": "https://www.openstreetmap.org/way/375668384",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.pellonseurakunta.fi/kirkot-ja-tilat/pellon-kirkko1",
+     "sourceUrl": "https://www.openstreetmap.org/way/375668384",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    }
+   ],
+   "kind": "place of worship",
+   "lat": 66.7969669,
+   "lng": 23.9905049,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-osm-way-415830289",
+   "name": "Pellon kunnantalo",
+   "town": "Pello",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Pellon kunnantalo",
+     "sourceUrl": "https://www.openstreetmap.org/way/415830289",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "townhall",
+     "sourceUrl": "https://www.openstreetmap.org/way/415830289",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7744418",
+     "sourceUrl": "https://www.openstreetmap.org/way/415830289",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.9669",
+     "sourceUrl": "https://www.openstreetmap.org/way/415830289",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    }
+   ],
+   "kind": "townhall",
+   "lat": 66.7744418,
+   "lng": 23.9669,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-osm-way-1083239424",
+   "name": "Pellon paloasema",
+   "town": "Pello",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Pellon paloasema",
+     "sourceUrl": "https://www.openstreetmap.org/way/1083239424",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "fire station",
+     "sourceUrl": "https://www.openstreetmap.org/way/1083239424",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7725133",
+     "sourceUrl": "https://www.openstreetmap.org/way/1083239424",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.9628413",
+     "sourceUrl": "https://www.openstreetmap.org/way/1083239424",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    }
+   ],
+   "kind": "fire station",
+   "lat": 66.7725133,
+   "lng": 23.9628413,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-osm-node-11913701207",
+   "name": "Pellon Pizza&Kebab",
+   "town": "Pello",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Pellon Pizza&Kebab",
+     "sourceUrl": "https://www.openstreetmap.org/node/11913701207",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "fast food",
+     "sourceUrl": "https://www.openstreetmap.org/node/11913701207",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7738008",
+     "sourceUrl": "https://www.openstreetmap.org/node/11913701207",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.966075",
+     "sourceUrl": "https://www.openstreetmap.org/node/11913701207",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    }
+   ],
+   "kind": "fast food",
+   "lat": 66.7738008,
+   "lng": 23.966075,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-osm-node-3790166678",
+   "name": "Pentik Vihreä Pysäkki",
+   "town": "Pello",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Pentik Vihreä Pysäkki",
+     "sourceUrl": "https://www.openstreetmap.org/node/3790166678",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "souvenir shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/3790166678",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.8085829",
+     "sourceUrl": "https://www.openstreetmap.org/node/3790166678",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.9952536",
+     "sourceUrl": "https://www.openstreetmap.org/node/3790166678",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    }
+   ],
+   "kind": "souvenir shop",
+   "lat": 66.8085829,
+   "lng": 23.9952536,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-osm-relation-18271207",
+   "name": "Ravirata",
+   "town": "Pello",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ravirata",
+     "sourceUrl": "https://www.openstreetmap.org/relation/18271207",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "track",
+     "sourceUrl": "https://www.openstreetmap.org/relation/18271207",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.8101975",
+     "sourceUrl": "https://www.openstreetmap.org/relation/18271207",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.0219859",
+     "sourceUrl": "https://www.openstreetmap.org/relation/18271207",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    }
+   ],
+   "kind": "track",
+   "lat": 66.8101975,
+   "lng": 24.0219859,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-osm-node-4167886366",
+   "name": "Respa pub",
+   "town": "Pello",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Respa pub",
+     "sourceUrl": "https://www.openstreetmap.org/node/4167886366",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "pub",
+     "sourceUrl": "https://www.openstreetmap.org/node/4167886366",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7843173",
+     "sourceUrl": "https://www.openstreetmap.org/node/4167886366",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.9466651",
+     "sourceUrl": "https://www.openstreetmap.org/node/4167886366",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    }
+   ],
+   "kind": "pub",
+   "lat": 66.7843173,
+   "lng": 23.9466651,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-osm-node-1691805064",
+   "name": "SEO Pello",
+   "town": "Pello",
+   "website": "https://seomaki.fi/seo-pello",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "SEO Pello",
+     "sourceUrl": "https://www.openstreetmap.org/node/1691805064",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "cafe",
+     "sourceUrl": "https://www.openstreetmap.org/node/1691805064",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7755932",
+     "sourceUrl": "https://www.openstreetmap.org/node/1691805064",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.9648031",
+     "sourceUrl": "https://www.openstreetmap.org/node/1691805064",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://seomaki.fi/seo-pello",
+     "sourceUrl": "https://www.openstreetmap.org/node/1691805064",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    }
+   ],
+   "kind": "cafe",
+   "lat": 66.7755932,
+   "lng": 23.9648031,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-osm-way-414671891",
+   "name": "Seurantalo",
+   "town": "Pello",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Seurantalo",
+     "sourceUrl": "https://www.openstreetmap.org/way/414671891",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "community centre",
+     "sourceUrl": "https://www.openstreetmap.org/way/414671891",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.8169102",
+     "sourceUrl": "https://www.openstreetmap.org/way/414671891",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.0109694",
+     "sourceUrl": "https://www.openstreetmap.org/way/414671891",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    }
+   ],
+   "kind": "community centre",
+   "lat": 66.8169102,
+   "lng": 24.0109694,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-osm-way-414677800",
+   "name": "Seurantalo",
+   "town": "Pello",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Seurantalo",
+     "sourceUrl": "https://www.openstreetmap.org/way/414677800",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "community centre",
+     "sourceUrl": "https://www.openstreetmap.org/way/414677800",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7780984",
+     "sourceUrl": "https://www.openstreetmap.org/way/414677800",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.9739958",
+     "sourceUrl": "https://www.openstreetmap.org/way/414677800",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    }
+   ],
+   "kind": "community centre",
+   "lat": 66.7780984,
+   "lng": 23.9739958,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-osm-way-375670908",
+   "name": "Tulli",
+   "town": "Pello",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Tulli",
+     "sourceUrl": "https://www.openstreetmap.org/way/375670908",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "customs",
+     "sourceUrl": "https://www.openstreetmap.org/way/375670908",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.8002497",
+     "sourceUrl": "https://www.openstreetmap.org/way/375670908",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.9889898",
+     "sourceUrl": "https://www.openstreetmap.org/way/375670908",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    }
+   ],
+   "kind": "customs",
+   "lat": 66.8002497,
+   "lng": 23.9889898,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-osm-node-9663634932",
+   "name": "Ulosottolaitos - Pellon toimipiste",
+   "town": "Pello",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ulosottolaitos - Pellon toimipiste",
+     "sourceUrl": "https://www.openstreetmap.org/node/9663634932",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "government",
+     "sourceUrl": "https://www.openstreetmap.org/node/9663634932",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7717445",
+     "sourceUrl": "https://www.openstreetmap.org/node/9663634932",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.9631454",
+     "sourceUrl": "https://www.openstreetmap.org/node/9663634932",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    }
+   ],
+   "kind": "government",
+   "lat": 66.7717445,
+   "lng": 23.9631454,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-osm-node-11970909395",
+   "name": "Wellness sentteri",
+   "town": "Pello",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Wellness sentteri",
+     "sourceUrl": "https://www.openstreetmap.org/node/11970909395",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "gym",
+     "sourceUrl": "https://www.openstreetmap.org/node/11970909395",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7743791",
+     "sourceUrl": "https://www.openstreetmap.org/node/11970909395",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.9643575",
+     "sourceUrl": "https://www.openstreetmap.org/node/11970909395",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    }
+   ],
+   "kind": "gym",
+   "lat": 66.7743791,
+   "lng": 23.9643575,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Pello"
+  }
+ ]
+}

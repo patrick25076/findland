@@ -4,7 +4,7 @@
   "lat": 67.9561,
   "lng": 23.6817
  },
- "builtAt": "2026-12-04T13:07:44.918Z",
+ "builtAt": "2026-12-04T13:08:47.132Z",
  "doors": [
   {
    "id": "door-muonio-osm-way-356136647",
@@ -832,7 +832,7 @@
    "offers": [],
    "phone": "+358 40 550 8436",
    "email": "info@lomamajapekonen.fi",
-   "bookingMethod": "unknown",
+   "bookingMethod": "online",
    "status": "unclaimed",
    "facts": [
     {
@@ -1493,7 +1493,7 @@
    "town": "Muonio",
    "website": "https://www.ounasvaara.fi",
    "offers": [],
-   "bookingMethod": "unknown",
+   "bookingMethod": "email",
    "status": "unclaimed",
    "facts": [
     {
@@ -1902,7 +1902,7 @@
    "website": "https://www.swisscafemuonio.com/",
    "offers": [],
    "hours": "Mo-Su 10:00-17:00",
-   "bookingMethod": "unknown",
+   "bookingMethod": "online",
    "status": "unclaimed",
    "facts": [
     {
@@ -2156,7 +2156,7 @@
    ],
    "phone": "+358 44 0704883",
    "email": "info@wildmakerlapland.com",
-   "bookingMethod": "email",
+   "bookingMethod": "online",
    "status": "unclaimed",
    "facts": [
     {

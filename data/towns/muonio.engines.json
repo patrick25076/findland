@@ -1,0 +1,204 @@
+{
+ "town": "Rovaniemi",
+ "readBy": "FindlandBot/1.0 (+https://findland.app; reads public pages only, one page every 2 seconds)",
+ "updatedAt": "2026-12-04T13:08:01.795Z",
+ "doors": {
+  "door-muonio-polarisvillas-fi": {
+   "name": "Polaris Villas",
+   "kind": "snowmobile tour",
+   "website": "https://polarisvillas.fi",
+   "readAt": "2026-12-04T13:07:45.144Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://polarisvillas.fi",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (answer 403)."
+  },
+  "door-muonio-tulilappi-ltd-3211980-7": {
+   "name": "TuliLappi Ltd",
+   "kind": "guesthouse",
+   "website": "https://polarisvillas.fi",
+   "readAt": "2026-12-04T13:07:45.144Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://polarisvillas.fi",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (answer 403)."
+  },
+  "door-muonio-nivunkivillage-com": {
+   "name": "Nivunki Village",
+   "kind": "northern lights tour",
+   "website": "https://nivunkivillage.com",
+   "readAt": "2026-12-04T13:07:45.143Z",
+   "engine": "profitroom",
+   "engineName": "Profitroom",
+   "bookUrl": "https://wis.upperbooking.com/nivunkivillage/be-panel?locale=en",
+   "evidence": "en\"></script> <script type=\"litespeed/javascript\" data-src=\"https://wis.upperbooking.com/nivunkivillage/be-panel?locale=en\"></script> <script type=\"litespeed/javascript\">(function(){",
+   "sourceUrl": "https://nivunkivillage.com/",
+   "pagesRead": [
+    "https://nivunkivillage.com/"
+   ]
+  },
+  "door-muonio-maamieli-oy-3135931-5": {
+   "name": "Maamieli Oy",
+   "kind": "tour office",
+   "website": "https://www.maamieli.fi",
+   "readAt": "2026-12-04T13:07:45.148Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://www.maamieli.fi/",
+   "pagesRead": [
+    "https://www.maamieli.fi/"
+   ],
+   "note": "No booking system seen on 1 page read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-muonio-ski-resort-luosto-2448061-9": {
+   "name": "Ski Resort Luosto",
+   "kind": "guesthouse",
+   "website": "https://www.laplandhotels.com",
+   "readAt": "2026-12-04T13:07:45.151Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://www.laplandhotels.com",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (answer 429)."
+  },
+  "door-muonio-laplandoutdoor-com": {
+   "name": "Lapland Outdoor",
+   "kind": "tour office",
+   "website": "https://laplandoutdoor.com",
+   "readAt": "2026-12-04T13:07:45.147Z",
+   "engine": "johku",
+   "engineName": "Johku",
+   "bookUrl": "https://laplandoutdoor.com/",
+   "ids": {
+    "shop": "https://app.johku.com",
+    "shopId": "laplandoutdoor"
+   },
+   "evidence": ", skinnailu, splitboard</title><link rel=\"preconnect\" href=\"https://analytics.johku.com\"><link rel=\"preconnect\" href=\"https://cdn.johku.com\" data-h",
+   "sourceUrl": "https://laplandoutdoor.com/",
+   "pagesRead": [
+    "https://laplandoutdoor.com/"
+   ]
+  },
+  "door-muonio-wildmakerlapland-com": {
+   "name": "Wildmaker Lapland",
+   "kind": "tour office",
+   "website": "https://wildmakerlapland.com",
+   "readAt": "2026-12-04T13:07:45.149Z",
+   "engine": "moder",
+   "engineName": "Moder (ModerBooking)",
+   "bookUrl": "https://app.moder.fi/wildmaker-lapland?lang=en",
+   "evidence": "pe-custom menu-item-object-custom menu-item-39241\"><a href=\"https://app.moder.fi/wildmaker-lapland?lang=en\" class=\"elementor-item menu-link\">Book</a></li> </ul> </n",
+   "sourceUrl": "https://www.wildmakerlapland.com/",
+   "pagesRead": [
+    "https://www.wildmakerlapland.com/"
+   ]
+  },
+  "door-muonio-osm-way-421620882": {
+   "name": "Lomamaja Pekonen",
+   "kind": "campsite",
+   "website": "https://lomamajapekonen.fi/",
+   "readAt": "2026-12-04T13:07:45.153Z",
+   "engine": "johku",
+   "engineName": "Johku",
+   "bookUrl": "https://lomamajapekonen.fi/",
+   "ids": {
+    "shop": "https://app.johku.com",
+    "shopId": "lomamajapekonen"
+   },
+   "evidence": "| Majoitusta Muoniossa</title><link rel=\"preconnect\" href=\"https://analytics.johku.com\"><link rel=\"preconnect\" href=\"https://cdn.johku.com\" data-h",
+   "sourceUrl": "https://lomamajapekonen.fi/",
+   "pagesRead": [
+    "https://lomamajapekonen.fi/"
+   ]
+  },
+  "door-muonio-ounasvaara-ski-school-1970691-9": {
+   "name": "Ounasvaara Ski School",
+   "kind": "ski rental",
+   "website": "https://www.ounasvaara.fi",
+   "readAt": "2026-12-04T13:07:45.154Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:ski.ounasvaara@laplandhotels.com",
+   "evidence": "l:+358 (0)50 5333388\">+358 (0)50 5333388</a><br /> <a href=\"mailto:ski.ounasvaara@laplandhotels.com\">ski.ounasvaara@laplandhotels.com</a></p> </div> </div><d",
+   "sourceUrl": "https://ounasvaara.fi/",
+   "pagesRead": [
+    "https://ounasvaara.fi/",
+    "https://ounasvaara.fi/hinnasto/"
+   ],
+   "note": "No booking system seen on 2 pages read. The site gives an email address."
+  },
+  "door-muonio-harriniva-fi": {
+   "name": "Harriniva Hotels & Safaris",
+   "kind": "northern lights tour",
+   "website": "https://harriniva.fi",
+   "readAt": "2026-12-04T13:07:45.108Z",
+   "engine": "bokun",
+   "engineName": "Bokun",
+   "bookUrl": "https://widgets.bokun.io/online-sales/8e257c5b-fc54-4242-a659-5a51941d9ba8/product-list/109033%22%3E%20%3Cnoscript%3EPlease%20enable%20javascript%20in%20your%20browser%20to%20book%3C/noscript%3E?page=1",
+   "ids": {
+    "channelUuid": "8e257c5b-fc54-4242-a659-5a51941d9ba8",
+    "productListIds": [
+     "109033"
+    ]
+   },
+   "evidence": "olor has-text-color has-link-color wp-element-button\" href=\"https://widgets.bokun.io/online-sales/8e257c5b-fc54-4242-a659-5a51941d9ba8/product-list/109033%22%3E%20%3Cnoscript%3EPlease%20enable%20javascript%20in%20your%20browser%20to%20book%3C/noscript%3E?page=1\" target=\"_blank\" rel=\"noreferrer noopener\">Book activities",
+   "sourceUrl": "https://harriniva.fi/en/3-wilderness-resorts/jeris-lakeside-resort/rooms/",
+   "pagesRead": [
+    "https://harriniva.fi/en/",
+    "https://harriniva.fi/en/book-your-lapland-holiday/",
+    "https://harriniva.fi/en/3-wilderness-resorts/jeris-lakeside-resort/rooms/"
+   ]
+  },
+  "door-muonio-osm-node-315574621": {
+   "name": "Kammari",
+   "kind": "restaurant",
+   "website": "https://www.ravintolakammari.fi/",
+   "readAt": "2026-12-04T13:07:45.146Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://www.ravintolakammari.fi/",
+   "pagesRead": [
+    "https://www.ravintolakammari.fi/",
+    "https://www.ravintolakammari.fi/menu",
+    "https://www.ravintolakammari.fi/menu-english"
+   ],
+   "note": "No booking system seen on 3 pages read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-muonio-arcora-fi": {
+   "name": "Arcora",
+   "kind": "sauna",
+   "website": "https://arcora.fi",
+   "readAt": "2026-12-04T13:07:45.145Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://arcora.fi/",
+   "pagesRead": [
+    "https://arcora.fi/",
+    "https://arcora.fi/en/experiences",
+    "https://arcora.fi/en/experiences/signature-northern-lights",
+    "https://arcora.fi/en/contact"
+   ],
+   "note": "No booking system seen on 4 pages read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-muonio-osm-node-2453834951": {
+   "name": "Swiss Café Konditoria",
+   "kind": "cafe",
+   "website": "https://www.swisscafemuonio.com/",
+   "readAt": "2026-12-04T13:07:45.154Z",
+   "engine": "woocommerce",
+   "engineName": "own web shop (WooCommerce)",
+   "bookUrl": "https://www.swisscafemuonio.com/",
+   "evidence": "ocommerce-layout-css' href='https://www.swisscafemuonio.com/wp-content/plugins/woocommerce/assets/css/woocommerce-layout.css?ver=11.3.1' media='all' /> <link rel='stylesheet' id='woocommerce-smal",
+   "sourceUrl": "https://www.swisscafemuonio.com/",
+   "pagesRead": [
+    "https://www.swisscafemuonio.com/",
+    "https://www.swisscafemuonio.com/nettikauppa/",
+    "https://www.swisscafemuonio.com/tuoteryhm%C3%A4t/suklaata/",
+    "https://www.swisscafemuonio.com/tuoteryhm%C3%A4t/ovomaltine-tuotteet/",
+    "https://www.swisscafemuonio.com/meidan-tarinamme/yhteystiedot/"
+   ]
+  }
+ }
+}
