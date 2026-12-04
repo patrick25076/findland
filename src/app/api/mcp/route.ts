@@ -16,6 +16,7 @@ import {
 import { OutdoorInput, findOutdoorPlaces } from "@/outdoor/tool";
 import { CompareInput, compareOffers } from "@/compare/answer";
 import { AskInput, askBusiness } from "@/ask/ask-business";
+import { AuroraInput, auroraOutlook } from "@/aurora/tool";
 
 
 // Whether a row of the compare table can be booked: the full check, and a quick one used when that is slow.
@@ -160,6 +161,24 @@ const handler = createMcpHandler(
         annotations: { readOnlyHint: true, openWorldHint: true },
       },
       run("ask_business", askBusiness),
+    );
+
+    // aurora1: one block, the code is in src/aurora.
+    server.registerTool(
+      "aurora_outlook",
+      {
+        title: "Northern lights outlook",
+        description:
+          "Will the northern lights show? For Rovaniemi (default) or another place in Finnish Lapland, for each of the next nights (default 3, up to 7): the chance in plain words with the numbers behind it " +
+          "(expected Kp against the Kp this latitude needs, cloud percent), the best hours in Finnish time, cloud in those hours, how dark it is (sun, moon phase and moonrise) and one sentence of advice. " +
+          "Also what is happening now (NOAA aurora model, FMI magnetic activity) and the season answer for 'when should I come' (season.months). " +
+          "Past the third night only a rough outlook exists (rough: true): say so. If missing is not empty, say which source was down. " +
+          "Sources: NOAA Space Weather Prediction Center, Finnish Meteorological Institute, Open-Meteo as a fallback. A forecast, not a promise. " +
+          SOURCES,
+        inputSchema: AuroraInput,
+        annotations: { readOnlyHint: true, openWorldHint: true },
+      },
+      run("aurora_outlook", auroraOutlook),
     );
   },
   {

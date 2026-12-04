@@ -371,3 +371,6 @@ export async function logToolCall(s: ToolServices, tool: string, args: unknown, 
     text: `${tool}(${JSON.stringify(args)}) ${ok ? "ok" : "error"}`,
   });
 }
+
+// aurora1: the northern lights outlook. The code lives in src/aurora, this block only passes it on.
+export { AuroraInput, auroraOutlook } from "@/aurora/tool";
