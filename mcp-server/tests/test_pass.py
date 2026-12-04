@@ -180,3 +180,19 @@ async def test_a_booking_run_is_drawn_with_the_run_card_and_says_its_status() ->
     assert run_sentence({"status": "needs_your_yes", "nextStep": "Show needsYourYes and ask."}).startswith("The browser stopped")
     assert run_sentence({"status": "booked", "confirmation": {"confirmationNumber": "HK-1"}}) == "Booked, confirmation HK-1."
     assert run_sentence({"status": "private_testing", "message": "Team only."}) == "Team only."
+
+
+def test_recommend_and_aurora_spot_have_cards_and_only_a_coarse_place_goes_on() -> None:
+    from types import SimpleNamespace
+
+    from findland_mcp.server import location_hint
+    from findland_mcp.tools import EXTRA_CARDS
+
+    assert EXTRA_CARDS["recommend"] == "pick" and EXTRA_CARDS["aurora_spot"] == "spot" and EXTRA_CARDS["book_for_me"] == "run"
+    meta = {
+        "openai/userLocation": {"city": "Rovaniemi", "latitude": "66.5039", "longitude": 25.7294, "region": "Lapland"},
+        "openai/subject": "v1/x",
+    }
+    assert location_hint(SimpleNamespace(meta=meta)) == {"latitude": 66.504, "longitude": 25.729, "city": "Rovaniemi"}
+    assert location_hint(SimpleNamespace(meta={"openai/userLocation": {"latitude": "x"}})) is None
+    assert location_hint(SimpleNamespace(meta=None)) is None

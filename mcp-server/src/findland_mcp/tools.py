@@ -722,7 +722,7 @@ class FindLand:
 
     async def forward(self, name: str, a: Args, rid: str) -> Envelope:
         write = not self.extra.get(name, {}).get("read_only", True)  # a write is sent once, never retried
-        card: Kind = "run" if name in RUN_TOOLS else "text"
+        card: Kind = EXTRA_CARDS.get(name, "text")
         got = await self.upstream.call(name, a.model_dump(exclude_none=True), write=write)  # `pass` goes as given, never kept
         if isinstance(got, Failed) or got.is_error:
             return self._failed(got, card, rid, tool=name)
@@ -1070,6 +1070,8 @@ class FindLand:
 
 
 RUN_TOOLS: Final = frozenset({"book_for_me", "get_booking_run", "confirm_booking_run", "cancel_booking_run"})
+# The engine's tools that have a card here; the rest answer as text until they get one.
+EXTRA_CARDS: Final[dict[str, Kind]] = {**dict.fromkeys(RUN_TOOLS, "run"), "recommend": "pick", "aurora_spot": "spot"}
 RUN_SAY: Final = {
     "working": "The browser is filling the booking page. Nothing is sent yet.",
     "needs_your_yes": "The browser stopped on the last page. Nothing is sent until the person says yes.",
@@ -1286,7 +1288,7 @@ def text_answer(env: Envelope) -> str:
         lines.append(f"Booking id: {d.get('id')}.")
         if d.get("next_step"):
             lines.append(f"Next: {d['next_step']}")
-    elif env.type in ("aurora", "places", "now", "trip", "plan", "tips", "weather", "run", "text") and env.ok and d:
+    elif env.type in ("aurora", "places", "now", "trip", "plan", "tips", "weather", "run", "pick", "spot", "text") and env.ok and d:
         lines.append(json.dumps(d, ensure_ascii=False)[:6000])  # the app's answer as it is, for a host without cards
     if sample_note:  # text-only hosts have no card to say it; live answers never carry it
         lines.append("These are sample businesses, not real ones.")

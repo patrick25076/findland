@@ -184,6 +184,20 @@ filter:invert(1) hue-rotate(180deg) brightness(.78) contrast(.92) saturate(.45)}
 .seg button{height:26px;padding:0 11px;border:0;border-radius:999px;background:none;color:rgba(255,255,255,.72);font:600 12px var(--f-ui);cursor:pointer}
 .seg button.on{background:rgba(255,255,255,.16);color:#fff}
 iframe.live{position:absolute;inset:0;width:100%;height:100%;border:0;z-index:3;background:#000}
+.picks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:4px 0 12px}
+@media (max-width:620px){.picks{grid-template-columns:1fr}}
+.pk{display:flex;flex-direction:column;gap:6px;padding:14px;border-radius:14px;box-shadow:inset 0 0 0 1px var(--rim);background:rgba(238,242,246,.02)}
+.pk.top{box-shadow:inset 0 0 0 1px rgba(127,231,190,.45)}
+.pk-role{font:600 11px/1.2 var(--f-ui);letter-spacing:.06em;text-transform:uppercase;color:var(--faint)}
+.pk-name{font:600 15px/1.3 var(--f-ui);color:var(--paper);overflow-wrap:anywhere}
+.pk-biz{font:500 12.5px/1.3 var(--f-ui);color:var(--stone)}
+.pk-price{font:400 26px/1.1 var(--f-text);color:var(--mist);margin:2px 0}
+.pk-price span{font:500 12px var(--f-ui);color:var(--faint)}
+.pk-why{font:400 13.5px/1.45 var(--f-text);color:var(--stone);margin:0;flex:1}
+.pk .go{align-self:flex-start;margin-top:4px}
+.tag{align-self:flex-start;font:600 11.5px/1 var(--f-ui);padding:5px 8px;border-radius:999px;background:rgba(127,231,190,.12);color:var(--glacier)}
+.tag.hot{background:rgba(255,160,90,.14);color:#ffd2a8}
+.spots li.sp-sub{justify-content:space-between;align-items:center;font:400 13px/1.4 var(--f-ui);color:var(--stone);padding-left:27px;margin-top:-4px}
 .r-what{font:500 13px/1.4 var(--f-ui);color:var(--stone);margin:-4px 0 14px}
 .r-shot{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#0a0e15;box-shadow:inset 0 0 0 1px var(--rim);margin-bottom:14px}
 .r-shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;opacity:0;transition:opacity .4s}
@@ -1326,7 +1340,75 @@ html[data-mode=fullscreen] .map,html[data-mode=fullscreen] .map.wide{height:min(
     return ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"][t.getUTCDay()] + " " + (+m[3]) + " " + ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"][+m[2] - 1];
   }
 
-  var RENDER = { comparison: contents, business: feature, booking: dateline, aurora: aurora, places: places, now: nowCard, trip: trip, plan: plan, tips: tips, weather: weather, run: runCard };
+  // ---------- recommend: three picks side by side ----------
+  function pickCard(env) {
+    var d = obj(env.data), s = sheet("pick"), bf = obj(d.bookFirst);
+    add(s, add(el("div", "a-head"), el("h1", "a-night", "Our pick"), el("span", "a-place", cap(str(d.need)))));
+    var picks = [obj(d.best), obj(d.cheaper), obj(d.different)].filter(function (p) { return str(p.business); }), grid = el("div", "picks");
+    picks.forEach(function (p, i) {
+      var c = el("div", "pk" + (i ? "" : " top")), title = str(obj(p.tour).title), url = str(p.bookingUrl);
+      add(c, el("span", "pk-role", cap(str(p.role))));
+      add(c, el("b", "pk-name", title || str(p.business)));
+      if (title && title !== str(p.business)) add(c, el("span", "pk-biz", str(p.business)));
+      if (typeof p.pricePerAdultEur === "number") add(c, add(el("p", "pk-price"), document.createTextNode("€" + p.pricePerAdultEur), el("span", "", " per adult")));
+      var why = obj(arr(p.whyThisForYou)[0]);
+      if (str(why.line)) {
+        var w = el("p", "pk-why", str(why.line));
+        if (/^https:\/\//.test(str(why.sourceUrl))) { w.appendChild(document.createTextNode(" ")); add(w, link("Source", str(why.sourceUrl))); }
+        add(c, w);
+      }
+      var st = str(obj(p.availability).status);
+      if (bf.checked && (str(bf.doorId) === str(p.doorId) || str(bf.business) === str(p.business))) add(c, el("span", "tag hot", "Book first, sells out"));
+      else if (st && st !== "not checked") add(c, el("span", "tag", cap(st)));
+      if (/^https:\/\//.test(url)) { var b = el("button", "go", "Book"); b.type = "button"; b.addEventListener("click", function () { openLink(url); }); add(c, b); }
+      add(grid, c);
+    });
+    add(s, grid);
+    var close = str(d.closeCall) || str(obj(d.closeCall).line);
+    if (close) add(s, el("p", "r-small", close));
+    var srcs = sources(picks.map(function (p) { return { name: str(p.business), url: str(p.sourceUrl) }; }));
+    if (srcs) add(s, srcs);
+  }
+
+  // ---------- aurora_spot: where to stand tonight ----------
+  var VERDICT = { "go now": "Go now", "go later": "Go later", "stay in": "Stay in", uncertain: "Uncertain" };
+  function spotCard(env) {
+    var d = obj(env.data), v = str(d.verdict), where = obj(d.locationUsed), you = obj(obj(d.map).you);
+    var s = sheet("spot" + (v === "go now" ? " ok" : v === "stay in" ? " off" : ""));
+    add(s, add(el("div", "a-head"), el("h1", "a-night", "Where to stand"), el("span", "a-place", str(where.label))));
+    add(s, el("p", "a-chance " + (v === "go now" ? "" : v === "stay in" ? "low" : "mid"), VERDICT[v] || "Tonight"));
+    var head = str(d.headline), first = head.split(/(?<=\.)\s/)[0];
+    if (first) add(s, el("p", "a-line", first));
+    var places = arr(d.places).map(obj).filter(function (p) { return typeof p.lat === "number" && typeof p.lng === "number"; }).slice(0, 3);
+    if (places.length) {
+      var pts = places.map(function (p) { return { lat: p.lat, lng: p.lng }; });
+      if (typeof you.lat === "number" && typeof you.lng === "number") pts.push({ lat: you.lat, lng: you.lng });
+      var m = tileMap(s, { points: pts }, "wide");
+      if (typeof you.lat === "number") m.mark({ lat: you.lat, lng: you.lng, name: "You" }, 0);
+      places.forEach(function (p, i) { m.mark({ lat: p.lat, lng: p.lng, name: str(p.name) }, i + 1); });
+      var x = expandButton();
+      if (x) add(m.box, x);
+      var ol = el("ol", "spots");
+      places.forEach(function (p, i) {
+        var t = obj(p.travel), car = obj(t.car), walk = obj(t.walk), cloud = obj(p.cloud), dark = obj(p.darkness), win = obj(p.bestWindow);
+        var away = (typeof p.distanceKm === "number" ? Math.round(p.distanceKm) + " km " : "") + str(p.directionFromYou);
+        var trip = typeof walk.minutes === "number" ? walk.minutes + " min on foot" : typeof car.minutes === "number" ? car.minutes + " min by car" : "";
+        var li = add(el("li"), add(el("b"), el("span", "n", String(i + 1)), document.createTextNode(str(p.name))), el("span", "", [away, trip].filter(Boolean).join(" · ")));
+        add(ol, li);
+        var sub = [str(dark.words), typeof cloud.meanPercent === "number" ? cloud.meanPercent + "% cloud" : "", str(win.from) && str(win.to) ? "best " + str(win.from) + "–" + str(win.to) : ""].filter(Boolean).join(" · ");
+        var row = el("li", "sp-sub");
+        add(row, el("span", "", sub));
+        if (/^https:\/\//.test(str(p.directionsUrl))) { var go = el("button", "go", "Directions"); go.type = "button"; go.addEventListener("click", function () { openLink(str(p.directionsUrl)); }); add(row, go); }
+        add(ol, row);
+      });
+      add(s, ol);
+    }
+    if (str(where.kind) === "assumed" || d.askUser) add(s, el("p", "r-small", "Say where you are for a closer answer."));
+    var srcs = sources(arr(d.sources).map(obj).map(function (x) { return { name: str(x.name) || str(x.title), url: str(x.url) || str(x.sourceUrl), licence: str(x.licence) }; }).slice(0, 4));
+    if (srcs) add(s, srcs);
+  }
+
+  var RENDER = { comparison: contents, business: feature, booking: dateline, aurora: aurora, places: places, now: nowCard, trip: trip, plan: plan, tips: tips, weather: weather, run: runCard, pick: pickCard, spot: spotCard };
 
   // A tool result's envelope and its first text. A host that drops structuredContent still has the second text
   // block: the same envelope as JSON.

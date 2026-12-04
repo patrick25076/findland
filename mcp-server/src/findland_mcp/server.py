@@ -31,7 +31,7 @@ from findland_mcp.config import VERSION
 from findland_mcp.contracts import Envelope
 from findland_mcp.limits import client_ip
 from findland_mcp.log import emit
-from findland_mcp.tools import RUN_TOOLS, TOOLS, UNTRUSTED, FindLand, text_answer
+from findland_mcp.tools import EXTRA_CARDS, TOOLS, UNTRUSTED, FindLand, text_answer
 
 INSTRUCTIONS: Final = (
     "FindLand is a travel agent for Rovaniemi in Finnish Lapland, inside the chat. One question, one tool, one card: "
@@ -97,14 +97,14 @@ def listed_tools() -> list[Tool]:
 
 def extra_tool(x: dict[str, Any]) -> Tool:
     """An app tool offered as it is, with its own hints and a plain text answer until it gets its own card."""
-    run = x["name"] in RUN_TOOLS  # a booking run is drawn with its own card, which follows it with get_booking_run
+    card = EXTRA_CARDS.get(x["name"])  # a booking run's card follows it with get_booking_run
     return Tool(
         name=x["name"],
         title=x["title"],
         description=f"{x['description']} {UNTRUSTED}".strip(),
         input_schema=x["input_schema"],
         output_schema=OUTPUT_SCHEMA,
-        _meta=cards.tool_meta("run", card_calls=x["name"] == "get_booking_run") if run else None,
+        _meta=cards.tool_meta(card, card_calls=x["name"] == "get_booking_run") if card else None,
         annotations=ToolAnnotations(
             title=x["title"],
             read_only_hint=bool(x.get("read_only", True)),
@@ -151,6 +151,26 @@ def subject_of(params: Any) -> str | None:
     return v if isinstance(v, str) and 6 <= len(v) <= 200 else None
 
 
+def location_hint(params: Any) -> dict[str, Any] | None:
+    """ChatGPT's coarse place for the person (`openai/userLocation` in the call's _meta), cut to latitude, longitude and
+    city for aurora_spot only. Nothing else of the meta goes on, and it is never logged or kept."""
+    meta: Any = getattr(params, "meta", None)
+    data: Any = (
+        meta if isinstance(meta, dict) else meta.model_dump(by_alias=True) if meta is not None and hasattr(meta, "model_dump") else {}
+    )
+    loc = data.get("openai/userLocation")
+    if not isinstance(loc, dict):
+        return None
+    try:
+        lat, lng = float(str(loc.get("latitude"))), float(str(loc.get("longitude")))
+    except (TypeError, ValueError):
+        return None
+    if not (-90 <= lat <= 90 and -180 <= lng <= 180):
+        return None
+    city = loc.get("city")
+    return {"latitude": round(lat, 3), "longitude": round(lng, 3), **({"city": city[:80]} if isinstance(city, str) and city else {})}
+
+
 def build_server(app: FindLand) -> Server[Any]:
     tools = listed_tools()
     schemas = {t.name: t.input_schema for t in tools}
@@ -164,9 +184,10 @@ def build_server(app: FindLand) -> Server[Any]:
     async def on_call_tool(ctx: ServerRequestContext[Any], params: CallToolRequestParams) -> CallToolResult:
         if params.name not in TOOLS and params.name not in app.extra and params.name not in {x["name"] for x in await app.extras()}:
             raise MCPError(code=INVALID_PARAMS, message="Unknown tool.")
-        env = await app.call(
-            params.name, params.arguments or {}, client=client_label(ctx), caller=caller_of(ctx), person=subject_of(params)
-        )
+        args = dict(params.arguments or {})
+        if params.name == "aurora_spot" and "locationHint" not in args and (hint := location_hint(params)):
+            args["locationHint"] = hint
+        env = await app.call(params.name, args, client=client_label(ctx), caller=caller_of(ctx), person=subject_of(params))
         return result(env)
 
     async def on_list_resources(ctx: ServerRequestContext[Any], params: PaginatedRequestParams | None) -> ListResourcesResult:

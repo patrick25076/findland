@@ -24,9 +24,23 @@ from findland_mcp.contracts import Kind
 
 EXTENSION: Final = "io.modelcontextprotocol/ui"
 MIME: Final = "text/html;profile=mcp-app"
-VERSION: Final = 14
-KINDS: Final[tuple[Kind, ...]] = ("comparison", "business", "booking", "aurora", "places", "now", "trip", "plan", "tips", "weather", "run")
-OLD: Final = re.compile(r"ui://findland/(comparison|business|booking|aurora|places|now|trip|plan|tips|weather|run)-v\d+\.html")
+VERSION: Final = 15
+KINDS: Final[tuple[Kind, ...]] = (
+    "comparison",
+    "business",
+    "booking",
+    "aurora",
+    "places",
+    "now",
+    "trip",
+    "plan",
+    "tips",
+    "weather",
+    "run",
+    "pick",
+    "spot",
+)
+OLD: Final = re.compile(r"ui://findland/(comparison|business|booking|aurora|places|now|trip|plan|tips|weather|run|pick|spot)-v\d+\.html")
 TEMPLATE: Final = (Path(__file__).parent / "card.html").read_text(encoding="utf-8")
 SLOT: Final = '<script id="findland-card" type="application/json">{}</script>'
 if TEMPLATE.count(SLOT) != 1:
@@ -49,6 +63,8 @@ TITLES: Final[dict[str, tuple[str, str]]] = {
     "tips": ("Travellers say", "What travellers wrote on public pages, each tip with its sources and date."),
     "weather": ("Weather and daylight", "The days ahead: temperature, sun up, snow, what to wear."),
     "run": ("Booking for you", "A browser fills the business's own booking page, stops before sending, and books only on your yes."),
+    "pick": ("Our pick", "Three picks side by side: best for you, cheaper, something different, each with why and a Book button."),
+    "spot": ("Where to stand", "Three places to see the aurora from where you are: darkness, cloud, the way there and directions."),
     "now": ("Rovaniemi right now", "The live road camera at Santa Claus Village, the temperature, daylight and the next trains in."),
 }
 WAITING: Final = {
@@ -63,6 +79,8 @@ WAITING: Final = {
     "tips": "Reading what travellers say.",
     "weather": "Reading the forecast.",
     "run": "Opening the booking page.",
+    "pick": "Picking for you.",
+    "spot": "Finding a dark place.",
 }
 
 
