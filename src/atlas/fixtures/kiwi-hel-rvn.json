@@ -1,0 +1,482 @@
+{
+ "query": "HEL \u2192 RVN on 11/12/2026, returning 13/12/2026, 2 adults",
+ "currency": "EUR",
+ "passengers": {
+  "adults": 2,
+  "children": 0,
+  "infants": 0
+ },
+ "resultsCount": 15,
+ "itineraries": [
+  {
+   "id": "1a1415b2513e0000e38f2360_0|15b21a1451400000155fed61_0",
+   "tripType": "return",
+   "price": 336.0,
+   "priceFormatted": "336 EUR",
+   "totalDurationSeconds": 9900,
+   "bookingUrl": "https://kiwi.com/u/q623tkvyd9",
+   "imageId": "rovaniemi_fi",
+   "baggage": {
+    "personalItem": 2,
+    "cabinBag": 0,
+    "checkedBag": 0
+   },
+   "outbound": {
+    "from": "HEL",
+    "to": "RVN",
+    "departureTime": "2026-12-11T08:00:00",
+    "arrivalTime": "2026-12-11T09:25:00",
+    "durationSeconds": 5100,
+    "stops": 0,
+    "route": [
+     "HEL",
+     "RVN"
+    ],
+    "cabinClass": "Economy",
+    "segments": [
+     {
+      "from": "HEL",
+      "to": "RVN",
+      "fromCity": "Helsinki",
+      "toCity": "Rovaniemi",
+      "fromName": "Helsinki",
+      "toName": "Rovaniemi",
+      "fromCountry": "Finland",
+      "toCountry": "Finland",
+      "departureTime": "2026-12-11T08:00:00",
+      "arrivalTime": "2026-12-11T09:25:00",
+      "durationSeconds": 5100,
+      "carrier": "D8",
+      "carrierName": "Norwegian Air Sweden",
+      "flightNumber": "D82522",
+      "cabinClass": "Economy"
+     }
+    ]
+   },
+   "inbound": {
+    "from": "RVN",
+    "to": "HEL",
+    "departureTime": "2026-12-13T10:35:00",
+    "arrivalTime": "2026-12-13T11:55:00",
+    "durationSeconds": 4800,
+    "stops": 0,
+    "route": [
+     "RVN",
+     "HEL"
+    ],
+    "cabinClass": "Economy",
+    "segments": [
+     {
+      "from": "RVN",
+      "to": "HEL",
+      "fromCity": "Rovaniemi",
+      "toCity": "Helsinki",
+      "fromName": "Rovaniemi",
+      "toName": "Helsinki",
+      "fromCountry": "Finland",
+      "toCountry": "Finland",
+      "departureTime": "2026-12-13T10:35:00",
+      "arrivalTime": "2026-12-13T11:55:00",
+      "durationSeconds": 4800,
+      "carrier": "D8",
+      "carrierName": "Norwegian Air Sweden",
+      "flightNumber": "D82523",
+      "cabinClass": "Economy"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1a1415b2513e0000e38f2360_0|15b21a14514000001e358182_0",
+   "tripType": "return",
+   "price": 356.0,
+   "priceFormatted": "356 EUR",
+   "totalDurationSeconds": 9600,
+   "bookingUrl": "https://kiwi.com/u/vgjgznfr3p",
+   "imageId": "rovaniemi_fi",
+   "baggage": {
+    "personalItem": 2,
+    "cabinBag": 0,
+    "checkedBag": 0
+   },
+   "outbound": {
+    "from": "HEL",
+    "to": "RVN",
+    "departureTime": "2026-12-11T08:00:00",
+    "arrivalTime": "2026-12-11T09:25:00",
+    "durationSeconds": 5100,
+    "stops": 0,
+    "route": [
+     "HEL",
+     "RVN"
+    ],
+    "cabinClass": "Economy",
+    "segments": [
+     {
+      "from": "HEL",
+      "to": "RVN",
+      "fromCity": "Helsinki",
+      "toCity": "Rovaniemi",
+      "fromName": "Helsinki",
+      "toName": "Rovaniemi",
+      "fromCountry": "Finland",
+      "toCountry": "Finland",
+      "departureTime": "2026-12-11T08:00:00",
+      "arrivalTime": "2026-12-11T09:25:00",
+      "durationSeconds": 5100,
+      "carrier": "D8",
+      "carrierName": "Norwegian Air Sweden",
+      "flightNumber": "D82522",
+      "cabinClass": "Economy"
+     }
+    ]
+   },
+   "inbound": {
+    "from": "RVN",
+    "to": "HEL",
+    "departureTime": "2026-12-13T22:40:00",
+    "arrivalTime": "2026-12-13T23:55:00",
+    "durationSeconds": 4500,
+    "stops": 0,
+    "route": [
+     "RVN",
+     "HEL"
+    ],
+    "cabinClass": "Economy",
+    "segments": [
+     {
+      "from": "RVN",
+      "to": "HEL",
+      "fromCity": "Rovaniemi",
+      "toCity": "Helsinki",
+      "fromName": "Rovaniemi",
+      "toName": "Helsinki",
+      "fromCountry": "Finland",
+      "toCountry": "Finland",
+      "departureTime": "2026-12-13T22:40:00",
+      "arrivalTime": "2026-12-13T23:55:00",
+      "durationSeconds": 4500,
+      "carrier": "AY",
+      "carrierName": "Finnair",
+      "flightNumber": "AY544",
+      "cabinClass": "Economy"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1a1415b2513e0000e38f2360_0|15b21a145140000058c25b6e_0",
+   "tripType": "return",
+   "price": 356.0,
+   "priceFormatted": "356 EUR",
+   "totalDurationSeconds": 9900,
+   "bookingUrl": "https://kiwi.com/u/nk9b8ugkyp",
+   "imageId": "rovaniemi_fi",
+   "baggage": {
+    "personalItem": 2,
+    "cabinBag": 0,
+    "checkedBag": 0
+   },
+   "outbound": {
+    "from": "HEL",
+    "to": "RVN",
+    "departureTime": "2026-12-11T08:00:00",
+    "arrivalTime": "2026-12-11T09:25:00",
+    "durationSeconds": 5100,
+    "stops": 0,
+    "route": [
+     "HEL",
+     "RVN"
+    ],
+    "cabinClass": "Economy",
+    "segments": [
+     {
+      "from": "HEL",
+      "to": "RVN",
+      "fromCity": "Helsinki",
+      "toCity": "Rovaniemi",
+      "fromName": "Helsinki",
+      "toName": "Rovaniemi",
+      "fromCountry": "Finland",
+      "toCountry": "Finland",
+      "departureTime": "2026-12-11T08:00:00",
+      "arrivalTime": "2026-12-11T09:25:00",
+      "durationSeconds": 5100,
+      "carrier": "D8",
+      "carrierName": "Norwegian Air Sweden",
+      "flightNumber": "D82522",
+      "cabinClass": "Economy"
+     }
+    ]
+   },
+   "inbound": {
+    "from": "RVN",
+    "to": "HEL",
+    "departureTime": "2026-12-13T21:45:00",
+    "arrivalTime": "2026-12-13T23:05:00",
+    "durationSeconds": 4800,
+    "stops": 0,
+    "route": [
+     "RVN",
+     "HEL"
+    ],
+    "cabinClass": "Economy",
+    "segments": [
+     {
+      "from": "RVN",
+      "to": "HEL",
+      "fromCity": "Rovaniemi",
+      "toCity": "Helsinki",
+      "fromName": "Rovaniemi",
+      "toName": "Helsinki",
+      "fromCountry": "Finland",
+      "toCountry": "Finland",
+      "departureTime": "2026-12-13T21:45:00",
+      "arrivalTime": "2026-12-13T23:05:00",
+      "durationSeconds": 4800,
+      "carrier": "AY",
+      "carrierName": "Finnair",
+      "flightNumber": "AY538",
+      "cabinClass": "Economy"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1a1415b2513e0000e38f2360_0|15b21a14514000001958459b_0",
+   "tripType": "return",
+   "price": 358.0,
+   "priceFormatted": "358 EUR",
+   "totalDurationSeconds": 9600,
+   "bookingUrl": "https://kiwi.com/u/8b2j7k32d2",
+   "imageId": "rovaniemi_fi",
+   "baggage": {
+    "personalItem": 2,
+    "cabinBag": 0,
+    "checkedBag": 0
+   },
+   "outbound": {
+    "from": "HEL",
+    "to": "RVN",
+    "departureTime": "2026-12-11T08:00:00",
+    "arrivalTime": "2026-12-11T09:25:00",
+    "durationSeconds": 5100,
+    "stops": 0,
+    "route": [
+     "HEL",
+     "RVN"
+    ],
+    "cabinClass": "Economy",
+    "segments": [
+     {
+      "from": "HEL",
+      "to": "RVN",
+      "fromCity": "Helsinki",
+      "toCity": "Rovaniemi",
+      "fromName": "Helsinki",
+      "toName": "Rovaniemi",
+      "fromCountry": "Finland",
+      "toCountry": "Finland",
+      "departureTime": "2026-12-11T08:00:00",
+      "arrivalTime": "2026-12-11T09:25:00",
+      "durationSeconds": 5100,
+      "carrier": "D8",
+      "carrierName": "Norwegian Air Sweden",
+      "flightNumber": "D82522",
+      "cabinClass": "Economy"
+     }
+    ]
+   },
+   "inbound": {
+    "from": "RVN",
+    "to": "HEL",
+    "departureTime": "2026-12-13T05:20:00",
+    "arrivalTime": "2026-12-13T06:35:00",
+    "durationSeconds": 4500,
+    "stops": 0,
+    "route": [
+     "RVN",
+     "HEL"
+    ],
+    "cabinClass": "Economy",
+    "segments": [
+     {
+      "from": "RVN",
+      "to": "HEL",
+      "fromCity": "Rovaniemi",
+      "toCity": "Helsinki",
+      "fromName": "Rovaniemi",
+      "toName": "Helsinki",
+      "fromCountry": "Finland",
+      "toCountry": "Finland",
+      "departureTime": "2026-12-13T05:20:00",
+      "arrivalTime": "2026-12-13T06:35:00",
+      "durationSeconds": 4500,
+      "carrier": "AY",
+      "carrierName": "Finnair",
+      "flightNumber": "AY540",
+      "cabinClass": "Economy"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1a1415b2513e0000e38f2360_0|15b21a1451400000fc3c4854_0",
+   "tripType": "return",
+   "price": 400.0,
+   "priceFormatted": "400 EUR",
+   "totalDurationSeconds": 9900,
+   "bookingUrl": "https://kiwi.com/u/4nym6283cb",
+   "imageId": "rovaniemi_fi",
+   "baggage": {
+    "personalItem": 2,
+    "cabinBag": 0,
+    "checkedBag": 0
+   },
+   "outbound": {
+    "from": "HEL",
+    "to": "RVN",
+    "departureTime": "2026-12-11T08:00:00",
+    "arrivalTime": "2026-12-11T09:25:00",
+    "durationSeconds": 5100,
+    "stops": 0,
+    "route": [
+     "HEL",
+     "RVN"
+    ],
+    "cabinClass": "Economy",
+    "segments": [
+     {
+      "from": "HEL",
+      "to": "RVN",
+      "fromCity": "Helsinki",
+      "toCity": "Rovaniemi",
+      "fromName": "Helsinki",
+      "toName": "Rovaniemi",
+      "fromCountry": "Finland",
+      "toCountry": "Finland",
+      "departureTime": "2026-12-11T08:00:00",
+      "arrivalTime": "2026-12-11T09:25:00",
+      "durationSeconds": 5100,
+      "carrier": "D8",
+      "carrierName": "Norwegian Air Sweden",
+      "flightNumber": "D82522",
+      "cabinClass": "Economy"
+     }
+    ]
+   },
+   "inbound": {
+    "from": "RVN",
+    "to": "HEL",
+    "departureTime": "2026-12-13T14:35:00",
+    "arrivalTime": "2026-12-13T15:55:00",
+    "durationSeconds": 4800,
+    "stops": 0,
+    "route": [
+     "RVN",
+     "HEL"
+    ],
+    "cabinClass": "Economy",
+    "segments": [
+     {
+      "from": "RVN",
+      "to": "HEL",
+      "fromCity": "Rovaniemi",
+      "toCity": "Helsinki",
+      "fromName": "Rovaniemi",
+      "toName": "Helsinki",
+      "fromCountry": "Finland",
+      "toCountry": "Finland",
+      "departureTime": "2026-12-13T14:35:00",
+      "arrivalTime": "2026-12-13T15:55:00",
+      "durationSeconds": 4800,
+      "carrier": "D8",
+      "carrierName": "Norwegian Air Sweden",
+      "flightNumber": "D82525",
+      "cabinClass": "Economy"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1a1415b2513e00000aec8655_0|15b21a1451400000155fed61_0",
+   "tripType": "return",
+   "price": 428.0,
+   "priceFormatted": "428 EUR",
+   "totalDurationSeconds": 9900,
+   "bookingUrl": "https://kiwi.com/u/shv2js6rjd",
+   "imageId": "rovaniemi_fi",
+   "baggage": {
+    "personalItem": 2,
+    "cabinBag": 0,
+    "checkedBag": 0
+   },
+   "outbound": {
+    "from": "HEL",
+    "to": "RVN",
+    "departureTime": "2026-12-11T13:15:00",
+    "arrivalTime": "2026-12-11T14:40:00",
+    "durationSeconds": 5100,
+    "stops": 0,
+    "route": [
+     "HEL",
+     "RVN"
+    ],
+    "cabinClass": "Economy",
+    "segments": [
+     {
+      "from": "HEL",
+      "to": "RVN",
+      "fromCity": "Helsinki",
+      "toCity": "Rovaniemi",
+      "fromName": "Helsinki",
+      "toName": "Rovaniemi",
+      "fromCountry": "Finland",
+      "toCountry": "Finland",
+      "departureTime": "2026-12-11T13:15:00",
+      "arrivalTime": "2026-12-11T14:40:00",
+      "durationSeconds": 5100,
+      "carrier": "D8",
+      "carrierName": "Norwegian Air Sweden",
+      "flightNumber": "D82524",
+      "cabinClass": "Economy"
+     }
+    ]
+   },
+   "inbound": {
+    "from": "RVN",
+    "to": "HEL",
+    "departureTime": "2026-12-13T10:35:00",
+    "arrivalTime": "2026-12-13T11:55:00",
+    "durationSeconds": 4800,
+    "stops": 0,
+    "route": [
+     "RVN",
+     "HEL"
+    ],
+    "cabinClass": "Economy",
+    "segments": [
+     {
+      "from": "RVN",
+      "to": "HEL",
+      "fromCity": "Rovaniemi",
+      "toCity": "Helsinki",
+      "fromName": "Rovaniemi",
+      "toName": "Helsinki",
+      "fromCountry": "Finland",
+      "toCountry": "Finland",
+      "departureTime": "2026-12-13T10:35:00",
+      "arrivalTime": "2026-12-13T11:55:00",
+      "durationSeconds": 4800,
+      "carrier": "D8",
+      "carrierName": "Norwegian Air Sweden",
+      "flightNumber": "D82523",
+      "cabinClass": "Economy"
+     }
+    ]
+   }
+  }
+ ],
+ "searchTimeMs": 2168,
+ "error": null
+}

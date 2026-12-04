@@ -1,0 +1,58 @@
+{
+ "products": [
+  {
+   "title": "Santa's express one way ticket (adult)",
+   "handle": "santas-express-one-way-ticket",
+   "variants": [
+    {
+     "price": "4.00"
+    }
+   ]
+  },
+  {
+   "title": "Airport express one way ticket (adult)",
+   "handle": "airport-express-one-way-ticket",
+   "variants": [
+    {
+     "price": "8.00"
+    }
+   ]
+  },
+  {
+   "title": "Airport express one way ticket (children 4-12 years)",
+   "handle": "airport-express-one-way-ticket-children-0-12-years",
+   "variants": [
+    {
+     "price": "4.00"
+    }
+   ]
+  },
+  {
+   "title": "Santa's express two way ticket (adult)",
+   "handle": "santas-express-two-way-ticket",
+   "variants": [
+    {
+     "price": "7.00"
+    }
+   ]
+  },
+  {
+   "title": "Santa's express one way ticket (children 4-12 years)",
+   "handle": "santas-express-one-way-ticket-children-0-12",
+   "variants": [
+    {
+     "price": "2.00"
+    }
+   ]
+  },
+  {
+   "title": "Santa's express two way ticket (children 4-12 years)",
+   "handle": "santas-express-two-way-ticket-children-0-12-years",
+   "variants": [
+    {
+     "price": "3.00"
+    }
+   ]
+  }
+ ]
+}

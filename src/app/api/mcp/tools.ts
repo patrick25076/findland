@@ -443,3 +443,6 @@ export async function priceOutlookTool(input: PriceOutlookArgs, s = defaultServi
 }
 // pay1: the Findland Pass. The code lives in src/pay, this block only passes it on.
 export { PASS_ARG, PassInput, gated, passStatus, withPassCaller } from "@/pay/gate";
+
+// atlas1: getting to Rovaniemi. The code lives in src/atlas, this block only passes it on.
+export { GetThereInput, getThere } from "@/atlas/get-there";

@@ -22,6 +22,7 @@ import { countCalls } from "@/stats/count-calls";
 import { refusalFor, withCaller } from "@/safe/guard";
 import { CheckIdInput, CheckInput, checkAvailability, getAvailability } from "./tools";
 import { PASS_ARG, PassInput, gated, passStatus, withPassCaller } from "./tools";
+import { GetThereInput, getThere } from "./tools";
 
 
 // Whether a row of the compare table can be booked: the full check, and a quick one used when that is slow.
@@ -254,6 +255,25 @@ const handler = createMcpHandler(
         annotations: { readOnlyHint: true },
       },
       run("findland_pass", passStatus),
+    );
+
+    // atlas1: one block, the code is in src/atlas.
+    server.registerTool(
+      "get_there",
+      {
+        title: "How to get to Rovaniemi and what it costs",
+        description:
+          "The ways to reach Rovaniemi from a city or airport on a date, for a number of people: flights to Rovaniemi airport (the cheapest, the fastest and the cheapest with no change, " +
+          "each with total price, price per person, times, changes and a booking link), the direct day trains and night trains from Helsinki or another Finnish city with their real times, and the airport bus into town with its price. " +
+          "A flight price is a quote read a moment ago (readAt): say that it can change and that the final price is on the booking page. " +
+          "Train prices are not in the open data: say they were not checked and give the VR link. " +
+          'flights.status "not_checked" means no price was fetched: say so and do not guess. ' +
+          "Sources: Kiwi.com flight search, Fintraffic open rail data (CC BY 4.0), the airport bus operator's own pages. Nothing is booked. " +
+          SOURCES,
+        inputSchema: GetThereInput,
+        annotations: { readOnlyHint: true, openWorldHint: true },
+      },
+      run("get_there", (input: z.infer<typeof GetThereInput>) => getThere(input)),
     );
   },
   {

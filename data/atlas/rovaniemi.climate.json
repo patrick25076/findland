@@ -1,0 +1,35 @@
+{
+ "place": "Rovaniemi",
+ "source": "NASA POWER climate normals 2001 to 2025, from the Atlas project data file public/data/climate.json (city code RVN)",
+ "sourceUrl": "https://power.larc.nasa.gov/",
+ "licence": "NASA POWER, free and open data, credit NASA POWER",
+ "readAt": "2026-12-01T23:52:26.383Z",
+ "typicalDailyHighC": [
+  -10,
+  -9,
+  -4,
+  2,
+  11,
+  16,
+  20,
+  17,
+  11,
+  3,
+  -3,
+  -7
+ ],
+ "rainMmPerDay": [
+  1.6,
+  1.4,
+  1.3,
+  1.5,
+  2.3,
+  2.8,
+  3,
+  2.7,
+  2.7,
+  2.1,
+  2,
+  1.8
+ ]
+}
