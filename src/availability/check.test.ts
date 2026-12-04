@@ -211,6 +211,20 @@ test("FareHarbor: a group is told free only where the seats were read", async ()
   assert.match(r.bookingUrl!, /availability\/12\/book/);
 });
 
+test("FareHarbor: 0 seats in the day list of an open time means not shown, so the time's own seat number is read", async () => {
+  const { d, calls } = deps([]);
+  d.bokun.fetch = (async (url: string) => {
+    calls.push({ url, method: "GET" });
+    if (url.includes("/availabilities/date/")) return Response.json({ availabilities: [{ pk: 11, start_at: "2026-12-06T10:00:00", approximate_available_capacity: 0, is_bookable: true }] });
+    if (url.includes("/availabilities/11/")) return Response.json({ availability: { bookable_capacity: 8 } });
+    return Response.json({ items: [] });
+  }) as typeof fetch;
+  const r = await checkAvailability({ businessId: "door-arcticattitude-com", date: "2026-12-06", people: 2, offer: "5km husky sledding tour" }, d);
+  assert.equal(r.available, true);
+  assert.equal(r.times[0].seatsLeft, 8);
+  assert.doesNotMatch(r.note, /only 0 left/);
+});
+
 test("a refusal from their booking system does not start a browser", async () => {
   const { d } = deps([slot("20:00", 6)]);
   let started = 0;
