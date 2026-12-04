@@ -139,7 +139,9 @@ export function RunScreen() {
   const shots = run ? run.steps.filter((s) => s.screenshotUrl) : [];
   useEffect(() => {
     if (replay === null || !shots.length) return;
-    const timer = setTimeout(() => setReplay(replay + 1 < shots.length ? replay + 1 : autoplay ? 0 : null), replay + 1 < shots.length ? 1300 : 3500);
+    // The whole run plays in about 20 seconds, whatever the number of pictures.
+    const each = Math.max(700, Math.min(2500, Math.round(20000 / shots.length)));
+    const timer = setTimeout(() => setReplay(replay + 1 < shots.length ? replay + 1 : autoplay ? 0 : null), replay + 1 < shots.length ? each : 3500);
     return () => clearTimeout(timer);
   }, [replay, shots.length]);
 
@@ -226,6 +228,11 @@ export function RunScreen() {
               <img src={still} alt="What the cloud browser shows" />
             )}
           </div>
+          {replay !== null && shots[replay] ? (
+            <p className="run-caption">
+              Recording, step {replay + 1} of {shots.length} · <strong>{shots[replay].atSecond.toFixed(1)} s</strong> into the run · {shots[replay].text}
+            </p>
+          ) : null}
           <p className="run-soft">
             {live && liveUrl
               ? `A real Chrome on a boat cloud machine, on ${run.site}. You can click and type in it yourself.`

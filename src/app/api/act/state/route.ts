@@ -14,7 +14,15 @@ export async function GET(req: Request) {
   const team = stageRefusal(req) === null;
   let id = q.get("id") ?? "";
   // "last" shows the last run that reached the stop, for the stage when a live run fails.
-  if (id === "last") id = (await getLastGood(q.get("key") ?? "demo-husky-farm")) ?? "";
+  if (id === "last") {
+    // The last run that reached the stop. With no key: the GetYourGuide runs first, then the demo farm.
+    const keys = q.get("key") ? [q.get("key") as string] : ["getyourguide-husky", "getyourguide-arktikum", "demo-husky-farm"];
+    id = "";
+    for (const key of keys) {
+      id = (await getLastGood(key)) ?? "";
+      if (id) break;
+    }
+  }
   const meta = await getMeta(id);
   // sec1 (review 2, B1 and B2): a run on a real site is for the team. Without the stage key "last" finds nothing,
   // and the confirmation number, the cancel link and the credits are left out. Our own demo farm stays open.

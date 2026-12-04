@@ -370,3 +370,11 @@
     grid-template-columns: minmax(0, 2.2fr) minmax(320px, 1fr);
   }
 }
+
+.run-caption {
+  margin: 10px 0 0;
+  padding: 8px 14px;
+  background: #ecd9a61a;
+  border-left: 3px solid #ecd9a6;
+  font-size: 1.05rem;
+}
