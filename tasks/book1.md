@@ -1,5 +1,5 @@
 owner: Patrick's agent (book1)
-status: done
+status: doing
 folders: src/availability, src/app/api/availability, src/contracts/availability.ts (new file), data/availability, scripts/availability, browser/boat/read-guard.ts and read-visit.ts (new files), src/app/api/mcp/tools.ts (one block), src/app/api/mcp/route.ts (two tools), src/app/live/live-screen.tsx (two lines)
 on the demo path: the public connector, used on the train to Rovaniemi on 4 December
 
