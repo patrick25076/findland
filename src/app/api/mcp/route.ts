@@ -435,7 +435,8 @@ const handler = createMcpHandler(
       {
         title: "What a local expert would pick for this traveller",
         description:
-          "Use this when the user asks what they should book, which one is best, or what you would pick: a husky safari, northern lights tour, reindeer, snowmobile, sauna, ice fishing, snowshoe or ice floating tour in Rovaniemi. " +
+          "Use this when the user asks what they should book, which one is best, or what you would pick: a husky safari, northern lights tour, reindeer, snowmobile, sauna, ice fishing, snowshoe or ice floating tour in Rovaniemi, or WHERE TO EAT: dinner, lunch, a restaurant, a cafe, local food such as reindeer or salmon, with children, vegetarian or vegan, a budget, near a named place (the station, Santa Claus Village) or the centre, a special dinner. " +
+          "For eating put the whole wish in need, for example need \"family dinner with local food, child of 6, near Santa Claus Village, Sunday\", and the day in traveller.dates. A place to eat has no price per adult: read priceStated, hours (or hours not checked), usesWikivoyage and the licence line, and give the licence line to the user when you use Wikivoyage facts. " +
           "Returns the best pick for this traveller, a cheaper pick and a different kind of pick, each with whyThisForYou (two or three lines with sources), the trade off against the next one, " +
           "bookFirst (what sells out first, from the operators' own calendars read now, only when traveller.dates is given), skip (what to leave out and the stated fact behind it) and summary. " +
           "Fill traveller from what the user already said in this chat (adults, children's ages, budget, interests, pace, car, dates, languages, things to avoid) and never guess a field. Nothing is stored. " +

@@ -4,7 +4,9 @@ import { checkAvailability, defaultDeps } from "@/availability/check";
 import type { Availability } from "@/contracts/availability";
 import { engineView } from "@/engines/engines";
 import { rotationSeed } from "@/recommend/caller";
+import { isOurs } from "@/outreach/mode";
 import { contextFor, loadCandidates } from "@/recommend/candidates";
+import { eatAnswer, loadPlaces, wantsToEat } from "@/recommend/eat";
 import { CLOSE_NOTE, HOW_SCORED, rank, view, type Ranked } from "@/recommend/rotate";
 import { middle, type Candidate, type Scored } from "@/recommend/score";
 import { TRAVELLER_ARG, isIsoDay, partySize, type Traveller } from "@/recommend/traveller";
@@ -13,7 +15,7 @@ import { TRAVELLER_ARG, isIsoDay, partySize, type Traveller } from "@/recommend/
 // No model writes it. Every sentence is put together by rules from facts that carry a source and a read time.
 
 export const RecommendInput = z.object({
-  need: z.string().min(2).max(200).describe('What they want, in their words: "husky safari", "northern lights tour", "reindeer", "snowmobile", "sauna", "ice fishing", "snowshoe walk", "ice floating"'),
+  need: z.string().min(2).max(200).describe('What they want, in their words: "husky safari", "northern lights tour", "reindeer", "snowmobile", "sauna", "ice fishing", "snowshoe walk", "ice floating", or a place to eat: "family dinner with local food", "cheap lunch near the station", "vegetarian dinner", "cafe for a cold afternoon"'),
   ...TRAVELLER_ARG,
 });
 export type RecommendArgs = z.infer<typeof RecommendInput>;
@@ -109,6 +111,8 @@ export async function recommend(input: RecommendArgs, deps: Partial<RecommendDep
   const nowMs = d.now();
   const today = finnishDay(nowMs);
   const t: Traveller | undefined = input.traveller;
+  // Places to eat: dinner, lunch, cafe, restaurant, local food. Same rules, a different list: src/recommend/eat.ts.
+  if (wantsToEat(input.need)) return eatAnswer(input.need, t, today, d.seed(), loadPlaces().filter((p) => !isOurs({ id: p.id })));
   const asked = KINDS.find((k) => k.asked.test(input.need));
   if (!asked) {
     return {

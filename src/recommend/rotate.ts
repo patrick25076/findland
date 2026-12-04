@@ -53,6 +53,17 @@ export function groupsOf(sorted: Scored[], margin = MARGIN): Scored[][] {
   return groups;
 }
 
+/** The same grouping for any list of results that has a total. */
+export function groupsOfBy<T extends { total: number }>(sorted: T[], margin = MARGIN): T[][] {
+  const groups: T[][] = [];
+  for (const s of sorted) {
+    const g = groups.at(-1);
+    if (g && s.total >= g[0].total * (1 - margin)) g.push(s);
+    else groups.push([s]);
+  }
+  return groups;
+}
+
 export function rank(candidates: Candidate[], traveller: Traveller | undefined, ctx: Context, o: RankOptions = {}): Ranked {
   const scored = candidates.map((c) => scoreOne(c, traveller, ctx));
   const out = scored.filter((s) => s.out.length > 0);

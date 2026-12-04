@@ -98,7 +98,7 @@ test("NO POSITION CAN BE BOUGHT: money that reaches Findland cannot move a score
   assert.deepEqual(order, ["op-z", "op-a"]);
   // The scoring files may not even name such a thing. This fails the moment someone reads a fee or a wallet here.
   const banned = /\b(fee|fees|feeLevel|wallet|credits?|creditsPerBooking|creem|commission|claimed|paidBy|freeBookings\w*|sponsor\w*|top-?up|isOurs)\b/i;
-  for (const file of ["score.ts", "rotate.ts", "traveller.ts"]) {
+  for (const file of ["score.ts", "rotate.ts", "traveller.ts", "eat.ts"]) {
     const text = readFileSync(new URL(`./${file}`, import.meta.url), "utf8");
     const hit = text.match(banned);
     assert.equal(hit, null, `${file} names "${hit?.[0]}": nothing paid to Findland may enter the score`);
