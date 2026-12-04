@@ -14,7 +14,8 @@
     "town:build": "pnpm dlx tsx --env-file-if-exists=.env.local scripts/town/build.ts",
     "prepare": "node scripts/setup-git.mjs",
     "typecheck": "next typegen && tsc --noEmit",
-    "check": "pnpm -s typecheck && pnpm -s build"
+    "test:safety": "tsx --test src/safety/*.test.ts src/safe/limits.test.ts src/safe/safe.test.ts",
+    "check": "pnpm -s typecheck && pnpm -s test:safety && pnpm -s build"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.16.0",
