@@ -1,0 +1,424 @@
+{
+ "town": "Rovaniemi",
+ "readBy": "FindlandBot/1.0 (+https://findland.app; reads public pages only, one page every 2 seconds)",
+ "updatedAt": "2026-12-04T13:02:51.819Z",
+ "doors": {
+  "door-kilpisjarvi-kilpissafaris-fi": {
+   "name": "Kilpissafaris",
+   "kind": "snowmobile tour",
+   "website": "https://kilpissafaris.fi",
+   "readAt": "2026-12-04T13:02:38.205Z",
+   "engine": "fareharbor",
+   "engineName": "FareHarbor",
+   "bookUrl": "https://fareharbor.com/embeds/book/kilpissafarit/items/?ref=book%20now&flow=1676434&full-items=yes",
+   "ids": {
+    "shortname": "kilpissafarit"
+   },
+   "evidence": "-menu-item menu-item-4135 nav-item\"><a itemprop=\"url\" href=\"https://fareharbor.com/embeds/book/kilpissafarit/items/?ref=book%20now&flow=1676434&full-items=yes\" class=\"link\"><span itemprop=\"name\">Book now</span></a></li",
+   "sourceUrl": "https://www.kilpissafaris.fi/",
+   "pagesRead": [
+    "https://www.kilpissafaris.fi/"
+   ]
+  },
+  "door-kilpisjarvi-kilpisjarvireindeer-com": {
+   "name": "Tornensis",
+   "kind": "reindeer farm",
+   "website": "https://kilpisjarvireindeer.com",
+   "readAt": "2026-12-04T13:02:38.201Z",
+   "engine": "fareharbor",
+   "engineName": "FareHarbor",
+   "bookUrl": "https://fareharbor.com/embeds/book/kilpisreindeer/items/760534/?full-items=yes&flow=1708137",
+   "ids": {
+    "shortname": "kilpisreindeer",
+    "itemIds": [
+     "760534",
+     "760540"
+    ]
+   },
+   "evidence": "</ul><a class=\"underlined-link underlined-link-light\" href=\"https://fareharbor.com/embeds/book/kilpisreindeer/items/760534/?full-items=yes&flow=1708137\">Book online now <span aria-hidden=\"true\">→</span></a></div",
+   "sourceUrl": "https://kilpisreindeer.com/",
+   "pagesRead": [
+    "https://kilpisreindeer.com/"
+   ]
+  },
+  "door-kilpisjarvi-kilpissafarit-fi": {
+   "name": "Kilpissafarit",
+   "kind": "snowmobile tour",
+   "website": "https://kilpissafarit.fi",
+   "readAt": "2026-12-04T13:02:38.206Z",
+   "engine": "fareharbor",
+   "engineName": "FareHarbor",
+   "bookUrl": "https://fareharbor.com/embeds/book/kilpissafarit/items/?ref=book%20now&flow=1676434&full-items=yes",
+   "ids": {
+    "shortname": "kilpissafarit"
+   },
+   "evidence": "-menu-item menu-item-4129 nav-item\"><a itemprop=\"url\" href=\"https://fareharbor.com/embeds/book/kilpissafarit/items/?ref=book%20now&flow=1676434&full-items=yes\" class=\"link\"><span itemprop=\"name\">Varaa nyt</span></a></l",
+   "sourceUrl": "https://www.kilpissafaris.fi/fi/",
+   "pagesRead": [
+    "https://www.kilpissafaris.fi/fi/"
+   ]
+  },
+  "door-kilpisjarvi-kilpisreindeer-com": {
+   "name": "Tornensis family",
+   "kind": "reindeer farm",
+   "website": "https://kilpisreindeer.com",
+   "readAt": "2026-12-04T13:02:38.202Z",
+   "engine": "fareharbor",
+   "engineName": "FareHarbor",
+   "bookUrl": "https://fareharbor.com/embeds/book/kilpisreindeer/items/760534/?full-items=yes&flow=1708137",
+   "ids": {
+    "shortname": "kilpisreindeer",
+    "itemIds": [
+     "760534",
+     "760540"
+    ]
+   },
+   "evidence": "</ul><a class=\"underlined-link underlined-link-light\" href=\"https://fareharbor.com/embeds/book/kilpisreindeer/items/760534/?full-items=yes&flow=1708137\">Book online now <span aria-hidden=\"true\">→</span></a></div",
+   "sourceUrl": "https://kilpisreindeer.com/",
+   "pagesRead": [
+    "https://kilpisreindeer.com/"
+   ]
+  },
+  "door-kilpisjarvi-laplandhotels-com": {
+   "name": "Lapland Hotels",
+   "kind": "snowmobile tour",
+   "website": "https://laplandhotels.com",
+   "readAt": "2026-12-04T13:02:38.207Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://laplandhotels.com",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (answer 429)."
+  },
+  "door-kilpisjarvi-osm-node-2153814445": {
+   "name": "Ravintola Kilpis",
+   "kind": "restaurant",
+   "website": "http://www.kilpishalli.fi/ravintolakilpis",
+   "readAt": "2026-12-04T13:02:38.216Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "http://www.kilpishalli.fi/ravintolakilpis",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (answer 404)."
+  },
+  "door-kilpisjarvi-destinationkilpisjarvi-com": {
+   "name": "Destination Kilpisjärvi",
+   "kind": "tour office",
+   "website": "https://destinationkilpisjarvi.com",
+   "readAt": "2026-12-04T13:02:38.217Z",
+   "engine": "johku",
+   "engineName": "Johku",
+   "bookUrl": "https://destinationkilpisjarvi.com/",
+   "ids": {
+    "shop": "https://app.johku.com"
+   },
+   "evidence": "Destination Kilpisjärvi</title><link rel=\"preconnect\" href=\"https://analytics.johku.com\"><link rel=\"preconnect\" href=\"https://cdn.johku.com\" data-h",
+   "sourceUrl": "https://destinationkilpisjarvi.com/",
+   "pagesRead": [
+    "https://destinationkilpisjarvi.com/"
+   ]
+  },
+  "door-kilpisjarvi-haltinmaa-ky-1859086-2": {
+   "name": "Haltinmaa Ky",
+   "kind": "guesthouse",
+   "website": "https://www.kilpisjarvi.com",
+   "readAt": "2026-12-04T13:02:38.218Z",
+   "engine": "johku",
+   "engineName": "Johku",
+   "bookUrl": "https://www.haltinmaa.fi/",
+   "ids": {
+    "shop": "https://app.johku.com"
+   },
+   "evidence": "joitusta Kilpisjärvellä</title><link rel=\"preconnect\" href=\"https://analytics.johku.com\"><link rel=\"preconnect\" href=\"https://cdn.johku.com\" data-h",
+   "sourceUrl": "https://www.haltinmaa.fi/",
+   "pagesRead": [
+    "https://www.haltinmaa.fi/"
+   ]
+  },
+  "door-kilpisjarvi-lapland-guiding-2953180-9": {
+   "name": "Lapland Guiding",
+   "kind": "guesthouse",
+   "website": "https://www.cahkalhotel.fi",
+   "readAt": "2026-12-04T13:02:40.443Z",
+   "engine": "tableonline",
+   "engineName": "TableOnline",
+   "bookUrl": "https://v2.tableonline.fi/instabook/bookings/ehlCtql",
+   "evidence": "-button button button--hyperion c-button--type-solid\" href=\"https://v2.tableonline.fi/instabook/bookings/ehlCtql\" target=\"_blank\"> <span>Reserve a Table</span>",
+   "sourceUrl": "https://cahkalhotel.fi/",
+   "pagesRead": [
+    "https://cahkalhotel.fi/"
+   ],
+   "also": [
+    {
+     "engine": "hotellinx",
+     "engineName": "Hotellinx",
+     "url": "https://cloud.hotellinx.com/NetReservationsCahkal",
+     "evidence": "ton--hyperion c-button--type-default\" target=\"_blank\" href=\"https://cloud.hotellinx.com/NetReservationsCahkal\"> <span>/* Book*/ </span>",
+     "sourceUrl": "https://cahkalhotel.fi/"
+    },
+    {
+     "engine": "profitroom",
+     "engineName": "Profitroom",
+     "url": "https://wis.upperbooking.com/cahkalhotel/be-panel?locale=en",
+     "evidence": "k/slick.css\"/> <script type=\"application/javascript\" src=\"https://wis.upperbooking.com/cahkalhotel/be-panel?locale=en\" async></script> <!-- <script type=\"application/javascrip",
+     "sourceUrl": "https://cahkalhotel.fi/"
+    }
+   ]
+  },
+  "door-kilpisjarvi-tundrea-com": {
+   "name": "Tundrea",
+   "kind": "sauna",
+   "website": "https://tundrea.com",
+   "readAt": "2026-12-04T13:02:38.215Z",
+   "engine": "mews",
+   "engineName": "Mews",
+   "bookUrl": "https://api.mews.com/distributor/932f37d2-9313-401e-8c2e-aa63011bd4e5",
+   "evidence": "ton\" href=\"/majoitus\">Lue lisää</a> <a class=\"button\" href=\"https://api.mews.com/distributor/932f37d2-9313-401e-8c2e-aa63011bd4e5\">Varaa</a></p> </div> </div> </section> <section class",
+   "sourceUrl": "https://tundrea.com/aktiviteetit",
+   "pagesRead": [
+    "https://tundrea.com/",
+    "https://tundrea.com/aktiviteetit"
+   ],
+   "also": [
+    {
+     "engine": "johku",
+     "engineName": "Johku",
+     "url": "https://tundrea.com/",
+     "evidence": "ogo/Tundrea_favicon.png\" type=\"image/png\" /> <script src=\"https://johku.com/widget.js\"></script> <meta name='robots' content='index, follow, m",
+     "sourceUrl": "https://tundrea.com/"
+    },
+    {
+     "engine": "checkfront",
+     "engineName": "Checkfront",
+     "url": "https://kilpissafarit.checkfront.com/reserve/",
+     "evidence": ": 'droplet' }).render(); </script><br /> <noscript><a href=\"https://kilpissafarit.checkfront.com/reserve/\" style=\"font-size: 16px\">Continue to Secure Booking System",
+     "sourceUrl": "https://tundrea.com/aktiviteetit"
+    }
+   ]
+  },
+  "door-kilpisjarvi-laplandoutdoor-com": {
+   "name": "Lapland Outdoor",
+   "kind": "ski rental",
+   "website": "https://laplandoutdoor.com",
+   "readAt": "2026-12-04T13:02:40.560Z",
+   "engine": "johku",
+   "engineName": "Johku",
+   "bookUrl": "https://laplandoutdoor.com/",
+   "ids": {
+    "shop": "https://app.johku.com",
+    "shopId": "laplandoutdoor"
+   },
+   "evidence": ", skinnailu, splitboard</title><link rel=\"preconnect\" href=\"https://analytics.johku.com\"><link rel=\"preconnect\" href=\"https://cdn.johku.com\" data-h",
+   "sourceUrl": "https://laplandoutdoor.com/",
+   "pagesRead": [
+    "https://laplandoutdoor.com/"
+   ]
+  },
+  "door-kilpisjarvi-kilpisstars-2573343-8": {
+   "name": "KilpisStars",
+   "kind": "tour office",
+   "website": "https://www.laplandhide.com",
+   "readAt": "2026-12-04T13:02:38.217Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://www.laplandhide.com/",
+   "pagesRead": [
+    "https://www.laplandhide.com/",
+    "https://www.laplandhide.com/experiences.html"
+   ],
+   "note": "No booking system seen on 2 pages read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-kilpisjarvi-haltinmaa-fi": {
+   "name": "Majatalo Haltinmaa",
+   "kind": "guesthouse",
+   "website": "https://haltinmaa.fi",
+   "readAt": "2026-12-04T13:02:40.450Z",
+   "engine": "johku",
+   "engineName": "Johku",
+   "bookUrl": "https://www.haltinmaa.fi/",
+   "ids": {
+    "shop": "https://app.johku.com"
+   },
+   "evidence": "joitusta Kilpisjärvellä</title><link rel=\"preconnect\" href=\"https://analytics.johku.com\"><link rel=\"preconnect\" href=\"https://cdn.johku.com\" data-h",
+   "sourceUrl": "https://www.haltinmaa.fi/",
+   "pagesRead": [
+    "https://www.haltinmaa.fi/"
+   ]
+  },
+  "door-kilpisjarvi-kilpistaxi-fi": {
+   "name": "Kilpis Taxi & Arctic Care Ky",
+   "kind": "taxi",
+   "website": "https://kilpistaxi.fi",
+   "readAt": "2026-12-04T13:02:41.581Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://www.kilpistaxi.fi/",
+   "pagesRead": [
+    "https://www.kilpistaxi.fi/"
+   ],
+   "note": "No booking system seen on 1 page read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-kilpisjarvi-arcticaurora-fi": {
+   "name": "Arctic Aurora Productions",
+   "kind": "northern lights tour",
+   "website": "https://arcticaurora.fi",
+   "readAt": "2026-12-04T13:02:38.203Z",
+   "engine": "form",
+   "engineName": "enquiry form",
+   "bookUrl": "https://arcticaurora.fi/yhteystiedot/",
+   "evidence": "class=\"wrap split\"><div><p class=\"eyebrow\">Tarjouspyyntö</p><form id=\"quote-form\" class=\"form\" data-to=\"info@arcticaurora.fi\" data-subject=\"Tarjouspyyntö\" data-sending=\"Lähetetään…\" data-lang=\"fi\" action=\"/lomake.php\" method=\"post\"> <input type=\"hidden\" name=\"lang\" value=\"fi\"> <div class=\"hp",
+   "sourceUrl": "https://arcticaurora.fi/yhteystiedot/",
+   "pagesRead": [
+    "https://arcticaurora.fi/",
+    "https://arcticaurora.fi/varausehdot/",
+    "https://arcticaurora.fi/hinnasto/",
+    "https://arcticaurora.fi/yhteystiedot/"
+   ],
+   "note": "No booking system seen on 4 pages read. The site has a form to fill in."
+  },
+  "door-kilpisjarvi-restaurant-rakka-2109345-3": {
+   "name": "Restaurant Rakka",
+   "kind": "guesthouse",
+   "website": "https://www.santashotels.fi",
+   "readAt": "2026-12-04T13:02:40.492Z",
+   "engine": "form",
+   "engineName": "enquiry form",
+   "bookUrl": "https://bookings.santashotels.fi/fi/search-rates",
+   "evidence": "<div class=\"widget-form\"> <form id=\"search-component\" search-component action=\"https://bookings.santashotels.fi/fi/rates-room1\" target=\"_top\" class=\"d-lg-block\" name=\"booking-widget-banner\"> <div class=\"bw\" v-cloak> <d",
+   "sourceUrl": "https://bookings.santashotels.fi/fi/search-rates",
+   "pagesRead": [
+    "https://santashotels.fi/",
+    "https://bookings.santashotels.fi/fi/giftvouchers?_gl=1*9gqpva*_gcl_au*MTAwMTU1MDIyLjE3NzU1NDMyMzQ",
+    "https://santashotels.fi/hotelli/aurora-luosto/",
+    "https://bookings.santashotels.fi/fi/search-rates",
+    "https://santashotels.fi/yhteystiedot/"
+   ],
+   "note": "No booking system seen on 5 pages read. The site has a form to fill in."
+  },
+  "door-kilpisjarvi-graylingland-com": {
+   "name": "Aki Huhtanen",
+   "kind": "tour office",
+   "website": "https://graylingland.com",
+   "readAt": "2026-12-04T13:02:38.216Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:aki@graylingland.com",
+   "evidence": "entures? Feel free to get in touch! </p> <p>Email: <a href=\"mailto:aki@graylingland.com\" target=\"_blank\">aki@graylingland.com</a> </p> <p><a href=\"",
+   "sourceUrl": "https://www.graylingland.com/contact-us",
+   "pagesRead": [
+    "https://www.graylingland.com/",
+    "https://www.graylingland.com/winter",
+    "https://www.graylingland.com/contact-us",
+    "https://www.graylingland.com/ota-yhteytta--contact-us"
+   ],
+   "note": "No booking system seen on 4 pages read. The site gives an email address."
+  },
+  "door-kilpisjarvi-enontekiolapland-com": {
+   "name": "Enontekiö Lapland",
+   "kind": "reindeer farm",
+   "website": "https://enontekiolapland.com",
+   "readAt": "2026-12-04T13:02:38.169Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:matkailu.info@enontekio.fi",
+   "evidence": "<li class=\"elementor-icon-list-item\"> <a href=\"mailto:matkailu.info@enontekio.fi\"> <span class=\"elementor-icon-list-text\">matkai",
+   "sourceUrl": "https://enontekiolapland.com/",
+   "pagesRead": [
+    "https://enontekiolapland.com/",
+    "https://enontekiolapland.com/nae-koe/luontokohteet/",
+    "https://enontekiolapland.com/nae-koe/aktiviteetit/",
+    "https://enontekiolapland.com/matkailupalvelut/majoitus/"
+   ],
+   "note": "No booking system seen on 4 pages read. The site gives an email address."
+  },
+  "door-kilpisjarvi-arcticlandadventure-com": {
+   "name": "Arctic Land Adventure",
+   "kind": "sauna",
+   "website": "https://arcticlandadventure.com",
+   "readAt": "2026-12-04T13:02:38.212Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:info@arcticlandadventure.com",
+   "evidence": "> 99490 Kilpisjärvi<br /> +358 400 454 516</h4><h4><a href=\"mailto:info@arcticlandadventure.com\">info@arcticlandadventure.com</a></h4><h4>Arctic Land Adven",
+   "sourceUrl": "https://arcticlandadventure.com/yhteystiedot/",
+   "pagesRead": [
+    "https://arcticlandadventure.com/",
+    "https://arcticlandadventure.com/varaus-ja-peruutusehdot/",
+    "https://arcticlandadventure.com/majoitus-kilpisjarvi/mokit/",
+    "https://arcticlandadventure.com/yhteystiedot/"
+   ],
+   "note": "No booking system seen on 4 pages read. The site gives an email address."
+  },
+  "door-kilpisjarvi-saivaaramokit-fi": {
+   "name": "Saivaara Mökit Kilpisjärvi",
+   "kind": "snowmobile tour",
+   "website": "https://saivaaramokit.fi",
+   "readAt": "2026-12-04T13:02:38.208Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://www.saivaaramokit.fi/en/",
+   "pagesRead": [
+    "https://www.saivaaramokit.fi/en/",
+    "https://www.saivaaramokit.fi/en/prices/",
+    "https://www.saivaaramokit.fi/en/services/",
+    "https://www.saivaaramokit.fi/en/contact/"
+   ],
+   "note": "No booking system seen on 4 pages read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-kilpisjarvi-kilpisjarvicamping-com": {
+   "name": "Kilpisjärven Retkeilykeskus",
+   "kind": "sauna",
+   "website": "https://kilpisjarvicamping.com",
+   "readAt": "2026-12-04T13:02:38.214Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:info@kilpisjarvicamping.com",
+   "evidence": "umn text-sm pt-3 pb-2\"> <a class=\"text-white py-2\" href=\"mailto:info@kilpisjarvicamping.com\">info@kilpisjarvicamping.com</a> <a class=\"text-white py",
+   "sourceUrl": "https://www.kilpisjarvicamping.com/",
+   "pagesRead": [
+    "https://www.kilpisjarvicamping.com/",
+    "https://www.kilpisjarvicamping.com/attractions/malla-strict-nature-reserve.html",
+    "https://www.kilpisjarvicamping.com/about-us/kilpisjarvi-shop.html",
+    "https://www.kilpisjarvicamping.com/accommodation/rooms.html",
+    "https://www.kilpisjarvicamping.com/accommodation/cabins.html"
+   ],
+   "note": "No booking system seen on 5 pages read. The site gives an email address."
+  },
+  "door-kilpisjarvi-kilpisjarvenretkeilykeskus-fi": {
+   "name": "Kilpisjärven Retkeilykeskus",
+   "kind": "ski rental",
+   "website": "https://kilpisjarvenretkeilykeskus.fi",
+   "readAt": "2026-12-04T13:02:40.533Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:info@kilpisjarvenretkeilykeskus.fi",
+   "evidence": "umn text-sm pt-3 pb-2\"> <a class=\"text-white py-2\" href=\"mailto:info@kilpisjarvenretkeilykeskus.fi \">info@kilpisjarvenretkeilykeskus.fi </a> <a class=\"text",
+   "sourceUrl": "https://www.kilpisjarvenretkeilykeskus.fi/",
+   "pagesRead": [
+    "https://www.kilpisjarvenretkeilykeskus.fi/",
+    "https://www.kilpisjarvenretkeilykeskus.fi/tietoa-meista/kilpisjarvi-shop.html",
+    "https://www.kilpisjarvenretkeilykeskus.fi/majoitus/huoneet.html",
+    "https://www.kilpisjarvenretkeilykeskus.fi/majoitus/leirintaalue.html",
+    "https://www.kilpisjarvenretkeilykeskus.fi/tietoa-meista/yhteystiedot-ja-saapuminen.html"
+   ],
+   "note": "No booking system seen on 5 pages read. The site gives an email address."
+  },
+  "door-kilpisjarvi-osm-way-392357481": {
+   "name": "Arctic Mutteri",
+   "kind": "cafe",
+   "website": "https://arcticpolar.net/kahvila.htm",
+   "readAt": "2026-12-04T13:02:40.855Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:myynti@arcticpolar.net",
+   "evidence": "ata-widget_type=\"text-editor.default\"> <p><a href=\"mailto:myynti@arcticpolar.net\">myynti@arcticpolar.net</a></p><p><a href=\"tel:+35840023221",
+   "sourceUrl": "https://arcticpolar.net/palvelumme/",
+   "pagesRead": [
+    "https://arcticpolar.net/palvelumme/",
+    "https://arcticpolar.net/huoneisto-kahdelle-henkilolle/",
+    "https://arcticpolar.net/yhteystiedot/"
+   ],
+   "note": "No booking system seen on 3 pages read. The site gives an email address."
+  }
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "town": "kilpisjarvi",
+ "businesses": 30,
+ "byKind": {
+  "guesthouse": 4,
+  "snowmobile tour": 4,
+  "tour office": 3,
+  "sauna": 3,
+  "reindeer farm": 3,
+  "ski rental": 2,
+  "restaurant": 2,
+  "northern lights tour": 1,
+  "cafe": 1,
+  "hotel": 1,
+  "taxi": 1,
+  "ferry terminal": 1,
+  "tyres shop": 1,
+  "internet access": 1,
+  "government": 1,
+  "sports shop": 1
+ },
+ "website": 24,
+ "phone": 14,
+ "email": 17,
+ "bookingMethodKnown": 20,
+ "sourcedFact": 30,
+ "dropped": {
+  "OpenStreetMap place is not a traveller business (recycling)": 1,
+  "OpenStreetMap place is not a traveller business (fire station)": 1,
+  "OpenStreetMap place is not a traveller business (nature reserve)": 1,
+  "OpenStreetMap place is not a traveller business (parking)": 1,
+  "register company with no website, phone or email we can source": 8
+ },
+ "joined": {
+  "osmToSite": 5,
+  "registerToDoor": 4,
+  "registerOnly": 4
+ }
+}

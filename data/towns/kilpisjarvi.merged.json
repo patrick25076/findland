@@ -1,0 +1,3400 @@
+{
+ "town": "Kilpisjärvi",
+ "centre": {
+  "lat": 69.0467,
+  "lng": 20.7922
+ },
+ "builtAt": "2026-12-04T13:03:07.938Z",
+ "doors": [
+  {
+   "id": "door-kilpisjarvi-graylingland-com",
+   "name": "Aki Huhtanen",
+   "town": "Kilpisjärvi",
+   "website": "https://graylingland.com",
+   "offers": [
+    {
+     "name": "opastetut perho- ja viehekalastusretket"
+    },
+    {
+     "name": "kalastusseikkailut kumiveneellä"
+    },
+    {
+     "name": "huikeat pilkkikalastusretket"
+    },
+    {
+     "name": "elämykselliset ohjelmapalvelut"
+    },
+    {
+     "name": "Äkkilähdöt rautupilkille!",
+     "price": "200 € / henkilö"
+    },
+    {
+     "name": "guided fly fishing",
+     "price": "700€/day/1 person"
+    },
+    {
+     "name": "guided heli-fishing",
+     "price": "From 2400€"
+    },
+    {
+     "name": "Rate 4 persons",
+     "price": "650€ / person"
+    },
+    {
+     "name": "Rate 2 persons",
+     "price": "1300€ / person"
+    }
+   ],
+   "hours": "Talven 2026-2027 yleiset lähdöt",
+   "phone": "045 2665222",
+   "email": "aki@graylingland.com",
+   "bookingMethod": "email",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Aki Huhtanen",
+     "sourceUrl": "https://www.graylingland.com/",
+     "readAt": "2026-12-04T13:01:27.226Z"
+    },
+    {
+     "about": "town",
+     "value": "Kilpisjärvi",
+     "sourceUrl": "https://www.graylingland.com/",
+     "readAt": "2026-12-04T13:01:27.226Z"
+    },
+    {
+     "about": "hours",
+     "value": "Talven 2026-2027 yleiset lähdöt",
+     "sourceUrl": "https://www.graylingland.com/akkilahdot-rautupilkille",
+     "readAt": "2026-12-04T13:01:27.226Z"
+    },
+    {
+     "about": "area",
+     "value": "Käsivarren Lapissa sekä Norjan ja Ruotsin upeilla kalavesillä",
+     "sourceUrl": "https://www.graylingland.com/",
+     "readAt": "2026-12-04T13:01:27.226Z"
+    },
+    {
+     "about": "phone",
+     "value": "045 2665222",
+     "sourceUrl": "https://www.graylingland.com/akkilahdot-rautupilkille",
+     "readAt": "2026-12-04T13:01:27.226Z"
+    },
+    {
+     "about": "email",
+     "value": "aki@graylingland.com",
+     "sourceUrl": "https://www.graylingland.com/akkilahdot-rautupilkille",
+     "readAt": "2026-12-04T13:01:27.226Z"
+    },
+    {
+     "about": "offer",
+     "value": "opastetut perho- ja viehekalastusretket",
+     "sourceUrl": "https://www.graylingland.com/",
+     "readAt": "2026-12-04T13:01:27.226Z"
+    },
+    {
+     "about": "offer",
+     "value": "kalastusseikkailut kumiveneellä",
+     "sourceUrl": "https://www.graylingland.com/",
+     "readAt": "2026-12-04T13:01:27.226Z"
+    },
+    {
+     "about": "offer",
+     "value": "huikeat pilkkikalastusretket",
+     "sourceUrl": "https://www.graylingland.com/",
+     "readAt": "2026-12-04T13:01:27.226Z"
+    },
+    {
+     "about": "offer",
+     "value": "elämykselliset ohjelmapalvelut",
+     "sourceUrl": "https://www.graylingland.com/",
+     "readAt": "2026-12-04T13:01:27.226Z"
+    },
+    {
+     "about": "offer",
+     "value": "Äkkilähdöt rautupilkille!, 200 € / henkilö",
+     "sourceUrl": "https://www.graylingland.com/akkilahdot-rautupilkille",
+     "readAt": "2026-12-04T13:01:27.226Z"
+    },
+    {
+     "about": "offer",
+     "value": "guided fly fishing, 700€/day/1 person",
+     "sourceUrl": "https://www.graylingland.com/personal-flyfishing-guide",
+     "readAt": "2026-12-04T13:01:27.226Z"
+    },
+    {
+     "about": "offer",
+     "value": "guided heli-fishing, From 2400€",
+     "sourceUrl": "https://www.graylingland.com/personal-flyfishing-guide",
+     "readAt": "2026-12-04T13:01:27.226Z"
+    },
+    {
+     "about": "offer",
+     "value": "Rate 4 persons, 650€ / person",
+     "sourceUrl": "https://graylingland.com/vip-ice-fishing-tour",
+     "readAt": "2026-12-04T13:01:27.226Z"
+    },
+    {
+     "about": "offer",
+     "value": "Rate 2 persons, 1300€ / person",
+     "sourceUrl": "https://graylingland.com/vip-ice-fishing-tour",
+     "readAt": "2026-12-04T13:01:27.226Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "email: Ilmoittautumiset ja lisätiedot:\n\naki@graylingland.com tai 045 2665222 (myös WhatsApp)",
+     "sourceUrl": "https://www.graylingland.com/akkilahdot-rautupilkille",
+     "readAt": "2026-12-04T13:01:27.226Z"
+    },
+    {
+     "about": "payment",
+     "value": "Mikäli järjestäjä peruuttaa retken, asiakkaalta ei peritä maksua.",
+     "sourceUrl": "https://www.graylingland.com/akkilahdot-rautupilkille",
+     "readAt": "2026-12-04T13:01:27.226Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "Ilmainen peruutus vähintään 15 vrk ennen retkeä.",
+     "sourceUrl": "https://www.graylingland.com/akkilahdot-rautupilkille",
+     "readAt": "2026-12-04T13:01:27.226Z"
+    }
+   ],
+   "kind": "tour office",
+   "lat": 69.0488616523599,
+   "lng": 20.79304953737861,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-kilpisjarvi-arcticaurora-fi",
+   "name": "Arctic Aurora Productions",
+   "town": "Kilpisjärvi",
+   "website": "https://arcticaurora.fi",
+   "offers": [
+    {
+     "name": "1 person",
+     "price": "650€"
+    },
+    {
+     "name": "2 people",
+     "price": "850€"
+    },
+    {
+     "name": "3 people",
+     "price": "1 050€"
+    },
+    {
+     "name": "1 henkilö",
+     "price": "650€"
+    },
+    {
+     "name": "2 henkilöä",
+     "price": "850€"
+    },
+    {
+     "name": "3 henkilöä",
+     "price": "1 050€"
+    },
+    {
+     "name": "Halti or Lake Surnujärvi",
+     "price": "from 750 € / 2 people"
+    },
+    {
+     "name": "Sled trip to Halti and back",
+     "price": "from 750 € / 2 people"
+    }
+   ],
+   "hours": "December to May",
+   "email": "info@arcticaurora.fi",
+   "bookingMethod": "form",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Arctic Aurora Productions",
+     "sourceUrl": "https://arcticaurora.fi/",
+     "readAt": "2026-12-04T13:01:24.636Z"
+    },
+    {
+     "about": "town",
+     "value": "Kilpisjärvi",
+     "sourceUrl": "https://arcticaurora.fi/",
+     "readAt": "2026-12-04T13:01:24.636Z"
+    },
+    {
+     "about": "hours",
+     "value": "December to May",
+     "sourceUrl": "https://arcticaurora.fi/en/pricing/",
+     "readAt": "2026-12-04T13:01:24.636Z"
+    },
+    {
+     "about": "area",
+     "value": "Käsivarressa Kilpisjärven tuntumassa ja Sevettijärvi–Näätämössä Pohjois-Inarissa",
+     "sourceUrl": "https://arcticaurora.fi/",
+     "readAt": "2026-12-04T13:01:24.636Z"
+    },
+    {
+     "about": "email",
+     "value": "info@arcticaurora.fi",
+     "sourceUrl": "https://arcticaurora.fi/en/terms/",
+     "readAt": "2026-12-04T13:01:24.636Z"
+    },
+    {
+     "about": "offer",
+     "value": "1 person, 650€",
+     "sourceUrl": "https://arcticaurora.fi/en/pricing/",
+     "readAt": "2026-12-04T13:01:24.636Z"
+    },
+    {
+     "about": "offer",
+     "value": "2 people, 850€",
+     "sourceUrl": "https://arcticaurora.fi/en/pricing/",
+     "readAt": "2026-12-04T13:01:24.636Z"
+    },
+    {
+     "about": "offer",
+     "value": "3 people, 1 050€",
+     "sourceUrl": "https://arcticaurora.fi/en/pricing/",
+     "readAt": "2026-12-04T13:01:24.636Z"
+    },
+    {
+     "about": "offer",
+     "value": "1 henkilö, 650€",
+     "sourceUrl": "https://arcticaurora.fi/hinnasto/",
+     "readAt": "2026-12-04T13:01:24.636Z"
+    },
+    {
+     "about": "offer",
+     "value": "2 henkilöä, 850€",
+     "sourceUrl": "https://arcticaurora.fi/hinnasto/",
+     "readAt": "2026-12-04T13:01:24.636Z"
+    },
+    {
+     "about": "offer",
+     "value": "3 henkilöä, 1 050€",
+     "sourceUrl": "https://arcticaurora.fi/hinnasto/",
+     "readAt": "2026-12-04T13:01:24.636Z"
+    },
+    {
+     "about": "offer",
+     "value": "Halti or Lake Surnujärvi, from 750 € / 2 people",
+     "sourceUrl": "https://arcticaurora.fi/en/tours/snowmobile-tours/",
+     "readAt": "2026-12-04T13:01:24.636Z"
+    },
+    {
+     "about": "offer",
+     "value": "Sled trip to Halti and back, from 750 € / 2 people",
+     "sourceUrl": "https://arcticaurora.fi/en/tours/snowmobile-tours/",
+     "readAt": "2026-12-04T13:01:24.636Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "form: Kerro, mitä haluaisit kokea, milloin ja kuinka monta teitä on.",
+     "sourceUrl": "https://arcticaurora.fi/",
+     "readAt": "2026-12-04T13:01:24.636Z"
+    },
+    {
+     "about": "payment",
+     "value": "Finnish residents can also pay with ePassi or Edenred sports and culture benefits.",
+     "sourceUrl": "https://arcticaurora.fi/en/pricing/",
+     "readAt": "2026-12-04T13:01:24.636Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "If the customer cancels the booking more than 60 days before the start of the booking, all payments are refunded except for a handling fee of 100 €.",
+     "sourceUrl": "https://arcticaurora.fi/en/terms/",
+     "readAt": "2026-12-04T13:01:24.636Z"
+    }
+   ],
+   "kind": "northern lights tour",
+   "lat": 69.04764343883264,
+   "lng": 20.789652319027958,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-kilpisjarvi-arcticlandadventure-com",
+   "name": "Arctic Land Adventure",
+   "town": "Kilpisjärvi",
+   "website": "https://arcticlandadventure.com",
+   "offers": [
+    {
+     "name": "Helicopter flights in Lapland – explore the wilderness from the air",
+     "price": "400€"
+    },
+    {
+     "name": "Lasi-iglut, Villa Vasara"
+    },
+    {
+     "name": "Aamiainen ja illallinen"
+    },
+    {
+     "name": "Saunan ja paljun käyttö"
+    },
+    {
+     "name": "Talviurheiluvälineiden (pilkkivälineet, potkukelkat, pulkat, lumikengät ja liukulumikengät) sekä talvivarusteet (haalarit, talvikengät, hanskat ja hatut) käyttö koko vierailunne ajan"
+    },
+    {
+     "name": "Porot pihapiirissä ilahduttamassa teitä oleskelunne aikana"
+    },
+    {
+     "name": "Yksi kelkkasafari oleskelunne aikana"
+    },
+    {
+     "name": "Yksi ’Päivä poromiehenä’ elämys oleskelunne aikana"
+    }
+   ],
+   "phone": "+358 (0) 50 537 5295",
+   "email": "info@arcticlandadventure.com",
+   "bookingMethod": "email",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Arctic Land Adventure",
+     "sourceUrl": "https://arcticlandadventure.com/",
+     "readAt": "2026-12-04T13:01:30.844Z"
+    },
+    {
+     "about": "town",
+     "value": "Kilpisjärvi",
+     "sourceUrl": "https://arcticlandadventure.com/",
+     "readAt": "2026-12-04T13:01:30.844Z"
+    },
+    {
+     "about": "area",
+     "value": "Lapland",
+     "sourceUrl": "https://arcticlandadventure.com/en/helikopterilennot",
+     "readAt": "2026-12-04T13:01:30.844Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 (0) 50 537 5295",
+     "sourceUrl": "https://arcticlandadventure.com/en/helikopterilennot",
+     "readAt": "2026-12-04T13:01:30.844Z"
+    },
+    {
+     "about": "email",
+     "value": "info@arcticlandadventure.com",
+     "sourceUrl": "https://arcticlandadventure.com/en/helikopterilennot",
+     "readAt": "2026-12-04T13:01:30.844Z"
+    },
+    {
+     "about": "offer",
+     "value": "Helicopter flights in Lapland – explore the wilderness from the air, 400€",
+     "sourceUrl": "https://arcticlandadventure.com/en/helikopterilennot",
+     "readAt": "2026-12-04T13:01:30.844Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lasi-iglut, Villa Vasara",
+     "sourceUrl": "https://arcticlandadventure.com/porotila-yksityiskayttoon/",
+     "readAt": "2026-12-04T13:01:30.844Z"
+    },
+    {
+     "about": "offer",
+     "value": "Aamiainen ja illallinen",
+     "sourceUrl": "https://arcticlandadventure.com/porotila-yksityiskayttoon/",
+     "readAt": "2026-12-04T13:01:30.844Z"
+    },
+    {
+     "about": "offer",
+     "value": "Saunan ja paljun käyttö",
+     "sourceUrl": "https://arcticlandadventure.com/porotila-yksityiskayttoon/",
+     "readAt": "2026-12-04T13:01:30.844Z"
+    },
+    {
+     "about": "offer",
+     "value": "Talviurheiluvälineiden (pilkkivälineet, potkukelkat, pulkat, lumikengät ja liukulumikengät) sekä talvivarusteet (haalarit, talvikengät, hanskat ja hatut) käyttö koko vierailunne ajan",
+     "sourceUrl": "https://arcticlandadventure.com/porotila-yksityiskayttoon/",
+     "readAt": "2026-12-04T13:01:30.844Z"
+    },
+    {
+     "about": "offer",
+     "value": "Porot pihapiirissä ilahduttamassa teitä oleskelunne aikana",
+     "sourceUrl": "https://arcticlandadventure.com/porotila-yksityiskayttoon/",
+     "readAt": "2026-12-04T13:01:30.844Z"
+    },
+    {
+     "about": "offer",
+     "value": "Yksi kelkkasafari oleskelunne aikana",
+     "sourceUrl": "https://arcticlandadventure.com/porotila-yksityiskayttoon/",
+     "readAt": "2026-12-04T13:01:30.844Z"
+    },
+    {
+     "about": "offer",
+     "value": "Yksi ’Päivä poromiehenä’ elämys oleskelunne aikana",
+     "sourceUrl": "https://arcticlandadventure.com/porotila-yksityiskayttoon/",
+     "readAt": "2026-12-04T13:01:30.844Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "phone: Mia Vasara: +358 (0) 50 537 5295 or info@arcticlandadventure.com",
+     "sourceUrl": "https://arcticlandadventure.com/en/helikopterilennot",
+     "readAt": "2026-12-04T13:01:30.844Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2017, status active. Business ID 2824555-2",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2824555-2",
+     "readAt": "2026-12-04T13:01:30.942Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2017, status active. Business ID 2824555-2",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2824555-2",
+     "readAt": "2026-12-04T12:59:48.763Z"
+    },
+    {
+     "about": "address",
+     "value": "Käsivarrentie 12411, 99490 KILPISJÄRVI",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2824555-2",
+     "readAt": "2026-12-04T12:59:48.763Z"
+    }
+   ],
+   "kind": "sauna",
+   "lat": 69.04454422599693,
+   "lng": 20.803075403324325,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-kilpisjarvi-osm-way-392357481",
+   "name": "Arctic Mutteri",
+   "town": "Kilpisjärvi",
+   "website": "https://arcticpolar.net/kahvila.htm",
+   "offers": [],
+   "bookingMethod": "email",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Arctic Mutteri",
+     "sourceUrl": "https://www.openstreetmap.org/way/392357481",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "cafe",
+     "sourceUrl": "https://www.openstreetmap.org/way/392357481",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.0187255",
+     "sourceUrl": "https://www.openstreetmap.org/way/392357481",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "20.8737417",
+     "sourceUrl": "https://www.openstreetmap.org/way/392357481",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://arcticpolar.net/kahvila.htm",
+     "sourceUrl": "https://www.openstreetmap.org/way/392357481",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.0186963",
+     "sourceUrl": "https://www.openstreetmap.org/node/12536265201",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "20.8738607",
+     "sourceUrl": "https://www.openstreetmap.org/node/12536265201",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "cafe",
+   "lat": 69.0186963,
+   "lng": 20.8738607,
+   "placed": "osm",
+   "source": "keenable+osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-kilpisjarvi-destinationkilpisjarvi-com",
+   "name": "Destination Kilpisjärvi",
+   "town": "Kilpisjärvi",
+   "website": "https://destinationkilpisjarvi.com",
+   "offers": [
+    {
+     "name": "yksityisesti opastettuja luontoretkiä"
+    },
+    {
+     "name": "pienryhmäretkiä Kilpisjärven alueella"
+    },
+    {
+     "name": "Käsivarren erämaassa"
+    },
+    {
+     "name": "bussiopastuksia Norjan Skibotniin"
+    },
+    {
+     "name": "Summer Season",
+     "price": "€110 / night"
+    },
+    {
+     "name": "Autumn Foliage Season",
+     "price": "€120 / night"
+    },
+    {
+     "name": "Bed linen & towels",
+     "price": "€20 / person"
+    },
+    {
+     "name": "Final cleaning",
+     "price": "€60"
+    },
+    {
+     "name": "Pet fee",
+     "price": "€40 per stay"
+    }
+   ],
+   "hours": "Toimimme loppukesällä ja ruska-aikaan sekä koko pitkän lumipeitteisen kauden marraskuusta toukokuuhun.",
+   "phone": "+358 40 142 6061",
+   "email": "sinikka@thelaplandconnection.com",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Destination Kilpisjärvi",
+     "sourceUrl": "https://destinationkilpisjarvi.com/",
+     "readAt": "2026-12-04T13:01:18.090Z"
+    },
+    {
+     "about": "town",
+     "value": "Kilpisjärvi",
+     "sourceUrl": "https://destinationkilpisjarvi.com/",
+     "readAt": "2026-12-04T13:01:18.090Z"
+    },
+    {
+     "about": "hours",
+     "value": "Toimimme loppukesällä ja ruska-aikaan sekä koko pitkän lumipeitteisen kauden marraskuusta toukokuuhun.",
+     "sourceUrl": "https://destinationkilpisjarvi.com/",
+     "readAt": "2026-12-04T13:01:18.090Z"
+    },
+    {
+     "about": "area",
+     "value": "Kilpisjärven alueella, Käsivarren erämaassa ja Norjan Skibotniin",
+     "sourceUrl": "https://destinationkilpisjarvi.com/",
+     "readAt": "2026-12-04T13:01:18.090Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 142 6061",
+     "sourceUrl": "https://destinationkilpisjarvi.com/en_US/info/deliveryTerms",
+     "readAt": "2026-12-04T13:01:18.090Z"
+    },
+    {
+     "about": "email",
+     "value": "sinikka@thelaplandconnection.com",
+     "sourceUrl": "https://destinationkilpisjarvi.com/en_US/info/deliveryTerms",
+     "readAt": "2026-12-04T13:01:18.090Z"
+    },
+    {
+     "about": "offer",
+     "value": "yksityisesti opastettuja luontoretkiä",
+     "sourceUrl": "https://destinationkilpisjarvi.com/",
+     "readAt": "2026-12-04T13:01:18.090Z"
+    },
+    {
+     "about": "offer",
+     "value": "pienryhmäretkiä Kilpisjärven alueella",
+     "sourceUrl": "https://destinationkilpisjarvi.com/",
+     "readAt": "2026-12-04T13:01:18.090Z"
+    },
+    {
+     "about": "offer",
+     "value": "Käsivarren erämaassa",
+     "sourceUrl": "https://destinationkilpisjarvi.com/",
+     "readAt": "2026-12-04T13:01:18.090Z"
+    },
+    {
+     "about": "offer",
+     "value": "bussiopastuksia Norjan Skibotniin",
+     "sourceUrl": "https://destinationkilpisjarvi.com/",
+     "readAt": "2026-12-04T13:01:18.090Z"
+    },
+    {
+     "about": "offer",
+     "value": "Summer Season, €110 / night",
+     "sourceUrl": "https://destinationkilpisjarvi.com/en_US/vacation-rental-with-private-sauna",
+     "readAt": "2026-12-04T13:01:18.090Z"
+    },
+    {
+     "about": "offer",
+     "value": "Autumn Foliage Season, €120 / night",
+     "sourceUrl": "https://destinationkilpisjarvi.com/en_US/vacation-rental-with-private-sauna",
+     "readAt": "2026-12-04T13:01:18.090Z"
+    },
+    {
+     "about": "offer",
+     "value": "Bed linen & towels, €20 / person",
+     "sourceUrl": "https://destinationkilpisjarvi.com/en_US/vacation-rental-with-private-sauna",
+     "readAt": "2026-12-04T13:01:18.090Z"
+    },
+    {
+     "about": "offer",
+     "value": "Final cleaning, €60",
+     "sourceUrl": "https://destinationkilpisjarvi.com/en_US/vacation-rental-with-private-sauna",
+     "readAt": "2026-12-04T13:01:18.090Z"
+    },
+    {
+     "about": "offer",
+     "value": "Pet fee, €40 per stay",
+     "sourceUrl": "https://destinationkilpisjarvi.com/en_US/vacation-rental-with-private-sauna",
+     "readAt": "2026-12-04T13:01:18.090Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: These terms apply to all bookings, whether made online, by phone, by email, or in person.",
+     "sourceUrl": "https://destinationkilpisjarvi.com/en_US/info/deliveryTerms",
+     "readAt": "2026-12-04T13:01:18.090Z"
+    },
+    {
+     "about": "payment",
+     "value": "For bookings made more than 15 days before the first service, a booking is confirmed when the Merchant has received an advance payment of 30% of the total booking price.",
+     "sourceUrl": "https://destinationkilpisjarvi.com/en_US/info/deliveryTerms",
+     "readAt": "2026-12-04T13:01:18.090Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "A cancellation takes effect on the date the Merchant receives written notice from the Customer.",
+     "sourceUrl": "https://destinationkilpisjarvi.com/en_US/info/deliveryTerms",
+     "readAt": "2026-12-04T13:01:18.090Z"
+    }
+   ],
+   "kind": "tour office",
+   "lat": 69.04731773665578,
+   "lng": 20.793455042767928,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-kilpisjarvi-enontekiolapland-com",
+   "name": "Enontekiö Lapland",
+   "town": "Kilpisjärvi",
+   "website": "https://enontekiolapland.com",
+   "offers": [
+    {
+     "name": "Guided Tours"
+    },
+    {
+     "name": "Käsivarren Kalan Lomamökit"
+    },
+    {
+     "name": "Grayling Guide"
+    },
+    {
+     "name": "Johka Arctic Experience and Villas"
+    },
+    {
+     "name": "Destination Kilpisjärvi"
+    },
+    {
+     "name": "Kilpissafarit"
+    },
+    {
+     "name": "Cahkal Hotel"
+    },
+    {
+     "name": "Käsivarren Erä ja Mökki"
+    },
+    {
+     "name": "Wild Trail Waters"
+    },
+    {
+     "name": "Saivaara-mökit"
+    },
+    {
+     "name": "Arctic Land Adventure"
+    },
+    {
+     "name": "Kilpisjärvi Reindeer"
+    }
+   ],
+   "phone": "+358 50 348 6078",
+   "email": "teemu@graylingguide.com",
+   "bookingMethod": "email",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Enontekiö Lapland",
+     "sourceUrl": "https://enontekiolapland.com/",
+     "readAt": "2026-12-04T13:02:31.637Z"
+    },
+    {
+     "about": "town",
+     "value": "Enontekiö",
+     "sourceUrl": "https://enontekiolapland.com/",
+     "readAt": "2026-12-04T13:02:31.637Z"
+    },
+    {
+     "about": "area",
+     "value": "Kilpisjärvi, Hetta",
+     "sourceUrl": "https://enontekiolapland.com/",
+     "readAt": "2026-12-04T13:02:31.637Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 50 348 6078",
+     "sourceUrl": "https://enontekiolapland.com/en/tourismservices/guided-tours/",
+     "readAt": "2026-12-04T13:02:31.637Z"
+    },
+    {
+     "about": "email",
+     "value": "teemu@graylingguide.com",
+     "sourceUrl": "https://enontekiolapland.com/en/tourismservices/guided-tours/",
+     "readAt": "2026-12-04T13:02:31.637Z"
+    },
+    {
+     "about": "offer",
+     "value": "Guided Tours",
+     "sourceUrl": "https://enontekiolapland.com/en/tourismservices/guided-tours/",
+     "readAt": "2026-12-04T13:02:31.637Z"
+    },
+    {
+     "about": "offer",
+     "value": "Käsivarren Kalan Lomamökit",
+     "sourceUrl": "https://enontekiolapland.com/en/tourismservices/guided-tours/",
+     "readAt": "2026-12-04T13:02:31.637Z"
+    },
+    {
+     "about": "offer",
+     "value": "Grayling Guide",
+     "sourceUrl": "https://enontekiolapland.com/en/tourismservices/guided-tours/",
+     "readAt": "2026-12-04T13:02:31.637Z"
+    },
+    {
+     "about": "offer",
+     "value": "Johka Arctic Experience and Villas",
+     "sourceUrl": "https://enontekiolapland.com/en/tourismservices/guided-tours/",
+     "readAt": "2026-12-04T13:02:31.637Z"
+    },
+    {
+     "about": "offer",
+     "value": "Destination Kilpisjärvi",
+     "sourceUrl": "https://enontekiolapland.com/en/tourismservices/guided-tours/",
+     "readAt": "2026-12-04T13:02:31.637Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kilpissafarit",
+     "sourceUrl": "https://enontekiolapland.com/en/tourismservices/guided-tours/",
+     "readAt": "2026-12-04T13:02:31.637Z"
+    },
+    {
+     "about": "offer",
+     "value": "Cahkal Hotel",
+     "sourceUrl": "https://enontekiolapland.com/en/tourismservices/guided-tours/",
+     "readAt": "2026-12-04T13:02:31.637Z"
+    },
+    {
+     "about": "offer",
+     "value": "Käsivarren Erä ja Mökki",
+     "sourceUrl": "https://enontekiolapland.com/en/tourismservices/guided-tours/",
+     "readAt": "2026-12-04T13:02:31.637Z"
+    },
+    {
+     "about": "offer",
+     "value": "Wild Trail Waters",
+     "sourceUrl": "https://enontekiolapland.com/en/tourismservices/guided-tours/",
+     "readAt": "2026-12-04T13:02:31.637Z"
+    },
+    {
+     "about": "offer",
+     "value": "Saivaara-mökit",
+     "sourceUrl": "https://enontekiolapland.com/en/tourismservices/guided-tours/",
+     "readAt": "2026-12-04T13:02:31.637Z"
+    },
+    {
+     "about": "offer",
+     "value": "Arctic Land Adventure",
+     "sourceUrl": "https://enontekiolapland.com/en/tourismservices/guided-tours/",
+     "readAt": "2026-12-04T13:02:31.637Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kilpisjärvi Reindeer",
+     "sourceUrl": "https://enontekiolapland.com/en/tourismservices/guided-tours/",
+     "readAt": "2026-12-04T13:02:31.637Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: The appointment booking link can be found on the homepage; www.ristoposio.fi or from Facebook; Trained masseuse Risto Posio. Or make an appointment by phone; +358 400 257679.",
+     "sourceUrl": "https://enontekiolapland.com/en/tourismservices/guided-tours/",
+     "readAt": "2026-12-04T13:02:31.637Z"
+    }
+   ],
+   "kind": "reindeer farm",
+   "lat": 69.04754955761018,
+   "lng": 20.791240165174507,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-kilpisjarvi-haltinmaa-ky-1859086-2",
+   "name": "Haltinmaa Ky",
+   "town": "Kilpisjärvi",
+   "website": "https://www.kilpisjarvi.com",
+   "offers": [],
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Haltinmaa Ky",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1859086-2",
+     "readAt": "2026-12-04T12:59:48.763Z"
+    },
+    {
+     "about": "kind",
+     "value": "Short-stay accommodation in apartments and rooms",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1859086-2",
+     "readAt": "2026-12-04T12:59:48.763Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.kilpisjarvi.com",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1859086-2",
+     "readAt": "2026-12-04T12:59:48.763Z"
+    },
+    {
+     "about": "address",
+     "value": "Naalintie, 99490 KILPISJÄRVI",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1859086-2",
+     "readAt": "2026-12-04T12:59:48.763Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2003, status active. Business ID 1859086-2",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1859086-2",
+     "readAt": "2026-12-04T12:59:48.763Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 69.04885561845883,
+   "lng": 20.79230521737789,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-kilpisjarvi-osm-way-201931823",
+   "name": "Hotelli Kilpis",
+   "town": "Kilpisjärvi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hotelli Kilpis",
+     "sourceUrl": "https://www.openstreetmap.org/way/201931823",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hotel",
+     "sourceUrl": "https://www.openstreetmap.org/way/201931823",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.0164293",
+     "sourceUrl": "https://www.openstreetmap.org/way/201931823",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "20.870017",
+     "sourceUrl": "https://www.openstreetmap.org/way/201931823",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "hotel",
+   "lat": 69.0164293,
+   "lng": 20.870017,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-kilpisjarvi-kilpistaxi-fi",
+   "name": "Kilpis Taxi & Arctic Care Ky",
+   "town": "Kilpisjärvi",
+   "website": "https://kilpistaxi.fi",
+   "offers": [
+    {
+     "name": "Taksipalvelut"
+    },
+    {
+     "name": "Kuljetuspalvelut"
+    },
+    {
+     "name": "Lentokenttäkuljetus /\nAirport transportation"
+    },
+    {
+     "name": "Aloitusmaksu / Initial charge",
+     "price": "12-15€"
+    },
+    {
+     "name": "Matka / Distance",
+     "price": "1,6€-2,3€/ km"
+    },
+    {
+     "name": "Aika / Time",
+     "price": "1€/ km"
+    },
+    {
+     "name": "Ennakkovaraus / Prebooking",
+     "price": "8€"
+    },
+    {
+     "name": "Odotus / Waiting",
+     "price": "70€/ alkava tunti"
+    },
+    {
+     "name": "Turvaistuin / Babyseat",
+     "price": "10€"
+    },
+    {
+     "name": "Matkustushinta on 38€/ henkilö Kilpisjärven Nesteen ja Kittilän lentoaseman välillä.",
+     "price": "38€/ henkilö"
+    },
+    {
+     "name": "Didno",
+     "price": "alk. 75€"
+    },
+    {
+     "name": "Rognli/ Signadalen",
+     "price": "alk. 270€"
+    }
+   ],
+   "hours": "liikennöi kutsutaksia Kilpisjärven ja Kittilän lentoaseman välillä ympärivuotisesti",
+   "phone": "+358 40 53 44 741",
+   "email": "info@kilpistaxi.fi",
+   "bookingMethod": "phone",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kilpis Taxi & Arctic Care Ky",
+     "sourceUrl": "https://www.kilpistaxi.fi/",
+     "readAt": "2026-12-04T13:01:31.171Z"
+    },
+    {
+     "about": "town",
+     "value": "Kilpisjärvi",
+     "sourceUrl": "https://www.kilpistaxi.fi/",
+     "readAt": "2026-12-04T13:01:31.171Z"
+    },
+    {
+     "about": "hours",
+     "value": "liikennöi kutsutaksia Kilpisjärven ja Kittilän lentoaseman välillä ympärivuotisesti",
+     "sourceUrl": "https://www.kilpistaxi.fi/kutustaksi-kittilan-lentoasemalle-",
+     "readAt": "2026-12-04T13:01:31.171Z"
+    },
+    {
+     "about": "area",
+     "value": "Kilpisjärven alueella sekä Norjaan ja Ruotsiin",
+     "sourceUrl": "https://www.kilpistaxi.fi/",
+     "readAt": "2026-12-04T13:01:31.171Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 53 44 741",
+     "sourceUrl": "https://www.kilpistaxi.fi/palvelumme--our-services-",
+     "readAt": "2026-12-04T13:01:31.171Z"
+    },
+    {
+     "about": "email",
+     "value": "info@kilpistaxi.fi",
+     "sourceUrl": "https://www.kilpistaxi.fi/palvelumme--our-services-",
+     "readAt": "2026-12-04T13:01:31.171Z"
+    },
+    {
+     "about": "offer",
+     "value": "Taksipalvelut",
+     "sourceUrl": "https://www.kilpistaxi.fi/",
+     "readAt": "2026-12-04T13:01:31.171Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kuljetuspalvelut",
+     "sourceUrl": "https://www.kilpistaxi.fi/",
+     "readAt": "2026-12-04T13:01:31.171Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lentokenttäkuljetus /\nAirport transportation",
+     "sourceUrl": "https://www.kilpistaxi.fi/",
+     "readAt": "2026-12-04T13:01:31.171Z"
+    },
+    {
+     "about": "offer",
+     "value": "Aloitusmaksu / Initial charge, 12-15€",
+     "sourceUrl": "https://www.kilpistaxi.fi/palvelumme--our-services-",
+     "readAt": "2026-12-04T13:01:31.171Z"
+    },
+    {
+     "about": "offer",
+     "value": "Matka / Distance, 1,6€-2,3€/ km",
+     "sourceUrl": "https://www.kilpistaxi.fi/palvelumme--our-services-",
+     "readAt": "2026-12-04T13:01:31.171Z"
+    },
+    {
+     "about": "offer",
+     "value": "Aika / Time, 1€/ km",
+     "sourceUrl": "https://www.kilpistaxi.fi/palvelumme--our-services-",
+     "readAt": "2026-12-04T13:01:31.171Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ennakkovaraus / Prebooking, 8€",
+     "sourceUrl": "https://www.kilpistaxi.fi/palvelumme--our-services-",
+     "readAt": "2026-12-04T13:01:31.171Z"
+    },
+    {
+     "about": "offer",
+     "value": "Odotus / Waiting, 70€/ alkava tunti",
+     "sourceUrl": "https://www.kilpistaxi.fi/palvelumme--our-services-",
+     "readAt": "2026-12-04T13:01:31.171Z"
+    },
+    {
+     "about": "offer",
+     "value": "Turvaistuin / Babyseat, 10€",
+     "sourceUrl": "https://www.kilpistaxi.fi/palvelumme--our-services-",
+     "readAt": "2026-12-04T13:01:31.171Z"
+    },
+    {
+     "about": "offer",
+     "value": "Matkustushinta on 38€/ henkilö Kilpisjärven Nesteen ja Kittilän lentoaseman välillä., 38€/ henkilö",
+     "sourceUrl": "https://www.kilpistaxi.fi/kutustaksi-kittilan-lentoasemalle-",
+     "readAt": "2026-12-04T13:01:31.171Z"
+    },
+    {
+     "about": "offer",
+     "value": "Didno, alk. 75€",
+     "sourceUrl": "https://www.kilpistaxi.fi/kuljetukset",
+     "readAt": "2026-12-04T13:01:31.171Z"
+    },
+    {
+     "about": "offer",
+     "value": "Rognli/ Signadalen, alk. 270€",
+     "sourceUrl": "https://www.kilpistaxi.fi/kuljetukset",
+     "readAt": "2026-12-04T13:01:31.171Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "phone: Lisätiedot ja varaukset: +358405344741 tai kutsuliikenteenvaraukset@gmail.com",
+     "sourceUrl": "https://www.kilpistaxi.fi/kutustaksi-kittilan-lentoasemalle-",
+     "readAt": "2026-12-04T13:01:31.171Z"
+    }
+   ],
+   "kind": "taxi",
+   "lat": 69.0469970227143,
+   "lng": 20.804077910429914,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-kilpisjarvi-kilpisjarvicamping-com",
+   "name": "Kilpisjärven Retkeilykeskus",
+   "town": "Kilpisjärvi",
+   "website": "https://kilpisjarvicamping.com",
+   "offers": [
+    {
+     "name": "Motorhome / Caravan / Tent",
+     "price": "21€"
+    },
+    {
+     "name": "Person fee / adult",
+     "price": "7€"
+    },
+    {
+     "name": "Person fee / child",
+     "price": "4€"
+    },
+    {
+     "name": "Electricity (lighting)",
+     "price": "8€"
+    },
+    {
+     "name": "Electricity (heating or air-conditioning)",
+     "price": "13€"
+    },
+    {
+     "name": "Campiong Key Europe discount",
+     "price": "2€"
+    },
+    {
+     "name": "Laundry + drying",
+     "price": "€9 / machine"
+    },
+    {
+     "name": "Electric sauna for 1–5 persons",
+     "price": "€25 / 45-minute session"
+    },
+    {
+     "name": "salads"
+    },
+    {
+     "name": "pastas"
+    },
+    {
+     "name": "pizzas"
+    },
+    {
+     "name": "burgers"
+    }
+   ],
+   "hours": "Spring: 1 March – 9 May 2027 (excluding Easter week) Summer: 3 June – 25 September 2027",
+   "phone": "+358 40 778 9445",
+   "email": "info@kilpisjarvicamping.com",
+   "bookingMethod": "email",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kilpisjärven Retkeilykeskus",
+     "sourceUrl": "https://www.kilpisjarvicamping.com/",
+     "readAt": "2026-12-04T13:01:47.605Z"
+    },
+    {
+     "about": "town",
+     "value": "Kilpisjärvi",
+     "sourceUrl": "https://www.kilpisjarvicamping.com/",
+     "readAt": "2026-12-04T13:01:47.605Z"
+    },
+    {
+     "about": "hours",
+     "value": "Spring: 1 March – 9 May 2027 (excluding Easter week) Summer: 3 June – 25 September 2027",
+     "sourceUrl": "https://www.kilpisjarvicamping.com/accommodation/camping.html",
+     "readAt": "2026-12-04T13:01:47.605Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 778 9445",
+     "sourceUrl": "https://www.kilpisjarvicamping.com/accommodation/camping.html",
+     "readAt": "2026-12-04T13:01:47.605Z"
+    },
+    {
+     "about": "email",
+     "value": "info@kilpisjarvicamping.com",
+     "sourceUrl": "https://www.kilpisjarvicamping.com/about-us/contact-information-arrival.html",
+     "readAt": "2026-12-04T13:01:47.605Z"
+    },
+    {
+     "about": "offer",
+     "value": "Motorhome / Caravan / Tent, 21€",
+     "sourceUrl": "https://www.kilpisjarvicamping.com/accommodation/camping.html",
+     "readAt": "2026-12-04T13:01:47.605Z"
+    },
+    {
+     "about": "offer",
+     "value": "Person fee / adult, 7€",
+     "sourceUrl": "https://www.kilpisjarvicamping.com/accommodation/camping.html",
+     "readAt": "2026-12-04T13:01:47.605Z"
+    },
+    {
+     "about": "offer",
+     "value": "Person fee / child, 4€",
+     "sourceUrl": "https://www.kilpisjarvicamping.com/accommodation/camping.html",
+     "readAt": "2026-12-04T13:01:47.605Z"
+    },
+    {
+     "about": "offer",
+     "value": "Electricity (lighting), 8€",
+     "sourceUrl": "https://www.kilpisjarvicamping.com/accommodation/camping.html",
+     "readAt": "2026-12-04T13:01:47.605Z"
+    },
+    {
+     "about": "offer",
+     "value": "Electricity (heating or air-conditioning), 13€",
+     "sourceUrl": "https://www.kilpisjarvicamping.com/accommodation/camping.html",
+     "readAt": "2026-12-04T13:01:47.605Z"
+    },
+    {
+     "about": "offer",
+     "value": "Campiong Key Europe discount, 2€",
+     "sourceUrl": "https://www.kilpisjarvicamping.com/accommodation/camping.html",
+     "readAt": "2026-12-04T13:01:47.605Z"
+    },
+    {
+     "about": "offer",
+     "value": "Laundry + drying, €9 / machine",
+     "sourceUrl": "https://www.kilpisjarvicamping.com/accommodation/camping.html",
+     "readAt": "2026-12-04T13:01:47.605Z"
+    },
+    {
+     "about": "offer",
+     "value": "Electric sauna for 1–5 persons, €25 / 45-minute session",
+     "sourceUrl": "https://www.kilpisjarvicamping.com/accommodation/camping.html",
+     "readAt": "2026-12-04T13:01:47.605Z"
+    },
+    {
+     "about": "offer",
+     "value": "salads",
+     "sourceUrl": "https://www.kilpisjarvicamping.com/about-us/frequently-asked-questions.html",
+     "readAt": "2026-12-04T13:01:47.605Z"
+    },
+    {
+     "about": "offer",
+     "value": "pastas",
+     "sourceUrl": "https://www.kilpisjarvicamping.com/about-us/frequently-asked-questions.html",
+     "readAt": "2026-12-04T13:01:47.605Z"
+    },
+    {
+     "about": "offer",
+     "value": "pizzas",
+     "sourceUrl": "https://www.kilpisjarvicamping.com/about-us/frequently-asked-questions.html",
+     "readAt": "2026-12-04T13:01:47.605Z"
+    },
+    {
+     "about": "offer",
+     "value": "burgers",
+     "sourceUrl": "https://www.kilpisjarvicamping.com/about-us/frequently-asked-questions.html",
+     "readAt": "2026-12-04T13:01:47.605Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Accommodation bookings can be made online 24/7, also while we are closed.",
+     "sourceUrl": "https://www.kilpisjarvicamping.com/about-us/service-hours.html",
+     "readAt": "2026-12-04T13:01:47.605Z"
+    }
+   ],
+   "kind": "sauna",
+   "lat": 69.04726907783476,
+   "lng": 20.79165205415913,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-kilpisjarvi-kilpisjarvenretkeilykeskus-fi",
+   "name": "Kilpisjärven Retkeilykeskus",
+   "town": "Kilpisjärvi",
+   "website": "https://kilpisjarvenretkeilykeskus.fi",
+   "offers": [
+    {
+     "name": "Asuntoauto/Asuntovaunu/Teltta",
+     "price": "21 €"
+    },
+    {
+     "name": "+ Henkilömaksu / aikuinen",
+     "price": "7 €"
+    },
+    {
+     "name": "+ Henkilömaksu lapsi",
+     "price": "4 €"
+    },
+    {
+     "name": "+ Valosähkö",
+     "price": "8 €"
+    },
+    {
+     "name": "+ Lämmityssähkö",
+     "price": "13 €"
+    },
+    {
+     "name": "- SF Caravan -alennus",
+     "price": "2 €"
+    },
+    {
+     "name": "Pyykinpesu + kuivaus",
+     "price": "9 € / koneellinen"
+    },
+    {
+     "name": "Itselämmitettävä rantasauna",
+     "price": "45 € / 1,5 tuntia"
+    },
+    {
+     "name": "Sähkösauna",
+     "price": "25 € / 45 minuutin vuoro"
+    },
+    {
+     "name": "mökissä tai leirintäalueella"
+    },
+    {
+     "name": "Suihkun",
+     "price": "6€ /hlö"
+    },
+    {
+     "name": "tunturisuksia/ settejä, isosompaisia sauvoja, lumikenkiä, liukulumikenkiä / Oac-suksia, ahkioita, lastenvetoahkioita sekä lastenkantorinkkoja"
+    }
+   ],
+   "hours": "Leirintäalueemme on avoinna keväällä (ei pääsiäisviikolla) 1.3. - 9.5.2027 ja kesällä 3.6. - 25.9.2027.",
+   "phone": "040 778 9445",
+   "email": "info@kilpisjarvenretkeilykeskus.fi",
+   "bookingMethod": "email",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kilpisjärven Retkeilykeskus",
+     "sourceUrl": "https://www.kilpisjarvenretkeilykeskus.fi/",
+     "readAt": "2026-12-04T13:02:27.863Z"
+    },
+    {
+     "about": "town",
+     "value": "Kilpisjärvi",
+     "sourceUrl": "https://www.kilpisjarvenretkeilykeskus.fi/majoitus/leirintaalue.html",
+     "readAt": "2026-12-04T13:02:27.863Z"
+    },
+    {
+     "about": "hours",
+     "value": "Leirintäalueemme on avoinna keväällä (ei pääsiäisviikolla) 1.3. - 9.5.2027 ja kesällä 3.6. - 25.9.2027.",
+     "sourceUrl": "https://www.kilpisjarvenretkeilykeskus.fi/majoitus/leirintaalue.html",
+     "readAt": "2026-12-04T13:02:27.863Z"
+    },
+    {
+     "about": "area",
+     "value": "Kilpisjärvi",
+     "sourceUrl": "https://www.kilpisjarvenretkeilykeskus.fi/majoitus/leirintaalue.html",
+     "readAt": "2026-12-04T13:02:27.863Z"
+    },
+    {
+     "about": "phone",
+     "value": "040 778 9445",
+     "sourceUrl": "https://www.kilpisjarvenretkeilykeskus.fi/majoitus/leirintaalue.html",
+     "readAt": "2026-12-04T13:02:27.863Z"
+    },
+    {
+     "about": "email",
+     "value": "info@kilpisjarvenretkeilykeskus.fi",
+     "sourceUrl": "https://www.kilpisjarvenretkeilykeskus.fi/tietoa-meista/usein-kysytyt-kysymykset.html",
+     "readAt": "2026-12-04T13:02:27.863Z"
+    },
+    {
+     "about": "offer",
+     "value": "Asuntoauto/Asuntovaunu/Teltta, 21 €",
+     "sourceUrl": "https://www.kilpisjarvenretkeilykeskus.fi/majoitus/leirintaalue.html",
+     "readAt": "2026-12-04T13:02:27.863Z"
+    },
+    {
+     "about": "offer",
+     "value": "+ Henkilömaksu / aikuinen, 7 €",
+     "sourceUrl": "https://www.kilpisjarvenretkeilykeskus.fi/majoitus/leirintaalue.html",
+     "readAt": "2026-12-04T13:02:27.863Z"
+    },
+    {
+     "about": "offer",
+     "value": "+ Henkilömaksu lapsi, 4 €",
+     "sourceUrl": "https://www.kilpisjarvenretkeilykeskus.fi/majoitus/leirintaalue.html",
+     "readAt": "2026-12-04T13:02:27.863Z"
+    },
+    {
+     "about": "offer",
+     "value": "+ Valosähkö, 8 €",
+     "sourceUrl": "https://www.kilpisjarvenretkeilykeskus.fi/majoitus/leirintaalue.html",
+     "readAt": "2026-12-04T13:02:27.863Z"
+    },
+    {
+     "about": "offer",
+     "value": "+ Lämmityssähkö, 13 €",
+     "sourceUrl": "https://www.kilpisjarvenretkeilykeskus.fi/majoitus/leirintaalue.html",
+     "readAt": "2026-12-04T13:02:27.863Z"
+    },
+    {
+     "about": "offer",
+     "value": "- SF Caravan -alennus, 2 €",
+     "sourceUrl": "https://www.kilpisjarvenretkeilykeskus.fi/majoitus/leirintaalue.html",
+     "readAt": "2026-12-04T13:02:27.863Z"
+    },
+    {
+     "about": "offer",
+     "value": "Pyykinpesu + kuivaus, 9 € / koneellinen",
+     "sourceUrl": "https://www.kilpisjarvenretkeilykeskus.fi/majoitus/leirintaalue.html",
+     "readAt": "2026-12-04T13:02:27.863Z"
+    },
+    {
+     "about": "offer",
+     "value": "Itselämmitettävä rantasauna, 45 € / 1,5 tuntia",
+     "sourceUrl": "https://www.kilpisjarvenretkeilykeskus.fi/majoitus/leirintaalue.html",
+     "readAt": "2026-12-04T13:02:27.863Z"
+    },
+    {
+     "about": "offer",
+     "value": "Sähkösauna, 25 € / 45 minuutin vuoro",
+     "sourceUrl": "https://www.kilpisjarvenretkeilykeskus.fi/majoitus/leirintaalue.html",
+     "readAt": "2026-12-04T13:02:27.863Z"
+    },
+    {
+     "about": "offer",
+     "value": "mökissä tai leirintäalueella",
+     "sourceUrl": "https://www.kilpisjarvenretkeilykeskus.fi/tietoa-meista/usein-kysytyt-kysymykset.html",
+     "readAt": "2026-12-04T13:02:27.863Z"
+    },
+    {
+     "about": "offer",
+     "value": "Suihkun, 6€ /hlö",
+     "sourceUrl": "https://www.kilpisjarvenretkeilykeskus.fi/tietoa-meista/usein-kysytyt-kysymykset.html",
+     "readAt": "2026-12-04T13:02:27.863Z"
+    },
+    {
+     "about": "offer",
+     "value": "tunturisuksia/ settejä, isosompaisia sauvoja, lumikenkiä, liukulumikenkiä / Oac-suksia, ahkioita, lastenvetoahkioita sekä lastenkantorinkkoja",
+     "sourceUrl": "https://www.kilpisjarvenretkeilykeskus.fi/tietoa-meista/usein-kysytyt-kysymykset.html",
+     "readAt": "2026-12-04T13:02:27.863Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Majoitusvarauksia voi tehdä verkkosivuillamme ympäri vuorokauden myös sulkuaikana.",
+     "sourceUrl": "https://www.kilpisjarvenretkeilykeskus.fi/kevatkausi.html",
+     "readAt": "2026-12-04T13:02:27.863Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.0478125",
+     "sourceUrl": "https://www.openstreetmap.org/way/47521143",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "20.7984527",
+     "sourceUrl": "https://www.openstreetmap.org/way/47521143",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 1997, status active. Business ID 1103574-3",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1103574-3",
+     "readAt": "2026-12-04T12:59:48.763Z"
+    },
+    {
+     "about": "address",
+     "value": "Käsivarrentie 14663, 99490 KILPISJÄRVI",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1103574-3",
+     "readAt": "2026-12-04T12:59:48.763Z"
+    }
+   ],
+   "kind": "ski rental",
+   "lat": 69.0478125,
+   "lng": 20.7984527,
+   "placed": "osm",
+   "source": "keenable+osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-kilpisjarvi-osm-node-465236201",
+   "name": "Kilpisjärvi - Koltalukta",
+   "town": "Kilpisjärvi",
+   "website": "https://www.mallalaiva.com/three-country-cairn/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kilpisjärvi - Koltalukta",
+     "sourceUrl": "https://www.openstreetmap.org/node/465236201",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "ferry terminal",
+     "sourceUrl": "https://www.openstreetmap.org/node/465236201",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.0472537",
+     "sourceUrl": "https://www.openstreetmap.org/node/465236201",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "20.7939348",
+     "sourceUrl": "https://www.openstreetmap.org/node/465236201",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.mallalaiva.com/three-country-cairn/",
+     "sourceUrl": "https://www.openstreetmap.org/node/465236201",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "ferry terminal",
+   "lat": 69.0472537,
+   "lng": 20.7939348,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-kilpisjarvi-kilpissafaris-fi",
+   "name": "Kilpissafaris",
+   "town": "Kilpisjärvi",
+   "website": "https://kilpissafaris.fi",
+   "offers": [
+    {
+     "name": "Border of Three Countries",
+     "price": "120 € / person on sleigh"
+    },
+    {
+     "name": "Tour of Kilpis",
+     "price": "180 € / person on sleigh"
+    },
+    {
+     "name": "Tundra Adventure",
+     "price": "180 € / person on sleigh"
+    },
+    {
+     "name": "Snowmobiling 101",
+     "price": "120 € / person on sleigh"
+    },
+    {
+     "name": "Conquering Halti",
+     "price": "145 € / person on sleigh"
+    },
+    {
+     "name": "Snowshoe Adventure",
+     "price": "95 € / person"
+    },
+    {
+     "name": "Snowshoe Adventure at Night",
+     "price": "115 € / person"
+    },
+    {
+     "name": "Snowmobile and the Magical Night Sky",
+     "price": "115 € / person on sleigh"
+    },
+    {
+     "name": "1 person / snowmobile",
+     "price": "250 € / person"
+    },
+    {
+     "name": "2 persons / snowmobile",
+     "price": "180 € / person"
+    },
+    {
+     "name": "Snowmobile sleigh transport",
+     "price": "180 € / person"
+    },
+    {
+     "name": "Private tour fee",
+     "price": "660€ + normal tour price"
+    }
+   ],
+   "hours": "Available from 6.January to 30.April",
+   "email": "info@kilpissafarit.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kilpissafaris",
+     "sourceUrl": "https://www.kilpissafaris.fi/",
+     "readAt": "2026-12-04T13:01:15.961Z"
+    },
+    {
+     "about": "town",
+     "value": "Kilpisjärvi",
+     "sourceUrl": "https://www.kilpissafaris.fi/",
+     "readAt": "2026-12-04T13:01:15.961Z"
+    },
+    {
+     "about": "hours",
+     "value": "Available from 6.January to 30.April",
+     "sourceUrl": "https://www.kilpissafaris.fi/tour/tundra-adventure-by-snowmobiles/",
+     "readAt": "2026-12-04T13:01:15.961Z"
+    },
+    {
+     "about": "area",
+     "value": "Kilpisjärvi",
+     "sourceUrl": "https://www.kilpissafaris.fi/",
+     "readAt": "2026-12-04T13:01:15.961Z"
+    },
+    {
+     "about": "email",
+     "value": "info@kilpissafarit.fi",
+     "sourceUrl": "https://www.kilpissafaris.fi/tour/tundra-adventure-by-snowmobiles/",
+     "readAt": "2026-12-04T13:01:15.961Z"
+    },
+    {
+     "about": "offer",
+     "value": "Border of Three Countries, 120 € / person on sleigh",
+     "sourceUrl": "https://www.kilpissafaris.fi/",
+     "readAt": "2026-12-04T13:01:15.961Z"
+    },
+    {
+     "about": "offer",
+     "value": "Tour of Kilpis, 180 € / person on sleigh",
+     "sourceUrl": "https://www.kilpissafaris.fi/",
+     "readAt": "2026-12-04T13:01:15.961Z"
+    },
+    {
+     "about": "offer",
+     "value": "Tundra Adventure, 180 € / person on sleigh",
+     "sourceUrl": "https://www.kilpissafaris.fi/",
+     "readAt": "2026-12-04T13:01:15.961Z"
+    },
+    {
+     "about": "offer",
+     "value": "Snowmobiling 101, 120 € / person on sleigh",
+     "sourceUrl": "https://www.kilpissafaris.fi/",
+     "readAt": "2026-12-04T13:01:15.961Z"
+    },
+    {
+     "about": "offer",
+     "value": "Conquering Halti, 145 € / person on sleigh",
+     "sourceUrl": "https://www.kilpissafaris.fi/",
+     "readAt": "2026-12-04T13:01:15.961Z"
+    },
+    {
+     "about": "offer",
+     "value": "Snowshoe Adventure, 95 € / person",
+     "sourceUrl": "https://www.kilpissafaris.fi/",
+     "readAt": "2026-12-04T13:01:15.961Z"
+    },
+    {
+     "about": "offer",
+     "value": "Snowshoe Adventure at Night, 115 € / person",
+     "sourceUrl": "https://www.kilpissafaris.fi/",
+     "readAt": "2026-12-04T13:01:15.961Z"
+    },
+    {
+     "about": "offer",
+     "value": "Snowmobile and the Magical Night Sky, 115 € / person on sleigh",
+     "sourceUrl": "https://www.kilpissafaris.fi/",
+     "readAt": "2026-12-04T13:01:15.961Z"
+    },
+    {
+     "about": "offer",
+     "value": "1 person / snowmobile, 250 € / person",
+     "sourceUrl": "https://www.kilpissafaris.fi/tour/tundra-adventure-by-snowmobiles/",
+     "readAt": "2026-12-04T13:01:15.961Z"
+    },
+    {
+     "about": "offer",
+     "value": "2 persons / snowmobile, 180 € / person",
+     "sourceUrl": "https://www.kilpissafaris.fi/tour/tundra-adventure-by-snowmobiles/",
+     "readAt": "2026-12-04T13:01:15.961Z"
+    },
+    {
+     "about": "offer",
+     "value": "Snowmobile sleigh transport, 180 € / person",
+     "sourceUrl": "https://www.kilpissafaris.fi/tour/tundra-adventure-by-snowmobiles/",
+     "readAt": "2026-12-04T13:01:15.961Z"
+    },
+    {
+     "about": "offer",
+     "value": "Private tour fee, 660€ + normal tour price",
+     "sourceUrl": "https://www.kilpissafaris.fi/tour/tundra-adventure-by-snowmobiles/",
+     "readAt": "2026-12-04T13:01:15.961Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Book now",
+     "sourceUrl": "https://www.kilpissafaris.fi/tour/",
+     "readAt": "2026-12-04T13:01:15.961Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "In case we cancel this trip due to weather condition you will get full refund.",
+     "sourceUrl": "https://www.kilpissafaris.fi/tour/tundra-adventure-by-snowmobiles/",
+     "readAt": "2026-12-04T13:01:15.961Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.0174005",
+     "sourceUrl": "https://www.openstreetmap.org/node/11745823611",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "20.8653199",
+     "sourceUrl": "https://www.openstreetmap.org/node/11745823611",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "snowmobile tour",
+   "lat": 69.0174005,
+   "lng": 20.8653199,
+   "placed": "osm",
+   "source": "keenable+osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-kilpisjarvi-kilpissafarit-fi",
+   "name": "Kilpissafarit",
+   "town": "Kilpisjärvi",
+   "website": "https://kilpissafarit.fi",
+   "offers": [
+    {
+     "name": "Kolmen valtakunnan rajapyykki"
+    },
+    {
+     "name": "Kilpisjärven kierros"
+    },
+    {
+     "name": "Tundraseikkailu moottorikelkoilla"
+    },
+    {
+     "name": "Moottorikelkkailun alkeet"
+    },
+    {
+     "name": "Haltitunturin huiputus"
+    },
+    {
+     "name": "Lumikenkaretki Saanan maisemissa"
+    },
+    {
+     "name": "Lumikenkaretki yötaivaan alla"
+    },
+    {
+     "name": "Kelkkasafari ja taianomainen yötaivas"
+    }
+   ],
+   "phone": "+358 40 5455 123",
+   "email": "info@kilpissafarit.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kilpissafarit",
+     "sourceUrl": "https://www.kilpissafaris.fi/fi/",
+     "readAt": "2026-12-04T13:02:16.325Z"
+    },
+    {
+     "about": "town",
+     "value": "Kilpisjärvi",
+     "sourceUrl": "https://www.kilpissafaris.fi/fi/",
+     "readAt": "2026-12-04T13:02:16.325Z"
+    },
+    {
+     "about": "area",
+     "value": "Kilpisjärvi",
+     "sourceUrl": "https://kilpissafarit.fi/en/the-northern-lights-and-the-magical-night-sky",
+     "readAt": "2026-12-04T13:02:16.325Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 5455 123",
+     "sourceUrl": "https://kilpissafarit.fi/en/shop",
+     "readAt": "2026-12-04T13:02:16.325Z"
+    },
+    {
+     "about": "email",
+     "value": "info@kilpissafarit.fi",
+     "sourceUrl": "https://kilpissafarit.fi/en/shop",
+     "readAt": "2026-12-04T13:02:16.325Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kolmen valtakunnan rajapyykki",
+     "sourceUrl": "https://www.kilpissafaris.fi/fi/",
+     "readAt": "2026-12-04T13:02:16.325Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kilpisjärven kierros",
+     "sourceUrl": "https://www.kilpissafaris.fi/fi/",
+     "readAt": "2026-12-04T13:02:16.325Z"
+    },
+    {
+     "about": "offer",
+     "value": "Tundraseikkailu moottorikelkoilla",
+     "sourceUrl": "https://www.kilpissafaris.fi/fi/",
+     "readAt": "2026-12-04T13:02:16.325Z"
+    },
+    {
+     "about": "offer",
+     "value": "Moottorikelkkailun alkeet",
+     "sourceUrl": "https://www.kilpissafaris.fi/fi/",
+     "readAt": "2026-12-04T13:02:16.325Z"
+    },
+    {
+     "about": "offer",
+     "value": "Haltitunturin huiputus",
+     "sourceUrl": "https://www.kilpissafaris.fi/fi/",
+     "readAt": "2026-12-04T13:02:16.325Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lumikenkaretki Saanan maisemissa",
+     "sourceUrl": "https://www.kilpissafaris.fi/fi/",
+     "readAt": "2026-12-04T13:02:16.325Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lumikenkaretki yötaivaan alla",
+     "sourceUrl": "https://www.kilpissafaris.fi/fi/",
+     "readAt": "2026-12-04T13:02:16.325Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kelkkasafari ja taianomainen yötaivas",
+     "sourceUrl": "https://www.kilpissafaris.fi/fi/",
+     "readAt": "2026-12-04T13:02:16.325Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: In our store, you can find all the available winter and summer season tours, as well as E-fatbike rentals. If you wish to rent a snowmobile, equipment for winter activities, a canoe, or a kayak, please fill out the electronic form on the product’s rental page.",
+     "sourceUrl": "https://kilpissafarit.fi/en/shop",
+     "readAt": "2026-12-04T13:02:16.325Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2017, status active. Business ID 2876229-3",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2876229-3",
+     "readAt": "2026-12-04T12:59:48.763Z"
+    }
+   ],
+   "kind": "snowmobile tour",
+   "lat": 69.04497467008004,
+   "lng": 20.7968591152023,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-kilpisjarvi-kilpisstars-2573343-8",
+   "name": "KilpisStars",
+   "town": "Kilpisjärvi",
+   "website": "https://www.laplandhide.com",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "KilpisStars",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2573343-8",
+     "readAt": "2026-12-04T12:59:48.763Z"
+    },
+    {
+     "about": "kind",
+     "value": "Other reservation service and related activities",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2573343-8",
+     "readAt": "2026-12-04T12:59:48.763Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.laplandhide.com",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2573343-8",
+     "readAt": "2026-12-04T12:59:48.763Z"
+    },
+    {
+     "about": "address",
+     "value": "Ahmapolku 15, 99490 KILPISJÄRVI",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2573343-8",
+     "readAt": "2026-12-04T12:59:48.763Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2013, status active. Business ID 2573343-8",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2573343-8",
+     "readAt": "2026-12-04T12:59:48.763Z"
+    }
+   ],
+   "kind": "tour office",
+   "lat": 69.04734133270573,
+   "lng": 20.791475418808208,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-kilpisjarvi-osm-node-4303928973",
+   "name": "Lake Import",
+   "town": "Kilpisjärvi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lake Import",
+     "sourceUrl": "https://www.openstreetmap.org/node/4303928973",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "tyres shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/4303928973",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.0498135",
+     "sourceUrl": "https://www.openstreetmap.org/node/4303928973",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "20.7936312",
+     "sourceUrl": "https://www.openstreetmap.org/node/4303928973",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "tyres shop",
+   "lat": 69.0498135,
+   "lng": 20.7936312,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-kilpisjarvi-lapland-guiding-2953180-9",
+   "name": "Lapland Guiding",
+   "town": "Kilpisjärvi",
+   "website": "https://www.cahkalhotel.fi",
+   "offers": [],
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lapland Guiding",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2953180-9",
+     "readAt": "2026-12-04T12:59:48.763Z"
+    },
+    {
+     "about": "kind",
+     "value": "Hotels and similar accommodation",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2953180-9",
+     "readAt": "2026-12-04T12:59:48.763Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.cahkalhotel.fi",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2953180-9",
+     "readAt": "2026-12-04T12:59:48.763Z"
+    },
+    {
+     "about": "address",
+     "value": "Revontulentie 4, 99490 KILPISJÄRVI",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2953180-9",
+     "readAt": "2026-12-04T12:59:48.763Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2018, status active. Business ID 2953180-9",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2953180-9",
+     "readAt": "2026-12-04T12:59:48.763Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 69.04661700944366,
+   "lng": 20.79485259536079,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-kilpisjarvi-laplandhotels-com",
+   "name": "Lapland Hotels",
+   "town": "Kilpisjärvi",
+   "website": "https://laplandhotels.com",
+   "offers": [
+    {
+     "name": "Lapland Hotels Club"
+    },
+    {
+     "name": "Lapland Hotels Gift Card"
+    },
+    {
+     "name": "Lapland Safaris"
+    },
+    {
+     "name": "Santa Claus Office"
+    },
+    {
+     "name": "Husky Safari 10km",
+     "price": "185€"
+    },
+    {
+     "name": "Husky Safari 16 km",
+     "price": "209€"
+    },
+    {
+     "name": "Snowmobile Safari to Wilderness",
+     "price": "99€"
+    },
+    {
+     "name": "Driver’s Dream Snowmobile Safari",
+     "price": "178€"
+    },
+    {
+     "name": "Aurora Borealis Safari by Snowmobile",
+     "price": "132€"
+    },
+    {
+     "name": "Fishing Experience by Snowmobiles",
+     "price": "138€"
+    },
+    {
+     "name": "Reindeer Safari",
+     "price": "161€"
+    },
+    {
+     "name": "Altai Skiing Trip",
+     "price": "84€"
+    }
+   ],
+   "hours": "Lapland Hotels SnowVillage is open for Tour Operators from December 8. 2018\n\nLapland Hotels SnowVillage is open for all the visitors from December 12. 2018 until mid-April 2019",
+   "phone": "+358 40 416 7227",
+   "email": "snowvillage@laplandhotels.com",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lapland Hotels",
+     "sourceUrl": "https://www.laplandhotels.com/en",
+     "readAt": "2026-12-04T13:01:43.770Z"
+    },
+    {
+     "about": "town",
+     "value": "Helsinki",
+     "sourceUrl": "https://www.laplandhotels.com/en",
+     "readAt": "2026-12-04T13:01:43.770Z"
+    },
+    {
+     "about": "hours",
+     "value": "Lapland Hotels SnowVillage is open for Tour Operators from December 8. 2018\n\nLapland Hotels SnowVillage is open for all the visitors from December 12. 2018 until mid-April 2019",
+     "sourceUrl": "https://laplandhotels.com/EN/hotels-in-lapland/yllas/lapland-hotels-snowvillage/activities",
+     "readAt": "2026-12-04T13:01:43.770Z"
+    },
+    {
+     "about": "area",
+     "value": "Helsinki, Oulu, Tampere, Kuopio, Rovaniemi, Kilpisjärvi, Levi, Ylläs",
+     "sourceUrl": "https://www.laplandhotels.com/en",
+     "readAt": "2026-12-04T13:01:43.770Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 416 7227",
+     "sourceUrl": "https://laplandhotels.com/EN/hotels-in-lapland/yllas/lapland-hotels-snowvillage/activities",
+     "readAt": "2026-12-04T13:01:43.770Z"
+    },
+    {
+     "about": "email",
+     "value": "snowvillage@laplandhotels.com",
+     "sourceUrl": "https://laplandhotels.com/EN/hotels-in-lapland/yllas/lapland-hotels-snowvillage/activities",
+     "readAt": "2026-12-04T13:01:43.770Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lapland Hotels Club",
+     "sourceUrl": "https://www.laplandhotels.com/en",
+     "readAt": "2026-12-04T13:01:43.770Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lapland Hotels Gift Card",
+     "sourceUrl": "https://www.laplandhotels.com/en",
+     "readAt": "2026-12-04T13:01:43.770Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lapland Safaris",
+     "sourceUrl": "https://www.laplandhotels.com/en",
+     "readAt": "2026-12-04T13:01:43.770Z"
+    },
+    {
+     "about": "offer",
+     "value": "Santa Claus Office",
+     "sourceUrl": "https://www.laplandhotels.com/en",
+     "readAt": "2026-12-04T13:01:43.770Z"
+    },
+    {
+     "about": "offer",
+     "value": "Husky Safari 10km, 185€",
+     "sourceUrl": "https://laplandhotels.com/EN/hotels-in-lapland/yllas/lapland-hotels-snowvillage/activities",
+     "readAt": "2026-12-04T13:01:43.770Z"
+    },
+    {
+     "about": "offer",
+     "value": "Husky Safari 16 km, 209€",
+     "sourceUrl": "https://laplandhotels.com/EN/hotels-in-lapland/yllas/lapland-hotels-snowvillage/activities",
+     "readAt": "2026-12-04T13:01:43.770Z"
+    },
+    {
+     "about": "offer",
+     "value": "Snowmobile Safari to Wilderness, 99€",
+     "sourceUrl": "https://laplandhotels.com/EN/hotels-in-lapland/yllas/lapland-hotels-snowvillage/activities",
+     "readAt": "2026-12-04T13:01:43.770Z"
+    },
+    {
+     "about": "offer",
+     "value": "Driver’s Dream Snowmobile Safari, 178€",
+     "sourceUrl": "https://laplandhotels.com/EN/hotels-in-lapland/yllas/lapland-hotels-snowvillage/activities",
+     "readAt": "2026-12-04T13:01:43.770Z"
+    },
+    {
+     "about": "offer",
+     "value": "Aurora Borealis Safari by Snowmobile, 132€",
+     "sourceUrl": "https://laplandhotels.com/EN/hotels-in-lapland/yllas/lapland-hotels-snowvillage/activities",
+     "readAt": "2026-12-04T13:01:43.770Z"
+    },
+    {
+     "about": "offer",
+     "value": "Fishing Experience by Snowmobiles, 138€",
+     "sourceUrl": "https://laplandhotels.com/EN/hotels-in-lapland/yllas/lapland-hotels-snowvillage/activities",
+     "readAt": "2026-12-04T13:01:43.770Z"
+    },
+    {
+     "about": "offer",
+     "value": "Reindeer Safari, 161€",
+     "sourceUrl": "https://laplandhotels.com/EN/hotels-in-lapland/yllas/lapland-hotels-snowvillage/activities",
+     "readAt": "2026-12-04T13:01:43.770Z"
+    },
+    {
+     "about": "offer",
+     "value": "Altai Skiing Trip, 84€",
+     "sourceUrl": "https://laplandhotels.com/EN/hotels-in-lapland/yllas/lapland-hotels-snowvillage/activities",
+     "readAt": "2026-12-04T13:01:43.770Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Lapland Hotels Club offers its members a best rate guarantee, so it is always worth booking directly through our website.",
+     "sourceUrl": "https://www.laplandhotels.com/en",
+     "readAt": "2026-12-04T13:01:43.770Z"
+    }
+   ],
+   "kind": "snowmobile tour",
+   "lat": 69.0488320856156,
+   "lng": 20.788328171479616,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-kilpisjarvi-laplandoutdoor-com",
+   "name": "Lapland Outdoor",
+   "town": "Kilpisjärvi",
+   "website": "https://laplandoutdoor.com",
+   "offers": [
+    {
+     "name": "Garmin GPSMAP 67i Vuokraus | Kilpisjärvi",
+     "price": "25,00 €"
+    },
+    {
+     "name": "Hiihtovaelluspaketti | Kilpisjärvi",
+     "price": "34,00 €"
+    },
+    {
+     "name": "Tunturisuksisettivuokraus | Kilpisjärvi",
+     "price": "45,00 €"
+    },
+    {
+     "name": "Murtomaasuksisettivuokraus | Kilpisjärvi",
+     "price": "35,00 €"
+    },
+    {
+     "name": "Randosettivuokraus | Kilpisjärvi",
+     "price": "60,00 €"
+    },
+    {
+     "name": "Lumikengät vuokralle | Kilpisjärvi",
+     "price": "20,00 €"
+    },
+    {
+     "name": "Lumiturvallisuusvälineet vuokralle | Kilpisjärvi",
+     "price": "20,00 €"
+    },
+    {
+     "name": "Splitborad-vuokraus | Kilpisjärvi",
+     "price": "60,00 €"
+    },
+    {
+     "name": "Liukulumikengät vuokralle | Kilpisjärvi",
+     "price": "25,00 €"
+    },
+    {
+     "name": "Vaellusahkio Fjellpulken Touring 145 | Kilpisjärvi",
+     "price": "45,00 €"
+    },
+    {
+     "name": "Vaellusahkio Fjellpulken Transporter | Kilpisjärvi",
+     "price": "35,00 €"
+    },
+    {
+     "name": "Vaellusahkio Savotta Paljakka | Kilpisjärvi",
+     "price": "35,00 €"
+    }
+   ],
+   "hours": "Talvisin toimimme myös Kilpisjärvellä, mutta ilman asiakastiloja.",
+   "phone": "050 548 3311",
+   "email": "kauppa@laplandoutdoor.com",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lapland Outdoor",
+     "sourceUrl": "https://laplandoutdoor.com/",
+     "readAt": "2026-12-04T13:02:09.716Z"
+    },
+    {
+     "about": "town",
+     "value": "Muonio",
+     "sourceUrl": "https://laplandoutdoor.com/fi_FI/valineet-ja-tiedustelu",
+     "readAt": "2026-12-04T13:02:09.716Z"
+    },
+    {
+     "about": "hours",
+     "value": "Talvisin toimimme myös Kilpisjärvellä, mutta ilman asiakastiloja.",
+     "sourceUrl": "https://laplandoutdoor.com/fi_FI/valineet-ja-tiedustelu",
+     "readAt": "2026-12-04T13:02:09.716Z"
+    },
+    {
+     "about": "area",
+     "value": "Kilpisjärvi, Muonio",
+     "sourceUrl": "https://laplandoutdoor.com/",
+     "readAt": "2026-12-04T13:02:09.716Z"
+    },
+    {
+     "about": "phone",
+     "value": "050 548 3311",
+     "sourceUrl": "https://laplandoutdoor.com/fi_FI/valineet-ja-tiedustelu",
+     "readAt": "2026-12-04T13:02:09.716Z"
+    },
+    {
+     "about": "email",
+     "value": "kauppa@laplandoutdoor.com",
+     "sourceUrl": "https://laplandoutdoor.com/en_US/vuokravalineet-muonio/fell-ski-set-rental-4",
+     "readAt": "2026-12-04T13:02:09.716Z"
+    },
+    {
+     "about": "offer",
+     "value": "Garmin GPSMAP 67i Vuokraus | Kilpisjärvi, 25,00 €",
+     "sourceUrl": "https://laplandoutdoor.com/",
+     "readAt": "2026-12-04T13:02:09.716Z"
+    },
+    {
+     "about": "offer",
+     "value": "Hiihtovaelluspaketti | Kilpisjärvi, 34,00 €",
+     "sourceUrl": "https://laplandoutdoor.com/",
+     "readAt": "2026-12-04T13:02:09.716Z"
+    },
+    {
+     "about": "offer",
+     "value": "Tunturisuksisettivuokraus | Kilpisjärvi, 45,00 €",
+     "sourceUrl": "https://laplandoutdoor.com/",
+     "readAt": "2026-12-04T13:02:09.716Z"
+    },
+    {
+     "about": "offer",
+     "value": "Murtomaasuksisettivuokraus | Kilpisjärvi, 35,00 €",
+     "sourceUrl": "https://laplandoutdoor.com/",
+     "readAt": "2026-12-04T13:02:09.716Z"
+    },
+    {
+     "about": "offer",
+     "value": "Randosettivuokraus | Kilpisjärvi, 60,00 €",
+     "sourceUrl": "https://laplandoutdoor.com/",
+     "readAt": "2026-12-04T13:02:09.716Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lumikengät vuokralle | Kilpisjärvi, 20,00 €",
+     "sourceUrl": "https://laplandoutdoor.com/",
+     "readAt": "2026-12-04T13:02:09.716Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lumiturvallisuusvälineet vuokralle | Kilpisjärvi, 20,00 €",
+     "sourceUrl": "https://laplandoutdoor.com/",
+     "readAt": "2026-12-04T13:02:09.716Z"
+    },
+    {
+     "about": "offer",
+     "value": "Splitborad-vuokraus | Kilpisjärvi, 60,00 €",
+     "sourceUrl": "https://laplandoutdoor.com/",
+     "readAt": "2026-12-04T13:02:09.716Z"
+    },
+    {
+     "about": "offer",
+     "value": "Liukulumikengät vuokralle | Kilpisjärvi, 25,00 €",
+     "sourceUrl": "https://laplandoutdoor.com/",
+     "readAt": "2026-12-04T13:02:09.716Z"
+    },
+    {
+     "about": "offer",
+     "value": "Vaellusahkio Fjellpulken Touring 145 | Kilpisjärvi, 45,00 €",
+     "sourceUrl": "https://laplandoutdoor.com/",
+     "readAt": "2026-12-04T13:02:09.716Z"
+    },
+    {
+     "about": "offer",
+     "value": "Vaellusahkio Fjellpulken Transporter | Kilpisjärvi, 35,00 €",
+     "sourceUrl": "https://laplandoutdoor.com/",
+     "readAt": "2026-12-04T13:02:09.716Z"
+    },
+    {
+     "about": "offer",
+     "value": "Vaellusahkio Savotta Paljakka | Kilpisjärvi, 35,00 €",
+     "sourceUrl": "https://laplandoutdoor.com/",
+     "readAt": "2026-12-04T13:02:09.716Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Online bookings close 7 days prior to the rental start date.",
+     "sourceUrl": "https://laplandoutdoor.com/en_US/vuokravalineet-muonio/fell-ski-set-rental-4",
+     "readAt": "2026-12-04T13:02:09.716Z"
+    },
+    {
+     "about": "payment",
+     "value": "Vuokrauksen voi myös maksaa seuraavilla liikuntaeduilla: Edenred, Smartum ja Epassi!",
+     "sourceUrl": "https://laplandoutdoor.com/fi_FI/valineet-ja-tiedustelu",
+     "readAt": "2026-12-04T13:02:09.716Z"
+    }
+   ],
+   "kind": "ski rental",
+   "lat": 69.04634095043878,
+   "lng": 20.790818065459845,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-kilpisjarvi-osm-node-605038220",
+   "name": "lomakyla",
+   "town": "Kilpisjärvi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "lomakyla",
+     "sourceUrl": "https://www.openstreetmap.org/node/605038220",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "internet access",
+     "sourceUrl": "https://www.openstreetmap.org/node/605038220",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.0154558",
+     "sourceUrl": "https://www.openstreetmap.org/node/605038220",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "20.8763218",
+     "sourceUrl": "https://www.openstreetmap.org/node/605038220",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "internet access",
+   "lat": 69.0154558,
+   "lng": 20.8763218,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-kilpisjarvi-haltinmaa-fi",
+   "name": "Majatalo Haltinmaa",
+   "town": "Kilpisjärvi",
+   "website": "https://haltinmaa.fi",
+   "offers": [
+    {
+     "name": "HALTINMAJA parimökki 1 - 4 henkilölle",
+     "price": "118,00 €"
+    },
+    {
+     "name": "HOSTELLI MALLATUPA retkihuoneet 1 - 2 henkilölle",
+     "price": "53,00 €"
+    },
+    {
+     "name": "SAANAKIEPPI parimökki 1 - 6 henkilölle",
+     "price": "155,00 €"
+    },
+    {
+     "name": "Season 1",
+     "price": "€ 118 / night"
+    },
+    {
+     "name": "Season 2",
+     "price": "€ 128 / night"
+    },
+    {
+     "name": "Season 3",
+     "price": "€ 142 / night"
+    },
+    {
+     "name": "Season 4",
+     "price": "€ 148 / night"
+    },
+    {
+     "name": "Haltinmaja"
+    },
+    {
+     "name": "Saanakieppi"
+    },
+    {
+     "name": "Ahkio"
+    },
+    {
+     "name": "Mallatupa"
+    },
+    {
+     "name": "Haltinmaa Caravan"
+    }
+   ],
+   "email": "info@haltinmaa.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Majatalo Haltinmaa",
+     "sourceUrl": "https://www.haltinmaa.fi/",
+     "readAt": "2026-12-04T13:01:36.269Z"
+    },
+    {
+     "about": "town",
+     "value": "Kilpisjärvi",
+     "sourceUrl": "https://www.haltinmaa.fi/",
+     "readAt": "2026-12-04T13:01:36.269Z"
+    },
+    {
+     "about": "area",
+     "value": "Kilpisjärvi",
+     "sourceUrl": "https://www.haltinmaa.fi/en_US/cottages-kilpisjarvi",
+     "readAt": "2026-12-04T13:01:36.269Z"
+    },
+    {
+     "about": "email",
+     "value": "info@haltinmaa.fi",
+     "sourceUrl": "https://www.haltinmaa.fi/en_US/cottages-kilpisjarvi",
+     "readAt": "2026-12-04T13:01:36.269Z"
+    },
+    {
+     "about": "offer",
+     "value": "HALTINMAJA parimökki 1 - 4 henkilölle, 118,00 €",
+     "sourceUrl": "https://www.haltinmaa.fi/",
+     "readAt": "2026-12-04T13:01:36.269Z"
+    },
+    {
+     "about": "offer",
+     "value": "HOSTELLI MALLATUPA retkihuoneet 1 - 2 henkilölle, 53,00 €",
+     "sourceUrl": "https://www.haltinmaa.fi/",
+     "readAt": "2026-12-04T13:01:36.269Z"
+    },
+    {
+     "about": "offer",
+     "value": "SAANAKIEPPI parimökki 1 - 6 henkilölle, 155,00 €",
+     "sourceUrl": "https://www.haltinmaa.fi/",
+     "readAt": "2026-12-04T13:01:36.269Z"
+    },
+    {
+     "about": "offer",
+     "value": "Season 1, € 118 / night",
+     "sourceUrl": "https://www.haltinmaa.fi/en_US/cottages-kilpisjarvi/haltinmaja-cottage-kilpisjarvi",
+     "readAt": "2026-12-04T13:01:36.269Z"
+    },
+    {
+     "about": "offer",
+     "value": "Season 2, € 128 / night",
+     "sourceUrl": "https://www.haltinmaa.fi/en_US/cottages-kilpisjarvi/haltinmaja-cottage-kilpisjarvi",
+     "readAt": "2026-12-04T13:01:36.269Z"
+    },
+    {
+     "about": "offer",
+     "value": "Season 3, € 142 / night",
+     "sourceUrl": "https://www.haltinmaa.fi/en_US/cottages-kilpisjarvi/haltinmaja-cottage-kilpisjarvi",
+     "readAt": "2026-12-04T13:01:36.269Z"
+    },
+    {
+     "about": "offer",
+     "value": "Season 4, € 148 / night",
+     "sourceUrl": "https://www.haltinmaa.fi/en_US/cottages-kilpisjarvi/haltinmaja-cottage-kilpisjarvi",
+     "readAt": "2026-12-04T13:01:36.269Z"
+    },
+    {
+     "about": "offer",
+     "value": "Haltinmaja",
+     "sourceUrl": "https://www.haltinmaa.fi/en_US/cottages-kilpisjarvi",
+     "readAt": "2026-12-04T13:01:36.269Z"
+    },
+    {
+     "about": "offer",
+     "value": "Saanakieppi",
+     "sourceUrl": "https://www.haltinmaa.fi/en_US/cottages-kilpisjarvi",
+     "readAt": "2026-12-04T13:01:36.269Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ahkio",
+     "sourceUrl": "https://www.haltinmaa.fi/en_US/cottages-kilpisjarvi",
+     "readAt": "2026-12-04T13:01:36.269Z"
+    },
+    {
+     "about": "offer",
+     "value": "Mallatupa",
+     "sourceUrl": "https://www.haltinmaa.fi/en_US/cottages-kilpisjarvi",
+     "readAt": "2026-12-04T13:01:36.269Z"
+    },
+    {
+     "about": "offer",
+     "value": "Haltinmaa Caravan",
+     "sourceUrl": "https://www.haltinmaa.fi/en_US/cottages-kilpisjarvi",
+     "readAt": "2026-12-04T13:01:36.269Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: You can book Haltinmaja cottage in Guesthouse Haltinmaa's online shop for a stay of 1 - 7 nights.",
+     "sourceUrl": "https://www.haltinmaa.fi/en_US/cottages-kilpisjarvi/haltinmaja-cottage-kilpisjarvi",
+     "readAt": "2026-12-04T13:01:36.269Z"
+    },
+    {
+     "about": "payment",
+     "value": "You can make a confirmed booking by paying for it immediately in VismaPay's online transaction service or you can make a preliminary booking which can be paid at a later date.",
+     "sourceUrl": "https://www.haltinmaa.fi/en_US/cottages-kilpisjarvi",
+     "readAt": "2026-12-04T13:01:36.269Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.0152703",
+     "sourceUrl": "https://www.openstreetmap.org/way/392733160",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "20.8820526",
+     "sourceUrl": "https://www.openstreetmap.org/way/392733160",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 69.0152703,
+   "lng": 20.8820526,
+   "placed": "osm",
+   "source": "keenable+osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-kilpisjarvi-osm-way-355237571",
+   "name": "Rajavartioasema",
+   "town": "Kilpisjärvi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Rajavartioasema",
+     "sourceUrl": "https://www.openstreetmap.org/way/355237571",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "government",
+     "sourceUrl": "https://www.openstreetmap.org/way/355237571",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.0503045",
+     "sourceUrl": "https://www.openstreetmap.org/way/355237571",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "20.7905115",
+     "sourceUrl": "https://www.openstreetmap.org/way/355237571",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "government",
+   "lat": 69.0503045,
+   "lng": 20.7905115,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-kilpisjarvi-osm-node-2153814445",
+   "name": "Ravintola Kilpis",
+   "town": "Kilpisjärvi",
+   "website": "http://www.kilpishalli.fi/ravintolakilpis",
+   "offers": [],
+   "hours": "Mo-Th 11:00-16:00; Fr-Sa 12:00-18:00; Su 13:00-17:00",
+   "phone": "+358 45 157 2552",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ravintola Kilpis",
+     "sourceUrl": "https://www.openstreetmap.org/node/2153814445",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/2153814445",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.0168035",
+     "sourceUrl": "https://www.openstreetmap.org/node/2153814445",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "20.8758233",
+     "sourceUrl": "https://www.openstreetmap.org/node/2153814445",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "http://www.kilpishalli.fi/ravintolakilpis",
+     "sourceUrl": "https://www.openstreetmap.org/node/2153814445",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 45 157 2552",
+     "sourceUrl": "https://www.openstreetmap.org/node/2153814445",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Th 11:00-16:00; Fr-Sa 12:00-18:00; Su 13:00-17:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/2153814445",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 69.0168035,
+   "lng": 20.8758233,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-kilpisjarvi-osm-node-605038225",
+   "name": "Ravintola Pikku-Kultamaa ent Tuulan Kahvila",
+   "town": "Kilpisjärvi",
+   "offers": [],
+   "phone": "+358 400 396 684",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ravintola Pikku-Kultamaa ent Tuulan Kahvila",
+     "sourceUrl": "https://www.openstreetmap.org/node/605038225",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/605038225",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.0145076",
+     "sourceUrl": "https://www.openstreetmap.org/node/605038225",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "20.8790118",
+     "sourceUrl": "https://www.openstreetmap.org/node/605038225",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 400 396 684",
+     "sourceUrl": "https://www.openstreetmap.org/node/605038225",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 69.0145076,
+   "lng": 20.8790118,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-kilpisjarvi-restaurant-rakka-2109345-3",
+   "name": "Restaurant Rakka",
+   "town": "Kilpisjärvi",
+   "website": "https://www.santashotels.fi",
+   "offers": [],
+   "bookingMethod": "form",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Restaurant Rakka",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2109345-3",
+     "readAt": "2026-12-04T12:59:48.763Z"
+    },
+    {
+     "about": "kind",
+     "value": "Hotels and similar accommodation",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2109345-3",
+     "readAt": "2026-12-04T12:59:48.763Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.santashotels.fi",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2109345-3",
+     "readAt": "2026-12-04T12:59:48.763Z"
+    },
+    {
+     "about": "address",
+     "value": "Urpiaisentie 4, 99490 KILPISJÄRVI",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2109345-3",
+     "readAt": "2026-12-04T12:59:48.763Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2007, status active. Business ID 2109345-3",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2109345-3",
+     "readAt": "2026-12-04T12:59:48.763Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 69.04805510782214,
+   "lng": 20.786788206927675,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-kilpisjarvi-saivaaramokit-fi",
+   "name": "Saivaara Mökit Kilpisjärvi",
+   "town": "Kilpisjärvi",
+   "website": "https://saivaaramokit.fi",
+   "offers": [
+    {
+     "name": "liinavaatteet"
+    },
+    {
+     "name": "Mökin loppusiivouksen"
+    },
+    {
+     "name": "snowmobile safaris"
+    },
+    {
+     "name": "ice fishing"
+    },
+    {
+     "name": "skiing and snowshoeing"
+    },
+    {
+     "name": "hiking"
+    },
+    {
+     "name": "Transports to the wilderness area"
+    },
+    {
+     "name": "snowmobile transports"
+    },
+    {
+     "name": "snowmobile-, northern lights- and ice fishing safaris"
+    },
+    {
+     "name": "car relocation"
+    },
+    {
+     "name": "renovations"
+    },
+    {
+     "name": "cottages"
+    }
+   ],
+   "phone": "+358 40 7227609",
+   "email": "mikakotavuopio@gmail.com",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Saivaara Mökit Kilpisjärvi",
+     "sourceUrl": "https://www.saivaaramokit.fi/",
+     "readAt": "2026-12-04T13:02:26.021Z"
+    },
+    {
+     "about": "town",
+     "value": "Kilpisjärvi",
+     "sourceUrl": "https://www.saivaaramokit.fi/",
+     "readAt": "2026-12-04T13:02:26.021Z"
+    },
+    {
+     "about": "area",
+     "value": "Kilpisjärvi",
+     "sourceUrl": "https://www.saivaaramokit.fi/en/services/",
+     "readAt": "2026-12-04T13:02:26.021Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 7227609",
+     "sourceUrl": "https://www.saivaaramokit.fi/",
+     "readAt": "2026-12-04T13:02:26.021Z"
+    },
+    {
+     "about": "email",
+     "value": "mikakotavuopio@gmail.com",
+     "sourceUrl": "https://www.saivaaramokit.fi/en/services/",
+     "readAt": "2026-12-04T13:02:26.021Z"
+    },
+    {
+     "about": "offer",
+     "value": "liinavaatteet",
+     "sourceUrl": "https://www.saivaaramokit.fi/",
+     "readAt": "2026-12-04T13:02:26.021Z"
+    },
+    {
+     "about": "offer",
+     "value": "Mökin loppusiivouksen",
+     "sourceUrl": "https://www.saivaaramokit.fi/",
+     "readAt": "2026-12-04T13:02:26.021Z"
+    },
+    {
+     "about": "offer",
+     "value": "snowmobile safaris",
+     "sourceUrl": "https://www.saivaaramokit.fi/en/services/",
+     "readAt": "2026-12-04T13:02:26.021Z"
+    },
+    {
+     "about": "offer",
+     "value": "ice fishing",
+     "sourceUrl": "https://www.saivaaramokit.fi/en/services/",
+     "readAt": "2026-12-04T13:02:26.021Z"
+    },
+    {
+     "about": "offer",
+     "value": "skiing and snowshoeing",
+     "sourceUrl": "https://www.saivaaramokit.fi/en/services/",
+     "readAt": "2026-12-04T13:02:26.021Z"
+    },
+    {
+     "about": "offer",
+     "value": "hiking",
+     "sourceUrl": "https://www.saivaaramokit.fi/en/services/",
+     "readAt": "2026-12-04T13:02:26.021Z"
+    },
+    {
+     "about": "offer",
+     "value": "Transports to the wilderness area",
+     "sourceUrl": "https://www.saivaaramokit.fi/en/services/",
+     "readAt": "2026-12-04T13:02:26.021Z"
+    },
+    {
+     "about": "offer",
+     "value": "snowmobile transports",
+     "sourceUrl": "https://www.saivaaramokit.fi/en/services/",
+     "readAt": "2026-12-04T13:02:26.021Z"
+    },
+    {
+     "about": "offer",
+     "value": "snowmobile-, northern lights- and ice fishing safaris",
+     "sourceUrl": "https://www.saivaaramokit.fi/en/services/",
+     "readAt": "2026-12-04T13:02:26.021Z"
+    },
+    {
+     "about": "offer",
+     "value": "car relocation",
+     "sourceUrl": "https://www.saivaaramokit.fi/en/services/",
+     "readAt": "2026-12-04T13:02:26.021Z"
+    },
+    {
+     "about": "offer",
+     "value": "renovations",
+     "sourceUrl": "https://www.saivaaramokit.fi/en/services/",
+     "readAt": "2026-12-04T13:02:26.021Z"
+    },
+    {
+     "about": "offer",
+     "value": "cottages",
+     "sourceUrl": "https://www.saivaaramokit.fi/en/",
+     "readAt": "2026-12-04T13:02:26.021Z"
+    }
+   ],
+   "kind": "snowmobile tour",
+   "lat": 69.04665782684488,
+   "lng": 20.79242179708872,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-kilpisjarvi-osm-node-5004574926",
+   "name": "Sport Butikk Kilpis",
+   "town": "Kilpisjärvi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Sport Butikk Kilpis",
+     "sourceUrl": "https://www.openstreetmap.org/node/5004574926",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "sports shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/5004574926",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.0164702",
+     "sourceUrl": "https://www.openstreetmap.org/node/5004574926",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "20.8765722",
+     "sourceUrl": "https://www.openstreetmap.org/node/5004574926",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "sports shop",
+   "lat": 69.0164702,
+   "lng": 20.8765722,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-kilpisjarvi-kilpisjarvireindeer-com",
+   "name": "Tornensis",
+   "town": "Kilpisjärvi",
+   "website": "https://kilpisjarvireindeer.com",
+   "offers": [
+    {
+     "name": "Sámi Experience",
+     "price": "€95 per person"
+    },
+    {
+     "name": "Arctic Reindeer Experience",
+     "price": "€70 per person"
+    },
+    {
+     "name": "taster reindeer ride",
+     "price": "15 euros"
+    },
+    {
+     "name": "Sámi Experience in Kilpisjärvi, Arctic Lapland"
+    },
+    {
+     "name": "Reindeer Ride in Kilpisjärvi, Arctic Lapland"
+    },
+    {
+     "name": "Reindeer Ride and Feeding Experience + Mashmallow Roasting"
+    }
+   ],
+   "hours": "All year round",
+   "email": "lars@kilpisjarvireindeer.com",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Tornensis",
+     "sourceUrl": "https://kilpisreindeer.com/",
+     "readAt": "2026-12-04T13:01:33.633Z"
+    },
+    {
+     "about": "town",
+     "value": "Kilpisjärvi",
+     "sourceUrl": "https://kilpisreindeer.com/",
+     "readAt": "2026-12-04T13:01:33.633Z"
+    },
+    {
+     "about": "hours",
+     "value": "All year round",
+     "sourceUrl": "https://kilpisreindeer.com/",
+     "readAt": "2026-12-04T13:01:33.633Z"
+    },
+    {
+     "about": "area",
+     "value": "Kilpisjärvi, Finland",
+     "sourceUrl": "https://kilpisreindeer.com/",
+     "readAt": "2026-12-04T13:01:33.633Z"
+    },
+    {
+     "about": "email",
+     "value": "lars@kilpisjarvireindeer.com",
+     "sourceUrl": "https://kilpisreindeer.com/",
+     "readAt": "2026-12-04T13:01:33.633Z"
+    },
+    {
+     "about": "offer",
+     "value": "Sámi Experience, €95 per person",
+     "sourceUrl": "https://kilpisreindeer.com/",
+     "readAt": "2026-12-04T13:01:33.633Z"
+    },
+    {
+     "about": "offer",
+     "value": "Arctic Reindeer Experience, €70 per person",
+     "sourceUrl": "https://kilpisreindeer.com/",
+     "readAt": "2026-12-04T13:01:33.633Z"
+    },
+    {
+     "about": "offer",
+     "value": "taster reindeer ride, 15 euros",
+     "sourceUrl": "https://kilpisjarvireindeer.com/en_US/sami-reindeer-kilpisjarvi/sami-experience-in-kilpisjarvi-acrtic-lapland",
+     "readAt": "2026-12-04T13:01:33.633Z"
+    },
+    {
+     "about": "offer",
+     "value": "Sámi Experience in Kilpisjärvi, Arctic Lapland",
+     "sourceUrl": "https://kilpisjarvireindeer.com/en_US",
+     "readAt": "2026-12-04T13:01:33.633Z"
+    },
+    {
+     "about": "offer",
+     "value": "Reindeer Ride in Kilpisjärvi, Arctic Lapland",
+     "sourceUrl": "https://kilpisjarvireindeer.com/en_US",
+     "readAt": "2026-12-04T13:01:33.633Z"
+    },
+    {
+     "about": "offer",
+     "value": "Reindeer Ride and Feeding Experience + Mashmallow Roasting",
+     "sourceUrl": "https://kilpisjarvireindeer.com/en_US",
+     "readAt": "2026-12-04T13:01:33.633Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Book online now",
+     "sourceUrl": "https://kilpisreindeer.com/",
+     "readAt": "2026-12-04T13:01:33.633Z"
+    },
+    {
+     "about": "payment",
+     "value": "The Customer makes payments online following the payment transaction provider's (VismaPay) terms.",
+     "sourceUrl": "https://kilpisjarvireindeer.com/en_US/info/deliveryTerms",
+     "readAt": "2026-12-04T13:01:33.633Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "In the event that the minimum group size of 4 people is not met for this experience, Kilpisjärvi Reindeer reserves the right to cancel the experience.",
+     "sourceUrl": "https://kilpisjarvireindeer.com/en_US/sami-reindeer-kilpisjarvi/sami-experience-in-kilpisjarvi-acrtic-lapland",
+     "readAt": "2026-12-04T13:01:33.633Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2018, status active. Business ID 2954454-6",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2954454-6",
+     "readAt": "2026-12-04T13:01:33.720Z"
+    }
+   ],
+   "kind": "reindeer farm",
+   "lat": 69.04553043271113,
+   "lng": 20.785494401432384,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-kilpisjarvi-kilpisreindeer-com",
+   "name": "Tornensis family",
+   "town": "Kilpisjärvi",
+   "website": "https://kilpisreindeer.com",
+   "offers": [
+    {
+     "name": "Sámi Experience",
+     "price": "€95 per person"
+    },
+    {
+     "name": "Arctic Reindeer Experience",
+     "price": "€70 per person"
+    }
+   ],
+   "hours": "All year round",
+   "email": "lars@kilpisjarvireindeer.com",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Tornensis family",
+     "sourceUrl": "https://kilpisreindeer.com/",
+     "readAt": "2026-12-04T13:01:27.940Z"
+    },
+    {
+     "about": "town",
+     "value": "Kilpisjärvi",
+     "sourceUrl": "https://kilpisreindeer.com/",
+     "readAt": "2026-12-04T13:01:27.940Z"
+    },
+    {
+     "about": "hours",
+     "value": "All year round",
+     "sourceUrl": "https://kilpisreindeer.com/",
+     "readAt": "2026-12-04T13:01:27.940Z"
+    },
+    {
+     "about": "area",
+     "value": "Kilpisjärvi",
+     "sourceUrl": "https://kilpisreindeer.com/",
+     "readAt": "2026-12-04T13:01:27.940Z"
+    },
+    {
+     "about": "email",
+     "value": "lars@kilpisjarvireindeer.com",
+     "sourceUrl": "https://kilpisreindeer.com/",
+     "readAt": "2026-12-04T13:01:27.940Z"
+    },
+    {
+     "about": "offer",
+     "value": "Sámi Experience, €95 per person",
+     "sourceUrl": "https://kilpisreindeer.com/",
+     "readAt": "2026-12-04T13:01:27.940Z"
+    },
+    {
+     "about": "offer",
+     "value": "Arctic Reindeer Experience, €70 per person",
+     "sourceUrl": "https://kilpisreindeer.com/",
+     "readAt": "2026-12-04T13:01:27.940Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Book online now",
+     "sourceUrl": "https://kilpisreindeer.com/",
+     "readAt": "2026-12-04T13:01:27.940Z"
+    }
+   ],
+   "kind": "reindeer farm",
+   "lat": 69.04796861398799,
+   "lng": 20.79257285830802,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-kilpisjarvi-tundrea-com",
+   "name": "Tundrea",
+   "town": "Kilpisjärvi",
+   "website": "https://tundrea.com",
+   "offers": [
+    {
+     "name": "Kayaks",
+     "price": "18 € / 2 h, 35 € /8h"
+    },
+    {
+     "name": "Rowing boats",
+     "price": "20 € / 2 h, 40 € / 8h"
+    },
+    {
+     "name": "Skishoes",
+     "price": "40€ / day"
+    },
+    {
+     "name": "Snowshoes",
+     "price": "30€ / day"
+    },
+    {
+     "name": "Kick sledge",
+     "price": "12 € / 3h"
+    },
+    {
+     "name": "rantasauna"
+    },
+    {
+     "name": "jacuzzi"
+    },
+    {
+     "name": "grillikodat"
+    },
+    {
+     "name": "laavu"
+    },
+    {
+     "name": "Rantasaunan"
+    },
+    {
+     "name": "Saanaluolan"
+    },
+    {
+     "name": "Riekkoluolan"
+    }
+   ],
+   "hours": "We are open around the year",
+   "phone": "+358 400 396684",
+   "email": "info@tundrea.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Tundrea",
+     "sourceUrl": "https://tundrea.com/",
+     "readAt": "2026-12-04T13:01:40.807Z"
+    },
+    {
+     "about": "town",
+     "value": "Kilpisjärvi",
+     "sourceUrl": "https://tundrea.com/",
+     "readAt": "2026-12-04T13:01:40.807Z"
+    },
+    {
+     "about": "hours",
+     "value": "We are open around the year",
+     "sourceUrl": "http://tundrea.com/en/contacts",
+     "readAt": "2026-12-04T13:01:40.807Z"
+    },
+    {
+     "about": "area",
+     "value": "Kilpisjärvi",
+     "sourceUrl": "https://tundrea.com/",
+     "readAt": "2026-12-04T13:01:40.807Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 400 396684",
+     "sourceUrl": "https://tundrea.com/en/1650-2",
+     "readAt": "2026-12-04T13:01:40.807Z"
+    },
+    {
+     "about": "email",
+     "value": "info@tundrea.fi",
+     "sourceUrl": "https://tundrea.com/en/1650-2",
+     "readAt": "2026-12-04T13:01:40.807Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kayaks, 18 € / 2 h, 35 € /8h",
+     "sourceUrl": "https://tundrea.com/en/1650-2",
+     "readAt": "2026-12-04T13:01:40.807Z"
+    },
+    {
+     "about": "offer",
+     "value": "Rowing boats, 20 € / 2 h, 40 € / 8h",
+     "sourceUrl": "https://tundrea.com/en/1650-2",
+     "readAt": "2026-12-04T13:01:40.807Z"
+    },
+    {
+     "about": "offer",
+     "value": "Skishoes, 40€ / day",
+     "sourceUrl": "https://tundrea.com/en/1650-2",
+     "readAt": "2026-12-04T13:01:40.807Z"
+    },
+    {
+     "about": "offer",
+     "value": "Snowshoes, 30€ / day",
+     "sourceUrl": "https://tundrea.com/en/1650-2",
+     "readAt": "2026-12-04T13:01:40.807Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kick sledge, 12 € / 3h",
+     "sourceUrl": "https://tundrea.com/en/1650-2",
+     "readAt": "2026-12-04T13:01:40.807Z"
+    },
+    {
+     "about": "offer",
+     "value": "rantasauna",
+     "sourceUrl": "https://tundrea.com/palvelut",
+     "readAt": "2026-12-04T13:01:40.807Z"
+    },
+    {
+     "about": "offer",
+     "value": "jacuzzi",
+     "sourceUrl": "https://tundrea.com/palvelut",
+     "readAt": "2026-12-04T13:01:40.807Z"
+    },
+    {
+     "about": "offer",
+     "value": "grillikodat",
+     "sourceUrl": "https://tundrea.com/palvelut",
+     "readAt": "2026-12-04T13:01:40.807Z"
+    },
+    {
+     "about": "offer",
+     "value": "laavu",
+     "sourceUrl": "https://tundrea.com/palvelut",
+     "readAt": "2026-12-04T13:01:40.807Z"
+    },
+    {
+     "about": "offer",
+     "value": "Rantasaunan",
+     "sourceUrl": "https://tundrea.com/palvelut",
+     "readAt": "2026-12-04T13:01:40.807Z"
+    },
+    {
+     "about": "offer",
+     "value": "Saanaluolan",
+     "sourceUrl": "https://tundrea.com/palvelut",
+     "readAt": "2026-12-04T13:01:40.807Z"
+    },
+    {
+     "about": "offer",
+     "value": "Riekkoluolan",
+     "sourceUrl": "https://tundrea.com/palvelut",
+     "readAt": "2026-12-04T13:01:40.807Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "phone: Bookings tel. +358 400 396684",
+     "sourceUrl": "https://tundrea.com/en/1650-2",
+     "readAt": "2026-12-04T13:01:40.807Z"
+    },
+    {
+     "about": "payment",
+     "value": "The pet fee is 15€ / pet, which you can pay in reseption or here.",
+     "sourceUrl": "https://tundrea.com/en/1650-2",
+     "readAt": "2026-12-04T13:01:40.807Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.0134077",
+     "sourceUrl": "https://www.openstreetmap.org/relation/16446202",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "20.8805976",
+     "sourceUrl": "https://www.openstreetmap.org/relation/16446202",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 1991, status active. Business ID 0842478-0",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/0842478-0",
+     "readAt": "2026-12-04T12:59:48.763Z"
+    },
+    {
+     "about": "address",
+     "value": "Kilpisjärventie 6, 99490 KILPISJÄRVI",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/0842478-0",
+     "readAt": "2026-12-04T12:59:48.763Z"
+    }
+   ],
+   "kind": "sauna",
+   "lat": 69.0134077,
+   "lng": 20.8805976,
+   "placed": "osm",
+   "source": "keenable+osm",
+   "municipality": "Enontekiö"
+  }
+ ]
+}

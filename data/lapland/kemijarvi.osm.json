@@ -1,0 +1,2173 @@
+{
+ "town": "Kemijärvi",
+ "centre": {
+  "lat": 66.7144,
+  "lng": 27.4306
+ },
+ "builtAt": "2026-12-04T13:02:43.362Z",
+ "doors": [
+  {
+   "id": "door-osm-node-6288089188",
+   "name": "Academy Hotel Kemijärvi",
+   "town": "Kemijärvi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Academy Hotel Kemijärvi",
+     "sourceUrl": "https://www.openstreetmap.org/node/6288089188",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hotel",
+     "sourceUrl": "https://www.openstreetmap.org/node/6288089188",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7191232",
+     "sourceUrl": "https://www.openstreetmap.org/node/6288089188",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.3955649",
+     "sourceUrl": "https://www.openstreetmap.org/node/6288089188",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    }
+   ],
+   "kind": "hotel",
+   "lat": 66.7191232,
+   "lng": 27.3955649,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemijärvi"
+  },
+  {
+   "id": "door-osm-node-7319258946",
+   "name": "Annan Kukka",
+   "town": "Kemijärvi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Annan Kukka",
+     "sourceUrl": "https://www.openstreetmap.org/node/7319258946",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "florist shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/7319258946",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7164113",
+     "sourceUrl": "https://www.openstreetmap.org/node/7319258946",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4289103",
+     "sourceUrl": "https://www.openstreetmap.org/node/7319258946",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    }
+   ],
+   "kind": "florist shop",
+   "lat": 66.7164113,
+   "lng": 27.4289103,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemijärvi"
+  },
+  {
+   "id": "door-osm-way-220728391",
+   "name": "Camping Kemijärvi / Pyhä Safaris",
+   "town": "Kemijärvi",
+   "website": "https://www.campingkemijarvi.fi/",
+   "offers": [],
+   "phone": "+358 45 202 3770",
+   "email": "tmicamping.kemijarvi@gmail.com",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Camping Kemijärvi / Pyhä Safaris",
+     "sourceUrl": "https://www.openstreetmap.org/way/220728391",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "campsite",
+     "sourceUrl": "https://www.openstreetmap.org/way/220728391",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7157443",
+     "sourceUrl": "https://www.openstreetmap.org/way/220728391",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4193937",
+     "sourceUrl": "https://www.openstreetmap.org/way/220728391",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.campingkemijarvi.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/way/220728391",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 45 202 3770",
+     "sourceUrl": "https://www.openstreetmap.org/way/220728391",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "email",
+     "value": "tmicamping.kemijarvi@gmail.com",
+     "sourceUrl": "https://www.openstreetmap.org/way/220728391",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    }
+   ],
+   "kind": "campsite",
+   "lat": 66.7157443,
+   "lng": 27.4193937,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemijärvi"
+  },
+  {
+   "id": "door-osm-way-867691822",
+   "name": "Hoivakoti Puistola",
+   "town": "Kemijärvi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hoivakoti Puistola",
+     "sourceUrl": "https://www.openstreetmap.org/way/867691822",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "social facility",
+     "sourceUrl": "https://www.openstreetmap.org/way/867691822",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.748037",
+     "sourceUrl": "https://www.openstreetmap.org/way/867691822",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.3441347",
+     "sourceUrl": "https://www.openstreetmap.org/way/867691822",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    }
+   ],
+   "kind": "social facility",
+   "lat": 66.748037,
+   "lng": 27.3441347,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemijärvi"
+  },
+  {
+   "id": "door-osm-node-4019711215",
+   "name": "Hostel Kemijärvi",
+   "town": "Kemijärvi",
+   "website": "http://www.lohenlomakeskus.fi/retkeilymaja/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hostel Kemijärvi",
+     "sourceUrl": "https://www.openstreetmap.org/node/4019711215",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hostel",
+     "sourceUrl": "https://www.openstreetmap.org/node/4019711215",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7168076",
+     "sourceUrl": "https://www.openstreetmap.org/node/4019711215",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4110905",
+     "sourceUrl": "https://www.openstreetmap.org/node/4019711215",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "http://www.lohenlomakeskus.fi/retkeilymaja/",
+     "sourceUrl": "https://www.openstreetmap.org/node/4019711215",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    }
+   ],
+   "kind": "hostel",
+   "lat": 66.7168076,
+   "lng": 27.4110905,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemijärvi"
+  },
+  {
+   "id": "door-osm-node-2077521312",
+   "name": "Hotelli Kemijärvi",
+   "town": "Kemijärvi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hotelli Kemijärvi",
+     "sourceUrl": "https://www.openstreetmap.org/node/2077521312",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hotel",
+     "sourceUrl": "https://www.openstreetmap.org/node/2077521312",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7138367",
+     "sourceUrl": "https://www.openstreetmap.org/node/2077521312",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.431492",
+     "sourceUrl": "https://www.openstreetmap.org/node/2077521312",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    }
+   ],
+   "kind": "hotel",
+   "lat": 66.7138367,
+   "lng": 27.431492,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemijärvi"
+  },
+  {
+   "id": "door-osm-node-2077608569",
+   "name": "Hotelli Mestarin Kievari",
+   "town": "Kemijärvi",
+   "website": "https://www.mestarinkievari.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hotelli Mestarin Kievari",
+     "sourceUrl": "https://www.openstreetmap.org/node/2077608569",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hotel",
+     "sourceUrl": "https://www.openstreetmap.org/node/2077608569",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7160813",
+     "sourceUrl": "https://www.openstreetmap.org/node/2077608569",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4316376",
+     "sourceUrl": "https://www.openstreetmap.org/node/2077608569",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.mestarinkievari.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/2077608569",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    }
+   ],
+   "kind": "hotel",
+   "lat": 66.7160813,
+   "lng": 27.4316376,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemijärvi"
+  },
+  {
+   "id": "door-osm-way-399231021",
+   "name": "Hotelli Uitonniemi",
+   "town": "Kemijärvi",
+   "website": "https://www.uitonniemi.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hotelli Uitonniemi",
+     "sourceUrl": "https://www.openstreetmap.org/way/399231021",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hotel",
+     "sourceUrl": "https://www.openstreetmap.org/way/399231021",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7187974",
+     "sourceUrl": "https://www.openstreetmap.org/way/399231021",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4210438",
+     "sourceUrl": "https://www.openstreetmap.org/way/399231021",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.uitonniemi.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/way/399231021",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    }
+   ],
+   "kind": "hotel",
+   "lat": 66.7187974,
+   "lng": 27.4210438,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemijärvi"
+  },
+  {
+   "id": "door-osm-node-10200253121",
+   "name": "Kemijärven Apteekki",
+   "town": "Kemijärvi",
+   "website": "https://www.kemijarvenapteekki.fi/",
+   "offers": [],
+   "hours": "Mo-Fr 08:30-17:00; Sa 09:00-15:00",
+   "phone": "+358 40 1952411",
+   "email": "kemijarven.apteekki@apteekit.net",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kemijärven Apteekki",
+     "sourceUrl": "https://www.openstreetmap.org/node/10200253121",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "pharmacy",
+     "sourceUrl": "https://www.openstreetmap.org/node/10200253121",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7172448",
+     "sourceUrl": "https://www.openstreetmap.org/node/10200253121",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.429123",
+     "sourceUrl": "https://www.openstreetmap.org/node/10200253121",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.kemijarvenapteekki.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/10200253121",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 1952411",
+     "sourceUrl": "https://www.openstreetmap.org/node/10200253121",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "email",
+     "value": "kemijarven.apteekki@apteekit.net",
+     "sourceUrl": "https://www.openstreetmap.org/node/10200253121",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 08:30-17:00; Sa 09:00-15:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/10200253121",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    }
+   ],
+   "kind": "pharmacy",
+   "lat": 66.7172448,
+   "lng": 27.429123,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemijärvi"
+  },
+  {
+   "id": "door-osm-way-221820727",
+   "name": "Kemijärven jäähalli Wirta-Areena",
+   "town": "Kemijärvi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kemijärven jäähalli Wirta-Areena",
+     "sourceUrl": "https://www.openstreetmap.org/way/221820727",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "ice rink",
+     "sourceUrl": "https://www.openstreetmap.org/way/221820727",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7261349",
+     "sourceUrl": "https://www.openstreetmap.org/way/221820727",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.3918595",
+     "sourceUrl": "https://www.openstreetmap.org/way/221820727",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    }
+   ],
+   "kind": "ice rink",
+   "lat": 66.7261349,
+   "lng": 27.3918595,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemijärvi"
+  },
+  {
+   "id": "door-osm-way-221185587",
+   "name": "Kemijärven Kappeli",
+   "town": "Kemijärvi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kemijärven Kappeli",
+     "sourceUrl": "https://www.openstreetmap.org/way/221185587",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "place of worship",
+     "sourceUrl": "https://www.openstreetmap.org/way/221185587",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7052049",
+     "sourceUrl": "https://www.openstreetmap.org/way/221185587",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.3625281",
+     "sourceUrl": "https://www.openstreetmap.org/way/221185587",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    }
+   ],
+   "kind": "place of worship",
+   "lat": 66.7052049,
+   "lng": 27.3625281,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemijärvi"
+  },
+  {
+   "id": "door-osm-way-220725656",
+   "name": "Kemijärven kaupungintalo",
+   "town": "Kemijärvi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kemijärven kaupungintalo",
+     "sourceUrl": "https://www.openstreetmap.org/way/220725656",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "townhall",
+     "sourceUrl": "https://www.openstreetmap.org/way/220725656",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7149432",
+     "sourceUrl": "https://www.openstreetmap.org/way/220725656",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4328323",
+     "sourceUrl": "https://www.openstreetmap.org/way/220725656",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    }
+   ],
+   "kind": "townhall",
+   "lat": 66.7149432,
+   "lng": 27.4328323,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemijärvi"
+  },
+  {
+   "id": "door-osm-way-220594337",
+   "name": "Kemijärven kirkko",
+   "town": "Kemijärvi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kemijärven kirkko",
+     "sourceUrl": "https://www.openstreetmap.org/way/220594337",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "place of worship",
+     "sourceUrl": "https://www.openstreetmap.org/way/220594337",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7154489",
+     "sourceUrl": "https://www.openstreetmap.org/way/220594337",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4385939",
+     "sourceUrl": "https://www.openstreetmap.org/way/220594337",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    }
+   ],
+   "kind": "place of worship",
+   "lat": 66.7154489,
+   "lng": 27.4385939,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemijärvi"
+  },
+  {
+   "id": "door-osm-way-221824429",
+   "name": "Kemijärven kulttuurikeskus",
+   "town": "Kemijärvi",
+   "website": "https://kemijarvi.fi/vapaa-aika-ja-matkailu/kulttuuripalvelut/kemijarven-kulttuurikeskus/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kemijärven kulttuurikeskus",
+     "sourceUrl": "https://www.openstreetmap.org/way/221824429",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "community centre",
+     "sourceUrl": "https://www.openstreetmap.org/way/221824429",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7154936",
+     "sourceUrl": "https://www.openstreetmap.org/way/221824429",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4232886",
+     "sourceUrl": "https://www.openstreetmap.org/way/221824429",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://kemijarvi.fi/vapaa-aika-ja-matkailu/kulttuuripalvelut/kemijarven-kulttuurikeskus/",
+     "sourceUrl": "https://www.openstreetmap.org/way/221824429",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    }
+   ],
+   "kind": "community centre",
+   "lat": 66.7154936,
+   "lng": 27.4232886,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemijärvi"
+  },
+  {
+   "id": "door-osm-node-2308185533",
+   "name": "Kemijärven käräjäoikeus",
+   "town": "Kemijärvi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kemijärven käräjäoikeus",
+     "sourceUrl": "https://www.openstreetmap.org/node/2308185533",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "courthouse",
+     "sourceUrl": "https://www.openstreetmap.org/node/2308185533",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.714879",
+     "sourceUrl": "https://www.openstreetmap.org/node/2308185533",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4354924",
+     "sourceUrl": "https://www.openstreetmap.org/node/2308185533",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    }
+   ],
+   "kind": "courthouse",
+   "lat": 66.714879,
+   "lng": 27.4354924,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemijärvi"
+  },
+  {
+   "id": "door-osm-way-221820728",
+   "name": "Kemijärven paloasema",
+   "town": "Kemijärvi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kemijärven paloasema",
+     "sourceUrl": "https://www.openstreetmap.org/way/221820728",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "fire station",
+     "sourceUrl": "https://www.openstreetmap.org/way/221820728",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7248042",
+     "sourceUrl": "https://www.openstreetmap.org/way/221820728",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.3899148",
+     "sourceUrl": "https://www.openstreetmap.org/way/221820728",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    }
+   ],
+   "kind": "fire station",
+   "lat": 66.7248042,
+   "lng": 27.3899148,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemijärvi"
+  },
+  {
+   "id": "door-osm-node-2308185547",
+   "name": "Kemijärven poliisiasema",
+   "town": "Kemijärvi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kemijärven poliisiasema",
+     "sourceUrl": "https://www.openstreetmap.org/node/2308185547",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "police",
+     "sourceUrl": "https://www.openstreetmap.org/node/2308185547",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7147274",
+     "sourceUrl": "https://www.openstreetmap.org/node/2308185547",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4347452",
+     "sourceUrl": "https://www.openstreetmap.org/node/2308185547",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    }
+   ],
+   "kind": "police",
+   "lat": 66.7147274,
+   "lng": 27.4347452,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemijärvi"
+  },
+  {
+   "id": "door-osm-way-398702616",
+   "name": "Kemijärven Siion",
+   "town": "Kemijärvi",
+   "website": "https://kemijarvenhelluntaisrk.com/",
+   "offers": [],
+   "phone": "+358 41 3150224",
+   "email": "siionsrk@gmail.com",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kemijärven Siion",
+     "sourceUrl": "https://www.openstreetmap.org/way/398702616",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "place of worship",
+     "sourceUrl": "https://www.openstreetmap.org/way/398702616",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7239633",
+     "sourceUrl": "https://www.openstreetmap.org/way/398702616",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.3932119",
+     "sourceUrl": "https://www.openstreetmap.org/way/398702616",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://kemijarvenhelluntaisrk.com/",
+     "sourceUrl": "https://www.openstreetmap.org/way/398702616",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 41 3150224",
+     "sourceUrl": "https://www.openstreetmap.org/way/398702616",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "email",
+     "value": "siionsrk@gmail.com",
+     "sourceUrl": "https://www.openstreetmap.org/way/398702616",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    }
+   ],
+   "kind": "place of worship",
+   "lat": 66.7239633,
+   "lng": 27.3932119,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemijärvi"
+  },
+  {
+   "id": "door-osm-node-2298167104",
+   "name": "Kemijärven taksikeskus Oy",
+   "town": "Kemijärvi",
+   "website": "http://personal.inet.fi/palvelu/taksikemijarvi/index.html",
+   "offers": [],
+   "phone": "+358 16 106499",
+   "email": "taksikemijarvi@pp.inet.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kemijärven taksikeskus Oy",
+     "sourceUrl": "https://www.openstreetmap.org/node/2298167104",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "taxi",
+     "sourceUrl": "https://www.openstreetmap.org/node/2298167104",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.714374",
+     "sourceUrl": "https://www.openstreetmap.org/node/2298167104",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4294477",
+     "sourceUrl": "https://www.openstreetmap.org/node/2298167104",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "http://personal.inet.fi/palvelu/taksikemijarvi/index.html",
+     "sourceUrl": "https://www.openstreetmap.org/node/2298167104",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 16 106499",
+     "sourceUrl": "https://www.openstreetmap.org/node/2298167104",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "email",
+     "value": "taksikemijarvi@pp.inet.fi",
+     "sourceUrl": "https://www.openstreetmap.org/node/2298167104",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    }
+   ],
+   "kind": "taxi",
+   "lat": 66.714374,
+   "lng": 27.4294477,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemijärvi"
+  },
+  {
+   "id": "door-osm-way-867279232",
+   "name": "Kemijärven terveyskeskus Lapponia",
+   "town": "Kemijärvi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kemijärven terveyskeskus Lapponia",
+     "sourceUrl": "https://www.openstreetmap.org/way/867279232",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hospital",
+     "sourceUrl": "https://www.openstreetmap.org/way/867279232",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7052357",
+     "sourceUrl": "https://www.openstreetmap.org/way/867279232",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.442435",
+     "sourceUrl": "https://www.openstreetmap.org/way/867279232",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    }
+   ],
+   "kind": "hospital",
+   "lat": 66.7052357,
+   "lng": 27.442435,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemijärvi"
+  },
+  {
+   "id": "door-osm-way-220729315",
+   "name": "Kemijärven uimaranta",
+   "town": "Kemijärvi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kemijärven uimaranta",
+     "sourceUrl": "https://www.openstreetmap.org/way/220729315",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "bathing place",
+     "sourceUrl": "https://www.openstreetmap.org/way/220729315",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7142879",
+     "sourceUrl": "https://www.openstreetmap.org/way/220729315",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4238906",
+     "sourceUrl": "https://www.openstreetmap.org/way/220729315",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    }
+   ],
+   "kind": "bathing place",
+   "lat": 66.7142879,
+   "lng": 27.4238906,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemijärvi"
+  },
+  {
+   "id": "door-osm-way-220875949",
+   "name": "Kemijärven Venesatama",
+   "town": "Kemijärvi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kemijärven Venesatama",
+     "sourceUrl": "https://www.openstreetmap.org/way/220875949",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "marina",
+     "sourceUrl": "https://www.openstreetmap.org/way/220875949",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.711715",
+     "sourceUrl": "https://www.openstreetmap.org/way/220875949",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4468753",
+     "sourceUrl": "https://www.openstreetmap.org/way/220875949",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    }
+   ],
+   "kind": "marina",
+   "lat": 66.711715,
+   "lng": 27.4468753,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemijärvi"
+  },
+  {
+   "id": "door-osm-node-13760269064",
+   "name": "Kemijärven VPK",
+   "town": "Kemijärvi",
+   "offers": [],
+   "hours": "\"Noin 10 tanssit vuodessa\"",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kemijärven VPK",
+     "sourceUrl": "https://www.openstreetmap.org/node/13760269064",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "dance",
+     "sourceUrl": "https://www.openstreetmap.org/node/13760269064",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7135672",
+     "sourceUrl": "https://www.openstreetmap.org/node/13760269064",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4281535",
+     "sourceUrl": "https://www.openstreetmap.org/node/13760269064",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "\"Noin 10 tanssit vuodessa\"",
+     "sourceUrl": "https://www.openstreetmap.org/node/13760269064",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    }
+   ],
+   "kind": "dance",
+   "lat": 66.7135672,
+   "lng": 27.4281535,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemijärvi"
+  },
+  {
+   "id": "door-osm-node-2073766122",
+   "name": "Kemijärvi",
+   "town": "Kemijärvi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kemijärvi",
+     "sourceUrl": "https://www.openstreetmap.org/node/2073766122",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "bus station",
+     "sourceUrl": "https://www.openstreetmap.org/node/2073766122",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7173198",
+     "sourceUrl": "https://www.openstreetmap.org/node/2073766122",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4290711",
+     "sourceUrl": "https://www.openstreetmap.org/node/2073766122",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    }
+   ],
+   "kind": "bus station",
+   "lat": 66.7173198,
+   "lng": 27.4290711,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemijärvi"
+  },
+  {
+   "id": "door-osm-node-10719724506",
+   "name": "Kiuaspulla",
+   "town": "Kemijärvi",
+   "website": "https://www.kiuaspulla.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kiuaspulla",
+     "sourceUrl": "https://www.openstreetmap.org/node/10719724506",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "cafe",
+     "sourceUrl": "https://www.openstreetmap.org/node/10719724506",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7498034",
+     "sourceUrl": "https://www.openstreetmap.org/node/10719724506",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.3458424",
+     "sourceUrl": "https://www.openstreetmap.org/node/10719724506",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.kiuaspulla.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/10719724506",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    }
+   ],
+   "kind": "cafe",
+   "lat": 66.7498034,
+   "lng": 27.3458424,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemijärvi"
+  },
+  {
+   "id": "door-osm-node-7319258947",
+   "name": "Kukkatori",
+   "town": "Kemijärvi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kukkatori",
+     "sourceUrl": "https://www.openstreetmap.org/node/7319258947",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "florist shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/7319258947",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7163837",
+     "sourceUrl": "https://www.openstreetmap.org/node/7319258947",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4292482",
+     "sourceUrl": "https://www.openstreetmap.org/node/7319258947",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    }
+   ],
+   "kind": "florist shop",
+   "lat": 66.7163837,
+   "lng": 27.4292482,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemijärvi"
+  },
+  {
+   "id": "door-osm-way-888281003",
+   "name": "Kuumaniemen tori",
+   "town": "Kemijärvi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kuumaniemen tori",
+     "sourceUrl": "https://www.openstreetmap.org/way/888281003",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "marketplace",
+     "sourceUrl": "https://www.openstreetmap.org/way/888281003",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7128416",
+     "sourceUrl": "https://www.openstreetmap.org/way/888281003",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4318957",
+     "sourceUrl": "https://www.openstreetmap.org/way/888281003",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    }
+   ],
+   "kind": "marketplace",
+   "lat": 66.7128416,
+   "lng": 27.4318957,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemijärvi"
+  },
+  {
+   "id": "door-osm-way-399070366",
+   "name": "Lapin koulutuskeskus REDU, Kemijärven toimintayksikkö",
+   "town": "Kemijärvi",
+   "website": "https://www.redu.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lapin koulutuskeskus REDU, Kemijärven toimintayksikkö",
+     "sourceUrl": "https://www.openstreetmap.org/way/399070366",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "school",
+     "sourceUrl": "https://www.openstreetmap.org/way/399070366",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.716206",
+     "sourceUrl": "https://www.openstreetmap.org/way/399070366",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.3868764",
+     "sourceUrl": "https://www.openstreetmap.org/way/399070366",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.redu.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/way/399070366",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    }
+   ],
+   "kind": "school",
+   "lat": 66.716206,
+   "lng": 27.3868764,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemijärvi"
+  },
+  {
+   "id": "door-osm-node-4018361733",
+   "name": "Mestarin Kievari",
+   "town": "Kemijärvi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Mestarin Kievari",
+     "sourceUrl": "https://www.openstreetmap.org/node/4018361733",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/4018361733",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7161212",
+     "sourceUrl": "https://www.openstreetmap.org/node/4018361733",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4312722",
+     "sourceUrl": "https://www.openstreetmap.org/node/4018361733",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 66.7161212,
+   "lng": 27.4312722,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemijärvi"
+  },
+  {
+   "id": "door-osm-node-8313059321",
+   "name": "Mokkatupa",
+   "town": "Kemijärvi",
+   "website": "https://www.mokkatupa.fi/fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Mokkatupa",
+     "sourceUrl": "https://www.openstreetmap.org/node/8313059321",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "cafe",
+     "sourceUrl": "https://www.openstreetmap.org/node/8313059321",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7172814",
+     "sourceUrl": "https://www.openstreetmap.org/node/8313059321",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4254048",
+     "sourceUrl": "https://www.openstreetmap.org/node/8313059321",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.mokkatupa.fi/fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/8313059321",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    }
+   ],
+   "kind": "cafe",
+   "lat": 66.7172814,
+   "lng": 27.4254048,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemijärvi"
+  },
+  {
+   "id": "door-osm-node-7319258945",
+   "name": "Paapero",
+   "town": "Kemijärvi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Paapero",
+     "sourceUrl": "https://www.openstreetmap.org/node/7319258945",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "clothes shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/7319258945",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7158133",
+     "sourceUrl": "https://www.openstreetmap.org/node/7319258945",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4308361",
+     "sourceUrl": "https://www.openstreetmap.org/node/7319258945",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    }
+   ],
+   "kind": "clothes shop",
+   "lat": 66.7158133,
+   "lng": 27.4308361,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemijärvi"
+  },
+  {
+   "id": "door-osm-node-11410677548",
+   "name": "Perävaaran huvikeskus",
+   "town": "Kemijärvi",
+   "website": "https://www.tanssiin.fi/tanssilavat/peravaaran-huvikeskus/",
+   "offers": [],
+   "hours": "Fr 21:00-01:00 \"from mid-June to early September\"",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Perävaaran huvikeskus",
+     "sourceUrl": "https://www.openstreetmap.org/node/11410677548",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "dance",
+     "sourceUrl": "https://www.openstreetmap.org/node/11410677548",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.753924",
+     "sourceUrl": "https://www.openstreetmap.org/node/11410677548",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4674464",
+     "sourceUrl": "https://www.openstreetmap.org/node/11410677548",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.tanssiin.fi/tanssilavat/peravaaran-huvikeskus/",
+     "sourceUrl": "https://www.openstreetmap.org/node/11410677548",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Fr 21:00-01:00 \"from mid-June to early September\"",
+     "sourceUrl": "https://www.openstreetmap.org/node/11410677548",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    }
+   ],
+   "kind": "dance",
+   "lat": 66.753924,
+   "lng": 27.4674464,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemijärvi"
+  },
+  {
+   "id": "door-osm-node-11037346901",
+   "name": "Pizza Mestarit",
+   "town": "Kemijärvi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Pizza Mestarit",
+     "sourceUrl": "https://www.openstreetmap.org/node/11037346901",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/11037346901",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7149783",
+     "sourceUrl": "https://www.openstreetmap.org/node/11037346901",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4316861",
+     "sourceUrl": "https://www.openstreetmap.org/node/11037346901",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 66.7149783,
+   "lng": 27.4316861,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemijärvi"
+  },
+  {
+   "id": "door-osm-node-4012879857",
+   "name": "Pizzeria Kebab Napoli",
+   "town": "Kemijärvi",
+   "offers": [],
+   "hours": "Mo-Fr 10:00-21:00; Sa 11:00-21:00; Su 12:00-21:00",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Pizzeria Kebab Napoli",
+     "sourceUrl": "https://www.openstreetmap.org/node/4012879857",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "fast food",
+     "sourceUrl": "https://www.openstreetmap.org/node/4012879857",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7147399",
+     "sourceUrl": "https://www.openstreetmap.org/node/4012879857",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4289461",
+     "sourceUrl": "https://www.openstreetmap.org/node/4012879857",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 10:00-21:00; Sa 11:00-21:00; Su 12:00-21:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/4012879857",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    }
+   ],
+   "kind": "fast food",
+   "lat": 66.7147399,
+   "lng": 27.4289461,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemijärvi"
+  },
+  {
+   "id": "door-osm-way-221828806",
+   "name": "Puuttoniemi",
+   "town": "Kemijärvi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Puuttoniemi",
+     "sourceUrl": "https://www.openstreetmap.org/way/221828806",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "park",
+     "sourceUrl": "https://www.openstreetmap.org/way/221828806",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7092883",
+     "sourceUrl": "https://www.openstreetmap.org/way/221828806",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.420215",
+     "sourceUrl": "https://www.openstreetmap.org/way/221828806",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    }
+   ],
+   "kind": "park",
+   "lat": 66.7092883,
+   "lng": 27.420215,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemijärvi"
+  },
+  {
+   "id": "door-osm-way-399096496",
+   "name": "Pöyliövaaran urheilualue",
+   "town": "Kemijärvi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Pöyliövaaran urheilualue",
+     "sourceUrl": "https://www.openstreetmap.org/way/399096496",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "park",
+     "sourceUrl": "https://www.openstreetmap.org/way/399096496",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.70366",
+     "sourceUrl": "https://www.openstreetmap.org/way/399096496",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4230951",
+     "sourceUrl": "https://www.openstreetmap.org/way/399096496",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    }
+   ],
+   "kind": "park",
+   "lat": 66.70366,
+   "lng": 27.4230951,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemijärvi"
+  },
+  {
+   "id": "door-osm-relation-14315527",
+   "name": "Ravirata",
+   "town": "Kemijärvi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ravirata",
+     "sourceUrl": "https://www.openstreetmap.org/relation/14315527",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "track",
+     "sourceUrl": "https://www.openstreetmap.org/relation/14315527",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7207734",
+     "sourceUrl": "https://www.openstreetmap.org/relation/14315527",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.3186993",
+     "sourceUrl": "https://www.openstreetmap.org/relation/14315527",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    }
+   ],
+   "kind": "track",
+   "lat": 66.7207734,
+   "lng": 27.3186993,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemijärvi"
+  },
+  {
+   "id": "door-osm-node-2151707481",
+   "name": "Sairaala Lapponian kahvio",
+   "town": "Kemijärvi",
+   "offers": [],
+   "hours": "Mo-Fr 08:00-15:00",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Sairaala Lapponian kahvio",
+     "sourceUrl": "https://www.openstreetmap.org/node/2151707481",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "cafe",
+     "sourceUrl": "https://www.openstreetmap.org/node/2151707481",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7048766",
+     "sourceUrl": "https://www.openstreetmap.org/node/2151707481",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4427972",
+     "sourceUrl": "https://www.openstreetmap.org/node/2151707481",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 08:00-15:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/2151707481",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    }
+   ],
+   "kind": "cafe",
+   "lat": 66.7048766,
+   "lng": 27.4427972,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemijärvi"
+  },
+  {
+   "id": "door-osm-way-399407613",
+   "name": "Seurantalo",
+   "town": "Kemijärvi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Seurantalo",
+     "sourceUrl": "https://www.openstreetmap.org/way/399407613",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "community centre",
+     "sourceUrl": "https://www.openstreetmap.org/way/399407613",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7538571",
+     "sourceUrl": "https://www.openstreetmap.org/way/399407613",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4676134",
+     "sourceUrl": "https://www.openstreetmap.org/way/399407613",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    }
+   ],
+   "kind": "community centre",
+   "lat": 66.7538571,
+   "lng": 27.4676134,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemijärvi"
+  },
+  {
+   "id": "door-osm-node-2077521306",
+   "name": "Sportia",
+   "town": "Kemijärvi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Sportia",
+     "sourceUrl": "https://www.openstreetmap.org/node/2077521306",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "clothes shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/2077521306",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7137487",
+     "sourceUrl": "https://www.openstreetmap.org/node/2077521306",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.430858",
+     "sourceUrl": "https://www.openstreetmap.org/node/2077521306",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    }
+   ],
+   "kind": "clothes shop",
+   "lat": 66.7137487,
+   "lng": 27.430858,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemijärvi"
+  },
+  {
+   "id": "door-osm-node-4012879855",
+   "name": "Susas Bistro",
+   "town": "Kemijärvi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Susas Bistro",
+     "sourceUrl": "https://www.openstreetmap.org/node/4012879855",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/4012879855",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7140185",
+     "sourceUrl": "https://www.openstreetmap.org/node/4012879855",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4325085",
+     "sourceUrl": "https://www.openstreetmap.org/node/4012879855",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 66.7140185,
+   "lng": 27.4325085,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemijärvi"
+  },
+  {
+   "id": "door-osm-node-9663631796",
+   "name": "Ulosottolaitos - Kemijärven toimipiste",
+   "town": "Kemijärvi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ulosottolaitos - Kemijärven toimipiste",
+     "sourceUrl": "https://www.openstreetmap.org/node/9663631796",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "government",
+     "sourceUrl": "https://www.openstreetmap.org/node/9663631796",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7150828",
+     "sourceUrl": "https://www.openstreetmap.org/node/9663631796",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4364682",
+     "sourceUrl": "https://www.openstreetmap.org/node/9663631796",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    }
+   ],
+   "kind": "government",
+   "lat": 66.7150828,
+   "lng": 27.4364682,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemijärvi"
+  },
+  {
+   "id": "door-osm-node-5769584653",
+   "name": "Urheilu Sivakka",
+   "town": "Kemijärvi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Urheilu Sivakka",
+     "sourceUrl": "https://www.openstreetmap.org/node/5769584653",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "sports shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/5769584653",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7140875",
+     "sourceUrl": "https://www.openstreetmap.org/node/5769584653",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4329223",
+     "sourceUrl": "https://www.openstreetmap.org/node/5769584653",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    }
+   ],
+   "kind": "sports shop",
+   "lat": 66.7140875,
+   "lng": 27.4329223,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemijärvi"
+  },
+  {
+   "id": "door-osm-node-9473605469",
+   "name": "Valokuvaamo Valokammi",
+   "town": "Kemijärvi",
+   "website": "https://www.valokammi.fi/",
+   "offers": [],
+   "hours": "Mo-Fr 10:00-17:00, Sa 11:00-13:00",
+   "phone": "+358451362120",
+   "email": "maili@valokammi.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Valokuvaamo Valokammi",
+     "sourceUrl": "https://www.openstreetmap.org/node/9473605469",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "photo studio shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/9473605469",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7150388",
+     "sourceUrl": "https://www.openstreetmap.org/node/9473605469",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4316698",
+     "sourceUrl": "https://www.openstreetmap.org/node/9473605469",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.valokammi.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/9473605469",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358451362120",
+     "sourceUrl": "https://www.openstreetmap.org/node/9473605469",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "email",
+     "value": "maili@valokammi.fi",
+     "sourceUrl": "https://www.openstreetmap.org/node/9473605469",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 10:00-17:00, Sa 11:00-13:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/9473605469",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    }
+   ],
+   "kind": "photo studio shop",
+   "lat": 66.7150388,
+   "lng": 27.4316698,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemijärvi"
+  },
+  {
+   "id": "door-osm-way-398677734",
+   "name": "Vanhainkoti",
+   "town": "Kemijärvi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Vanhainkoti",
+     "sourceUrl": "https://www.openstreetmap.org/way/398677734",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "social facility",
+     "sourceUrl": "https://www.openstreetmap.org/way/398677734",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7480362",
+     "sourceUrl": "https://www.openstreetmap.org/way/398677734",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.3444218",
+     "sourceUrl": "https://www.openstreetmap.org/way/398677734",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    }
+   ],
+   "kind": "social facility",
+   "lat": 66.7480362,
+   "lng": 27.3444218,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemijärvi"
+  },
+  {
+   "id": "door-osm-node-4014513330",
+   "name": "Venesatama",
+   "town": "Kemijärvi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Venesatama",
+     "sourceUrl": "https://www.openstreetmap.org/node/4014513330",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "marina",
+     "sourceUrl": "https://www.openstreetmap.org/node/4014513330",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7368866",
+     "sourceUrl": "https://www.openstreetmap.org/node/4014513330",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.3871185",
+     "sourceUrl": "https://www.openstreetmap.org/node/4014513330",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    }
+   ],
+   "kind": "marina",
+   "lat": 66.7368866,
+   "lng": 27.3871185,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemijärvi"
+  },
+  {
+   "id": "door-osm-node-4014657812",
+   "name": "Venesatama",
+   "town": "Kemijärvi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Venesatama",
+     "sourceUrl": "https://www.openstreetmap.org/node/4014657812",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "marina",
+     "sourceUrl": "https://www.openstreetmap.org/node/4014657812",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7167992",
+     "sourceUrl": "https://www.openstreetmap.org/node/4014657812",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4085899",
+     "sourceUrl": "https://www.openstreetmap.org/node/4014657812",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    }
+   ],
+   "kind": "marina",
+   "lat": 66.7167992,
+   "lng": 27.4085899,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemijärvi"
+  },
+  {
+   "id": "door-osm-node-4014691366",
+   "name": "Venesatama",
+   "town": "Kemijärvi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Venesatama",
+     "sourceUrl": "https://www.openstreetmap.org/node/4014691366",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "marina",
+     "sourceUrl": "https://www.openstreetmap.org/node/4014691366",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7057493",
+     "sourceUrl": "https://www.openstreetmap.org/node/4014691366",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5464504",
+     "sourceUrl": "https://www.openstreetmap.org/node/4014691366",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    }
+   ],
+   "kind": "marina",
+   "lat": 66.7057493,
+   "lng": 27.5464504,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemijärvi"
+  },
+  {
+   "id": "door-osm-node-7319258944",
+   "name": "Wekko",
+   "town": "Kemijärvi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Wekko",
+     "sourceUrl": "https://www.openstreetmap.org/node/7319258944",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hardware shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/7319258944",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.715932",
+     "sourceUrl": "https://www.openstreetmap.org/node/7319258944",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4303801",
+     "sourceUrl": "https://www.openstreetmap.org/node/7319258944",
+     "readAt": "2026-12-04T13:01:21.000Z"
+    }
+   ],
+   "kind": "hardware shop",
+   "lat": 66.715932,
+   "lng": 27.4303801,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemijärvi"
+  }
+ ]
+}
