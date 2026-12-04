@@ -1,6 +1,7 @@
 import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { cached, getText } from "@/atlas/net";
+import { outsideText } from "@/safety/untrusted";
 
 // What to see, do and eat in Rovaniemi from the Wikivoyage guide, licence CC BY-SA 4.0.
 // The listing parser is adapted from lib/sights.ts of the owner's Atlas project. Here it also keeps the
@@ -109,6 +110,20 @@ export function parseListings(wikitext: string): Listing[] {
 
 type Kept = { readAt: string; listings: Listing[] };
 
+// Anyone can edit the guide, so its words are cleaned as outside text before they go into an answer:
+// no hidden characters, no sentences aimed at an assistant, no links.
+const tidy = (text: string | undefined, max: number) => (text ? outsideText(text, { max }).text || undefined : undefined);
+const cleaned = (l: Listing): Listing => ({
+  ...l,
+  name: tidy(l.name, 80) ?? "",
+  about: tidy(l.about, 260) ?? "",
+  hours: tidy(l.hours, 140),
+  price: tidy(l.price, 140),
+  directions: tidy(l.directions, 140),
+  address: tidy(l.address, 100),
+});
+const safe = (listings: Listing[]) => listings.map(cleaned).filter((l) => l.name);
+
 /** The guide's listings: read live once a day, else the copy kept in data/atlas on 4 December 2026. */
 export async function rovaniemiGuide(): Promise<{ listings: Listing[]; readAt: string; live: boolean }> {
   const live = await cached("wikivoyage:rovaniemi", 86_400, async () => {
@@ -117,7 +132,7 @@ export async function rovaniemiGuide(): Promise<{ listings: Listing[]; readAt: s
     if (listings.length < 20) throw new Error("too few listings in the guide");
     return listings;
   });
-  if (live) return { listings: live.value, readAt: live.readAt, live: true };
+  if (live) return { listings: safe(live.value), readAt: live.readAt, live: true };
   const kept = JSON.parse(await readFile(path.join(process.cwd(), "data", "atlas", "rovaniemi.wikivoyage.json"), "utf8")) as Kept;
-  return { listings: kept.listings, readAt: kept.readAt, live: false };
+  return { listings: safe(kept.listings), readAt: kept.readAt, live: false };
 }
