@@ -40,8 +40,8 @@ Checks I ran:
 | Check | Output |
 |---|---|
 | `pnpm check` (inside each `pnpm ship`) | green, four times. Build output: `○ /rovaniemi/husky-safaris 1h 1d`, `○ /rovaniemi/sitemap.xml` |
-| `node scripts/seo/check-page.mjs /rovaniemi/husky-safaris` (local build) | "All checks passed.": 200, title 59 characters, description 142, canonical, one h1, 42 source pages and 91 source marks, 38 sourced facts, no em dash, structured data parses with 15 prices all visible, link to /connect, in the sitemap |
-| The same with `--base https://findland.app` after the deploy | "All checks passed." |
+| `node scripts/seo/check-page.mjs /rovaniemi/husky-safaris` (local build) | "All checks passed.": 200, title 59 characters, description 142, canonical, one h1, 42 source pages and 91 source marks, 38 sourced facts (41 and 90 after two tips stopped naming the same site twice), no em dash, structured data parses with 15 prices all visible, link to /connect, in the sitemap |
+| The same with `--base https://findland.app` after the deploy | "All checks passed." Run again after the last deploy: 41 source pages, 90 marks, 38 facts. robots.txt names the new sitemap, the sitemap has 1 page, the home page answers 200 |
 | Looked at the live page in a browser at 1440 and 390 wide | Same look as /aurora. No sideways scroll at 390 (page width 390) |
 | Em dash count in both guides | 0 |
 
