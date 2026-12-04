@@ -146,7 +146,7 @@ export function printsIn(html: string, pageUrl: string, ownSite: string): Hit[] 
     if (!found.length) continue;
     // A link a person can open beats a script or a style file.
     // A vendor's bare home page is never where a guest books.
-    const weak = (t: string) => ASSET.test(t) || /^(?:https?:)?\/\/(?:www\.)?[a-z0-9-]+\.[a-z]+\/?(?:\?.*)?$/i.test(t) ||/static\.|cdn\.|fonts\.|uploads\.|maps\.|\/\/(?:www\.)?profitroom\.com\/|privacy|tietosuoja|\/terms|\/legal|support\.|\/assets\/|www\.bokun\.io|\/embeds\/(?:api|script)\/|portable-search-bar/.test(t);
+    const weak = (t: string) => ASSET.test(t) || /^(?:https?:)?\/\/(?:(?:www|api|app|analytics|maps|static|cdn|fonts|uploads)\.)?[a-z0-9-]+\.[a-z]+\/?(?:\?.*)?$/i.test(t) ||/static\.|cdn\.|fonts\.|uploads\.|maps\.|analytics\.|\/\/(?:www\.)?profitroom\.com\/|privacy|tietosuoja|\/terms|\/legal|support\.|\/assets\/|www\.bokun\.io|\/embeds\/(?:api|script)\/|portable-search-bar/.test(t);
     const best =
       found.find((m) => /^(?:https?:)?\/\//.test(m[0]) && BOOK_LINK.test(m[0]) && !weak(m[0])) ??
       found.find((m) => /^https?:/.test(m[0]) && !weak(m[0])) ??

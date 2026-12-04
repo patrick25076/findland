@@ -1,7 +1,7 @@
 {
  "town": "Rovaniemi",
  "readBy": "FindlandBot/1.0 (+https://findland.app; reads public pages only, one page every 2 seconds)",
- "updatedAt": "2026-12-04T08:16:15.254Z",
+ "updatedAt": "2026-12-04T08:17:28.437Z",
  "doors": {
   "door-arcticadventure-fi": {
    "name": "WOLF Trail",
@@ -607,7 +607,7 @@
    "name": "Reindeer Farm Porohaka",
    "kind": "reindeer farm",
    "website": "https://reindeerfarmrovaniemi.fi",
-   "readAt": "2026-12-04T08:15:00.382Z",
+   "readAt": "2026-12-04T08:17:16.086Z",
    "engine": "johku",
    "engineName": "Johku",
    "bookUrl": "https://porohaka.johku.com/en_US",
@@ -1307,7 +1307,7 @@
    "name": "Lupland",
    "kind": "northern lights tour",
    "website": "https://lupland.fi",
-   "readAt": "2026-12-04T08:15:00.542Z",
+   "readAt": "2026-12-04T08:17:16.129Z",
    "engine": "johku",
    "engineName": "Johku",
    "bookUrl": "https://lupland.johku.com/en_US",
@@ -2743,7 +2743,7 @@
    "name": "Roiske Arctic Sauna Retreat",
    "kind": "sauna",
    "website": "https://roiskeelle.fi",
-   "readAt": "2026-12-04T08:15:00.548Z",
+   "readAt": "2026-12-04T08:17:16.131Z",
    "engine": "johku",
    "engineName": "Johku",
    "bookUrl": "https://roiskeelle.fi/",
@@ -3126,7 +3126,7 @@
    "name": "Sauna Borealis",
    "kind": "sauna",
    "website": "https://saunaborealis.fi",
-   "readAt": "2026-12-04T08:15:00.553Z",
+   "readAt": "2026-12-04T08:17:16.132Z",
    "engine": "johku",
    "engineName": "Johku",
    "bookUrl": "https://saunaborealis.johku.com/en_US",
@@ -3710,7 +3710,7 @@
    "name": "Piparina",
    "kind": "restaurant",
    "website": "https://piparina.fi/",
-   "readAt": "2026-12-04T08:08:34.770Z",
+   "readAt": "2026-12-04T08:17:16.133Z",
    "engine": "mews",
    "engineName": "Mews",
    "bookUrl": "https://piparina.fi/",
@@ -3719,7 +3719,8 @@
    "pagesRead": [
     "https://piparina.fi/",
     "https://piparina.fi/varausehdot/"
-   ]
+   ],
+   "note": "The Mews script is on this page. We did not see a direct booking address, so the link is the page itself. Mews is the room booking system of the site this place belongs to. No table booking of its own was seen."
   },
   "door-osm-way-995434109": {
    "name": "Restaurant Santa's Cuisine",
@@ -4334,10 +4335,10 @@
    "name": "KJ-Experience",
    "kind": "tour guide",
    "website": "https://kj-experience.com",
-   "readAt": "2026-12-04T08:16:12.663Z",
+   "readAt": "2026-12-04T08:17:16.138Z",
    "engine": "johku",
    "engineName": "Johku",
-   "bookUrl": "https://analytics.johku.com",
+   "bookUrl": "https://kj-experience.com/",
    "ids": {
     "shop": "https://app.johku.com",
     "shopId": "kjexperience"
@@ -4686,10 +4687,10 @@
    "name": "Ruka",
    "kind": "tour guide",
    "website": "https://ruka.fi",
-   "readAt": "2026-12-04T08:08:49.178Z",
+   "readAt": "2026-12-04T08:17:16.134Z",
    "engine": "lomarengas",
    "engineName": "Lomarengas",
-   "bookUrl": "https://www.lomarengas.fi?utm_source=rukafi&utm_medium=organic",
+   "bookUrl": "https://www.ruka.fi/fi/majoitus/majoitusvaraamot",
    "evidence": "<a href=\"https://www.lomarengas.fi?utm_source=rukafi&utm_medium=organic\">Lue lisää</a> </div>",
    "sourceUrl": "https://www.ruka.fi/fi/majoitus/majoitusvaraamot",
    "pagesRead": [
@@ -4699,7 +4700,7 @@
     "https://www.ruka.fi/fi/majoitus",
     "https://www.ruka.fi/fi/majoitus/majoitusvaraamot"
    ],
-   "note": "Only a link to Lomarengas was seen. No booking system of its own on 5 pages read."
+   "note": "Only a link to Lomarengas was seen. No booking system of its own on 5 pages read. The Lomarengas script is on this page. We did not see a direct booking address, so the link is the page itself."
   },
   "door-rovaniemidaytours-com": {
    "name": "Rovaniemi Day Tours",
@@ -5222,7 +5223,7 @@
    "name": "Ollero Eco Lodge",
    "kind": "igloo",
    "website": "https://olleroecolodge.com",
-   "readAt": "2026-12-04T08:15:00.565Z",
+   "readAt": "2026-12-04T08:17:16.140Z",
    "engine": "johku",
    "engineName": "Johku",
    "bookUrl": "https://olleroecolodge.johku.com/en_US/accommodation/book",
@@ -5346,7 +5347,7 @@
    "name": "Aito Hotel & Spa Resort",
    "kind": "igloo",
    "website": "https://aitoresort.com",
-   "readAt": "2026-12-04T08:09:15.258Z",
+   "readAt": "2026-12-04T08:17:16.141Z",
    "engine": "mews",
    "engineName": "Mews",
    "bookUrl": "https://app.mews.com/distributor/f63f3cc7-578f-41cf-981f-b12a00ec6ae6",
@@ -5512,7 +5513,7 @@
    "name": "Glass Resort",
    "kind": "resort",
    "website": "https://glassresort.fi/",
-   "readAt": "2026-12-04T08:09:18.296Z",
+   "readAt": "2026-12-04T08:17:16.143Z",
    "engine": "mews",
    "engineName": "Mews",
    "bookUrl": "https://app.mews.com/distributor/67524fd8-00eb-4434-877a-b26d00b08653?_gl=1*gctjgm*_ga*MjAwMjUwMTU1Ny4xNzUzODc1MzI0*_ga_7H37LKH3W4*czE3NTQzMTAzMzQkbzckZzEkdDE3NTQzMTE5ODAkajQ2JGwwJGgw",
@@ -5676,12 +5677,12 @@
    "name": "Lapland Winter Park",
    "kind": "resort",
    "website": "https://www.laplandwinterpark.com/",
-   "readAt": "2026-12-04T08:09:19.171Z",
+   "readAt": "2026-12-04T08:17:16.145Z",
    "engine": "mews",
    "engineName": "Mews",
-   "bookUrl": "https://api.mews.com",
-   "evidence": "un.io\" rel=\"dns-prefetch\"> <link data-rocket-prefetch href=\"https://api.mews.com\" rel=\"dns-prefetch\"> <link data-rocket-prefetch href=\"https",
-   "sourceUrl": "https://laplandwinterpark.com/experiences/rovaniemi-sauna-world/",
+   "bookUrl": "https://laplandwinterpark.com/",
+   "evidence": "en-GB\" prefix=\"og: https://ogp.me/ns#\"> <head> <script src=\"https://api.mews.com/distributor/distributor.min.js\"></script> <meta charset=\"UTF-8\"> <meta name=\"viewport\" con",
+   "sourceUrl": "https://laplandwinterpark.com/",
    "pagesRead": [
     "https://laplandwinterpark.com/",
     "https://laplandwinterpark.com/experiences/rovaniemi-sauna-world/"
@@ -5694,7 +5695,8 @@
      "evidence": "</span></strong></p> <p><script type=\"text/javascript\" src=\"https://widgets.bokun.io/assets/javascripts/apps/build/BokunWidgetsLoader.js?bookingChannelUUID=c6a48a4b-528e-4657-9b2c-8d56041c18ee\" async></script></p> <div class=\"bokunWidget\" data-src=\"htt",
      "sourceUrl": "https://laplandwinterpark.com/experiences/rovaniemi-sauna-world/"
     }
-   ]
+   ],
+   "note": "The Mews script is on this page. We did not see a direct booking address, so the link is the page itself."
   },
   "door-skyviewigloos-com": {
    "name": "SkyView Igloo Resort",
@@ -5798,7 +5800,7 @@
    "name": "Octola Private Wilderness",
    "kind": "hotel",
    "website": "https://octola.com/",
-   "readAt": "2026-12-04T08:09:22.036Z",
+   "readAt": "2026-12-04T08:17:16.146Z",
    "engine": "mews",
    "engineName": "Mews",
    "bookUrl": "https://octola.com/",
@@ -5806,7 +5808,8 @@
    "sourceUrl": "https://octola.com/",
    "pagesRead": [
     "https://octola.com/"
-   ]
+   ],
+   "note": "The Mews script is on this page. We did not see a direct booking address, so the link is the page itself."
   },
   "door-myarcticexperience-com": {
    "name": "The Arctic Experience",
@@ -6250,7 +6253,7 @@
    "name": "Arctic Ukuli",
    "kind": "guesthouse",
    "website": "https://arcticukuli.fi/",
-   "readAt": "2026-12-04T08:15:03.333Z",
+   "readAt": "2026-12-04T08:17:16.146Z",
    "engine": "johku",
    "engineName": "Johku",
    "bookUrl": "https://arcticukuli.fi/",
@@ -6868,7 +6871,7 @@
    "name": "Hostel Café Koti",
    "kind": "hostel",
    "website": "https://hostelcafekoti.fi/",
-   "readAt": "2026-12-04T08:09:39.634Z",
+   "readAt": "2026-12-04T08:17:16.147Z",
    "engine": "mews",
    "engineName": "Mews",
    "bookUrl": "https://hostelcafekoti.fi/",
@@ -6879,7 +6882,8 @@
     "https://hostelcafekoti.fi/info/varausehdot",
     "https://hostelcafekoti.fi/huoneet/standard-twin-huone",
     "https://hostelcafekoti.fi/huoneet/10-hengen-yhteismajoitushuone-lappi-shared-bathroom"
-   ]
+   ],
+   "note": "The Mews script is on this page. We did not see a direct booking address, so the link is the page itself."
   },
   "door-explorelapland-net": {
    "name": "Explore Lapland",

@@ -1,5 +1,5 @@
 owner: Patrick's agent (engine1)
-status: doing
+status: done
 folders: scripts/engines (new), data/towns (rovaniemi.engines.json, new file only), src/engines (new), src/app/api/mcp/tools.ts (one small block in doorView), src/app/(owner)/claim/[doorId]/page.tsx (one line under the name), tasks
 on the demo path: find and book. The assistant says which booking system an operator uses and hands over the exact address where a guest books.
 
@@ -84,6 +84,13 @@ The answer bodies were not opened, so the field names inside are for book1 to re
 - Live, after the first deploy: `get_door {"doorId":"door-beyondarctic-com"}` on https://findland.app/api/mcp
   returned `"bookingEngine":"Bokun"`, `"bookUrl":"https://widgets.bokun.io/online-sales/05c75c5d-.../experience-calendar/36152"`,
   `bookingEngineDetail.source "https://beyondarctic.com/"`.
+- Live, after the second deploy (08:17 UTC): `get_door` for `door-babahusky-com` gave FareHarbor,
+  `https://fareharbor.com/embeds/book/babahusky/?full-items=yes`, `ids.shortname "babahusky"`. For
+  `door-reindeerfarmrovaniemi-fi` it gave Johku, `https://porohaka.johku.com/en_US`. `find_businesses
+  "reindeer farm"` gave 5 businesses, all 5 with `bookingEngine` and `bookUrl` (3 Bokun, 1 WooCommerce, 1 Johku).
+- The business page on the live site, looked at in a screenshot: https://findland.app/claim/door-babahusky-com
+  shows "Books through FareHarbor: fareharbor.com/embeds/book/babahusky/?full-items=yes (read from their site on
+  2026-12-04)".
 - By eye: the rows of FareHarbor, Johku, Profitroom, Wix, Shopify, Calendly and Lippu.fi against their evidence.
   Fixed after that: vendor home pages, font and upload hosts and privacy pages are no longer given as the
   booking address.
