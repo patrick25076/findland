@@ -14,6 +14,17 @@ export function SessionScreen() {
   const [busy, setBusy] = useState("");
   const [note, setNote] = useState("");
   const [card, setCard] = useState<boolean | null>(null);
+  const [share, setShare] = useState<{ sharing: boolean; url: string | null } | null>(null);
+  useEffect(() => {
+    void fetch("/api/act/share", { cache: "no-store" })
+      .then((r) => (r.ok ? r.json() : null))
+      .then((j) => setShare(j))
+      .catch(() => setShare(null));
+  }, []);
+  const doShare = async (action: "start" | "stop") => {
+    const r = await fetch("/api/act/share", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ action }) });
+    if (r.ok) setShare(await r.json());
+  };
   const [confirmDelete, setConfirmDelete] = useState(false);
   const [address, setAddress] = useState("");
 
@@ -126,6 +137,21 @@ export function SessionScreen() {
         ) : null}
       </p>
       {running ? <p className="run-soft">{card === null ? "" : card ? "A card is saved on the machine (its number is never shown)." : "No card is saved on the machine."}</p> : null}
+      <p className="run-soft">
+        {share?.sharing && share.url ? (
+          <>
+            <input readOnly value={share.url} aria-label="Share address" onFocus={(e) => e.currentTarget.select()} style={{ minHeight: 44, width: "min(560px, 90%)", padding: "0 12px", marginRight: 10, background: "#0b0f17", color: "#f3f4f1", border: "1px solid #cbd2ce44", borderRadius: 10 }} />
+            <button type="button" className="run-replay" style={btn} onClick={() => void doShare("stop")}>
+              Stop sharing
+            </button>
+          </>
+        ) : (
+          <button type="button" className="run-replay" style={btn} onClick={() => void doShare("start")}>
+            Share this view for 10 minutes
+          </button>
+        )}
+        <span style={{ display: "block", marginTop: 6 }}>The address shows the masked picture of the booking run and its steps, read only, to anyone who has it, for 10 minutes. It never shows this window.</span>
+      </p>
       {note ? <p className="run-warn">{note}</p> : null}
 
       {running && session?.liveUrl ? (

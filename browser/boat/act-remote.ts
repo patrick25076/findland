@@ -53,6 +53,8 @@ export type ActJob = {
 };
 
 export type ActRemoteState = {
+  /** The machine's own clock when the newest picture was taken, in ms. Shown as the age of the picture. */
+  shotAt?: number;
   status: "working" | "needs_your_yes" | "confirming" | "booked" | "handed_over" | "failed" | "cancelled" | "expired";
   steps: { t: number; text: string; shot?: string }[];
   reason?: string;
@@ -120,6 +122,8 @@ const maskSelectors = recipe.steps.filter((s) => s.selector && /\{guest_/.test(s
 const masks = () => {
   const m = maskSelectors.map((s) => page.locator(s));
   for (const v of guestValues) { const t = String(v || "").trim(); if (t.length >= 3) m.push(page.getByText(t.slice(0, 60))); }
+  // The name also shows alone, for example in the page header of a signed in site.
+  for (const w of String(values.guest_name || "").split(/\s+/)) if (w.length >= 4) m.push(page.getByText(w, { exact: true }));
   return m;
 };
 
@@ -150,6 +154,7 @@ const shot = async (name, quality) => {
   try {
     await page.screenshot({ path: dir + "/" + name + ".tmp.jpg", type: "jpeg", quality: quality || 50, timeout: 3000, mask: masks(), maskColor: "#1b2430" });
     renameSync(dir + "/" + name + ".tmp.jpg", dir + "/" + name + ".jpg");
+    if (name === "latest") { S.shotAt = Date.now(); save(); }
     return true;
   } catch { return false; } finally { shooting = false; }
 };

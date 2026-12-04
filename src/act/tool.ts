@@ -142,12 +142,16 @@ export function viewOf(meta: RunMeta, remote: ActRemoteState | null, now = Date.
     time: meta.time,
     people: meta.people,
     site: meta.site,
+    startedAt: meta.createdAt,
+    words: meta.words,
+    machineNow: remote?.updatedAt,
+    shotAt: remote?.shotAt,
     reason: meta.failedToStart ?? (status === "working" || status === "needs_your_yes" || status === "booked" ? undefined : remote?.reason),
     steps: (remote?.steps ?? []).map((x) => ({ atSecond: x.t, text: x.text, screenshotUrl: x.shot ? shot(x.shot) : undefined })),
     needsYourYes:
       status === "needs_your_yes" && s && remote?.yesBy
         ? {
-            whatHappensOnYes: `The browser presses "${s.finalButton}" on ${meta.site}. That sends this request to ${meta.operator}.`,
+            whatHappensOnYes: `The browser presses "${s.finalButton}" on ${meta.site}. ${meta.viaSession ? `That books it for real with the card saved on the machine. The page says what is charged today.` : `That sends this request to ${meta.operator}.`}`,
             business: s.operator || meta.operator,
             tour: s.tour || meta.tour,
             date: meta.date,
@@ -217,6 +221,19 @@ async function takeLock(deps: ActDeps): Promise<boolean> {
   return deps.limits.claim(LOCK_KEY, MACHINE_SECONDS).catch(() => false);
 }
 
+/** The words of the chat that go on the watch page. Never an email, a phone number, or a long number. */
+export function askedWords(offer?: string, notes?: string): string | undefined {
+  const clean = (t?: string) =>
+    (t ?? "")
+      .replace(/[\w.+-]+@[\w-]+\.[\w.-]+/g, "")
+      .replace(/\+?\d[\d ()-]{5,}\d/g, "")
+      .replace(/\s+/g, " ")
+      .trim()
+      .slice(0, 160);
+  const parts = [clean(offer), clean(notes)].filter(Boolean);
+  return parts.length ? parts.join(" · ") : undefined;
+}
+
 export async function bookForMe(input: z.infer<typeof BookForMeInput>, deps: ActDeps = defaultDeps()) {
   // Rule a. Checked before anything else: without the team's pass not even the business is looked up.
   if (!teamOnly(input.pass, deps.env)) return { status: "private_testing" as const, message: PRIVATE, nextStep: "Call request_booking with the same business, date and people." };
@@ -260,6 +277,7 @@ export async function bookForMe(input: z.infer<typeof BookForMeInput>, deps: Act
     kick: randomBytes(16).toString("hex"),
     confirmToken: randomBytes(16).toString("hex"),
     viaSession: Boolean(target.session),
+    words: askedWords(input.offer, target.session ? g.notes : undefined),
     started: false,
     cancelled: false,
     ended: false,

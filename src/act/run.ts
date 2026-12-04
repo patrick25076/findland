@@ -27,6 +27,8 @@ export const RunMetaSchema = z.object({
   machineId: z.string().optional(),
   /** The run works in the owner's signed in browser (his session machine), which is never deleted by a run. */
   viaSession: z.boolean().optional(),
+  /** What was asked in the chat, shown on the watch page: the tour in the caller's words and the note, with every email, phone and long number taken out. */
+  words: z.string().max(400).optional(),
   started: z.boolean().default(false),
   cancelled: z.boolean().default(false),
   /** Set once, when the machine was deleted and the lock given back. */

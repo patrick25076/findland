@@ -434,3 +434,35 @@ test("gyg) the recipe books the date and the number of adults of the call, and t
   assert.equal(targetFor(gygDoorFixed("gyg-husky-sleigh"), { date: "2027-02-13", time: "10:00", people: 9 }), null);
   assert.match(actRemoteScript(), /The page does not show/);
 });
+
+// ---- the share view: read only, 10 minutes, one at a time, no live window, no personal detail ----
+test("share) one address at a time, it ends, and it carries no live window, no guest detail, no confirmation number", async () => {
+  const { shareOk, startShare, stopShare, shareState } = await import("@/act/share");
+  const first = await startShare();
+  assert.match(first.token, /^[a-f0-9]{48}$/);
+  assert.ok(first.until - Date.now() <= 600_000 && first.until - Date.now() > 590_000);
+  assert.ok(await shareOk(first.token));
+  assert.equal(await shareOk("0".repeat(48)), null);
+  assert.equal(await shareOk("short"), null);
+  const second = await startShare();
+  assert.equal(await shareOk(first.token), null, "a new share ends the old one");
+  assert.ok(await shareOk(second.token));
+  const state = JSON.stringify(await shareState(second));
+  assert.doesNotMatch(state, /confirmationNumber|cancelUrl|liveUrl|guest|email|phone|card/i);
+  await stopShare();
+  assert.equal(await shareOk(second.token), null, "Stop sharing ends it at once");
+  for (const f of ["src/act/share.ts", "src/app/api/act/share/[token]/state/route.ts", "src/app/api/act/share/[token]/shot/route.ts", "src/app/live/share/[token]/share-screen.tsx"]) {
+    const text = readFileSync(f, "utf8");
+    assert.doesNotMatch(text, /liveUrl|<iframe|sendCmd|confirm_booking_run|stageRefusal/, `${f} reaches something a read only view must not`);
+  }
+});
+
+test("share) the words of the chat on the watch page never carry an email, a phone number or a long number", async () => {
+  const { askedWords } = await import("@/act/tool");
+  const out = askedWords("husky ride", "My friend Anna (anna@example.com, +358 40 123 4567) shouted: pineapple! card 4111 1111 1111 1111");
+  assert.ok(out);
+  assert.doesNotMatch(out!, /@|\d{6,}|\+358/);
+  assert.match(out!, /husky ride/);
+  assert.match(out!, /pineapple/);
+  assert.equal(askedWords(undefined, undefined), undefined);
+});

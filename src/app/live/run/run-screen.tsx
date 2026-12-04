@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { LiveMarks } from "@/app/live/run/live-marks";
 import "@/app/live/run/run.css";
 
 type Step = { atSecond: number; text: string; screenshotUrl?: string };
@@ -14,6 +15,10 @@ type Run = {
   time?: string;
   people: number;
   site: string;
+  startedAt?: string;
+  words?: string;
+  machineNow?: number;
+  shotAt?: number;
   reason?: string;
   steps: Step[];
   needsYourYes?: {
@@ -50,6 +55,9 @@ export function RunScreen() {
   const [missing, setMissing] = useState(false);
   const [liveUrl, setLiveUrl] = useState<string | null>(null);
   const [tick, setTick] = useState(0);
+  const [receivedAt, setReceivedAt] = useState(() => Date.now());
+  const [share, setShare] = useState<{ sharing: boolean; url: string | null; endsAt: number | null } | null | undefined>(undefined);
+  const [sharing, setSharing] = useState(false);
   const [replay, setReplay] = useState<number | null>(null);
   const [autoplay, setAutoplay] = useState(false);
   const [credits, setCredits] = useState<number | null | undefined>(undefined);
@@ -89,6 +97,7 @@ export function RunScreen() {
           setCredits(next.credits);
         }
         setState(next);
+        setReceivedAt(Date.now());
         setTick((n) => n + 1);
       } catch {
         // The next second tries again.
@@ -101,6 +110,23 @@ export function RunScreen() {
       clearInterval(timer);
     };
   }, [id]);
+
+  // Only the team can start a share. Anyone else simply gets no button.
+  useEffect(() => {
+    void fetch("/api/act/share", { cache: "no-store" })
+      .then((r) => (r.ok ? r.json() : null))
+      .then((j) => setShare(j))
+      .catch(() => setShare(null));
+  }, []);
+  const doShare = async (action: "start" | "stop") => {
+    setSharing(true);
+    try {
+      const r = await fetch("/api/act/share", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ action }) });
+      if (r.ok) setShare(await r.json());
+    } finally {
+      setSharing(false);
+    }
+  };
 
   const steps = state?.run.steps.length ?? 0;
   useEffect(() => {
@@ -166,6 +192,29 @@ export function RunScreen() {
           {LABEL[run.status]}
         </p>
       </header>
+
+      <LiveMarks marks={{ machineNow: run.machineNow, shotAt: run.shotAt, receivedAt, live, startedAt: run.startedAt, replay: replay !== null }} big />
+      {run.words ? (
+        <p className="run-asked">
+          <span>Asked in the chat:</span> {run.words}
+        </p>
+      ) : null}
+      {share ? (
+        <p className="run-soft">
+          {share.sharing && share.url ? (
+            <>
+              <input readOnly value={share.url} aria-label="Share address" className="run-share-url" onFocus={(e) => e.currentTarget.select()} />
+              <button type="button" className="run-replay" disabled={sharing} onClick={() => void doShare("stop")}>
+                Stop sharing
+              </button>
+            </>
+          ) : (
+            <button type="button" className="run-replay" disabled={sharing} onClick={() => void doShare("start")}>
+              Share this view for 10 minutes
+            </button>
+          )}
+        </p>
+      ) : null}
 
       <div className="run-body">
         <section className="run-view">

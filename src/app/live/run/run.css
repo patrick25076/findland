@@ -271,3 +271,102 @@
   font-size: 1.6rem;
   font-weight: 800;
 }
+
+/* Live proof marks: the clock with seconds, the age of the picture, LIVE or REPLAY. */
+.marks {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px 18px;
+  margin: 0 0 14px;
+}
+.marks-clock {
+  font-variant-numeric: tabular-nums;
+  font-weight: 800;
+  font-size: clamp(2rem, 4vw, 3.4rem);
+  letter-spacing: -0.02em;
+  line-height: 1;
+}
+.marks-big .marks-clock {
+  font-size: clamp(2.6rem, 6vw, 5.2rem);
+}
+.marks-note,
+.marks-age {
+  color: #8f9aa3;
+  font-size: 0.85rem;
+}
+.marks-age {
+  font-variant-numeric: tabular-nums;
+  color: var(--aurora);
+  font-size: 1rem;
+}
+.mark {
+  padding: 4px 14px;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+}
+.mark-live {
+  background: #bdefd9;
+  color: #05231a;
+}
+.mark-live::before {
+  content: "";
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  margin-right: 8px;
+  border-radius: 50%;
+  background: #0a8f5c;
+  animation: mark-pulse 1.2s ease-in-out infinite;
+}
+.mark-replay {
+  background: #ecd9a6;
+  color: #2a2008;
+  letter-spacing: 0.04em;
+}
+@keyframes mark-pulse {
+  50% {
+    opacity: 0.25;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mark-live::before {
+    animation: none;
+  }
+}
+.run-asked {
+  margin: 0 0 14px;
+  padding: 10px 16px;
+  border-left: 3px solid var(--glacier);
+  background: #7fa8ff14;
+  font-size: 1.15rem;
+}
+.run-asked span {
+  color: var(--quiet);
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-right: 8px;
+}
+.run-share-url {
+  width: min(560px, 90%);
+  min-height: 44px;
+  margin-right: 10px;
+  padding: 0 12px;
+  background: #0b0f17;
+  color: var(--ink);
+  border: 1px solid #cbd2ce44;
+  border-radius: 10px;
+  font-size: 0.9rem;
+}
+/* The share view fills a projector or a phone. */
+.share {
+  min-height: 100vh;
+}
+@media (min-width: 1100px) {
+  .share-body {
+    grid-template-columns: minmax(0, 2.2fr) minmax(320px, 1fr);
+  }
+}
