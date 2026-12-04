@@ -31,7 +31,7 @@ from findland_mcp.config import VERSION
 from findland_mcp.contracts import Envelope
 from findland_mcp.limits import client_ip
 from findland_mcp.log import emit
-from findland_mcp.tools import TOOLS, FindLand, text_answer
+from findland_mcp.tools import TOOLS, UNTRUSTED, FindLand, text_answer
 
 INSTRUCTIONS: Final = (
     "FindLand is a travel agent for Rovaniemi in Finnish Lapland, inside the chat. Answer with the one tool that fits "
@@ -91,6 +91,20 @@ def listed_tools() -> list[Tool]:
     ]
 
 
+def extra_tool(x: dict[str, Any]) -> Tool:
+    """An app tool offered as it is, with a plain text answer until it gets its own card."""
+    return Tool(
+        name=x["name"],
+        title=x["title"],
+        description=f"{x['description']} {UNTRUSTED}".strip(),
+        input_schema=x["input_schema"],
+        output_schema=OUTPUT_SCHEMA,
+        annotations=ToolAnnotations(
+            title=x["title"], read_only_hint=True, destructive_hint=False, idempotent_hint=True, open_world_hint=True
+        ),
+    )
+
+
 def result(env: Envelope) -> CallToolResult:
     body = env.model_dump(mode="json")
     return CallToolResult(
@@ -135,10 +149,10 @@ def build_server(app: FindLand) -> Server[Any]:
         # An assistant lists the tools when the connector is added and when a chat starts using it: the closest
         # thing to "who added it" a host shows. One log line, the client's name only.
         emit("mcp.listed", {"client": client_label(ctx)})
-        return ListToolsResult(tools=tools)
+        return ListToolsResult(tools=tools + [extra_tool(x) for x in await app.extras()])
 
     async def on_call_tool(ctx: ServerRequestContext[Any], params: CallToolRequestParams) -> CallToolResult:
-        if params.name not in TOOLS:
+        if params.name not in TOOLS and params.name not in app.extra and params.name not in {x["name"] for x in await app.extras()}:
             raise MCPError(code=INVALID_PARAMS, message="Unknown tool.")
         env = await app.call(
             params.name, params.arguments or {}, client=client_label(ctx), caller=caller_of(ctx), person=subject_of(params)

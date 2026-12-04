@@ -131,3 +131,16 @@ async def test_the_plan_sends_the_apps_own_argument_names() -> None:
     up = Recorder({"days": []})
     await FindLand(up).call("plan_weekend", {"arrival": "2026-12-05", "departure": "2026-12-07", "child_ages": [4], "budget": "low"})
     assert up.sent == [("plan_weekend", {"arrival": "2026-12-05", "departure": "2026-12-07", "childAges": [4], "budget": "low"}, False)]
+
+
+async def test_a_newer_read_only_app_tool_is_offered_as_it_is_but_never_payments() -> None:
+    from findland_mcp.fixtures import FakeUpstream
+
+    f = FindLand(FakeUpstream())
+    assert [x["name"] for x in await f.extras()] == ["local_events"]
+    env = await f.call("local_events", {"days": 3})
+    assert env.ok and env.type == "text" and env.say == "3 events in the next 3 days."
+    pay = await f.call("findland_pass", {})
+    assert not pay.ok and pay.refusal is not None and pay.refusal.code == "INPUT_INVALID"
+    huge = await f.call("local_events", {"x": "a" * 20_000})
+    assert not huge.ok

@@ -151,6 +151,34 @@ class HttpUpstream:
                 },
             )
 
+    async def list_tools(self) -> list[dict[str, Any]] | None:
+        """The app's own tool list, for tools this server does not name yet. None when it cannot be read."""
+        rpc_id = next(self._ids)
+        started, outcome = time.monotonic(), "ok"
+        try:
+            async with asyncio.timeout(self._read):
+                resp = await self._client.post(self.url, json={"jsonrpc": "2.0", "id": rpc_id, "method": "tools/list", "params": {}})
+            message = _message(resp.content[:MAX_BODY], resp.headers.get("content-type", ""), rpc_id) if resp.status_code < 400 else None
+            tools = (message or {}).get("result", {}).get("tools") if isinstance((message or {}).get("result"), dict) else None
+            if not isinstance(tools, list):
+                outcome = "unreadable"
+                return None
+            return [t for t in tools if isinstance(t, dict)]
+        except (httpx.HTTPError, TimeoutError) as e:
+            outcome = type(e).__name__
+            return None
+        finally:
+            emit(
+                "upstream.call",
+                {
+                    "service": "findland-app",
+                    "tool": "tools/list",
+                    "write": False,
+                    "ms": round((time.monotonic() - started) * 1000),
+                    "outcome": outcome,
+                },
+            )
+
     def _limit(self, write: bool, tool: str = "") -> float | None:
         """Seconds this try may take: the configured timeout, cut to what is left of the tool call's deadline.
         None when too little is left to start (a write needs `MIN_WRITE`, so it is never cut off by the host)."""

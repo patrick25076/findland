@@ -51,6 +51,7 @@ async def test_tools_cards_and_a_call_over_streamable_http() -> None:
             "check_availability",
             "get_availability",
             "price_outlook",
+            "local_events",  # the app's newer read-only tool, offered as it is
         ]
         resources = (await c.list_resources()).resources
         assert {str(r.uri) for r in resources} == {

@@ -179,6 +179,38 @@ PASS: Final[dict[str, tuple[str, dict[str, str]]]] = {
 QUESTION: Final = "For a question it shows no businesses and no prices."
 
 
+class AnyArgs(Args):
+    """A tool the app added after this server's last change: its arguments go on as they are; the app checks them."""
+
+    model_config = ConfigDict(extra="allow", frozen=True)
+
+
+# The app's tools this server already offers under its own name or card, and the ones it never offers.
+COVERED: Final = frozenset(
+    {"find_businesses", "get_door", "request_booking", "get_booking", "cancel_booking", *(v[0] for v in PASS.values())}
+)
+NEVER: Final = frozenset({"findland_pass"})  # payments are not offered (decided 4 Dec)
+TOOL_NAME: Final = re.compile(r"^[a-z][a-z0-9_]{1,63}$")
+MAX_ARGS: Final = 16_000
+
+
+def forwardable(t: Mapping[str, Any]) -> dict[str, Any] | None:
+    """An app tool to offer as it is: read-only by its own hints, not covered, not payments."""
+    name, notes = t.get("name"), t.get("annotations")
+    hints: Mapping[str, Any] = notes if isinstance(notes, Mapping) else {}
+    if not isinstance(name, str) or not TOOL_NAME.match(name) or name in COVERED or name in NEVER:
+        return None
+    if hints.get("readOnlyHint") is not True or hints.get("destructiveHint") is True:
+        return None
+    schema = t.get("inputSchema")
+    return {
+        "name": name,
+        "title": line(t.get("title") or hints.get("title") or name.replace("_", " "), 80),
+        "description": line(t.get("description"), 1500),
+        "input_schema": dict(schema) if isinstance(schema, Mapping) else {"type": "object"},
+    }
+
+
 class TripArgs(Args):
     origin: str = Field(
         min_length=2, max_length=60, description='Where the trip starts: a city or an airport code, e.g. "London", "HEL", "Tampere".'
@@ -549,6 +581,8 @@ class FindLand:
     ) -> None:
         self.live = live  # Rovaniemi's live feeds (townnow.py); None: town_now says they are off
         self.sky = sky  # NOAA's aurora oval for the aurora card's heat map; None: no heat map
+        self.extra: dict[str, dict[str, Any]] = {}  # the app's newer read-only tools, offered as they are
+        self._extra_at = -1e9
         self.upstream = upstream
         self.receipts = receipts
         self.limiter = limiter
@@ -584,11 +618,16 @@ class FindLand:
         deadline = DEADLINE.set(started + self.handler_timeout - 1)  # each upstream try fits inside the handler's time
         assistant = ASSISTANT.set(assistant_of(client))
         mark = CALLER.set(caller_mark(person, client))  # only ChatGPT's id for the person, never an address
-        tool = TOOLS[name]
+        if name not in TOOLS and name not in self.extra:
+            await self.extras()
+        tool = TOOLS.get(name) or ToolDef(name, name, "", AnyArgs, "read", None)
         env: Envelope | None = None
         field: str | None = None
         try:
             try:
+                if name not in TOOLS and (name not in self.extra or len(json.dumps(dict(arguments), default=str)) > MAX_ARGS):
+                    env = self._refused("text", Code.INPUT_INVALID, request_id)
+                    return env
                 args = tool.args.model_validate(dict(arguments))
             except ValidationError as e:
                 field = bad_fields(e)
@@ -621,7 +660,8 @@ class FindLand:
 
     async def _run(self, name: str, tool: ToolDef, args: Args, request_id: str) -> Envelope:
         try:
-            return await asyncio.wait_for(self._handlers[name](args, request_id), self.handler_timeout)
+            handler = self._handlers.get(name) or (lambda a, rid: self.forward(name, a, rid))
+            return await asyncio.wait_for(handler(args, request_id), self.handler_timeout)
         except Exception as e:  # noqa: BLE001  the safety net: an assistant always gets an envelope
             emit("tool.crashed", {"tool": name, "error": type(e).__name__})
             if tool.kind == "write":
@@ -642,6 +682,29 @@ class FindLand:
         return Envelope(ok=True, type="now", mode=mode, say=d["summary"], data=d, request_id=rid)
 
     # ---------- tools that read from the FindLand app as they are ----------
+
+    async def extras(self) -> list[dict[str, Any]]:
+        """The app's read-only tools this server has no name for yet, read again every 5 minutes. A new app tool is
+        public here the minute it ships; a card comes later."""
+        lister = getattr(self.upstream, "list_tools", None)
+        if lister is not None and time.monotonic() - self._extra_at > 300:
+            try:  # a slow app never holds up the tool list: the tools this server names are listed anyway
+                got = await asyncio.wait_for(lister(), 3)
+            except Exception:  # noqa: BLE001  timeout or a broken answer
+                got = None
+            if got is None:
+                self._extra_at = time.monotonic() - 240  # try again in a minute
+            else:
+                self.extra = {x["name"]: x for x in (forwardable(t) for t in got) if x and x["name"] not in TOOLS}
+                self._extra_at = time.monotonic()
+        return list(self.extra.values())
+
+    async def forward(self, name: str, a: Args, rid: str) -> Envelope:
+        got = await self.upstream.call(name, a.model_dump(exclude_none=True), write=False)
+        if isinstance(got, Failed) or got.is_error:
+            return self._failed(got, "text", rid, tool=name)
+        data = dict(got.data)
+        return Envelope(ok=True, type="text", mode=self.upstream.mode, say=pass_sentence(name, data), data=data, request_id=rid)
 
     def _pass_handler(self, name: str) -> Callable[[Any, str], Awaitable[Envelope]]:
         async def run(a: Args, rid: str) -> Envelope:

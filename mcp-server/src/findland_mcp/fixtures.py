@@ -169,6 +169,15 @@ class FakeUpstream:
     def mode(self) -> Literal["live", "fixture"]:
         return self._mode
 
+    async def list_tools(self) -> list[dict[str, Any]] | None:
+        """The app's list as the fake knows it: one newer read-only tool, and the payment pass that is never offered."""
+        return [
+            {"name": "local_events", "title": "What's on", "description": "Events in town this week.", "annotations": {"readOnlyHint": True},
+             "inputSchema": {"type": "object", "properties": {"days": {"type": "integer"}}}},
+            {"name": "findland_pass", "annotations": {"readOnlyHint": True}},
+            {"name": "get_door", "annotations": {"readOnlyHint": True}},
+        ]  # fmt: skip
+
     async def call(self, tool: str, args: Mapping[str, Any], *, write: bool) -> Outcome:
         self.calls.append((tool, dict(args), write))
         if self.fail_next is not None:
@@ -234,6 +243,8 @@ class FakeUpstream:
             return TIPS
         if tool == "local_conditions":
             return CONDITIONS
+        if tool == "local_events":
+            return {"summary": f"3 events in the next {a.get('days', 7)} days.", "events": [{"name": "Arctic Lights Festival"}]}
         if tool == "get_there":
             return {**TRIP, "from": a.get("from", "London"), "date": a.get("date", "2026-12-10"), "people": a.get("people", 1)}
         return {"error": "Unknown tool."}

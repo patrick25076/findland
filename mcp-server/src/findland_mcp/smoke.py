@@ -43,7 +43,7 @@ def main() -> None:
         health = h.get(f"{base}/healthz").json()
         check("healthz", health.get("ok") is True, f"mode {health.get('mode')}, receipt key {health.get('receipt_key')}")
         tools = {t["name"]: t for t in rpc(h, base, "tools/list")["tools"]}
-        check("tools/list", set(tools) == TOOLS, ", ".join(sorted(tools)))
+        check("tools/list", TOOLS <= set(tools), ", ".join(sorted(tools)))  # the app's newer read-only tools may follow
         uri = tools["find_businesses"].get("_meta", {}).get("ui", {}).get("resourceUri", "")
         card = rpc(h, base, "resources/read", {"uri": uri})["contents"][0]
         check("card", card.get("mimeType") == "text/html;profile=mcp-app" and "ui/initialize" in card.get("text", ""), uri)
