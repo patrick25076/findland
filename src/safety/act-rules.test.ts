@@ -13,7 +13,7 @@ import { memoryLimitStore } from "@/availability/limits";
 import { driveToTheStop } from "@/act/drive";
 import { fakeActLog, fakeActMachines } from "@/act/fake-machine";
 import { targetFor } from "@/act/recipes";
-import { DRIVE_SECONDS, MACHINE_SECONDS, RUNS_PER_DAY, YES_SECONDS, approvedSites, runsPerDay, siteVerdict, yesRefusal } from "@/act/rules";
+import { DRIVE_SECONDS, MACHINE_SECONDS, RUNS_PER_DAY, YES_SECONDS, approvedSites, openNow, runsPerDay, siteVerdict, yesRefusal } from "@/act/rules";
 import { getMeta, getRemote, saveMeta } from "@/act/run";
 import { bookForMe, cancelBookingRun, confirmBookingRun, getBookingRun, type ActDeps } from "@/act/tool";
 import { huskyDoorFixed } from "@/demo-husky/farm";
@@ -315,6 +315,23 @@ test("demo setting) without a pass or without the setting nothing changes", asyn
   assert.equal(other.status, "refused");
   assert.match(other.reason, /no checked recipe/);
   assert.equal(unset.started.length, 0);
+});
+
+test("open) before ACT_OPEN_UNTIL no pass is needed, after it the pass is needed, a far or broken value is not set", async () => {
+  const now = new Date("2026-12-04T17:00:00Z");
+  const env = { ...ENV, ACT_OPEN_UNTIL: "2026-12-04T21:30:00Z", ACT_DEMO_REDIRECT: "gyg-husky-sleigh", ACT_ALLOWED_SITES: "getyourguide.com" };
+  const open = world({ env, now: () => now });
+  const run = (await bookForMe({ ...ask(undefined, "door-huskypark-fi"), date: "2027-02-13", time: "10:30", people: 2 }, open.deps)) as Run & { business: string };
+  assert.equal(run.status, "working", JSON.stringify(run).slice(0, 300));
+  assert.match(run.business, /Wonderlapland/);
+  await cancelBookingRun({ runId: run.runId }, open.deps);
+  const late = world({ env, now: () => new Date("2026-12-04T21:31:00Z") });
+  assert.equal(((await bookForMe(ask(undefined, "door-huskypark-fi"), late.deps)) as { status: string }).status, "private_testing");
+  assert.equal(((await cancelBookingRun({ runId: run.runId }, late.deps)) as { status: string }).status, "private_testing");
+  assert.equal(openNow({ ACT_OPEN_UNTIL: "2026-12-05T17:00:01Z" }, now), false, "more than 24 hours ahead");
+  assert.equal(openNow({ ACT_OPEN_UNTIL: "2026-12-05T17:00:00Z" }, now), true);
+  assert.equal(openNow({ ACT_OPEN_UNTIL: "tomorrow" }, now), false);
+  assert.equal(openNow({}, now), false);
 });
 
 test("h) at most 40 runs a day, and 4 minutes of browser time each", async () => {

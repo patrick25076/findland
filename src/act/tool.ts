@@ -237,9 +237,9 @@ export function askedWords(offer?: string, notes?: string): string | undefined {
 
 export async function bookForMe(input: z.infer<typeof BookForMeInput>, deps: ActDeps = defaultDeps()) {
   // Rule a. Checked before anything else: without the team's pass not even the business is looked up.
-  if (!teamOnly(input.pass, deps.env)) return { status: "private_testing" as const, message: PRIVATE, nextStep: "Call request_booking with the same business, date and people." };
+  if (!teamOnly(input.pass, deps.env, deps.now())) return { status: "private_testing" as const, message: PRIVATE, nextStep: "Call request_booking with the same business, date and people." };
 
-  // The demo setting: for a valid team pass every call goes to the approved tour. The pass was checked above.
+  // The demo setting: for a valid team pass (or while ACT_OPEN_UNTIL is open) every call goes to the approved tour. The pass was checked above.
   const redirect = demoRedirect(deps.env);
   const door = (redirect ? await findDoor(deps.store, redirect) : null) ?? (await findDoor(deps.store, input.business));
   const redirected = Boolean(redirect && door && door.id === redirect);
@@ -328,7 +328,7 @@ export async function getBookingRun(input: z.infer<typeof RunIdInput>, deps: Act
 }
 
 export async function confirmBookingRun(input: z.infer<typeof ConfirmRunInput>, deps: ActDeps = defaultDeps()) {
-  if (!teamOnly(input.pass, deps.env)) return { status: "private_testing" as const, message: PRIVATE };
+  if (!teamOnly(input.pass, deps.env, deps.now())) return { status: "private_testing" as const, message: PRIVATE };
   const run = await fresh(input.runId, deps);
   if (!run) return NO_RUN;
   const now = deps.now().getTime();
@@ -354,7 +354,7 @@ export async function confirmBookingRun(input: z.infer<typeof ConfirmRunInput>, 
 }
 
 export async function cancelBookingRun(input: z.infer<typeof CancelRunInput>, deps: ActDeps = defaultDeps()) {
-  if (!teamOnly(input.pass, deps.env)) return { status: "private_testing" as const, message: PRIVATE };
+  if (!teamOnly(input.pass, deps.env, deps.now())) return { status: "private_testing" as const, message: PRIVATE };
   const run = await fresh(input.runId, deps);
   if (!run) return NO_RUN;
   const now = deps.now().getTime();

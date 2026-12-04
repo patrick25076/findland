@@ -57,8 +57,18 @@ export function siteVerdict(url: string, env: Env = process.env): SiteVerdict {
   return { ok: false, host, why: `${host} is not on the list of sites the owner approved for booking runs.` };
 }
 
-/** Rule a. The pass is checked by sec1's function. Without it nothing real happens. */
-export const teamOnly = (pass: unknown, env: Env = process.env): boolean => isTeamPass(pass, env);
+/** ACT_OPEN_UNTIL: an ISO time. Before it the pass is not asked for. Not a time, past, or more than 24 hours ahead counts as not set. */
+export function openNow(env: Env = process.env, now: Date = new Date()): boolean {
+  const raw = env.ACT_OPEN_UNTIL?.trim();
+  if (!raw) return false;
+  const until = Date.parse(raw);
+  if (!Number.isFinite(until)) return false;
+  const ahead = until - now.getTime();
+  return ahead > 0 && ahead <= 24 * 3600 * 1000;
+}
+
+/** Rule a. The pass is checked by sec1's function. Without it nothing real happens, unless the owner opened tonight with ACT_OPEN_UNTIL. */
+export const teamOnly = (pass: unknown, env: Env = process.env, now: Date = new Date()): boolean => isTeamPass(pass, env) || openNow(env, now);
 
 export type YesFacts = {
   status: string;
