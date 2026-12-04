@@ -183,7 +183,16 @@ filter:invert(1) hue-rotate(180deg) brightness(.78) contrast(.92) saturate(.45)}
 .seg{position:absolute;left:8px;top:8px;z-index:4;display:flex;gap:2px;padding:3px;border-radius:999px;background:rgba(6,8,13,.66);border:1px solid rgba(255,255,255,.14)}
 .seg button{height:26px;padding:0 11px;border:0;border-radius:999px;background:none;color:rgba(255,255,255,.72);font:600 12px var(--f-ui);cursor:pointer}
 .seg button.on{background:rgba(255,255,255,.16);color:#fff}
-iframe.live{position:absolute;inset:0;width:100%;height:100%;border:0;z-index:3;background:#000}
+iframe.live,div.live{position:absolute;inset:0;width:100%;height:100%;border:0;z-index:3;background:#000}
+div.live{display:grid;place-items:center;background:radial-gradient(ellipse at 50% 60%,rgba(127,231,190,.16),#06080d 70%)}
+.live-in{display:grid;justify-items:center;gap:10px;text-align:center}
+.slot-row{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 12px}
+.pk-price.big{font-size:40px}
+.spark{display:block;width:100%;height:auto;margin:6px 0 10px}
+.spark polyline{fill:none;stroke:var(--glacier);stroke-width:2}
+.spark circle{fill:var(--glacier)}
+.spark text{fill:var(--faint);font:500 11px var(--f-ui)}
+.ans{font:400 19px/1.45 var(--f-text);color:var(--paper);margin:4px 0 10px;max-width:56ch}
 .picks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:4px 0 12px}
 @media (max-width:620px){.picks{grid-template-columns:1fr}}
 .pk{display:flex;flex-direction:column;gap:6px;padding:14px;border-radius:14px;box-shadow:inset 0 0 0 1px var(--rim);background:rgba(238,242,246,.02)}
@@ -829,7 +838,15 @@ html[data-mode=fullscreen] .map,html[data-mode=fullscreen] .map.wide{height:min(
     var o = obj(v), id = str(o.video);
     return /^[A-Za-z0-9_-]{11}$/.test(id) && str(o.name) ? { id: id, name: str(o.name), by: str(o.by) } : null;
   }
+  // ChatGPT's card frame sends YouTube no address to play under, and YouTube then refuses (its error 153): there the
+  // Live view is a button that opens the same live video on YouTube.
   function liveFrame(live) {
+    if (window.openai) {
+      var box = el("div", "live off"), go = el("button", "ask", "Watch live on YouTube");
+      go.type = "button";
+      go.addEventListener("click", function () { openLink("https://www.youtube.com/watch?v=" + live.id); });
+      return add(box, add(el("div", "live-in"), el("p", "r-small", live.name + (live.by ? " · " + live.by : "")), go));
+    }
     var f = el("iframe", "live");
     f.src = "https://www.youtube-nocookie.com/embed/" + live.id + "?autoplay=1&mute=1&playsinline=1&rel=0";
     f.title = live.name + (live.by ? ", live, by " + live.by : ", live");
@@ -952,7 +969,7 @@ html[data-mode=fullscreen] .map,html[data-mode=fullscreen] .map.wide{height:min(
               }, "t sat");
             }
             m.box.classList.toggle("space", v.key === "space");
-            var f = m.box.querySelector("iframe");
+            var f = m.box.querySelector(".live");
             if (v.key === "live" && !f) m.box.appendChild(liveFrame(live));
             if (v.key !== "live" && f) f.remove();
             chip.textContent = v.chip;
@@ -1035,7 +1052,7 @@ html[data-mode=fullscreen] .map,html[data-mode=fullscreen] .map.wide{height:min(
       var still = "Santa Claus Village" + (str(cam.at) ? " · " + str(cam.at) : ""), camChip = el("span", "chip"), camText = document.createTextNode(still);
       var fresh = src.split("?")[0];  // the camera's newest picture, asked for again every minute while the card is open
       setInterval(function () {
-        if (box.querySelector("iframe, img.tl.on") || document.hidden) return;
+        if (box.querySelector(".live, img.tl.on") || document.hidden) return;
         var next = new Image();
         next.onload = function () { img.src = next.src; };
         next.src = fresh + "?t=" + Math.floor(Date.now() / 60000);
@@ -1054,7 +1071,7 @@ html[data-mode=fullscreen] .map,html[data-mode=fullscreen] .map.wide{height:min(
           timer = null;
           if (lapse) { lapse[0].remove(); lapse[1].remove(); }
           lapse = null;
-          var f = box.querySelector("iframe");
+          var f = box.querySelector(".live");
           if (f) f.remove();
         };
         views.forEach(function (v, k) {
@@ -1408,7 +1425,123 @@ html[data-mode=fullscreen] .map,html[data-mode=fullscreen] .map.wide{height:min(
     if (srcs) add(s, srcs);
   }
 
-  var RENDER = { comparison: contents, business: feature, booking: dateline, aurora: aurora, places: places, now: nowCard, trip: trip, plan: plan, tips: tips, weather: weather, run: runCard, pick: pickCard, spot: spotCard };
+  // ---------- availability: free times on one day ----------
+  function firstSentence(t) { return str(t).split(/(?<=\.)\s/)[0]; }
+  function bookOnSite(s, url, label) {
+    if (!/^https:\/\//.test(url)) return;
+    var cta = el("div", "f-cta"), go = el("button", "ask", label || "Book on their site");
+    go.type = "button";
+    go.addEventListener("click", function () { openLink(url); });
+    add(s, add(cta, go));
+  }
+  function slotsCard(env) {
+    var d = obj(env.data), st = str(d.status), people = typeof d.people === "number" ? d.people : 0;
+    var s = sheet("slots" + (d.available === true ? " ok" : ""));
+    add(s, add(el("div", "a-head"), el("h1", "a-night", "Free times"), el("span", "a-place", str(d.businessName))));
+    var sub = [str(obj(d.offer).name), /^\d{4}-\d{2}-\d{2}$/.test(str(d.date)) ? dayOf(str(d.date)) : "", people ? people + (people === 1 ? " person" : " people") : ""].filter(Boolean);
+    if (sub.length) add(s, el("p", "r-what", sub.join(" · ")));
+    if (st === "choose_offer") {
+      add(s, el("p", "label", "Pick a tour"));
+      var ol = el("ol", "spots");
+      arr(d.offers).map(obj).filter(function (o) { return str(o.name); }).slice(0, 6).forEach(function (o) {
+        var li = add(el("li", canMessage() ? "tap" : ""), add(el("b"), document.createTextNode(str(o.name))),
+          el("span", "", [typeof o.fromPrice === "number" ? "from €" + o.fromPrice : "", str(o.duration)].filter(Boolean).join(" · ")));
+        if (canMessage()) li.addEventListener("click", function () {
+          request("ui/message", { role: "user", content: [{ type: "text", text: "Check " + str(o.name) + " at " + str(d.businessName) + " on " + str(d.date) + (people ? " for " + people : "") + "." }] }, function () {}, 8000);
+        });
+        add(ol, li);
+      });
+      add(s, ol);
+    } else if (st === "checking") {
+      add(s, el("p", "wait", "Reading their calendar."));
+    } else {
+      var free = arr(d.times).map(obj).filter(function (t) { return t.free === true && /^\d{1,2}[:.]\d{2}$/.test(str(t.time)); });
+      if (free.length) {
+        var chips = el("div", "slot-row");
+        free.slice(0, 8).forEach(function (t) {
+          var url = str(t.bookingUrl) || str(d.bookingUrl), b = el("button", "go", str(t.time) + (typeof t.seatsLeft === "number" ? " · " + t.seatsLeft + " left" : ""));
+          b.type = "button";
+          if (/^https:\/\//.test(url)) b.addEventListener("click", function () { openLink(url); }); else b.disabled = true;
+          add(chips, b);
+        });
+        add(s, chips);
+      } else add(s, el("p", "a-chance low", d.available === false ? "No room" : "Not known"));
+      if (typeof d.total === "number") add(s, add(el("p", "pk-price"), document.createTextNode("€" + d.total), el("span", "", (people ? " for " + people : "") + (typeof d.pricePerPerson === "number" ? " · €" + d.pricePerPerson + " each" : ""))));
+      var other = arr(d.otherFreeDates).map(str).filter(function (x) { return /^\d{4}-\d{2}-\d{2}$/.test(x); }).slice(0, 3);
+      if (!free.length && other.length) { var row = el("div", "slot-row"); other.forEach(function (x) { add(row, el("span", "tag", "Free " + dayOf(x))); }); add(s, row); }
+      if (!free.length && str(d.note)) add(s, el("p", "r-small", firstSentence(d.note)));
+      bookOnSite(s, str(d.bookingUrl));
+    }
+    var src = sources([{ name: str(d.system) || "Their booking system", url: str(d.sourceUrl) }]);
+    if (src) add(s, src);
+  }
+
+  // ---------- price_outlook: the price over time ----------
+  function spark(hist) {
+    var ns = "http://www.w3.org/2000/svg", W = 560, H = 64, svg = document.createElementNS(ns, "svg");
+    var t = hist.map(function (h) { return Date.parse(str(h.date)); }), p = hist.map(function (h) { return h.price; });
+    var t0 = Math.min.apply(null, t), t1 = Math.max.apply(null, t), p0 = Math.min.apply(null, p), p1 = Math.max.apply(null, p);
+    var pts = hist.map(function (h, i) { return [t1 > t0 ? 10 + (t[i] - t0) / (t1 - t0) * (W - 20) : W / 2, p1 > p0 ? 8 + (p1 - p[i]) / (p1 - p0) * (H - 16) : H / 2]; });
+    svg.setAttribute("viewBox", "0 0 " + W + " " + (H + 18));
+    svg.setAttribute("class", "spark");
+    var line = document.createElementNS(ns, "polyline");
+    line.setAttribute("points", pts.map(function (q) { return q[0].toFixed(1) + "," + q[1].toFixed(1); }).join(" "));
+    svg.appendChild(line);
+    pts.forEach(function (q) { var c = document.createElementNS(ns, "circle"); c.setAttribute("cx", q[0].toFixed(1)); c.setAttribute("cy", q[1].toFixed(1)); c.setAttribute("r", "3"); svg.appendChild(c); });
+    [[0, "start"], [hist.length - 1, "end"]].forEach(function (k) {
+      var x = document.createElementNS(ns, "text"), h = hist[k[0]];
+      x.setAttribute("x", k[1] === "start" ? "4" : String(W - 4)); x.setAttribute("y", String(H + 14)); x.setAttribute("text-anchor", k[1]);
+      x.textContent = str(h.date).slice(0, 7) + " · €" + h.price;
+      svg.appendChild(x);
+    });
+    return svg;
+  }
+  function priceCard(env) {
+    var d = obj(env.data), o = obj(arr(d.outlooks)[0]), now = obj(o.now), s = sheet("outlook");
+    add(s, add(el("div", "a-head"), el("h1", "a-night", "Price over time"), el("span", "a-place", str(o.business))));
+    if (str(o.product)) add(s, el("p", "r-what", str(o.product)));
+    add(s, add(el("p", "pk-price big"), document.createTextNode(typeof now.price === "number" ? "€" + now.price : "—"), el("span", "", " " + (str(o.priceMeans) || "") + " now")));
+    var hist = arr(o.history).map(obj).filter(function (h) { return typeof h.price === "number" && /^\d{4}-\d{2}-\d{2}/.test(str(h.date)); });
+    if (hist.length >= 2) add(s, spark(hist));
+    if (str(o.advice)) add(s, el("p", "a-line", firstSentence(o.advice)));
+    var src = sources([{ name: str(o.business) || "Their page", url: str(o.source) }]);
+    if (src) add(s, src);
+  }
+
+  // ---------- compare_offers: prices across town ----------
+  function tableCard(env) {
+    var d = obj(env.data), range = arr(d.priceRangeAdultEur), rows = arr(d.rows).map(obj).filter(function (r) { return str(r.business); });
+    var s = sheet("table");
+    add(s, add(el("div", "a-head"), el("h1", "a-night", "Prices across town"), el("span", "a-place", cap(str(d.kind)))));
+    if (typeof range[0] === "number" && typeof range[1] === "number") add(s, add(el("p", "pk-price big"), document.createTextNode("€" + range[0] + "–" + range[1]), el("span", "", " per adult" + (typeof d.medianPriceAdultEur === "number" ? " · middle €" + d.medianPriceAdultEur : ""))));
+    var ol = el("ol", "spots");
+    rows.slice(0, 8).forEach(function (r) {
+      var url = str(r.priceSource) || str(r.website);
+      var li = add(el("li", /^https:\/\//.test(url) ? "tap" : ""), add(el("b"), document.createTextNode(str(r.business))), el("span", "", typeof r.priceAdultEur === "number" ? "€" + r.priceAdultEur : "no price"));
+      if (/^https:\/\//.test(url)) li.addEventListener("click", function () { openLink(url); });
+      add(ol, li);
+      if (str(r.offer)) add(ol, add(el("li", "sp-sub"), el("span", "", str(r.offer))));
+    });
+    add(s, ol);
+    if (rows.length > 8) add(s, el("p", "r-small", (rows.length - 8) + " more in the answer."));
+  }
+
+  // ---------- ask_business: their own answer ----------
+  function answerCard(env) {
+    var d = obj(env.data), s = sheet("answer");
+    add(s, add(el("div", "a-head"), el("h1", "a-night", "Their answer"), el("span", "a-place", str(d.name))));
+    if (str(d.question)) add(s, el("p", "r-what", str(d.question)));
+    add(s, el("p", "ans", d.stated === false ? "Their pages do not say." : str(d.answer) || "No answer."));
+    if (str(d.quote)) {
+      var q = el("p", "r-terms", "“" + str(d.quote) + "”");
+      if (/^https:\/\//.test(str(d.sourceUrl))) { q.appendChild(document.createTextNode(" ")); add(q, link("Source", str(d.sourceUrl))); }
+      add(s, q);
+    }
+    var also = obj(arr(d.alsoOn)[0]);
+    if (str(also.answer)) add(s, el("p", "r-small", "Elsewhere on their site: " + str(also.answer)));
+  }
+
+  var RENDER = { comparison: contents, business: feature, booking: dateline, aurora: aurora, places: places, now: nowCard, trip: trip, plan: plan, tips: tips, weather: weather, run: runCard, pick: pickCard, spot: spotCard, slots: slotsCard, price: priceCard, table: tableCard, answer: answerCard };
 
   // A tool result's envelope and its first text. A host that drops structuredContent still has the second text
   // block: the same envelope as JSON.

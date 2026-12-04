@@ -91,7 +91,7 @@ def app(settings: Settings | None = None, upstream: Upstream | None = None) -> S
         transport_security=transport_security(cfg.public_url, cfg.extra_hosts),
         host="0.0.0.0",  # noqa: S104  the container's port; Railway's proxy is the only way in
     )
-    discovery = Discovery(cfg)
+    discovery = Discovery(cfg, extras=findland.extras)
     a2a = A2A(findland, cfg.public_url)
     rest = Rest(findland, cfg.public_url)
     agent_ui = AgentUI(findland, receipts.signer, cfg.public_url)

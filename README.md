@@ -153,7 +153,7 @@ market. The same rails work for any business that takes bookings by phone.
 - 780+ Rovaniemi businesses with sourced facts. Search answers in under a second.
 - Real phone calls with a speech to speech voice (Gemini 4 Live), a browser that fills web forms, and email.
 - Real CREEM credits, checkout and webhooks, in test mode.
-- 19 tools in one connector, live data with no key: NOAA's aurora oval every 5 minutes, Fintraffic trains and
+- Every FindLand tool in one connector (25 today, listed in the [server card](https://mcp.findland.app/mcp/server-card)), live data with no key: NOAA's aurora oval every 5 minutes, Fintraffic trains and
   road cameras, MET Norway and FMI weather, Kiwi.com flight prices, operators' own booking calendars.
 - Demo mode: every request is answered by our team. No real business has been contacted.
 

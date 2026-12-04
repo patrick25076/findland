@@ -17,7 +17,7 @@ import uuid
 from collections import OrderedDict
 from collections.abc import Awaitable, Callable, Mapping
 from dataclasses import dataclass, replace
-from datetime import UTC, datetime, timedelta
+from datetime import UTC, date, datetime, timedelta
 from typing import Any, Final, Literal
 
 from pydantic import BaseModel, ConfigDict, Field, ValidationError
@@ -27,7 +27,7 @@ from findland_mcp.aura import Context
 from findland_mcp.contracts import Code, Envelope, Kind, Mode, refusal
 from findland_mcp.limits import Cache, Limiter
 from findland_mcp.log import REQUEST_ID, emit
-from findland_mcp.rank import Ask, Local, helsinki_time, normalise, rank
+from findland_mcp.rank import HELSINKI, Ask, Local, helsinki_time, normalise, rank
 from findland_mcp.receipts import Receipts
 from findland_mcp.townnow import LIVE_SKY, SEEN, FakeLive, Live, Sky, kp_oval, lapland_peak, space_view
 from findland_mcp.upstream import ASSISTANT, CALLER, DEADLINE, Failed, Reply, Upstream, assistant_of, caller_mark
@@ -247,6 +247,77 @@ class TripArgs(Args):
 
 
 DAY_OR_TIME: Final = r"^\d{4}-\d{2}-\d{2}(T\d{2}:\d{2})?$"
+
+# ---------- a day in plain words ----------
+# "Friday morning", "tomorrow at 14", "tonight", "next Saturday 6pm": read as Finnish time and written the way the
+# tools take it, so an assistant that passes the person's own words still gets an answer. Anything else is left as
+# it is and refused with the format to send.
+WEEKDAYS: Final = ("monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday")
+PARTS: Final = {"morning": 10, "noon": 12, "midday": 12, "lunch": 12, "afternoon": 14, "evening": 18, "night": 21, "tonight": 21}
+DATE_KEYS: Final = {"when": "time", "arrival": "either", "departure": "either", "date": "day", "date_to": "day", "return_date": "day"}
+
+
+def plain_day(text: str, now: datetime) -> tuple[date, int | None, int] | None:
+    """(day, hour or None, minute) for words like "Friday morning"; None when the words name no day."""
+    t = " ".join(text.lower().replace(",", " ").split())
+    today = now.astimezone(HELSINKI).date()
+    day: date | None = None
+    if re.search(r"\bday after tomorrow\b", t):
+        day = today + timedelta(days=2)
+    elif re.search(r"\btomorrow\b", t):
+        day = today + timedelta(days=1)
+    elif re.search(r"\b(today|tonight|this evening|this morning|this afternoon)\b", t):
+        day = today
+    else:
+        for i, name in enumerate(WEEKDAYS):
+            if re.search(rf"\b{name[:3]}(?:{name[3:]})?\b", t):
+                ahead = (i - today.weekday()) % 7
+                day = today + timedelta(days=ahead or (7 if re.search(r"\bnext\b", t) else 0))
+                break
+    if day is None:
+        return None
+    hour: int | None = None
+    minute = 0
+    if m := re.search(r"\b(\d{1,2})(?:[:.](\d{2}))?\s*(am|pm)\b", t):
+        hour, minute = int(m.group(1)) % 12 + (12 if m.group(3) == "pm" else 0), int(m.group(2) or 0)
+    elif m := re.search(r"\b(?:at\s+)?(\d{1,2})[:.](\d{2})\b", t):
+        hour, minute = int(m.group(1)), int(m.group(2))
+    elif m := re.search(r"\bat\s+(\d{1,2})\b", t):
+        hour = int(m.group(1))
+    else:
+        hour = next((h for word, h in PARTS.items() if re.search(rf"\b{word}\b", t)), None)
+    if hour is not None and not (0 <= hour <= 23 and 0 <= minute <= 59):
+        return None
+    return day, hour, minute
+
+
+def format_hint(model: type[BaseModel], field: str | None) -> str | None:
+    """What to send for a refused field, from the field's own description: "when: as an ISO date-time ..."."""
+    name = (field or "").split(",")[0].split(".")[0].strip()
+    info = model.model_fields.get(name) if name else None
+    if info is None or not info.description:
+        return None
+    return f"Fix {name} and call again. {name}: {line(info.description, 200)}"
+
+
+def plain_dates(arguments: Mapping[str, Any], now: datetime) -> dict[str, Any]:
+    """The arguments with each date field in plain words written as the tool takes it; the rest unchanged."""
+    out = dict(arguments)
+    for key, shape in DATE_KEYS.items():
+        value = out.get(key)
+        if not isinstance(value, str) or re.match(r"^\d{4}-\d{2}-\d{2}", value) or len(value) > 60:
+            continue
+        got = plain_day(value, now)
+        if got is None:
+            continue
+        day, hour, minute = got
+        if shape == "day" or (shape == "either" and hour is None):
+            out[key] = day.isoformat()
+        else:
+            out[key] = f"{day.isoformat()}T{(10 if hour is None else hour):02d}:{minute:02d}"
+    return out
+
+
 TOPICS: Final = (
     "husky", "reindeer", "aurora", "snowmobile", "santa_claus_village", "ice_hotel", "sauna", "food", "getting_around",
     "getting_there", "what_to_wear", "budget", "children", "scams_disappointments", "booking_tips", "crowds_best_time",
@@ -453,7 +524,7 @@ TOOLS: Final[dict[str, ToolDef]] = {
             f"farm, sauna), as printed on each operator's own page. Call it only when the person asks about prices. {SOURCES}",
             CompareArgs,
             "read",
-            None,
+            "table",
         ),
         ToolDef(
             "ask_business",
@@ -462,7 +533,7 @@ TOOLS: Final[dict[str, ToolDef]] = {
             f"what to wear). It does not contact the owner. {SOURCES}",
             QuestionArgs,
             "read",
-            None,
+            "answer",
         ),
         ToolDef(
             "check_availability",
@@ -471,7 +542,7 @@ TOOLS: Final[dict[str, ToolDef]] = {
             "system shows it. Returns a check id at once; call get_availability with it for the answer.",
             AvailabilityArgs,
             "read",
-            None,
+            "slots",
         ),
         ToolDef(
             "get_availability",
@@ -480,7 +551,7 @@ TOOLS: Final[dict[str, ToolDef]] = {
             "Call again while it says the check is still running.",
             CheckArgs,
             "read",
-            None,
+            "slots",
         ),
         ToolDef(
             "price_outlook",
@@ -489,7 +560,7 @@ TOOLS: Final[dict[str, ToolDef]] = {
             f"now is a usual price. Call it only when the person asks about prices. {SOURCES}",
             PriceArgs,
             "read",
-            None,
+            "price",
         ),
     )
 }
@@ -649,10 +720,10 @@ class FindLand:
                 if name not in TOOLS and (name not in self.extra or len(json.dumps(dict(arguments), default=str)) > MAX_ARGS):
                     env = self._refused("text", Code.INPUT_INVALID, request_id)
                     return env
-                args = tool.args.model_validate(dict(arguments))
+                args = tool.args.model_validate(plain_dates(arguments, self.clock()) if name in TOOLS else dict(arguments))
             except ValidationError as e:
                 field = bad_fields(e)
-                env = self._refused(tool.card or "text", Code.INPUT_INVALID, request_id, field=field)
+                env = self._refused(tool.card or "text", Code.INPUT_INVALID, request_id, field=field, hint=format_hint(tool.args, field))
             else:
                 wait = self.limiter.wait(caller or "unknown") if self.limiter is not None else 0.0
                 if wait:
@@ -1041,7 +1112,12 @@ class FindLand:
         known = next((plain for pattern, plain in KNOWN_REFUSALS if pattern.search(message)), None)
         if known is None and any(p.search(message) for p, _ in GUEST_REASONS):
             known = said(message)  # a business that cannot take requests, in a guest's words
-        return self._refused(kind, Code.UPSTREAM_REFUSED, rid, reason=known)
+        hint = None
+        if known is None and not write:  # a read the engine turned down: never "booking", and never its text echoed
+            path = re.match(r"^([A-Za-z][A-Za-z0-9_.]{0,60}):\s", message)
+            known = f"FindLand could not use {path.group(1)}." if path else "FindLand could not answer with these arguments."
+            hint = "Check that argument's type and allowed values in the tool's input schema, then call again."
+        return self._refused(kind, Code.UPSTREAM_REFUSED, rid, reason=known, hint=hint)
 
     def _refused(
         self,
@@ -1288,7 +1364,28 @@ def text_answer(env: Envelope) -> str:
         lines.append(f"Booking id: {d.get('id')}.")
         if d.get("next_step"):
             lines.append(f"Next: {d['next_step']}")
-    elif env.type in ("aurora", "places", "now", "trip", "plan", "tips", "weather", "run", "pick", "spot", "text") and env.ok and d:
+    elif (
+        env.type
+        in (
+            "aurora",
+            "places",
+            "now",
+            "trip",
+            "plan",
+            "tips",
+            "weather",
+            "run",
+            "pick",
+            "spot",
+            "slots",
+            "price",
+            "table",
+            "answer",
+            "text",
+        )
+        and env.ok
+        and d
+    ):
         lines.append(json.dumps(d, ensure_ascii=False)[:6000])  # the app's answer as it is, for a host without cards
     if sample_note:  # text-only hosts have no card to say it; live answers never carry it
         lines.append("These are sample businesses, not real ones.")

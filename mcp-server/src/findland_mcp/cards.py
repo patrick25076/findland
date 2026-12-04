@@ -24,7 +24,7 @@ from findland_mcp.contracts import Kind
 
 EXTENSION: Final = "io.modelcontextprotocol/ui"
 MIME: Final = "text/html;profile=mcp-app"
-VERSION: Final = 15
+VERSION: Final = 16
 KINDS: Final[tuple[Kind, ...]] = (
     "comparison",
     "business",
@@ -39,8 +39,14 @@ KINDS: Final[tuple[Kind, ...]] = (
     "run",
     "pick",
     "spot",
+    "slots",
+    "price",
+    "table",
+    "answer",
 )
-OLD: Final = re.compile(r"ui://findland/(comparison|business|booking|aurora|places|now|trip|plan|tips|weather|run|pick|spot)-v\d+\.html")
+OLD: Final = re.compile(
+    r"ui://findland/(comparison|business|booking|aurora|places|now|trip|plan|tips|weather|run|pick|spot|slots|price|table|answer)-v\d+\.html"
+)
 TEMPLATE: Final = (Path(__file__).parent / "card.html").read_text(encoding="utf-8")
 SLOT: Final = '<script id="findland-card" type="application/json">{}</script>'
 if TEMPLATE.count(SLOT) != 1:
@@ -65,6 +71,10 @@ TITLES: Final[dict[str, tuple[str, str]]] = {
     "run": ("Booking for you", "A browser fills the business's own booking page, stops before sending, and books only on your yes."),
     "pick": ("Our pick", "Three picks side by side: best for you, cheaper, something different, each with why and a Book button."),
     "spot": ("Where to stand", "Three places to see the aurora from where you are: darkness, cloud, the way there and directions."),
+    "slots": ("Free times", "One day at one business: free times as buttons, the price for the group, and Book on their site."),
+    "price": ("Price over time", "What a tour cost before, from the operator's own page: the price now and a small history line."),
+    "table": ("Prices across town", "Every business that sells one kind of tour, with its price per adult, cheapest first."),
+    "answer": ("Their answer", "A business's own answer to one question, quoted from its page with the source."),
     "now": ("Rovaniemi right now", "The live road camera at Santa Claus Village, the temperature, daylight and the next trains in."),
 }
 WAITING: Final = {
@@ -81,6 +91,10 @@ WAITING: Final = {
     "run": "Opening the booking page.",
     "pick": "Picking for you.",
     "spot": "Finding a dark place.",
+    "slots": "Reading their calendar.",
+    "price": "Reading past prices.",
+    "table": "Comparing prices.",
+    "answer": "Reading their pages.",
 }
 
 

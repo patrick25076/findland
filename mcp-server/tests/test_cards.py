@@ -74,3 +74,15 @@ def test_no_forbidden_word_reaches_a_card_or_a_tool() -> None:
     text = cards.TEMPLATE + " ".join(t.description or "" for t in listed_tools())
     for word in filter(None, (w.strip() for w in words_file.read_text().splitlines())):
         assert word not in text
+
+
+def test_every_tool_card_is_a_known_kind_with_its_own_renderer() -> None:
+    from findland_mcp.tools import EXTRA_CARDS, TOOLS
+
+    used = {t.card for t in TOOLS.values() if t.card} | set(EXTRA_CARDS.values())
+    assert used <= set(cards.KINDS), used - set(cards.KINDS)
+    render = re.search(r"var RENDER = \{([^}]*)\}", cards.TEMPLATE)
+    assert render is not None
+    drawn = set(re.findall(r"(\w+):", render.group(1)))
+    assert set(cards.KINDS) <= drawn, set(cards.KINDS) - drawn  # each kind has its own drawing function
+    assert set(cards.KINDS) == set(cards.TITLES) == set(cards.WAITING)

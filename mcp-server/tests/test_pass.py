@@ -196,3 +196,37 @@ def test_recommend_and_aurora_spot_have_cards_and_only_a_coarse_place_goes_on() 
     assert location_hint(SimpleNamespace(meta=meta)) == {"latitude": 66.504, "longitude": 25.729, "city": "Rovaniemi"}
     assert location_hint(SimpleNamespace(meta={"openai/userLocation": {"latitude": "x"}})) is None
     assert location_hint(SimpleNamespace(meta=None)) is None
+
+
+def test_a_day_in_plain_words_is_read_as_finnish_time() -> None:
+    from datetime import UTC, datetime
+
+    from findland_mcp.tools import plain_dates
+
+    now = datetime(2026, 12, 4, 10, 0, tzinfo=UTC)  # Friday 4 December, 12:00 in Rovaniemi
+    assert plain_dates({"when": "Friday morning"}, now) == {"when": "2026-12-04T10:00"}
+    assert plain_dates({"when": "next Friday at 14"}, now) == {"when": "2026-12-11T14:00"}
+    assert plain_dates({"when": "tomorrow 6pm"}, now) == {"when": "2026-12-05T18:00"}
+    assert plain_dates({"date": "Saturday evening", "people": 2}, now) == {"date": "2026-12-05", "people": 2}
+    assert plain_dates({"arrival": "Saturday", "departure": "Sunday at 18:30"}, now) == {
+        "arrival": "2026-12-05",
+        "departure": "2026-12-06T18:30",
+    }
+    assert plain_dates({"when": "2026-12-05T10:00"}, now) == {"when": "2026-12-05T10:00"}  # the format itself is kept
+    assert plain_dates({"when": "soonish"}, now) == {"when": "soonish"}  # no day named: refused with the format
+
+
+async def _error(data: dict[str, Any]) -> Any:
+    from findland_mcp.upstream import Reply
+
+    return Reply(data=data, is_error=True, text="")
+
+
+async def test_a_wrong_date_says_the_format_and_an_engine_error_is_not_called_a_booking() -> None:
+    env = await FindLand(Recorder({"x": 1})).call("check_availability", {"business_id": "door-x", "date": "whenever", "people": 2})
+    assert env.refusal is not None and "YYYY-MM-DD" in env.refusal.next_step.hint
+
+    says = Recorder({"error": "traveller.adults: Expected number, received string"})
+    says.call = lambda tool, args, *, write: _error(says.answer)  # type: ignore[method-assign]
+    bad = await FindLand(says).call("compare_offers", {"kind": "husky safari"})
+    assert bad.refusal is not None and "booking" not in bad.say and "traveller.adults" in bad.say and "Expected" not in bad.say

@@ -11,7 +11,24 @@ from pydantic import BaseModel, ConfigDict
 
 Mode = Literal["live", "fixture"]
 Kind = Literal[
-    "comparison", "business", "booking", "aurora", "places", "now", "trip", "plan", "tips", "weather", "run", "pick", "spot", "text"
+    "comparison",
+    "business",
+    "booking",
+    "aurora",
+    "places",
+    "now",
+    "trip",
+    "plan",
+    "tips",
+    "weather",
+    "run",
+    "pick",
+    "spot",
+    "slots",
+    "price",
+    "table",
+    "answer",
+    "text",
 ]
 
 CODES_VERSION: Final = 1

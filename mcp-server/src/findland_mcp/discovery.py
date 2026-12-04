@@ -11,6 +11,7 @@ Public and read-only: nothing here depends on who asks.
 
 import hashlib
 import json
+from collections.abc import Awaitable, Callable
 from typing import Any, Final
 
 from mcp_types.version import HANDSHAKE_PROTOCOL_VERSIONS, MODERN_PROTOCOL_VERSIONS
@@ -44,7 +45,8 @@ NOTES: Final = (
 
 
 class Discovery:
-    def __init__(self, settings: Settings) -> None:
+    def __init__(self, settings: Settings, extras: Callable[[], Awaitable[list[dict[str, Any]]]] | None = None) -> None:
+        self.extras = extras  # the engine's tools the connector offers as they are, so every list names all of them
         self.base = settings.public_url.rstrip("/")
         host = settings.host.split(":")[0] or "localhost"
         self.host = host
@@ -92,9 +94,13 @@ class Discovery:
             ],
         }
 
-    def llms_of(self) -> str:
+    async def extra_tools(self) -> list[dict[str, Any]]:
+        return list(await self.extras()) if self.extras is not None else []  # extras() falls back to [] itself
+
+    def llms_of(self, extra: list[dict[str, Any]] | None = None) -> str:
         u = self.base
         tools = [f"- {t.name}: {t.description.split('. ')[0]}." for t in TOOLS.values()]
+        tools += [f"- {x['name']}: {str(x.get('description') or x['name']).split('. ')[0]}." for x in extra or []]
         return "\n".join(
             [
                 "# FindLand",
@@ -128,7 +134,9 @@ class Discovery:
     async def server_card(self, request: Request) -> Response:
         if request.method == "OPTIONS":
             return Response(status_code=204, headers=CORS)
-        return answer(request, _json(self.card()), CARD_TYPE)
+        doc = self.card()
+        doc["_meta"]["app.findland/tools"] = [*TOOLS, *(x["name"] for x in await self.extra_tools())]
+        return answer(request, _json(doc), CARD_TYPE)
 
     async def catalog(self, request: Request) -> Response:
         if request.method == "OPTIONS":
@@ -156,7 +164,7 @@ class Discovery:
     async def llms(self, request: Request) -> Response:
         if request.method == "OPTIONS":
             return Response(status_code=204, headers=CORS)
-        return answer(request, self.llms_of().encode(), "text/plain; charset=utf-8")
+        return answer(request, self.llms_of(await self.extra_tools()).encode(), "text/plain; charset=utf-8")
 
 
 def _json(doc: dict[str, Any]) -> bytes:

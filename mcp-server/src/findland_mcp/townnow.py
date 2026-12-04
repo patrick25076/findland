@@ -318,10 +318,12 @@ def kp_oval(kp: float) -> dict[str, Any]:
     kp = max(0.0, min(9.0, kp))
     middle, width, peak = 66.0 - 2.0 * kp + 3.5, 1.8 + 0.2 * kp, min(60.0, 10.0 + 10.0 * kp)
 
-    def chance(lat: int) -> int:
-        return round(peak * math.exp(-((((lat - 3.2) - middle) / width) ** 2)))
+    def chance(lat: int, lng: int = round(LNG)) -> int:
+        edge = min(1.0, (lng - BOX["west"]) / 12, (BOX["east"] - lng) / 12)  # fades out at the box's ends: no hard edge
+        return round(peak * max(0.0, edge) * math.exp(-((((lat - 3.2) - middle) / width) ** 2)))
 
-    rows = [[chance(lat)] * (BOX["east"] - BOX["west"] + 1) for lat in range(BOX["north"], BOX["south"] - 1, -1)]
+    lngs = range(BOX["west"], BOX["east"] + 1)
+    rows = [[chance(lat, lng) for lng in lngs] for lat in range(BOX["north"], BOX["south"] - 1, -1)]
     return {**BOX, "rows": rows, "here": chance(round(LAT)), "at": None, "estimate": True, "kp": round(kp, 1), "source": OVATION_SOURCE}
 
 
