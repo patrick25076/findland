@@ -104,7 +104,7 @@ const Products = z.object({ products: z.array(z.object({ title: z.string(), vari
 const BUS_KEPT = { adult: 8, child: 4, santa: 4, readAt: "2026-12-04T08:40:00Z" };
 
 export async function airportBus() {
-  const live = await cached("airportbus:prices", 12 * 3600, async () => {
+  const live = await cached("airportbus:tickets", 12 * 3600, async () => {
     const p = Products.parse(JSON.parse(await getText("airportbus.fi", "ticket list", BUS_PRODUCTS, { fixture: "airportbus-products.json" })));
     const price = (re: RegExp) => Number(p.products.find((x) => re.test(x.title))?.variants[0].price);
     const adult = price(/airport express one way.*adult/i);

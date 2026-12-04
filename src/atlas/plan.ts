@@ -185,7 +185,7 @@ export function openOn(hours: string | undefined, weekday: string): boolean | nu
 
 type Part = "morning" | "afternoon" | "evening" | "night";
 const PART: Record<Part, { from: string; to: string; order: number }> = {
-  morning: { from: "09:00", to: "12:30", order: 0 },
+  morning: { from: "09:00", to: "12:00", order: 0 },
   afternoon: { from: "13:00", to: "17:00", order: 1 },
   evening: { from: "17:30", to: "20:00", order: 2 },
   night: { from: "20:00", to: "24:00", order: 3 },
@@ -204,7 +204,7 @@ export function tripDays(arr: { date: string; time?: string }, dep: { date: stri
   const days: { date: string; parts: Part[]; lunch: boolean; dinner: boolean; sleeps: boolean }[] = [];
   for (let date = arr.date; date <= dep.date; date = addDays(date, 1)) {
     const from = date === arr.date ? minutesAt(arr.time ?? "11:30") + 90 : 0;
-    const until = date === dep.date ? minutesAt(dep.time ?? "15:00") - 150 : 24 * 60;
+    const until = date === dep.date ? minutesAt(dep.time ?? "15:00") - 120 : 24 * 60;
     const sleeps = date < dep.date;
     const parts = (Object.keys(PART) as Part[]).filter((p) => {
       if (p === "night") return sleeps && from <= 21 * 60;
@@ -411,7 +411,20 @@ export async function planWeekend(input: PlanArgs, deps: Partial<PlanDeps> = {})
           a = other;
         }
       }
-      return { ...w, c, a };
+      let date = w.date;
+      let part = w.part;
+      let moved: string | undefined;
+      if (a?.status === "done" && a.available === false && w.part !== "night") {
+        const other = days.find((x) => x.date !== w.date && a!.otherFreeDates?.includes(x.date) && (x.parts.includes("morning") || x.parts.includes("afternoon")));
+        if (other) {
+          moved = `Moved from ${w.date}: the operator's calendar shows no room that day, and room on ${other.date}.`;
+          date = other.date;
+          part = other.parts.includes("morning") ? "morning" : "afternoon";
+          const there = await readAvail(c, date);
+          a = there ?? { ...a, status: "could_not_read", available: null, times: [], note: "", readAt: undefined };
+        }
+      }
+      return { ...w, date, part, moved, c, a };
     }),
   );
 
@@ -432,6 +445,7 @@ export async function planWeekend(input: PlanArgs, deps: Partial<PlanDeps> = {})
     if (c.kind === "snowmobile") notes.push("Who may drive a snowmobile (age, driving licence) was not checked: ask the operator.");
     notes.push("Pickup place and what clothing is lent were not checked: ask_business answers from the operator's own site.");
     if (free.length > 0 && usable.length === 0) notes.unshift(`The free start times (${free.slice(0, 4).join(", ")}) are before you are ready on this day (about ${ready0}).`);
+    if (w.moved) notes.unshift(w.moved);
     if (done && a.available === false) notes.unshift("No room on this day by the operator's calendar. Look at the alternatives on this line, or call check_availability for another day.");
     if (time && partOfTime(time) !== w.part) notes.push(`The free start time is in the ${partOfTime(time)}, not in the ${w.part} as first planned.`);
     const alternatives = [w.choice.cheaper, w.choice.dearer]
@@ -477,7 +491,8 @@ export async function planWeekend(input: PlanArgs, deps: Partial<PlanDeps> = {})
     const notes = [GUIDE_NOTE];
     if (dist !== undefined) notes.push(`${dist} km from the town centre in a straight line.${l.directions ? ` The guide says: ${l.directions}.` : ""}`);
     if (l.hours) notes.push(`Hours as the guide writes them: ${l.hours}.`);
-    if (door?.hours) notes.push(`Hours on the business's own site, as Findland read them: ${door.hours.replace(/\s+/g, " ").slice(0, 160)}.`);
+    const oldYear = (door?.hours?.match(/\b20\d\d\b/g) ?? []).some((y) => Number(y) < Number(today.slice(0, 4)));
+    if (door?.hours && !oldYear) notes.push(`Hours on the business's own site, as Findland read them: ${door.hours.replace(/\s+/g, " ").slice(0, 160)}.`);
     if (/santa claus village/i.test(l.name) && bus?.santasExpressAdultEur) notes.push(`The Santa's Express bus runs between the railway station, the centre and Santa Claus Village: ${bus.santasExpressAdultEur} euro one way for an adult, as the operator's ticket shop lists it (${bus.priceSource}, read ${bus.priceReadAt.slice(0, 10)}). Its timetable was not checked.`);
     return {
       part,
@@ -487,7 +502,7 @@ export async function planWeekend(input: PlanArgs, deps: Partial<PlanDeps> = {})
       why,
       priceBasis: l.price ? `as the guide writes it: ${l.price}` : "not stated in the guide",
       availability: { status: "not checked", line: "No booking needed as far as the guide says. Not checked for your day." },
-      bookingUrl: l.url ?? door?.website,
+      bookingUrl: l.url?.replace(/[?&](_ga|utm_[a-z]+)=[^&]*/g, "") ?? door?.website,
       notes,
       ...guideSource,
     };
@@ -603,6 +618,10 @@ export async function planWeekend(input: PlanArgs, deps: Partial<PlanDeps> = {})
   const notInTotal: string[] = [];
   for (const p of paid) {
     const price = p.line.pricePerPersonEur;
+    if (p.line.availability.status === "full") {
+      notInTotal.push(`${p.line.what}: no room on that day, so it is left out of the total`);
+      continue;
+    }
     if (price === undefined) {
       notInTotal.push(`${p.line.what}: price not checked`);
       continue;
@@ -611,7 +630,7 @@ export async function planWeekend(input: PlanArgs, deps: Partial<PlanDeps> = {})
     low += Math.min(price, ...alts) * people;
     high += Math.max(price, ...alts) * people;
   }
-  const chosenTotal = paid.reduce((s, p) => s + (p.line.priceTotalEur ?? 0), 0);
+  const chosenTotal = paid.reduce((s, p) => s + (p.line.availability.status === "full" ? 0 : (p.line.priceTotalEur ?? 0)), 0);
   const liveCount = paid.filter((p) => p.line.availability.status !== "not checked").length;
 
   return {

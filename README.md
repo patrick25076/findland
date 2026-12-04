@@ -149,6 +149,15 @@ Railway, boat for the cloud browser, Resend for email. Open-source libraries are
 the voice bridge in [`voice-bridge/`](voice-bridge) is adapted from our own earlier voice work and reused with
 the organisers' permission. Its [README](voice-bridge/README.md) lists what was kept and what changed today.
 
+**Adapted from Atlas:** three connector tools (`get_there`, `local_conditions`, `plan_weekend`, code in
+[`src/atlas/`](src/atlas)) reuse parts of the owner's earlier travel app [Atlas](https://github.com/patrick25076/atlas)
+from October 2026, with the organisers' permission: the guarded Kiwi.com flight search, the sunrise maths, the
+Wikivoyage listing reader and the shape of the day plan. No Atlas key, database or stored data service is used.
+Data credits: flight quotes from Kiwi.com's public flight search; train times from Fintraffic / digitraffic.fi
+(CC BY 4.0); weather from MET Norway (CC BY 4.0 and NLOD 2.0); sights and places to eat from Wikivoyage (CC BY-SA
+4.0); public holidays from Nager.Date (open source); usual temperatures from NASA POWER (open data, credit NASA
+POWER); the airport bus from the operator's own pages.
+
 ## For engineers
 
 [The long version, with every number and file](docs/README-engineering.md) · [Architecture](docs/ARCHITECTURE.md) · [How four people and a team of coding agents built it in a day](docs/HOW-WE-BUILT-IT.md) · [Demo script](DEMO.md) · [Rules for coding agents](AGENTS.md)
