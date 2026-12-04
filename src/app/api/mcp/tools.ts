@@ -415,6 +415,9 @@ export async function cancelBooking(input: z.infer<typeof BookingIdInput>, s = d
   return withBooking(s, input.bookingId, flowFor(s).cancel);
 }
 
+// book1: live availability from the operator's own booking system, read only. All of it lives in src/availability.
+export { CheckInput, CheckIdInput, checkAvailability, getAvailability } from "@/availability/check";
+
 export async function logToolCall(s: ToolServices, tool: string, args: unknown, ms: number, ok: boolean) {
   const a = args as { doorId?: string; bookingId?: string };
   console.log(`mcp ${tool} ${ms}ms ${ok ? "ok" : "error"}`);

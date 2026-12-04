@@ -1,0 +1,789 @@
+{
+ "operators": {
+  "door-beyondarctic-com": {
+   "doorId": "door-beyondarctic-com",
+   "name": "Beyond Arctic",
+   "site": "beyondarctic.com",
+   "system": "bokun",
+   "channel": "05c75c5d-031d-4c35-9577-3fc9b5360573",
+   "channelSeenOn": "https://beyondarctic.com",
+   "vendorId": 5199,
+   "vendorName": "Beyond Arctic",
+   "vendorMatchedByName": true,
+   "readAt": "2026-12-04T08:04:40.044Z",
+   "products": [
+    {
+     "id": 87911,
+     "title": "Rovaniemi photography tour (Summer)",
+     "fromPrice": 360,
+     "duration": "2 hours"
+    },
+    {
+     "id": 1008407,
+     "title": "Private Auttiköngäs Canyon and Waterfall Adventure",
+     "fromPrice": 870,
+     "duration": "7 hours"
+    },
+    {
+     "id": 1045080,
+     "title": "Parks and Riversides of Rovaniemi Fatbike Tour",
+     "fromPrice": 80,
+     "duration": "2 hours"
+    },
+    {
+     "id": 964899,
+     "title": "Clothing rental Rovaniemi",
+     "fromPrice": 20,
+     "duration": "1 day"
+    },
+    {
+     "id": 243326,
+     "title": "Beyond Arctic New Year Special",
+     "fromPrice": 109,
+     "duration": "3 hours and 30 minutes"
+    },
+    {
+     "id": 1345252,
+     "title": "Reindeer ride 400 meters and Professional photos",
+     "fromPrice": 119,
+     "duration": "2 hours"
+    },
+    {
+     "id": 1110401,
+     "title": "Full Day Reindeer, Husky & Northern Lights Adventure - Top3 Most popular activities in Lapland",
+     "fromPrice": 225,
+     "duration": "12 hours"
+    },
+    {
+     "id": 642182,
+     "title": "Private Reindeer farm visit with 2 km sleigh ride",
+     "fromPrice": 1050,
+     "duration": "3 hours"
+    },
+    {
+     "id": 965727,
+     "title": "Ranua Wildlife Park - Private Photography Tour",
+     "fromPrice": 930,
+     "duration": "6 hours"
+    },
+    {
+     "id": 121439,
+     "title": "Rovaniemi photography tour",
+     "fromPrice": 360,
+     "duration": "2 hours"
+    },
+    {
+     "id": 202695,
+     "title": "Private Electric Snowmobile Photography Tour",
+     "fromPrice": 1140,
+     "duration": "5 hours"
+    },
+    {
+     "id": 216294,
+     "title": "Searching the Lights - Aurora workshop",
+     "fromPrice": 25,
+     "duration": "1 hour"
+    },
+    {
+     "id": 725588,
+     "title": "Meet Santa with Reindeers!",
+     "fromPrice": 195,
+     "duration": "3 hours and 30 minutes"
+    },
+    {
+     "id": 87909,
+     "title": "Arctic Family Nature Hike with Picnic (summer & autumn)",
+     "fromPrice": 105,
+     "duration": "4 hours"
+    },
+    {
+     "id": 162163,
+     "title": "Northern Lights skiing adventure",
+     "fromPrice": 800,
+     "duration": "4 hours"
+    },
+    {
+     "id": 435317,
+     "title": "Skiing and Fishing on Ice Adventure",
+     "fromPrice": 730,
+     "duration": "4 hours and 30 minutes"
+    },
+    {
+     "id": 929081,
+     "title": "Oulanka national park Adventure",
+     "fromPrice": 1470,
+     "duration": "10 hours"
+    },
+    {
+     "id": 1070785,
+     "title": "Fatbike Winter Adventure",
+     "fromPrice": 110,
+     "duration": "2 hours"
+    },
+    {
+     "id": 725105,
+     "title": "Backcountry skiing adventure in Levi",
+     "fromPrice": 115,
+     "duration": "4 hours"
+    },
+    {
+     "id": 725816,
+     "title": "Private Northern Lights hunting photography tour in Levi",
+     "fromPrice": 800,
+     "duration": "5 hours"
+    },
+    {
+     "id": 790170,
+     "title": "Photoshoot in Nature Location in Levi",
+     "fromPrice": 340,
+     "duration": "1 hour"
+    },
+    {
+     "id": 87908,
+     "title": "Midnight sun photography tour",
+     "fromPrice": 120,
+     "duration": "3 hours"
+    },
+    {
+     "id": 251697,
+     "title": "Photoshoot in Santa Claus Village",
+     "fromPrice": 340,
+     "duration": "1 hour"
+    },
+    {
+     "id": 645875,
+     "title": "Local Reindeer farm visit with photographer (summer & autumn)",
+     "fromPrice": 115,
+     "duration": "3 hours"
+    },
+    {
+     "id": 156682,
+     "title": "Private Northern Lights photography tour",
+     "fromPrice": 800,
+     "duration": "5 hours"
+    },
+    {
+     "id": 80684,
+     "title": "Arctic Family Nature Hike with Picnic",
+     "fromPrice": 105,
+     "duration": "3 hours"
+    },
+    {
+     "id": 768385,
+     "title": "Korouoma canyon and Auttiköngäs waterfalls adventure",
+     "fromPrice": 165,
+     "duration": "7 hours"
+    },
+    {
+     "id": 121449,
+     "title": "Snowshoe adventure in the Wilderness",
+     "fromPrice": 105,
+     "duration": "3 hours"
+    },
+    {
+     "id": 725786,
+     "title": "Ice Fishing on frozen lake in Levi",
+     "fromPrice": 105,
+     "duration": "3 hours"
+    },
+    {
+     "id": 121447,
+     "title": "Backcountry skiing adventure",
+     "fromPrice": 115,
+     "duration": "3 hours"
+    },
+    {
+     "id": 757705,
+     "title": "Northern Lights hunting photography tour in Levi",
+     "fromPrice": 145,
+     "duration": "5 hours"
+    },
+    {
+     "id": 156630,
+     "title": "Ranua Wildlife Park - Small-Group Photography Tour",
+     "fromPrice": 155,
+     "duration": "5 hours"
+    },
+    {
+     "id": 592034,
+     "title": "Photoshoot in Nature Location",
+     "fromPrice": 340,
+     "duration": "1 hour"
+    },
+    {
+     "id": 156567,
+     "title": "Ice fishing on a frozen lake",
+     "fromPrice": 105,
+     "duration": "3 hours and 30 minutes"
+    },
+    {
+     "id": 1212923,
+     "title": "Reindeer and Husky combo adventure with photographer",
+     "fromPrice": 195,
+     "duration": "3 hours"
+    },
+    {
+     "id": 725109,
+     "title": "Snowshoe adventure in the Wilderness in Levi",
+     "fromPrice": 105,
+     "duration": "3 hours"
+    },
+    {
+     "id": 725821,
+     "title": "Pallas National Park Adventure from Levi",
+     "fromPrice": 145,
+     "duration": "5 hours"
+    },
+    {
+     "id": 156566,
+     "title": "Korouoma Frozen Waterfalls",
+     "fromPrice": 145,
+     "duration": "6 hours and 30 minutes"
+    },
+    {
+     "id": 156619,
+     "title": "Riisitunturi National Park Adventure",
+     "fromPrice": 175,
+     "duration": "8 hours and 30 minutes"
+    },
+    {
+     "id": 1094460,
+     "title": "Autumn Husky experience with cart ride and photographer",
+     "fromPrice": 145,
+     "duration": "2 hours"
+    },
+    {
+     "id": 36152,
+     "title": "Rovaniemi Northern Lights Photography Small-Group Tour",
+     "fromPrice": 145,
+     "duration": "5 hours"
+    },
+    {
+     "id": 202685,
+     "title": "Local Husky experience with sled ride and photographer",
+     "fromPrice": 195,
+     "duration": "2 hours"
+    },
+    {
+     "id": 641997,
+     "title": "Local Reindeer farm visit with 2 km sleigh ride",
+     "fromPrice": 185,
+     "duration": "3 hours"
+    }
+   ]
+  },
+  "door-sunnysafari-fi": {
+   "doorId": "door-sunnysafari-fi",
+   "name": "Sunny Safari",
+   "site": "sunnysafari.fi",
+   "system": "bokun",
+   "channel": "55074cab-228d-4d58-9339-f6357ea6380b",
+   "channelSeenOn": "https://sunnysafari.fi",
+   "vendorId": 15360,
+   "vendorName": "Sunny Safari",
+   "vendorMatchedByName": true,
+   "readAt": "2026-12-04T08:04:46.505Z",
+   "products": [
+    {
+     "id": 171942,
+     "title": "Rejuvenate Like A Local in the Arctic Wilderness",
+     "fromPrice": 79,
+     "duration": "3 hours"
+    },
+    {
+     "id": 171945,
+     "title": "Treasures of Nature - Picking Up Mushrooms or Berries",
+     "fromPrice": 89,
+     "duration": "3 hours and 30 minutes"
+    },
+    {
+     "id": 170808,
+     "title": "Welcome to the Arctic Circle - Summer & Autumn",
+     "fromPrice": 199,
+     "duration": "6 hours"
+    },
+    {
+     "id": 174114,
+     "title": "Aurora Borealis Trip - Autumn",
+     "fromPrice": 89,
+     "duration": "3 hours"
+    },
+    {
+     "id": 214278,
+     "title": "Chasing Aurora with Photographer - Small Group",
+     "fromPrice": 159,
+     "duration": "4 hours"
+    },
+    {
+     "id": 354871,
+     "title": "QUAD BIKE RIDE UNDER MIDNIGHT SUN",
+     "fromPrice": 129,
+     "duration": "4 hours"
+    },
+    {
+     "id": 354241,
+     "title": "QUAD BIKE RIDE IN THE NATURE ARCTIC CIRCLE",
+     "fromPrice": 129,
+     "duration": "3 hours"
+    },
+    {
+     "id": 171974,
+     "title": "Local Reindeer Farm Visit & Arctic Fishing with Smoked Salmon",
+     "fromPrice": 159,
+     "duration": "5 hours"
+    },
+    {
+     "id": 346231,
+     "title": "Midnight Sun Hiking & Photography Trip in Korouoma Canyon",
+     "fromPrice": 189,
+     "duration": "5 hours and 30 minutes"
+    },
+    {
+     "id": 192782,
+     "title": "Korouoma Ice Waterfalls & National Park Hiking",
+     "fromPrice": 199,
+     "duration": "7 hours"
+    },
+    {
+     "id": 171978,
+     "title": "Ranua Arctic Wildlife Zoo & A Sweet Deal at Fazer",
+     "fromPrice": 149,
+     "duration": "5 hours"
+    },
+    {
+     "id": 171122,
+     "title": "Highlights of Rovaniemi",
+     "fromPrice": 199,
+     "duration": "6 hours"
+    },
+    {
+     "id": 171976,
+     "title": "Day at Korouoma Canyon National Park & Auttiköngäs Falls",
+     "fromPrice": 169,
+     "duration": "6 hours"
+    },
+    {
+     "id": 174017,
+     "title": "Midnight Sun & Wild Picnic by Open Fire",
+     "fromPrice": 79,
+     "duration": "3 hours"
+    },
+    {
+     "id": 174034,
+     "title": "Midnight Sun Photography Trip",
+     "fromPrice": 89,
+     "duration": "3 hours"
+    },
+    {
+     "id": 199567,
+     "title": "Enjoy the Local Favorite in One Day",
+     "fromPrice": 249,
+     "duration": "6 hours"
+    },
+    {
+     "id": 354930,
+     "title": "SEARCHING AURORAS WITH QUAD BIKES",
+     "fromPrice": 119,
+     "duration": "4 hours"
+    },
+    {
+     "id": 189076,
+     "title": "Snowmobile Whole Day Adventure - Small Group",
+     "fromPrice": 299,
+     "duration": "6 hours and 30 minutes"
+    },
+    {
+     "id": 1348054,
+     "title": "Arctic Circle Certificate - Magical",
+     "fromPrice": 6,
+     "duration": "5 minutes"
+    },
+    {
+     "id": 171968,
+     "title": "A Cultural Encounter at A Local Reindeer Farm",
+     "fromPrice": 99,
+     "duration": "2 hours"
+    },
+    {
+     "id": 171971,
+     "title": "Local Husky Farm & Reindeer Farm Visiting",
+     "fromPrice": 129,
+     "duration": "3 hours and 30 minutes"
+    },
+    {
+     "id": 174118,
+     "title": "Aurora Photography Trip - Autumn",
+     "fromPrice": 99,
+     "duration": "3 hours"
+    },
+    {
+     "id": 171943,
+     "title": "Entering into Arctic Wilderness (Hiking & Fishing)",
+     "fromPrice": 129,
+     "duration": "4 hours"
+    },
+    {
+     "id": 206132,
+     "title": "Chasing Aurora on Different Spots - Small Group",
+     "fromPrice": 149,
+     "duration": "4 hours"
+    },
+    {
+     "id": 206201,
+     "title": "Arctic Ice Fishing by Snowshoe",
+     "fromPrice": 169,
+     "duration": "4 hours"
+    },
+    {
+     "id": 189053,
+     "title": "Reindeer Safari in Arctic Wilderness",
+     "fromPrice": 199,
+     "duration": "3 hours and 30 minutes"
+    },
+    {
+     "id": 268505,
+     "title": "Day Full of Adventures - Day Package",
+     "fromPrice": 339,
+     "duration": "8 hours"
+    },
+    {
+     "id": 189099,
+     "title": "Snowshoeing in Lapland Wilderness",
+     "fromPrice": 99,
+     "duration": "3 hours"
+    },
+    {
+     "id": 189096,
+     "title": "Great Ice Fishing Experience in Lapland",
+     "fromPrice": 99,
+     "duration": "3 hours"
+    },
+    {
+     "id": 200820,
+     "title": "Lakeside Aurora’s Paparazzi Photography",
+     "fromPrice": 99,
+     "duration": "3 hours"
+    },
+    {
+     "id": 198603,
+     "title": "Welcome to the Arctic Circle - Winter",
+     "fromPrice": 269,
+     "duration": "7 hours"
+    },
+    {
+     "id": 203586,
+     "title": "Aurora Borealis Trip in Lapland Lakeside",
+     "fromPrice": 89,
+     "duration": "3 hours"
+    },
+    {
+     "id": 171952,
+     "title": "A Husky Walk To Remember In Lapland",
+     "fromPrice": 89,
+     "duration": "2 hours"
+    },
+    {
+     "id": 189034,
+     "title": "Reindeer Farm Visit & Sled Ride",
+     "fromPrice": 99,
+     "duration": "2 hours and 30 minutes"
+    },
+    {
+     "id": 1328301,
+     "title": "Aurora Sleigh Ride by Snowmobile",
+     "fromPrice": 89,
+     "duration": "2 hours and 30 minutes"
+    },
+    {
+     "id": 189016,
+     "title": "Husky Wild Running",
+     "fromPrice": 169,
+     "duration": "3 hours"
+    },
+    {
+     "id": 712136,
+     "title": "Arctic Circle Certificate - Classic",
+     "fromPrice": 5,
+     "duration": "5 minutes"
+    },
+    {
+     "id": 198629,
+     "title": "Combination of Top Three - Day Tour",
+     "fromPrice": 289,
+     "duration": "7 hours"
+    },
+    {
+     "id": 712142,
+     "title": "Arctic Circle Certificate - Golden",
+     "fromPrice": 6,
+     "duration": "5 minutes"
+    },
+    {
+     "id": 171947,
+     "title": "Husky Wolfpack Visit with Love",
+     "fromPrice": 35,
+     "duration": "1 hour and 30 minutes"
+    },
+    {
+     "id": 192770,
+     "title": "Searching Aurora with Snowmobile",
+     "fromPrice": 139,
+     "duration": "3 hours and 30 minutes"
+    },
+    {
+     "id": 1322849,
+     "title": "Arctic Snowmobile Adventure",
+     "fromPrice": 79,
+     "duration": "1 hour and 30 minutes"
+    },
+    {
+     "id": 189072,
+     "title": "Snowmobile Safari into Arctic Wilderness",
+     "fromPrice": 119,
+     "duration": "2 hours and 30 minutes"
+    },
+    {
+     "id": 188787,
+     "title": "Husky Farm Visit & Sled Ride Experience",
+     "fromPrice": 69,
+     "duration": "2 hours"
+    }
+   ]
+  },
+  "door-yoganature-fi": {
+   "doorId": "door-yoganature-fi",
+   "name": "TUULENPESÄ",
+   "site": "yoganature.fi",
+   "system": "bokun",
+   "channel": "c2421520-eaf9-4e7d-942e-b1f742e50aaa",
+   "channelSeenOn": "https://yoganature.fi",
+   "vendorId": 6535,
+   "vendorName": "Husky & Yoga Nature",
+   "vendorMatchedByName": false,
+   "readAt": "2026-12-04T08:04:48.796Z",
+   "products": [
+    {
+     "id": 80062,
+     "title": "Yoga Hike",
+     "fromPrice": 135,
+     "duration": "3 hours"
+    },
+    {
+     "id": 79858,
+     "title": "Canoeing Trip from Husky Home to Reindeer Farm",
+     "fromPrice": 378,
+     "duration": "3 hours and 30 minutes"
+    },
+    {
+     "id": 68641,
+     "title": "Masterclass Husky Tour into the Arctic Wilderness",
+     "fromPrice": 630,
+     "duration": "4 hours"
+    },
+    {
+     "id": 143352,
+     "title": "PRIVATE | 10 km Husky Tour For Families",
+     "fromPrice": 1375,
+     "duration": "2 hours and 30 minutes"
+    },
+    {
+     "id": 71122,
+     "title": "Relaxing Day of Yoga and Husky Therapy",
+     "fromPrice": 578,
+     "duration": "4 hours"
+    },
+    {
+     "id": 71511,
+     "title": "Husky walk",
+     "fromPrice": 135,
+     "duration": "1 hour"
+    },
+    {
+     "id": 93005,
+     "title": "Visit to a Family Husky Home and 8-10 km Sled Ride",
+     "fromPrice": 220,
+     "duration": "2 hours"
+    }
+   ]
+  },
+  "door-porofarmi-fi": {
+   "doorId": "door-porofarmi-fi",
+   "name": "Konttaniemi Reindeer Farm",
+   "site": "porofarmi.fi",
+   "system": "bokun",
+   "channel": "67527ba8-cbc5-473a-88f6-7c1f42cc6142",
+   "channelSeenOn": "https://porofarmi.fi",
+   "vendorId": 84177,
+   "vendorName": "Konttaniemen Porotila",
+   "vendorMatchedByName": true,
+   "readAt": "2026-12-04T08:05:01.504Z",
+   "products": [
+    {
+     "id": 1232792,
+     "title": "Winter Reindeer farm visit, 1,5km safari, sauteed reindeer meat, pancake",
+     "fromPrice": 180,
+     "duration": "2 hours"
+    },
+    {
+     "id": 672214,
+     "title": "Reindeer farm visit with 1,5km safari",
+     "fromPrice": 150,
+     "duration": "1 hour and 30 minutes"
+    },
+    {
+     "id": 669211,
+     "title": "Reindeer farm visit and drive",
+     "fromPrice": 65,
+     "duration": "1 hour"
+    },
+    {
+     "id": 761421,
+     "title": "Visit to the reindeer farm",
+     "fromPrice": 40,
+     "duration": "1 hour"
+    }
+   ]
+  },
+  "door-snowride-lapland-com": {
+   "doorId": "door-snowride-lapland-com",
+   "name": "SNOWRIDE LAPLAND",
+   "site": "snowride-lapland.com",
+   "system": "bokun",
+   "channel": "58689a08-8633-4b88-87b1-f8c37497652d",
+   "channelSeenOn": "https://snowride-lapland.com",
+   "vendorId": 107901,
+   "vendorName": "Snowride Lapland",
+   "vendorMatchedByName": true,
+   "readAt": "2026-12-04T08:05:20.104Z",
+   "products": [
+    {
+     "id": 1268171,
+     "title": "4-hour Snowmobile Adventure",
+     "fromPrice": 265,
+     "duration": "6 hours"
+    },
+    {
+     "id": 1017399,
+     "title": "Snowmobile Safari with Snowshoeing",
+     "fromPrice": 165,
+     "duration": "5 hours"
+    },
+    {
+     "id": 1075427,
+     "title": "Private Snowmobile Safari with Spa",
+     "fromPrice": 350,
+     "duration": "4 hours and 30 minutes"
+    },
+    {
+     "id": 1197390,
+     "title": "Snowmobile Photography Tour",
+     "fromPrice": 180,
+     "duration": "3 hours"
+    },
+    {
+     "id": 1017678,
+     "title": "Snowmobile Safari with Snowshoeing and Santa Claus Village",
+     "fromPrice": 195,
+     "duration": "7 hours"
+    },
+    {
+     "id": 1034468,
+     "title": "Snowmobile Night Tour Rovaniemi",
+     "fromPrice": 115,
+     "duration": "3 hours"
+    },
+    {
+     "id": 941852,
+     "title": "Snowshoeing",
+     "fromPrice": 75,
+     "duration": "3 hours"
+    },
+    {
+     "id": 948008,
+     "title": "Private Snowmobile safari 2H",
+     "fromPrice": 350,
+     "duration": "4 hours"
+    },
+    {
+     "id": 1075199,
+     "title": "Snowmobile Safari 2H with Lunch",
+     "fromPrice": 230,
+     "duration": "4 hours"
+    },
+    {
+     "id": 1081240,
+     "title": "Sleigh Ride Night Tour",
+     "fromPrice": 69,
+     "duration": "2 hours and 45 minutes"
+    },
+    {
+     "id": 957541,
+     "title": "Private Snowmobile safari 1H",
+     "fromPrice": 260,
+     "duration": "2 hours and 30 minutes"
+    },
+    {
+     "id": 1081537,
+     "title": "Rovaniemi Sledding and Snowmobile Small Group Experience",
+     "fromPrice": 69,
+     "duration": "2 hours and 45 minutes"
+    },
+    {
+     "id": 1017398,
+     "title": "Snowmobile Safari with Santa Claus Village",
+     "fromPrice": 145,
+     "duration": "5 hours"
+    },
+    {
+     "id": 905065,
+     "title": "Snowmobile Safari 2H",
+     "fromPrice": 180,
+     "duration": "4 hours"
+    },
+    {
+     "id": 1273485,
+     "title": "Sunset Snowmobile Safari",
+     "fromPrice": 115,
+     "duration": "3 hours and 30 minutes"
+    },
+    {
+     "id": 1183085,
+     "title": "Pack_Family Snowmobile safari 1H",
+     "fromPrice": 109.25,
+     "duration": "3 hours"
+    },
+    {
+     "id": 919836,
+     "title": "Snowmobile Safari Night Tour",
+     "fromPrice": 130,
+     "duration": "3 hours"
+    },
+    {
+     "id": 928401,
+     "title": "Family Snowmobile Safari in Rovaniemi",
+     "fromPrice": 105,
+     "duration": "3 hours"
+    },
+    {
+     "id": 925771,
+     "title": "Snowmobile Tours in Rovaniemi Lapland",
+     "fromPrice": 115,
+     "duration": "3 hours"
+    },
+    {
+     "id": 904893,
+     "title": "Snowmobile Safari 1H in small group",
+     "fromPrice": 115,
+     "duration": "3 hours and 30 minutes"
+    },
+    {
+     "id": 905033,
+     "title": "Family Snowmobile safari 1H",
+     "fromPrice": 115,
+     "duration": "3 hours"
+    }
+   ]
+  }
+ },
+ "builtAt": "2026-12-04T08:05:20.104Z"
+}

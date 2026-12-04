@@ -1,0 +1,153 @@
+// Run: pnpm dlx tsx --test src/availability/*.test.ts
+import assert from "node:assert/strict";
+import { test } from "node:test";
+import { checkAvailability, getAvailability, type CheckDeps } from "@/availability/check";
+import { DAILY_CAP, MAX_BROWSERS, SITE_GAP_MS, freeBrowserSlot, takeBrowserSlot, takeDailyCheck, waitForSite } from "@/availability/limits";
+import { operatorFor, pickProduct } from "@/availability/operators";
+
+const DAY = Date.UTC(2026, 11, 6);
+const slot = (startTime: string, availabilityCount: number, availabilityStatus = "AVAILABLE") => ({
+  activityAvailability: { startTime, availabilityStatus, minParticipantsToBookNow: 1 },
+  availabilityCount,
+  closed: false,
+});
+const price = (people: number) => [
+  { rateId: 7, priceDetails: { amount: 145 * people, currency: "EUR" }, priceByPricingCategory: [{ pricingCategoryId: 1, categoryPrice: "€145.00" }] },
+];
+const activity = {
+  activity: {
+    id: 36152,
+    title: "Rovaniemi Northern Lights Photography Small-Group Tour",
+    durationText: "5 hours",
+    capacityType: "LIMITED",
+    defaultRateId: 7,
+    rates: [{ id: 7, title: "Aurora season", maxPerBooking: 16 }],
+    pricingCategories: [{ id: 1, title: "Adults", defaultCategory: true, fullTitle: "Adults (13 - 99)" }],
+  },
+};
+
+function deps(slots: ReturnType<typeof slot>[]) {
+  const mem = new Map<string, string>();
+  const calls: { url: string; method: string; body?: string }[] = [];
+  const d: CheckDeps = {
+    getDoor: async () => null,
+    store: { getCached: async (k) => mem.get(k) ?? null, setCached: async (k, v) => void mem.set(k, v) },
+    now: () => new Date("2026-12-04T10:00:00Z"),
+    bokun: {
+      gate: async () => 0,
+      fetch: (async (url: string, init?: RequestInit) => {
+        calls.push({ url, method: init?.method ?? "GET", body: init?.body as string | undefined });
+        const month = {
+          calendar: {
+            weeks: [
+              {
+                days: [
+                  { dateObj: DAY, activityAvailabilityStatus: "AVAILABLE", totalPriceByRate: price(2), availabilities: slots },
+                  { dateObj: DAY + 86400000, activityAvailabilityStatus: "AVAILABLE", totalPriceByRate: price(2), availabilities: [slot("20:00", 8)] },
+                ],
+              },
+            ],
+          },
+        };
+        return new Response(JSON.stringify(init?.method === "POST" ? month : activity));
+      }) as typeof fetch,
+    },
+  };
+  return { d, calls, mem };
+}
+
+const ask = { businessId: "door-beyondarctic-com", date: "2026-12-06", people: 2, offer: "northern lights photography tour" };
+
+test("free: times, price each and in total, the operator's own page, source and time read", async () => {
+  const { d, calls } = deps([slot("20:00", 6), slot("22:00", 1)]);
+  const r = await checkAvailability(ask, d);
+  assert.equal(r.status, "done");
+  assert.equal(r.available, true);
+  assert.deepEqual(r.times.map((t) => [t.time, t.free]), [["20:00", true], ["22:00", false]]);
+  assert.equal(r.pricePerPerson, 145);
+  assert.equal(r.total, 290);
+  assert.match(r.bookingUrl!, /^https:\/\/widgets\.bokun\.io\/online-sales\/[0-9a-f-]+\/experience\/36152$/);
+  assert.equal(r.sourceUrl, r.bookingUrl);
+  assert.equal(r.readAt, "2026-12-04T10:00:00.000Z");
+  // Read only: the tour and the month. Never the cart, the checkout or a booking.
+  assert.equal(calls.length, 2);
+  for (const c of calls) assert.doesNotMatch(c.url, /cart|checkout|booking|reserve|customer|payment/i);
+  assert.deepEqual(JSON.parse(calls[1].body!), { pricingCategories: [{ id: 1, quantity: 2 }] });
+});
+
+test("not free: says why and names other days, never guesses", async () => {
+  const { d } = deps([slot("20:00", 1), slot("20:30", 0, "SOLD_OUT")]);
+  const r = await checkAvailability(ask, d);
+  assert.equal(r.available, false);
+  assert.match(r.note, /only 1 left/);
+  assert.deepEqual(r.otherFreeDates, ["2026-12-07"]);
+});
+
+test("second call within 15 minutes comes from the store, and get_availability returns it", async () => {
+  const { d, calls } = deps([slot("20:00", 6)]);
+  const first = await checkAvailability(ask, d);
+  const again = await checkAvailability(ask, d);
+  assert.equal(calls.length, 2);
+  assert.equal(again.fromCache, true);
+  assert.equal(again.readAt, first.readAt);
+  const got = await getAvailability({ checkId: first.checkId! }, d);
+  assert.ok(!("error" in got) && got.available === true);
+});
+
+test("their system fails: we say we do not know and give the plain link", async () => {
+  const { d } = deps([]);
+  d.bokun.fetch = (async () => new Response("no", { status: 503 })) as typeof fetch;
+  const r = await checkAvailability(ask, d);
+  assert.equal(r.status, "could_not_read");
+  assert.equal(r.available, null);
+  assert.match(r.note, /do not know/);
+  assert.ok(r.bookingUrl);
+});
+
+test("no offer, an unknown offer or an unknown business: nothing is read", async () => {
+  const { d, calls } = deps([slot("20:00", 6)]);
+  const none = await checkAvailability({ ...ask, offer: undefined }, d);
+  assert.equal(none.status, "choose_offer");
+  assert.ok(none.offers!.length > 3);
+  assert.equal((await checkAvailability({ ...ask, offer: "helicopter flight" }, d)).status, "choose_offer");
+  assert.equal((await checkAvailability({ ...ask, businessId: "door-nobody" }, d)).status, "no_live_check");
+  assert.equal((await checkAvailability({ ...ask, date: "2026-12-01" }, d)).status, "could_not_read");
+  assert.equal(calls.length, 0);
+});
+
+test("the daily cap stops reading", async () => {
+  const { d, calls, mem } = deps([slot("20:00", 6)]);
+  mem.set("avail:day:2026-12-04", String(DAILY_CAP));
+  const r = await checkAvailability(ask, d);
+  assert.equal(r.status, "limit");
+  assert.equal(calls.length, 0);
+});
+
+test("picks the plain tour for the traveller's words, and leaves other towns out", () => {
+  const op = operatorFor("door-beyondarctic-com")!;
+  assert.match(pickProduct(op, "northern lights photography small group", "2026-12-06")!.title, /Northern Lights Photography/);
+  assert.equal(pickProduct(op, "", "2026-12-06"), null);
+  assert.ok(op.products.every((p) => !/\bLevi\b|Ylläs|Saariselkä/.test(p.title)));
+});
+
+test("one request per site every 2 seconds", async () => {
+  const mem = new Map<string, string>();
+  const store = { getCached: async (k: string) => mem.get(k) ?? null, setCached: async (k: string, v: string) => void mem.set(k, v) };
+  const t0 = Date.now();
+  await waitForSite(store, "example.test");
+  await waitForSite(store, "example.test");
+  assert.ok(Date.now() - t0 >= SITE_GAP_MS - 50);
+});
+
+test("at most 4 browsers at once, and a daily count", async () => {
+  const mem = new Map<string, string>();
+  const store = { getCached: async (k: string) => mem.get(k) ?? null, setCached: async (k: string, v: string) => void mem.set(k, v) };
+  const slots = [];
+  for (let i = 0; i < MAX_BROWSERS; i++) slots.push(await takeBrowserSlot(store, `c${i}`));
+  assert.deepEqual(slots, [0, 1, 2, 3]);
+  assert.equal(await takeBrowserSlot(store, "c5"), null);
+  await freeBrowserSlot(store, 2);
+  assert.equal(await takeBrowserSlot(store, "c6"), 2);
+  assert.equal(await takeDailyCheck(store, 1), true);
+  assert.equal(await takeDailyCheck(store, 1), false);
+});
