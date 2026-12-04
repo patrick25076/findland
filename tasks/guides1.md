@@ -1,5 +1,5 @@
 owner: Patrick's agent (guides1)
-status: doing
+status: done
 folders: src/seo, src/app/guides, src/app/api/seo/revalidate, data/seo/articles, public/sitemap.xml, scripts/seo, tasks, README.md; one link in src/edition-site/shell.ts (nav and footer); one line in src/safety/new-code.test.ts
 on the demo path: no (a search and trust page; the demo steps are untouched)
 
@@ -40,4 +40,19 @@ Publish the 100 travel guides Daniel prepared (seo-engine handoff) at `/guides`,
 - The 300 future topic briefs in the handoff were not copied.
 
 ## Live checks
-(to fill after the deploy)
+Checked on the live site on 4 Dec 2026, about 17:30 UTC (shipped as ca4d990):
+- https://findland.app/guides answers 200 and says "97 guides". The Blog link is in the navigation on https://findland.app/ (and in the footer).
+- Existing pages answer 200: `/`, `/features`, `/connect`, `/live`, `/aurora`, `/map`, `/sitemap.xml`, `/rovaniemi/sitemap.xml`.
+- Sitemap: `https://findland.app/sitemap.xml` has 98 guide lines (`/guides` and 97 articles). The six original entries are still there.
+- Article pages checked (200, canonical equals the page address, sources list present, two JSON-LD blocks):
+  - https://findland.app/guides/a-couples-trip-to-lapland-compare-stays-and-experiences (4 sources)
+  - https://findland.app/guides/10-ways-to-reduce-avoidable-costs-on-a-lapland-trip (6)
+  - https://findland.app/guides/taking-the-train-to-kolari-for-levi-and-yllas-transfers-and-costs (5)
+  - https://findland.app/guides/lapland-in-september-planning-an-autumn-trip-budget (4)
+  - https://findland.app/guides/10-booking-checks-before-you-pay-for-a-lapland-holiday is a held article: 404 as intended. (The fifth random pick landed on a held one. The Kolari page was also opened in a browser at 1440 and 390 px wide: no sideways scroll, Blog link in the nav, 5 sources listed.)
+- A held article (`lapland-holiday-packages-or-separate-bookings-what-to-compare`) answers 404.
+- `POST /api/seo/revalidate` with no secret: 503. `GET`: 405.
+- Before shipping, the two pages were also looked at in a browser on a local build at 390 and 1440 px.
+- Not done: a screenshot of every one of the 97 pages. Taking the 3 articles above as a sample, not a full proof.
+
+status: done is set below only for the shipped part; the held 3 and the unverified 429 or 403 links are open.
