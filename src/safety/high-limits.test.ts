@@ -13,6 +13,9 @@ import { KEENABLE_PER_DAY, PROXY_PEOPLE, TOOL_PER_DAY } from "./spend";
 import { CALLS_PER_WINDOW, IN_FLIGHT_SECONDS, newStageWindow, takeStageCall } from "./stage-call-cap";
 import { isTeamPass } from "./team-pass";
 
+// Never the real store: the counter of the guard is made on first use, from these variables.
+for (const k of ["KV_REST_API_URL", "KV_REST_API_TOKEN", "UPSTASH_REDIS_REST_URL", "UPSTASH_REDIS_REST_TOKEN"]) delete process.env[k];
+
 function counter(): Counter {
   const keys = new Map<string, number>();
   return {
@@ -108,10 +111,10 @@ test("a call with a team code skips the limits per person, a call without it doe
   process.env.TEAM_PASSES = TEAM.TEAM_PASSES;
   try {
     const ask = (input: object) =>
-      withCaller(async () => refusalFor("get_booking", input))(new Request("https://findland.app/api/mcp", { headers: { "x-forwarded-for": "203.0.113.200", "user-agent": "high-limits-test" } }));
-    for (let i = 0; i < PER_MINUTE + 80; i++) assert.equal(await ask({ bookingId: "b1", pass: "team-code-two-5678" }), null, `team call ${i + 1}`);
+      withCaller(async () => refusalFor("get_door", input))(new Request("https://findland.app/api/mcp", { headers: { "x-forwarded-for": "203.0.113.200", "user-agent": "high-limits-test" } }));
+    for (let i = 0; i < PER_MINUTE + 80; i++) assert.equal(await ask({ doorId: "door-demo-husky", pass: "team-code-two-5678" }), null, `team call ${i + 1}`);
     let refused = 0;
-    for (let i = 0; i < PER_MINUTE + 80; i++) if (await ask({ bookingId: "b1", pass: "not-a-team-code" })) refused++;
+    for (let i = 0; i < PER_MINUTE + 80; i++) if (await ask({ doorId: "door-demo-husky", pass: "not-a-team-code" })) refused++;
     assert.ok(refused >= 1, "a stranger with a made up code has the usual limit");
   } finally {
     delete process.env.TEAM_PASSES;

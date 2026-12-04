@@ -8,66 +8,58 @@ person, a whole train on one wifi or the team testing hard.
 
 ## The three most important, in order
 
-### 1. Send two headers, then tell the lead. Until then nothing changes and nothing is set
+### 1. The two headers: what your server sends now, and the one thing not to do
 
-What your server sends today (read in upstream.py): `user-agent: findland-mcp/...` and `x-findland-client`.
-It does not send `x-findland-caller` or `x-findland-proxy-key`. That works: all your users share one wide
-budget on the site (3,000 calls a minute, 5,000 booking plans a day, 200 people's worth of each daily count).
-The weak spot: one very aggressive user can use up that shared budget for everyone.
+Read in upstream.py and server.py after sec2's change (commits 58d3a09 and bcc4e9c):
 
-Send these on every call to https://findland.app/api/mcp:
+| Header | Sent today | Right? |
+|---|---|---|
+| `user-agent: findland-mcp/...` | always | yes |
+| `x-findland-client` | the assistant's name | yes |
+| `x-findland-caller` | only when ChatGPT gives its id for the person (`openai/subject`): a sha256 of that id, 32 characters | yes, keep it exactly so |
+| `x-findland-proxy-key` | only when `FINDLAND_PROXY_KEY` is set on your server. It is not set | yes |
 
-| Header | Value |
-|---|---|
-| `x-findland-caller` | a mark of the user, 6 to 80 characters of `A-Z a-z 0-9 _ . : -`. Never the raw address |
-| `x-findland-proxy-key` | the value of `MCP_PROXY_KEY`, read from your server's environment. Leave the header out while the variable is empty |
+The lead asked how to make the caller mark from the user's address. DO NOT make it from the address. ChatGPT
+and Claude call your server from their own servers, so one address is thousands of people. A mark made from
+it would put all of them under one person's 120 calls a minute. sec2 was right to mark only a real person id.
+A user without such an id (Claude today) gets no mark and shares the wide budget on the site: 3,000 calls a
+minute, 5,000 booking plans a day, 200 people's worth of each daily count. If Claude or another assistant
+starts to send a stable id per person, mark it the same way. Never mark a session id that a caller can renew.
 
-How to make the mark from the user's address without sending the address:
+The mark is a hash of an id that is already anonymous, never of an address, so nothing about the person
+leaves your server.
 
-```python
-import hashlib, hmac
-def caller_mark(ip: str, secret: str) -> str:
-    return "u_" + hmac.new(secret.encode(), ip.encode(), hashlib.sha256).hexdigest()[:24]
-```
+The key, in this order, so that no user is ever pushed into a small budget:
+1. Nothing is set today, on either side. That is correct and it works.
+2. When the lead decides to use it: first `FINDLAND_PROXY_KEY` on your server, deployed and seen live.
+3. Only then `MCP_PROXY_KEY` on Vercel, the same value. From then on only a caller with the key gets the
+   wide budget and is believed about `x-findland-caller`.
 
-`ip` is what your `caller_of()` already returns. `secret` is any random value that only your server holds
-(a new variable, or `MCP_PROXY_KEY` itself). Use a keyed hash as above, not a plain sha256: there are only
-4 billion addresses, so a plain hash can be turned back into the address by trying them all. The same user
-must get the same mark all day, so do not change the secret during the day.
+If Vercel had the key first, every user of the public connector would share one ordinary caller's budget.
 
-With the mark each user gets their own 120 calls a minute, 60 booking plans a day and the daily counts per
-tool, and nobody can use up another user's share.
+### 2. Your own limiter counts per address: raise it, it is the tightest limit a real person meets today
 
-The order, so that no user is ever pushed into a small budget:
-1. You deploy the two headers. `x-findland-caller` works at once, also without a key.
-2. You tell the lead. The lead then sets `MCP_PROXY_KEY` on both sides (Vercel and your server) with the same value.
-3. From then on only a caller with the key gets the wide budget and is believed about `x-findland-caller`.
+Read in tools.py (`self.limiter.wait(caller or "unknown")`), server.py (`caller_of` is the client address),
+config.py and main.py: 60 calls a minute per address with a burst of 20, and 600 a minute for everyone with
+a burst of 150. The address is ChatGPT's or Claude's server, so today ALL users of one assistant share 60
+calls a minute, and the 21st call in a burst is refused. The site would serve every one of them.
 
-The lead does NOT set `MCP_PROXY_KEY` before your deploy. If the site had the key and your server did not
-send it, every user of the public connector would share one ordinary caller's budget.
-
-### 2. Match your own limiter to the site's numbers
-
-Read in config.py and main.py: `tool_rate` 60 a minute per caller with a burst of 20 (`tool_rate / 3`), and
-`tool_total` 600 a minute for everyone with a burst of 150. Both are below the site's numbers, so today your
-server refuses honest people the site would serve: an assistant that fires 21 calls at once, or a train with
-more than 10 busy users.
-
-| Setting | Today | Set to | The site's number it matches |
+| Setting | Today | Set to | Why |
 |---|---|---|---|
-| `FINDLAND_TOOL_RATE` | 60 | 120 | 120 calls a minute per person |
-| burst per caller (main.py, `cfg.tool_rate / 3`) | 20 | the full rate, 120 | a person may send 120 at once |
-| `FINDLAND_TOOL_TOTAL` | 600 | 3000 | 3,000 a minute for our public server |
-| burst for everyone (limits.py, `total_per_minute / 4`) | 150 | at least 1500 | 1,500 a minute from one address |
+| key of the per caller bucket | the address | the person's mark when there is one, else the address | one person's limit for one person |
+| `FINDLAND_TOOL_RATE` when keyed by a person | 60 | 120, burst 120 | the site: 120 a minute per person |
+| rate when keyed by an address | 60, burst 20 | 1500, burst 1500 | the site: 1,500 a minute per address |
+| `FINDLAND_TOOL_TOTAL` | 600, burst 150 | 3000, burst at least 1500 | the site: 3,000 a minute for our public server |
+
+The quickest safe change if there is no time for the key of the bucket: `FINDLAND_TOOL_RATE=1500`,
+`FINDLAND_TOOL_TOTAL=3000` and the two bursts. The site still holds each marked person to 120 a minute.
 
 A limit answer stays plain and says when to try again, as yours does ("Wait N seconds, then call again").
 
 Team passes: the site now takes an optional `pass` argument on every tool. A call that carries one of the
 team's codes (variable `TEAM_PASSES` on the site) skips the limits per person and is left out of /stats.
-For that to work through your server, pass the `pass` argument on unchanged for every tool, never log it,
-and skip your own limiter for such a call only if you compare the code yourself in constant time
-(`hmac.compare_digest`) against the same variable. If you do not want the variable on your server, leave your
-limiter as it is: with the numbers above the team will not reach it.
+For that to work through your server, pass the `pass` argument on unchanged for every tool and never log
+it. With the numbers above the team will not reach your limiter, so your server does not need the codes.
 
 ### 3. Do not let the public server be a way around the site's checks
 

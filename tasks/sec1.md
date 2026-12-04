@@ -20,7 +20,8 @@ one ship per fix. Findings below with severity, the request that shows it, and t
 | 7 | 65292c9 | 6 | /live/state and the farm inbox give strangers no names, booking ids or call text. Plain tool errors. Key shaped text never leaves |
 | 8 | a61d6c4 | 7 | A test on the real wiring that fails if any path can contact a real business. A real site cannot get a demo id |
 | 9 | c2e56b0 | 4 | The daily counts also run per address |
-| 11 | this ship | 4 | The owner's high limits, team passes, the stage calls cap (section 8) |
+| 12 | this ship | all | The safety tests run in `pnpm check` (95 tests, 8 seconds) |
+| 11 | a282278 | 4 | The owner's high limits, team passes, the stage calls cap (section 8) |
 | 10 | f1c6977 | 6 | The tool log keeps no guest name, question or traveller profile. A test flags any new route that can write |
 
 All safety tests, one command, about 3 seconds: `pnpm dlx tsx --test src/safety/*.test.ts src/safe/*.test.ts`
@@ -328,14 +329,24 @@ The numbers in the tables of section 4 above are the old ones. These hold now, p
 - **When a limit is hit** the message is plain and says when to try again ("Wait a minute, then call again",
   or "the count starts again at midnight Finnish time", plus `retryAfterSeconds`). A slow or broken store
   never blocks a call: tested with a store that fails and one that answers after 2.4 seconds.
-- **MCP_PROXY_KEY is not required and must not be set yet.** Ioan's server sends neither
-  `x-findland-proxy-key` nor `x-findland-caller` today. tasks/NOTE-for-mcp-server-sec1.md now starts with
-  exactly what to send, how to make the caller mark with a keyed hash so the address cannot be worked out,
-  and the order: his deploy first, then the lead sets the key on both sides.
-- **Ioan's own limiter** (read in mcp-server config.py, main.py, limits.py, not touched): 60 a minute per
-  caller with a burst of 20, and 600 a minute for everyone with a burst of 150. Both are below the site's new
-  numbers, so his server would refuse honest people the site serves. The note tells him: 120 with a burst of
-  120, and 3,000 with a burst of at least 1,500.
+- **MCP_PROXY_KEY is not required and must not be set yet.** The site treats a missing key as before.
+  The connector changed while I worked (sec2, commits 58d3a09 and bcc4e9c): it now sends `x-findland-caller`
+  only when ChatGPT gives its id for the person, and `x-findland-proxy-key` only when its own variable
+  `FINDLAND_PROXY_KEY` is set, which it is not. The order is in the note: his server's variable first,
+  seen live, then `MCP_PROXY_KEY` on Vercel.
+- **The mark must NOT be made from the user's address** (the lead asked how to do that). ChatGPT and Claude
+  call the connector from their own servers, so one address is thousands of people, and a mark made from it
+  would put all of them under one person's 120 a minute. sec2's way is right: mark only a real id of one
+  person. The note for Ioan says so as its first point.
+- **Ioan's own limiter is the tightest limit a real person meets today** (read in mcp-server tools.py,
+  server.py, config.py, main.py, not touched): it counts per address, 60 a minute with a burst of 20, and 600
+  a minute for everyone. The address is the assistant's server, so all users of one assistant share 60 calls
+  a minute. The note tells him the numbers: 1,500 a minute per address (or 120 per person when keyed by the
+  mark), 3,000 in total, bursts to match. UNTIL HE CHANGES THIS, THE OWNER'S DECISION DOES NOT HOLD ON
+  mcp.findland.app, only on findland.app/api/mcp.
+- Seen on the site, not changed: a caller that connects straight to findland.app/api/mcp from an assistant's
+  server (not through mcp.findland.app) is one "person" per address and client name, so all such users share
+  120 a minute. The public connector is mcp.findland.app, so this is rare. Say if you want it raised.
 - **Stage calls cap** (the lead said yes): one call in flight at a time, and 6 calls per ON window. A call
   counts as in flight until its booking is answered, at most 2 minutes. Every press of the ON switch gives a
   fresh 6. A call over the cap starts nothing and the request falls back to the confirm page, the same as with
@@ -343,7 +354,7 @@ The numbers in the tables of section 4 above are the old ones. These hold now, p
   THIS CAN SHOW ON STAGE: if strangers use the 6 calls while the switch is on, press "stage calls ON" again
   right before the demo call. It gives 6 more and 30 more minutes.
 
-Tests: `src/safety/high-limits.test.ts`, 13 tests. Among them: 200 quick calls from one address in one minute
+Tests: `src/safety/high-limits.test.ts`, 14 tests. Among them: 200 quick calls from one address in one minute
 all pass, a train of 60 people with 20 calls each in one minute sees no limit, 2,500 calls a minute from our
 public server pass, and a script past 120 a minute is refused with the plain message.
 Run of all tests around the change (safety, safe, outreach, availability, atlas, pay, stats): 164 tests,
@@ -358,6 +369,7 @@ as before.
 ## What the lead must decide or do
 1. Run the live check with the key once: `ENVF=.env.local bash scripts/safety/live-key.sh` (or open the reset page and type the key).
 2. On stage: press "stage calls ON" again right before the demo call (fresh 6 calls, 30 more minutes).
-3. `MCP_PROXY_KEY`: do NOT set it yet. Only after Ioan's server sends the two headers, then on both sides. See tasks/NOTE-for-mcp-server-sec1.md.
+3. Ask Ioan to raise his server's own limiter today (point 2 of tasks/NOTE-for-mcp-server-sec1.md). It holds all users of one assistant to 60 calls a minute.
+3b. `MCP_PROXY_KEY`: do NOT set it yet. First `FINDLAND_PROXY_KEY` on Ioan's server, then the same value on Vercel.
 4. Pass code length and the amount check (P4, P5 in tasks/NOTE-for-pay1-security.md).
 5. Decided by the lead, done: stage calls cap (ship 11), safety tests in `pnpm check` (ship 12), /api/health stays as it is.
