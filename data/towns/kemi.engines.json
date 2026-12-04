@@ -1,7 +1,7 @@
 {
  "town": "Rovaniemi",
  "readBy": "FindlandBot/1.0 (+https://findland.app; reads public pages only, one page every 2 seconds)",
- "updatedAt": "2026-12-04T13:01:14.621Z",
+ "updatedAt": "2026-12-04T13:01:21.062Z",
  "doors": {
   "door-kemi-ninnin-ravintolapalvelut-oy-3655579-6": {
    "name": "Ninnin ravintolapalvelut oy",
@@ -317,6 +317,235 @@
    "sourceUrl": "https://cafe-hertta-kemi.business.site/",
    "pagesRead": [],
    "note": "The site did not give us its home page (answer 404)."
+  },
+  "door-kemi-osm-way-1252979534": {
+   "name": "Hotelli Yöpuu",
+   "kind": "hotel",
+   "website": "https://www.hotelyopuu.com/",
+   "readAt": "2026-12-04T13:01:12.125Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://www.hotelyopuu.com/",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (answer 404)."
+  },
+  "door-kemi-anhi-3363233-8": {
+   "name": "ANHI",
+   "kind": "guesthouse",
+   "website": "https://www.arcticseasons.com",
+   "readAt": "2026-12-04T13:01:12.182Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://www.arcticseasons.com",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (answer 403)."
+  },
+  "door-kemi-osm-node-11880645928": {
+   "name": "Sataman Krouwi",
+   "kind": "restaurant",
+   "website": "https://satamankrouwi.fi/",
+   "readAt": "2026-12-04T13:01:09.651Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://satamankrouwi.fi/en/",
+   "pagesRead": [
+    "https://satamankrouwi.fi/en/",
+    "https://satamankrouwi.fi/menu/"
+   ],
+   "note": "No booking system seen on 2 pages read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-kemi-osm-node-14419740616": {
+   "name": "Kahvila Konditoria Miorita",
+   "kind": "cafe",
+   "website": "https://www.miorita.fi/",
+   "readAt": "2026-12-04T13:01:12.324Z",
+   "engine": "phone",
+   "engineName": "phone only",
+   "bookUrl": "tel:+35816256811",
+   "evidence": "pe=\"graphic\" data-widget-type=\"graphic\" id=\"1577785399\"> <a href=\"tel:+35816256811\" id=\"1917075537\" file=\"false\" aria-label=\"fa-phone\"> <svg x",
+   "sourceUrl": "https://www.miorita.fi/",
+   "pagesRead": [
+    "https://www.miorita.fi/",
+    "https://www.miorita.fi/yhteystiedot"
+   ],
+   "note": "No booking system seen on 2 pages read. The site gives a phone number."
+  },
+  "door-kemi-thai-onzon-oy-3377820-6": {
+   "name": "Thai Onzon Oy",
+   "kind": "restaurant",
+   "website": "https://www.thaionzon.fi",
+   "readAt": "2026-12-04T13:01:09.692Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://thaionzon.fi/",
+   "pagesRead": [
+    "https://thaionzon.fi/",
+    "https://thaionzon.fi/reservations/",
+    "https://thaionzon.fi/menu/"
+   ],
+   "note": "No booking system seen on 3 pages read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-kemi-sampo-tours-0681239-2": {
+   "name": "Sampo Tours",
+   "kind": "tour office",
+   "website": "https://www.icebreaking.com",
+   "readAt": "2026-12-04T13:01:10.712Z",
+   "engine": "bokun",
+   "engineName": "Bokun",
+   "bookUrl": "https://www.icebreaking.com/see-and-do/",
+   "ids": {
+    "channelUuid": "60d82e55-cb37-4eda-935b-4ad4d63befb6",
+    "activityIds": [
+     "227776",
+     "227782",
+     "1121549",
+     "227788",
+     "957163",
+     "1028575",
+     "1072248",
+     "227761",
+     "727053",
+     "227763",
+     "227772",
+     "724462"
+    ]
+   },
+   "evidence": "Lapland Safaris</p> <script type=\"text/javascript\" src=\"https://widgets.bokun.io/assets/javascripts/apps/build/BokunWidgetsLoader.js?bookingChannelUUID=60d82e55-cb37-4eda-935b-4ad4d63befb6\" async></script> <style> #bokun_dc4fd99c_2143_4cb8_ab",
+   "sourceUrl": "https://www.icebreaking.com/see-and-do/",
+   "pagesRead": [
+    "https://www.icebreaking.com/",
+    "https://www.icebreaking.com/see-and-do/"
+   ]
+  },
+  "door-kemi-icebreaking-com": {
+   "name": "The SnowCastle of Kemi",
+   "kind": "guesthouse",
+   "website": "https://www.icebreaking.com",
+   "readAt": "2026-12-04T13:01:10.712Z",
+   "engine": "bokun",
+   "engineName": "Bokun",
+   "bookUrl": "https://www.icebreaking.com/see-and-do/",
+   "ids": {
+    "channelUuid": "60d82e55-cb37-4eda-935b-4ad4d63befb6",
+    "activityIds": [
+     "227776",
+     "227782",
+     "1121549",
+     "227788",
+     "957163",
+     "1028575",
+     "1072248",
+     "227761",
+     "727053",
+     "227763",
+     "227772",
+     "724462"
+    ]
+   },
+   "evidence": "Lapland Safaris</p> <script type=\"text/javascript\" src=\"https://widgets.bokun.io/assets/javascripts/apps/build/BokunWidgetsLoader.js?bookingChannelUUID=60d82e55-cb37-4eda-935b-4ad4d63befb6\" async></script> <style> #bokun_dc4fd99c_2143_4cb8_ab",
+   "sourceUrl": "https://www.icebreaking.com/see-and-do/",
+   "pagesRead": [
+    "https://www.icebreaking.com/",
+    "https://www.icebreaking.com/see-and-do/"
+   ]
+  },
+  "door-kemi-osm-node-13274361419": {
+   "name": "Pizza & Buffa Kemi",
+   "kind": "restaurant",
+   "website": "https://www.raflaamo.fi/fi/ravintola/kemi/pizza-buffa-kemi",
+   "readAt": "2026-12-04T13:01:07.151Z",
+   "engine": "raflaamo",
+   "engineName": "Raflaamo (S Group)",
+   "bookUrl": "https://www.raflaamo.fi/fi/ravintola/kemi/pizza-buffa-kemi",
+   "evidence": "a ja jälkiruokia. Tervetuloa!\"/><link rel=\"canonical\" href=\"https://www.raflaamo.fi/fi/ravintola/kemi/pizza-buffa-kemi\"/><link rel=\"alternate\" hrefLang=\"fi\" href=\"https://www.raf",
+   "sourceUrl": "https://www.raflaamo.fi/fi/ravintola/kemi/pizza-buffa-kemi",
+   "pagesRead": [
+    "https://www.raflaamo.fi/fi/ravintola/kemi/pizza-buffa-kemi",
+    "https://www.raflaamo.fi/fi/ravintola/kemi/pizza-buffa-kemi/menu/lounas",
+    "https://www.raflaamo.fi/fi/ravintola/kemi/pizza-buffa-kemi/menu/14845/take-away-menu",
+    "https://www.raflaamo.fi/fi/myyntipalvelu"
+   ],
+   "note": "The Raflaamo (S Group) script is on this page. We did not see a direct booking address, so the link is the page itself."
+  },
+  "door-kemi-lapland-spirit-rail-3324266-3": {
+   "name": "Lapland Spirit Rail",
+   "kind": "tour office",
+   "website": "https://www.joulupukinjuna.fi",
+   "readAt": "2026-12-04T13:01:10.287Z",
+   "engine": "woocommerce",
+   "engineName": "own web shop (WooCommerce)",
+   "bookUrl": "https://joulupukinjuna.fi/",
+   "evidence": "t: 400; font-style: normal; src: url(\"//joulupukinjuna.fi/wp-content/plugins/woocommerce/assets/fonts/star.eot?#iefix\") format(\"embedded-opentype\"), url(\"//joulupukinjuna.fi/wp-",
+   "sourceUrl": "https://joulupukinjuna.fi/",
+   "pagesRead": [
+    "https://joulupukinjuna.fi/"
+   ]
+  },
+  "door-kemi-osm-way-1351972890": {
+   "name": "Hotel Toivola",
+   "kind": "hotel",
+   "website": "https://www.hotellitoivola.fi/",
+   "readAt": "2026-12-04T13:01:11.614Z",
+   "engine": "phone",
+   "engineName": "phone only",
+   "bookUrl": "tel:0400718822",
+   "evidence": "online-palvelussamme,<br></strong>soittamalla<br><strong><a href=\"tel:0400718822\">puh. 0400 718 822<br></a></strong>tai sähköpostilla<br><st",
+   "sourceUrl": "https://www.hotellitoivola.fi/",
+   "pagesRead": [
+    "https://www.hotellitoivola.fi/",
+    "https://book.hotellitoivola.fi/reserve/fi/home",
+    "https://www.hotellitoivola.fi/hotelli/aurora-borealis-huoneet/",
+    "https://www.hotellitoivola.fi/hotelli/aurora-borealis-huoneet/economy-twin-kahden-hengen-huone/"
+   ],
+   "note": "No booking system seen on 4 pages read. The site gives a phone number."
+  },
+  "door-kemi-osm-node-11880645929": {
+   "name": "Satamakonttori",
+   "kind": "cafe",
+   "website": "https://satamakonttori.com/",
+   "readAt": "2026-12-04T13:01:14.036Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://satamakonttori.com/",
+   "pagesRead": [
+    "https://satamakonttori.com/",
+    "https://satamakonttori.com/sauna-ja-uinti/"
+   ],
+   "note": "No booking system seen on 2 pages read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-kemi-suomutunturi-fi": {
+   "name": "Suomutunturi",
+   "kind": "northern lights tour",
+   "website": "https://suomutunturi.fi",
+   "readAt": "2026-12-04T13:01:07.135Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://www.suomutunturi.fi/",
+   "pagesRead": [
+    "https://www.suomutunturi.fi/",
+    "https://www.suomutunturi.fi/majoitus/aurora-villa/",
+    "https://www.suomutunturi.fi/hinnasto/",
+    "https://www.suomutunturi.fi/majoitus/hotelli-suomutunturi/",
+    "https://www.suomutunturi.fi/en/majoitus/hotelli-suomutunturi/"
+   ],
+   "note": "No booking system seen on 5 pages read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-kemi-osm-node-13169594953": {
+   "name": "Savotta Resort",
+   "kind": "restaurant",
+   "website": "https://savottaresort.com/",
+   "readAt": "2026-12-04T13:01:09.665Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:info@savottaresort.com",
+   "evidence": "eydessä puhelimitse 050 412 9343 tai sähköpostilla <a href=\"mailto:info@savottaresort.com\">info@savottaresort.com</a>, jos sinua kiinnostaa tilojen v",
+   "sourceUrl": "https://savottaresort.com/",
+   "pagesRead": [
+    "https://savottaresort.com/",
+    "https://savottaresort.com/tilaussauna/",
+    "https://savottaresort.com/contact/"
+   ],
+   "note": "No booking system seen on 3 pages read. The site gives an email address."
   }
  }
 }

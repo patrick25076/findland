@@ -4,7 +4,7 @@
   "lat": 65.7369,
   "lng": 24.5636
  },
- "builtAt": "2026-12-04T13:01:06.907Z",
+ "builtAt": "2026-12-04T13:02:11.902Z",
  "doors": [
   {
    "id": "door-kemi-osm-way-110918146",
@@ -220,7 +220,7 @@
    "website": "https://merihovi.fi/ravintolat/cafe-bar-ankkuri/",
    "offers": [],
    "phone": "+358 40 6853 500",
-   "bookingMethod": "unknown",
+   "bookingMethod": "online",
    "status": "unclaimed",
    "facts": [
     {
@@ -486,7 +486,7 @@
    "town": "Kemi",
    "website": "https://www.corner-inn.fi",
    "offers": [],
-   "bookingMethod": "unknown",
+   "bookingMethod": "online",
    "status": "unclaimed",
    "facts": [
     {
@@ -891,7 +891,7 @@
    ],
    "phone": "+358 41 312 5077",
    "email": "info@hhhusky.fi",
-   "bookingMethod": "phone",
+   "bookingMethod": "email",
    "status": "unclaimed",
    "facts": [
     {
@@ -1035,7 +1035,7 @@
    "offers": [],
    "phone": "+358 40 0718822",
    "email": "info@hotellitoivola.fi",
-   "bookingMethod": "unknown",
+   "bookingMethod": "phone",
    "status": "unclaimed",
    "facts": [
     {
@@ -1196,7 +1196,7 @@
    "website": "https://huilipiste.fi/ravintola/huili-lapintuuli-kemi/",
    "offers": [],
    "hours": "24/7",
-   "bookingMethod": "unknown",
+   "bookingMethod": "email",
    "status": "unclaimed",
    "facts": [
     {
@@ -1464,7 +1464,7 @@
    "website": "https://www.miorita.fi/",
    "offers": [],
    "hours": "Mo-Fr 08:00-15:00, Sa 09:30-14:00; Su off",
-   "bookingMethod": "unknown",
+   "bookingMethod": "phone",
    "status": "unclaimed",
    "facts": [
     {
@@ -1966,7 +1966,7 @@
    "town": "Kemi",
    "website": "https://www.ravintolaramona.com",
    "offers": [],
-   "bookingMethod": "unknown",
+   "bookingMethod": "email",
    "status": "unclaimed",
    "facts": [
     {
@@ -2347,7 +2347,7 @@
    "town": "Kemi",
    "website": "https://www.villakemi.fi",
    "offers": [],
-   "bookingMethod": "unknown",
+   "bookingMethod": "online",
    "status": "unclaimed",
    "facts": [
     {
@@ -2601,7 +2601,7 @@
    "town": "Kemi",
    "website": "https://www.joulupukinjuna.fi",
    "offers": [],
-   "bookingMethod": "unknown",
+   "bookingMethod": "online",
    "status": "unclaimed",
    "facts": [
     {
@@ -3395,7 +3395,7 @@
    "offers": [],
    "hours": "Mo-Sa 10:30-19:00, Su 11:00 - 19:00",
    "phone": "+358 44 788 4771",
-   "bookingMethod": "unknown",
+   "bookingMethod": "online",
    "status": "unclaimed",
    "facts": [
     {
@@ -3510,7 +3510,7 @@
    "offers": [],
    "hours": "Mo-Th 10:30-19:00; Fr 10:30-21:00; Sa 12:00-21:00; Su 12:00-19:00",
    "phone": "+358 16 223110",
-   "bookingMethod": "unknown",
+   "bookingMethod": "email",
    "status": "unclaimed",
    "facts": [
     {
@@ -3939,7 +3939,7 @@
    "town": "Kemi",
    "website": "https://www.icebreaking.com",
    "offers": [],
-   "bookingMethod": "unknown",
+   "bookingMethod": "online",
    "status": "unclaimed",
    "facts": [
     {
@@ -4209,7 +4209,7 @@
    "website": "https://savottaresort.com/",
    "offers": [],
    "hours": "\"for requests only\"",
-   "bookingMethod": "unknown",
+   "bookingMethod": "email",
    "status": "unclaimed",
    "facts": [
     {
@@ -4302,7 +4302,7 @@
    "hours": "May-November",
    "phone": "+358 50 301 4173",
    "email": "sales@sealaplandsafaris.com",
-   "bookingMethod": "unknown",
+   "bookingMethod": "online",
    "status": "unclaimed",
    "facts": [
     {
@@ -4547,7 +4547,7 @@
    "town": "Kemi",
    "website": "https://experience365.fi/",
    "offers": [],
-   "bookingMethod": "unknown",
+   "bookingMethod": "online",
    "status": "unclaimed",
    "facts": [
     {
@@ -5191,7 +5191,7 @@
    "hours": "LumiLinna Camping on avoinna keväästä syksyyn.",
    "phone": "+358 16 258 878",
    "email": "sales@icebreaking.com",
-   "bookingMethod": "email",
+   "bookingMethod": "online",
    "status": "unclaimed",
    "facts": [
     {
@@ -5378,7 +5378,7 @@
    "hours": "Open 24/7 · Always reachable",
    "phone": "+358 40 538 8132",
    "email": "comm@comekemi.com",
-   "bookingMethod": "unknown",
+   "bookingMethod": "email",
    "status": "unclaimed",
    "facts": [
     {
