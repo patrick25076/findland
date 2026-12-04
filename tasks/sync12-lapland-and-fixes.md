@@ -22,3 +22,4 @@ on the demo path: yes (town_now and the board answers)
 ## Result
 make check (388 tests). Cards v18. Live, locally: ice near Rovaniemi and Kilpisjärvi, ski areas near Levi, ten national parks,
 town_now for Levi, Saariselkä, Utsjoki, Kemi.
+- coach_route: the same place twice is refused with the airport hint; an airport trip with no timetable points to the airport bus.

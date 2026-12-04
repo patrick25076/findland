@@ -126,3 +126,8 @@ def test_the_roads_sentence_carries_the_forecast_not_only_the_calm_part() -> Non
 
     d = {"lines": [{"line": "Santa Claus Village and the airport: normal at 14:07. Road surface -9 °C. Forecast: poor from 16:00, icy."}]}
     assert pass_sentence("town_signals", d) == "Santa Claus Village and the airport: normal at 14:07; forecast: poor from 16:00, icy."
+
+
+async def test_a_coach_between_the_same_place_is_refused_with_the_airport_hint() -> None:
+    env = await app().call("coach_route", {"origin": "Kittilä", "destination": "Levi"})
+    assert env.refusal is not None and env.refusal.code == Code.INPUT_INVALID and "Kittilä airport" in env.refusal.next_step.hint

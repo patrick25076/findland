@@ -1130,6 +1130,9 @@ class FindLand:
                 field=field,
                 hint=f"Fix {field} and call again. {field}: a town in Finnish Lapland, one of {TOWN_NAMES}.",
             )
+        if origin["name"] == destination["name"]:
+            hint = "origin and destination name the same place (Kittilä is listed under Levi). Name the airport, e.g. 'Kittilä airport', or another town."
+            return self._refused("board", Code.INPUT_INVALID, rid, field="destination", hint=hint)
         when = datetime.fromisoformat(a.when) if a.when else self.clock()
         if when.tzinfo is None:
             when = when.replace(tzinfo=HELSINKI)
@@ -1152,7 +1155,13 @@ class FindLand:
             day = f"{short_day(t0.get('day'))} " if t0.get("day") and t0.get("day") != today else ""
             say = f"Next from {origin['name']} to {destination['name']}: leave {day}{line(t0.get('leave'), 5)}, arrive {line(t0.get('arrive'), 5)}."
         else:
-            say = f"No coach or train found from {origin['name']} to {destination['name']} in the next day. Check Matkahuolto and VR, or a taxi."
+            by_air = "airport" in f"{origin['name']} {destination['name']}".lower()
+            other = (
+                "The airport bus meets the flights (see the airport's own page), or a taxi."
+                if by_air
+                else "Check Matkahuolto and VR, or a taxi."
+            )
+            say = f"No coach or train found from {origin['name']} to {destination['name']} in the timetables for the next day. {other}"
         d = {**d, "today": today, "readAt": self.clock().astimezone(HELSINKI).isoformat(timespec="minutes")}
         return self._board(feed, say, {**d, "board": transit_board(d, "Coach and train")}, rid)
 
