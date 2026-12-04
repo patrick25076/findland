@@ -1,6 +1,6 @@
 import type { ActRecipe } from "../../browser/boat/act-remote";
 import type { Door } from "@/contracts/door";
-import { HUSKY_DOOR_ID, HUSKY_URL } from "@/demo-husky/farm";
+import { HUSKY_DOOR_ID, HUSKY_URL, huskyDoorFixed } from "@/demo-husky/farm";
 
 // One recipe per site: the steps with their selectors and a check after each. A recipe is written by hand
 // after read only visits. A model is asked only when a page differs from it (src/act/which.ts).
@@ -20,6 +20,8 @@ export type Target = {
   needs?: ("email" | "phone" | "hotel")[];
   /** The run works in the owner's signed in browser (his session machine) instead of a fresh one. */
   session?: boolean;
+  /** The owner's own card, saved on the session machine, may be typed by the helper on this site. */
+  card?: boolean;
   /** More values the recipe types, made from the wish (a date in the form's own format). Never a guest detail. */
   extra?: Record<string, string>;
   /** The form has no field for a time: the business answers with one. */
@@ -132,6 +134,57 @@ function huskypoint(wish: Wish): Target {
   };
 }
 
+export const GYG_DOOR_ID = "gyg-arktikum-ticket";
+const GYG_URL = "https://www.getyourguide.com/rovaniemi-l2653/rovaniemi-arktikum-science-centre-and-museum-entry-ticket-t833435/";
+
+/** A ticket sold on GetYourGuide, shown to book_for_me as a business. Fixed in code, like the demo farm. */
+export function gygDoorFixed(): Door {
+  return { ...huskyDoorFixed(), id: GYG_DOOR_ID, name: "Arktikum Science Centre and Museum (entry ticket on GetYourGuide)", website: GYG_URL, offers: [{ name: "Arktikum entry ticket, 1 adult", price: "€22" }], facts: [], howToPay: { kind: "on_arrival", note: "Reserve now and pay later on GetYourGuide: nothing is charged today" } } as Door;
+}
+
+/**
+ * GetYourGuide, signed in by the owner, the card saved on his machine. Read by hand on 4 December: the tour page with the date in
+ * the address, "Check availability", "Continue", "Go to payment", "Pay later". The page for 1 adult only. The last button
+ * ("Complete booking") is never pressed before the human's yes.
+ */
+function getyourguide(wish: Wish): Target | null {
+  if (wish.people !== 1) return null;
+  const url = `${GYG_URL}?date_from={date}`;
+  const btn = (t: string) => `button:has-text("${t}")`;
+  const row = (word: string, up = 1) => `xpath=//*[normalize-space(text())="${word}"]${"/..".repeat(up)}`;
+  return {
+    key: "getyourguide-arktikum",
+    operator: "Arktikum (on GetYourGuide)",
+    tour: "Arktikum Science Centre and Museum entry ticket",
+    url,
+    hosts: ["getyourguide.com"],
+    pricePerPerson: 22,
+    needs: [],
+    noTime: true,
+    session: true,
+    card: true,
+    recipe: {
+      steps: [
+        { do: "goto", url, say: "Opened the ticket page on GetYourGuide for {dateWords}", check: { selector: btn("Check availability") } },
+        { do: "click", selector: btn("Check availability"), say: "Checked the date: 1 adult", check: { selector: btn("Continue") } },
+        { do: "click", selector: btn("Continue"), say: "Continued to the checkout", check: { urlHas: "/checkout" } },
+        { do: "click", selector: btn("Go to payment"), say: "Went to the payment page (the page is hidden on screen)", check: { urlHas: "/pay" } },
+        { do: "click", selector: "#payLater", say: "Chose Pay later: nothing is charged today", check: { selector: btn("Complete booking") } },
+        { do: "card", say: "Typed the saved card into the payment form" },
+      ],
+      read: {
+        operator: 'xpath=//*[starts-with(normalize-space(text()),"Provided by")]',
+        selection: row("Free cancellation", 1),
+        prices: row("Due now", 2),
+        total: row("Total", 1),
+        payNow: row("Due now", 2),
+      },
+      final: { selector: btn("Complete booking"), text: "Complete booking" },
+      after: { check: { urlNot: "/pay" }, text: "body", number: "(GYG[A-Z0-9]{9})" },
+    },
+  };
+}
+
 const hostOfSite = (url?: string) => {
   try {
     return new URL(url ?? "").hostname.replace(/^www\./, "");
@@ -144,5 +197,6 @@ const hostOfSite = (url?: string) => {
 export function targetFor(door: Door, wish: Wish): Target | null {
   if (door.id === HUSKY_DOOR_ID) return huskyFarm(door, wish);
   if (hostOfSite(door.website) === "huskypoint.fi") return huskypoint(wish);
+  if (door.id === GYG_DOOR_ID) return getyourguide(wish);
   return null;
 }

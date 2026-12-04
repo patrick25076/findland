@@ -43,6 +43,8 @@ export function jobFor(meta: RunMeta, target: Target, guest: Guest, v: RunValues
     yesSeconds: YES_SECONDS,
     driveSeconds: DRIVE_SECONDS,
     typeDelayMs: 18,
+    card: target.card ? true : undefined,
+    cardFile: target.card ? process.env.ACT_CARD_FILE || undefined : undefined,
     values: {
       ...target.extra,
       operator: target.operator,
@@ -87,7 +89,7 @@ export async function startMachine(meta: RunMeta, job: ActJob, machines = actMac
     }
     if (session) {
       // The owner's signed in browser. Its machine is never started or deleted by a run, and a run uses a tab of its own.
-      id = await useSession(machines, meta.key);
+      id = await useSession(machines, meta.key.split("-")[0]);
       fromWarm = true;
       await machines.writeFile(id, `${DIR}/act-remote.mjs`, actRemoteScript());
       await machines.run(id, `cd ${DIR} && rm -f state.json state.tmp cmd.json *.jpg`, { timeoutSeconds: 10 });

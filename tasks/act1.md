@@ -3,6 +3,12 @@ status: doing
 folders: src/act (new), browser/boat, src/app/live, src/app/api/act (new), one small block in src/app/api/mcp, one named exception in src/safety/no-contact.test.ts and new-code.test.ts, src/safety/act-rules.test.ts (new, so `pnpm check` runs it), tasks/act1.md, tasks/NOTE-for-sec1-act1.md, tasks/NOTE-for-mcp-server-act1.md
 on the demo path: tonight's pitch, 21:15: a cloud browser books for the traveller and stops for their yes
 
+# STOPPED (14:24 Finnish time): GetYourGuide shows a bot check. The card is saved. No full run yet.
+
+**What happened:** the card file is on the machine (the check says yes). I built the recipe, the on-screen cover and the card helper. The first test run went fine to the payment page (22.9 s from the tool call, page covered by the "Payment step, hidden" panel, "Chose Pay later"). On the next run, 20 minutes later, GetYourGuide showed **"www.getyourguide.com / Performing security verification ... Verify you are human" (Cloudflare)** and the run stopped by itself. Nothing was sent, nothing was pressed, **I do not retry and I do not get round it.** It came after several visits within a few minutes (my test runs), so this is the site getting wary of the rate.
+**What the owner does (once, as any person would):** in the window at /live/session open a new tab on https://www.getyourguide.com/, tick "Verify you are human" himself, and say "passed". If it shows again after that, we stop for today. I then do the masking proof and the ONE full run, no extra visits before that.
+**Not done yet:** the 10-frame masking proof (needs one clean page load), the full run, the five timed runs, replay, share view, live proof marks.
+
 # STEP 1 DONE (14:09 Finnish time): "Card for tonight" is READY for the owner
 
 **Where:** https://findland.app/live/session (stage key via /stage). With the browser running, press the button **"Card for tonight"**: a tab titled "Card for tonight" opens in front, inside his Chrome in the remote view. He types number, expiry, security code (hidden dots) and name on card, presses **Save**. **Delete** is on the same page, and "Delete the card" is a button under the window. The page afterwards says only "A card is saved on this machine. Its number is not shown again."

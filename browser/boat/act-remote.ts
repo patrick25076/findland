@@ -8,12 +8,13 @@ import { ACT_BLOCKERS, blockedField, freeTerms, isExpectedFinal, riskyClick, wit
 //   latest.jpg   the page, once a second
 //   cmd.json     confirm, cancel, or the answer to a question about a page that differs from the recipe
 
-export type ActCheck = { selector?: string; urlHas?: string };
+export type ActCheck = { selector?: string; urlHas?: string; urlNot?: string };
 export type ActStep =
   | { do: "goto"; url: string; say: string; check?: ActCheck }
   | { do: "click"; selector: string; say: string; check?: ActCheck; optional?: boolean }
   | { do: "type" | "fill" | "select"; selector: string; value: string; say: string; optional?: boolean }
-  | { do: "wait"; check: ActCheck; say: string };
+  | { do: "wait"; check: ActCheck; say: string }
+  | { do: "card"; say: string };
 
 export type ActRecipe = {
   /** The steps up to the last page. Values in {braces} are filled from the job. */
@@ -43,6 +44,9 @@ export type ActJob = {
   cdpPort?: number;
   /** The signed in session of the owner: the run works in a tab of its own and leaves his tabs and his browser alone. */
   ownTab?: boolean;
+  /** This site may be paid with the owner's card saved on this machine: the card form is not a reason to stop, and the page is painted over. */
+  card?: boolean;
+  cardFile?: string;
 };
 
 export type ActRemoteState = {
@@ -65,6 +69,7 @@ export type ActRemoteState = {
     finalButton: string;
     pageUrl: string;
   };
+  cardFields?: Record<string, string>;
   confirmation?: { text: string; number: string | null; cancelUrl: string | null; pageUrl: string; howToCancel: string[] };
 };
 
@@ -81,9 +86,16 @@ export function actRemoteScript(): string {
     `const isExpectedFinal = ${isExpectedFinal.toString()};`,
     `const riskyClick = ${riskyClick.toString()};`,
     `const withoutGuest = ${withoutGuest.toString()};`,
+    `const COVER_SCRIPT = ${JSON.stringify(COVER_SCRIPT)};`,
     REMOTE_MAIN,
   ].join("\n");
 }
+
+
+// The payment area is painted over ON the machine, inside the page itself, before any live frame or picture can show it:
+// this panel covers the whole tab on the pages that hold the guest's contact details, the card and the confirmation.
+// It ignores the mouse, so the run still clicks through it. Nothing is read from the card frames.
+const COVER_SCRIPT = "(function(){if(window.top!==window)return;var rx=/\\/(pay|checkout|booking|confirmation)/;var id='__findland_cover';function tick(){var on=rx.test(location.pathname);var d=document.getElementById(id);if(on&&!d&&document.documentElement){d=document.createElement('div');d.id=id;d.style.cssText='position:fixed;left:0;top:0;right:0;bottom:0;z-index:2147483647;background:#0b0f17;color:#f3f4f1;font:600 38px system-ui,sans-serif;display:flex;align-items:center;justify-content:center;pointer-events:none';d.textContent='Payment step, hidden';document.documentElement.appendChild(d);}else if(!on&&d){d.remove();}}setInterval(tick,40);tick();})();";
 
 // No template literals in here: this text is sent as it is.
 const REMOTE_MAIN = String.raw`
@@ -152,6 +164,7 @@ async function say(text) {
 
 async function blocker() {
   for (const kind of ["captcha", "login", "code", "card"]) {
+    if (kind === "card" && job.card) continue;
     const all = page.locator(BLOCKERS[kind]);
     const n = Math.min(await all.count().catch(() => 0), 6);
     for (let i = 0; i < n; i++) {
@@ -179,6 +192,9 @@ async function guardPage() {
   if (!allowed(page.url()) && page.url() !== "about:blank") throw new Stop("failed", "The page sent the browser to a site that is not on the approved list. Nothing was sent");
   const kind = await blocker();
   if (kind) throw new Stop("handed_over", WORDS[kind]);
+  // A security check page that holds no recognisable widget in its own page: its title or its words say it.
+  const title = await page.title().catch(() => "");
+  if (/just a moment|security verification|attention required|access denied/i.test(title) || (await page.getByText("Performing security verification").first().isVisible().catch(() => false))) throw new Stop("handed_over", WORDS.captcha);
 }
 
 async function passes(check, ms) {
@@ -187,6 +203,7 @@ async function passes(check, ms) {
   for (;;) {
     let ok = true;
     if (check.urlHas && !page.url().includes(check.urlHas)) ok = false;
+    if (check.urlNot && page.url().includes(check.urlNot)) ok = false;
     if (ok && check.selector && !(await page.locator(check.selector).first().isVisible().catch(() => false))) ok = false;
     if (ok) return true;
     if (Date.now() > until) return false;
@@ -257,6 +274,47 @@ async function fieldOf(loc) {
   }));
 }
 
+
+// The card helper. It reads the saved card file on this machine, types the four fields into the payment form through the
+// browser, and says only yes or no for each field. It never reads a field back, and the values are added to the list of
+// things that are cut out of every line and picture, so they cannot reach a log or a picture by mistake.
+async function typeCard(step) {
+  let c = null;
+  try { c = JSON.parse(readFileSync(job.cardFile || "/home/user/card/card.json", "utf8")); } catch {}
+  if (!c || !c.number) throw new Stop("failed", "No card is saved on this machine. The owner saves one with Card for tonight. Nothing was sent");
+  for (const k of ["number", "expiry", "cvc", "name"]) guestValues.push(String(c[k] || ""));
+  const frameFor = (word) => page.frames().find((f) => {
+    if (!/primer\.io\/.*hosted-input/.test(f.url())) return false;
+    try { return new RegExp(word, "i").test(Buffer.from(f.url().split("#")[1] || "", "base64").toString()); } catch { return false; }
+  });
+  const done = {};
+  const put1 = async (key, word, value) => {
+    try {
+      const f = frameFor(word);
+      if (!f) { done[key] = "no"; return; }
+      const box = f.locator("input").first();
+      await box.waitFor({ state: "visible", timeout: 6000 });
+      await box.click({ timeout: 4000 });
+      await page.keyboard.type(value, { delay: 25 });
+      done[key] = "yes";
+    } catch { done[key] = "no"; }
+  };
+  await put1("number", "cardNumber", String(c.number));
+  await put1("expiry", "expiryDate", String(c.expiry));
+  await put1("cvc", "cvv", String(c.cvc));
+  try {
+    const n = page.locator("#primer-checkout-card-cardholder-name-input").first();
+    await n.waitFor({ state: "visible", timeout: 6000 });
+    await n.click({ timeout: 4000 });
+    await page.keyboard.type(String(c.name), { delay: 25 });
+    done.name = "yes";
+  } catch { done.name = "no"; }
+  c = null;
+  S.cardFields = done;
+  if (Object.values(done).some((v) => v !== "yes")) throw new Stop("handed_over", "The card helper could not fill every field (" + Object.entries(done).map(([k, v]) => k + " " + v).join(", ") + "). You can finish yourself in the live window");
+  return say(step.say + " (" + Object.entries(done).map(([k, v]) => k + ": " + v).join(", ") + ")");
+}
+
 async function runStep(step, id) {
   await guardPage();
   if (step.do === "goto") {
@@ -266,6 +324,10 @@ async function runStep(step, id) {
     await guardPage();
     if (!(await passes(step.check, 12000))) throw new Stop("failed", "The booking page did not load as the recipe expects. Nothing was sent");
     return say(step.say);
+  }
+  if (step.do === "card") {
+    if (!job.card) throw new Stop("failed", "This run may not type a card. Nothing was sent");
+    return typeCard(step);
   }
   if (step.do === "wait") {
     if (!(await passes(step.check, 12000))) throw new Stop("failed", "The page did not show what the recipe expects after \"" + put(step.say, safeValues) + "\". Nothing was sent");
@@ -335,7 +397,21 @@ async function pressFinal() {
   await btn.click({ timeout: 8000 });
   await say("Pressed \"" + recipe.final.text + "\" after your yes");
   if (!(await passes(recipe.after.check, 25000))) {
-    throw new Stop("handed_over", "The final button was pressed but the confirmation page did not show. Look at the live window before you do anything else. We will not press it again");
+    if (job.card) {
+      // A bank approval may be asked for (an app, a text). The owner approves it on his phone. We wait, we do not get round it.
+      await say("The confirmation did not show yet. If your bank asks for an approval, approve it on your phone. Waiting up to 3 minutes");
+      const until = Date.now() + 180000;
+      let went = false;
+      let words = [];
+      while (Date.now() < until) {
+        if (await passes(recipe.after.check, 1500)) { went = true; break; }
+        words = (await textOf("body", 20000)).split("\n").map((l) => l.trim()).filter((l) => /declin|refus|failed|not accepted|invalid|could not|unable|insufficient|try (again|another)|error/i.test(l)).slice(0, 3);
+        if (words.length && Date.now() > until - 170000) break;
+      }
+      if (!went) throw new Stop("handed_over", "The final button was pressed but no confirmation showed." + (words.length ? " The page says: " + words.map((w) => '"' + w.slice(0, 160) + '"').join(" ") : " The page shows no error text.") + " Look at the live window before you do anything else. We will not press it again");
+    } else {
+      throw new Stop("handed_over", "The final button was pressed but the confirmation page did not show. Look at the live window before you do anything else. We will not press it again");
+    }
   }
   await sleep(600);
   const text = await textOf(recipe.after.text || "body", 1800);
@@ -382,6 +458,7 @@ try {
   }
   ctx.setDefaultTimeout(8000);
   page = job.ownTab ? await ctx.newPage() : (ctx.pages()[0] || (await ctx.newPage()));
+  if (job.card) await page.addInitScript(COVER_SCRIPT);
   // The tab stays on the approved sites. Anything the page opens in a new tab is closed.
   await ctx.route("**/*", (route) => {
     const r = route.request();
