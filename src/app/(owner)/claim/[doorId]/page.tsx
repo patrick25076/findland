@@ -7,6 +7,7 @@ import { AutoRefresh } from "../../auto-refresh";
 import { formatWhen, services } from "../../services";
 import { CODE_MINUTES, isDemoDoorId } from "@/claim/guard";
 import { FEE_TEXT, feeLine, FREE_BOOKINGS, LEVELS, lowerLevel, PACK_SIZES, shownFee } from "@/pricing/fee";
+import { TestModeLabel } from "@/pay/test-label";
 import { askLowerLevel, claimDoor, saveSettings, sendTestRequest, setDoorOn, topUp } from "./actions";
 import { PaymentField } from "./payment-field";
 import { engineView } from "@/engines/engines";
@@ -183,6 +184,11 @@ async function Claim({
         )}
         {door.status !== "unclaimed" && free < fee.credits && (
           <p className="mt-2 font-semibold text-red-700">Not enough for one booking. New requests are refused.</p>
+        )}
+        {!unclaimed && (
+          <p className="mt-3">
+            <TestModeLabel always />
+          </p>
         )}
         <form action={topUp} className={unclaimed ? "hidden" : "mt-3 grid grid-cols-3 gap-2"}>
           <input type="hidden" name="doorId" value={door.id} />
