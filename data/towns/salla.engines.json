@@ -1,0 +1,188 @@
+{
+ "town": "Rovaniemi",
+ "readBy": "FindlandBot/1.0 (+https://findland.app; reads public pages only, one page every 2 seconds)",
+ "updatedAt": "2026-12-04T13:10:22.396Z",
+ "doors": {
+  "door-salla-happy-as-a-finn-experience-2759904-1": {
+   "name": "Happy as a Finn Experience",
+   "kind": "tour office",
+   "website": "https://ratkaisuun.fi",
+   "readAt": "2026-12-04T13:10:09.748Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://ratkaisuun.fi",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (ENOTFOUND)."
+  },
+  "door-salla-osm-node-4175524816": {
+   "name": "Sallan Autohuolto",
+   "kind": "cafe",
+   "website": "https://www.sallanautohuolto.fi/",
+   "readAt": "2026-12-04T13:10:09.752Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://www.sallanautohuolto.fi/",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (ENOTFOUND)."
+  },
+  "door-salla-sallareindeerpark-fi": {
+   "name": "Salla Wilderness Park",
+   "kind": "reindeer farm",
+   "website": "https://sallareindeerpark.fi",
+   "readAt": "2026-12-04T13:10:09.741Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://sallareindeerpark.fi",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (DEPTH_ZERO_SELF_SIGNED_CERT)."
+  },
+  "door-salla-sallan-tunturimajat-oy-3529086-1": {
+   "name": "Sallan tunturimajat Oy",
+   "kind": "restaurant",
+   "website": "https://www.sallanmaja.fi",
+   "readAt": "2026-12-04T13:10:09.745Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://www.sallanmaja.fi",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (answer 404)."
+  },
+  "door-salla-osm-node-1072969500": {
+   "name": "Hotelli Takka-valkea",
+   "kind": "hotel",
+   "website": "https://www.takkavalkea.com/",
+   "readAt": "2026-12-04T13:10:09.748Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://www.takkavalkea.com/",
+   "pagesRead": [
+    "https://www.takkavalkea.com/"
+   ],
+   "note": "No booking system seen on 1 page read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-salla-sallainen-keloravintola-2909527-7": {
+   "name": "Sallainen Keloravintola",
+   "kind": "restaurant",
+   "website": "https://www.keloravintola.fi",
+   "readAt": "2026-12-04T13:10:09.745Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:kelot@keloravintola.fi",
+   "evidence": "lock=\"kb-adv-heading954_d8d3af-ff\"><a href=\"#\"></a><a href=\"mailto:kelot@keloravintola.fi\">kelot@keloravintola.fi</a></p> </div></div> </div></div>",
+   "sourceUrl": "https://keloravintola.fi/yhteystiedot/",
+   "pagesRead": [
+    "https://keloravintola.fi/",
+    "https://keloravintola.fi/yhteystiedot/"
+   ],
+   "note": "No booking system seen on 2 pages read. The site gives an email address."
+  },
+  "door-salla-sallanlatujapolku-fi": {
+   "name": "Sallan Latu ja Polku ry",
+   "kind": "sauna",
+   "website": "https://sallanlatujapolku.fi",
+   "readAt": "2026-12-04T13:10:09.742Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://sallanlatujapolku.fi/",
+   "pagesRead": [
+    "https://sallanlatujapolku.fi/",
+    "https://sallanlatujapolku.fi/2026/03/luppoviikot-saunalla",
+    "https://sallanlatujapolku.fi/yhteystiedot"
+   ],
+   "note": "No booking system seen on 3 pages read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-salla-kartanosiivous-2690847-1": {
+   "name": "Kartanosiivous",
+   "kind": "restaurant",
+   "website": "https://www.kairalankievari.com",
+   "readAt": "2026-12-04T13:10:09.743Z",
+   "engine": "booking-com",
+   "engineName": "Booking.com",
+   "bookUrl": "https://www.booking.com/hotel/fi/kairalan-kievari.fi.html?label=gen173nr-1DCAsoSEIQa2FpcmFsYW4ta2lldmFyaUgMYgVub3JlZmhIiAEBmAEMwgEDYWJuyAEM2AED6AEB-AEDkgIBeagCBA;sid=28d9c6dff6e0ae2aa3be105d9a9a243f;dist=0&sb_price_type=total&type=total&",
+   "evidence": "le\">Varaa huone!</h4> <div class=\"textwidget\"><p><a href=\"https://www.booking.com/hotel/fi/kairalan-kievari.fi.html?label=gen173nr-1DCAsoSEIQa2FpcmFsYW4ta2lldmFyaUgMYgVub3JlZmhIiAEBmAEMwgEDYWJuyAEM2AED6AEB-AEDkgIBeagCBA;sid=28d9c6dff6e0ae2aa3be105d9a9a243f;dist=0&sb_price_type=total&type=total&\"><strong>Booking.com</strong></a></p> </div> </div><!-- .",
+   "sourceUrl": "http://www.kairalankievari.com/wp/",
+   "pagesRead": [
+    "http://www.kairalankievari.com/wp/",
+    "http://www.kairalankievari.com/wp/majoitus/",
+    "http://www.kairalankievari.com/wp/ota-yhteytta/"
+   ],
+   "note": "Only a link to Booking.com was seen. No booking system of its own on 3 pages read. Booking.com is the room booking system of the site this place belongs to. No table booking of its own was seen."
+  },
+  "door-salla-italappi-fi": {
+   "name": "Itä-Lapin kuntayhtymä",
+   "kind": "husky safari",
+   "website": "https://italappi.fi",
+   "readAt": "2026-12-04T13:10:09.707Z",
+   "engine": "form",
+   "engineName": "enquiry form",
+   "bookUrl": "https://italappi.fi/yhteystiedot/",
+   "evidence": "multipart/form-data' id='gform_2' action='/yhteystiedot/' data-formid='2' novalidate><div class='gf_invisible ginput_recaptchav3' data-sitekey='",
+   "sourceUrl": "https://italappi.fi/yhteystiedot/",
+   "pagesRead": [
+    "https://italappi.fi/",
+    "https://italappi.fi/yhteystiedot/"
+   ],
+   "note": "No booking system seen on 2 pages read. The site has a form to fill in."
+  },
+  "door-salla-erittain-sallainen-oy-2181186-5": {
+   "name": "Erittäin Sallainen Oy",
+   "kind": "guesthouse",
+   "website": "https://www.sallaiset.fi",
+   "readAt": "2026-12-04T13:10:09.751Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://www.sallaiset.fi/",
+   "pagesRead": [
+    "https://www.sallaiset.fi/",
+    "https://www.sallaiset.fi/majoitus/varaa-mokki/",
+    "https://www.sallaiset.fi/majoitus/caravan-kyla/",
+    "https://www.sallaiset.fi/majoitus/sallaiset-mokit/"
+   ],
+   "note": "No booking system seen on 4 pages read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-salla-osm-node-1071480120": {
+   "name": "Sallainen maja",
+   "kind": "guesthouse",
+   "website": "https://www.sallaiset.fi",
+   "readAt": "2026-12-04T13:10:09.751Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://www.sallaiset.fi/",
+   "pagesRead": [
+    "https://www.sallaiset.fi/",
+    "https://www.sallaiset.fi/majoitus/varaa-mokki/",
+    "https://www.sallaiset.fi/majoitus/caravan-kyla/",
+    "https://www.sallaiset.fi/majoitus/sallaiset-mokit/"
+   ],
+   "note": "No booking system seen on 4 pages read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-salla-middleofnordic-fi": {
+   "name": "Middle of Nordic",
+   "kind": "husky safari",
+   "website": "https://middleofnordic.fi",
+   "readAt": "2026-12-04T13:10:09.740Z",
+   "engine": "wix-bookings",
+   "engineName": "Wix Bookings",
+   "bookUrl": "https://www.middleofnordic.fi/",
+   "evidence": "14756c3d-f10a-45fc-4df1-808f22aabe80\":{\"widgetUrl\":\"https://bookings.wixapps.net/_api/bookings-viewer/widget/index\",\"mobileUrl\":\"https://boo",
+   "sourceUrl": "https://www.middleofnordic.fi/",
+   "pagesRead": [
+    "https://www.middleofnordic.fi/",
+    "https://www.middleofnordic.fi/accommodation",
+    "https://www.middleofnordic.fi/menu",
+    "https://www.middleofnordic.fi/experiences",
+    "https://www.middleofnordic.fi/contact"
+   ],
+   "also": [
+    {
+     "engine": "woocommerce",
+     "engineName": "own web shop (WooCommerce)",
+     "url": "https://www.middleofnordic.fi/",
+     "evidence": "https://ecom.wix.com/storefront/add-to-cart\",\"tpaWidgetId\":\"add_to_cart_button\",\"appPage\":{},\"applicationId\":10537,\"appDefinitionName\":\"Chec",
+     "sourceUrl": "https://www.middleofnordic.fi/"
+    }
+   ],
+   "note": "The site has Wix Bookings installed. We did not see the page where a guest uses it, so the link is the page we read."
+  }
+ }
+}

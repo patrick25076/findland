@@ -1,0 +1,1618 @@
+{
+ "town": "Posio",
+ "centre": {
+  "lat": 66.1167,
+  "lng": 28.1667
+ },
+ "builtAt": "2026-12-04T13:10:55.468Z",
+ "doors": [
+  {
+   "id": "door-osm-node-10159419412",
+   "name": "ABC Lataus",
+   "town": "Posio",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "ABC Lataus",
+     "sourceUrl": "https://www.openstreetmap.org/node/10159419412",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "charging station",
+     "sourceUrl": "https://www.openstreetmap.org/node/10159419412",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.1123127",
+     "sourceUrl": "https://www.openstreetmap.org/node/10159419412",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.157921",
+     "sourceUrl": "https://www.openstreetmap.org/node/10159419412",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    }
+   ],
+   "kind": "charging station",
+   "lat": 66.1123127,
+   "lng": 28.157921,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Posio"
+  },
+  {
+   "id": "door-osm-node-5717371049",
+   "name": "Anu Pentik Galleria",
+   "town": "Posio",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Anu Pentik Galleria",
+     "sourceUrl": "https://www.openstreetmap.org/node/5717371049",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "gallery",
+     "sourceUrl": "https://www.openstreetmap.org/node/5717371049",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.1131971",
+     "sourceUrl": "https://www.openstreetmap.org/node/5717371049",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.1801872",
+     "sourceUrl": "https://www.openstreetmap.org/node/5717371049",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    }
+   ],
+   "kind": "gallery",
+   "lat": 66.1131971,
+   "lng": 28.1801872,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Posio"
+  },
+  {
+   "id": "door-osm-node-5174413530",
+   "name": "Arctic Ceramics Centre",
+   "town": "Posio",
+   "website": "https://www.arctic-ceramic.fi/fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Arctic Ceramics Centre",
+     "sourceUrl": "https://www.openstreetmap.org/node/5174413530",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "souvenir shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/5174413530",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.1088958",
+     "sourceUrl": "https://www.openstreetmap.org/node/5174413530",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.2895226",
+     "sourceUrl": "https://www.openstreetmap.org/node/5174413530",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.arctic-ceramic.fi/fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/5174413530",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    }
+   ],
+   "kind": "souvenir shop",
+   "lat": 66.1088958,
+   "lng": 28.2895226,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Posio"
+  },
+  {
+   "id": "door-osm-node-565522826",
+   "name": "Holvi",
+   "town": "Posio",
+   "website": "https://www.facebook.com/PosionHolviApteekki/",
+   "offers": [],
+   "hours": "Mo-Fr 09:00-17:00; Sa 09:00-14:00",
+   "phone": "+358 16 3721018",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Holvi",
+     "sourceUrl": "https://www.openstreetmap.org/node/565522826",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "pharmacy",
+     "sourceUrl": "https://www.openstreetmap.org/node/565522826",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.1118342",
+     "sourceUrl": "https://www.openstreetmap.org/node/565522826",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.1646572",
+     "sourceUrl": "https://www.openstreetmap.org/node/565522826",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.facebook.com/PosionHolviApteekki/",
+     "sourceUrl": "https://www.openstreetmap.org/node/565522826",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 16 3721018",
+     "sourceUrl": "https://www.openstreetmap.org/node/565522826",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 09:00-17:00; Sa 09:00-14:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/565522826",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    }
+   ],
+   "kind": "pharmacy",
+   "lat": 66.1118342,
+   "lng": 28.1646572,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Posio"
+  },
+  {
+   "id": "door-osm-way-150542850",
+   "name": "Hotelli Posio",
+   "town": "Posio",
+   "website": "https://www.hotelliposio.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hotelli Posio",
+     "sourceUrl": "https://www.openstreetmap.org/way/150542850",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hotel",
+     "sourceUrl": "https://www.openstreetmap.org/way/150542850",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.110347",
+     "sourceUrl": "https://www.openstreetmap.org/way/150542850",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.1705526",
+     "sourceUrl": "https://www.openstreetmap.org/way/150542850",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.hotelliposio.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/way/150542850",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    }
+   ],
+   "kind": "hotel",
+   "lat": 66.110347,
+   "lng": 28.1705526,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Posio"
+  },
+  {
+   "id": "door-osm-node-3151105161",
+   "name": "Ingan tupa",
+   "town": "Posio",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ingan tupa",
+     "sourceUrl": "https://www.openstreetmap.org/node/3151105161",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "cafe",
+     "sourceUrl": "https://www.openstreetmap.org/node/3151105161",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.1115217",
+     "sourceUrl": "https://www.openstreetmap.org/node/3151105161",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.157601",
+     "sourceUrl": "https://www.openstreetmap.org/node/3151105161",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    }
+   ],
+   "kind": "cafe",
+   "lat": 66.1115217,
+   "lng": 28.157601,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Posio"
+  },
+  {
+   "id": "door-osm-way-152259797",
+   "name": "Kirikeskus",
+   "town": "Posio",
+   "website": "https://www.kirikeskus.fi/",
+   "offers": [],
+   "phone": "+358 40 836 7217",
+   "email": "info@kirikeskus.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kirikeskus",
+     "sourceUrl": "https://www.openstreetmap.org/way/152259797",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hotel",
+     "sourceUrl": "https://www.openstreetmap.org/way/152259797",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.1087084",
+     "sourceUrl": "https://www.openstreetmap.org/way/152259797",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.2890494",
+     "sourceUrl": "https://www.openstreetmap.org/way/152259797",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.kirikeskus.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/way/152259797",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 836 7217",
+     "sourceUrl": "https://www.openstreetmap.org/way/152259797",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "email",
+     "value": "info@kirikeskus.fi",
+     "sourceUrl": "https://www.openstreetmap.org/way/152259797",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    }
+   ],
+   "kind": "hotel",
+   "lat": 66.1087084,
+   "lng": 28.2890494,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Posio"
+  },
+  {
+   "id": "door-osm-way-263348078",
+   "name": "Kiririnteet",
+   "town": "Posio",
+   "website": "https://www.kirikeskus.fi/kiri-rinteet/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kiririnteet",
+     "sourceUrl": "https://www.openstreetmap.org/way/263348078",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "sports centre",
+     "sourceUrl": "https://www.openstreetmap.org/way/263348078",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.1044294",
+     "sourceUrl": "https://www.openstreetmap.org/way/263348078",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.2924058",
+     "sourceUrl": "https://www.openstreetmap.org/way/263348078",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.kirikeskus.fi/kiri-rinteet/",
+     "sourceUrl": "https://www.openstreetmap.org/way/263348078",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    }
+   ],
+   "kind": "sports centre",
+   "lat": 66.1044294,
+   "lng": 28.2924058,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Posio"
+  },
+  {
+   "id": "door-osm-node-5174413529",
+   "name": "Kisura",
+   "town": "Posio",
+   "website": "https://www.ravintolakisura.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kisura",
+     "sourceUrl": "https://www.openstreetmap.org/node/5174413529",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/5174413529",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.1085639",
+     "sourceUrl": "https://www.openstreetmap.org/node/5174413529",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.2887215",
+     "sourceUrl": "https://www.openstreetmap.org/node/5174413529",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.ravintolakisura.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/5174413529",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 66.1085639,
+   "lng": 28.2887215,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Posio"
+  },
+  {
+   "id": "door-osm-node-1670930315",
+   "name": "Kotilammen Auto Ky",
+   "town": "Posio",
+   "website": "https://www.kotilammenauto.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kotilammen Auto Ky",
+     "sourceUrl": "https://www.openstreetmap.org/node/1670930315",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "car repair",
+     "sourceUrl": "https://www.openstreetmap.org/node/1670930315",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.1261793",
+     "sourceUrl": "https://www.openstreetmap.org/node/1670930315",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.155522",
+     "sourceUrl": "https://www.openstreetmap.org/node/1670930315",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.kotilammenauto.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/1670930315",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    }
+   ],
+   "kind": "car repair",
+   "lat": 66.1261793,
+   "lng": 28.155522,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Posio"
+  },
+  {
+   "id": "door-osm-way-151110264",
+   "name": "Lapin Satu",
+   "town": "Posio",
+   "website": "https://lapinsatu.com/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lapin Satu",
+     "sourceUrl": "https://www.openstreetmap.org/way/151110264",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hotel",
+     "sourceUrl": "https://www.openstreetmap.org/way/151110264",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.0959311",
+     "sourceUrl": "https://www.openstreetmap.org/way/151110264",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.1350057",
+     "sourceUrl": "https://www.openstreetmap.org/way/151110264",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://lapinsatu.com/",
+     "sourceUrl": "https://www.openstreetmap.org/way/151110264",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    }
+   ],
+   "kind": "hotel",
+   "lat": 66.0959311,
+   "lng": 28.1350057,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Posio"
+  },
+  {
+   "id": "door-osm-node-1671105810",
+   "name": "Miki studio",
+   "town": "Posio",
+   "website": "https://mikistudio.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Miki studio",
+     "sourceUrl": "https://www.openstreetmap.org/node/1671105810",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "art shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/1671105810",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.1112219",
+     "sourceUrl": "https://www.openstreetmap.org/node/1671105810",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.1656994",
+     "sourceUrl": "https://www.openstreetmap.org/node/1671105810",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://mikistudio.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/1671105810",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    }
+   ],
+   "kind": "art shop",
+   "lat": 66.1112219,
+   "lng": 28.1656994,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Posio"
+  },
+  {
+   "id": "door-osm-way-150407125",
+   "name": "Palvelukeskus Valkama",
+   "town": "Posio",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Palvelukeskus Valkama",
+     "sourceUrl": "https://www.openstreetmap.org/way/150407125",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "social facility",
+     "sourceUrl": "https://www.openstreetmap.org/way/150407125",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.1109093",
+     "sourceUrl": "https://www.openstreetmap.org/way/150407125",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.1526839",
+     "sourceUrl": "https://www.openstreetmap.org/way/150407125",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    }
+   ],
+   "kind": "social facility",
+   "lat": 66.1109093,
+   "lng": 28.1526839,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Posio"
+  },
+  {
+   "id": "door-osm-node-565522824",
+   "name": "Peikon Pesä",
+   "town": "Posio",
+   "offers": [],
+   "hours": "Mo-Th 11:00-20:00; Fr-Sa 11:00-22:00; Su 11:00-20:00",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Peikon Pesä",
+     "sourceUrl": "https://www.openstreetmap.org/node/565522824",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/565522824",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.1113381",
+     "sourceUrl": "https://www.openstreetmap.org/node/565522824",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.1598499",
+     "sourceUrl": "https://www.openstreetmap.org/node/565522824",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Th 11:00-20:00; Fr-Sa 11:00-22:00; Su 11:00-20:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/565522824",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 66.1113381,
+   "lng": 28.1598499,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Posio"
+  },
+  {
+   "id": "door-osm-way-150682847",
+   "name": "Posion helluntaiseurakunta",
+   "town": "Posio",
+   "website": "https://lapinhelluntaiseurakunnat.fi/posio/",
+   "offers": [],
+   "phone": "+358400 124 859",
+   "email": "posionhsrk@hotmail.com",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Posion helluntaiseurakunta",
+     "sourceUrl": "https://www.openstreetmap.org/way/150682847",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "place of worship",
+     "sourceUrl": "https://www.openstreetmap.org/way/150682847",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.1098966",
+     "sourceUrl": "https://www.openstreetmap.org/way/150682847",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.1701088",
+     "sourceUrl": "https://www.openstreetmap.org/way/150682847",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://lapinhelluntaiseurakunnat.fi/posio/",
+     "sourceUrl": "https://www.openstreetmap.org/way/150682847",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358400 124 859",
+     "sourceUrl": "https://www.openstreetmap.org/way/150682847",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "email",
+     "value": "posionhsrk@hotmail.com",
+     "sourceUrl": "https://www.openstreetmap.org/way/150682847",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    }
+   ],
+   "kind": "place of worship",
+   "lat": 66.1098966,
+   "lng": 28.1701088,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Posio"
+  },
+  {
+   "id": "door-osm-way-150554814",
+   "name": "Posion Huoltsikka",
+   "town": "Posio",
+   "website": "https://www.posionhuoltsikka.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Posion Huoltsikka",
+     "sourceUrl": "https://www.openstreetmap.org/way/150554814",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "cafe",
+     "sourceUrl": "https://www.openstreetmap.org/way/150554814",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.1090047",
+     "sourceUrl": "https://www.openstreetmap.org/way/150554814",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.1782457",
+     "sourceUrl": "https://www.openstreetmap.org/way/150554814",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.posionhuoltsikka.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/way/150554814",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    }
+   ],
+   "kind": "cafe",
+   "lat": 66.1090047,
+   "lng": 28.1782457,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Posio"
+  },
+  {
+   "id": "door-osm-way-533339354",
+   "name": "Posion jäähalli",
+   "town": "Posio",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Posion jäähalli",
+     "sourceUrl": "https://www.openstreetmap.org/way/533339354",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "sports hall",
+     "sourceUrl": "https://www.openstreetmap.org/way/533339354",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.1124623",
+     "sourceUrl": "https://www.openstreetmap.org/way/533339354",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.1759335",
+     "sourceUrl": "https://www.openstreetmap.org/way/533339354",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    }
+   ],
+   "kind": "sports hall",
+   "lat": 66.1124623,
+   "lng": 28.1759335,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Posio"
+  },
+  {
+   "id": "door-osm-node-1671105761",
+   "name": "Posion Kaluste",
+   "town": "Posio",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Posion Kaluste",
+     "sourceUrl": "https://www.openstreetmap.org/node/1671105761",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "furniture",
+     "sourceUrl": "https://www.openstreetmap.org/node/1671105761",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.1388754",
+     "sourceUrl": "https://www.openstreetmap.org/node/1671105761",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.1440922",
+     "sourceUrl": "https://www.openstreetmap.org/node/1671105761",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    }
+   ],
+   "kind": "furniture",
+   "lat": 66.1388754,
+   "lng": 28.1440922,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Posio"
+  },
+  {
+   "id": "door-osm-node-1670930340",
+   "name": "Posion Kello- ja Kultasoppi",
+   "town": "Posio",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Posion Kello- ja Kultasoppi",
+     "sourceUrl": "https://www.openstreetmap.org/node/1670930340",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "jewelry shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/1670930340",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.1118807",
+     "sourceUrl": "https://www.openstreetmap.org/node/1670930340",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.1589743",
+     "sourceUrl": "https://www.openstreetmap.org/node/1670930340",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    }
+   ],
+   "kind": "jewelry shop",
+   "lat": 66.1118807,
+   "lng": 28.1589743,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Posio"
+  },
+  {
+   "id": "door-osm-way-150682850",
+   "name": "Posion kirkko",
+   "town": "Posio",
+   "website": "https://www.posionseurakunta.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Posion kirkko",
+     "sourceUrl": "https://www.openstreetmap.org/way/150682850",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "place of worship",
+     "sourceUrl": "https://www.openstreetmap.org/way/150682850",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.0928317",
+     "sourceUrl": "https://www.openstreetmap.org/way/150682850",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.1294747",
+     "sourceUrl": "https://www.openstreetmap.org/way/150682850",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.posionseurakunta.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/way/150682850",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    }
+   ],
+   "kind": "place of worship",
+   "lat": 66.0928317,
+   "lng": 28.1294747,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Posio"
+  },
+  {
+   "id": "door-osm-node-1671105795",
+   "name": "Posion Kukka- ja Hautaustoimisto",
+   "town": "Posio",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Posion Kukka- ja Hautaustoimisto",
+     "sourceUrl": "https://www.openstreetmap.org/node/1671105795",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "florist shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/1671105795",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.1103899",
+     "sourceUrl": "https://www.openstreetmap.org/node/1671105795",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.1698325",
+     "sourceUrl": "https://www.openstreetmap.org/node/1671105795",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    }
+   ],
+   "kind": "florist shop",
+   "lat": 66.1103899,
+   "lng": 28.1698325,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Posio"
+  },
+  {
+   "id": "door-osm-node-565518068",
+   "name": "Posion Kunnankirjasto",
+   "town": "Posio",
+   "website": "https://www.posio.fi/vapaa-aika/kirjasto/",
+   "offers": [],
+   "hours": "Mo-Th 12:00-17:00; Fr 10:00-15:00; Sa-Su off",
+   "phone": "+358 40 8012426",
+   "email": "kirjasto@posio.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Posion Kunnankirjasto",
+     "sourceUrl": "https://www.openstreetmap.org/node/565518068",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "library",
+     "sourceUrl": "https://www.openstreetmap.org/node/565518068",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.1117666",
+     "sourceUrl": "https://www.openstreetmap.org/node/565518068",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.1654101",
+     "sourceUrl": "https://www.openstreetmap.org/node/565518068",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.posio.fi/vapaa-aika/kirjasto/",
+     "sourceUrl": "https://www.openstreetmap.org/node/565518068",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 8012426",
+     "sourceUrl": "https://www.openstreetmap.org/node/565518068",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "email",
+     "value": "kirjasto@posio.fi",
+     "sourceUrl": "https://www.openstreetmap.org/node/565518068",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Th 12:00-17:00; Fr 10:00-15:00; Sa-Su off",
+     "sourceUrl": "https://www.openstreetmap.org/node/565518068",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    }
+   ],
+   "kind": "library",
+   "lat": 66.1117666,
+   "lng": 28.1654101,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Posio"
+  },
+  {
+   "id": "door-osm-way-150682851",
+   "name": "Posion kunnantalo",
+   "town": "Posio",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Posion kunnantalo",
+     "sourceUrl": "https://www.openstreetmap.org/way/150682851",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "townhall",
+     "sourceUrl": "https://www.openstreetmap.org/way/150682851",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.1100957",
+     "sourceUrl": "https://www.openstreetmap.org/way/150682851",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.1680815",
+     "sourceUrl": "https://www.openstreetmap.org/way/150682851",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    }
+   ],
+   "kind": "townhall",
+   "lat": 66.1100957,
+   "lng": 28.1680815,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Posio"
+  },
+  {
+   "id": "door-osm-node-685546946",
+   "name": "Posion paloasema",
+   "town": "Posio",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Posion paloasema",
+     "sourceUrl": "https://www.openstreetmap.org/node/685546946",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "fire station",
+     "sourceUrl": "https://www.openstreetmap.org/node/685546946",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.1264896",
+     "sourceUrl": "https://www.openstreetmap.org/node/685546946",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.1557171",
+     "sourceUrl": "https://www.openstreetmap.org/node/685546946",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    }
+   ],
+   "kind": "fire station",
+   "lat": 66.1264896,
+   "lng": 28.1557171,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Posio"
+  },
+  {
+   "id": "door-osm-way-150682854",
+   "name": "Posion rauhanyhdistys",
+   "town": "Posio",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Posion rauhanyhdistys",
+     "sourceUrl": "https://www.openstreetmap.org/way/150682854",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "place of worship",
+     "sourceUrl": "https://www.openstreetmap.org/way/150682854",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.1092362",
+     "sourceUrl": "https://www.openstreetmap.org/way/150682854",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.1734636",
+     "sourceUrl": "https://www.openstreetmap.org/way/150682854",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    }
+   ],
+   "kind": "place of worship",
+   "lat": 66.1092362,
+   "lng": 28.1734636,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Posio"
+  },
+  {
+   "id": "door-osm-node-1671105786",
+   "name": "Posion Sähköpalvelu",
+   "town": "Posio",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Posion Sähköpalvelu",
+     "sourceUrl": "https://www.openstreetmap.org/node/1671105786",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "electronics shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/1671105786",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.1108862",
+     "sourceUrl": "https://www.openstreetmap.org/node/1671105786",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.1674803",
+     "sourceUrl": "https://www.openstreetmap.org/node/1671105786",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    }
+   ],
+   "kind": "electronics shop",
+   "lat": 66.1108862,
+   "lng": 28.1674803,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Posio"
+  },
+  {
+   "id": "door-osm-way-150407122",
+   "name": "Posion terveyskeskus",
+   "town": "Posio",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Posion terveyskeskus",
+     "sourceUrl": "https://www.openstreetmap.org/way/150407122",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hospital",
+     "sourceUrl": "https://www.openstreetmap.org/way/150407122",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.1111164",
+     "sourceUrl": "https://www.openstreetmap.org/way/150407122",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.1542026",
+     "sourceUrl": "https://www.openstreetmap.org/way/150407122",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    }
+   ],
+   "kind": "hospital",
+   "lat": 66.1111164,
+   "lng": 28.1542026,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Posio"
+  },
+  {
+   "id": "door-osm-way-54434171",
+   "name": "Riisitunturi, Kirintövaara pysäköinti",
+   "town": "Posio",
+   "offers": [],
+   "hours": "24/7",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Riisitunturi, Kirintövaara pysäköinti",
+     "sourceUrl": "https://www.openstreetmap.org/way/54434171",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "parking",
+     "sourceUrl": "https://www.openstreetmap.org/way/54434171",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.1077587",
+     "sourceUrl": "https://www.openstreetmap.org/way/54434171",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.2863859",
+     "sourceUrl": "https://www.openstreetmap.org/way/54434171",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "24/7",
+     "sourceUrl": "https://www.openstreetmap.org/way/54434171",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    }
+   ],
+   "kind": "parking",
+   "lat": 66.1077587,
+   "lng": 28.2863859,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Posio"
+  },
+  {
+   "id": "door-osm-way-150682879",
+   "name": "Seurakuntatalo",
+   "town": "Posio",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Seurakuntatalo",
+     "sourceUrl": "https://www.openstreetmap.org/way/150682879",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "place of worship",
+     "sourceUrl": "https://www.openstreetmap.org/way/150682879",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.1081075",
+     "sourceUrl": "https://www.openstreetmap.org/way/150682879",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.1640206",
+     "sourceUrl": "https://www.openstreetmap.org/way/150682879",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    }
+   ],
+   "kind": "place of worship",
+   "lat": 66.1081075,
+   "lng": 28.1640206,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Posio"
+  },
+  {
+   "id": "door-osm-way-150407123",
+   "name": "Säästötalo",
+   "town": "Posio",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Säästötalo",
+     "sourceUrl": "https://www.openstreetmap.org/way/150407123",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "variety store shop",
+     "sourceUrl": "https://www.openstreetmap.org/way/150407123",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.1116967",
+     "sourceUrl": "https://www.openstreetmap.org/way/150407123",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.1598921",
+     "sourceUrl": "https://www.openstreetmap.org/way/150407123",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    }
+   ],
+   "kind": "variety store shop",
+   "lat": 66.1116967,
+   "lng": 28.1598921,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Posio"
+  },
+  {
+   "id": "door-osm-way-150554882",
+   "name": "Toimistotalo",
+   "town": "Posio",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Toimistotalo",
+     "sourceUrl": "https://www.openstreetmap.org/way/150554882",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "shop",
+     "sourceUrl": "https://www.openstreetmap.org/way/150554882",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.1139607",
+     "sourceUrl": "https://www.openstreetmap.org/way/150554882",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.1829088",
+     "sourceUrl": "https://www.openstreetmap.org/way/150554882",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    }
+   ],
+   "kind": "shop",
+   "lat": 66.1139607,
+   "lng": 28.1829088,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Posio"
+  },
+  {
+   "id": "door-osm-node-1670930368",
+   "name": "Tuccabaja",
+   "town": "Posio",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Tuccabaja",
+     "sourceUrl": "https://www.openstreetmap.org/node/1670930368",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hairdresser",
+     "sourceUrl": "https://www.openstreetmap.org/node/1670930368",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.1119787",
+     "sourceUrl": "https://www.openstreetmap.org/node/1670930368",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.1591046",
+     "sourceUrl": "https://www.openstreetmap.org/node/1670930368",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    }
+   ],
+   "kind": "hairdresser",
+   "lat": 66.1119787,
+   "lng": 28.1591046,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Posio"
+  },
+  {
+   "id": "door-osm-way-150407124",
+   "name": "Valmankoti",
+   "town": "Posio",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Valmankoti",
+     "sourceUrl": "https://www.openstreetmap.org/way/150407124",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "social facility",
+     "sourceUrl": "https://www.openstreetmap.org/way/150407124",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.11156",
+     "sourceUrl": "https://www.openstreetmap.org/way/150407124",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.1523534",
+     "sourceUrl": "https://www.openstreetmap.org/way/150407124",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    }
+   ],
+   "kind": "social facility",
+   "lat": 66.11156,
+   "lng": 28.1523534,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Posio"
+  },
+  {
+   "id": "door-osm-way-154557510",
+   "name": "Valtakunnansali",
+   "town": "Posio",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Valtakunnansali",
+     "sourceUrl": "https://www.openstreetmap.org/way/154557510",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "place of worship",
+     "sourceUrl": "https://www.openstreetmap.org/way/154557510",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.0965242",
+     "sourceUrl": "https://www.openstreetmap.org/way/154557510",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.2308892",
+     "sourceUrl": "https://www.openstreetmap.org/way/154557510",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    }
+   ],
+   "kind": "place of worship",
+   "lat": 66.0965242,
+   "lng": 28.2308892,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Posio"
+  },
+  {
+   "id": "door-osm-node-7737406444",
+   "name": "Vanija",
+   "town": "Posio",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Vanija",
+     "sourceUrl": "https://www.openstreetmap.org/node/7737406444",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "beauty shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/7737406444",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.1119217",
+     "sourceUrl": "https://www.openstreetmap.org/node/7737406444",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.1593261",
+     "sourceUrl": "https://www.openstreetmap.org/node/7737406444",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    }
+   ],
+   "kind": "beauty shop",
+   "lat": 66.1119217,
+   "lng": 28.1593261,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Posio"
+  },
+  {
+   "id": "door-osm-way-150407154",
+   "name": "Veken Kaluste",
+   "town": "Posio",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Veken Kaluste",
+     "sourceUrl": "https://www.openstreetmap.org/way/150407154",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "furniture shop",
+     "sourceUrl": "https://www.openstreetmap.org/way/150407154",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.1114506",
+     "sourceUrl": "https://www.openstreetmap.org/way/150407154",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.1573031",
+     "sourceUrl": "https://www.openstreetmap.org/way/150407154",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    }
+   ],
+   "kind": "furniture shop",
+   "lat": 66.1114506,
+   "lng": 28.1573031,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Posio"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "town": "salla",
+ "businesses": 24,
+ "byKind": {
+  "restaurant": 4,
+  "business": 3,
+  "guesthouse": 2,
+  "husky safari": 2,
+  "fast food": 2,
+  "cafe": 2,
+  "pitch": 1,
+  "tour office": 1,
+  "hotel": 1,
+  "pub": 1,
+  "bathing place": 1,
+  "reindeer farm": 1,
+  "ice rink": 1,
+  "sauna": 1,
+  "hospital": 1
+ },
+ "website": 15,
+ "phone": 9,
+ "email": 6,
+ "bookingMethodKnown": 7,
+ "sourcedFact": 24,
+ "dropped": {
+  "OpenStreetMap place is not a traveller business (school)": 1,
+  "OpenStreetMap place is not a traveller business (playground)": 2,
+  "OpenStreetMap place is not a traveller business (disc golf course)": 1,
+  "OpenStreetMap place is not a traveller business (bank)": 1,
+  "OpenStreetMap place is not a traveller business (pharmacy)": 1,
+  "OpenStreetMap place is not a traveller business (place of worship)": 1,
+  "OpenStreetMap place is not a traveller business (library)": 1,
+  "OpenStreetMap place is not a traveller business (fire station)": 1,
+  "OpenStreetMap place is not a traveller business (police)": 1,
+  "OpenStreetMap place is not a traveller business (marketplace)": 1,
+  "register company with no website, phone or email we can source": 17,
+  "a public body, not a business": 1
+ },
+ "joined": {
+  "osmToSite": 0,
+  "registerToDoor": 3,
+  "registerOnly": 6
+ }
+}

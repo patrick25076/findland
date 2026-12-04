@@ -1,0 +1,1801 @@
+{
+ "town": "Salla",
+ "centre": {
+  "lat": 66.8333,
+  "lng": 28.6667
+ },
+ "builtAt": "2026-12-04T13:11:00.536Z",
+ "doors": [
+  {
+   "id": "door-salla-osm-way-439764696",
+   "name": "Ampumarata",
+   "town": "Salla",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ampumarata",
+     "sourceUrl": "https://www.openstreetmap.org/way/439764696",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "pitch",
+     "sourceUrl": "https://www.openstreetmap.org/way/439764696",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.8545021",
+     "sourceUrl": "https://www.openstreetmap.org/way/439764696",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.649287",
+     "sourceUrl": "https://www.openstreetmap.org/way/439764696",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    }
+   ],
+   "kind": "pitch",
+   "lat": 66.8545021,
+   "lng": 28.649287,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Salla"
+  },
+  {
+   "id": "door-salla-erittain-sallainen-oy-2181186-5",
+   "name": "Erittäin Sallainen Oy",
+   "town": "Salla",
+   "website": "https://www.sallaiset.fi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Erittäin Sallainen Oy",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2181186-5",
+     "readAt": "2026-12-04T13:08:04.279Z"
+    },
+    {
+     "about": "kind",
+     "value": "Hotels and similar accommodation",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2181186-5",
+     "readAt": "2026-12-04T13:08:04.279Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.sallaiset.fi",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2181186-5",
+     "readAt": "2026-12-04T13:08:04.279Z"
+    },
+    {
+     "about": "address",
+     "value": "Tunturikummuntie 2, 98900 SALLA",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2181186-5",
+     "readAt": "2026-12-04T13:08:04.279Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2008, status active. Business ID 2181186-5",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2181186-5",
+     "readAt": "2026-12-04T13:08:04.279Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 66.83511912955625,
+   "lng": 28.66702334381778,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Salla"
+  },
+  {
+   "id": "door-salla-happy-as-a-finn-experience-2759904-1",
+   "name": "Happy as a Finn Experience",
+   "town": "Salla",
+   "website": "https://ratkaisuun.fi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Happy as a Finn Experience",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2759904-1",
+     "readAt": "2026-12-04T13:08:04.279Z"
+    },
+    {
+     "about": "kind",
+     "value": "Other reservation service and related activities",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2759904-1",
+     "readAt": "2026-12-04T13:08:04.279Z"
+    },
+    {
+     "about": "website",
+     "value": "https://ratkaisuun.fi",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2759904-1",
+     "readAt": "2026-12-04T13:08:04.279Z"
+    },
+    {
+     "about": "address",
+     "value": "Käsmänkuja 4, 98900 SALLA",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2759904-1",
+     "readAt": "2026-12-04T13:08:04.279Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2016, status active. Business ID 2759904-1",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2759904-1",
+     "readAt": "2026-12-04T13:08:04.279Z"
+    }
+   ],
+   "kind": "tour office",
+   "lat": 66.83430452229494,
+   "lng": 28.667629357164813,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Salla"
+  },
+  {
+   "id": "door-salla-osm-node-1072969500",
+   "name": "Hotelli Takka-valkea",
+   "town": "Salla",
+   "website": "https://www.takkavalkea.com/",
+   "offers": [],
+   "phone": "+358 400 931 801",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hotelli Takka-valkea",
+     "sourceUrl": "https://www.openstreetmap.org/node/1072969500",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hotel",
+     "sourceUrl": "https://www.openstreetmap.org/node/1072969500",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.8338512",
+     "sourceUrl": "https://www.openstreetmap.org/node/1072969500",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.6687767",
+     "sourceUrl": "https://www.openstreetmap.org/node/1072969500",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.takkavalkea.com/",
+     "sourceUrl": "https://www.openstreetmap.org/node/1072969500",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 400 931 801",
+     "sourceUrl": "https://www.openstreetmap.org/node/1072969500",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 1982, status active. Business ID 0472330-2",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/0472330-2",
+     "readAt": "2026-12-04T13:08:04.279Z"
+    }
+   ],
+   "kind": "hotel",
+   "lat": 66.8338512,
+   "lng": 28.6687767,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Salla"
+  },
+  {
+   "id": "door-salla-italappi-fi",
+   "name": "Itä-Lapin kuntayhtymä",
+   "town": "Salla",
+   "website": "https://italappi.fi",
+   "offers": [
+    {
+     "name": "Family snowmobile safari 2h",
+     "price": "75 – 144 €"
+    },
+    {
+     "name": "Conquer the Fells eSled Safari",
+     "price": "150 – 239 €"
+    },
+    {
+     "name": "Guided Canoe and Kayak tour in beautiful lake of Pyhä-Luosto",
+     "price": "65 – 105 €"
+    },
+    {
+     "name": "Husky Safaris",
+     "price": "70 – 150 €"
+    }
+   ],
+   "hours": "June\nJuly\nAugust\nSeptember",
+   "phone": "+358 40 7789106",
+   "email": "info@pyhasafaris.com",
+   "bookingMethod": "form",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Itä-Lapin kuntayhtymä",
+     "sourceUrl": "https://italappi.fi/",
+     "readAt": "2026-12-04T13:09:50.507Z"
+    },
+    {
+     "about": "town",
+     "value": "Pyhätunturi",
+     "sourceUrl": "https://italappi.fi/en/datahub-product/family-snowmobile-safari-2h/",
+     "readAt": "2026-12-04T13:09:50.507Z"
+    },
+    {
+     "about": "hours",
+     "value": "June\nJuly\nAugust\nSeptember",
+     "sourceUrl": "https://italappi.fi/en/datahub-product/guided-canoe-and-kayak-tour-in-beautiful-lake-of-pyha-luosto/",
+     "readAt": "2026-12-04T13:09:50.507Z"
+    },
+    {
+     "about": "area",
+     "value": "Kemijärven kaupunki, Sallan, Posion, Savukosken ja Pelkosenniemen kunnat",
+     "sourceUrl": "https://italappi.fi/",
+     "readAt": "2026-12-04T13:09:50.507Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 7789106",
+     "sourceUrl": "https://italappi.fi/en/datahub-product/family-snowmobile-safari-2h/",
+     "readAt": "2026-12-04T13:09:50.507Z"
+    },
+    {
+     "about": "email",
+     "value": "info@pyhasafaris.com",
+     "sourceUrl": "https://italappi.fi/en/datahub-product/family-snowmobile-safari-2h/",
+     "readAt": "2026-12-04T13:09:50.507Z"
+    },
+    {
+     "about": "offer",
+     "value": "Family snowmobile safari 2h, 75 – 144 €",
+     "sourceUrl": "https://italappi.fi/en/datahub-product/family-snowmobile-safari-2h/",
+     "readAt": "2026-12-04T13:09:50.507Z"
+    },
+    {
+     "about": "offer",
+     "value": "Conquer the Fells eSled Safari, 150 – 239 €",
+     "sourceUrl": "https://italappi.fi/en/datahub-product/conquer-the-fells-esled-safari/",
+     "readAt": "2026-12-04T13:09:50.507Z"
+    },
+    {
+     "about": "offer",
+     "value": "Guided Canoe and Kayak tour in beautiful lake of Pyhä-Luosto, 65 – 105 €",
+     "sourceUrl": "https://italappi.fi/en/datahub-product/guided-canoe-and-kayak-tour-in-beautiful-lake-of-pyha-luosto/",
+     "readAt": "2026-12-04T13:09:50.507Z"
+    },
+    {
+     "about": "offer",
+     "value": "Husky Safaris, 70 – 150 €",
+     "sourceUrl": "https://italappi.fi/en/datahub-product/husky-safaris-in-hemmula/",
+     "readAt": "2026-12-04T13:09:50.507Z"
+    }
+   ],
+   "kind": "husky safari",
+   "lat": 66.83397397138867,
+   "lng": 28.667095514822194,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Salla"
+  },
+  {
+   "id": "door-salla-osm-node-1072968634",
+   "name": "Kahvila Pizzeria Akkavaara",
+   "town": "Salla",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kahvila Pizzeria Akkavaara",
+     "sourceUrl": "https://www.openstreetmap.org/node/1072968634",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "fast food",
+     "sourceUrl": "https://www.openstreetmap.org/node/1072968634",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.8325786",
+     "sourceUrl": "https://www.openstreetmap.org/node/1072968634",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.6705695",
+     "sourceUrl": "https://www.openstreetmap.org/node/1072968634",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    }
+   ],
+   "kind": "fast food",
+   "lat": 66.8325786,
+   "lng": 28.6705695,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Salla"
+  },
+  {
+   "id": "door-salla-kartanosiivous-2690847-1",
+   "name": "Kartanosiivous",
+   "town": "Salla",
+   "website": "https://www.kairalankievari.com",
+   "offers": [],
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kartanosiivous",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2690847-1",
+     "readAt": "2026-12-04T13:08:04.279Z"
+    },
+    {
+     "about": "kind",
+     "value": "Restaurants and cafeterias",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2690847-1",
+     "readAt": "2026-12-04T13:08:04.279Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.kairalankievari.com",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2690847-1",
+     "readAt": "2026-12-04T13:08:04.279Z"
+    },
+    {
+     "about": "address",
+     "value": "Vallovaarantie 209, 98900 SALLA",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2690847-1",
+     "readAt": "2026-12-04T13:08:04.279Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2015, status active. Business ID 2690847-1",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2690847-1",
+     "readAt": "2026-12-04T13:08:04.279Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 66.83554830526134,
+   "lng": 28.663400471739084,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Salla"
+  },
+  {
+   "id": "door-salla-osm-node-1072969340",
+   "name": "Lounas kahvila Johanna",
+   "town": "Salla",
+   "offers": [],
+   "hours": "Mo-Fr 09:00-16:00",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lounas kahvila Johanna",
+     "sourceUrl": "https://www.openstreetmap.org/node/1072969340",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/1072969340",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.8333355",
+     "sourceUrl": "https://www.openstreetmap.org/node/1072969340",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.6689123",
+     "sourceUrl": "https://www.openstreetmap.org/node/1072969340",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 09:00-16:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/1072969340",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 66.8333355,
+   "lng": 28.6689123,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Salla"
+  },
+  {
+   "id": "door-salla-middleofnordic-fi",
+   "name": "Middle of Nordic",
+   "town": "Salla",
+   "website": "https://middleofnordic.fi",
+   "offers": [
+    {
+     "name": "ARCTIC CIRCLE SAFARI & ICE KARTING CHALLENGE",
+     "price": "320€ / person"
+    },
+    {
+     "name": "CROSSING OF THREE FELLS SAFARI",
+     "price": "224,50€ / person"
+    },
+    {
+     "name": "HORSEBACK RIDING EXPERIENCE",
+     "price": "Contact sales"
+    },
+    {
+     "name": "HUSKY SAFARI ADVENTURE AND FARM VISIT",
+     "price": "Contact sales"
+    },
+    {
+     "name": "ICE FISHING SAFARI",
+     "price": "Contact sales"
+    },
+    {
+     "name": "NIGHT UNDER THE NORTHERN LIGHTS",
+     "price": "480€"
+    },
+    {
+     "name": "TAILORED WILMA RING ROUTE",
+     "price": "112,50€ / person"
+    },
+    {
+     "name": "WINTER MAGIC IN RUUHITUNTURI",
+     "price": "95€ / person"
+    },
+    {
+     "name": "Rental snowsuit set",
+     "price": "1 day 30,00€, 2 days 50,00€, 3 days 55,00€, additional days 10,00€/day"
+    },
+    {
+     "name": "T-shirt",
+     "price": "15,00€"
+    },
+    {
+     "name": "Hoodie",
+     "price": "35,00€"
+    },
+    {
+     "name": "Snowsuit",
+     "price": "150,00€"
+    }
+   ],
+   "hours": "Phone calls will be answered every day between 8am - 9pm (Finnish time +2 GMT)",
+   "phone": "+358 50 535 3623",
+   "email": "kari@middleofnordic.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Middle of Nordic",
+     "sourceUrl": "https://www.middleofnordic.fi/",
+     "readAt": "2026-12-04T13:09:20.640Z"
+    },
+    {
+     "about": "town",
+     "value": "Salla",
+     "sourceUrl": "https://www.middleofnordic.fi/",
+     "readAt": "2026-12-04T13:09:20.640Z"
+    },
+    {
+     "about": "hours",
+     "value": "Phone calls will be answered every day between 8am - 9pm (Finnish time +2 GMT)",
+     "sourceUrl": "https://www.middleofnordic.fi/contact",
+     "readAt": "2026-12-04T13:09:20.640Z"
+    },
+    {
+     "about": "area",
+     "value": "Salla",
+     "sourceUrl": "https://www.middleofnordic.fi/",
+     "readAt": "2026-12-04T13:09:20.640Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 50 535 3623",
+     "sourceUrl": "https://www.middleofnordic.fi/experiences",
+     "readAt": "2026-12-04T13:09:20.640Z"
+    },
+    {
+     "about": "email",
+     "value": "kari@middleofnordic.fi",
+     "sourceUrl": "https://www.middleofnordic.fi/tours/tailored-multi-day-safaris",
+     "readAt": "2026-12-04T13:09:20.640Z"
+    },
+    {
+     "about": "offer",
+     "value": "ARCTIC CIRCLE SAFARI & ICE KARTING CHALLENGE, 320€ / person",
+     "sourceUrl": "https://www.middleofnordic.fi/",
+     "readAt": "2026-12-04T13:09:20.640Z"
+    },
+    {
+     "about": "offer",
+     "value": "CROSSING OF THREE FELLS SAFARI, 224,50€ / person",
+     "sourceUrl": "https://www.middleofnordic.fi/",
+     "readAt": "2026-12-04T13:09:20.640Z"
+    },
+    {
+     "about": "offer",
+     "value": "HORSEBACK RIDING EXPERIENCE, Contact sales",
+     "sourceUrl": "https://www.middleofnordic.fi/",
+     "readAt": "2026-12-04T13:09:20.640Z"
+    },
+    {
+     "about": "offer",
+     "value": "HUSKY SAFARI ADVENTURE AND FARM VISIT, Contact sales",
+     "sourceUrl": "https://www.middleofnordic.fi/",
+     "readAt": "2026-12-04T13:09:20.640Z"
+    },
+    {
+     "about": "offer",
+     "value": "ICE FISHING SAFARI, Contact sales",
+     "sourceUrl": "https://www.middleofnordic.fi/",
+     "readAt": "2026-12-04T13:09:20.640Z"
+    },
+    {
+     "about": "offer",
+     "value": "NIGHT UNDER THE NORTHERN LIGHTS, 480€",
+     "sourceUrl": "https://www.middleofnordic.fi/",
+     "readAt": "2026-12-04T13:09:20.640Z"
+    },
+    {
+     "about": "offer",
+     "value": "TAILORED WILMA RING ROUTE, 112,50€ / person",
+     "sourceUrl": "https://www.middleofnordic.fi/",
+     "readAt": "2026-12-04T13:09:20.640Z"
+    },
+    {
+     "about": "offer",
+     "value": "WINTER MAGIC IN RUUHITUNTURI, 95€ / person",
+     "sourceUrl": "https://www.middleofnordic.fi/",
+     "readAt": "2026-12-04T13:09:20.640Z"
+    },
+    {
+     "about": "offer",
+     "value": "Rental snowsuit set, 1 day 30,00€, 2 days 50,00€, 3 days 55,00€, additional days 10,00€/day",
+     "sourceUrl": "https://www.middleofnordic.fi/experiences",
+     "readAt": "2026-12-04T13:09:20.640Z"
+    },
+    {
+     "about": "offer",
+     "value": "T-shirt, 15,00€",
+     "sourceUrl": "https://www.middleofnordic.fi/experiences",
+     "readAt": "2026-12-04T13:09:20.640Z"
+    },
+    {
+     "about": "offer",
+     "value": "Hoodie, 35,00€",
+     "sourceUrl": "https://www.middleofnordic.fi/experiences",
+     "readAt": "2026-12-04T13:09:20.640Z"
+    },
+    {
+     "about": "offer",
+     "value": "Snowsuit, 150,00€",
+     "sourceUrl": "https://www.middleofnordic.fi/experiences",
+     "readAt": "2026-12-04T13:09:20.640Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "form: For booking inquiries, snowmobile or equipment rentals, information about the apartments and villas or any other questions or feedback, please fill in the form below.",
+     "sourceUrl": "https://www.middleofnordic.fi/contact",
+     "readAt": "2026-12-04T13:09:20.640Z"
+    },
+    {
+     "about": "payment",
+     "value": "Snowmobile rentals must be paid 100% in advance.",
+     "sourceUrl": "https://www.middleofnordic.fi/experiences",
+     "readAt": "2026-12-04T13:09:20.640Z"
+    }
+   ],
+   "kind": "husky safari",
+   "lat": 66.83095412247646,
+   "lng": 28.65785953519514,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Salla"
+  },
+  {
+   "id": "door-salla-osm-node-1805576220",
+   "name": "No. 14 CafeBar",
+   "town": "Salla",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "No. 14 CafeBar",
+     "sourceUrl": "https://www.openstreetmap.org/node/1805576220",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "pub",
+     "sourceUrl": "https://www.openstreetmap.org/node/1805576220",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.8318317",
+     "sourceUrl": "https://www.openstreetmap.org/node/1805576220",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.6712842",
+     "sourceUrl": "https://www.openstreetmap.org/node/1805576220",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    }
+   ],
+   "kind": "pub",
+   "lat": 66.8318317,
+   "lng": 28.6712842,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Salla"
+  },
+  {
+   "id": "door-salla-osm-way-708970184",
+   "name": "Ruuhijärven uimaranta",
+   "town": "Salla",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ruuhijärven uimaranta",
+     "sourceUrl": "https://www.openstreetmap.org/way/708970184",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "bathing place",
+     "sourceUrl": "https://www.openstreetmap.org/way/708970184",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.8444222",
+     "sourceUrl": "https://www.openstreetmap.org/way/708970184",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.690506",
+     "sourceUrl": "https://www.openstreetmap.org/way/708970184",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    }
+   ],
+   "kind": "bathing place",
+   "lat": 66.8444222,
+   "lng": 28.690506,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Salla"
+  },
+  {
+   "id": "door-salla-sallawildernesspark-fi",
+   "name": "Salla Wilderness Park",
+   "town": "Salla",
+   "website": "https://sallawildernesspark.fi",
+   "offers": [
+    {
+     "name": "Tähtitaivaskodan Herkkupöytä"
+    },
+    {
+     "name": "Poronpolku"
+    },
+    {
+     "name": "Eräpolku"
+    },
+    {
+     "name": "Ansapolku"
+    },
+    {
+     "name": "Plan your visit"
+    },
+    {
+     "name": "See our activities"
+    },
+    {
+     "name": "Food & Stay"
+    }
+   ],
+   "phone": "+358 40 352 52 48",
+   "email": "sales@wildernesspark.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Salla Wilderness Park",
+     "sourceUrl": "https://www.sallawildernesspark.fi/",
+     "readAt": "2026-12-04T13:09:15.196Z"
+    },
+    {
+     "about": "town",
+     "value": "Salla",
+     "sourceUrl": "https://www.sallawildernesspark.fi/",
+     "readAt": "2026-12-04T13:09:15.196Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 352 52 48",
+     "sourceUrl": "https://www.sallawildernesspark.fi/yhteystiedot/",
+     "readAt": "2026-12-04T13:09:15.196Z"
+    },
+    {
+     "about": "email",
+     "value": "sales@wildernesspark.fi",
+     "sourceUrl": "https://www.sallawildernesspark.fi/yhteystiedot/",
+     "readAt": "2026-12-04T13:09:15.196Z"
+    },
+    {
+     "about": "offer",
+     "value": "Tähtitaivaskodan Herkkupöytä",
+     "sourceUrl": "https://www.sallawildernesspark.fi/",
+     "readAt": "2026-12-04T13:09:15.196Z"
+    },
+    {
+     "about": "offer",
+     "value": "Poronpolku",
+     "sourceUrl": "https://www.sallawildernesspark.fi/",
+     "readAt": "2026-12-04T13:09:15.196Z"
+    },
+    {
+     "about": "offer",
+     "value": "Eräpolku",
+     "sourceUrl": "https://www.sallawildernesspark.fi/",
+     "readAt": "2026-12-04T13:09:15.196Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ansapolku",
+     "sourceUrl": "https://www.sallawildernesspark.fi/",
+     "readAt": "2026-12-04T13:09:15.196Z"
+    },
+    {
+     "about": "offer",
+     "value": "Plan your visit",
+     "sourceUrl": "https://www.sallawildernesspark.fi/en/contact/",
+     "readAt": "2026-12-04T13:09:15.196Z"
+    },
+    {
+     "about": "offer",
+     "value": "See our activities",
+     "sourceUrl": "https://www.sallawildernesspark.fi/en/contact/",
+     "readAt": "2026-12-04T13:09:15.196Z"
+    },
+    {
+     "about": "offer",
+     "value": "Food & Stay",
+     "sourceUrl": "https://www.sallawildernesspark.fi/en/contact/",
+     "readAt": "2026-12-04T13:09:15.196Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 1996, status active. Business ID 1033801-3",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1033801-3",
+     "readAt": "2026-12-04T13:09:15.310Z"
+    }
+   ],
+   "kind": "business",
+   "lat": 66.83016232324363,
+   "lng": 28.675557842758383,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Salla"
+  },
+  {
+   "id": "door-salla-sallareindeerpark-fi",
+   "name": "Salla Wilderness Park",
+   "town": "Salla",
+   "website": "https://sallareindeerpark.fi",
+   "offers": [
+    {
+     "name": "Matka Haaparantaan",
+     "price": "35€/hlö"
+    },
+    {
+     "name": "Pikkujoulun vietto tähtitaivaskodassa",
+     "price": "59€/hlö"
+    },
+    {
+     "name": "Kössin Poro-ohjelma",
+     "price": "37 €/ hlö"
+    },
+    {
+     "name": "Iltakanoottiretki Hangasjärvelle"
+    },
+    {
+     "name": "Tähtitaivaskodan herkkupöytä",
+     "price": "49€/ hlö"
+    },
+    {
+     "name": "eFatbike"
+    },
+    {
+     "name": "Husky Safari 2 tuntia",
+     "price": "138€/hlö"
+    },
+    {
+     "name": "Arktinen lumikenkäretki 3-4 tuntia",
+     "price": "92€/hlö"
+    },
+    {
+     "name": "Auringonlaskun iltapororetki",
+     "price": "116€/hlö"
+    },
+    {
+     "name": "Luppoviikkojen Spesiaali kotaillallinen",
+     "price": "44 €/hlö"
+    },
+    {
+     "name": "Reindeer Safari 3 hours"
+    },
+    {
+     "name": "Lappish Hut Evening",
+     "price": "49€ / person"
+    }
+   ],
+   "hours": "Lappish hut evening available in Winter time, summer season only avaiable for groups by request.",
+   "phone": "040-352 52 48",
+   "email": "sales@wildernesspark.fi",
+   "bookingMethod": "phone",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Salla Wilderness Park",
+     "sourceUrl": "https://www.sallawildernesspark.fi/",
+     "readAt": "2026-12-04T13:09:15.983Z"
+    },
+    {
+     "about": "town",
+     "value": "Salla",
+     "sourceUrl": "https://www.sallawildernesspark.fi/",
+     "readAt": "2026-12-04T13:09:15.983Z"
+    },
+    {
+     "about": "hours",
+     "value": "Lappish hut evening available in Winter time, summer season only avaiable for groups by request.",
+     "sourceUrl": "https://www.sallawildernesspark.fi/en/food-services/lappish-hut-evening/",
+     "readAt": "2026-12-04T13:09:15.983Z"
+    },
+    {
+     "about": "phone",
+     "value": "040-352 52 48",
+     "sourceUrl": "https://www.sallawildernesspark.fi/",
+     "readAt": "2026-12-04T13:09:15.983Z"
+    },
+    {
+     "about": "email",
+     "value": "sales@wildernesspark.fi",
+     "sourceUrl": "https://www.sallawildernesspark.fi/",
+     "readAt": "2026-12-04T13:09:15.983Z"
+    },
+    {
+     "about": "offer",
+     "value": "Matka Haaparantaan, 35€/hlö",
+     "sourceUrl": "https://www.sallawildernesspark.fi/",
+     "readAt": "2026-12-04T13:09:15.983Z"
+    },
+    {
+     "about": "offer",
+     "value": "Pikkujoulun vietto tähtitaivaskodassa, 59€/hlö",
+     "sourceUrl": "https://www.sallawildernesspark.fi/",
+     "readAt": "2026-12-04T13:09:15.983Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kössin Poro-ohjelma, 37 €/ hlö",
+     "sourceUrl": "https://www.sallawildernesspark.fi/",
+     "readAt": "2026-12-04T13:09:15.983Z"
+    },
+    {
+     "about": "offer",
+     "value": "Iltakanoottiretki Hangasjärvelle",
+     "sourceUrl": "https://www.sallawildernesspark.fi/en/?redir=1",
+     "readAt": "2026-12-04T13:09:15.983Z"
+    },
+    {
+     "about": "offer",
+     "value": "Tähtitaivaskodan herkkupöytä, 49€/ hlö",
+     "sourceUrl": "https://www.sallawildernesspark.fi/en/?redir=1",
+     "readAt": "2026-12-04T13:09:15.983Z"
+    },
+    {
+     "about": "offer",
+     "value": "eFatbike",
+     "sourceUrl": "https://www.sallawildernesspark.fi/en/?redir=1",
+     "readAt": "2026-12-04T13:09:15.983Z"
+    },
+    {
+     "about": "offer",
+     "value": "Husky Safari 2 tuntia, 138€/hlö",
+     "sourceUrl": "https://www.sallawildernesspark.fi/en/?redir=1",
+     "readAt": "2026-12-04T13:09:15.983Z"
+    },
+    {
+     "about": "offer",
+     "value": "Arktinen lumikenkäretki 3-4 tuntia, 92€/hlö",
+     "sourceUrl": "https://www.sallawildernesspark.fi/en/?redir=1",
+     "readAt": "2026-12-04T13:09:15.983Z"
+    },
+    {
+     "about": "offer",
+     "value": "Auringonlaskun iltapororetki, 116€/hlö",
+     "sourceUrl": "https://www.sallawildernesspark.fi/en/?redir=1",
+     "readAt": "2026-12-04T13:09:15.983Z"
+    },
+    {
+     "about": "offer",
+     "value": "Luppoviikkojen Spesiaali kotaillallinen, 44 €/hlö",
+     "sourceUrl": "https://www.sallawildernesspark.fi/en/?redir=1",
+     "readAt": "2026-12-04T13:09:15.983Z"
+    },
+    {
+     "about": "offer",
+     "value": "Reindeer Safari 3 hours",
+     "sourceUrl": "https://www.sallawildernesspark.fi/en/?redir=1",
+     "readAt": "2026-12-04T13:09:15.983Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lappish Hut Evening, 49€ / person",
+     "sourceUrl": "https://www.sallawildernesspark.fi/en/food-services/lappish-hut-evening/",
+     "readAt": "2026-12-04T13:09:15.983Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "phone: Ilmoittauduthan retkelle viimeistään keskiviikkona 18.11. Pääset varaamaan paikkasi puhelimitse: 040-352 52 48 tai sales@wildernesspark.fi.",
+     "sourceUrl": "https://www.sallawildernesspark.fi/",
+     "readAt": "2026-12-04T13:09:15.983Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 1996, status active. Business ID 1033801-3",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1033801-3",
+     "readAt": "2026-12-04T13:08:04.279Z"
+    },
+    {
+     "about": "address",
+     "value": "Hautajärventie 111, 98900 SALLA",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1033801-3",
+     "readAt": "2026-12-04T13:08:04.279Z"
+    }
+   ],
+   "kind": "reindeer farm",
+   "lat": 66.83038221409856,
+   "lng": 28.66774234899769,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Salla"
+  },
+  {
+   "id": "door-salla-sallainen-keloravintola-2909527-7",
+   "name": "Sallainen Keloravintola",
+   "town": "Salla",
+   "website": "https://www.keloravintola.fi",
+   "offers": [],
+   "bookingMethod": "email",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Sallainen Keloravintola",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2909527-7",
+     "readAt": "2026-12-04T13:08:04.279Z"
+    },
+    {
+     "about": "kind",
+     "value": "Restaurants and cafeterias",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2909527-7",
+     "readAt": "2026-12-04T13:08:04.279Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.keloravintola.fi",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2909527-7",
+     "readAt": "2026-12-04T13:08:04.279Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2018, status active. Business ID 2909527-7",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2909527-7",
+     "readAt": "2026-12-04T13:08:04.279Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 66.83555762028578,
+   "lng": 28.671688513544808,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Salla"
+  },
+  {
+   "id": "door-salla-osm-node-1071480120",
+   "name": "Sallainen maja",
+   "town": "Salla",
+   "website": "https://www.sallaiset.fi/",
+   "offers": [],
+   "phone": "+358 40 180 3829",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Sallainen maja",
+     "sourceUrl": "https://www.openstreetmap.org/node/1071480120",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "guesthouse",
+     "sourceUrl": "https://www.openstreetmap.org/node/1071480120",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7924061",
+     "sourceUrl": "https://www.openstreetmap.org/node/1071480120",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.7241274",
+     "sourceUrl": "https://www.openstreetmap.org/node/1071480120",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.sallaiset.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/1071480120",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 180 3829",
+     "sourceUrl": "https://www.openstreetmap.org/node/1071480120",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 66.7924061,
+   "lng": 28.7241274,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Salla"
+  },
+  {
+   "id": "door-salla-osm-node-4175524816",
+   "name": "Sallan Autohuolto",
+   "town": "Salla",
+   "website": "https://www.sallanautohuolto.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Sallan Autohuolto",
+     "sourceUrl": "https://www.openstreetmap.org/node/4175524816",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "cafe",
+     "sourceUrl": "https://www.openstreetmap.org/node/4175524816",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.8358683",
+     "sourceUrl": "https://www.openstreetmap.org/node/4175524816",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.6730384",
+     "sourceUrl": "https://www.openstreetmap.org/node/4175524816",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.sallanautohuolto.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/4175524816",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    }
+   ],
+   "kind": "cafe",
+   "lat": 66.8358683,
+   "lng": 28.6730384,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Salla"
+  },
+  {
+   "id": "door-salla-sallan-hissit-0696361-7",
+   "name": "Sallan Hissit",
+   "town": "Salla",
+   "website": "https://ski.salla.fi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Sallan Hissit",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/0696361-7",
+     "readAt": "2026-12-04T13:08:04.279Z"
+    },
+    {
+     "about": "kind",
+     "value": "Skiing centre activities",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/0696361-7",
+     "readAt": "2026-12-04T13:08:04.279Z"
+    },
+    {
+     "about": "website",
+     "value": "https://ski.salla.fi",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/0696361-7",
+     "readAt": "2026-12-04T13:08:04.279Z"
+    },
+    {
+     "about": "address",
+     "value": "Revontulentie 7, 98900 SALLA",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/0696361-7",
+     "readAt": "2026-12-04T13:08:04.279Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 1988, status active. Business ID 0696361-7",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/0696361-7",
+     "readAt": "2026-12-04T13:08:04.279Z"
+    }
+   ],
+   "kind": "business",
+   "lat": 66.8330503933678,
+   "lng": 28.671867370032476,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Salla"
+  },
+  {
+   "id": "door-salla-osm-way-333465638",
+   "name": "Sallan jäähalli",
+   "town": "Salla",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Sallan jäähalli",
+     "sourceUrl": "https://www.openstreetmap.org/way/333465638",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "ice rink",
+     "sourceUrl": "https://www.openstreetmap.org/way/333465638",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.8178275",
+     "sourceUrl": "https://www.openstreetmap.org/way/333465638",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.6738203",
+     "sourceUrl": "https://www.openstreetmap.org/way/333465638",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    }
+   ],
+   "kind": "ice rink",
+   "lat": 66.8178275,
+   "lng": 28.6738203,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Salla"
+  },
+  {
+   "id": "door-salla-sallanlatujapolku-fi",
+   "name": "Sallan Latu ja Polku ry",
+   "town": "Salla",
+   "website": "https://sallanlatujapolku.fi",
+   "offers": [
+    {
+     "name": "sarjalippuja",
+     "price": "50 €"
+    },
+    {
+     "name": "kertamaksu saunallinen (ei-jäsen)",
+     "price": "15 €"
+    },
+    {
+     "name": "kausimaksu (kevät)",
+     "price": "160 €"
+    },
+    {
+     "name": "kausimaksu (syksy)",
+     "price": "120 €"
+    },
+    {
+     "name": "kausimaksu (kevät + syksy)",
+     "price": "260 €"
+    },
+    {
+     "name": "kertamaksu (ei jäsen)",
+     "price": "15 €"
+    },
+    {
+     "name": "kertamaksu (jäsen)",
+     "price": "7 €"
+    },
+    {
+     "name": "kylmäkäynti",
+     "price": "3 €"
+    },
+    {
+     "name": "alle 16 -vuotiaat",
+     "price": "0 €"
+    },
+    {
+     "name": "sarjalippu 10 krt (jäsen)",
+     "price": "50 €"
+    },
+    {
+     "name": "sarjalippu 10 krt (ei-jäsen)",
+     "price": "135 €"
+    },
+    {
+     "name": "privaattisauna (1,5h/ max 10 hlö) Lisähenkilöt 15 €/hlö",
+     "price": "120 €"
+    }
+   ],
+   "hours": "Saunalliset uinnit syyskuussa maanantaina ja perjantaina. Lokakuusta lähtien maanantaina, keskiviikkona ja perjantaina klo 17.00- 20.00",
+   "phone": "050 3302127",
+   "email": "sallanlatu@gmail.com",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Sallan Latu ja Polku ry",
+     "sourceUrl": "https://sallanlatujapolku.fi/",
+     "readAt": "2026-12-04T13:09:32.478Z"
+    },
+    {
+     "about": "town",
+     "value": "Salla",
+     "sourceUrl": "https://sallanlatujapolku.fi/",
+     "readAt": "2026-12-04T13:09:32.478Z"
+    },
+    {
+     "about": "hours",
+     "value": "Saunalliset uinnit syyskuussa maanantaina ja perjantaina. Lokakuusta lähtien maanantaina, keskiviikkona ja perjantaina klo 17.00- 20.00",
+     "sourceUrl": "https://sallanlatujapolku.fi/avantouinti",
+     "readAt": "2026-12-04T13:09:32.478Z"
+    },
+    {
+     "about": "area",
+     "value": "Salla",
+     "sourceUrl": "https://sallanlatujapolku.fi/avantouinti",
+     "readAt": "2026-12-04T13:09:32.478Z"
+    },
+    {
+     "about": "phone",
+     "value": "050 3302127",
+     "sourceUrl": "https://sallanlatujapolku.fi/",
+     "readAt": "2026-12-04T13:09:32.478Z"
+    },
+    {
+     "about": "email",
+     "value": "sallanlatu@gmail.com",
+     "sourceUrl": "https://sallanlatujapolku.fi/",
+     "readAt": "2026-12-04T13:09:32.478Z"
+    },
+    {
+     "about": "offer",
+     "value": "sarjalippuja, 50 €",
+     "sourceUrl": "https://sallanlatujapolku.fi/",
+     "readAt": "2026-12-04T13:09:32.478Z"
+    },
+    {
+     "about": "offer",
+     "value": "kertamaksu saunallinen (ei-jäsen), 15 €",
+     "sourceUrl": "https://sallanlatujapolku.fi/",
+     "readAt": "2026-12-04T13:09:32.478Z"
+    },
+    {
+     "about": "offer",
+     "value": "kausimaksu (kevät), 160 €",
+     "sourceUrl": "https://sallanlatujapolku.fi/avantouinti",
+     "readAt": "2026-12-04T13:09:32.478Z"
+    },
+    {
+     "about": "offer",
+     "value": "kausimaksu (syksy), 120 €",
+     "sourceUrl": "https://sallanlatujapolku.fi/avantouinti",
+     "readAt": "2026-12-04T13:09:32.478Z"
+    },
+    {
+     "about": "offer",
+     "value": "kausimaksu (kevät + syksy), 260 €",
+     "sourceUrl": "https://sallanlatujapolku.fi/avantouinti",
+     "readAt": "2026-12-04T13:09:32.478Z"
+    },
+    {
+     "about": "offer",
+     "value": "kertamaksu (ei jäsen), 15 €",
+     "sourceUrl": "https://sallanlatujapolku.fi/avantouinti",
+     "readAt": "2026-12-04T13:09:32.478Z"
+    },
+    {
+     "about": "offer",
+     "value": "kertamaksu (jäsen), 7 €",
+     "sourceUrl": "https://sallanlatujapolku.fi/avantouinti",
+     "readAt": "2026-12-04T13:09:32.478Z"
+    },
+    {
+     "about": "offer",
+     "value": "kylmäkäynti, 3 €",
+     "sourceUrl": "https://sallanlatujapolku.fi/avantouinti",
+     "readAt": "2026-12-04T13:09:32.478Z"
+    },
+    {
+     "about": "offer",
+     "value": "alle 16 -vuotiaat, 0 €",
+     "sourceUrl": "https://sallanlatujapolku.fi/avantouinti",
+     "readAt": "2026-12-04T13:09:32.478Z"
+    },
+    {
+     "about": "offer",
+     "value": "sarjalippu 10 krt (jäsen), 50 €",
+     "sourceUrl": "https://sallanlatujapolku.fi/avantouinti",
+     "readAt": "2026-12-04T13:09:32.478Z"
+    },
+    {
+     "about": "offer",
+     "value": "sarjalippu 10 krt (ei-jäsen), 135 €",
+     "sourceUrl": "https://sallanlatujapolku.fi/avantouinti",
+     "readAt": "2026-12-04T13:09:32.478Z"
+    },
+    {
+     "about": "offer",
+     "value": "privaattisauna (1,5h/ max 10 hlö) Lisähenkilöt 15 €/hlö, 120 €",
+     "sourceUrl": "https://sallanlatujapolku.fi/avantouinti",
+     "readAt": "2026-12-04T13:09:32.478Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Varaa lämmitys- ja/tai siivousvuoro täältä",
+     "sourceUrl": "https://sallanlatujapolku.fi/avantouinti",
+     "readAt": "2026-12-04T13:09:32.478Z"
+    },
+    {
+     "about": "payment",
+     "value": "Avantouinnit voi maksaa Edenredillä, Epassilla ja Smartumilla",
+     "sourceUrl": "https://sallanlatujapolku.fi/",
+     "readAt": "2026-12-04T13:09:32.478Z"
+    }
+   ],
+   "kind": "sauna",
+   "lat": 66.83200778896989,
+   "lng": 28.658570177002193,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Salla"
+  },
+  {
+   "id": "door-salla-osm-way-430053054",
+   "name": "Sallan terveyskeskus",
+   "town": "Salla",
+   "offers": [],
+   "phone": "+358 40 5207 390",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Sallan terveyskeskus",
+     "sourceUrl": "https://www.openstreetmap.org/way/430053054",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hospital",
+     "sourceUrl": "https://www.openstreetmap.org/way/430053054",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.824083",
+     "sourceUrl": "https://www.openstreetmap.org/way/430053054",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.6716082",
+     "sourceUrl": "https://www.openstreetmap.org/way/430053054",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 5207 390",
+     "sourceUrl": "https://www.openstreetmap.org/way/430053054",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    }
+   ],
+   "kind": "hospital",
+   "lat": 66.824083,
+   "lng": 28.6716082,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Salla"
+  },
+  {
+   "id": "door-salla-osm-node-1071480478",
+   "name": "Sallan toimintakeskus",
+   "town": "Salla",
+   "offers": [],
+   "hours": "Mo-Fr 09:00-15:00",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Sallan toimintakeskus",
+     "sourceUrl": "https://www.openstreetmap.org/node/1071480478",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "cafe",
+     "sourceUrl": "https://www.openstreetmap.org/node/1071480478",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.8176701",
+     "sourceUrl": "https://www.openstreetmap.org/node/1071480478",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.6772448",
+     "sourceUrl": "https://www.openstreetmap.org/node/1071480478",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 09:00-15:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/1071480478",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    }
+   ],
+   "kind": "cafe",
+   "lat": 66.8176701,
+   "lng": 28.6772448,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Salla"
+  },
+  {
+   "id": "door-salla-sallan-tunturimajat-oy-3529086-1",
+   "name": "Sallan tunturimajat Oy",
+   "town": "Salla",
+   "website": "https://www.sallanmaja.fi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Sallan tunturimajat Oy",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3529086-1",
+     "readAt": "2026-12-04T13:08:04.279Z"
+    },
+    {
+     "about": "kind",
+     "value": "Restaurants and cafeterias",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3529086-1",
+     "readAt": "2026-12-04T13:08:04.279Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.sallanmaja.fi",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3529086-1",
+     "readAt": "2026-12-04T13:08:04.279Z"
+    },
+    {
+     "about": "address",
+     "value": "Hautajärventie 32, 98900 SALLA",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3529086-1",
+     "readAt": "2026-12-04T13:08:04.279Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2025, status active. Business ID 3529086-1",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3529086-1",
+     "readAt": "2026-12-04T13:08:04.279Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 66.8287061155027,
+   "lng": 28.663351627913563,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Salla"
+  },
+  {
+   "id": "door-salla-sallatunturi-fi",
+   "name": "Sallatunturin Tuvat",
+   "town": "Salla",
+   "website": "https://sallatunturi.fi",
+   "offers": [
+    {
+     "name": "pikkujoulubuffet",
+     "price": "44,70 € / hlö"
+    },
+    {
+     "name": "accommodation"
+    },
+    {
+     "name": "pet fee",
+     "price": "€30 per stay"
+    },
+    {
+     "name": "breakfast",
+     "price": "€19.90 per person"
+    },
+    {
+     "name": "additional towels",
+     "price": "€4.50 per set"
+    },
+    {
+     "name": "Aamiainen Aikuinen",
+     "price": "19 €"
+    },
+    {
+     "name": "Aamiainen Lapset (4-11 vuotta)",
+     "price": "9,5 €"
+    },
+    {
+     "name": "Lounas Aikuinen",
+     "price": "17 €"
+    },
+    {
+     "name": "Lounas Lapset (4-11 vuotta)",
+     "price": "8,5 €"
+    },
+    {
+     "name": "Päivällinen Aikuinen",
+     "price": "30 €"
+    },
+    {
+     "name": "Päivällinen Lapset (4-11 vuotta)",
+     "price": "15 €"
+    },
+    {
+     "name": "aurinkorasvaa"
+    }
+   ],
+   "hours": "Vastaanotto ja Papana Pupi päivittäin klo 08:00-22:00",
+   "phone": "016 831 931",
+   "email": "tuvat@sallatunturi.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Sallatunturin Tuvat",
+     "sourceUrl": "https://www.sallatunturi.fi/",
+     "readAt": "2026-12-04T13:09:18.936Z"
+    },
+    {
+     "about": "town",
+     "value": "Salla",
+     "sourceUrl": "https://www.sallatunturi.fi/",
+     "readAt": "2026-12-04T13:09:18.936Z"
+    },
+    {
+     "about": "hours",
+     "value": "Vastaanotto ja Papana Pupi päivittäin klo 08:00-22:00",
+     "sourceUrl": "https://www.sallatunturi.fi/",
+     "readAt": "2026-12-04T13:09:18.936Z"
+    },
+    {
+     "about": "area",
+     "value": "Sallatunturi",
+     "sourceUrl": "https://www.sallatunturi.fi/",
+     "readAt": "2026-12-04T13:09:18.936Z"
+    },
+    {
+     "about": "phone",
+     "value": "016 831 931",
+     "sourceUrl": "https://www.sallatunturi.fi/",
+     "readAt": "2026-12-04T13:09:18.936Z"
+    },
+    {
+     "about": "email",
+     "value": "tuvat@sallatunturi.fi",
+     "sourceUrl": "https://www.sallatunturi.fi/",
+     "readAt": "2026-12-04T13:09:18.936Z"
+    },
+    {
+     "about": "offer",
+     "value": "pikkujoulubuffet, 44,70 € / hlö",
+     "sourceUrl": "https://www.sallatunturi.fi/",
+     "readAt": "2026-12-04T13:09:18.936Z"
+    },
+    {
+     "about": "offer",
+     "value": "accommodation",
+     "sourceUrl": "https://www.sallatunturi.fi/en/information/frequently-asked-questions/",
+     "readAt": "2026-12-04T13:09:18.936Z"
+    },
+    {
+     "about": "offer",
+     "value": "pet fee, €30 per stay",
+     "sourceUrl": "https://www.sallatunturi.fi/en/information/frequently-asked-questions/",
+     "readAt": "2026-12-04T13:09:18.936Z"
+    },
+    {
+     "about": "offer",
+     "value": "breakfast, €19.90 per person",
+     "sourceUrl": "https://www.sallatunturi.fi/en/information/frequently-asked-questions/",
+     "readAt": "2026-12-04T13:09:18.936Z"
+    },
+    {
+     "about": "offer",
+     "value": "additional towels, €4.50 per set",
+     "sourceUrl": "https://www.sallatunturi.fi/en/information/frequently-asked-questions/",
+     "readAt": "2026-12-04T13:09:18.936Z"
+    },
+    {
+     "about": "offer",
+     "value": "Aamiainen Aikuinen, 19 €",
+     "sourceUrl": "https://www.sallatunturi.fi/fin5/",
+     "readAt": "2026-12-04T13:09:18.936Z"
+    },
+    {
+     "about": "offer",
+     "value": "Aamiainen Lapset (4-11 vuotta), 9,5 €",
+     "sourceUrl": "https://www.sallatunturi.fi/fin5/",
+     "readAt": "2026-12-04T13:09:18.936Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lounas Aikuinen, 17 €",
+     "sourceUrl": "https://www.sallatunturi.fi/fin5/",
+     "readAt": "2026-12-04T13:09:18.936Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lounas Lapset (4-11 vuotta), 8,5 €",
+     "sourceUrl": "https://www.sallatunturi.fi/fin5/",
+     "readAt": "2026-12-04T13:09:18.936Z"
+    },
+    {
+     "about": "offer",
+     "value": "Päivällinen Aikuinen, 30 €",
+     "sourceUrl": "https://www.sallatunturi.fi/fin5/",
+     "readAt": "2026-12-04T13:09:18.936Z"
+    },
+    {
+     "about": "offer",
+     "value": "Päivällinen Lapset (4-11 vuotta), 15 €",
+     "sourceUrl": "https://www.sallatunturi.fi/fin5/",
+     "readAt": "2026-12-04T13:09:18.936Z"
+    },
+    {
+     "about": "offer",
+     "value": "aurinkorasvaa",
+     "sourceUrl": "https://www.sallatunturi.fi/tietoa/usein-kysytyt-kysymykset/",
+     "readAt": "2026-12-04T13:09:18.936Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Varaa kevätlomasi nettisivuillamme. Lisätietoja biosta.",
+     "sourceUrl": "https://www.sallatunturi.fi/",
+     "readAt": "2026-12-04T13:09:18.936Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "Cancellations must always be notified without delay to the reception at Sallatunturin Tupien by telephone or email.",
+     "sourceUrl": "https://www.sallatunturi.fi/en/information/frequently-asked-questions/",
+     "readAt": "2026-12-04T13:09:18.936Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 1980, status active. Business ID 0364287-7",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/0364287-7",
+     "readAt": "2026-12-04T13:08:04.279Z"
+    },
+    {
+     "about": "address",
+     "value": "Hangasjärventie 1, 98900 SALLA",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/0364287-7",
+     "readAt": "2026-12-04T13:08:04.279Z"
+    }
+   ],
+   "kind": "business",
+   "lat": 66.83632473776458,
+   "lng": 28.667372661720886,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Salla"
+  },
+  {
+   "id": "door-salla-osm-node-1072968785",
+   "name": "Tunturi Grilli",
+   "town": "Salla",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Tunturi Grilli",
+     "sourceUrl": "https://www.openstreetmap.org/node/1072968785",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "fast food",
+     "sourceUrl": "https://www.openstreetmap.org/node/1072968785",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.8331124",
+     "sourceUrl": "https://www.openstreetmap.org/node/1072968785",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.6668857",
+     "sourceUrl": "https://www.openstreetmap.org/node/1072968785",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    }
+   ],
+   "kind": "fast food",
+   "lat": 66.8331124,
+   "lng": 28.6668857,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Salla"
+  }
+ ]
+}
