@@ -5,6 +5,7 @@ import type { Door } from "@/contracts/door";
 import { readBokun, type BokunDeps } from "@/availability/bokun";
 import { takeDailyCheck, waitForSite, type LimitStore } from "@/availability/limits";
 import { offerList, operatorFor, pickProduct } from "@/availability/operators";
+import { appUrl } from "@/owner-channel/form/boat-channel";
 import { sharedStore } from "@/store/shared";
 
 // check_availability: is this operator free on this date for this many people, at what times, at what price,
@@ -16,6 +17,10 @@ export const CheckInput = z.object({
   date: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).describe("The day, YYYY-MM-DD, local time in Finland"),
   people: z.number().int().min(1).max(30).describe("Number of people"),
   offer: z.string().max(200).optional().describe('The tour, in the business\'s own words from its offers, e.g. "husky safari"'),
+  useBrowser: z
+    .boolean()
+    .optional()
+    .describe("Leave out. true only when the user asks to see the page: a cloud browser opens the business's booking page, picks the date and people, and keeps a screenshot. Takes about 20 seconds, answers status checking"),
 });
 export const CheckIdInput = z.object({ checkId: z.string().min(1).describe("checkId from check_availability") });
 
@@ -27,6 +32,8 @@ export type CheckDeps = {
   store: LimitStore;
   bokun: BokunDeps;
   now(): Date;
+  /** Starts the browser visit for a stored check and returns at once. False when no browser can be used. */
+  startBrowser?(checkId: string): Promise<boolean>;
 };
 
 const checkKey = (id: string) => `avail:check:${id}`;
@@ -92,7 +99,8 @@ export async function checkAvailability(input: z.infer<typeof CheckInput>, deps:
 
   const checkId = checkIdFor(businessId, String(product.id), date, people);
   const hit = await cached(deps.store, checkId);
-  if (hit && hit.status === "done") return { ...hit, fromCache: true, seconds: (deps.now().getTime() - started) / 1000 };
+  if (hit && hit.status === "checking") return hit;
+  if (hit && hit.status === "done" && !(input.useBrowser && !hit.screenshotUrl)) return { ...hit, fromCache: true, seconds: (deps.now().getTime() - started) / 1000 };
 
   const common = {
     ...base,
@@ -108,6 +116,25 @@ export async function checkAvailability(input: z.infer<typeof CheckInput>, deps:
       bookingUrl: plainLink(door),
       note: "We reached today's limit of live checks. Check on their own site.",
     };
+  }
+
+  // The browser path: asked for, or the fallback when the fast read fails. Answers "checking" at once.
+  const viaBrowser = async (): Promise<Availability | null> => {
+    if (!deps.startBrowser) return null;
+    const pending: Availability = {
+      ...common,
+      status: "checking",
+      bookingUrl: `https://widgets.bokun.io/online-sales/${op.channel}/experience/${product.id}`,
+      note: `A browser is opening ${name}'s booking page to read ${date} for ${people}. It only reads. Usually done in 20 to 45 seconds.`,
+      nextStep: "Call get_availability with checkId in 10 seconds, and again until status is not checking.",
+    };
+    await keep(deps.store, pending);
+    if (await deps.startBrowser(checkId).catch(() => false)) return pending;
+    return null;
+  };
+  if (input.useBrowser) {
+    const pending = await viaBrowser();
+    if (pending) return pending;
   }
 
   try {
@@ -139,7 +166,9 @@ export async function checkAvailability(input: z.infer<typeof CheckInput>, deps:
     return out;
   } catch (e) {
     const why = e instanceof Error && e.name === "TimeoutError" ? "their booking system did not answer in time" : e instanceof Error ? e.message : String(e);
-    return {
+    const pending = input.useBrowser ? null : await viaBrowser();
+    if (pending) return pending;
+    const out: Availability = {
       ...common,
       status: "could_not_read",
       bookingUrl: `https://widgets.bokun.io/online-sales/${op.channel}/experience/${product.id}`,
@@ -149,6 +178,36 @@ export async function checkAvailability(input: z.infer<typeof CheckInput>, deps:
       seconds: (deps.now().getTime() - started) / 1000,
       note: `We could not read ${name}'s calendar (${why}), so we do not know if ${date} is free. Check on their own page.`,
     };
+    // Overwrites a "checking" that could not start, so get_availability does not wait for ever.
+    await keep(deps.store, out);
+    return out;
+  }
+}
+
+/** For the browser route: the stored answer of a check, and a way to store the finished one. */
+export const storedCheck = (store: LimitStore, checkId: string) => cached(store, checkId);
+export const storeCheck = (store: LimitStore, a: Availability) => keep(store, a);
+
+// Off switch: AVAILABILITY_BROWSER=off. On by default wherever BOAT_API_KEY is set.
+export const browserAllowed = () => Boolean(process.env.BOAT_API_KEY) && process.env.AVAILABILITY_BROWSER !== "off";
+
+async function startBrowserVisit(checkId: string): Promise<boolean> {
+  if (!browserAllowed()) return false;
+  const t = Date.now();
+  let outcome = "error";
+  try {
+    const res = await fetch(`${appUrl()}/api/availability/browse`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ checkId }),
+      signal: AbortSignal.timeout(6_000),
+    });
+    outcome = res.ok ? "ok" : `error ${res.status}`;
+    return res.ok;
+  } catch {
+    return false;
+  } finally {
+    console.log(`[availability] start browser ${checkId} ${Date.now() - t}ms ${outcome}`);
   }
 }
 
@@ -164,5 +223,6 @@ export function defaultDeps(): CheckDeps {
     store: sharedStore,
     bokun: { fetch, gate: (site) => waitForSite(sharedStore, site) },
     now: () => new Date(),
+    startBrowser: startBrowserVisit,
   };
 }

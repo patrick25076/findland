@@ -104,19 +104,35 @@ const euros = (s?: string) => {
   return Number.isFinite(n) ? n : undefined;
 };
 
+const adultOf = (activity: z.infer<typeof Activity>["activity"]) =>
+  activity.pricingCategories.find((c) => c.defaultCategory) ?? activity.pricingCategories.find((c) => c.ticketCategory === "ADULT") ?? activity.pricingCategories[0];
+
 export async function readBokun(op: Operator, product: Product, date: string, people: number, deps: BokunDeps): Promise<BokunRead> {
   const base = `https://${HOST}/widgets/${op.channel}`;
-  const { activity } = await call(deps, `tour ${product.id}`, `${base}/activity/${product.id}?availabilityRequired=1&currency=EUR&lang=en_GB`, Activity);
-  const adult = activity.pricingCategories.find((c) => c.defaultCategory) ?? activity.pricingCategories.find((c) => c.ticketCategory === "ADULT") ?? activity.pricingCategories[0];
+  const tour = await call(deps, `tour ${product.id}`, `${base}/activity/${product.id}?availabilityRequired=1&currency=EUR&lang=en_GB`, Activity);
+  const adult = adultOf(tour.activity);
   const [year, month] = [Number(date.slice(0, 4)), Number(date.slice(5, 7))];
-  const { calendar } = await call(
+  const cal = await call(
     deps,
     `month ${product.id} ${year}-${month}`,
     `${base}/activity/${product.id}/${year}/${month}?currency=EUR&lang=en_GB`,
     Calendar,
     { pricingCategories: adult ? [{ id: adult.id, quantity: people }] : [] },
   );
+  return summarizeBokun(op, product, date, people, tour, cal);
+}
 
+/** The same summary from the two answers a browser saw the operator's page load. Null when they are not in the known form. */
+export function summarizeBokunRaw(op: Operator, product: Product, date: string, people: number, tourJson: unknown, monthJson: unknown): BokunRead | null {
+  const tour = Activity.safeParse(tourJson);
+  const cal = Calendar.safeParse(monthJson);
+  return tour.success && cal.success ? summarizeBokun(op, product, date, people, tour.data, cal.data) : null;
+}
+
+function summarizeBokun(op: Operator, product: Product, date: string, people: number, tour: z.infer<typeof Activity>, cal: z.infer<typeof Calendar>): BokunRead {
+  const { activity } = tour;
+  const { calendar } = cal;
+  const adult = adultOf(activity);
   const days = calendar.weeks.flatMap((w) => w.days);
   const day = days.find((d) => isoDay(d.dateObj) === date);
   const limited = activity.capacityType === "LIMITED";
