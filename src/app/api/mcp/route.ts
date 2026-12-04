@@ -18,6 +18,7 @@ import { OutdoorInput, findOutdoorPlaces } from "@/outdoor/tool";
 import { CompareInput, compareOffers } from "@/compare/answer";
 import { AskInput, askBusiness } from "@/ask/ask-business";
 import { AuroraInput, auroraOutlook } from "@/aurora/tool";
+import { SignalsInput, townSignals } from "@/live/signals";
 import { countCalls } from "@/stats/count-calls";
 import { refusalFor, withCaller } from "@/safe/guard";
 import { UNTRUSTED_NOTE, guardAnswer } from "@/safety/untrusted";
@@ -243,6 +244,26 @@ const handler = createMcpHandler(
         annotations: { readOnlyHint: true, destructiveHint: false, openWorldHint: true },
       },
       run("aurora_outlook", auroraOutlook),
+    );
+
+    // live1: one block, the code is in src/live.
+    server.registerTool(
+      "town_signals",
+      {
+        title: "Rovaniemi right now",
+        description:
+          "What matters on the ground in Rovaniemi right now, as short lines each with its source, licence and the time it was read. " +
+          "roads: the road surface and grip now and for the next 12 hours (Digitraffic) for Santa Claus Village and the airport, the town, and the roads south to Kemi and Oulu, north to Sodankylä, west to Kittilä and Levi, east to Kuusamo and Ruka, and Ranua (near puts one first). " +
+          "weather: what the stations in and around town measure now (FMI): temperature, wind, snow on the ground, visibility, cloud. This is a reading, not a forecast: for the forecast use local_conditions. " +
+          "warnings: FMI weather warnings that name Rovaniemi, and Fintraffic accident, closure or animal announcements within 60 km (in Finnish). " +
+          "airport: the airport's latest weather report and whether it is good for flying. Delays are not read: no open source exists. " +
+          "Use it for 'is the road to the airport icy', 'how cold is it now', 'any warnings today'. For the northern lights call aurora_outlook. " +
+          "If missing is not empty, say which source did not answer. A line that is not there does not mean all is well. " +
+          SOURCES,
+        inputSchema: SignalsInput,
+        annotations: { readOnlyHint: true, destructiveHint: false, openWorldHint: true },
+      },
+      run("town_signals", townSignals),
     );
 
     // book1: live availability, read only.
