@@ -1,0 +1,266 @@
+{
+ "town": "Rovaniemi",
+ "readBy": "FindlandBot/1.0 (+https://findland.app; reads public pages only, one page every 2 seconds)",
+ "updatedAt": "2026-12-04T13:09:50.875Z",
+ "doors": {
+  "door-ranua-en-abhuskies-fi": {
+   "name": "ARCTIC BOREALIS HUSKIES",
+   "kind": "husky safari",
+   "website": "https://en.abhuskies.fi",
+   "readAt": "2026-12-04T13:09:38.508Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://en.abhuskies.fi",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (ENOTFOUND)."
+  },
+  "door-ranua-tikkawildernesslodges-com": {
+   "name": "Tikka Wilderness Lodges",
+   "kind": "snowmobile tour",
+   "website": "https://tikkawildernesslodges.com",
+   "readAt": "2026-12-04T13:09:38.514Z",
+   "engine": "booking-com",
+   "engineName": "Booking.com",
+   "bookUrl": "https://www.booking.com/hotel/fi/wilderness-lodge-mokki-tikka-rovaniemi.de.html",
+   "evidence": "ght=\"148\" loading=\"lazy\"></a><a class=\"platform-link\" href=\"https://www.booking.com/hotel/fi/wilderness-lodge-mokki-tikka-rovaniemi.de.html\" aria-label=\"Booking.com\"><img src=\"/assets/booking-logo.pn",
+   "sourceUrl": "https://tikkawildernesslodges.com/de/",
+   "pagesRead": [
+    "https://tikkawildernesslodges.com/de/"
+   ],
+   "also": [
+    {
+     "engine": "airbnb",
+     "engineName": "Airbnb",
+     "url": "https://www.airbnb.ch/rooms/1376206486722366785",
+     "evidence": "<div class=\"platform-links\"> <a class=\"platform-link\" href=\"https://www.airbnb.ch/rooms/1376206486722366785\" aria-label=\"Airbnb\"><img src=\"/assets/airbnb-logo.png.webp",
+     "sourceUrl": "https://tikkawildernesslodges.com/de/"
+    }
+   ],
+   "note": "Only a link to Booking.com was seen. No booking system of its own on 1 pages read."
+  },
+  "door-ranua-laplandadventure-johku-com": {
+   "name": "Lapland Adventure & Hunting",
+   "kind": "northern lights tour",
+   "website": "https://laplandadventure.johku.com",
+   "readAt": "2026-12-04T13:09:38.509Z",
+   "engine": "johku",
+   "engineName": "Johku",
+   "bookUrl": "https://laplandadventure.johku.com/#organization",
+   "ids": {
+    "shop": "https://laplandadventure.johku.com"
+   },
+   "evidence": "l\":\"https://laplandadventure.johku.com\",\"publisher\":{\"@id\":\"https://laplandadventure.johku.com/#organization\"}}</script><script type=\"application/ld+json\">{\"@context\":\"",
+   "sourceUrl": "https://laplandadventure.johku.com/",
+   "pagesRead": [
+    "https://laplandadventure.johku.com/"
+   ]
+  },
+  "door-ranua-lupland-johku-com": {
+   "name": "Lupland Adventures",
+   "kind": "northern lights tour",
+   "website": "https://lupland.johku.com",
+   "readAt": "2026-12-04T13:09:38.512Z",
+   "engine": "johku",
+   "engineName": "Johku",
+   "bookUrl": "https://lupland.johku.com/#organization",
+   "ids": {
+    "shop": "https://lupland.johku.com"
+   },
+   "evidence": "land\",\"url\":\"https://lupland.johku.com\",\"publisher\":{\"@id\":\"https://lupland.johku.com/#organization\"}}</script><script type=\"application/ld+json\">{\"@context\":\"",
+   "sourceUrl": "https://lupland.johku.com/",
+   "pagesRead": [
+    "https://lupland.johku.com/"
+   ]
+  },
+  "door-ranua-myventures-johku-com": {
+   "name": "Lupland",
+   "kind": "northern lights tour",
+   "website": "https://myventures.johku.com",
+   "readAt": "2026-12-04T13:09:38.511Z",
+   "engine": "johku",
+   "engineName": "Johku",
+   "bookUrl": "https://myventures.johku.com/#organization",
+   "ids": {
+    "shop": "https://myventures.johku.com"
+   },
+   "evidence": "s\",\"url\":\"https://myventures.johku.com\",\"publisher\":{\"@id\":\"https://myventures.johku.com/#organization\"}}</script><script type=\"application/ld+json\">{\"@context\":\"",
+   "sourceUrl": "https://myventures.johku.com/",
+   "pagesRead": [
+    "https://myventures.johku.com/"
+   ]
+  },
+  "door-ranua-abhuskies-fi": {
+   "name": "Arctic Borealis Huskies",
+   "kind": "husky safari",
+   "website": "https://abhuskies.fi",
+   "readAt": "2026-12-04T13:09:38.470Z",
+   "engine": "johku",
+   "engineName": "Johku",
+   "bookUrl": "https://arcticborealishuskies.johku.com/en_US",
+   "ids": {
+    "shop": "https://arcticborealishuskies.johku.com"
+   },
+   "evidence": "e=\"medium\" data-button-type=\"primary\" > <a href=\"https://arcticborealishuskies.johku.com/en_US\" class=\"sqs-block-button-element--medium sqs-button-ele",
+   "sourceUrl": "https://www.abhuskies.fi/",
+   "pagesRead": [
+    "https://www.abhuskies.fi/"
+   ]
+  },
+  "door-ranua-susimaa-lapland-avoin-yhtio-3240006-8": {
+   "name": "Susimaa Lapland Avoin yhtiö",
+   "kind": "tour office",
+   "website": "https://www.susimaa.com",
+   "readAt": "2026-12-04T13:09:38.519Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://www.susimaa.com",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (answer 404)."
+  },
+  "door-ranua-arcticguesthouseandigloos-com": {
+   "name": "Arctic Guesthouse & Igloos",
+   "kind": "igloo",
+   "website": "https://arcticguesthouseandigloos.com",
+   "readAt": "2026-12-04T13:09:38.520Z",
+   "engine": "johku",
+   "engineName": "Johku",
+   "bookUrl": "https://arcticguesthouseigloos.johku.com/en_US",
+   "ids": {
+    "shop": "https://arcticguesthouseigloos.johku.com"
+   },
+   "evidence": "-icon-list-item elementor-inline-item\"> <a href=\"https://arcticguesthouseigloos.johku.com/en_US\"> <span class=\"elementor-icon-list-icon\">",
+   "sourceUrl": "https://arcticguesthouseandigloos.com/",
+   "pagesRead": [
+    "https://arcticguesthouseandigloos.com/"
+   ]
+  },
+  "door-ranua-osm-node-2327435591": {
+   "name": "Cafe & Bistro Bubo",
+   "kind": "restaurant",
+   "website": "https://www.paavalniemen.fi/",
+   "readAt": "2026-12-04T13:09:38.516Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:leipomo@paavalniemen.com",
+   "evidence": "sapp-viestitse)&nbsp; 04578303966 ja sähköpostitse <a href=\"mailto:leipomo@paavalniemen.com\" target=\"_blank\">leipomo@paavalniemen.com&nbsp;</a></h3><p>",
+   "sourceUrl": "https://www.paavalniemen.fi/yhteystiedot/",
+   "pagesRead": [
+    "https://www.paavalniemen.fi/",
+    "https://www.paavalniemen.fi/hinnasto/",
+    "https://www.paavalniemen.fi/yhteystiedot/"
+   ],
+   "note": "No booking system seen on 3 pages read. The site gives an email address."
+  },
+  "door-ranua-kashaf-oy-2566453-2": {
+   "name": "Kashaf Oy",
+   "kind": "restaurant",
+   "website": "https://www.bubobistro.com",
+   "readAt": "2026-12-04T13:09:38.518Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://www.bubobistro.com/",
+   "pagesRead": [
+    "https://www.bubobistro.com/",
+    "https://www.bubobistro.com/menu",
+    "https://www.bubobistro.com/contact"
+   ],
+   "note": "No booking system seen on 3 pages read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-ranua-ranuafinland-com": {
+   "name": "Elämyksiä Ranualla",
+   "kind": "igloo",
+   "website": "https://ranuafinland.com",
+   "readAt": "2026-12-04T13:09:38.520Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:vaaranporotila@gmail.com",
+   "evidence": "<p class=\"mail\"><a href=\"mailto:vaaranporotila@gmail.com\">vaaranporotila@gmail.com</a></p>",
+   "sourceUrl": "https://ranuafinland.com/nae-ja-koe/vaaranporotila/",
+   "pagesRead": [
+    "https://ranuafinland.com/",
+    "https://ranuafinland.com/nae-ja-koe/vaaranporotila/",
+    "https://ranuafinland.com/majoitustyypit/elamysmajoitus/",
+    "https://ranuafinland.com/yhteystiedot"
+   ],
+   "note": "No booking system seen on 4 pages read. The site gives an email address."
+  },
+  "door-ranua-osm-node-2327435600": {
+   "name": "Wild Arctic restaurant",
+   "kind": "restaurant",
+   "website": "https://www.ranuazoo.com/majoitus-ja-palvelut/wild-arctic-restaurant/",
+   "readAt": "2026-12-04T13:09:38.519Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:info@ranuaresort.com",
+   "evidence": "a<br /> <a href=\"tel:0164692050\">016 469 2050 </a><a href=\"mailto:info@ranuaresort.com\">info@ranuaresort.com</a></p> <div class=\"links-c",
+   "sourceUrl": "https://ranuaresort.com/",
+   "pagesRead": [
+    "https://ranuaresort.com/",
+    "https://ranuaresort.com/ajankohtaista/ajankohtaista/tarkeaa-tietoa-pulkkien-kaytosta-ranuan-elainpuistossa/",
+    "https://ranuaresort.com/elainpuisto/paasyliput-ja-hinnat/",
+    "https://ranuaresort.com/elainpuisto/varainhankintaa-elamyksella/",
+    "https://ranuaresort.com/majoitus/lomapaketit/"
+   ],
+   "note": "No booking system seen on 5 pages read. The site gives an email address."
+  },
+  "door-ranua-ranuaresort-com": {
+   "name": "Ranua Resort",
+   "kind": "northern lights tour",
+   "website": "https://ranuaresort.com",
+   "readAt": "2026-12-04T13:09:38.513Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:info@ranuaresort.com",
+   "evidence": "a<br /> <a href=\"tel:0164692050\">016 469 2050 </a><a href=\"mailto:info@ranuaresort.com\">info@ranuaresort.com</a></p> <div class=\"links-c",
+   "sourceUrl": "https://ranuaresort.com/",
+   "pagesRead": [
+    "https://ranuaresort.com/",
+    "https://ranuaresort.com/ajankohtaista/ajankohtaista/tarkeaa-tietoa-pulkkien-kaytosta-ranuan-elainpuistossa/",
+    "https://ranuaresort.com/elainpuisto/paasyliput-ja-hinnat/",
+    "https://ranuaresort.com/elainpuisto/varainhankintaa-elamyksella/",
+    "https://ranuaresort.com/majoitus/lomapaketit/"
+   ],
+   "note": "No booking system seen on 5 pages read. The site gives an email address."
+  },
+  "door-ranua-lupland-fi": {
+   "name": "Lupland",
+   "kind": "northern lights tour",
+   "website": "https://lupland.fi",
+   "readAt": "2026-12-04T13:09:38.510Z",
+   "engine": "johku",
+   "engineName": "Johku",
+   "bookUrl": "https://lupland.johku.com/en_US",
+   "ids": {
+    "shop": "https://lupland.johku.com"
+   },
+   "evidence": "300 px-4 py-2 text-sm hover:bg-gray-50\">Website</a><a href=\"https://lupland.johku.com/en_US\" target=\"_blank\" rel=\"noopener\" class=\"rounded-md border bo",
+   "sourceUrl": "https://lupland.fi/partners",
+   "pagesRead": [
+    "https://lupland.fi/",
+    "https://lupland.fi/activities/group/transport-services",
+    "https://lupland.fi/activities/group/winter-and-spring-activities",
+    "https://lupland.fi/contact",
+    "https://lupland.fi/partners"
+   ]
+  },
+  "door-ranua-osm-node-5158344513": {
+   "name": "Lomakylä Gulo Gulo",
+   "kind": "guesthouse",
+   "website": "https://www.gulo.fi/",
+   "readAt": "2026-12-04T13:09:38.521Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:info@ranuaresort.com",
+   "evidence": "a<br /> <a href=\"tel:0164692050\">016 469 2050 </a><a href=\"mailto:info@ranuaresort.com\">info@ranuaresort.com</a></p> <div class=\"links-c",
+   "sourceUrl": "https://ranuaresort.com/",
+   "pagesRead": [
+    "https://ranuaresort.com/",
+    "https://ranuaresort.com/ajankohtaista/ajankohtaista/tarkeaa-tietoa-pulkkien-kaytosta-ranuan-elainpuistossa/",
+    "https://ranuaresort.com/elainpuisto/paasyliput-ja-hinnat/",
+    "https://ranuaresort.com/elainpuisto/varainhankintaa-elamyksella/",
+    "https://ranuaresort.com/majoitus/lomapaketit/"
+   ],
+   "note": "No booking system seen on 5 pages read. The site gives an email address."
+  }
+ }
+}

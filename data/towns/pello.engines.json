@@ -1,0 +1,253 @@
+{
+ "town": "Rovaniemi",
+ "readBy": "FindlandBot/1.0 (+https://findland.app; reads public pages only, one page every 2 seconds)",
+ "updatedAt": "2026-12-04T13:09:54.170Z",
+ "doors": {
+  "door-pello-kahvila-ravintola-joppari-2503584-0": {
+   "name": "Kahvila-Ravintola Joppari",
+   "kind": "restaurant",
+   "website": "https://paivi.heikkala@pp1.inet.fi",
+   "readAt": "2026-12-04T13:09:43.357Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://paivi.heikkala@pp1.inet.fi",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (Request cannot be constructed from a URL that includes credentials: https://paivi.heikkala@pp1.inet.fi)."
+  },
+  "door-pello-osm-way-1063807147": {
+   "name": "Pello Basecamp",
+   "kind": "guesthouse",
+   "website": "https://pellobasecamp.com/",
+   "readAt": "2026-12-04T13:09:43.362Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://pellobasecamp.com/",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (ENOTFOUND)."
+  },
+  "door-pello-osm-node-450523980": {
+   "name": "Hotelli Pellonhovi",
+   "kind": "hotel",
+   "website": "http://pellonhovi.fi/",
+   "readAt": "2026-12-04T13:09:43.361Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "http://pellonhovi.fi/",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (ENOTFOUND)."
+  },
+  "door-pello-reindeerlakeresort-fi": {
+   "name": "Reindeer Lake Resort",
+   "kind": "reindeer farm",
+   "website": "https://reindeerlakeresort.fi",
+   "readAt": "2026-12-04T13:09:43.319Z",
+   "engine": "bokun",
+   "engineName": "Bokun",
+   "bookUrl": "https://reindeerlakeresort.fi/",
+   "ids": {
+    "channelUuid": "e438d0f4-7abc-446d-9637-568b51bfa298",
+    "productListIds": [
+     "81592"
+    ]
+   },
+   "evidence": "iviteettejamme:</h2> <p><script type=\"text/javascript\" src=\"https://widgets.bokun.io/assets/javascripts/apps/build/BokunWidgetsLoader.js?bookingChannelUUID=e438d0f4-7abc-446d-9637-568b51bfa298\" async></script></p> <div class=\"bokunWidget\" data-src=\"htt",
+   "sourceUrl": "https://reindeerlakeresort.fi/",
+   "pagesRead": [
+    "https://reindeerlakeresort.fi/"
+   ],
+   "also": [
+    {
+     "engine": "booking-com",
+     "engineName": "Booking.com",
+     "url": "https://www.booking.com/hotel/fi/mummonmokki-cottage.html?aid=357010;label=gog235jc-hotel-fi-fi-mummonmokkiNcottage-unspec-fi-com-L%3Afi-O%3AwindowsS10-B%3Achrome-N%3AXX-S%3Abo-U%3Ac-H%3As;sid=11fcf729a76920103cf63acce0471da1;dist=0&sb_price_type=total&type=total&",
+     "evidence": "<div> <a class=\"bookinglink\" href=\"https://www.booking.com/hotel/fi/mummonmokki-cottage.html?aid=357010;label=gog235jc-hotel-fi-fi-mummonmokkiNcottage-unspec-fi-com-L%3Afi-O%3AwindowsS10-B%3Achrome-N%3AXX-S%3Abo-U%3Ac-H%3As;sid=11fcf729a76920103cf63acce0471da1;dist=0&sb_price_type=total&type=total&\" target=\"_blank\"> VARAA MAJOITUS BOOKIN",
+     "sourceUrl": "https://reindeerlakeresort.fi/"
+    }
+   ]
+  },
+  "door-pello-osm-node-1691805064": {
+   "name": "SEO Pello",
+   "kind": "cafe",
+   "website": "https://seomaki.fi/seo-pello",
+   "readAt": "2026-12-04T13:09:43.364Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:pello@seomaki.fi",
+   "evidence": "b>95700 Pello <br><br>Puhelin 016-513131&nbsp;<br> <a href=\"mailto:pello@seomaki.fi\" target=\"_blank\">pello@seomaki.fi</a><br>&nbsp; <div class=",
+   "sourceUrl": "https://seomaki.fi/seo-pello/majoitus-pello-jatkankolo",
+   "pagesRead": [
+    "https://seomaki.fi/seo-pello",
+    "https://seomaki.fi/seo-pello/majoitus-pello-jatkankolo"
+   ],
+   "note": "No booking system seen on 2 pages read. The site gives an email address."
+  },
+  "door-pello-taxi-ja-bussiliikenne-e-hartikainen-oy-1885320-4": {
+   "name": "Taxi- ja Bussiliikenne E. Hartikainen Oy",
+   "kind": "taxi",
+   "website": "https://www.eerohartikainen.net",
+   "readAt": "2026-12-04T13:09:43.365Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:eero@eerohartikainen.net",
+   "evidence": "8 / Koti<br/> Gsm: 0400-391570 / Auto<br/> E-mail: <a href=\"mailto:eero@eerohartikainen.net\">eero@eerohartikainen.net</a></p> <div class=\"navbar\"> <a h",
+   "sourceUrl": "https://www.eerohartikainen.net/yhteystiedot.html",
+   "pagesRead": [
+    "https://www.eerohartikainen.net/",
+    "https://www.eerohartikainen.net/yhteystiedot.html"
+   ],
+   "note": "No booking system seen on 2 pages read. The site gives an email address."
+  },
+  "door-pello-osm-node-3309161707": {
+   "name": "Granni",
+   "kind": "restaurant",
+   "website": "https://www.granni.fi/",
+   "readAt": "2026-12-04T13:09:43.356Z",
+   "engine": "form",
+   "engineName": "enquiry form",
+   "bookUrl": "https://www.granni.fi/yhteystiedot/",
+   "evidence": "fault\"> <div class=\"elementor-widget-container\"> <form class=\"elementor-form\" method=\"post\" name=\"Yhteydenotto\" aria-label=\"Yhteydenotto\"> <input type=\"hidden\" name=\"post_id\" value=\"1277\"/> <i",
+   "sourceUrl": "https://www.granni.fi/yhteystiedot/",
+   "pagesRead": [
+    "https://www.granni.fi/",
+    "https://www.granni.fi/menu/",
+    "https://www.granni.fi/yhteystiedot/"
+   ],
+   "note": "No booking system seen on 3 pages read. The site has a form to fill in."
+  },
+  "door-pello-kahvila-ravintola-granni-1567832-4": {
+   "name": "Kahvila Ravintola Granni",
+   "kind": "restaurant",
+   "website": "https://www.granni.fi/",
+   "readAt": "2026-12-04T13:09:43.356Z",
+   "engine": "form",
+   "engineName": "enquiry form",
+   "bookUrl": "https://www.granni.fi/yhteystiedot/",
+   "evidence": "fault\"> <div class=\"elementor-widget-container\"> <form class=\"elementor-form\" method=\"post\" name=\"Yhteydenotto\" aria-label=\"Yhteydenotto\"> <input type=\"hidden\" name=\"post_id\" value=\"1277\"/> <i",
+   "sourceUrl": "https://www.granni.fi/yhteystiedot/",
+   "pagesRead": [
+    "https://www.granni.fi/",
+    "https://www.granni.fi/menu/",
+    "https://www.granni.fi/yhteystiedot/"
+   ],
+   "note": "No booking system seen on 3 pages read. The site has a form to fill in."
+  },
+  "door-pello-soulmate-huskies-oy-3405512-2": {
+   "name": "Soulmate Huskies Oy",
+   "kind": "tour office",
+   "website": "https://www.soulmatehuskies.com",
+   "readAt": "2026-12-04T13:09:43.359Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://www.soulmatehuskies.com/",
+   "pagesRead": [
+    "https://www.soulmatehuskies.com/",
+    "https://www.soulmatehuskies.com/husky-safaries/summer-autumn-activities/"
+   ],
+   "note": "No booking system seen on 2 pages read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-pello-arcticcamping-com": {
+   "name": "Arctic Camping",
+   "kind": "sauna",
+   "website": "https://arcticcamping.com",
+   "readAt": "2026-12-04T13:09:43.354Z",
+   "engine": "booking-com",
+   "engineName": "Booking.com",
+   "bookUrl": "https://www.booking.com/hotel/fi/arctic-camping.fi.html?sid=b1eec669f37a49cc58a8a0d9c37923fe;dcid=1;checkin=2015-06-01;checkout=2015-06-02;dist=0;srfid=4cf00333132901d076ea4705defc82e8c0dc49b2X12;type=total;ucfs=1&",
+   "evidence": "entor-button elementor-button-link elementor-size-sm\" href=\"https://www.booking.com/hotel/fi/arctic-camping.fi.html?sid=b1eec669f37a49cc58a8a0d9c37923fe;dcid=1;checkin=2015-06-01;checkout=2015-06-02;dist=0;srfid=4cf00333132901d076ea4705defc82e8c0dc49b2X12;type=total;ucfs=1&\" target=\"_blank\"> <span class=\"elementor-button-content-wra",
+   "sourceUrl": "https://www.arcticcamping.com/",
+   "pagesRead": [
+    "https://www.arcticcamping.com/",
+    "https://www.arcticcamping.com/majoitus/",
+    "https://www.arcticcamping.com/yhteystiedot/"
+   ],
+   "note": "Only a link to Booking.com was seen. No booking system of its own on 3 pages read."
+  },
+  "door-pello-valkea-arctic-lodge-1769509-9": {
+   "name": "Valkea Arctic Lodge",
+   "kind": "guesthouse",
+   "website": "https://www.valkea.net",
+   "readAt": "2026-12-04T13:09:43.363Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:info@valkea.net",
+   "evidence": "> <li> <a class=\"button\" href=\"mailto:info@valkea.net\">Send a message</a> </li>",
+   "sourceUrl": "https://valkea.net/",
+   "pagesRead": [
+    "https://valkea.net/",
+    "https://valkea.net/things-to-do/summer-activities/",
+    "https://valkea.net/activity/berry-mushroom-picking/",
+    "https://valkea.net/contact-information/"
+   ],
+   "note": "No booking system seen on 4 pages read. The site gives an email address."
+  },
+  "door-pello-santatelevision-com": {
+   "name": "Santatelevision",
+   "kind": "snowmobile tour",
+   "website": "https://santatelevision.com",
+   "readAt": "2026-12-04T13:09:43.353Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:santatelevision@NOSPAMsantatelevision.com",
+   "evidence": "comments on the site content, please send them to <a href=\"mailto:santatelevision@NOSPAMsantatelevision.com\">santatelevision@NOSPAMsantatelevision.com</a> (remove NOSP",
+   "sourceUrl": "https://santatelevision.com/contact-us/",
+   "pagesRead": [
+    "https://santatelevision.com/",
+    "https://santatelevision.com/tag/santa-claus-reindeer-videos/",
+    "https://santatelevision.com/tag/northern-lights-lapland-finland/",
+    "https://santatelevision.com/contact-us/"
+   ],
+   "note": "No booking system seen on 4 pages read. The site gives an email address."
+  },
+  "door-pello-savutaival-oy-2420865-8": {
+   "name": "Savutaival Oy",
+   "kind": "tour office",
+   "website": "https://www.savutaival.fi",
+   "readAt": "2026-12-04T13:09:43.358Z",
+   "engine": "form",
+   "engineName": "enquiry form",
+   "bookUrl": "https://savutaival.fi/yhteydenotto/",
+   "evidence": "=\"wpforms-container wpforms-container-full\" id=\"wpforms-63\"><form id=\"wpforms-form-63\" class=\"wpforms-validate wpforms-form\" data-formid=\"63\" method=\"post\" enctype=\"multipart/form-data\" action=\"/yhteydenotto/#wpforms-63\"><div class=\"wpforms-field-container\"><div id=\"wpforms-63-fie",
+   "sourceUrl": "https://savutaival.fi/yhteydenotto/",
+   "pagesRead": [
+    "https://savutaival.fi/",
+    "https://savutaival.fi/hinnasto/",
+    "https://savutaival.fi/yhteystiedot/",
+    "https://savutaival.fi/yhteydenotto/"
+   ],
+   "note": "No booking system seen on 4 pages read. The site has a form to fill in."
+  },
+  "door-pello-pellotaxilapland-com": {
+   "name": "Pello Taxi",
+   "kind": "taxi",
+   "website": "https://pellotaxilapland.com",
+   "readAt": "2026-12-04T13:09:43.364Z",
+   "engine": "form",
+   "engineName": "enquiry form",
+   "bookUrl": "https://pellotaxilapland.fi/online-reservation-ask-offer/",
+   "evidence": "aria-live=\"polite\" aria-atomic=\"true\"></p> <ul></ul></div> <form action=\"/online-reservation-ask-offer/#wpcf7-f7-p483-o1\" method=\"post\" class=\"wpcf7-form init\" aria-label=\"Contact form\" novalidate=\"novalidate\" data-status=\"init\"> <fieldset class=\"hidden-fields-container\"><input type=\"hidd",
+   "sourceUrl": "https://pellotaxilapland.fi/online-reservation-ask-offer/",
+   "pagesRead": [
+    "https://pellotaxilapland.fi/",
+    "https://pellotaxilapland.fi/online-reservation-ask-offer/",
+    "https://pellotaxilapland.fi/cross-border-transport-tour-operators-groups-lapland/",
+    "https://pellotaxilapland.fi/contact-us/"
+   ],
+   "note": "No booking system seen on 4 pages read. The site has a form to fill in."
+  },
+  "door-pello-naamisuvantosafaris-fi": {
+   "name": "Naamisuvanto Safaris",
+   "kind": "sauna",
+   "website": "https://naamisuvantosafaris.fi",
+   "readAt": "2026-12-04T13:09:43.355Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://naamisuvantosafaris.fi/",
+   "pagesRead": [
+    "https://naamisuvantosafaris.fi/",
+    "https://naamisuvantosafaris.fi/snowmobile-safari-pello-lapland/",
+    "https://naamisuvantosafaris.fi/fr/safari-motoneige-pello-laponie-finlande/"
+   ],
+   "note": "No booking system seen on 3 pages read. The page may build itself in the browser, which this reader does not run."
+  }
+ }
+}

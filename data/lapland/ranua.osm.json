@@ -1,0 +1,1016 @@
+{
+ "town": "Ranua",
+ "centre": {
+  "lat": 65.9267,
+  "lng": 26.5133
+ },
+ "builtAt": "2026-12-04T13:08:47.398Z",
+ "doors": [
+  {
+   "id": "door-osm-way-770912244",
+   "name": "Arctic Fox Igloos",
+   "town": "Ranua",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Arctic Fox Igloos",
+     "sourceUrl": "https://www.openstreetmap.org/way/770912244",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "resort",
+     "sourceUrl": "https://www.openstreetmap.org/way/770912244",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.9195701",
+     "sourceUrl": "https://www.openstreetmap.org/way/770912244",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5777662",
+     "sourceUrl": "https://www.openstreetmap.org/way/770912244",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    }
+   ],
+   "kind": "resort",
+   "lat": 65.9195701,
+   "lng": 26.5777662,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Ranua"
+  },
+  {
+   "id": "door-osm-node-2327451440",
+   "name": "Arctic Guesthouse & Igloos",
+   "town": "Ranua",
+   "website": "https://arcticguesthouseandigloos.com/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Arctic Guesthouse & Igloos",
+     "sourceUrl": "https://www.openstreetmap.org/node/2327451440",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "guesthouse",
+     "sourceUrl": "https://www.openstreetmap.org/node/2327451440",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.9276653",
+     "sourceUrl": "https://www.openstreetmap.org/node/2327451440",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5293547",
+     "sourceUrl": "https://www.openstreetmap.org/node/2327451440",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://arcticguesthouseandigloos.com/",
+     "sourceUrl": "https://www.openstreetmap.org/node/2327451440",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 65.9276653,
+   "lng": 26.5293547,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Ranua"
+  },
+  {
+   "id": "door-osm-node-2327435591",
+   "name": "Cafe & Bistro Bubo",
+   "town": "Ranua",
+   "website": "https://www.paavalniemen.fi/",
+   "offers": [],
+   "hours": "Mo-Su 11:00-16:00",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Cafe & Bistro Bubo",
+     "sourceUrl": "https://www.openstreetmap.org/node/2327435591",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/2327435591",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.9438545",
+     "sourceUrl": "https://www.openstreetmap.org/node/2327435591",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.4670477",
+     "sourceUrl": "https://www.openstreetmap.org/node/2327435591",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.paavalniemen.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/2327435591",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Su 11:00-16:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/2327435591",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 65.9438545,
+   "lng": 26.4670477,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Ranua"
+  },
+  {
+   "id": "door-osm-node-13428412713",
+   "name": "Fazer",
+   "town": "Ranua",
+   "offers": [],
+   "hours": "Mo-Su 10:00-17:00",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Fazer",
+     "sourceUrl": "https://www.openstreetmap.org/node/13428412713",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "confectionery shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/13428412713",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.9437454",
+     "sourceUrl": "https://www.openstreetmap.org/node/13428412713",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.4668301",
+     "sourceUrl": "https://www.openstreetmap.org/node/13428412713",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Su 10:00-17:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/13428412713",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    }
+   ],
+   "kind": "confectionery shop",
+   "lat": 65.9437454,
+   "lng": 26.4668301,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Ranua"
+  },
+  {
+   "id": "door-osm-way-434759249",
+   "name": "Hillatori",
+   "town": "Ranua",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hillatori",
+     "sourceUrl": "https://www.openstreetmap.org/way/434759249",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "marketplace",
+     "sourceUrl": "https://www.openstreetmap.org/way/434759249",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.9290208",
+     "sourceUrl": "https://www.openstreetmap.org/way/434759249",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5145975",
+     "sourceUrl": "https://www.openstreetmap.org/way/434759249",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    }
+   ],
+   "kind": "marketplace",
+   "lat": 65.9290208,
+   "lng": 26.5145975,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Ranua"
+  },
+  {
+   "id": "door-osm-node-2327435604",
+   "name": "Kiireen raja",
+   "town": "Ranua",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kiireen raja",
+     "sourceUrl": "https://www.openstreetmap.org/node/2327435604",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "bakery shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/2327435604",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.9326301",
+     "sourceUrl": "https://www.openstreetmap.org/node/2327435604",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5112986",
+     "sourceUrl": "https://www.openstreetmap.org/node/2327435604",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    }
+   ],
+   "kind": "bakery shop",
+   "lat": 65.9326301,
+   "lng": 26.5112986,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Ranua"
+  },
+  {
+   "id": "door-osm-way-1327932325",
+   "name": "Kotieläinpuisto",
+   "town": "Ranua",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kotieläinpuisto",
+     "sourceUrl": "https://www.openstreetmap.org/way/1327932325",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "zoo",
+     "sourceUrl": "https://www.openstreetmap.org/way/1327932325",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.9436679",
+     "sourceUrl": "https://www.openstreetmap.org/way/1327932325",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.4652071",
+     "sourceUrl": "https://www.openstreetmap.org/way/1327932325",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    }
+   ],
+   "kind": "zoo",
+   "lat": 65.9436679,
+   "lng": 26.4652071,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Ranua"
+  },
+  {
+   "id": "door-osm-node-5158344513",
+   "name": "Lomakylä Gulo Gulo",
+   "town": "Ranua",
+   "website": "https://www.gulo.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lomakylä Gulo Gulo",
+     "sourceUrl": "https://www.openstreetmap.org/node/5158344513",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "guesthouse",
+     "sourceUrl": "https://www.openstreetmap.org/node/5158344513",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.9439924",
+     "sourceUrl": "https://www.openstreetmap.org/node/5158344513",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.4662375",
+     "sourceUrl": "https://www.openstreetmap.org/node/5158344513",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.gulo.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/5158344513",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 65.9439924,
+   "lng": 26.4662375,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Ranua"
+  },
+  {
+   "id": "door-osm-way-228659014",
+   "name": "Ranua kr. Opisto",
+   "town": "Ranua",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ranua kr. Opisto",
+     "sourceUrl": "https://www.openstreetmap.org/way/228659014",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "park",
+     "sourceUrl": "https://www.openstreetmap.org/way/228659014",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.9427563",
+     "sourceUrl": "https://www.openstreetmap.org/way/228659014",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5315538",
+     "sourceUrl": "https://www.openstreetmap.org/way/228659014",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    }
+   ],
+   "kind": "park",
+   "lat": 65.9427563,
+   "lng": 26.5315538,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Ranua"
+  },
+  {
+   "id": "door-osm-way-366320190",
+   "name": "Ranua Resort camping",
+   "town": "Ranua",
+   "website": "https://ranuaresort.com/en/accommodation/camping-wildlife-park/",
+   "offers": [],
+   "phone": "+358 16 469 2050",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ranua Resort camping",
+     "sourceUrl": "https://www.openstreetmap.org/way/366320190",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "campsite",
+     "sourceUrl": "https://www.openstreetmap.org/way/366320190",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.9444348",
+     "sourceUrl": "https://www.openstreetmap.org/way/366320190",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.4613061",
+     "sourceUrl": "https://www.openstreetmap.org/way/366320190",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://ranuaresort.com/en/accommodation/camping-wildlife-park/",
+     "sourceUrl": "https://www.openstreetmap.org/way/366320190",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 16 469 2050",
+     "sourceUrl": "https://www.openstreetmap.org/way/366320190",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    }
+   ],
+   "kind": "campsite",
+   "lat": 65.9444348,
+   "lng": 26.4613061,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Ranua"
+  },
+  {
+   "id": "door-osm-way-101280811",
+   "name": "Ranua Zoo",
+   "town": "Ranua",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ranua Zoo",
+     "sourceUrl": "https://www.openstreetmap.org/way/101280811",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "parking",
+     "sourceUrl": "https://www.openstreetmap.org/way/101280811",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.9429553",
+     "sourceUrl": "https://www.openstreetmap.org/way/101280811",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.4708222",
+     "sourceUrl": "https://www.openstreetmap.org/way/101280811",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    }
+   ],
+   "kind": "parking",
+   "lat": 65.9429553,
+   "lng": 26.4708222,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Ranua"
+  },
+  {
+   "id": "door-osm-node-2327425122",
+   "name": "Ranuan apteekki",
+   "town": "Ranua",
+   "website": "https://www.ranuanapteekki.fi/",
+   "offers": [],
+   "hours": "Mo-Fr 08:00-18:00; Sa 09:00-13:00",
+   "phone": "+358405390090",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ranuan apteekki",
+     "sourceUrl": "https://www.openstreetmap.org/node/2327425122",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "pharmacy",
+     "sourceUrl": "https://www.openstreetmap.org/node/2327425122",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.9282543",
+     "sourceUrl": "https://www.openstreetmap.org/node/2327425122",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5176264",
+     "sourceUrl": "https://www.openstreetmap.org/node/2327425122",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.ranuanapteekki.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/2327425122",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358405390090",
+     "sourceUrl": "https://www.openstreetmap.org/node/2327425122",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 08:00-18:00; Sa 09:00-13:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/2327425122",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    }
+   ],
+   "kind": "pharmacy",
+   "lat": 65.9282543,
+   "lng": 26.5176264,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Ranua"
+  },
+  {
+   "id": "door-osm-way-190291797",
+   "name": "Ranuan Eläinpuisto",
+   "town": "Ranua",
+   "website": "https://www.ranuaresort.com/",
+   "offers": [],
+   "hours": "Mo-Su 10:00-16:00",
+   "phone": "+358 40 5177 436",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ranuan Eläinpuisto",
+     "sourceUrl": "https://www.openstreetmap.org/way/190291797",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "zoo",
+     "sourceUrl": "https://www.openstreetmap.org/way/190291797",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.9408699",
+     "sourceUrl": "https://www.openstreetmap.org/way/190291797",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.4634393",
+     "sourceUrl": "https://www.openstreetmap.org/way/190291797",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.ranuaresort.com/",
+     "sourceUrl": "https://www.openstreetmap.org/way/190291797",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 5177 436",
+     "sourceUrl": "https://www.openstreetmap.org/way/190291797",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Su 10:00-16:00",
+     "sourceUrl": "https://www.openstreetmap.org/way/190291797",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    }
+   ],
+   "kind": "zoo",
+   "lat": 65.9408699,
+   "lng": 26.4634393,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Ranua"
+  },
+  {
+   "id": "door-osm-way-815705051",
+   "name": "Ranuan hyvinvointikeskus/terveyskeskus",
+   "town": "Ranua",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ranuan hyvinvointikeskus/terveyskeskus",
+     "sourceUrl": "https://www.openstreetmap.org/way/815705051",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hospital",
+     "sourceUrl": "https://www.openstreetmap.org/way/815705051",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.9243868",
+     "sourceUrl": "https://www.openstreetmap.org/way/815705051",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5183178",
+     "sourceUrl": "https://www.openstreetmap.org/way/815705051",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    }
+   ],
+   "kind": "hospital",
+   "lat": 65.9243868,
+   "lng": 26.5183178,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Ranua"
+  },
+  {
+   "id": "door-osm-node-2373155452",
+   "name": "Ranuan kristillinen kansanopisto",
+   "town": "Ranua",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ranuan kristillinen kansanopisto",
+     "sourceUrl": "https://www.openstreetmap.org/node/2373155452",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "school",
+     "sourceUrl": "https://www.openstreetmap.org/node/2373155452",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.9404115",
+     "sourceUrl": "https://www.openstreetmap.org/node/2373155452",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5356823",
+     "sourceUrl": "https://www.openstreetmap.org/node/2373155452",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    }
+   ],
+   "kind": "school",
+   "lat": 65.9404115,
+   "lng": 26.5356823,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Ranua"
+  },
+  {
+   "id": "door-osm-way-327369769",
+   "name": "Ranuan kunnankirjasto",
+   "town": "Ranua",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ranuan kunnankirjasto",
+     "sourceUrl": "https://www.openstreetmap.org/way/327369769",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "library",
+     "sourceUrl": "https://www.openstreetmap.org/way/327369769",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.9274657",
+     "sourceUrl": "https://www.openstreetmap.org/way/327369769",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.532618",
+     "sourceUrl": "https://www.openstreetmap.org/way/327369769",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    }
+   ],
+   "kind": "library",
+   "lat": 65.9274657,
+   "lng": 26.532618,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Ranua"
+  },
+  {
+   "id": "door-osm-way-389590344",
+   "name": "Ranuan paloasema",
+   "town": "Ranua",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ranuan paloasema",
+     "sourceUrl": "https://www.openstreetmap.org/way/389590344",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "fire station",
+     "sourceUrl": "https://www.openstreetmap.org/way/389590344",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.9245907",
+     "sourceUrl": "https://www.openstreetmap.org/way/389590344",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5264646",
+     "sourceUrl": "https://www.openstreetmap.org/way/389590344",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    }
+   ],
+   "kind": "fire station",
+   "lat": 65.9245907,
+   "lng": 26.5264646,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Ranua"
+  },
+  {
+   "id": "door-osm-way-815668246",
+   "name": "Ranuan rauhanyhdistys",
+   "town": "Ranua",
+   "website": "http://www.ranuanrauhanyhdistys.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ranuan rauhanyhdistys",
+     "sourceUrl": "https://www.openstreetmap.org/way/815668246",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "place of worship",
+     "sourceUrl": "https://www.openstreetmap.org/way/815668246",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.9267803",
+     "sourceUrl": "https://www.openstreetmap.org/way/815668246",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.531139",
+     "sourceUrl": "https://www.openstreetmap.org/way/815668246",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "website",
+     "value": "http://www.ranuanrauhanyhdistys.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/way/815668246",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    }
+   ],
+   "kind": "place of worship",
+   "lat": 65.9267803,
+   "lng": 26.531139,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Ranua"
+  },
+  {
+   "id": "door-osm-way-1328539481",
+   "name": "Ranuan yläkoulu",
+   "town": "Ranua",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ranuan yläkoulu",
+     "sourceUrl": "https://www.openstreetmap.org/way/1328539481",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "school",
+     "sourceUrl": "https://www.openstreetmap.org/way/1328539481",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.9231689",
+     "sourceUrl": "https://www.openstreetmap.org/way/1328539481",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5290494",
+     "sourceUrl": "https://www.openstreetmap.org/way/1328539481",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    }
+   ],
+   "kind": "school",
+   "lat": 65.9231689,
+   "lng": 26.5290494,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Ranua"
+  },
+  {
+   "id": "door-osm-way-434767112",
+   "name": "Ranuanjärven leirintäalue",
+   "town": "Ranua",
+   "website": "https://ranuaresort.com/majoitus/ranuanjarvi-camping/",
+   "offers": [],
+   "phone": "+358 40 543 6011",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ranuanjärven leirintäalue",
+     "sourceUrl": "https://www.openstreetmap.org/way/434767112",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "campsite",
+     "sourceUrl": "https://www.openstreetmap.org/way/434767112",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.9198464",
+     "sourceUrl": "https://www.openstreetmap.org/way/434767112",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5760196",
+     "sourceUrl": "https://www.openstreetmap.org/way/434767112",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://ranuaresort.com/majoitus/ranuanjarvi-camping/",
+     "sourceUrl": "https://www.openstreetmap.org/way/434767112",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 543 6011",
+     "sourceUrl": "https://www.openstreetmap.org/way/434767112",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    }
+   ],
+   "kind": "campsite",
+   "lat": 65.9198464,
+   "lng": 26.5760196,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Ranua"
+  },
+  {
+   "id": "door-osm-way-1327909855",
+   "name": "Tiger Park leikkipuisto",
+   "town": "Ranua",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Tiger Park leikkipuisto",
+     "sourceUrl": "https://www.openstreetmap.org/way/1327909855",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "playground",
+     "sourceUrl": "https://www.openstreetmap.org/way/1327909855",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.9430705",
+     "sourceUrl": "https://www.openstreetmap.org/way/1327909855",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.4654632",
+     "sourceUrl": "https://www.openstreetmap.org/way/1327909855",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    }
+   ],
+   "kind": "playground",
+   "lat": 65.9430705,
+   "lng": 26.4654632,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Ranua"
+  },
+  {
+   "id": "door-osm-node-2327435600",
+   "name": "Wild Arctic restaurant",
+   "town": "Ranua",
+   "website": "https://www.ranuazoo.com/majoitus-ja-palvelut/wild-arctic-restaurant/",
+   "offers": [],
+   "hours": "Mo-Su 11:00-16:00",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Wild Arctic restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/2327435600",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/2327435600",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.943356",
+     "sourceUrl": "https://www.openstreetmap.org/node/2327435600",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.4673211",
+     "sourceUrl": "https://www.openstreetmap.org/node/2327435600",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.ranuazoo.com/majoitus-ja-palvelut/wild-arctic-restaurant/",
+     "sourceUrl": "https://www.openstreetmap.org/node/2327435600",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Su 11:00-16:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/2327435600",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 65.943356,
+   "lng": 26.4673211,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Ranua"
+  }
+ ]
+}

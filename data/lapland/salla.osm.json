@@ -1,0 +1,1061 @@
+{
+ "town": "Salla",
+ "centre": {
+  "lat": 66.8333,
+  "lng": 28.6667
+ },
+ "builtAt": "2026-12-04T13:09:11.938Z",
+ "doors": [
+  {
+   "id": "door-osm-node-11966095409",
+   "name": "Ammattiopisto Lappia, Sallan toimipiste",
+   "town": "Salla",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ammattiopisto Lappia, Sallan toimipiste",
+     "sourceUrl": "https://www.openstreetmap.org/node/11966095409",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "school",
+     "sourceUrl": "https://www.openstreetmap.org/node/11966095409",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.8176901",
+     "sourceUrl": "https://www.openstreetmap.org/node/11966095409",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.6770337",
+     "sourceUrl": "https://www.openstreetmap.org/node/11966095409",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    }
+   ],
+   "kind": "school",
+   "lat": 66.8176901,
+   "lng": 28.6770337,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Salla"
+  },
+  {
+   "id": "door-osm-way-439764696",
+   "name": "Ampumarata",
+   "town": "Salla",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ampumarata",
+     "sourceUrl": "https://www.openstreetmap.org/way/439764696",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "pitch",
+     "sourceUrl": "https://www.openstreetmap.org/way/439764696",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.8545021",
+     "sourceUrl": "https://www.openstreetmap.org/way/439764696",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.649287",
+     "sourceUrl": "https://www.openstreetmap.org/way/439764696",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    }
+   ],
+   "kind": "pitch",
+   "lat": 66.8545021,
+   "lng": 28.649287,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Salla"
+  },
+  {
+   "id": "door-osm-way-1548817653",
+   "name": "Elinkaaripuisto",
+   "town": "Salla",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Elinkaaripuisto",
+     "sourceUrl": "https://www.openstreetmap.org/way/1548817653",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "playground",
+     "sourceUrl": "https://www.openstreetmap.org/way/1548817653",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.8312697",
+     "sourceUrl": "https://www.openstreetmap.org/way/1548817653",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.6719804",
+     "sourceUrl": "https://www.openstreetmap.org/way/1548817653",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    }
+   ],
+   "kind": "playground",
+   "lat": 66.8312697,
+   "lng": 28.6719804,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Salla"
+  },
+  {
+   "id": "door-osm-node-6627699126",
+   "name": "FG-Salla",
+   "town": "Salla",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "FG-Salla",
+     "sourceUrl": "https://www.openstreetmap.org/node/6627699126",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "disc golf course",
+     "sourceUrl": "https://www.openstreetmap.org/node/6627699126",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.817173",
+     "sourceUrl": "https://www.openstreetmap.org/node/6627699126",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.6763624",
+     "sourceUrl": "https://www.openstreetmap.org/node/6627699126",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    }
+   ],
+   "kind": "disc golf course",
+   "lat": 66.817173,
+   "lng": 28.6763624,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Salla"
+  },
+  {
+   "id": "door-osm-node-1588174222",
+   "name": "Global Refund",
+   "town": "Salla",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Global Refund",
+     "sourceUrl": "https://www.openstreetmap.org/node/1588174222",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "bank",
+     "sourceUrl": "https://www.openstreetmap.org/node/1588174222",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.8337018",
+     "sourceUrl": "https://www.openstreetmap.org/node/1588174222",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.668527",
+     "sourceUrl": "https://www.openstreetmap.org/node/1588174222",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    }
+   ],
+   "kind": "bank",
+   "lat": 66.8337018,
+   "lng": 28.668527,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Salla"
+  },
+  {
+   "id": "door-osm-node-1072969500",
+   "name": "Hotelli Takka-valkea",
+   "town": "Salla",
+   "website": "https://www.takkavalkea.com/",
+   "offers": [],
+   "phone": "+358 400 931 801",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hotelli Takka-valkea",
+     "sourceUrl": "https://www.openstreetmap.org/node/1072969500",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hotel",
+     "sourceUrl": "https://www.openstreetmap.org/node/1072969500",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.8338512",
+     "sourceUrl": "https://www.openstreetmap.org/node/1072969500",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.6687767",
+     "sourceUrl": "https://www.openstreetmap.org/node/1072969500",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.takkavalkea.com/",
+     "sourceUrl": "https://www.openstreetmap.org/node/1072969500",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 400 931 801",
+     "sourceUrl": "https://www.openstreetmap.org/node/1072969500",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    }
+   ],
+   "kind": "hotel",
+   "lat": 66.8338512,
+   "lng": 28.6687767,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Salla"
+  },
+  {
+   "id": "door-osm-node-1072968634",
+   "name": "Kahvila Pizzeria Akkavaara",
+   "town": "Salla",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kahvila Pizzeria Akkavaara",
+     "sourceUrl": "https://www.openstreetmap.org/node/1072968634",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "fast food",
+     "sourceUrl": "https://www.openstreetmap.org/node/1072968634",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.8325786",
+     "sourceUrl": "https://www.openstreetmap.org/node/1072968634",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.6705695",
+     "sourceUrl": "https://www.openstreetmap.org/node/1072968634",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    }
+   ],
+   "kind": "fast food",
+   "lat": 66.8325786,
+   "lng": 28.6705695,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Salla"
+  },
+  {
+   "id": "door-osm-way-430053046",
+   "name": "Liinaharjun leikkipuisto",
+   "town": "Salla",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Liinaharjun leikkipuisto",
+     "sourceUrl": "https://www.openstreetmap.org/way/430053046",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "playground",
+     "sourceUrl": "https://www.openstreetmap.org/way/430053046",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.8272602",
+     "sourceUrl": "https://www.openstreetmap.org/way/430053046",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.6628244",
+     "sourceUrl": "https://www.openstreetmap.org/way/430053046",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    }
+   ],
+   "kind": "playground",
+   "lat": 66.8272602,
+   "lng": 28.6628244,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Salla"
+  },
+  {
+   "id": "door-osm-node-1072969340",
+   "name": "Lounas kahvila Johanna",
+   "town": "Salla",
+   "offers": [],
+   "hours": "Mo-Fr 09:00-16:00",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lounas kahvila Johanna",
+     "sourceUrl": "https://www.openstreetmap.org/node/1072969340",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/1072969340",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.8333355",
+     "sourceUrl": "https://www.openstreetmap.org/node/1072969340",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.6689123",
+     "sourceUrl": "https://www.openstreetmap.org/node/1072969340",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 09:00-16:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/1072969340",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 66.8333355,
+   "lng": 28.6689123,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Salla"
+  },
+  {
+   "id": "door-osm-node-1805576220",
+   "name": "No. 14 CafeBar",
+   "town": "Salla",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "No. 14 CafeBar",
+     "sourceUrl": "https://www.openstreetmap.org/node/1805576220",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "pub",
+     "sourceUrl": "https://www.openstreetmap.org/node/1805576220",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.8318317",
+     "sourceUrl": "https://www.openstreetmap.org/node/1805576220",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.6712842",
+     "sourceUrl": "https://www.openstreetmap.org/node/1805576220",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    }
+   ],
+   "kind": "pub",
+   "lat": 66.8318317,
+   "lng": 28.6712842,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Salla"
+  },
+  {
+   "id": "door-osm-way-708970184",
+   "name": "Ruuhijärven uimaranta",
+   "town": "Salla",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ruuhijärven uimaranta",
+     "sourceUrl": "https://www.openstreetmap.org/way/708970184",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "bathing place",
+     "sourceUrl": "https://www.openstreetmap.org/way/708970184",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.8444222",
+     "sourceUrl": "https://www.openstreetmap.org/way/708970184",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.690506",
+     "sourceUrl": "https://www.openstreetmap.org/way/708970184",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    }
+   ],
+   "kind": "bathing place",
+   "lat": 66.8444222,
+   "lng": 28.690506,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Salla"
+  },
+  {
+   "id": "door-osm-node-1071480120",
+   "name": "Sallainen maja",
+   "town": "Salla",
+   "website": "https://www.sallaiset.fi/",
+   "offers": [],
+   "phone": "+358 40 180 3829",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Sallainen maja",
+     "sourceUrl": "https://www.openstreetmap.org/node/1071480120",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "guesthouse",
+     "sourceUrl": "https://www.openstreetmap.org/node/1071480120",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7924061",
+     "sourceUrl": "https://www.openstreetmap.org/node/1071480120",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.7241274",
+     "sourceUrl": "https://www.openstreetmap.org/node/1071480120",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.sallaiset.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/1071480120",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 180 3829",
+     "sourceUrl": "https://www.openstreetmap.org/node/1071480120",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 66.7924061,
+   "lng": 28.7241274,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Salla"
+  },
+  {
+   "id": "door-osm-node-7416927993",
+   "name": "Sallan Apteekki",
+   "town": "Salla",
+   "website": "https://www.sallanapteekki.fi/",
+   "offers": [],
+   "hours": "Mo-Fr 08:30-18:00; Sa 10:00-15:00",
+   "phone": "+35816831063",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Sallan Apteekki",
+     "sourceUrl": "https://www.openstreetmap.org/node/7416927993",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "pharmacy",
+     "sourceUrl": "https://www.openstreetmap.org/node/7416927993",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.8307455",
+     "sourceUrl": "https://www.openstreetmap.org/node/7416927993",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.6705967",
+     "sourceUrl": "https://www.openstreetmap.org/node/7416927993",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.sallanapteekki.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/7416927993",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+35816831063",
+     "sourceUrl": "https://www.openstreetmap.org/node/7416927993",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 08:30-18:00; Sa 10:00-15:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/7416927993",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    }
+   ],
+   "kind": "pharmacy",
+   "lat": 66.8307455,
+   "lng": 28.6705967,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Salla"
+  },
+  {
+   "id": "door-osm-node-4175524816",
+   "name": "Sallan Autohuolto",
+   "town": "Salla",
+   "website": "https://www.sallanautohuolto.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Sallan Autohuolto",
+     "sourceUrl": "https://www.openstreetmap.org/node/4175524816",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "cafe",
+     "sourceUrl": "https://www.openstreetmap.org/node/4175524816",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.8358683",
+     "sourceUrl": "https://www.openstreetmap.org/node/4175524816",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.6730384",
+     "sourceUrl": "https://www.openstreetmap.org/node/4175524816",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.sallanautohuolto.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/4175524816",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    }
+   ],
+   "kind": "cafe",
+   "lat": 66.8358683,
+   "lng": 28.6730384,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Salla"
+  },
+  {
+   "id": "door-osm-way-333465603",
+   "name": "Sallan helluntaiseurakunta",
+   "town": "Salla",
+   "website": "https://lapinhelluntaiseurakunnat.fi/salla/",
+   "offers": [],
+   "phone": "+358 45 6908834",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Sallan helluntaiseurakunta",
+     "sourceUrl": "https://www.openstreetmap.org/way/333465603",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "place of worship",
+     "sourceUrl": "https://www.openstreetmap.org/way/333465603",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.831887",
+     "sourceUrl": "https://www.openstreetmap.org/way/333465603",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.6743027",
+     "sourceUrl": "https://www.openstreetmap.org/way/333465603",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://lapinhelluntaiseurakunnat.fi/salla/",
+     "sourceUrl": "https://www.openstreetmap.org/way/333465603",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 45 6908834",
+     "sourceUrl": "https://www.openstreetmap.org/way/333465603",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    }
+   ],
+   "kind": "place of worship",
+   "lat": 66.831887,
+   "lng": 28.6743027,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Salla"
+  },
+  {
+   "id": "door-osm-way-333465638",
+   "name": "Sallan jäähalli",
+   "town": "Salla",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Sallan jäähalli",
+     "sourceUrl": "https://www.openstreetmap.org/way/333465638",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "ice rink",
+     "sourceUrl": "https://www.openstreetmap.org/way/333465638",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.8178275",
+     "sourceUrl": "https://www.openstreetmap.org/way/333465638",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.6738203",
+     "sourceUrl": "https://www.openstreetmap.org/way/333465638",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    }
+   ],
+   "kind": "ice rink",
+   "lat": 66.8178275,
+   "lng": 28.6738203,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Salla"
+  },
+  {
+   "id": "door-osm-node-6627500049",
+   "name": "Sallan kunnankirjasto",
+   "town": "Salla",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Sallan kunnankirjasto",
+     "sourceUrl": "https://www.openstreetmap.org/node/6627500049",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "library",
+     "sourceUrl": "https://www.openstreetmap.org/node/6627500049",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.834496",
+     "sourceUrl": "https://www.openstreetmap.org/node/6627500049",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.6730317",
+     "sourceUrl": "https://www.openstreetmap.org/node/6627500049",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    }
+   ],
+   "kind": "library",
+   "lat": 66.834496,
+   "lng": 28.6730317,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Salla"
+  },
+  {
+   "id": "door-osm-way-333465614",
+   "name": "Sallan paloasema",
+   "town": "Salla",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Sallan paloasema",
+     "sourceUrl": "https://www.openstreetmap.org/way/333465614",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "fire station",
+     "sourceUrl": "https://www.openstreetmap.org/way/333465614",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.8339718",
+     "sourceUrl": "https://www.openstreetmap.org/way/333465614",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.6733082",
+     "sourceUrl": "https://www.openstreetmap.org/way/333465614",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    }
+   ],
+   "kind": "fire station",
+   "lat": 66.8339718,
+   "lng": 28.6733082,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Salla"
+  },
+  {
+   "id": "door-osm-node-14049056718",
+   "name": "Sallan poliisiasema",
+   "town": "Salla",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Sallan poliisiasema",
+     "sourceUrl": "https://www.openstreetmap.org/node/14049056718",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "police",
+     "sourceUrl": "https://www.openstreetmap.org/node/14049056718",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.8328897",
+     "sourceUrl": "https://www.openstreetmap.org/node/14049056718",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.6719721",
+     "sourceUrl": "https://www.openstreetmap.org/node/14049056718",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    }
+   ],
+   "kind": "police",
+   "lat": 66.8328897,
+   "lng": 28.6719721,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Salla"
+  },
+  {
+   "id": "door-osm-way-430053054",
+   "name": "Sallan terveyskeskus",
+   "town": "Salla",
+   "offers": [],
+   "phone": "+358 40 5207 390",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Sallan terveyskeskus",
+     "sourceUrl": "https://www.openstreetmap.org/way/430053054",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hospital",
+     "sourceUrl": "https://www.openstreetmap.org/way/430053054",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.824083",
+     "sourceUrl": "https://www.openstreetmap.org/way/430053054",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.6716082",
+     "sourceUrl": "https://www.openstreetmap.org/way/430053054",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 5207 390",
+     "sourceUrl": "https://www.openstreetmap.org/way/430053054",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    }
+   ],
+   "kind": "hospital",
+   "lat": 66.824083,
+   "lng": 28.6716082,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Salla"
+  },
+  {
+   "id": "door-osm-node-1071480478",
+   "name": "Sallan toimintakeskus",
+   "town": "Salla",
+   "offers": [],
+   "hours": "Mo-Fr 09:00-15:00",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Sallan toimintakeskus",
+     "sourceUrl": "https://www.openstreetmap.org/node/1071480478",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "cafe",
+     "sourceUrl": "https://www.openstreetmap.org/node/1071480478",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.8176701",
+     "sourceUrl": "https://www.openstreetmap.org/node/1071480478",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.6772448",
+     "sourceUrl": "https://www.openstreetmap.org/node/1071480478",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 09:00-15:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/1071480478",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    }
+   ],
+   "kind": "cafe",
+   "lat": 66.8176701,
+   "lng": 28.6772448,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Salla"
+  },
+  {
+   "id": "door-osm-node-4293141061",
+   "name": "Sallan tori",
+   "town": "Salla",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Sallan tori",
+     "sourceUrl": "https://www.openstreetmap.org/node/4293141061",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "marketplace",
+     "sourceUrl": "https://www.openstreetmap.org/node/4293141061",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.8334143",
+     "sourceUrl": "https://www.openstreetmap.org/node/4293141061",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.6711603",
+     "sourceUrl": "https://www.openstreetmap.org/node/4293141061",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    }
+   ],
+   "kind": "marketplace",
+   "lat": 66.8334143,
+   "lng": 28.6711603,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Salla"
+  },
+  {
+   "id": "door-osm-way-430036069",
+   "name": "Seurakuntatalo",
+   "town": "Salla",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Seurakuntatalo",
+     "sourceUrl": "https://www.openstreetmap.org/way/430036069",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "religion",
+     "sourceUrl": "https://www.openstreetmap.org/way/430036069",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.8303898",
+     "sourceUrl": "https://www.openstreetmap.org/way/430036069",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.6674365",
+     "sourceUrl": "https://www.openstreetmap.org/way/430036069",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    }
+   ],
+   "kind": "religion",
+   "lat": 66.8303898,
+   "lng": 28.6674365,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Salla"
+  },
+  {
+   "id": "door-osm-node-1072968785",
+   "name": "Tunturi Grilli",
+   "town": "Salla",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Tunturi Grilli",
+     "sourceUrl": "https://www.openstreetmap.org/node/1072968785",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "fast food",
+     "sourceUrl": "https://www.openstreetmap.org/node/1072968785",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.8331124",
+     "sourceUrl": "https://www.openstreetmap.org/node/1072968785",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.6668857",
+     "sourceUrl": "https://www.openstreetmap.org/node/1072968785",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    }
+   ],
+   "kind": "fast food",
+   "lat": 66.8331124,
+   "lng": 28.6668857,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Salla"
+  }
+ ]
+}

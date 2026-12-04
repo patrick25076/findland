@@ -1,0 +1,2181 @@
+{
+ "town": "Pello",
+ "centre": {
+  "lat": 66.7753,
+  "lng": 23.9611
+ },
+ "builtAt": "2026-12-04T13:10:02.736Z",
+ "doors": [
+  {
+   "id": "door-pello-arcticcamping-com",
+   "name": "Arctic Camping",
+   "town": "Pello",
+   "website": "https://arcticcamping.com",
+   "offers": [
+    {
+     "name": "Majoitus"
+    },
+    {
+     "name": "Palvelut"
+    },
+    {
+     "name": "Yhteystiedot"
+    },
+    {
+     "name": "Perhesauna",
+     "price": "20€ / 30min. ja 30€ / tunti."
+    },
+    {
+     "name": "10 hengen rantasauna + kylpytynnyri",
+     "price": "150 € / 2 tuntia."
+    },
+    {
+     "name": "Saunalautta",
+     "price": "50€ / 120 min."
+    },
+    {
+     "name": "10 kpl leirintämökkejä"
+    },
+    {
+     "name": "20 sähköistettyä Caravanpaikkaa"
+    },
+    {
+     "name": "Teltta-alue"
+    },
+    {
+     "name": "Huoltorakennus (wc:t, suihkut, keittiö, pyykinpesu)"
+    },
+    {
+     "name": "Puulämmitteinen Rantasauna + palju"
+    },
+    {
+     "name": "Grillikatokset"
+    }
+   ],
+   "hours": "9.00 - 22.00",
+   "phone": "040 573 6386",
+   "email": "info@arcticcamping.com",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Arctic Camping",
+     "sourceUrl": "https://www.arcticcamping.com/",
+     "readAt": "2026-12-04T13:09:08.721Z"
+    },
+    {
+     "about": "town",
+     "value": "Pello",
+     "sourceUrl": "https://www.arcticcamping.com/",
+     "readAt": "2026-12-04T13:09:08.721Z"
+    },
+    {
+     "about": "hours",
+     "value": "9.00 - 22.00",
+     "sourceUrl": "https://www.arcticcamping.com/yhteystiedot/",
+     "readAt": "2026-12-04T13:09:08.721Z"
+    },
+    {
+     "about": "phone",
+     "value": "040 573 6386",
+     "sourceUrl": "https://www.arcticcamping.com/",
+     "readAt": "2026-12-04T13:09:08.721Z"
+    },
+    {
+     "about": "email",
+     "value": "info@arcticcamping.com",
+     "sourceUrl": "https://www.arcticcamping.com/",
+     "readAt": "2026-12-04T13:09:08.721Z"
+    },
+    {
+     "about": "offer",
+     "value": "Majoitus",
+     "sourceUrl": "https://www.arcticcamping.com/",
+     "readAt": "2026-12-04T13:09:08.721Z"
+    },
+    {
+     "about": "offer",
+     "value": "Palvelut",
+     "sourceUrl": "https://www.arcticcamping.com/",
+     "readAt": "2026-12-04T13:09:08.721Z"
+    },
+    {
+     "about": "offer",
+     "value": "Yhteystiedot",
+     "sourceUrl": "https://www.arcticcamping.com/",
+     "readAt": "2026-12-04T13:09:08.721Z"
+    },
+    {
+     "about": "offer",
+     "value": "Perhesauna, 20€ / 30min. ja 30€ / tunti.",
+     "sourceUrl": "https://www.arcticcamping.com/palvelut/",
+     "readAt": "2026-12-04T13:09:08.721Z"
+    },
+    {
+     "about": "offer",
+     "value": "10 hengen rantasauna + kylpytynnyri, 150 € / 2 tuntia.",
+     "sourceUrl": "https://www.arcticcamping.com/palvelut/",
+     "readAt": "2026-12-04T13:09:08.721Z"
+    },
+    {
+     "about": "offer",
+     "value": "Saunalautta, 50€ / 120 min.",
+     "sourceUrl": "https://www.arcticcamping.com/palvelut/",
+     "readAt": "2026-12-04T13:09:08.721Z"
+    },
+    {
+     "about": "offer",
+     "value": "10 kpl leirintämökkejä",
+     "sourceUrl": "https://www.arcticcamping.com/palvelut/",
+     "readAt": "2026-12-04T13:09:08.721Z"
+    },
+    {
+     "about": "offer",
+     "value": "20 sähköistettyä Caravanpaikkaa",
+     "sourceUrl": "https://www.arcticcamping.com/palvelut/",
+     "readAt": "2026-12-04T13:09:08.721Z"
+    },
+    {
+     "about": "offer",
+     "value": "Teltta-alue",
+     "sourceUrl": "https://www.arcticcamping.com/palvelut/",
+     "readAt": "2026-12-04T13:09:08.721Z"
+    },
+    {
+     "about": "offer",
+     "value": "Huoltorakennus (wc:t, suihkut, keittiö, pyykinpesu)",
+     "sourceUrl": "https://www.arcticcamping.com/palvelut/",
+     "readAt": "2026-12-04T13:09:08.721Z"
+    },
+    {
+     "about": "offer",
+     "value": "Puulämmitteinen Rantasauna + palju",
+     "sourceUrl": "https://www.arcticcamping.com/palvelut/",
+     "readAt": "2026-12-04T13:09:08.721Z"
+    },
+    {
+     "about": "offer",
+     "value": "Grillikatokset",
+     "sourceUrl": "https://www.arcticcamping.com/palvelut/",
+     "readAt": "2026-12-04T13:09:08.721Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "phone: Suora varaus puhelimitse tai sähköpostilla.",
+     "sourceUrl": "https://www.arcticcamping.com/",
+     "readAt": "2026-12-04T13:09:08.721Z"
+    }
+   ],
+   "kind": "sauna",
+   "lat": 66.77116508407764,
+   "lng": 23.95479954847112,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-pello-osm-node-11913631852",
+   "name": "Bar Cafe Soikka",
+   "town": "Pello",
+   "offers": [],
+   "hours": "Fr-Sa 22:00-04:00",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Bar Cafe Soikka",
+     "sourceUrl": "https://www.openstreetmap.org/node/11913631852",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "pub",
+     "sourceUrl": "https://www.openstreetmap.org/node/11913631852",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7728768",
+     "sourceUrl": "https://www.openstreetmap.org/node/11913631852",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.9643593",
+     "sourceUrl": "https://www.openstreetmap.org/node/11913631852",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Fr-Sa 22:00-04:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/11913631852",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    }
+   ],
+   "kind": "pub",
+   "lat": 66.7728768,
+   "lng": 23.9643593,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-pello-osm-node-11970909394",
+   "name": "Feelment",
+   "town": "Pello",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Feelment",
+     "sourceUrl": "https://www.openstreetmap.org/node/11970909394",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/11970909394",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7745325",
+     "sourceUrl": "https://www.openstreetmap.org/node/11970909394",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.9643589",
+     "sourceUrl": "https://www.openstreetmap.org/node/11970909394",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    }
+   ],
+   "kind": "shop",
+   "lat": 66.7745325,
+   "lng": 23.9643589,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-pello-osm-way-207912843",
+   "name": "Färjevallen",
+   "town": "Pello",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Färjevallen",
+     "sourceUrl": "https://www.openstreetmap.org/way/207912843",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "pitch",
+     "sourceUrl": "https://www.openstreetmap.org/way/207912843",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.8016922",
+     "sourceUrl": "https://www.openstreetmap.org/way/207912843",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.9735736",
+     "sourceUrl": "https://www.openstreetmap.org/way/207912843",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    }
+   ],
+   "kind": "pitch",
+   "lat": 66.8016922,
+   "lng": 23.9735736,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-pello-osm-node-3309161707",
+   "name": "Granni",
+   "town": "Pello",
+   "website": "https://www.granni.fi/",
+   "offers": [],
+   "bookingMethod": "form",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Granni",
+     "sourceUrl": "https://www.openstreetmap.org/node/3309161707",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/3309161707",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.8087601",
+     "sourceUrl": "https://www.openstreetmap.org/node/3309161707",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.9953607",
+     "sourceUrl": "https://www.openstreetmap.org/node/3309161707",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.granni.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/3309161707",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 66.8087601,
+   "lng": 23.9953607,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-pello-osm-node-450523980",
+   "name": "Hotelli Pellonhovi",
+   "town": "Pello",
+   "website": "http://pellonhovi.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hotelli Pellonhovi",
+     "sourceUrl": "https://www.openstreetmap.org/node/450523980",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hotel",
+     "sourceUrl": "https://www.openstreetmap.org/node/450523980",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7737543",
+     "sourceUrl": "https://www.openstreetmap.org/node/450523980",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.9662854",
+     "sourceUrl": "https://www.openstreetmap.org/node/450523980",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "http://pellonhovi.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/450523980",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    }
+   ],
+   "kind": "hotel",
+   "lat": 66.7737543,
+   "lng": 23.9662854,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-pello-osm-node-3789494890",
+   "name": "Janin grilli",
+   "town": "Pello",
+   "offers": [],
+   "hours": "We-Mo 11:00-00:00",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Janin grilli",
+     "sourceUrl": "https://www.openstreetmap.org/node/3789494890",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "fast food",
+     "sourceUrl": "https://www.openstreetmap.org/node/3789494890",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.770425",
+     "sourceUrl": "https://www.openstreetmap.org/node/3789494890",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.9653179",
+     "sourceUrl": "https://www.openstreetmap.org/node/3789494890",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "We-Mo 11:00-00:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/3789494890",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    }
+   ],
+   "kind": "fast food",
+   "lat": 66.770425,
+   "lng": 23.9653179,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-pello-osm-way-415841397",
+   "name": "Jolmanputaan uimaranta",
+   "town": "Pello",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Jolmanputaan uimaranta",
+     "sourceUrl": "https://www.openstreetmap.org/way/415841397",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "bathing place",
+     "sourceUrl": "https://www.openstreetmap.org/way/415841397",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7753158",
+     "sourceUrl": "https://www.openstreetmap.org/way/415841397",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.9746361",
+     "sourceUrl": "https://www.openstreetmap.org/way/415841397",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    }
+   ],
+   "kind": "bathing place",
+   "lat": 66.7753158,
+   "lng": 23.9746361,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-pello-osm-way-415816691",
+   "name": "Joppari",
+   "town": "Pello",
+   "offers": [],
+   "hours": "Mo-Fr 07:00-20:00; Sa, Su 09:00-20:00",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Joppari",
+     "sourceUrl": "https://www.openstreetmap.org/way/415816691",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "cafe",
+     "sourceUrl": "https://www.openstreetmap.org/way/415816691",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7760384",
+     "sourceUrl": "https://www.openstreetmap.org/way/415816691",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.9648898",
+     "sourceUrl": "https://www.openstreetmap.org/way/415816691",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 07:00-20:00; Sa, Su 09:00-20:00",
+     "sourceUrl": "https://www.openstreetmap.org/way/415816691",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    }
+   ],
+   "kind": "cafe",
+   "lat": 66.7760384,
+   "lng": 23.9648898,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-pello-kahvila-ravintola-granni-1567832-4",
+   "name": "Kahvila Ravintola Granni",
+   "town": "Pello",
+   "website": "https://www.granni.fi",
+   "offers": [],
+   "bookingMethod": "form",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kahvila Ravintola Granni",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1567832-4",
+     "readAt": "2026-12-04T13:05:55.391Z"
+    },
+    {
+     "about": "kind",
+     "value": "Restaurants and cafeterias",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1567832-4",
+     "readAt": "2026-12-04T13:05:55.391Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.granni.fi",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1567832-4",
+     "readAt": "2026-12-04T13:05:55.391Z"
+    },
+    {
+     "about": "address",
+     "value": "KOLARINTIE 9, 95700 PELLO",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1567832-4",
+     "readAt": "2026-12-04T13:05:55.391Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 1999, status active. Business ID 1567832-4",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1567832-4",
+     "readAt": "2026-12-04T13:05:55.391Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 66.77668708388613,
+   "lng": 23.961407741282606,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-pello-kahvila-ravintola-joppari-2503584-0",
+   "name": "Kahvila-Ravintola Joppari",
+   "town": "Pello",
+   "website": "https://paivi.heikkala@pp1.inet.fi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kahvila-Ravintola Joppari",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2503584-0",
+     "readAt": "2026-12-04T13:05:55.391Z"
+    },
+    {
+     "about": "kind",
+     "value": "Restaurants and cafeterias",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2503584-0",
+     "readAt": "2026-12-04T13:05:55.391Z"
+    },
+    {
+     "about": "website",
+     "value": "https://paivi.heikkala@pp1.inet.fi",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2503584-0",
+     "readAt": "2026-12-04T13:05:55.391Z"
+    },
+    {
+     "about": "address",
+     "value": "Pellontie 31, 95700 PELLO",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2503584-0",
+     "readAt": "2026-12-04T13:05:55.391Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2012, status active. Business ID 2503584-0",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2503584-0",
+     "readAt": "2026-12-04T13:05:55.391Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 66.77507759762454,
+   "lng": 23.961726373297346,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-pello-osm-node-3790166666",
+   "name": "Kaira Outdoors",
+   "town": "Pello",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kaira Outdoors",
+     "sourceUrl": "https://www.openstreetmap.org/node/3790166666",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "outdoor shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/3790166666",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.8088782",
+     "sourceUrl": "https://www.openstreetmap.org/node/3790166666",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.9959177",
+     "sourceUrl": "https://www.openstreetmap.org/node/3790166666",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    }
+   ],
+   "kind": "outdoor shop",
+   "lat": 66.8088782,
+   "lng": 23.9959177,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-pello-osm-node-11913737036",
+   "name": "Kalasaaga",
+   "town": "Pello",
+   "offers": [],
+   "hours": "Mo-Fr 10:00-17:00; Sa 10:00-16:00",
+   "phone": "+358 45 6429081",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kalasaaga",
+     "sourceUrl": "https://www.openstreetmap.org/node/11913737036",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "outdoor shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/11913737036",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7783179",
+     "sourceUrl": "https://www.openstreetmap.org/node/11913737036",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.971391",
+     "sourceUrl": "https://www.openstreetmap.org/node/11913737036",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 45 6429081",
+     "sourceUrl": "https://www.openstreetmap.org/node/11913737036",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 10:00-17:00; Sa 10:00-16:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/11913737036",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    }
+   ],
+   "kind": "outdoor shop",
+   "lat": 66.7783179,
+   "lng": 23.971391,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-pello-osm-node-3789494889",
+   "name": "Lapin Savi",
+   "town": "Pello",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lapin Savi",
+     "sourceUrl": "https://www.openstreetmap.org/node/3789494889",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "souvenir shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/3789494889",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.770004",
+     "sourceUrl": "https://www.openstreetmap.org/node/3789494889",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.9653179",
+     "sourceUrl": "https://www.openstreetmap.org/node/3789494889",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    }
+   ],
+   "kind": "souvenir shop",
+   "lat": 66.770004,
+   "lng": 23.9653179,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-pello-osm-node-3307978114",
+   "name": "Lounaspaikka Helmi",
+   "town": "Pello",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lounaspaikka Helmi",
+     "sourceUrl": "https://www.openstreetmap.org/node/3307978114",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/3307978114",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.76986",
+     "sourceUrl": "https://www.openstreetmap.org/node/3307978114",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.9652861",
+     "sourceUrl": "https://www.openstreetmap.org/node/3307978114",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 66.76986,
+   "lng": 23.9652861,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-pello-osm-node-3790166683",
+   "name": "Lumi Mari",
+   "town": "Pello",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lumi Mari",
+     "sourceUrl": "https://www.openstreetmap.org/node/3790166683",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "souvenir shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/3790166683",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.8087768",
+     "sourceUrl": "https://www.openstreetmap.org/node/3790166683",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.9955637",
+     "sourceUrl": "https://www.openstreetmap.org/node/3790166683",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    }
+   ],
+   "kind": "souvenir shop",
+   "lat": 66.8087768,
+   "lng": 23.9955637,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-pello-naamisuvantosafaris-fi",
+   "name": "Naamisuvanto Safaris",
+   "town": "Pello",
+   "website": "https://naamisuvantosafaris.fi",
+   "offers": [
+    {
+     "name": "Snowmobile Safaris"
+    },
+    {
+     "name": "Reindeer farm visit"
+    },
+    {
+     "name": "WINTER FISHING"
+    },
+    {
+     "name": "Arctic Day Program"
+    },
+    {
+     "name": "TORNIO RIVER CRUISE"
+    },
+    {
+     "name": "EASY RIVER FISHING"
+    },
+    {
+     "name": "Sauna & ice swimming"
+    },
+    {
+     "name": "Summer season: 1–4 persons",
+     "price": "40 €/night"
+    },
+    {
+     "name": "Adults",
+     "price": "+8 € / night"
+    },
+    {
+     "name": "Children (under 15 years)",
+     "price": "5 € / night"
+    },
+    {
+     "name": "River side sauna",
+     "price": "35 €/person"
+    },
+    {
+     "name": "Guided tours (like Guided fishing on the Naami river)"
+    }
+   ],
+   "hours": "Daily from June 1st to September 15th",
+   "phone": "+358 400 397021",
+   "email": "info@naamisuvanto.fi",
+   "bookingMethod": "email",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Naamisuvanto Safaris",
+     "sourceUrl": "https://naamisuvantosafaris.fi/",
+     "readAt": "2026-12-04T13:08:12.947Z"
+    },
+    {
+     "about": "town",
+     "value": "Pello",
+     "sourceUrl": "https://naamisuvantosafaris.fi/",
+     "readAt": "2026-12-04T13:08:12.947Z"
+    },
+    {
+     "about": "hours",
+     "value": "Daily from June 1st to September 15th",
+     "sourceUrl": "https://naamisuvantosafaris.fi/tornio-river-cruise-peaceful-boat-trip-pello-lapland/",
+     "readAt": "2026-12-04T13:08:12.947Z"
+    },
+    {
+     "about": "area",
+     "value": "Pello",
+     "sourceUrl": "https://naamisuvantosafaris.fi/tornio-river-cruise-peaceful-boat-trip-pello-lapland/",
+     "readAt": "2026-12-04T13:08:12.947Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 400 397021",
+     "sourceUrl": "https://naamisuvantosafaris.fi/tornio-river-cruise-peaceful-boat-trip-pello-lapland/",
+     "readAt": "2026-12-04T13:08:12.947Z"
+    },
+    {
+     "about": "email",
+     "value": "info@naamisuvanto.fi",
+     "sourceUrl": "https://naamisuvantosafaris.fi/tornio-river-cruise-peaceful-boat-trip-pello-lapland/",
+     "readAt": "2026-12-04T13:08:12.947Z"
+    },
+    {
+     "about": "offer",
+     "value": "Snowmobile Safaris",
+     "sourceUrl": "https://naamisuvantosafaris.fi/",
+     "readAt": "2026-12-04T13:08:12.947Z"
+    },
+    {
+     "about": "offer",
+     "value": "Reindeer farm visit",
+     "sourceUrl": "https://naamisuvantosafaris.fi/",
+     "readAt": "2026-12-04T13:08:12.947Z"
+    },
+    {
+     "about": "offer",
+     "value": "WINTER FISHING",
+     "sourceUrl": "https://naamisuvantosafaris.fi/",
+     "readAt": "2026-12-04T13:08:12.947Z"
+    },
+    {
+     "about": "offer",
+     "value": "Arctic Day Program",
+     "sourceUrl": "https://naamisuvantosafaris.fi/",
+     "readAt": "2026-12-04T13:08:12.947Z"
+    },
+    {
+     "about": "offer",
+     "value": "TORNIO RIVER CRUISE",
+     "sourceUrl": "https://naamisuvantosafaris.fi/",
+     "readAt": "2026-12-04T13:08:12.947Z"
+    },
+    {
+     "about": "offer",
+     "value": "EASY RIVER FISHING",
+     "sourceUrl": "https://naamisuvantosafaris.fi/",
+     "readAt": "2026-12-04T13:08:12.947Z"
+    },
+    {
+     "about": "offer",
+     "value": "Sauna & ice swimming",
+     "sourceUrl": "https://naamisuvantosafaris.fi/",
+     "readAt": "2026-12-04T13:08:12.947Z"
+    },
+    {
+     "about": "offer",
+     "value": "Summer season: 1–4 persons, 40 €/night",
+     "sourceUrl": "https://naamisuvantosafaris.fi/naamisuvanto-riverside-camper-park-pello-lapland/",
+     "readAt": "2026-12-04T13:08:12.947Z"
+    },
+    {
+     "about": "offer",
+     "value": "Adults, +8 € / night",
+     "sourceUrl": "https://naamisuvantosafaris.fi/naamisuvanto-riverside-camper-park-pello-lapland/",
+     "readAt": "2026-12-04T13:08:12.947Z"
+    },
+    {
+     "about": "offer",
+     "value": "Children (under 15 years), 5 € / night",
+     "sourceUrl": "https://naamisuvantosafaris.fi/naamisuvanto-riverside-camper-park-pello-lapland/",
+     "readAt": "2026-12-04T13:08:12.947Z"
+    },
+    {
+     "about": "offer",
+     "value": "River side sauna, 35 €/person",
+     "sourceUrl": "https://naamisuvantosafaris.fi/naamisuvanto-riverside-camper-park-pello-lapland/",
+     "readAt": "2026-12-04T13:08:12.947Z"
+    },
+    {
+     "about": "offer",
+     "value": "Guided tours (like Guided fishing on the Naami river)",
+     "sourceUrl": "https://naamisuvantosafaris.fi/naamisuvanto-riverside-camper-park-pello-lapland/",
+     "readAt": "2026-12-04T13:08:12.947Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "email: Book your boat trip experience at least 24 hours in advance:",
+     "sourceUrl": "https://naamisuvantosafaris.fi/tornio-river-cruise-peaceful-boat-trip-pello-lapland/",
+     "readAt": "2026-12-04T13:08:12.947Z"
+    },
+    {
+     "about": "payment",
+     "value": "Credit card or cash at Naamisuvanto Fishing Resort",
+     "sourceUrl": "https://naamisuvantosafaris.fi/tornio-river-cruise-peaceful-boat-trip-pello-lapland/",
+     "readAt": "2026-12-04T13:08:12.947Z"
+    }
+   ],
+   "kind": "sauna",
+   "lat": 66.77624347599219,
+   "lng": 23.95853429785254,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-pello-osm-way-751828595",
+   "name": "Nivanpään kenttä",
+   "town": "Pello",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Nivanpään kenttä",
+     "sourceUrl": "https://www.openstreetmap.org/way/751828595",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "pitch",
+     "sourceUrl": "https://www.openstreetmap.org/way/751828595",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7851807",
+     "sourceUrl": "https://www.openstreetmap.org/way/751828595",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.9320423",
+     "sourceUrl": "https://www.openstreetmap.org/way/751828595",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    }
+   ],
+   "kind": "pitch",
+   "lat": 66.7851807,
+   "lng": 23.9320423,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-pello-osm-way-1063807147",
+   "name": "Pello Basecamp",
+   "town": "Pello",
+   "website": "https://pellobasecamp.com/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Pello Basecamp",
+     "sourceUrl": "https://www.openstreetmap.org/way/1063807147",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "guesthouse",
+     "sourceUrl": "https://www.openstreetmap.org/way/1063807147",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7806266",
+     "sourceUrl": "https://www.openstreetmap.org/way/1063807147",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.9561494",
+     "sourceUrl": "https://www.openstreetmap.org/way/1063807147",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://pellobasecamp.com/",
+     "sourceUrl": "https://www.openstreetmap.org/way/1063807147",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2021, status active. Business ID 3239073-6",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3239073-6",
+     "readAt": "2026-12-04T13:05:55.391Z"
+    },
+    {
+     "about": "address",
+     "value": "Sampantie 6, 95700 PELLO",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3239073-6",
+     "readAt": "2026-12-04T13:05:55.391Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 66.7806266,
+   "lng": 23.9561494,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-pello-osm-way-326215885",
+   "name": "Pello församlingshem",
+   "town": "Pello",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Pello församlingshem",
+     "sourceUrl": "https://www.openstreetmap.org/way/326215885",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "religion",
+     "sourceUrl": "https://www.openstreetmap.org/way/326215885",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.8041663",
+     "sourceUrl": "https://www.openstreetmap.org/way/326215885",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.9821575",
+     "sourceUrl": "https://www.openstreetmap.org/way/326215885",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    }
+   ],
+   "kind": "religion",
+   "lat": 66.8041663,
+   "lng": 23.9821575,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-pello-pellotaxilapland-com",
+   "name": "Pello Taxi",
+   "town": "Pello",
+   "website": "https://pellotaxilapland.com",
+   "offers": [
+    {
+     "name": "fishing trips"
+    },
+    {
+     "name": "winter safaris"
+    },
+    {
+     "name": "river boat cruises"
+    }
+   ],
+   "phone": "+358 400 397021",
+   "email": "petri.uusitalo@naamisuvanto.net",
+   "bookingMethod": "form",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Pello Taxi",
+     "sourceUrl": "https://pellotaxilapland.fi/",
+     "readAt": "2026-12-04T13:08:48.513Z"
+    },
+    {
+     "about": "town",
+     "value": "Naamijoki (Pello)",
+     "sourceUrl": "https://pellotaxilapland.fi/",
+     "readAt": "2026-12-04T13:08:48.513Z"
+    },
+    {
+     "about": "area",
+     "value": "Finnish and Swedish Lapland and between Finnish Lapland and Northern Norway",
+     "sourceUrl": "https://pellotaxilapland.fi/",
+     "readAt": "2026-12-04T13:08:48.513Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 400 397021",
+     "sourceUrl": "https://pellotaxilapland.fi/",
+     "readAt": "2026-12-04T13:08:48.513Z"
+    },
+    {
+     "about": "email",
+     "value": "petri.uusitalo@naamisuvanto.net",
+     "sourceUrl": "https://pellotaxilapland.fi/",
+     "readAt": "2026-12-04T13:08:48.513Z"
+    },
+    {
+     "about": "offer",
+     "value": "fishing trips",
+     "sourceUrl": "https://pellotaxilapland.fi/",
+     "readAt": "2026-12-04T13:08:48.513Z"
+    },
+    {
+     "about": "offer",
+     "value": "winter safaris",
+     "sourceUrl": "https://pellotaxilapland.fi/",
+     "readAt": "2026-12-04T13:08:48.513Z"
+    },
+    {
+     "about": "offer",
+     "value": "river boat cruises",
+     "sourceUrl": "https://pellotaxilapland.fi/",
+     "readAt": "2026-12-04T13:08:48.513Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "phone",
+     "sourceUrl": "https://pellotaxilapland.fi/",
+     "readAt": "2026-12-04T13:08:48.513Z"
+    },
+    {
+     "about": "payment",
+     "value": "WE TAKE THE FOLLOWING PAYMENT CARDS: Mastercard, Maestro, Visa, Visa Electron, V Pay, Diner Club International, Discover and American Express.",
+     "sourceUrl": "https://pellotaxilapland.fi/",
+     "readAt": "2026-12-04T13:08:48.513Z"
+    }
+   ],
+   "kind": "taxi",
+   "lat": 66.77237328952921,
+   "lng": 23.96084082397965,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-pello-osm-node-4168144989",
+   "name": "Pellon Huonekalu",
+   "town": "Pello",
+   "offers": [],
+   "hours": "Mo-Fr 10:00-17:00",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Pellon Huonekalu",
+     "sourceUrl": "https://www.openstreetmap.org/node/4168144989",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "furniture shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/4168144989",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7781454",
+     "sourceUrl": "https://www.openstreetmap.org/node/4168144989",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.9711516",
+     "sourceUrl": "https://www.openstreetmap.org/node/4168144989",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 10:00-17:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/4168144989",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    }
+   ],
+   "kind": "furniture shop",
+   "lat": 66.7781454,
+   "lng": 23.9711516,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-pello-osm-node-11913701207",
+   "name": "Pellon Pizza&Kebab",
+   "town": "Pello",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Pellon Pizza&Kebab",
+     "sourceUrl": "https://www.openstreetmap.org/node/11913701207",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "fast food",
+     "sourceUrl": "https://www.openstreetmap.org/node/11913701207",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7738008",
+     "sourceUrl": "https://www.openstreetmap.org/node/11913701207",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.966075",
+     "sourceUrl": "https://www.openstreetmap.org/node/11913701207",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    }
+   ],
+   "kind": "fast food",
+   "lat": 66.7738008,
+   "lng": 23.966075,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-pello-osm-node-3790166678",
+   "name": "Pentik Vihreä Pysäkki",
+   "town": "Pello",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Pentik Vihreä Pysäkki",
+     "sourceUrl": "https://www.openstreetmap.org/node/3790166678",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "souvenir shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/3790166678",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.8085829",
+     "sourceUrl": "https://www.openstreetmap.org/node/3790166678",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.9952536",
+     "sourceUrl": "https://www.openstreetmap.org/node/3790166678",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    }
+   ],
+   "kind": "souvenir shop",
+   "lat": 66.8085829,
+   "lng": 23.9952536,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-pello-osm-relation-18271207",
+   "name": "Ravirata",
+   "town": "Pello",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ravirata",
+     "sourceUrl": "https://www.openstreetmap.org/relation/18271207",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "track",
+     "sourceUrl": "https://www.openstreetmap.org/relation/18271207",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.8101975",
+     "sourceUrl": "https://www.openstreetmap.org/relation/18271207",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.0219859",
+     "sourceUrl": "https://www.openstreetmap.org/relation/18271207",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    }
+   ],
+   "kind": "track",
+   "lat": 66.8101975,
+   "lng": 24.0219859,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-pello-reindeerlakeresort-fi",
+   "name": "Reindeer Lake Resort",
+   "town": "Pello",
+   "website": "https://reindeerlakeresort.fi",
+   "offers": [
+    {
+     "name": "Winter season",
+     "price": "Adults: €48 & children (4–12 years): €30"
+    },
+    {
+     "name": "Summer season",
+     "price": "Adults: €30 & children (4–12 years): €18"
+    },
+    {
+     "name": "Adults",
+     "price": "199 €"
+    },
+    {
+     "name": "Children (6-12 years)",
+     "price": "99 €"
+    },
+    {
+     "name": "Adult",
+     "price": "168 €"
+    },
+    {
+     "name": "child (4-12 years old)",
+     "price": "93 €"
+    }
+   ],
+   "hours": "Winter season (19 November – 8 April), Summer season (1 June – 31 August)",
+   "phone": "+358 400 923034",
+   "email": "info@puolukkamaanpirtit.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Reindeer Lake Resort",
+     "sourceUrl": "https://reindeerlakeresort.fi/",
+     "readAt": "2026-12-04T13:08:16.899Z"
+    },
+    {
+     "about": "town",
+     "value": "Pello",
+     "sourceUrl": "https://reindeerlakeresort.fi/",
+     "readAt": "2026-12-04T13:08:16.899Z"
+    },
+    {
+     "about": "hours",
+     "value": "Winter season (19 November – 8 April), Summer season (1 June – 31 August)",
+     "sourceUrl": "https://reindeerlakeresort.fi/en/activities/visiting-reindeer-farm-lapland-rovaniemi/",
+     "readAt": "2026-12-04T13:08:16.899Z"
+    },
+    {
+     "about": "area",
+     "value": "Pello in Lapland, close to Rovaniemi",
+     "sourceUrl": "https://reindeerlakeresort.fi/en/activities/visiting-reindeer-farm-lapland-rovaniemi/",
+     "readAt": "2026-12-04T13:08:16.899Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 400 923034",
+     "sourceUrl": "https://reindeerlakeresort.fi/",
+     "readAt": "2026-12-04T13:08:16.899Z"
+    },
+    {
+     "about": "email",
+     "value": "info@puolukkamaanpirtit.fi",
+     "sourceUrl": "https://reindeerlakeresort.fi/",
+     "readAt": "2026-12-04T13:08:16.899Z"
+    },
+    {
+     "about": "offer",
+     "value": "Winter season, Adults: €48 & children (4–12 years): €30",
+     "sourceUrl": "https://reindeerlakeresort.fi/en/activities/visiting-reindeer-farm-lapland-rovaniemi/",
+     "readAt": "2026-12-04T13:08:16.899Z"
+    },
+    {
+     "about": "offer",
+     "value": "Summer season, Adults: €30 & children (4–12 years): €18",
+     "sourceUrl": "https://reindeerlakeresort.fi/en/activities/visiting-reindeer-farm-lapland-rovaniemi/",
+     "readAt": "2026-12-04T13:08:16.899Z"
+    },
+    {
+     "about": "offer",
+     "value": "Adults, 199 €",
+     "sourceUrl": "https://reindeerlakeresort.fi/en/activities/northern-lights-excursion-meeting-reindeer-pello-lapland/",
+     "readAt": "2026-12-04T13:08:16.899Z"
+    },
+    {
+     "about": "offer",
+     "value": "Children (6-12 years), 99 €",
+     "sourceUrl": "https://reindeerlakeresort.fi/en/activities/northern-lights-excursion-meeting-reindeer-pello-lapland/",
+     "readAt": "2026-12-04T13:08:16.899Z"
+    },
+    {
+     "about": "offer",
+     "value": "Adult, 168 €",
+     "sourceUrl": "https://reindeerlakeresort.fi/en/activities/day-reindeer-farm-programme/",
+     "readAt": "2026-12-04T13:08:16.899Z"
+    },
+    {
+     "about": "offer",
+     "value": "child (4-12 years old), 93 €",
+     "sourceUrl": "https://reindeerlakeresort.fi/en/activities/day-reindeer-farm-programme/",
+     "readAt": "2026-12-04T13:08:16.899Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Book ONLINE BELOW or call / email us: tel. +358 400 923034 and info@puolukkamaanpirtit.fi (please note: summer visits can only be booked by phone or email, not via our online shop).",
+     "sourceUrl": "https://reindeerlakeresort.fi/en/activities/visiting-reindeer-farm-lapland-rovaniemi/",
+     "readAt": "2026-12-04T13:08:16.899Z"
+    }
+   ],
+   "kind": "reindeer farm",
+   "lat": 66.7749453273074,
+   "lng": 23.948237799534446,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-pello-osm-node-4167886366",
+   "name": "Respa pub",
+   "town": "Pello",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Respa pub",
+     "sourceUrl": "https://www.openstreetmap.org/node/4167886366",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "pub",
+     "sourceUrl": "https://www.openstreetmap.org/node/4167886366",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7843173",
+     "sourceUrl": "https://www.openstreetmap.org/node/4167886366",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.9466651",
+     "sourceUrl": "https://www.openstreetmap.org/node/4167886366",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    }
+   ],
+   "kind": "pub",
+   "lat": 66.7843173,
+   "lng": 23.9466651,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-pello-santatelevision-com",
+   "name": "Santatelevision",
+   "town": "Pello",
+   "website": "https://santatelevision.com",
+   "offers": [
+    {
+     "name": "Private Santa visits to cabins, apartments, hotels or special events"
+    },
+    {
+     "name": "Santa appearances at corporate events, Christmas parties and festive celebrations"
+    },
+    {
+     "name": "Gift delivery moments and photo opportunities with Santa, creating memorable experiences for children and adults alike"
+    },
+    {
+     "name": "Personalised video messages from Santa Claus for companies, organisations and families."
+    },
+    {
+     "name": "Santa Claus services for television, video and social media productions"
+    },
+    {
+     "name": "Yksityiset Joulupukki-vierailut mökeille, asuntoihin, hotelleihin tai erityistilaisuuksiin"
+    },
+    {
+     "name": "Joulupukin esiintymiset yritystapahtumissa ja juhlatilaisuuksissa"
+    },
+    {
+     "name": "Lahjojen jakaminen sekä valokuvaushetket Joulupukin kanssa – ikimuistoisia kokemuksia niin lapsille kuin aikuisille"
+    },
+    {
+     "name": "Joulupukin henkilökohtaiset videotervehdykset yrityksille, organisaatioille ja perheille"
+    },
+    {
+     "name": "Joulupukki-palvelut televisio-, video- ja sosiaalisen median tuotantoihin"
+    },
+    {
+     "name": "sähkömoottorikelkkaretkiä"
+    },
+    {
+     "name": "perinteisen moottorikelkkasafariseikkailun"
+    }
+   ],
+   "phone": "+358 40 8351428",
+   "email": "company@santatelevision.com",
+   "bookingMethod": "email",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Santatelevision",
+     "sourceUrl": "https://santatelevision.com/",
+     "readAt": "2026-12-04T13:08:32.306Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://santatelevision.com/",
+     "readAt": "2026-12-04T13:08:32.306Z"
+    },
+    {
+     "about": "area",
+     "value": "Rovaniemi area and in Pello",
+     "sourceUrl": "https://santatelevision.com/santa-claus-services-visits-rovaniemi-lapland/",
+     "readAt": "2026-12-04T13:08:32.306Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 8351428",
+     "sourceUrl": "https://santatelevision.com/santa-claus-services-visits-rovaniemi-lapland/",
+     "readAt": "2026-12-04T13:08:32.306Z"
+    },
+    {
+     "about": "email",
+     "value": "company@santatelevision.com",
+     "sourceUrl": "https://santatelevision.com/santa-claus-services-visits-rovaniemi-lapland/",
+     "readAt": "2026-12-04T13:08:32.306Z"
+    },
+    {
+     "about": "offer",
+     "value": "Private Santa visits to cabins, apartments, hotels or special events",
+     "sourceUrl": "https://santatelevision.com/santa-claus-services-visits-rovaniemi-lapland/",
+     "readAt": "2026-12-04T13:08:32.306Z"
+    },
+    {
+     "about": "offer",
+     "value": "Santa appearances at corporate events, Christmas parties and festive celebrations",
+     "sourceUrl": "https://santatelevision.com/santa-claus-services-visits-rovaniemi-lapland/",
+     "readAt": "2026-12-04T13:08:32.306Z"
+    },
+    {
+     "about": "offer",
+     "value": "Gift delivery moments and photo opportunities with Santa, creating memorable experiences for children and adults alike",
+     "sourceUrl": "https://santatelevision.com/santa-claus-services-visits-rovaniemi-lapland/",
+     "readAt": "2026-12-04T13:08:32.306Z"
+    },
+    {
+     "about": "offer",
+     "value": "Personalised video messages from Santa Claus for companies, organisations and families.",
+     "sourceUrl": "https://santatelevision.com/santa-claus-services-visits-rovaniemi-lapland/",
+     "readAt": "2026-12-04T13:08:32.306Z"
+    },
+    {
+     "about": "offer",
+     "value": "Santa Claus services for television, video and social media productions",
+     "sourceUrl": "https://santatelevision.com/santa-claus-services-visits-rovaniemi-lapland/",
+     "readAt": "2026-12-04T13:08:32.306Z"
+    },
+    {
+     "about": "offer",
+     "value": "Yksityiset Joulupukki-vierailut mökeille, asuntoihin, hotelleihin tai erityistilaisuuksiin",
+     "sourceUrl": "https://santatelevision.com/joulupukki/joulupukin-esiintymiset-vierailut-rovaniemi/",
+     "readAt": "2026-12-04T13:08:32.306Z"
+    },
+    {
+     "about": "offer",
+     "value": "Joulupukin esiintymiset yritystapahtumissa ja juhlatilaisuuksissa",
+     "sourceUrl": "https://santatelevision.com/joulupukki/joulupukin-esiintymiset-vierailut-rovaniemi/",
+     "readAt": "2026-12-04T13:08:32.306Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lahjojen jakaminen sekä valokuvaushetket Joulupukin kanssa – ikimuistoisia kokemuksia niin lapsille kuin aikuisille",
+     "sourceUrl": "https://santatelevision.com/joulupukki/joulupukin-esiintymiset-vierailut-rovaniemi/",
+     "readAt": "2026-12-04T13:08:32.306Z"
+    },
+    {
+     "about": "offer",
+     "value": "Joulupukin henkilökohtaiset videotervehdykset yrityksille, organisaatioille ja perheille",
+     "sourceUrl": "https://santatelevision.com/joulupukki/joulupukin-esiintymiset-vierailut-rovaniemi/",
+     "readAt": "2026-12-04T13:08:32.306Z"
+    },
+    {
+     "about": "offer",
+     "value": "Joulupukki-palvelut televisio-, video- ja sosiaalisen median tuotantoihin",
+     "sourceUrl": "https://santatelevision.com/joulupukki/joulupukin-esiintymiset-vierailut-rovaniemi/",
+     "readAt": "2026-12-04T13:08:32.306Z"
+    },
+    {
+     "about": "offer",
+     "value": "sähkömoottorikelkkaretkiä",
+     "sourceUrl": "https://santatelevision.com/joulupukki/lappi/moottorikelkkailu-lappi-rovaniemi-pello/",
+     "readAt": "2026-12-04T13:08:32.306Z"
+    },
+    {
+     "about": "offer",
+     "value": "perinteisen moottorikelkkasafariseikkailun",
+     "sourceUrl": "https://santatelevision.com/joulupukki/lappi/moottorikelkkailu-lappi-rovaniemi-pello/",
+     "readAt": "2026-12-04T13:08:32.306Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "email: Please contact us for more information or to request an offer.",
+     "sourceUrl": "https://santatelevision.com/santa-claus-services-visits-rovaniemi-lapland/",
+     "readAt": "2026-12-04T13:08:32.306Z"
+    }
+   ],
+   "kind": "snowmobile tour",
+   "lat": 66.7748557799024,
+   "lng": 23.959067748356137,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-pello-savutaival-oy-2420865-8",
+   "name": "Savutaival Oy",
+   "town": "Pello",
+   "website": "https://www.savutaival.fi",
+   "offers": [],
+   "bookingMethod": "form",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Savutaival Oy",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2420865-8",
+     "readAt": "2026-12-04T13:05:55.391Z"
+    },
+    {
+     "about": "kind",
+     "value": "Other reservation service and related activities",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2420865-8",
+     "readAt": "2026-12-04T13:05:55.391Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.savutaival.fi",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2420865-8",
+     "readAt": "2026-12-04T13:05:55.391Z"
+    },
+    {
+     "about": "address",
+     "value": "Väylänvarrentie 89, 95700 PELLO",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2420865-8",
+     "readAt": "2026-12-04T13:05:55.391Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2011, status active. Business ID 2420865-8",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2420865-8",
+     "readAt": "2026-12-04T13:05:55.391Z"
+    }
+   ],
+   "kind": "tour office",
+   "lat": 66.77578407691534,
+   "lng": 23.960271994806266,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-pello-osm-node-1691805064",
+   "name": "SEO Pello",
+   "town": "Pello",
+   "website": "https://seomaki.fi/seo-pello",
+   "offers": [],
+   "bookingMethod": "email",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "SEO Pello",
+     "sourceUrl": "https://www.openstreetmap.org/node/1691805064",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "cafe",
+     "sourceUrl": "https://www.openstreetmap.org/node/1691805064",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7755932",
+     "sourceUrl": "https://www.openstreetmap.org/node/1691805064",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.9648031",
+     "sourceUrl": "https://www.openstreetmap.org/node/1691805064",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://seomaki.fi/seo-pello",
+     "sourceUrl": "https://www.openstreetmap.org/node/1691805064",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    }
+   ],
+   "kind": "cafe",
+   "lat": 66.7755932,
+   "lng": 23.9648031,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-pello-soulmate-huskies-oy-3405512-2",
+   "name": "Soulmate Huskies Oy",
+   "town": "Pello",
+   "website": "https://www.soulmatehuskies.com",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Soulmate Huskies Oy",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3405512-2",
+     "readAt": "2026-12-04T13:05:55.391Z"
+    },
+    {
+     "about": "kind",
+     "value": "Other reservation service and related activities",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3405512-2",
+     "readAt": "2026-12-04T13:05:55.391Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.soulmatehuskies.com",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3405512-2",
+     "readAt": "2026-12-04T13:05:55.391Z"
+    },
+    {
+     "about": "address",
+     "value": "Rovaniementie 56, 95700 PELLO",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3405512-2",
+     "readAt": "2026-12-04T13:05:55.391Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2023, status active. Business ID 3405512-2",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3405512-2",
+     "readAt": "2026-12-04T13:05:55.391Z"
+    }
+   ],
+   "kind": "tour office",
+   "lat": 66.77824466574975,
+   "lng": 23.96136076605728,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-pello-taxi-ja-bussiliikenne-e-hartikainen-oy-1885320-4",
+   "name": "Taxi- ja Bussiliikenne E. Hartikainen Oy",
+   "town": "Pello",
+   "website": "https://www.eerohartikainen.net",
+   "offers": [],
+   "bookingMethod": "email",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Taxi- ja Bussiliikenne E. Hartikainen Oy",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1885320-4",
+     "readAt": "2026-12-04T13:05:55.391Z"
+    },
+    {
+     "about": "kind",
+     "value": "Non-scheduled passenger transport by road",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1885320-4",
+     "readAt": "2026-12-04T13:05:55.391Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.eerohartikainen.net",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1885320-4",
+     "readAt": "2026-12-04T13:05:55.391Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2004, status active. Business ID 1885320-4",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1885320-4",
+     "readAt": "2026-12-04T13:05:55.391Z"
+    }
+   ],
+   "kind": "taxi",
+   "lat": 66.7760048322424,
+   "lng": 23.955909070136936,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-pello-tepon-koiratarvike-oy-3491806-3",
+   "name": "Tepon Koiratarvike Oy",
+   "town": "Pello",
+   "website": "https://www.teponkoiratarvike.fi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Tepon Koiratarvike Oy",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3491806-3",
+     "readAt": "2026-12-04T13:05:55.391Z"
+    },
+    {
+     "about": "kind",
+     "value": "Retail sale of pets and pet food",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3491806-3",
+     "readAt": "2026-12-04T13:05:55.391Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.teponkoiratarvike.fi",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3491806-3",
+     "readAt": "2026-12-04T13:05:55.391Z"
+    },
+    {
+     "about": "address",
+     "value": "Kauppatie 48, 95700 PELLO",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3491806-3",
+     "readAt": "2026-12-04T13:05:55.391Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2024, status active. Business ID 3491806-3",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3491806-3",
+     "readAt": "2026-12-04T13:05:55.391Z"
+    }
+   ],
+   "kind": "business",
+   "lat": 66.77221319601281,
+   "lng": 23.96220012702094,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-pello-traffic-lohiniva-ltd-1956385-8",
+   "name": "Traffic Lohiniva Ltd",
+   "town": "Pello",
+   "website": "https://www.lohiniva.fi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Traffic Lohiniva Ltd",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1956385-8",
+     "readAt": "2026-12-04T13:05:55.391Z"
+    },
+    {
+     "about": "kind",
+     "value": "Non-scheduled passenger transport by road",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1956385-8",
+     "readAt": "2026-12-04T13:05:55.391Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.lohiniva.fi",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1956385-8",
+     "readAt": "2026-12-04T13:05:55.391Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2005, status active. Business ID 1956385-8",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1956385-8",
+     "readAt": "2026-12-04T13:05:55.391Z"
+    }
+   ],
+   "kind": "business",
+   "lat": 66.77462884682966,
+   "lng": 23.961524349754217,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-pello-osm-way-375670908",
+   "name": "Tulli",
+   "town": "Pello",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Tulli",
+     "sourceUrl": "https://www.openstreetmap.org/way/375670908",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "customs",
+     "sourceUrl": "https://www.openstreetmap.org/way/375670908",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.8002497",
+     "sourceUrl": "https://www.openstreetmap.org/way/375670908",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.9889898",
+     "sourceUrl": "https://www.openstreetmap.org/way/375670908",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    }
+   ],
+   "kind": "customs",
+   "lat": 66.8002497,
+   "lng": 23.9889898,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-pello-osm-node-9663634932",
+   "name": "Ulosottolaitos - Pellon toimipiste",
+   "town": "Pello",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ulosottolaitos - Pellon toimipiste",
+     "sourceUrl": "https://www.openstreetmap.org/node/9663634932",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "government",
+     "sourceUrl": "https://www.openstreetmap.org/node/9663634932",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7717445",
+     "sourceUrl": "https://www.openstreetmap.org/node/9663634932",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.9631454",
+     "sourceUrl": "https://www.openstreetmap.org/node/9663634932",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    }
+   ],
+   "kind": "government",
+   "lat": 66.7717445,
+   "lng": 23.9631454,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-pello-valkea-arctic-lodge-1769509-9",
+   "name": "Valkea Arctic Lodge",
+   "town": "Pello",
+   "website": "https://www.valkea.net",
+   "offers": [],
+   "bookingMethod": "email",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Valkea Arctic Lodge",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1769509-9",
+     "readAt": "2026-12-04T13:05:55.391Z"
+    },
+    {
+     "about": "kind",
+     "value": "Short-stay accommodation in apartments and rooms",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1769509-9",
+     "readAt": "2026-12-04T13:05:55.391Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.valkea.net",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1769509-9",
+     "readAt": "2026-12-04T13:05:55.391Z"
+    },
+    {
+     "about": "address",
+     "value": "Rovaniementie 56, 95700 PELLO",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1769509-9",
+     "readAt": "2026-12-04T13:05:55.391Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2002, status active. Business ID 1769509-9",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1769509-9",
+     "readAt": "2026-12-04T13:05:55.391Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 66.77266562714733,
+   "lng": 23.96878502773283,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Pello"
+  },
+  {
+   "id": "door-pello-osm-node-11970909395",
+   "name": "Wellness sentteri",
+   "town": "Pello",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Wellness sentteri",
+     "sourceUrl": "https://www.openstreetmap.org/node/11970909395",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "gym",
+     "sourceUrl": "https://www.openstreetmap.org/node/11970909395",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.7743791",
+     "sourceUrl": "https://www.openstreetmap.org/node/11970909395",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.9643575",
+     "sourceUrl": "https://www.openstreetmap.org/node/11970909395",
+     "readAt": "2026-12-04T13:06:21.000Z"
+    }
+   ],
+   "kind": "gym",
+   "lat": 66.7743791,
+   "lng": 23.9643575,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Pello"
+  }
+ ]
+}

@@ -1,0 +1,2151 @@
+{
+ "town": "Ranua",
+ "centre": {
+  "lat": 65.9267,
+  "lng": 26.5133
+ },
+ "builtAt": "2026-12-04T13:10:03.026Z",
+ "doors": [
+  {
+   "id": "door-ranua-abhuskies-fi",
+   "name": "Arctic Borealis Huskies",
+   "town": "Ranua",
+   "website": "https://abhuskies.fi",
+   "offers": [
+    {
+     "name": "2 HOUR HUSKY SAFARI",
+     "price": "198 €"
+    },
+    {
+     "name": "1 houR HUSKY SAFARI",
+     "price": "154 €"
+    },
+    {
+     "name": "30 min HUSKY SAFARI",
+     "price": "112 €"
+    },
+    {
+     "name": "DaY as a musheR",
+     "price": "325€ / adult"
+    },
+    {
+     "name": "1 h Husky safari",
+     "price": "154 € / adult, 77€ / child (3-12 years)"
+    },
+    {
+     "name": "30min Huskysafari",
+     "price": "112€ / Adult, 56€ / child (3-12 years)"
+    }
+   ],
+   "email": "info@abhuskies.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Arctic Borealis Huskies",
+     "sourceUrl": "https://www.abhuskies.fi/",
+     "readAt": "2026-12-04T13:08:59.689Z"
+    },
+    {
+     "about": "town",
+     "value": "Ranua",
+     "sourceUrl": "https://www.abhuskies.fi/",
+     "readAt": "2026-12-04T13:08:59.689Z"
+    },
+    {
+     "about": "area",
+     "value": "Ranua, Rovaniemi",
+     "sourceUrl": "https://www.abhuskies.fi/",
+     "readAt": "2026-12-04T13:08:59.689Z"
+    },
+    {
+     "about": "email",
+     "value": "info@abhuskies.fi",
+     "sourceUrl": "https://www.abhuskies.fi/winter-and-spring",
+     "readAt": "2026-12-04T13:08:59.689Z"
+    },
+    {
+     "about": "offer",
+     "value": "2 HOUR HUSKY SAFARI, 198 €",
+     "sourceUrl": "https://www.abhuskies.fi/winter-and-spring",
+     "readAt": "2026-12-04T13:08:59.689Z"
+    },
+    {
+     "about": "offer",
+     "value": "1 houR HUSKY SAFARI, 154 €",
+     "sourceUrl": "https://www.abhuskies.fi/winter-and-spring",
+     "readAt": "2026-12-04T13:08:59.689Z"
+    },
+    {
+     "about": "offer",
+     "value": "30 min HUSKY SAFARI, 112 €",
+     "sourceUrl": "https://www.abhuskies.fi/winter-and-spring",
+     "readAt": "2026-12-04T13:08:59.689Z"
+    },
+    {
+     "about": "offer",
+     "value": "DaY as a musheR, 325€ / adult",
+     "sourceUrl": "https://www.abhuskies.fi/winter-and-spring",
+     "readAt": "2026-12-04T13:08:59.689Z"
+    },
+    {
+     "about": "offer",
+     "value": "1 h Husky safari, 154 € / adult, 77€ / child (3-12 years)",
+     "sourceUrl": "https://abhuskies.fi/en/huskypark",
+     "readAt": "2026-12-04T13:08:59.689Z"
+    },
+    {
+     "about": "offer",
+     "value": "30min Huskysafari, 112€ / Adult, 56€ / child (3-12 years)",
+     "sourceUrl": "https://abhuskies.fi/en/huskypark",
+     "readAt": "2026-12-04T13:08:59.689Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Bookings can be made through our online booking system, by email or by phone.",
+     "sourceUrl": "https://www.abhuskies.fi/terms-and-conditions",
+     "readAt": "2026-12-04T13:08:59.689Z"
+    },
+    {
+     "about": "payment",
+     "value": "Now you can also pay for safaris with the Tyky / Smartum / ePassi / Edenred / Eazybreak staff benefit.",
+     "sourceUrl": "https://abhuskies.fi/en/huskypark",
+     "readAt": "2026-12-04T13:08:59.689Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "A full refund will be issued, less a 10% cancellation fee.",
+     "sourceUrl": "https://www.abhuskies.fi/terms-and-conditions",
+     "readAt": "2026-12-04T13:08:59.689Z"
+    }
+   ],
+   "kind": "husky safari",
+   "lat": 65.92864221217937,
+   "lng": 26.520919884444584,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Ranua"
+  },
+  {
+   "id": "door-ranua-en-abhuskies-fi",
+   "name": "ARCTIC BOREALIS HUSKIES",
+   "town": "Ranua",
+   "website": "https://en.abhuskies.fi",
+   "offers": [
+    {
+     "name": "2 Hour Husky Safari",
+     "price": "196€ / adult"
+    },
+    {
+     "name": "1 h Husky safari",
+     "price": "154 € / adult"
+    },
+    {
+     "name": "30min Huskysafari",
+     "price": "112€ / Adult"
+    },
+    {
+     "name": "Day as a musher",
+     "price": "325€ / adult"
+    }
+   ],
+   "email": "reception@ranuaresort.com",
+   "bookingMethod": "email",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "ARCTIC BOREALIS HUSKIES",
+     "sourceUrl": "https://en.abhuskies.fi",
+     "readAt": "2026-12-04T13:08:56.929Z"
+    },
+    {
+     "about": "town",
+     "value": "Ranua",
+     "sourceUrl": "https://en.abhuskies.fi",
+     "readAt": "2026-12-04T13:08:56.929Z"
+    },
+    {
+     "about": "area",
+     "value": "Ranua",
+     "sourceUrl": "https://www.abhuskies.fi/en/huskypark",
+     "readAt": "2026-12-04T13:08:56.929Z"
+    },
+    {
+     "about": "email",
+     "value": "reception@ranuaresort.com",
+     "sourceUrl": "https://www.abhuskies.fi/en/huskypark",
+     "readAt": "2026-12-04T13:08:56.929Z"
+    },
+    {
+     "about": "offer",
+     "value": "2 Hour Husky Safari, 196€ / adult",
+     "sourceUrl": "https://www.abhuskies.fi/en/huskypark",
+     "readAt": "2026-12-04T13:08:56.929Z"
+    },
+    {
+     "about": "offer",
+     "value": "1 h Husky safari, 154 € / adult",
+     "sourceUrl": "https://www.abhuskies.fi/en/huskypark",
+     "readAt": "2026-12-04T13:08:56.929Z"
+    },
+    {
+     "about": "offer",
+     "value": "30min Huskysafari, 112€ / Adult",
+     "sourceUrl": "https://www.abhuskies.fi/en/huskypark",
+     "readAt": "2026-12-04T13:08:56.929Z"
+    },
+    {
+     "about": "offer",
+     "value": "Day as a musher, 325€ / adult",
+     "sourceUrl": "https://www.abhuskies.fi/en/huskypark",
+     "readAt": "2026-12-04T13:08:56.929Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "email: Send an email to reception@ranuaresort.com to get more infos or would like to book.",
+     "sourceUrl": "https://www.abhuskies.fi/en/huskypark",
+     "readAt": "2026-12-04T13:08:56.929Z"
+    },
+    {
+     "about": "payment",
+     "value": "Now you can also pay for safaris with the Tyky / Smartum / ePassi / Edenred / Eazybreak staff benefit.",
+     "sourceUrl": "https://www.abhuskies.fi/en/huskypark",
+     "readAt": "2026-12-04T13:08:56.929Z"
+    }
+   ],
+   "kind": "husky safari",
+   "lat": 65.92651491696101,
+   "lng": 26.512369694082132,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Ranua"
+  },
+  {
+   "id": "door-ranua-osm-way-770912244",
+   "name": "Arctic Fox Igloos",
+   "town": "Ranua",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Arctic Fox Igloos",
+     "sourceUrl": "https://www.openstreetmap.org/way/770912244",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "resort",
+     "sourceUrl": "https://www.openstreetmap.org/way/770912244",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.9195701",
+     "sourceUrl": "https://www.openstreetmap.org/way/770912244",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5777662",
+     "sourceUrl": "https://www.openstreetmap.org/way/770912244",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    }
+   ],
+   "kind": "resort",
+   "lat": 65.9195701,
+   "lng": 26.5777662,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Ranua"
+  },
+  {
+   "id": "door-ranua-arcticguesthouseandigloos-com",
+   "name": "Arctic Guesthouse & Igloos",
+   "town": "Ranua",
+   "website": "https://arcticguesthouseandigloos.com",
+   "offers": [
+    {
+     "name": "Aurora Lake Lodges"
+    },
+    {
+     "name": "AuroraHut Glass Igloos"
+    },
+    {
+     "name": "Guesthouse"
+    },
+    {
+     "name": "Ranua Zoo entrance tickets"
+    },
+    {
+     "name": "Spring season (1.4 - 31.5)",
+     "price": "225€/night"
+    },
+    {
+     "name": "Summer season(1.6 - 31.5)",
+     "price": "225€/night"
+    },
+    {
+     "name": "Autumn (1.10 - 30.11)",
+     "price": "225€/night"
+    },
+    {
+     "name": "Early winter (15.11.31.11)",
+     "price": "295€/night"
+    },
+    {
+     "name": "December (1.12-20.12)",
+     "price": "445€/night"
+    },
+    {
+     "name": "Christmas season (21.12-3.1)",
+     "price": "495€/night"
+    },
+    {
+     "name": "Winter season (1.12 - 31.3)",
+     "price": "395€/night"
+    },
+    {
+     "name": "Single room",
+     "price": "from 80€/night"
+    }
+   ],
+   "hours": "Reception open: 8 a.m. - 8 p.m. daily.",
+   "phone": "+358 50 378 7989",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Arctic Guesthouse & Igloos",
+     "sourceUrl": "https://arcticguesthouseandigloos.com/",
+     "readAt": "2026-12-04T13:09:06.142Z"
+    },
+    {
+     "about": "town",
+     "value": "Ranua",
+     "sourceUrl": "https://arcticguesthouseandigloos.com/",
+     "readAt": "2026-12-04T13:09:06.142Z"
+    },
+    {
+     "about": "hours",
+     "value": "Reception open: 8 a.m. - 8 p.m. daily.",
+     "sourceUrl": "https://arcticguesthouseandigloos.com/",
+     "readAt": "2026-12-04T13:09:06.142Z"
+    },
+    {
+     "about": "area",
+     "value": "Ranua Lapland",
+     "sourceUrl": "https://arcticguesthouseandigloos.com/",
+     "readAt": "2026-12-04T13:09:06.142Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 50 378 7989",
+     "sourceUrl": "https://arcticguesthouseandigloos.com/",
+     "readAt": "2026-12-04T13:09:06.142Z"
+    },
+    {
+     "about": "offer",
+     "value": "Aurora Lake Lodges",
+     "sourceUrl": "https://arcticguesthouseandigloos.com/",
+     "readAt": "2026-12-04T13:09:06.142Z"
+    },
+    {
+     "about": "offer",
+     "value": "AuroraHut Glass Igloos",
+     "sourceUrl": "https://arcticguesthouseandigloos.com/",
+     "readAt": "2026-12-04T13:09:06.142Z"
+    },
+    {
+     "about": "offer",
+     "value": "Guesthouse",
+     "sourceUrl": "https://arcticguesthouseandigloos.com/",
+     "readAt": "2026-12-04T13:09:06.142Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ranua Zoo entrance tickets",
+     "sourceUrl": "https://arcticguesthouseandigloos.com/",
+     "readAt": "2026-12-04T13:09:06.142Z"
+    },
+    {
+     "about": "offer",
+     "value": "Spring season (1.4 - 31.5), 225€/night",
+     "sourceUrl": "https://arcticguesthouseandigloos.com/rate-information",
+     "readAt": "2026-12-04T13:09:06.142Z"
+    },
+    {
+     "about": "offer",
+     "value": "Summer season(1.6 - 31.5), 225€/night",
+     "sourceUrl": "https://arcticguesthouseandigloos.com/rate-information",
+     "readAt": "2026-12-04T13:09:06.142Z"
+    },
+    {
+     "about": "offer",
+     "value": "Autumn (1.10 - 30.11), 225€/night",
+     "sourceUrl": "https://arcticguesthouseandigloos.com/rate-information",
+     "readAt": "2026-12-04T13:09:06.142Z"
+    },
+    {
+     "about": "offer",
+     "value": "Early winter (15.11.31.11), 295€/night",
+     "sourceUrl": "https://arcticguesthouseandigloos.com/rate-information",
+     "readAt": "2026-12-04T13:09:06.142Z"
+    },
+    {
+     "about": "offer",
+     "value": "December (1.12-20.12), 445€/night",
+     "sourceUrl": "https://arcticguesthouseandigloos.com/rate-information",
+     "readAt": "2026-12-04T13:09:06.142Z"
+    },
+    {
+     "about": "offer",
+     "value": "Christmas season (21.12-3.1), 495€/night",
+     "sourceUrl": "https://arcticguesthouseandigloos.com/rate-information",
+     "readAt": "2026-12-04T13:09:06.142Z"
+    },
+    {
+     "about": "offer",
+     "value": "Winter season (1.12 - 31.3), 395€/night",
+     "sourceUrl": "https://arcticguesthouseandigloos.com/rate-information",
+     "readAt": "2026-12-04T13:09:06.142Z"
+    },
+    {
+     "about": "offer",
+     "value": "Single room, from 80€/night",
+     "sourceUrl": "https://arcticguesthouseandigloos.com/rate-information",
+     "readAt": "2026-12-04T13:09:06.142Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Book Accommodation",
+     "sourceUrl": "https://arcticguesthouseandigloos.com/",
+     "readAt": "2026-12-04T13:09:06.142Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.9276653",
+     "sourceUrl": "https://www.openstreetmap.org/node/2327451440",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5293547",
+     "sourceUrl": "https://www.openstreetmap.org/node/2327451440",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2018, status active. Business ID 2912904-3",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2912904-3",
+     "readAt": "2026-12-04T13:07:38.887Z"
+    },
+    {
+     "about": "address",
+     "value": "Pappilantie 1, 97700 RANUA",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2912904-3",
+     "readAt": "2026-12-04T13:07:38.887Z"
+    }
+   ],
+   "kind": "igloo",
+   "lat": 65.9276653,
+   "lng": 26.5293547,
+   "placed": "osm",
+   "source": "keenable+osm",
+   "municipality": "Ranua"
+  },
+  {
+   "id": "door-ranua-osm-node-2327435591",
+   "name": "Cafe & Bistro Bubo",
+   "town": "Ranua",
+   "website": "https://www.paavalniemen.fi/",
+   "offers": [],
+   "hours": "Mo-Su 11:00-16:00",
+   "bookingMethod": "email",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Cafe & Bistro Bubo",
+     "sourceUrl": "https://www.openstreetmap.org/node/2327435591",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/2327435591",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.9438545",
+     "sourceUrl": "https://www.openstreetmap.org/node/2327435591",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.4670477",
+     "sourceUrl": "https://www.openstreetmap.org/node/2327435591",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.paavalniemen.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/2327435591",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Su 11:00-16:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/2327435591",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 65.9438545,
+   "lng": 26.4670477,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Ranua"
+  },
+  {
+   "id": "door-ranua-ranuafinland-com",
+   "name": "Elämyksiä Ranualla",
+   "town": "Ranua",
+   "website": "https://ranuafinland.com",
+   "offers": [
+    {
+     "name": "Ranua Resort matkamuistomyymälä"
+    },
+    {
+     "name": "Fazer shop"
+    },
+    {
+     "name": "Wild Arctic Restaurant"
+    },
+    {
+     "name": "Actic Guesthouse & Igloos ravintola"
+    },
+    {
+     "name": "The Book Bar"
+    },
+    {
+     "name": "Kokouspalvelut",
+     "price": "19 euroa/hlö"
+    },
+    {
+     "name": "Meeting services",
+     "price": "19 euros/person"
+    }
+   ],
+   "phone": "+358 40 616 4360",
+   "email": "etunimi.sukunimi@ranuaresort.com",
+   "bookingMethod": "email",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Elämyksiä Ranualla",
+     "sourceUrl": "https://ranuafinland.com/",
+     "readAt": "2026-12-04T13:09:11.633Z"
+    },
+    {
+     "about": "town",
+     "value": "Ranua",
+     "sourceUrl": "https://ranuafinland.com/",
+     "readAt": "2026-12-04T13:09:11.633Z"
+    },
+    {
+     "about": "area",
+     "value": "Ranua",
+     "sourceUrl": "https://ranuafinland.com/yhteystiedot",
+     "readAt": "2026-12-04T13:09:11.633Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 616 4360",
+     "sourceUrl": "https://ranuafinland.com/yhteystiedot",
+     "readAt": "2026-12-04T13:09:11.633Z"
+    },
+    {
+     "about": "email",
+     "value": "etunimi.sukunimi@ranuaresort.com",
+     "sourceUrl": "https://ranuafinland.com/yhteystiedot",
+     "readAt": "2026-12-04T13:09:11.633Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ranua Resort matkamuistomyymälä",
+     "sourceUrl": "https://ranuafinland.com/palvelut",
+     "readAt": "2026-12-04T13:09:11.633Z"
+    },
+    {
+     "about": "offer",
+     "value": "Fazer shop",
+     "sourceUrl": "https://ranuafinland.com/palvelut",
+     "readAt": "2026-12-04T13:09:11.633Z"
+    },
+    {
+     "about": "offer",
+     "value": "Wild Arctic Restaurant",
+     "sourceUrl": "https://ranuafinland.com/palvelut",
+     "readAt": "2026-12-04T13:09:11.633Z"
+    },
+    {
+     "about": "offer",
+     "value": "Actic Guesthouse & Igloos ravintola",
+     "sourceUrl": "https://ranuafinland.com/palvelut",
+     "readAt": "2026-12-04T13:09:11.633Z"
+    },
+    {
+     "about": "offer",
+     "value": "The Book Bar",
+     "sourceUrl": "https://ranuafinland.com/palvelut",
+     "readAt": "2026-12-04T13:09:11.633Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kokouspalvelut, 19 euroa/hlö",
+     "sourceUrl": "https://ranuafinland.com/palvelut",
+     "readAt": "2026-12-04T13:09:11.633Z"
+    },
+    {
+     "about": "offer",
+     "value": "Meeting services, 19 euros/person",
+     "sourceUrl": "https://ranuafinland.com/en/services",
+     "readAt": "2026-12-04T13:09:11.633Z"
+    }
+   ],
+   "kind": "igloo",
+   "lat": 65.92691046689943,
+   "lng": 26.511500597574877,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Ranua"
+  },
+  {
+   "id": "door-ranua-osm-node-13428412713",
+   "name": "Fazer",
+   "town": "Ranua",
+   "offers": [],
+   "hours": "Mo-Su 10:00-17:00",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Fazer",
+     "sourceUrl": "https://www.openstreetmap.org/node/13428412713",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "confectionery shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/13428412713",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.9437454",
+     "sourceUrl": "https://www.openstreetmap.org/node/13428412713",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.4668301",
+     "sourceUrl": "https://www.openstreetmap.org/node/13428412713",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Su 10:00-17:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/13428412713",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    }
+   ],
+   "kind": "confectionery shop",
+   "lat": 65.9437454,
+   "lng": 26.4668301,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Ranua"
+  },
+  {
+   "id": "door-ranua-hillashop-oy-3135271-1",
+   "name": "HillaShop Oy",
+   "town": "Ranua",
+   "website": "https://www.pikkuhilla.fi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "HillaShop Oy",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3135271-1",
+     "readAt": "2026-12-04T13:07:38.887Z"
+    },
+    {
+     "about": "kind",
+     "value": "Retail sale of clothing without specialisation on any specific product group",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3135271-1",
+     "readAt": "2026-12-04T13:07:38.887Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.pikkuhilla.fi",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3135271-1",
+     "readAt": "2026-12-04T13:07:38.887Z"
+    },
+    {
+     "about": "address",
+     "value": "Virastotie 6, 97700 RANUA",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3135271-1",
+     "readAt": "2026-12-04T13:07:38.887Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2020, status active. Business ID 3135271-1",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3135271-1",
+     "readAt": "2026-12-04T13:07:38.887Z"
+    }
+   ],
+   "kind": "business",
+   "lat": 65.92465301853467,
+   "lng": 26.51502793220465,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Ranua"
+  },
+  {
+   "id": "door-ranua-kashaf-oy-2566453-2",
+   "name": "Kashaf Oy",
+   "town": "Ranua",
+   "website": "https://www.bubobistro.com",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kashaf Oy",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2566453-2",
+     "readAt": "2026-12-04T13:07:38.887Z"
+    },
+    {
+     "about": "kind",
+     "value": "Restaurants and cafeterias",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2566453-2",
+     "readAt": "2026-12-04T13:07:38.887Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.bubobistro.com",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2566453-2",
+     "readAt": "2026-12-04T13:07:38.887Z"
+    },
+    {
+     "about": "address",
+     "value": "Rovaniementie 29, 97700 RANUA",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2566453-2",
+     "readAt": "2026-12-04T13:07:38.887Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2013, status active. Business ID 2566453-2",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2566453-2",
+     "readAt": "2026-12-04T13:07:38.887Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 65.92612936620819,
+   "lng": 26.513471767970366,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Ranua"
+  },
+  {
+   "id": "door-ranua-osm-node-2327435604",
+   "name": "Kiireen raja",
+   "town": "Ranua",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kiireen raja",
+     "sourceUrl": "https://www.openstreetmap.org/node/2327435604",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "bakery shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/2327435604",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.9326301",
+     "sourceUrl": "https://www.openstreetmap.org/node/2327435604",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5112986",
+     "sourceUrl": "https://www.openstreetmap.org/node/2327435604",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    }
+   ],
+   "kind": "bakery shop",
+   "lat": 65.9326301,
+   "lng": 26.5112986,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Ranua"
+  },
+  {
+   "id": "door-ranua-osm-way-1327932325",
+   "name": "Kotieläinpuisto",
+   "town": "Ranua",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kotieläinpuisto",
+     "sourceUrl": "https://www.openstreetmap.org/way/1327932325",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "zoo",
+     "sourceUrl": "https://www.openstreetmap.org/way/1327932325",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.9436679",
+     "sourceUrl": "https://www.openstreetmap.org/way/1327932325",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.4652071",
+     "sourceUrl": "https://www.openstreetmap.org/way/1327932325",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    }
+   ],
+   "kind": "zoo",
+   "lat": 65.9436679,
+   "lng": 26.4652071,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Ranua"
+  },
+  {
+   "id": "door-ranua-laplandadventure-johku-com",
+   "name": "Lapland Adventure & Hunting",
+   "town": "Ranua",
+   "website": "https://laplandadventure.johku.com",
+   "offers": [
+    {
+     "name": "Koronjää, 5 km rengasreitti Korouomassa",
+     "price": "Alkaen150,00 €"
+    },
+    {
+     "name": "Maisemakuvausretki Syötteelle",
+     "price": "150,00 €"
+    },
+    {
+     "name": "Maisemaretki Riisitunturin kansallispuistoon",
+     "price": "175,00 €"
+    },
+    {
+     "name": "Opastettu fatbikeretki",
+     "price": "85,00 €"
+    },
+    {
+     "name": "Opastettu lumikenkäily",
+     "price": "75,00 €"
+    },
+    {
+     "name": "Opastettu Pilkkiretki",
+     "price": "90,00 €"
+    },
+    {
+     "name": "Rekiretki järven jäällä (30 min)"
+    },
+    {
+     "name": "Revontuliretki rekikyydillä",
+     "price": "145,00 €"
+    },
+    {
+     "name": "Revontulten metsästys pienryhmäretki",
+     "price": "90,00 €"
+    },
+    {
+     "name": "Yksityinen revontulten metsästysretki autolla",
+     "price": "500,00 €"
+    },
+    {
+     "name": "Fatbiken vuokraus",
+     "price": "Alkaen30,00 €"
+    },
+    {
+     "name": "Lumikenkien vuokraus",
+     "price": "18,00 €"
+    }
+   ],
+   "hours": "Available on request during day time.",
+   "phone": "045 319 0577",
+   "email": "lapland.adventurehunting@gmail.com",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lapland Adventure & Hunting",
+     "sourceUrl": "https://laplandadventure.johku.com/",
+     "readAt": "2026-12-04T13:08:56.137Z"
+    },
+    {
+     "about": "town",
+     "value": "Ranua",
+     "sourceUrl": "https://laplandadventure.johku.com/en_US/guided-tours-winter-and-spring/sled-tour-to-a-frozen-lake-30-min",
+     "readAt": "2026-12-04T13:08:56.137Z"
+    },
+    {
+     "about": "hours",
+     "value": "Available on request during day time.",
+     "sourceUrl": "https://laplandadventure.johku.com/en_US/guided-tours-winter-and-spring/sled-tour-to-a-frozen-lake-30-min",
+     "readAt": "2026-12-04T13:08:56.137Z"
+    },
+    {
+     "about": "area",
+     "value": "Ranua",
+     "sourceUrl": "https://laplandadventure.johku.com/en_US/guided-tours-winter-and-spring/aurora-hunting-a-small-group-tour-by-car",
+     "readAt": "2026-12-04T13:08:56.137Z"
+    },
+    {
+     "about": "phone",
+     "value": "045 319 0577",
+     "sourceUrl": "https://laplandadventure.johku.com/",
+     "readAt": "2026-12-04T13:08:56.137Z"
+    },
+    {
+     "about": "email",
+     "value": "lapland.adventurehunting@gmail.com",
+     "sourceUrl": "https://laplandadventure.johku.com/en_US/guided-tours-winter-and-spring/aurora-hunting-a-small-group-tour-by-car",
+     "readAt": "2026-12-04T13:08:56.137Z"
+    },
+    {
+     "about": "offer",
+     "value": "Koronjää, 5 km rengasreitti Korouomassa, Alkaen150,00 €",
+     "sourceUrl": "https://laplandadventure.johku.com/",
+     "readAt": "2026-12-04T13:08:56.137Z"
+    },
+    {
+     "about": "offer",
+     "value": "Maisemakuvausretki Syötteelle, 150,00 €",
+     "sourceUrl": "https://laplandadventure.johku.com/",
+     "readAt": "2026-12-04T13:08:56.137Z"
+    },
+    {
+     "about": "offer",
+     "value": "Maisemaretki Riisitunturin kansallispuistoon, 175,00 €",
+     "sourceUrl": "https://laplandadventure.johku.com/",
+     "readAt": "2026-12-04T13:08:56.137Z"
+    },
+    {
+     "about": "offer",
+     "value": "Opastettu fatbikeretki, 85,00 €",
+     "sourceUrl": "https://laplandadventure.johku.com/",
+     "readAt": "2026-12-04T13:08:56.137Z"
+    },
+    {
+     "about": "offer",
+     "value": "Opastettu lumikenkäily, 75,00 €",
+     "sourceUrl": "https://laplandadventure.johku.com/",
+     "readAt": "2026-12-04T13:08:56.137Z"
+    },
+    {
+     "about": "offer",
+     "value": "Opastettu Pilkkiretki, 90,00 €",
+     "sourceUrl": "https://laplandadventure.johku.com/",
+     "readAt": "2026-12-04T13:08:56.137Z"
+    },
+    {
+     "about": "offer",
+     "value": "Rekiretki järven jäällä (30 min)",
+     "sourceUrl": "https://laplandadventure.johku.com/",
+     "readAt": "2026-12-04T13:08:56.137Z"
+    },
+    {
+     "about": "offer",
+     "value": "Revontuliretki rekikyydillä, 145,00 €",
+     "sourceUrl": "https://laplandadventure.johku.com/",
+     "readAt": "2026-12-04T13:08:56.137Z"
+    },
+    {
+     "about": "offer",
+     "value": "Revontulten metsästys pienryhmäretki, 90,00 €",
+     "sourceUrl": "https://laplandadventure.johku.com/",
+     "readAt": "2026-12-04T13:08:56.137Z"
+    },
+    {
+     "about": "offer",
+     "value": "Yksityinen revontulten metsästysretki autolla, 500,00 €",
+     "sourceUrl": "https://laplandadventure.johku.com/",
+     "readAt": "2026-12-04T13:08:56.137Z"
+    },
+    {
+     "about": "offer",
+     "value": "Fatbiken vuokraus, Alkaen30,00 €",
+     "sourceUrl": "https://laplandadventure.johku.com/",
+     "readAt": "2026-12-04T13:08:56.137Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lumikenkien vuokraus, 18,00 €",
+     "sourceUrl": "https://laplandadventure.johku.com/",
+     "readAt": "2026-12-04T13:08:56.137Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: If you have any questions about tours or do not see availability in the online store and would like to make a booking, please contact us directly by email at lapland.adventurehunting@gmail.com or by phone at 00358453190577.",
+     "sourceUrl": "https://laplandadventure.johku.com/en_US/guided-tours-winter-and-spring/aurora-hunting-a-small-group-tour-by-car",
+     "readAt": "2026-12-04T13:08:56.137Z"
+    },
+    {
+     "about": "payment",
+     "value": "Lisätunneille veloitus on 100 € / tunti (maksun voi suoritta paikan päällä, mikäli tahdotte pidemmän retken).",
+     "sourceUrl": "https://laplandadventure.johku.com/fi_FI/yksityinen-revontulten-metsastysretki",
+     "readAt": "2026-12-04T13:08:56.137Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2021, status active. Business ID 3190566-2",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3190566-2",
+     "readAt": "2026-12-04T13:07:38.887Z"
+    },
+    {
+     "about": "address",
+     "value": "Pappilantie 1, 97700 RANUA",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3190566-2",
+     "readAt": "2026-12-04T13:07:38.887Z"
+    }
+   ],
+   "kind": "northern lights tour",
+   "lat": 65.92594068026423,
+   "lng": 26.51491818688955,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Ranua"
+  },
+  {
+   "id": "door-ranua-osm-node-5158344513",
+   "name": "Lomakylä Gulo Gulo",
+   "town": "Ranua",
+   "website": "https://www.gulo.fi/",
+   "offers": [],
+   "bookingMethod": "email",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lomakylä Gulo Gulo",
+     "sourceUrl": "https://www.openstreetmap.org/node/5158344513",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "guesthouse",
+     "sourceUrl": "https://www.openstreetmap.org/node/5158344513",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.9439924",
+     "sourceUrl": "https://www.openstreetmap.org/node/5158344513",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.4662375",
+     "sourceUrl": "https://www.openstreetmap.org/node/5158344513",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.gulo.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/5158344513",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 65.9439924,
+   "lng": 26.4662375,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Ranua"
+  },
+  {
+   "id": "door-ranua-lupland-fi",
+   "name": "Lupland",
+   "town": "Ranua",
+   "website": "https://lupland.fi",
+   "offers": [
+    {
+     "name": "Activities"
+    },
+    {
+     "name": "Accommodations"
+    },
+    {
+     "name": "Guided Berry Picking Trip with a Local Guide",
+     "price": "€89.00"
+    },
+    {
+     "name": "Lupland Activity Park"
+    },
+    {
+     "name": "Lupland Activity Park from Rovaniemi"
+    },
+    {
+     "name": "Lupland Aurora Activity Park"
+    },
+    {
+     "name": "Lupland Aurora Activity Park from Rovaniemi"
+    },
+    {
+     "name": "Northern Lights tours and aurora-focused evening experiences"
+    },
+    {
+     "name": "Snowmobile safaris and winter nature activities"
+    },
+    {
+     "name": "Reindeer rides, ice fishing, snowshoeing and campfire experiences"
+    },
+    {
+     "name": "Summer activities such as canoeing, fishing and e-fatbike tours"
+    },
+    {
+     "name": "Accommodation options in Ranua"
+    }
+   ],
+   "hours": "15 July to the end of September",
+   "phone": "+358 40 673 3345",
+   "email": "info@lupland.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lupland",
+     "sourceUrl": "https://lupland.fi/",
+     "readAt": "2026-12-04T13:08:57.276Z"
+    },
+    {
+     "about": "town",
+     "value": "Ranua",
+     "sourceUrl": "https://lupland.fi/",
+     "readAt": "2026-12-04T13:08:57.276Z"
+    },
+    {
+     "about": "hours",
+     "value": "15 July to the end of September",
+     "sourceUrl": "https://lupland.fi/activities/guided-berry-picking",
+     "readAt": "2026-12-04T13:08:57.276Z"
+    },
+    {
+     "about": "area",
+     "value": "Ranua and Rovaniemi",
+     "sourceUrl": "https://lupland.fi/",
+     "readAt": "2026-12-04T13:08:57.276Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 673 3345",
+     "sourceUrl": "https://lupland.fi/fi/terms",
+     "readAt": "2026-12-04T13:08:57.276Z"
+    },
+    {
+     "about": "email",
+     "value": "info@lupland.fi",
+     "sourceUrl": "https://lupland.fi/fi/terms",
+     "readAt": "2026-12-04T13:08:57.276Z"
+    },
+    {
+     "about": "offer",
+     "value": "Activities",
+     "sourceUrl": "https://lupland.fi/partners",
+     "readAt": "2026-12-04T13:08:57.276Z"
+    },
+    {
+     "about": "offer",
+     "value": "Accommodations",
+     "sourceUrl": "https://lupland.fi/partners",
+     "readAt": "2026-12-04T13:08:57.276Z"
+    },
+    {
+     "about": "offer",
+     "value": "Guided Berry Picking Trip with a Local Guide, €89.00",
+     "sourceUrl": "https://lupland.fi/activities/guided-berry-picking",
+     "readAt": "2026-12-04T13:08:57.276Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lupland Activity Park",
+     "sourceUrl": "https://lupland.fi/activities/guided-berry-picking",
+     "readAt": "2026-12-04T13:08:57.276Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lupland Activity Park from Rovaniemi",
+     "sourceUrl": "https://lupland.fi/activities/guided-berry-picking",
+     "readAt": "2026-12-04T13:08:57.276Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lupland Aurora Activity Park",
+     "sourceUrl": "https://lupland.fi/activities/guided-berry-picking",
+     "readAt": "2026-12-04T13:08:57.276Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lupland Aurora Activity Park from Rovaniemi",
+     "sourceUrl": "https://lupland.fi/activities/guided-berry-picking",
+     "readAt": "2026-12-04T13:08:57.276Z"
+    },
+    {
+     "about": "offer",
+     "value": "Northern Lights tours and aurora-focused evening experiences",
+     "sourceUrl": "https://lupland.fi/facts",
+     "readAt": "2026-12-04T13:08:57.276Z"
+    },
+    {
+     "about": "offer",
+     "value": "Snowmobile safaris and winter nature activities",
+     "sourceUrl": "https://lupland.fi/facts",
+     "readAt": "2026-12-04T13:08:57.276Z"
+    },
+    {
+     "about": "offer",
+     "value": "Reindeer rides, ice fishing, snowshoeing and campfire experiences",
+     "sourceUrl": "https://lupland.fi/facts",
+     "readAt": "2026-12-04T13:08:57.276Z"
+    },
+    {
+     "about": "offer",
+     "value": "Summer activities such as canoeing, fishing and e-fatbike tours",
+     "sourceUrl": "https://lupland.fi/facts",
+     "readAt": "2026-12-04T13:08:57.276Z"
+    },
+    {
+     "about": "offer",
+     "value": "Accommodation options in Ranua",
+     "sourceUrl": "https://lupland.fi/facts",
+     "readAt": "2026-12-04T13:08:57.276Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Asiakas sitoutuu noudattamaan näitä ehtoja sekä mahdollisia tuote-, palvelu-, aktiviteetti-, majoitus- tai pakettikohtaisia erityisehtoja ostaessaan tuotteita ja palveluja Lupsakka Resort Oy / Luplandin verkkopalvelusta tai muista myyntikanavista.",
+     "sourceUrl": "https://lupland.fi/fi/terms",
+     "readAt": "2026-12-04T13:08:57.276Z"
+    },
+    {
+     "about": "payment",
+     "value": "Asiakas maksaa varauksen tai tilauksen valitsemallaan maksutavalla ja sitoutuu noudattamaan kyseisen maksutavan ja maksupalveluntarjoajan ehtoja.",
+     "sourceUrl": "https://lupland.fi/fi/terms",
+     "readAt": "2026-12-04T13:08:57.276Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "Jos asiakas peruuttaa varauksen vähintään 14 vuorokautta ennen aktiviteetin alkua, Lupland veloittaa peruutuskuluna 20 % varauksen kokonaishinnasta.",
+     "sourceUrl": "https://lupland.fi/fi/terms",
+     "readAt": "2026-12-04T13:08:57.276Z"
+    }
+   ],
+   "kind": "northern lights tour",
+   "lat": 65.93132066694328,
+   "lng": 26.51550190141554,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Ranua"
+  },
+  {
+   "id": "door-ranua-myventures-johku-com",
+   "name": "Lupland",
+   "town": "Ranua",
+   "website": "https://myventures.johku.com",
+   "offers": [
+    {
+     "name": "Campfire meal in connection with an activity"
+    },
+    {
+     "name": "Dinner excursion to the campfire, 2h, at 17:00"
+    },
+    {
+     "name": "e-Fatbike Equipment Rental for 3h"
+    },
+    {
+     "name": "Excursion to the icefalls in Korouoma 5h at 10:00"
+    },
+    {
+     "name": "Extreme Northern Lights Hunting Expedition, 6-8h, at 7pm"
+    },
+    {
+     "name": "Guided ice fishing excursion"
+    },
+    {
+     "name": "Guided Snowmobile Safari, Ice Fishing & Campfire Dinner"
+    },
+    {
+     "name": "Guided snowshoeing 2,5h, at 10:00"
+    },
+    {
+     "name": "Lupland Activity Park"
+    },
+    {
+     "name": "Lupland Activity Park from Rovaniemi"
+    },
+    {
+     "name": "Lupland Aurora Activity Park"
+    },
+    {
+     "name": "Northern Lights hunting, 3-4h, at 20:00"
+    }
+   ],
+   "hours": "September 1st to April 10th",
+   "phone": "+358 40 8210426",
+   "email": "info@jarcce.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lupland",
+     "sourceUrl": "https://myventures.johku.com/",
+     "readAt": "2026-12-04T13:09:11.082Z"
+    },
+    {
+     "about": "town",
+     "value": "Ranua",
+     "sourceUrl": "https://myventures.johku.com/",
+     "readAt": "2026-12-04T13:09:11.082Z"
+    },
+    {
+     "about": "hours",
+     "value": "September 1st to April 10th",
+     "sourceUrl": "https://myventures.johku.com/en_US/auroratour",
+     "readAt": "2026-12-04T13:09:11.082Z"
+    },
+    {
+     "about": "area",
+     "value": "Ranua or Rovaniemi",
+     "sourceUrl": "https://myventures.johku.com/en_US/auroratour",
+     "readAt": "2026-12-04T13:09:11.082Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 8210426",
+     "sourceUrl": "https://myventures.johku.com/en_US/auroratour",
+     "readAt": "2026-12-04T13:09:11.082Z"
+    },
+    {
+     "about": "email",
+     "value": "info@jarcce.fi",
+     "sourceUrl": "https://myventures.johku.com/en_US/auroratour",
+     "readAt": "2026-12-04T13:09:11.082Z"
+    },
+    {
+     "about": "offer",
+     "value": "Campfire meal in connection with an activity",
+     "sourceUrl": "https://myventures.johku.com/",
+     "readAt": "2026-12-04T13:09:11.082Z"
+    },
+    {
+     "about": "offer",
+     "value": "Dinner excursion to the campfire, 2h, at 17:00",
+     "sourceUrl": "https://myventures.johku.com/",
+     "readAt": "2026-12-04T13:09:11.082Z"
+    },
+    {
+     "about": "offer",
+     "value": "e-Fatbike Equipment Rental for 3h",
+     "sourceUrl": "https://myventures.johku.com/",
+     "readAt": "2026-12-04T13:09:11.082Z"
+    },
+    {
+     "about": "offer",
+     "value": "Excursion to the icefalls in Korouoma 5h at 10:00",
+     "sourceUrl": "https://myventures.johku.com/",
+     "readAt": "2026-12-04T13:09:11.082Z"
+    },
+    {
+     "about": "offer",
+     "value": "Extreme Northern Lights Hunting Expedition, 6-8h, at 7pm",
+     "sourceUrl": "https://myventures.johku.com/",
+     "readAt": "2026-12-04T13:09:11.082Z"
+    },
+    {
+     "about": "offer",
+     "value": "Guided ice fishing excursion",
+     "sourceUrl": "https://myventures.johku.com/",
+     "readAt": "2026-12-04T13:09:11.082Z"
+    },
+    {
+     "about": "offer",
+     "value": "Guided Snowmobile Safari, Ice Fishing & Campfire Dinner",
+     "sourceUrl": "https://myventures.johku.com/",
+     "readAt": "2026-12-04T13:09:11.082Z"
+    },
+    {
+     "about": "offer",
+     "value": "Guided snowshoeing 2,5h, at 10:00",
+     "sourceUrl": "https://myventures.johku.com/",
+     "readAt": "2026-12-04T13:09:11.082Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lupland Activity Park",
+     "sourceUrl": "https://myventures.johku.com/",
+     "readAt": "2026-12-04T13:09:11.082Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lupland Activity Park from Rovaniemi",
+     "sourceUrl": "https://myventures.johku.com/",
+     "readAt": "2026-12-04T13:09:11.082Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lupland Aurora Activity Park",
+     "sourceUrl": "https://myventures.johku.com/",
+     "readAt": "2026-12-04T13:09:11.082Z"
+    },
+    {
+     "about": "offer",
+     "value": "Northern Lights hunting, 3-4h, at 20:00",
+     "sourceUrl": "https://myventures.johku.com/",
+     "readAt": "2026-12-04T13:09:11.082Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Valitse ajankohta varauskalenterista ja tarkista saatavuus sekä ajantasainen hinta.",
+     "sourceUrl": "https://myventures.johku.com/fi_FI/majoitus/arcticguesthouseigloos-glass-igloo",
+     "readAt": "2026-12-04T13:09:11.082Z"
+    },
+    {
+     "about": "payment",
+     "value": "The organizer reserves the full right to cancel the trip and refund any payments made.",
+     "sourceUrl": "https://myventures.johku.com/en_US/auroratour",
+     "readAt": "2026-12-04T13:09:11.082Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "A trip may be canceled, for example, due to illness, unfavorable conditions for Northern Lights viewing, or if there are three or fewer customers signed up.",
+     "sourceUrl": "https://myventures.johku.com/en_US/auroratour",
+     "readAt": "2026-12-04T13:09:11.082Z"
+    }
+   ],
+   "kind": "northern lights tour",
+   "lat": 65.92790727370287,
+   "lng": 26.512043684823453,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Ranua"
+  },
+  {
+   "id": "door-ranua-lupland-johku-com",
+   "name": "Lupland Adventures",
+   "town": "Ranua",
+   "website": "https://lupland.johku.com",
+   "offers": [
+    {
+     "name": "Lupland Aurora Lodge"
+    },
+    {
+     "name": "Aurora Lake Lodge"
+    },
+    {
+     "name": "AuroraHut Glass Igloos"
+    },
+    {
+     "name": "Lupland kelkalla pilkille ja nuotioillalliselle (Ranua, Lappi)",
+     "price": "€198.00"
+    },
+    {
+     "name": "Maisemaretki Korouomaan",
+     "price": "€199.00"
+    },
+    {
+     "name": "Round-trip taxi transfer: Rovaniemi – Lupland Activity Park – Rovaniemi"
+    },
+    {
+     "name": "Winter outerwear"
+    },
+    {
+     "name": "Snowmobile-pulled sleigh transfer at the park"
+    },
+    {
+     "name": "Reindeer time: feeding and a short lead walk"
+    },
+    {
+     "name": "Natural ice skating on the lake (maintained ice track)"
+    },
+    {
+     "name": "Kicksledding and downhill sledding"
+    },
+    {
+     "name": "E-bikes in the park area"
+    }
+   ],
+   "hours": "12:00–16:30",
+   "phone": "+358 45 177 0199",
+   "email": "info@lupland.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lupland Adventures",
+     "sourceUrl": "https://lupland.johku.com/",
+     "readAt": "2026-12-04T13:08:54.760Z"
+    },
+    {
+     "about": "town",
+     "value": "Ranua",
+     "sourceUrl": "https://lupland.johku.com/",
+     "readAt": "2026-12-04T13:08:54.760Z"
+    },
+    {
+     "about": "hours",
+     "value": "12:00–16:30",
+     "sourceUrl": "https://lupland.johku.com/en_US/lupland-activity-park-from-rovaniemi",
+     "readAt": "2026-12-04T13:08:54.760Z"
+    },
+    {
+     "about": "area",
+     "value": "Ranua",
+     "sourceUrl": "https://lupland.johku.com/",
+     "readAt": "2026-12-04T13:08:54.760Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 45 177 0199",
+     "sourceUrl": "https://lupland.johku.com/fi_FI/winter-and-spring-activities/guided-snowmobile-ice-fishing",
+     "readAt": "2026-12-04T13:08:54.760Z"
+    },
+    {
+     "about": "email",
+     "value": "info@lupland.fi",
+     "sourceUrl": "https://lupland.johku.com/fi_FI/winter-and-spring-activities/guided-snowmobile-ice-fishing",
+     "readAt": "2026-12-04T13:08:54.760Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lupland Aurora Lodge",
+     "sourceUrl": "https://lupland.johku.com/",
+     "readAt": "2026-12-04T13:08:54.760Z"
+    },
+    {
+     "about": "offer",
+     "value": "Aurora Lake Lodge",
+     "sourceUrl": "https://lupland.johku.com/",
+     "readAt": "2026-12-04T13:08:54.760Z"
+    },
+    {
+     "about": "offer",
+     "value": "AuroraHut Glass Igloos",
+     "sourceUrl": "https://lupland.johku.com/",
+     "readAt": "2026-12-04T13:08:54.760Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lupland kelkalla pilkille ja nuotioillalliselle (Ranua, Lappi), €198.00",
+     "sourceUrl": "https://lupland.johku.com/fi_FI/winter-and-spring-activities/guided-snowmobile-ice-fishing",
+     "readAt": "2026-12-04T13:08:54.760Z"
+    },
+    {
+     "about": "offer",
+     "value": "Maisemaretki Korouomaan, €199.00",
+     "sourceUrl": "https://lupland.johku.com/fi_FI/winter-and-spring-activities/icefalls-in-korouoma",
+     "readAt": "2026-12-04T13:08:54.760Z"
+    },
+    {
+     "about": "offer",
+     "value": "Round-trip taxi transfer: Rovaniemi – Lupland Activity Park – Rovaniemi",
+     "sourceUrl": "https://lupland.johku.com/en_US/lupland-activity-park-from-rovaniemi",
+     "readAt": "2026-12-04T13:08:54.760Z"
+    },
+    {
+     "about": "offer",
+     "value": "Winter outerwear",
+     "sourceUrl": "https://lupland.johku.com/en_US/lupland-activity-park-from-rovaniemi",
+     "readAt": "2026-12-04T13:08:54.760Z"
+    },
+    {
+     "about": "offer",
+     "value": "Snowmobile-pulled sleigh transfer at the park",
+     "sourceUrl": "https://lupland.johku.com/en_US/lupland-activity-park-from-rovaniemi",
+     "readAt": "2026-12-04T13:08:54.760Z"
+    },
+    {
+     "about": "offer",
+     "value": "Reindeer time: feeding and a short lead walk",
+     "sourceUrl": "https://lupland.johku.com/en_US/lupland-activity-park-from-rovaniemi",
+     "readAt": "2026-12-04T13:08:54.760Z"
+    },
+    {
+     "about": "offer",
+     "value": "Natural ice skating on the lake (maintained ice track)",
+     "sourceUrl": "https://lupland.johku.com/en_US/lupland-activity-park-from-rovaniemi",
+     "readAt": "2026-12-04T13:08:54.760Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kicksledding and downhill sledding",
+     "sourceUrl": "https://lupland.johku.com/en_US/lupland-activity-park-from-rovaniemi",
+     "readAt": "2026-12-04T13:08:54.760Z"
+    },
+    {
+     "about": "offer",
+     "value": "E-bikes in the park area",
+     "sourceUrl": "https://lupland.johku.com/en_US/lupland-activity-park-from-rovaniemi",
+     "readAt": "2026-12-04T13:08:54.760Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "email: Mikäli sinulla on kysyttävää retkistä tai et näe saatavuutta verkkokaupassamme ja haluaisit tehdä varauksen, ota meihin suoraan yhteyttä sähköpostitse info@lupland.fi tai puhelimitse / WhatsAppilla +358451770199.",
+     "sourceUrl": "https://lupland.johku.com/fi_FI/winter-and-spring-activities/icefalls-in-korouoma",
+     "readAt": "2026-12-04T13:08:54.760Z"
+    }
+   ],
+   "kind": "northern lights tour",
+   "lat": 65.92706147321667,
+   "lng": 26.51489869306063,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Ranua"
+  },
+  {
+   "id": "door-ranua-ranuaresort-com",
+   "name": "Ranua Resort",
+   "town": "Ranua",
+   "website": "https://ranuaresort.com",
+   "offers": [
+    {
+     "name": "Sushi-buffet",
+     "price": "20,90 €/hlö"
+    },
+    {
+     "name": "Aurora Dreams",
+     "price": "2’273,00 €"
+    },
+    {
+     "name": "Northern Tales",
+     "price": "2’262,00 €"
+    },
+    {
+     "name": "Arctic Stillness",
+     "price": "1’953,00 €"
+    },
+    {
+     "name": "Wild Horizons",
+     "price": "3’103,00 €"
+    },
+    {
+     "name": "The Splendour of Arctic",
+     "price": "1’133,00 €"
+    },
+    {
+     "name": "The Old Soul of Lapland",
+     "price": "734 €"
+    },
+    {
+     "name": "Midnight Summer Adventure",
+     "price": "1’086,00 €"
+    },
+    {
+     "name": "Discover Your Wild Soul",
+     "price": "1’271,00 €"
+    },
+    {
+     "name": "Nightless Night Wildlife Park Tour",
+     "price": "69 € per person"
+    },
+    {
+     "name": "Guided Nature Walk",
+     "price": "35 € per person"
+    },
+    {
+     "name": "Ms. Paula’s Handicraft Workshop",
+     "price": "39 € per person"
+    }
+   ],
+   "hours": "AVOINNA VUODEN JOKAISENA PÄIVÄNÄ",
+   "phone": "+358 16 469 2050",
+   "email": "restaurant@ranuaresort.com",
+   "bookingMethod": "email",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ranua Resort",
+     "sourceUrl": "https://ranuaresort.com/",
+     "readAt": "2026-12-04T13:08:51.668Z"
+    },
+    {
+     "about": "town",
+     "value": "Ranua",
+     "sourceUrl": "https://ranuaresort.com/",
+     "readAt": "2026-12-04T13:08:51.668Z"
+    },
+    {
+     "about": "hours",
+     "value": "AVOINNA VUODEN JOKAISENA PÄIVÄNÄ",
+     "sourceUrl": "https://ranuaresort.com/",
+     "readAt": "2026-12-04T13:08:51.668Z"
+    },
+    {
+     "about": "area",
+     "value": "Ranua",
+     "sourceUrl": "https://ranuaresort.com/",
+     "readAt": "2026-12-04T13:08:51.668Z"
+    },
+    {
+     "about": "email",
+     "value": "restaurant@ranuaresort.com",
+     "sourceUrl": "https://ranuaresort.com/",
+     "readAt": "2026-12-04T13:08:51.668Z"
+    },
+    {
+     "about": "offer",
+     "value": "Sushi-buffet, 20,90 €/hlö",
+     "sourceUrl": "https://ranuaresort.com/",
+     "readAt": "2026-12-04T13:08:51.668Z"
+    },
+    {
+     "about": "offer",
+     "value": "Aurora Dreams, 2’273,00 €",
+     "sourceUrl": "https://ranuaresort.com/en/accommodation/holiday-packages",
+     "readAt": "2026-12-04T13:08:51.668Z"
+    },
+    {
+     "about": "offer",
+     "value": "Northern Tales, 2’262,00 €",
+     "sourceUrl": "https://ranuaresort.com/en/accommodation/holiday-packages",
+     "readAt": "2026-12-04T13:08:51.668Z"
+    },
+    {
+     "about": "offer",
+     "value": "Arctic Stillness, 1’953,00 €",
+     "sourceUrl": "https://ranuaresort.com/en/accommodation/holiday-packages",
+     "readAt": "2026-12-04T13:08:51.668Z"
+    },
+    {
+     "about": "offer",
+     "value": "Wild Horizons, 3’103,00 €",
+     "sourceUrl": "https://ranuaresort.com/en/accommodation/holiday-packages",
+     "readAt": "2026-12-04T13:08:51.668Z"
+    },
+    {
+     "about": "offer",
+     "value": "The Splendour of Arctic, 1’133,00 €",
+     "sourceUrl": "https://ranuaresort.com/en/accommodation/holiday-packages",
+     "readAt": "2026-12-04T13:08:51.668Z"
+    },
+    {
+     "about": "offer",
+     "value": "The Old Soul of Lapland, 734 €",
+     "sourceUrl": "https://ranuaresort.com/en/accommodation/holiday-packages",
+     "readAt": "2026-12-04T13:08:51.668Z"
+    },
+    {
+     "about": "offer",
+     "value": "Midnight Summer Adventure, 1’086,00 €",
+     "sourceUrl": "https://ranuaresort.com/en/accommodation/holiday-packages",
+     "readAt": "2026-12-04T13:08:51.668Z"
+    },
+    {
+     "about": "offer",
+     "value": "Discover Your Wild Soul, 1’271,00 €",
+     "sourceUrl": "https://ranuaresort.com/en/accommodation/holiday-packages",
+     "readAt": "2026-12-04T13:08:51.668Z"
+    },
+    {
+     "about": "offer",
+     "value": "Nightless Night Wildlife Park Tour, 69 € per person",
+     "sourceUrl": "https://ranuaresort.com/en/for-groups/group-activities",
+     "readAt": "2026-12-04T13:08:51.668Z"
+    },
+    {
+     "about": "offer",
+     "value": "Guided Nature Walk, 35 € per person",
+     "sourceUrl": "https://ranuaresort.com/en/for-groups/group-activities",
+     "readAt": "2026-12-04T13:08:51.668Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ms. Paula’s Handicraft Workshop, 39 € per person",
+     "sourceUrl": "https://ranuaresort.com/en/for-groups/group-activities",
+     "readAt": "2026-12-04T13:08:51.668Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Book your own spot min. 2 days prior from the webstore.",
+     "sourceUrl": "https://ranuaresort.com/en/wildlife-park/tickets-admission-fees",
+     "readAt": "2026-12-04T13:08:51.668Z"
+    },
+    {
+     "about": "payment",
+     "value": "Tickets are to be paid upon booking after which you will receive an automatic order and payment confirmation to your email.",
+     "sourceUrl": "https://ranuaresort.com/en/wildlife-park/tickets-admission-fees",
+     "readAt": "2026-12-04T13:08:51.668Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "Bought tickets are viewed as an act benefiting the protection of species and the biodiversity of nature and can be changed or cancelled only in force major cases.",
+     "sourceUrl": "https://ranuaresort.com/en/wildlife-park/tickets-admission-fees",
+     "readAt": "2026-12-04T13:08:51.668Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.9444348",
+     "sourceUrl": "https://www.openstreetmap.org/way/366320190",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.4613061",
+     "sourceUrl": "https://www.openstreetmap.org/way/366320190",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 16 469 2050",
+     "sourceUrl": "https://www.openstreetmap.org/way/366320190",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.9408699",
+     "sourceUrl": "https://www.openstreetmap.org/way/190291797",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.4634393",
+     "sourceUrl": "https://www.openstreetmap.org/way/190291797",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.9198464",
+     "sourceUrl": "https://www.openstreetmap.org/way/434767112",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5760196",
+     "sourceUrl": "https://www.openstreetmap.org/way/434767112",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    }
+   ],
+   "kind": "northern lights tour",
+   "lat": 65.9198464,
+   "lng": 26.5760196,
+   "placed": "osm",
+   "source": "keenable+osm",
+   "municipality": "Ranua"
+  },
+  {
+   "id": "door-ranua-osm-way-815705051",
+   "name": "Ranuan hyvinvointikeskus/terveyskeskus",
+   "town": "Ranua",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ranuan hyvinvointikeskus/terveyskeskus",
+     "sourceUrl": "https://www.openstreetmap.org/way/815705051",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hospital",
+     "sourceUrl": "https://www.openstreetmap.org/way/815705051",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.9243868",
+     "sourceUrl": "https://www.openstreetmap.org/way/815705051",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5183178",
+     "sourceUrl": "https://www.openstreetmap.org/way/815705051",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    }
+   ],
+   "kind": "hospital",
+   "lat": 65.9243868,
+   "lng": 26.5183178,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Ranua"
+  },
+  {
+   "id": "door-ranua-susimaa-lapland-avoin-yhtio-3240006-8",
+   "name": "Susimaa Lapland Avoin yhtiö",
+   "town": "Ranua",
+   "website": "https://www.susimaa.com",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Susimaa Lapland Avoin yhtiö",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3240006-8",
+     "readAt": "2026-12-04T13:07:38.887Z"
+    },
+    {
+     "about": "kind",
+     "value": "Tour operator activities",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3240006-8",
+     "readAt": "2026-12-04T13:07:38.887Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.susimaa.com",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3240006-8",
+     "readAt": "2026-12-04T13:07:38.887Z"
+    },
+    {
+     "about": "address",
+     "value": "Simonkankaantie 39, 97700 RANUA",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3240006-8",
+     "readAt": "2026-12-04T13:07:38.887Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2021, status active. Business ID 3240006-8",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3240006-8",
+     "readAt": "2026-12-04T13:07:38.887Z"
+    }
+   ],
+   "kind": "tour office",
+   "lat": 65.92663711821774,
+   "lng": 26.513567009310997,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Ranua"
+  },
+  {
+   "id": "door-ranua-tikkawildernesslodges-com",
+   "name": "Tikka Wilderness Lodges",
+   "town": "Ranua",
+   "website": "https://tikkawildernesslodges.com",
+   "offers": [
+    {
+     "name": "Guided snowmobile tour"
+    },
+    {
+     "name": "Snowmobile rental"
+    },
+    {
+     "name": "Junior snowmobile school"
+    },
+    {
+     "name": "Farm visits"
+    },
+    {
+     "name": "A sleigh ride through snowy woodland",
+     "price": "approximately €110 per sleigh ride"
+    },
+    {
+     "name": "Northern Lights sleigh safari",
+     "price": "approximately €101 per person"
+    },
+    {
+     "name": "Horse riding",
+     "price": "approximately €70 per hour"
+    },
+    {
+     "name": "A winter sleigh ride"
+    },
+    {
+     "name": "Off to the sledding hill"
+    }
+   ],
+   "phone": "+358409602425",
+   "email": "[email protected]",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Tikka Wilderness Lodges",
+     "sourceUrl": "https://tikkawildernesslodges.com/de/",
+     "readAt": "2026-12-04T13:09:06.279Z"
+    },
+    {
+     "about": "town",
+     "value": "Ranua",
+     "sourceUrl": "https://tikkawildernesslodges.com/de/",
+     "readAt": "2026-12-04T13:09:06.279Z"
+    },
+    {
+     "about": "area",
+     "value": "Finnish Lapland",
+     "sourceUrl": "https://tikkawildernesslodges.com/de/",
+     "readAt": "2026-12-04T13:09:06.279Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358409602425",
+     "sourceUrl": "https://tikkawildernesslodges.com/en/erleben/must-do-erlebnisse/snowmobile/",
+     "readAt": "2026-12-04T13:09:06.279Z"
+    },
+    {
+     "about": "email",
+     "value": "[email protected]",
+     "sourceUrl": "https://tikkawildernesslodges.com/en/erleben/must-do-erlebnisse/snowmobile/",
+     "readAt": "2026-12-04T13:09:06.279Z"
+    },
+    {
+     "about": "offer",
+     "value": "Guided snowmobile tour",
+     "sourceUrl": "https://tikkawildernesslodges.com/en/erleben/must-do-erlebnisse/snowmobile/",
+     "readAt": "2026-12-04T13:09:06.279Z"
+    },
+    {
+     "about": "offer",
+     "value": "Snowmobile rental",
+     "sourceUrl": "https://tikkawildernesslodges.com/en/erleben/must-do-erlebnisse/snowmobile/",
+     "readAt": "2026-12-04T13:09:06.279Z"
+    },
+    {
+     "about": "offer",
+     "value": "Junior snowmobile school",
+     "sourceUrl": "https://tikkawildernesslodges.com/en/erleben/must-do-erlebnisse/snowmobile/",
+     "readAt": "2026-12-04T13:09:06.279Z"
+    },
+    {
+     "about": "offer",
+     "value": "Farm visits",
+     "sourceUrl": "https://tikkawildernesslodges.com/en/erleben/must-do-erlebnisse/pferdeschlittenfahrten/",
+     "readAt": "2026-12-04T13:09:06.279Z"
+    },
+    {
+     "about": "offer",
+     "value": "A sleigh ride through snowy woodland, approximately €110 per sleigh ride",
+     "sourceUrl": "https://tikkawildernesslodges.com/en/erleben/must-do-erlebnisse/pferdeschlittenfahrten/",
+     "readAt": "2026-12-04T13:09:06.279Z"
+    },
+    {
+     "about": "offer",
+     "value": "Northern Lights sleigh safari, approximately €101 per person",
+     "sourceUrl": "https://tikkawildernesslodges.com/en/erleben/must-do-erlebnisse/pferdeschlittenfahrten/",
+     "readAt": "2026-12-04T13:09:06.279Z"
+    },
+    {
+     "about": "offer",
+     "value": "Horse riding, approximately €70 per hour",
+     "sourceUrl": "https://tikkawildernesslodges.com/en/erleben/must-do-erlebnisse/pferdeschlittenfahrten/",
+     "readAt": "2026-12-04T13:09:06.279Z"
+    },
+    {
+     "about": "offer",
+     "value": "A winter sleigh ride",
+     "sourceUrl": "https://tikkawildernesslodges.com/en/erleben/must-do-erlebnisse/schlittelausflug/",
+     "readAt": "2026-12-04T13:09:06.279Z"
+    },
+    {
+     "about": "offer",
+     "value": "Off to the sledding hill",
+     "sourceUrl": "https://tikkawildernesslodges.com/en/erleben/must-do-erlebnisse/schlittelausflug/",
+     "readAt": "2026-12-04T13:09:06.279Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "form",
+     "sourceUrl": "https://tikkawildernesslodges.com/de/",
+     "readAt": "2026-12-04T13:09:06.279Z"
+    }
+   ],
+   "kind": "snowmobile tour",
+   "lat": 65.92651060549399,
+   "lng": 26.51708150389168,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Ranua"
+  },
+  {
+   "id": "door-ranua-osm-node-2327435600",
+   "name": "Wild Arctic restaurant",
+   "town": "Ranua",
+   "website": "https://www.ranuazoo.com/majoitus-ja-palvelut/wild-arctic-restaurant/",
+   "offers": [],
+   "hours": "Mo-Su 11:00-16:00",
+   "bookingMethod": "email",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Wild Arctic restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/2327435600",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/2327435600",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.943356",
+     "sourceUrl": "https://www.openstreetmap.org/node/2327435600",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.4673211",
+     "sourceUrl": "https://www.openstreetmap.org/node/2327435600",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.ranuazoo.com/majoitus-ja-palvelut/wild-arctic-restaurant/",
+     "sourceUrl": "https://www.openstreetmap.org/node/2327435600",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Su 11:00-16:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/2327435600",
+     "readAt": "2026-12-04T13:07:20.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 65.943356,
+   "lng": 26.4673211,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Ranua"
+  }
+ ]
+}

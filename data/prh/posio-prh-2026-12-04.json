@@ -1,0 +1,258 @@
+{
+ "town": "posio",
+ "source": "Finnish Patent and Registration Office (PRH), open data of the Business Information System (YTJ), CC BY 4.0",
+ "sourceUrl": "https://avoindata.prh.fi/opendata-ytj-api/v3/companies?postCode=97900",
+ "readAt": "2026-12-04T13:09:53.139Z",
+ "listed": 117,
+ "inactive": 8,
+ "kept": 23,
+ "companies": [
+  {
+   "businessId": "0511245-8",
+   "name": "Posion Grilli-Tuote Ky",
+   "line": "56103",
+   "lineText": "Food kiosks",
+   "form": "Limited partnership",
+   "formCode": "13",
+   "registered": "1983-05-17"
+  },
+  {
+   "businessId": "0855633-7",
+   "name": "Metsä-Ranta 2. Ky",
+   "line": "56112",
+   "lineText": "Fast food restaurants and kiosks",
+   "form": "Limited partnership",
+   "formCode": "13",
+   "registered": "1991-09-13"
+  },
+  {
+   "businessId": "1591727-6",
+   "name": "Himmerkinlahti Oy",
+   "line": "55300",
+   "lineText": "Camping grounds and recreational vehicle parks",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2000-03-31"
+  },
+  {
+   "businessId": "1815686-3",
+   "name": "Kitka Experience Ky",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited partnership",
+   "formCode": "13",
+   "website": "www.kitka.net",
+   "address": "Kirintövaarantie 30, 97900 POSIO",
+   "registered": "2003-02-26"
+  },
+  {
+   "businessId": "1952896-4",
+   "name": "Kirikeskus Oy",
+   "line": "55100",
+   "lineText": "Hotels and similar accommodation",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.kirikeskus.fi",
+   "address": "Kirinrinteentie 1, 97900 POSIO",
+   "registered": "2005-03-08"
+  },
+  {
+   "businessId": "2038318-4",
+   "name": "Kirimajat Oy",
+   "line": "55100",
+   "lineText": "Hotels and similar accommodation",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.kirimajat.fi",
+   "address": "Yläkirintie 9, 97900 POSIO",
+   "registered": "2006-05-17"
+  },
+  {
+   "businessId": "2117887-9",
+   "name": "Arto Karjalainen Ky",
+   "line": "56302",
+   "lineText": "Coffee houses and other non-alcoholic beverage serving activities",
+   "form": "Limited partnership",
+   "formCode": "13",
+   "website": "henhan@24.fi",
+   "address": "Posiontie 22, 97900 POSIO",
+   "registered": "2007-05-23"
+  },
+  {
+   "businessId": "2170577-1",
+   "name": "J. Tuppurainen Oy",
+   "line": "49320",
+   "lineText": "Non-scheduled passenger transport by road",
+   "form": "Limited partnership",
+   "formCode": "13",
+   "address": "Posiontie 38, 97900 POSIO",
+   "registered": "2008-01-21"
+  },
+  {
+   "businessId": "2263277-0",
+   "name": "Posion Pub Ky",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited partnership",
+   "formCode": "13",
+   "address": "Posiontie 39, 97900 POSIO",
+   "registered": "2009-04-22"
+  },
+  {
+   "businessId": "2429259-7",
+   "name": "Lapin Satu Ky",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited partnership",
+   "formCode": "13",
+   "address": "Kattavaniementie 1, 97900 POSIO",
+   "registered": "2011-09-15"
+  },
+  {
+   "businessId": "2530661-2",
+   "name": "Ingan Tupa Avoin yhtiö",
+   "tradeNames": [
+    "Kaluste Poropudas"
+   ],
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Partnership",
+   "formCode": "5",
+   "address": "Toritie 4, 97900 POSIO",
+   "registered": "2013-02-07"
+  },
+  {
+   "businessId": "3016856-8",
+   "name": "Seppo Hirvonen Oy",
+   "line": "55202",
+   "lineText": "Short-stay accommodation in apartments and rooms",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2019-08-08"
+  },
+  {
+   "businessId": "3018802-4",
+   "name": "Livo Arctic Oy",
+   "tradeNames": [
+    "Livo Arctic GmbH",
+    "Livo Arctic Ab",
+    "Livo Arctic Ltd"
+   ],
+   "line": "55100",
+   "lineText": "Hotels and similar accommodation",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.livoarctic.com",
+   "address": "Tuliketuntie 3, 97900 POSIO",
+   "registered": "2019-08-16"
+  },
+  {
+   "businessId": "3096569-8",
+   "name": "Posioutdoors Oy",
+   "tradeNames": [
+    "Posio Outdoors",
+    "Posion Kala"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Huutoniemi 1, 97900 POSIO",
+   "registered": "2019-10-31"
+  },
+  {
+   "businessId": "2834507-8",
+   "name": "Korocafé Ky",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited partnership",
+   "formCode": "13",
+   "registered": "2017-05-17"
+  },
+  {
+   "businessId": "2871743-3",
+   "name": "Naali Travel Oy",
+   "tradeNames": [
+    "Naali Lodge"
+   ],
+   "line": "55202",
+   "lineText": "Short-stay accommodation in apartments and rooms",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Saarisiulantie 16, 97900 POSIO",
+   "registered": "2017-11-26"
+  },
+  {
+   "businessId": "3456198-1",
+   "name": "DDK Lapland Oy",
+   "line": "55202",
+   "lineText": "Short-stay accommodation in apartments and rooms",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Kirinrinteentie 1, 97900 POSIO",
+   "registered": "2024-06-11"
+  },
+  {
+   "businessId": "3496257-4",
+   "name": "TeMa Adventures Oy",
+   "line": "93290",
+   "lineText": "Amusement and recreation activities n.e.c.",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Pyryntie 1, 97900 POSIO",
+   "registered": "2024-12-11"
+  },
+  {
+   "businessId": "3563559-1",
+   "name": "Pizzeria Posio avoin yhtiö",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Partnership",
+   "formCode": "5",
+   "address": "Posiontie 39, 97900 POSIO",
+   "registered": "2025-09-09"
+  },
+  {
+   "businessId": "3578258-3",
+   "name": "Livojärven Matkailu oy",
+   "line": "55202",
+   "lineText": "Short-stay accommodation in apartments and rooms",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2025-11-09"
+  },
+  {
+   "businessId": "3582867-6",
+   "name": "PolarPosio Oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2025-11-27"
+  },
+  {
+   "businessId": "3644503-6",
+   "name": "Livo Lakeside Oy",
+   "tradeNames": [
+    "Livo Lakeside LTD",
+    "Livo Lakeside AB"
+   ],
+   "line": "55300",
+   "lineText": "Camping grounds and recreational vehicle parks",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Kaarelantie 23, 97900 POSIO",
+   "registered": "2026-08-06"
+  },
+  {
+   "businessId": "3652494-9",
+   "name": "Avraz Oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Kauppakuja 2, 97900 POSIO",
+   "registered": "2026-09-03"
+  }
+ ]
+}

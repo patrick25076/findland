@@ -1,0 +1,43 @@
+{
+ "town": "ranua",
+ "businesses": 21,
+ "byKind": {
+  "northern lights tour": 5,
+  "restaurant": 3,
+  "husky safari": 2,
+  "igloo": 2,
+  "resort": 1,
+  "confectionery shop": 1,
+  "business": 1,
+  "bakery shop": 1,
+  "zoo": 1,
+  "guesthouse": 1,
+  "hospital": 1,
+  "tour office": 1,
+  "snowmobile tour": 1
+ },
+ "website": 16,
+ "phone": 8,
+ "email": 9,
+ "bookingMethodKnown": 13,
+ "sourcedFact": 21,
+ "dropped": {
+  "its own address is in London, not Ranua": 1,
+  "its own address is in Raahe, not Ranua": 1,
+  "OpenStreetMap place is not a traveller business (marketplace)": 1,
+  "OpenStreetMap place is not a traveller business (park)": 1,
+  "OpenStreetMap place is not a traveller business (parking)": 1,
+  "OpenStreetMap place is not a traveller business (pharmacy)": 1,
+  "OpenStreetMap place is not a traveller business (school)": 2,
+  "OpenStreetMap place is not a traveller business (library)": 1,
+  "OpenStreetMap place is not a traveller business (fire station)": 1,
+  "OpenStreetMap place is not a traveller business (place of worship)": 1,
+  "OpenStreetMap place is not a traveller business (playground)": 1,
+  "register company with no website, phone or email we can source": 18
+ },
+ "joined": {
+  "osmToSite": 4,
+  "registerToDoor": 2,
+  "registerOnly": 3
+ }
+}

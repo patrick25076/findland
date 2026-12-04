@@ -645,5 +645,441 @@
    "ski rental Pello"
   ],
   "readAt": "2026-12-04T13:08:42.481Z"
+ },
+ "pellotaxilapland.com": {
+  "door": {
+   "id": "door-pellotaxilapland-com",
+   "name": "Pello Taxi",
+   "town": "Naamijoki (Pello)",
+   "website": "https://pellotaxilapland.com",
+   "offers": [
+    {
+     "name": "fishing trips"
+    },
+    {
+     "name": "winter safaris"
+    },
+    {
+     "name": "river boat cruises"
+    }
+   ],
+   "phone": "+358 400 397021",
+   "email": "petri.uusitalo@naamisuvanto.net",
+   "bookingMethod": "phone",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Pello Taxi",
+     "sourceUrl": "https://pellotaxilapland.fi/",
+     "readAt": "2026-12-04T13:08:48.513Z"
+    },
+    {
+     "about": "town",
+     "value": "Naamijoki (Pello)",
+     "sourceUrl": "https://pellotaxilapland.fi/",
+     "readAt": "2026-12-04T13:08:48.513Z"
+    },
+    {
+     "about": "area",
+     "value": "Finnish and Swedish Lapland and between Finnish Lapland and Northern Norway",
+     "sourceUrl": "https://pellotaxilapland.fi/",
+     "readAt": "2026-12-04T13:08:48.513Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 400 397021",
+     "sourceUrl": "https://pellotaxilapland.fi/",
+     "readAt": "2026-12-04T13:08:48.513Z"
+    },
+    {
+     "about": "email",
+     "value": "petri.uusitalo@naamisuvanto.net",
+     "sourceUrl": "https://pellotaxilapland.fi/",
+     "readAt": "2026-12-04T13:08:48.513Z"
+    },
+    {
+     "about": "offer",
+     "value": "fishing trips",
+     "sourceUrl": "https://pellotaxilapland.fi/",
+     "readAt": "2026-12-04T13:08:48.513Z"
+    },
+    {
+     "about": "offer",
+     "value": "winter safaris",
+     "sourceUrl": "https://pellotaxilapland.fi/",
+     "readAt": "2026-12-04T13:08:48.513Z"
+    },
+    {
+     "about": "offer",
+     "value": "river boat cruises",
+     "sourceUrl": "https://pellotaxilapland.fi/",
+     "readAt": "2026-12-04T13:08:48.513Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "phone",
+     "sourceUrl": "https://pellotaxilapland.fi/",
+     "readAt": "2026-12-04T13:08:48.513Z"
+    },
+    {
+     "about": "payment",
+     "value": "WE TAKE THE FOLLOWING PAYMENT CARDS: Mastercard, Maestro, Visa, Visa Electron, V Pay, Diner Club International, Discover and American Express.",
+     "sourceUrl": "https://pellotaxilapland.fi/",
+     "readAt": "2026-12-04T13:08:48.513Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://pellotaxilapland.fi/favicon.ico",
+     "sourceUrl": "https://pellotaxilapland.fi/",
+     "readAt": "2026-12-04T13:08:48.513Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "taxi airport transfer Pello"
+  ],
+  "readAt": "2026-12-04T13:08:46.962Z"
+ },
+ "city-airport-taxis.com": {
+  "dropped": "its pages do not mention Pello or Pello",
+  "foundBy": [
+   "taxi airport transfer Pello"
+  ],
+  "readAt": "2026-12-04T13:08:43.100Z"
+ },
+ "alpy.com": {
+  "dropped": "its pages do not mention Pello or Pello",
+  "foundBy": [
+   "ski rental Pello"
+  ],
+  "readAt": "2026-12-04T13:08:38.956Z"
+ },
+ "kiwitaxi.com": {
+  "dropped": "its pages do not mention Pello or Pello",
+  "foundBy": [
+   "taxi airport transfer Pello"
+  ],
+  "readAt": "2026-12-04T13:08:52.737Z"
+ },
+ "lakpura.com": {
+  "dropped": "its pages do not mention Pello or Pello",
+  "foundBy": [
+   "taxi airport transfer Pello"
+  ],
+  "readAt": "2026-12-04T13:08:48.514Z"
+ },
+ "airportstaxitransfers.com": {
+  "dropped": "its pages do not mention Pello or Pello",
+  "foundBy": [
+   "taxi airport transfer Pello"
+  ],
+  "readAt": "2026-12-04T13:08:58.429Z"
+ },
+ "arcticcamping.com": {
+  "door": {
+   "id": "door-arcticcamping-com",
+   "name": "Arctic Camping",
+   "town": "Pello",
+   "website": "https://arcticcamping.com",
+   "offers": [
+    {
+     "name": "Majoitus"
+    },
+    {
+     "name": "Palvelut"
+    },
+    {
+     "name": "Yhteystiedot"
+    },
+    {
+     "name": "Perhesauna",
+     "price": "20€ / 30min. ja 30€ / tunti."
+    },
+    {
+     "name": "10 hengen rantasauna + kylpytynnyri",
+     "price": "150 € / 2 tuntia."
+    },
+    {
+     "name": "Saunalautta",
+     "price": "50€ / 120 min."
+    },
+    {
+     "name": "10 kpl leirintämökkejä"
+    },
+    {
+     "name": "20 sähköistettyä Caravanpaikkaa"
+    },
+    {
+     "name": "Teltta-alue"
+    },
+    {
+     "name": "Huoltorakennus (wc:t, suihkut, keittiö, pyykinpesu)"
+    },
+    {
+     "name": "Puulämmitteinen Rantasauna + palju"
+    },
+    {
+     "name": "Grillikatokset"
+    }
+   ],
+   "hours": "9.00 - 22.00",
+   "phone": "040 573 6386",
+   "email": "info@arcticcamping.com",
+   "bookingMethod": "phone",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Arctic Camping",
+     "sourceUrl": "https://www.arcticcamping.com/",
+     "readAt": "2026-12-04T13:09:08.721Z"
+    },
+    {
+     "about": "town",
+     "value": "Pello",
+     "sourceUrl": "https://www.arcticcamping.com/",
+     "readAt": "2026-12-04T13:09:08.721Z"
+    },
+    {
+     "about": "hours",
+     "value": "9.00 - 22.00",
+     "sourceUrl": "https://www.arcticcamping.com/yhteystiedot/",
+     "readAt": "2026-12-04T13:09:08.721Z"
+    },
+    {
+     "about": "phone",
+     "value": "040 573 6386",
+     "sourceUrl": "https://www.arcticcamping.com/",
+     "readAt": "2026-12-04T13:09:08.721Z"
+    },
+    {
+     "about": "email",
+     "value": "info@arcticcamping.com",
+     "sourceUrl": "https://www.arcticcamping.com/",
+     "readAt": "2026-12-04T13:09:08.721Z"
+    },
+    {
+     "about": "offer",
+     "value": "Majoitus",
+     "sourceUrl": "https://www.arcticcamping.com/",
+     "readAt": "2026-12-04T13:09:08.721Z"
+    },
+    {
+     "about": "offer",
+     "value": "Palvelut",
+     "sourceUrl": "https://www.arcticcamping.com/",
+     "readAt": "2026-12-04T13:09:08.721Z"
+    },
+    {
+     "about": "offer",
+     "value": "Yhteystiedot",
+     "sourceUrl": "https://www.arcticcamping.com/",
+     "readAt": "2026-12-04T13:09:08.721Z"
+    },
+    {
+     "about": "offer",
+     "value": "Perhesauna, 20€ / 30min. ja 30€ / tunti.",
+     "sourceUrl": "https://www.arcticcamping.com/palvelut/",
+     "readAt": "2026-12-04T13:09:08.721Z"
+    },
+    {
+     "about": "offer",
+     "value": "10 hengen rantasauna + kylpytynnyri, 150 € / 2 tuntia.",
+     "sourceUrl": "https://www.arcticcamping.com/palvelut/",
+     "readAt": "2026-12-04T13:09:08.721Z"
+    },
+    {
+     "about": "offer",
+     "value": "Saunalautta, 50€ / 120 min.",
+     "sourceUrl": "https://www.arcticcamping.com/palvelut/",
+     "readAt": "2026-12-04T13:09:08.721Z"
+    },
+    {
+     "about": "offer",
+     "value": "10 kpl leirintämökkejä",
+     "sourceUrl": "https://www.arcticcamping.com/palvelut/",
+     "readAt": "2026-12-04T13:09:08.721Z"
+    },
+    {
+     "about": "offer",
+     "value": "20 sähköistettyä Caravanpaikkaa",
+     "sourceUrl": "https://www.arcticcamping.com/palvelut/",
+     "readAt": "2026-12-04T13:09:08.721Z"
+    },
+    {
+     "about": "offer",
+     "value": "Teltta-alue",
+     "sourceUrl": "https://www.arcticcamping.com/palvelut/",
+     "readAt": "2026-12-04T13:09:08.721Z"
+    },
+    {
+     "about": "offer",
+     "value": "Huoltorakennus (wc:t, suihkut, keittiö, pyykinpesu)",
+     "sourceUrl": "https://www.arcticcamping.com/palvelut/",
+     "readAt": "2026-12-04T13:09:08.721Z"
+    },
+    {
+     "about": "offer",
+     "value": "Puulämmitteinen Rantasauna + palju",
+     "sourceUrl": "https://www.arcticcamping.com/palvelut/",
+     "readAt": "2026-12-04T13:09:08.721Z"
+    },
+    {
+     "about": "offer",
+     "value": "Grillikatokset",
+     "sourceUrl": "https://www.arcticcamping.com/palvelut/",
+     "readAt": "2026-12-04T13:09:08.721Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "phone: Suora varaus puhelimitse tai sähköpostilla.",
+     "sourceUrl": "https://www.arcticcamping.com/",
+     "readAt": "2026-12-04T13:09:08.721Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://www.arcticcamping.com/favicon.ico",
+     "sourceUrl": "https://www.arcticcamping.com/",
+     "readAt": "2026-12-04T13:09:08.721Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "sauna Pello",
+   "sauna Pello",
+   "majoitus mökit Pello"
+  ],
+  "readAt": "2026-12-04T13:09:03.865Z"
+ },
+ "huts.fi": {
+  "dropped": "its pages do not mention Pello or Pello",
+  "foundBy": [
+   "sauna Pello",
+   "sauna Pello"
+  ],
+  "readAt": "2026-12-04T13:09:01.902Z"
+ },
+ "mitaxi.net": {
+  "dropped": "could not read: the Keenable API did not respond within 20000 ms",
+  "foundBy": [
+   "taxi airport transfer Pello"
+  ],
+  "readAt": "2026-12-04T13:08:48.603Z"
+ },
+ "laplandstays.com": {
+  "dropped": "its pages do not mention Pello or Pello",
+  "foundBy": [
+   "glass igloo cabins accommodation Pello",
+   "majoitus mökit Pello"
+  ],
+  "readAt": "2026-12-04T13:09:08.721Z"
+ },
+ "igloohotels.com": {
+  "dropped": "its pages do not mention Pello or Pello",
+  "foundBy": [
+   "glass igloo cabins accommodation Pello"
+  ],
+  "readAt": "2026-12-04T13:09:08.785Z"
+ },
+ "apukkaresort.fi": {
+  "dropped": "its pages do not mention Pello or Pello",
+  "foundBy": [
+   "glass igloo cabins accommodation Pello"
+  ],
+  "readAt": "2026-12-04T13:09:08.826Z"
+ },
+ "explore-lapland.com": {
+  "dropped": "its pages do not mention Pello or Pello",
+  "foundBy": [
+   "glass igloo cabins accommodation Pello"
+  ],
+  "readAt": "2026-12-04T13:09:11.539Z"
+ },
+ "kakslauttanen.fi": {
+  "dropped": "its pages do not mention Pello or Pello",
+  "foundBy": [
+   "glass igloo cabins accommodation Pello"
+  ],
+  "readAt": "2026-12-04T13:09:11.023Z"
+ },
+ "kakslauttanenarctic.com-resort.com": {
+  "dropped": "its pages do not mention Pello or Pello",
+  "foundBy": [
+   "glass igloo cabins accommodation Pello"
+  ],
+  "readAt": "2026-12-04T13:09:10.850Z"
+ },
+ "olleroecolodge.com": {
+  "dropped": "its pages do not mention Pello or Pello",
+  "foundBy": [
+   "glass igloo cabins accommodation Pello"
+  ],
+  "readAt": "2026-12-04T13:09:17.680Z"
+ },
+ "rustourismnews.com": {
+  "dropped": "its pages do not mention Pello or Pello",
+  "foundBy": [
+   "glass igloo cabins accommodation Pello"
+  ],
+  "readAt": "2026-12-04T13:09:15.629Z"
+ },
+ "retkikohteet.fi": {
+  "dropped": "its pages do not mention Pello or Pello",
+  "foundBy": [
+   "moottorikelkkasafari Pello"
+  ],
+  "readAt": "2026-12-04T13:09:18.406Z"
+ },
+ "originallapland.johku.com": {
+  "dropped": "its pages do not mention Pello or Pello",
+  "foundBy": [
+   "moottorikelkkasafari Pello"
+  ],
+  "readAt": "2026-12-04T13:09:19.435Z"
+ },
+ "pyha.fi": {
+  "dropped": "its pages do not mention Pello or Pello",
+  "foundBy": [
+   "moottorikelkkasafari Pello"
+  ],
+  "readAt": "2026-12-04T13:09:24.550Z"
+ },
+ "elamyslahjat.fi": {
+  "dropped": "its pages do not mention Pello or Pello",
+  "foundBy": [
+   "moottorikelkkasafari Pello"
+  ],
+  "readAt": "2026-12-04T13:09:21.277Z"
+ },
+ "keloresort.com": {
+  "dropped": "its pages do not mention Pello or Pello",
+  "foundBy": [
+   "moottorikelkkasafari Pello"
+  ],
+  "readAt": "2026-12-04T13:09:22.763Z"
+ },
+ "mokkielamaa.fi": {
+  "dropped": "its pages do not mention Pello or Pello",
+  "foundBy": [
+   "majoitus mökit Pello",
+   "majoitus mökit Pello",
+   "majoitus mökit Pello"
+  ],
+  "readAt": "2026-12-04T13:09:27.310Z"
+ },
+ "mokkivuokraamo.fi": {
+  "dropped": "its pages do not mention Pello or Pello",
+  "foundBy": [
+   "majoitus mökit Pello"
+  ],
+  "readAt": "2026-12-04T13:09:27.979Z"
+ },
+ "eraverkko.fi": {
+  "dropped": "its pages do not mention Pello or Pello",
+  "foundBy": [
+   "majoitus mökit Pello"
+  ],
+  "readAt": "2026-12-04T13:09:29.287Z"
  }
 }
