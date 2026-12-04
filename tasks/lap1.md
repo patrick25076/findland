@@ -1,5 +1,5 @@
 owner: Patrick's agent (lap1)
-status: doing
+status: done
 folders: scripts/lapland (new), src/lapland (new), src/find, src/app/api/mcp (guards, get_door, one filter line), src/engines/engines.ts (reads the town engine files too), scripts/town/osm.ts and scripts/engines/scan.ts (a town argument), src/town/town.ts (one optional field), data/osm, data/prh, data/lapland, data/towns (new files only), tasks, README.md (Built with)
 on the demo path: none. Business files for the towns outside Rovaniemi, so find_businesses and get_door answer for them.
 
@@ -44,6 +44,33 @@ source, 11 not traveller businesses. Keenable: 12 searches + about 84 for pages 
 website, 39 with a phone, 27 with an email, 49 with a booking method, 80 with a sourced fact. Dropped: 23 register
 companies with no contact we could source, 1 whose address is in Helsinki. Keenable: 12 searches + about 92 for pages
 (46 sites, 28 kept).
+
+### The other 16 towns, all shipped (one ship each, or two together)
+Columns: businesses, with a website, with a phone, with an email, with a booking method, with a sourced fact, dropped.
+
+| key | businesses | website | phone | email | booking | sourced fact | dropped |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| inari | 45 | 33 | 26 | 19 | 24 | 45 | 24 |
+| ivalo | 75 | 50 | 28 | 19 | 35 | 75 | 84 |
+| luosto | 29 | 24 | 17 | 15 | 18 | 29 | 17 |
+| pyha | 23 | 22 | 11 | 10 | 18 | 23 | 15 |
+| sodankyla | 69 | 48 | 45 | 38 | 13 | 69 | 58 |
+| kemi | 108 | 51 | 23 | 13 | 20 | 108 | 92 |
+| kilpisjarvi | 30 | 24 | 14 | 17 | 20 | 30 | 12 |
+| kemijarvi | 40 | 18 | 8 | 7 | 11 | 40 | 36 |
+| tornio | 190 | 67 | 61 | 18 | 21 | 190 | 118 |
+| utsjoki | 28 | 20 | 13 | 10 | 13 | 28 | 24 |
+| hetta | 28 | 20 | 14 | 8 | 12 | 28 | 19 |
+| muonio | 32 | 19 | 8 | 8 | 9 | 32 | 55 |
+| pello | 38 | 17 | 6 | 5 | 11 | 38 | 19 |
+| ranua | 21 | 16 | 8 | 9 | 13 | 21 | 30 |
+| salla | 24 | 15 | 9 | 6 | 7 | 24 | 29 |
+| posio | 29 | 16 | 5 | 5 | 8 | 29 | 31 |
+
+Dropped means: register companies with no website we could source, OpenStreetMap places that are not a traveller business,
+operators whose own address is in another town, sites whose pages do not mention the town. Per town detail:
+`data/lapland/<key>.report.json`. Keenable per town: 12 searches plus about two calls per site read (35 to 55 sites each).
+Every town file is built by `node scripts/lapland/pipeline.mjs <key>`.
 
 ### Five live searches through https://mcp.findland.app/mcp (4 December 2026)
 1. find_businesses "husky safari", town Levi: Enonvene, Scandination Travel Group, Tundra Huskies, Olo Resort, Safartica.

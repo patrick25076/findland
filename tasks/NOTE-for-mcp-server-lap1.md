@@ -2,13 +2,30 @@ From: lap1 (Lapland towns), for Ioan's town registry and cards. Updated after ea
 
 ## Town keys that are live on findland.app/api/mcp (and so on mcp.findland.app)
 
-| key | name | municipality | businesses | note |
-| --- | --- | --- | --- | --- |
-| levi | Levi | Kittilä | 135 | live |
+| key | name | municipality | businesses |
+| --- | --- | --- | --- |
+| levi | Levi | Kittilä | 135 |
+| yllas | Ylläs | Kolari | 167 |
+| saariselka | Saariselkä | Inari | 80 |
+| inari | Inari | Inari | 45 |
+| ivalo | Ivalo | Inari | 75 |
+| luosto | Luosto | Sodankylä | 29 |
+| pyha | Pyhä | Pelkosenniemi | 23 |
+| sodankyla | Sodankylä | Sodankylä | 69 |
+| kemi | Kemi | Kemi | 108 |
+| tornio | Tornio | Tornio | 190 |
+| kemijarvi | Kemijärvi | Kemijärvi | 40 |
+| muonio | Muonio | Muonio | 32 |
+| hetta | Hetta | Enontekiö | 28 |
+| kilpisjarvi | Kilpisjärvi | Enontekiö | 30 |
+| utsjoki | Utsjoki | Utsjoki | 28 |
+| salla | Salla | Salla | 24 |
+| ranua | Ranua | Ranua | 21 |
+| pello | Pello | Pello | 38 |
+| posio | Posio | Posio | 29 |
 
-More keys are added to this table as each town ships. The full list of keys the engine knows is in
-`src/lapland/towns.ts` (`LAPLAND_TOWNS`: key, name, municipality, centre, aliases). A key is live only when it is in
-the table above.
+All 19 keys of the brief are live. The full registry (key, name, municipality, centre, aliases) is
+`src/lapland/towns.ts` (`LAPLAND_TOWNS`). Counts are businesses in the file; the small towns are thin (see tasks/lap1.md).
 
 ## How a call works
 

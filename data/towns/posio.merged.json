@@ -1,0 +1,1897 @@
+{
+ "town": "Posio",
+ "centre": {
+  "lat": 66.1167,
+  "lng": 28.1667
+ },
+ "builtAt": "2026-12-04T13:12:53.912Z",
+ "doors": [
+  {
+   "id": "door-posio-osm-node-5717371049",
+   "name": "Anu Pentik Galleria",
+   "town": "Posio",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Anu Pentik Galleria",
+     "sourceUrl": "https://www.openstreetmap.org/node/5717371049",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "gallery",
+     "sourceUrl": "https://www.openstreetmap.org/node/5717371049",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.1131971",
+     "sourceUrl": "https://www.openstreetmap.org/node/5717371049",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.1801872",
+     "sourceUrl": "https://www.openstreetmap.org/node/5717371049",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    }
+   ],
+   "kind": "gallery",
+   "lat": 66.1131971,
+   "lng": 28.1801872,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Posio"
+  },
+  {
+   "id": "door-posio-osm-node-5174413530",
+   "name": "Arctic Ceramics Centre",
+   "town": "Posio",
+   "website": "https://www.arctic-ceramic.fi/fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Arctic Ceramics Centre",
+     "sourceUrl": "https://www.openstreetmap.org/node/5174413530",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "souvenir shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/5174413530",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.1088958",
+     "sourceUrl": "https://www.openstreetmap.org/node/5174413530",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.2895226",
+     "sourceUrl": "https://www.openstreetmap.org/node/5174413530",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.arctic-ceramic.fi/fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/5174413530",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    }
+   ],
+   "kind": "souvenir shop",
+   "lat": 66.1088958,
+   "lng": 28.2895226,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Posio"
+  },
+  {
+   "id": "door-posio-arto-karjalainen-ky-2117887-9",
+   "name": "Arto Karjalainen Ky",
+   "town": "Posio",
+   "website": "https://henhan@24.fi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Arto Karjalainen Ky",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2117887-9",
+     "readAt": "2026-12-04T13:09:53.139Z"
+    },
+    {
+     "about": "kind",
+     "value": "Coffee houses and other non-alcoholic beverage serving activities",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2117887-9",
+     "readAt": "2026-12-04T13:09:53.139Z"
+    },
+    {
+     "about": "website",
+     "value": "https://henhan@24.fi",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2117887-9",
+     "readAt": "2026-12-04T13:09:53.139Z"
+    },
+    {
+     "about": "address",
+     "value": "Posiontie 22, 97900 POSIO",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2117887-9",
+     "readAt": "2026-12-04T13:09:53.139Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2007, status active. Business ID 2117887-9",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2117887-9",
+     "readAt": "2026-12-04T13:09:53.139Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 66.11792110316624,
+   "lng": 28.162975550515014,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Posio"
+  },
+  {
+   "id": "door-posio-kirikeskus-fi",
+   "name": "Erämaahotelli Kirikeskus",
+   "town": "Posio",
+   "website": "https://kirikeskus.fi",
+   "offers": [
+    {
+     "name": "majoitus-, ruokailu-, kokous- ja ohjelmapalveluita"
+    },
+    {
+     "name": "rantasauna"
+    },
+    {
+     "name": "veneil ja kanootteja"
+    },
+    {
+     "name": "aamiais- ja tilausravintola Kisura"
+    },
+    {
+     "name": "Erämaahotellin Keramiikkakurssit"
+    },
+    {
+     "name": "kuumakivihierontoja ja päähierontaa"
+    },
+    {
+     "name": "joogaretriitti",
+     "price": "916 €"
+    },
+    {
+     "name": "RICHARD RAVEN -Dreijauskurssi 12.-14.9.2025",
+     "price": "485 €"
+    },
+    {
+     "name": "Majoitus 1hh",
+     "price": "20€/vrk"
+    },
+    {
+     "name": "Kyyti kurssille ja takaisin Rovaniemeltä",
+     "price": "100 € / hlö / suunta"
+    },
+    {
+     "name": "Kyyti kurssille ja takaisin Kuusamosta",
+     "price": "50 € / hlö / suunta"
+    },
+    {
+     "name": "Lemmikkimaksu",
+     "price": "20€/viipymä"
+    }
+   ],
+   "hours": "Rinteet ovat auki läpi kauden viikonloppuisin ja hiihtolomaviikoilla 8-10 päivittäin!",
+   "phone": "+358 40 836 7217",
+   "email": "info@kirikeskus.fi",
+   "bookingMethod": "form",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Erämaahotelli Kirikeskus",
+     "sourceUrl": "https://www.kirikeskus.fi/",
+     "readAt": "2026-12-04T13:11:25.091Z"
+    },
+    {
+     "about": "town",
+     "value": "Posio",
+     "sourceUrl": "https://www.kirikeskus.fi/",
+     "readAt": "2026-12-04T13:11:25.091Z"
+    },
+    {
+     "about": "hours",
+     "value": "Rinteet ovat auki läpi kauden viikonloppuisin ja hiihtolomaviikoilla 8-10 päivittäin!",
+     "sourceUrl": "https://www.kirikeskus.fi/",
+     "readAt": "2026-12-04T13:11:25.091Z"
+    },
+    {
+     "about": "area",
+     "value": "Posio",
+     "sourceUrl": "https://www.kirikeskus.fi/hiihtolomapaketit/",
+     "readAt": "2026-12-04T13:11:25.091Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 836 7217",
+     "sourceUrl": "https://www.kirikeskus.fi/yhteystiedot/",
+     "readAt": "2026-12-04T13:11:25.091Z"
+    },
+    {
+     "about": "email",
+     "value": "info@kirikeskus.fi",
+     "sourceUrl": "https://www.kirikeskus.fi/yhteystiedot/",
+     "readAt": "2026-12-04T13:11:25.091Z"
+    },
+    {
+     "about": "offer",
+     "value": "majoitus-, ruokailu-, kokous- ja ohjelmapalveluita",
+     "sourceUrl": "https://www.kirikeskus.fi/",
+     "readAt": "2026-12-04T13:11:25.091Z"
+    },
+    {
+     "about": "offer",
+     "value": "rantasauna",
+     "sourceUrl": "https://www.kirikeskus.fi/",
+     "readAt": "2026-12-04T13:11:25.091Z"
+    },
+    {
+     "about": "offer",
+     "value": "veneil ja kanootteja",
+     "sourceUrl": "https://www.kirikeskus.fi/",
+     "readAt": "2026-12-04T13:11:25.091Z"
+    },
+    {
+     "about": "offer",
+     "value": "aamiais- ja tilausravintola Kisura",
+     "sourceUrl": "https://www.kirikeskus.fi/",
+     "readAt": "2026-12-04T13:11:25.091Z"
+    },
+    {
+     "about": "offer",
+     "value": "Erämaahotellin Keramiikkakurssit",
+     "sourceUrl": "https://www.kirikeskus.fi/",
+     "readAt": "2026-12-04T13:11:25.091Z"
+    },
+    {
+     "about": "offer",
+     "value": "kuumakivihierontoja ja päähierontaa",
+     "sourceUrl": "https://www.kirikeskus.fi/",
+     "readAt": "2026-12-04T13:11:25.091Z"
+    },
+    {
+     "about": "offer",
+     "value": "joogaretriitti, 916 €",
+     "sourceUrl": "https://www.kirikeskus.fi/joogaretriitti/",
+     "readAt": "2026-12-04T13:11:25.091Z"
+    },
+    {
+     "about": "offer",
+     "value": "RICHARD RAVEN -Dreijauskurssi 12.-14.9.2025, 485 €",
+     "sourceUrl": "https://www.kirikeskus.fi/richard-raven/",
+     "readAt": "2026-12-04T13:11:25.091Z"
+    },
+    {
+     "about": "offer",
+     "value": "Majoitus 1hh, 20€/vrk",
+     "sourceUrl": "https://www.kirikeskus.fi/richard-raven/",
+     "readAt": "2026-12-04T13:11:25.091Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kyyti kurssille ja takaisin Rovaniemeltä, 100 € / hlö / suunta",
+     "sourceUrl": "https://www.kirikeskus.fi/richard-raven/",
+     "readAt": "2026-12-04T13:11:25.091Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kyyti kurssille ja takaisin Kuusamosta, 50 € / hlö / suunta",
+     "sourceUrl": "https://www.kirikeskus.fi/richard-raven/",
+     "readAt": "2026-12-04T13:11:25.091Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lemmikkimaksu, 20€/viipymä",
+     "sourceUrl": "https://www.kirikeskus.fi/richard-raven/",
+     "readAt": "2026-12-04T13:11:25.091Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Lis&auml;tiedot/varaukset puhelimitse +358 40 836 72 17 Varaukset my&ouml;s suoraan hotellimme varauskalenterista:",
+     "sourceUrl": "https://www.kirikeskus.fi/hiihtolomapaketit/",
+     "readAt": "2026-12-04T13:11:25.091Z"
+    },
+    {
+     "about": "payment",
+     "value": "Ilmoittautumisen yhteydessä maksetaan 100 euroa ja loppusumma kurssihinnasta erääntyy 12.9.2025.",
+     "sourceUrl": "https://www.kirikeskus.fi/joogaretriitti/",
+     "readAt": "2026-12-04T13:11:25.091Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "Peruessasi osallistumisen viimeistään 12.9.2025, 100 euron ilmoittautumismaksua ei makseta takaisin. Peruessasi osallistumisen myöhemmin kuin 12.9.2025, ei osallistumismaksua makseta takaisin.",
+     "sourceUrl": "https://www.kirikeskus.fi/joogaretriitti/",
+     "readAt": "2026-12-04T13:11:25.091Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.1087084",
+     "sourceUrl": "https://www.openstreetmap.org/way/152259797",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.2890494",
+     "sourceUrl": "https://www.openstreetmap.org/way/152259797",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.1044294",
+     "sourceUrl": "https://www.openstreetmap.org/way/263348078",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.2924058",
+     "sourceUrl": "https://www.openstreetmap.org/way/263348078",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    }
+   ],
+   "kind": "sauna",
+   "lat": 66.1044294,
+   "lng": 28.2924058,
+   "placed": "osm",
+   "source": "keenable+osm",
+   "municipality": "Posio"
+  },
+  {
+   "id": "door-posio-osm-way-150542850",
+   "name": "Hotelli Posio",
+   "town": "Posio",
+   "website": "https://www.hotelliposio.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hotelli Posio",
+     "sourceUrl": "https://www.openstreetmap.org/way/150542850",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hotel",
+     "sourceUrl": "https://www.openstreetmap.org/way/150542850",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.110347",
+     "sourceUrl": "https://www.openstreetmap.org/way/150542850",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.1705526",
+     "sourceUrl": "https://www.openstreetmap.org/way/150542850",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.hotelliposio.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/way/150542850",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    }
+   ],
+   "kind": "hotel",
+   "lat": 66.110347,
+   "lng": 28.1705526,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Posio"
+  },
+  {
+   "id": "door-posio-osm-node-3151105161",
+   "name": "Ingan tupa",
+   "town": "Posio",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ingan tupa",
+     "sourceUrl": "https://www.openstreetmap.org/node/3151105161",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "cafe",
+     "sourceUrl": "https://www.openstreetmap.org/node/3151105161",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.1115217",
+     "sourceUrl": "https://www.openstreetmap.org/node/3151105161",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.157601",
+     "sourceUrl": "https://www.openstreetmap.org/node/3151105161",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    }
+   ],
+   "kind": "cafe",
+   "lat": 66.1115217,
+   "lng": 28.157601,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Posio"
+  },
+  {
+   "id": "door-posio-kirikeskus-oy-1952896-4",
+   "name": "Kirikeskus Oy",
+   "town": "Posio",
+   "website": "https://www.kirikeskus.fi",
+   "offers": [],
+   "bookingMethod": "form",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kirikeskus Oy",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1952896-4",
+     "readAt": "2026-12-04T13:09:53.139Z"
+    },
+    {
+     "about": "kind",
+     "value": "Hotels and similar accommodation",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1952896-4",
+     "readAt": "2026-12-04T13:09:53.139Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.kirikeskus.fi",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1952896-4",
+     "readAt": "2026-12-04T13:09:53.139Z"
+    },
+    {
+     "about": "address",
+     "value": "Kirinrinteentie 1, 97900 POSIO",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1952896-4",
+     "readAt": "2026-12-04T13:09:53.139Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2005, status active. Business ID 1952896-4",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1952896-4",
+     "readAt": "2026-12-04T13:09:53.139Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 66.11480021937966,
+   "lng": 28.16637188497193,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Posio"
+  },
+  {
+   "id": "door-posio-kirimajat-oy-2038318-4",
+   "name": "Kirimajat Oy",
+   "town": "Posio",
+   "website": "https://www.kirimajat.fi",
+   "offers": [],
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kirimajat Oy",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2038318-4",
+     "readAt": "2026-12-04T13:09:53.139Z"
+    },
+    {
+     "about": "kind",
+     "value": "Hotels and similar accommodation",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2038318-4",
+     "readAt": "2026-12-04T13:09:53.139Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.kirimajat.fi",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2038318-4",
+     "readAt": "2026-12-04T13:09:53.139Z"
+    },
+    {
+     "about": "address",
+     "value": "Yläkirintie 9, 97900 POSIO",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2038318-4",
+     "readAt": "2026-12-04T13:09:53.139Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2006, status active. Business ID 2038318-4",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2038318-4",
+     "readAt": "2026-12-04T13:09:53.139Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 66.1201883632545,
+   "lng": 28.164868633946845,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Posio"
+  },
+  {
+   "id": "door-posio-osm-node-5174413529",
+   "name": "Kisura",
+   "town": "Posio",
+   "website": "https://www.ravintolakisura.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kisura",
+     "sourceUrl": "https://www.openstreetmap.org/node/5174413529",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/5174413529",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.1085639",
+     "sourceUrl": "https://www.openstreetmap.org/node/5174413529",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.2887215",
+     "sourceUrl": "https://www.openstreetmap.org/node/5174413529",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.ravintolakisura.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/5174413529",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 66.1085639,
+   "lng": 28.2887215,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Posio"
+  },
+  {
+   "id": "door-posio-kitka-experience-ky-1815686-3",
+   "name": "Kitka Experience Ky",
+   "town": "Posio",
+   "website": "https://www.kitka.net",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kitka Experience Ky",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1815686-3",
+     "readAt": "2026-12-04T13:09:53.139Z"
+    },
+    {
+     "about": "kind",
+     "value": "Other reservation service and related activities",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1815686-3",
+     "readAt": "2026-12-04T13:09:53.139Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.kitka.net",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1815686-3",
+     "readAt": "2026-12-04T13:09:53.139Z"
+    },
+    {
+     "about": "address",
+     "value": "Kirintövaarantie 30, 97900 POSIO",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1815686-3",
+     "readAt": "2026-12-04T13:09:53.139Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2003, status active. Business ID 1815686-3",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1815686-3",
+     "readAt": "2026-12-04T13:09:53.139Z"
+    }
+   ],
+   "kind": "tour office",
+   "lat": 66.1146410292811,
+   "lng": 28.165047638188234,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Posio"
+  },
+  {
+   "id": "door-posio-osm-way-151110264",
+   "name": "Lapin Satu",
+   "town": "Posio",
+   "website": "https://lapinsatu.com/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lapin Satu",
+     "sourceUrl": "https://www.openstreetmap.org/way/151110264",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hotel",
+     "sourceUrl": "https://www.openstreetmap.org/way/151110264",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.0959311",
+     "sourceUrl": "https://www.openstreetmap.org/way/151110264",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.1350057",
+     "sourceUrl": "https://www.openstreetmap.org/way/151110264",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://lapinsatu.com/",
+     "sourceUrl": "https://www.openstreetmap.org/way/151110264",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2011, status active. Business ID 2429259-7",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2429259-7",
+     "readAt": "2026-12-04T13:09:53.139Z"
+    },
+    {
+     "about": "address",
+     "value": "Kattavaniementie 1, 97900 POSIO",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2429259-7",
+     "readAt": "2026-12-04T13:09:53.139Z"
+    }
+   ],
+   "kind": "hotel",
+   "lat": 66.0959311,
+   "lng": 28.1350057,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Posio"
+  },
+  {
+   "id": "door-posio-livo-arctic-gmbh-3018802-4",
+   "name": "Livo Arctic GmbH",
+   "town": "Posio",
+   "website": "https://www.livoarctic.com",
+   "offers": [],
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Livo Arctic GmbH",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3018802-4",
+     "readAt": "2026-12-04T13:09:53.139Z"
+    },
+    {
+     "about": "kind",
+     "value": "Hotels and similar accommodation",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3018802-4",
+     "readAt": "2026-12-04T13:09:53.139Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.livoarctic.com",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3018802-4",
+     "readAt": "2026-12-04T13:09:53.139Z"
+    },
+    {
+     "about": "address",
+     "value": "Tuliketuntie 3, 97900 POSIO",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3018802-4",
+     "readAt": "2026-12-04T13:09:53.139Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2019, status active. Business ID 3018802-4",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3018802-4",
+     "readAt": "2026-12-04T13:09:53.139Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 66.11544215076576,
+   "lng": 28.17753455533436,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Posio"
+  },
+  {
+   "id": "door-posio-osm-node-1671105810",
+   "name": "Miki studio",
+   "town": "Posio",
+   "website": "https://mikistudio.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Miki studio",
+     "sourceUrl": "https://www.openstreetmap.org/node/1671105810",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "art shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/1671105810",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.1112219",
+     "sourceUrl": "https://www.openstreetmap.org/node/1671105810",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.1656994",
+     "sourceUrl": "https://www.openstreetmap.org/node/1671105810",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://mikistudio.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/1671105810",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    }
+   ],
+   "kind": "art shop",
+   "lat": 66.1112219,
+   "lng": 28.1656994,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Posio"
+  },
+  {
+   "id": "door-posio-onordic-fi",
+   "name": "O’Nordic",
+   "town": "Posio",
+   "website": "https://onordic.fi",
+   "offers": [
+    {
+     "name": "dog sledding"
+    },
+    {
+     "name": "snowshoeing with dogs"
+    },
+    {
+     "name": "cani-hike for the whole family"
+    },
+    {
+     "name": "visit of the farm"
+    },
+    {
+     "name": "Séjour Aventure Détox Nature en Laponie",
+     "price": "Dès 1890€/adulte"
+    }
+   ],
+   "hours": "toute l'année",
+   "phone": "+358 (0) 40 815 2445",
+   "email": "info@onordic.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "O’Nordic",
+     "sourceUrl": "https://onordic.fi/",
+     "readAt": "2026-12-04T13:11:08.681Z"
+    },
+    {
+     "about": "town",
+     "value": "Posio",
+     "sourceUrl": "https://onordic.fi/",
+     "readAt": "2026-12-04T13:11:08.681Z"
+    },
+    {
+     "about": "hours",
+     "value": "toute l'année",
+     "sourceUrl": "https://onordic.fi/",
+     "readAt": "2026-12-04T13:11:08.681Z"
+    },
+    {
+     "about": "area",
+     "value": "Posio, Ruka et Kuusamo",
+     "sourceUrl": "https://onordic.fi/",
+     "readAt": "2026-12-04T13:11:08.681Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 (0) 40 815 2445",
+     "sourceUrl": "https://onordic.fi/en",
+     "readAt": "2026-12-04T13:11:08.681Z"
+    },
+    {
+     "about": "email",
+     "value": "info@onordic.fi",
+     "sourceUrl": "https://onordic.fi/en",
+     "readAt": "2026-12-04T13:11:08.681Z"
+    },
+    {
+     "about": "offer",
+     "value": "dog sledding",
+     "sourceUrl": "https://onordic.fi/en",
+     "readAt": "2026-12-04T13:11:08.681Z"
+    },
+    {
+     "about": "offer",
+     "value": "snowshoeing with dogs",
+     "sourceUrl": "https://onordic.fi/en",
+     "readAt": "2026-12-04T13:11:08.681Z"
+    },
+    {
+     "about": "offer",
+     "value": "cani-hike for the whole family",
+     "sourceUrl": "https://onordic.fi/en",
+     "readAt": "2026-12-04T13:11:08.681Z"
+    },
+    {
+     "about": "offer",
+     "value": "visit of the farm",
+     "sourceUrl": "https://onordic.fi/en",
+     "readAt": "2026-12-04T13:11:08.681Z"
+    },
+    {
+     "about": "offer",
+     "value": "Séjour Aventure Détox Nature en Laponie, Dès 1890€/adulte",
+     "sourceUrl": "https://onordic.fi/sejour-ete-aventure-detox-nature-randonnee-en-laponie/",
+     "readAt": "2026-12-04T13:11:08.681Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: La réservation reçue est considérée comme confirmée dès la confirmation envoyée par O’Nordic au consommateur, après paiement ou acompte versé.",
+     "sourceUrl": "http://onordic.fi/mentions-legales/",
+     "readAt": "2026-12-04T13:11:08.681Z"
+    },
+    {
+     "about": "payment",
+     "value": "En cas de réservation par e-mail ou via les formulaires du site O’Nordic, des arrhes de 25% de la totalité de la prestation doivent être versées, par virement bancaire sur le compte de O’Nordic, afin de confirmer la réservation.",
+     "sourceUrl": "http://onordic.fi/mentions-legales/",
+     "readAt": "2026-12-04T13:11:08.681Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "Pour les annulations, veuillez informer info@onordic.fi en vous référant à votre numéro de réservation et/ou à d’autres détails.",
+     "sourceUrl": "http://onordic.fi/mentions-legales/",
+     "readAt": "2026-12-04T13:11:08.681Z"
+    }
+   ],
+   "kind": "husky safari",
+   "lat": 66.11514475712544,
+   "lng": 28.16390913903545,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Posio"
+  },
+  {
+   "id": "door-posio-osm-node-565522824",
+   "name": "Peikon Pesä",
+   "town": "Posio",
+   "offers": [],
+   "hours": "Mo-Th 11:00-20:00; Fr-Sa 11:00-22:00; Su 11:00-20:00",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Peikon Pesä",
+     "sourceUrl": "https://www.openstreetmap.org/node/565522824",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/565522824",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.1113381",
+     "sourceUrl": "https://www.openstreetmap.org/node/565522824",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.1598499",
+     "sourceUrl": "https://www.openstreetmap.org/node/565522824",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Th 11:00-20:00; Fr-Sa 11:00-22:00; Su 11:00-20:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/565522824",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 66.1113381,
+   "lng": 28.1598499,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Posio"
+  },
+  {
+   "id": "door-posio-polarlightstours-fi",
+   "name": "POLAR LIGHTS TOURS",
+   "town": "Posio",
+   "website": "https://polarlightstours.fi",
+   "offers": [
+    {
+     "name": "Lapland husky tours"
+    },
+    {
+     "name": "reindeer sleigh rides"
+    },
+    {
+     "name": "horseback adventures"
+    },
+    {
+     "name": "husky safaris"
+    },
+    {
+     "name": "horse trekking"
+    },
+    {
+     "name": "guided e-fatbike trips"
+    },
+    {
+     "name": "Snowshoe and ski rentals"
+    },
+    {
+     "name": "guided excursions to witness the mesmerizing Northern Lights"
+    },
+    {
+     "name": "guided hikes"
+    },
+    {
+     "name": "forest treks"
+    },
+    {
+     "name": "horseback riding"
+    },
+    {
+     "name": "guided berry and mushroom picking excursions"
+    }
+   ],
+   "hours": "Monday to Friday 10AM – 4PM",
+   "phone": "+358 40 413 9248",
+   "email": "info@polarlightstours.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "POLAR LIGHTS TOURS",
+     "sourceUrl": "https://polarlightstours.fi/",
+     "readAt": "2026-12-04T13:11:49.804Z"
+    },
+    {
+     "about": "town",
+     "value": "Levi",
+     "sourceUrl": "https://polarlightstours.fi/",
+     "readAt": "2026-12-04T13:11:49.804Z"
+    },
+    {
+     "about": "hours",
+     "value": "Monday to Friday 10AM – 4PM",
+     "sourceUrl": "https://polarlightstours.fi/",
+     "readAt": "2026-12-04T13:11:49.804Z"
+    },
+    {
+     "about": "area",
+     "value": "Levi and Posio, Finnish Lapland",
+     "sourceUrl": "https://polarlightstours.fi/",
+     "readAt": "2026-12-04T13:11:49.804Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 413 9248",
+     "sourceUrl": "https://polarlightstours.fi/",
+     "readAt": "2026-12-04T13:11:49.804Z"
+    },
+    {
+     "about": "email",
+     "value": "info@polarlightstours.fi",
+     "sourceUrl": "https://polarlightstours.fi/",
+     "readAt": "2026-12-04T13:11:49.804Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lapland husky tours",
+     "sourceUrl": "https://polarlightstours.fi/",
+     "readAt": "2026-12-04T13:11:49.804Z"
+    },
+    {
+     "about": "offer",
+     "value": "reindeer sleigh rides",
+     "sourceUrl": "https://polarlightstours.fi/",
+     "readAt": "2026-12-04T13:11:49.804Z"
+    },
+    {
+     "about": "offer",
+     "value": "horseback adventures",
+     "sourceUrl": "https://polarlightstours.fi/",
+     "readAt": "2026-12-04T13:11:49.804Z"
+    },
+    {
+     "about": "offer",
+     "value": "husky safaris",
+     "sourceUrl": "https://polarlightstours.fi/",
+     "readAt": "2026-12-04T13:11:49.804Z"
+    },
+    {
+     "about": "offer",
+     "value": "horse trekking",
+     "sourceUrl": "https://polarlightstours.fi/",
+     "readAt": "2026-12-04T13:11:49.804Z"
+    },
+    {
+     "about": "offer",
+     "value": "guided e-fatbike trips",
+     "sourceUrl": "https://polarlightstours.fi/",
+     "readAt": "2026-12-04T13:11:49.804Z"
+    },
+    {
+     "about": "offer",
+     "value": "Snowshoe and ski rentals",
+     "sourceUrl": "https://polarlightstours.fi/",
+     "readAt": "2026-12-04T13:11:49.804Z"
+    },
+    {
+     "about": "offer",
+     "value": "guided excursions to witness the mesmerizing Northern Lights",
+     "sourceUrl": "https://polarlightstours.fi/",
+     "readAt": "2026-12-04T13:11:49.804Z"
+    },
+    {
+     "about": "offer",
+     "value": "guided hikes",
+     "sourceUrl": "https://polarlightstours.fi/",
+     "readAt": "2026-12-04T13:11:49.804Z"
+    },
+    {
+     "about": "offer",
+     "value": "forest treks",
+     "sourceUrl": "https://polarlightstours.fi/",
+     "readAt": "2026-12-04T13:11:49.804Z"
+    },
+    {
+     "about": "offer",
+     "value": "horseback riding",
+     "sourceUrl": "https://polarlightstours.fi/",
+     "readAt": "2026-12-04T13:11:49.804Z"
+    },
+    {
+     "about": "offer",
+     "value": "guided berry and mushroom picking excursions",
+     "sourceUrl": "https://polarlightstours.fi/",
+     "readAt": "2026-12-04T13:11:49.804Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "phone: Soita ja varaa oma yksityistuntisi tai tule muiden mukaan ryhmätunneille.",
+     "sourceUrl": "https://polarlightstours.fi/fi/ratsastustunnit/",
+     "readAt": "2026-12-04T13:11:49.804Z"
+    }
+   ],
+   "kind": "husky safari",
+   "lat": 66.11600380883938,
+   "lng": 28.1637217025304,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Posio"
+  },
+  {
+   "id": "door-posio-posiolapland-com",
+   "name": "Posio Lapland",
+   "town": "Posio",
+   "website": "https://posiolapland.com",
+   "offers": [
+    {
+     "name": "Kesän vinkit"
+    },
+    {
+     "name": "Retkeilyreitit & välineet"
+    },
+    {
+     "name": "Pentik-mäki"
+    },
+    {
+     "name": "Luontokohteet"
+    },
+    {
+     "name": "Pyöräily"
+    },
+    {
+     "name": "Kalastus"
+    },
+    {
+     "name": "Himmerki"
+    },
+    {
+     "name": "Kirikeskus"
+    },
+    {
+     "name": "Lapin Satu"
+    },
+    {
+     "name": "Naali Lodge"
+    },
+    {
+     "name": "One hour on the runners – 10km husky safari by Kota-Husky"
+    },
+    {
+     "name": "Farm visit",
+     "price": "28€"
+    }
+   ],
+   "hours": "The Kiri slopes are open for the skiing season 2022 during weekends until the holiday season. During the peak season the Kiri slopes are open daily.",
+   "phone": "+358 40 530 2206",
+   "email": "info@blissadventure.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Posio Lapland",
+     "sourceUrl": "https://posiolapland.com/",
+     "readAt": "2026-12-04T13:11:07.957Z"
+    },
+    {
+     "about": "town",
+     "value": "Posio",
+     "sourceUrl": "https://posiolapland.com/",
+     "readAt": "2026-12-04T13:11:07.957Z"
+    },
+    {
+     "about": "hours",
+     "value": "The Kiri slopes are open for the skiing season 2022 during weekends until the holiday season. During the peak season the Kiri slopes are open daily.",
+     "sourceUrl": "https://posiolapland.com/winter-weekly-program/",
+     "readAt": "2026-12-04T13:11:07.957Z"
+    },
+    {
+     "about": "area",
+     "value": "Posio",
+     "sourceUrl": "https://posiolapland.com/",
+     "readAt": "2026-12-04T13:11:07.957Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 530 2206",
+     "sourceUrl": "https://posiolapland.com/winter_tours/",
+     "readAt": "2026-12-04T13:11:07.957Z"
+    },
+    {
+     "about": "email",
+     "value": "info@blissadventure.fi",
+     "sourceUrl": "https://posiolapland.com/winter_tours/",
+     "readAt": "2026-12-04T13:11:07.957Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kesän vinkit",
+     "sourceUrl": "https://posiolapland.com/",
+     "readAt": "2026-12-04T13:11:07.957Z"
+    },
+    {
+     "about": "offer",
+     "value": "Retkeilyreitit & välineet",
+     "sourceUrl": "https://posiolapland.com/",
+     "readAt": "2026-12-04T13:11:07.957Z"
+    },
+    {
+     "about": "offer",
+     "value": "Pentik-mäki",
+     "sourceUrl": "https://posiolapland.com/",
+     "readAt": "2026-12-04T13:11:07.957Z"
+    },
+    {
+     "about": "offer",
+     "value": "Luontokohteet",
+     "sourceUrl": "https://posiolapland.com/",
+     "readAt": "2026-12-04T13:11:07.957Z"
+    },
+    {
+     "about": "offer",
+     "value": "Pyöräily",
+     "sourceUrl": "https://posiolapland.com/",
+     "readAt": "2026-12-04T13:11:07.957Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kalastus",
+     "sourceUrl": "https://posiolapland.com/",
+     "readAt": "2026-12-04T13:11:07.957Z"
+    },
+    {
+     "about": "offer",
+     "value": "Himmerki",
+     "sourceUrl": "https://posiolapland.com/",
+     "readAt": "2026-12-04T13:11:07.957Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kirikeskus",
+     "sourceUrl": "https://posiolapland.com/",
+     "readAt": "2026-12-04T13:11:07.957Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lapin Satu",
+     "sourceUrl": "https://posiolapland.com/",
+     "readAt": "2026-12-04T13:11:07.957Z"
+    },
+    {
+     "about": "offer",
+     "value": "Naali Lodge",
+     "sourceUrl": "https://posiolapland.com/",
+     "readAt": "2026-12-04T13:11:07.957Z"
+    },
+    {
+     "about": "offer",
+     "value": "One hour on the runners – 10km husky safari by Kota-Husky",
+     "sourceUrl": "https://posiolapland.com/winter_tours/",
+     "readAt": "2026-12-04T13:11:07.957Z"
+    },
+    {
+     "about": "offer",
+     "value": "Farm visit, 28€",
+     "sourceUrl": "https://posiolapland.com/winter_tours/",
+     "readAt": "2026-12-04T13:11:07.957Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: If you cannot find suitable availability from the booking calendar, simply call us +358 40 530 2206 or drop us an e-mail info@blissadventure.fi.",
+     "sourceUrl": "https://posiolapland.com/posio-tours-from-rovaniemi/",
+     "readAt": "2026-12-04T13:11:07.957Z"
+    },
+    {
+     "about": "payment",
+     "value": "Minimum invoice of 190 €. Tax included.",
+     "sourceUrl": "https://posiolapland.com/winter-weekly-program/",
+     "readAt": "2026-12-04T13:11:07.957Z"
+    }
+   ],
+   "kind": "husky safari",
+   "lat": 66.11873691300002,
+   "lng": 28.17092148208395,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Posio"
+  },
+  {
+   "id": "door-posio-posioutdoors-fi",
+   "name": "Posio Outdoors",
+   "town": "Posio",
+   "website": "https://posioutdoors.fi",
+   "offers": [
+    {
+     "name": "winter jig fishing at lake Kitka"
+    },
+    {
+     "name": "traditional winter fishing"
+    },
+    {
+     "name": "northern lights trip at kitka"
+    },
+    {
+     "name": "fishing trip to a forest pond"
+    },
+    {
+     "name": "fishing trip in syote national park"
+    },
+    {
+     "name": "A traditional forest Lapp fishing trip in Syöte National Park",
+     "price": "€590 / person"
+    },
+    {
+     "name": "A summer fishing trip to a forest pond in the nightless night of Lapland"
+    },
+    {
+     "name": "Winter fishing in traditional finnish way"
+    }
+   ],
+   "hours": "1.6. – 31.8.",
+   "phone": "+358 50 5400906",
+   "email": "timo@posioutdoors.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Posio Outdoors",
+     "sourceUrl": "https://posioutdoors.fi/",
+     "readAt": "2026-12-04T13:11:11.308Z"
+    },
+    {
+     "about": "town",
+     "value": "Posio",
+     "sourceUrl": "https://posioutdoors.fi/",
+     "readAt": "2026-12-04T13:11:11.308Z"
+    },
+    {
+     "about": "hours",
+     "value": "1.6. – 31.8.",
+     "sourceUrl": "https://posioutdoors.fi/fishing-trip-in-syote-national-park",
+     "readAt": "2026-12-04T13:11:11.308Z"
+    },
+    {
+     "about": "area",
+     "value": "Syötte National Park",
+     "sourceUrl": "https://posioutdoors.fi/fishing-trip-in-syote-national-park",
+     "readAt": "2026-12-04T13:11:11.308Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 50 5400906",
+     "sourceUrl": "https://posioutdoors.fi/fishing-trip-in-syote-national-park",
+     "readAt": "2026-12-04T13:11:11.308Z"
+    },
+    {
+     "about": "email",
+     "value": "timo@posioutdoors.fi",
+     "sourceUrl": "https://posioutdoors.fi/fishing-trip-in-syote-national-park",
+     "readAt": "2026-12-04T13:11:11.308Z"
+    },
+    {
+     "about": "offer",
+     "value": "winter jig fishing at lake Kitka",
+     "sourceUrl": "https://posioutdoors.fi/",
+     "readAt": "2026-12-04T13:11:11.308Z"
+    },
+    {
+     "about": "offer",
+     "value": "traditional winter fishing",
+     "sourceUrl": "https://posioutdoors.fi/",
+     "readAt": "2026-12-04T13:11:11.308Z"
+    },
+    {
+     "about": "offer",
+     "value": "northern lights trip at kitka",
+     "sourceUrl": "https://posioutdoors.fi/",
+     "readAt": "2026-12-04T13:11:11.308Z"
+    },
+    {
+     "about": "offer",
+     "value": "fishing trip to a forest pond",
+     "sourceUrl": "https://posioutdoors.fi/",
+     "readAt": "2026-12-04T13:11:11.308Z"
+    },
+    {
+     "about": "offer",
+     "value": "fishing trip in syote national park",
+     "sourceUrl": "https://posioutdoors.fi/",
+     "readAt": "2026-12-04T13:11:11.308Z"
+    },
+    {
+     "about": "offer",
+     "value": "A traditional forest Lapp fishing trip in Syöte National Park, €590 / person",
+     "sourceUrl": "https://posioutdoors.fi/fishing-trip-in-syote-national-park",
+     "readAt": "2026-12-04T13:11:11.308Z"
+    },
+    {
+     "about": "offer",
+     "value": "A summer fishing trip to a forest pond in the nightless night of Lapland",
+     "sourceUrl": "https://posioutdoors.fi/fishing-trip-in-syote-national-park",
+     "readAt": "2026-12-04T13:11:11.308Z"
+    },
+    {
+     "about": "offer",
+     "value": "Winter fishing in traditional finnish way",
+     "sourceUrl": "https://posioutdoors.fi/fishing-trip-in-syote-national-park",
+     "readAt": "2026-12-04T13:11:11.308Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "form: Or fill out the contact form",
+     "sourceUrl": "https://posioutdoors.fi/fishing-trip-in-syote-national-park",
+     "readAt": "2026-12-04T13:11:11.308Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2019, status active. Business ID 3096569-8",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3096569-8",
+     "readAt": "2026-12-04T13:09:53.139Z"
+    },
+    {
+     "about": "address",
+     "value": "Huutoniemi 1, 97900 POSIO",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3096569-8",
+     "readAt": "2026-12-04T13:09:53.139Z"
+    }
+   ],
+   "kind": "northern lights tour",
+   "lat": 66.11720853147295,
+   "lng": 28.16166237635698,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Posio"
+  },
+  {
+   "id": "door-posio-osm-way-150554814",
+   "name": "Posion Huoltsikka",
+   "town": "Posio",
+   "website": "https://www.posionhuoltsikka.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Posion Huoltsikka",
+     "sourceUrl": "https://www.openstreetmap.org/way/150554814",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "cafe",
+     "sourceUrl": "https://www.openstreetmap.org/way/150554814",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.1090047",
+     "sourceUrl": "https://www.openstreetmap.org/way/150554814",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.1782457",
+     "sourceUrl": "https://www.openstreetmap.org/way/150554814",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.posionhuoltsikka.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/way/150554814",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    }
+   ],
+   "kind": "cafe",
+   "lat": 66.1090047,
+   "lng": 28.1782457,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Posio"
+  },
+  {
+   "id": "door-posio-osm-way-533339354",
+   "name": "Posion jäähalli",
+   "town": "Posio",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Posion jäähalli",
+     "sourceUrl": "https://www.openstreetmap.org/way/533339354",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "sports hall",
+     "sourceUrl": "https://www.openstreetmap.org/way/533339354",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.1124623",
+     "sourceUrl": "https://www.openstreetmap.org/way/533339354",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.1759335",
+     "sourceUrl": "https://www.openstreetmap.org/way/533339354",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    }
+   ],
+   "kind": "sports hall",
+   "lat": 66.1124623,
+   "lng": 28.1759335,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Posio"
+  },
+  {
+   "id": "door-posio-osm-node-1671105761",
+   "name": "Posion Kaluste",
+   "town": "Posio",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Posion Kaluste",
+     "sourceUrl": "https://www.openstreetmap.org/node/1671105761",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "furniture",
+     "sourceUrl": "https://www.openstreetmap.org/node/1671105761",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.1388754",
+     "sourceUrl": "https://www.openstreetmap.org/node/1671105761",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.1440922",
+     "sourceUrl": "https://www.openstreetmap.org/node/1671105761",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    }
+   ],
+   "kind": "furniture",
+   "lat": 66.1388754,
+   "lng": 28.1440922,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Posio"
+  },
+  {
+   "id": "door-posio-osm-node-1670930340",
+   "name": "Posion Kello- ja Kultasoppi",
+   "town": "Posio",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Posion Kello- ja Kultasoppi",
+     "sourceUrl": "https://www.openstreetmap.org/node/1670930340",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "jewelry shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/1670930340",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.1118807",
+     "sourceUrl": "https://www.openstreetmap.org/node/1670930340",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.1589743",
+     "sourceUrl": "https://www.openstreetmap.org/node/1670930340",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    }
+   ],
+   "kind": "jewelry shop",
+   "lat": 66.1118807,
+   "lng": 28.1589743,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Posio"
+  },
+  {
+   "id": "door-posio-osm-node-1671105795",
+   "name": "Posion Kukka- ja Hautaustoimisto",
+   "town": "Posio",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Posion Kukka- ja Hautaustoimisto",
+     "sourceUrl": "https://www.openstreetmap.org/node/1671105795",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "florist shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/1671105795",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.1103899",
+     "sourceUrl": "https://www.openstreetmap.org/node/1671105795",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.1698325",
+     "sourceUrl": "https://www.openstreetmap.org/node/1671105795",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    }
+   ],
+   "kind": "florist shop",
+   "lat": 66.1103899,
+   "lng": 28.1698325,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Posio"
+  },
+  {
+   "id": "door-posio-osm-node-1671105786",
+   "name": "Posion Sähköpalvelu",
+   "town": "Posio",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Posion Sähköpalvelu",
+     "sourceUrl": "https://www.openstreetmap.org/node/1671105786",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "electronics shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/1671105786",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.1108862",
+     "sourceUrl": "https://www.openstreetmap.org/node/1671105786",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.1674803",
+     "sourceUrl": "https://www.openstreetmap.org/node/1671105786",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    }
+   ],
+   "kind": "electronics shop",
+   "lat": 66.1108862,
+   "lng": 28.1674803,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Posio"
+  },
+  {
+   "id": "door-posio-osm-way-150407122",
+   "name": "Posion terveyskeskus",
+   "town": "Posio",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Posion terveyskeskus",
+     "sourceUrl": "https://www.openstreetmap.org/way/150407122",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hospital",
+     "sourceUrl": "https://www.openstreetmap.org/way/150407122",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.1111164",
+     "sourceUrl": "https://www.openstreetmap.org/way/150407122",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.1542026",
+     "sourceUrl": "https://www.openstreetmap.org/way/150407122",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    }
+   ],
+   "kind": "hospital",
+   "lat": 66.1111164,
+   "lng": 28.1542026,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Posio"
+  },
+  {
+   "id": "door-posio-osm-way-150407123",
+   "name": "Säästötalo",
+   "town": "Posio",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Säästötalo",
+     "sourceUrl": "https://www.openstreetmap.org/way/150407123",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "variety store shop",
+     "sourceUrl": "https://www.openstreetmap.org/way/150407123",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.1116967",
+     "sourceUrl": "https://www.openstreetmap.org/way/150407123",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.1598921",
+     "sourceUrl": "https://www.openstreetmap.org/way/150407123",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    }
+   ],
+   "kind": "variety store shop",
+   "lat": 66.1116967,
+   "lng": 28.1598921,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Posio"
+  },
+  {
+   "id": "door-posio-osm-way-150554882",
+   "name": "Toimistotalo",
+   "town": "Posio",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Toimistotalo",
+     "sourceUrl": "https://www.openstreetmap.org/way/150554882",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "shop",
+     "sourceUrl": "https://www.openstreetmap.org/way/150554882",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.1139607",
+     "sourceUrl": "https://www.openstreetmap.org/way/150554882",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.1829088",
+     "sourceUrl": "https://www.openstreetmap.org/way/150554882",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    }
+   ],
+   "kind": "shop",
+   "lat": 66.1139607,
+   "lng": 28.1829088,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Posio"
+  },
+  {
+   "id": "door-posio-osm-node-7737406444",
+   "name": "Vanija",
+   "town": "Posio",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Vanija",
+     "sourceUrl": "https://www.openstreetmap.org/node/7737406444",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "beauty shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/7737406444",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.1119217",
+     "sourceUrl": "https://www.openstreetmap.org/node/7737406444",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.1593261",
+     "sourceUrl": "https://www.openstreetmap.org/node/7737406444",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    }
+   ],
+   "kind": "beauty shop",
+   "lat": 66.1119217,
+   "lng": 28.1593261,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Posio"
+  },
+  {
+   "id": "door-posio-osm-way-150407154",
+   "name": "Veken Kaluste",
+   "town": "Posio",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Veken Kaluste",
+     "sourceUrl": "https://www.openstreetmap.org/way/150407154",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "furniture shop",
+     "sourceUrl": "https://www.openstreetmap.org/way/150407154",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "66.1114506",
+     "sourceUrl": "https://www.openstreetmap.org/way/150407154",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "28.1573031",
+     "sourceUrl": "https://www.openstreetmap.org/way/150407154",
+     "readAt": "2026-12-04T13:09:19.000Z"
+    }
+   ],
+   "kind": "furniture shop",
+   "lat": 66.1114506,
+   "lng": 28.1573031,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Posio"
+  }
+ ]
+}

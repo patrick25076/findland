@@ -1,0 +1,228 @@
+{
+ "town": "Rovaniemi",
+ "readBy": "FindlandBot/1.0 (+https://findland.app; reads public pages only, one page every 2 seconds)",
+ "updatedAt": "2026-12-04T13:12:35.104Z",
+ "doors": {
+  "door-posio-kitka-experience-ky-1815686-3": {
+   "name": "Kitka Experience Ky",
+   "kind": "tour office",
+   "website": "https://www.kitka.net",
+   "readAt": "2026-12-04T13:12:20.493Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://www.kitka.net",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (ENOTFOUND)."
+  },
+  "door-posio-osm-node-5174413529": {
+   "name": "Kisura",
+   "kind": "restaurant",
+   "website": "https://www.ravintolakisura.fi/",
+   "readAt": "2026-12-04T13:12:20.492Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://www.ravintolakisura.fi/",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (DEPTH_ZERO_SELF_SIGNED_CERT)."
+  },
+  "door-posio-osm-way-150554814": {
+   "name": "Posion Huoltsikka",
+   "kind": "cafe",
+   "website": "https://www.posionhuoltsikka.fi/",
+   "readAt": "2026-12-04T13:12:20.499Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://www.posionhuoltsikka.fi/",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (ENOTFOUND)."
+  },
+  "door-posio-arto-karjalainen-ky-2117887-9": {
+   "name": "Arto Karjalainen Ky",
+   "kind": "restaurant",
+   "website": "https://henhan@24.fi",
+   "readAt": "2026-12-04T13:12:20.491Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://henhan@24.fi",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (Request cannot be constructed from a URL that includes credentials: https://henhan@24.fi)."
+  },
+  "door-posio-polarlightstours-fi": {
+   "name": "POLAR LIGHTS TOURS",
+   "kind": "husky safari",
+   "website": "https://polarlightstours.fi",
+   "readAt": "2026-12-04T13:12:20.486Z",
+   "engine": "fareharbor",
+   "engineName": "FareHarbor",
+   "bookUrl": "https://fareharbor.com/embeds/book/polarlightstours/?full-items=yes",
+   "ids": {
+    "shortname": "polarlightstours"
+   },
+   "evidence": "etch a\"}}]},\"eagerness\":\"conservative\"}]}</script> <a href=\"https://fareharbor.com/embeds/book/polarlightstours/?full-items=yes\" style=\"font-weight:600 !important;\" class=\"fh-hide--mobile",
+   "sourceUrl": "https://polarlightstours.fi/",
+   "pagesRead": [
+    "https://polarlightstours.fi/"
+   ]
+  },
+  "door-posio-osm-way-151110264": {
+   "name": "Lapin Satu",
+   "kind": "hotel",
+   "website": "https://lapinsatu.com/",
+   "readAt": "2026-12-04T13:12:20.497Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://lapinsatu.com/",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (answer 403)."
+  },
+  "door-posio-onordic-fi": {
+   "name": "O’Nordic",
+   "kind": "husky safari",
+   "website": "https://onordic.fi",
+   "readAt": "2026-12-04T13:12:20.452Z",
+   "engine": "fareharbor",
+   "engineName": "FareHarbor",
+   "bookUrl": "https://fareharbor.com/embeds/book/onordic/?full-items=yes",
+   "ids": {
+    "shortname": "onordic"
+   },
+   "evidence": "tton-link elementor-size-sm elementor-animation-grow\" href=\"https://fareharbor.com/embeds/book/onordic/?full-items=yes\"> <span class=\"elementor-button-content-wrapper\">",
+   "sourceUrl": "https://onordic.fi/",
+   "pagesRead": [
+    "https://onordic.fi/"
+   ],
+   "also": [
+    {
+     "engine": "wp-booking-plugin",
+     "engineName": "own booking calendar (WordPress plugin)",
+     "url": "https://onordic.fi/",
+     "evidence": "l='stylesheet' id='wpbs-style-css' href='https://onordic.fi/wp-content/plugins/wp-booking-system-premium/assets/css/style-front-end.min.css?ver=5.13.1' media='all' /> <link rel='stylesheet' id='wpbs-style-form-",
+     "sourceUrl": "https://onordic.fi/"
+    }
+   ]
+  },
+  "door-posio-livo-arctic-gmbh-3018802-4": {
+   "name": "Livo Arctic GmbH",
+   "kind": "guesthouse",
+   "website": "https://www.livoarctic.com",
+   "readAt": "2026-12-04T13:12:20.499Z",
+   "engine": "moder",
+   "engineName": "Moder (ModerBooking)",
+   "bookUrl": "https://app.moder.fi/livo-arctic?lang=en",
+   "evidence": "entor-button elementor-button-link elementor-size-sm\" href=\"https://app.moder.fi/livo-arctic?lang=en\"> <span class=\"elementor-button-content-wrapper\">",
+   "sourceUrl": "https://livoarctic.com/",
+   "pagesRead": [
+    "https://livoarctic.com/"
+   ]
+  },
+  "door-posio-osm-way-150542850": {
+   "name": "Hotelli Posio",
+   "kind": "hotel",
+   "website": "https://www.hotelliposio.fi/",
+   "readAt": "2026-12-04T13:12:20.494Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://www.hotelliposio.fi/",
+   "pagesRead": [
+    "https://www.hotelliposio.fi/",
+    "https://www.hotelliposio.fi/huoneet.html"
+   ],
+   "note": "No booking system seen on 2 pages read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-posio-posioutdoors-fi": {
+   "name": "Posio Outdoors",
+   "kind": "northern lights tour",
+   "website": "https://posioutdoors.fi",
+   "readAt": "2026-12-04T13:12:20.488Z",
+   "engine": "johku",
+   "engineName": "Johku",
+   "bookUrl": "https://posioutdoors.fi/",
+   "evidence": "') ? 'accepted' : 'declined' }}})()</script><script src=\"https://johku.com/widget.js\"></script><script>Static.COOKIE_BANNER_CAPABLE = true;</scr",
+   "sourceUrl": "https://posioutdoors.fi/",
+   "pagesRead": [
+    "https://posioutdoors.fi/",
+    "https://posioutdoors.fi/winter-jig-fishing-at-lake-kitka"
+   ],
+   "note": "The Johku script is on this page. We did not see a direct booking address, so the link is the page itself."
+  },
+  "door-posio-kirimajat-oy-2038318-4": {
+   "name": "Kirimajat Oy",
+   "kind": "guesthouse",
+   "website": "https://www.kirimajat.fi",
+   "readAt": "2026-12-04T13:12:20.498Z",
+   "engine": "woocommerce",
+   "engineName": "own web shop (WooCommerce)",
+   "bookUrl": "https://kirimajat.fi/",
+   "evidence": "ommerce #reviews #respond input#submit:focus,.woocommerce a.add_to_cart_button:focus,.woocommerce .button.single_add_to_cart_button:focus,.w",
+   "sourceUrl": "https://kirimajat.fi/",
+   "pagesRead": [
+    "https://kirimajat.fi/",
+    "https://kirimajat.fi/hinnasto/",
+    "https://kirimajat.fi/ota-yhteytta/"
+   ]
+  },
+  "door-posio-kirikeskus-fi": {
+   "name": "Erämaahotelli Kirikeskus",
+   "kind": "sauna",
+   "website": "https://kirikeskus.fi",
+   "readAt": "2026-12-04T13:12:20.490Z",
+   "engine": "form",
+   "engineName": "enquiry form",
+   "bookUrl": "https://www.kirikeskus.fi/en/contact/",
+   "evidence": "aria-live=\"polite\" aria-atomic=\"true\"></p> <ul></ul></div> <form action=\"/en/contact/#wpcf7-f810-p807-o1\" method=\"post\" class=\"wpcf7-form init cf7_custom_style_1\" aria-label=\"Contact form\" novalidate=\"novalidate\" data-status=\"init\"> <fieldset class=\"hidden-fields-container\"><input type=\"hidd",
+   "sourceUrl": "https://www.kirikeskus.fi/en/contact/",
+   "pagesRead": [
+    "https://www.kirikeskus.fi/en/",
+    "https://www.kirikeskus.fi/en/accommodation/",
+    "https://www.kirikeskus.fi/en/meetings-and-sauna/",
+    "https://www.kirikeskus.fi/en/contact/"
+   ],
+   "note": "No booking system seen on 4 pages read. The site has a form to fill in."
+  },
+  "door-posio-kirikeskus-oy-1952896-4": {
+   "name": "Kirikeskus Oy",
+   "kind": "guesthouse",
+   "website": "https://kirikeskus.fi",
+   "readAt": "2026-12-04T13:12:20.490Z",
+   "engine": "form",
+   "engineName": "enquiry form",
+   "bookUrl": "https://www.kirikeskus.fi/en/contact/",
+   "evidence": "aria-live=\"polite\" aria-atomic=\"true\"></p> <ul></ul></div> <form action=\"/en/contact/#wpcf7-f810-p807-o1\" method=\"post\" class=\"wpcf7-form init cf7_custom_style_1\" aria-label=\"Contact form\" novalidate=\"novalidate\" data-status=\"init\"> <fieldset class=\"hidden-fields-container\"><input type=\"hidd",
+   "sourceUrl": "https://www.kirikeskus.fi/en/contact/",
+   "pagesRead": [
+    "https://www.kirikeskus.fi/en/",
+    "https://www.kirikeskus.fi/en/accommodation/",
+    "https://www.kirikeskus.fi/en/meetings-and-sauna/",
+    "https://www.kirikeskus.fi/en/contact/"
+   ],
+   "note": "No booking system seen on 4 pages read. The site has a form to fill in."
+  },
+  "door-posio-posiolapland-com": {
+   "name": "Posio Lapland",
+   "kind": "husky safari",
+   "website": "https://posiolapland.com",
+   "readAt": "2026-12-04T13:12:20.487Z",
+   "engine": "holvi",
+   "engineName": "Holvi shop",
+   "bookUrl": "https://holvi.com/shop/Lumimetsa/",
+   "evidence": "xt-align: center;\"><span style=\"font-size: 120%;\"> <a href=\"https://holvi.com/shop/Lumimetsa/\">Lumimetsä</a></span></p><div class=\"img has-hover x md-x l",
+   "sourceUrl": "https://posiolapland.com/shoppailu/",
+   "pagesRead": [
+    "https://posiolapland.com/",
+    "https://posiolapland.com/shoppailu/",
+    "https://posiolapland.com/majoitus/",
+    "https://posiolapland.com/ylitalon-poromatkailu/",
+    "https://posiolapland.com/contact/"
+   ],
+   "also": [
+    {
+     "engine": "lomarengas",
+     "engineName": "Lomarengas",
+     "url": "https://www.lomarengas.fi/mokit/posio-tykkytie-cottage-18188",
+     "evidence": "s-hover box-text-bottom\" ><div class=\"box-image\" > <a href=\"https://www.lomarengas.fi/mokit/posio-tykkytie-cottage-18188\" ><div class=\"image-cover\" style=\"padding-top:343px;\"> <img",
+     "sourceUrl": "https://posiolapland.com/majoitus/"
+    }
+   ]
+  }
+ }
+}

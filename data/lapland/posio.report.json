@@ -1,0 +1,50 @@
+{
+ "town": "posio",
+ "businesses": 29,
+ "byKind": {
+  "restaurant": 3,
+  "guesthouse": 3,
+  "husky safari": 3,
+  "hotel": 2,
+  "cafe": 2,
+  "gallery": 1,
+  "souvenir shop": 1,
+  "sauna": 1,
+  "tour office": 1,
+  "art shop": 1,
+  "northern lights tour": 1,
+  "sports hall": 1,
+  "furniture": 1,
+  "jewelry shop": 1,
+  "florist shop": 1,
+  "electronics shop": 1,
+  "hospital": 1,
+  "variety store shop": 1,
+  "shop": 1,
+  "beauty shop": 1,
+  "furniture shop": 1
+ },
+ "website": 16,
+ "phone": 5,
+ "email": 5,
+ "bookingMethodKnown": 8,
+ "sourcedFact": 29,
+ "dropped": {
+  "OpenStreetMap place is not a traveller business (charging station)": 1,
+  "OpenStreetMap place is not a traveller business (pharmacy)": 1,
+  "OpenStreetMap place is not a traveller business (car repair)": 1,
+  "OpenStreetMap place is not a traveller business (social facility)": 2,
+  "OpenStreetMap place is not a traveller business (place of worship)": 5,
+  "OpenStreetMap place is not a traveller business (library)": 1,
+  "OpenStreetMap place is not a traveller business (townhall)": 1,
+  "OpenStreetMap place is not a traveller business (fire station)": 1,
+  "OpenStreetMap place is not a traveller business (parking)": 1,
+  "OpenStreetMap place is not a traveller business (hairdresser)": 1,
+  "register company with no website, phone or email we can source": 16
+ },
+ "joined": {
+  "osmToSite": 2,
+  "registerToDoor": 2,
+  "registerOnly": 5
+ }
+}
