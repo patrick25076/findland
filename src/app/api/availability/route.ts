@@ -1,5 +1,5 @@
 import { CheckIdInput, CheckInput, checkAvailability, getAvailability } from "@/availability/check";
-import { offerList, operatorFor } from "@/availability/operators";
+import { liveOperatorFor as operatorFor, offerList } from "@/availability/operators";
 import { callerOf, checkLimit } from "@/safe/limits";
 
 // The same check the connector runs, for the "Check a date" box on a business card and for /live.

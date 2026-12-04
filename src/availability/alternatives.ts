@@ -2,7 +2,7 @@ import type { AvailabilityAlternative } from "@/contracts/availability";
 import { readBokun, type BokunDeps, type BokunRead } from "@/availability/bokun";
 import { fareharborOpenDays, fareharborPage, readFareharbor } from "@/availability/fareharbor";
 import { readJohku } from "@/availability/johku";
-import type { Operator, Product } from "@/availability/operators";
+import type { AnyOperator as Operator, Product } from "@/availability/operators";
 
 // When the picked tour has no room on the asked day: what else the same operator has. The next two days of the
 // same tour, and its other tours of the same kind on the asked day. Read from the same public addresses,

@@ -8,31 +8,31 @@ export type Product = { id: number; title: string; fromPrice: number | null; dur
 type Base = { doorId: string; name: string; site: string; channelSeenOn: string; products: Product[] };
 export type BokunOperator = Base & { system: "bokun"; channel: string; vendorId: number; vendorName?: string };
 export type FareharborOperator = Base & { system: "fareharbor"; shortname: string };
-// shortname repeats shop: code in other folders reads it on every operator that is not on Bokun.
-export type JohkuOperator = Base & { system: "johku"; shop: string; origin: string; shortname: string };
-export type Operator = BokunOperator | FareharborOperator | JohkuOperator;
+export type JohkuOperator = Base & { system: "johku"; shop: string; origin: string };
+// Operator, operatorFor and allOperators keep their first shape (Bokun and FareHarbor): other folders read them.
+// Systems added later are reached through AnyOperator, liveOperatorFor and allLiveOperators.
+export type Operator = BokunOperator | FareharborOperator;
+export type AnyOperator = Operator | JohkuOperator;
 
 // Some operators also run tours in other resorts. This town's list leaves those out.
 const OTHER_TOWN = /(?<!\p{L})(levi|ylläs|yllas|saariselkä|saariselka|pyhä|pyha|luosto|ruka|kuusamo|helsinki|inari|kemi|ivalo|kittilä)(?!\p{L})/iu;
-
+// The Johku reader knows things sold by the hour. Nights in a villa or an igloo are sold another way.
 const STAY = /villa|lodge|book your stay|igloo|cabin|accommodation|taxi|transfer/i;
 
+const inTown = <T extends AnyOperator>(all: Record<string, T>, keep: (p: Product) => boolean = () => true): Record<string, T> =>
+  Object.fromEntries(Object.entries(all).map(([id, op]) => [id, { ...op, products: op.products.filter((p) => !OTHER_TOWN.test(p.title) && keep(p)) }]));
+
 // A business found with both systems is read through Bokun.
-const ALL: Record<string, Operator> = {
-  ...Object.fromEntries(Object.entries((johku as unknown as { operators: Record<string, JohkuOperator> }).operators).map(([id, op]) => [id, { ...op, shortname: op.shop }])),
+const OPERATORS: Record<string, Operator> = inTown({
   ...(fareharbor as unknown as { operators: Record<string, Operator> }).operators,
   ...(bokun as unknown as { operators: Record<string, Operator> }).operators,
-};
-const OPERATORS: Record<string, Operator> = Object.fromEntries(
-  Object.entries(ALL).map(([id, op]) => [
-    id,
-    // The Johku reader knows things sold by the hour. Nights in a villa or an igloo are sold another way.
-    { ...op, products: op.products.filter((p) => !OTHER_TOWN.test(p.title) && !(op.system === "johku" && STAY.test(p.title))) },
-  ]),
-);
+});
+const JOHKU: Record<string, JohkuOperator> = inTown((johku as unknown as { operators: Record<string, JohkuOperator> }).operators, (p) => !STAY.test(p.title));
 
 export const operatorFor = (doorId: string): Operator | null => OPERATORS[doorId] ?? null;
 export const allOperators = (): Operator[] => Object.values(OPERATORS);
+export const liveOperatorFor = (doorId: string): AnyOperator | null => OPERATORS[doorId] ?? JOHKU[doorId] ?? null;
+export const allLiveOperators = (): AnyOperator[] => [...Object.values(OPERATORS), ...Object.values(JOHKU)];
 
 const words = (s: string) => s.toLowerCase().split(/[^\p{L}\p{N}]+/u).filter((w) => w.length > 2);
 const same = (a: string, b: string) => a === b || (a.length > 4 && b.length > 4 && (a.startsWith(b) || b.startsWith(a) || a.slice(0, 5) === b.slice(0, 5)));
@@ -43,7 +43,7 @@ const NOT_A_TOUR = /rental|clothing|gift ?card|transfer|workshop/i;
  * The tour that best fits the traveller's words. Null when no word of the offer is in any title:
  * we then ask which tour, we never pick one for them.
  */
-export function pickProduct(op: Operator, offer: string | undefined, date: string): Product | null {
+export function pickProduct(op: AnyOperator, offer: string | undefined, date: string): Product | null {
   const asked = words(offer ?? "");
   if (asked.length === 0) return null;
   const month = Number(date.slice(5, 7));
@@ -64,7 +64,7 @@ export function pickProduct(op: Operator, offer: string | undefined, date: strin
   return best && best.score > 0.3 ? best.p : null;
 }
 
-export function offerList(op: Operator, date: string) {
+export function offerList(op: AnyOperator, date: string) {
   const month = Number(date.slice(5, 7));
   const winter = month >= 11 || month <= 4;
   // The four things most travellers ask for come first.

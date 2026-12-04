@@ -7,7 +7,7 @@ import { bokunPage, readBokun, type BokunDeps, type BokunRead } from "@/availabi
 import { fareharborPage, readFareharbor } from "@/availability/fareharbor";
 import { johkuPage, readJohku } from "@/availability/johku";
 import { sharedLimitStore, takeDailyCheck, waitForSite, type LimitStore } from "@/availability/limits";
-import { offerList, operatorFor, pickProduct, type Operator, type Product } from "@/availability/operators";
+import { liveOperatorFor as operatorFor, offerList, pickProduct, type AnyOperator as Operator, type Product } from "@/availability/operators";
 import { appUrl } from "@/owner-channel/form/boat-channel";
 import { sharedStore } from "@/store/shared";
 
