@@ -7,7 +7,7 @@ const HTML = `<!doctype html>
   <title>Scan to add FindLand to your assistant</title>
   <meta name="description" content="A QR code that opens findland.app/connect: add FindLand to ChatGPT or Claude in a minute.">
   <meta name="theme-color" content="#05070c"><meta name="color-scheme" content="dark">
-  <link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/edition/assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico?v=2" sizes="48x48"><link rel="icon" href="/edition/assets/favicon-f.svg" type="image/svg+xml">
   <link rel="preload" href="/edition/assets/bricolage.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/edition/styles.css"><link rel="stylesheet" href="/edition/edition.css"><link rel="stylesheet" href="/connect/connect.css">
 </head>

@@ -92,7 +92,7 @@ export function page(o: PageOptions): Response {
   <meta property="og:image:alt" content="The FindLand wordmark over a night sky with three glass lenses">
   <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${o.title}">
   <meta name="twitter:description" content="${o.description}"><meta name="twitter:image" content="${SITE}/edition/og.jpg">
-  <link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/edition/assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/edition/assets/touch-icon-wordmark.png">
+  <link rel="icon" href="/favicon.ico?v=2" sizes="48x48"><link rel="icon" href="/edition/assets/favicon-f.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/edition/assets/touch-icon-wordmark.png">
   <link rel="alternate" type="text/plain" href="/llms.txt" title="FindLand for language models">
   <link rel="preload" href="/edition/assets/bricolage.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/edition/styles.css"><link rel="stylesheet" href="/edition/edition.css"><link rel="stylesheet" href="/edition/story.css">
