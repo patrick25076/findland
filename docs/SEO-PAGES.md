@@ -19,8 +19,10 @@ No shared list, no registry: a new page is one new folder. A page is a route han
 same way `/aurora` and `/connect` work. Read `node_modules/next/dist/docs/01-app/01-getting-started/15-route-handlers.md`
 before you write one: this Next.js version differs from what you know.
 
-A page that reads only our stored files is built once at build time. Do not call `new Date()` with no
-argument, `Date.now()` or `Math.random()` in it, or it stops being static. Take times from the data.
+A page that reads only our stored files is built with the deploy. Do not call `new Date()` with no argument,
+`Date.now()` or `Math.random()` in it. Take times from the data. Look at the build output: your page must show
+`○` (static), not `ƒ`. If it shows `ƒ`, a lookup reads the clock (the tips lookup does). Then put the content
+in a helper that starts with `"use cache"` and `cacheLife("hours")`, as the husky page does.
 
 ```ts
 // src/app/rovaniemi/<topic>/route.ts : the whole shape

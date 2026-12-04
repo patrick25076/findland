@@ -1,10 +1,11 @@
 // findland.app/rovaniemi/husky-safaris: what a husky safari in Rovaniemi costs, from the operators' own pages.
 // The worked example for docs/SEO-PAGES.md. Everything is read from stored data, so the page is built once per deploy.
+import { cacheLife } from "next/cache";
 import { operatorFor } from "@/availability/operators";
 import { engineView } from "@/engines/engines";
 import { lookupTips, tipView } from "@/intel/tips";
 import { allPriceOffers, outlookFor } from "@/prices/outlook";
-import { dayOf, esc, eur, fact, ldOfferList, link, seoPage, source, type Fact } from "@/seo/kit";
+import { dayOf, esc, eur, fact, ldOfferList, link, seoPage, source, type Fact, type SeoPage } from "@/seo/kit";
 import { tagsFor } from "@/tags/filter";
 
 const SLUG = "husky-safaris";
@@ -58,7 +59,11 @@ function operatorRow(doorId: string, name: string): { html: string; facts: Fact[
   return { html: `<tr><td><b>${esc(name)}</b></td>${cells.map((c) => `<td>${c}</td>`).join("")}</tr>`, facts };
 }
 
-export function GET() {
+// The lookups for tips read the clock (how old a tip is). "use cache" keeps the page static all the same:
+// it is built with the deploy and built again at most every hour.
+async function content(): Promise<SeoPage> {
+  "use cache";
+  cacheLife("hours");
   const all = allPriceOffers()
     .filter((o) => o.kind === "husky" && o.points.length > 0)
     .map((o) => outlookFor(o));
@@ -69,7 +74,7 @@ export function GET() {
   const over = read.filter((o) => (seasonEnd(o) ?? "9999") < newest.slice(0, 10));
   const current = read.filter((o) => !over.includes(o)).sort((a, b) => a.now.price - b.now.price);
   const old = all.filter((o) => !o.now.current);
-  if (current.length === 0) return seoPage({ slug: SLUG, title: "", description: "", question: "", answer: "", facts: [], updated: "", body: "", related: [] });
+  if (current.length === 0) return { slug: SLUG, title: "", description: "", question: "", answer: "", facts: [], updated: "", body: "", related: [] };
 
   const operators = [...new Map(current.filter((o) => o.doorId).map((o) => [o.doorId as string, o.business])).entries()];
   const cheapest = current[0];
@@ -156,7 +161,7 @@ export function GET() {
         : ""
     }`;
 
-  return seoPage({
+  return {
     slug: SLUG,
     title: "Husky safari in Rovaniemi: prices from the operators' pages",
     description: `What a husky safari in Rovaniemi costs: ${current.length} tours from ${operators.length} operators, ${eur(cheapest.now.price)} to ${eur(dearest.now.price)} per adult, each price with its source and the time we read it.`,
@@ -176,5 +181,9 @@ export function GET() {
         current.map((o) => ({ name: `${o.business}: ${tourName(o)}`, seller: o.business, price: o.now.price, currency: o.now.currency, url: o.now.source })),
       ),
     ],
-  });
+  };
+}
+
+export async function GET() {
+  return seoPage(await content());
 }
