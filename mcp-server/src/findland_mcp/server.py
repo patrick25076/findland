@@ -92,7 +92,7 @@ def listed_tools() -> list[Tool]:
 
 
 def extra_tool(x: dict[str, Any]) -> Tool:
-    """An app tool offered as it is, with a plain text answer until it gets its own card."""
+    """An app tool offered as it is, with its own hints and a plain text answer until it gets its own card."""
     return Tool(
         name=x["name"],
         title=x["title"],
@@ -100,7 +100,11 @@ def extra_tool(x: dict[str, Any]) -> Tool:
         input_schema=x["input_schema"],
         output_schema=OUTPUT_SCHEMA,
         annotations=ToolAnnotations(
-            title=x["title"], read_only_hint=True, destructive_hint=False, idempotent_hint=True, open_world_hint=True
+            title=x["title"],
+            read_only_hint=bool(x.get("read_only", True)),
+            destructive_hint=bool(x.get("destructive", False)),
+            idempotent_hint=bool(x.get("idempotent", x.get("read_only", True))),
+            open_world_hint=True,
         ),
     )
 

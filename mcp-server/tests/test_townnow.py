@@ -107,3 +107,13 @@ def test_by_day_the_card_shows_tonights_band_from_the_kp_forecast() -> None:
     live = {**empty, "rows": [[40] * 61 for _ in range(23)]}
     assert tonight_band(live, data) is live  # NOAA's own "now" wins when it shows something
     assert tonight_band(empty, {"nights": []}) is empty
+
+
+def test_the_space_view_is_last_nights_pass() -> None:
+    from datetime import UTC, datetime
+
+    from findland_mcp.townnow import SPACE_LAYER, space_view
+
+    assert space_view(datetime(2026, 12, 4, 10, 0, tzinfo=UTC))["date"] == "2026-12-04"
+    assert space_view(datetime(2026, 12, 4, 3, 0, tzinfo=UTC))["date"] == "2026-12-03"  # tonight's pass is not in yet
+    assert space_view(datetime(2026, 12, 4, 10, 0, tzinfo=UTC))["layer"] == SPACE_LAYER

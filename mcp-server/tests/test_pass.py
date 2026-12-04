@@ -133,11 +133,16 @@ async def test_the_plan_sends_the_apps_own_argument_names() -> None:
     assert up.sent == [("plan_weekend", {"arrival": "2026-12-05", "departure": "2026-12-07", "childAges": [4], "budget": "low"}, False)]
 
 
-async def test_a_newer_read_only_app_tool_is_offered_as_it_is_but_never_payments() -> None:
+async def test_every_app_tool_is_offered_with_its_own_hints_but_never_payments() -> None:
     from findland_mcp.fixtures import FakeUpstream
 
-    f = FindLand(FakeUpstream())
-    assert [x["name"] for x in await f.extras()] == ["local_events"]
+    up = FakeUpstream()
+    f = FindLand(up)
+    extras = {x["name"]: x for x in await f.extras()}
+    assert sorted(extras) == ["book_for_me", "local_events"]
+    assert extras["local_events"]["read_only"] is True and extras["book_for_me"]["read_only"] is False
+    await f.call("book_for_me", {"business": "door-demo-aurora"})
+    assert up.calls[-1][0] == "book_for_me" and up.calls[-1][2] is True  # a write is sent once, never retried
     env = await f.call("local_events", {"days": 3})
     assert env.ok and env.type == "text" and env.say == "3 events in the next 3 days."
     pay = await f.call("findland_pass", {})

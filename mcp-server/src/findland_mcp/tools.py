@@ -29,7 +29,7 @@ from findland_mcp.limits import Cache, Limiter
 from findland_mcp.log import REQUEST_ID, emit
 from findland_mcp.rank import Ask, Local, helsinki_time, normalise, rank
 from findland_mcp.receipts import Receipts
-from findland_mcp.townnow import SEEN, FakeLive, Live, Sky, kp_oval, lapland_peak
+from findland_mcp.townnow import SEEN, FakeLive, Live, Sky, kp_oval, lapland_peak, space_view
 from findland_mcp.upstream import ASSISTANT, CALLER, DEADLINE, Failed, Reply, Upstream, assistant_of, caller_mark
 from findland_mcp.views import (
     CHANNELS,
@@ -211,19 +211,22 @@ MAX_ARGS: Final = 16_000
 
 
 def forwardable(t: Mapping[str, Any]) -> dict[str, Any] | None:
-    """An app tool to offer as it is: read-only by its own hints, not covered, not payments."""
+    """An app tool to offer as it is, with the app's own hints: every tool the connector does not cover itself, writes
+    included (the app's server decides who may use them, e.g. book_for_me needs the team's code), never payments."""
     name, notes = t.get("name"), t.get("annotations")
     hints: Mapping[str, Any] = notes if isinstance(notes, Mapping) else {}
     if not isinstance(name, str) or not TOOL_NAME.match(name) or name in COVERED or name in NEVER:
         return None
-    if hints.get("readOnlyHint") is not True or hints.get("destructiveHint") is True:
-        return None
     schema = t.get("inputSchema")
+    read_only = hints.get("readOnlyHint") is True and hints.get("destructiveHint") is not True
     return {
         "name": name,
         "title": line(t.get("title") or hints.get("title") or name.replace("_", " "), 80),
         "description": line(t.get("description"), 1500),
         "input_schema": dict(schema) if isinstance(schema, Mapping) else {"type": "object"},
+        "read_only": read_only,
+        "destructive": hints.get("destructiveHint") is True,
+        "idempotent": hints.get("idempotentHint") is True,
     }
 
 
@@ -599,7 +602,7 @@ class FindLand:
     ) -> None:
         self.live = live  # Rovaniemi's live feeds (townnow.py); None: town_now says they are off
         self.sky = sky  # NOAA's aurora oval for the aurora card's heat map; None: no heat map
-        self.extra: dict[str, dict[str, Any]] = {}  # the app's newer read-only tools, offered as they are
+        self.extra: dict[str, dict[str, Any]] = {}  # the app's tools this connector does not cover, offered as they are
         self._extra_at = -1e9
         self.upstream = upstream
         self.receipts = receipts
@@ -718,7 +721,8 @@ class FindLand:
         return list(self.extra.values())
 
     async def forward(self, name: str, a: Args, rid: str) -> Envelope:
-        got = await self.upstream.call(name, a.model_dump(exclude_none=True), write=False)
+        write = not self.extra.get(name, {}).get("read_only", True)  # a write is sent once, never retried
+        got = await self.upstream.call(name, a.model_dump(exclude_none=True), write=write)
         if isinstance(got, Failed) or got.is_error:
             return self._failed(got, "text", rid, tool=name)
         data = dict(got.data)
@@ -745,6 +749,7 @@ class FindLand:
                 data = without_tours(data)  # a question about the sky shows no businesses and no prices
                 if oval is not None:
                     data["oval"] = tonight_band(await oval, data)
+                    data["space"] = space_view(self.clock())
         finally:
             if oval is not None and not oval.done():
                 oval.cancel()

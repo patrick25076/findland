@@ -177,6 +177,10 @@ border:1px solid var(--rule-2);transition:background .4s,border-color .4s,box-sh
 .map img.t{position:absolute;width:256px;height:256px;max-width:none;user-select:none;pointer-events:none;opacity:0;transition:opacity .5s;
 filter:invert(1) hue-rotate(180deg) brightness(.78) contrast(.92) saturate(.45)}
 .map img.t.on{opacity:.9}
+.map img.t.sat{filter:none;opacity:0;z-index:1}
+.map.space img.t.sat.on{opacity:1}
+.map.space .heat{opacity:0}
+.map .sw{position:absolute;left:8px;top:8px;z-index:2;height:30px;padding:0 12px;font-size:12px;background:rgba(6,8,13,.66);color:#fff;border:1px solid rgba(255,255,255,.18);border-radius:999px;cursor:pointer}
 .map .m{position:absolute;width:18px;height:18px;margin:-9px 0 0 -9px;display:grid;place-items:center;background:var(--mist);color:var(--night);
 font:700 10px/1 var(--f-ui);box-shadow:0 0 0 2px var(--night),0 0 14px rgba(189,239,217,.75)}
 .map .m.c{width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:50%;background:var(--frost);box-shadow:0 0 0 2px var(--night),0 0 10px rgba(238,242,246,.7)}
@@ -803,21 +807,24 @@ html[data-mode=fullscreen] .map,html[data-mode=fullscreen] .map.wide{height:min(
     b = bounds(z);
     while (z > 3 && (b.x1 - b.x0 > W - 2 * pad || b.y1 - b.y0 > H - 2 * pad)) b = bounds(--z);
     var left = (b.x0 + b.x1) / 2 - W / 2, top = (b.y0 + b.y1) / 2 - H / 2, n = Math.pow(2, z);
-    for (var tx = Math.floor(left / 256); tx <= Math.floor((left + W) / 256); tx++) {
-      for (var ty = Math.floor(top / 256); ty <= Math.floor((top + H) / 256); ty++) {
-        if (ty < 0 || ty >= n) continue;
-        var img = el("img", "t");
-        img.alt = ""; img.decoding = "async";
-        img.onload = function () { this.classList.add("on"); };
-        img.onerror = function () { this.remove(); };
-        img.src = "https://tile.openstreetmap.org/" + z + "/" + (((tx % n) + n) % n) + "/" + ty + ".png";
-        img.style.left = (tx * 256 - left) + "px"; img.style.top = (ty * 256 - top) + "px";
-        box.appendChild(img);
+    function tiles(url, cls) {  // one layer of 256 px tiles; url(z, x, y) gives each address
+      for (var tx = Math.floor(left / 256); tx <= Math.floor((left + W) / 256); tx++) {
+        for (var ty = Math.floor(top / 256); ty <= Math.floor((top + H) / 256); ty++) {
+          if (ty < 0 || ty >= n) continue;
+          var img = el("img", cls);
+          img.alt = ""; img.decoding = "async";
+          img.onload = function () { this.classList.add("on"); };
+          img.onerror = function () { this.remove(); };
+          img.src = url(z, ((tx % n) + n) % n, ty);
+          img.style.left = (tx * 256 - left) + "px"; img.style.top = (ty * 256 - top) + "px";
+          box.insertBefore(img, box.querySelector(".heat, .attr"));
+        }
       }
     }
+    tiles(function (z, x, y) { return "https://tile.openstreetmap.org/" + z + "/" + x + "/" + y + ".png"; }, "t");
     add(box, el("span", "attr", "© OpenStreetMap contributors"));
     return {
-      box: box, w: W, h: H,
+      box: box, w: W, h: H, z: z, tiles: tiles,
       at: function (lat, lng) { var q = merc(lat, lng, z); return { x: q.x - left, y: q.y - top }; },
       mark: function (p, n) {
         var q = this.at(p.lat, p.lng), m = el("span", "m" + (n ? "" : " c"), n ? String(n) : "");
@@ -873,9 +880,27 @@ html[data-mode=fullscreen] .map,html[data-mode=fullscreen] .map.wide{height:min(
       var m = tileMap(s, { box: { north: 71.5, south: 63.5, west: 14, east: 36 } }, "wide");
       heat(m, oval);
       m.mark({ lat: d.lat, lng: d.lng, name: str(d.place) }, 0);
-      add(m.box, add(el("span", "chip"), el("i", "g"), document.createTextNode(oval.estimate ? "Tonight at Kp " + (typeof oval.kp === "number" ? oval.kp.toFixed(1) : "") + " · estimate" : "Aurora now" + (str(oval.at) ? " · " + str(oval.at) : ""))));
+      var chipText = oval.estimate ? "Tonight at Kp " + (typeof oval.kp === "number" ? oval.kp.toFixed(1) : "") + " · estimate" : "Aurora now" + (str(oval.at) ? " · " + str(oval.at) : "");
+      add(m.box, add(el("span", "chip"), el("i", "g"), document.createTextNode(chipText)));
       var x = expandButton();
       if (x) add(m.box, x);
+      var sp = obj(d.space), day = str(sp.date), layer = str(sp.layer);
+      if (/^\d{4}-\d{2}-\d{2}$/.test(day) && /^[A-Za-z0-9_]{3,80}$/.test(layer)) {  // NASA's view of last night, one tap away
+        var sw = el("button", "go sw", "From space"), loaded = false;
+        sw.type = "button";
+        sw.addEventListener("click", function () {
+          if (!loaded) {
+            loaded = true;
+            m.tiles(function (z, x, y) {
+              return "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/" + layer + "/default/" + day + "/GoogleMapsCompatible_Level8/" + Math.min(z, 8) + "/" + y + "/" + x + ".png";
+            }, "t sat");
+          }
+          var on = m.box.classList.toggle("space");
+          sw.textContent = on ? "Aurora map" : "From space";
+          m.box.querySelector(".chip").lastChild.textContent = on ? "Last night from space · NASA" : chipText;
+        });
+        add(m.box, sw);
+      }
     }
     if (nights.length > 1) {
       var row = el("div", "a-nights");
@@ -911,7 +936,8 @@ html[data-mode=fullscreen] .map,html[data-mode=fullscreen] .map.wide{height:min(
     var src = sources([
       { name: "NOAA", url: str(oval.source && oval.source.url) || str(obj(n0.kpSource).sourceUrl), licence: "US government public data" },
       { name: "FMI", url: str(obj(n0.cloud).sourceUrl), licence: str(obj(n0.cloud).licence) },
-      { name: "Lipas", url: "https://www.lipas.fi", licence: str(ds.licence) }
+      { name: "Lipas", url: "https://www.lipas.fi", licence: str(ds.licence) },
+      { name: "NASA", url: str(obj(obj(d.space).source).url), licence: str(obj(obj(d.space).source).licence) }
     ]);
     if (src) add(s, src);
     add(s, folio());

@@ -170,10 +170,13 @@ class FakeUpstream:
         return self._mode
 
     async def list_tools(self) -> list[dict[str, Any]] | None:
-        """The app's list as the fake knows it: one newer read-only tool, and the payment pass that is never offered."""
+        """The app's list as the fake knows it: a newer read-only tool, a newer write, and the payment pass never offered."""
         return [
             {"name": "local_events", "title": "What's on", "description": "Events in town this week.", "annotations": {"readOnlyHint": True},
              "inputSchema": {"type": "object", "properties": {"days": {"type": "integer"}}}},
+            {"name": "book_for_me", "title": "Book for me", "description": "A cloud browser books on the business's own page.",
+             "annotations": {"readOnlyHint": False, "destructiveHint": False, "openWorldHint": True},
+             "inputSchema": {"type": "object", "properties": {"business": {"type": "string"}, "pass": {"type": "string"}}}},
             {"name": "findland_pass", "annotations": {"readOnlyHint": True}},
             {"name": "get_door", "annotations": {"readOnlyHint": True}},
         ]  # fmt: skip

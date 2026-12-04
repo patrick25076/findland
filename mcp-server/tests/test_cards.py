@@ -52,7 +52,8 @@ def test_the_card_loads_only_the_declared_map_tiles_and_does_the_handshake() -> 
     fonts = set(re.findall(r"@font-face\{[^}]*url\((https://[a-z.]+)/", page))
     assert fonts == set(cards.FONTS), fonts  # the only outside fonts are the site's own, declared in the CSP
     assert "@import" not in page and "<link" not in page and "fetch(" not in page and "XMLHttpRequest" not in page
-    assert set(re.findall(r'\.src = "(https://[a-z.]+)/', page)) == set(cards.TILES) == {"https://tile.openstreetmap.org"}
+    tile_hosts = set(re.findall(r'return "(https://[a-z.]+)/', page))
+    assert tile_hosts == set(cards.TILES + cards.SPACE) == {"https://tile.openstreetmap.org", "https://gibs.earthdata.nasa.gov"}
     for step in ("ui/initialize", "ui/notifications/initialized", "ui/notifications/size-changed", "ui/notifications/tool-result"):
         assert step in page
     assert '"2026-01-26"' in page

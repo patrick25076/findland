@@ -290,6 +290,22 @@ def kp_oval(kp: float) -> dict[str, Any]:
     return {**BOX, "rows": rows, "here": chance(round(LAT)), "at": None, "estimate": True, "kp": round(kp, 1), "source": OVATION_SOURCE}
 
 
+SPACE_LAYER: Final = "VIIRS_NOAA20_DayNightBand_At_Sensor_Radiance"
+SPACE_SOURCE: Final = {
+    "name": "NASA GIBS, VIIRS NOAA-20 Day/Night Band",
+    "url": "https://www.earthdata.nasa.gov/data/tools/gibs",
+    "licence": "NASA imagery, free to use with credit",
+}
+
+
+def space_view(now: datetime) -> dict[str, Any]:
+    """Last night over Lapland from space: NASA's night-time satellite picture (city lights, moonlit clouds, and the
+    aurora when it was out during the pass). The satellite passes around 00 to 03 UTC, so before 05 UTC the newest
+    full night is yesterday's."""
+    day = now.astimezone(UTC).date() - timedelta(days=1 if now.astimezone(UTC).hour < 5 else 0)
+    return {"layer": SPACE_LAYER, "date": day.isoformat(), "source": SPACE_SOURCE}
+
+
 class Sky(Protocol):
     async def oval(self) -> dict[str, Any] | None: ...
 

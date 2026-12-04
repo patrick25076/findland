@@ -24,7 +24,7 @@ from findland_mcp.contracts import Kind
 
 EXTENSION: Final = "io.modelcontextprotocol/ui"
 MIME: Final = "text/html;profile=mcp-app"
-VERSION: Final = 10
+VERSION: Final = 11
 KINDS: Final[tuple[Kind, ...]] = ("comparison", "business", "booking", "aurora", "places", "now", "trip", "plan", "tips", "weather")
 OLD: Final = re.compile(r"ui://findland/(comparison|business|booking|aurora|places|now|trip|plan|tips|weather)-v\d+\.html")
 TEMPLATE: Final = (Path(__file__).parent / "card.html").read_text(encoding="utf-8")
@@ -87,7 +87,8 @@ def tool_meta(kind: str | None, *, card_calls: bool = False) -> dict[str, Any] |
 TILES: Final = ("https://tile.openstreetmap.org",)
 CAMERAS: Final = ("https://weathercam.digitraffic.fi",)
 FONTS: Final = ("https://findland.app",)  # Newsreader and Geist, the site's own text fonts
-IMAGES: Final = TILES + CAMERAS + FONTS
+SPACE: Final = ("https://gibs.earthdata.nasa.gov",)  # NASA's night-time satellite tiles on the aurora map
+IMAGES: Final = TILES + CAMERAS + FONTS + SPACE
 CONTENT_META: Final = {
     "ui": {"prefersBorder": False, "csp": {"resourceDomains": list(IMAGES)}},
     "openai/widgetCSP": {"connect_domains": [], "resource_domains": list(IMAGES)},
