@@ -327,3 +327,22 @@ async def test_tips_asked_for_another_town_say_they_are_about_rovaniemi() -> Non
     env = await FindLand(up).call("local_tips", {"question": "best husky safari", "town": "Levi"})
     assert up.sent[-1] == ("local_tips", {"question": "best husky safari", "town": "Levi"}, False)
     assert env.ok and env.say == "FindLand holds this for Rovaniemi only for now, not Levi. Travellers say: Book the husky ride early."
+
+
+async def test_a_town_a_rovaniemi_only_tool_cannot_take_is_left_out_and_said() -> None:
+    from findland_mcp.fixtures import FakeUpstream
+
+    up = Recorder({"summary": "Your weekend in Rovaniemi."})
+    env = await FindLand(up).call("plan_weekend", {"arrival": "2026-12-12", "departure": "2026-12-13", "people": 2, "town": "Levi"})
+    assert "town" not in up.sent[-1][1]
+    assert env.ok and env.say == "FindLand holds this for Rovaniemi only for now, not Levi. Your weekend in Rovaniemi."
+    same = await FindLand(up).call("plan_weekend", {"arrival": "2026-12-12", "departure": "2026-12-13", "people": 2, "town": "Rovaniemi"})
+    assert same.ok and same.say == "Your weekend in Rovaniemi."
+
+    app = FakeUpstream()
+    f = FindLand(app)
+    await f.extras()
+    f.extra["local_events"]["input_schema"] = {"type": "object", "properties": {"days": {"type": "integer"}}}
+    told = await f.call("local_events", {"days": 3, "town": "Levi"})  # an app tool with no town field
+    assert "town" not in app.calls[-1][1]
+    assert told.ok and told.say.startswith("FindLand holds this for Rovaniemi only for now, not Levi. ")

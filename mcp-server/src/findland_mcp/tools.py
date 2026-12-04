@@ -949,6 +949,10 @@ class FindLand:
                 # Words like "Friday morning" are read for searches and checks only. A request to a business keeps the exact
                 # time the traveller chose, so a wording is refused with the format and the assistant asks for the time.
                 given = plain_dates(arguments, self.clock()) if name in TOOLS and tool.kind == "read" else dict(arguments)
+                fields = tool.args.model_fields if name in TOOLS else (self.extra[name].get("input_schema") or {}).get("properties") or {}
+                elsewhere = place_not_taken(fields, given)  # a tool that covers Rovaniemi only: answered, and said so
+                if elsewhere:
+                    given = {k: v for k, v in given.items() if k != elsewhere[0]}
                 args = tool.args.model_validate(given)
             except ValidationError as e:
                 field = bad_fields(e)
@@ -960,6 +964,8 @@ class FindLand:
                     env = self._refused(tool.card or "text", Code.RATE_LIMITED, request_id, hint=hint)
                 else:
                     env = await self._run(name, tool, args, request_id)
+                    if elsewhere and env.ok:
+                        env = env.model_copy(update={"say": other_town({"town": "Rovaniemi"}, {"town": elsewhere[1]}) + env.say})
             return env
         finally:  # logged even when the host cancels the call
             outcome = "cancelled" if env is None else "ok" if env.ok else (env.refusal.code if env.refusal else "refused")
@@ -1743,6 +1749,21 @@ def pass_sentence(name: str, d: Mapping[str, Any], asked: Mapping[str, Any] | No
         town = line(d.get("town"), 60)
         return f"{note.rstrip('.')}, so FindLand holds nothing here for {town} yet." if town and fold(town) not in fold(note) else note
     return other_town(d, asked) + answer_sentence(name, d)
+
+
+PLACE_FIELDS: Final = ("town", "place", "destination", "near")
+
+
+def place_not_taken(fields: Mapping[str, Any], given: Mapping[str, Any]) -> tuple[str, str] | None:
+    """A place argument the tool has no field for, read from the tool's own schema: (field, place). Such a tool
+    answers for Rovaniemi only, so the place is left out and the answer says so. None when the tool takes it."""
+    if not fields:
+        return None
+    for k in PLACE_FIELDS:
+        v = given.get(k)
+        if k not in fields and isinstance(v, str) and v.strip():
+            return k, line(v, 40)
+    return None
 
 
 def other_town(d: Mapping[str, Any], asked: Mapping[str, Any] | None) -> str:
