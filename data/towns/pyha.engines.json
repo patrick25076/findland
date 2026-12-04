@@ -1,0 +1,324 @@
+{
+ "town": "Rovaniemi",
+ "readBy": "FindlandBot/1.0 (+https://findland.app; reads public pages only, one page every 2 seconds)",
+ "updatedAt": "2026-12-04T12:59:57.735Z",
+ "doors": {
+  "door-pyha-beyondarctic-com": {
+   "name": "Beyond Arctic",
+   "kind": "reindeer farm",
+   "website": "https://beyondarctic.com",
+   "readAt": "2026-12-04T12:59:48.511Z",
+   "engine": "bokun",
+   "engineName": "Bokun",
+   "bookUrl": "https://widgets.bokun.io/online-sales/05c75c5d-031d-4c35-9577-3fc9b5360573/experience-calendar/36152",
+   "ids": {
+    "channelUuid": "05c75c5d-031d-4c35-9577-3fc9b5360573",
+    "activityIds": [
+     "36152",
+     "641997",
+     "202685",
+     "156566",
+     "156682",
+     "156619",
+     "156630",
+     "121447",
+     "1212923",
+     "521148",
+     "162163",
+     "792489",
+     "1094460",
+     "146992",
+     "781628",
+     "645875",
+     "147006",
+     "143352",
+     "965727",
+     "121449",
+     "80684",
+     "768385",
+     "1008407",
+     "87909",
+     "22711",
+     "929081",
+     "156567",
+     "51661",
+     "1070785",
+     "223628",
+     "87908",
+     "121439",
+     "1200053",
+     "435317",
+     "929545",
+     "1045080",
+     "65177",
+     "87911",
+     "521547",
+     "526406",
+     "520462",
+     "757705",
+     "725816",
+     "382804",
+     "984233",
+     "1094570",
+     "984367",
+     "725109",
+     "725821",
+     "725786",
+     "725105",
+     "341057",
+     "1094487",
+     "1015893",
+     "381645",
+     "382907",
+     "1003200",
+     "73582",
+     "377149",
+     "22662",
+     "28321",
+     "22666",
+     "20738",
+     "592034",
+     "251697",
+     "790170"
+    ]
+   },
+   "evidence": "</div> </div> <button data-bokun-url=\"https://widgets.bokun.io/online-sales/05c75c5d-031d-4c35-9577-3fc9b5360573/experience-calendar/36152\" class=\"ba-btn ba-btn--mint js-ba-book\" type=\"button\"><span",
+   "sourceUrl": "https://beyondarctic.com/",
+   "pagesRead": [
+    "https://beyondarctic.com/"
+   ]
+  },
+  "door-pyha-luckyranch-fi": {
+   "name": "Lucky Ranch",
+   "kind": "northern lights tour",
+   "website": "https://luckyranch.fi",
+   "readAt": "2026-12-04T12:59:48.544Z",
+   "engine": "moder",
+   "engineName": "Moder (ModerBooking)",
+   "bookUrl": "https://app.moder.fi/luckyranch",
+   "evidence": "th></g></svg><div class=\"mb-2 text-brand-dark\"><h3><a href=\"https://app.moder.fi/luckyranch\" class=\"text-blue-600 hover:underline\" target=\"_blank\" rel=",
+   "sourceUrl": "https://www.luckyranch.fi/en",
+   "pagesRead": [
+    "https://www.luckyranch.fi/en"
+   ]
+  },
+  "door-pyha-ravintola-popolo-3348304-5": {
+   "name": "Ravintola Popolo",
+   "kind": "restaurant",
+   "website": "https://www.ravintolapopolo.fi",
+   "readAt": "2026-12-04T12:59:48.549Z",
+   "engine": "dinnerbooking",
+   "engineName": "DinnerBooking",
+   "bookUrl": "https://book.dinnerbooking.com/fi/fi-FI/book/index/4353/2&quot;,",
+   "evidence": "vRight&quot;, &quot;action&quot;: { &quot;href&quot;: &quot;https://book.dinnerbooking.com/fi/fi-FI/book/index/4353/2&quot;, &quot;buttonText&quot;: &quot;Varaa pöytä&quot;, &quot;newW",
+   "sourceUrl": "https://www.ravintolapopolo.fi/",
+   "pagesRead": [
+    "https://www.ravintolapopolo.fi/"
+   ]
+  },
+  "door-pyha-ravintola-vaisko-2292981-4": {
+   "name": "Ravintola Vaisko",
+   "kind": "restaurant",
+   "website": "https://www.eatlappi.fi",
+   "readAt": "2026-12-04T12:59:48.551Z",
+   "engine": "quandoo",
+   "engineName": "Quandoo",
+   "bookUrl": "https://www.quandoo.fi/place/ravintola-huttuhippu-20749",
+   "evidence": "a illallinen klo: 17:30. Varaukset - Huttuhippuun <a href=\\\"https://www.quandoo.fi/place/ravintola-huttuhippu-20749\\\">https://www.quandoo.fi/place/ravintola-huttuhippu-20749</",
+   "sourceUrl": "https://eatlappi.fi/",
+   "pagesRead": [
+    "https://eatlappi.fi/"
+   ]
+  },
+  "door-pyha-oonika-oy-2565484-4": {
+   "name": "Oonika Oy",
+   "kind": "restaurant",
+   "website": "https://www.cafeloimu.fi",
+   "readAt": "2026-12-04T12:59:48.548Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://cafeloimu.fi/",
+   "pagesRead": [
+    "https://cafeloimu.fi/",
+    "https://cafeloimu.fi/menu/"
+   ],
+   "note": "No booking system seen on 2 pages read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-pyha-arctic-immersion-oy-3612865-5": {
+   "name": "Arctic Immersion Oy",
+   "kind": "tour office",
+   "website": "https://www.arcticimmersiontravel.com",
+   "readAt": "2026-12-04T12:59:48.552Z",
+   "engine": "form",
+   "engineName": "enquiry form",
+   "bookUrl": "https://arcticimmersiontravel.com/",
+   "evidence": "ircle&quot;}\" data-widget_type=\"form.default\"> <form class=\"elementor-form\" method=\"post\" name=\"Newsletter Subscription\" aria-label=\"Ne",
+   "sourceUrl": "https://arcticimmersiontravel.com/",
+   "pagesRead": [
+    "https://arcticimmersiontravel.com/",
+    "https://arcticimmersiontravel.com/journal/the-naali-the-arctic-fox-who-painted-the-auroras/"
+   ],
+   "note": "No booking system seen on 2 pages read. The site has a form to fill in."
+  },
+  "door-pyha-pyhasafaris-com": {
+   "name": "Pyhä Safaris",
+   "kind": "snowmobile tour",
+   "website": "https://pyhasafaris.com",
+   "readAt": "2026-12-04T12:59:48.545Z",
+   "engine": "fareharbor",
+   "engineName": "FareHarbor",
+   "bookUrl": "https://fareharbor.com/embeds/book/pyhasafaris/?full-items=yes&flow=902888",
+   "ids": {
+    "shortname": "pyhasafaris"
+   },
+   "evidence": "= \"false\"; </script> <!-- Fareharbor button --> <a href=\"https://fareharbor.com/embeds/book/pyhasafaris/?full-items=yes&flow=902888 \" class=\"fh-fixed--bottom fh-icon--calendar-check fh-button",
+   "sourceUrl": "https://pyhasafaris.com/en/home/",
+   "pagesRead": [
+    "https://pyhasafaris.com/en/home/"
+   ]
+  },
+  "door-pyha-pyhasafarit-1907940-9": {
+   "name": "PYHÄSAFARIT",
+   "kind": "tour office",
+   "website": "https://pyhasafaris.com",
+   "readAt": "2026-12-04T12:59:48.545Z",
+   "engine": "fareharbor",
+   "engineName": "FareHarbor",
+   "bookUrl": "https://fareharbor.com/embeds/book/pyhasafaris/?full-items=yes&flow=902888",
+   "ids": {
+    "shortname": "pyhasafaris"
+   },
+   "evidence": "= \"false\"; </script> <!-- Fareharbor button --> <a href=\"https://fareharbor.com/embeds/book/pyhasafaris/?full-items=yes&flow=902888 \" class=\"fh-fixed--bottom fh-icon--calendar-check fh-button",
+   "sourceUrl": "https://pyhasafaris.com/en/home/",
+   "pagesRead": [
+    "https://pyhasafaris.com/en/home/"
+   ]
+  },
+  "door-pyha-revonkajo-mokkipalvelut-3462313-4": {
+   "name": "Revonkajo Mökkipalvelut",
+   "kind": "guesthouse",
+   "website": "https://www.northernechoes.fi",
+   "readAt": "2026-12-04T12:59:48.554Z",
+   "engine": "bokun",
+   "engineName": "Bokun",
+   "bookUrl": "https://northernechoes.fi/winter-adventures-in-finnish-lapland-aurora-ice-fishing-snowshoeing/",
+   "ids": {
+    "channelUuid": "1f011136-47b5-4f41-8346-709ded1408e0",
+    "activityIds": [
+     "1082733",
+     "1095505",
+     "1082678",
+     "1095470"
+    ]
+   },
+   "evidence": "fc453ea8e0b:active{ background: #0f6663; } </style> <button class=\"bokunButton\" disabled id=bokun_039ded24_3a47_466c_b621_2fc453ea8e0b data-src=\"https://widgets.bokun.io/online-sales/1f011136-47b5-4f41-8346-709ded1408e0/experience-calendar/1082733?partialView=1\" data-testid=\"widget-book-button\" > Book now </button> </div> <div class=\"",
+   "sourceUrl": "https://northernechoes.fi/winter-adventures-in-finnish-lapland-aurora-ice-fishing-snowshoeing/",
+   "pagesRead": [
+    "https://northernechoes.fi/",
+    "https://northernechoes.fi/terms-and-conditions-for-booking-and-cancelling-activity-services/",
+    "https://northernechoes.fi/winter-adventures-in-finnish-lapland-aurora-ice-fishing-snowshoeing/"
+   ]
+  },
+  "door-pyha-kotitunturi-fi": {
+   "name": "Elinkeinoyhtymä Kotitunturi",
+   "kind": "guesthouse",
+   "website": "https://kotitunturi.fi",
+   "readAt": "2026-12-04T12:59:48.554Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:info@kotitunturi.fi",
+   "evidence": "=\"far fa-phone\"></i> 0443242122</a><br> <a href=\"mailto:info@kotitunturi.fi\"><i class=\"far fa-envelope\"></i> info@kotitunturi.fi</a>",
+   "sourceUrl": "https://www.kotitunturi.fi/",
+   "pagesRead": [
+    "https://www.kotitunturi.fi/",
+    "https://www.kotitunturi.fi/varaa-mokki",
+    "https://www.kotitunturi.fi/yhteystiedot"
+   ],
+   "note": "No booking system seen on 3 pages read. The site gives an email address."
+  },
+  "door-pyha-mokkatupa-3011820-2": {
+   "name": "Mokkatupa",
+   "kind": "restaurant",
+   "website": "https://www.mokkatupa.fi",
+   "readAt": "2026-12-04T12:59:48.546Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:herkkutorvi@gmail.com",
+   "evidence": "2\"><div class=\"protector\"></div><div class=\"tiles\"><a href=\"mailto:herkkutorvi@gmail.com\" target=\"\"><div class=\"tile mail\"><div class=\"icon\"><i clas",
+   "sourceUrl": "https://www.mokkatupa.fi/",
+   "pagesRead": [
+    "https://www.mokkatupa.fi/",
+    "https://www.mokkatupa.fi/AUKIOLOAJAT-YHTEYSTIEDOT-OPENING-HOURS-CONTACTS/index.php/",
+    "https://www.mokkatupa.fi/AUKIOLOAJAT-YHTEYSTIEDOT-OPENING-HOURS-CONTACTS/"
+   ],
+   "note": "No booking system seen on 3 pages read. The site gives an email address."
+  },
+  "door-pyha-pyhahippu-fi": {
+   "name": "PYHÄHIPPU",
+   "kind": "tour office",
+   "website": "https://pyhahippu.fi",
+   "readAt": "2026-12-04T12:59:48.553Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:info@pyhahippu.fi",
+   "evidence": "ct\"><div><a href=\"tel:+35816882820\">016 882 820</a><a href=\"mailto:info@pyhahippu.fi\">info@pyhahippu.fi</a><p>Kultakeronkatu 4<br>98530 Pyhätunt",
+   "sourceUrl": "https://pyhahippu.fi/",
+   "pagesRead": [
+    "https://pyhahippu.fi/",
+    "https://pyhahippu.fi/ehdot/",
+    "https://pyhahippu.fi/yhteystiedot/"
+   ],
+   "note": "No booking system seen on 3 pages read. The site gives an email address."
+  },
+  "door-pyha-neidon-sydan-oy-3156754-4": {
+   "name": "Neidon Sydän Oy",
+   "kind": "restaurant",
+   "website": "https://www.neidonsydan.fi",
+   "readAt": "2026-12-04T12:59:48.547Z",
+   "engine": "wix-bookings",
+   "engineName": "Wix Bookings",
+   "bookUrl": "https://www.neidonsydan.fi/",
+   "evidence": "14756c3d-f10a-45fc-4df1-808f22aabe80\":{\"widgetUrl\":\"https://bookings.wixapps.net/_api/bookings-viewer/widget/index\",\"mobileUrl\":\"https://boo",
+   "sourceUrl": "https://www.neidonsydan.fi/",
+   "pagesRead": [
+    "https://www.neidonsydan.fi/",
+    "https://www.neidonsydan.fi/copy-of-neidon-syd%C3%A4n-cafe-wine",
+    "https://www.neidonsydan.fi/menu",
+    "https://www.neidonsydan.fi/verkkokauppa"
+   ],
+   "also": [
+    {
+     "engine": "woocommerce",
+     "engineName": "own web shop (WooCommerce)",
+     "url": "https://www.neidonsydan.fi/",
+     "evidence": "https://ecom.wix.com/storefront/add-to-cart\",\"tpaWidgetId\":\"add_to_cart_button\",\"appPage\":{},\"applicationId\":2408,\"appDefinitionName\":\"Check",
+     "sourceUrl": "https://www.neidonsydan.fi/"
+    }
+   ],
+   "note": "The site has Wix Bookings installed. We did not see the page where a guest uses it, so the link is the page we read."
+  },
+  "door-pyha-blissadventure-fi": {
+   "name": "Bliss Adventure",
+   "kind": "northern lights tour",
+   "website": "https://blissadventure.fi",
+   "readAt": "2026-12-04T12:59:48.543Z",
+   "engine": "bokun",
+   "engineName": "Bokun",
+   "bookUrl": "https://blissadventure.fi/activity/try-ice-climbing-in-pyha-lapland/",
+   "ids": {
+    "channelUuid": "7a2b3057-7a11-4ceb-8cab-3f71ffa96688",
+    "activityIds": [
+     "20738"
+    ]
+   },
+   "evidence": "le\">Book now</h2> <script type=\"text/javascript\" src=\"https://widgets.bokun.io/assets/javascripts/apps/build/BokunWidgetsLoader.js?bookingChannelUUID=7a2b3057-7a11-4ceb-8cab-3f71ffa96688\" async></script> <div class=\"bokunWidget\" data-src=",
+   "sourceUrl": "https://blissadventure.fi/activity/try-ice-climbing-in-pyha-lapland/",
+   "pagesRead": [
+    "https://blissadventure.fi/",
+    "https://blissadventure.fi/activities/finland-northern-lights-tour/",
+    "https://blissadventure.fi/activities/ice-climbing/",
+    "https://blissadventure.fi/activity/try-ice-climbing-in-pyha-lapland/"
+   ]
+  }
+ }
+}

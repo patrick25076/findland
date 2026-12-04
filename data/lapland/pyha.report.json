@@ -1,0 +1,31 @@
+{
+ "town": "pyha",
+ "businesses": 23,
+ "byKind": {
+  "business": 8,
+  "restaurant": 5,
+  "tour office": 3,
+  "northern lights tour": 2,
+  "guesthouse": 2,
+  "reindeer farm": 1,
+  "cafe": 1,
+  "snowmobile tour": 1
+ },
+ "website": 22,
+ "phone": 11,
+ "email": 10,
+ "bookingMethodKnown": 18,
+ "sourcedFact": 23,
+ "dropped": {
+  "a resort guide site or a housing company, not a business a guest books": 1,
+  "its own address is in Seipäjärvi, not Pyhä": 1,
+  "its own address is in London, not Pyhä": 1,
+  "its own address is in Kemijärvi, not Pyhä": 1,
+  "register company with no website, phone or email we can source": 11
+ },
+ "joined": {
+  "osmToSite": 0,
+  "registerToDoor": 6,
+  "registerOnly": 11
+ }
+}

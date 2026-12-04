@@ -1,0 +1,2447 @@
+{
+ "town": "Pyhä",
+ "centre": {
+  "lat": 67.0097,
+  "lng": 26.9917
+ },
+ "builtAt": "2026-12-04T12:59:58.034Z",
+ "doors": [
+  {
+   "id": "door-pyha-arctic-immersion-oy-3612865-5",
+   "name": "Arctic Immersion Oy",
+   "town": "Pyhä",
+   "website": "https://www.arcticimmersiontravel.com",
+   "offers": [],
+   "bookingMethod": "form",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Arctic Immersion Oy",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3612865-5",
+     "readAt": "2026-12-04T12:53:00.145Z"
+    },
+    {
+     "about": "kind",
+     "value": "Travel agency activities",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3612865-5",
+     "readAt": "2026-12-04T12:53:00.145Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.arcticimmersiontravel.com",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3612865-5",
+     "readAt": "2026-12-04T12:53:00.145Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2026, status active. Business ID 3612865-5",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3612865-5",
+     "readAt": "2026-12-04T12:53:00.145Z"
+    }
+   ],
+   "kind": "tour office",
+   "lat": 67.01061605015963,
+   "lng": 27.00045310311738,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Pelkosenniemi"
+  },
+  {
+   "id": "door-pyha-asuste-kenka-pesonen-ky-1025996-4",
+   "name": "Asuste-Kenkä Pesonen ky",
+   "town": "Pyhä",
+   "website": "https://www.kaikkienilona.fi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Asuste-Kenkä Pesonen ky",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1025996-4",
+     "readAt": "2026-12-04T12:53:00.145Z"
+    },
+    {
+     "about": "kind",
+     "value": "Retail sale of clothing without specialisation on any specific product group",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1025996-4",
+     "readAt": "2026-12-04T12:53:00.145Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.kaikkienilona.fi",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1025996-4",
+     "readAt": "2026-12-04T12:53:00.145Z"
+    },
+    {
+     "about": "address",
+     "value": "Kultakeronkatu 2, 98530 PYHÄTUNTURI",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1025996-4",
+     "readAt": "2026-12-04T12:53:00.145Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 1995, status active. Business ID 1025996-4",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1025996-4",
+     "readAt": "2026-12-04T12:53:00.145Z"
+    }
+   ],
+   "kind": "business",
+   "lat": 67.00829873360536,
+   "lng": 26.990394184505508,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Pelkosenniemi"
+  },
+  {
+   "id": "door-pyha-experiencepyha-fi",
+   "name": "Authentic Lapland, Made Easy",
+   "town": "Pyhä",
+   "website": "https://experiencepyha.fi",
+   "offers": [
+    {
+     "name": "Arctic Winter Holiday Package"
+    },
+    {
+     "name": "Journey to Christmas Package"
+    },
+    {
+     "name": "Cozy Christmas Package at Parkside Pyhä"
+    },
+    {
+     "name": "Ready-made or customised packages"
+    },
+    {
+     "name": "Signature 6-Course Chef’s Menu",
+     "price": "116€ / Guest"
+    },
+    {
+     "name": "4-Course Daily Chef’s Menu",
+     "price": "85€ / Guest"
+    },
+    {
+     "name": "Classic Wine Package",
+     "price": "83€ / Guest"
+    },
+    {
+     "name": "Signature Wine Package",
+     "price": "109€ / Guest"
+    },
+    {
+     "name": "6-ruokalajin Chef’s Signature Menu",
+     "price": "116€ / hlö"
+    },
+    {
+     "name": "4-ruokalajin Daily Chef’s Menu",
+     "price": "85€ / hlö"
+    },
+    {
+     "name": "Klassinen viinipaketti (4 viiniä)",
+     "price": "83€ / hlö"
+    },
+    {
+     "name": "Signature-viinipaketti (6 viiniä)",
+     "price": "109€ / hlö"
+    }
+   ],
+   "hours": "Mon-Fri: 09:00 - 17:00",
+   "phone": "+358 50 543 6627",
+   "email": "sales@experiencepyha.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Authentic Lapland, Made Easy",
+     "sourceUrl": "https://sundaymorning.fi/",
+     "readAt": "2026-12-04T12:53:35.355Z"
+    },
+    {
+     "about": "town",
+     "value": "Pyhä",
+     "sourceUrl": "https://sundaymorning.fi/",
+     "readAt": "2026-12-04T12:53:35.355Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mon-Fri: 09:00 - 17:00",
+     "sourceUrl": "https://sundaymorning.fi/contact",
+     "readAt": "2026-12-04T12:53:35.355Z"
+    },
+    {
+     "about": "area",
+     "value": "Pyhä-Luosto National Park",
+     "sourceUrl": "https://sundaymorning.fi/contact",
+     "readAt": "2026-12-04T12:53:35.355Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 50 543 6627",
+     "sourceUrl": "https://sundaymorning.fi/offers/private-events",
+     "readAt": "2026-12-04T12:53:35.355Z"
+    },
+    {
+     "about": "email",
+     "value": "sales@experiencepyha.fi",
+     "sourceUrl": "https://sundaymorning.fi/offers/private-events",
+     "readAt": "2026-12-04T12:53:35.355Z"
+    },
+    {
+     "about": "offer",
+     "value": "Arctic Winter Holiday Package",
+     "sourceUrl": "https://sundaymorning.fi/",
+     "readAt": "2026-12-04T12:53:35.355Z"
+    },
+    {
+     "about": "offer",
+     "value": "Journey to Christmas Package",
+     "sourceUrl": "https://sundaymorning.fi/",
+     "readAt": "2026-12-04T12:53:35.355Z"
+    },
+    {
+     "about": "offer",
+     "value": "Cozy Christmas Package at Parkside Pyhä",
+     "sourceUrl": "https://sundaymorning.fi/",
+     "readAt": "2026-12-04T12:53:35.355Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ready-made or customised packages",
+     "sourceUrl": "https://sundaymorning.fi/offers/private-events",
+     "readAt": "2026-12-04T12:53:35.355Z"
+    },
+    {
+     "about": "offer",
+     "value": "Signature 6-Course Chef’s Menu, 116€ / Guest",
+     "sourceUrl": "https://sundaymorning.fi/restaurant-aihki",
+     "readAt": "2026-12-04T12:53:35.355Z"
+    },
+    {
+     "about": "offer",
+     "value": "4-Course Daily Chef’s Menu, 85€ / Guest",
+     "sourceUrl": "https://sundaymorning.fi/restaurant-aihki",
+     "readAt": "2026-12-04T12:53:35.355Z"
+    },
+    {
+     "about": "offer",
+     "value": "Classic Wine Package, 83€ / Guest",
+     "sourceUrl": "https://sundaymorning.fi/restaurant-aihki",
+     "readAt": "2026-12-04T12:53:35.355Z"
+    },
+    {
+     "about": "offer",
+     "value": "Signature Wine Package, 109€ / Guest",
+     "sourceUrl": "https://sundaymorning.fi/restaurant-aihki",
+     "readAt": "2026-12-04T12:53:35.355Z"
+    },
+    {
+     "about": "offer",
+     "value": "6-ruokalajin Chef’s Signature Menu, 116€ / hlö",
+     "sourceUrl": "https://sundaymorning.fi/fi/ravintola-aihki",
+     "readAt": "2026-12-04T12:53:35.355Z"
+    },
+    {
+     "about": "offer",
+     "value": "4-ruokalajin Daily Chef’s Menu, 85€ / hlö",
+     "sourceUrl": "https://sundaymorning.fi/fi/ravintola-aihki",
+     "readAt": "2026-12-04T12:53:35.355Z"
+    },
+    {
+     "about": "offer",
+     "value": "Klassinen viinipaketti (4 viiniä), 83€ / hlö",
+     "sourceUrl": "https://sundaymorning.fi/fi/ravintola-aihki",
+     "readAt": "2026-12-04T12:53:35.355Z"
+    },
+    {
+     "about": "offer",
+     "value": "Signature-viinipaketti (6 viiniä), 109€ / hlö",
+     "sourceUrl": "https://sundaymorning.fi/fi/ravintola-aihki",
+     "readAt": "2026-12-04T12:53:35.355Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: or through our online booking system.",
+     "sourceUrl": "https://sundaymorning.fi/restaurant-aihki",
+     "readAt": "2026-12-04T12:53:35.355Z"
+    }
+   ],
+   "kind": "business",
+   "lat": 67.01065463268094,
+   "lng": 26.989499258782025,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Pelkosenniemi"
+  },
+  {
+   "id": "door-pyha-beyondarctic-com",
+   "name": "Beyond Arctic",
+   "town": "Pyhä",
+   "website": "https://beyondarctic.com",
+   "offers": [
+    {
+     "name": "Authentic Reindeer Farm Experience"
+    },
+    {
+     "name": "Riisitunturi National Park Adventure"
+    },
+    {
+     "name": "Ice Fishing on a Frozen Lake"
+    },
+    {
+     "name": "Ranua Wildlife Park Photography Tour"
+    },
+    {
+     "name": "Photoshoot in Nature Location"
+    },
+    {
+     "name": "Backcountry Skiing Adventure"
+    },
+    {
+     "name": "Arctic Waters Fishing Adventure",
+     "price": "145 € / person"
+    },
+    {
+     "name": "Korouoma Frozen Waterfalls Adventure"
+    },
+    {
+     "name": "Wilderness Snowshoe Adventure"
+    },
+    {
+     "name": "Arctic Family Nature Hike with Picnic"
+    },
+    {
+     "name": "Korouoma Canyon and Auttiköngäs Waterfalls Adventure"
+    },
+    {
+     "name": "Auttiköngäs Canyon and Waterfall Adventure"
+    }
+   ],
+   "hours": "1st June – 31st August",
+   "phone": "+358 50 323 1090",
+   "email": "contact@beyondarctic.com",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Beyond Arctic",
+     "sourceUrl": "https://beyondarctic.com/",
+     "readAt": "2026-12-04T12:53:22.624Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://beyondarctic.com/",
+     "readAt": "2026-12-04T12:53:22.624Z"
+    },
+    {
+     "about": "hours",
+     "value": "1st June – 31st August",
+     "sourceUrl": "https://beyondarctic.com/tour/arctic-waters-fishing-adventure/",
+     "readAt": "2026-12-04T12:53:22.624Z"
+    },
+    {
+     "about": "area",
+     "value": "Rovaniemi, Levi and Pyhä-Luosto area",
+     "sourceUrl": "https://beyondarctic.com/",
+     "readAt": "2026-12-04T12:53:22.624Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 50 323 1090",
+     "sourceUrl": "https://beyondarctic.com/tour/arctic-waters-fishing-adventure/",
+     "readAt": "2026-12-04T12:53:22.624Z"
+    },
+    {
+     "about": "email",
+     "value": "contact@beyondarctic.com",
+     "sourceUrl": "https://beyondarctic.com/tour/arctic-waters-fishing-adventure/",
+     "readAt": "2026-12-04T12:53:22.624Z"
+    },
+    {
+     "about": "offer",
+     "value": "Authentic Reindeer Farm Experience",
+     "sourceUrl": "https://beyondarctic.com/tours/rovaniemi/",
+     "readAt": "2026-12-04T12:53:22.624Z"
+    },
+    {
+     "about": "offer",
+     "value": "Riisitunturi National Park Adventure",
+     "sourceUrl": "https://beyondarctic.com/tours/rovaniemi/",
+     "readAt": "2026-12-04T12:53:22.624Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ice Fishing on a Frozen Lake",
+     "sourceUrl": "https://beyondarctic.com/tours/rovaniemi/",
+     "readAt": "2026-12-04T12:53:22.624Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ranua Wildlife Park Photography Tour",
+     "sourceUrl": "https://beyondarctic.com/tours/rovaniemi/",
+     "readAt": "2026-12-04T12:53:22.624Z"
+    },
+    {
+     "about": "offer",
+     "value": "Photoshoot in Nature Location",
+     "sourceUrl": "https://beyondarctic.com/tours/rovaniemi/",
+     "readAt": "2026-12-04T12:53:22.624Z"
+    },
+    {
+     "about": "offer",
+     "value": "Backcountry Skiing Adventure",
+     "sourceUrl": "https://beyondarctic.com/tours/rovaniemi/",
+     "readAt": "2026-12-04T12:53:22.624Z"
+    },
+    {
+     "about": "offer",
+     "value": "Arctic Waters Fishing Adventure, 145 € / person",
+     "sourceUrl": "https://beyondarctic.com/tour/arctic-waters-fishing-adventure/",
+     "readAt": "2026-12-04T12:53:22.624Z"
+    },
+    {
+     "about": "offer",
+     "value": "Korouoma Frozen Waterfalls Adventure",
+     "sourceUrl": "https://beyondarctic.com/tours/rovaniemi/nature/",
+     "readAt": "2026-12-04T12:53:22.624Z"
+    },
+    {
+     "about": "offer",
+     "value": "Wilderness Snowshoe Adventure",
+     "sourceUrl": "https://beyondarctic.com/tours/rovaniemi/nature/",
+     "readAt": "2026-12-04T12:53:22.624Z"
+    },
+    {
+     "about": "offer",
+     "value": "Arctic Family Nature Hike with Picnic",
+     "sourceUrl": "https://beyondarctic.com/tours/rovaniemi/nature/",
+     "readAt": "2026-12-04T12:53:22.624Z"
+    },
+    {
+     "about": "offer",
+     "value": "Korouoma Canyon and Auttiköngäs Waterfalls Adventure",
+     "sourceUrl": "https://beyondarctic.com/tours/rovaniemi/nature/",
+     "readAt": "2026-12-04T12:53:22.624Z"
+    },
+    {
+     "about": "offer",
+     "value": "Auttiköngäs Canyon and Waterfall Adventure",
+     "sourceUrl": "https://beyondarctic.com/tours/rovaniemi/nature/",
+     "readAt": "2026-12-04T12:53:22.624Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "email: Request a booking by email at contact@beyondarctic.com or by phone at +358 50 323 1090.",
+     "sourceUrl": "https://beyondarctic.com/tour/arctic-waters-fishing-adventure/",
+     "readAt": "2026-12-04T12:53:22.624Z"
+    }
+   ],
+   "kind": "reindeer farm",
+   "lat": 67.00975157960579,
+   "lng": 26.984134253378105,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Pelkosenniemi"
+  },
+  {
+   "id": "door-pyha-blissadventure-fi",
+   "name": "Bliss Adventure",
+   "town": "Pyhä",
+   "website": "https://blissadventure.fi",
+   "offers": [
+    {
+     "name": "ice climbing"
+    },
+    {
+     "name": "fatbiking"
+    },
+    {
+     "name": "Aurora Borealis photography"
+    },
+    {
+     "name": "wilderness skiing"
+    },
+    {
+     "name": "Arctic survival skills"
+    },
+    {
+     "name": "Bliss Adventure Gift Card"
+    },
+    {
+     "name": "1 PAX",
+     "price": "€219 per person"
+    },
+    {
+     "name": "2-12 PAX",
+     "price": "€129 per person"
+    },
+    {
+     "name": "Kurula's Resort",
+     "price": "€20 per person"
+    },
+    {
+     "name": "Northern Lights Village Pyhä (at the front of the restaurant)",
+     "price": "€20 per person"
+    },
+    {
+     "name": "Sunday Morning Resort",
+     "price": "€20 per person"
+    },
+    {
+     "name": "Lucky Ranch – Saloon (at the front of the restaurant)",
+     "price": "€20 per person"
+    }
+   ],
+   "hours": "March 2026 tour departures available on request only",
+   "phone": "+358 40 530 2206",
+   "email": "info@blissadventure.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Bliss Adventure",
+     "sourceUrl": "https://blissadventure.fi/",
+     "readAt": "2026-12-04T12:53:11.644Z"
+    },
+    {
+     "about": "town",
+     "value": "Pyhä-Luosto",
+     "sourceUrl": "https://blissadventure.fi/",
+     "readAt": "2026-12-04T12:53:11.644Z"
+    },
+    {
+     "about": "hours",
+     "value": "March 2026 tour departures available on request only",
+     "sourceUrl": "https://blissadventure.fi/activity/hunt-norways-finest-backcountry-powder-from-a-military-truck/",
+     "readAt": "2026-12-04T12:53:11.644Z"
+    },
+    {
+     "about": "area",
+     "value": "Pyhä-Luosto Area North of The Arctic Circle",
+     "sourceUrl": "https://blissadventure.fi/",
+     "readAt": "2026-12-04T12:53:11.644Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 530 2206",
+     "sourceUrl": "https://blissadventure.fi/activity/electric-fatbike-tour-to-pyha-luosto-national-park-private/",
+     "readAt": "2026-12-04T12:53:11.644Z"
+    },
+    {
+     "about": "email",
+     "value": "info@blissadventure.fi",
+     "sourceUrl": "https://blissadventure.fi/activity/electric-fatbike-tour-to-pyha-luosto-national-park-private/",
+     "readAt": "2026-12-04T12:53:11.644Z"
+    },
+    {
+     "about": "offer",
+     "value": "ice climbing",
+     "sourceUrl": "https://blissadventure.fi/",
+     "readAt": "2026-12-04T12:53:11.644Z"
+    },
+    {
+     "about": "offer",
+     "value": "fatbiking",
+     "sourceUrl": "https://blissadventure.fi/",
+     "readAt": "2026-12-04T12:53:11.644Z"
+    },
+    {
+     "about": "offer",
+     "value": "Aurora Borealis photography",
+     "sourceUrl": "https://blissadventure.fi/",
+     "readAt": "2026-12-04T12:53:11.644Z"
+    },
+    {
+     "about": "offer",
+     "value": "wilderness skiing",
+     "sourceUrl": "https://blissadventure.fi/",
+     "readAt": "2026-12-04T12:53:11.644Z"
+    },
+    {
+     "about": "offer",
+     "value": "Arctic survival skills",
+     "sourceUrl": "https://blissadventure.fi/",
+     "readAt": "2026-12-04T12:53:11.644Z"
+    },
+    {
+     "about": "offer",
+     "value": "Bliss Adventure Gift Card",
+     "sourceUrl": "https://blissadventure.fi/",
+     "readAt": "2026-12-04T12:53:11.644Z"
+    },
+    {
+     "about": "offer",
+     "value": "1 PAX, €219 per person",
+     "sourceUrl": "https://blissadventure.fi/activity/electric-fatbike-tour-to-pyha-luosto-national-park-private/",
+     "readAt": "2026-12-04T12:53:11.644Z"
+    },
+    {
+     "about": "offer",
+     "value": "2-12 PAX, €129 per person",
+     "sourceUrl": "https://blissadventure.fi/activity/electric-fatbike-tour-to-pyha-luosto-national-park-private/",
+     "readAt": "2026-12-04T12:53:11.644Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kurula's Resort, €20 per person",
+     "sourceUrl": "https://blissadventure.fi/activity/electric-fatbike-tour-to-pyha-luosto-national-park-private/",
+     "readAt": "2026-12-04T12:53:11.644Z"
+    },
+    {
+     "about": "offer",
+     "value": "Northern Lights Village Pyhä (at the front of the restaurant), €20 per person",
+     "sourceUrl": "https://blissadventure.fi/activity/electric-fatbike-tour-to-pyha-luosto-national-park-private/",
+     "readAt": "2026-12-04T12:53:11.644Z"
+    },
+    {
+     "about": "offer",
+     "value": "Sunday Morning Resort, €20 per person",
+     "sourceUrl": "https://blissadventure.fi/activity/electric-fatbike-tour-to-pyha-luosto-national-park-private/",
+     "readAt": "2026-12-04T12:53:11.644Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lucky Ranch – Saloon (at the front of the restaurant), €20 per person",
+     "sourceUrl": "https://blissadventure.fi/activity/electric-fatbike-tour-to-pyha-luosto-national-park-private/",
+     "readAt": "2026-12-04T12:53:11.644Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: You can select your preferred pick-up option during the booking process.",
+     "sourceUrl": "https://blissadventure.fi/activity/electric-fatbike-tour-to-pyha-luosto-national-park-private/",
+     "readAt": "2026-12-04T12:53:11.644Z"
+    },
+    {
+     "about": "payment",
+     "value": "Refunds will only be issued to the card used to purchase the tour.",
+     "sourceUrl": "https://blissadventure.fi/activity/electric-fatbike-tour-to-pyha-luosto-national-park-private/",
+     "readAt": "2026-12-04T12:53:11.644Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "We will charge a cancellation fee of 100% if booking is cancelled 7 days or less before event.",
+     "sourceUrl": "https://blissadventure.fi/activity/electric-fatbike-tour-to-pyha-luosto-national-park-private/",
+     "readAt": "2026-12-04T12:53:11.644Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2014, status active. Business ID 2644586-8",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2644586-8",
+     "readAt": "2026-12-04T12:53:00.145Z"
+    },
+    {
+     "about": "address",
+     "value": "Kultakeronkatu 4, 98530 PYHÄTUNTURI",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2644586-8",
+     "readAt": "2026-12-04T12:53:00.145Z"
+    }
+   ],
+   "kind": "northern lights tour",
+   "lat": 67.0138032979219,
+   "lng": 26.98680107443586,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Pelkosenniemi"
+  },
+  {
+   "id": "door-pyha-kotitunturi-fi",
+   "name": "Elinkeinoyhtymä Kotitunturi",
+   "town": "Pyhä",
+   "website": "https://kotitunturi.fi",
+   "offers": [
+    {
+     "name": "Hukka"
+    },
+    {
+     "name": "Karhunkainalo"
+    },
+    {
+     "name": "Karhunmarja"
+    },
+    {
+     "name": "Kuurankukka"
+    },
+    {
+     "name": "Tunturin taika"
+    },
+    {
+     "name": "Tunturin tuuli"
+    },
+    {
+     "name": "Tunturin tähti"
+    },
+    {
+     "name": "Lomamökkimme sijaitsevat Pyhätunturilla Uusipalon ja Näätäharjun alueella sekä Hukka-mökki Luostolla Uittoluoston alueella."
+    },
+    {
+     "name": "kesä, syksy ja alkutalvi: 2025: 26.4.2025 - 28.11.2025",
+     "price": "750 e/viikko"
+    },
+    {
+     "name": "joulu - uusivuosi: 29.11.2025 - 9.1.2026",
+     "price": "980 e/viikko"
+    },
+    {
+     "name": "alkuvuosi 2026: 10.1.2026 - 13.2.2026",
+     "price": "750 e/viikko"
+    },
+    {
+     "name": "talvisesonki 2026: 14.2.2026 - 17.4.2026",
+     "price": "980 e/viikko"
+    }
+   ],
+   "phone": "0400 590 237",
+   "bookingMethod": "email",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Elinkeinoyhtymä Kotitunturi",
+     "sourceUrl": "https://www.kotitunturi.fi/",
+     "readAt": "2026-12-04T12:53:58.415Z"
+    },
+    {
+     "about": "town",
+     "value": "Pyhä-Luosto",
+     "sourceUrl": "https://www.kotitunturi.fi/yhteystiedot",
+     "readAt": "2026-12-04T12:53:58.415Z"
+    },
+    {
+     "about": "area",
+     "value": "Pyhä-Luosto",
+     "sourceUrl": "https://www.kotitunturi.fi/",
+     "readAt": "2026-12-04T12:53:58.415Z"
+    },
+    {
+     "about": "phone",
+     "value": "0400 590 237",
+     "sourceUrl": "https://www.kotitunturi.fi/yhteystiedot",
+     "readAt": "2026-12-04T12:53:58.415Z"
+    },
+    {
+     "about": "offer",
+     "value": "Hukka",
+     "sourceUrl": "https://www.kotitunturi.fi/",
+     "readAt": "2026-12-04T12:53:58.415Z"
+    },
+    {
+     "about": "offer",
+     "value": "Karhunkainalo",
+     "sourceUrl": "https://www.kotitunturi.fi/",
+     "readAt": "2026-12-04T12:53:58.415Z"
+    },
+    {
+     "about": "offer",
+     "value": "Karhunmarja",
+     "sourceUrl": "https://www.kotitunturi.fi/",
+     "readAt": "2026-12-04T12:53:58.415Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kuurankukka",
+     "sourceUrl": "https://www.kotitunturi.fi/",
+     "readAt": "2026-12-04T12:53:58.415Z"
+    },
+    {
+     "about": "offer",
+     "value": "Tunturin taika",
+     "sourceUrl": "https://www.kotitunturi.fi/",
+     "readAt": "2026-12-04T12:53:58.415Z"
+    },
+    {
+     "about": "offer",
+     "value": "Tunturin tuuli",
+     "sourceUrl": "https://www.kotitunturi.fi/",
+     "readAt": "2026-12-04T12:53:58.415Z"
+    },
+    {
+     "about": "offer",
+     "value": "Tunturin tähti",
+     "sourceUrl": "https://www.kotitunturi.fi/",
+     "readAt": "2026-12-04T12:53:58.415Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lomamökkimme sijaitsevat Pyhätunturilla Uusipalon ja Näätäharjun alueella sekä Hukka-mökki Luostolla Uittoluoston alueella.",
+     "sourceUrl": "https://www.kotitunturi.fi/yhteystiedot",
+     "readAt": "2026-12-04T12:53:58.415Z"
+    },
+    {
+     "about": "offer",
+     "value": "kesä, syksy ja alkutalvi: 2025: 26.4.2025 - 28.11.2025, 750 e/viikko",
+     "sourceUrl": "https://www.kotitunturi.fi/mokit/tunturin-taika",
+     "readAt": "2026-12-04T12:53:58.415Z"
+    },
+    {
+     "about": "offer",
+     "value": "joulu - uusivuosi: 29.11.2025 - 9.1.2026, 980 e/viikko",
+     "sourceUrl": "https://www.kotitunturi.fi/mokit/tunturin-taika",
+     "readAt": "2026-12-04T12:53:58.415Z"
+    },
+    {
+     "about": "offer",
+     "value": "alkuvuosi 2026: 10.1.2026 - 13.2.2026, 750 e/viikko",
+     "sourceUrl": "https://www.kotitunturi.fi/mokit/tunturin-taika",
+     "readAt": "2026-12-04T12:53:58.415Z"
+    },
+    {
+     "about": "offer",
+     "value": "talvisesonki 2026: 14.2.2026 - 17.4.2026, 980 e/viikko",
+     "sourceUrl": "https://www.kotitunturi.fi/mokit/tunturin-taika",
+     "readAt": "2026-12-04T12:53:58.415Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "phone: Varauksen voit tehdä kätevästi suoraan mökkien omistajilta soittamalla tai yhteydenottolomakkeen kautta.",
+     "sourceUrl": "https://www.kotitunturi.fi/",
+     "readAt": "2026-12-04T12:53:58.415Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 67.00493275659277,
+   "lng": 26.995665871221902,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Pelkosenniemi"
+  },
+  {
+   "id": "door-pyha-fellscape-oy-3417072-9",
+   "name": "Fellscape Oy",
+   "town": "Pyhä",
+   "website": "https://www.fellscape.fi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Fellscape Oy",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3417072-9",
+     "readAt": "2026-12-04T12:53:00.145Z"
+    },
+    {
+     "about": "kind",
+     "value": "Other sport activities n.e.c.",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3417072-9",
+     "readAt": "2026-12-04T12:53:00.145Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.fellscape.fi",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3417072-9",
+     "readAt": "2026-12-04T12:53:00.145Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2024, status active. Business ID 3417072-9",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3417072-9",
+     "readAt": "2026-12-04T12:53:00.145Z"
+    }
+   ],
+   "kind": "business",
+   "lat": 67.00758360154991,
+   "lng": 26.995783260482824,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Pelkosenniemi"
+  },
+  {
+   "id": "door-pyha-osm-node-2123888901",
+   "name": "Huttujärven latukahvila",
+   "town": "Pyhä",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Huttujärven latukahvila",
+     "sourceUrl": "https://www.openstreetmap.org/node/2123888901",
+     "readAt": "2026-12-04T12:56:05.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "cafe",
+     "sourceUrl": "https://www.openstreetmap.org/node/2123888901",
+     "readAt": "2026-12-04T12:56:05.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.0256326",
+     "sourceUrl": "https://www.openstreetmap.org/node/2123888901",
+     "readAt": "2026-12-04T12:56:05.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0312688",
+     "sourceUrl": "https://www.openstreetmap.org/node/2123888901",
+     "readAt": "2026-12-04T12:56:05.000Z"
+    }
+   ],
+   "kind": "cafe",
+   "lat": 67.0256326,
+   "lng": 27.0312688,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Pelkosenniemi"
+  },
+  {
+   "id": "door-pyha-luckyranch-fi",
+   "name": "Lucky Ranch",
+   "town": "Pyhä",
+   "website": "https://luckyranch.fi",
+   "offers": [
+    {
+     "name": "Electric Fatbike Tour to Pyhä-Luosto National Park – Private"
+    },
+    {
+     "name": "Amethyst Mine Tour by Electric Fatbike"
+    },
+    {
+     "name": "Kurula's Resort",
+     "price": "€20 per person"
+    },
+    {
+     "name": "Northern Lights Village Pyhä (at the front of the restaurant)",
+     "price": "€20 per person"
+    },
+    {
+     "name": "Sunday Morning Resort",
+     "price": "€20 per person"
+    },
+    {
+     "name": "Lucky Ranch - Saloon (at the front of the restaurant)",
+     "price": "€20 per person"
+    },
+    {
+     "name": "Visit Pyhä Cabins",
+     "price": "€20 per person"
+    },
+    {
+     "name": "Amethyst Shop in Luosto",
+     "price": "€35 per person"
+    },
+    {
+     "name": "Moottorikelkkaretket"
+    },
+    {
+     "name": "Revontuliretket"
+    },
+    {
+     "name": "Hevoset"
+    },
+    {
+     "name": "Sauna ja avantouinti"
+    }
+   ],
+   "phone": "+358 40 530 2206",
+   "email": "info@blissadventure.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lucky Ranch",
+     "sourceUrl": "https://www.luckyranch.fi/fi",
+     "readAt": "2026-12-04T12:53:12.497Z"
+    },
+    {
+     "about": "town",
+     "value": "Pyhätunturi",
+     "sourceUrl": "https://www.luckyranch.fi/fi/aktiviteetit/kumppaneiden-talviaktiviteetit/electric-fatbike-tour-to-pyha-luosto-national-park-private",
+     "readAt": "2026-12-04T12:53:12.497Z"
+    },
+    {
+     "about": "area",
+     "value": "Pyhä-Luosto National Park",
+     "sourceUrl": "https://www.luckyranch.fi/fi/aktiviteetit/kumppaneiden-talviaktiviteetit/electric-fatbike-tour-to-pyha-luosto-national-park-private",
+     "readAt": "2026-12-04T12:53:12.497Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 530 2206",
+     "sourceUrl": "https://www.luckyranch.fi/fi/aktiviteetit/kumppaneiden-talviaktiviteetit/electric-fatbike-tour-to-pyha-luosto-national-park-private",
+     "readAt": "2026-12-04T12:53:12.497Z"
+    },
+    {
+     "about": "email",
+     "value": "info@blissadventure.fi",
+     "sourceUrl": "https://www.luckyranch.fi/fi/aktiviteetit/kumppaneiden-talviaktiviteetit/electric-fatbike-tour-to-pyha-luosto-national-park-private",
+     "readAt": "2026-12-04T12:53:12.497Z"
+    },
+    {
+     "about": "offer",
+     "value": "Electric Fatbike Tour to Pyhä-Luosto National Park – Private",
+     "sourceUrl": "https://www.luckyranch.fi/fi/aktiviteetit/kumppaneiden-talviaktiviteetit/electric-fatbike-tour-to-pyha-luosto-national-park-private",
+     "readAt": "2026-12-04T12:53:12.497Z"
+    },
+    {
+     "about": "offer",
+     "value": "Amethyst Mine Tour by Electric Fatbike",
+     "sourceUrl": "https://www.luckyranch.fi/fi/aktiviteetit/kumppaneiden-talviaktiviteetit/electric-fatbike-tour-to-pyha-luosto-national-park-private",
+     "readAt": "2026-12-04T12:53:12.497Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kurula's Resort, €20 per person",
+     "sourceUrl": "https://www.luckyranch.fi/fi/aktiviteetit/kumppaneiden-talviaktiviteetit/electric-fatbike-tour-to-pyha-luosto-national-park-private",
+     "readAt": "2026-12-04T12:53:12.497Z"
+    },
+    {
+     "about": "offer",
+     "value": "Northern Lights Village Pyhä (at the front of the restaurant), €20 per person",
+     "sourceUrl": "https://www.luckyranch.fi/fi/aktiviteetit/kumppaneiden-talviaktiviteetit/electric-fatbike-tour-to-pyha-luosto-national-park-private",
+     "readAt": "2026-12-04T12:53:12.497Z"
+    },
+    {
+     "about": "offer",
+     "value": "Sunday Morning Resort, €20 per person",
+     "sourceUrl": "https://www.luckyranch.fi/fi/aktiviteetit/kumppaneiden-talviaktiviteetit/electric-fatbike-tour-to-pyha-luosto-national-park-private",
+     "readAt": "2026-12-04T12:53:12.497Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lucky Ranch - Saloon (at the front of the restaurant), €20 per person",
+     "sourceUrl": "https://www.luckyranch.fi/fi/aktiviteetit/kumppaneiden-talviaktiviteetit/electric-fatbike-tour-to-pyha-luosto-national-park-private",
+     "readAt": "2026-12-04T12:53:12.497Z"
+    },
+    {
+     "about": "offer",
+     "value": "Visit Pyhä Cabins, €20 per person",
+     "sourceUrl": "https://www.luckyranch.fi/fi/aktiviteetit/kumppaneiden-talviaktiviteetit/electric-fatbike-tour-to-pyha-luosto-national-park-private",
+     "readAt": "2026-12-04T12:53:12.497Z"
+    },
+    {
+     "about": "offer",
+     "value": "Amethyst Shop in Luosto, €35 per person",
+     "sourceUrl": "https://www.luckyranch.fi/fi/aktiviteetit/kumppaneiden-talviaktiviteetit/electric-fatbike-tour-to-pyha-luosto-national-park-private",
+     "readAt": "2026-12-04T12:53:12.497Z"
+    },
+    {
+     "about": "offer",
+     "value": "Moottorikelkkaretket",
+     "sourceUrl": "https://luckyranch.fi/activities/luckyranch-activities",
+     "readAt": "2026-12-04T12:53:12.497Z"
+    },
+    {
+     "about": "offer",
+     "value": "Revontuliretket",
+     "sourceUrl": "https://luckyranch.fi/activities/luckyranch-activities",
+     "readAt": "2026-12-04T12:53:12.497Z"
+    },
+    {
+     "about": "offer",
+     "value": "Hevoset",
+     "sourceUrl": "https://luckyranch.fi/activities/luckyranch-activities",
+     "readAt": "2026-12-04T12:53:12.497Z"
+    },
+    {
+     "about": "offer",
+     "value": "Sauna ja avantouinti",
+     "sourceUrl": "https://luckyranch.fi/activities/luckyranch-activities",
+     "readAt": "2026-12-04T12:53:12.497Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: You can select your preferred pick-up option during the booking process.",
+     "sourceUrl": "https://www.luckyranch.fi/fi/aktiviteetit/kumppaneiden-talviaktiviteetit/electric-fatbike-tour-to-pyha-luosto-national-park-private",
+     "readAt": "2026-12-04T12:53:12.497Z"
+    },
+    {
+     "about": "payment",
+     "value": "Refunds will only be issued to the card used to purchase the tour.",
+     "sourceUrl": "https://www.luckyranch.fi/fi/aktiviteetit/kumppaneiden-talviaktiviteetit/electric-fatbike-tour-to-pyha-luosto-national-park-private",
+     "readAt": "2026-12-04T12:53:12.497Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "Kindly note that 10% of the price of your tour is non-refundable.",
+     "sourceUrl": "https://www.luckyranch.fi/fi/aktiviteetit/kumppaneiden-talviaktiviteetit/electric-fatbike-tour-to-pyha-luosto-national-park-private",
+     "readAt": "2026-12-04T12:53:12.497Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2015, status active. Business ID 2689283-6",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2689283-6",
+     "readAt": "2026-12-04T12:53:00.145Z"
+    },
+    {
+     "about": "address",
+     "value": "Pyhäntie 1210, 98530 PYHÄTUNTURI",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2689283-6",
+     "readAt": "2026-12-04T12:53:00.145Z"
+    }
+   ],
+   "kind": "northern lights tour",
+   "lat": 67.01065879024335,
+   "lng": 26.991087945765724,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Pelkosenniemi"
+  },
+  {
+   "id": "door-pyha-luoston-lumiturvallisuuskeskus-3212315-2",
+   "name": "Luoston Lumiturvallisuuskeskus",
+   "town": "Pyhä",
+   "website": "https://lumiturvallisuuskeskus.fi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Luoston Lumiturvallisuuskeskus",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3212315-2",
+     "readAt": "2026-12-04T12:53:00.145Z"
+    },
+    {
+     "about": "kind",
+     "value": "Sports and recreation education",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3212315-2",
+     "readAt": "2026-12-04T12:53:00.145Z"
+    },
+    {
+     "about": "website",
+     "value": "https://lumiturvallisuuskeskus.fi",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3212315-2",
+     "readAt": "2026-12-04T12:53:00.145Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2021, status active. Business ID 3212315-2",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3212315-2",
+     "readAt": "2026-12-04T12:53:00.145Z"
+    }
+   ],
+   "kind": "business",
+   "lat": 67.0077159416747,
+   "lng": 26.991877391776264,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Pelkosenniemi"
+  },
+  {
+   "id": "door-pyha-mokkatupa-3011820-2",
+   "name": "Mokkatupa",
+   "town": "Pyhä",
+   "website": "https://www.mokkatupa.fi",
+   "offers": [],
+   "bookingMethod": "email",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Mokkatupa",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3011820-2",
+     "readAt": "2026-12-04T12:53:00.145Z"
+    },
+    {
+     "about": "kind",
+     "value": "Restaurants and cafeterias",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3011820-2",
+     "readAt": "2026-12-04T12:53:00.145Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.mokkatupa.fi",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3011820-2",
+     "readAt": "2026-12-04T12:53:00.145Z"
+    },
+    {
+     "about": "address",
+     "value": "Kuusiranta 3, 98530 PYHÄTUNTURI",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3011820-2",
+     "readAt": "2026-12-04T12:53:00.145Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2019, status active. Business ID 3011820-2",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3011820-2",
+     "readAt": "2026-12-04T12:53:00.145Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 67.00704127932484,
+   "lng": 26.98744639478677,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Pelkosenniemi"
+  },
+  {
+   "id": "door-pyha-neidon-sydan-oy-3156754-4",
+   "name": "Neidon Sydän Oy",
+   "town": "Pyhä",
+   "website": "https://www.neidonsydan.fi",
+   "offers": [],
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Neidon Sydän Oy",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3156754-4",
+     "readAt": "2026-12-04T12:53:00.145Z"
+    },
+    {
+     "about": "kind",
+     "value": "Contract catering service activities and other food service activities",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3156754-4",
+     "readAt": "2026-12-04T12:53:00.145Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.neidonsydan.fi",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3156754-4",
+     "readAt": "2026-12-04T12:53:00.145Z"
+    },
+    {
+     "about": "address",
+     "value": "Kultakeronkatu 4, 98530 PYHÄTUNTURI",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3156754-4",
+     "readAt": "2026-12-04T12:53:00.145Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2020, status active. Business ID 3156754-4",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3156754-4",
+     "readAt": "2026-12-04T12:53:00.145Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 67.00901429776093,
+   "lng": 26.98712645047774,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Pelkosenniemi"
+  },
+  {
+   "id": "door-pyha-oonika-oy-2565484-4",
+   "name": "Oonika Oy",
+   "town": "Pyhä",
+   "website": "https://www.cafeloimu.fi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Oonika Oy",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2565484-4",
+     "readAt": "2026-12-04T12:53:00.145Z"
+    },
+    {
+     "about": "kind",
+     "value": "Restaurants and cafeterias",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2565484-4",
+     "readAt": "2026-12-04T12:53:00.145Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.cafeloimu.fi",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2565484-4",
+     "readAt": "2026-12-04T12:53:00.145Z"
+    },
+    {
+     "about": "address",
+     "value": "Luontotie 1, 98530 PYHÄTUNTURI",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2565484-4",
+     "readAt": "2026-12-04T12:53:00.145Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2013, status active. Business ID 2565484-4",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2565484-4",
+     "readAt": "2026-12-04T12:53:00.145Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 67.00799320876752,
+   "lng": 26.999268961098863,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Pelkosenniemi"
+  },
+  {
+   "id": "door-pyha-outdoorartisans-fi",
+   "name": "Outdoor Artisans",
+   "town": "Pyhä",
+   "website": "https://outdoorartisans.fi",
+   "offers": [
+    {
+     "name": "Half day",
+     "price": "On request"
+    },
+    {
+     "name": "Full day",
+     "price": "On request"
+    },
+    {
+     "name": "Winter classic",
+     "price": "On request"
+    },
+    {
+     "name": "Two days",
+     "price": "On request"
+    },
+    {
+     "name": "Arctic Water Rescue",
+     "price": "€1675.0"
+    },
+    {
+     "name": "Adventures"
+    },
+    {
+     "name": "Weekly Program"
+    },
+    {
+     "name": "Day Adventures"
+    },
+    {
+     "name": "Hikes & Skills"
+    },
+    {
+     "name": "Arctic Winter Fishing",
+     "price": "€136.00"
+    }
+   ],
+   "phone": "+358 50 495 6414",
+   "email": "info@outdoorartisans.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Outdoor Artisans",
+     "sourceUrl": "https://outdoorartisans.fi/",
+     "readAt": "2026-12-04T12:53:51.165Z"
+    },
+    {
+     "about": "town",
+     "value": "Pyhätunturi",
+     "sourceUrl": "https://outdoorartisans.fi/",
+     "readAt": "2026-12-04T12:53:51.165Z"
+    },
+    {
+     "about": "area",
+     "value": "Pyhätunturi, Finnish Lapland",
+     "sourceUrl": "https://outdoorartisans.fi/",
+     "readAt": "2026-12-04T12:53:51.165Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 50 495 6414",
+     "sourceUrl": "https://outdoorartisans.fi/contact",
+     "readAt": "2026-12-04T12:53:51.165Z"
+    },
+    {
+     "about": "email",
+     "value": "info@outdoorartisans.fi",
+     "sourceUrl": "https://outdoorartisans.fi/contact",
+     "readAt": "2026-12-04T12:53:51.165Z"
+    },
+    {
+     "about": "offer",
+     "value": "Half day, On request",
+     "sourceUrl": "https://outdoorartisans.fi/corporate",
+     "readAt": "2026-12-04T12:53:51.165Z"
+    },
+    {
+     "about": "offer",
+     "value": "Full day, On request",
+     "sourceUrl": "https://outdoorartisans.fi/corporate",
+     "readAt": "2026-12-04T12:53:51.165Z"
+    },
+    {
+     "about": "offer",
+     "value": "Winter classic, On request",
+     "sourceUrl": "https://outdoorartisans.fi/corporate",
+     "readAt": "2026-12-04T12:53:51.165Z"
+    },
+    {
+     "about": "offer",
+     "value": "Two days, On request",
+     "sourceUrl": "https://outdoorartisans.fi/corporate",
+     "readAt": "2026-12-04T12:53:51.165Z"
+    },
+    {
+     "about": "offer",
+     "value": "Arctic Water Rescue, €1675.0",
+     "sourceUrl": "https://outdoorartisans.fi/fi/activities/arctic-water-rescue",
+     "readAt": "2026-12-04T12:53:51.165Z"
+    },
+    {
+     "about": "offer",
+     "value": "Adventures",
+     "sourceUrl": "https://outdoorartisans.fi/contact",
+     "readAt": "2026-12-04T12:53:51.165Z"
+    },
+    {
+     "about": "offer",
+     "value": "Weekly Program",
+     "sourceUrl": "https://outdoorartisans.fi/contact",
+     "readAt": "2026-12-04T12:53:51.165Z"
+    },
+    {
+     "about": "offer",
+     "value": "Day Adventures",
+     "sourceUrl": "https://outdoorartisans.fi/contact",
+     "readAt": "2026-12-04T12:53:51.165Z"
+    },
+    {
+     "about": "offer",
+     "value": "Hikes & Skills",
+     "sourceUrl": "https://outdoorartisans.fi/contact",
+     "readAt": "2026-12-04T12:53:51.165Z"
+    },
+    {
+     "about": "offer",
+     "value": "Arctic Winter Fishing, €136.00",
+     "sourceUrl": "https://outdoorartisans.fi/activities/arctic-winter-fishing",
+     "readAt": "2026-12-04T12:53:51.165Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online",
+     "sourceUrl": "https://outdoorartisans.fi/contact",
+     "readAt": "2026-12-04T12:53:51.165Z"
+    },
+    {
+     "about": "payment",
+     "value": "We invoice companies, and prefer e-invoicing.",
+     "sourceUrl": "https://outdoorartisans.fi/corporate",
+     "readAt": "2026-12-04T12:53:51.165Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "Free cancellation up to 24h",
+     "sourceUrl": "https://outdoorartisans.fi/",
+     "readAt": "2026-12-04T12:53:51.165Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2020, status active. Business ID 3134252-1",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3134252-1",
+     "readAt": "2026-12-04T12:53:51.262Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2020, status active. Business ID 3134252-1",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3134252-1",
+     "readAt": "2026-12-04T12:53:00.145Z"
+    },
+    {
+     "about": "address",
+     "value": "Pyhäntie 1294, 98530 PYHÄTUNTURI",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3134252-1",
+     "readAt": "2026-12-04T12:53:00.145Z"
+    }
+   ],
+   "kind": "business",
+   "lat": 67.01082839776824,
+   "lng": 26.995826013827717,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Pelkosenniemi"
+  },
+  {
+   "id": "door-pyha-webshop-pyha-fi",
+   "name": "Pyhä",
+   "town": "Pyhä",
+   "website": "https://webshop.pyha.fi",
+   "offers": [
+    {
+     "name": "Laskettelu"
+    },
+    {
+     "name": "Lumilautailu"
+    },
+    {
+     "name": "Maastohiihto"
+    },
+    {
+     "name": "Vapaalasku"
+    },
+    {
+     "name": "Varusteet ja muut välineet"
+    },
+    {
+     "name": "lift tickets"
+    },
+    {
+     "name": "Premium Laskettelusukset",
+     "price": "32.00 € / 3 tuntia"
+    },
+    {
+     "name": "Premium Lautasetti",
+     "price": "44.50 € / 3 tuntia"
+    },
+    {
+     "name": "Vapaalaskusukset",
+     "price": "39.00 €"
+    },
+    {
+     "name": "Lumilauta",
+     "price": "26.50 €"
+    },
+    {
+     "name": "Splitboard",
+     "price": "43.00 €"
+    },
+    {
+     "name": "Premium lumilauta",
+     "price": "32.00 €"
+    }
+   ],
+   "hours": "All days",
+   "phone": "+358400101665",
+   "email": "kultakero.vuokraamo@pyha.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Pyhä",
+     "sourceUrl": "https://webshop.pyha.fi/home",
+     "readAt": "2026-12-04T12:53:29.175Z"
+    },
+    {
+     "about": "town",
+     "value": "Pyhä",
+     "sourceUrl": "https://webshop.pyha.fi/home",
+     "readAt": "2026-12-04T12:53:29.175Z"
+    },
+    {
+     "about": "hours",
+     "value": "All days",
+     "sourceUrl": "https://webshop.pyha.fi/about",
+     "readAt": "2026-12-04T12:53:29.175Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358400101665",
+     "sourceUrl": "https://webshop.pyha.fi/about",
+     "readAt": "2026-12-04T12:53:29.175Z"
+    },
+    {
+     "about": "email",
+     "value": "kultakero.vuokraamo@pyha.fi",
+     "sourceUrl": "https://webshop.pyha.fi/about",
+     "readAt": "2026-12-04T12:53:29.175Z"
+    },
+    {
+     "about": "offer",
+     "value": "Laskettelu",
+     "sourceUrl": "https://webshop.pyha.fi/home",
+     "readAt": "2026-12-04T12:53:29.175Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lumilautailu",
+     "sourceUrl": "https://webshop.pyha.fi/home",
+     "readAt": "2026-12-04T12:53:29.175Z"
+    },
+    {
+     "about": "offer",
+     "value": "Maastohiihto",
+     "sourceUrl": "https://webshop.pyha.fi/home",
+     "readAt": "2026-12-04T12:53:29.175Z"
+    },
+    {
+     "about": "offer",
+     "value": "Vapaalasku",
+     "sourceUrl": "https://webshop.pyha.fi/home",
+     "readAt": "2026-12-04T12:53:29.175Z"
+    },
+    {
+     "about": "offer",
+     "value": "Varusteet ja muut välineet",
+     "sourceUrl": "https://webshop.pyha.fi/home",
+     "readAt": "2026-12-04T12:53:29.175Z"
+    },
+    {
+     "about": "offer",
+     "value": "lift tickets",
+     "sourceUrl": "https://webshop.pyha.fi/about",
+     "readAt": "2026-12-04T12:53:29.175Z"
+    },
+    {
+     "about": "offer",
+     "value": "Premium Laskettelusukset, 32.00 € / 3 tuntia",
+     "sourceUrl": "https://webshop.pyha.fi/products/premium-laskettelusukset",
+     "readAt": "2026-12-04T12:53:29.175Z"
+    },
+    {
+     "about": "offer",
+     "value": "Premium Lautasetti, 44.50 € / 3 tuntia",
+     "sourceUrl": "https://webshop.pyha.fi/products/premium-lautasetti",
+     "readAt": "2026-12-04T12:53:29.175Z"
+    },
+    {
+     "about": "offer",
+     "value": "Vapaalaskusukset, 39.00 €",
+     "sourceUrl": "https://webshop.pyha.fi/shop/valineet/sukset-ja-laudat?page=1",
+     "readAt": "2026-12-04T12:53:29.175Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lumilauta, 26.50 €",
+     "sourceUrl": "https://webshop.pyha.fi/shop/valineet/sukset-ja-laudat?page=1",
+     "readAt": "2026-12-04T12:53:29.175Z"
+    },
+    {
+     "about": "offer",
+     "value": "Splitboard, 43.00 €",
+     "sourceUrl": "https://webshop.pyha.fi/shop/valineet/sukset-ja-laudat?page=1",
+     "readAt": "2026-12-04T12:53:29.175Z"
+    },
+    {
+     "about": "offer",
+     "value": "Premium lumilauta, 32.00 €",
+     "sourceUrl": "https://webshop.pyha.fi/shop/valineet/sukset-ja-laudat?page=1",
+     "readAt": "2026-12-04T12:53:29.175Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online",
+     "sourceUrl": "https://webshop.pyha.fi/home",
+     "readAt": "2026-12-04T12:53:29.175Z"
+    }
+   ],
+   "kind": "business",
+   "lat": 67.0095736406699,
+   "lng": 26.990937832144663,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Pelkosenniemi"
+  },
+  {
+   "id": "door-pyha-pyhasafaris-com",
+   "name": "Pyhä Safaris",
+   "town": "Pyhä",
+   "website": "https://pyhasafaris.com",
+   "offers": [
+    {
+     "name": "moottorikelkka- sekä talvivarustevuokraus"
+    },
+    {
+     "name": "opastetut moottorikelkkasafarit"
+    },
+    {
+     "name": "pilkkiretket"
+    },
+    {
+     "name": "jääkarting -kilpailut"
+    },
+    {
+     "name": "poro- ja huskysafarit"
+    },
+    {
+     "name": "veneretket"
+    },
+    {
+     "name": "kalastusretket"
+    },
+    {
+     "name": "sähköfatbikeretket ja -vuokraus"
+    },
+    {
+     "name": "Jääkarting viikkokisa",
+     "price": "85 € / osallistuja"
+    },
+    {
+     "name": "Katsojan hinta",
+     "price": "15 € / henkilö"
+    },
+    {
+     "name": "Jääkarting Pidennetty Kisa Privaatisti",
+     "price": "990 € / ryhmä jossa 2 – 8 henkeä, ja 1490 € ryhmä jossa 9 – 16 henkeä."
+    },
+    {
+     "name": "Lynx Xtrim/adventure 600 ACE 3,5h (9-12:30 / 13-16:30)",
+     "price": "190 €"
+    }
+   ],
+   "hours": "Toimistomme on auki talvella 1.12–10.4 välisenä aikana, maanantaista lauantaihin klo 10–16. Kesäisin olemme auki 9.6 – 30.9 välisenä aikana tiistaista lauantaihin, klo 10-16.",
+   "phone": "0407789106",
+   "email": "info@pyhasafaris.com",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Pyhä Safaris",
+     "sourceUrl": "https://pyhasafaris.com/fi/etusivu/",
+     "readAt": "2026-12-04T12:53:15.237Z"
+    },
+    {
+     "about": "town",
+     "value": "Pyhätunturi",
+     "sourceUrl": "https://pyhasafaris.com/fi/etusivu/",
+     "readAt": "2026-12-04T12:53:15.237Z"
+    },
+    {
+     "about": "hours",
+     "value": "Toimistomme on auki talvella 1.12–10.4 välisenä aikana, maanantaista lauantaihin klo 10–16. Kesäisin olemme auki 9.6 – 30.9 välisenä aikana tiistaista lauantaihin, klo 10-16.",
+     "sourceUrl": "https://pyhasafaris.com/fi/etusivu/",
+     "readAt": "2026-12-04T12:53:15.237Z"
+    },
+    {
+     "about": "area",
+     "value": "Pyhätunturin välittömässä läheisyydessä",
+     "sourceUrl": "https://pyhasafaris.com/fi/jaakarting/",
+     "readAt": "2026-12-04T12:53:15.237Z"
+    },
+    {
+     "about": "phone",
+     "value": "0407789106",
+     "sourceUrl": "https://pyhasafaris.com/fi/etusivu/",
+     "readAt": "2026-12-04T12:53:15.237Z"
+    },
+    {
+     "about": "email",
+     "value": "info@pyhasafaris.com",
+     "sourceUrl": "https://pyhasafaris.com/fi/jaakarting/",
+     "readAt": "2026-12-04T12:53:15.237Z"
+    },
+    {
+     "about": "offer",
+     "value": "moottorikelkka- sekä talvivarustevuokraus",
+     "sourceUrl": "https://pyhasafaris.com/fi/etusivu/",
+     "readAt": "2026-12-04T12:53:15.237Z"
+    },
+    {
+     "about": "offer",
+     "value": "opastetut moottorikelkkasafarit",
+     "sourceUrl": "https://pyhasafaris.com/fi/etusivu/",
+     "readAt": "2026-12-04T12:53:15.237Z"
+    },
+    {
+     "about": "offer",
+     "value": "pilkkiretket",
+     "sourceUrl": "https://pyhasafaris.com/fi/etusivu/",
+     "readAt": "2026-12-04T12:53:15.237Z"
+    },
+    {
+     "about": "offer",
+     "value": "jääkarting -kilpailut",
+     "sourceUrl": "https://pyhasafaris.com/fi/etusivu/",
+     "readAt": "2026-12-04T12:53:15.237Z"
+    },
+    {
+     "about": "offer",
+     "value": "poro- ja huskysafarit",
+     "sourceUrl": "https://pyhasafaris.com/fi/etusivu/",
+     "readAt": "2026-12-04T12:53:15.237Z"
+    },
+    {
+     "about": "offer",
+     "value": "veneretket",
+     "sourceUrl": "https://pyhasafaris.com/fi/etusivu/",
+     "readAt": "2026-12-04T12:53:15.237Z"
+    },
+    {
+     "about": "offer",
+     "value": "kalastusretket",
+     "sourceUrl": "https://pyhasafaris.com/fi/etusivu/",
+     "readAt": "2026-12-04T12:53:15.237Z"
+    },
+    {
+     "about": "offer",
+     "value": "sähköfatbikeretket ja -vuokraus",
+     "sourceUrl": "https://pyhasafaris.com/fi/etusivu/",
+     "readAt": "2026-12-04T12:53:15.237Z"
+    },
+    {
+     "about": "offer",
+     "value": "Jääkarting viikkokisa, 85 € / osallistuja",
+     "sourceUrl": "https://pyhasafaris.com/fi/jaakarting/",
+     "readAt": "2026-12-04T12:53:15.237Z"
+    },
+    {
+     "about": "offer",
+     "value": "Katsojan hinta, 15 € / henkilö",
+     "sourceUrl": "https://pyhasafaris.com/fi/jaakarting/",
+     "readAt": "2026-12-04T12:53:15.237Z"
+    },
+    {
+     "about": "offer",
+     "value": "Jääkarting Pidennetty Kisa Privaatisti, 990 € / ryhmä jossa 2 – 8 henkeä, ja 1490 € ryhmä jossa 9 – 16 henkeä.",
+     "sourceUrl": "https://pyhasafaris.com/fi/jaakarting/",
+     "readAt": "2026-12-04T12:53:15.237Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lynx Xtrim/adventure 600 ACE 3,5h (9-12:30 / 13-16:30), 190 €",
+     "sourceUrl": "https://pyhasafaris.com/en/rentals/",
+     "readAt": "2026-12-04T12:53:15.237Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: [Varaa Nyt](https://fareharbor.com/embeds/book/pyhasafaris/items/441843/?full-items=yes&flow=902888)",
+     "sourceUrl": "https://pyhasafaris.com/fi/jaakarting/",
+     "readAt": "2026-12-04T12:53:15.237Z"
+    },
+    {
+     "about": "payment",
+     "value": "**Huomioithan:** verkkosivujemme/verkkokauppamme kautta tehdyistä varauksista peritään erillinen varausmaksu, joka kattaa verkkomaksujen käsittely- ja palvelukulut.",
+     "sourceUrl": "https://pyhasafaris.com/fi/jaakarting/",
+     "readAt": "2026-12-04T12:53:15.237Z"
+    }
+   ],
+   "kind": "snowmobile tour",
+   "lat": 67.00967373011402,
+   "lng": 26.99140866723548,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Pelkosenniemi"
+  },
+  {
+   "id": "door-pyha-pyha-fi",
+   "name": "Pyhä-Luosto",
+   "town": "Pyhä",
+   "website": "https://pyha.fi",
+   "offers": [
+    {
+     "name": "Huttuhipun Bingo torstaisin klo 21.00"
+    },
+    {
+     "name": "Lapin kamariorkesterin kynttiläkonsertti In Memoriam",
+     "price": "15.00€"
+    },
+    {
+     "name": "Pyhän itsenäisyyspäivän viikonloppu"
+    },
+    {
+     "name": "Pyhä Free'kend Film Festival"
+    },
+    {
+     "name": "70 eur / adult/ person",
+     "price": "70 eur"
+    },
+    {
+     "name": "Children (under 15 years): 30 eur / person",
+     "price": "30 eur"
+    },
+    {
+     "name": "Groups (at least 4 people): 60 eur / person",
+     "price": "60 eur"
+    },
+    {
+     "name": "2 h",
+     "price": "Alkaen 30.00€"
+    },
+    {
+     "name": "130 € for an adult",
+     "price": "130 €"
+    },
+    {
+     "name": "80 € for a child between 3.- 12 years old.",
+     "price": "80 €"
+    },
+    {
+     "name": "Private Fishing Adventure on Lake Pyhäjärvi (3 h)",
+     "price": "From 325.00€"
+    },
+    {
+     "name": "Private Float Tube Fishing Experience (3–4 hours)",
+     "price": "From 299.00€"
+    }
+   ],
+   "hours": "01.09.2026 - 30.04.2027",
+   "phone": "+358 400 542248",
+   "email": "info@pyhasafaris.com",
+   "bookingMethod": "phone",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Pyhä-Luosto",
+     "sourceUrl": "https://www.pyha.fi/fi",
+     "readAt": "2026-12-04T12:53:14.302Z"
+    },
+    {
+     "about": "town",
+     "value": "Pyhätunturi",
+     "sourceUrl": "https://www.pyha.fi/en/suonmukkas-northern-lights-taxi",
+     "readAt": "2026-12-04T12:53:14.302Z"
+    },
+    {
+     "about": "hours",
+     "value": "01.09.2026 - 30.04.2027",
+     "sourceUrl": "https://www.pyha.fi/en/suonmukkas-northern-lights-taxi",
+     "readAt": "2026-12-04T12:53:14.302Z"
+    },
+    {
+     "about": "area",
+     "value": "Pyhä-Luosto",
+     "sourceUrl": "https://www.pyha.fi/en/suonmukkas-northern-lights-taxi",
+     "readAt": "2026-12-04T12:53:14.302Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 400 542248",
+     "sourceUrl": "https://www.pyha.fi/en/suonmukkas-northern-lights-taxi",
+     "readAt": "2026-12-04T12:53:14.302Z"
+    },
+    {
+     "about": "email",
+     "value": "info@pyhasafaris.com",
+     "sourceUrl": "https://www.pyha.fi/fi/node/1506",
+     "readAt": "2026-12-04T12:53:14.302Z"
+    },
+    {
+     "about": "offer",
+     "value": "Huttuhipun Bingo torstaisin klo 21.00",
+     "sourceUrl": "https://www.pyha.fi/fi",
+     "readAt": "2026-12-04T12:53:14.302Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lapin kamariorkesterin kynttiläkonsertti In Memoriam, 15.00€",
+     "sourceUrl": "https://www.pyha.fi/fi",
+     "readAt": "2026-12-04T12:53:14.302Z"
+    },
+    {
+     "about": "offer",
+     "value": "Pyhän itsenäisyyspäivän viikonloppu",
+     "sourceUrl": "https://www.pyha.fi/fi",
+     "readAt": "2026-12-04T12:53:14.302Z"
+    },
+    {
+     "about": "offer",
+     "value": "Pyhä Free'kend Film Festival",
+     "sourceUrl": "https://www.pyha.fi/fi",
+     "readAt": "2026-12-04T12:53:14.302Z"
+    },
+    {
+     "about": "offer",
+     "value": "70 eur / adult/ person, 70 eur",
+     "sourceUrl": "https://www.pyha.fi/en/suonmukkas-northern-lights-taxi",
+     "readAt": "2026-12-04T12:53:14.302Z"
+    },
+    {
+     "about": "offer",
+     "value": "Children (under 15 years): 30 eur / person, 30 eur",
+     "sourceUrl": "https://www.pyha.fi/en/suonmukkas-northern-lights-taxi",
+     "readAt": "2026-12-04T12:53:14.302Z"
+    },
+    {
+     "about": "offer",
+     "value": "Groups (at least 4 people): 60 eur / person, 60 eur",
+     "sourceUrl": "https://www.pyha.fi/en/suonmukkas-northern-lights-taxi",
+     "readAt": "2026-12-04T12:53:14.302Z"
+    },
+    {
+     "about": "offer",
+     "value": "2 h, Alkaen 30.00€",
+     "sourceUrl": "https://www.pyha.fi/fi/suonmukan-revontulitaksi",
+     "readAt": "2026-12-04T12:53:14.302Z"
+    },
+    {
+     "about": "offer",
+     "value": "130 € for an adult, 130 €",
+     "sourceUrl": "https://www.pyha.fi/fi/node/1506",
+     "readAt": "2026-12-04T12:53:14.302Z"
+    },
+    {
+     "about": "offer",
+     "value": "80 € for a child between 3.- 12 years old., 80 €",
+     "sourceUrl": "https://www.pyha.fi/fi/node/1506",
+     "readAt": "2026-12-04T12:53:14.302Z"
+    },
+    {
+     "about": "offer",
+     "value": "Private Fishing Adventure on Lake Pyhäjärvi (3 h), From 325.00€",
+     "sourceUrl": "https://www.pyha.fi/en/events/private-fishing-adventure-lake-pyhajarvi-3-h",
+     "readAt": "2026-12-04T12:53:14.302Z"
+    },
+    {
+     "about": "offer",
+     "value": "Private Float Tube Fishing Experience (3–4 hours), From 299.00€",
+     "sourceUrl": "https://www.pyha.fi/en/events/private-fishing-adventure-lake-pyhajarvi-3-h",
+     "readAt": "2026-12-04T12:53:14.302Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "phone: Reservations are made in advance by phone with Mr. Pertti Pääkkö at +358 400 542248 or Mrs. Susanna Pääkkö at +358 50 597347.",
+     "sourceUrl": "https://www.pyha.fi/en/suonmukkas-northern-lights-taxi",
+     "readAt": "2026-12-04T12:53:14.302Z"
+    },
+    {
+     "about": "payment",
+     "value": "Debit and credit cards are accepted as payment methods. For cash payments, exact change is appreciated.",
+     "sourceUrl": "https://www.pyha.fi/en/suonmukkas-northern-lights-taxi",
+     "readAt": "2026-12-04T12:53:14.302Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 1989, status active. Business ID 0726785-9",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/0726785-9",
+     "readAt": "2026-12-04T12:53:00.145Z"
+    },
+    {
+     "about": "address",
+     "value": "Kultakeronkatu 21, 98530 PYHÄTUNTURI",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/0726785-9",
+     "readAt": "2026-12-04T12:53:00.145Z"
+    }
+   ],
+   "kind": "business",
+   "lat": 67.01137275634976,
+   "lng": 26.985350485900994,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Pelkosenniemi"
+  },
+  {
+   "id": "door-pyha-pyhahippu-fi",
+   "name": "PYHÄHIPPU",
+   "town": "Pyhä",
+   "website": "https://pyhahippu.fi",
+   "offers": [
+    {
+     "name": "mobile Wi-Fi device",
+     "price": "€45 per week"
+    },
+    {
+     "name": "syöttötuoli",
+     "price": "10€"
+    },
+    {
+     "name": "matkasänky",
+     "price": "15€"
+    },
+    {
+     "name": "Liinavaatesetti (sis. aluslakana, pussilakana, tyynyliina sekä kylpy -ja kasvopyyhe, pefletti)",
+     "price": "20e / setti"
+    },
+    {
+     "name": "matkamokkula",
+     "price": "45 €/viikko"
+    },
+    {
+     "name": "Fatbikes"
+    },
+    {
+     "name": "E-fatbikes"
+    },
+    {
+     "name": "Mountain bikes"
+    },
+    {
+     "name": "Full Suspension E-Mountain Bikes"
+    }
+   ],
+   "hours": "In June 2026 we will be open Mon-Fri 10-16",
+   "phone": "+358 16 882 820",
+   "email": "info@pyhahippu.fi",
+   "bookingMethod": "email",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "PYHÄHIPPU",
+     "sourceUrl": "https://pyhahippu.fi/",
+     "readAt": "2026-12-04T12:53:53.225Z"
+    },
+    {
+     "about": "town",
+     "value": "Pyhätunturi",
+     "sourceUrl": "https://pyhahippu.fi/",
+     "readAt": "2026-12-04T12:53:53.225Z"
+    },
+    {
+     "about": "hours",
+     "value": "In June 2026 we will be open Mon-Fri 10-16",
+     "sourceUrl": "https://pyhahippu.fi/en/bikeandequipment-rental/",
+     "readAt": "2026-12-04T12:53:53.225Z"
+    },
+    {
+     "about": "area",
+     "value": "Pyhä, Pyhätunturi",
+     "sourceUrl": "https://pyhahippu.fi/usein-kysytyt-kysymykset/",
+     "readAt": "2026-12-04T12:53:53.225Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 16 882 820",
+     "sourceUrl": "https://pyhahippu.fi/en/frequently-asked-questions/",
+     "readAt": "2026-12-04T12:53:53.225Z"
+    },
+    {
+     "about": "email",
+     "value": "info@pyhahippu.fi",
+     "sourceUrl": "https://pyhahippu.fi/en/frequently-asked-questions/",
+     "readAt": "2026-12-04T12:53:53.225Z"
+    },
+    {
+     "about": "offer",
+     "value": "mobile Wi-Fi device, €45 per week",
+     "sourceUrl": "https://pyhahippu.fi/en/frequently-asked-questions/",
+     "readAt": "2026-12-04T12:53:53.225Z"
+    },
+    {
+     "about": "offer",
+     "value": "syöttötuoli, 10€",
+     "sourceUrl": "https://pyhahippu.fi/usein-kysytyt-kysymykset/",
+     "readAt": "2026-12-04T12:53:53.225Z"
+    },
+    {
+     "about": "offer",
+     "value": "matkasänky, 15€",
+     "sourceUrl": "https://pyhahippu.fi/usein-kysytyt-kysymykset/",
+     "readAt": "2026-12-04T12:53:53.225Z"
+    },
+    {
+     "about": "offer",
+     "value": "Liinavaatesetti (sis. aluslakana, pussilakana, tyynyliina sekä kylpy -ja kasvopyyhe, pefletti), 20e / setti",
+     "sourceUrl": "https://pyhahippu.fi/usein-kysytyt-kysymykset/",
+     "readAt": "2026-12-04T12:53:53.225Z"
+    },
+    {
+     "about": "offer",
+     "value": "matkamokkula, 45 €/viikko",
+     "sourceUrl": "https://pyhahippu.fi/usein-kysytyt-kysymykset/",
+     "readAt": "2026-12-04T12:53:53.225Z"
+    },
+    {
+     "about": "offer",
+     "value": "Fatbikes",
+     "sourceUrl": "https://pyhahippu.fi/en/bikeandequipment-rental/",
+     "readAt": "2026-12-04T12:53:53.225Z"
+    },
+    {
+     "about": "offer",
+     "value": "E-fatbikes",
+     "sourceUrl": "https://pyhahippu.fi/en/bikeandequipment-rental/",
+     "readAt": "2026-12-04T12:53:53.225Z"
+    },
+    {
+     "about": "offer",
+     "value": "Mountain bikes",
+     "sourceUrl": "https://pyhahippu.fi/en/bikeandequipment-rental/",
+     "readAt": "2026-12-04T12:53:53.225Z"
+    },
+    {
+     "about": "offer",
+     "value": "Full Suspension E-Mountain Bikes",
+     "sourceUrl": "https://pyhahippu.fi/en/bikeandequipment-rental/",
+     "readAt": "2026-12-04T12:53:53.225Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: You can book online any dates shown as free in the calendar.",
+     "sourceUrl": "https://pyhahippu.fi/en/frequently-asked-questions/",
+     "readAt": "2026-12-04T12:53:53.225Z"
+    },
+    {
+     "about": "payment",
+     "value": "Online bookings are paid by card when you book.",
+     "sourceUrl": "https://pyhahippu.fi/en/frequently-asked-questions/",
+     "readAt": "2026-12-04T12:53:53.225Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "Whether you get a refund depends on when you cancel.",
+     "sourceUrl": "https://pyhahippu.fi/en/frequently-asked-questions/",
+     "readAt": "2026-12-04T12:53:53.225Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 1988, status active. Business ID 0703038-4",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/0703038-4",
+     "readAt": "2026-12-04T12:53:00.145Z"
+    },
+    {
+     "about": "address",
+     "value": "Ukonhattu 1, 98530 PYHÄTUNTURI",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/0703038-4",
+     "readAt": "2026-12-04T12:53:00.145Z"
+    }
+   ],
+   "kind": "tour office",
+   "lat": 67.00795580238366,
+   "lng": 26.988455468672367,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Pelkosenniemi"
+  },
+  {
+   "id": "door-pyha-pyhasafarit-1907940-9",
+   "name": "PYHÄSAFARIT",
+   "town": "Pyhä",
+   "website": "https://www.pyhasafaris.com",
+   "offers": [],
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "PYHÄSAFARIT",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1907940-9",
+     "readAt": "2026-12-04T12:53:00.145Z"
+    },
+    {
+     "about": "kind",
+     "value": "Other reservation service and related activities",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1907940-9",
+     "readAt": "2026-12-04T12:53:00.145Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.pyhasafaris.com",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1907940-9",
+     "readAt": "2026-12-04T12:53:00.145Z"
+    },
+    {
+     "about": "address",
+     "value": "Sädetie 1, 98530 PYHÄTUNTURI",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1907940-9",
+     "readAt": "2026-12-04T12:53:00.145Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2004, status active. Business ID 1907940-9",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1907940-9",
+     "readAt": "2026-12-04T12:53:00.145Z"
+    }
+   ],
+   "kind": "tour office",
+   "lat": 67.00779039264665,
+   "lng": 26.988762261994722,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Pelkosenniemi"
+  },
+  {
+   "id": "door-pyha-ravintola-popolo-3348304-5",
+   "name": "Ravintola Popolo",
+   "town": "Pyhä",
+   "website": "https://www.ravintolapopolo.fi",
+   "offers": [],
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ravintola Popolo",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3348304-5",
+     "readAt": "2026-12-04T12:53:00.145Z"
+    },
+    {
+     "about": "kind",
+     "value": "Restaurants and cafeterias",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3348304-5",
+     "readAt": "2026-12-04T12:53:00.145Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.ravintolapopolo.fi",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3348304-5",
+     "readAt": "2026-12-04T12:53:00.145Z"
+    },
+    {
+     "about": "address",
+     "value": "Kultakeronkatu 21, 98530 PYHÄTUNTURI",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3348304-5",
+     "readAt": "2026-12-04T12:53:00.145Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2023, status active. Business ID 3348304-5",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3348304-5",
+     "readAt": "2026-12-04T12:53:00.145Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 67.00922866486744,
+   "lng": 26.994410453229605,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Pelkosenniemi"
+  },
+  {
+   "id": "door-pyha-ravintola-vaisko-2292981-4",
+   "name": "Ravintola Vaisko",
+   "town": "Pyhä",
+   "website": "https://www.eatlappi.fi",
+   "offers": [],
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ravintola Vaisko",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2292981-4",
+     "readAt": "2026-12-04T12:53:00.145Z"
+    },
+    {
+     "about": "kind",
+     "value": "Restaurants and cafeterias",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2292981-4",
+     "readAt": "2026-12-04T12:53:00.145Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.eatlappi.fi",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2292981-4",
+     "readAt": "2026-12-04T12:53:00.145Z"
+    },
+    {
+     "about": "address",
+     "value": "Ukonhattu 1, 98530 PYHÄTUNTURI",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2292981-4",
+     "readAt": "2026-12-04T12:53:00.145Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2009, status active. Business ID 2292981-4",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2292981-4",
+     "readAt": "2026-12-04T12:53:00.145Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 67.00863772412791,
+   "lng": 26.98993375916183,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Pelkosenniemi"
+  },
+  {
+   "id": "door-pyha-revonkajo-mokkipalvelut-3462313-4",
+   "name": "Revonkajo Mökkipalvelut",
+   "town": "Pyhä",
+   "website": "https://www.northernechoes.fi",
+   "offers": [],
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Revonkajo Mökkipalvelut",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3462313-4",
+     "readAt": "2026-12-04T12:53:00.145Z"
+    },
+    {
+     "about": "kind",
+     "value": "Other reservation service and related activities",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3462313-4",
+     "readAt": "2026-12-04T12:53:00.145Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.northernechoes.fi",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3462313-4",
+     "readAt": "2026-12-04T12:53:00.145Z"
+    },
+    {
+     "about": "address",
+     "value": "Närhipalonkuja 2, 98530 PYHÄTUNTURI",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3462313-4",
+     "readAt": "2026-12-04T12:53:00.145Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2024, status active. Business ID 3462313-4",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3462313-4",
+     "readAt": "2026-12-04T12:53:00.145Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 67.01200016889983,
+   "lng": 26.99483133356823,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Pelkosenniemi"
+  },
+  {
+   "id": "door-pyha-valkeahomes-fi",
+   "name": "Valkea Homes",
+   "town": "Pyhä",
+   "website": "https://valkeahomes.fi",
+   "offers": [],
+   "hours": "Monday to Friday 08:30-17:00 and Saturday 10:00-18:00",
+   "phone": "+358 10 299 3033",
+   "email": "info@valkeahomes.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Valkea Homes",
+     "sourceUrl": "https://valkeahomes.fi/en",
+     "readAt": "2026-12-04T12:53:56.422Z"
+    },
+    {
+     "about": "town",
+     "value": "Helsinki",
+     "sourceUrl": "https://valkeahomes.fi/fi/booking-terms",
+     "readAt": "2026-12-04T12:53:56.422Z"
+    },
+    {
+     "about": "hours",
+     "value": "Monday to Friday 08:30-17:00 and Saturday 10:00-18:00",
+     "sourceUrl": "https://valkeahomes.fi/en/faq",
+     "readAt": "2026-12-04T12:53:56.422Z"
+    },
+    {
+     "about": "area",
+     "value": "Pyhätunturi, Luosto and Äkäslompolo in the Ylläs area",
+     "sourceUrl": "https://valkeahomes.fi/en",
+     "readAt": "2026-12-04T12:53:56.422Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 10 299 3033",
+     "sourceUrl": "https://valkeahomes.fi/en/faq",
+     "readAt": "2026-12-04T12:53:56.422Z"
+    },
+    {
+     "about": "email",
+     "value": "info@valkeahomes.fi",
+     "sourceUrl": "https://valkeahomes.fi/en/faq",
+     "readAt": "2026-12-04T12:53:56.422Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: You book online at valkeahomes.fi.",
+     "sourceUrl": "https://valkeahomes.fi/en/faq",
+     "readAt": "2026-12-04T12:53:56.422Z"
+    },
+    {
+     "about": "payment",
+     "value": "You pay when you book, in full, on our own checkout page.",
+     "sourceUrl": "https://valkeahomes.fi/en/faq",
+     "readAt": "2026-12-04T12:53:56.422Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "Bookings cancelled 28 days or more before the arrival date are refunded in full, automatically.",
+     "sourceUrl": "https://valkeahomes.fi/en/faq",
+     "readAt": "2026-12-04T12:53:56.422Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2019, status active. Business ID 3103387-6",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3103387-6",
+     "readAt": "2026-12-04T12:53:00.145Z"
+    },
+    {
+     "about": "address",
+     "value": "Kultakeronkatu 4, 98530 PYHÄTUNTURI",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3103387-6",
+     "readAt": "2026-12-04T12:53:00.145Z"
+    }
+   ],
+   "kind": "business",
+   "lat": 67.0097738583284,
+   "lng": 26.99178419336242,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Pelkosenniemi"
+  }
+ ]
+}

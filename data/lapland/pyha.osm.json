@@ -1,0 +1,50 @@
+{
+ "town": "Pyhä",
+ "centre": {
+  "lat": 67.0097,
+  "lng": 26.9917
+ },
+ "builtAt": "2026-12-04T12:59:48.031Z",
+ "doors": [
+  {
+   "id": "door-osm-node-2123888901",
+   "name": "Huttujärven latukahvila",
+   "town": "Pyhä",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Huttujärven latukahvila",
+     "sourceUrl": "https://www.openstreetmap.org/node/2123888901",
+     "readAt": "2026-12-04T12:56:05.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "cafe",
+     "sourceUrl": "https://www.openstreetmap.org/node/2123888901",
+     "readAt": "2026-12-04T12:56:05.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.0256326",
+     "sourceUrl": "https://www.openstreetmap.org/node/2123888901",
+     "readAt": "2026-12-04T12:56:05.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0312688",
+     "sourceUrl": "https://www.openstreetmap.org/node/2123888901",
+     "readAt": "2026-12-04T12:56:05.000Z"
+    }
+   ],
+   "kind": "cafe",
+   "lat": 67.0256326,
+   "lng": 27.0312688,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Pelkosenniemi"
+  }
+ ]
+}
