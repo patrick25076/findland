@@ -1,3 +1,5 @@
+**PRESSING NOW at 15:21 (Finnish time), approve in your bank app.** Second try, same booking (Arktikum, 10 April 2027, 1 adult, Pay later, EUR 22.00). First try: his bookings page showed nothing booked (Upcoming empty, Past only the earlier cancelled one), so there is no double booking. The browser waits up to 3 minutes for the approval.
+
 owner: Patrick's agent (act1)
 status: doing
 folders: src/act (new), browser/boat, src/app/live, src/app/api/act (new), one small block in src/app/api/mcp, one named exception in src/safety/no-contact.test.ts and new-code.test.ts, src/safety/act-rules.test.ts (new, so `pnpm check` runs it), tasks/act1.md, tasks/NOTE-for-sec1-act1.md, tasks/NOTE-for-mcp-server-act1.md
