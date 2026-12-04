@@ -146,12 +146,27 @@ export function planFor(door: Door, req?: Pick<BookingRequest, "what" | "when" |
   const link = bookingLink(door);
   const phone = sourced(door.phone, fact(door, "phone"), door.website);
   const email = sourced(door.email, fact(door, "email"), door.website);
-  const how = howTheyBook(door);
+  const stated = howTheyBook(door);
+  // engine1 saw a booking system on their own site: that is how a guest books, whatever the older sentence said.
+  const detail = engineView(door.id).bookingEngineDetail;
+  const how =
+    link && "bookingEngine" in link && link.bookingEngine && detail && stated.method !== "online"
+      ? {
+          method: "online" as const,
+          evidence: detail.evidence,
+          source: detail.source,
+          readAt: detail.readAt,
+          alsoStated: stated.method === "unknown" ? undefined : stated,
+          thin: undefined as string | undefined,
+        }
+      : stated;
   return {
     status: "handoff" as const,
     // Always false: Findland did not phone, write to or fill a form of this business.
     contacted: false as const,
-    summary: `${door.name} takes bookings ${METHOD_WORDS[how.method] ?? METHOD_WORDS.unknown}. Findland does not contact it: the traveller books directly.`,
+    summary: `${door.name} takes bookings ${METHOD_WORDS[how.method] ?? METHOD_WORDS.unknown}${
+      link && "bookingEngine" in link && link.bookingEngine ? `, through ${link.bookingEngine}` : ""
+    }. Findland does not contact it: the traveller books directly.`,
     howTheyBook: how,
     bookingLink: link,
     // The booking system their own site uses, when engine1 saw one.
