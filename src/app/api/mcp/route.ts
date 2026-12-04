@@ -23,6 +23,7 @@ import { refusalFor, withCaller } from "@/safe/guard";
 import { CheckIdInput, CheckInput, checkAvailability, getAvailability } from "./tools";
 import { PASS_ARG, PassInput, gated, passStatus, withPassCaller } from "./tools";
 import { GetThereInput, getThere } from "./tools";
+import { ConditionsInput, localConditions } from "./tools";
 
 
 // Whether a row of the compare table can be booked: the full check, and a quick one used when that is slow.
@@ -274,6 +275,23 @@ const handler = createMcpHandler(
         annotations: { readOnlyHint: true, openWorldHint: true },
       },
       run("get_there", (input: z.infer<typeof GetThereInput>) => getThere(input)),
+    );
+
+    server.registerTool(
+      "local_conditions",
+      {
+        title: "Weather by the hour, daylight, what to wear, holidays",
+        description:
+          "What it is like outside in Rovaniemi (default) or another place in Finnish Lapland for the next days (default 3, up to 9): temperature, feels-like temperature, wind, snow or rain and sky for each hour " +
+          "(in 6 hour steps past the third day), sunrise, sunset and the hours with enough light to be outside, one line on what to wear, " +
+          "and public holidays and Sundays with what they close. A day past the reach of the forecast says weather: not checked. " +
+          "The clothing line is our own rule of thumb from the feels-like temperature: say so. For the northern lights call aurora_outlook, this tool does not cover them. " +
+          "Sources: weather data from MET Norway (CC BY 4.0), public holidays from Nager.Date, usual temperature for the month from NASA POWER. " +
+          SOURCES,
+        inputSchema: ConditionsInput,
+        annotations: { readOnlyHint: true, openWorldHint: true },
+      },
+      run("local_conditions", (input: z.infer<typeof ConditionsInput>) => localConditions(input)),
     );
   },
   {

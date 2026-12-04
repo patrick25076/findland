@@ -8,7 +8,7 @@ async function main() {
   const t0 = Date.now();
   let out: unknown;
   if (tool === "get_there") out = await (await import("@/atlas/get-there")).getThere(input);
-  // local_conditions and plan_weekend are added with their own files.
+  else if (tool === "local_conditions") out = await (await import("@/atlas/conditions")).localConditions(input);
   else throw new Error("tool must be get_there, local_conditions or plan_weekend");
   console.log(JSON.stringify(out, null, 2));
   console.error(`${tool} ${Date.now() - t0}ms`);
