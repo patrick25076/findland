@@ -6,11 +6,10 @@ import { sharedLimitStore, type LimitStore } from "@/availability/limits";
 import { teamCredits } from "@/act/credit";
 import { LOCK_KEY, actMachines, finish, sendCmd, tick, watch, type Guest } from "@/act/drive";
 import { targetFor } from "@/act/recipes";
-import { MACHINE_SECONDS, helsinkiDay, runsPerDay, siteVerdict, teamOnly, yesRefusal } from "@/act/rules";
+import { MACHINE_SECONDS, appUrl, helsinkiDay, runsPerDay, siteVerdict, teamOnly, yesRefusal } from "@/act/rules";
 import { RUN_ID, TERMINAL, getMeta, getRemote, saveMeta, statusOf, type RunMeta } from "@/act/run";
 import type { ActRemoteState } from "../../browser/boat/act-remote";
 import type { BoatMachines } from "../../browser/boat/machines";
-import { appUrl } from "@/owner-channel/form/boat-channel";
 import { HUSKY_DOOR_ID, huskyDoorFixed } from "@/demo-husky/farm";
 import { isPast } from "@/safe/input";
 import { sharedStore } from "@/store/shared";
@@ -238,7 +237,7 @@ export async function bookForMe(input: z.infer<typeof BookForMeInput>, deps: Act
   }
 
   const meta: RunMeta = {
-    id: `run_${randomBytes(12).toString("hex")}`,
+    id: `run_${randomBytes(16).toString("hex")}`,
     createdAt: deps.now().toISOString(),
     key: target.key,
     own: site.own,

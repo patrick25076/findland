@@ -52,7 +52,8 @@ export function siteVerdict(url: string, env: Env = process.env): SiteVerdict {
   if (OWN_PAGES.some((p) => url === p || url.startsWith(`${p}/`) || url.startsWith(`${p}?`) || url.startsWith(`${p}#`))) return { ok: true, own: true, host };
   if (host === "findland.app" || host.endsWith(".findland.app")) return { ok: false, host, why: "Only the demo farm page of Findland can be booked this way." };
   const list = approvedSites(env);
-  if (list.some((s) => host === s || host.endsWith(`.${s}`))) return { ok: true, own: false, host };
+  // The exact host only (with or without www). A subdomain of an approved site is another site.
+  if (list.includes(host)) return { ok: true, own: false, host };
   return { ok: false, host, why: `${host} is not on the list of sites the owner approved for booking runs.` };
 }
 
@@ -96,4 +97,12 @@ export const helsinkiDay = (now = new Date()) => new Intl.DateTimeFormat("sv-SE"
 export function runsPerDay(env: Env = process.env): number {
   const n = Number(env.ACT_RUNS_PER_DAY);
   return Number.isInteger(n) && n >= 0 && n <= RUNS_PER_DAY ? n : RUNS_PER_DAY;
+}
+
+/** Our own address, for the watch link and the start of a run. */
+export function appUrl(env: Env = process.env): string {
+  const set = env.APP_URL?.trim();
+  if (set) return set.replace(/\/+$/, "");
+  const prod = env.VERCEL_PROJECT_PRODUCTION_URL;
+  return prod ? `https://${prod}` : `http://localhost:${env.PORT ?? 3000}`;
 }

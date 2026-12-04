@@ -94,7 +94,15 @@ const safeValues = Object.fromEntries(Object.entries(values).filter(([k]) => !k.
 const put = (text, map) => String(text).replace(/\{(\w+)\}/g, (all, k) => (k in map ? map[k] : all));
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const hostOf = (u) => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return ""; } };
-const allowed = (u) => hosts.some((h) => hostOf(u) === h || hostOf(u).endsWith("." + h));
+const allowed = (u) => { try { if (new URL(u).protocol !== "https:") return false; } catch { return false; } return hosts.includes(hostOf(u)); };
+const clean = (t) => withoutGuest(t, guestValues);
+// The pictures we keep never show what the guest typed: the fields are painted over, and so is any text that repeats a detail.
+const maskSelectors = recipe.steps.filter((s) => s.selector && /\{guest_/.test(s.value || "")).map((s) => s.selector);
+const masks = () => {
+  const m = maskSelectors.map((s) => page.locator(s));
+  for (const v of guestValues) { const t = String(v || "").trim(); if (t.length >= 3) m.push(page.getByText(t.slice(0, 60))); }
+  return m;
+};
 
 let driveFrom = Date.now();
 const driving = () => S.status === "working" || S.status === "confirming";
@@ -120,7 +128,7 @@ const shot = async (name, quality) => {
   if (!page || shooting) return false;
   shooting = true;
   try {
-    await page.screenshot({ path: dir + "/" + name + ".tmp.jpg", type: "jpeg", quality: quality || 50, timeout: 3000 });
+    await page.screenshot({ path: dir + "/" + name + ".tmp.jpg", type: "jpeg", quality: quality || 50, timeout: 3000, mask: masks(), maskColor: "#1b2430" });
     renameSync(dir + "/" + name + ".tmp.jpg", dir + "/" + name + ".jpg");
     return true;
   } catch { return false; } finally { shooting = false; }
@@ -230,7 +238,8 @@ async function find(step, id) {
   const loc = page.locator(step.selector).first();
   try { await loc.waitFor({ state: "visible", timeout: 6000 }); return { loc, byModel: false }; } catch {}
   if (step.optional) return null;
-  const picked = await askWhich(step, id);
+  // A model may say which field is meant. It never chooses what to click.
+  const picked = step.do === "click" ? null : await askWhich(step, id);
   if (!picked) throw new Stop("failed", "The page differs from the recipe at the step \"" + put(step.say, safeValues) + "\". Nothing was sent");
   return { loc: picked, byModel: true };
 }
@@ -294,8 +303,8 @@ async function readSummary() {
   const finalText = await textOf(recipe.final.selector, 120);
   if (!isExpectedFinal(finalText, recipe.final.text)) throw new Stop("handed_over", "The last button on the page is not the one the recipe knows, so we will not press it. You can finish yourself in the live window");
   return {
-    operator: await textOf(r.operator, 160), tour: await textOf(r.tour, 200), selection: await textOf(r.selection, 400),
-    prices: await textOf(r.prices, 600), total: await textOf(r.total, 160), payNow: await textOf(r.payNow, 400),
+    operator: clean(await textOf(r.operator, 160)), tour: clean(await textOf(r.tour, 200)), selection: clean(await textOf(r.selection, 400)),
+    prices: clean(await textOf(r.prices, 600)), total: clean(await textOf(r.total, 160)), payNow: clean(await textOf(r.payNow, 400)),
     cancellation: freeTerms(terms), finalButton: finalText, pageUrl: page.url().split("?")[0],
   };
 }
@@ -304,6 +313,15 @@ async function pressFinal() {
   await guardPage();
   const btn = page.locator(recipe.final.selector).first();
   if (!isExpectedFinal(await textOf(recipe.final.selector, 120), recipe.final.text)) throw new Stop("handed_over", "The last button changed since you were asked, so we did not press it. You can finish yourself in the live window");
+  // The yes was for what the page showed at the stop. If that changed, nothing is pressed and the human is asked again.
+  const now = await readSummary();
+  if (["prices", "total", "selection", "payNow", "pageUrl"].some((k) => now[k] !== S.summary[k])) {
+    S.summary = now;
+    S.yesBy = Date.now() + job.yesSeconds * 1000;
+    await shot("review", 60);
+    await say("The page changed since you were asked, so nothing was pressed. Look again and say yes again");
+    return;
+  }
   // Written down before the click: this run never presses the final button a second time.
   S.pressed = true;
   S.status = "confirming";
@@ -325,7 +343,7 @@ async function pressFinal() {
     if (href && /^https:/.test(href)) cancelUrl = href;
   }
   await shot("confirmation", 60);
-  S.confirmation = { text, number, cancelUrl, pageUrl: page.url().split("?")[0], howToCancel: freeTerms(await textOf("body", 20000)).quotes };
+  S.confirmation = { text: clean(text), number, cancelUrl, pageUrl: page.url().split("?")[0], howToCancel: freeTerms(await textOf("body", 20000)).quotes };
   S.status = "booked";
   await say("Read the confirmation page");
 }

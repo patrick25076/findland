@@ -6,6 +6,7 @@ import { targetFor } from "@/act/recipes";
 import { siteVerdict } from "@/act/rules";
 import { getMeta, saveMeta } from "@/act/run";
 import { doorById } from "@/act/tool";
+import { sharedLimitStore } from "@/availability/limits";
 import { sharedStore } from "@/store/shared";
 
 // The first half of a booking run takes 15 to 240 seconds, so book_for_me only starts it here and answers at once.
@@ -28,8 +29,7 @@ export async function POST(req: Request) {
   const { id, kick, guest } = parsed.data;
   const meta = await getMeta(id);
   if (!meta || !same(meta.kick, kick) || meta.started || meta.ended) return Response.json({ error: "No run waits to be started with this id" }, { status: 404 });
-  if (await sharedStore.seen(`act:kicked:${id}`)) return Response.json({ id, started: false }, { status: 202 });
-  await sharedStore.markSeen(`act:kicked:${id}`);
+  if (!(await sharedLimitStore().claim(`act:kicked:${id}`, 86400).catch(() => false))) return Response.json({ id, started: false }, { status: 202 });
 
   const door = await doorById(sharedStore, meta.doorId);
   const target = door ? targetFor(door, { offer: meta.tour, date: meta.date, time: meta.time, people: meta.people }) : null;

@@ -22,11 +22,8 @@ export type RunValues = { date: string; dateWords: string; time: string; people:
 export const actMachines = (): BoatMachines => (process.env.BOAT_API_KEY ? getBoat() : fakeActMachines());
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
-const once = async (key: string) => {
-  if (await sharedStore.seen(key)) return false;
-  await sharedStore.markSeen(key);
-  return true;
-};
+// One atomic write, so two callers at the same moment cannot both pass.
+const once = (key: string, limits: LimitStore = sharedLimitStore()) => limits.claim(key, 3 * 86400).catch(() => false);
 
 /** Everything the browser may type. The guest's details are only in here, and this object is never stored. */
 export function jobFor(meta: RunMeta, target: Target, guest: Guest, v: RunValues): ActJob {
@@ -155,7 +152,7 @@ export async function sendCmd(meta: RunMeta, cmd: { do: "confirm"; token: string
 
 /** The end of a run, once: the credit for a booking, the machine deleted, the lock given back. */
 export async function finish(meta: RunMeta, machines = actMachines(), limits: LimitStore = sharedLimitStore()): Promise<void> {
-  if (!(await once(`act:ended:${meta.id}`))) return;
+  if (!(await once(`act:ended:${meta.id}`, limits))) return;
   const remote = await getRemote(meta.id);
   let next: RunMeta = { ...((await getMeta(meta.id)) ?? meta), ended: true };
   if (remote?.status === "booked") {

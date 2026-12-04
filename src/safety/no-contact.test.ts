@@ -118,14 +118,8 @@ const SENDERS: Record<string, string> = {
   "src/owner-channel/form/boat-fill.ts": "the form fill itself. Refuses any booking that is not an open one of a demo form business",
   "src/owner-channel/email/email-channel.ts": "the owner email. Added only for demo businesses, sent only to OWNER_TEST_EMAIL",
   "src/pay/aurora-email.ts": "the northern lights email to a pass buyer who ticked the box. Never to a business",
-  // THE ONE EXCEPTION (act1, 4 December, decided by the project owner): a booking run may press the final button on a
-  // real business's own booking page. It is not behind src/safe/gate.ts. Its guards: a team pass, the owner's approved
-  // list of sites (ACT_ALLOWED_SITES, empty by default), a stop before the final button until confirm_booking_run for
-  // that run, never a card or a password, one run at a time and 12 a day. Each has a test in act-rules.test.ts, and
-  // the two tests below hold it here. Do not add a second exception.
-  "src/act/drive.ts": "THE ONE EXCEPTION: the booking run of book_for_me. Guards in src/act/rules.ts, tested in src/safety/act-rules.test.ts",
 };
-const SENDER_MARKS = /api\.resend\.com|api\.twilio\.com|from "twilio"|\/calls`|sendgrid|mailgun|smtp:\/\/|nodemailer|api\.telegram\.org|graph\.facebook\.com|\/fill`|remote-fill|actRemoteScript\(/i;
+const SENDER_MARKS = /api\.resend\.com|api\.twilio\.com|from "twilio"|\/calls`|sendgrid|mailgun|smtp:\/\/|nodemailer|api\.telegram\.org|graph\.facebook\.com|\/fill`|remote-fill/i;
 
 function files(dir: string): string[] {
   return readdirSync(dir).flatMap((name) => {

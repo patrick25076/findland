@@ -38,7 +38,7 @@ const metaKey = (id: string) => `act:run:${id}`;
 const remoteKey = (id: string) => `act:remote:${id}`;
 const shotKey = (id: string, name: string) => `act:shot:${id}:${name}`;
 
-export const RUN_ID = /^run_[a-f0-9]{24}$/;
+export const RUN_ID = /^run_[a-f0-9]{24}(?:[a-f0-9]{8})?$/;
 export const SHOT_NAME = /^(latest|review|confirmation|step-\d{1,2})$/;
 
 const parse = (raw: unknown): unknown => {

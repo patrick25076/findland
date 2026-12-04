@@ -7,6 +7,6 @@ export async function GET(req: Request) {
   const data = await getShot(q.get("id") ?? "", name);
   if (!data) return new Response("Not found", { status: 404 });
   return new Response(new Uint8Array(data), {
-    headers: { "Content-Type": "image/jpeg", "Cache-Control": name === "latest" ? "no-store" : "private, max-age=600", "X-Robots-Tag": "noindex" },
+    headers: { "Content-Type": "image/jpeg", "Cache-Control": name === "latest" ? "no-store" : "private, max-age=600", "X-Robots-Tag": "noindex", "Referrer-Policy": "no-referrer" },
   });
 }

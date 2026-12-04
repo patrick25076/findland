@@ -24,7 +24,7 @@ for (let n = 1; n <= runs; n++) {
   const target = targetFor(door, { date: "2026-12-09", time: "14:00", people: 3 })!;
   const verdict = siteVerdict(target.url);
   if (!verdict.ok || !verdict.own) throw new Error("the proof only runs on our own demo page");
-  const id = `run_${randomBytes(12).toString("hex")}`;
+  const id = `run_${randomBytes(16).toString("hex")}`;
   const meta: RunMeta = {
     id,
     createdAt: new Date().toISOString(),
