@@ -34,7 +34,7 @@ def test_the_resource_is_listed_and_read_with_the_mcp_app_mime() -> None:
         r = cards.resource(kind)
         assert r.mime_type == "text/html;profile=mcp-app" == cards.MIME
         assert r.meta == cards.CONTENT_META and r.meta["ui"]["prefersBorder"] is False
-        assert r.meta["ui"]["csp"]["resourceDomains"] == r.meta["openai/widgetCSP"]["resource_domains"] == list(cards.TILES)
+        assert r.meta["ui"]["csp"]["resourceDomains"] == r.meta["openai/widgetCSP"]["resource_domains"] == list(cards.IMAGES)
         page, meta = cards.read(cards.uri(kind)) or ("", {})
         assert f'"kind":"{kind}"' in page and meta == cards.CONTENT_META
 

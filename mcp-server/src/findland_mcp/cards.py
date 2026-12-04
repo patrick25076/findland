@@ -24,9 +24,9 @@ from findland_mcp.contracts import Kind
 
 EXTENSION: Final = "io.modelcontextprotocol/ui"
 MIME: Final = "text/html;profile=mcp-app"
-VERSION: Final = 5
-KINDS: Final[tuple[Kind, ...]] = ("comparison", "business", "booking", "aurora", "places")
-OLD: Final = re.compile(r"ui://findland/(comparison|business|booking|aurora|places)-v\d+\.html")
+VERSION: Final = 6
+KINDS: Final[tuple[Kind, ...]] = ("comparison", "business", "booking", "aurora", "places", "now")
+OLD: Final = re.compile(r"ui://findland/(comparison|business|booking|aurora|places|now)-v\d+\.html")
 TEMPLATE: Final = (Path(__file__).parent / "card.html").read_text(encoding="utf-8")
 SLOT: Final = '<script id="findland-card" type="application/json">{}</script>'
 if TEMPLATE.count(SLOT) != 1:
@@ -41,6 +41,7 @@ TITLES: Final[dict[str, tuple[str, str]]] = {
         "The chance of northern lights tonight, the best hours, cloud, darkness and moon, the next nights, and free dark spots on a map.",
     ),
     "places": ("Outdoor places", "Free public outdoor places on a map: trails, ski tracks, lean-tos, ice rinks, viewpoints."),
+    "now": ("Rovaniemi right now", "The live road camera at Santa Claus Village, the temperature, daylight and the next trains in."),
 }
 WAITING: Final = {
     "comparison": "Finding businesses.",
@@ -48,6 +49,7 @@ WAITING: Final = {
     "booking": "Asking the owner.",
     "aurora": "Reading the sky.",
     "places": "Finding places.",
+    "now": "Looking outside.",
 }
 
 
@@ -70,10 +72,13 @@ def tool_meta(kind: str | None, *, card_calls: bool = False) -> dict[str, Any] |
 
 
 # The map cards show OpenStreetMap's own tiles as plain images (credited on the map); nothing else is fetched.
+# The "now" card shows Fintraffic's road camera picture the same way.
 TILES: Final = ("https://tile.openstreetmap.org",)
+CAMERAS: Final = ("https://weathercam.digitraffic.fi",)
+IMAGES: Final = TILES + CAMERAS
 CONTENT_META: Final = {
-    "ui": {"prefersBorder": False, "csp": {"resourceDomains": list(TILES)}},
-    "openai/widgetCSP": {"connect_domains": [], "resource_domains": list(TILES)},
+    "ui": {"prefersBorder": False, "csp": {"resourceDomains": list(IMAGES)}},
+    "openai/widgetCSP": {"connect_domains": [], "resource_domains": list(IMAGES)},
 }
 
 

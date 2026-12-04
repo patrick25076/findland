@@ -10,7 +10,7 @@ from typing import Any, Final, Literal
 from pydantic import BaseModel, ConfigDict
 
 Mode = Literal["live", "fixture"]
-Kind = Literal["comparison", "business", "booking", "aurora", "places", "text"]
+Kind = Literal["comparison", "business", "booking", "aurora", "places", "now", "text"]
 
 CODES_VERSION: Final = 1
 

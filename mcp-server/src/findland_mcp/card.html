@@ -188,6 +188,23 @@ font:700 10px/1 var(--f-ui);box-shadow:0 0 0 2px var(--night),0 0 14px rgba(189,
 .spots li .n{flex:none;width:18px;height:18px;display:inline-grid;place-items:center;background:var(--mist);color:var(--night);font:700 10px/1 var(--f-ui)}
 .spots li>span{flex:none;color:var(--stone);font-size:13px;white-space:nowrap}
 @media (max-width:460px){.a-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.a-chance{font-size:38px}.spots li{flex-direction:column;gap:2px}}
+
+/* ---------- now: the town through its road camera ---------- */
+.n-cam{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#0a0e15;box-shadow:inset 0 0 0 1px var(--rim)}
+.n-cam img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .6s var(--ease)}
+.n-cam img.on{opacity:1}
+.n-cam span{position:absolute;left:10px;bottom:10px;display:flex;align-items:center;gap:7px;padding:6px 10px;border-radius:999px;
+background:rgba(6,8,13,.66);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);font:500 12px/1 var(--f-ui);color:var(--paper)}
+.n-cam span i{width:7px;height:7px;border-radius:50%;background:#ff5a5a;box-shadow:0 0 8px #ff5a5a;animation:live 1.6s ease-in-out infinite}
+@keyframes live{50%{opacity:.35}}
+.n-trains{list-style:none;padding:0;display:grid;gap:2px}
+.n-trains li{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:12px;align-items:baseline;padding:7px 0;border-top:1px solid var(--rule)}
+.n-trains li:first-child{border-top:0}
+.n-trains b{font:700 15px/1 var(--f-display)}
+.n-trains em{font:400 14px/1.3 var(--f-text);font-style:normal;color:var(--stone)}
+.n-trains strong{font:400 21px/1 var(--f-text);font-weight:400;color:var(--frost);text-align:right}
+.n-trains small{display:block;margin-top:4px;font:500 11.5px/1 var(--f-ui);color:var(--mist);text-align:right}
+.n-trains small.late{color:var(--ember)}
 </style>
 </head>
 <body>
@@ -798,7 +815,45 @@ font:700 10px/1 var(--f-ui);box-shadow:0 0 0 2px var(--night),0 0 14px rgba(189,
     add(s, folio());
   }
 
-  var RENDER = { comparison: contents, business: feature, booking: dateline, aurora: aurora, places: places };
+  function nowCard(env) {
+    var d = obj(env.data), light = obj(d.daylight), road = obj(d.road), cam = obj(d.camera);
+    var s = sheet("now");
+    add(s, add(el("div", "a-head"), el("h1", "a-night", (str(d.place) || "Rovaniemi") + " right now"), el("span", "a-place", str(d.local_time))));
+    var src = str(cam.image);
+    if (/^https:\/\/weathercam\.digitraffic\.fi\/C\d{7}\.jpg(\?t=\d{0,14})?$/.test(src)) {
+      var box = el("div", "n-cam"), img = el("img");
+      img.alt = str(cam.name);
+      img.decoding = "async";
+      img.onload = function () { img.classList.add("on"); resize(); };
+      img.onerror = function () { box.remove(); resize(); };
+      img.src = src;
+      add(box, img, add(el("span"), el("i"), document.createTextNode(str(cam.name) + (str(cam.at) ? " \u00b7 " + str(cam.at) : ""))));
+      add(s, box);
+    }
+    var stats = el("div", "a-stats"), deg = function (v) { return typeof v === "number" ? (v > 0 ? "+" : "") + v.toFixed(0) + "\u00b0" : "\u2014"; };
+    add(stats, stat(deg(road.air_c), "Air"));
+    add(stats, stat(deg(road.road_c), "Road surface"));
+    var mins = Number(light.minutes);
+    add(stats, stat(light.sunrise ? light.sunrise + "\u2013" + light.sunset : mins === 0 ? "None" : "\u2014", "Daylight"));
+    add(stats, stat(isFinite(mins) && light.sunrise ? Math.floor(mins / 60) + " h " + (mins % 60) + " m" : "\u2014", "Of sun today"));
+    add(s, stats);
+    var trains = arr(d.trains).map(obj);
+    if (trains.length) {
+      add(s, el("p", "f-why", "Trains into Rovaniemi station:"));
+      var ol = el("ol", "n-trains");
+      trains.slice(0, 4).forEach(function (t) {
+        var late = Number(t.late_minutes) > 0, when = add(el("div"), el("strong", "num", str(t.expected)), el("small", late ? "late" : "", late ? t.late_minutes + " min late" : "On time"));
+        add(ol, add(el("li"), el("b", "", str(t.train)), el("em", "", str(t.from) ? "from " + str(t.from) : ""), when));
+      });
+      add(s, ol);
+    }
+    if (arr(d.missing).length) add(s, el("p", "f-why", "Not available right now: " + arr(d.missing).map(str).join(", ") + "."));
+    var notes = sourceNotes([{ name: "Fintraffic Digitraffic: trains, road camera, road weather", url: str(obj(d.source).url), licence: str(obj(d.source).licence) }]);
+    if (notes) add(s, notes);
+    add(s, folio());
+  }
+
+  var RENDER = { comparison: contents, business: feature, booking: dateline, aurora: aurora, places: places, now: nowCard };
 
   // A tool result's envelope and its first text. A host that drops structuredContent still has the second text
   // block: the same envelope as JSON.

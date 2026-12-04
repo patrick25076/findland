@@ -29,6 +29,7 @@ from findland_mcp.limits import Cache, Limiter
 from findland_mcp.log import REQUEST_ID, emit
 from findland_mcp.rank import Ask, Local, helsinki_time, normalise, rank
 from findland_mcp.receipts import Receipts
+from findland_mcp.townnow import FakeLive, Live
 from findland_mcp.upstream import ASSISTANT, DEADLINE, Failed, Reply, Upstream, assistant_of
 from findland_mcp.views import (
     CHANNELS,
@@ -163,6 +164,11 @@ PASS: Final[dict[str, tuple[str, dict[str, str]]]] = {
 }
 QUESTION: Final = "For a question it shows no businesses and no prices."
 
+
+class NowArgs(Args):
+    place: str | None = Field(default=None, max_length=60, description="Only Rovaniemi today. Default Rovaniemi.")
+
+
 OPEN_STATES: Final = frozenset({"requested", "sent_to_owner", "confirmed", "in_window"})
 
 
@@ -268,6 +274,16 @@ TOOLS: Final[dict[str, ToolDef]] = {
             PlacesArgs,
             "read",
             "places",
+        ),
+        ToolDef(
+            "town_now",
+            "Rovaniemi right now",
+            "What Rovaniemi looks like right now: the live road camera at Santa Claus Village, the temperature, "
+            "today's daylight, and the next long-distance trains into Rovaniemi station with their live delay, from "
+            f"Fintraffic's open data (CC BY 4.0). {QUESTION}",
+            NowArgs,
+            "read",
+            "now",
         ),
         ToolDef(
             "compare_offers",
@@ -420,7 +436,9 @@ class FindLand:
         limiter: Limiter | None = None,
         context: Context | None = None,
         context_wait: float = 4.0,
+        live: Live | None = None,
     ) -> None:
+        self.live = live  # Rovaniemi's live feeds (townnow.py); None: town_now says they are off
         self.upstream = upstream
         self.receipts = receipts
         self.limiter = limiter
@@ -442,6 +460,7 @@ class FindLand:
             "cancel_booking": self.cancel_booking,
             "answer_offer": self.answer_offer,
             **{name: self._pass_handler(name) for name in PASS},
+            "town_now": self.town_now,
         }
 
     async def call(self, name: str, arguments: Mapping[str, Any], *, client: str | None = None, caller: str | None = None) -> Envelope:
@@ -494,6 +513,19 @@ class FindLand:
             if tool.kind == "write":
                 return self._refused(tool.card or "text", Code.OUTCOME_UNKNOWN, request_id, hint=UNKNOWN_HINT[name])
             return self._refused(tool.card or "text", Code.UPSTREAM_UNAVAILABLE, request_id)
+
+    # ---------- Rovaniemi right now (townnow.py) ----------
+
+    async def town_now(self, a: NowArgs, rid: str) -> Envelope:
+        if a.place and normalise(a.place) != "rovaniemi":
+            return self._refused("now", Code.INPUT_INVALID, rid, field="place", reason="Only Rovaniemi has live feeds today.")
+        if self.live is None:
+            return self._refused("now", Code.UPSTREAM_UNAVAILABLE, rid)
+        d = await self.live.now()
+        if len(d["missing"]) == 3:
+            return self._refused("now", Code.UPSTREAM_UNAVAILABLE, rid)
+        mode: Mode = "fixture" if isinstance(self.live, FakeLive) else "live"
+        return Envelope(ok=True, type="now", mode=mode, say=d["summary"], data=d, request_id=rid)
 
     # ---------- tools that read from the FindLand app as they are ----------
 
@@ -946,7 +978,7 @@ def text_answer(env: Envelope) -> str:
         lines.append(f"Booking id: {d.get('id')}.")
         if d.get("next_step"):
             lines.append(f"Next: {d['next_step']}")
-    elif env.type in ("aurora", "places", "text") and env.ok and d:
+    elif env.type in ("aurora", "places", "now", "text") and env.ok and d:
         lines.append(json.dumps(d, ensure_ascii=False)[:6000])  # the app's answer as it is, for a host without cards
     if sample_note:  # text-only hosts have no card to say it; live answers never carry it
         lines.append("These are sample businesses, not real ones.")

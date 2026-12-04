@@ -1,0 +1,221 @@
+"""Rovaniemi right now, from Fintraffic's open Digitraffic data (CC BY 4.0): the next long-distance trains into
+Rovaniemi station with their live delay, the road camera on road 4 at Santa Claus Village, and the road weather
+station beside it (air and road temperature, wind). Daylight is worked out here from the sun's position.
+Rules: nothing about a person is sent. Fail-soft: a slow or broken feed is left out and named in `missing`, never an
+error, never a wait past `timeout`. Answers are kept 60 seconds. One log line per outside call.
+"""
+
+import asyncio
+import math
+import time
+from datetime import UTC, date, datetime, timedelta
+from typing import Any, Final, Protocol
+
+import httpx
+
+from findland_mcp.limits import Cache
+from findland_mcp.log import emit
+from findland_mcp.rank import HELSINKI
+
+LAT: Final = 66.5039
+LNG: Final = 25.7294
+PLACE: Final = {"name": "Rovaniemi", "lat": LAT, "lng": LNG}
+TRAINS_URL: Final = (
+    "https://rata.digitraffic.fi/api/v1/live-trains/station/ROI?arrived_trains=0&arriving_trains=4&departed_trains=0"
+    "&departing_trains=0&include_nonstopping=false&train_categories=Long-distance"
+)
+CAMERA: Final = {"id": "C14568", "preset": "C1456801", "name": "Road 4 at Santa Claus Village, looking north"}
+CAMERA_DATA: Final = f"https://tie.digitraffic.fi/api/weathercam/v1/stations/{CAMERA['id']}/data"
+CAMERA_IMAGE: Final = f"https://weathercam.digitraffic.fi/{CAMERA['preset']}.jpg"
+ROAD_WEATHER: Final = "https://tie.digitraffic.fi/api/weather/v1/stations/14068/data"
+SOURCE: Final = {"name": "Fintraffic Digitraffic", "url": "https://www.digitraffic.fi/en/", "licence": "CC BY 4.0"}
+# Where a train starts, for the line "from Helsinki". Other stations show their code.
+STATIONS: Final = {"HKI": "Helsinki", "PSL": "Pasila", "TPE": "Tampere", "TKU": "Turku", "OL": "Oulu", "KEM": "Kemi", "KOK": "Kokkola"}
+MAX_BODY: Final = 2_000_000
+
+
+def daylight(day: date, lat: float = LAT, lng: float = LNG) -> dict[str, Any]:
+    """Sunrise and sunset in Finnish time (NOAA's sunrise equation, the sun's upper edge with refraction). None for
+    both when the sun stays down all day (polar night) or up all day."""
+    n = day.timetuple().tm_yday
+    g = 2 * math.pi / 365 * (n - 1)
+    eqt = 229.18 * (0.000075 + 0.001868 * math.cos(g) - 0.032077 * math.sin(g) - 0.014615 * math.cos(2 * g) - 0.040849 * math.sin(2 * g))
+    decl = (
+        0.006918
+        - 0.399912 * math.cos(g)
+        + 0.070257 * math.sin(g)
+        - 0.006758 * math.cos(2 * g)
+        + 0.000907 * math.sin(2 * g)
+        - 0.002697 * math.cos(3 * g)
+        + 0.00148 * math.sin(3 * g)
+    )
+    phi = math.radians(lat)
+    cos_h = (math.cos(math.radians(90.833)) - math.sin(phi) * math.sin(decl)) / (math.cos(phi) * math.cos(decl))
+    noon = 720 - 4 * lng - eqt  # minutes after midnight UTC
+    midnight = datetime(day.year, day.month, day.day, tzinfo=UTC)
+    if cos_h > 1 or cos_h < -1:
+        return {"sunrise": None, "sunset": None, "minutes": 0 if cos_h > 1 else 1440}
+    h = math.degrees(math.acos(cos_h)) * 4
+    rise = (midnight + timedelta(minutes=noon - h)).astimezone(HELSINKI)
+    sets = (midnight + timedelta(minutes=noon + h)).astimezone(HELSINKI)
+    return {"sunrise": rise.strftime("%H:%M"), "sunset": sets.strftime("%H:%M"), "minutes": round(2 * h)}
+
+
+def clock(iso: object) -> str | None:
+    try:
+        return datetime.fromisoformat(str(iso).replace("Z", "+00:00")).astimezone(HELSINKI).strftime("%H:%M")
+    except ValueError:
+        return None
+
+
+def trains_view(raw: object) -> list[dict[str, Any]]:
+    """The next arrivals into Rovaniemi, soonest first: train, where it started, when, how late."""
+    out: list[dict[str, Any]] = []
+    for t in raw if isinstance(raw, list) else []:
+        if not isinstance(t, dict) or t.get("cancelled"):
+            continue
+        rows = [r for r in t.get("timeTableRows") or [] if isinstance(r, dict)]
+        here = next((r for r in rows if r.get("stationShortCode") == "ROI" and r.get("type") == "ARRIVAL"), None)
+        if not here or here.get("actualTime"):
+            continue
+        start = str(rows[0].get("stationShortCode") or "") if rows else ""
+        late = here.get("differenceInMinutes")
+        out.append(
+            {
+                "train": f"{t.get('trainType', '')} {t.get('trainNumber', '')}".strip(),
+                "from": STATIONS.get(start, start) or None,
+                "at": clock(here.get("scheduledTime")),
+                "expected": clock(here.get("liveEstimateTime") or here.get("scheduledTime")),
+                "late_minutes": late if isinstance(late, int) else 0,
+                "_sort": str(here.get("liveEstimateTime") or here.get("scheduledTime") or ""),
+            }
+        )
+    out.sort(key=lambda x: x.pop("_sort"))
+    return out[:4]
+
+
+def road_view(raw: object) -> dict[str, Any] | None:
+    sensors = {s.get("name"): s for s in (raw.get("sensorValues") or []) if isinstance(s, dict)} if isinstance(raw, dict) else {}
+    air, road, wind = (sensors.get(k, {}).get("value") for k in ("ILMA", "TIE_1", "KESKITUULI"))
+    if not isinstance(air, (int, float)):
+        return None
+    return {
+        "air_c": round(float(air), 1),
+        "road_c": round(float(road), 1) if isinstance(road, (int, float)) else None,
+        "wind_ms": round(float(wind), 1) if isinstance(wind, (int, float)) else None,
+        "at": clock(sensors["ILMA"].get("measuredTime")),
+    }
+
+
+def camera_view(raw: object) -> dict[str, Any] | None:
+    presets = raw.get("presets") if isinstance(raw, dict) else None
+    shot = next((p for p in presets or [] if isinstance(p, dict) and p.get("id") == CAMERA["preset"]), None)
+    if not shot:
+        return None
+    taken = str(shot.get("measuredTime") or "")
+    stamp = "".join(ch for ch in taken if ch.isdigit())[:12]
+    return {"name": CAMERA["name"], "image": f"{CAMERA_IMAGE}?t={stamp}", "at": clock(taken)}
+
+
+class Live(Protocol):
+    async def now(self) -> dict[str, Any]: ...
+
+
+class Digitraffic:
+    """The live feeds over HTTP. One shared answer for 60 seconds."""
+
+    def __init__(self, *, timeout: float = 4.0, transport: httpx.AsyncBaseTransport | None = None, clock: Any = None) -> None:
+        self.timeout = timeout
+        self._clock = clock or (lambda: datetime.now(UTC))
+        headers = {"accept-encoding": "gzip", "digitraffic-user": "FindLand/mcp", "user-agent": "findland-mcp/0.1"}
+        self._client = httpx.AsyncClient(transport=transport, headers=headers, follow_redirects=False)
+        self._cache: Cache[dict[str, Any]] = Cache(seconds=60, size=2)
+
+    async def aclose(self) -> None:
+        await self._client.aclose()
+
+    async def now(self) -> dict[str, Any]:
+        found, hit = self._cache.get("now")
+        if found and hit is not None:
+            return hit
+        trains, camera, road = await asyncio.gather(
+            self._get("trains", TRAINS_URL), self._get("camera", CAMERA_DATA), self._get("road_weather", ROAD_WEATHER)
+        )
+        out = assemble(self._clock(), trains_view(trains) if trains is not None else None, camera_view(camera), road_view(road))
+        self._cache.put("now", out)
+        return out
+
+    async def _get(self, what: str, url: str) -> Any:
+        started, outcome = time.monotonic(), "ok"
+        try:
+            async with asyncio.timeout(self.timeout):
+                resp = await self._client.get(url, timeout=self.timeout)
+            if resp.status_code >= 400:
+                outcome = f"HTTP {resp.status_code}"
+                return None
+            return resp.json() if len(resp.content) <= MAX_BODY else None
+        except (httpx.HTTPError, TimeoutError, ValueError) as e:
+            outcome = type(e).__name__
+            return None
+        finally:
+            emit(
+                "live.call", {"service": "digitraffic", "tool": what, "ms": round((time.monotonic() - started) * 1000), "outcome": outcome}
+            )
+
+
+def assemble(
+    now: datetime, trains: list[dict[str, Any]] | None, camera: dict[str, Any] | None, road: dict[str, Any] | None
+) -> dict[str, Any]:
+    local = now.astimezone(HELSINKI)
+    light = daylight(local.date())
+    missing = [name for name, v in (("trains", trains), ("camera", camera), ("road weather", road)) if v is None]
+    d: dict[str, Any] = {
+        "place": PLACE["name"],
+        "lat": PLACE["lat"],
+        "lng": PLACE["lng"],
+        "local_time": local.strftime("%H:%M"),
+        "day": f"{local.strftime('%A')} {local.day} {local.strftime('%B')}",
+        "daylight": light,
+        "trains": trains or [],
+        "camera": camera,
+        "road": road,
+        "missing": missing,
+        "source": SOURCE,
+    }
+    d["summary"] = sentence(d)
+    return d
+
+
+def sentence(d: dict[str, Any]) -> str:
+    parts = [f"{d['place']}, {d['local_time']}"]
+    road = d.get("road")
+    if road:
+        parts.append(f"{road['air_c']:g} °C")
+    light = d["daylight"]
+    if light.get("sunrise"):
+        h, m = divmod(light["minutes"], 60)
+        parts.append(f"daylight {light['sunrise']} to {light['sunset']} ({h} h {m} min)")
+    elif light.get("minutes") == 0:
+        parts.append("the sun does not rise today")
+    first = (d.get("trains") or [None])[0]
+    if first:
+        late = f", {first['late_minutes']} min late" if first["late_minutes"] > 0 else ", on time"
+        parts.append(f"next train in: {first['train']} at {first['expected']}{late}")
+    return "; ".join(parts) + "."
+
+
+class FakeLive:
+    """A fixed Rovaniemi morning, for the preview and tests."""
+
+    def __init__(self, clock: Any = None) -> None:
+        self._clock = clock or (lambda: datetime(2026, 12, 4, 9, 0, tzinfo=UTC))
+
+    async def now(self) -> dict[str, Any]:
+        trains = [
+            {"train": "IC 35", "from": "Helsinki", "at": "14:41", "expected": "14:41", "late_minutes": 0},
+            {"train": "IC 23", "from": "Helsinki", "at": "16:46", "expected": "16:52", "late_minutes": 6},
+            {"train": "IC 25", "from": "Helsinki", "at": "20:23", "expected": "20:23", "late_minutes": 0},
+        ]
+        camera = {"name": CAMERA["name"], "image": f"{CAMERA_IMAGE}?t=202612040852", "at": "10:52"}
+        road = {"air_c": -10.2, "road_c": -8.9, "wind_ms": 0.8, "at": "10:55"}
+        return assemble(self._clock(), trains, camera, road)
