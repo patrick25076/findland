@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   title: "For owners: find your business on FindLand",
   description:
     "Search the businesses AI assistants can find in Rovaniemi. Claim yours to take bookings, or remove it.",
-  icons: { icon: "/edition/assets/favicon.svg" },
+  icons: { icon: "/edition/assets/favicon.svg", apple: "/edition/assets/touch-icon-wordmark.png" },
 };
 
 const MAX_ROWS = 60;

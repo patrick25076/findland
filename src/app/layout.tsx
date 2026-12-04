@@ -13,8 +13,13 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Findland",
+  metadataBase: new URL("https://findland.app"),
+  title: "FindLand",
   description: "Any AI assistant can book a local business in Finland that only takes bookings by phone, email or a form.",
+  // Link previews (WhatsApp, Slack, iMessage) show the wordmark picture on every page, never the bare icon.
+  openGraph: { siteName: "FindLand", type: "website", images: [{ url: "/edition/og.jpg", width: 1200, height: 630, alt: "The FindLand wordmark over a night sky with three glass lenses" }] },
+  twitter: { card: "summary_large_image", images: ["/edition/og.jpg"] },
+  icons: { icon: [{ url: "/favicon.ico", sizes: "48x48" }, { url: "/edition/assets/favicon.svg", type: "image/svg+xml" }], apple: "/edition/assets/touch-icon-wordmark.png" },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

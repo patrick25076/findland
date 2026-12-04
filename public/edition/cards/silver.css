@@ -1,16 +1,6 @@
-:root {
-  --night:#0d100e; --glass-1:rgba(31,35,32,.92); --glass-2:rgba(15,18,16,.96);
-  --paper:#dce1dc; --frost:#f3f5f2; --stone:#b0b8b0; --faint:#a1aaa2;
-  --glacier:#d6dcd8; --mist:#a9dfbf; --ember:#d6dbd5;
-  --r-sheet:26px;
-}
-.sheet{max-width:none;--accent:#dce5dd!important;--on-accent:#101710;--drift-1:#baddc10d;--drift-2:#b5c2ba09}
-.f-logo{background:#37473d;color:#e3f1e7}
-.sky{filter:saturate(.58);opacity:.73}
-.sheet.ok .sky{opacity:.94}
+/* The site's demo card: the chat card's own colours (blue-black glass, white on the blue Ask button).
+   Only page-fit tweaks live here. */
 .info[data-details]{border:0;background:transparent;padding:0;cursor:pointer;text-decoration:underline;text-underline-offset:4px}
-.folio .sample{color:#b6c1b7}
 .folio{gap:8px;flex-wrap:wrap}
-.d-line{--tone:var(--mist)}
 :root[data-edition-paused="true"] .sheet::before{animation-play-state:paused}
 @media (max-width:440px){.f-book{gap:10px}.folio .mark{max-width:53px}.folio{font-size:11.5px}}

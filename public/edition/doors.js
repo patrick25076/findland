@@ -8,7 +8,13 @@
   else {
     const watch = new MutationObserver(() => { if (ready()) { watch.disconnect(); start(); } });
     watch.observe(document.documentElement, { childList: true, subtree: true });
-    addEventListener('load', () => { watch.disconnect(); if (ready()) start(); });
+    addEventListener('load', () => {
+      watch.disconnect();
+      if (ready()) return start();
+      // The list can still be streaming in after load: look again for a few seconds.
+      let tries = 0;
+      const again = setInterval(() => { if (ready() || ++tries > 40) { clearInterval(again); if (ready()) start(); } }, 250);
+    });
   }
 
 function start() {
@@ -36,10 +42,37 @@ function start() {
   // Each card reads like FindLand's in-chat card: pixel sky on top (CSS), initials tile and name, one line of
   // kind and website, the offer with its price, how the business is booked, and pill buttons.
   const HOW = { call: 'Booked by phone call', form: 'Booked by web form', email: 'Booked by email', link: 'Online booking' };
+  // The pixel night behind each card, drawn once in 6px cells like the chat card: an aurora band with stars,
+  // each card at its own moment of the night so neighbours differ.
+  const BAYER = [0, 8, 2, 10, 12, 4, 14, 6, 3, 11, 1, 9, 15, 7, 13, 5];
+  const seed = (s) => { let h = 2166136261; for (const ch of s) h = Math.imul(h ^ ch.charCodeAt(0), 16777619); return (h >>> 0) / 4294967295; };
+  const hash = (x, y) => { const n = Math.sin(x * 127.1 + y * 311.7) * 43758.5453; return n - Math.floor(n); };
+  function sky(id, deep, k) {
+    const cv = el('canvas', deep ? 'dc-sky deep' : 'dc-sky');
+    cv.setAttribute('aria-hidden', 'true');
+    const w = 52, h = deep ? 58 : 16;
+    cv.width = w; cv.height = h;
+    const g = cv.getContext && cv.getContext('2d');
+    if (!g) return cv;
+    const img = g.createImageData(w, h), px = img.data, t = seed(id) * 60;
+    for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
+      const u = x / w, v = y / h, i = (y * w + x) * 4, th = (BAYER[(y & 3) * 4 + (x & 3)] + 0.5) / 16;
+      const mid = 0.42 + 0.2 * Math.sin(u * 5.3 + t * 0.22) + 0.1 * Math.sin(u * 12.7 - t * 0.37);
+      let a = Math.exp(-Math.abs(v - mid) * 6) * (0.5 + 0.5 * Math.sin(u * 29 + t * 0.6 + Math.sin(u * 6.1 + t * 0.1) * 2.4)) * k;
+      a = Math.floor(Math.min(1, a) * 4 + th) / 4;
+      const star = hash(x + t, y) > 0.988 && v < 0.6;
+      if (star) a = Math.max(a, 0.45 + 0.4 * Math.sin(t * 1.6 + x));
+      px[i] = star ? 230 : 70 + 120 * v; px[i + 1] = star ? 240 : 230; px[i + 2] = star ? 255 : 170 + 60 * v; px[i + 3] = 255 * a;
+    }
+    g.putImageData(img, 0, 0);
+    return cv;
+  }
   function card(d) {
     const c = el('article', 'door-card');
     c.dataset.id = d.id;
     c.dataset.status = d.status;
+    const k = d.status === 'claimed' ? 1.4 : d.status === 'off' ? 0.4 : 1.05;
+    c.append(sky(d.id, true, k), sky(d.id, false, k));
     const top = el('div', 'dc-top');
     const mono = el('span', 'dc-mono', initials(d.name));
     mono.setAttribute('aria-hidden', 'true');
@@ -65,6 +98,9 @@ function start() {
       acts.append(...(removing ? [remove, claim] : [claim, remove]));
     }
     c.append(acts);
+    const wm = el('img', 'dc-wm');
+    wm.src = '/edition/assets/findland.svg'; wm.alt = ''; wm.width = 58; wm.height = 13;
+    c.append(wm);
     c.addEventListener('click', (e) => {
       const i = view.findIndex((x) => x.id === d.id);
       if (i !== at && i >= 0) { e.preventDefault(); go(i); }

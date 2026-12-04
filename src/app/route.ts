@@ -35,7 +35,7 @@ const BODY = `    <section class="hero" aria-labelledby="headline">
       <div class="relay-flow" aria-hidden="true">
         <div class="relay-node">${icon("chat")}<b>Your assistant</b><span>Claude, ChatGPT, any MCP client</span></div>
         <div class="relay-wire"><i></i></div>
-        <div class="relay-node relay-core"><img src="/edition/assets/favicon.svg" alt="" width="34" height="34"><b>FindLand</b><span>Finds who fits, checks the owner’s rules</span></div>
+        <div class="relay-node relay-core"><span class="relay-mark"><img src="/edition/assets/findland.svg" alt="FindLand" width="118" height="27"></span><span>Finds who fits, checks the owner’s rules</span></div>
         <div class="relay-wire"><i></i></div>
         <ul class="relay-ways">
           <li class="w-call">${icon("phone")}<b>Phone call</b><span>A voice agent asks one question</span></li>
