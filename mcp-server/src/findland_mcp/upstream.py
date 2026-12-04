@@ -38,7 +38,7 @@ MIN_WRITE: Final = 8.0  # a write is only started with this much of the tool cal
 # cut to what is left, so a write is never started too late and then cut off half way by the host.
 DEADLINE: ContextVar[float | None] = ContextVar("deadline", default=None)
 # Reads that search live (flights, operators' calendars) and need more than the usual read time on a first ask.
-SLOW: Final = {"plan_weekend": 25.0, "get_there": 20.0}
+SLOW: Final = {"plan_weekend": 25.0, "get_there": 20.0, "recommend": 25.0}
 # The assistant the person uses, as one word, passed on so the app's usage counts can tell ChatGPT and Claude apart.
 ASSISTANT: ContextVar[str | None] = ContextVar("assistant", default=None)
 # A one-way mark of the person calling (sec1), so the app gives each person their own limits and can count

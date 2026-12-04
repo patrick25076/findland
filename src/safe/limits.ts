@@ -8,7 +8,7 @@ import { ADDRESS_PEOPLE, PROXY_PEOPLE, TOOL_PER_DAY, toolDayMessage } from "@/sa
 // must never slow a real person, a whole train on one wifi or the team testing hard.
 // Per caller: 120 tool calls a minute and 60 request_booking a day. The caller is a hash of the IP and the
 // client name. The raw IP is never stored or logged.
-// Store down or slow: reads go through (fail open), request_booking is refused (fail closed).
+// Store down or slow: everything goes through (fail open), request_booking too; the gate still guards real businesses.
 
 export const PER_MINUTE = 120;
 export const BOOKINGS_PER_DAY = 60;

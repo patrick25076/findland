@@ -144,3 +144,13 @@ async def test_a_newer_read_only_app_tool_is_offered_as_it_is_but_never_payments
     assert not pay.ok and pay.refusal is not None and pay.refusal.code == "INPUT_INVALID"
     huge = await f.call("local_events", {"x": "a" * 20_000})
     assert not huge.ok
+
+
+async def test_the_traveller_and_the_tour_choice_reach_the_app() -> None:
+    up = Recorder({"summary": "ok"})
+    f = FindLand(up)
+    me = {"adults": 2, "children": [6], "budget": "mid"}
+    await f.call("compare_offers", {"kind": "husky safari", "traveller": me})
+    await f.call("check_availability", {"business_id": "door-kuura", "date": "2026-12-05", "people": 2, "offer": "husky safari"})
+    assert up.sent[0][1] == {"kind": "husky safari", "traveller": me}
+    assert up.sent[1][1]["offer"] == "husky safari"

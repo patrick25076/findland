@@ -59,7 +59,15 @@ class Args(BaseModel):
     model_config = ConfigDict(extra="forbid", frozen=True, str_strip_whitespace=True)
 
 
+TRAVELLER: Final = (
+    "Who is travelling, from what the person already said in this chat (adults, children's ages, budget, interests, "
+    "pace, dates, things to avoid). Leave out what they did not say; never guess. Send the same object on every call. "
+    "Nothing is stored."
+)
+
+
 class FindArgs(Args):
+    traveller: dict[str, Any] | None = Field(default=None, description=TRAVELLER)
     query: str = Field(
         min_length=1, max_length=200, description='What the guest needs, in plain words, e.g. "plumber leaking pipe" or "husky safari".'
     )
@@ -125,6 +133,7 @@ class PlacesArgs(Args):
 
 
 class CompareArgs(Args):
+    traveller: dict[str, Any] | None = Field(default=None, description=TRAVELLER)
     kind: str = Field(
         min_length=3, max_length=40, description='The kind of offer: "husky safari", "northern lights tour", "reindeer farm" or "sauna".'
     )
@@ -137,6 +146,11 @@ class QuestionArgs(Args):
 
 
 class AvailabilityArgs(Args):
+    offer: str | None = Field(
+        default=None,
+        max_length=200,
+        description='The tour in the business\'s own words, e.g. "husky safari", when the answer asks to choose one.',
+    )
     business_id: str = Field(pattern=ID, description="The business id from find_businesses.")
     date: str = Field(pattern=r"^\d{4}-\d{2}-\d{2}$", description="The day, YYYY-MM-DD, local time in Finland.")
     people: int = Field(ge=1, le=30, description="How many people.")
@@ -156,9 +170,9 @@ class PriceArgs(Args):
 PASS: Final[dict[str, tuple[str, dict[str, str]]]] = {
     "aurora_outlook": ("aurora_outlook", {"place": "place", "nights": "nights"}),
     "find_outdoor_places": ("find_outdoor_places", {"query": "query", "town": "town", "limit": "limit"}),
-    "compare_offers": ("compare_offers", {"kind": "kind", "town": "town"}),
+    "compare_offers": ("compare_offers", {"kind": "kind", "town": "town", "traveller": "traveller"}),
     "ask_business": ("ask_business", {"id": "doorId", "question": "question"}),
-    "check_availability": ("check_availability", {"business_id": "businessId", "date": "date", "people": "people"}),
+    "check_availability": ("check_availability", {"business_id": "businessId", "date": "date", "people": "people", "offer": "offer"}),
     "get_availability": ("get_availability", {"check_id": "checkId"}),
     "price_outlook": ("price_outlook", {"business_id": "businessId", "query": "query", "date": "date"}),
     "plan_weekend": (
@@ -236,6 +250,7 @@ TOPICS: Final = (
 
 
 class PlanArgs(Args):
+    traveller: dict[str, Any] | None = Field(default=None, description=TRAVELLER)
     arrival: str = Field(pattern=DAY_OR_TIME, description='When the person arrives, "2026-12-05" or "2026-12-05T14:30", Finnish time.')
     departure: str = Field(pattern=DAY_OR_TIME, description="When they leave, same form, at most 7 days after arrival.")
     people: int | None = Field(default=None, ge=1, le=12, description="How many people, children included. Default 2.")
@@ -743,6 +758,8 @@ class FindLand:
             up["when"] = a.when
         if a.party_size:
             up["partySize"] = a.party_size
+        if a.traveller:
+            up["traveller"] = a.traveller  # the app reads it for its reasons; our order still follows time, party and reach
         at = helsinki_time(a.when) if a.when else None
         if a.town and at:  # the forecast is read alongside the search and kept for get_business
             self._later(self._weather(a.town, at))
