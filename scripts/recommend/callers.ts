@@ -41,8 +41,9 @@ async function main() {
   const each = await firstPicks(n, query, (i) => ({ "x-forwarded-for": `10.${(i >> 16) & 255}.${(i >> 8) & 255}.${i & 255}`, "user-agent": "sim" }));
   const marked = await firstPicks(n, query, (i) => ({ "x-forwarded-for": "10.9.9.9", "user-agent": "findland-mcp/1.0", "x-findland-caller": `person-${String(i).padStart(6, "0")}` }));
   const unmarked = await firstPicks(n, query, () => ({ "x-forwarded-for": "10.9.9.9", "user-agent": "findland-mcp/1.0" }));
+  const turned = await firstPicks(n, query, (i) => ({ "x-forwarded-for": "10.9.9.9", "user-agent": "findland-mcp/1.0", "x-findland-rotate": `session-${String(i).padStart(6, "0")}` }));
   console.log = log;
-  for (const [label, r] of [["each caller from its own address", each], ["through the connector WITH the per user mark", marked], ["through the connector with NO mark", unmarked]] as const) {
+  for (const [label, r] of [["each caller from its own address", each], ["through the connector WITH the per user mark", marked], ["through the connector with NO mark", unmarked], ["through the connector with the rotation mark only (x-findland-rotate)", turned]] as const) {
     console.log(`\n${n} callers, "${query}", no traveller, ${label}`);
     console.log(`different operators first: ${r.rows.length} | different operators in a top five: ${r.top5} | answers that said the results were close: ${r.close}`);
     console.log(`quality of the first pick: mean ${r.mean.toFixed(3)}, best possible ${r.best.toFixed(3)}, lowest ${Math.min(...r.rows.map((x) => x.quality)).toFixed(3)} (${(((r.best - r.mean) / r.best) * 100).toFixed(2)}% under the best on average)`);

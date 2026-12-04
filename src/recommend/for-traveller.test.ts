@@ -111,10 +111,15 @@ test("find_businesses with no traveller: evidence order, the first pick turns on
   console.log = () => {};
   const each = await firstPicks(120, "best husky safari", (i) => ({ "x-forwarded-for": `10.0.${i >> 8}.${i & 255}`, "user-agent": "t" }));
   const unmarked = await firstPicks(20, "best husky safari", () => ({ "x-forwarded-for": "10.9.9.9", "user-agent": "findland-mcp/1.0" }));
-  console.log = quiet;
   assert.ok(each.rows.length >= 2, "more than one operator comes first");
   for (const r of each.rows) assert.ok(r.quality >= each.best * 0.98, `${r.name} came first with quality ${r.quality}, best is ${each.best}`);
   assert.equal(each.rows.some((r) => /demo|Hankikoira/i.test(r.name)), false);
   // One caller on one day always gets the same order.
   assert.equal(unmarked.rows.length, 1);
+  // The connector's rotation mark turns the order for people it cannot tell apart otherwise, and only for the connector.
+  const turned = await firstPicks(60, "best husky safari", (i) => ({ "x-forwarded-for": "10.9.9.9", "user-agent": "findland-mcp/1.0", "x-findland-rotate": `session-${1000 + i}` }));
+  assert.ok(turned.rows.length >= 2);
+  const notConnector = await firstPicks(20, "best husky safari", (i) => ({ "x-forwarded-for": "10.9.9.9", "user-agent": "someone", "x-findland-rotate": `session-${1000 + i}` }));
+  assert.equal(notConnector.rows.length, 1);
+  console.log = quiet;
 });

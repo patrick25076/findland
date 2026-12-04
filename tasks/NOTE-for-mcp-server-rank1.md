@@ -1,6 +1,6 @@
 # Note for mcp-server (Ioan) from rank1: recommendations
 
-Written 4 December by Patrick's agent rank1. Nothing in `mcp-server/` was edited. Four points, the first is the urgent one.
+Written 4 December by Patrick's agent rank1. Nothing in `mcp-server/` was edited. Four points. The first is the urgent one, the third changed in the afternoon (keep the app's order always, and the rotation mark).
 All of it is live on `https://findland.app/api/mcp`.
 
 ## 1. A traveller is never shown a business that does not exist (do this first)
@@ -49,15 +49,43 @@ No account and nothing stored: it lives for one call. Every field is optional.
   "Pass traveller on every call, filled from what the user already said (people, children's ages, budget, interests,
   pace, car, dates, languages, things to avoid). Leave out what the user did not say. Nothing is stored."
 - Do not log it and do not keep it. The app's own log drops it too.
-- Send the header `x-findland-caller` as you already do: the app uses it to turn the order among equal results per caller.
+- Send the header `x-findland-caller` as you already do: the app uses it to turn the order among equal results per caller (see point 3).
 
-## 3. Keep the app's order when `traveller` is given
+## 3. Keep the order the app returns, always (the lead's decision, 4 December)
 
-With `traveller`, the app orders the results for that person: hard filters from stated facts, quality from evidence,
-fit to the traveller, then rotation among results within 2% of each other (by day and caller). The order is the product.
-`rank.py` must not sort again when the call had a `traveller`: return `businesses` (and `rows` of `compare_offers`) in the
-order the app gave. Without `traveller` nothing changed in the app's answer and `rank.py` may work as before, minus the
-demo rule of point 1.
+The order of `businesses` in `find_businesses` (and of `rows` in `compare_offers` with a traveller) is now made by the
+app for every call, with or without `traveller`:
+
+1. word match first (praise words such as "best" or "top" take no part),
+2. then the evidence score (what travellers say, price against the middle price, sourced and fresh facts, a calendar we can read),
+3. then, only among results within 2% of each other, a turn by day and by caller. The best stays first: a clearly
+   weaker result never passes a clearly better one.
+
+`rank.py` must not sort the list again. Return the businesses in the order the app gave. Checked live on 4 December
+through https://mcp.findland.app/mcp: the first two places already come through in the app's order, but places 3 to 5
+are moved (the app said "Rovaniemi Northern Lights Tours, Baba Husky", the connector showed "Baba Husky, Rovaniemi
+Northern Lights Tours"). In stage mode the app itself puts the team's demo business first, so no rule for it is needed.
+
+Two new fields of the plain answer to pass through:
+- `closeCall` at the top of the answer, present when the first results were equal on evidence. The connector drops it
+  today (0 of 40 answers had it, the app sent it in 40 of 40). Read it to the user.
+- `evidenceScore` on each business (0 to 1). Optional to show.
+
+### The rotation needs the per user mark
+
+The app turns the order per caller. For the connector, "the caller" is the mark you send:
+- `x-findland-caller` (your `caller_mark`, from ChatGPT's `openai/subject`): works today. 40 calls through the public
+  connector with 40 different person ids: Pure Lapland first 20 times, Polar Lapland first 20 times.
+- No mark (Claude, and every client that sends no person id): all of them count as ONE caller, so everybody gets the
+  same order for the whole day. 40 calls with no id: Pure Lapland first 40 times.
+
+So for clients with no person id, please send one more header: `x-findland-rotate`, any value that stays the same for
+one conversation and differs between people (the MCP session id, or a hash of it). Pattern `[A-Za-z0-9_.:-]{6,80}`.
+The app reads it only from the connector (user agent `findland-mcp/`), only when there is no `x-findland-caller`, and
+only to turn the order among equal results. It is never used for limits and never stored, so it does not bring back
+the problem sec2 fixed (one address, many people under one limit). Live in the app since 4 December.
+
+With `traveller` the same holds, and the fields below come with it.
 
 New fields to pass through, do not cut or rename them:
 

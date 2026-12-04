@@ -3,6 +3,75 @@ status: done
 folders: src/recommend (new), scripts/recommend (new), src/app/api/mcp (one small block in tools.ts, one tool in route.ts, the demo filter and the traveller pool in find_businesses), src/compare/answer.ts (the demo filter only), tasks/rank1.md, tasks/NOTE-for-mcp-server-rank1.md
 on the demo path: the public connector (strangers on the train ask what to book for their real weekend)
 
+## The owner's question: who do we recommend, and is it the same for everybody?
+
+Asked: 1,000 different callers ask `find_businesses "best husky safari"` in Rovaniemi with no traveller. Who comes first?
+
+Rule (the lead's decision, live since commit cb44bf3): word match first, then the evidence score, and only results within
+2% of each other take turns, by day and by caller. Nothing random beyond that.
+
+| 1,000 callers on 4 December | Different operators in first place | Who, and how often | Quality of the first pick (0 to 1) |
+|---|---|---|---|
+| Before today | 1, and it was our made up demo farm | Hankikoira Husky Farm 100% | not a real business |
+| Each caller from their own address | 2 | Pure Lapland 51.2%, Polar Lapland 48.8% | mean 0.890, best possible 0.897 (0.8% under) |
+| Through the public connector, with the per user mark (ChatGPT) | 2 | Pure Lapland 50.8%, Polar Lapland 49.2% | mean 0.890 (0.8% under) |
+| Through the public connector, no mark (Claude today) | 1 | Polar Lapland 100% today, the other one on other days | 0.897 |
+| Through the public connector, with the new rotation mark | 2 | Polar Lapland 51.4%, Pure Lapland 48.6% | mean 0.890 (0.8% under) |
+
+In plain words: two husky operators are equal on evidence today (0.897 and 0.883, within 2%), so they share the first
+place about half and half. The third best has 0.636 and never comes first. Six different operators appear in a top five.
+Every answer says the first results were close. So it is not the same list for everybody, and the best still wins.
+The first place has only two operators because only two are that close. A looser margin would show more names and
+lower the quality of the first pick, so I kept 2%.
+
+Run: `pnpm dlx tsx scripts/recommend/callers.ts 1000` (the real town data, the same caller code as the route).
+
+The same on the live site, 40 calls each (findland.app/api/mcp and mcp.findland.app/mcp, 4 December):
+
+```
+APP, each call from its own client name (own caller): 40 calls, 0 failed, said close: 40
+   first  20 times  quality 0.897  Polar Lapland
+   first  20 times  quality 0.883  Pure Lapland
+   different full orders: 8
+       6x Polar Lapland > Pure Lapland > Rovaniemi Northern Lights Tours > Baba Husky > Apukka Resort
+       6x Pure Lapland > Polar Lapland > Rovaniemi Northern Lights Tours > Baba Husky > Apukka Resort
+       6x Polar Lapland > Pure Lapland > Rovaniemi Northern Lights Tours > Baba Husky > Huskypoint
+
+APP, as the connector WITH a per user mark (x-findland-caller): 40 calls, 0 failed, said close: 40
+   first  20 times  quality 0.897  Polar Lapland
+   first  20 times  quality 0.883  Pure Lapland
+   different full orders: 8
+       8x Pure Lapland > Polar Lapland > Baba Husky > Rovaniemi Northern Lights Tours > Huskypoint
+       7x Pure Lapland > Polar Lapland > Rovaniemi Northern Lights Tours > Baba Husky > Apukka Resort
+       6x Polar Lapland > Pure Lapland > Baba Husky > Rovaniemi Northern Lights Tours > Huskypoint
+
+APP, as the connector with NO mark: 40 calls, 0 failed, said close: 40
+   first  40 times  quality 0.883  Pure Lapland
+   different full orders: 1
+      40x Pure Lapland > Polar Lapland > Rovaniemi Northern Lights Tours > Baba Husky > Apukka Resort
+
+PUBLIC CONNECTOR, WITH ChatGPT's person id (openai/subject): 40 calls, 0 failed, said close: 0
+   first  20 times  quality None  Pure Lapland
+   first  20 times  quality None  Polar Lapland
+   different full orders: 8
+       7x Polar Lapland > Pure Lapland > Baba Husky > Rovaniemi Northern Lights Tours > Apukka Resort
+       6x Pure Lapland > Polar Lapland > Baba Husky > Rovaniemi Northern Lights Tours > Huskypoint
+       6x Pure Lapland > Polar Lapland > Baba Husky > Rovaniemi Northern Lights Tours > Apukka Resort
+
+PUBLIC CONNECTOR, with NO person id: 40 calls, 0 failed, said close: 0
+   first  40 times  quality None  Pure Lapland
+   different full orders: 1
+      40x Pure Lapland > Polar Lapland > Baba Husky > Rovaniemi Northern Lights Tours > Huskypoint
+```
+
+What this shows for the public connector: with ChatGPT's person id the first place turns (20 and 20). With no person id
+every caller is one caller, so everybody gets one order per day. The connector also moves places 3 to 5 and drops the
+`closeCall` sentence. All three are in `tasks/NOTE-for-mcp-server-rank1.md`, point 3. The app now accepts a rotation
+mark (`x-findland-rotate`) for clients with no person id. Ioan has to send it.
+
+Found on the way and fixed: the word "best" in the question matched one operator's own marketing text and put it first
+for everybody (quality 0.624, ahead of 0.897). Praise words no longer take part in the word match.
+
 ## What
 Recommendations. A real traveller is never recommended one of our made up demo businesses. One optional
 `traveller` argument, a score built only from evidence, rotation among equal results so smaller operators
@@ -10,13 +79,14 @@ are seen, and a `recommend` tool that answers like a travel expert from the scor
 
 ## Result
 
-Six ships to main on 4 December, each checked on findland.app after the deploy.
+Nine ships to main on 4 December, each checked on findland.app after the deploy.
 
 | Ship | What a traveller gets |
 |---|---|
 | a57e1b4 | No demo business in `find_businesses` or `compare_offers` unless stage calls are on or its exact id is asked for |
 | ee38204 | The new tool `recommend` and the score in `src/recommend` |
 | a292efb | `traveller` on `find_businesses`, `compare_offers`, `plan_weekend` |
+| 9e45bc9, cb44bf3 | `find_businesses` with no traveller: word match, then evidence, then rotation among equals. Praise words take no part in the word match |
 | 13194a7, 5f9c0b2, d9c44d7 | Fixes found by using it live: the new best pick's calendar is read after a full one drops out, extras and reseller copies are never a pick, one call reads at most 9 calendars |
 
 ### Step 1: no business that does not exist (live check after the deploy)
@@ -96,7 +166,7 @@ No position can be bought: a candidate has no field for money that reaches us, a
 "NO POSITION CAN BE BOUGHT" fails if a fee, wallet, credits, commission, claimed or sponsor word appears in `score.ts`,
 `rotate.ts` or `traveller.ts`, or if adding such fields to a candidate moves its score.
 
-Tests, run with `pnpm dlx tsx --test src/recommend/*.test.ts`: 18 pass, 0 fail.
+Tests, run with `pnpm dlx tsx --test src/recommend/*.test.ts`: 20 pass, 0 fail.
 `pnpm check` (typecheck and build) ran green inside every `pnpm ship`.
 
 ### Step 4: not the same five for everybody, with numbers
@@ -122,8 +192,7 @@ The answer says when results were close (`closeCall`).
 Live: three callers asked `recommend "northern lights tour"` with no traveller. Two got Polar Lapland first, one got
 Santa's Pets first, all three with `closeCall` set.
 
-Honest limit: `find_businesses` WITHOUT `traveller` still returns one order for everybody. I left it alone because
-the public connector's `rank.py` sorts that list again anyway and the demo path depends on it. See the decisions below.
+Update, afternoon: `find_businesses` without `traveller` now follows the same rule (see the table at the top).
 
 ### Step 5: the recommend tool
 
@@ -1805,7 +1874,8 @@ First call 0.3 s, second call 2.9 s.
 
 ## Not done
 
-- `find_businesses` without `traveller` is unchanged: the same order for everybody (see decision 1).
+- Claude users through the public connector still get one order per day, until the connector sends the rotation mark (the note, point 3).
+- One test of another owner now fails because the order changed on purpose: `src/find/fast-find.test.ts`, "husky safari in Rovaniemi answers from the town file", expects door-huskypoint-fi in the first five. Huskypoint is now sixth or seventh by evidence. I did not touch the test. Owner: q1.
 - Tour names that are a reseller's copy are filtered by words (viator, OTA, TO/TA, "for combo", upgrade, test). A few
   odd names still pass, for example "The Life of the Husky GR". They are real tours of the operator, with an odd name.
 - "Early starts" only counts when a calendar was read for the date. Languages count only where kn1 found them.
@@ -1816,9 +1886,7 @@ First call 0.3 s, second call 2.9 s.
 
 ## The lead must decide
 
-1. Rotation for everybody. Should `find_businesses` with no `traveller` also use the score and rotate equals? It is one
-   line in the app, but Ioan's `rank.py` sorts that list again, so it only shows once he keeps the app's order.
-   My advice: yes, after Ioan has done point 3 of the note.
+1. Decided by the lead and shipped: `find_businesses` with no traveller uses word match, then evidence, then rotation among equals. Open part: Ioan must keep the app's order and send the rotation mark.
 2. The daily limit of live calendar reads is 400 for the whole product (book1's `DAILY_CAP`). One cold `recommend` call
    with dates reads up to 9 calendars, and my tests today used roughly 150 (my estimate, not counted). With strangers on the train this can run out
    and `check_availability` would answer "limit". My advice: raise it to 2000 for today. That is book1's file, I did not touch it.
