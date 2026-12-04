@@ -5,7 +5,14 @@
 import { readFile, writeFile, mkdir } from "node:fs/promises";
 
 const engines = JSON.parse(await readFile("data/towns/rovaniemi.engines.json", "utf8")).doors;
-const doors = Object.entries(engines).filter(([, d]) => d.engine === "fareharbor" && d.ids?.shortname);
+// Where engine1's file has no id, scripts/availability/find-ids.mjs may have found one on the operator's own pages.
+const found = await readFile("data/availability/rovaniemi.found-ids.json", "utf8").then((t) => JSON.parse(t).doors, () => ({}));
+const doors = [
+  ...Object.entries(engines).filter(([, d]) => d.engine === "fareharbor" && d.ids?.shortname),
+  ...Object.entries(found)
+    .filter(([id, d]) => d.fareharbor?.length === 1 && !engines[id]?.ids?.shortname)
+    .map(([id, d]) => [id, { ...engines[id], name: d.name, website: d.website, sourceUrl: d.sourceUrl, ids: { shortname: d.fareharbor[0] } }]),
+];
 const headers = { "User-Agent": "FindlandBot/0.1 (+https://findland.app; read only availability check)", Accept: "application/json" };
 const outPath = "data/availability/rovaniemi.fareharbor.json";
 await mkdir("data/availability", { recursive: true });

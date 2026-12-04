@@ -105,3 +105,9 @@ data/towns/rovaniemi.engines.json. The lists are data/availability/rovaniemi.bok
 rovaniemi.fareharbor.json (keys are door ids). Every other business answers `no_live_check` with its website as
 `bookingUrl`. A quick way to know before calling: `GET https://findland.app/api/availability?businessId=<door id>`
 answers `{ canCheck, system, offers }`.
+
+## Update, round 2 (no new tool, the answer has more)
+- `alternatives`: when the picked tour has no room, up to 4 entries `{what: "another day" | "another tour", offer, date, times, total?, bookingUrl}` from the same operator.
+- `notChecked`: names of tours we did not read (time ran out). Say them to the traveller, never guess.
+- FareHarbor now gives the exact group total when the page lists per person tickets; otherwise `priceNote` lists the tickets.
+- Johku operators (4) answer like Bokun. About 74 businesses answer live in all.

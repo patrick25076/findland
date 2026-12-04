@@ -1,0 +1,46 @@
+{
+ "builtAt": "2026-12-04T10:55:00.000Z",
+ "how": "Read from each operator's own pages on 4 December with scripts/availability/find-ids.mjs, find-ids-page.mjs (page source) and find-ids-render.mjs (the addresses the page asks for when opened, read only). Each channel was then checked with the product list its own widget runs.",
+ "doors": {
+  "door-activeholidayfinland-com": {
+   "name": "Skafur-Tour",
+   "website": "https://activeholidayfinland.com",
+   "sourceUrl": "https://activeholidayfinland.com",
+   "bokunChannels": [
+    "ac37f211-672c-4df3-8630-6bdd595147cb"
+   ],
+   "bokunActivities": [],
+   "leftOut": "800 tours from 41 sellers on this channel, none tied to the business."
+  },
+  "door-osm-way-638757501": {
+   "name": "Arctic Circle Snowmobile Park",
+   "website": "https://snowmobilepark.com",
+   "sourceUrl": "https://snowmobilepark.com/product/1-hour-snowmobile-safari/",
+   "bokunChannels": [
+    "bedb38ee-1783-4226-84a8-6654ca9b5705"
+   ],
+   "bokunActivities": [
+    "201365"
+   ]
+  },
+  "door-arcticgm-com": {
+   "name": "Arctic GM",
+   "website": "https://arcticgm.com",
+   "sourceUrl": "https://www.arcticgm.com/tours",
+   "bokunChannels": [
+    "a49e5e42-748a-46dc-a9f3-faab670a5b7b"
+   ],
+   "bokunActivities": []
+  },
+  "door-osm-node-9191949209": {
+   "name": "Rovaniemi Safari Center",
+   "website": "https://www.rovaniemisafaricenter.com",
+   "sourceUrl": "https://www.rovaniemisafaricenter.com/tours",
+   "bokunChannels": [
+    "c8c21625-a1ce-44e8-94fa-790514567625"
+   ],
+   "bokunActivities": [],
+   "leftOut": "Under its own name this channel sells only two certificates, no tours with dates."
+  }
+ }
+}

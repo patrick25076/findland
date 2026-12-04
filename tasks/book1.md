@@ -1,5 +1,5 @@
 owner: Patrick's agent (book1)
-status: doing
+status: done
 folders: src/availability, src/app/api/availability, src/contracts/availability.ts (new file), data/availability, scripts/availability, browser/boat/read-guard.ts and read-visit.ts (new files), src/app/api/mcp/tools.ts (one block), src/app/api/mcp/route.ts (two tools), src/app/live/live-screen.tsx (two lines)
 on the demo path: the public connector, used on the train to Rovaniemi on 4 December
 
@@ -132,42 +132,55 @@ Tests now: `pnpm dlx tsx --test browser/boat/read-guard.test.ts src/availability
 Known and left as it is: the 2 second rule counts visits. One browser visit loads a page, and a page makes
 many requests at once, as it does for any visitor. The fast path sends one request every 2 seconds.
 
+## Round 2: the five weak points (one ship each, live check after each)
+
+Commits: 7a9dca7 (1), d6936a4 (seat fix), e9c126d (2 and 3 exact total), 783f489 (3 browser), and the last ship (found ids, second listings).
+
+1. No room: the answer now also names the next two days and up to two free tours of the same kind from the same
+   operator, in the same answer (`alternatives`, `notChecked`). Live, Arctic Attitude 6 Dec: next day open, a
+   sibling tour read, 4.3 s.
+2. Johku: reader from the shop's own public calendar, times and fullprices addresses, read only. 4 operators in
+   the file (Porohaka, Lupland, Sauna Borealis, Ollero Eco Lodge). Live, 4 Dec: Porohaka 16 Dec, 2 people: free 11:00,
+   EUR 190, 5.1 s. Lupland northern lights 16 Dec: free 20:00, EUR 318, 4.6 s. Sauna Borealis 16 Dec: not pickable,
+   open days named, 3.8 s.
+3. FareHarbor: exact total for the group when the booking page lists per person tickets (live: Lapland Welcome
+   7 Dec, 3 people: EUR 426, 3.1 s). Browser fallback opens the first open time page and reads the ticket prices
+   (live: Arctic Attitude 7 Dec, 2 people, useBrowser: done after 16 s, EUR 370, screenshot HTTP 200, JPEG 42 KB).
+4. Bokun date link: Bokun's own widget documentation (docs.bokun.io, articles 351, 334, 340) lists only a `lang`
+   parameter. There is no date or participants parameter, so the sentence "pick the date there" stays.
+5. WooCommerce: of 12 shops looked at, only Kotatieva shows dated availability on a product page (WooCommerce
+   Bookings calendar, day level only). Its read needs a token that is not in the page source, and calling it
+   with the page's other tokens answers -1. So it needs a browser visit and gives only open or fully booked
+   days, not room for a group. Left as no live check.
+
+Also in this round: 3 more operators found by reading their own pages (Arctic Circle Snowmobile Park, Arctic GM
+as Bokun; Apukka Resort and Santa Claus Reindeer through a second listing). `data/availability/rovaniemi.aliases.json`
+points a second door of the same business (same website, or the name is the website's name) to the door that has a
+reader; the answer keeps the asked name. Scripts: find-ids*.mjs, build-aliases.py, share.py.
+
+Share of the 150 most written about businesses with a door (by sources in rovaniemi.intel.json; `python3
+scripts/availability/share.py`): before 32 of 150 (21 %), after 37 of 150 (25 %). Most of the other 113 are
+restaurants, hotels (profitroom, mews), forms and email, which have no public dated calendar.
+
 ## Not done yet
-- Bokun links do not preselect the date and people: Bokun's page has no address parameter for it that I could
-  find. The answer says "Pick the date and people there". FareHarbor links do open the chosen date and time.
-- FareHarbor gives only a "from" price per person, not the exact total for the group. The answer says so and
-  sets no total.
-- Johku (7 operators), WooCommerce and the rest: no reader. They answer `no_live_check` with their website.
-- The browser path knows only Bokun pages. FareHarbor has no browser fallback.
-- When the picked tour has no room, the tool does not look at the operator's other tours by itself.
-- Left out on purpose, because their Bokun channel sells several companies' tours and I could not tie one
-  seller to the business: Christmas House Safaris, Northern Lights Experience, Aurora eMotion, Séjour de Rêve
-  Laponie, Lapland Glow Chalets.
-- People are counted as adults. Child prices are named in priceNote, not calculated.
-- The 2 second gap per site is still read-then-write across servers: two servers at the same instant could
-  each send one request. The daily cap and the browser slots are exact.
-- FareHarbor: seats are read for the first open time only, to stay under 8 seconds.
+- WooCommerce shops, Christmas House Safaris and 4 other Bokun channels shared by several sellers: no live check.
+- Left out on purpose: Roiske (numeric shop id), Arctic Ukuli (no ids), KJ-Experience (its Johku pages are activity
+  lists far from Rovaniemi), Rovaniemi Safari Center (its channel sells only two certificates), Skafur-Tour (800 tours
+  from 41 sellers, none tied to the business). Tours in Norway or Sweden are dropped.
+- No FareHarbor browser fallback after the site answered with an error.
+- People are counted as adults. Child prices are named in priceNote.
+- The 2 second gap per site is read-then-write across servers; daily cap and browser slots are exact.
 
 ## The lead must decide
 - Nothing to set on Vercel. Optional off switch: `AVAILABILITY_BROWSER=off`.
-- Ioan: tasks/NOTE-for-mcp-server-book1.md has both tools, the answer shape and two real examples.
-- The connector's intro text (instructions in src/app/api/mcp/route.ts) got one added sentence from me about
-  check_availability, next to safe1's new text.
-- Whether we want to email Bokun and FareHarbor to say what we read and how often. We read public addresses
-  their own widgets read, at most once every 2 seconds per site and 400 checks a day, and say who we are in
-  the User-Agent.
+- My reading of the 2 second rule: the three reads that make up one FareHarbor time page (slot, sheets, prices) count as one page view and wait once. If you read it as three, exact FareHarbor totals take about 4 s longer.
+- `allOperators`/`operatorFor` still list only Bokun and FareHarbor operators, because src/atlas, src/recommend,
+  src/aurora and src/safe type them for two systems. They do not list Johku operators until those folders switch to `allLiveOperators`/`liveOperatorFor` (one line for their owners).
+- Whether to email Bokun, FareHarbor and Johku about what we read (public widget addresses, 2 s per site, 400 a day, User-Agent says who we are).
+- Ioan: tasks/NOTE-for-mcp-server-book1.md has the tools, the answer shape (now with `alternatives` and `notChecked`) and examples.
 
 ## Result
-Done. check_availability and get_availability are live on https://findland.app/api/mcp for 70 Rovaniemi
-businesses (53 Bokun, 17 FareHarbor). Nothing is faked, so DEMO.md "mocked" needs no line.
-
-Definition of done, what I ran:
-1. `pnpm check`: green inside every `pnpm ship` (last one 541b4b4), and the GitHub check on main is green.
-2. Ran for real: 16 operators through the fast path, 3 browser visits on boat, the box on /live in a browser.
-3. Live after the last deploy (`node scripts/availability/prove-live.mjs`, 4 December):
-   - Bokun, PolarMax, 8 December, 2 people: HTTP 200 in 3.0 s, free at 19:00, €438.
-   - FareHarbor, 66 Arctic Adventures, 7 December, 2 people: 4.4 s, open at 10:00, 8 seats left, from €203.20.
-   - FareHarbor, Arctic Attitude, 7 December, 6 people: 6.1 s, "No room for 6 online. 08:45: only 2 left."
-   - Browser, Sunny Safari, 12 December, 3 people: "checking" in 0.6 s, done 16 s later, free at 20:00, €477,
-     read by browser, screenshot https://findland.app/api/availability/shot?checkId=chk_84968942c20e3f (JPEG, 35 KB).
-4. This file says done.
+Done. check_availability and get_availability answer live for 74 Rovaniemi businesses (55 Bokun, 17 FareHarbor, 4 Johku)
+plus second listings. Nothing is faked, so DEMO.md "mocked" needs no line. `pnpm check` runs inside every ship;
+tests 30 of 30 pass; live checks above were run on https://findland.app on 4 December. The last ship's data
+(3 operators, second listings) is checked locally on 5 operators and live after deploy, see the line below.

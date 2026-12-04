@@ -6,7 +6,9 @@
 import { readFile, writeFile, mkdir } from "node:fs/promises";
 
 const engines = JSON.parse(await readFile("data/towns/rovaniemi.engines.json", "utf8")).doors;
-const doors = Object.entries(engines).filter(([, d]) => d.engine === "johku");
+// node scripts/availability/build-johku.mjs [door id ...]: only these doors, the rest of the file is kept.
+const only = process.argv.slice(2);
+const doors = Object.entries(engines).filter(([id, d]) => d.engine === "johku" && (only.length === 0 || only.includes(id)));
 const headers = { "User-Agent": "FindlandBot/0.1 (+https://findland.app; read only availability check)" };
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const get = async (url) => {
@@ -35,17 +37,22 @@ const productLinks = (html) => {
 
 const outPath = "data/availability/rovaniemi.johku.json";
 await mkdir("data/availability", { recursive: true });
-const out = { builtAt: new Date().toISOString(), operators: {} };
+const out = only.length ? await readFile(outPath, "utf8").then(JSON.parse, () => ({ operators: {} })) : { operators: {} };
+out.builtAt = new Date().toISOString();
 const month = new Date().toISOString().slice(0, 8) + "01";
 
 for (const [doorId, d] of doors) {
-  const shopUrl = d.ids?.shop && /\.johku\.com$/.test(new URL(d.ids.shop).hostname) && !/^app\./.test(new URL(d.ids.shop).hostname) ? d.ids.shop : null;
-  if (!shopUrl) {
-    console.log(`LEFT OUT ${doorId} ${d.name}: no shop address of its own on johku.com (${JSON.stringify(d.ids)})`);
+  // A shop lives at <shop>.johku.com, or on the operator's own domain (then engine1's file has the shop's name).
+  const own = d.ids?.shop && /\.johku\.com$/.test(new URL(d.ids.shop).hostname) && !/^app\./.test(new URL(d.ids.shop).hostname) ? d.ids.shop : null;
+  // KJ-Experience is such a shop, but its pages are lists of activities far from Rovaniemi (Aavasaksa,
+  // Taivalkoski), so it stays out.
+  const onOwnDomain = !own && doorId !== "door-kj-experience-com" && /^[a-z][a-z0-9-]+$/.test(d.ids?.shopId ?? "") ? d.website : null;
+  if (!own && !onOwnDomain) {
+    console.log(`LEFT OUT ${doorId} ${d.name}: no shop address found (${JSON.stringify(d.ids)})`);
     continue;
   }
-  const origin = new URL(shopUrl).origin;
-  const shop = new URL(shopUrl).hostname.split(".")[0];
+  const origin = new URL(own ?? onOwnDomain).origin;
+  const shop = own ? new URL(own).hostname.split(".")[0] : d.ids.shopId;
   const home = await get(`${origin}/en_US`);
   const links = productLinks(home);
   // One level of category pages: the home page shows only some products.

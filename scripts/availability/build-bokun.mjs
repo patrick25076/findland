@@ -8,16 +8,16 @@ import { readFile, writeFile, mkdir } from "node:fs/promises";
 // on each operator's own pages, with the tour ids seen there.
 const engines = JSON.parse(await readFile("data/towns/rovaniemi.engines.json", "utf8")).doors;
 const only = process.argv.slice(2);
-const OPERATORS = Object.entries(engines)
-  .filter(([id, d]) => d.engine === "bokun" && d.ids?.channelUuid && (only.length === 0 || only.includes(id)))
-  .map(([doorId, d]) => ({
-    doorId,
-    name: d.name,
-    site: new URL(d.website).hostname.replace(/^www\./, ""),
-    channel: d.ids.channelUuid,
-    seenOn: d.sourceUrl,
-    activityIds: d.ids.activityIds ?? [],
-  }));
+// Where engine1's file has no id, scripts/availability/find-ids.mjs may have found one on the operator's own pages.
+const found = await readFile("data/availability/rovaniemi.found-ids.json", "utf8").then((t) => JSON.parse(t).doors, () => ({}));
+const OPERATORS = [
+  ...Object.entries(engines)
+    .filter(([, d]) => d.engine === "bokun" && d.ids?.channelUuid)
+    .map(([doorId, d]) => ({ doorId, name: d.name, site: new URL(d.website).hostname.replace(/^www\./, ""), channel: d.ids.channelUuid, seenOn: d.sourceUrl, activityIds: d.ids.activityIds ?? [] })),
+  ...Object.entries(found)
+    .filter(([id, d]) => d.bokunChannels?.length === 1 && !d.leftOut && !engines[id]?.ids?.channelUuid)
+    .map(([doorId, d]) => ({ doorId, name: d.name, site: new URL(d.website).hostname.replace(/^www\./, ""), channel: d.bokunChannels[0], seenOn: d.sourceUrl, activityIds: d.bokunActivities ?? [] })),
+].filter((op) => only.length === 0 || only.includes(op.doorId));
 
 const headers = { "User-Agent": "FindlandBot/0.1 (+https://findland.app; read only availability check)", "Content-Type": "application/json" };
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -58,6 +58,27 @@ for (const op of OPERATORS) {
       (i) => i.vendor?.title && words(op.name).length > 3 && (words(i.vendor.title).includes(words(op.name).slice(0, 8)) || words(op.name).includes(words(i.vendor.title).slice(0, 8))),
     );
     const vendorId = shown?.vendor?.id ?? named?.vendor?.id ?? (sellers.size === 1 ? [...sellers.keys()][0] : undefined);
+    if (vendorId === undefined && op.activityIds.length) {
+      // The channel's list does not show them, but the business's own pages do: read exactly those tours.
+      const products = [];
+      let vendor;
+      for (const id of op.activityIds.slice(0, 12)) {
+        const res = await fetch(`https://widgets.bokun.io/widgets/${op.channel}/activity/${id}?availabilityRequired=1&currency=EUR&lang=en_GB`, { headers, signal: AbortSignal.timeout(20000) });
+        console.log(`bokun tour ${id} ${res.status}`);
+        await sleep(2000);
+        const a = res.ok ? (await res.json()).activity : null;
+        if (!a?.title) continue;
+        vendor ??= a.vendor;
+        products.push({ id: Number(a.id), title: String(a.title).trim(), fromPrice: null, duration: a.durationText || null });
+      }
+      if (products.length) {
+        out.operators[op.doorId] = { doorId: op.doorId, name: op.name, site: op.site, system: "bokun", channel: op.channel, channelSeenOn: op.seenOn, vendorId: vendor?.id ?? 0, vendorName: vendor?.title, sellerTiedBy: "tours on its own page, read one by one", readAt: new Date().toISOString(), products };
+        console.log(`${op.doorId} ${op.name}: ${products.length} tours shown on its own pages`);
+        out.builtAt = new Date().toISOString();
+        await writeFile(outPath, JSON.stringify(out, null, 1));
+        continue;
+      }
+    }
     if (vendorId === undefined) {
       console.log(`LEFT OUT ${op.doorId} ${op.name}: ${items.length} tours from ${sellers.size} sellers, none tied to the business`);
       continue;

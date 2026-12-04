@@ -1,6 +1,7 @@
 import bokun from "../../data/availability/rovaniemi.bokun.json";
 import fareharbor from "../../data/availability/rovaniemi.fareharbor.json";
 import johku from "../../data/availability/rovaniemi.johku.json";
+import aliases from "../../data/availability/rovaniemi.aliases.json";
 
 // Which booking system an operator uses and what it sells there. Built by scripts/availability/build-bokun.mjs
 // from the operator's own widget. When engine1's data/towns/rovaniemi.engines.json lands, it joins here.
@@ -15,7 +16,7 @@ export type Operator = BokunOperator | FareharborOperator;
 export type AnyOperator = Operator | JohkuOperator;
 
 // Some operators also run tours in other resorts. This town's list leaves those out.
-const OTHER_TOWN = /(?<!\p{L})(levi|ylläs|yllas|saariselkä|saariselka|pyhä|pyha|luosto|ruka|kuusamo|helsinki|inari|kemi|ivalo|kittilä)(?!\p{L})/iu;
+const OTHER_TOWN = /(?<!\p{L})(levi|ylläs|yllas|saariselkä|saariselka|pyhä|pyha|luosto|ruka|kuusamo|helsinki|inari|kemi|ivalo|kittilä|tromsø|tromso|kiruna|abisko|narvik|norway|sweden)(?!\p{L})/iu;
 // The Johku reader knows things sold by the hour. Nights in a villa or an igloo are sold another way.
 const STAY = /villa|lodge|book your stay|igloo|cabin|accommodation|taxi|transfer/i;
 
@@ -29,9 +30,21 @@ const OPERATORS: Record<string, Operator> = inTown({
 });
 const JOHKU: Record<string, JohkuOperator> = inTown((johku as unknown as { operators: Record<string, JohkuOperator> }).operators, (p) => !STAY.test(p.title));
 
-export const operatorFor = (doorId: string): Operator | null => OPERATORS[doorId] ?? null;
+// One business often has two doors in the town file (its website, its place on the map). The second one points
+// to the first: scripts/availability/build-aliases.py.
+const ALIAS = (aliases as unknown as { aliases: Record<string, { to: string; name?: string }> }).aliases;
+// The answer keeps the name of the door that was asked about.
+const named = <T extends { name: string }>(doorId: string, op: T | undefined): T | null => {
+  if (!op) return null;
+  const name = ALIAS[doorId]?.name;
+  return name ? { ...op, name } : op;
+};
+const sameBusiness = (doorId: string) => ALIAS[doorId]?.to ?? doorId;
+
+export const operatorFor = (doorId: string): Operator | null => named(doorId, OPERATORS[sameBusiness(doorId)]);
 export const allOperators = (): Operator[] => Object.values(OPERATORS);
-export const liveOperatorFor = (doorId: string): AnyOperator | null => OPERATORS[doorId] ?? JOHKU[doorId] ?? null;
+export const liveOperatorFor = (doorId: string): AnyOperator | null =>
+  named<AnyOperator>(doorId, OPERATORS[sameBusiness(doorId)] ?? JOHKU[sameBusiness(doorId)]);
 export const allLiveOperators = (): AnyOperator[] => [...Object.values(OPERATORS), ...Object.values(JOHKU)];
 
 const words = (s: string) => s.toLowerCase().split(/[^\p{L}\p{N}]+/u).filter((w) => w.length > 2);

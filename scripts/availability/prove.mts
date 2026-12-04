@@ -28,6 +28,12 @@ const SETS: Record<string, [string, string][]> = {
     ["door-arcticattitude-com", "5km husky sledding tour"],
     ["door-accesslapland-com", "snowmobile safari 2 hours"],
   ],
+  added: [
+    ["door-osm-way-638757501", "1 hour snowmobile safari"],
+    ["door-arcticgm-com", "rovaniemi northern lights"],
+    ["door-osm-node-9191949009", "reindeer sleigh ride"],
+    ["door-apukkaresort-fi", "husky"],
+  ],
   johku: [
     ["door-reindeerfarmrovaniemi-fi", "reindeer farm visit"],
     ["door-lupland-fi", "snowmobiling adventure 1h"],
