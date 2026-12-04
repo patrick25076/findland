@@ -1,5 +1,5 @@
 owner: Patrick agent kn1
-status: done
+status: doing (round 2: tags per tour)
 folders: src/keenable, src/find, src/tags, src/openai, src/doors/keenable-door-builder.ts, src/town/rate-limit.ts, scripts/keenable, data/towns/rovaniemi.tags.json, src/app/api/mcp/tools.ts (one block), src/app/stats/route.ts (one block), tasks/kn1.md, tasks/NOTE-for-mcp-server-kn1.md
 on the demo path: step 2 (find_businesses), plus the connector answers strangers get on the train
 
