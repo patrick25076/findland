@@ -84,7 +84,7 @@ const handler = createMcpHandler(
           "A result with demoBusiness true is a sample business of the Findland team, not a real company: say so. " +
           SOURCES,
         inputSchema: FindInput,
-        annotations: { readOnlyHint: true, openWorldHint: true },
+        annotations: { readOnlyHint: true, destructiveHint: false, openWorldHint: true },
       },
       run("find_businesses", withConfirmed(findBusinesses)),
     );
@@ -95,7 +95,7 @@ const handler = createMcpHandler(
         title: "Read one business",
         description: `All facts about one business found with find_businesses, with bookingPlan: how it takes bookings and its own booking link when we know it. ${SOURCES}`,
         inputSchema: DoorIdInput,
-        annotations: { readOnlyHint: true },
+        annotations: { readOnlyHint: true, destructiveHint: false, openWorldHint: true },
       },
       run("get_door", withConfirmed(getDoor)),
     );
@@ -113,7 +113,7 @@ const handler = createMcpHandler(
           "If this connector lists a tool called check_availability, call it for the date before you send the user to the booking page. " +
           'A sample business of the Findland team (demoBusiness true) answers by phone during live demos only: outside a demo the answer is "refused" with that reason.',
         inputSchema: RequestInput,
-        annotations: { readOnlyHint: false, destructiveHint: false, idempotentHint: true, openWorldHint: true },
+        annotations: { readOnlyHint: false, destructiveHint: false, openWorldHint: true, idempotentHint: true },
       },
       run("request_booking", withConfirmed(requestBooking)),
     );
@@ -126,7 +126,7 @@ const handler = createMcpHandler(
           'Read a booking plan again by its bookingId: the same plan request_booking returned, status "handoff". No need to poll, a plan does not change. ' +
           "Follow the nextStep field.",
         inputSchema: BookingIdInput,
-        annotations: { readOnlyHint: true },
+        annotations: { readOnlyHint: true, destructiveHint: false, openWorldHint: true },
       },
       run("get_booking", getBooking),
     );
@@ -138,7 +138,7 @@ const handler = createMcpHandler(
         description:
           "Only for a booking that Findland itself sent to a business. A booking plan (status handoff) has nothing to cancel: the user cancels with the business they booked with.",
         inputSchema: BookingIdInput,
-        annotations: { readOnlyHint: false, destructiveHint: true, idempotentHint: true },
+        annotations: { readOnlyHint: false, destructiveHint: true, openWorldHint: true, idempotentHint: true },
       },
       run("cancel_booking", cancelBooking),
     );
@@ -153,7 +153,7 @@ const handler = createMcpHandler(
           "Use next to find_businesses when the user asks what to do outdoors. " +
           SOURCES,
         inputSchema: OutdoorInput,
-        annotations: { readOnlyHint: true },
+        annotations: { readOnlyHint: true, destructiveHint: false, openWorldHint: true },
       },
       run("find_outdoor_places", findOutdoorPlaces),
     );
@@ -168,7 +168,7 @@ const handler = createMcpHandler(
           "Also the median price, the cheapest and the price range. For how to book a row, call request_booking with its doorId: it returns a booking plan. Answers at once from a table built in the background (see builtAt). " +
           "Extraction does not fact-check its sources: show the source link with every value.",
         inputSchema: CompareInput,
-        annotations: { readOnlyHint: true },
+        annotations: { readOnlyHint: true, destructiveHint: false, openWorldHint: true },
       },
       run("compare_offers", (input: z.infer<typeof CompareInput>) => compareOffers(input, compareCanBook)),
     );
@@ -183,7 +183,7 @@ const handler = createMcpHandler(
           "stated false means their site does not say: tell the user so, and give askThem, their phone or email with its source. Never fill the gap from general knowledge. " +
           "Takes 1 to 5 seconds, the same question is answered from a 15 minute cache. Show the quote and the source link to the user.",
         inputSchema: AskInput,
-        annotations: { readOnlyHint: true, openWorldHint: true },
+        annotations: { readOnlyHint: true, destructiveHint: false, openWorldHint: true },
       },
       run("ask_business", askBusiness),
     );
@@ -202,7 +202,7 @@ const handler = createMcpHandler(
           "Sources: NOAA Space Weather Prediction Center and the Finnish Meteorological Institute. A forecast, not a promise. " +
           SOURCES,
         inputSchema: AuroraInput,
-        annotations: { readOnlyHint: true, openWorldHint: true },
+        annotations: { readOnlyHint: true, destructiveHint: false, openWorldHint: true },
       },
       run("aurora_outlook", auroraOutlook),
     );
@@ -219,7 +219,7 @@ const handler = createMcpHandler(
           'status "done": available is true or false and note says it in one line. "choose_offer": pick a name from offers and call again with offer. ' +
           '"checking": call get_availability with checkId every 10 seconds. "no_live_check" or "could_not_read": we do not know, say so and give bookingUrl. Never guess availability.',
         inputSchema: CheckInput.extend(PASS_ARG),
-        annotations: { readOnlyHint: true, openWorldHint: true },
+        annotations: { readOnlyHint: true, destructiveHint: false, openWorldHint: true },
       },
       run("check_availability", gated("check_availability", (input: z.infer<typeof CheckInput>) => checkAvailability(input))),
     );
@@ -231,7 +231,7 @@ const handler = createMcpHandler(
         description:
           'The result of a check_availability call that answered status "checking", or the same result again within 15 minutes. Poll every 10 seconds until status is not "checking".',
         inputSchema: CheckIdInput,
-        annotations: { readOnlyHint: true },
+        annotations: { readOnlyHint: true, destructiveHint: false, openWorldHint: true },
       },
       run("get_availability", (input: z.infer<typeof CheckIdInput>) => getAvailability(input)),
     );
@@ -249,7 +249,7 @@ const handler = createMcpHandler(
           "count 0 means we hold no price history for it: say so and do not guess. " +
           SOURCES,
         inputSchema: PriceOutlookInput.extend(PASS_ARG),
-        annotations: { readOnlyHint: true },
+        annotations: { readOnlyHint: true, destructiveHint: false, openWorldHint: true },
       },
       run("price_outlook", gated("price_outlook", (input: z.infer<typeof PriceOutlookInput>) => priceOutlookTool(input))),
     );
@@ -264,7 +264,7 @@ const handler = createMcpHandler(
           'A tool answer with passNeeded true means the free use for today is over: tell the user in plain words, give them getPass.url, and when they come back with a code send it as the "pass" argument. ' +
           "Never ask for a code before a tool asks for it. Findland takes no money for tours: the pass pays for this service only.",
         inputSchema: PassInput,
-        annotations: { readOnlyHint: true },
+        annotations: { readOnlyHint: true, destructiveHint: false, openWorldHint: true },
       },
       run("findland_pass", passStatus),
     );
@@ -283,7 +283,7 @@ const handler = createMcpHandler(
           "Sources: Kiwi.com flight search, Fintraffic open rail data (CC BY 4.0), the airport bus operator's own pages. Nothing is booked. " +
           SOURCES,
         inputSchema: GetThereInput,
-        annotations: { readOnlyHint: true, openWorldHint: true },
+        annotations: { readOnlyHint: true, destructiveHint: false, openWorldHint: true },
       },
       run("get_there", (input: z.infer<typeof GetThereInput>) => getThere(input)),
     );
@@ -300,7 +300,7 @@ const handler = createMcpHandler(
           "Sources: weather data from MET Norway (CC BY 4.0), public holidays from Nager.Date, usual temperature for the month from NASA POWER. " +
           SOURCES,
         inputSchema: ConditionsInput,
-        annotations: { readOnlyHint: true, openWorldHint: true },
+        annotations: { readOnlyHint: true, destructiveHint: false, openWorldHint: true },
       },
       run("local_conditions", (input: z.infer<typeof ConditionsInput>) => localConditions(input)),
     );
@@ -319,7 +319,7 @@ const handler = createMcpHandler(
           "Nothing is booked and nobody is contacted: to book, the user opens the line's bookingUrl and pays the operator directly. Tour prices are per adult unless the line says otherwise. " +
           SOURCES,
         inputSchema: PlanInput,
-        annotations: { readOnlyHint: true, openWorldHint: true },
+        annotations: { readOnlyHint: true, destructiveHint: false, openWorldHint: true },
       },
       run("plan_weekend", (input: z.infer<typeof PlanInput>) => planWeekend(input)),
     );
@@ -339,7 +339,7 @@ const handler = createMcpHandler(
           "thin true means we hold little on the question: say so and do not fill the gap from general knowledge. " +
           "For prices, opening hours and how to book use find_businesses and get_door, for live weather local_conditions, for the northern lights tonight aurora_outlook.",
         inputSchema: TipsInput,
-        annotations: { readOnlyHint: true },
+        annotations: { readOnlyHint: true, destructiveHint: false, openWorldHint: true },
       },
       run("local_tips", (input: z.infer<typeof TipsInput>) => localTips(input)),
     );
