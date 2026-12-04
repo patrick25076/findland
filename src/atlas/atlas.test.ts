@@ -8,7 +8,7 @@ import { feelsLike, parseForecast, wearLine } from "@/atlas/conditions";
 import { getThere, pickFlights } from "@/atlas/get-there";
 import { parseTrains, stationFor } from "@/atlas/ground";
 import { KiwiStop, type KiwiAnswer } from "@/atlas/kiwi";
-import { catalogue, openOn, pick, planWeekend, shortlist, tripDays } from "@/atlas/plan";
+import { catalogue, pick, planWeekend, shortlist, tripDays } from "@/atlas/plan";
 import { daylight } from "@/atlas/sun";
 import { parseListings } from "@/atlas/wikivoyage";
 import type { Availability } from "@/contracts/availability";
@@ -79,14 +79,6 @@ test("guide: a listing keeps its hours, price and level, and a dead link is mark
   assert.equal(gone.deadLink, true);
 });
 
-test("opening days: closed days and ranges are read from the guide's words", () => {
-  assert.equal(openOn("Mon–Fri 10:30–14:00, Sat Sun closed", "Sunday"), false);
-  assert.equal(openOn("10:00–17:00 daily in summer, Tue–Sun in winter", "Sunday"), true);
-  assert.equal(openOn("10:00–17:00 daily in summer, Tue–Sun in winter", "Monday"), false);
-  assert.equal(openOn("Daily 07:15–21:00", "Saturday"), true);
-  assert.equal(openOn("All year", "Saturday"), null);
-  assert.equal(openOn(undefined, "Saturday"), null);
-});
 
 test("trip days: a late arrival leaves only the night, an early departure leaves nothing", () => {
   const days = tripDays({ date: "2026-12-04", time: "19:00" }, { date: "2026-12-06", time: "17:00" });

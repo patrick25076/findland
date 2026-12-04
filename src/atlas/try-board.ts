@@ -27,7 +27,8 @@ async function main() {
       continue;
     }
     const paid = out.days.flatMap((d) => d.lines.filter((l) => l.doorId && l.pricePerPersonEur).map((l) => `${d.date} ${l.when} ${l.availability.status} ${l.with}: ${l.what.slice(0, 40)} (${l.pricePerPersonEur})`));
-    console.log(`profile ${i + 1}: ${ms} ms\n   ${paid.join("\n   ")}`);
+    const free = out.days.flatMap((d) => d.lines.filter((l) => l.opening).map((l) => `${d.date} ${l.when} ${l.type} ${l.what.slice(0, 28)} :: ${l.opening!.line.slice(0, 120)}`));
+    console.log(`profile ${i + 1}: ${ms} ms\n   ${[...paid, ...free].join("\n   ")}`);
     if (folder) await writeFile(path.join(folder, `profile${i + 1}.json`), JSON.stringify({ input, firstMs: ms, out }, null, 1));
   }
 }

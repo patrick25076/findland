@@ -381,7 +381,7 @@ export async function refreshBoard(wanted: Wanted[], o: { budgetMs: number }, de
           break;
         }
       }
-      if ((read + failed) % 6 === 0) await save();
+      if ((read + failed) % 3 === 0) await save();
     }
     const stillDue = boardDue(board, wanted, d.now());
     if (stillDue === 0) board.passAt = new Date(d.now()).toISOString();

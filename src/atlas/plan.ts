@@ -11,6 +11,7 @@ import { BOARD_MAX_AGE_MS, availabilityFrom, boardDue, boardKey, readBoard, refr
 import { localConditions } from "@/atlas/conditions";
 import { airportBus } from "@/atlas/ground";
 import { addDays, finnish, isIsoDate, weekdayOf } from "@/atlas/net";
+import { firstOpen, placeHours, spansText, type HoursSource, type PlaceHours } from "@/atlas/hours";
 import { WIKIVOYAGE, rovaniemiGuide, type Listing } from "@/atlas/wikivoyage";
 import priceFile from "../../data/towns/rovaniemi.prices.json";
 
@@ -204,30 +205,6 @@ export function pick(list: Candidate[], budget: Budget, used: Set<string>): { ch
   return { chosen, cheaper: list.slice(0, at).reverse().find(other), dearer: list.slice(at + 1).find(other) };
 }
 
-const DAYS3 = ["mon", "tue", "wed", "thu", "fri", "sat", "sun"];
-/** Does the guide's hours text say the place is open on this weekday? null when the text does not say. */
-export function openOn(hours: string | undefined, weekday: string): boolean | null {
-  if (!hours) return null;
-  const day = DAYS3.indexOf(weekday.slice(0, 3).toLowerCase());
-  const open = new Set<number>();
-  const closed = new Set<number>();
-  for (const piece of hours.toLowerCase().split(/[;,]/)) {
-    const into = /closed/.test(piece) ? closed : open;
-    for (const m of piece.matchAll(/\b(mon|tue|wed|thu|fri|sat|sun)[a-z]*\.?(?:\s*[–-]\s*(mon|tue|wed|thu|fri|sat|sun))?/g)) {
-      const from = DAYS3.indexOf(m[1]);
-      const to = m[2] ? DAYS3.indexOf(m[2]) : from;
-      for (let i = from; ; i = (i + 1) % 7) {
-        into.add(i);
-        if (i === to) break;
-      }
-    }
-  }
-  if (closed.has(day)) return false;
-  if (open.has(day)) return true;
-  if (open.size > 0) return false;
-  return /daily|every day|24 ?hr/.test(hours.toLowerCase()) ? true : null;
-}
-
 type Part = "morning" | "afternoon" | "evening" | "night";
 const PART: Record<Part, { from: string; to: string; order: number }> = {
   morning: { from: "09:00", to: "12:00", order: 0 },
@@ -280,6 +257,8 @@ type Line = {
   priceTotalEur?: number;
   priceBasis?: string;
   availability: { status: "free" | "full" | "not checked"; line: string; freeTimes?: string[]; readAt?: string };
+  /** For sights and places to eat: what our sources say about the hours on that day. */
+  opening?: { status: "open" | "open, times not stated" | "hours not checked"; line: string; sources: HoursSource[] };
   bookingUrl?: string;
   bookingUrlOpens?: string;
   notes: string[];
@@ -323,7 +302,7 @@ const defaults = (): PlanDeps => ({
     }
   },
   board: () => readBoard(),
-  refresh: (today) => refreshBoard(boardWanted(today), { budgetMs: 25_000 }),
+  refresh: (today) => refreshBoard(boardWanted(today), { budgetMs: 50_000 }),
   conditions: localConditions,
   guide: rovaniemiGuide,
   town: () => readTown("rovaniemi"),
@@ -612,7 +591,7 @@ export async function planWeekend(input: PlanArgs, deps: Partial<PlanDeps> = {})
   // 3. Free things, food and the nights, from the guide and the outlook.
   const listings = guide?.listings ?? [];
   const guideSource = { source: `${WIKIVOYAGE.source} (${WIKIVOYAGE.licence})`, sourceUrl: WIKIVOYAGE.sourceUrl, readAt: guide?.readAt };
-  const GUIDE_NOTE = "From a guide written by travellers: hours and prices can be out of date. Opening on your day was not checked.";
+  const GUIDE_NOTE = "From a guide written by travellers: its text and prices can be out of date.";
   const kmFromCentre = (l: { lat?: number; lng?: number }) => (l.lat !== undefined && l.lng !== undefined ? Math.round(km(CENTRE, { lat: l.lat, lng: l.lng }) * 10) / 10 : undefined);
   const doorNamed = (name: string) => town.doors.find((x) => plainName(x.name).length > 4 && (plainName(x.name).includes(plainName(name)) || plainName(name).includes(plainName(x.name))));
   const guideLine = (l: Listing, part: Line["part"], type: Line["type"], why: string): Line => {
@@ -620,7 +599,6 @@ export async function planWeekend(input: PlanArgs, deps: Partial<PlanDeps> = {})
     const door = doorNamed(l.name);
     const notes = [GUIDE_NOTE];
     if (dist !== undefined) notes.push(`${dist} km from the town centre in a straight line.${l.directions ? ` The guide says: ${l.directions}.` : ""}`);
-    if (l.hours) notes.push(`Hours as the guide writes them: ${l.hours}.`);
     const oldYear = (door?.hours?.match(/\b20\d\d\b/g) ?? []).some((y) => Number(y) < Number(today.slice(0, 4)));
     if (door?.hours && !oldYear) notes.push(`Hours on the business's own site, as Findland read them: ${door.hours.replace(/\s+/g, " ").slice(0, 160)}.`);
     if (/santa claus village/i.test(l.name) && bus?.santasExpressAdultEur) notes.push(`The Santa's Express bus runs between the railway station, the centre and Santa Claus Village: ${bus.santasExpressAdultEur} euro one way for an adult, as the operator's ticket shop lists it (${bus.priceSource}, read ${bus.priceReadAt.slice(0, 10)}). Its timetable was not checked.`);
@@ -656,14 +634,45 @@ export async function planWeekend(input: PlanArgs, deps: Partial<PlanDeps> = {})
     .sort((a, b) => level.indexOf(a.level!) - level.indexOf(b.level!) || Number(Boolean(b.hours)) - Number(Boolean(a.hours)));
   const eaten = new Set<string>();
   const seen = new Set<string>();
-  /** The next place not used yet whose hours in the guide do not rule the day out. Places the guide says are open go first. */
-  const nextOpen = (from: Listing[], taken: Set<string>, weekday: string) => {
-    const l = from.find((x) => !taken.has(x.name) && openOn(x.hours, weekday) !== false);
-    if (l) taken.add(l.name);
-    return l;
+  const hoursCache = new Map<string, PlaceHours>();
+  const hoursOf = (l: Listing, date: string) => {
+    const key = `${l.name}|${date}`;
+    if (!hoursCache.has(key)) hoursCache.set(key, placeHours(l, date, guideSource));
+    return hoursCache.get(key)!;
   };
-  const dayNote = (l: Listing, weekday: string, holiday?: string) =>
-    `${openOn(l.hours, weekday) === true ? `The guide's hours include ${weekday}s.` : "The guide does not say which days it is open."}${holiday ? ` ${holiday} is a public holiday: hours can differ, check before you go.` : ""}`;
+  /**
+   * The next place not used yet that our sources do not call closed in this window. A place with known hours
+   * that fit goes first, then one whose hours we do not hold. Never one that is closed then.
+   */
+  const nextOpen = (from: Listing[], taken: Set<string>, date: string, window: { from: number; to: number; minutes: number }, knownFirst: boolean) => {
+    let unknown: Listing | undefined;
+    for (const l of from) {
+      if (taken.has(l.name)) continue;
+      const h = hoursOf(l, date).hours;
+      if (h === null || h.state === "open, times not stated") {
+        unknown ??= l;
+        // Sights are in the order the visitor wants them: the first one not known to be closed is taken.
+        if (!knownFirst) break;
+        continue;
+      }
+      if (h.state === "closed") continue;
+      const at = firstOpen(h, window.from, window.to, window.minutes);
+      if (at === null) continue;
+      taken.add(l.name);
+      return { l, at };
+    }
+    if (unknown) taken.add(unknown.name);
+    return unknown ? { l: unknown, at: null } : null;
+  };
+  const openingOf = (l: Listing, date: string, weekday: string, holiday?: string): NonNullable<Line["opening"]> => {
+    const { hours, sources, disagree } = hoursOf(l, date);
+    const from = sources.map((x) => x.source.replace(/ \(.*$/, "")).join(" and ");
+    const holidayLine = holiday ? ` ${holiday} is a public holiday: holiday hours were not checked, so check before you go.` : "";
+    if (hours?.state === "open")
+      return { status: "open", line: `Open ${spansText(hours.spans)} on ${weekday}s by ${from}${disagree ? " (the hours both sources agree on; they differ, see sources)" : ""}. Not checked with the place itself.${holidayLine}`, sources };
+    if (hours?.state === "open, times not stated") return { status: "open, times not stated", line: `Open on ${weekday}s by ${from}, which gives no times.${holidayLine}`, sources };
+    return { status: "hours not checked", line: `Hours not checked: ${sources.length > 0 ? "we could not read the hours our sources give" : "none of our sources gives hours for this place"}.${holidayLine}`, sources };
+  };
 
   const wx = weather && !("error" in weather) ? weather : undefined;
   const outDays = days.map((day) => {
@@ -671,21 +680,29 @@ export async function planWeekend(input: PlanArgs, deps: Partial<PlanDeps> = {})
     const holiday = wx?.days.find((x) => x.date === day.date)?.holiday;
     const lines: Line[] = paid.filter((p) => p.date === day.date).map((p) => p.line);
     const busy = new Set(lines.map((l) => l.part));
-    const fromGuide = (l: Listing, part: Line["part"], type: Line["type"], why: string) => {
-      const line = guideLine(l, part, type, why);
-      line.notes.splice(1, 0, dayNote(l, weekday, holiday));
+    const fromGuide = (pick: { l: Listing; at: number | null }, part: Line["part"], type: Line["type"], why: string) => {
+      const line = guideLine(pick.l, part, type, why);
+      line.opening = openingOf(pick.l, day.date, weekday, holiday);
+      if (pick.at !== null) line.time = clock(pick.at);
       lines.push(line);
+    };
+    // Where a paid line has a start time, a sight or a meal is put around it, not on top of it.
+    const fixed = lines.filter((l) => l.time).map((l) => [minutesAt(l.time!), minutesAt(l.time!) + (l.durationMinutes ?? 150)] as [number, number]);
+    const clear = (from: number, minutes: number) => !fixed.some(([a, b]) => from < b + 30 && from + minutes + 30 > a);
+    const windowIn = (from: number, to: number, minutes: number) => {
+      for (let t = from; t <= to; t += 15) if (clear(t, minutes)) return { from: t, to, minutes };
+      return { from, to, minutes };
     };
     for (const part of day.parts) {
       if ((part === "morning" || part === "afternoon") && !busy.has(part)) {
-        const s = nextOpen(sights, seen, weekday);
+        const s = nextOpen(sights, seen, day.date, { from: minutesAt(PART[part].from), to: minutesAt(PART[part].to) - 90, minutes: 90 }, false);
         if (s) fromGuide(s, part, "sight", "A free half day in your stay. Picked from the guide's sights.");
       }
     }
-    const lunch = day.lunch ? nextOpen(eats, eaten, weekday) : undefined;
-    if (lunch) fromGuide(lunch, "meal", "food", `Lunch. The guide lists it as ${lunch.level}.`);
-    const dinner = day.dinner ? nextOpen(eats, eaten, weekday) : undefined;
-    if (dinner) fromGuide(dinner, "evening", "food", `Dinner. The guide lists it as ${dinner.level}.`);
+    const lunch = day.lunch ? nextOpen(eats, eaten, day.date, windowIn(12 * 60, 13 * 60 + 30, 60), true) : null;
+    if (lunch) fromGuide(lunch, "meal", "food", `Lunch. The guide lists it as ${lunch.l.level}.`);
+    const dinner = day.dinner ? nextOpen(eats, eaten, day.date, windowIn(17 * 60 + 30, 20 * 60 + 30, 75), true) : null;
+    if (dinner) fromGuide(dinner, "evening", "food", `Dinner. The guide lists it as ${dinner.l.level}.`);
     if (day.parts.includes("night") && !lines.some((l) => l.type === "northern lights")) {
       const n = nightOf(day.date);
       const spot = outlook && !("error" in outlook) ? (outlook.darkSpots.spots[0] as { name: string; kmFromCentre: number; direction: string; map?: string; sourceUrl?: string } | undefined) : undefined;
@@ -789,7 +806,7 @@ export async function planWeekend(input: PlanArgs, deps: Partial<PlanDeps> = {})
       ...(asked.includes("aurora") && !auroraSeason ? ["Northern lights are not visible in the bright months (April to August)."] : []),
     ],
     notChecked: [
-      "Opening hours on your exact days for restaurants and sights.",
+      "Opening hours of sights and places to eat come from OpenStreetMap and the guide, not from the places themselves. A line with no hours in our data says hours not checked. Hours on public holidays were not checked.",
       "Pickup places, age limits, child prices and what clothing each operator lends.",
       "How to get between places: only straight-line distances from the town centre are given.",
       ...(liveCount < paid.length ? [`${paid.length - liveCount} of ${paid.length} tours: free places on your date. Call check_availability for those lines.`] : []),
