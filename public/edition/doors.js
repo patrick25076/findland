@@ -92,7 +92,8 @@ function start() {
     how.append(el('span', 'dc-chip ' + d.status + (HOW[d.reach] ? ' reach' : ''), d.status === 'claimed' ? 'Claimed' : d.status === 'off' ? 'Listing removed' : HOW[d.reach] || 'Not claimed yet'));
     c.append(how);
     const acts = el('div', 'dc-acts');
-    if (d.status !== 'off') {
+    // Claim and Remove open only for FindLand's own demo businesses until claiming a real one works end to end.
+    if (d.status !== 'off' && d.id.startsWith('door-demo')) {
       const claim = link('/claim/' + encodeURIComponent(d.id), removing ? 'dc-btn dc-go' : 'dc-btn dc-pill', d.status === 'claimed' ? 'Owner page' : 'Claim');
       const remove = link('/owners/remove/' + encodeURIComponent(d.id), removing ? 'dc-btn dc-pill' : 'dc-btn dc-go', 'Remove');
       acts.append(...(removing ? [remove, claim] : [claim, remove]));

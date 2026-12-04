@@ -9,6 +9,7 @@ import { FOOTER, nav } from "@/edition-site/shell";
 import { FEE_TEXT } from "@/pricing/fee";
 import { mergedDoors } from "@/landing/town-count";
 import { reachOf } from "@/town/funnel";
+import { isDemoDoorId } from "@/claim/guard";
 
 export const metadata: Metadata = {
   title: "For owners: find your business on FindLand",
@@ -225,7 +226,7 @@ async function Search({ searchParams }: { searchParams: Query }) {
                         {door.status === "claimed" && (
                           <span className="chip on">Claimed</span>
                         )}
-                        <Link
+                        {isDemoDoorId(door.id) && <Link
                           href={`/claim/${door.id}`}
                           className={
                             door.status === "unclaimed"
@@ -234,19 +235,19 @@ async function Search({ searchParams }: { searchParams: Query }) {
                           }
                         >
                           {door.status === "unclaimed" ? "Claim" : "Owner page"}
-                        </Link>
+                        </Link>}
                         <a
                           href={`/owners/listing?doorId=${encodeURIComponent(door.id)}`}
                           className="button ghost small"
                         >
                           Confirm listing
                         </a>
-                        <Link
+                        {isDemoDoorId(door.id) && <Link
                           href={`/owners/remove/${door.id}`}
                           className="button ghost small"
                         >
                           Remove
-                        </Link>
+                        </Link>}
                       </div>
                     )}
                   </li>
