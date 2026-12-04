@@ -398,10 +398,13 @@ export async function planWeekend(input: PlanArgs, deps: Partial<PlanDeps> = {})
     wants.map(async (w) => {
       let c = w.choice.chosen;
       let a = await readAvail(c, w.date);
-      // Full on that day: up to two more tries with the next tours of the same kind from other operators.
+      // Full on that day: up to four more tries with tours of the same kind from other operators, nearest in price
+      // first. A read that is already kept costs no time, so a repeated call gets further down the list.
       const tried = new Set([c.doorId]);
-      for (let i = 0; i < 2 && a?.status === "done" && a.available === false; i++) {
-        const next = w.list.find((x) => x.live && !tried.has(x.doorId) && !used.has(x.doorId));
+      const first = c;
+      const byPrice = [...w.list].sort((x, y) => Math.abs((x.priceEur ?? 0) - (first.priceEur ?? 0)) - Math.abs((y.priceEur ?? 0) - (first.priceEur ?? 0)));
+      for (let i = 0; i < 4 && a?.status === "done" && a.available === false; i++) {
+        const next = byPrice.find((x) => x.live && !tried.has(x.doorId) && !used.has(x.doorId));
         if (!next) break;
         tried.add(next.doorId);
         const other = await readAvail(next, w.date);
@@ -446,7 +449,7 @@ export async function planWeekend(input: PlanArgs, deps: Partial<PlanDeps> = {})
     notes.push("Pickup place and what clothing is lent were not checked: ask_business answers from the operator's own site.");
     if (free.length > 0 && usable.length === 0) notes.unshift(`The free start times (${free.slice(0, 4).join(", ")}) are before you are ready on this day (about ${ready0}).`);
     if (w.moved) notes.unshift(w.moved);
-    if (done && a.available === false) notes.unshift("No room on this day by the operator's calendar. Look at the alternatives on this line, or call check_availability for another day.");
+    if (done && a.available === false) notes.unshift("No room on this day by the operator's calendar. Other operators are read while you wait: call plan_weekend again in 20 seconds, look at the alternatives on this line, or call check_availability for another day.");
     if (time && partOfTime(time) !== w.part) notes.push(`The free start time is in the ${partOfTime(time)}, not in the ${w.part} as first planned.`);
     const alternatives = [w.choice.cheaper, w.choice.dearer]
       .filter((x): x is Candidate => Boolean(x) && x!.doorId !== c.doorId)
@@ -466,7 +469,7 @@ export async function planWeekend(input: PlanArgs, deps: Partial<PlanDeps> = {})
       availability: done
         ? a.available
           ? { status: "free", line: `Room for ${people} on ${w.date}${usable.length ? ` at ${usable.slice(0, 6).join(", ")}` : ""}. Read from the operator's booking system. Nothing is held: it can sell out.`, freeTimes: usable.slice(0, 8), readAt: a.readAt }
-          : { status: "full", line: `${a.note}${a.otherFreeDates?.length ? ` Other days with room this month: ${a.otherFreeDates.slice(0, 5).join(", ")}.` : ""}`, readAt: a.readAt }
+          : { status: "full", line: a.note, readAt: a.readAt }
         : { status: "not checked", line: c.live ? "The operator's calendar was not read in time for this answer. Call plan_weekend again in 20 seconds, or check_availability with this doorId, date and people." : "We cannot read this operator's calendar. Look at the date on its own page." },
       bookingUrl: a?.bookingUrl ?? engine.bookUrl ?? door?.website ?? c.sourceUrl,
       bookingUrlOpens: a?.bookingUrlOpens ?? "The operator's own page. You book and pay there. Findland books nothing.",
