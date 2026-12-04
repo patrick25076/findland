@@ -3,6 +3,7 @@
 from collections.abc import Mapping
 from typing import Any, Literal
 
+from findland_mcp.contracts import Code
 from findland_mcp.tools import FindLand
 from findland_mcp.upstream import Failed, Outcome, Reply
 
@@ -231,3 +232,10 @@ async def test_a_wrong_date_says_the_format_and_an_engine_error_is_not_called_a_
     says.call = lambda tool, args, *, write: _error(says.answer)  # type: ignore[method-assign]
     bad = await FindLand(says).call("compare_offers", {"kind": "husky safari"})
     assert bad.refusal is not None and "booking" not in bad.say and "traveller.adults" in bad.say and "Expected" not in bad.say
+
+
+async def test_a_finished_booking_run_that_is_gone_is_not_found() -> None:
+    gone = Recorder({"error": "No booking run with this runId. Runs are kept for 3 days."})
+    gone.call = lambda tool, args, *, write: _error(gone.answer)  # type: ignore[method-assign]
+    env = await FindLand(gone).call("get_booking_run", {"runId": "run_0123456789abcdef01234567"})
+    assert env.refusal is not None and env.refusal.code == Code.NOT_FOUND

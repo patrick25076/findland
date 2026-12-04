@@ -18,3 +18,7 @@ on the demo path: no (cards and fixes from testing)
 
 ## Result
 make check (188). The four new cards rendered with live answers from findland.app.
+
+## After the hosts were tested (13:20)
+- get_there's description says to use it, not a web search, for getting to Rovaniemi (ChatGPT answered from the web).
+- A booking run the engine no longer holds is "not found", not "could not answer".

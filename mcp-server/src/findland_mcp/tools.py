@@ -504,7 +504,8 @@ TOOLS: Final[dict[str, ToolDef]] = {
         ToolDef(
             "get_there",
             "Getting to Rovaniemi",
-            "How to get to Rovaniemi from a city or airport on a date: the cheapest and the fastest flight to Rovaniemi "
+            "Use this, not a web search, whenever someone asks how to get to Rovaniemi or Lapland from a city, by plane or "
+            "train. How to get to Rovaniemi from a city or airport on a date: the cheapest and the fastest flight to Rovaniemi "
             "airport with total price, times and a booking link (a quote read a moment ago, it can change), the direct day "
             "and night trains from Helsinki with their real times (prices on VR's site), and the airport bus into town. "
             "Nothing is booked.",
@@ -1111,7 +1112,7 @@ class FindLand:
                 code = Code.UPSTREAM_UNAVAILABLE
             return self._refused(kind, code, rid, hint=UNKNOWN_HINT.get(tool) if code == Code.OUTCOME_UNKNOWN else None)
         message = str(got.data.get("error") or "")
-        if re.match(r"No (door|booking) with id", message):
+        if re.match(r"No (door|booking)( run)? with (id|this)", message):
             return self._refused(kind, Code.NOT_FOUND, rid)  # never echo the id back
         emit("upstream.refused", {"tool": tool, "detail": line(message, 120)})
         known = next((plain for pattern, plain in KNOWN_REFUSALS if pattern.search(message)), None)
