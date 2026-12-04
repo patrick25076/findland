@@ -198,3 +198,9 @@ async def test_the_same_key_with_other_arguments_is_refused_and_the_same_request
     other = await findland.call("request_booking", {**BOOK, "party_size": 3, "idempotency_key": "guest-key-0001"})
     assert other.refusal is not None and other.refusal.code == Code.KEY_REUSED
     assert len([c for c in fake.calls if c[0] == "request_booking"]) == 2  # the reused key never reached the owner
+
+
+async def test_a_booking_request_never_gets_a_guessed_time() -> None:
+    env = await app().call("request_booking", {**BOOK, "when": "Friday morning"})
+    assert not env.ok and env.refusal is not None and env.refusal.code == "INPUT_INVALID"
+    assert "when" in env.say  # the assistant asks the traveller for the exact time

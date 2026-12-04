@@ -133,3 +133,15 @@ async def test_an_unknown_host_is_refused() -> None:
             "/mcp", json={"jsonrpc": "2.0", "id": 1, "method": "tools/list"}, headers={"accept": "application/json, text/event-stream"}
         )
         assert r.status_code == 421
+
+
+async def test_the_icon_is_the_site_icon() -> None:
+    import httpx
+
+    from findland_mcp.config import Settings
+    from findland_mcp.fixtures import FakeUpstream
+
+    a = app(Settings(fixture=True), upstream=FakeUpstream())
+    async with a.router.lifespan_context(a), httpx.AsyncClient(transport=httpx.ASGITransport(app=a), base_url="http://localhost:8080") as h:
+        r = await h.get("/favicon.ico")
+    assert r.status_code == 308 and r.headers["location"] == "https://findland.app/favicon.ico"

@@ -726,7 +726,10 @@ class FindLand:
                 if name not in TOOLS and (name not in self.extra or len(json.dumps(dict(arguments), default=str)) > MAX_ARGS):
                     env = self._refused("text", Code.INPUT_INVALID, request_id)
                     return env
-                args = tool.args.model_validate(plain_dates(arguments, self.clock()) if name in TOOLS else dict(arguments))
+                # Words like "Friday morning" are read for searches and checks only. A request to a business keeps the exact
+                # time the traveller chose, so a wording is refused with the format and the assistant asks for the time.
+                given = plain_dates(arguments, self.clock()) if name in TOOLS and tool.kind == "read" else dict(arguments)
+                args = tool.args.model_validate(given)
             except ValidationError as e:
                 field = bad_fields(e)
                 env = self._refused(tool.card or "text", Code.INPUT_INVALID, request_id, field=field, hint=format_hint(tool.args, field))

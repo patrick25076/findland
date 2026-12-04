@@ -22,3 +22,6 @@ make check (188). The four new cards rendered with live answers from findland.ap
 ## After the hosts were tested (13:20)
 - get_there's description says to use it, not a web search, for getting to Rovaniemi (ChatGPT answered from the web).
 - A booking run the engine no longer holds is "not found", not "could not answer".
+- Days in plain words are read for searches and checks only. A booking request keeps the exact time the traveller
+  chose: a wording like "Friday morning" is refused with the format, so the assistant asks for the time.
+- mcp.findland.app/favicon.ico sends hosts to the site's FindLand icon.

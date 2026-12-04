@@ -16,7 +16,7 @@ from typing import Any, Final
 
 from mcp_types.version import HANDSHAKE_PROTOCOL_VERSIONS, MODERN_PROTOCOL_VERSIONS
 from starlette.requests import Request
-from starlette.responses import Response
+from starlette.responses import RedirectResponse, Response
 from starlette.routing import Route
 
 from findland_mcp.config import VERSION, Settings
@@ -59,6 +59,7 @@ class Discovery:
             Route("/.well-known/mcp/server-card.json", self.server_card, methods=methods),
             Route("/.well-known/ai-catalog.json", self.catalog, methods=methods),
             Route("/llms.txt", self.llms, methods=methods),
+            Route("/favicon.ico", self.icon, methods=methods),
             Route("/server.json", self.registry, methods=methods),
         ]
 
@@ -96,6 +97,10 @@ class Discovery:
 
     async def extra_tools(self) -> list[dict[str, Any]]:
         return list(await self.extras()) if self.extras is not None else []  # extras() falls back to [] itself
+
+    async def icon(self, request: Request) -> Response:
+        """The site's own icon, so an assistant that shows this server by its address shows FindLand's mark."""
+        return RedirectResponse("https://findland.app/favicon.ico", status_code=308, headers={"cache-control": "public, max-age=86400"})
 
     def llms_of(self, extra: list[dict[str, Any]] | None = None) -> str:
         u = self.base
