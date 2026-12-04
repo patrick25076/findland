@@ -120,6 +120,14 @@ def short_day(value: object) -> str:
     return f"{day} {m.group(4)}:{m.group(5)}" if m.group(4) else day
 
 
+def minutes_between(start: object, end: object) -> int:
+    """Minutes from HH:MM to HH:MM, past midnight too; 0 when either is unreadable."""
+    a, b = re.match(r"^(\d{1,2}):(\d{2})$", line(start, 5)), re.match(r"^(\d{1,2}):(\d{2})$", line(end, 5))
+    if not a or not b:
+        return 0
+    return (int(b.group(1)) * 60 + int(b.group(2)) - int(a.group(1)) * 60 - int(a.group(2))) % (24 * 60)
+
+
 # ---------- one builder per source ----------
 
 
@@ -194,12 +202,14 @@ def transit_board(d: Mapping[str, Any]) -> dict[str, Any]:
     for t in trips:
         legs = [g for g in t.get("legs") or [] if isinstance(g, Mapping)]
         rides = [f"{line(g.get('mode'), 10).lower()} {line(g.get('line'), 10)}".strip() for g in legs if g.get("mode") != "WALK"]
-        walk = sum(1 for g in legs if g.get("mode") == "WALK")
+        walked = sum(minutes_between(g.get("leave"), g.get("arrive")) for g in legs if g.get("mode") == "WALK")
         how = " then ".join(rides) or "walk"
         first = next((g for g in legs if g.get("mode") != "WALK"), None)
         sub = f"{how} from {line(first.get('from'), 60)}" if first else how
-        if walk and rides:
-            sub += " · some walking"
+        if walked > 15:
+            sub += f" · {walked} min on foot"
+        elif walked and rides:
+            sub += " · a short walk"
         minutes = number(t.get("minutes"))
         rows.append(
             row(
@@ -216,7 +226,7 @@ def transit_board(d: Mapping[str, Any]) -> dict[str, Any]:
         "By bus",
         what=f"{line(d.get('from'), 60)} to {line(d.get('to'), 60)}{at}",
         rows=rows,
-        note=None if trips else "No bus found for that time. A taxi is the other way.",
+        note=line(d.get("note"), 200) or (None if trips else "No bus found for that time. A taxi is the other way."),
         sources=[d.get("source") or {}],
     )
 

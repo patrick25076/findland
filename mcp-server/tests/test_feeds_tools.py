@@ -61,3 +61,8 @@ async def test_without_feeds_the_old_cards_still_answer() -> None:
     assert plain.ok and "snow" not in data(plain)
     off = await bare.call("whats_on", {})
     assert off.refusal is not None and off.refusal.code == Code.UPSTREAM_UNAVAILABLE
+
+
+async def test_the_airport_is_never_a_walk_to_a_city_bus() -> None:
+    env = await app().call("bus_route", {"origin": "airport", "destination": "centre"})
+    assert env.ok and "airport bus" in env.say and data(env)["board"]["rows"] == [] and "taxi" in data(env)["board"]["note"]

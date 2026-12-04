@@ -32,7 +32,7 @@ from findland_mcp.log import REQUEST_ID, emit
 from findland_mcp.rank import HELSINKI, Ask, Local, helsinki_time, normalise, rank
 from findland_mcp.receipts import Receipts
 from findland_mcp.townnow import LIVE_SKY, SEEN, FakeLive, Live, Sky, kp_oval, lapland_peak, space_view
-from findland_mcp.transit import PLACES, place_of
+from findland_mcp.transit import PLACES, TRANSIT_SOURCE, place_of
 from findland_mcp.upstream import ASSISTANT, CALLER, DEADLINE, Failed, Reply, Upstream, assistant_of, caller_mark
 from findland_mcp.views import (
     CHANNELS,
@@ -636,8 +636,9 @@ TOOLS: Final[dict[str, ToolDef]] = {
         ToolDef(
             "bus_route",
             "By bus in Rovaniemi",
-            "The next local buses between the airport, the centre, the railway station and Santa Claus Village, with "
-            f"times and walking, from Digitransit's journey planner. {QUESTION}",
+            "The next city buses between the centre, the railway station and Santa Claus Village, with times and "
+            "walking, from Digitransit's journey planner. No city bus stops at the airport: for the airport it says to "
+            f"take the airport bus or a taxi. {QUESTION}",
             BusArgs,
             "read",
             "board",
@@ -940,6 +941,10 @@ class FindLand:
             return self._refused(
                 "board", Code.INPUT_INVALID, rid, field=field, hint=f"Fix {field} and call again. {field}: one of {WHERE}."
             )
+        if PLACES["airport"] in (origin, destination):  # no city bus stops there: never send people on a long walk
+            note = "No city bus stops at Rovaniemi airport. Take the airport bus, which meets the flights, or a taxi."
+            told = {"from": origin["name"], "to": destination["name"], "trips": [], "note": note, "source": TRANSIT_SOURCE}
+            return self._board(feed, note, {**told, "board": transit_board(told)}, rid)
         when = datetime.fromisoformat(a.when) if a.when else self.clock()
         if when.tzinfo is None:
             when = when.replace(tzinfo=HELSINKI)

@@ -72,7 +72,7 @@ def test_parks_and_buses() -> None:
         }
     )
     assert parks["rows"][0]["sub"] == "National park · 142 km²" and parks["chips"] == ["1 national park"]
-    trip = {
+    trip: dict[str, Any] = {
         "from": "Airport",
         "to": "Centre",
         "trips": [
@@ -89,7 +89,12 @@ def test_parks_and_buses() -> None:
         "source": SRC,
     }
     bus = transit_board(trip)
-    assert bus["rows"][0]["title"] == "09:05 → 09:25" and bus["rows"][0]["sub"] == "bus 8 from Lentoasema · some walking"
+    assert bus["rows"][0]["title"] == "09:05 → 09:25" and bus["rows"][0]["sub"] == "bus 8 from Lentoasema · a short walk"
+    long_walk = {
+        **trip,
+        "trips": [{**trip["trips"][0], "legs": [{"mode": "WALK", "leave": "09:05", "arrive": "09:40"}, trip["trips"][0]["legs"][1]]}],
+    }
+    assert transit_board(long_walk)["rows"][0]["sub"] == "bus 8 from Lentoasema · 35 min on foot"
     assert transit_board({"from": "A", "to": "B", "trips": [], "source": SRC})["note"]
 
 
