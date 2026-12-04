@@ -60,6 +60,24 @@ function doorCandidate(item: Item & { doorId: string }, o: { priceEur?: number; 
   };
 }
 
+// The tour list and its middle prices change once a day at most: kept per day, so a search does not rebuild them.
+let kept: { today: string; all: Candidate[] } | undefined;
+function candidatesOn(today: string): Candidate[] {
+  if (kept?.today !== today) kept = { today, all: loadCandidates(today) };
+  return kept.all;
+}
+
+/**
+ * The order of a list of businesses with no traveller: best evidence first, and results within 2% of each other
+ * turn with the day and the caller. An operator's second listing follows the list. Returns the door ids in order.
+ */
+export function evidenceOrder(doors: (Item & { doorId: string })[], o: { now?: number; seed?: string } = {}) {
+  const today = finnishDay(o.now ?? Date.now());
+  const ranked = rank(doors.map((d) => doorCandidate(d, {})), undefined, contextFor(candidatesOn(today), today), { seed: o.seed ?? rotationSeed(o.now) });
+  const all = [...ranked.list, ...Object.values(ranked.alsoFrom).flat(), ...ranked.out];
+  return { ids: all.map((x) => x.c.doorId), quality: new Map(all.map((x) => [x.c.doorId, x.quality])), closeAtTop: ranked.closeAtTop };
+}
+
 export type ForTravellerOptions<T> = { now?: number; seed?: string; priceOf?: (item: T) => number | undefined; kind?: string; top?: number };
 
 /**
@@ -72,7 +90,7 @@ export function forTraveller<T extends Item>(items: T[], traveller: Traveller, o
   const withId = items.filter((i): i is T & { doorId: string } => Boolean(i.doorId));
   const itemOf = new Map(withId.map((i) => [i.doorId, i]));
   const cands = withId.map((i) => doorCandidate(i, { priceEur: o.priceOf?.(i), kind: o.kind }));
-  const ctx = contextFor(loadCandidates(today), today, date);
+  const ctx = contextFor(candidatesOn(today), today, date);
   const ranked = rank(cands, traveller, ctx, { seed: o.seed ?? rotationSeed(o.now) });
   const list = ranked.list;
   const ordered = [

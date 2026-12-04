@@ -27,7 +27,8 @@ import { priceOutlook, type PriceOutlookArgs } from "@/prices/outlook";
 import { filteredFind, TagFilterShape } from "@/tags/find-filter";
 import { tagsView } from "@/tags/filter";
 import { realOnly } from "@/recommend/real-only";
-import { forTraveller } from "@/recommend/for-traveller";
+import { evidenceOrder, forTraveller } from "@/recommend/for-traveller";
+import { CLOSE_NOTE } from "@/recommend/rotate";
 import { TRAVELLER_ARG } from "@/recommend/traveller";
 
 // The five tools, as plain functions. The MCP route and the /chat page both call these.
@@ -341,7 +342,27 @@ export async function findBusinesses(input: z.infer<typeof FindInput>, s = defau
     );
   // rank1: with a traveller the best matches (up to 12, as good a word match as the first) are ordered for that person below.
   const pool = input.traveller ? sorted.filter((f, i) => i < 12 && rank(f.door) === rank(sorted[0].door) && f.score >= sorted[0].score * 0.7) : [];
-  const top = pool.length >= 5 ? pool : sorted.slice(0, 5);
+  // rank1: with no traveller the word match still decides first. Businesses that match equally well are then ordered by
+  // the evidence score, and those within 2% of each other turn with the day and the caller. In stage mode the team's
+  // demo business keeps its place at the front of its group.
+  const sameMatch = (a: (typeof checked)[number], b: (typeof checked)[number]) =>
+    rank(a.door) === rank(b.door) && tagged.order(a.door.id) === tagged.order(b.door.id) && (a.why === null) === (b.why === null) && claimedMatch(a) === claimedMatch(b) && a.score === b.score;
+  const byEvidence: typeof sorted = [];
+  const evidence = new Map<string, number>();
+  let closeAtTop = 0;
+  for (let i = 0; i < sorted.length && byEvidence.length < 5 && !input.traveller; ) {
+    let j = i + 1;
+    while (j < sorted.length && sameMatch(sorted[i], sorted[j])) j++;
+    const group = sorted.slice(i, j);
+    const ours = group.filter((f) => isOurs(f.door));
+    const real = group.filter((f) => !isOurs(f.door));
+    const order = evidenceOrder(real.map((f) => ({ doorId: f.door.id, name: f.door.name, website: f.door.website })));
+    if (i === 0 && ours.length === 0) closeAtTop = order.closeAtTop;
+    for (const [id, q] of order.quality) evidence.set(id, q);
+    byEvidence.push(...ours, ...order.ids.map((id) => real.find((f) => f.door.id === id)!));
+    i = j;
+  }
+  const top = input.traveller ? (pool.length >= 5 ? pool : sorted.slice(0, 5)) : byEvidence.slice(0, 5);
 
   // A door that so far lived only in the town file or a live build goes into the store,
   // so get_door, request_booking and the claim page can read it.
@@ -357,7 +378,13 @@ export async function findBusinesses(input: z.infer<typeof FindInput>, s = defau
     const businesses = mine.ordered.slice(0, 5);
     return { count: businesses.length, ...(await tagged.report(businesses.length, input.town)), forTraveller: mine.forTraveller, businesses };
   }
-  return { count: results.length, ...(await tagged.report(results.length, input.town)), businesses: results };
+  return {
+    count: results.length,
+    ...(await tagged.report(results.length, input.town)),
+    // rank1: said only when the first results were equal on evidence. Read it to the user.
+    closeCall: closeAtTop > 1 ? CLOSE_NOTE(closeAtTop) : undefined,
+    businesses: results.map((r) => ({ ...r, evidenceScore: evidence.get(r.doorId) })),
+  };
 }
 
 export async function getDoor(input: z.infer<typeof DoorIdInput>, s = defaultServices()) {
