@@ -1,5 +1,5 @@
 owner: Patrick agent kn1
-status: doing (round 2: tags per tour)
+status: done (round 2, tags per tour, shipped and live checked)
 folders: src/keenable, src/find, src/tags, src/openai, src/doors/keenable-door-builder.ts, src/town/rate-limit.ts, scripts/keenable, data/towns/rovaniemi.tags.json, src/app/api/mcp/tools.ts (one block), src/app/stats/route.ts (one block), tasks/kn1.md, tasks/NOTE-for-mcp-server-kn1.md
 on the demo path: step 2 (find_businesses), plus the connector answers strangers get on the train
 
@@ -261,3 +261,106 @@ Live checks after the deploy of 1ffd7c8:
   743 of 846 businesses, 2,668 facts, 1,738 answers thrown away, 694 decided by OpenAI.
 
 Nothing is faked. Nothing was sent to any business: pages were only read, through Keenable.
+
+## Round 2: tags per tour (shipped 7915ea9, live checked 4 December about 12:20)
+
+The weak point: the 12 filters were per business, so a business with a 20 euro transfer passed "under 100
+euros" for its 120 euro tour. Now every tour has its own tags and the filters are answered by the tour that
+was asked for. The business level tags stay as the fallback.
+
+### What shipped
+
+- `data/towns/rovaniemi.offer-tags.json` (new file, the old tags file is untouched): 1,004 tours on 197
+  businesses with at least one tag, 2,652 facts. Each fact has its sentence, its page and the time read.
+  Per field: duration 731, price 673, setting 325, pickup 309, season 227, group size 223, minimum age 164.
+- `scripts/keenable/classify-offers.mts`: the same pipeline as round 1.
+  1. The tours we hold: 1,852 (629 from the catalogue that recommend and plan_weekend use, 1,223 tour-like
+     offers on business profiles that cite their page).
+  2. Keenable search inside the operator's site finds the page of a catalogue tour: 558 searches. A page
+     counts only when it names 6 in 10 of the tour's own words. 1,634 tours have a page, 218 do not.
+  3. Keenable fetch with a schema reads each page once and lists the tours on it, each value with its
+     sentence: 769 pages read in 74 requests, 2 failed.
+  4. Our tour is matched to a tour on its page by name: 1,024 matched, 112 pages do not list the tour by name.
+  5. OpenAI Decisions (gpt-6-luna), one request per tour with the page text and the tour's name: it confirms
+     each number and decides pickup, setting and season.
+  6. A value is kept only when both agree and the sentence is found on the page. 1,414 answers were thrown away.
+- Cost and speed, measured: 1,030 OpenAI calls, 0.17 USD in total, 0.016 USD and 4.7 seconds per 100 tours.
+  Spent today on OpenAI for both rounds: 0.74 USD of the 5 USD hard cap. Same cap file, same code.
+  Keenable: the whole run took 6 minutes 21 seconds at KEENABLE_RPS=5, 0 refused requests.
+- find_businesses: a price, age, duration, pickup, season, setting or group size filter is answered by one
+  tour of the activity asked for. The answer carries that tour as `matchingOffer` (title, page, tags). Two
+  more filters are read from the guest's words: "shorter than 2 hours" and "group of 10".
+- compare_offers: 7 optional filters (maxPriceEur, childAge, pickupIncluded, maxDurationHours, groupSize,
+  season, setting). Each row is one tour, gets `tourTags`, and is checked by its own price and page.
+- get_door: `tourTags`, up to 30 tours with their tags.
+- recommend: see the note to rank1 below.
+
+### Two honesty rules that are new
+
+- A price that is only the lowest price in the operator's booking system (325 of the 673 prices) can be a
+  child's price. It is stored with `lowest: true` and shown as `lowestPriceEur`, never as the adult price.
+  For "under N euros" it gives a sure no when it is above N, and "not stated" when it is below.
+- When we hold a business's tours and none is the activity asked for, the tour filters are "not stated" for
+  it. The business's cheapest price is never used in their place.
+- Titles marked TO/TA (trade rates for agencies) are left out of the tour tags.
+
+### rank1, read this: what changed for src/recommend
+
+- I changed one line in `src/recommend/candidates.ts`. It was `tagsFor(t.doorId)?.tags ?? {}`. It is now
+  `tagsForOffer(t.doorId, t.title, tagsFor(t.doorId)?.tags ?? {}).tags` from `@/tags/offers`.
+- What it returns: the same `Tags` shape. The fields of the tour itself (minimumAge, hotelPickup, season,
+  groupSizeMax, setting, duration, priceFromEur) come first. A field the tour's page does not state falls
+  back to the business level tag, as before. `fromOffer` lists which fields came from the tour.
+- `tagsFor(doorId)` and `data/towns/rovaniemi.tags.json` did not change. `src/recommend/for-traveller.ts`
+  still reads the business level tags: it ranks businesses, not tours, so I left it.
+- `priceFromEur` from a tour can carry `lowest: true` (a floor, not the adult price). You take the price
+  from the catalogue, so nothing changes for you, but do not read it as an adult price.
+- Your "thin" line still says facts are read "for the whole business, not for each tour". That is no longer
+  true for the tours we hold tags for. The text is yours to change.
+- Live effect: for 2 adults and a 3 year old, "Northern Lights Group Tour" of Polar Lapland is now skipped
+  ("Minimum age 4", from that tour's own page) while another Polar Lapland tour stays the best pick. Before,
+  the business level "minimum age 3" was used for every Polar Lapland tour.
+
+### Before and after, find_businesses on https://findland.app (header x-findland-internal: 1)
+
+| Query | Before (per business) | After (per tour) |
+|---|---|---|
+| husky safari under 100 euros | 3 marked yes: Rovaniemi Northern Lights Tours (from 89, no husky price), Arctic GM (from 10, gear rental), StayLapland (from 99, not a husky tour) | 1 marked yes: Pure Lapland, tour "Husky visiting package", "30 €/adult, 15 €/child (4-12 years)" on huskypark.fi. StayLapland is now "not stated" with its husky ride (lowest price 65, adult price unknown). Arctic GM and the others "not stated" |
+| northern lights tour for a 3 year old | 4 marked yes on "children welcome" somewhere on the site, among them Polar Lapland and Lapland Legacy | 2 marked yes, each with the tour and its sentence: StayLapland "Northern Lights Tour At The Campfire" ("The recommended minimum age for participation is 3 years"), Taava Reindeer Farm "Family-Friendly: Northern Lights Adventure" ("Minimum age of participants: 0"). The rest "not stated" |
+| snowmobile safari with hotel pickup under 150 euros | 2 marked yes: StayLapland (99 is not its snowmobile price), Rovaniemi Northern Lights Tours (89 is not a snowmobile price) | 1 marked yes: Apukka Resort "Early Winter Snowmobile Safari 2 hours", 129 per adult, transfer included, both sentences from that tour's page. The rest "not stated" |
+| reindeer sleigh ride shorter than 2 hours | No filter read. 5 reindeer businesses, nothing about duration | Filter maxDurationHours 2 read from the words. 5 marked yes, each with the tour and its duration sentence (for example Reindeer Journey "Visit the Reindeer Farm", "1.5 hours") |
+| ice fishing for a group of 10 | No filter read. 5 businesses | Filter groupSize 10 read. 0 marked yes, 5 "not stated" with their ice fishing tour: no page we read states a group of 10. The answer says so |
+
+compare_offers `{ "kind": "husky safari", "maxPriceEur": 100 }`, live: before, 15 rows whatever the price.
+After, 5 rows: Wild Nordic 65 and Rovaniemi Tours 67.65 marked yes, 3 with no price marked "not stated",
+10 left out because their price is over 100.
+
+### Checks I ran
+
+- `pnpm check` inside `pnpm ship`: green, shipped as 7915ea9.
+- `pnpm dlx tsx --test src/tags/offers.test.ts src/tags/filter.test.ts`: 12 pass, 0 fail. One test walks
+  every business whose husky tours all have a page price and checks that "husky under 100" says yes only
+  when its cheapest husky tour is 100 or less.
+- `pnpm dlx tsx scripts/keenable/find-check.mts https://findland.app`: the table above. 23 of 25 listed
+  businesses carry a `matchingOffer`.
+- `pnpm dlx tsx scripts/keenable/tool-check.mts https://findland.app compare_offers '{"kind":"husky safari","maxPriceEur":100}'`: 5 rows, as above.
+- The same script with `recommend '{"need":"northern lights tour","traveller":{"adults":2,"children":[3]}}'`:
+  4 skipped, 3 of them by the minimum age of the single tour.
+
+### Not done
+
+- 218 tours have no page of their own that Keenable could find, and 112 pages do not list the tour by name.
+  Those tours have no page tags. They keep only the booking system's lowest price and duration.
+- Minimum age is stated for only 164 tours. For most tours an age question still ends in "not stated".
+- The catalogue (src/atlas) still lists TO/TA trade-rate products as tours. That is not my folder.
+- Business names such as "Pure Lapland" for the door of huskypark.fi and "Taava Reindeer Farm" for
+  wildaboutlapland.com come from the business file, not from the tags. I did not check them.
+- I did not test through the public connector at mcp.findland.app this round. The note for Ioan has the
+  new fields (`tasks/NOTE-for-mcp-server-kn1.md`, section "Round 2").
+- No new variable is needed on Vercel.
+
+### What the lead must decide
+
+1. A lowest price from a booking system now counts as "not stated" for a price limit. That is strict: 325
+   tours lose their "yes". Say so if you want them shown as a match with the words "from".
+2. Whether rank1 changes the "thin" line of recommend (see above).
