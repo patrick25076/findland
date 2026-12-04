@@ -183,17 +183,29 @@ void main() {
     const hits = [];
     const centerY = () => H * 0.1;
 
+    let wheelT = 0;
     const frame = (now) => {
       const dt = Math.min(0.05, (now - then) / 1000);
       then = now;
       const stepPx = size.w + gap;
-      if (!drag.down) { drag.off += drag.vel * dt; drag.vel *= Math.exp(-dt * 2.2); }
+      // Like a phone's own scroller: the finger or trackpad moves the strip one to one, a throw glides on and slows,
+      // and once it is slow it settles on the nearest photograph.
+      const held = drag.down || performance.now() - wheelT < 140;
+      if (!drag.down) {
+        drag.off += drag.vel * dt;
+        drag.vel *= Math.exp(-dt * 2.6);
+        if (!held && Math.abs(drag.vel) < 0.45) {
+          drag.vel = 0;
+          drag.off += (Math.round(drag.off) - drag.off) * (1 - Math.exp(-dt * 7));
+        }
+      }
       const goal = drag.off;
+      const stiff = held ? 260 : 60;
       if (!started) { pos.x = goal; started = true; }
       const sub = Math.ceil(dt / 0.008);
       for (let q = 0; q < sub; q++) {
         const h = dt / sub;
-        pos.v += (34 * (goal - pos.x) - 2 * Math.sqrt(34) * 0.95 * pos.v) * h;
+        pos.v += (stiff * (goal - pos.x) - 2 * Math.sqrt(stiff) * pos.v) * h;
         pos.x += pos.v * h;
         const target = reduced ? 0 : Math.min(1.4, Math.abs(pos.v) * 0.55);
         bend.v += (28 * (target - bend.x) - 2 * Math.sqrt(28) * 0.8 * bend.v) * h;
@@ -249,7 +261,7 @@ void main() {
         dot.style.transform = `translate3d(${(W / 2 + ptr.x).toFixed(1)}px, ${(H / 2 + ptr.y).toFixed(1)}px, 0) translate(-50%, -50%) scale(${ptr.on.toFixed(3)})`;
       }
       el.style.cursor = hovered >= 0 && items[hovered].href ? 'pointer' : drag.down ? 'grabbing' : 'grab';
-      const moving = (Number.isFinite(since) && since < 2) || Math.abs(goal - pos.x) > 1e-4 || Math.abs(pos.v) > 1e-3 || bend.x > 1e-3 || Math.abs(bend.v) > 1e-3 || drag.down || Math.abs(drag.vel) > 1e-3 || cursorMoving;
+      const moving = (Number.isFinite(since) && since < 2) || Math.abs(drag.off - Math.round(drag.off)) > 1e-3 || Math.abs(goal - pos.x) > 1e-4 || Math.abs(pos.v) > 1e-3 || bend.x > 1e-3 || Math.abs(bend.v) > 1e-3 || drag.down || Math.abs(drag.vel) > 1e-3 || cursorMoving;
       if (visible && moving) raf = requestAnimationFrame(frame); else running = false;
     };
     const wake = () => { if (running || !visible) return; running = true; then = performance.now(); raf = requestAnimationFrame(frame); };
@@ -318,7 +330,7 @@ void main() {
     // The page always scrolls. Each wheel or trackpad gesture is read once at its start: only a clearly sideways
     // swipe moves the strip (and is kept from the page); anything else, even a straight-down scroll with a little
     // sideways wobble, scrolls the page as usual.
-    let wheelAxis = '', wheelT = 0, wx = 0, wy = 0;
+    let wheelAxis = '', wx = 0, wy = 0;
     pane.addEventListener('wheel', (e) => {
       const now = performance.now();
       if (now - wheelT > 180) { wheelAxis = ''; wx = 0; wy = 0; }
@@ -331,7 +343,7 @@ void main() {
       e.preventDefault();
       const unit = e.deltaMode === 1 ? 16 : e.deltaMode === 2 ? H : 1;
       drag.vel = 0;
-      drag.off += ((e.deltaX * unit) / Math.max(1, size.w + gap)) * 0.9;
+      drag.off += (e.deltaX * unit) / Math.max(1, size.w + gap);
       wake();
     }, { passive: false });
     // Scrolling the page past the section drifts the strip along with it, so it swells as you go by.
@@ -340,6 +352,7 @@ void main() {
       const y = window.scrollY, dy = y - lastY;
       lastY = y;
       if (reduced || !visible || drag.down) return;
+      wheelT = performance.now();
       drag.off += (dy / Math.max(1, size.w + gap)) * 0.35;
       wake();
     }, { passive: true });
