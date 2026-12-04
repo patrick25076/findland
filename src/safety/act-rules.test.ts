@@ -184,7 +184,16 @@ test("d) in the machine script every typed value passes the field check first, a
   const typing = script.indexOf("const why = blockedField(await fieldOf(loc));");
   assert.ok(typing > 0);
   for (const verb of ["loc.selectOption(value)", "loc.fill(value)", "loc.pressSequentially(value"]) assert.ok(script.indexOf(verb) > typing, `${verb} runs before the field check`);
-  assert.equal(script.match(/\.fill\(|\.pressSequentially\(|\.selectOption\(|keyboard\.|\.type\(/g)?.length, 5, "a new way of typing appeared: put it behind blockedField");
+  // The one other way of typing is the card helper: it runs only when the recipe allows the saved card, and only reads the card file on the machine.
+  const helperFrom = script.indexOf("async function typeCard(step)");
+  const helperTo = script.indexOf("async function runStep(step, id)");
+  assert.ok(helperFrom > 0 && helperTo > helperFrom);
+  const withoutHelper = script.slice(0, helperFrom) + script.slice(helperTo);
+  assert.equal(withoutHelper.match(/\.fill\(|\.pressSequentially\(|\.selectOption\(|keyboard\.|\.type\(/g)?.length, 5, "a new way of typing appeared: put it behind blockedField");
+  assert.match(script, /if \(step\.do === "card"\) \{\s*if \(!job\.card\) throw new Stop\("failed"/);
+  assert.match(script, /if \(kind === "card" && job\.card\) continue;/);
+  assert.equal(script.match(/readFileSync\(job\.cardFile/g)?.length, 1);
+  assert.ok(!/fetch\(|XMLHttpRequest|sendBeacon/.test(script), "the machine script sends something over the network by itself");
   assert.match(ACT_BLOCKERS.card, /cc-/);
   assert.match(script, /for \(const kind of \["captcha", "login", "code", "card"\]\)/);
   assert.ok(!/chrome:\/\/|passwords|payment-methods|autofill/i.test(script), "the script names a saved card or password page");
@@ -252,7 +261,9 @@ test("f) a real business starts no browser, with the pass, even when its site is
 // ---- g) no stealth, no solving of bot checks ----
 test("g) the machine script hides nothing and solves nothing: on a bot check, a login or a code it stops", () => {
   const script = actRemoteScript();
-  assert.ok(!/AutomationControlled|stealth|userAgent|webdriver|navigator\.|addInitScript|2captcha|anticaptcha|capsolver|solver/i.test(script), "the script carries a stealth or solving trick");
+  assert.ok(!/AutomationControlled|stealth|userAgent|webdriver|navigator\.|2captcha|anticaptcha|capsolver|solver/i.test(script), "the script carries a stealth or solving trick");
+  // The one page script is the cover that paints the payment area over: it hides what the page shows, never what the browser is.
+  assert.deepEqual(script.match(/addInitScript\([^)]*\)/g), ["addInitScript(COVER_SCRIPT)"]);
   assert.match(script, /args: \["--no-first-run", "--no-default-browser-check", "--window-position=0,0", "--window-size=1920,1080", "--start-maximized"\]/);
   assert.match(script, /if \(kind\) throw new Stop\("handed_over", WORDS\[kind\]\)/);
   for (const k of ["captcha", "login", "code", "card"] as const) assert.ok(ACT_BLOCKERS[k].length > 10);
