@@ -12,7 +12,9 @@ from typing import Any
 import httpx
 
 HEAD = {"accept": "application/json, text/event-stream", "content-type": "application/json", "mcp-protocol-version": "2025-06-18"}
-TOOLS = {"find_businesses", "get_business", "request_booking", "get_booking", "answer_offer", "cancel_booking"}
+from findland_mcp.tools import TOOLS as DEFINED  # noqa: E402
+
+TOOLS = set(DEFINED)
 
 
 def rpc(h: httpx.Client, base: str, method: str, params: dict[str, Any] | None = None) -> dict[str, Any]:
