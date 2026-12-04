@@ -13,6 +13,7 @@ export function SessionScreen() {
   const [sites, setSites] = useState<Site[]>([]);
   const [busy, setBusy] = useState("");
   const [note, setNote] = useState("");
+  const [card, setCard] = useState<boolean | null>(null);
   const [confirmDelete, setConfirmDelete] = useState(false);
   const [address, setAddress] = useState("");
 
@@ -20,7 +21,8 @@ export function SessionScreen() {
     try {
       const res = await fetch(`/api/act/session${live ? "?live=1" : ""}`, { cache: "no-store" });
       if (res.status === 401) return setNote("Open /stage and enter the stage key first.");
-      const j = (await res.json()) as { session: Session; sites: Site[] };
+      const j = (await res.json()) as { session: Session; sites: Site[]; card?: boolean | null };
+      setCard(j.card ?? null);
       setSession((old) => ({ ...j.session, liveUrl: j.session.liveUrl ?? (j.session.state === "running" ? (old?.liveUrl ?? null) : null) }));
       setSites(j.sites);
     } catch {
@@ -32,13 +34,14 @@ export function SessionScreen() {
     void load(true);
   }, [load]);
 
-  const act = async (action: "start" | "open" | "stop" | "delete", site?: string, typed?: string) => {
+  const act = async (action: "start" | "open" | "stop" | "delete" | "card" | "card-delete", site?: string, typed?: string) => {
     setBusy(action);
     setNote("");
     try {
       const res = await fetch("/api/act/session", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ action, site, address: typed }) });
-      const j = (await res.json()) as { session?: Session; error?: string };
+      const j = (await res.json()) as { session?: Session; error?: string; card?: boolean | null };
       if (!res.ok) setNote(j.error ?? "That did not work.");
+      else if (action === "card" || action === "card-delete") setCard(j.card ?? null);
       else await load(action === "start" || action === "open");
     } catch {
       setNote("No answer. Try again.");
@@ -66,7 +69,7 @@ export function SessionScreen() {
           <li>Press &ldquo;Start the browser&rdquo;. A normal Chrome window opens below on {site?.name ?? "the site"}. Wait about 10 seconds.</li>
           <li>{site?.note ?? "Use a new account made for this."} Create the account or sign in <strong>yourself</strong>, in the window below, with your own keyboard. We never see or store your password. Nothing of ours reads or types in that window.</li>
           <li>If the site shows a check (&ldquo;are you a person&rdquo;), pass it yourself, once, like anyone would. If it refuses you again, stop. We do not try again and we do not work around it.</li>
-          <li>Never type a card number into a run. If the site wants a card, you type it yourself in this window, when you book.</li>
+          <li>A card: either you type it yourself on the site, when you book, or you press &ldquo;Card for tonight&rdquo; below and type it on that small page, which lives on this machine only. It is never sent to FindLand, a log, a picture or a model.</li>
           <li>When you are done, press &ldquo;Save and stop&rdquo;. The disk is saved and stays signed in as far as the site allows. &ldquo;Open it again&rdquo; brings it back.</li>
           <li><strong>To sign out for good:</strong> in the window press Sign out on the site, then press &ldquo;Sign out and delete&rdquo; here. That deletes the machine, its disk, the browser profile and every cookie. To remove the account itself, use the site&apos;s own account settings.</li>
         </ol>
@@ -97,6 +100,14 @@ export function SessionScreen() {
             <button type="button" className="run-replay" style={btn} disabled={busy !== ""} onClick={() => void act("open")}>
               New window address
             </button>
+            <button type="button" className="run-replay" style={btn} disabled={busy !== ""} onClick={() => void act("card")}>
+              {busy === "card" ? "Opening…" : "Card for tonight"}
+            </button>
+            {card ? (
+              <button type="button" className="run-replay" style={btn} disabled={busy !== ""} onClick={() => void act("card-delete")}>
+                Delete the card
+              </button>
+            ) : null}
             <button type="button" className="run-replay" style={btn} disabled={busy !== ""} onClick={() => void act("stop")}>
               {busy === "stop" ? "Saving…" : "Save and stop"}
             </button>
@@ -114,6 +125,7 @@ export function SessionScreen() {
           )
         ) : null}
       </p>
+      {running ? <p className="run-soft">{card === null ? "" : card ? "A card is saved on the machine (its number is never shown)." : "No card is saved on the machine."}</p> : null}
       {note ? <p className="run-warn">{note}</p> : null}
 
       {running && session?.liveUrl ? (

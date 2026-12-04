@@ -1,5 +1,6 @@
 import { z } from "zod";
 import { actMachines } from "@/act/drive";
+import { cardSaved, deleteCard, openCardPage } from "@/act/card";
 import { SESSION_SITES, deleteSession, resumeSession, sessionView, startSession, stopSession } from "@/act/session";
 import { stageRefusal } from "@/safety/stage-key";
 
@@ -9,14 +10,17 @@ import { stageRefusal } from "@/safety/stage-key";
 export const maxDuration = 120;
 
 const HEADERS = { "cache-control": "no-store", "x-robots-tag": "noindex", "referrer-policy": "no-referrer" };
-const Body = z.object({ action: z.enum(["start", "open", "stop", "delete"]), site: z.string().max(40).optional(), address: z.string().max(300).optional() });
+const Body = z.object({ action: z.enum(["start", "open", "stop", "delete", "card", "card-delete"]), site: z.string().max(40).optional(), address: z.string().max(300).optional() });
 
 export async function GET(req: Request) {
   const no = stageRefusal(req);
   if (no) return no;
   const machines = actMachines();
   const live = new URL(req.url).searchParams.get("live") === "1";
-  return Response.json({ session: await sessionView(machines, undefined, live), sites: SESSION_SITES.map(({ key, name, note }) => ({ key, name, note })) }, { headers: HEADERS });
+  const session = await sessionView(machines, undefined, live);
+  // Only yes or no: is a card file on the machine. Never anything about the card.
+  const card = session.state === "running" ? await cardSaved(machines) : null;
+  return Response.json({ session, card, sites: SESSION_SITES.map(({ key, name, note }) => ({ key, name, note })) }, { headers: HEADERS });
 }
 
 export async function POST(req: Request) {
@@ -27,6 +31,12 @@ export async function POST(req: Request) {
   const machines = actMachines();
   const { action, site, address } = parsed.data;
   try {
+    if (action === "card" || action === "card-delete") {
+      if (action === "card") await openCardPage(machines);
+      else await deleteCard(machines);
+      console.log(`[act] session ${action} ok`);
+      return Response.json({ card: await cardSaved(machines) }, { headers: HEADERS });
+    }
     const session = action === "start" ? await startSession(machines, site ?? "", undefined, address) : action === "open" ? await resumeSession(machines) : action === "stop" ? await stopSession(machines) : await deleteSession(machines);
     console.log(`[act] session ${action} ok`);
     return Response.json({ session }, { headers: HEADERS });

@@ -3,6 +3,12 @@ status: doing
 folders: src/act (new), browser/boat, src/app/live, src/app/api/act (new), one small block in src/app/api/mcp, one named exception in src/safety/no-contact.test.ts and new-code.test.ts, src/safety/act-rules.test.ts (new, so `pnpm check` runs it), tasks/act1.md, tasks/NOTE-for-sec1-act1.md, tasks/NOTE-for-mcp-server-act1.md
 on the demo path: tonight's pitch, 21:15: a cloud browser books for the traveller and stops for their yes
 
+# STEP 1 DONE (14:09 Finnish time): "Card for tonight" is READY for the owner
+
+**Where:** https://findland.app/live/session (stage key via /stage). With the browser running, press the button **"Card for tonight"**: a tab titled "Card for tonight" opens in front, inside his Chrome in the remote view. He types number, expiry, security code (hidden dots) and name on card, presses **Save**. **Delete** is on the same page, and "Delete the card" is a button under the window. The page afterwards says only "A card is saved on this machine. Its number is not shown again."
+**Where the card lives:** one file on the machine's disk (mode 600, folder 700), written by a tiny page served on 127.0.0.1 of that machine only. It never reaches findland.app, the store, Vercel, the repository, a task file, a log, a picture or a model: findland.app only asks the machine "is the file there, yes or no". I tested it on the real machine with a dummy number (Test Dummy): bad number refused, good one saved with mode -rw-------, a wrong host, a missing token and a foreign origin all refused (403), listening on 127.0.0.1 only, then deleted. I never open or print the file.
+**Useful for step 4:** the payment form is in Primer hosted frames (card number, expiry, cvv, cardholder name), so typing goes through the browser into those frames.
+
 # ANSWERS (13:55 Finnish time, 4 December): did the site save the card? NO. I stopped before Complete booking.
 
 1. **His bookings page** (https://www.getyourguide.com/customer-bookings/, tab "Past"): one entry, "2027 / Canceled / Rovaniemi: Arktikum Science Centre and Museum Entry Ticket / Apr 10 • 1 adult". Its page says "Canceled" and "You canceled this activity", with the dates, "1 adult" and "Operated by Arktikum". The page has NO words about a charge or a refund. (Upcoming is empty.)
