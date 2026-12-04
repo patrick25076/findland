@@ -15,8 +15,11 @@ import yllasEngines from "../../data/towns/yllas.engines.json";
 import saariselka from "../../data/towns/saariselka.merged.json";
 import saariselkaEngines from "../../data/towns/saariselka.engines.json";
 
-export const LAPLAND_FILES: Record<string, LaplandFile> = { levi, yllas, saariselka };
-export const LAPLAND_ENGINES: { doors: unknown }[] = [leviEngines, yllasEngines, saariselkaEngines];
+import inari from "../../data/towns/inari.merged.json";
+import inariEngines from "../../data/towns/inari.engines.json";
+
+export const LAPLAND_FILES: Record<string, LaplandFile> = { levi, yllas, saariselka, inari };
+export const LAPLAND_ENGINES: { doors: unknown }[] = [leviEngines, yllasEngines, saariselkaEngines, inariEngines];
 
 /** For tests: put a fixture file in place of a town's file. Pass undefined to remove it again. */
 export function injectLaplandFile(key: string, file: LaplandFile | undefined) {

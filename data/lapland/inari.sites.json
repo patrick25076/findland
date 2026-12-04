@@ -1,0 +1,3720 @@
+{
+ "muotkanruoktu.fi": {
+  "door": {
+   "id": "door-muotkanruoktu-fi",
+   "name": "Muotkan Ruoktu",
+   "town": "Inari",
+   "website": "https://muotkanruoktu.fi",
+   "offers": [
+    {
+     "name": "Comfort cabins"
+    },
+    {
+     "name": "Wilderness accommodation"
+    },
+    {
+     "name": "Camping & caravans"
+    },
+    {
+     "name": "Snowmobile mini expedition"
+    },
+    {
+     "name": "Arctic ski"
+    },
+    {
+     "name": "Ultimate Lapland Holiday",
+     "price": "€2,400"
+    },
+    {
+     "name": "Lapland Wilderness Escape",
+     "price": "€1,500"
+    },
+    {
+     "name": "Lapland Discovery",
+     "price": "€740"
+    },
+    {
+     "name": "Northern Lights sledge ride"
+    },
+    {
+     "name": "Experience For Women – Winter Edition"
+    },
+    {
+     "name": "New Year’s Celebrations in the heart of Lapland"
+    },
+    {
+     "name": "Freedom Summer"
+    }
+   ],
+   "hours": "The sauna is open every day from 10:00 to 23:00 in 1-hour slots",
+   "phone": "+358 40 15 26 433",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Muotkan Ruoktu",
+     "sourceUrl": "https://muotkanruoktu.fi/",
+     "readAt": "2026-12-04T12:54:59.387Z"
+    },
+    {
+     "about": "town",
+     "value": "Inari",
+     "sourceUrl": "https://muotkanruoktu.fi/",
+     "readAt": "2026-12-04T12:54:59.387Z"
+    },
+    {
+     "about": "hours",
+     "value": "The sauna is open every day from 10:00 to 23:00 in 1-hour slots",
+     "sourceUrl": "https://muotkanruoktu.fi/faq/",
+     "readAt": "2026-12-04T12:54:59.387Z"
+    },
+    {
+     "about": "area",
+     "value": "Muotkatunturi wilderness of Finnish Lapland",
+     "sourceUrl": "https://muotkanruoktu.fi/contact/",
+     "readAt": "2026-12-04T12:54:59.387Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 15 26 433",
+     "sourceUrl": "https://muotkanruoktu.fi/",
+     "readAt": "2026-12-04T12:54:59.387Z"
+    },
+    {
+     "about": "offer",
+     "value": "Comfort cabins",
+     "sourceUrl": "https://muotkanruoktu.fi/",
+     "readAt": "2026-12-04T12:54:59.387Z"
+    },
+    {
+     "about": "offer",
+     "value": "Wilderness accommodation",
+     "sourceUrl": "https://muotkanruoktu.fi/",
+     "readAt": "2026-12-04T12:54:59.387Z"
+    },
+    {
+     "about": "offer",
+     "value": "Camping & caravans",
+     "sourceUrl": "https://muotkanruoktu.fi/",
+     "readAt": "2026-12-04T12:54:59.387Z"
+    },
+    {
+     "about": "offer",
+     "value": "Snowmobile mini expedition",
+     "sourceUrl": "https://muotkanruoktu.fi/",
+     "readAt": "2026-12-04T12:54:59.387Z"
+    },
+    {
+     "about": "offer",
+     "value": "Arctic ski",
+     "sourceUrl": "https://muotkanruoktu.fi/",
+     "readAt": "2026-12-04T12:54:59.387Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ultimate Lapland Holiday, €2,400",
+     "sourceUrl": "https://muotkanruoktu.fi/",
+     "readAt": "2026-12-04T12:54:59.387Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lapland Wilderness Escape, €1,500",
+     "sourceUrl": "https://muotkanruoktu.fi/",
+     "readAt": "2026-12-04T12:54:59.387Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lapland Discovery, €740",
+     "sourceUrl": "https://muotkanruoktu.fi/",
+     "readAt": "2026-12-04T12:54:59.387Z"
+    },
+    {
+     "about": "offer",
+     "value": "Northern Lights sledge ride",
+     "sourceUrl": "https://muotkanruoktu.fi/contact/",
+     "readAt": "2026-12-04T12:54:59.387Z"
+    },
+    {
+     "about": "offer",
+     "value": "Experience For Women – Winter Edition",
+     "sourceUrl": "https://muotkanruoktu.fi/travels/",
+     "readAt": "2026-12-04T12:54:59.387Z"
+    },
+    {
+     "about": "offer",
+     "value": "New Year’s Celebrations in the heart of Lapland",
+     "sourceUrl": "https://muotkanruoktu.fi/travels/",
+     "readAt": "2026-12-04T12:54:59.387Z"
+    },
+    {
+     "about": "offer",
+     "value": "Freedom Summer",
+     "sourceUrl": "https://muotkanruoktu.fi/travels/",
+     "readAt": "2026-12-04T12:54:59.387Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Online bookings are paid in full when you book.",
+     "sourceUrl": "https://muotkanruoktu.fi/sales-and-booking-conditions/",
+     "readAt": "2026-12-04T12:54:59.387Z"
+    },
+    {
+     "about": "payment",
+     "value": "Online bookings are paid in full when you book.",
+     "sourceUrl": "https://muotkanruoktu.fi/sales-and-booking-conditions/",
+     "readAt": "2026-12-04T12:54:59.387Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://muotkanruoktu.fi/favicon.ico",
+     "sourceUrl": "https://muotkanruoktu.fi/",
+     "readAt": "2026-12-04T12:54:59.387Z"
+    },
+    {
+     "about": "image",
+     "value": "https://muotkanruoktu.fi/_astro/DJI_0631-scaled-1.jfWpw1CO_2fzU91.jpg",
+     "sourceUrl": "https://muotkanruoktu.fi/",
+     "readAt": "2026-12-04T12:54:59.387Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2023, status active. Business ID 3380405-6",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3380405-6",
+     "readAt": "2026-12-04T12:54:59.491Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "snowmobile safari Inari",
+   "sauna Inari"
+  ],
+  "readAt": "2026-12-04T12:54:57.204Z"
+ },
+ "laplandhandbook.com": {
+  "dropped": "its pages do not mention Inari or Inari",
+  "foundBy": [
+   "snowmobile safari Inari",
+   "husky safari Inari",
+   "northern lights tour Inari",
+   "Inari Inari activities company Lapland"
+  ],
+  "readAt": "2026-12-04T12:54:59.491Z"
+ },
+ "huskyfarm.fi": {
+  "dropped": "its pages do not mention Inari or Inari",
+  "foundBy": [
+   "husky safari Inari"
+  ],
+  "readAt": "2026-12-04T12:55:01.816Z"
+ },
+ "taigausko.com": {
+  "door": {
+   "id": "door-taigausko-com",
+   "name": "Taigausko",
+   "town": "Inari",
+   "website": "https://taigausko.com",
+   "offers": [
+    {
+     "name": "3h experience",
+     "price": "250€"
+    },
+    {
+     "name": "children 4-14",
+     "price": "200€"
+    }
+   ],
+   "phone": "+358406632645",
+   "email": "taigausko@protonmail.com",
+   "bookingMethod": "phone",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Taigausko",
+     "sourceUrl": "https://www.taigausko.com/",
+     "readAt": "2026-12-04T12:55:07.868Z"
+    },
+    {
+     "about": "town",
+     "value": "Inari",
+     "sourceUrl": "https://www.taigausko.com/",
+     "readAt": "2026-12-04T12:55:07.868Z"
+    },
+    {
+     "about": "area",
+     "value": "Inari, Lapland",
+     "sourceUrl": "https://www.taigausko.com/",
+     "readAt": "2026-12-04T12:55:07.868Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358406632645",
+     "sourceUrl": "https://www.taigausko.com/",
+     "readAt": "2026-12-04T12:55:07.868Z"
+    },
+    {
+     "about": "email",
+     "value": "taigausko@protonmail.com",
+     "sourceUrl": "https://www.taigausko.com/",
+     "readAt": "2026-12-04T12:55:07.868Z"
+    },
+    {
+     "about": "offer",
+     "value": "3h experience, 250€",
+     "sourceUrl": "https://www.taigausko.com/",
+     "readAt": "2026-12-04T12:55:07.868Z"
+    },
+    {
+     "about": "offer",
+     "value": "children 4-14, 200€",
+     "sourceUrl": "https://www.taigausko.com/",
+     "readAt": "2026-12-04T12:55:07.868Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "phone: call +358406632645, email taigausko@protonmail.com, or message us on WhatsApp or Facebook Messenger to book your husky experience",
+     "sourceUrl": "https://www.taigausko.com/",
+     "readAt": "2026-12-04T12:55:07.868Z"
+    },
+    {
+     "about": "payment",
+     "value": "we accept credit cards and € cash",
+     "sourceUrl": "https://www.taigausko.com/",
+     "readAt": "2026-12-04T12:55:07.868Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://www.taigausko.com/favicon.ico",
+     "sourceUrl": "https://www.taigausko.com/",
+     "readAt": "2026-12-04T12:55:07.868Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "husky safari Inari"
+  ],
+  "readAt": "2026-12-04T12:55:06.239Z"
+ },
+ "laplandwelcome.fi": {
+  "door": {
+   "id": "door-laplandwelcome-fi",
+   "name": "Lapland Welcome",
+   "town": "Rovaniemi",
+   "website": "https://laplandwelcome.fi",
+   "offers": [
+    {
+     "name": "Husky Safari",
+     "price": "From €226 / person"
+    },
+    {
+     "name": "Santa Claus Safari",
+     "price": "From €256 / person"
+    },
+    {
+     "name": "Arctic Combo, Huskies & Reindeers",
+     "price": "From €179 / person"
+    },
+    {
+     "name": "Reindeer Farm Visit with Reindeer Safari",
+     "price": "From €172 / person"
+    },
+    {
+     "name": "Auroras – Northern Lights",
+     "price": "From €142 / person"
+    },
+    {
+     "name": "Dream of Joulukka – Santa Claus Secret Forest",
+     "price": "From €295 / person"
+    },
+    {
+     "name": "Santa Claus Safari with Snowmobile",
+     "price": "From €289 / person"
+    },
+    {
+     "name": "Snowmobile Safari to Husky Farm",
+     "price": "From €239 / person"
+    },
+    {
+     "name": "Snowmobile safari to reindeer and husky farm",
+     "price": "From €289 / person"
+    },
+    {
+     "name": "Hunting Northern Lights by Snowmobile",
+     "price": "From €179 / person"
+    },
+    {
+     "name": "Small Group Aurora Hunting Adventure",
+     "price": "From €199 / person"
+    },
+    {
+     "name": "Private Aurora Hunt with Local Experts",
+     "price": "From €1290 / group"
+    }
+   ],
+   "hours": "Mon-Fri 09:00-17:00\n\nMon-Sun 09:00-20:00",
+   "phone": "+358 40 321 80 69",
+   "email": "info@laplandwelcome.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lapland Welcome",
+     "sourceUrl": "https://www.laplandwelcome.fi/",
+     "readAt": "2026-12-04T12:55:08.269Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://www.laplandwelcome.fi/",
+     "readAt": "2026-12-04T12:55:08.269Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mon-Fri 09:00-17:00\n\nMon-Sun 09:00-20:00",
+     "sourceUrl": "https://www.laplandwelcome.fi/",
+     "readAt": "2026-12-04T12:55:08.269Z"
+    },
+    {
+     "about": "area",
+     "value": "Rovaniemi and Saariselkä · Inari",
+     "sourceUrl": "https://www.laplandwelcome.fi/",
+     "readAt": "2026-12-04T12:55:08.269Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 321 80 69",
+     "sourceUrl": "https://www.laplandwelcome.fi/",
+     "readAt": "2026-12-04T12:55:08.269Z"
+    },
+    {
+     "about": "email",
+     "value": "info@laplandwelcome.fi",
+     "sourceUrl": "https://www.laplandwelcome.fi/activities/winter/rovaniemi/reindeer-farm-visit-with-reindeer-safari-2/",
+     "readAt": "2026-12-04T12:55:08.269Z"
+    },
+    {
+     "about": "offer",
+     "value": "Husky Safari, From €226 / person",
+     "sourceUrl": "https://www.laplandwelcome.fi/",
+     "readAt": "2026-12-04T12:55:08.269Z"
+    },
+    {
+     "about": "offer",
+     "value": "Santa Claus Safari, From €256 / person",
+     "sourceUrl": "https://www.laplandwelcome.fi/",
+     "readAt": "2026-12-04T12:55:08.269Z"
+    },
+    {
+     "about": "offer",
+     "value": "Arctic Combo, Huskies & Reindeers, From €179 / person",
+     "sourceUrl": "https://www.laplandwelcome.fi/",
+     "readAt": "2026-12-04T12:55:08.269Z"
+    },
+    {
+     "about": "offer",
+     "value": "Reindeer Farm Visit with Reindeer Safari, From €172 / person",
+     "sourceUrl": "https://www.laplandwelcome.fi/",
+     "readAt": "2026-12-04T12:55:08.269Z"
+    },
+    {
+     "about": "offer",
+     "value": "Auroras – Northern Lights, From €142 / person",
+     "sourceUrl": "https://www.laplandwelcome.fi/",
+     "readAt": "2026-12-04T12:55:08.269Z"
+    },
+    {
+     "about": "offer",
+     "value": "Dream of Joulukka – Santa Claus Secret Forest, From €295 / person",
+     "sourceUrl": "https://www.laplandwelcome.fi/",
+     "readAt": "2026-12-04T12:55:08.269Z"
+    },
+    {
+     "about": "offer",
+     "value": "Santa Claus Safari with Snowmobile, From €289 / person",
+     "sourceUrl": "https://www.laplandwelcome.fi/",
+     "readAt": "2026-12-04T12:55:08.269Z"
+    },
+    {
+     "about": "offer",
+     "value": "Snowmobile Safari to Husky Farm, From €239 / person",
+     "sourceUrl": "https://www.laplandwelcome.fi/",
+     "readAt": "2026-12-04T12:55:08.269Z"
+    },
+    {
+     "about": "offer",
+     "value": "Snowmobile safari to reindeer and husky farm, From €289 / person",
+     "sourceUrl": "https://www.laplandwelcome.fi/",
+     "readAt": "2026-12-04T12:55:08.269Z"
+    },
+    {
+     "about": "offer",
+     "value": "Hunting Northern Lights by Snowmobile, From €179 / person",
+     "sourceUrl": "https://www.laplandwelcome.fi/",
+     "readAt": "2026-12-04T12:55:08.269Z"
+    },
+    {
+     "about": "offer",
+     "value": "Small Group Aurora Hunting Adventure, From €199 / person",
+     "sourceUrl": "https://www.laplandwelcome.fi/",
+     "readAt": "2026-12-04T12:55:08.269Z"
+    },
+    {
+     "about": "offer",
+     "value": "Private Aurora Hunt with Local Experts, From €1290 / group",
+     "sourceUrl": "https://www.laplandwelcome.fi/",
+     "readAt": "2026-12-04T12:55:08.269Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Choose a suitable date and book your spot in advance.",
+     "sourceUrl": "https://www.laplandwelcome.fi/activities/winter/rovaniemi/reindeer-farm-visit-with-reindeer-safari-2/",
+     "readAt": "2026-12-04T12:55:08.269Z"
+    },
+    {
+     "about": "payment",
+     "value": "Depending on the service and booking channel, payment may be required: in full at the time of booking, or according to separately agreed payment terms.",
+     "sourceUrl": "https://www.laplandwelcome.fi/lapland-welcome-customers-terms-and-conditions-for-weekly-programs-online-bookings/",
+     "readAt": "2026-12-04T12:55:08.269Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "8 days or more prior to arrival: €20 cancellation fee",
+     "sourceUrl": "https://www.laplandwelcome.fi/activities/winter/rovaniemi/reindeer-farm-visit-with-reindeer-safari-2/",
+     "readAt": "2026-12-04T12:55:08.269Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://www.laplandwelcome.fi/favicon.ico",
+     "sourceUrl": "https://www.laplandwelcome.fi/",
+     "readAt": "2026-12-04T12:55:08.269Z"
+    },
+    {
+     "about": "image",
+     "value": "https://www.laplandwelcome.fi/wp-content/uploads/2026/01/quaranteed-northern-lights.jpg",
+     "sourceUrl": "https://www.laplandwelcome.fi/",
+     "readAt": "2026-12-04T12:55:08.269Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2008, status active. Business ID 2200970-0",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2200970-0",
+     "readAt": "2026-12-04T12:55:08.448Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "snowmobile safari Inari",
+   "husky safari Inari"
+  ],
+  "readAt": "2026-12-04T12:54:57.205Z"
+ },
+ "northernpolar.com": {
+  "door": {
+   "id": "door-northernpolar-com",
+   "name": "Northern Polar",
+   "town": "Inari",
+   "website": "https://northernpolar.com",
+   "offers": [
+    {
+     "name": "Inari northern lights tour",
+     "price": "189 €"
+    },
+    {
+     "name": "Saariselkä northern lights tour"
+    },
+    {
+     "name": "Person driving alone",
+     "price": "190€ per person"
+    },
+    {
+     "name": "Person sharing a snowmobile",
+     "price": "140€ per person"
+    },
+    {
+     "name": "Northern Lights Proposals",
+     "price": "1,099 €"
+    },
+    {
+     "name": "Guaranteed Aurora Hunting Tour in Inari, Ivalo or Kaamanen",
+     "price": "49€ / person"
+    }
+   ],
+   "hours": "late August to early April",
+   "phone": "+358 50 374 7574",
+   "email": "info@northernpolar.com",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Northern Polar",
+     "sourceUrl": "https://northernpolar.com/",
+     "readAt": "2026-12-04T12:55:11.186Z"
+    },
+    {
+     "about": "town",
+     "value": "Inari",
+     "sourceUrl": "https://northernpolar.com/",
+     "readAt": "2026-12-04T12:55:11.186Z"
+    },
+    {
+     "about": "hours",
+     "value": "late August to early April",
+     "sourceUrl": "https://northernpolar.com/activities/northern-lights-tours/",
+     "readAt": "2026-12-04T12:55:11.186Z"
+    },
+    {
+     "about": "area",
+     "value": "Inari, Saariselkä and Ivalo",
+     "sourceUrl": "https://northernpolar.com/",
+     "readAt": "2026-12-04T12:55:11.186Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 50 374 7574",
+     "sourceUrl": "https://northernpolar.com/",
+     "readAt": "2026-12-04T12:55:11.186Z"
+    },
+    {
+     "about": "email",
+     "value": "info@northernpolar.com",
+     "sourceUrl": "https://northernpolar.com/",
+     "readAt": "2026-12-04T12:55:11.186Z"
+    },
+    {
+     "about": "offer",
+     "value": "Inari northern lights tour, 189 €",
+     "sourceUrl": "https://northernpolar.com/activities/northern-lights-tours/",
+     "readAt": "2026-12-04T12:55:11.186Z"
+    },
+    {
+     "about": "offer",
+     "value": "Saariselkä northern lights tour",
+     "sourceUrl": "https://northernpolar.com/activities/northern-lights-tours/",
+     "readAt": "2026-12-04T12:55:11.186Z"
+    },
+    {
+     "about": "offer",
+     "value": "Person driving alone, 190€ per person",
+     "sourceUrl": "https://northernpolar.com/activities/snowmobiling-tours-in-inari/",
+     "readAt": "2026-12-04T12:55:11.186Z"
+    },
+    {
+     "about": "offer",
+     "value": "Person sharing a snowmobile, 140€ per person",
+     "sourceUrl": "https://northernpolar.com/activities/snowmobiling-tours-in-inari/",
+     "readAt": "2026-12-04T12:55:11.186Z"
+    },
+    {
+     "about": "offer",
+     "value": "Northern Lights Proposals, 1,099 €",
+     "sourceUrl": "https://northernpolar.com/activities/northern-lights-tours/proposals/",
+     "readAt": "2026-12-04T12:55:11.186Z"
+    },
+    {
+     "about": "offer",
+     "value": "Guaranteed Aurora Hunting Tour in Inari, Ivalo or Kaamanen, 49€ / person",
+     "sourceUrl": "https://northernpolar.com/northern-lights-forecast/",
+     "readAt": "2026-12-04T12:55:11.186Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: You can also do the booking by sending us a WhatsApp message / iMessage to +358 50 374 7574 or emailing info@northernpolar.com.",
+     "sourceUrl": "https://northernpolar.com/",
+     "readAt": "2026-12-04T12:55:11.186Z"
+    },
+    {
+     "about": "payment",
+     "value": "You pay the 49 € booking fee when you book. If we see the northern lights, you pay the rest after the tour.",
+     "sourceUrl": "https://northernpolar.com/activities/northern-lights-tours/",
+     "readAt": "2026-12-04T12:55:11.186Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "Cancel at least 72 hours before your tour and you get your booking fee back in full.",
+     "sourceUrl": "https://northernpolar.com/activities/northern-lights-tours/",
+     "readAt": "2026-12-04T12:55:11.186Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://northernpolar.com/favicon.ico",
+     "sourceUrl": "https://northernpolar.com/",
+     "readAt": "2026-12-04T12:55:11.186Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "husky safari Inari",
+   "northern lights tour Inari",
+   "ice fishing snowshoe fatbike tour Inari",
+   "Inari Inari activities company Lapland",
+   "Inari Inari activities company Lapland"
+  ],
+  "readAt": "2026-12-04T12:55:08.448Z"
+ },
+ "arcticlogcabins.fi": {
+  "dropped": "its pages do not mention Inari or Inari",
+  "foundBy": [
+   "husky safari Inari"
+  ],
+  "readAt": "2026-12-04T12:55:07.869Z"
+ },
+ "manawa.com": {
+  "dropped": "its pages do not mention Inari or Inari",
+  "foundBy": [
+   "snowmobile safari Inari",
+   "moottorikelkkasafari Inari"
+  ],
+  "readAt": "2026-12-04T12:54:57.204Z"
+ },
+ "northernlights.travel": {
+  "dropped": "its pages do not mention Inari or Inari",
+  "foundBy": [
+   "northern lights tour Inari"
+  ],
+  "readAt": "2026-12-04T12:55:13.331Z"
+ },
+ "ivalosafaris.fi": {
+  "door": {
+   "id": "door-ivalosafaris-fi",
+   "name": "Ivalo Safaris",
+   "town": "Ivalo",
+   "website": "https://ivalosafaris.fi",
+   "offers": [
+    {
+     "name": "Northern ligths tour in Lake Inari"
+    },
+    {
+     "name": "Ice Fishing camp"
+    },
+    {
+     "name": "Ice Fishing tours in Lake Inari"
+    },
+    {
+     "name": "Northern lights Tours in Lake Inari"
+    },
+    {
+     "name": "Snowmobile Safaris"
+    },
+    {
+     "name": "Husky Safaris"
+    },
+    {
+     "name": "Reindeer Safaris"
+    },
+    {
+     "name": "Husky Safari 2 hours",
+     "price": "205 €"
+    },
+    {
+     "name": "PRIVATE Boat tour, Sauna & Hot Tub experience and BBQ in Ivalo River"
+    },
+    {
+     "name": "Rental of thermal clothing and shoes",
+     "price": "20 € / first day, following days 15 € / day, 95 € / week"
+    }
+   ],
+   "phone": "+358 401589515",
+   "email": "info@ivalosafaris.fi",
+   "bookingMethod": "email",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ivalo Safaris",
+     "sourceUrl": "https://www.ivalosafaris.fi/",
+     "readAt": "2026-12-04T12:55:16.324Z"
+    },
+    {
+     "about": "town",
+     "value": "Ivalo",
+     "sourceUrl": "https://www.ivalosafaris.fi/",
+     "readAt": "2026-12-04T12:55:16.324Z"
+    },
+    {
+     "about": "area",
+     "value": "Saariselkä and Kakslauttanen / Kiilopää area",
+     "sourceUrl": "https://www.ivalosafaris.fi/",
+     "readAt": "2026-12-04T12:55:16.324Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 401589515",
+     "sourceUrl": "https://www.ivalosafaris.fi/contact",
+     "readAt": "2026-12-04T12:55:16.324Z"
+    },
+    {
+     "about": "email",
+     "value": "info@ivalosafaris.fi",
+     "sourceUrl": "https://www.ivalosafaris.fi/tour/husky-safari-2-hours",
+     "readAt": "2026-12-04T12:55:16.324Z"
+    },
+    {
+     "about": "offer",
+     "value": "Northern ligths tour in Lake Inari",
+     "sourceUrl": "https://www.ivalosafaris.fi/",
+     "readAt": "2026-12-04T12:55:16.324Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ice Fishing camp",
+     "sourceUrl": "https://www.ivalosafaris.fi/",
+     "readAt": "2026-12-04T12:55:16.324Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ice Fishing tours in Lake Inari",
+     "sourceUrl": "https://www.ivalosafaris.fi/",
+     "readAt": "2026-12-04T12:55:16.324Z"
+    },
+    {
+     "about": "offer",
+     "value": "Northern lights Tours in Lake Inari",
+     "sourceUrl": "https://www.ivalosafaris.fi/",
+     "readAt": "2026-12-04T12:55:16.324Z"
+    },
+    {
+     "about": "offer",
+     "value": "Snowmobile Safaris",
+     "sourceUrl": "https://www.ivalosafaris.fi/",
+     "readAt": "2026-12-04T12:55:16.324Z"
+    },
+    {
+     "about": "offer",
+     "value": "Husky Safaris",
+     "sourceUrl": "https://www.ivalosafaris.fi/",
+     "readAt": "2026-12-04T12:55:16.324Z"
+    },
+    {
+     "about": "offer",
+     "value": "Reindeer Safaris",
+     "sourceUrl": "https://www.ivalosafaris.fi/",
+     "readAt": "2026-12-04T12:55:16.324Z"
+    },
+    {
+     "about": "offer",
+     "value": "Husky Safari 2 hours, 205 €",
+     "sourceUrl": "https://www.ivalosafaris.fi/tour/husky-safari-2-hours",
+     "readAt": "2026-12-04T12:55:16.324Z"
+    },
+    {
+     "about": "offer",
+     "value": "PRIVATE Boat tour, Sauna & Hot Tub experience and BBQ in Ivalo River",
+     "sourceUrl": "https://www.ivalosafaris.fi/tour/private-boat-tour-sauna-hot-tub-experience-and-bbq-in-ivalo-river",
+     "readAt": "2026-12-04T12:55:16.324Z"
+    },
+    {
+     "about": "offer",
+     "value": "Rental of thermal clothing and shoes, 20 € / first day, following days 15 € / day, 95 € / week",
+     "sourceUrl": "https://www.ivalosafaris.fi/tour/rental-of-thermal-clothing-and-shoes",
+     "readAt": "2026-12-04T12:55:16.324Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "email: If you wish to book, please send us request: info@ivalosafaris.fi",
+     "sourceUrl": "https://www.ivalosafaris.fi/tour/husky-safari-2-hours",
+     "readAt": "2026-12-04T12:55:16.324Z"
+    },
+    {
+     "about": "payment",
+     "value": "You can make the payment at our office.",
+     "sourceUrl": "https://www.ivalosafaris.fi/tour/rental-of-thermal-clothing-and-shoes",
+     "readAt": "2026-12-04T12:55:16.324Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://www.ivalosafaris.fi/favicon.ico",
+     "sourceUrl": "https://www.ivalosafaris.fi/",
+     "readAt": "2026-12-04T12:55:16.324Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "northern lights tour Inari"
+  ],
+  "readAt": "2026-12-04T12:55:13.765Z"
+ },
+ "o-nord.com": {
+  "dropped": "its pages do not mention Inari or Inari",
+  "foundBy": [
+   "northern lights tour Inari"
+  ],
+  "readAt": "2026-12-04T12:55:11.188Z"
+ },
+ "angelireindeer.fi": {
+  "door": {
+   "id": "door-angelireindeer-fi",
+   "name": "Visit our family´s Reindeer farm in Inari",
+   "town": "Inari",
+   "website": "https://angelireindeer.fi",
+   "offers": [
+    {
+     "name": "Authentic Sámi Homestead"
+    },
+    {
+     "name": "Birdlife conservation & Nature education"
+    },
+    {
+     "name": "Traditional Crafts & Survival skills"
+    },
+    {
+     "name": "Unique Gift shop"
+    },
+    {
+     "name": "Private Cultural visit",
+     "price": "85 € per person"
+    },
+    {
+     "name": "käsitöitä"
+    },
+    {
+     "name": "helmikorvakoruja"
+    },
+    {
+     "name": "poronsarvia"
+    },
+    {
+     "name": "Pakurikääpää"
+    },
+    {
+     "name": "DIY materiaalien hyllyn"
+    },
+    {
+     "name": "2 tunnin yksityinen vierailu",
+     "price": "85 € per henkilö"
+    },
+    {
+     "name": "for one single person",
+     "price": "310 €"
+    }
+   ],
+   "hours": "Avoinna 30. lokakuuta asti",
+   "phone": "+358405363061",
+   "email": "info@angelireindeer.fi",
+   "bookingMethod": "email",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Visit our family´s Reindeer farm in Inari",
+     "sourceUrl": "https://www.angelireindeer.fi/en/",
+     "readAt": "2026-12-04T12:55:18.721Z"
+    },
+    {
+     "about": "town",
+     "value": "Inari",
+     "sourceUrl": "https://www.angelireindeer.fi/en/",
+     "readAt": "2026-12-04T12:55:18.721Z"
+    },
+    {
+     "about": "hours",
+     "value": "Avoinna 30. lokakuuta asti",
+     "sourceUrl": "https://www.angelireindeer.fi/kasityopajavierailu/",
+     "readAt": "2026-12-04T12:55:18.721Z"
+    },
+    {
+     "about": "area",
+     "value": "10 km. Inarin kirkonkylältä",
+     "sourceUrl": "https://www.angelireindeer.fi/kasityopajavierailu/",
+     "readAt": "2026-12-04T12:55:18.721Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358405363061",
+     "sourceUrl": "https://www.angelireindeer.fi/en/culturalvisit/",
+     "readAt": "2026-12-04T12:55:18.721Z"
+    },
+    {
+     "about": "email",
+     "value": "info@angelireindeer.fi",
+     "sourceUrl": "https://www.angelireindeer.fi/en/culturalvisit/",
+     "readAt": "2026-12-04T12:55:18.721Z"
+    },
+    {
+     "about": "offer",
+     "value": "Authentic Sámi Homestead",
+     "sourceUrl": "https://www.angelireindeer.fi/en/",
+     "readAt": "2026-12-04T12:55:18.721Z"
+    },
+    {
+     "about": "offer",
+     "value": "Birdlife conservation & Nature education",
+     "sourceUrl": "https://www.angelireindeer.fi/en/",
+     "readAt": "2026-12-04T12:55:18.721Z"
+    },
+    {
+     "about": "offer",
+     "value": "Traditional Crafts & Survival skills",
+     "sourceUrl": "https://www.angelireindeer.fi/en/",
+     "readAt": "2026-12-04T12:55:18.721Z"
+    },
+    {
+     "about": "offer",
+     "value": "Unique Gift shop",
+     "sourceUrl": "https://www.angelireindeer.fi/en/",
+     "readAt": "2026-12-04T12:55:18.721Z"
+    },
+    {
+     "about": "offer",
+     "value": "Private Cultural visit, 85 € per person",
+     "sourceUrl": "https://www.angelireindeer.fi/en/culturalvisit/",
+     "readAt": "2026-12-04T12:55:18.721Z"
+    },
+    {
+     "about": "offer",
+     "value": "käsitöitä",
+     "sourceUrl": "https://www.angelireindeer.fi/kasityopajavierailu/",
+     "readAt": "2026-12-04T12:55:18.721Z"
+    },
+    {
+     "about": "offer",
+     "value": "helmikorvakoruja",
+     "sourceUrl": "https://www.angelireindeer.fi/kasityopajavierailu/",
+     "readAt": "2026-12-04T12:55:18.721Z"
+    },
+    {
+     "about": "offer",
+     "value": "poronsarvia",
+     "sourceUrl": "https://www.angelireindeer.fi/kasityopajavierailu/",
+     "readAt": "2026-12-04T12:55:18.721Z"
+    },
+    {
+     "about": "offer",
+     "value": "Pakurikääpää",
+     "sourceUrl": "https://www.angelireindeer.fi/kasityopajavierailu/",
+     "readAt": "2026-12-04T12:55:18.721Z"
+    },
+    {
+     "about": "offer",
+     "value": "DIY materiaalien hyllyn",
+     "sourceUrl": "https://www.angelireindeer.fi/kasityopajavierailu/",
+     "readAt": "2026-12-04T12:55:18.721Z"
+    },
+    {
+     "about": "offer",
+     "value": "2 tunnin yksityinen vierailu, 85 € per henkilö",
+     "sourceUrl": "https://www.angelireindeer.fi/kasityopajavierailu/",
+     "readAt": "2026-12-04T12:55:18.721Z"
+    },
+    {
+     "about": "offer",
+     "value": "for one single person, 310 €",
+     "sourceUrl": "https://www.angelireindeer.fi/en/reindeerfarmvisit/",
+     "readAt": "2026-12-04T12:55:18.721Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "email: Book with WhatsApp or email",
+     "sourceUrl": "https://www.angelireindeer.fi/en/culturalvisit/",
+     "readAt": "2026-12-04T12:55:18.721Z"
+    },
+    {
+     "about": "payment",
+     "value": "Asiakas maksaa porotilavierailun tai työpajan paikan päällä turvallisella Zettle by PayPal korttikoneella.",
+     "sourceUrl": "https://www.angelireindeer.fi/ohjeita-ja-kaytantoja/",
+     "readAt": "2026-12-04T12:55:18.721Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "-PAIKAN PÄÄLLÄ MAKSAVAT PIENRYHMÄT: Jos haluat peruuttaa varaamasi porotilavierailun se ei ole ongelma! Kerro siitä meille ja asia on sillä selvä. Emme veloita peruuttamisesta mitään.",
+     "sourceUrl": "https://www.angelireindeer.fi/ohjeita-ja-kaytantoja/",
+     "readAt": "2026-12-04T12:55:18.721Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://www.angelireindeer.fi/favicon.ico",
+     "sourceUrl": "https://www.angelireindeer.fi/en/",
+     "readAt": "2026-12-04T12:55:18.721Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "reindeer farm visit Inari"
+  ],
+  "readAt": "2026-12-04T12:55:16.983Z"
+ },
+ "arcticcrusade.com": {
+  "door": {
+   "id": "door-arcticcrusade-com",
+   "name": "Premium & Private Adventures",
+   "town": "Inari",
+   "website": "https://arcticcrusade.com",
+   "offers": [
+    {
+     "name": "Aurora hunting tours"
+    },
+    {
+     "name": "National park tours"
+    },
+    {
+     "name": "Boat cruises"
+    },
+    {
+     "name": "Fishing tours"
+    },
+    {
+     "name": "Ice fishing"
+    },
+    {
+     "name": "Hunting"
+    },
+    {
+     "name": "Boat taxi service"
+    },
+    {
+     "name": "Museum visits"
+    },
+    {
+     "name": "Wilderness concierge"
+    },
+    {
+     "name": "Curated nature experiences"
+    },
+    {
+     "name": "National Park Walk with \"Cowboy Coffee\""
+    },
+    {
+     "name": "National Park Snowshoe Experience with \"Cowboy Coffee\""
+    }
+   ],
+   "hours": "all year round",
+   "phone": "+358465550639",
+   "email": "contact@arcticcrusade.com",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Premium & Private Adventures",
+     "sourceUrl": "https://www.arcticcrusade.com/en/",
+     "readAt": "2026-12-04T12:55:19.819Z"
+    },
+    {
+     "about": "town",
+     "value": "Inari",
+     "sourceUrl": "https://www.arcticcrusade.com/en/",
+     "readAt": "2026-12-04T12:55:19.819Z"
+    },
+    {
+     "about": "hours",
+     "value": "all year round",
+     "sourceUrl": "https://www.arcticcrusade.com/en/",
+     "readAt": "2026-12-04T12:55:19.819Z"
+    },
+    {
+     "about": "area",
+     "value": "Inari and Saariselkä area, and operate across all of Northern Finland",
+     "sourceUrl": "https://www.arcticcrusade.com/en/",
+     "readAt": "2026-12-04T12:55:19.819Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358465550639",
+     "sourceUrl": "https://www.arcticcrusade.com/en/national-park-tours/",
+     "readAt": "2026-12-04T12:55:19.819Z"
+    },
+    {
+     "about": "email",
+     "value": "contact@arcticcrusade.com",
+     "sourceUrl": "https://www.arcticcrusade.com/en/national-park-tours/",
+     "readAt": "2026-12-04T12:55:19.819Z"
+    },
+    {
+     "about": "offer",
+     "value": "Aurora hunting tours",
+     "sourceUrl": "https://www.arcticcrusade.com/en/",
+     "readAt": "2026-12-04T12:55:19.819Z"
+    },
+    {
+     "about": "offer",
+     "value": "National park tours",
+     "sourceUrl": "https://www.arcticcrusade.com/en/",
+     "readAt": "2026-12-04T12:55:19.819Z"
+    },
+    {
+     "about": "offer",
+     "value": "Boat cruises",
+     "sourceUrl": "https://www.arcticcrusade.com/en/",
+     "readAt": "2026-12-04T12:55:19.819Z"
+    },
+    {
+     "about": "offer",
+     "value": "Fishing tours",
+     "sourceUrl": "https://www.arcticcrusade.com/en/",
+     "readAt": "2026-12-04T12:55:19.819Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ice fishing",
+     "sourceUrl": "https://www.arcticcrusade.com/en/",
+     "readAt": "2026-12-04T12:55:19.819Z"
+    },
+    {
+     "about": "offer",
+     "value": "Hunting",
+     "sourceUrl": "https://www.arcticcrusade.com/en/",
+     "readAt": "2026-12-04T12:55:19.819Z"
+    },
+    {
+     "about": "offer",
+     "value": "Boat taxi service",
+     "sourceUrl": "https://www.arcticcrusade.com/en/",
+     "readAt": "2026-12-04T12:55:19.819Z"
+    },
+    {
+     "about": "offer",
+     "value": "Museum visits",
+     "sourceUrl": "https://www.arcticcrusade.com/en/",
+     "readAt": "2026-12-04T12:55:19.819Z"
+    },
+    {
+     "about": "offer",
+     "value": "Wilderness concierge",
+     "sourceUrl": "https://www.arcticcrusade.com/en/",
+     "readAt": "2026-12-04T12:55:19.819Z"
+    },
+    {
+     "about": "offer",
+     "value": "Curated nature experiences",
+     "sourceUrl": "https://www.arcticcrusade.com/en/",
+     "readAt": "2026-12-04T12:55:19.819Z"
+    },
+    {
+     "about": "offer",
+     "value": "National Park Walk with \"Cowboy Coffee\"",
+     "sourceUrl": "https://www.arcticcrusade.com/en/national-park-tours/",
+     "readAt": "2026-12-04T12:55:19.819Z"
+    },
+    {
+     "about": "offer",
+     "value": "National Park Snowshoe Experience with \"Cowboy Coffee\"",
+     "sourceUrl": "https://www.arcticcrusade.com/en/national-park-tours/",
+     "readAt": "2026-12-04T12:55:19.819Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Book from our booking calendar or send us an enquiry to contact@arcticcrusade.com or on WhatsApp +358465550639.",
+     "sourceUrl": "https://www.arcticcrusade.com/en/national-park-tours/",
+     "readAt": "2026-12-04T12:55:19.819Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "Bookings are non-refundable and non-changeable after confirmation.",
+     "sourceUrl": "https://www.arcticcrusade.com/en/national-park-tours/",
+     "readAt": "2026-12-04T12:55:19.819Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://www.arcticcrusade.com/favicon.ico",
+     "sourceUrl": "https://www.arcticcrusade.com/en/",
+     "readAt": "2026-12-04T12:55:19.819Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "northern lights tour Inari"
+  ],
+  "readAt": "2026-12-04T12:55:15.581Z"
+ },
+ "oulasreindeer.fi": {
+  "door": {
+   "id": "door-oulasreindeer-fi",
+   "name": "Oula's Reindeer & Adventure",
+   "town": "Inari",
+   "website": "https://oulasreindeer.fi",
+   "offers": [
+    {
+     "name": "reindeer experiences"
+    },
+    {
+     "name": "limited accommodation"
+    },
+    {
+     "name": "reindeer products"
+    },
+    {
+     "name": "privately arranged nature experiences"
+    },
+    {
+     "name": "A moment among the reindeer",
+     "price": "1 guest: €60\n2–8 guests: €45 per person\n9+ guests: €40 per person\nChildren under 12: Free of charge"
+    },
+    {
+     "name": "Time with the reindeer",
+     "price": "1 guest: €180\n2–8 guests: €110 per person\n9+ guests: €100 per person\nChildren under 12: Free of charge"
+    },
+    {
+     "name": "A day with Oula",
+     "price": "1 guest: €180\n2–4 guests: €160 per person"
+    },
+    {
+     "name": "Silent walk with a reindeer",
+     "price": "€180 per person"
+    },
+    {
+     "name": "A reindeer sleigh ride",
+     "price": "1 guest: €80\n2–4 guests: €60 per person\nChildren under 12: Free of charge when accompanied by a paying adult"
+    },
+    {
+     "name": "Products from the reindeer"
+    },
+    {
+     "name": "Private caravan accommodation"
+    },
+    {
+     "name": "Wilderness cabin"
+    }
+   ],
+   "phone": "+358 45 855 1580",
+   "email": "info@oulasreindeer.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Oula's Reindeer & Adventure",
+     "sourceUrl": "https://oulasreindeer.fi/",
+     "readAt": "2026-12-04T12:55:21.133Z"
+    },
+    {
+     "about": "town",
+     "value": "Inari",
+     "sourceUrl": "https://oulasreindeer.fi/",
+     "readAt": "2026-12-04T12:55:21.133Z"
+    },
+    {
+     "about": "area",
+     "value": "Inari, Finnish Lapland",
+     "sourceUrl": "https://oulasreindeer.fi/reindeer-experiences/",
+     "readAt": "2026-12-04T12:55:21.133Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 45 855 1580",
+     "sourceUrl": "https://oulasreindeer.fi/booking-and-cancellation/",
+     "readAt": "2026-12-04T12:55:21.133Z"
+    },
+    {
+     "about": "email",
+     "value": "info@oulasreindeer.fi",
+     "sourceUrl": "https://oulasreindeer.fi/booking-and-cancellation/",
+     "readAt": "2026-12-04T12:55:21.133Z"
+    },
+    {
+     "about": "offer",
+     "value": "reindeer experiences",
+     "sourceUrl": "https://oulasreindeer.fi/",
+     "readAt": "2026-12-04T12:55:21.133Z"
+    },
+    {
+     "about": "offer",
+     "value": "limited accommodation",
+     "sourceUrl": "https://oulasreindeer.fi/",
+     "readAt": "2026-12-04T12:55:21.133Z"
+    },
+    {
+     "about": "offer",
+     "value": "reindeer products",
+     "sourceUrl": "https://oulasreindeer.fi/",
+     "readAt": "2026-12-04T12:55:21.133Z"
+    },
+    {
+     "about": "offer",
+     "value": "privately arranged nature experiences",
+     "sourceUrl": "https://oulasreindeer.fi/",
+     "readAt": "2026-12-04T12:55:21.133Z"
+    },
+    {
+     "about": "offer",
+     "value": "A moment among the reindeer, 1 guest: €60\n2–8 guests: €45 per person\n9+ guests: €40 per person\nChildren under 12: Free of charge",
+     "sourceUrl": "https://oulasreindeer.fi/reindeer-experiences/",
+     "readAt": "2026-12-04T12:55:21.133Z"
+    },
+    {
+     "about": "offer",
+     "value": "Time with the reindeer, 1 guest: €180\n2–8 guests: €110 per person\n9+ guests: €100 per person\nChildren under 12: Free of charge",
+     "sourceUrl": "https://oulasreindeer.fi/reindeer-experiences/",
+     "readAt": "2026-12-04T12:55:21.133Z"
+    },
+    {
+     "about": "offer",
+     "value": "A day with Oula, 1 guest: €180\n2–4 guests: €160 per person",
+     "sourceUrl": "https://oulasreindeer.fi/reindeer-experiences/",
+     "readAt": "2026-12-04T12:55:21.133Z"
+    },
+    {
+     "about": "offer",
+     "value": "Silent walk with a reindeer, €180 per person",
+     "sourceUrl": "https://oulasreindeer.fi/reindeer-experiences/",
+     "readAt": "2026-12-04T12:55:21.133Z"
+    },
+    {
+     "about": "offer",
+     "value": "A reindeer sleigh ride, 1 guest: €80\n2–4 guests: €60 per person\nChildren under 12: Free of charge when accompanied by a paying adult",
+     "sourceUrl": "https://oulasreindeer.fi/reindeer-experiences/",
+     "readAt": "2026-12-04T12:55:21.133Z"
+    },
+    {
+     "about": "offer",
+     "value": "Products from the reindeer",
+     "sourceUrl": "https://oulasreindeer.fi/other-services/",
+     "readAt": "2026-12-04T12:55:21.133Z"
+    },
+    {
+     "about": "offer",
+     "value": "Private caravan accommodation",
+     "sourceUrl": "https://oulasreindeer.fi/other-services/",
+     "readAt": "2026-12-04T12:55:21.133Z"
+    },
+    {
+     "about": "offer",
+     "value": "Wilderness cabin",
+     "sourceUrl": "https://oulasreindeer.fi/other-services/",
+     "readAt": "2026-12-04T12:55:21.133Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Use our booking calendar to view available dates, choose your preferred experience and submit a booking enquiry.",
+     "sourceUrl": "https://oulasreindeer.fi/",
+     "readAt": "2026-12-04T12:55:21.133Z"
+    },
+    {
+     "about": "payment",
+     "value": "Payment is made on site by card or cash before the experience begins.",
+     "sourceUrl": "https://oulasreindeer.fi/booking-and-cancellation/",
+     "readAt": "2026-12-04T12:55:21.133Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "No cancellation fee will be charged.",
+     "sourceUrl": "https://oulasreindeer.fi/booking-and-cancellation/",
+     "readAt": "2026-12-04T12:55:21.133Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://oulasreindeer.fi/favicon.ico",
+     "sourceUrl": "https://oulasreindeer.fi/",
+     "readAt": "2026-12-04T12:55:21.133Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2025, status active. Business ID 3546347-8",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3546347-8",
+     "readAt": "2026-12-04T12:55:21.213Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "reindeer farm visit Inari",
+   "reindeer farm visit Inari"
+  ],
+  "readAt": "2026-12-04T12:55:16.325Z"
+ },
+ "polarcreek.fi": {
+  "dropped": "its pages do not mention Inari or Inari",
+  "foundBy": [
+   "ski rental Inari"
+  ],
+  "readAt": "2026-12-04T12:55:19.820Z"
+ },
+ "westreindeer.fi": {
+  "door": {
+   "id": "door-westreindeer-fi",
+   "name": "Sámi Reindeer Experiences in Inari",
+   "town": "Inari",
+   "website": "https://westreindeer.fi",
+   "offers": [
+    {
+     "name": "Reindeer Moment"
+    },
+    {
+     "name": "Reindeer Farm Visit"
+    },
+    {
+     "name": "Reindeer Herder’s Day"
+    },
+    {
+     "name": "1 person",
+     "price": "€50/person"
+    },
+    {
+     "name": "2 and more",
+     "price": "€35/person"
+    },
+    {
+     "name": "Children",
+     "price": "Under 12 years free"
+    }
+   ],
+   "hours": "Available Daily upon request",
+   "phone": "+358 40 515 2658",
+   "email": "info@westreindeer.fi",
+   "bookingMethod": "email",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Sámi Reindeer Experiences in Inari",
+     "sourceUrl": "https://westreindeer.fi/",
+     "readAt": "2026-12-04T12:55:25.630Z"
+    },
+    {
+     "about": "town",
+     "value": "Inari",
+     "sourceUrl": "https://westreindeer.fi/",
+     "readAt": "2026-12-04T12:55:25.630Z"
+    },
+    {
+     "about": "hours",
+     "value": "Available Daily upon request",
+     "sourceUrl": "https://westreindeer.fi/",
+     "readAt": "2026-12-04T12:55:25.630Z"
+    },
+    {
+     "about": "area",
+     "value": "Inari",
+     "sourceUrl": "https://westreindeer.fi/",
+     "readAt": "2026-12-04T12:55:25.630Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 515 2658",
+     "sourceUrl": "https://westreindeer.fi/",
+     "readAt": "2026-12-04T12:55:25.630Z"
+    },
+    {
+     "about": "email",
+     "value": "info@westreindeer.fi",
+     "sourceUrl": "https://westreindeer.fi/",
+     "readAt": "2026-12-04T12:55:25.630Z"
+    },
+    {
+     "about": "offer",
+     "value": "Reindeer Moment",
+     "sourceUrl": "https://westreindeer.fi/",
+     "readAt": "2026-12-04T12:55:25.630Z"
+    },
+    {
+     "about": "offer",
+     "value": "Reindeer Farm Visit",
+     "sourceUrl": "https://westreindeer.fi/",
+     "readAt": "2026-12-04T12:55:25.630Z"
+    },
+    {
+     "about": "offer",
+     "value": "Reindeer Herder’s Day",
+     "sourceUrl": "https://westreindeer.fi/",
+     "readAt": "2026-12-04T12:55:25.630Z"
+    },
+    {
+     "about": "offer",
+     "value": "1 person, €50/person",
+     "sourceUrl": "https://westreindeer.fi/reindeer-moment",
+     "readAt": "2026-12-04T12:55:25.630Z"
+    },
+    {
+     "about": "offer",
+     "value": "2 and more, €35/person",
+     "sourceUrl": "https://westreindeer.fi/reindeer-moment",
+     "readAt": "2026-12-04T12:55:25.630Z"
+    },
+    {
+     "about": "offer",
+     "value": "Children, Under 12 years free",
+     "sourceUrl": "https://westreindeer.fi/reindeer-moment",
+     "readAt": "2026-12-04T12:55:25.630Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "email: Please book in advance, at least one day before your visit",
+     "sourceUrl": "https://westreindeer.fi/reindeer-moment",
+     "readAt": "2026-12-04T12:55:25.630Z"
+    },
+    {
+     "about": "payment",
+     "value": "Card, cash, or MobilePay",
+     "sourceUrl": "https://westreindeer.fi/reindeer-moment",
+     "readAt": "2026-12-04T12:55:25.630Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://westreindeer.fi/favicon.ico",
+     "sourceUrl": "https://westreindeer.fi/",
+     "readAt": "2026-12-04T12:55:25.630Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "reindeer farm visit Inari"
+  ],
+  "readAt": "2026-12-04T12:55:18.792Z"
+ },
+ "huts.fi": {
+  "dropped": "its pages do not mention Inari or Inari",
+  "foundBy": [
+   "ski rental Inari",
+   "ski rental Inari"
+  ],
+  "readAt": "2026-12-04T12:55:21.213Z"
+ },
+ "vasatokka.fi": {
+  "door": {
+   "id": "door-vasatokka-fi",
+   "name": "Vasatokka",
+   "town": "Inari",
+   "website": "https://vasatokka.fi",
+   "offers": [
+    {
+     "name": "Majoitusta ja aktiviteetteja matkailijoille ja isommille ryhmille"
+    },
+    {
+     "name": "Nuoriso ja leirikoulut"
+    },
+    {
+     "name": "5-visit pass",
+     "price": "€60"
+    },
+    {
+     "name": "Single admission",
+     "price": "€14"
+    },
+    {
+     "name": "Guided snowshoeing trip",
+     "price": "55€/person"
+    },
+    {
+     "name": "Guided winter fishing experience",
+     "price": "55€/person"
+    },
+    {
+     "name": "Wilderness skills",
+     "price": "89€ / person"
+    },
+    {
+     "name": "Cross-country skiing class",
+     "price": "75 € / person"
+    },
+    {
+     "name": "Sauna",
+     "price": "10€ / person / one hour"
+    },
+    {
+     "name": "Snowshoes",
+     "price": "10€"
+    },
+    {
+     "name": "Sliding snowshoes",
+     "price": "15€"
+    },
+    {
+     "name": "Cross-country skiis",
+     "price": "10€"
+    }
+   ],
+   "hours": "Olemme auki ympäri vuoden ja meille ovat tervetulleita kaikenlaiset ja kaikenikäiset vieraat.",
+   "phone": "+358400670561",
+   "email": "vasatokka@inari.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Vasatokka",
+     "sourceUrl": "https://vasatokka.fi/",
+     "readAt": "2026-12-04T12:55:29.866Z"
+    },
+    {
+     "about": "town",
+     "value": "Inari",
+     "sourceUrl": "https://vasatokka.fi/",
+     "readAt": "2026-12-04T12:55:29.866Z"
+    },
+    {
+     "about": "hours",
+     "value": "Olemme auki ympäri vuoden ja meille ovat tervetulleita kaikenlaiset ja kaikenikäiset vieraat.",
+     "sourceUrl": "https://vasatokka.fi/",
+     "readAt": "2026-12-04T12:55:29.866Z"
+    },
+    {
+     "about": "area",
+     "value": "Inari",
+     "sourceUrl": "https://vasatokka.fi/",
+     "readAt": "2026-12-04T12:55:29.866Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358400670561",
+     "sourceUrl": "https://vasatokka.fi/en/winter-activities/",
+     "readAt": "2026-12-04T12:55:29.866Z"
+    },
+    {
+     "about": "email",
+     "value": "vasatokka@inari.fi",
+     "sourceUrl": "https://vasatokka.fi/en/winter-activities/",
+     "readAt": "2026-12-04T12:55:29.866Z"
+    },
+    {
+     "about": "offer",
+     "value": "Majoitusta ja aktiviteetteja matkailijoille ja isommille ryhmille",
+     "sourceUrl": "https://vasatokka.fi/",
+     "readAt": "2026-12-04T12:55:29.866Z"
+    },
+    {
+     "about": "offer",
+     "value": "Nuoriso ja leirikoulut",
+     "sourceUrl": "https://vasatokka.fi/",
+     "readAt": "2026-12-04T12:55:29.866Z"
+    },
+    {
+     "about": "offer",
+     "value": "5-visit pass, €60",
+     "sourceUrl": "https://vasatokka.fi/en/winter-activities/",
+     "readAt": "2026-12-04T12:55:29.866Z"
+    },
+    {
+     "about": "offer",
+     "value": "Single admission, €14",
+     "sourceUrl": "https://vasatokka.fi/en/winter-activities/",
+     "readAt": "2026-12-04T12:55:29.866Z"
+    },
+    {
+     "about": "offer",
+     "value": "Guided snowshoeing trip, 55€/person",
+     "sourceUrl": "https://vasatokka.fi/en/winter-activities/",
+     "readAt": "2026-12-04T12:55:29.866Z"
+    },
+    {
+     "about": "offer",
+     "value": "Guided winter fishing experience, 55€/person",
+     "sourceUrl": "https://vasatokka.fi/en/winter-activities/",
+     "readAt": "2026-12-04T12:55:29.866Z"
+    },
+    {
+     "about": "offer",
+     "value": "Wilderness skills, 89€ / person",
+     "sourceUrl": "https://vasatokka.fi/en/winter-activities/",
+     "readAt": "2026-12-04T12:55:29.866Z"
+    },
+    {
+     "about": "offer",
+     "value": "Cross-country skiing class, 75 € / person",
+     "sourceUrl": "https://vasatokka.fi/en/winter-activities/",
+     "readAt": "2026-12-04T12:55:29.866Z"
+    },
+    {
+     "about": "offer",
+     "value": "Sauna, 10€ / person / one hour",
+     "sourceUrl": "https://vasatokka.fi/en/winter-activities/",
+     "readAt": "2026-12-04T12:55:29.866Z"
+    },
+    {
+     "about": "offer",
+     "value": "Snowshoes, 10€",
+     "sourceUrl": "https://vasatokka.fi/en/winter-activities/",
+     "readAt": "2026-12-04T12:55:29.866Z"
+    },
+    {
+     "about": "offer",
+     "value": "Sliding snowshoes, 15€",
+     "sourceUrl": "https://vasatokka.fi/en/winter-activities/",
+     "readAt": "2026-12-04T12:55:29.866Z"
+    },
+    {
+     "about": "offer",
+     "value": "Cross-country skiis, 10€",
+     "sourceUrl": "https://vasatokka.fi/en/winter-activities/",
+     "readAt": "2026-12-04T12:55:29.866Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Purchase in advance from the online store:",
+     "sourceUrl": "https://vasatokka.fi/en/winter-activities/",
+     "readAt": "2026-12-04T12:55:29.866Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://vasatokka.fi/favicon.ico",
+     "sourceUrl": "https://vasatokka.fi/",
+     "readAt": "2026-12-04T12:55:29.866Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "ski rental Inari"
+  ],
+  "readAt": "2026-12-04T12:55:25.631Z"
+ },
+ "northhike.fi": {
+  "dropped": "its pages do not mention Inari or Inari",
+  "foundBy": [
+   "ski rental Inari"
+  ],
+  "readAt": "2026-12-04T12:55:27.783Z"
+ },
+ "giellajohka.com": {
+  "door": {
+   "id": "door-giellajohka-com",
+   "name": "Giellajohka",
+   "town": "Inari",
+   "website": "https://giellajohka.com",
+   "offers": [
+    {
+     "name": "Basics of Snowmobiling",
+     "price": "200 € solo / 150 € per person sharing"
+    },
+    {
+     "name": "Arctic Explorer’s Ride",
+     "price": "320 € solo / 250 € per person sharing"
+    },
+    {
+     "name": "Snowmobile Sleigh Ride",
+     "price": "130 € / person (children 4–12 years –30%)"
+    },
+    {
+     "name": "Into the world of reindeer",
+     "price": "195 € / person (children 4–12 years -30% when accompanied by an adult)"
+    },
+    {
+     "name": "Reindeer feeding",
+     "price": "29 € / person (children 4–12 years -30% when accompanied by an adult)"
+    },
+    {
+     "name": "All-Day Snowshoe Hike to the Fells",
+     "price": "210 € / person"
+    },
+    {
+     "name": "Guided snowshoe hike",
+     "price": "90 € / person (children 4–12 years –30%)"
+    },
+    {
+     "name": "Cross-country Skiing Lesson",
+     "price": "60 € / person"
+    },
+    {
+     "name": "Pyrography Lesson & Your Own Kuksa",
+     "price": "160 € / person"
+    },
+    {
+     "name": "Create Your Own Lapland Souvenir",
+     "price": "120 € / person (children 4–12 yrs: -30%)"
+    },
+    {
+     "name": "Karelian Pie Workshop",
+     "price": "90 € / person (children 4–12 yrs –30%)"
+    },
+    {
+     "name": "Pre-Christmas buffet",
+     "price": "€49 per person"
+    }
+   ],
+   "hours": "Daily 9:00-21:00",
+   "phone": "+358 40 7386825",
+   "email": "info@giellajohka.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Giellajohka",
+     "sourceUrl": "https://giellajohka.com/",
+     "readAt": "2026-12-04T12:55:31.350Z"
+    },
+    {
+     "about": "town",
+     "value": "Inari",
+     "sourceUrl": "https://giellajohka.com/",
+     "readAt": "2026-12-04T12:55:31.350Z"
+    },
+    {
+     "about": "hours",
+     "value": "Daily 9:00-21:00",
+     "sourceUrl": "https://giellajohka.com/",
+     "readAt": "2026-12-04T12:55:31.350Z"
+    },
+    {
+     "about": "area",
+     "value": "Inari",
+     "sourceUrl": "https://giellajohka.com/",
+     "readAt": "2026-12-04T12:55:31.350Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 7386825",
+     "sourceUrl": "http://giellajohka.com/en/talviaktiviteetit/",
+     "readAt": "2026-12-04T12:55:31.350Z"
+    },
+    {
+     "about": "email",
+     "value": "info@giellajohka.fi",
+     "sourceUrl": "http://giellajohka.com/en/talviaktiviteetit/",
+     "readAt": "2026-12-04T12:55:31.350Z"
+    },
+    {
+     "about": "offer",
+     "value": "Basics of Snowmobiling, 200 € solo / 150 € per person sharing",
+     "sourceUrl": "http://giellajohka.com/en/talviaktiviteetit/",
+     "readAt": "2026-12-04T12:55:31.350Z"
+    },
+    {
+     "about": "offer",
+     "value": "Arctic Explorer’s Ride, 320 € solo / 250 € per person sharing",
+     "sourceUrl": "http://giellajohka.com/en/talviaktiviteetit/",
+     "readAt": "2026-12-04T12:55:31.350Z"
+    },
+    {
+     "about": "offer",
+     "value": "Snowmobile Sleigh Ride, 130 € / person (children 4–12 years –30%)",
+     "sourceUrl": "http://giellajohka.com/en/talviaktiviteetit/",
+     "readAt": "2026-12-04T12:55:31.350Z"
+    },
+    {
+     "about": "offer",
+     "value": "Into the world of reindeer, 195 € / person (children 4–12 years -30% when accompanied by an adult)",
+     "sourceUrl": "http://giellajohka.com/en/talviaktiviteetit/",
+     "readAt": "2026-12-04T12:55:31.350Z"
+    },
+    {
+     "about": "offer",
+     "value": "Reindeer feeding, 29 € / person (children 4–12 years -30% when accompanied by an adult)",
+     "sourceUrl": "http://giellajohka.com/en/talviaktiviteetit/",
+     "readAt": "2026-12-04T12:55:31.350Z"
+    },
+    {
+     "about": "offer",
+     "value": "All-Day Snowshoe Hike to the Fells, 210 € / person",
+     "sourceUrl": "http://giellajohka.com/en/talviaktiviteetit/",
+     "readAt": "2026-12-04T12:55:31.350Z"
+    },
+    {
+     "about": "offer",
+     "value": "Guided snowshoe hike, 90 € / person (children 4–12 years –30%)",
+     "sourceUrl": "http://giellajohka.com/en/talviaktiviteetit/",
+     "readAt": "2026-12-04T12:55:31.350Z"
+    },
+    {
+     "about": "offer",
+     "value": "Cross-country Skiing Lesson, 60 € / person",
+     "sourceUrl": "http://giellajohka.com/en/talviaktiviteetit/",
+     "readAt": "2026-12-04T12:55:31.350Z"
+    },
+    {
+     "about": "offer",
+     "value": "Pyrography Lesson & Your Own Kuksa, 160 € / person",
+     "sourceUrl": "http://giellajohka.com/en/talviaktiviteetit/",
+     "readAt": "2026-12-04T12:55:31.350Z"
+    },
+    {
+     "about": "offer",
+     "value": "Create Your Own Lapland Souvenir, 120 € / person (children 4–12 yrs: -30%)",
+     "sourceUrl": "http://giellajohka.com/en/talviaktiviteetit/",
+     "readAt": "2026-12-04T12:55:31.350Z"
+    },
+    {
+     "about": "offer",
+     "value": "Karelian Pie Workshop, 90 € / person (children 4–12 yrs –30%)",
+     "sourceUrl": "http://giellajohka.com/en/talviaktiviteetit/",
+     "readAt": "2026-12-04T12:55:31.350Z"
+    },
+    {
+     "about": "offer",
+     "value": "Pre-Christmas buffet, €49 per person",
+     "sourceUrl": "https://giellajohka.com/en/pikkujoulut/",
+     "readAt": "2026-12-04T12:55:31.350Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online",
+     "sourceUrl": "http://giellajohka.com/en/talviaktiviteetit/",
+     "readAt": "2026-12-04T12:55:31.350Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://giellajohka.com/favicon.ico",
+     "sourceUrl": "https://giellajohka.com/",
+     "readAt": "2026-12-04T12:55:31.350Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "ski rental Inari",
+   "ski rental Inari",
+   "sauna Inari"
+  ],
+  "readAt": "2026-12-04T12:55:24.270Z"
+ },
+ "ivalotaksi.com": {
+  "door": {
+   "id": "door-ivalotaksi-com",
+   "name": "Ivalo Taxi",
+   "town": "Ivalo",
+   "website": "https://ivalotaksi.com",
+   "offers": [
+    {
+     "name": "Ivalo Taxi",
+     "price": "95 € — Ivalo centre–Saariselkä, 1–3 passengers"
+    },
+    {
+     "name": "Ivalo Airport transfers",
+     "price": "85 € — Ivalo Airport–Saariselkä, 1–3 passengers"
+    },
+    {
+     "name": "Saariselkä transfers",
+     "price": "85 €–100 € — 1–8 passengers, per vehicle"
+    },
+    {
+     "name": "Kakslauttanen transfers",
+     "price": "110 € — Ivalo Airport–Kakslauttanen East, 1–3 passengers"
+    },
+    {
+     "name": "Kiilopää transfers",
+     "price": "120 € — Ivalo Airport–Kiilopää, 1–3 passengers"
+    },
+    {
+     "name": "Inari taxi & transfers"
+    },
+    {
+     "name": "Long-distance transfers",
+     "price": "650 € — Saariselkä–Rovaniemi, 1–3 passengers"
+    },
+    {
+     "name": "Northern Lights tours",
+     "price": "128 € per person — 3-hour public tour"
+    },
+    {
+     "name": "Corporate & VIP",
+     "price": "950 € — full-day VIP transfer, 8 hours"
+    },
+    {
+     "name": "Ivalo Airport – Saariselkä",
+     "price": "85 €"
+    },
+    {
+     "name": "Ivalo Airport – Kakslauttanen East",
+     "price": "110 €"
+    },
+    {
+     "name": "Ivalo Airport – Kakslauttanen West",
+     "price": "120 €"
+    }
+   ],
+   "hours": "24/7",
+   "phone": "+358 400 990 664",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ivalo Taxi",
+     "sourceUrl": "https://ivalotaksi.com/",
+     "readAt": "2026-12-04T12:55:33.754Z"
+    },
+    {
+     "about": "town",
+     "value": "Ivalo",
+     "sourceUrl": "https://ivalotaksi.com/",
+     "readAt": "2026-12-04T12:55:33.754Z"
+    },
+    {
+     "about": "hours",
+     "value": "24/7",
+     "sourceUrl": "https://ivalotaksi.com/prices/",
+     "readAt": "2026-12-04T12:55:33.754Z"
+    },
+    {
+     "about": "area",
+     "value": "Ivalo, Ivalo Airport, Saariselkä, Kakslauttanen, Kiilopää, Inari, Utsjoki, Northern Finnish Lapland, Norway",
+     "sourceUrl": "https://ivalotaksi.com/",
+     "readAt": "2026-12-04T12:55:33.754Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 400 990 664",
+     "sourceUrl": "https://ivalotaksi.com/",
+     "readAt": "2026-12-04T12:55:33.754Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ivalo Taxi, 95 € — Ivalo centre–Saariselkä, 1–3 passengers",
+     "sourceUrl": "https://ivalotaksi.com/",
+     "readAt": "2026-12-04T12:55:33.754Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ivalo Airport transfers, 85 € — Ivalo Airport–Saariselkä, 1–3 passengers",
+     "sourceUrl": "https://ivalotaksi.com/",
+     "readAt": "2026-12-04T12:55:33.754Z"
+    },
+    {
+     "about": "offer",
+     "value": "Saariselkä transfers, 85 €–100 € — 1–8 passengers, per vehicle",
+     "sourceUrl": "https://ivalotaksi.com/",
+     "readAt": "2026-12-04T12:55:33.754Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kakslauttanen transfers, 110 € — Ivalo Airport–Kakslauttanen East, 1–3 passengers",
+     "sourceUrl": "https://ivalotaksi.com/",
+     "readAt": "2026-12-04T12:55:33.754Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kiilopää transfers, 120 € — Ivalo Airport–Kiilopää, 1–3 passengers",
+     "sourceUrl": "https://ivalotaksi.com/",
+     "readAt": "2026-12-04T12:55:33.754Z"
+    },
+    {
+     "about": "offer",
+     "value": "Inari taxi & transfers",
+     "sourceUrl": "https://ivalotaksi.com/",
+     "readAt": "2026-12-04T12:55:33.754Z"
+    },
+    {
+     "about": "offer",
+     "value": "Long-distance transfers, 650 € — Saariselkä–Rovaniemi, 1–3 passengers",
+     "sourceUrl": "https://ivalotaksi.com/",
+     "readAt": "2026-12-04T12:55:33.754Z"
+    },
+    {
+     "about": "offer",
+     "value": "Northern Lights tours, 128 € per person — 3-hour public tour",
+     "sourceUrl": "https://ivalotaksi.com/",
+     "readAt": "2026-12-04T12:55:33.754Z"
+    },
+    {
+     "about": "offer",
+     "value": "Corporate & VIP, 950 € — full-day VIP transfer, 8 hours",
+     "sourceUrl": "https://ivalotaksi.com/",
+     "readAt": "2026-12-04T12:55:33.754Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ivalo Airport – Saariselkä, 85 €",
+     "sourceUrl": "https://ivalotaksi.com/",
+     "readAt": "2026-12-04T12:55:33.754Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ivalo Airport – Kakslauttanen East, 110 €",
+     "sourceUrl": "https://ivalotaksi.com/",
+     "readAt": "2026-12-04T12:55:33.754Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ivalo Airport – Kakslauttanen West, 120 €",
+     "sourceUrl": "https://ivalotaksi.com/",
+     "readAt": "2026-12-04T12:55:33.754Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: The easiest way is to book online: choose \"Ivalo Airport Transfer\", select your date and pay securely.",
+     "sourceUrl": "https://ivalotaksi.com/",
+     "readAt": "2026-12-04T12:55:33.754Z"
+    },
+    {
+     "about": "payment",
+     "value": "Choose a date, pay securely and receive your confirmation instantly.",
+     "sourceUrl": "https://ivalotaksi.com/",
+     "readAt": "2026-12-04T12:55:33.754Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://ivalotaksi.com/favicon.ico",
+     "sourceUrl": "https://ivalotaksi.com/",
+     "readAt": "2026-12-04T12:55:33.754Z"
+    },
+    {
+     "about": "image",
+     "value": "https://ivalotaksi.com/.netlify/images?url=%2Fimg%2Fvan-private-jet-airport.jpg&w=1200&h=630&fit=cover&q=80",
+     "sourceUrl": "https://ivalotaksi.com/",
+     "readAt": "2026-12-04T12:55:33.754Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "taxi airport transfer Inari",
+   "taxi airport transfer Inari",
+   "taxi airport transfer Inari",
+   "taxi airport transfer Inari"
+  ],
+  "readAt": "2026-12-04T12:55:29.867Z"
+ },
+ "mynordictrips.com": {
+  "dropped": "its pages do not mention Inari or Inari",
+  "foundBy": [
+   "taxi airport transfer Inari"
+  ],
+  "readAt": "2026-12-04T12:55:31.352Z"
+ },
+ "ivalotaxi.fi": {
+  "door": {
+   "id": "door-ivalotaxi-fi",
+   "name": "Taksikuljetukset Ivalossa",
+   "town": "Ivalo",
+   "website": "https://ivalotaxi.fi",
+   "offers": [
+    {
+     "name": "Ennakkotilaukset"
+    },
+    {
+     "name": "Lentokenttäkuljetukset"
+    },
+    {
+     "name": "Revontuliretket"
+    },
+    {
+     "name": "Sopimusajot"
+    },
+    {
+     "name": "Kela-kyydit"
+    },
+    {
+     "name": "1–3 henkilöä (2 tuntia)",
+     "price": "300 €"
+    },
+    {
+     "name": "1–3 henkilöä (3 tuntia)",
+     "price": "400 €"
+    },
+    {
+     "name": "4–7 henkilöä (2 tuntia)",
+     "price": "380 €"
+    },
+    {
+     "name": "4–7 henkilöä (3 tuntia)",
+     "price": "480 €"
+    },
+    {
+     "name": "Private Aurora Hunting Tours"
+    },
+    {
+     "name": "Airport Ivalo - Saariselkä",
+     "price": "82€/95€"
+    },
+    {
+     "name": "Airport Ivalo - Inari",
+     "price": "125€/150€"
+    }
+   ],
+   "hours": "Retket alkavat illalla klo 21.00–23.30 välillä.",
+   "email": "ivalotaxi@gmail.com",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Taksikuljetukset Ivalossa",
+     "sourceUrl": "https://www.ivalotaxi.fi/",
+     "readAt": "2026-12-04T12:55:37.952Z"
+    },
+    {
+     "about": "town",
+     "value": "Ivalo",
+     "sourceUrl": "https://www.ivalotaxi.fi/",
+     "readAt": "2026-12-04T12:55:37.952Z"
+    },
+    {
+     "about": "hours",
+     "value": "Retket alkavat illalla klo 21.00–23.30 välillä.",
+     "sourceUrl": "https://www.ivalotaxi.fi/revontuliretket/",
+     "readAt": "2026-12-04T12:55:37.952Z"
+    },
+    {
+     "about": "area",
+     "value": "Ivalossa, Inarissa, Saariselällä ja koko Pohjois-Lapin alueella.",
+     "sourceUrl": "https://www.ivalotaxi.fi/",
+     "readAt": "2026-12-04T12:55:37.952Z"
+    },
+    {
+     "about": "email",
+     "value": "ivalotaxi@gmail.com",
+     "sourceUrl": "https://www.ivalotaxi.fi/",
+     "readAt": "2026-12-04T12:55:37.952Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ennakkotilaukset",
+     "sourceUrl": "https://www.ivalotaxi.fi/",
+     "readAt": "2026-12-04T12:55:37.952Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lentokenttäkuljetukset",
+     "sourceUrl": "https://www.ivalotaxi.fi/",
+     "readAt": "2026-12-04T12:55:37.952Z"
+    },
+    {
+     "about": "offer",
+     "value": "Revontuliretket",
+     "sourceUrl": "https://www.ivalotaxi.fi/",
+     "readAt": "2026-12-04T12:55:37.952Z"
+    },
+    {
+     "about": "offer",
+     "value": "Sopimusajot",
+     "sourceUrl": "https://www.ivalotaxi.fi/",
+     "readAt": "2026-12-04T12:55:37.952Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kela-kyydit",
+     "sourceUrl": "https://www.ivalotaxi.fi/",
+     "readAt": "2026-12-04T12:55:37.952Z"
+    },
+    {
+     "about": "offer",
+     "value": "1–3 henkilöä (2 tuntia), 300 €",
+     "sourceUrl": "https://www.ivalotaxi.fi/revontuliretket/",
+     "readAt": "2026-12-04T12:55:37.952Z"
+    },
+    {
+     "about": "offer",
+     "value": "1–3 henkilöä (3 tuntia), 400 €",
+     "sourceUrl": "https://www.ivalotaxi.fi/revontuliretket/",
+     "readAt": "2026-12-04T12:55:37.952Z"
+    },
+    {
+     "about": "offer",
+     "value": "4–7 henkilöä (2 tuntia), 380 €",
+     "sourceUrl": "https://www.ivalotaxi.fi/revontuliretket/",
+     "readAt": "2026-12-04T12:55:37.952Z"
+    },
+    {
+     "about": "offer",
+     "value": "4–7 henkilöä (3 tuntia), 480 €",
+     "sourceUrl": "https://www.ivalotaxi.fi/revontuliretket/",
+     "readAt": "2026-12-04T12:55:37.952Z"
+    },
+    {
+     "about": "offer",
+     "value": "Private Aurora Hunting Tours",
+     "sourceUrl": "https://www.ivalotaxi.fi/contactus/",
+     "readAt": "2026-12-04T12:55:37.952Z"
+    },
+    {
+     "about": "offer",
+     "value": "Airport Ivalo - Saariselkä, 82€/95€",
+     "sourceUrl": "https://www.ivalotaxi.fi/pricelist/",
+     "readAt": "2026-12-04T12:55:37.952Z"
+    },
+    {
+     "about": "offer",
+     "value": "Airport Ivalo - Inari, 125€/150€",
+     "sourceUrl": "https://www.ivalotaxi.fi/pricelist/",
+     "readAt": "2026-12-04T12:55:37.952Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Valitse vapaa päivä kalenterista ja täytä yhteystietosi sekä nouto-osoitteesi.",
+     "sourceUrl": "https://www.ivalotaxi.fi/revontuliretket/",
+     "readAt": "2026-12-04T12:55:37.952Z"
+    },
+    {
+     "about": "payment",
+     "value": "Varauksesta veloitetaan 80 € varausmaksu maksulinkillä etukäteen.",
+     "sourceUrl": "https://www.ivalotaxi.fi/revontuliretket/",
+     "readAt": "2026-12-04T12:55:37.952Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "Varauksen voi perua maksutta viimeistään 2 tuntia ennen retken alkua.",
+     "sourceUrl": "https://www.ivalotaxi.fi/revontuliretket/",
+     "readAt": "2026-12-04T12:55:37.952Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://www.ivalotaxi.fi/favicon.ico",
+     "sourceUrl": "https://www.ivalotaxi.fi/",
+     "readAt": "2026-12-04T12:55:37.952Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "taxi airport transfer Inari"
+  ],
+  "readAt": "2026-12-04T12:55:34.831Z"
+ },
+ "laplandtripplanner.com": {
+  "door": {
+   "id": "door-laplandtripplanner-com",
+   "name": "A Finn's guide to Lapland",
+   "town": "Ivalo",
+   "website": "https://laplandtripplanner.com",
+   "offers": [
+    {
+     "name": "When to Go"
+    },
+    {
+     "name": "Where to Go"
+    },
+    {
+     "name": "Things to Do"
+    },
+    {
+     "name": "Where to Stay"
+    },
+    {
+     "name": "Itineraries"
+    },
+    {
+     "name": "Getting There"
+    },
+    {
+     "name": "Costs & Budget"
+    },
+    {
+     "name": "Practical Info"
+    },
+    {
+     "name": "2 or 3 night Santa Breaks"
+    },
+    {
+     "name": "exciting Lapland Day trips"
+    },
+    {
+     "name": "Santa's Lapland Holidays"
+    },
+    {
+     "name": "Experiences"
+    }
+   ],
+   "hours": "Updated 1 October 2026.",
+   "phone": "03308800664",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "A Finn's guide to Lapland",
+     "sourceUrl": "https://laplandtripplanner.com/",
+     "readAt": "2026-12-04T12:55:38.080Z"
+    },
+    {
+     "about": "town",
+     "value": "Ivalo",
+     "sourceUrl": "https://laplandtripplanner.com/ivalo-airport/",
+     "readAt": "2026-12-04T12:55:38.080Z"
+    },
+    {
+     "about": "hours",
+     "value": "Updated 1 October 2026.",
+     "sourceUrl": "https://laplandtripplanner.com/ivalo-airport/",
+     "readAt": "2026-12-04T12:55:38.080Z"
+    },
+    {
+     "about": "area",
+     "value": "Saariselkä, Inari and Kakslauttanen",
+     "sourceUrl": "https://laplandtripplanner.com/ivalo-airport/",
+     "readAt": "2026-12-04T12:55:38.080Z"
+    },
+    {
+     "about": "phone",
+     "value": "03308800664",
+     "sourceUrl": "https://awin.magicbreaks.co.uk/lapland/?openform=1&utm_source=awin&sv1=affiliate&sv_campaign_id=3095893&awc=120834_1796290557_38502fd9e8820846c23a0045dfa5c7c7",
+     "readAt": "2026-12-04T12:55:38.080Z"
+    },
+    {
+     "about": "offer",
+     "value": "When to Go",
+     "sourceUrl": "https://laplandtripplanner.com/",
+     "readAt": "2026-12-04T12:55:38.080Z"
+    },
+    {
+     "about": "offer",
+     "value": "Where to Go",
+     "sourceUrl": "https://laplandtripplanner.com/",
+     "readAt": "2026-12-04T12:55:38.080Z"
+    },
+    {
+     "about": "offer",
+     "value": "Things to Do",
+     "sourceUrl": "https://laplandtripplanner.com/",
+     "readAt": "2026-12-04T12:55:38.080Z"
+    },
+    {
+     "about": "offer",
+     "value": "Where to Stay",
+     "sourceUrl": "https://laplandtripplanner.com/",
+     "readAt": "2026-12-04T12:55:38.080Z"
+    },
+    {
+     "about": "offer",
+     "value": "Itineraries",
+     "sourceUrl": "https://laplandtripplanner.com/",
+     "readAt": "2026-12-04T12:55:38.080Z"
+    },
+    {
+     "about": "offer",
+     "value": "Getting There",
+     "sourceUrl": "https://laplandtripplanner.com/",
+     "readAt": "2026-12-04T12:55:38.080Z"
+    },
+    {
+     "about": "offer",
+     "value": "Costs & Budget",
+     "sourceUrl": "https://laplandtripplanner.com/",
+     "readAt": "2026-12-04T12:55:38.080Z"
+    },
+    {
+     "about": "offer",
+     "value": "Practical Info",
+     "sourceUrl": "https://laplandtripplanner.com/",
+     "readAt": "2026-12-04T12:55:38.080Z"
+    },
+    {
+     "about": "offer",
+     "value": "2 or 3 night Santa Breaks",
+     "sourceUrl": "https://awin.magicbreaks.co.uk/lapland/?openform=1&utm_source=awin&sv1=affiliate&sv_campaign_id=3095893&awc=120834_1796290557_38502fd9e8820846c23a0045dfa5c7c7",
+     "readAt": "2026-12-04T12:55:38.080Z"
+    },
+    {
+     "about": "offer",
+     "value": "exciting Lapland Day trips",
+     "sourceUrl": "https://awin.magicbreaks.co.uk/lapland/?openform=1&utm_source=awin&sv1=affiliate&sv_campaign_id=3095893&awc=120834_1796290557_38502fd9e8820846c23a0045dfa5c7c7",
+     "readAt": "2026-12-04T12:55:38.080Z"
+    },
+    {
+     "about": "offer",
+     "value": "Santa's Lapland Holidays",
+     "sourceUrl": "https://awin.magicbreaks.co.uk/lapland/?openform=1&utm_source=awin&sv1=affiliate&sv_campaign_id=3095893&awc=120834_1796290557_38502fd9e8820846c23a0045dfa5c7c7",
+     "readAt": "2026-12-04T12:55:38.080Z"
+    },
+    {
+     "about": "offer",
+     "value": "Experiences",
+     "sourceUrl": "https://awin.magicbreaks.co.uk/lapland/?openform=1&utm_source=awin&sv1=affiliate&sv_campaign_id=3095893&awc=120834_1796290557_38502fd9e8820846c23a0045dfa5c7c7",
+     "readAt": "2026-12-04T12:55:38.080Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: To Inari there is no pay-on-the-day option at all: you book before you fly, or you take a taxi.",
+     "sourceUrl": "https://laplandtripplanner.com/ivalo-airport/",
+     "readAt": "2026-12-04T12:55:38.080Z"
+    },
+    {
+     "about": "payment",
+     "value": "low deposits from just £150 per person!",
+     "sourceUrl": "https://awin.magicbreaks.co.uk/lapland/?openform=1&utm_source=awin&sv1=affiliate&sv_campaign_id=3095893&awc=120834_1796290557_38502fd9e8820846c23a0045dfa5c7c7",
+     "readAt": "2026-12-04T12:55:38.080Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "Booking with free cancellation protects you – and if snow is your priority, mid-January onward is a safer bet.",
+     "sourceUrl": "https://laplandtripplanner.com/snowmobile-safari-lapland/",
+     "readAt": "2026-12-04T12:55:38.080Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://laplandtripplanner.com/favicon.ico",
+     "sourceUrl": "https://laplandtripplanner.com/",
+     "readAt": "2026-12-04T12:55:38.080Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "taxi airport transfer Inari"
+  ],
+  "readAt": "2026-12-04T12:55:30.341Z"
+ },
+ "flf.fi": {
+  "dropped": "its pages do not mention Inari or Inari",
+  "foundBy": [
+   "taxi airport transfer Inari"
+  ],
+  "readAt": "2026-12-04T12:55:33.756Z"
+ },
+ "sauna-system.pl": {
+  "dropped": "its pages do not mention Inari or Inari",
+  "foundBy": [
+   "sauna Inari"
+  ],
+  "readAt": "2026-12-04T12:55:38.082Z"
+ },
+ "explore-lapland.com": {
+  "dropped": "its pages do not mention Inari or Inari",
+  "foundBy": [
+   "glass igloo cabins accommodation Inari"
+  ],
+  "readAt": "2026-12-04T12:55:38.270Z"
+ },
+ "atnature.fi": {
+  "door": {
+   "id": "door-atnature-fi",
+   "name": "AT Nature",
+   "town": "Inari",
+   "website": "https://atnature.fi",
+   "offers": [
+    {
+     "name": "Arctic Nature"
+    },
+    {
+     "name": "Super Food"
+    },
+    {
+     "name": "Night Sky"
+    },
+    {
+     "name": "Local Traditions"
+    },
+    {
+     "name": "Silence and tranquillity"
+    },
+    {
+     "name": "Field Work"
+    },
+    {
+     "name": "activities"
+    },
+    {
+     "name": "accommodation"
+    },
+    {
+     "name": "Private group (1–2 people)",
+     "price": "495€"
+    },
+    {
+     "name": "Private group (3–4 people)",
+     "price": "615€"
+    },
+    {
+     "name": "Private group (5–6 people)",
+     "price": "790€"
+    },
+    {
+     "name": "Adults",
+     "price": "95€"
+    }
+   ],
+   "hours": "December – March",
+   "phone": "+ 358 (0) 40 328 1850",
+   "bookingMethod": "phone",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "AT Nature",
+     "sourceUrl": "https://www.atnature.fi/",
+     "readAt": "2026-12-04T12:55:44.592Z"
+    },
+    {
+     "about": "town",
+     "value": "Inari",
+     "sourceUrl": "https://www.atnature.fi/",
+     "readAt": "2026-12-04T12:55:44.592Z"
+    },
+    {
+     "about": "hours",
+     "value": "December – March",
+     "sourceUrl": "https://www.atnature.fi/glass-roof-sleigh-ride-and-traditional-winter-net-fishing/",
+     "readAt": "2026-12-04T12:55:44.592Z"
+    },
+    {
+     "about": "area",
+     "value": "Inari village",
+     "sourceUrl": "https://www.atnature.fi/glass-roof-sleigh-ride-and-traditional-winter-net-fishing/",
+     "readAt": "2026-12-04T12:55:44.592Z"
+    },
+    {
+     "about": "phone",
+     "value": "+ 358 (0) 40 328 1850",
+     "sourceUrl": "https://www.atnature.fi/contact-us/",
+     "readAt": "2026-12-04T12:55:44.592Z"
+    },
+    {
+     "about": "offer",
+     "value": "Arctic Nature",
+     "sourceUrl": "https://www.atnature.fi/",
+     "readAt": "2026-12-04T12:55:44.592Z"
+    },
+    {
+     "about": "offer",
+     "value": "Super Food",
+     "sourceUrl": "https://www.atnature.fi/",
+     "readAt": "2026-12-04T12:55:44.592Z"
+    },
+    {
+     "about": "offer",
+     "value": "Night Sky",
+     "sourceUrl": "https://www.atnature.fi/",
+     "readAt": "2026-12-04T12:55:44.592Z"
+    },
+    {
+     "about": "offer",
+     "value": "Local Traditions",
+     "sourceUrl": "https://www.atnature.fi/",
+     "readAt": "2026-12-04T12:55:44.592Z"
+    },
+    {
+     "about": "offer",
+     "value": "Silence and tranquillity",
+     "sourceUrl": "https://www.atnature.fi/",
+     "readAt": "2026-12-04T12:55:44.592Z"
+    },
+    {
+     "about": "offer",
+     "value": "Field Work",
+     "sourceUrl": "https://www.atnature.fi/",
+     "readAt": "2026-12-04T12:55:44.592Z"
+    },
+    {
+     "about": "offer",
+     "value": "activities",
+     "sourceUrl": "https://www.atnature.fi/contact-us/",
+     "readAt": "2026-12-04T12:55:44.592Z"
+    },
+    {
+     "about": "offer",
+     "value": "accommodation",
+     "sourceUrl": "https://www.atnature.fi/contact-us/",
+     "readAt": "2026-12-04T12:55:44.592Z"
+    },
+    {
+     "about": "offer",
+     "value": "Private group (1–2 people), 495€",
+     "sourceUrl": "https://www.atnature.fi/glass-roof-sleigh-ride-and-traditional-winter-net-fishing/",
+     "readAt": "2026-12-04T12:55:44.592Z"
+    },
+    {
+     "about": "offer",
+     "value": "Private group (3–4 people), 615€",
+     "sourceUrl": "https://www.atnature.fi/glass-roof-sleigh-ride-and-traditional-winter-net-fishing/",
+     "readAt": "2026-12-04T12:55:44.592Z"
+    },
+    {
+     "about": "offer",
+     "value": "Private group (5–6 people), 790€",
+     "sourceUrl": "https://www.atnature.fi/glass-roof-sleigh-ride-and-traditional-winter-net-fishing/",
+     "readAt": "2026-12-04T12:55:44.592Z"
+    },
+    {
+     "about": "offer",
+     "value": "Adults, 95€",
+     "sourceUrl": "https://www.atnature.fi/activities/snowshoe-walk-in-the-winter-woods-of-inari-with-a-local-biologist/",
+     "readAt": "2026-12-04T12:55:44.592Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "phone: Please contact us if you have any questions about our activities or accommodation or you want to book a private activity.",
+     "sourceUrl": "https://www.atnature.fi/contact-us/",
+     "readAt": "2026-12-04T12:55:44.592Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "- more than 7 days prior to the arrival, it is free\n- 7-0 days before the arrival, 100% of the total amount is charged",
+     "sourceUrl": "https://www.atnature.fi/glass-roof-sleigh-ride-and-traditional-winter-net-fishing/",
+     "readAt": "2026-12-04T12:55:44.592Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://www.atnature.fi/favicon.ico",
+     "sourceUrl": "https://www.atnature.fi/",
+     "readAt": "2026-12-04T12:55:44.592Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "sauna Inari"
+  ],
+  "readAt": "2026-12-04T12:55:37.953Z"
+ },
+ "igloohotels.com": {
+  "dropped": "its pages do not mention Inari or Inari",
+  "foundBy": [
+   "glass igloo cabins accommodation Inari"
+  ],
+  "readAt": "2026-12-04T12:55:41.990Z"
+ },
+ "apukkaresort.fi": {
+  "dropped": "its pages do not mention Inari or Inari",
+  "foundBy": [
+   "glass igloo cabins accommodation Inari"
+  ],
+  "readAt": "2026-12-04T12:55:46.565Z"
+ },
+ "staylapland.com": {
+  "door": {
+   "id": "door-staylapland-com",
+   "name": "StayLapland",
+   "town": "Rovaniemi",
+   "website": "https://staylapland.com",
+   "offers": [
+    {
+     "name": "Eight Seasons Inari"
+    },
+    {
+     "name": "Northern Light Igloos"
+    },
+    {
+     "name": "Restaurant Roavvi"
+    },
+    {
+     "name": "Kuoksa Wilderness Park"
+    },
+    {
+     "name": "Postmaster Hotel"
+    },
+    {
+     "name": "Aurora Hill Resort"
+    },
+    {
+     "name": "Leima Kitchen & Bar"
+    },
+    {
+     "name": "Northern Lights Tour at the Campfire",
+     "price": "99 €"
+    },
+    {
+     "name": "Nulkki Husky Adventure",
+     "price": "189 €"
+    },
+    {
+     "name": "Arctic Snowmobile Tour on Private Trails",
+     "price": "from 99 €"
+    },
+    {
+     "name": "Wilderness Snowmobile Safari",
+     "price": "from 199 €"
+    },
+    {
+     "name": "Private Snowmobile in the Arctic Nature",
+     "price": "from 990 €"
+    }
+   ],
+   "hours": "01.11.2026–31.03.2027",
+   "phone": "+358 40 128 7846",
+   "email": "booking@staylapland.com",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "StayLapland",
+     "sourceUrl": "https://staylapland.com/",
+     "readAt": "2026-12-04T12:55:49.107Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://staylapland.com/",
+     "readAt": "2026-12-04T12:55:49.107Z"
+    },
+    {
+     "about": "hours",
+     "value": "01.11.2026–31.03.2027",
+     "sourceUrl": "https://staylapland.com/book-staylapland-activity/",
+     "readAt": "2026-12-04T12:55:49.107Z"
+    },
+    {
+     "about": "area",
+     "value": "10 km radius from Rovaniemi city center",
+     "sourceUrl": "https://staylapland.com/book-staylapland-activity/",
+     "readAt": "2026-12-04T12:55:49.107Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 128 7846",
+     "sourceUrl": "https://staylapland.com/book-staylapland-activity/",
+     "readAt": "2026-12-04T12:55:49.107Z"
+    },
+    {
+     "about": "email",
+     "value": "booking@staylapland.com",
+     "sourceUrl": "https://staylapland.com/book-staylapland-activity/",
+     "readAt": "2026-12-04T12:55:49.107Z"
+    },
+    {
+     "about": "offer",
+     "value": "Eight Seasons Inari",
+     "sourceUrl": "https://staylapland.com/",
+     "readAt": "2026-12-04T12:55:49.107Z"
+    },
+    {
+     "about": "offer",
+     "value": "Northern Light Igloos",
+     "sourceUrl": "https://staylapland.com/",
+     "readAt": "2026-12-04T12:55:49.107Z"
+    },
+    {
+     "about": "offer",
+     "value": "Restaurant Roavvi",
+     "sourceUrl": "https://staylapland.com/",
+     "readAt": "2026-12-04T12:55:49.107Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kuoksa Wilderness Park",
+     "sourceUrl": "https://staylapland.com/",
+     "readAt": "2026-12-04T12:55:49.107Z"
+    },
+    {
+     "about": "offer",
+     "value": "Postmaster Hotel",
+     "sourceUrl": "https://staylapland.com/",
+     "readAt": "2026-12-04T12:55:49.107Z"
+    },
+    {
+     "about": "offer",
+     "value": "Aurora Hill Resort",
+     "sourceUrl": "https://staylapland.com/",
+     "readAt": "2026-12-04T12:55:49.107Z"
+    },
+    {
+     "about": "offer",
+     "value": "Leima Kitchen & Bar",
+     "sourceUrl": "https://staylapland.com/",
+     "readAt": "2026-12-04T12:55:49.107Z"
+    },
+    {
+     "about": "offer",
+     "value": "Northern Lights Tour at the Campfire, 99 €",
+     "sourceUrl": "https://staylapland.com/book-staylapland-activity/",
+     "readAt": "2026-12-04T12:55:49.107Z"
+    },
+    {
+     "about": "offer",
+     "value": "Nulkki Husky Adventure, 189 €",
+     "sourceUrl": "https://staylapland.com/book-staylapland-activity/",
+     "readAt": "2026-12-04T12:55:49.107Z"
+    },
+    {
+     "about": "offer",
+     "value": "Arctic Snowmobile Tour on Private Trails, from 99 €",
+     "sourceUrl": "https://staylapland.com/staylapland-snowmobile-tours-2026-2027/",
+     "readAt": "2026-12-04T12:55:49.107Z"
+    },
+    {
+     "about": "offer",
+     "value": "Wilderness Snowmobile Safari, from 199 €",
+     "sourceUrl": "https://staylapland.com/staylapland-snowmobile-tours-2026-2027/",
+     "readAt": "2026-12-04T12:55:49.107Z"
+    },
+    {
+     "about": "offer",
+     "value": "Private Snowmobile in the Arctic Nature, from 990 €",
+     "sourceUrl": "https://staylapland.com/staylapland-snowmobile-tours-2026-2027/",
+     "readAt": "2026-12-04T12:55:49.107Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Book directly on our website to always enjoy the best available rates for your stay.",
+     "sourceUrl": "https://staylapland.com/",
+     "readAt": "2026-12-04T12:55:49.107Z"
+    },
+    {
+     "about": "payment",
+     "value": "The last step in the booking window is payment.",
+     "sourceUrl": "https://staylapland.com/book-staylapland-activity/",
+     "readAt": "2026-12-04T12:55:49.107Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "Free cancellation 24 hours before the activity. We will charge a cancellation fee of 100% if booking is cancelled less than 24 hours before the activity.",
+     "sourceUrl": "https://staylapland.com/book-staylapland-activity/",
+     "readAt": "2026-12-04T12:55:49.107Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://staylapland.com/favicon.ico",
+     "sourceUrl": "https://staylapland.com/",
+     "readAt": "2026-12-04T12:55:49.107Z"
+    },
+    {
+     "about": "image",
+     "value": "https://staylapland.com/app/uploads/2025/04/StayLapland-Overnight-Nl-and-Snowmobile-Aurora-6-edited-1440x1440.jpg",
+     "sourceUrl": "https://staylapland.com/",
+     "readAt": "2026-12-04T12:55:49.107Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "glass igloo cabins accommodation Inari",
+   "glass igloo cabins accommodation Inari"
+  ],
+  "readAt": "2026-12-04T12:55:42.240Z"
+ },
+ "arcticsnowhotel.fi": {
+  "dropped": "its pages do not mention Inari or Inari",
+  "foundBy": [
+   "glass igloo cabins accommodation Inari"
+  ],
+  "readAt": "2026-12-04T12:55:44.593Z"
+ },
+ "theflainstravel.com": {
+  "dropped": "its pages do not mention Inari or Inari",
+  "foundBy": [
+   "glass igloo cabins accommodation Inari"
+  ],
+  "readAt": "2026-12-04T12:55:49.101Z"
+ },
+ "meganstarr.com": {
+  "dropped": "its pages do not mention Inari or Inari",
+  "foundBy": [
+   "glass igloo cabins accommodation Inari"
+  ],
+  "readAt": "2026-12-04T12:55:49.108Z"
+ },
+ "theaurorazone.com": {
+  "dropped": "its pages do not mention Inari or Inari",
+  "foundBy": [
+   "glass igloo cabins accommodation Inari"
+  ],
+  "readAt": "2026-12-04T12:55:50.076Z"
+ },
+ "auroravillage.fi": {
+  "dropped": "its pages do not mention Inari or Inari",
+  "foundBy": [
+   "glass igloo cabins accommodation Inari"
+  ],
+  "readAt": "2026-12-04T12:55:51.217Z"
+ },
+ "wildernesshotels.fi": {
+  "dropped": "its pages do not mention Inari or Inari",
+  "foundBy": [
+   "ice fishing snowshoe fatbike tour Inari",
+   "ice fishing snowshoe fatbike tour Inari",
+   "Inari Inari activities company Lapland",
+   "moottorikelkkasafari Inari"
+  ],
+  "readAt": "2026-12-04T12:55:55.698Z"
+ },
+ "saariselkatourism.com": {
+  "door": {
+   "id": "door-saariselkatourism-com",
+   "name": "Saariselkä Tourism",
+   "town": "Saariselkä",
+   "website": "https://saariselkatourism.com",
+   "offers": [
+    {
+     "name": "Aurora photography tour by minivan",
+     "price": "from €139"
+    },
+    {
+     "name": "Self-drive husky safari on a 10 km track",
+     "price": "from €249"
+    },
+    {
+     "name": "Daytime reindeer safari from Saariselkä",
+     "price": "from €169"
+    },
+    {
+     "name": "Aurora photo tour by minibus",
+     "price": "from €130"
+    },
+    {
+     "name": "Inari day with ice fishing and Siida",
+     "price": "from €345"
+    },
+    {
+     "name": "Aurora photography tour by minivanArctic TimetravelsThe guide drives as far as needed to find a clear sky and takes photos with a professional camera; warm clothing on request.",
+     "price": "From €139"
+    },
+    {
+     "name": "Skating on natural ice on Lake InariArctic TimetravelsTwo hours on a track on the frozen lake with hockey or figure skates and a helmet; natural ice can be uneven.",
+     "price": "From €89"
+    },
+    {
+     "name": "Aurora photo tour by minibusArctic Tours OyA Mercedes minibus collects guests as far out as Kiilopää and Kakslauttanen; hot drinks and winter clothing are not included.",
+     "price": "From €130"
+    },
+    {
+     "name": "Inari day with ice fishing and SiidaArctic Tours OyIce fishing, a visit to Siida, the Jäniskoski suspension bridge and a buffet lunch; fish and reindeer sightings are not guaranteed.",
+     "price": "From €345"
+    },
+    {
+     "name": "Snowshoeing in Urho Kekkonen National Park",
+     "price": "From €75"
+    },
+    {
+     "name": "Guided backcountry skiing",
+     "price": "From €80"
+    },
+    {
+     "name": "Northern lights hunt by snowmobile",
+     "price": "from €219"
+    }
+   ],
+   "hours": "Aurora season from September to April · Ski lifts from 21 November 2026",
+   "phone": "+358 206 39 7200",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Saariselkä Tourism",
+     "sourceUrl": "https://www.saariselkatourism.com/",
+     "readAt": "2026-12-04T12:56:05.116Z"
+    },
+    {
+     "about": "town",
+     "value": "Saariselkä",
+     "sourceUrl": "https://www.saariselkatourism.com/",
+     "readAt": "2026-12-04T12:56:05.116Z"
+    },
+    {
+     "about": "hours",
+     "value": "Aurora season from September to April · Ski lifts from 21 November 2026",
+     "sourceUrl": "https://www.saariselkatourism.com/",
+     "readAt": "2026-12-04T12:56:05.116Z"
+    },
+    {
+     "about": "area",
+     "value": "Saariselkä, Ivalo and Inari",
+     "sourceUrl": "https://www.saariselkatourism.com/",
+     "readAt": "2026-12-04T12:56:05.116Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 206 39 7200",
+     "sourceUrl": "https://www.saariselkatourism.com/urho-kekkonen-national-park/",
+     "readAt": "2026-12-04T12:56:05.116Z"
+    },
+    {
+     "about": "offer",
+     "value": "Aurora photography tour by minivan, from €139",
+     "sourceUrl": "https://www.saariselkatourism.com/",
+     "readAt": "2026-12-04T12:56:05.116Z"
+    },
+    {
+     "about": "offer",
+     "value": "Self-drive husky safari on a 10 km track, from €249",
+     "sourceUrl": "https://www.saariselkatourism.com/",
+     "readAt": "2026-12-04T12:56:05.116Z"
+    },
+    {
+     "about": "offer",
+     "value": "Daytime reindeer safari from Saariselkä, from €169",
+     "sourceUrl": "https://www.saariselkatourism.com/",
+     "readAt": "2026-12-04T12:56:05.116Z"
+    },
+    {
+     "about": "offer",
+     "value": "Aurora photo tour by minibus, from €130",
+     "sourceUrl": "https://www.saariselkatourism.com/getting-around/",
+     "readAt": "2026-12-04T12:56:05.116Z"
+    },
+    {
+     "about": "offer",
+     "value": "Inari day with ice fishing and Siida, from €345",
+     "sourceUrl": "https://www.saariselkatourism.com/getting-around/",
+     "readAt": "2026-12-04T12:56:05.116Z"
+    },
+    {
+     "about": "offer",
+     "value": "Aurora photography tour by minivanArctic TimetravelsThe guide drives as far as needed to find a clear sky and takes photos with a professional camera; warm clothing on request., From €139",
+     "sourceUrl": "https://www.saariselkatourism.com/getting-around/",
+     "readAt": "2026-12-04T12:56:05.116Z"
+    },
+    {
+     "about": "offer",
+     "value": "Skating on natural ice on Lake InariArctic TimetravelsTwo hours on a track on the frozen lake with hockey or figure skates and a helmet; natural ice can be uneven., From €89",
+     "sourceUrl": "https://www.saariselkatourism.com/getting-around/",
+     "readAt": "2026-12-04T12:56:05.116Z"
+    },
+    {
+     "about": "offer",
+     "value": "Aurora photo tour by minibusArctic Tours OyA Mercedes minibus collects guests as far out as Kiilopää and Kakslauttanen; hot drinks and winter clothing are not included., From €130",
+     "sourceUrl": "https://www.saariselkatourism.com/getting-around/",
+     "readAt": "2026-12-04T12:56:05.116Z"
+    },
+    {
+     "about": "offer",
+     "value": "Inari day with ice fishing and SiidaArctic Tours OyIce fishing, a visit to Siida, the Jäniskoski suspension bridge and a buffet lunch; fish and reindeer sightings are not guaranteed., From €345",
+     "sourceUrl": "https://www.saariselkatourism.com/getting-around/",
+     "readAt": "2026-12-04T12:56:05.116Z"
+    },
+    {
+     "about": "offer",
+     "value": "Snowshoeing in Urho Kekkonen National Park, From €75",
+     "sourceUrl": "https://www.saariselkatourism.com/urho-kekkonen-national-park/",
+     "readAt": "2026-12-04T12:56:05.116Z"
+    },
+    {
+     "about": "offer",
+     "value": "Guided backcountry skiing, From €80",
+     "sourceUrl": "https://www.saariselkatourism.com/urho-kekkonen-national-park/",
+     "readAt": "2026-12-04T12:56:05.116Z"
+    },
+    {
+     "about": "offer",
+     "value": "Northern lights hunt by snowmobile, from €219",
+     "sourceUrl": "https://www.saariselkatourism.com/snowmobile-tours/",
+     "readAt": "2026-12-04T12:56:05.116Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Compare the tours from Saariselkä, Ivalo and Inari and book the one that suits your days.",
+     "sourceUrl": "https://www.saariselkatourism.com/",
+     "readAt": "2026-12-04T12:56:05.116Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "Free cancellation",
+     "sourceUrl": "https://www.saariselkatourism.com/",
+     "readAt": "2026-12-04T12:56:05.116Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://www.saariselkatourism.com/favicon.ico",
+     "sourceUrl": "https://www.saariselkatourism.com/",
+     "readAt": "2026-12-04T12:56:05.116Z"
+    },
+    {
+     "about": "image",
+     "value": "https://www.saariselkatourism.com/assets/img/hero.webp",
+     "sourceUrl": "https://www.saariselkatourism.com/",
+     "readAt": "2026-12-04T12:56:05.116Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "ice fishing snowshoe fatbike tour Inari"
+  ],
+  "readAt": "2026-12-04T12:55:59.826Z"
+ },
+ "laplandsafaris.com": {
+  "dropped": "its pages do not mention Inari or Inari",
+  "foundBy": [
+   "ice fishing snowshoe fatbike tour Inari"
+  ],
+  "readAt": "2026-12-04T12:55:59.994Z"
+ },
+ "meetfinland.com": {
+  "door": {
+   "id": "door-meetfinland-com",
+   "name": "Meet Finland",
+   "town": "Rantsila",
+   "website": "https://meetfinland.com",
+   "offers": [
+    {
+     "name": "Ice Fishing on Lake Inari",
+     "price": "€169 per eligible guest · including VAT"
+    },
+    {
+     "name": "Snowshoe Walk in Inari",
+     "price": "€119 per eligible guest · including VAT"
+    },
+    {
+     "name": "Northern Lights Tour by Vehicle in Inari",
+     "price": "€199 per eligible guest · including VAT"
+    },
+    {
+     "name": "Ice Fishing in Rovaniemi",
+     "price": "€119 per eligible guest · including VAT"
+    },
+    {
+     "name": "Snowshoe Walk in Rovaniemi",
+     "price": "€119 per eligible guest · including VAT"
+    },
+    {
+     "name": "Reindeer Farm Visit and Short Sleigh Ride in Rovaniemi",
+     "price": "€109 per eligible guest · including VAT"
+    },
+    {
+     "name": "5 km Husky Safari from Rovaniemi",
+     "price": "€209 per eligible guest · including VAT"
+    },
+    {
+     "name": "Northern Lights Evening Tour from Rovaniemi",
+     "price": "€159 per eligible guest · including VAT"
+    },
+    {
+     "name": "Korouoma Frozen Waterfalls Day Trip from Rovaniemi",
+     "price": "€179 per eligible guest · including VAT"
+    }
+   ],
+   "hours": "January–April 2027",
+   "phone": "+358 40 523 2133",
+   "email": "hello@northfolk.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Meet Finland",
+     "sourceUrl": "https://meetfinland.com/",
+     "readAt": "2026-12-04T12:56:08.054Z"
+    },
+    {
+     "about": "town",
+     "value": "Rantsila",
+     "sourceUrl": "https://meetfinland.com/terms/",
+     "readAt": "2026-12-04T12:56:08.054Z"
+    },
+    {
+     "about": "hours",
+     "value": "January–April 2027",
+     "sourceUrl": "https://meetfinland.com/",
+     "readAt": "2026-12-04T12:56:08.054Z"
+    },
+    {
+     "about": "area",
+     "value": "Lapland and northern Finland",
+     "sourceUrl": "https://meetfinland.com/",
+     "readAt": "2026-12-04T12:56:08.054Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 523 2133",
+     "sourceUrl": "https://meetfinland.com/terms/",
+     "readAt": "2026-12-04T12:56:08.054Z"
+    },
+    {
+     "about": "email",
+     "value": "hello@northfolk.fi",
+     "sourceUrl": "https://meetfinland.com/",
+     "readAt": "2026-12-04T12:56:08.054Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ice Fishing on Lake Inari, €169 per eligible guest · including VAT",
+     "sourceUrl": "https://meetfinland.com/destinations/inari/",
+     "readAt": "2026-12-04T12:56:08.054Z"
+    },
+    {
+     "about": "offer",
+     "value": "Snowshoe Walk in Inari, €119 per eligible guest · including VAT",
+     "sourceUrl": "https://meetfinland.com/destinations/inari/",
+     "readAt": "2026-12-04T12:56:08.054Z"
+    },
+    {
+     "about": "offer",
+     "value": "Northern Lights Tour by Vehicle in Inari, €199 per eligible guest · including VAT",
+     "sourceUrl": "https://meetfinland.com/destinations/inari/",
+     "readAt": "2026-12-04T12:56:08.054Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ice Fishing in Rovaniemi, €119 per eligible guest · including VAT",
+     "sourceUrl": "https://meetfinland.com/destinations/rovaniemi/",
+     "readAt": "2026-12-04T12:56:08.054Z"
+    },
+    {
+     "about": "offer",
+     "value": "Snowshoe Walk in Rovaniemi, €119 per eligible guest · including VAT",
+     "sourceUrl": "https://meetfinland.com/destinations/rovaniemi/",
+     "readAt": "2026-12-04T12:56:08.054Z"
+    },
+    {
+     "about": "offer",
+     "value": "Reindeer Farm Visit and Short Sleigh Ride in Rovaniemi, €109 per eligible guest · including VAT",
+     "sourceUrl": "https://meetfinland.com/destinations/rovaniemi/",
+     "readAt": "2026-12-04T12:56:08.054Z"
+    },
+    {
+     "about": "offer",
+     "value": "5 km Husky Safari from Rovaniemi, €209 per eligible guest · including VAT",
+     "sourceUrl": "https://meetfinland.com/destinations/rovaniemi/",
+     "readAt": "2026-12-04T12:56:08.054Z"
+    },
+    {
+     "about": "offer",
+     "value": "Northern Lights Evening Tour from Rovaniemi, €159 per eligible guest · including VAT",
+     "sourceUrl": "https://meetfinland.com/destinations/rovaniemi/",
+     "readAt": "2026-12-04T12:56:08.054Z"
+    },
+    {
+     "about": "offer",
+     "value": "Korouoma Frozen Waterfalls Day Trip from Rovaniemi, €179 per eligible guest · including VAT",
+     "sourceUrl": "https://meetfinland.com/destinations/rovaniemi/",
+     "readAt": "2026-12-04T12:56:08.054Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: These standard activities use instant booking in Bókun.",
+     "sourceUrl": "https://meetfinland.com/terms/",
+     "readAt": "2026-12-04T12:56:08.054Z"
+    },
+    {
+     "about": "payment",
+     "value": "The total price, participant numbers, activity date and payment terms are shown before you commit to pay.",
+     "sourceUrl": "https://meetfinland.com/terms/",
+     "readAt": "2026-12-04T12:56:08.054Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "If we cancel the whole activity before it starts, we refund the full amount paid to us for it, including mandatory booking charges.",
+     "sourceUrl": "https://meetfinland.com/terms/",
+     "readAt": "2026-12-04T12:56:08.054Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://meetfinland.com/favicon.ico",
+     "sourceUrl": "https://meetfinland.com/",
+     "readAt": "2026-12-04T12:56:08.054Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "ice fishing snowshoe fatbike tour Inari"
+  ],
+  "readAt": "2026-12-04T12:56:05.117Z"
+ },
+ "evendo.com": {
+  "dropped": "its pages do not mention Inari or Inari",
+  "foundBy": [
+   "ice fishing snowshoe fatbike tour Inari"
+  ],
+  "readAt": "2026-12-04T12:56:07.808Z"
+ },
+ "inarilakeskating.com": {
+  "dropped": "no phone or email on its pages",
+  "foundBy": [
+   "Inari Inari activities company Lapland"
+  ],
+  "readAt": "2026-12-04T12:56:08.125Z"
+ },
+ "app.advcollective.com": {
+  "dropped": "could not read: the Keenable API did not respond within 20000 ms",
+  "foundBy": [
+   "ice fishing snowshoe fatbike tour Inari"
+  ],
+  "readAt": "2026-12-04T12:55:57.270Z"
+ },
+ "discover-the-world.com": {
+  "dropped": "its pages do not mention Inari or Inari",
+  "foundBy": [
+   "Inari Inari activities company Lapland"
+  ],
+  "readAt": "2026-12-04T12:56:14.247Z"
+ },
+ "laplandsnowmobile.com": {
+  "dropped": "no phone or email on its pages",
+  "foundBy": [
+   "moottorikelkkasafari Inari"
+  ],
+  "readAt": "2026-12-04T12:56:17.480Z"
+ },
+ "ivalotrek.com": {
+  "door": {
+   "id": "door-ivalotrek-com",
+   "name": "Ivalo Trek Lapland",
+   "town": "Ivalo",
+   "website": "https://ivalotrek.com",
+   "offers": [
+    {
+     "name": "Northern Lights excursions"
+    },
+    {
+     "name": "king crab tours"
+    },
+    {
+     "name": "snowmobile safaris"
+    },
+    {
+     "name": "Sámi culture excursions"
+    },
+    {
+     "name": "ice fishing trips"
+    },
+    {
+     "name": "revontuliretkiä"
+    },
+    {
+     "name": "valokuvausretkiä"
+    },
+    {
+     "name": "moottorikelkkasafareita"
+    },
+    {
+     "name": "saamelaiseen kulttuuriin tutustumista"
+    },
+    {
+     "name": "pilkkiretkiä"
+    },
+    {
+     "name": "huskysafarin"
+    },
+    {
+     "name": "porotilavierailun"
+    }
+   ],
+   "hours": "The season of Northern Lights lasts from the beginning of September until the end of March.",
+   "phone": "+358 40 843 3794",
+   "email": "info@ivalotrek.com",
+   "bookingMethod": "email",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ivalo Trek Lapland",
+     "sourceUrl": "https://www.ivalotrek.com/",
+     "readAt": "2026-12-04T12:56:22.036Z"
+    },
+    {
+     "about": "town",
+     "value": "Ivalo",
+     "sourceUrl": "https://ivalotrek.com/ota-yhteytta",
+     "readAt": "2026-12-04T12:56:22.036Z"
+    },
+    {
+     "about": "hours",
+     "value": "The season of Northern Lights lasts from the beginning of September until the end of March.",
+     "sourceUrl": "https://www.ivalotrek.com/",
+     "readAt": "2026-12-04T12:56:22.036Z"
+    },
+    {
+     "about": "area",
+     "value": "Ivalo and Inari districts",
+     "sourceUrl": "https://www.ivalotrek.com/",
+     "readAt": "2026-12-04T12:56:22.036Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 843 3794",
+     "sourceUrl": "https://www.ivalotrek.com/contact-us/",
+     "readAt": "2026-12-04T12:56:22.036Z"
+    },
+    {
+     "about": "email",
+     "value": "info@ivalotrek.com",
+     "sourceUrl": "https://www.ivalotrek.com/contact-us/",
+     "readAt": "2026-12-04T12:56:22.036Z"
+    },
+    {
+     "about": "offer",
+     "value": "Northern Lights excursions",
+     "sourceUrl": "https://www.ivalotrek.com/",
+     "readAt": "2026-12-04T12:56:22.036Z"
+    },
+    {
+     "about": "offer",
+     "value": "king crab tours",
+     "sourceUrl": "https://www.ivalotrek.com/",
+     "readAt": "2026-12-04T12:56:22.036Z"
+    },
+    {
+     "about": "offer",
+     "value": "snowmobile safaris",
+     "sourceUrl": "https://www.ivalotrek.com/",
+     "readAt": "2026-12-04T12:56:22.036Z"
+    },
+    {
+     "about": "offer",
+     "value": "Sámi culture excursions",
+     "sourceUrl": "https://www.ivalotrek.com/",
+     "readAt": "2026-12-04T12:56:22.036Z"
+    },
+    {
+     "about": "offer",
+     "value": "ice fishing trips",
+     "sourceUrl": "https://www.ivalotrek.com/",
+     "readAt": "2026-12-04T12:56:22.036Z"
+    },
+    {
+     "about": "offer",
+     "value": "revontuliretkiä",
+     "sourceUrl": "https://www.ivalotrek.com/northern-lights-and-midnight-sun/",
+     "readAt": "2026-12-04T12:56:22.036Z"
+    },
+    {
+     "about": "offer",
+     "value": "valokuvausretkiä",
+     "sourceUrl": "https://www.ivalotrek.com/northern-lights-and-midnight-sun/",
+     "readAt": "2026-12-04T12:56:22.036Z"
+    },
+    {
+     "about": "offer",
+     "value": "moottorikelkkasafareita",
+     "sourceUrl": "https://www.ivalotrek.com/northern-lights-and-midnight-sun/",
+     "readAt": "2026-12-04T12:56:22.036Z"
+    },
+    {
+     "about": "offer",
+     "value": "saamelaiseen kulttuuriin tutustumista",
+     "sourceUrl": "https://www.ivalotrek.com/northern-lights-and-midnight-sun/",
+     "readAt": "2026-12-04T12:56:22.036Z"
+    },
+    {
+     "about": "offer",
+     "value": "pilkkiretkiä",
+     "sourceUrl": "https://www.ivalotrek.com/northern-lights-and-midnight-sun/",
+     "readAt": "2026-12-04T12:56:22.036Z"
+    },
+    {
+     "about": "offer",
+     "value": "huskysafarin",
+     "sourceUrl": "https://www.ivalotrek.com/northern-lights-and-midnight-sun/",
+     "readAt": "2026-12-04T12:56:22.036Z"
+    },
+    {
+     "about": "offer",
+     "value": "porotilavierailun",
+     "sourceUrl": "https://www.ivalotrek.com/northern-lights-and-midnight-sun/",
+     "readAt": "2026-12-04T12:56:22.036Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "email: Please note: while snowmobiling I am unable to answer the phone. In that case, please email me.",
+     "sourceUrl": "https://www.ivalotrek.com/contact-us/",
+     "readAt": "2026-12-04T12:56:22.036Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://www.ivalotrek.com/favicon.ico",
+     "sourceUrl": "https://www.ivalotrek.com/",
+     "readAt": "2026-12-04T12:56:22.036Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "moottorikelkkasafari Inari"
+  ],
+  "readAt": "2026-12-04T12:56:16.536Z"
+ },
+ "uruniemi.fi": {
+  "door": {
+   "id": "door-uruniemi-fi",
+   "name": "Uruniemi",
+   "town": "INARI",
+   "website": "https://uruniemi.fi",
+   "offers": [
+    {
+     "name": "Mökit",
+     "price": "30€ - 150 €"
+    },
+    {
+     "name": "Huoneet",
+     "price": "25 € - 120 €"
+    },
+    {
+     "name": "Cottage",
+     "price": "30 €"
+    },
+    {
+     "name": "rooms",
+     "price": "25 €"
+    },
+    {
+     "name": "bungalows",
+     "price": "30 €"
+    },
+    {
+     "name": "chambres",
+     "price": "25 €"
+    }
+   ],
+   "hours": "1.6. - 14.9.",
+   "phone": "050 371 8826",
+   "email": "info@uruniemi.fi",
+   "bookingMethod": "phone",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Uruniemi",
+     "sourceUrl": "https://uruniemi.fi/",
+     "readAt": "2026-12-04T12:56:22.952Z"
+    },
+    {
+     "about": "town",
+     "value": "INARI",
+     "sourceUrl": "https://uruniemi.fi/",
+     "readAt": "2026-12-04T12:56:22.952Z"
+    },
+    {
+     "about": "hours",
+     "value": "1.6. - 14.9.",
+     "sourceUrl": "https://uruniemi.fi/suomeksi/",
+     "readAt": "2026-12-04T12:56:22.952Z"
+    },
+    {
+     "about": "area",
+     "value": "Inari",
+     "sourceUrl": "https://uruniemi.fi/english",
+     "readAt": "2026-12-04T12:56:22.952Z"
+    },
+    {
+     "about": "phone",
+     "value": "050 371 8826",
+     "sourceUrl": "https://uruniemi.fi/",
+     "readAt": "2026-12-04T12:56:22.952Z"
+    },
+    {
+     "about": "email",
+     "value": "info@uruniemi.fi",
+     "sourceUrl": "https://uruniemi.fi/",
+     "readAt": "2026-12-04T12:56:22.952Z"
+    },
+    {
+     "about": "offer",
+     "value": "Mökit, 30€ - 150 €",
+     "sourceUrl": "https://uruniemi.fi/suomeksi/",
+     "readAt": "2026-12-04T12:56:22.952Z"
+    },
+    {
+     "about": "offer",
+     "value": "Huoneet, 25 € - 120 €",
+     "sourceUrl": "https://uruniemi.fi/suomeksi/",
+     "readAt": "2026-12-04T12:56:22.952Z"
+    },
+    {
+     "about": "offer",
+     "value": "Cottage, 30 €",
+     "sourceUrl": "https://uruniemi.fi/english",
+     "readAt": "2026-12-04T12:56:22.952Z"
+    },
+    {
+     "about": "offer",
+     "value": "rooms, 25 €",
+     "sourceUrl": "https://uruniemi.fi/english",
+     "readAt": "2026-12-04T12:56:22.952Z"
+    },
+    {
+     "about": "offer",
+     "value": "bungalows, 30 €",
+     "sourceUrl": "https://uruniemi.fi/en-francais",
+     "readAt": "2026-12-04T12:56:22.952Z"
+    },
+    {
+     "about": "offer",
+     "value": "chambres, 25 €",
+     "sourceUrl": "https://uruniemi.fi/en-francais",
+     "readAt": "2026-12-04T12:56:22.952Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "phone: Tiedustelut ja varaukset puh. 050 3718826, e-mail: info@uruniemi.fi",
+     "sourceUrl": "https://uruniemi.fi/suomeksi/",
+     "readAt": "2026-12-04T12:56:22.952Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://uruniemi.fi/favicon.ico",
+     "sourceUrl": "https://uruniemi.fi/",
+     "readAt": "2026-12-04T12:56:22.952Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 1992, status active. Business ID 0888448-8",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/0888448-8",
+     "readAt": "2026-12-04T12:56:23.035Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "majoitus mökit Inari"
+  ],
+  "readAt": "2026-12-04T12:56:18.146Z"
+ },
+ "mokkielamaa.fi": {
+  "dropped": "its pages do not mention Inari or Inari",
+  "foundBy": [
+   "majoitus mökit Inari",
+   "majoitus mökit Inari",
+   "majoitus mökit Inari",
+   "majoitus mökit Inari",
+   "majoitus mökit Inari",
+   "majoitus mökit Inari",
+   "majoitus mökit Inari"
+  ],
+  "readAt": "2026-12-04T12:56:20.075Z"
+ },
+ "samivillage.fi": {
+  "dropped": "its pages do not mention Inari or Inari",
+  "foundBy": [
+   "majoitus mökit Inari"
+  ],
+  "readAt": "2026-12-04T12:56:22.037Z"
+ }
+}

@@ -1,0 +1,1685 @@
+{
+ "town": "Inari",
+ "centre": {
+  "lat": 68.9059,
+  "lng": 27.0275
+ },
+ "builtAt": "2026-12-04T12:56:33.069Z",
+ "doors": [
+  {
+   "id": "door-osm-node-4189338160",
+   "name": "Aanar",
+   "town": "Inari",
+   "website": "https://www.restaurantaanaar.fi/",
+   "offers": [],
+   "hours": "Mo-Su 17:00-22:00",
+   "phone": "+358 40 841 1141",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Aanar",
+     "sourceUrl": "https://www.openstreetmap.org/node/4189338160",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/4189338160",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.9062165",
+     "sourceUrl": "https://www.openstreetmap.org/node/4189338160",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0066049",
+     "sourceUrl": "https://www.openstreetmap.org/node/4189338160",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.restaurantaanaar.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/4189338160",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 841 1141",
+     "sourceUrl": "https://www.openstreetmap.org/node/4189338160",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Su 17:00-22:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/4189338160",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 68.9062165,
+   "lng": 27.0066049,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-way-427482357",
+   "name": "Ampumarata",
+   "town": "Inari",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ampumarata",
+     "sourceUrl": "https://www.openstreetmap.org/way/427482357",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "pitch",
+     "sourceUrl": "https://www.openstreetmap.org/way/427482357",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.9208904",
+     "sourceUrl": "https://www.openstreetmap.org/way/427482357",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.9372768",
+     "sourceUrl": "https://www.openstreetmap.org/way/427482357",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    }
+   ],
+   "kind": "pitch",
+   "lat": 68.9208904,
+   "lng": 26.9372768,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-7166687932",
+   "name": "Čaiju",
+   "town": "Inari",
+   "offers": [],
+   "hours": "Mo-Fr 09:00-16:00",
+   "phone": "+358 40 5884062",
+   "email": "caiju@samediggi.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Čaiju",
+     "sourceUrl": "https://www.openstreetmap.org/node/7166687932",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "cafe",
+     "sourceUrl": "https://www.openstreetmap.org/node/7166687932",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.9078732",
+     "sourceUrl": "https://www.openstreetmap.org/node/7166687932",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0121093",
+     "sourceUrl": "https://www.openstreetmap.org/node/7166687932",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 5884062",
+     "sourceUrl": "https://www.openstreetmap.org/node/7166687932",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "email",
+     "value": "caiju@samediggi.fi",
+     "sourceUrl": "https://www.openstreetmap.org/node/7166687932",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 09:00-16:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/7166687932",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    }
+   ],
+   "kind": "cafe",
+   "lat": 68.9078732,
+   "lng": 27.0121093,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-way-1239159685",
+   "name": "Crow Creek cabins",
+   "town": "Inari",
+   "website": "https://visitinari.fi/accommodation/#holiday-village",
+   "offers": [],
+   "phone": "+358 40 179 6069",
+   "email": "sales@visitinari.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Crow Creek cabins",
+     "sourceUrl": "https://www.openstreetmap.org/way/1239159685",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "resort",
+     "sourceUrl": "https://www.openstreetmap.org/way/1239159685",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.9127126",
+     "sourceUrl": "https://www.openstreetmap.org/way/1239159685",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0139015",
+     "sourceUrl": "https://www.openstreetmap.org/way/1239159685",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://visitinari.fi/accommodation/#holiday-village",
+     "sourceUrl": "https://www.openstreetmap.org/way/1239159685",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 179 6069",
+     "sourceUrl": "https://www.openstreetmap.org/way/1239159685",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "email",
+     "value": "sales@visitinari.fi",
+     "sourceUrl": "https://www.openstreetmap.org/way/1239159685",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    }
+   ],
+   "kind": "resort",
+   "lat": 68.9127126,
+   "lng": 27.0139015,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-7166651053",
+   "name": "Duodji Shop",
+   "town": "Inari",
+   "website": "https://www.duodjishop.fi/",
+   "offers": [],
+   "hours": "Mo-Fr 10:00-17:00",
+   "phone": "+358 40 515 9755",
+   "email": "shop@samiduodji.com",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Duodji Shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/7166651053",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "handicraft",
+     "sourceUrl": "https://www.openstreetmap.org/node/7166651053",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.907458",
+     "sourceUrl": "https://www.openstreetmap.org/node/7166651053",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0125704",
+     "sourceUrl": "https://www.openstreetmap.org/node/7166651053",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.duodjishop.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/7166651053",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 515 9755",
+     "sourceUrl": "https://www.openstreetmap.org/node/7166651053",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "email",
+     "value": "shop@samiduodji.com",
+     "sourceUrl": "https://www.openstreetmap.org/node/7166651053",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 10:00-17:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/7166651053",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    }
+   ],
+   "kind": "handicraft",
+   "lat": 68.907458,
+   "lng": 27.0125704,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-13671027007",
+   "name": "Hiihtopaketti.fi",
+   "town": "Inari",
+   "website": "https://hiihtopaketti.fi/",
+   "offers": [],
+   "phone": "+358406696609",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hiihtopaketti.fi",
+     "sourceUrl": "https://www.openstreetmap.org/node/13671027007",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "sports shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/13671027007",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.9047324",
+     "sourceUrl": "https://www.openstreetmap.org/node/13671027007",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.010216",
+     "sourceUrl": "https://www.openstreetmap.org/node/13671027007",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://hiihtopaketti.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/13671027007",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358406696609",
+     "sourceUrl": "https://www.openstreetmap.org/node/13671027007",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    }
+   ],
+   "kind": "sports shop",
+   "lat": 68.9047324,
+   "lng": 27.010216,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-way-155508560",
+   "name": "Hotelli Inari",
+   "town": "Inari",
+   "website": "http://www.hotelliinari.fi/",
+   "offers": [],
+   "phone": "+358 16 671026",
+   "email": "info@hotelliinari.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hotelli Inari",
+     "sourceUrl": "https://www.openstreetmap.org/way/155508560",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hotel",
+     "sourceUrl": "https://www.openstreetmap.org/way/155508560",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.9066174",
+     "sourceUrl": "https://www.openstreetmap.org/way/155508560",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0267837",
+     "sourceUrl": "https://www.openstreetmap.org/way/155508560",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "website",
+     "value": "http://www.hotelliinari.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/way/155508560",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 16 671026",
+     "sourceUrl": "https://www.openstreetmap.org/way/155508560",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "email",
+     "value": "info@hotelliinari.fi",
+     "sourceUrl": "https://www.openstreetmap.org/way/155508560",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    }
+   ],
+   "kind": "hotel",
+   "lat": 68.9066174,
+   "lng": 27.0267837,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-way-1329052654",
+   "name": "Inari Camping",
+   "town": "Inari",
+   "website": "https://www.inaricamping.fi/en/",
+   "offers": [],
+   "phone": "+358 40 150 3311",
+   "email": "info@inaricamping.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Inari Camping",
+     "sourceUrl": "https://www.openstreetmap.org/way/1329052654",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "campsite",
+     "sourceUrl": "https://www.openstreetmap.org/way/1329052654",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.9077173",
+     "sourceUrl": "https://www.openstreetmap.org/way/1329052654",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0159314",
+     "sourceUrl": "https://www.openstreetmap.org/way/1329052654",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.inaricamping.fi/en/",
+     "sourceUrl": "https://www.openstreetmap.org/way/1329052654",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 150 3311",
+     "sourceUrl": "https://www.openstreetmap.org/way/1329052654",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "email",
+     "value": "info@inaricamping.fi",
+     "sourceUrl": "https://www.openstreetmap.org/way/1329052654",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    }
+   ],
+   "kind": "campsite",
+   "lat": 68.9077173,
+   "lng": 27.0159314,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-way-155570412",
+   "name": "Inarin hopea",
+   "town": "Inari",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Inarin hopea",
+     "sourceUrl": "https://www.openstreetmap.org/way/155570412",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "jewelry shop",
+     "sourceUrl": "https://www.openstreetmap.org/way/155570412",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.9098338",
+     "sourceUrl": "https://www.openstreetmap.org/way/155570412",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0122959",
+     "sourceUrl": "https://www.openstreetmap.org/way/155570412",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    }
+   ],
+   "kind": "jewelry shop",
+   "lat": 68.9098338,
+   "lng": 27.0122959,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-7166651051",
+   "name": "Inarin Saamelaiskirjasto",
+   "town": "Inari",
+   "website": "https://lapinkirjasto.finna.fi/OrganisationInfo/Home#85310",
+   "offers": [],
+   "phone": "+358 40 5929915",
+   "email": "saamikirjasto@inari.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Inarin Saamelaiskirjasto",
+     "sourceUrl": "https://www.openstreetmap.org/node/7166651051",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "library",
+     "sourceUrl": "https://www.openstreetmap.org/node/7166651051",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.907713",
+     "sourceUrl": "https://www.openstreetmap.org/node/7166651051",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0134457",
+     "sourceUrl": "https://www.openstreetmap.org/node/7166651051",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://lapinkirjasto.finna.fi/OrganisationInfo/Home#85310",
+     "sourceUrl": "https://www.openstreetmap.org/node/7166651051",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 5929915",
+     "sourceUrl": "https://www.openstreetmap.org/node/7166651051",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "email",
+     "value": "saamikirjasto@inari.fi",
+     "sourceUrl": "https://www.openstreetmap.org/node/7166651051",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    }
+   ],
+   "kind": "library",
+   "lat": 68.907713,
+   "lng": 27.0134457,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-way-155570404",
+   "name": "Inarin saamelaiskirkko",
+   "town": "Inari",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Inarin saamelaiskirkko",
+     "sourceUrl": "https://www.openstreetmap.org/way/155570404",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "place of worship",
+     "sourceUrl": "https://www.openstreetmap.org/way/155570404",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.9050359",
+     "sourceUrl": "https://www.openstreetmap.org/way/155570404",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0318101",
+     "sourceUrl": "https://www.openstreetmap.org/way/155570404",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    }
+   ],
+   "kind": "place of worship",
+   "lat": 68.9050359,
+   "lng": 27.0318101,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-way-233763425",
+   "name": "Juutua",
+   "town": "Inari",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Juutua",
+     "sourceUrl": "https://www.openstreetmap.org/way/233763425",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "parking",
+     "sourceUrl": "https://www.openstreetmap.org/way/233763425",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.8933927",
+     "sourceUrl": "https://www.openstreetmap.org/way/233763425",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.9550724",
+     "sourceUrl": "https://www.openstreetmap.org/way/233763425",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    }
+   ],
+   "kind": "parking",
+   "lat": 68.8933927,
+   "lng": 26.9550724,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-way-418337206",
+   "name": "Juutuanvaara",
+   "town": "Inari",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Juutuanvaara",
+     "sourceUrl": "https://www.openstreetmap.org/way/418337206",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "parking",
+     "sourceUrl": "https://www.openstreetmap.org/way/418337206",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.8988953",
+     "sourceUrl": "https://www.openstreetmap.org/way/418337206",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.9993855",
+     "sourceUrl": "https://www.openstreetmap.org/way/418337206",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    }
+   ],
+   "kind": "parking",
+   "lat": 68.8988953,
+   "lng": 26.9993855,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-4275641091",
+   "name": "Jäniskoski pysäköintialue",
+   "town": "Inari",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Jäniskoski pysäköintialue",
+     "sourceUrl": "https://www.openstreetmap.org/node/4275641091",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "parking",
+     "sourceUrl": "https://www.openstreetmap.org/node/4275641091",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.895357",
+     "sourceUrl": "https://www.openstreetmap.org/node/4275641091",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.9665482",
+     "sourceUrl": "https://www.openstreetmap.org/node/4275641091",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    }
+   ],
+   "kind": "parking",
+   "lat": 68.895357,
+   "lng": 26.9665482,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-4187324402",
+   "name": "Kalasatama",
+   "town": "Inari",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kalasatama",
+     "sourceUrl": "https://www.openstreetmap.org/node/4187324402",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "marina",
+     "sourceUrl": "https://www.openstreetmap.org/node/4187324402",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.9090706",
+     "sourceUrl": "https://www.openstreetmap.org/node/4187324402",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0196618",
+     "sourceUrl": "https://www.openstreetmap.org/node/4187324402",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    }
+   ],
+   "kind": "marina",
+   "lat": 68.9090706,
+   "lng": 27.0196618,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-way-418292984",
+   "name": "Lomakylä Inari",
+   "town": "Inari",
+   "website": "https://visitinari.fi/accommodation/#holiday-village",
+   "offers": [],
+   "phone": "+358 16 671 108",
+   "email": "sales@visitinari.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lomakylä Inari",
+     "sourceUrl": "https://www.openstreetmap.org/way/418292984",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "campsite",
+     "sourceUrl": "https://www.openstreetmap.org/way/418292984",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.9026408",
+     "sourceUrl": "https://www.openstreetmap.org/way/418292984",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0374015",
+     "sourceUrl": "https://www.openstreetmap.org/way/418292984",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://visitinari.fi/accommodation/#holiday-village",
+     "sourceUrl": "https://www.openstreetmap.org/way/418292984",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 16 671 108",
+     "sourceUrl": "https://www.openstreetmap.org/way/418292984",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "email",
+     "value": "sales@visitinari.fi",
+     "sourceUrl": "https://www.openstreetmap.org/way/418292984",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    }
+   ],
+   "kind": "campsite",
+   "lat": 68.9026408,
+   "lng": 27.0374015,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-4347773147",
+   "name": "PaPaNa",
+   "town": "Inari",
+   "website": "https://www.papanabar.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "PaPaNa",
+     "sourceUrl": "https://www.openstreetmap.org/node/4347773147",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "bar",
+     "sourceUrl": "https://www.openstreetmap.org/node/4347773147",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.9061022",
+     "sourceUrl": "https://www.openstreetmap.org/node/4347773147",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0223541",
+     "sourceUrl": "https://www.openstreetmap.org/node/4347773147",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.papanabar.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/4347773147",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    }
+   ],
+   "kind": "bar",
+   "lat": 68.9061022,
+   "lng": 27.0223541,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-way-155599210",
+   "name": "Pielpajärven erämaakirkko",
+   "town": "Inari",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Pielpajärven erämaakirkko",
+     "sourceUrl": "https://www.openstreetmap.org/way/155599210",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "parking",
+     "sourceUrl": "https://www.openstreetmap.org/way/155599210",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.9214213",
+     "sourceUrl": "https://www.openstreetmap.org/way/155599210",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0575941",
+     "sourceUrl": "https://www.openstreetmap.org/way/155599210",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    }
+   ],
+   "kind": "parking",
+   "lat": 68.9214213,
+   "lng": 27.0575941,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-way-155480494",
+   "name": "Reception Lomakylä Inari",
+   "town": "Inari",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Reception Lomakylä Inari",
+     "sourceUrl": "https://www.openstreetmap.org/way/155480494",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "camping",
+     "sourceUrl": "https://www.openstreetmap.org/way/155480494",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.9021362",
+     "sourceUrl": "https://www.openstreetmap.org/way/155480494",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0377359",
+     "sourceUrl": "https://www.openstreetmap.org/way/155480494",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    }
+   ],
+   "kind": "camping",
+   "lat": 68.9021362,
+   "lng": 27.0377359,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-4188181326",
+   "name": "Restaurant Aurora",
+   "town": "Inari",
+   "offers": [],
+   "hours": "Mo-Su 07:00-22:00",
+   "phone": "+358 40 1796069",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Restaurant Aurora",
+     "sourceUrl": "https://www.openstreetmap.org/node/4188181326",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/4188181326",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.9066441",
+     "sourceUrl": "https://www.openstreetmap.org/node/4188181326",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0265163",
+     "sourceUrl": "https://www.openstreetmap.org/node/4188181326",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 1796069",
+     "sourceUrl": "https://www.openstreetmap.org/node/4188181326",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Su 07:00-22:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/4188181326",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 68.9066441,
+   "lng": 27.0265163,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-11511133701",
+   "name": "Restaurant Ukko",
+   "town": "Inari",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Restaurant Ukko",
+     "sourceUrl": "https://www.openstreetmap.org/node/11511133701",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/11511133701",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.8987592",
+     "sourceUrl": "https://www.openstreetmap.org/node/11511133701",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0869408",
+     "sourceUrl": "https://www.openstreetmap.org/node/11511133701",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 68.8987592,
+   "lng": 27.0869408,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-way-418547590",
+   "name": "Saamelaisalueen koulutuskeskus",
+   "town": "Inari",
+   "website": "https://www.sogsakk.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Saamelaisalueen koulutuskeskus",
+     "sourceUrl": "https://www.openstreetmap.org/way/418547590",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "college",
+     "sourceUrl": "https://www.openstreetmap.org/way/418547590",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.9180042",
+     "sourceUrl": "https://www.openstreetmap.org/way/418547590",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0449967",
+     "sourceUrl": "https://www.openstreetmap.org/way/418547590",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.sogsakk.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/way/418547590",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    }
+   ],
+   "kind": "college",
+   "lat": 68.9180042,
+   "lng": 27.0449967,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-14157082857",
+   "name": "Saamelaisarkisto",
+   "town": "Inari",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Saamelaisarkisto",
+     "sourceUrl": "https://www.openstreetmap.org/node/14157082857",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "archive",
+     "sourceUrl": "https://www.openstreetmap.org/node/14157082857",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.9076402",
+     "sourceUrl": "https://www.openstreetmap.org/node/14157082857",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0135546",
+     "sourceUrl": "https://www.openstreetmap.org/node/14157082857",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    }
+   ],
+   "kind": "archive",
+   "lat": 68.9076402,
+   "lng": 27.0135546,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-14157082856",
+   "name": "Saamelaiskäräjät",
+   "town": "Inari",
+   "website": "https://samediggi.fi/",
+   "offers": [],
+   "phone": "+358 10 8393100",
+   "email": "info@samediggi.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Saamelaiskäräjät",
+     "sourceUrl": "https://www.openstreetmap.org/node/14157082856",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "government",
+     "sourceUrl": "https://www.openstreetmap.org/node/14157082856",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.9078519",
+     "sourceUrl": "https://www.openstreetmap.org/node/14157082856",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0130288",
+     "sourceUrl": "https://www.openstreetmap.org/node/14157082856",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://samediggi.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/14157082856",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 10 8393100",
+     "sourceUrl": "https://www.openstreetmap.org/node/14157082856",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "email",
+     "value": "info@samediggi.fi",
+     "sourceUrl": "https://www.openstreetmap.org/node/14157082856",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    }
+   ],
+   "kind": "government",
+   "lat": 68.9078519,
+   "lng": 27.0130288,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-11877322941",
+   "name": "SAKK / SAJOS",
+   "town": "Inari",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "SAKK / SAJOS",
+     "sourceUrl": "https://www.openstreetmap.org/node/11877322941",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "school",
+     "sourceUrl": "https://www.openstreetmap.org/node/11877322941",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.9077191",
+     "sourceUrl": "https://www.openstreetmap.org/node/11877322941",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0126076",
+     "sourceUrl": "https://www.openstreetmap.org/node/11877322941",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    }
+   ],
+   "kind": "school",
+   "lat": 68.9077191,
+   "lng": 27.0126076,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-2156457448",
+   "name": "Sarrit",
+   "town": "Inari",
+   "website": "https://siida.fi/contents/restaurant",
+   "offers": [],
+   "phone": "+358 40 700 6485",
+   "email": "ravintola@sarrit.inet.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Sarrit",
+     "sourceUrl": "https://www.openstreetmap.org/node/2156457448",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/2156457448",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.9109243",
+     "sourceUrl": "https://www.openstreetmap.org/node/2156457448",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0138251",
+     "sourceUrl": "https://www.openstreetmap.org/node/2156457448",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://siida.fi/contents/restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/2156457448",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 700 6485",
+     "sourceUrl": "https://www.openstreetmap.org/node/2156457448",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "email",
+     "value": "ravintola@sarrit.inet.fi",
+     "sourceUrl": "https://www.openstreetmap.org/node/2156457448",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 68.9109243,
+   "lng": 27.0138251,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-way-155570432",
+   "name": "Siida Shop",
+   "town": "Inari",
+   "website": "https://siida.fi/en/visitors/siida-shop/",
+   "offers": [],
+   "phone": "+358 400 328133",
+   "email": "siidashop@samimuseum.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Siida Shop",
+     "sourceUrl": "https://www.openstreetmap.org/way/155570432",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "souvenir shop",
+     "sourceUrl": "https://www.openstreetmap.org/way/155570432",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.9097189",
+     "sourceUrl": "https://www.openstreetmap.org/way/155570432",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0138397",
+     "sourceUrl": "https://www.openstreetmap.org/way/155570432",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://siida.fi/en/visitors/siida-shop/",
+     "sourceUrl": "https://www.openstreetmap.org/way/155570432",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 400 328133",
+     "sourceUrl": "https://www.openstreetmap.org/way/155570432",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "email",
+     "value": "siidashop@samimuseum.fi",
+     "sourceUrl": "https://www.openstreetmap.org/way/155570432",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    }
+   ],
+   "kind": "souvenir shop",
+   "lat": 68.9097189,
+   "lng": 27.0138397,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-4188181331",
+   "name": "Taksiasema",
+   "town": "Inari",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Taksiasema",
+     "sourceUrl": "https://www.openstreetmap.org/node/4188181331",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "taxi",
+     "sourceUrl": "https://www.openstreetmap.org/node/4188181331",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.9056317",
+     "sourceUrl": "https://www.openstreetmap.org/node/4188181331",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0239835",
+     "sourceUrl": "https://www.openstreetmap.org/node/4188181331",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    }
+   ],
+   "kind": "taxi",
+   "lat": 68.9056317,
+   "lng": 27.0239835,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-way-767826112",
+   "name": "Uruniemi Camping",
+   "town": "Inari",
+   "website": "https://uruniemi.fi/",
+   "offers": [],
+   "phone": "+358 50 371 8826",
+   "email": "pentti.kangasniemi@uruniemi.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Uruniemi Camping",
+     "sourceUrl": "https://www.openstreetmap.org/way/767826112",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "campsite",
+     "sourceUrl": "https://www.openstreetmap.org/way/767826112",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.9031363",
+     "sourceUrl": "https://www.openstreetmap.org/way/767826112",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0725909",
+     "sourceUrl": "https://www.openstreetmap.org/way/767826112",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://uruniemi.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/way/767826112",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 50 371 8826",
+     "sourceUrl": "https://www.openstreetmap.org/way/767826112",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "email",
+     "value": "pentti.kangasniemi@uruniemi.fi",
+     "sourceUrl": "https://www.openstreetmap.org/way/767826112",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    }
+   ],
+   "kind": "campsite",
+   "lat": 68.9031363,
+   "lng": 27.0725909,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-way-418308583",
+   "name": "Villa Lanca",
+   "town": "Inari",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Villa Lanca",
+     "sourceUrl": "https://www.openstreetmap.org/way/418308583",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hotel",
+     "sourceUrl": "https://www.openstreetmap.org/way/418308583",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.9057605",
+     "sourceUrl": "https://www.openstreetmap.org/way/418308583",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0271487",
+     "sourceUrl": "https://www.openstreetmap.org/way/418308583",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    }
+   ],
+   "kind": "hotel",
+   "lat": 68.9057605,
+   "lng": 27.0271487,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-way-155570407",
+   "name": "VisitInari.fi",
+   "town": "Inari",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "VisitInari.fi",
+     "sourceUrl": "https://www.openstreetmap.org/way/155570407",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "tour office",
+     "sourceUrl": "https://www.openstreetmap.org/way/155570407",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.9062509",
+     "sourceUrl": "https://www.openstreetmap.org/way/155570407",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0281361",
+     "sourceUrl": "https://www.openstreetmap.org/way/155570407",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    }
+   ],
+   "kind": "tour office",
+   "lat": 68.9062509,
+   "lng": 27.0281361,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-way-1215590632",
+   "name": "Wilderness Hotel Inari",
+   "town": "Inari",
+   "website": "https://wildernesshotels.fi/wilderness-hotel-inari",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Wilderness Hotel Inari",
+     "sourceUrl": "https://www.openstreetmap.org/way/1215590632",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "resort",
+     "sourceUrl": "https://www.openstreetmap.org/way/1215590632",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.8986937",
+     "sourceUrl": "https://www.openstreetmap.org/way/1215590632",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0850856",
+     "sourceUrl": "https://www.openstreetmap.org/way/1215590632",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://wildernesshotels.fi/wilderness-hotel-inari",
+     "sourceUrl": "https://www.openstreetmap.org/way/1215590632",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    }
+   ],
+   "kind": "resort",
+   "lat": 68.8986937,
+   "lng": 27.0850856,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-way-155570410",
+   "name": "Wilderness Hotel Juutua",
+   "town": "Inari",
+   "website": "https://wildernesshotels.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Wilderness Hotel Juutua",
+     "sourceUrl": "https://www.openstreetmap.org/way/155570410",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hotel",
+     "sourceUrl": "https://www.openstreetmap.org/way/155570410",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.90628",
+     "sourceUrl": "https://www.openstreetmap.org/way/155570410",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0068102",
+     "sourceUrl": "https://www.openstreetmap.org/way/155570410",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://wildernesshotels.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/way/155570410",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    }
+   ],
+   "kind": "hotel",
+   "lat": 68.90628,
+   "lng": 27.0068102,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-7773207764",
+   "name": "YLE Sápmi",
+   "town": "Inari",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "YLE Sápmi",
+     "sourceUrl": "https://www.openstreetmap.org/node/7773207764",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "telecommunication",
+     "sourceUrl": "https://www.openstreetmap.org/node/7773207764",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.9054918",
+     "sourceUrl": "https://www.openstreetmap.org/node/7773207764",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0271694",
+     "sourceUrl": "https://www.openstreetmap.org/node/7773207764",
+     "readAt": "2026-12-04T12:52:06.000Z"
+    }
+   ],
+   "kind": "telecommunication",
+   "lat": 68.9054918,
+   "lng": 27.0271694,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  }
+ ]
+}

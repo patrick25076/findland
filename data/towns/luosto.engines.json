@@ -1,0 +1,426 @@
+{
+ "town": "Rovaniemi",
+ "readBy": "FindlandBot/1.0 (+https://findland.app; reads public pages only, one page every 2 seconds)",
+ "updatedAt": "2026-12-04T12:56:53.508Z",
+ "doors": {
+  "door-luosto-elamyssuomi-com": {
+   "name": "Elämysmatkat",
+   "kind": "northern lights tour",
+   "website": "https://elamyssuomi.com",
+   "readAt": "2026-12-04T12:56:39.924Z",
+   "engine": "bokun",
+   "engineName": "Bokun",
+   "bookUrl": "https://widgets.bokun.io/online-sales/1330a191-b686-4362-9db8-0eb6efa84d3b/experience/821377?partialView=1&lang=fi",
+   "ids": {
+    "channelUuid": "1330a191-b686-4362-9db8-0eb6efa84d3b",
+    "activityIds": [
+     "821377",
+     "850842",
+     "33768",
+     "621055",
+     "645534",
+     "623542",
+     "63291",
+     "920169",
+     "850862",
+     "850870",
+     "611778",
+     "891876",
+     "22091",
+     "201368",
+     "33758",
+     "611777",
+     "450166",
+     "410071"
+    ]
+   },
+   "evidence": "ct=\"{&quot;durationBase&quot;:&quot;300ms&quot;}\" data-src=\"https://widgets.bokun.io/online-sales/1330a191-b686-4362-9db8-0eb6efa84d3b/experience/821377?partialView=1&lang=fi\"><figure class=\"x-div e632-e53 mhk-5 mhk-7 mhk-8 mhk-a mhk-",
+   "sourceUrl": "https://elamysmatkat.com/",
+   "pagesRead": [
+    "https://elamysmatkat.com/"
+   ]
+  },
+  "door-luosto-supersopulit-oy-3004267-4": {
+   "name": "Supersopulit Oy",
+   "kind": "restaurant",
+   "website": "https://www.dreamteambbq.ee",
+   "readAt": "2026-12-04T12:56:39.934Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:kristopher@dreamteambbq.ee",
+   "evidence": "-foreground text-sm font-sans\">Kristopher Kuusk</p><a href=\"mailto:kristopher@dreamteambbq.ee\" class=\"flex items-center gap-2 text-steel text-sm font-san",
+   "sourceUrl": "https://dreamteambbq.ee/",
+   "pagesRead": [
+    "https://dreamteambbq.ee/"
+   ],
+   "note": "No booking system seen on 1 page read. The site gives an email address."
+  },
+  "door-luosto-beyondarctic-com": {
+   "name": "Beyond Arctic",
+   "kind": "husky safari",
+   "website": "https://beyondarctic.com",
+   "readAt": "2026-12-04T12:56:39.861Z",
+   "engine": "bokun",
+   "engineName": "Bokun",
+   "bookUrl": "https://widgets.bokun.io/online-sales/05c75c5d-031d-4c35-9577-3fc9b5360573/experience-calendar/36152",
+   "ids": {
+    "channelUuid": "05c75c5d-031d-4c35-9577-3fc9b5360573",
+    "activityIds": [
+     "36152",
+     "641997",
+     "202685",
+     "156566",
+     "156682",
+     "156619",
+     "156630",
+     "121447",
+     "1212923",
+     "521148",
+     "162163",
+     "792489",
+     "1094460",
+     "146992",
+     "781628",
+     "645875",
+     "147006",
+     "143352",
+     "965727",
+     "121449",
+     "80684",
+     "768385",
+     "1008407",
+     "87909",
+     "22711",
+     "929081",
+     "156567",
+     "51661",
+     "1070785",
+     "223628",
+     "87908",
+     "121439",
+     "1200053",
+     "435317",
+     "929545",
+     "1045080",
+     "65177",
+     "87911",
+     "521547",
+     "526406",
+     "520462",
+     "757705",
+     "725816",
+     "382804",
+     "984233",
+     "1094570",
+     "984367",
+     "725109",
+     "725821",
+     "725786",
+     "725105",
+     "341057",
+     "1094487",
+     "1015893",
+     "381645",
+     "382907",
+     "1003200",
+     "73582",
+     "377149",
+     "22662",
+     "28321",
+     "22666",
+     "20738",
+     "592034",
+     "251697",
+     "790170"
+    ]
+   },
+   "evidence": "</div> </div> <button data-bokun-url=\"https://widgets.bokun.io/online-sales/05c75c5d-031d-4c35-9577-3fc9b5360573/experience-calendar/36152\" class=\"ba-btn ba-btn--mint js-ba-book\" type=\"button\"><span",
+   "sourceUrl": "https://beyondarctic.com/",
+   "pagesRead": [
+    "https://beyondarctic.com/"
+   ]
+  },
+  "door-luosto-osm-node-1646800842": {
+   "name": "Ravintola Aurora",
+   "kind": "restaurant",
+   "website": "http://www.hotelaurora.fi/",
+   "readAt": "2026-12-04T12:56:39.934Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "http://www.hotelaurora.fi/",
+   "pagesRead": [
+    "http://www.hotelaurora.fi/"
+   ],
+   "note": "No booking system seen on 1 page read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-luosto-karulodge-fi": {
+   "name": "Karu Lodge Oy",
+   "kind": "sauna",
+   "website": "https://karulodge.fi",
+   "readAt": "2026-12-04T12:56:39.926Z",
+   "engine": "bokun",
+   "engineName": "Bokun",
+   "bookUrl": "https://karulodge.fi/",
+   "ids": {
+    "channelUuid": "0ac8c634-8ecf-4d65-83b6-10e70d0bf2a7"
+   },
+   "evidence": "ogle Tag Manager --> <script type=\"text/javascript\" src=\"https://widgets.bokun.io/assets/javascripts/apps/build/BokunWidgetsLoader.js?bookingChannelUUID=0ac8c634-8ecf-4d65-83b6-10e70d0bf2a7\" async></script><style id=\"kirki-inline-styles\"></style><li",
+   "sourceUrl": "https://karulodge.fi/",
+   "pagesRead": [
+    "https://karulodge.fi/"
+   ]
+  },
+  "door-luosto-osm-node-1646800852": {
+   "name": "Vaisko",
+   "kind": "restaurant",
+   "website": "https://eatlappi.fi/en/restaurant-vaisko",
+   "readAt": "2026-12-04T12:56:39.936Z",
+   "engine": "quandoo",
+   "engineName": "Quandoo",
+   "bookUrl": "https://www.quandoo.fi/place/ravintola-huttuhippu-20749",
+   "evidence": "a illallinen klo: 17:30. Varaukset - Huttuhippuun <a href=\\\"https://www.quandoo.fi/place/ravintola-huttuhippu-20749\\\">https://www.quandoo.fi/place/ravintola-huttuhippu-20749</",
+   "sourceUrl": "https://eatlappi.fi/en/restaurant-vaisko",
+   "pagesRead": [
+    "https://eatlappi.fi/en/restaurant-vaisko"
+   ]
+  },
+  "door-luosto-osm-way-406548647": {
+   "name": "Luosto Lights",
+   "kind": "guesthouse",
+   "website": "http://www.luostolights.fi/",
+   "readAt": "2026-12-04T12:56:42.112Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "http://www.luostolights.fi/",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (ENOTFOUND)."
+  },
+  "door-luosto-laplandway-com": {
+   "name": "Laplandway",
+   "kind": "guesthouse",
+   "website": "https://laplandway.com",
+   "readAt": "2026-12-04T12:56:42.100Z",
+   "engine": "moder",
+   "engineName": "Moder (ModerBooking)",
+   "bookUrl": "https://app.moder.fi/laplandway-yllas",
+   "evidence": "<a class=\"th-btn-1\" href=\"https://app.moder.fi/laplandway-yllas\">",
+   "sourceUrl": "https://laplandway.com/",
+   "pagesRead": [
+    "https://laplandway.com/"
+   ]
+  },
+  "door-luosto-osm-way-406548631": {
+   "name": "Aapahovi",
+   "kind": "guesthouse",
+   "website": "https://www.aapahovi.fi/",
+   "readAt": "2026-12-04T12:56:39.939Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://www.aapahovi.fi/",
+   "pagesRead": [
+    "https://www.aapahovi.fi/"
+   ],
+   "note": "No booking system seen on 1 page read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-luosto-punaisen-ketun-tupa-2617533-5": {
+   "name": "Punaisen ketun tupa",
+   "kind": "restaurant",
+   "website": "https://www.punakettu.fi",
+   "readAt": "2026-12-04T12:56:39.930Z",
+   "engine": "tableonline",
+   "engineName": "TableOnline",
+   "bookUrl": "https://v2.tableonline.fi/instabook/bookings/aLC2211/",
+   "evidence": "ault\"><p style=\"text-align: center\"><a class=\"button\" href=\"https://v2.tableonline.fi/instabook/bookings/aLC2211/\" target=\"_blank\">VARAA PÖYTÄ</a></p> <p style=\"text-align:",
+   "sourceUrl": "https://punakettu.fi/ravintola-punakettu/varaa-poyta/",
+   "pagesRead": [
+    "https://punakettu.fi/",
+    "https://punakettu.fi/ravintola-punakettu/varaa-poyta/"
+   ]
+  },
+  "door-luosto-osm-node-6229421287": {
+   "name": "Punakettu",
+   "kind": "restaurant",
+   "website": "https://www.punakettu.fi",
+   "readAt": "2026-12-04T12:56:39.930Z",
+   "engine": "tableonline",
+   "engineName": "TableOnline",
+   "bookUrl": "https://v2.tableonline.fi/instabook/bookings/aLC2211/",
+   "evidence": "ault\"><p style=\"text-align: center\"><a class=\"button\" href=\"https://v2.tableonline.fi/instabook/bookings/aLC2211/\" target=\"_blank\">VARAA PÖYTÄ</a></p> <p style=\"text-align:",
+   "sourceUrl": "https://punakettu.fi/ravintola-punakettu/varaa-poyta/",
+   "pagesRead": [
+    "https://punakettu.fi/",
+    "https://punakettu.fi/ravintola-punakettu/varaa-poyta/"
+   ]
+  },
+  "door-luosto-osm-node-6222994187": {
+   "name": "Kontiki",
+   "kind": "tour office",
+   "website": "https://www.kontiki.ch/",
+   "readAt": "2026-12-04T12:56:39.938Z",
+   "engine": "phone",
+   "engineName": "phone only",
+   "bookUrl": "tel:+41562036666",
+   "evidence": "<div class=\"meta-phone-item\"><a href=\"tel:+41562036666\"><span>+41 (0)56 203 66 66</span></a></div>",
+   "sourceUrl": "https://www.kontiki.ch/",
+   "pagesRead": [
+    "https://www.kontiki.ch/",
+    "https://www.kontiki.ch/faszination/aurora-borealis",
+    "https://www.kontiki.ch/faszination/aurora-borealis/ueber-goldigem-herbstzauber"
+   ],
+   "note": "No booking system seen on 3 pages read. The site gives a phone number."
+  },
+  "door-luosto-osm-way-1465168834": {
+   "name": "Aarnikota",
+   "kind": "cafe",
+   "website": "https://aarnikota.fi/",
+   "readAt": "2026-12-04T12:56:42.198Z",
+   "engine": "form",
+   "engineName": "enquiry form",
+   "bookUrl": "https://aarnikota.fi/yhteys/",
+   "evidence": "05aa97\"> <div class=\"fl-module-content fl-node-content\"> <form class=\"fl-contact-form\" > <input type=\"hidden\" id=\"fl-contact-form-nonce\" name=\"fl-c",
+   "sourceUrl": "https://aarnikota.fi/yhteys/",
+   "pagesRead": [
+    "https://aarnikota.fi/",
+    "https://aarnikota.fi/yhteys/",
+    "http://aarnikota.fi/yhteys/"
+   ],
+   "note": "No booking system seen on 3 pages read. The site has a form to fill in."
+  },
+  "door-luosto-blissadventure-fi": {
+   "name": "Bliss Adventure",
+   "kind": "northern lights tour",
+   "website": "https://blissadventure.fi",
+   "readAt": "2026-12-04T12:56:39.923Z",
+   "engine": "bokun",
+   "engineName": "Bokun",
+   "bookUrl": "https://blissadventure.fi/activity/try-ice-climbing-in-pyha-lapland/",
+   "ids": {
+    "channelUuid": "7a2b3057-7a11-4ceb-8cab-3f71ffa96688",
+    "activityIds": [
+     "20738"
+    ]
+   },
+   "evidence": "le\">Book now</h2> <script type=\"text/javascript\" src=\"https://widgets.bokun.io/assets/javascripts/apps/build/BokunWidgetsLoader.js?bookingChannelUUID=7a2b3057-7a11-4ceb-8cab-3f71ffa96688\" async></script> <div class=\"bokunWidget\" data-src=",
+   "sourceUrl": "https://blissadventure.fi/activity/try-ice-climbing-in-pyha-lapland/",
+   "pagesRead": [
+    "https://blissadventure.fi/",
+    "https://blissadventure.fi/activities/finland-northern-lights-tour/",
+    "https://blissadventure.fi/activities/ice-climbing/",
+    "https://blissadventure.fi/activity/try-ice-climbing-in-pyha-lapland/"
+   ]
+  },
+  "door-luosto-osm-node-10652411620": {
+   "name": "Arctic Amethyst",
+   "kind": "tour office",
+   "website": "https://www.amethystmine.fi/",
+   "readAt": "2026-12-04T12:56:39.937Z",
+   "engine": "woocommerce",
+   "engineName": "own web shop (WooCommerce)",
+   "bookUrl": "https://www.amethystmine.fi/",
+   "evidence": "='woocommerce-layout-css' href='https://www.amethystmine.fi/wp-content/plugins/woocommerce/assets/css/woocommerce-layout.css?ver=11.3.0' media='all' /> <link rel='stylesheet' id='woocommerce-smal",
+   "sourceUrl": "https://www.amethystmine.fi/",
+   "pagesRead": [
+    "https://www.amethystmine.fi/",
+    "https://visits.amethystmine.fi/activity/1800_Amethyst_Trail_-__from_UKKO-LUOSTO_in_summer/83343/9.6.2026/30.6.2026/EN",
+    "https://www.amethystmine.fi/visits/amethyst-shop/",
+    "https://www.amethystmine.fi/tuote-osasto/amethyst-jewelry/",
+    "https://www.amethystmine.fi/tuote-osasto/mining-company-shares/"
+   ]
+  },
+  "door-luosto-laplandsafaris-com": {
+   "name": "Lapland Safaris",
+   "kind": "reindeer farm",
+   "website": "https://laplandsafaris.com",
+   "readAt": "2026-12-04T12:56:39.919Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:info@laplandsafaris.fi",
+   "evidence": "ext-primary-ls-700 active:text-content-action-active\" href=\"mailto:info@laplandsafaris.fi\">info@laplandsafaris.fi</a></p></div><div class=\"hidden lg:",
+   "sourceUrl": "https://www.laplandsafaris.com/en/activities/excursions/electric-snowmobiles-and-fatbikes",
+   "pagesRead": [
+    "https://www.laplandsafaris.com/en",
+    "https://www.laplandsafaris.com/en/terms-and-conditions/booking-terms",
+    "https://www.laplandsafaris.com/en/activities/lapland-bucket-list-experiences",
+    "https://www.laplandsafaris.com/en/activities/excursions/electric-snowmobiles-and-fatbikes",
+    "https://www.laplandsafaris.com/en/about-us/contact-us"
+   ],
+   "note": "No booking system seen on 5 pages read. The site gives an email address."
+  },
+  "door-luosto-pyha-fi": {
+   "name": "Pyhä",
+   "kind": "reindeer farm",
+   "website": "https://pyha.fi",
+   "readAt": "2026-12-04T12:56:39.921Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:myynti@pyha.fi",
+   "evidence": "liput liikuntaedulla etukäteen, olethan yhteydessä <a href=\"mailto:myynti@pyha.fi\" target=\"_blank\" rel=\"noopener noreferrer\">myynti@pyha.fi</",
+   "sourceUrl": "https://www.pyha.fi/fi/hiihtokeskus/hissiliput",
+   "pagesRead": [
+    "https://www.pyha.fi/fi",
+    "https://www.pyha.fi/fi/majoitus/myytavat-kohteet",
+    "https://www.pyha.fi/fi/hiihtokeskus/hissiliput",
+    "https://www.pyha.fi/fi/majoitus",
+    "https://www.pyha.fi/fi/majoitus/saannot-ja-ehdot"
+   ],
+   "note": "No booking system seen on 5 pages read. The site gives an email address."
+  },
+  "door-luosto-osm-way-400968145": {
+   "name": "Luoston Hovi",
+   "kind": "restaurant",
+   "website": "http://www.luostonhovi.com/",
+   "readAt": "2026-12-04T12:56:39.929Z",
+   "engine": "form",
+   "engineName": "enquiry form",
+   "bookUrl": "https://www.adventuresinluosto.com/booking-conditions.php",
+   "evidence": "\"booking\" class=\"block\"> <h3>Booking</h3> <form method=\"post\" action=\"booking.php\"> <div class=\"formlabel\">Destination</div>",
+   "sourceUrl": "https://www.adventuresinluosto.com/booking-conditions.php",
+   "pagesRead": [
+    "https://www.adventuresinluosto.com/",
+    "https://www.adventuresinluosto.com/booking-conditions.php",
+    "https://www.adventuresinluosto.com/accommodation.php",
+    "https://www.adventuresinluosto.com/accommodation.php?resort=1",
+    "https://www.adventuresinluosto.com/contact-us.php"
+   ],
+   "note": "No booking system seen on 5 pages read. The site has a form to fill in."
+  },
+  "door-luosto-nettimokki-com": {
+   "name": "Nettimökki",
+   "kind": "sauna",
+   "website": "https://nettimokki.com",
+   "readAt": "2026-12-04T12:56:39.927Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:asiakaspalvelu@nettimokki.com",
+   "evidence": "rel=\"noopener noreferrer\">Palautelomake</a></p> <p><a href=\"mailto:asiakaspalvelu@nettimokki.com\">asiakaspalvelu@nettimokki.com</a></p> <p><strong>Nettim&ou",
+   "sourceUrl": "https://www.nettimokki.com/yhteystiedot",
+   "pagesRead": [
+    "https://www.nettimokki.com/",
+    "https://www.nettimokki.com/vuokramokit/pohjois-pohjanmaa/kuusamo/",
+    "https://www.nettimokki.com/vuokramokit/pohjois-pohjanmaa/kalajoki/",
+    "https://www.nettimokki.com/vuokramokit/pohjois-pohjanmaa/pudasjarvi/",
+    "https://www.nettimokki.com/yhteystiedot"
+   ],
+   "note": "No booking system seen on 5 pages read. The site gives an email address."
+  },
+  "door-luosto-luostosafaris-fi": {
+   "name": "Luosto Safaris",
+   "kind": "tour office",
+   "website": "https://luostosafaris.fi",
+   "readAt": "2026-12-04T12:56:39.939Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:info@luostosafaris.fi",
+   "evidence": "on-Sun 9-17</span></div><div class=\"ci-mail\"><span><a href=\"mailto:info@luostosafaris.fi\">info@luostosafaris.fi</a></span></div><div class=\"ci-phone",
+   "sourceUrl": "https://www.luostosafaris.fi/en/",
+   "pagesRead": [
+    "https://www.luostosafaris.fi/en/",
+    "https://www.luostosafaris.fi/en/safarit/",
+    "https://www.luostosafaris.fi/en/valinevuokraus/muut/",
+    "https://www.luostosafaris.fi/en/valinevuokraus/varausehdot/",
+    "https://www.luostosafaris.fi/en/yhteydenotto/"
+   ],
+   "note": "No booking system seen on 5 pages read. The site gives an email address."
+  }
+ }
+}

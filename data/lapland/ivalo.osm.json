@@ -1,0 +1,2924 @@
+{
+ "town": "Ivalo",
+ "centre": {
+  "lat": 68.6573,
+  "lng": 27.539
+ },
+ "builtAt": "2026-12-04T12:56:33.685Z",
+ "doors": [
+  {
+   "id": "door-osm-way-247507691",
+   "name": "\"Wildspiritpark\" Sleddog Farm & Arctic Animals",
+   "town": "Ivalo",
+   "offers": [],
+   "hours": "08:00-20:00",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "\"Wildspiritpark\" Sleddog Farm & Arctic Animals",
+     "sourceUrl": "https://www.openstreetmap.org/way/247507691",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "dog park",
+     "sourceUrl": "https://www.openstreetmap.org/way/247507691",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6874879",
+     "sourceUrl": "https://www.openstreetmap.org/way/247507691",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.479039",
+     "sourceUrl": "https://www.openstreetmap.org/way/247507691",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "08:00-20:00",
+     "sourceUrl": "https://www.openstreetmap.org/way/247507691",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "dog park",
+   "lat": 68.6874879,
+   "lng": 27.479039,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-way-355285956",
+   "name": "Arctic River Resort",
+   "town": "Ivalo",
+   "website": "https://www.arcticriverresort.fi/camping/",
+   "offers": [],
+   "phone": "+358413104773",
+   "email": "info@arcticriverresort.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Arctic River Resort",
+     "sourceUrl": "https://www.openstreetmap.org/way/355285956",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "campsite",
+     "sourceUrl": "https://www.openstreetmap.org/way/355285956",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6432101",
+     "sourceUrl": "https://www.openstreetmap.org/way/355285956",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5244854",
+     "sourceUrl": "https://www.openstreetmap.org/way/355285956",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.arcticriverresort.fi/camping/",
+     "sourceUrl": "https://www.openstreetmap.org/way/355285956",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358413104773",
+     "sourceUrl": "https://www.openstreetmap.org/way/355285956",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "email",
+     "value": "info@arcticriverresort.fi",
+     "sourceUrl": "https://www.openstreetmap.org/way/355285956",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "campsite",
+   "lat": 68.6432101,
+   "lng": 27.5244854,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-6728918485",
+   "name": "Aurora Village Ivalo",
+   "town": "Ivalo",
+   "website": "https://www.auroravillage.fi/",
+   "offers": [],
+   "phone": "+358 10 419 7820",
+   "email": "info@auroravillage.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Aurora Village Ivalo",
+     "sourceUrl": "https://www.openstreetmap.org/node/6728918485",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hotel",
+     "sourceUrl": "https://www.openstreetmap.org/node/6728918485",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6503774",
+     "sourceUrl": "https://www.openstreetmap.org/node/6728918485",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5089013",
+     "sourceUrl": "https://www.openstreetmap.org/node/6728918485",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.auroravillage.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/6728918485",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 10 419 7820",
+     "sourceUrl": "https://www.openstreetmap.org/node/6728918485",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "email",
+     "value": "info@auroravillage.fi",
+     "sourceUrl": "https://www.openstreetmap.org/node/6728918485",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "hotel",
+   "lat": 68.6503774,
+   "lng": 27.5089013,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-12997087802",
+   "name": "Cafe Ivalo",
+   "town": "Ivalo",
+   "offers": [],
+   "phone": "+358 46 881 9432",
+   "email": "office@restaurantcafeivalo.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Cafe Ivalo",
+     "sourceUrl": "https://www.openstreetmap.org/node/12997087802",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "cafe",
+     "sourceUrl": "https://www.openstreetmap.org/node/12997087802",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6553628",
+     "sourceUrl": "https://www.openstreetmap.org/node/12997087802",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5419688",
+     "sourceUrl": "https://www.openstreetmap.org/node/12997087802",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 46 881 9432",
+     "sourceUrl": "https://www.openstreetmap.org/node/12997087802",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "email",
+     "value": "office@restaurantcafeivalo.fi",
+     "sourceUrl": "https://www.openstreetmap.org/node/12997087802",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "cafe",
+   "lat": 68.6553628,
+   "lng": 27.5419688,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-1664020311",
+   "name": "Cafe Stop",
+   "town": "Ivalo",
+   "website": "http://www.cafestop.fi/",
+   "offers": [],
+   "hours": "Mo-Fr 10:00-16:00; Sa,Su off",
+   "phone": "+358 40 4160786",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Cafe Stop",
+     "sourceUrl": "https://www.openstreetmap.org/node/1664020311",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "cafe",
+     "sourceUrl": "https://www.openstreetmap.org/node/1664020311",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6592707",
+     "sourceUrl": "https://www.openstreetmap.org/node/1664020311",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.540095",
+     "sourceUrl": "https://www.openstreetmap.org/node/1664020311",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "website",
+     "value": "http://www.cafestop.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/1664020311",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 4160786",
+     "sourceUrl": "https://www.openstreetmap.org/node/1664020311",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 10:00-16:00; Sa,Su off",
+     "sourceUrl": "https://www.openstreetmap.org/node/1664020311",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "cafe",
+   "lat": 68.6592707,
+   "lng": 27.540095,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-12435015555",
+   "name": "Ellappi Oy",
+   "town": "Ivalo",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ellappi Oy",
+     "sourceUrl": "https://www.openstreetmap.org/node/12435015555",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "electrician",
+     "sourceUrl": "https://www.openstreetmap.org/node/12435015555",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6586435",
+     "sourceUrl": "https://www.openstreetmap.org/node/12435015555",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5332651",
+     "sourceUrl": "https://www.openstreetmap.org/node/12435015555",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "electrician",
+   "lat": 68.6586435,
+   "lng": 27.5332651,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-13272367602",
+   "name": "Elokuvateatteri Kaarre",
+   "town": "Ivalo",
+   "website": "https://www.inari.fi/fi/palvelut/sivistyspalvelut/kulttuuri/elokuvateatteri-kaarre",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Elokuvateatteri Kaarre",
+     "sourceUrl": "https://www.openstreetmap.org/node/13272367602",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "cinema",
+     "sourceUrl": "https://www.openstreetmap.org/node/13272367602",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6626581",
+     "sourceUrl": "https://www.openstreetmap.org/node/13272367602",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5490533",
+     "sourceUrl": "https://www.openstreetmap.org/node/13272367602",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.inari.fi/fi/palvelut/sivistyspalvelut/kulttuuri/elokuvateatteri-kaarre",
+     "sourceUrl": "https://www.openstreetmap.org/node/13272367602",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "cinema",
+   "lat": 68.6626581,
+   "lng": 27.5490533,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-4221472096",
+   "name": "Eläinlääkäri",
+   "town": "Ivalo",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Eläinlääkäri",
+     "sourceUrl": "https://www.openstreetmap.org/node/4221472096",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "veterinary",
+     "sourceUrl": "https://www.openstreetmap.org/node/4221472096",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6560201",
+     "sourceUrl": "https://www.openstreetmap.org/node/4221472096",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5268755",
+     "sourceUrl": "https://www.openstreetmap.org/node/4221472096",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "veterinary",
+   "lat": 68.6560201,
+   "lng": 27.5268755,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-2290201853",
+   "name": "Extra Piste",
+   "town": "Ivalo",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Extra Piste",
+     "sourceUrl": "https://www.openstreetmap.org/node/2290201853",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "doityourself shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/2290201853",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6560977",
+     "sourceUrl": "https://www.openstreetmap.org/node/2290201853",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5419431",
+     "sourceUrl": "https://www.openstreetmap.org/node/2290201853",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "doityourself shop",
+   "lat": 68.6560977,
+   "lng": 27.5419431,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-1663104501",
+   "name": "Hannan pizza",
+   "town": "Ivalo",
+   "offers": [],
+   "phone": "+358 16 661 909",
+   "email": "hannanpizza@hannanpizza.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hannan pizza",
+     "sourceUrl": "https://www.openstreetmap.org/node/1663104501",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "fast food",
+     "sourceUrl": "https://www.openstreetmap.org/node/1663104501",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6557499",
+     "sourceUrl": "https://www.openstreetmap.org/node/1663104501",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5400173",
+     "sourceUrl": "https://www.openstreetmap.org/node/1663104501",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 16 661 909",
+     "sourceUrl": "https://www.openstreetmap.org/node/1663104501",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "email",
+     "value": "hannanpizza@hannanpizza.fi",
+     "sourceUrl": "https://www.openstreetmap.org/node/1663104501",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "fast food",
+   "lat": 68.6557499,
+   "lng": 27.5400173,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-7769789040",
+   "name": "Hieroja Juho Jumisko",
+   "town": "Ivalo",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hieroja Juho Jumisko",
+     "sourceUrl": "https://www.openstreetmap.org/node/7769789040",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "massage shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/7769789040",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6581652",
+     "sourceUrl": "https://www.openstreetmap.org/node/7769789040",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5451305",
+     "sourceUrl": "https://www.openstreetmap.org/node/7769789040",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "massage shop",
+   "lat": 68.6581652,
+   "lng": 27.5451305,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-2290277813",
+   "name": "Hierontahoito-Ruvvimtipsu Sametta",
+   "town": "Ivalo",
+   "offers": [],
+   "email": "info@hierontasametta.com",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hierontahoito-Ruvvimtipsu Sametta",
+     "sourceUrl": "https://www.openstreetmap.org/node/2290277813",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "massage shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/2290277813",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.659432",
+     "sourceUrl": "https://www.openstreetmap.org/node/2290277813",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5349868",
+     "sourceUrl": "https://www.openstreetmap.org/node/2290277813",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "email",
+     "value": "info@hierontasametta.com",
+     "sourceUrl": "https://www.openstreetmap.org/node/2290277813",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "massage shop",
+   "lat": 68.659432,
+   "lng": 27.5349868,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-256542105",
+   "name": "Hipun kellari",
+   "town": "Ivalo",
+   "offers": [],
+   "phone": "+358 16 320 8800",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hipun kellari",
+     "sourceUrl": "https://www.openstreetmap.org/node/256542105",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "nightclub",
+     "sourceUrl": "https://www.openstreetmap.org/node/256542105",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6600903",
+     "sourceUrl": "https://www.openstreetmap.org/node/256542105",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5405097",
+     "sourceUrl": "https://www.openstreetmap.org/node/256542105",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 16 320 8800",
+     "sourceUrl": "https://www.openstreetmap.org/node/256542105",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "nightclub",
+   "lat": 68.6600903,
+   "lng": 27.5405097,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-way-219742041",
+   "name": "Hotelli Ivalo",
+   "town": "Ivalo",
+   "website": "https://www.hotelivalo.fi/",
+   "offers": [],
+   "phone": "+358 16 688 111",
+   "email": "hotelivalo@hotelivalo.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hotelli Ivalo",
+     "sourceUrl": "https://www.openstreetmap.org/way/219742041",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hotel",
+     "sourceUrl": "https://www.openstreetmap.org/way/219742041",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6499825",
+     "sourceUrl": "https://www.openstreetmap.org/way/219742041",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5415532",
+     "sourceUrl": "https://www.openstreetmap.org/way/219742041",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.hotelivalo.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/way/219742041",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 16 688 111",
+     "sourceUrl": "https://www.openstreetmap.org/way/219742041",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "email",
+     "value": "hotelivalo@hotelivalo.fi",
+     "sourceUrl": "https://www.openstreetmap.org/way/219742041",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "hotel",
+   "lat": 68.6499825,
+   "lng": 27.5415532,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-7772561171",
+   "name": "Inarilainen",
+   "town": "Ivalo",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Inarilainen",
+     "sourceUrl": "https://www.openstreetmap.org/node/7772561171",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "newspaper",
+     "sourceUrl": "https://www.openstreetmap.org/node/7772561171",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6578257",
+     "sourceUrl": "https://www.openstreetmap.org/node/7772561171",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5404138",
+     "sourceUrl": "https://www.openstreetmap.org/node/7772561171",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "newspaper",
+   "lat": 68.6578257,
+   "lng": 27.5404138,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-1663104486",
+   "name": "Inarin kunnanvirasto",
+   "town": "Ivalo",
+   "website": "https://www.inari.fi/fi/yhteystiedot.html",
+   "offers": [],
+   "phone": "+358 40 1887111",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Inarin kunnanvirasto",
+     "sourceUrl": "https://www.openstreetmap.org/node/1663104486",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "townhall",
+     "sourceUrl": "https://www.openstreetmap.org/node/1663104486",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6574729",
+     "sourceUrl": "https://www.openstreetmap.org/node/1663104486",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5451125",
+     "sourceUrl": "https://www.openstreetmap.org/node/1663104486",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.inari.fi/fi/yhteystiedot.html",
+     "sourceUrl": "https://www.openstreetmap.org/node/1663104486",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 1887111",
+     "sourceUrl": "https://www.openstreetmap.org/node/1663104486",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "townhall",
+   "lat": 68.6574729,
+   "lng": 27.5451125,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-way-763194420",
+   "name": "Ivalo River Camping",
+   "town": "Ivalo",
+   "website": "https://www.ivalorivercamping.com/",
+   "offers": [],
+   "phone": "+358 40 0395046",
+   "email": "info@ivalorivercamping.com",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ivalo River Camping",
+     "sourceUrl": "https://www.openstreetmap.org/way/763194420",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "campsite",
+     "sourceUrl": "https://www.openstreetmap.org/way/763194420",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6244708",
+     "sourceUrl": "https://www.openstreetmap.org/way/763194420",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5404247",
+     "sourceUrl": "https://www.openstreetmap.org/way/763194420",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.ivalorivercamping.com/",
+     "sourceUrl": "https://www.openstreetmap.org/way/763194420",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 0395046",
+     "sourceUrl": "https://www.openstreetmap.org/way/763194420",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "email",
+     "value": "info@ivalorivercamping.com",
+     "sourceUrl": "https://www.openstreetmap.org/way/763194420",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "campsite",
+   "lat": 68.6244708,
+   "lng": 27.5404247,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-5062474709",
+   "name": "Ivalon apteekki",
+   "town": "Ivalo",
+   "website": "https://www.ivalonapteekki.fi/",
+   "offers": [],
+   "hours": "Mo-Fr 09:00-17:00; Sa 10:00-14:00",
+   "phone": "+358 10 281 7215",
+   "email": "ivalon.apteekki@apteekit.net",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ivalon apteekki",
+     "sourceUrl": "https://www.openstreetmap.org/node/5062474709",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "pharmacy",
+     "sourceUrl": "https://www.openstreetmap.org/node/5062474709",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6568793",
+     "sourceUrl": "https://www.openstreetmap.org/node/5062474709",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5391982",
+     "sourceUrl": "https://www.openstreetmap.org/node/5062474709",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.ivalonapteekki.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/5062474709",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 10 281 7215",
+     "sourceUrl": "https://www.openstreetmap.org/node/5062474709",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "email",
+     "value": "ivalon.apteekki@apteekit.net",
+     "sourceUrl": "https://www.openstreetmap.org/node/5062474709",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 09:00-17:00; Sa 10:00-14:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/5062474709",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "pharmacy",
+   "lat": 68.6568793,
+   "lng": 27.5391982,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-2288797178",
+   "name": "Ivalon Auto Oy",
+   "town": "Ivalo",
+   "website": "https://ivalonautooy.fi/",
+   "offers": [],
+   "hours": "Mo-Fr 08:00-17:00",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ivalon Auto Oy",
+     "sourceUrl": "https://www.openstreetmap.org/node/2288797178",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "car repair",
+     "sourceUrl": "https://www.openstreetmap.org/node/2288797178",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6537778",
+     "sourceUrl": "https://www.openstreetmap.org/node/2288797178",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5408508",
+     "sourceUrl": "https://www.openstreetmap.org/node/2288797178",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://ivalonautooy.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/2288797178",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 08:00-17:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/2288797178",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "car repair",
+   "lat": 68.6537778,
+   "lng": 27.5408508,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-7770105131",
+   "name": "Ivalon autokoulu",
+   "town": "Ivalo",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ivalon autokoulu",
+     "sourceUrl": "https://www.openstreetmap.org/node/7770105131",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "driving school",
+     "sourceUrl": "https://www.openstreetmap.org/node/7770105131",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.652297",
+     "sourceUrl": "https://www.openstreetmap.org/node/7770105131",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.543965",
+     "sourceUrl": "https://www.openstreetmap.org/node/7770105131",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "driving school",
+   "lat": 68.652297,
+   "lng": 27.543965,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-way-219893019",
+   "name": "Ivalon Helluntaiseurakunta",
+   "town": "Ivalo",
+   "website": "https://www.ivalonhelluntaisrk.fi/",
+   "offers": [],
+   "phone": "+358 40 8252918",
+   "email": "pastori@ivalonhelluntaisrk.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ivalon Helluntaiseurakunta",
+     "sourceUrl": "https://www.openstreetmap.org/way/219893019",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "place of worship",
+     "sourceUrl": "https://www.openstreetmap.org/way/219893019",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6551962",
+     "sourceUrl": "https://www.openstreetmap.org/way/219893019",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5404922",
+     "sourceUrl": "https://www.openstreetmap.org/way/219893019",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.ivalonhelluntaisrk.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/way/219893019",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 8252918",
+     "sourceUrl": "https://www.openstreetmap.org/way/219893019",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "email",
+     "value": "pastori@ivalonhelluntaisrk.fi",
+     "sourceUrl": "https://www.openstreetmap.org/way/219893019",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "place of worship",
+   "lat": 68.6551962,
+   "lng": 27.5404922,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-1662566891",
+   "name": "Ivalon kirkko",
+   "town": "Ivalo",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ivalon kirkko",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662566891",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "place of worship",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662566891",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6628753",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662566891",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5363697",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662566891",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "place of worship",
+   "lat": 68.6628753,
+   "lng": 27.5363697,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-way-152678134",
+   "name": "Ivalon ortodoksinen kirkko",
+   "town": "Ivalo",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ivalon ortodoksinen kirkko",
+     "sourceUrl": "https://www.openstreetmap.org/way/152678134",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "place of worship",
+     "sourceUrl": "https://www.openstreetmap.org/way/152678134",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6577392",
+     "sourceUrl": "https://www.openstreetmap.org/way/152678134",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5264792",
+     "sourceUrl": "https://www.openstreetmap.org/way/152678134",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "place of worship",
+   "lat": 68.6577392,
+   "lng": 27.5264792,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-4221391899",
+   "name": "Ivalon paloasema",
+   "town": "Ivalo",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ivalon paloasema",
+     "sourceUrl": "https://www.openstreetmap.org/node/4221391899",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "fire station",
+     "sourceUrl": "https://www.openstreetmap.org/node/4221391899",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.657948",
+     "sourceUrl": "https://www.openstreetmap.org/node/4221391899",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5345675",
+     "sourceUrl": "https://www.openstreetmap.org/node/4221391899",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "fire station",
+   "lat": 68.657948,
+   "lng": 27.5345675,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-14140668492",
+   "name": "Ivalon poliisiasema",
+   "town": "Ivalo",
+   "website": "https://poliisi.fi/lapin-poliisilaitos-toimipisteet",
+   "offers": [],
+   "hours": "Mo-Fr 09:00-11:00,12:00-16:00",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ivalon poliisiasema",
+     "sourceUrl": "https://www.openstreetmap.org/node/14140668492",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "police",
+     "sourceUrl": "https://www.openstreetmap.org/node/14140668492",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.640178",
+     "sourceUrl": "https://www.openstreetmap.org/node/14140668492",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5667089",
+     "sourceUrl": "https://www.openstreetmap.org/node/14140668492",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://poliisi.fi/lapin-poliisilaitos-toimipisteet",
+     "sourceUrl": "https://www.openstreetmap.org/node/14140668492",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 09:00-11:00,12:00-16:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/14140668492",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "police",
+   "lat": 68.640178,
+   "lng": 27.5667089,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-1664020335",
+   "name": "Ivalon taimitupa",
+   "town": "Ivalo",
+   "website": "https://taimitupa.fi/",
+   "offers": [],
+   "hours": "Mo-Fr 09:00-18:00; Sa 09:00-15:00; Su off",
+   "phone": "+358 40 834 8269",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ivalon taimitupa",
+     "sourceUrl": "https://www.openstreetmap.org/node/1664020335",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "garden centre shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/1664020335",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6561556",
+     "sourceUrl": "https://www.openstreetmap.org/node/1664020335",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5391972",
+     "sourceUrl": "https://www.openstreetmap.org/node/1664020335",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://taimitupa.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/1664020335",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 834 8269",
+     "sourceUrl": "https://www.openstreetmap.org/node/1664020335",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 09:00-18:00; Sa 09:00-15:00; Su off",
+     "sourceUrl": "https://www.openstreetmap.org/node/1664020335",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "garden centre shop",
+   "lat": 68.6561556,
+   "lng": 27.5391972,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-7769584530",
+   "name": "Ivalon taksipalvelu",
+   "town": "Ivalo",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ivalon taksipalvelu",
+     "sourceUrl": "https://www.openstreetmap.org/node/7769584530",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "taxi",
+     "sourceUrl": "https://www.openstreetmap.org/node/7769584530",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6593931",
+     "sourceUrl": "https://www.openstreetmap.org/node/7769584530",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.544654",
+     "sourceUrl": "https://www.openstreetmap.org/node/7769584530",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "taxi",
+   "lat": 68.6593931,
+   "lng": 27.544654,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-1662566784",
+   "name": "Ivalon Taksit Oy",
+   "town": "Ivalo",
+   "offers": [],
+   "phone": "+358 100 87 888",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ivalon Taksit Oy",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662566784",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "taxi",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662566784",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6586743",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662566784",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5462889",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662566784",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 100 87 888",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662566784",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "taxi",
+   "lat": 68.6586743,
+   "lng": 27.5462889,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-way-730684017",
+   "name": "Ivalon tori",
+   "town": "Ivalo",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ivalon tori",
+     "sourceUrl": "https://www.openstreetmap.org/way/730684017",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "marketplace",
+     "sourceUrl": "https://www.openstreetmap.org/way/730684017",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6600729",
+     "sourceUrl": "https://www.openstreetmap.org/way/730684017",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5347676",
+     "sourceUrl": "https://www.openstreetmap.org/way/730684017",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "marketplace",
+   "lat": 68.6600729,
+   "lng": 27.5347676,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-way-519112401",
+   "name": "Ivalonlaakson rauhanyhdistys",
+   "town": "Ivalo",
+   "website": "https://rauhanyhdistys.fi/ivalonlaakso/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ivalonlaakson rauhanyhdistys",
+     "sourceUrl": "https://www.openstreetmap.org/way/519112401",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "place of worship",
+     "sourceUrl": "https://www.openstreetmap.org/way/519112401",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6661267",
+     "sourceUrl": "https://www.openstreetmap.org/way/519112401",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5543144",
+     "sourceUrl": "https://www.openstreetmap.org/way/519112401",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://rauhanyhdistys.fi/ivalonlaakso/",
+     "sourceUrl": "https://www.openstreetmap.org/way/519112401",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "place of worship",
+   "lat": 68.6661267,
+   "lng": 27.5543144,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-way-481275628",
+   "name": "Jehovan todistajien valtakunnansali - Ivalo",
+   "town": "Ivalo",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Jehovan todistajien valtakunnansali - Ivalo",
+     "sourceUrl": "https://www.openstreetmap.org/way/481275628",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "place of worship",
+     "sourceUrl": "https://www.openstreetmap.org/way/481275628",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6410409",
+     "sourceUrl": "https://www.openstreetmap.org/way/481275628",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5440692",
+     "sourceUrl": "https://www.openstreetmap.org/way/481275628",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "place of worship",
+   "lat": 68.6410409,
+   "lng": 27.5440692,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-2290277819",
+   "name": "JTM Auto",
+   "town": "Ivalo",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "JTM Auto",
+     "sourceUrl": "https://www.openstreetmap.org/node/2290277819",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "car repair",
+     "sourceUrl": "https://www.openstreetmap.org/node/2290277819",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6594602",
+     "sourceUrl": "https://www.openstreetmap.org/node/2290277819",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5357559",
+     "sourceUrl": "https://www.openstreetmap.org/node/2290277819",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "car repair",
+   "lat": 68.6594602,
+   "lng": 27.5357559,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-2290201842",
+   "name": "Kaijan kukka",
+   "town": "Ivalo",
+   "offers": [],
+   "hours": "Mo-Fr 09:00-17:00; Sa 09:00-14:00",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kaijan kukka",
+     "sourceUrl": "https://www.openstreetmap.org/node/2290201842",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "florist shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/2290201842",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.657156",
+     "sourceUrl": "https://www.openstreetmap.org/node/2290201842",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5407214",
+     "sourceUrl": "https://www.openstreetmap.org/node/2290201842",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 09:00-17:00; Sa 09:00-14:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/2290201842",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "florist shop",
+   "lat": 68.657156,
+   "lng": 27.5407214,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-4221443605",
+   "name": "KELA",
+   "town": "Ivalo",
+   "offers": [],
+   "hours": "We 10:00-12:00,13:00-15:00",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "KELA",
+     "sourceUrl": "https://www.openstreetmap.org/node/4221443605",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "government",
+     "sourceUrl": "https://www.openstreetmap.org/node/4221443605",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6599676",
+     "sourceUrl": "https://www.openstreetmap.org/node/4221443605",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5427736",
+     "sourceUrl": "https://www.openstreetmap.org/node/4221443605",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "We 10:00-12:00,13:00-15:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/4221443605",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "government",
+   "lat": 68.6599676,
+   "lng": 27.5427736,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-way-152678082",
+   "name": "Kirkkoherranvirasto",
+   "town": "Ivalo",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kirkkoherranvirasto",
+     "sourceUrl": "https://www.openstreetmap.org/way/152678082",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "religion",
+     "sourceUrl": "https://www.openstreetmap.org/way/152678082",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6588704",
+     "sourceUrl": "https://www.openstreetmap.org/way/152678082",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5305039",
+     "sourceUrl": "https://www.openstreetmap.org/way/152678082",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "religion",
+   "lat": 68.6588704,
+   "lng": 27.5305039,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-1662368617",
+   "name": "Kultahippu",
+   "town": "Ivalo",
+   "website": "https://hotellikultahippu.fi/ravintola-ja-yokerho/",
+   "offers": [],
+   "hours": "11:00-22:00",
+   "phone": "+358 16 320 8800",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kultahippu",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662368617",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662368617",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6601564",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662368617",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5400702",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662368617",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://hotellikultahippu.fi/ravintola-ja-yokerho/",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662368617",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 16 320 8800",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662368617",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "11:00-22:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662368617",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 68.6601564,
+   "lng": 27.5400702,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-1663104498",
+   "name": "Kuuputti",
+   "town": "Ivalo",
+   "website": "https://www.kuuputti.fi/",
+   "offers": [],
+   "hours": "Mo-Fr 08:00-16:30",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kuuputti",
+     "sourceUrl": "https://www.openstreetmap.org/node/1663104498",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "cafe",
+     "sourceUrl": "https://www.openstreetmap.org/node/1663104498",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6533339",
+     "sourceUrl": "https://www.openstreetmap.org/node/1663104498",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.541002",
+     "sourceUrl": "https://www.openstreetmap.org/node/1663104498",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.kuuputti.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/1663104498",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 08:00-16:30",
+     "sourceUrl": "https://www.openstreetmap.org/node/1663104498",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "cafe",
+   "lat": 68.6533339,
+   "lng": 27.541002,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-4221391947",
+   "name": "Lahjatalo Ivalo",
+   "town": "Ivalo",
+   "offers": [],
+   "hours": "Mo-Fr 10:00-17:00; Sa 10:00-15:00; Su off",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lahjatalo Ivalo",
+     "sourceUrl": "https://www.openstreetmap.org/node/4221391947",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "souvenir shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/4221391947",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6582239",
+     "sourceUrl": "https://www.openstreetmap.org/node/4221391947",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5409346",
+     "sourceUrl": "https://www.openstreetmap.org/node/4221391947",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 10:00-17:00; Sa 10:00-15:00; Su off",
+     "sourceUrl": "https://www.openstreetmap.org/node/4221391947",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "souvenir shop",
+   "lat": 68.6582239,
+   "lng": 27.5409346,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-4221391898",
+   "name": "Lapin Kone ja Rengas",
+   "town": "Ivalo",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lapin Kone ja Rengas",
+     "sourceUrl": "https://www.openstreetmap.org/node/4221391898",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "car repair",
+     "sourceUrl": "https://www.openstreetmap.org/node/4221391898",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6577632",
+     "sourceUrl": "https://www.openstreetmap.org/node/4221391898",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5363028",
+     "sourceUrl": "https://www.openstreetmap.org/node/4221391898",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "car repair",
+   "lat": 68.6577632,
+   "lng": 27.5363028,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-1073807178",
+   "name": "Lapin Yö",
+   "town": "Ivalo",
+   "website": "https://hotelivalo.fi/fi/ravintolat/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lapin Yö",
+     "sourceUrl": "https://www.openstreetmap.org/node/1073807178",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/1073807178",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6500007",
+     "sourceUrl": "https://www.openstreetmap.org/node/1073807178",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5416685",
+     "sourceUrl": "https://www.openstreetmap.org/node/1073807178",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://hotelivalo.fi/fi/ravintolat/",
+     "sourceUrl": "https://www.openstreetmap.org/node/1073807178",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 68.6500007,
+   "lng": 27.5416685,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-1663104483",
+   "name": "Lauran Grilli",
+   "town": "Ivalo",
+   "website": "https://www.laurangrilli.fi/",
+   "offers": [],
+   "hours": "11:00-22:00",
+   "phone": "+358 40 632 9783",
+   "email": "lauran.grilli@gmail.com",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lauran Grilli",
+     "sourceUrl": "https://www.openstreetmap.org/node/1663104483",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "fast food",
+     "sourceUrl": "https://www.openstreetmap.org/node/1663104483",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6561948",
+     "sourceUrl": "https://www.openstreetmap.org/node/1663104483",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5413394",
+     "sourceUrl": "https://www.openstreetmap.org/node/1663104483",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.laurangrilli.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/1663104483",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 632 9783",
+     "sourceUrl": "https://www.openstreetmap.org/node/1663104483",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "email",
+     "value": "lauran.grilli@gmail.com",
+     "sourceUrl": "https://www.openstreetmap.org/node/1663104483",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "11:00-22:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/1663104483",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "fast food",
+   "lat": 68.6561948,
+   "lng": 27.5413394,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-2290291166",
+   "name": "Maali-Konekota Oy",
+   "town": "Ivalo",
+   "offers": [],
+   "hours": "Mo-Fr 08:00-17:30; Sa 09:00-14:00; Su off",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Maali-Konekota Oy",
+     "sourceUrl": "https://www.openstreetmap.org/node/2290291166",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "doityourself shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/2290291166",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.657986",
+     "sourceUrl": "https://www.openstreetmap.org/node/2290291166",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.538996",
+     "sourceUrl": "https://www.openstreetmap.org/node/2290291166",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 08:00-17:30; Sa 09:00-14:00; Su off",
+     "sourceUrl": "https://www.openstreetmap.org/node/2290291166",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "doityourself shop",
+   "lat": 68.657986,
+   "lng": 27.538996,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-way-220256337",
+   "name": "Männikön Palvelukoti",
+   "town": "Ivalo",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Männikön Palvelukoti",
+     "sourceUrl": "https://www.openstreetmap.org/way/220256337",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "social facility",
+     "sourceUrl": "https://www.openstreetmap.org/way/220256337",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6457451",
+     "sourceUrl": "https://www.openstreetmap.org/way/220256337",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5392675",
+     "sourceUrl": "https://www.openstreetmap.org/way/220256337",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "social facility",
+   "lat": 68.6457451,
+   "lng": 27.5392675,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-way-422412012",
+   "name": "Palvelukeskus Koivikko",
+   "town": "Ivalo",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Palvelukeskus Koivikko",
+     "sourceUrl": "https://www.openstreetmap.org/way/422412012",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "social facility",
+     "sourceUrl": "https://www.openstreetmap.org/way/422412012",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6583471",
+     "sourceUrl": "https://www.openstreetmap.org/way/422412012",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5281191",
+     "sourceUrl": "https://www.openstreetmap.org/way/422412012",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "social facility",
+   "lat": 68.6583471,
+   "lng": 27.5281191,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-way-1512566194",
+   "name": "Panorama Sauna",
+   "town": "Ivalo",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Panorama Sauna",
+     "sourceUrl": "https://www.openstreetmap.org/way/1512566194",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "sauna",
+     "sourceUrl": "https://www.openstreetmap.org/way/1512566194",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6503676",
+     "sourceUrl": "https://www.openstreetmap.org/way/1512566194",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5034126",
+     "sourceUrl": "https://www.openstreetmap.org/way/1512566194",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "sauna",
+   "lat": 68.6503676,
+   "lng": 27.5034126,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-14142386909",
+   "name": "Portti Motors",
+   "town": "Ivalo",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Portti Motors",
+     "sourceUrl": "https://www.openstreetmap.org/node/14142386909",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "snowmobile shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/14142386909",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6793574",
+     "sourceUrl": "https://www.openstreetmap.org/node/14142386909",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4946007",
+     "sourceUrl": "https://www.openstreetmap.org/node/14142386909",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "snowmobile shop",
+   "lat": 68.6793574,
+   "lng": 27.4946007,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-1667365907",
+   "name": "Pub Lapin Tupa",
+   "town": "Ivalo",
+   "website": "https://www.hotelivalo.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Pub Lapin Tupa",
+     "sourceUrl": "https://www.openstreetmap.org/node/1667365907",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "pub",
+     "sourceUrl": "https://www.openstreetmap.org/node/1667365907",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.64982",
+     "sourceUrl": "https://www.openstreetmap.org/node/1667365907",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5420092",
+     "sourceUrl": "https://www.openstreetmap.org/node/1667365907",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.hotelivalo.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/1667365907",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "pub",
+   "lat": 68.64982,
+   "lng": 27.5420092,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-1663104496",
+   "name": "pubi.fi",
+   "town": "Ivalo",
+   "website": "https://www.pubi.fi/",
+   "offers": [],
+   "hours": "14:00-21:00",
+   "phone": "+358 40 500 8518",
+   "email": "ivalo@pubi.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "pubi.fi",
+     "sourceUrl": "https://www.openstreetmap.org/node/1663104496",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "pub",
+     "sourceUrl": "https://www.openstreetmap.org/node/1663104496",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6560244",
+     "sourceUrl": "https://www.openstreetmap.org/node/1663104496",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5397276",
+     "sourceUrl": "https://www.openstreetmap.org/node/1663104496",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.pubi.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/1663104496",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 500 8518",
+     "sourceUrl": "https://www.openstreetmap.org/node/1663104496",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "email",
+     "value": "ivalo@pubi.fi",
+     "sourceUrl": "https://www.openstreetmap.org/node/1663104496",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "14:00-21:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/1663104496",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "pub",
+   "lat": 68.6560244,
+   "lng": 27.5397276,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-relation-9376655",
+   "name": "Ravirata",
+   "town": "Ivalo",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ravirata",
+     "sourceUrl": "https://www.openstreetmap.org/relation/9376655",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "track",
+     "sourceUrl": "https://www.openstreetmap.org/relation/9376655",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6814904",
+     "sourceUrl": "https://www.openstreetmap.org/relation/9376655",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.6337818",
+     "sourceUrl": "https://www.openstreetmap.org/relation/9376655",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "track",
+   "lat": 68.6814904,
+   "lng": 27.6337818,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-7769832434",
+   "name": "Ritva",
+   "town": "Ivalo",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ritva",
+     "sourceUrl": "https://www.openstreetmap.org/node/7769832434",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hairdresser",
+     "sourceUrl": "https://www.openstreetmap.org/node/7769832434",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6566502",
+     "sourceUrl": "https://www.openstreetmap.org/node/7769832434",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5410182",
+     "sourceUrl": "https://www.openstreetmap.org/node/7769832434",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "hairdresser",
+   "lat": 68.6566502,
+   "lng": 27.5410182,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-2290138431",
+   "name": "RTG Ready To Go",
+   "town": "Ivalo",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "RTG Ready To Go",
+     "sourceUrl": "https://www.openstreetmap.org/node/2290138431",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hotel",
+     "sourceUrl": "https://www.openstreetmap.org/node/2290138431",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6579914",
+     "sourceUrl": "https://www.openstreetmap.org/node/2290138431",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5404454",
+     "sourceUrl": "https://www.openstreetmap.org/node/2290138431",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "hotel",
+   "lat": 68.6579914,
+   "lng": 27.5404454,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-way-153273771",
+   "name": "Saamelaisalueen koulutuskeskus",
+   "town": "Ivalo",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Saamelaisalueen koulutuskeskus",
+     "sourceUrl": "https://www.openstreetmap.org/way/153273771",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "educational institution",
+     "sourceUrl": "https://www.openstreetmap.org/way/153273771",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6627462",
+     "sourceUrl": "https://www.openstreetmap.org/way/153273771",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5248227",
+     "sourceUrl": "https://www.openstreetmap.org/way/153273771",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "educational institution",
+   "lat": 68.6627462,
+   "lng": 27.5248227,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-way-153717837",
+   "name": "Seurantalo",
+   "town": "Ivalo",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Seurantalo",
+     "sourceUrl": "https://www.openstreetmap.org/way/153717837",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "community centre",
+     "sourceUrl": "https://www.openstreetmap.org/way/153717837",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6089212",
+     "sourceUrl": "https://www.openstreetmap.org/way/153717837",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5049653",
+     "sourceUrl": "https://www.openstreetmap.org/way/153717837",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "community centre",
+   "lat": 68.6089212,
+   "lng": 27.5049653,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-2293763458",
+   "name": "souvenire",
+   "town": "Ivalo",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "souvenire",
+     "sourceUrl": "https://www.openstreetmap.org/node/2293763458",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "toys shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/2293763458",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6538641",
+     "sourceUrl": "https://www.openstreetmap.org/node/2293763458",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5407895",
+     "sourceUrl": "https://www.openstreetmap.org/node/2293763458",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "toys shop",
+   "lat": 68.6538641,
+   "lng": 27.5407895,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-7767477721",
+   "name": "Suutari-Sepolta",
+   "town": "Ivalo",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Suutari-Sepolta",
+     "sourceUrl": "https://www.openstreetmap.org/node/7767477721",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "fishing shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/7767477721",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6414801",
+     "sourceUrl": "https://www.openstreetmap.org/node/7767477721",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5423512",
+     "sourceUrl": "https://www.openstreetmap.org/node/7767477721",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "fishing shop",
+   "lat": 68.6414801,
+   "lng": 27.5423512,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-2337382817",
+   "name": "Suutari-Seppo Tmi",
+   "town": "Ivalo",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Suutari-Seppo Tmi",
+     "sourceUrl": "https://www.openstreetmap.org/node/2337382817",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "shoemaker",
+     "sourceUrl": "https://www.openstreetmap.org/node/2337382817",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6414922",
+     "sourceUrl": "https://www.openstreetmap.org/node/2337382817",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5424465",
+     "sourceUrl": "https://www.openstreetmap.org/node/2337382817",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "shoemaker",
+   "lat": 68.6414922,
+   "lng": 27.5424465,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-1279314798",
+   "name": "Taesto",
+   "town": "Ivalo",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Taesto",
+     "sourceUrl": "https://www.openstreetmap.org/node/1279314798",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "car repair",
+     "sourceUrl": "https://www.openstreetmap.org/node/1279314798",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6501755",
+     "sourceUrl": "https://www.openstreetmap.org/node/1279314798",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5477936",
+     "sourceUrl": "https://www.openstreetmap.org/node/1279314798",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "car repair",
+   "lat": 68.6501755,
+   "lng": 27.5477936,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-1667365902",
+   "name": "Tarvike Center",
+   "town": "Ivalo",
+   "website": "https://www.tarvikecenter.com/",
+   "offers": [],
+   "phone": "+358 40 4855 181",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Tarvike Center",
+     "sourceUrl": "https://www.openstreetmap.org/node/1667365902",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hardware shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/1667365902",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6546885",
+     "sourceUrl": "https://www.openstreetmap.org/node/1667365902",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5403039",
+     "sourceUrl": "https://www.openstreetmap.org/node/1667365902",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.tarvikecenter.com/",
+     "sourceUrl": "https://www.openstreetmap.org/node/1667365902",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 4855 181",
+     "sourceUrl": "https://www.openstreetmap.org/node/1667365902",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "hardware shop",
+   "lat": 68.6546885,
+   "lng": 27.5403039,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-14142386914",
+   "name": "Tuovilan Gummi Oy",
+   "town": "Ivalo",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Tuovilan Gummi Oy",
+     "sourceUrl": "https://www.openstreetmap.org/node/14142386914",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "snowmobile shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/14142386914",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6797804",
+     "sourceUrl": "https://www.openstreetmap.org/node/14142386914",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4939167",
+     "sourceUrl": "https://www.openstreetmap.org/node/14142386914",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "snowmobile shop",
+   "lat": 68.6797804,
+   "lng": 27.4939167,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-9663607814",
+   "name": "Ulosottolaitos - Inarin toimipiste, 2 krs.",
+   "town": "Ivalo",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ulosottolaitos - Inarin toimipiste, 2 krs.",
+     "sourceUrl": "https://www.openstreetmap.org/node/9663607814",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "government",
+     "sourceUrl": "https://www.openstreetmap.org/node/9663607814",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6590209",
+     "sourceUrl": "https://www.openstreetmap.org/node/9663607814",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5318211",
+     "sourceUrl": "https://www.openstreetmap.org/node/9663607814",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "government",
+   "lat": 68.6590209,
+   "lng": 27.5318211,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-node-4221543756",
+   "name": "Veneenlaskupaikka",
+   "town": "Ivalo",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Veneenlaskupaikka",
+     "sourceUrl": "https://www.openstreetmap.org/node/4221543756",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "slipway",
+     "sourceUrl": "https://www.openstreetmap.org/node/4221543756",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6607708",
+     "sourceUrl": "https://www.openstreetmap.org/node/4221543756",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5442975",
+     "sourceUrl": "https://www.openstreetmap.org/node/4221543756",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "slipway",
+   "lat": 68.6607708,
+   "lng": 27.5442975,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-osm-way-247515156",
+   "name": "Wildspiritpark (Huskys & Co)",
+   "town": "Ivalo",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Wildspiritpark (Huskys & Co)",
+     "sourceUrl": "https://www.openstreetmap.org/way/247515156",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "dog park",
+     "sourceUrl": "https://www.openstreetmap.org/way/247515156",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6874879",
+     "sourceUrl": "https://www.openstreetmap.org/way/247515156",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.479039",
+     "sourceUrl": "https://www.openstreetmap.org/way/247515156",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "dog park",
+   "lat": 68.6874879,
+   "lng": 27.479039,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  }
+ ]
+}

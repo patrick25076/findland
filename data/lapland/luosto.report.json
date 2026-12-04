@@ -1,0 +1,38 @@
+{
+ "town": "luosto",
+ "businesses": 29,
+ "byKind": {
+  "restaurant": 7,
+  "guesthouse": 3,
+  "cafe": 3,
+  "tour office": 3,
+  "northern lights tour": 2,
+  "sauna": 2,
+  "reindeer farm": 2,
+  "massage shop": 1,
+  "husky safari": 1,
+  "sports centre": 1,
+  "business": 1,
+  "souvenir shop": 1,
+  "bathing place": 1,
+  "hotel": 1
+ },
+ "website": 24,
+ "phone": 17,
+ "email": 15,
+ "bookingMethodKnown": 18,
+ "sourcedFact": 29,
+ "dropped": {
+  "its own address is in Seipäjärvi, not Luosto": 1,
+  "its own address is in Kemijärvi, not Luosto": 1,
+  "OpenStreetMap place is not a traveller business (parking)": 4,
+  "OpenStreetMap place is not a traveller business (disc golf course)": 1,
+  "OpenStreetMap place is not a traveller business (pharmacy)": 1,
+  "register company with no website, phone or email we can source": 9
+ },
+ "joined": {
+  "osmToSite": 3,
+  "registerToDoor": 3,
+  "registerOnly": 2
+ }
+}

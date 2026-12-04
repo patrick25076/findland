@@ -1,0 +1,840 @@
+{
+ "town": "Rovaniemi",
+ "readBy": "FindlandBot/1.0 (+https://findland.app; reads public pages only, one page every 2 seconds)",
+ "updatedAt": "2026-12-04T12:56:58.379Z",
+ "doors": {
+  "door-ivalo-extreme-huskysafaris-oy-2789162-4": {
+   "name": "Extreme Huskysafaris Oy",
+   "kind": "husky safari",
+   "website": "https://www.extremehuskies.com",
+   "readAt": "2026-12-04T12:56:39.833Z",
+   "engine": "fareharbor",
+   "engineName": "FareHarbor",
+   "bookUrl": "https://fareharbor.com/embeds/book/extremehuskies/?full-items=yes&flow=463414",
+   "ids": {
+    "shortname": "extremehuskies",
+    "itemIds": [
+     "104090",
+     "104094",
+     "261708"
+    ]
+   },
+   "evidence": "class=\"sub-menu-item-link\" href=\"https://fareharbor.com/embeds/book/extremehuskies/?full-items=yes&flow=463414\" target=\"_self\" data-mixpanel=\"menu-item\"",
+   "sourceUrl": "https://www.extremehuskies.com/",
+   "pagesRead": [
+    "https://www.extremehuskies.com/"
+   ]
+  },
+  "door-ivalo-extreme-huskies-ky-2471650-5": {
+   "name": "Extreme Huskies Ky",
+   "kind": "tour office",
+   "website": "https://www.extremehuskies.com",
+   "readAt": "2026-12-04T12:56:39.833Z",
+   "engine": "fareharbor",
+   "engineName": "FareHarbor",
+   "bookUrl": "https://fareharbor.com/embeds/book/extremehuskies/?full-items=yes&flow=463414",
+   "ids": {
+    "shortname": "extremehuskies",
+    "itemIds": [
+     "104090",
+     "104094",
+     "261708"
+    ]
+   },
+   "evidence": "class=\"sub-menu-item-link\" href=\"https://fareharbor.com/embeds/book/extremehuskies/?full-items=yes&flow=463414\" target=\"_self\" data-mixpanel=\"menu-item\"",
+   "sourceUrl": "https://www.extremehuskies.com/",
+   "pagesRead": [
+    "https://www.extremehuskies.com/"
+   ]
+  },
+  "door-ivalo-auroravillage-fi": {
+   "name": "Aurora Village Ivalo",
+   "kind": "northern lights tour",
+   "website": "https://auroravillage.fi",
+   "readAt": "2026-12-04T12:56:39.859Z",
+   "engine": "clock",
+   "engineName": "Clock PMS",
+   "bookUrl": "https://sky-eu1.clock-software.com/spa/pms-wbe/#/hotel/9243",
+   "evidence": "event) => { window.clockPmsWbeInit({ wbeBaseUrl: \"https://sky-eu1.clock-software.com/spa/pms-wbe/#/hotel/9243\", defaultMode: \"standard\", roundedCorners: true",
+   "sourceUrl": "https://www.auroravillage.fi/",
+   "pagesRead": [
+    "https://www.auroravillage.fi/"
+   ],
+   "also": [
+    {
+     "engine": "fareharbor",
+     "engineName": "FareHarbor",
+     "url": "https://www.auroravillage.fi/",
+     "evidence": "e );</script> <div id=\"fb-pxl-ajax-code\"></div><script src=\"https://fareharbor.com/embeds/api/v1/?autolightframe=yes\" type=\"f6274e2356cc61899868b17f-text/javascript\"></script>",
+     "sourceUrl": "https://www.auroravillage.fi/"
+    }
+   ]
+  },
+  "door-ivalo-aurora-village-oy-2756328-4": {
+   "name": "Aurora Village Oy",
+   "kind": "northern lights tour",
+   "website": "https://auroravillage.fi",
+   "readAt": "2026-12-04T12:56:39.859Z",
+   "engine": "clock",
+   "engineName": "Clock PMS",
+   "bookUrl": "https://sky-eu1.clock-software.com/spa/pms-wbe/#/hotel/9243",
+   "evidence": "event) => { window.clockPmsWbeInit({ wbeBaseUrl: \"https://sky-eu1.clock-software.com/spa/pms-wbe/#/hotel/9243\", defaultMode: \"standard\", roundedCorners: true",
+   "sourceUrl": "https://www.auroravillage.fi/",
+   "pagesRead": [
+    "https://www.auroravillage.fi/"
+   ],
+   "also": [
+    {
+     "engine": "fareharbor",
+     "engineName": "FareHarbor",
+     "url": "https://www.auroravillage.fi/",
+     "evidence": "e );</script> <div id=\"fb-pxl-ajax-code\"></div><script src=\"https://fareharbor.com/embeds/api/v1/?autolightframe=yes\" type=\"f6274e2356cc61899868b17f-text/javascript\"></script>",
+     "sourceUrl": "https://www.auroravillage.fi/"
+    }
+   ]
+  },
+  "door-ivalo-northernpolar-com": {
+   "name": "Northern Polar",
+   "kind": "northern lights tour",
+   "website": "https://northernpolar.com",
+   "readAt": "2026-12-04T12:56:39.864Z",
+   "engine": "bokun",
+   "engineName": "Bokun",
+   "bookUrl": "https://northernpolar.com/",
+   "ids": {
+    "channelUuid": "4961e5e1-5ea2-400e-8fd4-b1660e9183ef",
+    "productListIds": [
+     "71428"
+    ]
+   },
+   "evidence": "ring check-out!</h4> <script type=\"text/javascript\" src=\"https://widgets.bokun.io/assets/javascripts/apps/build/BokunWidgetsLoader.js?bookingChannelUUID=4961e5e1-5ea2-400e-8fd4-b1660e9183ef\" async></script> <div class=\"bokunWidget\" data-sr",
+   "sourceUrl": "https://northernpolar.com/",
+   "pagesRead": [
+    "https://northernpolar.com/"
+   ]
+  },
+  "door-ivalo-frozen-land-husky-3470987-8": {
+   "name": "Frozen Land Husky",
+   "kind": "husky safari",
+   "website": "https://www.frozenlakehusky.com",
+   "readAt": "2026-12-04T12:56:39.835Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://www.frozenlakehusky.com",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (ERR_TLS_CERT_ALTNAME_INVALID)."
+  },
+  "door-ivalo-ivalorivercamping-com": {
+   "name": "Ivalo River Camping",
+   "kind": "snowmobile tour",
+   "website": "https://ivalorivercamping.com",
+   "readAt": "2026-12-04T12:56:39.866Z",
+   "engine": "moder",
+   "engineName": "Moder (ModerBooking)",
+   "bookUrl": "https://app.moder.fi/ivalo-river-camping/13374?step=1",
+   "evidence": "a class=\"experience-card__book\" data-action=\"booking\" href=\"https://app.moder.fi/ivalo-river-camping/13374?step=1\" target=\"_blank\" rel=\"noopener noreferrer\" data-analytics-e",
+   "sourceUrl": "https://ivalorivercamping.com/",
+   "pagesRead": [
+    "https://ivalorivercamping.com/"
+   ],
+   "also": [
+    {
+     "engine": "booking-com",
+     "engineName": "Booking.com",
+     "url": "https://www.booking.com/hotel/fi/ivalo-river-camping.en-gb.html",
+     "evidence": "a><a class=\"secondary action\" data-action=\"secondary\" href=\"https://www.booking.com/hotel/fi/ivalo-river-camping.en-gb.html\" target=\"_blank\" rel=\"noopener noreferrer\" data-analytics-p",
+     "sourceUrl": "https://ivalorivercamping.com/"
+    }
+   ]
+  },
+  "door-ivalo-ivaloreindeerfarm-com": {
+   "name": "Ivalo Reindeer Farm",
+   "kind": "reindeer farm",
+   "website": "https://ivaloreindeerfarm.com",
+   "readAt": "2026-12-04T12:56:39.854Z",
+   "engine": "fareharbor",
+   "engineName": "FareHarbor",
+   "bookUrl": "https://fareharbor.com/embeds/book/ivaloreindeerfarm/?full-items=yes",
+   "ids": {
+    "shortname": "ivaloreindeerfarm"
+   },
+   "evidence": "on=\"close\"></div> </div> </div> </section> <a href=\"https://fareharbor.com/embeds/book/ivaloreindeerfarm/?full-items=yes\" class=\"fh-icon--calendar-check fh-button-true-flat-color f",
+   "sourceUrl": "https://www.ivaloreindeerfarm.com/en/",
+   "pagesRead": [
+    "https://www.ivaloreindeerfarm.com/en/"
+   ]
+  },
+  "door-ivalo-arcticriverresort-fi": {
+   "name": "Arctic River Resort",
+   "kind": "husky safari",
+   "website": "https://arcticriverresort.fi",
+   "readAt": "2026-12-04T12:56:39.776Z",
+   "engine": "moder",
+   "engineName": "Moder (ModerBooking)",
+   "bookUrl": "https://app.moder.fi/arctic-river-resort?lang=fi",
+   "evidence": "><div class=\"buttons\"><div class=\"buttons__items\"> <a href=\"https://app.moder.fi/arctic-river-resort?lang=fi\" class=\"button button--primary\" target=\"_blank\" rel=\"noopen",
+   "sourceUrl": "https://www.arcticriverresort.fi/",
+   "pagesRead": [
+    "https://www.arcticriverresort.fi/"
+   ]
+  },
+  "door-ivalo-ivalotrek-com": {
+   "name": "Ivalo Trek Lapland",
+   "kind": "northern lights tour",
+   "website": "https://ivalotrek.com",
+   "readAt": "2026-12-04T12:56:39.863Z",
+   "engine": "bokun",
+   "engineName": "Bokun",
+   "bookUrl": "https://www.ivalotrek.com/snowmobile-safaris/",
+   "ids": {
+    "channelUuid": "ffeb568c-b790-4cc4-a975-13663ffef0bf",
+    "productListIds": [
+     "5120"
+    ]
+   },
+   "evidence": "el uk-margin\"><script type=\"litespeed/javascript\" data-src=\"https://widgets.bokun.io/assets/javascripts/apps/build/BokunWidgetsLoader.js?bookingChannelUUID=ffeb568c-b790-4cc4-a975-13663ffef0bf\"></script><div class=\"bokunWidget\" data-src=\"https://widget",
+   "sourceUrl": "https://www.ivalotrek.com/snowmobile-safaris/",
+   "pagesRead": [
+    "https://www.ivalotrek.com/",
+    "https://www.ivalotrek.com/snowmobile-safaris/"
+   ]
+  },
+  "door-ivalo-huskyfarm-fi": {
+   "name": "Veskoniemi Husky Farm",
+   "kind": "husky safari",
+   "website": "https://huskyfarm.fi",
+   "readAt": "2026-12-04T12:56:39.852Z",
+   "engine": "bokun",
+   "engineName": "Bokun",
+   "bookUrl": "https://www.huskyfarm.fi/husky-safari/",
+   "ids": {
+    "channelUuid": "834aeb97-6d31-4b1a-a805-8f63307a53ac",
+    "activityIds": [
+     "728050"
+    ]
+   },
+   "evidence": "> <script type=\"text/plain\" data-deferred-src=\"https://widgets.bokun.io/assets/javascripts/apps/build/BokunWidgetsLoader.js?bookingChannelUUID=834aeb97-6d31-4b1a-a805-8f63307a53ac\"></script> <div class=\"bokunWidget\" data-src=\"https:/",
+   "sourceUrl": "https://www.huskyfarm.fi/husky-safari/",
+   "pagesRead": [
+    "https://www.huskyfarm.fi/",
+    "https://www.huskyfarm.fi/husky-safari/"
+   ],
+   "also": [
+    {
+     "engine": "tripadvisor",
+     "engineName": "Tripadvisor",
+     "url": "https://www.tripadvisor.com/AttractionProductReview-g667560-d34066553-Husky_Adventure_10km-Saariselka_Lapland.html",
+     "evidence": "an> <a class=\"tripadvisor-rating\" href=\"https://www.tripadvisor.com/AttractionProductReview-g667560-d34066553-Husky_Adventure_10km-Saariselka_Lapland.html\" target=\"_blank\" rel=\"noopener\"> <s",
+     "sourceUrl": "https://www.huskyfarm.fi/"
+    }
+   ]
+  },
+  "door-ivalo-north-frontier-fi": {
+   "name": "North Frontier",
+   "kind": "snowmobile tour",
+   "website": "https://north-frontier.fi",
+   "readAt": "2026-12-04T12:56:42.241Z",
+   "engine": "wix-bookings",
+   "engineName": "Wix Bookings",
+   "bookUrl": "https://www.north-frontier.fi/book-online",
+   "evidence": "es-husky-dog-sledding\":{\"type\":\"Static\",\"pageId\":\"czm4i\"},\"./book-online\":{\"type\":\"Static\",\"pageId\":\"gkokd\"},\"./kota\":{\"type\":\"Static\",\"page",
+   "sourceUrl": "https://www.north-frontier.fi/",
+   "pagesRead": [
+    "https://www.north-frontier.fi/"
+   ],
+   "also": [
+    {
+     "engine": "quandoo",
+     "engineName": "Quandoo",
+     "url": "https://www.quandoo.fi/fi/checkout-widget/widget?merchantId=109200&primaryColor=d8a980&theme=light&aid=146&utm_source=quandoo-partner&utm_medium=widget-link",
+     "evidence": "antic-classname=\"button\"><a data-testid=\"linkElement\" href=\"https://www.quandoo.fi/fi/checkout-widget/widget?merchantId=109200&primaryColor=d8a980&theme=light&aid=146&utm_source=quandoo-partner&utm_medium=widget-link\" target=\"_blank\" rel=\"noreferrer noopener\" class=\"StylableB",
+     "sourceUrl": "https://www.north-frontier.fi/"
+    },
+    {
+     "engine": "woocommerce",
+     "engineName": "own web shop (WooCommerce)",
+     "url": "https://www.north-frontier.fi/",
+     "evidence": "https://ecom.wix.com/storefront/add-to-cart\",\"tpaWidgetId\":\"add_to_cart_button\",\"appPage\":{},\"applicationId\":9,\"appDefinitionName\":\"Checkout",
+     "sourceUrl": "https://www.north-frontier.fi/"
+    }
+   ]
+  },
+  "door-ivalo-sovintovaaran-huippu-oy-2332651-3": {
+   "name": "Sovintovaaran Huippu Oy",
+   "kind": "restaurant",
+   "website": "https://sovintovaaranhuippu.fi",
+   "readAt": "2026-12-04T12:56:42.781Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://sovintovaaranhuippu.fi/",
+   "pagesRead": [
+    "https://sovintovaaranhuippu.fi/"
+   ],
+   "note": "No booking system seen on 1 page read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-ivalo-lapland-crepes-2788290-4": {
+   "name": "Lapland Crepes",
+   "kind": "tour office",
+   "website": "https://www.primitifaventure.fi",
+   "readAt": "2026-12-04T12:56:43.246Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://www.primitifaventure.fi",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (ENOTFOUND)."
+  },
+  "door-ivalo-ivalosafaris-fi": {
+   "name": "Ivalo Safaris",
+   "kind": "husky safari",
+   "website": "https://ivalosafaris.fi",
+   "readAt": "2026-12-04T12:56:39.838Z",
+   "engine": "bokun",
+   "engineName": "Bokun",
+   "bookUrl": "https://www.ivalosafaris.fi/",
+   "evidence": "t('https://' + widgetHost + '/assets/javascripts/apps/build/BokunWidgetsLoader.js?bookingChannelUUID=' + bookingChannelId + '&isDuda=true', function() { var",
+   "sourceUrl": "https://www.ivalosafaris.fi/",
+   "pagesRead": [
+    "https://www.ivalosafaris.fi/",
+    "https://www.ivalosafaris.fi/tours",
+    "https://www.ivalosafaris.fi/contact"
+   ],
+   "note": "The Bokun script is on this page. We did not see a direct booking address, so the link is the page itself."
+  },
+  "door-ivalo-snowstorm-huskies-2657082-9": {
+   "name": "Snowstorm huskies",
+   "kind": "tour office",
+   "website": "https://www.arcticadventures.eu",
+   "readAt": "2026-12-04T12:56:44.397Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://www.arcticadventures.eu",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (ENOTFOUND)."
+  },
+  "door-ivalo-polaris-point-horses-ky-2977222-3": {
+   "name": "Polaris Point Horses Ky",
+   "kind": "tour office",
+   "website": "https://www.polarispointhorses.com",
+   "readAt": "2026-12-04T12:56:44.358Z",
+   "engine": "fareharbor",
+   "engineName": "FareHarbor",
+   "bookUrl": "https://fareharbor.com/embeds/book/polarispointhorses/?full-items=yes&flow=504470",
+   "ids": {
+    "shortname": "polarispointhorses"
+   },
+   "evidence": "tch a\"}}]},\"eagerness\":\"conservative\"}]} </script> <a href=\"https://fareharbor.com/embeds/book/polarispointhorses/?full-items=yes&flow=504470\" class=\"fh-fixed--bottom fh-button-true-flat-blue\">Book Now",
+   "sourceUrl": "https://www.polarispointhorses.com/",
+   "pagesRead": [
+    "https://www.polarispointhorses.com/"
+   ]
+  },
+  "door-ivalo-taivo-planetarium-3171319-3": {
+   "name": "Taivo Planetarium",
+   "kind": "tour office",
+   "website": "https://www.taivo.fi",
+   "readAt": "2026-12-04T12:56:44.502Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://www.taivo.fi/vali/",
+   "pagesRead": [
+    "https://www.taivo.fi/vali/"
+   ],
+   "note": "No booking system seen on 1 page read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-ivalo-ivaloexperiences-com": {
+   "name": "Ivalo Experiences",
+   "kind": "northern lights tour",
+   "website": "https://ivaloexperiences.com",
+   "readAt": "2026-12-04T12:56:39.861Z",
+   "engine": "bokun",
+   "engineName": "Bokun",
+   "bookUrl": "https://ivaloexperiences.com/activities/reindeer-herd-and-winter-fishing-experience/",
+   "ids": {
+    "channelUuid": "9a8a2630-0deb-42f5-8fed-2fe6822dbb81",
+    "activityIds": [
+     "863370"
+    ]
+   },
+   "evidence": "eight people.</p> <p><script type=\"text/javascript\" src=\"https://widgets.bokun.io/assets/javascripts/apps/build/BokunWidgetsLoader.js?bookingChannelUUID=9a8a2630-0deb-42f5-8fed-2fe6822dbb81\" async></script></p> <style> #bokun_688ef288_dea3_4791_8d36",
+   "sourceUrl": "https://ivaloexperiences.com/activities/reindeer-herd-and-winter-fishing-experience/",
+   "pagesRead": [
+    "https://ivaloexperiences.com/",
+    "https://ivaloexperiences.com/winter-activities/",
+    "https://ivaloexperiences.com/activities/reindeer-herd-and-winter-fishing-experience/"
+   ]
+  },
+  "door-ivalo-hotellikultahippu-fi": {
+   "name": "Hotelli Kultahippu",
+   "kind": "sauna",
+   "website": "https://hotellikultahippu.fi",
+   "readAt": "2026-12-04T12:56:42.324Z",
+   "engine": "profitroom",
+   "engineName": "Profitroom",
+   "bookUrl": "https://booking.profitroom.com/en/kultahippuhotelappartments/home?no-cache=&currency=EUR",
+   "evidence": "ype-custom menu-item-object-custom menu-item-1808\"><a href=\"https://booking.profitroom.com/en/kultahippuhotelappartments/home?no-cache=&currency=EUR\" class=\"elementor-item\">Book a room</a></li> </ul> </nav>",
+   "sourceUrl": "https://hotellikultahippu.fi/en/frontpage/",
+   "pagesRead": [
+    "https://hotellikultahippu.fi/en/frontpage/"
+   ],
+   "also": [
+    {
+     "engine": "fareharbor",
+     "engineName": "FareHarbor",
+     "url": "https://fareharbor.com/embeds/book/visitinari/?ref=Kultahippu&full-items=yes&flow=1486830",
+     "evidence": "elementor-widget-container\"> <a class=\"akt-button\" href=\"https://fareharbor.com/embeds/book/visitinari/?ref=Kultahippu&full-items=yes&flow=1486830\" >Book Winter Activity</a> </div> </div> </d",
+     "sourceUrl": "https://hotellikultahippu.fi/en/frontpage/"
+    },
+    {
+     "engine": "bokun",
+     "engineName": "Bokun",
+     "url": "https://hotellikultahippu.fi/en/frontpage/",
+     "evidence": "ed, font_display-auto\"> <script type=\"text/javascript\" src=\"https://widgets.bokun.io/assets/javascripts/apps/build/BokunWidgetsLoader.js?bookingChannelUUID=20cb23b1-0aaa-4bd4-9832-b6733053e0de\" async></script> <!-- Google Tag Manager --> <script>(func",
+     "sourceUrl": "https://hotellikultahippu.fi/en/frontpage/"
+    }
+   ]
+  },
+  "door-ivalo-polarcreek-fi": {
+   "name": "Black house Rahajarvi",
+   "kind": "guesthouse",
+   "website": "https://polarcreek.fi",
+   "readAt": "2026-12-04T12:56:45.010Z",
+   "engine": "fareharbor",
+   "engineName": "FareHarbor",
+   "bookUrl": "https://fareharbor.com/embeds/book/polarcreek/items/?flow=1112334&full-items=yes",
+   "ids": {
+    "shortname": "polarcreek"
+   },
+   "evidence": "<li class=\"\"><a href=\"https://fareharbor.com/embeds/book/polarcreek/items/?flow=1112334&full-items=yes\" >Online booking</a></li>",
+   "sourceUrl": "https://polarcreek.fi/",
+   "pagesRead": [
+    "https://polarcreek.fi/"
+   ]
+  },
+  "door-ivalo-ivalotaxi-fi": {
+   "name": "Taksikuljetukset Ivalossa",
+   "kind": "northern lights tour",
+   "website": "https://ivalotaxi.fi",
+   "readAt": "2026-12-04T12:56:39.865Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:ivalotaxi@gmail.com",
+   "evidence": "=\"tel:+358409665996\" target=\"_blank\"><strong>Email:<a href=\"mailto:ivalotaxi@gmail.com\" target=\"_blank\">&nbsp;<font class=\"wsw-04\">ivalotaxi@gmail",
+   "sourceUrl": "https://www.ivalotaxi.fi/en/",
+   "pagesRead": [
+    "https://www.ivalotaxi.fi/en/",
+    "https://www.ivalotaxi.fi/en/aurora-hunting/",
+    "https://www.ivalotaxi.fi/contactus/"
+   ],
+   "note": "No booking system seen on 3 pages read. The site gives an email address."
+  },
+  "door-ivalo-finnaali-oy-3211369-1": {
+   "name": "Finnaali Oy",
+   "kind": "guesthouse",
+   "website": "https://www.finnaali.fi",
+   "readAt": "2026-12-04T12:56:45.366Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://www.finnaali.fi/",
+   "pagesRead": [
+    "https://www.finnaali.fi/"
+   ],
+   "note": "No booking system seen on 1 page read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-ivalo-saariselkahuskysafari-com": {
+   "name": "Saariselkä husky safari",
+   "kind": "husky safari",
+   "website": "https://saariselkahuskysafari.com",
+   "readAt": "2026-12-04T12:56:39.845Z",
+   "engine": "getyourguide",
+   "engineName": "GetYourGuide",
+   "bookUrl": "https://saariselkahuskysafari.com/",
+   "evidence": "20.webp\" fetchpriority=\"high\"> <link rel=\"preconnect\" href=\"https://cdn.getyourguide.com\"> <link rel=\"dns-prefetch\" href=\"https://www.getyourguide.c",
+   "sourceUrl": "https://saariselkahuskysafari.com/",
+   "pagesRead": [
+    "https://saariselkahuskysafari.com/",
+    "https://saariselkahuskysafari.com/husky-farm-saariselka/",
+    "https://saariselkahuskysafari.com/de/huskyfarm-saariselka/",
+    "https://saariselkahuskysafari.com/contact/"
+   ],
+   "note": "Only a link to GetYourGuide was seen. No booking system of its own on 4 pages read. The GetYourGuide script is on this page. We did not see a direct booking address, so the link is the page itself."
+  },
+  "door-ivalo-galdu-lapland-oy-3433672-5": {
+   "name": "Galdu Lapland Oy",
+   "kind": "guesthouse",
+   "website": "https://www.galdu.fi",
+   "readAt": "2026-12-04T12:56:46.382Z",
+   "engine": "mews",
+   "engineName": "Mews",
+   "bookUrl": "https://app.mews.com/distributor/3a29ea78-8342-4141-bead-b4d000cd3ef9",
+   "evidence": "entor-button elementor-button-link elementor-size-sm\" href=\"https://app.mews.com/distributor/3a29ea78-8342-4141-bead-b4d000cd3ef9\" target=\"_blank\"> <span class=\"elementor-button-conte",
+   "sourceUrl": "https://galdu.fi/",
+   "pagesRead": [
+    "https://galdu.fi/"
+   ]
+  },
+  "door-ivalo-northernlightsriders-fi": {
+   "name": "Northern Lights Riders",
+   "kind": "northern lights tour",
+   "website": "https://northernlightsriders.fi",
+   "readAt": "2026-12-04T12:56:39.863Z",
+   "engine": "form",
+   "engineName": "enquiry form",
+   "bookUrl": "https://northernlightsriders.fi/contact/",
+   "evidence": "uired for this content.</noscript> <div id=\"nf-form-6-cont\" class=\"nf-form-cont\" aria-live=\"polite\" aria-labelledby=\"nf-form-title-6\" aria-d",
+   "sourceUrl": "https://northernlightsriders.fi/contact/",
+   "pagesRead": [
+    "https://northernlightsriders.fi/",
+    "https://northernlightsriders.fi/tour/auroras-safari/",
+    "https://northernlightsriders.fi/tour/altai-skiing-in-ivalo-inari-saariselka-3/",
+    "https://northernlightsriders.fi/contact/"
+   ],
+   "note": "No booking system seen on 4 pages read. The site has a form to fill in."
+  },
+  "door-ivalo-nomadic-naali-oy-3118614-3": {
+   "name": "Nomadic Naali Oy",
+   "kind": "guesthouse",
+   "website": "https://www.naalitours.com",
+   "readAt": "2026-12-04T12:56:46.997Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://www.naalitours.com",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (ERR_SSL_TLSV1_UNRECOGNIZED_NAME)."
+  },
+  "door-ivalo-t-l-koivisto-oy-0950551-5": {
+   "name": "T&L Koivisto Oy",
+   "kind": "restaurant",
+   "website": "https://www.kuttura.fi",
+   "readAt": "2026-12-04T12:56:42.844Z",
+   "engine": "wp-booking-plugin",
+   "engineName": "own booking calendar (WordPress plugin)",
+   "bookUrl": "https://www.kuttura.fi/",
+   "evidence": "tylesheet' id='wpbs-style-css' href='https://www.kuttura.fi/wp-content/plugins/wp-booking-system/assets/css/style-front-end.min.css?ver=2.1.0.10' media='all' /> <link rel='stylesheet' id='wpbs-style-form-",
+   "sourceUrl": "https://www.kuttura.fi/",
+   "pagesRead": [
+    "https://www.kuttura.fi/"
+   ]
+  },
+  "door-ivalo-arcticcrusade-com": {
+   "name": "Premium & Private Adventures",
+   "kind": "northern lights tour",
+   "website": "https://arcticcrusade.com",
+   "readAt": "2026-12-04T12:56:39.865Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:contact@arcticcrusade.com",
+   "evidence": "ability</a></span></div><div class=\"ci-mail\"><span><a href=\"mailto:contact@arcticcrusade.com\">contact@arcticcrusade.com</a></span></div><div class=\"ci-p",
+   "sourceUrl": "https://www.arcticcrusade.com/en/",
+   "pagesRead": [
+    "https://www.arcticcrusade.com/en/",
+    "https://www.arcticcrusade.com/en/contact-book/",
+    "https://www.arcticcrusade.com/en/aurora-tours/",
+    "https://www.arcticcrusade.com/en/national-park-tours/"
+   ],
+   "note": "No booking system seen on 4 pages read. The site gives an email address."
+  },
+  "door-ivalo-happyhuskies-fi": {
+   "name": "Happy Huskies",
+   "kind": "husky safari",
+   "website": "https://happyhuskies.fi",
+   "readAt": "2026-12-04T12:56:39.836Z",
+   "engine": "form",
+   "engineName": "enquiry form",
+   "bookUrl": "https://happyhuskies.fi/contact/",
+   "evidence": "ate id=\"cfef_logic_data_e1ede1e\" class=\"cfef_logic_data_js\" data-form-id=\"e1ede1e\" data-cfef-rendered=\"server\">{&quot;field_c9f2e3d&quot;:{&quot;display_mode&quot;:&quot;",
+   "sourceUrl": "https://happyhuskies.fi/contact/",
+   "pagesRead": [
+    "https://happyhuskies.fi/",
+    "https://happyhuskies.fi/accommodation/",
+    "https://happyhuskies.fi/contact/"
+   ],
+   "note": "No booking system seen on 3 pages read. The site has a form to fill in."
+  },
+  "door-ivalo-osm-node-1664020311": {
+   "name": "Cafe Stop",
+   "kind": "cafe",
+   "website": "http://www.cafestop.fi/",
+   "readAt": "2026-12-04T12:56:47.874Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "http://www.cafestop.fi/",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (ENOTFOUND)."
+  },
+  "door-ivalo-osm-node-1663104496": {
+   "name": "pubi.fi",
+   "kind": "pub",
+   "website": "https://www.pubi.fi/",
+   "readAt": "2026-12-04T12:56:48.910Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://www.pubi.fi/",
+   "pagesRead": [
+    "https://www.pubi.fi/"
+   ],
+   "note": "No booking system seen on 1 page read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-ivalo-hotelivalo-fi": {
+   "name": "Hotel Ivalo",
+   "kind": "guesthouse",
+   "website": "https://hotelivalo.fi",
+   "readAt": "2026-12-04T12:56:46.553Z",
+   "engine": "fareharbor",
+   "engineName": "FareHarbor",
+   "bookUrl": "https://fareharbor.com/embeds/book/clubnord/items/?flow=1674397&full-items=yes",
+   "ids": {
+    "shortname": "clubnord"
+   },
+   "evidence": "n-link\"><a class=\"wp-block-navigation-item__content\" href=\"https://fareharbor.com/embeds/book/clubnord/items/?flow=1674397&full-items=yes\"><span class=\"wp-block-navigation-item__label\">Book an acti",
+   "sourceUrl": "https://hotelivalo.fi/",
+   "pagesRead": [
+    "https://hotelivalo.fi/"
+   ]
+  },
+  "door-ivalo-norcota-oy-3542920-2": {
+   "name": "Norcota Oy",
+   "kind": "guesthouse",
+   "website": "https://www.norcota.com",
+   "readAt": "2026-12-04T12:56:47.397Z",
+   "engine": "wix-bookings",
+   "engineName": "Wix Bookings",
+   "bookUrl": "https://www.norcota.com/book-online",
+   "evidence": ":\"w41st\"},\"./checkout\":{\"type\":\"Static\",\"pageId\":\"dp3xj\"},\"./book-online\":{\"type\":\"Static\",\"pageId\":\"ieurx\"},\"./pricing-plans\":{\"type\":\"Dyna",
+   "sourceUrl": "https://www.norcota.com/",
+   "pagesRead": [
+    "https://www.norcota.com/",
+    "https://www.norcota.com/contact"
+   ],
+   "also": [
+    {
+     "engine": "woocommerce",
+     "engineName": "own web shop (WooCommerce)",
+     "url": "https://www.norcota.com/",
+     "evidence": "https://ecom.wix.com/storefront/add-to-cart\",\"tpaWidgetId\":\"add_to_cart_button\",\"appPage\":{},\"applicationId\":26,\"appDefinitionName\":\"Checkou",
+     "sourceUrl": "https://www.norcota.com/"
+    }
+   ]
+  },
+  "door-ivalo-ivalotaksi-com": {
+   "name": "Ivalo Taxi",
+   "kind": "taxi",
+   "website": "https://ivalotaksi.com",
+   "readAt": "2026-12-04T12:56:49.208Z",
+   "engine": "fareharbor",
+   "engineName": "FareHarbor",
+   "bookUrl": "https://fareharbor.com/embeds/book/artic-tours/?full-items=yes&from-ssl=yes&g4=no&cp=no&csp=no",
+   "ids": {
+    "shortname": "artic-tours",
+    "itemIds": [
+     "747205",
+     "748336",
+     "500913"
+    ]
+   },
+   "evidence": "st</a> <a class=\"btn btn-gold btn-sm fh-link\" href=\"https://fareharbor.com/embeds/book/artic-tours/?full-items=yes&from-ssl=yes&g4=no&cp=no&csp=no\" target=\"_blank\" rel=\"noopener\" data-track=\"book_now\">Book",
+   "sourceUrl": "https://ivalotaksi.com/",
+   "pagesRead": [
+    "https://ivalotaksi.com/"
+   ]
+  },
+  "door-ivalo-saunakammari-fi": {
+   "name": "Saunakammari",
+   "kind": "sauna",
+   "website": "https://saunakammari.fi",
+   "readAt": "2026-12-04T12:56:42.677Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://www.saunakammari.fi/en/",
+   "pagesRead": [
+    "https://www.saunakammari.fi/en/",
+    "https://www.saunakammari.fi/en/kopio-hemmottelusaunat/",
+    "https://www.saunakammari.fi/en/kopio-hinnoittelu/",
+    "https://www.saunakammari.fi/en/yhteydenotto/"
+   ],
+   "note": "No booking system seen on 4 pages read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-ivalo-saariselkataxi-fi": {
+   "name": "Saariselkä Taxi",
+   "kind": "taxi",
+   "website": "https://saariselkataxi.fi",
+   "readAt": "2026-12-04T12:56:49.835Z",
+   "engine": "fareharbor",
+   "engineName": "FareHarbor",
+   "bookUrl": "https://fareharbor.com/embeds/book/artic-tours/?full-items=yes&from-ssl=yes&g4=no&cp=no&csp=no",
+   "ids": {
+    "shortname": "artic-tours",
+    "itemIds": [
+     "747205",
+     "748336",
+     "500913"
+    ]
+   },
+   "evidence": "st</a> <a class=\"btn btn-gold btn-sm fh-link\" href=\"https://fareharbor.com/embeds/book/artic-tours/?full-items=yes&from-ssl=yes&g4=no&cp=no&csp=no\" target=\"_blank\" rel=\"noopener\" data-track=\"book_now\">Book",
+   "sourceUrl": "https://saariselkataxi.fi/",
+   "pagesRead": [
+    "https://saariselkataxi.fi/"
+   ],
+   "also": [
+    {
+     "engine": "getyourguide",
+     "engineName": "GetYourGuide",
+     "url": "https://www.getyourguide.com/saariselka-l181615/saariselka-kakslauttanen-aurora-hunting-photography-tour-t849027/",
+     "evidence": "i and transfer services.</p> <a class=\"rv-src-link\" href=\"https://www.getyourguide.com/saariselka-l181615/saariselka-kakslauttanen-aurora-hunting-photography-tour-t849027/\" target=\"_blank\" rel=\"noopener\"><span>Read Reviews on GetYo",
+     "sourceUrl": "https://saariselkataxi.fi/"
+    }
+   ]
+  },
+  "door-ivalo-osm-node-1663104498": {
+   "name": "Kuuputti",
+   "kind": "cafe",
+   "website": "https://www.kuuputti.fi/",
+   "readAt": "2026-12-04T12:56:48.834Z",
+   "engine": "phone",
+   "engineName": "phone only",
+   "bookUrl": "tel:0407625182",
+   "evidence": "<a data-track-action=\"phone_link\" data-track-event=\"click\" href=\"tel:040 762 5182\">040 762 5182</a> </p><p class=\"footertext\" style=\"text-ali",
+   "sourceUrl": "https://www.kuuputti.fi/",
+   "pagesRead": [
+    "https://www.kuuputti.fi/",
+    "https://www.kuuputti.fi/yhteydenotto.html"
+   ],
+   "note": "No booking system seen on 2 pages read. The site gives a phone number."
+  },
+  "door-ivalo-villa-bearmound-oy-3430109-8": {
+   "name": "Villa Bearmound Oy",
+   "kind": "guesthouse",
+   "website": "https://villakarhukumpu.fi",
+   "readAt": "2026-12-04T12:56:47.813Z",
+   "engine": "booking-com",
+   "engineName": "Booking.com",
+   "bookUrl": "https://www.booking.com/Share-9RWlZ5",
+   "evidence": "<p><a href=\"/booking/\">Booking calendar</a></p> <p><a href=\"https://www.booking.com/Share-9RWlZ5\">Booking.com</a></p> </div> </div>",
+   "sourceUrl": "https://villakarhukumpu.fi/",
+   "pagesRead": [
+    "https://villakarhukumpu.fi/",
+    "https://villakarhukumpu.fi/booking-calendar/"
+   ],
+   "note": "Only a link to Booking.com was seen. No booking system of its own on 2 pages read."
+  },
+  "door-ivalo-ivalontaksit-fi": {
+   "name": "Ivalon Taksit Oy",
+   "kind": "taxi",
+   "website": "https://ivalontaksit.fi",
+   "readAt": "2026-12-04T12:56:49.305Z",
+   "engine": "form",
+   "engineName": "enquiry form",
+   "bookUrl": "https://www.ivalontaksit.fi/en/contact-us/",
+   "evidence": "aria-live=\"polite\" aria-atomic=\"true\"></p> <ul></ul></div> <form action=\"/en/contact-us/#wpcf7-f5-p182-o1\" method=\"post\" class=\"wpcf7-form init\" aria-label=\"Contact form\" novalidate=\"novalidate\" data-status=\"init\"> <fieldset class=\"hidden-fields-container\"><input type=\"hidd",
+   "sourceUrl": "https://www.ivalontaksit.fi/en/contact-us/",
+   "pagesRead": [
+    "https://www.ivalontaksit.fi/en/frontpage/",
+    "https://www.ivalontaksit.fi/en/contact-us/"
+   ],
+   "note": "No booking system seen on 2 pages read. The site has a form to fill in."
+  },
+  "door-ivalo-raahen-tunturimaja-oy-0189342-9": {
+   "name": "Raahen Tunturimaja Oy",
+   "kind": "guesthouse",
+   "website": "https://www.raahenmaja.fi",
+   "readAt": "2026-12-04T12:56:47.722Z",
+   "engine": "woocommerce",
+   "engineName": "own web shop (WooCommerce)",
+   "bookUrl": "https://raahenmaja.fi/",
+   "evidence": "=\"fl-\"]):not(hestia-scroll-to-top):not(.navbar-toggle):not(.add_to_cart_button):not(.product_type_grouped):not(.product_type_external),div.w",
+   "sourceUrl": "https://raahenmaja.fi/",
+   "pagesRead": [
+    "https://raahenmaja.fi/",
+    "https://raahenmaja.fi/hinnasto_ja_varausehdot/",
+    "https://raahenmaja.fi/yhteystiedot/"
+   ]
+  },
+  "door-ivalo-inari-saariselka-matkailumarkkinointi-0923166-5": {
+   "name": "Inari-Saariselkä Matkailumarkkinointi",
+   "kind": "tour office",
+   "website": "https://www.inarisaariselka.fi",
+   "readAt": "2026-12-04T12:56:43.145Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://laplandnorth.fi/en/",
+   "pagesRead": [
+    "https://laplandnorth.fi/en/",
+    "https://laplandnorth.fi/en/services/shopping/",
+    "https://laplandnorth.fi/en/north-lapland-road-trip/",
+    "https://laplandnorth.fi/en/experiences/sauna-experiences/"
+   ],
+   "note": "No booking system seen on 4 pages read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-ivalo-nangu-arctic-retreat-oy-3302466-6": {
+   "name": "Nangu Arctic Retreat Oy",
+   "kind": "guesthouse",
+   "website": "https://www.villanangu.com",
+   "readAt": "2026-12-04T12:56:46.813Z",
+   "engine": "woocommerce",
+   "engineName": "own web shop (WooCommerce)",
+   "bookUrl": "https://villanangu.com/",
+   "evidence": "d='woocommerce-layout-css' href='https://villanangu.com:443/wp-content/plugins/woocommerce/assets/css/woocommerce-layout.css?ver=11.3.1' media='all' /> <link rel='stylesheet' id='woocommerce-smal",
+   "sourceUrl": "https://villanangu.com/",
+   "pagesRead": [
+    "https://villanangu.com/",
+    "https://villanangu.com/hotel-booking/",
+    "https://villanangu.com/adventures/",
+    "https://villanangu.com/contact/"
+   ],
+   "also": [
+    {
+     "engine": "wp-booking-plugin",
+     "engineName": "own booking calendar (WordPress plugin)",
+     "url": "https://villanangu.com/",
+     "evidence": "t-end-style-selectize-css' href='https://villanangu.com:443/wp-content/plugins/hbook/front-end/css/selectize.default.css?ver=2.2.1' media='all' /> <link rel='stylesheet' id='hb-front-end-sty",
+     "sourceUrl": "https://villanangu.com/"
+    }
+   ]
+  },
+  "door-ivalo-laplandtripplanner-com": {
+   "name": "A Finn's guide to Lapland",
+   "kind": "taxi",
+   "website": "https://laplandtripplanner.com",
+   "readAt": "2026-12-04T12:56:48.969Z",
+   "engine": "getyourguide",
+   "engineName": "GetYourGuide",
+   "bookUrl": "https://www.getyourguide.com/s?q=husky%20safari%20Lapland&partner_id=EIR19Q3&utm_medium=online_publisher&cmp=laplandtripplanner-xmas_husky_safari_lapland",
+   "evidence": "is a present you can print and put under the tree. <a href=\"https://www.getyourguide.com/s?q=husky%20safari%20Lapland&partner_id=EIR19Q3&utm_medium=online_publisher&cmp=laplandtripplanner-xmas_husky_safari_lapland\" target=\"_blank\" rel=\"sponsored nofollow noopener\" style=\"f",
+   "sourceUrl": "https://laplandtripplanner.com/husky-safari-lapland/",
+   "pagesRead": [
+    "https://laplandtripplanner.com/",
+    "https://laplandtripplanner.com/booking-cabin-lapland/",
+    "https://laplandtripplanner.com/husky-safari-lapland/",
+    "https://laplandtripplanner.com/booking-activities-lapland/"
+   ],
+   "also": [
+    {
+     "engine": "lomarengas",
+     "engineName": "Lomarengas",
+     "url": "https://www.lomarengas.fi/en",
+     "evidence": "ernational marketing.</p> <h3>Lomarengas</h3> <p><a href=\"https://www.lomarengas.fi/en\" target=\"_blank\" rel=\"noopener\">Lomarengas</a> is Finland&#",
+     "sourceUrl": "https://laplandtripplanner.com/booking-cabin-lapland/"
+    }
+   ],
+   "note": "Only a link to GetYourGuide was seen. No booking system of its own on 4 pages read."
+  },
+  "door-ivalo-korpikartano-fi": {
+   "name": "Hotel Korpikartano Oy Ltd",
+   "kind": "guesthouse",
+   "website": "http://www.korpikartano.fi",
+   "readAt": "2026-12-04T12:56:46.644Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:korpikartano@korpikartano.fi",
+   "evidence": "href=\"tel:+358407774339\">+358 40 777 4339</a>&nbsp;<a href=\"mailto:korpikartano@korpikartano.fi\">korpikartano@korpikartano.fi</a></p><p class=\"\" style=\"whi",
+   "sourceUrl": "https://korpikartano.fi/",
+   "pagesRead": [
+    "https://korpikartano.fi/",
+    "https://korpikartano.fi/cancellation",
+    "https://korpikartano.fi/workshop",
+    "https://korpikartano.fi/accommondation",
+    "https://korpikartano.fi/aurora-snowshoe"
+   ],
+   "note": "No booking system seen on 5 pages read. The site gives an email address."
+  }
+ }
+}

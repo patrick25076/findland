@@ -1,0 +1,1295 @@
+{
+ "town": "Luosto",
+ "centre": {
+  "lat": 67.15,
+  "lng": 26.8
+ },
+ "builtAt": "2026-12-04T12:56:34.326Z",
+ "doors": [
+  {
+   "id": "door-osm-way-406548631",
+   "name": "Aapahovi",
+   "town": "Luosto",
+   "website": "https://www.aapahovi.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Aapahovi",
+     "sourceUrl": "https://www.openstreetmap.org/way/406548631",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "guesthouse",
+     "sourceUrl": "https://www.openstreetmap.org/way/406548631",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.1609371",
+     "sourceUrl": "https://www.openstreetmap.org/way/406548631",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.9441954",
+     "sourceUrl": "https://www.openstreetmap.org/way/406548631",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.aapahovi.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/way/406548631",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 67.1609371,
+   "lng": 26.9441954,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-way-1465168834",
+   "name": "Aarnikota",
+   "town": "Luosto",
+   "website": "https://aarnikota.fi/",
+   "offers": [],
+   "hours": "We-Su 11:00-16:00",
+   "phone": "+358 41 472 8202",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Aarnikota",
+     "sourceUrl": "https://www.openstreetmap.org/way/1465168834",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "cafe",
+     "sourceUrl": "https://www.openstreetmap.org/way/1465168834",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.1453763",
+     "sourceUrl": "https://www.openstreetmap.org/way/1465168834",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.9282628",
+     "sourceUrl": "https://www.openstreetmap.org/way/1465168834",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://aarnikota.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/way/1465168834",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 41 472 8202",
+     "sourceUrl": "https://www.openstreetmap.org/way/1465168834",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "We-Su 11:00-16:00",
+     "sourceUrl": "https://www.openstreetmap.org/way/1465168834",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "cafe",
+   "lat": 67.1453763,
+   "lng": 26.9282628,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-way-400985349",
+   "name": "Ahvenlammen pysäköintialue",
+   "town": "Luosto",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ahvenlammen pysäköintialue",
+     "sourceUrl": "https://www.openstreetmap.org/way/400985349",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "parking",
+     "sourceUrl": "https://www.openstreetmap.org/way/400985349",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.1590969",
+     "sourceUrl": "https://www.openstreetmap.org/way/400985349",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.9153129",
+     "sourceUrl": "https://www.openstreetmap.org/way/400985349",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "parking",
+   "lat": 67.1590969,
+   "lng": 26.9153129,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-10652411620",
+   "name": "Arctic Amethyst",
+   "town": "Luosto",
+   "website": "https://www.amethystmine.fi/",
+   "offers": [],
+   "phone": "+358 16 624 334",
+   "email": "visit@amethystmine.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Arctic Amethyst",
+     "sourceUrl": "https://www.openstreetmap.org/node/10652411620",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "tour office",
+     "sourceUrl": "https://www.openstreetmap.org/node/10652411620",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.1564916",
+     "sourceUrl": "https://www.openstreetmap.org/node/10652411620",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.9163908",
+     "sourceUrl": "https://www.openstreetmap.org/node/10652411620",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.amethystmine.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/10652411620",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 16 624 334",
+     "sourceUrl": "https://www.openstreetmap.org/node/10652411620",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "email",
+     "value": "visit@amethystmine.fi",
+     "sourceUrl": "https://www.openstreetmap.org/node/10652411620",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "tour office",
+   "lat": 67.1564916,
+   "lng": 26.9163908,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-10652411618",
+   "name": "auroramassage.fi",
+   "town": "Luosto",
+   "website": "https://auroramassage.fi/english/",
+   "offers": [],
+   "phone": "+358 50 5599 813",
+   "email": "jari@jarihaavisto.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "auroramassage.fi",
+     "sourceUrl": "https://www.openstreetmap.org/node/10652411618",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "massage shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/10652411618",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.1563839",
+     "sourceUrl": "https://www.openstreetmap.org/node/10652411618",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.9161567",
+     "sourceUrl": "https://www.openstreetmap.org/node/10652411618",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://auroramassage.fi/english/",
+     "sourceUrl": "https://www.openstreetmap.org/node/10652411618",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 50 5599 813",
+     "sourceUrl": "https://www.openstreetmap.org/node/10652411618",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "email",
+     "value": "jari@jarihaavisto.fi",
+     "sourceUrl": "https://www.openstreetmap.org/node/10652411618",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "massage shop",
+   "lat": 67.1563839,
+   "lng": 26.9161567,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-relation-5978181",
+   "name": "Hiihtokeskus Luosto-Ski",
+   "town": "Luosto",
+   "website": "https://luosto.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hiihtokeskus Luosto-Ski",
+     "sourceUrl": "https://www.openstreetmap.org/relation/5978181",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "sports centre",
+     "sourceUrl": "https://www.openstreetmap.org/relation/5978181",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.1500068",
+     "sourceUrl": "https://www.openstreetmap.org/relation/5978181",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.8980328",
+     "sourceUrl": "https://www.openstreetmap.org/relation/5978181",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://luosto.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/relation/5978181",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "sports centre",
+   "lat": 67.1500068,
+   "lng": 26.8980328,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-2689831201",
+   "name": "Karu Lodge",
+   "town": "Luosto",
+   "website": "https://karulodge.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Karu Lodge",
+     "sourceUrl": "https://www.openstreetmap.org/node/2689831201",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "guesthouse",
+     "sourceUrl": "https://www.openstreetmap.org/node/2689831201",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.1962113",
+     "sourceUrl": "https://www.openstreetmap.org/node/2689831201",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.7922517",
+     "sourceUrl": "https://www.openstreetmap.org/node/2689831201",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://karulodge.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/2689831201",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 67.1962113,
+   "lng": 26.7922517,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-1671716298",
+   "name": "Kelo",
+   "town": "Luosto",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kelo",
+     "sourceUrl": "https://www.openstreetmap.org/node/1671716298",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/1671716298",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.1535345",
+     "sourceUrl": "https://www.openstreetmap.org/node/1671716298",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.9151491",
+     "sourceUrl": "https://www.openstreetmap.org/node/1671716298",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 67.1535345,
+   "lng": 26.9151491,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-6222994187",
+   "name": "Kontiki",
+   "town": "Luosto",
+   "website": "https://www.kontiki.ch/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kontiki",
+     "sourceUrl": "https://www.openstreetmap.org/node/6222994187",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "tour office",
+     "sourceUrl": "https://www.openstreetmap.org/node/6222994187",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.1550282",
+     "sourceUrl": "https://www.openstreetmap.org/node/6222994187",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.9143826",
+     "sourceUrl": "https://www.openstreetmap.org/node/6222994187",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.kontiki.ch/",
+     "sourceUrl": "https://www.openstreetmap.org/node/6222994187",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "tour office",
+   "lat": 67.1550282,
+   "lng": 26.9143826,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-1671179186",
+   "name": "Lampivaara",
+   "town": "Luosto",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lampivaara",
+     "sourceUrl": "https://www.openstreetmap.org/node/1671179186",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "cafe",
+     "sourceUrl": "https://www.openstreetmap.org/node/1671179186",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.1197132",
+     "sourceUrl": "https://www.openstreetmap.org/node/1671179186",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.940692",
+     "sourceUrl": "https://www.openstreetmap.org/node/1671179186",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "cafe",
+   "lat": 67.1197132,
+   "lng": 26.940692,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-way-638206791",
+   "name": "Lapland Hotel Luostotunturi Caravan puisto",
+   "town": "Luosto",
+   "website": "https://luosto.fi/yritys/lapland-hotel-luostotunturi-caravan-puisto",
+   "offers": [],
+   "phone": "+358 16 620 400",
+   "email": "luostotunturi@laplandhotels.com",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lapland Hotel Luostotunturi Caravan puisto",
+     "sourceUrl": "https://www.openstreetmap.org/way/638206791",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "campsite",
+     "sourceUrl": "https://www.openstreetmap.org/way/638206791",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.1572855",
+     "sourceUrl": "https://www.openstreetmap.org/way/638206791",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.9035074",
+     "sourceUrl": "https://www.openstreetmap.org/way/638206791",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://luosto.fi/yritys/lapland-hotel-luostotunturi-caravan-puisto",
+     "sourceUrl": "https://www.openstreetmap.org/way/638206791",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 16 620 400",
+     "sourceUrl": "https://www.openstreetmap.org/way/638206791",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "email",
+     "value": "luostotunturi@laplandhotels.com",
+     "sourceUrl": "https://www.openstreetmap.org/way/638206791",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "campsite",
+   "lat": 67.1572855,
+   "lng": 26.9035074,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-6229449485",
+   "name": "Lapland Safaris",
+   "town": "Luosto",
+   "website": "https://www.laplandsafaris.com/en/destinations-in-lapland/luosto",
+   "offers": [],
+   "hours": "Dec-Mar: Mo-Su 09:00-17:00",
+   "phone": "+358 16 624 336",
+   "email": "luosto@laplandsafaris.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lapland Safaris",
+     "sourceUrl": "https://www.openstreetmap.org/node/6229449485",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "tour office",
+     "sourceUrl": "https://www.openstreetmap.org/node/6229449485",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.1551085",
+     "sourceUrl": "https://www.openstreetmap.org/node/6229449485",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.9142125",
+     "sourceUrl": "https://www.openstreetmap.org/node/6229449485",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.laplandsafaris.com/en/destinations-in-lapland/luosto",
+     "sourceUrl": "https://www.openstreetmap.org/node/6229449485",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 16 624 336",
+     "sourceUrl": "https://www.openstreetmap.org/node/6229449485",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "email",
+     "value": "luosto@laplandsafaris.fi",
+     "sourceUrl": "https://www.openstreetmap.org/node/6229449485",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Dec-Mar: Mo-Su 09:00-17:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/6229449485",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "tour office",
+   "lat": 67.1551085,
+   "lng": 26.9142125,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-10652411619",
+   "name": "Lumikki living",
+   "town": "Luosto",
+   "website": "https://www.facebook.com/outadesign/",
+   "offers": [],
+   "phone": "+358 40 517 5417",
+   "email": "outa.design@gmail.com",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lumikki living",
+     "sourceUrl": "https://www.openstreetmap.org/node/10652411619",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "souvenir shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/10652411619",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.1564365",
+     "sourceUrl": "https://www.openstreetmap.org/node/10652411619",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.9162737",
+     "sourceUrl": "https://www.openstreetmap.org/node/10652411619",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.facebook.com/outadesign/",
+     "sourceUrl": "https://www.openstreetmap.org/node/10652411619",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 517 5417",
+     "sourceUrl": "https://www.openstreetmap.org/node/10652411619",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "email",
+     "value": "outa.design@gmail.com",
+     "sourceUrl": "https://www.openstreetmap.org/node/10652411619",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "souvenir shop",
+   "lat": 67.1564365,
+   "lng": 26.9162737,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-way-406548647",
+   "name": "Luosto Lights",
+   "town": "Luosto",
+   "website": "http://www.luostolights.fi/",
+   "offers": [],
+   "email": "info@luostolights.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Luosto Lights",
+     "sourceUrl": "https://www.openstreetmap.org/way/406548647",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "guesthouse",
+     "sourceUrl": "https://www.openstreetmap.org/way/406548647",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.1603745",
+     "sourceUrl": "https://www.openstreetmap.org/way/406548647",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.9460212",
+     "sourceUrl": "https://www.openstreetmap.org/way/406548647",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "website",
+     "value": "http://www.luostolights.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/way/406548647",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "email",
+     "value": "info@luostolights.fi",
+     "sourceUrl": "https://www.openstreetmap.org/way/406548647",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 67.1603745,
+   "lng": 26.9460212,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-6598160402",
+   "name": "Luoston frisbeegolfrata",
+   "town": "Luosto",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Luoston frisbeegolfrata",
+     "sourceUrl": "https://www.openstreetmap.org/node/6598160402",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "disc golf course",
+     "sourceUrl": "https://www.openstreetmap.org/node/6598160402",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.1548816",
+     "sourceUrl": "https://www.openstreetmap.org/node/6598160402",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.9069838",
+     "sourceUrl": "https://www.openstreetmap.org/node/6598160402",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "disc golf course",
+   "lat": 67.1548816,
+   "lng": 26.9069838,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-way-400968145",
+   "name": "Luoston Hovi",
+   "town": "Luosto",
+   "website": "http://www.luostonhovi.com/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Luoston Hovi",
+     "sourceUrl": "https://www.openstreetmap.org/way/400968145",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/way/400968145",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.1552932",
+     "sourceUrl": "https://www.openstreetmap.org/way/400968145",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.9164843",
+     "sourceUrl": "https://www.openstreetmap.org/way/400968145",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "website",
+     "value": "http://www.luostonhovi.com/",
+     "sourceUrl": "https://www.openstreetmap.org/way/400968145",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 67.1552932,
+   "lng": 26.9164843,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-way-400977669",
+   "name": "Luoston rinteiden ala-aseman pysäköintialue",
+   "town": "Luosto",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Luoston rinteiden ala-aseman pysäköintialue",
+     "sourceUrl": "https://www.openstreetmap.org/way/400977669",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "parking",
+     "sourceUrl": "https://www.openstreetmap.org/way/400977669",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.1550987",
+     "sourceUrl": "https://www.openstreetmap.org/way/400977669",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.9080992",
+     "sourceUrl": "https://www.openstreetmap.org/way/400977669",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "parking",
+   "lat": 67.1550987,
+   "lng": 26.9080992,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-6598117069",
+   "name": "Luoston uimaranta",
+   "town": "Luosto",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Luoston uimaranta",
+     "sourceUrl": "https://www.openstreetmap.org/node/6598117069",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "bathing place",
+     "sourceUrl": "https://www.openstreetmap.org/node/6598117069",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.1447762",
+     "sourceUrl": "https://www.openstreetmap.org/node/6598117069",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.9315927",
+     "sourceUrl": "https://www.openstreetmap.org/node/6598117069",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "bathing place",
+   "lat": 67.1447762,
+   "lng": 26.9315927,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-way-1158230439",
+   "name": "Luostonloma",
+   "town": "Luosto",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Luostonloma",
+     "sourceUrl": "https://www.openstreetmap.org/way/1158230439",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "parking",
+     "sourceUrl": "https://www.openstreetmap.org/way/1158230439",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.1717441",
+     "sourceUrl": "https://www.openstreetmap.org/way/1158230439",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.8475546",
+     "sourceUrl": "https://www.openstreetmap.org/way/1158230439",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "parking",
+   "lat": 67.1717441,
+   "lng": 26.8475546,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-way-400977671",
+   "name": "Luostonportin pysäköintialue",
+   "town": "Luosto",
+   "website": "https://www.luontoon.fi/fi/palvelut/luostonportin-pysakointialue-pysakointi-227075",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Luostonportin pysäköintialue",
+     "sourceUrl": "https://www.openstreetmap.org/way/400977671",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "parking",
+     "sourceUrl": "https://www.openstreetmap.org/way/400977671",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.154328",
+     "sourceUrl": "https://www.openstreetmap.org/way/400977671",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.910238",
+     "sourceUrl": "https://www.openstreetmap.org/way/400977671",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.luontoon.fi/fi/palvelut/luostonportin-pysakointialue-pysakointi-227075",
+     "sourceUrl": "https://www.openstreetmap.org/way/400977671",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "parking",
+   "lat": 67.154328,
+   "lng": 26.910238,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-6229421287",
+   "name": "Punakettu",
+   "town": "Luosto",
+   "website": "https://punakettu.fi/",
+   "offers": [],
+   "hours": "Tu 12:00-20:00; We 12:00-20:00; Th-Sa 12:00-21:00; Su 12:00-20:00",
+   "phone": "+358 20 7107790",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Punakettu",
+     "sourceUrl": "https://www.openstreetmap.org/node/6229421287",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/6229421287",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.1562963",
+     "sourceUrl": "https://www.openstreetmap.org/node/6229421287",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.9159541",
+     "sourceUrl": "https://www.openstreetmap.org/node/6229421287",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://punakettu.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/6229421287",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 20 7107790",
+     "sourceUrl": "https://www.openstreetmap.org/node/6229421287",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Tu 12:00-20:00; We 12:00-20:00; Th-Sa 12:00-21:00; Su 12:00-20:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/6229421287",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 67.1562963,
+   "lng": 26.9159541,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-1646800842",
+   "name": "Ravintola Aurora",
+   "town": "Luosto",
+   "website": "http://www.hotelaurora.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ravintola Aurora",
+     "sourceUrl": "https://www.openstreetmap.org/node/1646800842",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/1646800842",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.1546954",
+     "sourceUrl": "https://www.openstreetmap.org/node/1646800842",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.9121817",
+     "sourceUrl": "https://www.openstreetmap.org/node/1646800842",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "website",
+     "value": "http://www.hotelaurora.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/1646800842",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 67.1546954,
+   "lng": 26.9121817,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-way-400977663",
+   "name": "Santa's Hotels Hotel Aurora",
+   "town": "Luosto",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Santa's Hotels Hotel Aurora",
+     "sourceUrl": "https://www.openstreetmap.org/way/400977663",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hotel",
+     "sourceUrl": "https://www.openstreetmap.org/way/400977663",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.154717",
+     "sourceUrl": "https://www.openstreetmap.org/way/400977663",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.9122642",
+     "sourceUrl": "https://www.openstreetmap.org/way/400977663",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "hotel",
+   "lat": 67.154717,
+   "lng": 26.9122642,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-8306352655",
+   "name": "Sodankylän Apteekki palvelupiste",
+   "town": "Luosto",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Sodankylän Apteekki palvelupiste",
+     "sourceUrl": "https://www.openstreetmap.org/node/8306352655",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "pharmacy",
+     "sourceUrl": "https://www.openstreetmap.org/node/8306352655",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.1582587",
+     "sourceUrl": "https://www.openstreetmap.org/node/8306352655",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.9171932",
+     "sourceUrl": "https://www.openstreetmap.org/node/8306352655",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "pharmacy",
+   "lat": 67.1582587,
+   "lng": 26.9171932,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-1671179227",
+   "name": "Torvisen maja",
+   "town": "Luosto",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Torvisen maja",
+     "sourceUrl": "https://www.openstreetmap.org/node/1671179227",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "cafe",
+     "sourceUrl": "https://www.openstreetmap.org/node/1671179227",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.169162",
+     "sourceUrl": "https://www.openstreetmap.org/node/1671179227",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.8466727",
+     "sourceUrl": "https://www.openstreetmap.org/node/1671179227",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "cafe",
+   "lat": 67.169162,
+   "lng": 26.8466727,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-1646800852",
+   "name": "Vaisko",
+   "town": "Luosto",
+   "website": "https://eatlappi.fi/en/restaurant-vaisko",
+   "offers": [],
+   "hours": "Tu-Sa 15:00-22:00",
+   "phone": "+358 44 780 4419",
+   "email": "VAISKO@EATLAPPI.FI",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Vaisko",
+     "sourceUrl": "https://www.openstreetmap.org/node/1646800852",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/1646800852",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.158242",
+     "sourceUrl": "https://www.openstreetmap.org/node/1646800852",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.9169545",
+     "sourceUrl": "https://www.openstreetmap.org/node/1646800852",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://eatlappi.fi/en/restaurant-vaisko",
+     "sourceUrl": "https://www.openstreetmap.org/node/1646800852",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 44 780 4419",
+     "sourceUrl": "https://www.openstreetmap.org/node/1646800852",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "email",
+     "value": "VAISKO@EATLAPPI.FI",
+     "sourceUrl": "https://www.openstreetmap.org/node/1646800852",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Tu-Sa 15:00-22:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/1646800852",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 67.158242,
+   "lng": 26.9169545,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  }
+ ]
+}

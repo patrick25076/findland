@@ -1,0 +1,5904 @@
+{
+ "town": "Ivalo",
+ "centre": {
+  "lat": 68.6573,
+  "lng": 27.539
+ },
+ "builtAt": "2026-12-04T12:57:02.882Z",
+ "doors": [
+  {
+   "id": "door-ivalo-osm-way-247507691",
+   "name": "\"Wildspiritpark\" Sleddog Farm & Arctic Animals",
+   "town": "Ivalo",
+   "offers": [],
+   "hours": "08:00-20:00",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "\"Wildspiritpark\" Sleddog Farm & Arctic Animals",
+     "sourceUrl": "https://www.openstreetmap.org/way/247507691",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "dog park",
+     "sourceUrl": "https://www.openstreetmap.org/way/247507691",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6874879",
+     "sourceUrl": "https://www.openstreetmap.org/way/247507691",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.479039",
+     "sourceUrl": "https://www.openstreetmap.org/way/247507691",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "08:00-20:00",
+     "sourceUrl": "https://www.openstreetmap.org/way/247507691",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "dog park",
+   "lat": 68.6874879,
+   "lng": 27.479039,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-laplandtripplanner-com",
+   "name": "A Finn's guide to Lapland",
+   "town": "Ivalo",
+   "website": "https://laplandtripplanner.com",
+   "offers": [
+    {
+     "name": "2 or 3 night Santa Breaks"
+    },
+    {
+     "name": "exciting Lapland Day trips"
+    },
+    {
+     "name": "Airport bus to Saariselkä hotels (Eskelisen Lapin Linjat)",
+     "price": "15€ adult, half for children 4 to 11"
+    },
+    {
+     "name": "Same bus on to Laanila / Kakslauttanen / Kiilopää",
+     "price": "17 to 20€ adult, half for children"
+    },
+    {
+     "name": "Inari shuttle (Ilmari Slant Ky)",
+     "price": "40€ per person"
+    },
+    {
+     "name": "Inari shuttle (Visit Inari)",
+     "price": "70€ per person one way"
+    },
+    {
+     "name": "Taxi to Saariselkä",
+     "price": "82€ for 1 to 3, 95€ for 4 to 8"
+    },
+    {
+     "name": "Taxi to Kakslauttanen",
+     "price": "115€ / 135€"
+    },
+    {
+     "name": "Taxi to Kiilopää",
+     "price": "130€ / 160€"
+    },
+    {
+     "name": "Taxi to Inari or Nellim",
+     "price": "125€ / 150€"
+    },
+    {
+     "name": "Hotel transfer, Star Arctic (Saariselkä)",
+     "price": "85€ for 1 to 4 people"
+    },
+    {
+     "name": "Private transfer, Lapponia Tours",
+     "price": "140€ for 1 to 7 people"
+    }
+   ],
+   "hours": "The snowmobile season runs from late November through April, depending on snow conditions.",
+   "phone": "03308800664",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "A Finn's guide to Lapland",
+     "sourceUrl": "https://laplandtripplanner.com/",
+     "readAt": "2026-12-04T12:53:48.333Z"
+    },
+    {
+     "about": "town",
+     "value": "Rovaniemi",
+     "sourceUrl": "https://laplandtripplanner.com/snowmobile-safari-lapland/",
+     "readAt": "2026-12-04T12:53:48.333Z"
+    },
+    {
+     "about": "hours",
+     "value": "The snowmobile season runs from late November through April, depending on snow conditions.",
+     "sourceUrl": "https://laplandtripplanner.com/snowmobile-safari-lapland/",
+     "readAt": "2026-12-04T12:53:48.333Z"
+    },
+    {
+     "about": "area",
+     "value": "Saariselkä, Inari and Kakslauttanen",
+     "sourceUrl": "https://laplandtripplanner.com/ivalo-airport/",
+     "readAt": "2026-12-04T12:53:48.333Z"
+    },
+    {
+     "about": "phone",
+     "value": "03308800664",
+     "sourceUrl": "https://awin.magicbreaks.co.uk/lapland/?openform=1&utm_source=awin&sv1=affiliate&sv_campaign_id=3095893&awc=120834_1796290557_38502fd9e8820846c23a0045dfa5c7c7",
+     "readAt": "2026-12-04T12:53:48.333Z"
+    },
+    {
+     "about": "offer",
+     "value": "2 or 3 night Santa Breaks",
+     "sourceUrl": "https://awin.magicbreaks.co.uk/lapland/?openform=1&utm_source=awin&sv1=affiliate&sv_campaign_id=3095893&awc=120834_1796290557_38502fd9e8820846c23a0045dfa5c7c7",
+     "readAt": "2026-12-04T12:53:48.333Z"
+    },
+    {
+     "about": "offer",
+     "value": "exciting Lapland Day trips",
+     "sourceUrl": "https://awin.magicbreaks.co.uk/lapland/?openform=1&utm_source=awin&sv1=affiliate&sv_campaign_id=3095893&awc=120834_1796290557_38502fd9e8820846c23a0045dfa5c7c7",
+     "readAt": "2026-12-04T12:53:48.333Z"
+    },
+    {
+     "about": "offer",
+     "value": "Airport bus to Saariselkä hotels (Eskelisen Lapin Linjat), 15€ adult, half for children 4 to 11",
+     "sourceUrl": "https://laplandtripplanner.com/ivalo-airport/",
+     "readAt": "2026-12-04T12:53:48.333Z"
+    },
+    {
+     "about": "offer",
+     "value": "Same bus on to Laanila / Kakslauttanen / Kiilopää, 17 to 20€ adult, half for children",
+     "sourceUrl": "https://laplandtripplanner.com/ivalo-airport/",
+     "readAt": "2026-12-04T12:53:48.333Z"
+    },
+    {
+     "about": "offer",
+     "value": "Inari shuttle (Ilmari Slant Ky), 40€ per person",
+     "sourceUrl": "https://laplandtripplanner.com/ivalo-airport/",
+     "readAt": "2026-12-04T12:53:48.333Z"
+    },
+    {
+     "about": "offer",
+     "value": "Inari shuttle (Visit Inari), 70€ per person one way",
+     "sourceUrl": "https://laplandtripplanner.com/ivalo-airport/",
+     "readAt": "2026-12-04T12:53:48.333Z"
+    },
+    {
+     "about": "offer",
+     "value": "Taxi to Saariselkä, 82€ for 1 to 3, 95€ for 4 to 8",
+     "sourceUrl": "https://laplandtripplanner.com/ivalo-airport/",
+     "readAt": "2026-12-04T12:53:48.333Z"
+    },
+    {
+     "about": "offer",
+     "value": "Taxi to Kakslauttanen, 115€ / 135€",
+     "sourceUrl": "https://laplandtripplanner.com/ivalo-airport/",
+     "readAt": "2026-12-04T12:53:48.333Z"
+    },
+    {
+     "about": "offer",
+     "value": "Taxi to Kiilopää, 130€ / 160€",
+     "sourceUrl": "https://laplandtripplanner.com/ivalo-airport/",
+     "readAt": "2026-12-04T12:53:48.333Z"
+    },
+    {
+     "about": "offer",
+     "value": "Taxi to Inari or Nellim, 125€ / 150€",
+     "sourceUrl": "https://laplandtripplanner.com/ivalo-airport/",
+     "readAt": "2026-12-04T12:53:48.333Z"
+    },
+    {
+     "about": "offer",
+     "value": "Hotel transfer, Star Arctic (Saariselkä), 85€ for 1 to 4 people",
+     "sourceUrl": "https://laplandtripplanner.com/ivalo-airport/",
+     "readAt": "2026-12-04T12:53:48.333Z"
+    },
+    {
+     "about": "offer",
+     "value": "Private transfer, Lapponia Tours, 140€ for 1 to 7 people",
+     "sourceUrl": "https://laplandtripplanner.com/ivalo-airport/",
+     "readAt": "2026-12-04T12:53:48.333Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Snowmobile safari in Rovaniemi: guided routes, gear included, free cancellation",
+     "sourceUrl": "https://laplandtripplanner.com/snowmobile-safari-lapland/",
+     "readAt": "2026-12-04T12:53:48.333Z"
+    },
+    {
+     "about": "payment",
+     "value": "low deposits from just £150 per person!",
+     "sourceUrl": "https://awin.magicbreaks.co.uk/lapland/?openform=1&utm_source=awin&sv1=affiliate&sv_campaign_id=3095893&awc=120834_1796290557_38502fd9e8820846c23a0045dfa5c7c7",
+     "readAt": "2026-12-04T12:53:48.333Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "Booking with free cancellation protects you – and if snow is your priority, mid-January onward is a safer bet.",
+     "sourceUrl": "https://laplandtripplanner.com/snowmobile-safari-lapland/",
+     "readAt": "2026-12-04T12:53:48.333Z"
+    }
+   ],
+   "kind": "taxi",
+   "lat": 68.65824133196064,
+   "lng": 27.54049329582115,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-arcticriverresort-fi",
+   "name": "Arctic River Resort",
+   "town": "Ivalo",
+   "website": "https://arcticriverresort.fi",
+   "offers": [
+    {
+     "name": "Sámi Culture Day in Inari Village",
+     "price": "145€ / person"
+    },
+    {
+     "name": "Explore Historic Nellim",
+     "price": "€145 / person"
+    },
+    {
+     "name": "Hiking Adventure to Lake Tuulisjärvi",
+     "price": "€155 / person"
+    },
+    {
+     "name": "Guided Canoeing Trip on the Ivalo River 2h",
+     "price": "60€ / person"
+    },
+    {
+     "name": "Ivalo River Canoeing Day Trip 5h",
+     "price": "from 90€ / person"
+    },
+    {
+     "name": "Lapland Adventure Ride 2h",
+     "price": "€115 / person"
+    },
+    {
+     "name": "Husky Wagon Ride",
+     "price": "€135 / adult"
+    },
+    {
+     "name": "Padel Court",
+     "price": "40€ per booking"
+    },
+    {
+     "name": "Saamelaisen kulttuurin päivä Inarin kylässä",
+     "price": "145€ / hlö"
+    },
+    {
+     "name": "Tutustuminen historialliseen Nellimöön",
+     "price": "145€ / hlö"
+    },
+    {
+     "name": "Eväsretki tunturijärvelle",
+     "price": "155€ / hlö"
+    },
+    {
+     "name": "Ohjattu melontaretki Ivalojoella 2h",
+     "price": "alkaen 60 EUR/hlö"
+    }
+   ],
+   "hours": "June 1 – September 30 (summer season)",
+   "phone": "+358 41 310 4773",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Arctic River Resort",
+     "sourceUrl": "https://www.arcticriverresort.fi/",
+     "readAt": "2026-12-04T12:53:22.437Z"
+    },
+    {
+     "about": "town",
+     "value": "Ivalo",
+     "sourceUrl": "https://www.arcticriverresort.fi/",
+     "readAt": "2026-12-04T12:53:22.437Z"
+    },
+    {
+     "about": "hours",
+     "value": "June 1 – September 30 (summer season)",
+     "sourceUrl": "https://www.arcticriverresort.fi/en/activities-ivalo/summer-activities/",
+     "readAt": "2026-12-04T12:53:22.437Z"
+    },
+    {
+     "about": "area",
+     "value": "Ivalo",
+     "sourceUrl": "https://www.arcticriverresort.fi/en/activities-ivalo/summer-activities/",
+     "readAt": "2026-12-04T12:53:22.437Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 41 310 4773",
+     "sourceUrl": "https://www.arcticriverresort.fi/en/activities-ivalo/summer-activities/",
+     "readAt": "2026-12-04T12:53:22.437Z"
+    },
+    {
+     "about": "offer",
+     "value": "Sámi Culture Day in Inari Village, 145€ / person",
+     "sourceUrl": "https://www.arcticriverresort.fi/en/activities-ivalo/summer-activities/",
+     "readAt": "2026-12-04T12:53:22.437Z"
+    },
+    {
+     "about": "offer",
+     "value": "Explore Historic Nellim, €145 / person",
+     "sourceUrl": "https://www.arcticriverresort.fi/en/activities-ivalo/summer-activities/",
+     "readAt": "2026-12-04T12:53:22.437Z"
+    },
+    {
+     "about": "offer",
+     "value": "Hiking Adventure to Lake Tuulisjärvi, €155 / person",
+     "sourceUrl": "https://www.arcticriverresort.fi/en/activities-ivalo/summer-activities/",
+     "readAt": "2026-12-04T12:53:22.437Z"
+    },
+    {
+     "about": "offer",
+     "value": "Guided Canoeing Trip on the Ivalo River 2h, 60€ / person",
+     "sourceUrl": "https://www.arcticriverresort.fi/en/activities-ivalo/summer-activities/",
+     "readAt": "2026-12-04T12:53:22.437Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ivalo River Canoeing Day Trip 5h, from 90€ / person",
+     "sourceUrl": "https://www.arcticriverresort.fi/en/activities-ivalo/summer-activities/",
+     "readAt": "2026-12-04T12:53:22.437Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lapland Adventure Ride 2h, €115 / person",
+     "sourceUrl": "https://www.arcticriverresort.fi/en/activities-ivalo/summer-activities/",
+     "readAt": "2026-12-04T12:53:22.437Z"
+    },
+    {
+     "about": "offer",
+     "value": "Husky Wagon Ride, €135 / adult",
+     "sourceUrl": "https://www.arcticriverresort.fi/en/activities-ivalo/summer-activities/",
+     "readAt": "2026-12-04T12:53:22.437Z"
+    },
+    {
+     "about": "offer",
+     "value": "Padel Court, 40€ per booking",
+     "sourceUrl": "https://www.arcticriverresort.fi/en/activities-ivalo/summer-activities/",
+     "readAt": "2026-12-04T12:53:22.437Z"
+    },
+    {
+     "about": "offer",
+     "value": "Saamelaisen kulttuurin päivä Inarin kylässä, 145€ / hlö",
+     "sourceUrl": "https://www.arcticriverresort.fi/aktiviteetit/kesaaktiviteetit/",
+     "readAt": "2026-12-04T12:53:22.437Z"
+    },
+    {
+     "about": "offer",
+     "value": "Tutustuminen historialliseen Nellimöön, 145€ / hlö",
+     "sourceUrl": "https://www.arcticriverresort.fi/aktiviteetit/kesaaktiviteetit/",
+     "readAt": "2026-12-04T12:53:22.437Z"
+    },
+    {
+     "about": "offer",
+     "value": "Eväsretki tunturijärvelle, 155€ / hlö",
+     "sourceUrl": "https://www.arcticriverresort.fi/aktiviteetit/kesaaktiviteetit/",
+     "readAt": "2026-12-04T12:53:22.437Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ohjattu melontaretki Ivalojoella 2h, alkaen 60 EUR/hlö",
+     "sourceUrl": "https://www.arcticriverresort.fi/aktiviteetit/kesaaktiviteetit/",
+     "readAt": "2026-12-04T12:53:22.437Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "phone: Book your Lapland summer holiday today!",
+     "sourceUrl": "https://www.arcticriverresort.fi/en/activities-ivalo/summer-activities/",
+     "readAt": "2026-12-04T12:53:22.437Z"
+    },
+    {
+     "about": "payment",
+     "value": "Bookings are binding and non-refundable.",
+     "sourceUrl": "https://www.arcticriverresort.fi/en/activities-ivalo/summer-activities/",
+     "readAt": "2026-12-04T12:53:22.437Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "Bookings are binding and non-refundable.",
+     "sourceUrl": "https://www.arcticriverresort.fi/en/activities-ivalo/summer-activities/",
+     "readAt": "2026-12-04T12:53:22.437Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6432101",
+     "sourceUrl": "https://www.openstreetmap.org/way/355285956",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5244854",
+     "sourceUrl": "https://www.openstreetmap.org/way/355285956",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2022, status active. Business ID 3321034-6",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3321034-6",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "address",
+     "value": "Tahkotörmäntie 75, 99800 IVALO",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3321034-6",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    }
+   ],
+   "kind": "husky safari",
+   "lat": 68.6432101,
+   "lng": 27.5244854,
+   "placed": "osm",
+   "source": "keenable+osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-auroravillage-fi",
+   "name": "Aurora Village Ivalo",
+   "town": "Ivalo",
+   "website": "https://auroravillage.fi",
+   "offers": [
+    {
+     "name": "Aurora Cabin"
+    },
+    {
+     "name": "Aurora Suite"
+    },
+    {
+     "name": "Aurora Tower"
+    },
+    {
+     "name": "Aurora Tower Suite"
+    },
+    {
+     "name": "BRUNCH MENU",
+     "price": "34 €"
+    },
+    {
+     "name": "Children",
+     "price": "17 €"
+    },
+    {
+     "name": "allspecial coffees",
+     "price": "3,00"
+    }
+   ],
+   "phone": "+358 10 419 7820",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Aurora Village Ivalo",
+     "sourceUrl": "https://www.auroravillage.fi/",
+     "readAt": "2026-12-04T12:54:27.850Z"
+    },
+    {
+     "about": "town",
+     "value": "Ivalo",
+     "sourceUrl": "https://www.auroravillage.fi/",
+     "readAt": "2026-12-04T12:54:27.850Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 10 419 7820",
+     "sourceUrl": "https://www.auroravillage.fi/en/terms-and-conditions/",
+     "readAt": "2026-12-04T12:54:27.850Z"
+    },
+    {
+     "about": "offer",
+     "value": "Aurora Cabin",
+     "sourceUrl": "https://www.auroravillage.fi/",
+     "readAt": "2026-12-04T12:54:27.850Z"
+    },
+    {
+     "about": "offer",
+     "value": "Aurora Suite",
+     "sourceUrl": "https://www.auroravillage.fi/",
+     "readAt": "2026-12-04T12:54:27.850Z"
+    },
+    {
+     "about": "offer",
+     "value": "Aurora Tower",
+     "sourceUrl": "https://www.auroravillage.fi/",
+     "readAt": "2026-12-04T12:54:27.850Z"
+    },
+    {
+     "about": "offer",
+     "value": "Aurora Tower Suite",
+     "sourceUrl": "https://www.auroravillage.fi/",
+     "readAt": "2026-12-04T12:54:27.850Z"
+    },
+    {
+     "about": "offer",
+     "value": "BRUNCH MENU, 34 €",
+     "sourceUrl": "https://auroravillage.fi/aurora-blog/summer-brunch-ivalo",
+     "readAt": "2026-12-04T12:54:27.850Z"
+    },
+    {
+     "about": "offer",
+     "value": "Children, 17 €",
+     "sourceUrl": "https://auroravillage.fi/aurora-blog/summer-brunch-ivalo",
+     "readAt": "2026-12-04T12:54:27.850Z"
+    },
+    {
+     "about": "offer",
+     "value": "allspecial coffees, 3,00",
+     "sourceUrl": "https://auroravillage.fi/aurora-blog/summer-brunch-ivalo",
+     "readAt": "2026-12-04T12:54:27.850Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online",
+     "sourceUrl": "https://www.auroravillage.fi/aurora-tower/",
+     "readAt": "2026-12-04T12:54:27.850Z"
+    },
+    {
+     "about": "payment",
+     "value": "Activities must be paid in full at least 48 hours before the departure.",
+     "sourceUrl": "https://www.auroravillage.fi/en/terms-and-conditions/",
+     "readAt": "2026-12-04T12:54:27.850Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "After 30 days before arrival 100% cancellation fee will occur.",
+     "sourceUrl": "https://www.auroravillage.fi/en/terms-and-conditions/",
+     "readAt": "2026-12-04T12:54:27.850Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6503774",
+     "sourceUrl": "https://www.openstreetmap.org/node/6728918485",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5089013",
+     "sourceUrl": "https://www.openstreetmap.org/node/6728918485",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "northern lights tour",
+   "lat": 68.6503774,
+   "lng": 27.5089013,
+   "placed": "osm",
+   "source": "keenable+osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-aurora-village-oy-2756328-4",
+   "name": "Aurora Village Oy",
+   "town": "Ivalo",
+   "website": "https://www.auroravillage.fi",
+   "offers": [],
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Aurora Village Oy",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2756328-4",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "kind",
+     "value": "Other reservation service and related activities",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2756328-4",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.auroravillage.fi",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2756328-4",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "address",
+     "value": "Aurorakuja 38, 99800 IVALO",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2756328-4",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2016, status active. Business ID 2756328-4",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2756328-4",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    }
+   ],
+   "kind": "northern lights tour",
+   "lat": 68.65932588012433,
+   "lng": 27.53998151329679,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-polarcreek-fi",
+   "name": "Black house Rahajarvi",
+   "town": "Ivalo",
+   "website": "https://polarcreek.fi",
+   "offers": [],
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Black house Rahajarvi",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2648376-8",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "kind",
+     "value": "Short-stay accommodation in holiday cottages and cabins",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2648376-8",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "website",
+     "value": "https://polarcreek.fi",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2648376-8",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "address",
+     "value": "Eemintie 40, 99800 IVALO",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2648376-8",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2014, status active. Business ID 2648376-8",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2648376-8",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 68.65509221773013,
+   "lng": 27.53714536292008,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-osm-node-1664020311",
+   "name": "Cafe Stop",
+   "town": "Ivalo",
+   "website": "http://www.cafestop.fi/",
+   "offers": [],
+   "hours": "Mo-Fr 10:00-16:00; Sa,Su off",
+   "phone": "+358 40 4160786",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Cafe Stop",
+     "sourceUrl": "https://www.openstreetmap.org/node/1664020311",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "cafe",
+     "sourceUrl": "https://www.openstreetmap.org/node/1664020311",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6592707",
+     "sourceUrl": "https://www.openstreetmap.org/node/1664020311",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.540095",
+     "sourceUrl": "https://www.openstreetmap.org/node/1664020311",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "website",
+     "value": "http://www.cafestop.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/1664020311",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 4160786",
+     "sourceUrl": "https://www.openstreetmap.org/node/1664020311",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 10:00-16:00; Sa,Su off",
+     "sourceUrl": "https://www.openstreetmap.org/node/1664020311",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "cafe",
+   "lat": 68.6592707,
+   "lng": 27.540095,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-osm-node-12435015555",
+   "name": "Ellappi Oy",
+   "town": "Ivalo",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ellappi Oy",
+     "sourceUrl": "https://www.openstreetmap.org/node/12435015555",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "electrician",
+     "sourceUrl": "https://www.openstreetmap.org/node/12435015555",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6586435",
+     "sourceUrl": "https://www.openstreetmap.org/node/12435015555",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5332651",
+     "sourceUrl": "https://www.openstreetmap.org/node/12435015555",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "electrician",
+   "lat": 68.6586435,
+   "lng": 27.5332651,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-osm-node-13272367602",
+   "name": "Elokuvateatteri Kaarre",
+   "town": "Ivalo",
+   "website": "https://www.inari.fi/fi/palvelut/sivistyspalvelut/kulttuuri/elokuvateatteri-kaarre",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Elokuvateatteri Kaarre",
+     "sourceUrl": "https://www.openstreetmap.org/node/13272367602",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "cinema",
+     "sourceUrl": "https://www.openstreetmap.org/node/13272367602",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6626581",
+     "sourceUrl": "https://www.openstreetmap.org/node/13272367602",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5490533",
+     "sourceUrl": "https://www.openstreetmap.org/node/13272367602",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.inari.fi/fi/palvelut/sivistyspalvelut/kulttuuri/elokuvateatteri-kaarre",
+     "sourceUrl": "https://www.openstreetmap.org/node/13272367602",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "cinema",
+   "lat": 68.6626581,
+   "lng": 27.5490533,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-osm-node-2290201853",
+   "name": "Extra Piste",
+   "town": "Ivalo",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Extra Piste",
+     "sourceUrl": "https://www.openstreetmap.org/node/2290201853",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "doityourself shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/2290201853",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6560977",
+     "sourceUrl": "https://www.openstreetmap.org/node/2290201853",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5419431",
+     "sourceUrl": "https://www.openstreetmap.org/node/2290201853",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "doityourself shop",
+   "lat": 68.6560977,
+   "lng": 27.5419431,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-extreme-huskies-ky-2471650-5",
+   "name": "Extreme Huskies Ky",
+   "town": "Ivalo",
+   "website": "https://www.extremehuskies.com",
+   "offers": [],
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Extreme Huskies Ky",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2471650-5",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "kind",
+     "value": "Other reservation service and related activities",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2471650-5",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.extremehuskies.com",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2471650-5",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2012, status active. Business ID 2471650-5",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2471650-5",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    }
+   ],
+   "kind": "tour office",
+   "lat": 68.6579736307684,
+   "lng": 27.53896769222446,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-extreme-huskysafaris-oy-2789162-4",
+   "name": "Extreme Huskysafaris Oy",
+   "town": "Ivalo",
+   "website": "https://www.extremehuskies.com",
+   "offers": [],
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Extreme Huskysafaris Oy",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2789162-4",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "kind",
+     "value": "Other reservation service and related activities",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2789162-4",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.extremehuskies.com",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2789162-4",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "address",
+     "value": "Laanapääntie 308, 99800 IVALO",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2789162-4",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2016, status active. Business ID 2789162-4",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2789162-4",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    }
+   ],
+   "kind": "husky safari",
+   "lat": 68.65673302089569,
+   "lng": 27.539476288121694,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-finnaali-oy-3211369-1",
+   "name": "Finnaali Oy",
+   "town": "Ivalo",
+   "website": "https://www.finnaali.fi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Finnaali Oy",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3211369-1",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "kind",
+     "value": "Short-stay accommodation in apartments and rooms",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3211369-1",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.finnaali.fi",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3211369-1",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2021, status active. Business ID 3211369-1",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3211369-1",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 68.66146637942113,
+   "lng": 27.53614573988685,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-frozen-land-husky-3470987-8",
+   "name": "Frozen Land Husky",
+   "town": "Ivalo",
+   "website": "https://www.frozenlakehusky.com",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Frozen Land Husky",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3470987-8",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "kind",
+     "value": "Other reservation service and related activities",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3470987-8",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.frozenlakehusky.com",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3470987-8",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "address",
+     "value": "Auskottivaarantie 161, 99800 IVALO",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3470987-8",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2024, status active. Business ID 3470987-8",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3470987-8",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    }
+   ],
+   "kind": "husky safari",
+   "lat": 68.65703704141784,
+   "lng": 27.541897877106656,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-galdu-lapland-oy-3433672-5",
+   "name": "Galdu Lapland Oy",
+   "town": "Ivalo",
+   "website": "https://www.galdu.fi",
+   "offers": [],
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Galdu Lapland Oy",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3433672-5",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "kind",
+     "value": "Hotels and similar accommodation",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3433672-5",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.galdu.fi",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3433672-5",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "address",
+     "value": "Viskitie 1, 99830 SAARISELKÄ",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3433672-5",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2024, status active. Business ID 3433672-5",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3433672-5",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 68.6573,
+   "lng": 27.539,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-osm-node-1663104501",
+   "name": "Hannan pizza",
+   "town": "Ivalo",
+   "offers": [],
+   "phone": "+358 16 661 909",
+   "email": "hannanpizza@hannanpizza.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hannan pizza",
+     "sourceUrl": "https://www.openstreetmap.org/node/1663104501",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "fast food",
+     "sourceUrl": "https://www.openstreetmap.org/node/1663104501",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6557499",
+     "sourceUrl": "https://www.openstreetmap.org/node/1663104501",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5400173",
+     "sourceUrl": "https://www.openstreetmap.org/node/1663104501",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 16 661 909",
+     "sourceUrl": "https://www.openstreetmap.org/node/1663104501",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "email",
+     "value": "hannanpizza@hannanpizza.fi",
+     "sourceUrl": "https://www.openstreetmap.org/node/1663104501",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "fast food",
+   "lat": 68.6557499,
+   "lng": 27.5400173,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-happyhuskies-fi",
+   "name": "Happy Huskies",
+   "town": "Ivalo",
+   "website": "https://happyhuskies.fi",
+   "offers": [
+    {
+     "name": "Husky Safari"
+    },
+    {
+     "name": "Kennel Visit"
+    },
+    {
+     "name": "Sauna, Ice Swimming & Hot Tub"
+    },
+    {
+     "name": "Sauna & Jacuzzi"
+    },
+    {
+     "name": "Private Chef"
+    },
+    {
+     "name": "All-Inclusive overnight"
+    },
+    {
+     "name": "Photography Package"
+    },
+    {
+     "name": "Transportation"
+    },
+    {
+     "name": "Driving lesson"
+    },
+    {
+     "name": "Husky sled ride"
+    },
+    {
+     "name": "Husky playtime"
+    },
+    {
+     "name": "Warm refreshments / lunch & dessert"
+    }
+   ],
+   "phone": "+358 50 598 8488",
+   "email": "pauliina@happyhuskies.fi",
+   "bookingMethod": "form",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Happy Huskies",
+     "sourceUrl": "https://happyhuskies.fi/",
+     "readAt": "2026-12-04T12:53:17.960Z"
+    },
+    {
+     "about": "town",
+     "value": "IVALO",
+     "sourceUrl": "https://happyhuskies.fi/contact/",
+     "readAt": "2026-12-04T12:53:17.960Z"
+    },
+    {
+     "about": "area",
+     "value": "Lapland",
+     "sourceUrl": "https://happyhuskies.fi/",
+     "readAt": "2026-12-04T12:53:17.960Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 50 598 8488",
+     "sourceUrl": "https://happyhuskies.fi/additional-luxury/",
+     "readAt": "2026-12-04T12:53:17.960Z"
+    },
+    {
+     "about": "email",
+     "value": "pauliina@happyhuskies.fi",
+     "sourceUrl": "https://happyhuskies.fi/additional-luxury/",
+     "readAt": "2026-12-04T12:53:17.960Z"
+    },
+    {
+     "about": "offer",
+     "value": "Husky Safari",
+     "sourceUrl": "https://happyhuskies.fi/",
+     "readAt": "2026-12-04T12:53:17.960Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kennel Visit",
+     "sourceUrl": "https://happyhuskies.fi/",
+     "readAt": "2026-12-04T12:53:17.960Z"
+    },
+    {
+     "about": "offer",
+     "value": "Sauna, Ice Swimming & Hot Tub",
+     "sourceUrl": "https://happyhuskies.fi/",
+     "readAt": "2026-12-04T12:53:17.960Z"
+    },
+    {
+     "about": "offer",
+     "value": "Sauna & Jacuzzi",
+     "sourceUrl": "https://happyhuskies.fi/",
+     "readAt": "2026-12-04T12:53:17.960Z"
+    },
+    {
+     "about": "offer",
+     "value": "Private Chef",
+     "sourceUrl": "https://happyhuskies.fi/",
+     "readAt": "2026-12-04T12:53:17.960Z"
+    },
+    {
+     "about": "offer",
+     "value": "All-Inclusive overnight",
+     "sourceUrl": "https://happyhuskies.fi/",
+     "readAt": "2026-12-04T12:53:17.960Z"
+    },
+    {
+     "about": "offer",
+     "value": "Photography Package",
+     "sourceUrl": "https://happyhuskies.fi/",
+     "readAt": "2026-12-04T12:53:17.960Z"
+    },
+    {
+     "about": "offer",
+     "value": "Transportation",
+     "sourceUrl": "https://happyhuskies.fi/additional-luxury/",
+     "readAt": "2026-12-04T12:53:17.960Z"
+    },
+    {
+     "about": "offer",
+     "value": "Driving lesson",
+     "sourceUrl": "https://happyhuskies.fi/huskysafari/",
+     "readAt": "2026-12-04T12:53:17.960Z"
+    },
+    {
+     "about": "offer",
+     "value": "Husky sled ride",
+     "sourceUrl": "https://happyhuskies.fi/huskysafari/",
+     "readAt": "2026-12-04T12:53:17.960Z"
+    },
+    {
+     "about": "offer",
+     "value": "Husky playtime",
+     "sourceUrl": "https://happyhuskies.fi/huskysafari/",
+     "readAt": "2026-12-04T12:53:17.960Z"
+    },
+    {
+     "about": "offer",
+     "value": "Warm refreshments / lunch & dessert",
+     "sourceUrl": "https://happyhuskies.fi/huskysafari/",
+     "readAt": "2026-12-04T12:53:17.960Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "phone: Call or watsapp: +358 50 598 8488",
+     "sourceUrl": "https://happyhuskies.fi/additional-luxury/",
+     "readAt": "2026-12-04T12:53:17.960Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2025, status active. Business ID 3536397-9",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3536397-9",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "address",
+     "value": "Alatörmäsentie 29b, 99800 IVALO",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3536397-9",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    }
+   ],
+   "kind": "husky safari",
+   "lat": 68.65492280868054,
+   "lng": 27.542328079479052,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-osm-node-7769789040",
+   "name": "Hieroja Juho Jumisko",
+   "town": "Ivalo",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hieroja Juho Jumisko",
+     "sourceUrl": "https://www.openstreetmap.org/node/7769789040",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "massage shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/7769789040",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6581652",
+     "sourceUrl": "https://www.openstreetmap.org/node/7769789040",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5451305",
+     "sourceUrl": "https://www.openstreetmap.org/node/7769789040",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "massage shop",
+   "lat": 68.6581652,
+   "lng": 27.5451305,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-osm-node-2290277813",
+   "name": "Hierontahoito-Ruvvimtipsu Sametta",
+   "town": "Ivalo",
+   "offers": [],
+   "email": "info@hierontasametta.com",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hierontahoito-Ruvvimtipsu Sametta",
+     "sourceUrl": "https://www.openstreetmap.org/node/2290277813",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "massage shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/2290277813",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.659432",
+     "sourceUrl": "https://www.openstreetmap.org/node/2290277813",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5349868",
+     "sourceUrl": "https://www.openstreetmap.org/node/2290277813",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "email",
+     "value": "info@hierontasametta.com",
+     "sourceUrl": "https://www.openstreetmap.org/node/2290277813",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "massage shop",
+   "lat": 68.659432,
+   "lng": 27.5349868,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-osm-node-256542105",
+   "name": "Hipun kellari",
+   "town": "Ivalo",
+   "offers": [],
+   "phone": "+358 16 320 8800",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hipun kellari",
+     "sourceUrl": "https://www.openstreetmap.org/node/256542105",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "nightclub",
+     "sourceUrl": "https://www.openstreetmap.org/node/256542105",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6600903",
+     "sourceUrl": "https://www.openstreetmap.org/node/256542105",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5405097",
+     "sourceUrl": "https://www.openstreetmap.org/node/256542105",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 16 320 8800",
+     "sourceUrl": "https://www.openstreetmap.org/node/256542105",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "nightclub",
+   "lat": 68.6600903,
+   "lng": 27.5405097,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-hotelivalo-fi",
+   "name": "Hotel Ivalo",
+   "town": "Ivalo",
+   "website": "https://hotelivalo.fi",
+   "offers": [
+    {
+     "name": "BREAKFAST",
+     "price": "20€ per person"
+    }
+   ],
+   "hours": "Mon – Sun 7:00 am to 9:30 pm",
+   "phone": "016 688 111",
+   "email": "hotelivalo@hotelivalo.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hotel Ivalo",
+     "sourceUrl": "https://hotelivalo.fi/",
+     "readAt": "2026-12-04T12:53:32.205Z"
+    },
+    {
+     "about": "town",
+     "value": "Ivalo",
+     "sourceUrl": "https://hotelivalo.fi/company-contact/",
+     "readAt": "2026-12-04T12:53:32.205Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mon – Sun 7:00 am to 9:30 pm",
+     "sourceUrl": "https://hotelivalo.fi/",
+     "readAt": "2026-12-04T12:53:32.205Z"
+    },
+    {
+     "about": "phone",
+     "value": "016 688 111",
+     "sourceUrl": "https://hotelivalo.fi/company-contact/",
+     "readAt": "2026-12-04T12:53:32.205Z"
+    },
+    {
+     "about": "email",
+     "value": "hotelivalo@hotelivalo.fi",
+     "sourceUrl": "https://hotelivalo.fi/company-contact/",
+     "readAt": "2026-12-04T12:53:32.205Z"
+    },
+    {
+     "about": "offer",
+     "value": "BREAKFAST, 20€ per person",
+     "sourceUrl": "https://hotelivalo.fi/",
+     "readAt": "2026-12-04T12:53:32.205Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "email: Our activity department Club Nord can be found under the same roof, but we do recommend that you book your activities in advance from: sales@clubnord.fi",
+     "sourceUrl": "https://hotelivalo.fi/faq/",
+     "readAt": "2026-12-04T12:53:32.205Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6553628",
+     "sourceUrl": "https://www.openstreetmap.org/node/12997087802",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5419688",
+     "sourceUrl": "https://www.openstreetmap.org/node/12997087802",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6499825",
+     "sourceUrl": "https://www.openstreetmap.org/way/219742041",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5415532",
+     "sourceUrl": "https://www.openstreetmap.org/way/219742041",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6500007",
+     "sourceUrl": "https://www.openstreetmap.org/node/1073807178",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5416685",
+     "sourceUrl": "https://www.openstreetmap.org/node/1073807178",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.64982",
+     "sourceUrl": "https://www.openstreetmap.org/node/1667365907",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5420092",
+     "sourceUrl": "https://www.openstreetmap.org/node/1667365907",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 68.64982,
+   "lng": 27.5420092,
+   "placed": "osm",
+   "source": "keenable+osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-korpikartano-fi",
+   "name": "Hotel Korpikartano Oy Ltd",
+   "town": "Ivalo",
+   "website": "http://www.korpikartano.fi",
+   "offers": [],
+   "bookingMethod": "email",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hotel Korpikartano Oy Ltd",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2953060-3",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "kind",
+     "value": "Hotels and similar accommodation",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2953060-3",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "website",
+     "value": "http://www.korpikartano.fi",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2953060-3",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "address",
+     "value": "Meneskartanontie 71, 99800 IVALO",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2953060-3",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2018, status active. Business ID 2953060-3",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2953060-3",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 68.6573,
+   "lng": 27.541517622706735,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-hotellikultahippu-fi",
+   "name": "Hotelli Kultahippu",
+   "town": "Ivalo",
+   "website": "https://hotellikultahippu.fi",
+   "offers": [
+    {
+     "name": "majoitusta"
+    },
+    {
+     "name": "ravintolapalveluita"
+    },
+    {
+     "name": "talviaktiviteetteja"
+    },
+    {
+     "name": "Lounas Buffet"
+    },
+    {
+     "name": "hotellihuoneisiimme"
+    },
+    {
+     "name": "Aamiainen"
+    },
+    {
+     "name": "Kahden makuuhuoneen huoneisto"
+    },
+    {
+     "name": "Huoneisto"
+    },
+    {
+     "name": "Huoneisto – Oma sauna"
+    },
+    {
+     "name": "Deluxe – Kahden hengen huone – Twin – Sauna"
+    },
+    {
+     "name": "Deluxe Twin Room"
+    },
+    {
+     "name": "Standard Twin Room"
+    }
+   ],
+   "hours": "Vastaanotto: Ma-Pe 6:30 - 22:00 La-Su 7:00 - 22:00\nRavintola: Ma-Su 12:00 -23:00 (Ruokatilaukset klo 22:00 mennessä)\nAamiainen: Ma-Pe 6:30 - 10:00 La-Su 7:00 – 10:00 Arkipyhinä 7:00 – 10:00",
+   "phone": "+358 40 179 6069",
+   "email": "sales@visitinari.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hotelli Kultahippu",
+     "sourceUrl": "https://hotellikultahippu.fi/",
+     "readAt": "2026-12-04T12:53:32.180Z"
+    },
+    {
+     "about": "town",
+     "value": "Ivalo",
+     "sourceUrl": "https://hotellikultahippu.fi/",
+     "readAt": "2026-12-04T12:53:32.180Z"
+    },
+    {
+     "about": "hours",
+     "value": "Vastaanotto: Ma-Pe 6:30 - 22:00 La-Su 7:00 - 22:00\nRavintola: Ma-Su 12:00 -23:00 (Ruokatilaukset klo 22:00 mennessä)\nAamiainen: Ma-Pe 6:30 - 10:00 La-Su 7:00 – 10:00 Arkipyhinä 7:00 – 10:00",
+     "sourceUrl": "https://hotellikultahippu.fi/",
+     "readAt": "2026-12-04T12:53:32.180Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 179 6069",
+     "sourceUrl": "https://hotellikultahippu.fi/",
+     "readAt": "2026-12-04T12:53:32.180Z"
+    },
+    {
+     "about": "email",
+     "value": "sales@visitinari.fi",
+     "sourceUrl": "https://hotellikultahippu.fi/",
+     "readAt": "2026-12-04T12:53:32.180Z"
+    },
+    {
+     "about": "offer",
+     "value": "majoitusta",
+     "sourceUrl": "https://hotellikultahippu.fi/",
+     "readAt": "2026-12-04T12:53:32.180Z"
+    },
+    {
+     "about": "offer",
+     "value": "ravintolapalveluita",
+     "sourceUrl": "https://hotellikultahippu.fi/",
+     "readAt": "2026-12-04T12:53:32.180Z"
+    },
+    {
+     "about": "offer",
+     "value": "talviaktiviteetteja",
+     "sourceUrl": "https://hotellikultahippu.fi/",
+     "readAt": "2026-12-04T12:53:32.180Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lounas Buffet",
+     "sourceUrl": "https://hotellikultahippu.fi/",
+     "readAt": "2026-12-04T12:53:32.180Z"
+    },
+    {
+     "about": "offer",
+     "value": "hotellihuoneisiimme",
+     "sourceUrl": "https://hotellikultahippu.fi/",
+     "readAt": "2026-12-04T12:53:32.180Z"
+    },
+    {
+     "about": "offer",
+     "value": "Aamiainen",
+     "sourceUrl": "https://hotellikultahippu.fi/",
+     "readAt": "2026-12-04T12:53:32.180Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kahden makuuhuoneen huoneisto",
+     "sourceUrl": "https://hotellikultahippu.fi/huoneet/",
+     "readAt": "2026-12-04T12:53:32.180Z"
+    },
+    {
+     "about": "offer",
+     "value": "Huoneisto",
+     "sourceUrl": "https://hotellikultahippu.fi/huoneet/",
+     "readAt": "2026-12-04T12:53:32.180Z"
+    },
+    {
+     "about": "offer",
+     "value": "Huoneisto – Oma sauna",
+     "sourceUrl": "https://hotellikultahippu.fi/huoneet/",
+     "readAt": "2026-12-04T12:53:32.180Z"
+    },
+    {
+     "about": "offer",
+     "value": "Deluxe – Kahden hengen huone – Twin – Sauna",
+     "sourceUrl": "https://hotellikultahippu.fi/huoneet/",
+     "readAt": "2026-12-04T12:53:32.180Z"
+    },
+    {
+     "about": "offer",
+     "value": "Deluxe Twin Room",
+     "sourceUrl": "https://hotellikultahippu.fi/en/rooms/",
+     "readAt": "2026-12-04T12:53:32.180Z"
+    },
+    {
+     "about": "offer",
+     "value": "Standard Twin Room",
+     "sourceUrl": "https://hotellikultahippu.fi/en/rooms/",
+     "readAt": "2026-12-04T12:53:32.180Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Varaa huone verkosta",
+     "sourceUrl": "https://hotellikultahippu.fi/",
+     "readAt": "2026-12-04T12:53:32.180Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6601564",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662368617",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5400702",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662368617",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "sauna",
+   "lat": 68.6601564,
+   "lng": 27.5400702,
+   "placed": "osm",
+   "source": "keenable+osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-ilonka-2159334-3",
+   "name": "Ilonka",
+   "town": "Ivalo",
+   "website": "https://www.ilonka.fi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ilonka",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2159334-3",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "kind",
+     "value": "Activities of amusement parks and theme parks",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2159334-3",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.ilonka.fi",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2159334-3",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "address",
+     "value": "Rovaniementie 915, 99800 IVALO",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2159334-3",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2007, status active. Business ID 2159334-3",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2159334-3",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    }
+   ],
+   "kind": "business",
+   "lat": 68.66091523268511,
+   "lng": 27.539520589836293,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-inari-saariselka-matkailumarkkinointi-0923166-5",
+   "name": "Inari-Saariselkä Matkailumarkkinointi",
+   "town": "Ivalo",
+   "website": "https://www.inarisaariselka.fi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Inari-Saariselkä Matkailumarkkinointi",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/0923166-5",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "kind",
+     "value": "Other reservation service and related activities",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/0923166-5",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.inarisaariselka.fi",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/0923166-5",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 1993, status active. Business ID 0923166-5",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/0923166-5",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    }
+   ],
+   "kind": "tour office",
+   "lat": 68.65739501577141,
+   "lng": 27.5408576198485,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-ivaloexperiences-com",
+   "name": "Ivalo Experiences",
+   "town": "Ivalo",
+   "website": "https://ivaloexperiences.com",
+   "offers": [
+    {
+     "name": "Aurora hunting by minivan",
+     "price": "150 euros per person."
+    },
+    {
+     "name": "Private visit for 2–4 people",
+     "price": "700 euros total."
+    },
+    {
+     "name": "Kota Dinner in the Traditional Hut",
+     "price": "170 euros per person"
+    }
+   ],
+   "hours": "Every day from December to April between 10 PM to 01 AM.",
+   "phone": "+358-50-370-1331",
+   "email": "info@ivaloexperiences.com",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ivalo Experiences",
+     "sourceUrl": "https://ivaloexperiences.com/",
+     "readAt": "2026-12-04T12:53:10.348Z"
+    },
+    {
+     "about": "town",
+     "value": "Ivalo",
+     "sourceUrl": "https://ivaloexperiences.com/",
+     "readAt": "2026-12-04T12:53:10.348Z"
+    },
+    {
+     "about": "hours",
+     "value": "Every day from December to April between 10 PM to 01 AM.",
+     "sourceUrl": "https://ivaloexperiences.com/activities/aurora-hunting-by-minivan/",
+     "readAt": "2026-12-04T12:53:10.348Z"
+    },
+    {
+     "about": "area",
+     "value": "Ivalo, Inari, or Saariselkä areas",
+     "sourceUrl": "https://ivaloexperiences.com/activities/aurora-hunting-by-minivan/",
+     "readAt": "2026-12-04T12:53:10.348Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358-50-370-1331",
+     "sourceUrl": "https://ivaloexperiences.com/activities/aurora-hunting-by-minivan/",
+     "readAt": "2026-12-04T12:53:10.348Z"
+    },
+    {
+     "about": "email",
+     "value": "info@ivaloexperiences.com",
+     "sourceUrl": "https://ivaloexperiences.com/info/",
+     "readAt": "2026-12-04T12:53:10.348Z"
+    },
+    {
+     "about": "offer",
+     "value": "Aurora hunting by minivan, 150 euros per person.",
+     "sourceUrl": "https://ivaloexperiences.com/activities/aurora-hunting-by-minivan/",
+     "readAt": "2026-12-04T12:53:10.348Z"
+    },
+    {
+     "about": "offer",
+     "value": "Private visit for 2–4 people, 700 euros total.",
+     "sourceUrl": "https://ivaloexperiences.com/activities/aurora-hunting-by-minivan/",
+     "readAt": "2026-12-04T12:53:10.348Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kota Dinner in the Traditional Hut, 170 euros per person",
+     "sourceUrl": "https://ivaloexperiences.com/activities/kota-dinner/",
+     "readAt": "2026-12-04T12:53:10.348Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: You can pay for the activities directly through the booking system.",
+     "sourceUrl": "https://ivaloexperiences.com/info/",
+     "readAt": "2026-12-04T12:53:10.348Z"
+    },
+    {
+     "about": "payment",
+     "value": "You can pay for the activities directly through the booking system.",
+     "sourceUrl": "https://ivaloexperiences.com/info/",
+     "readAt": "2026-12-04T12:53:10.348Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2024, status active. Business ID 3435671-8",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3435671-8",
+     "readAt": "2026-12-04T12:53:10.461Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2024, status active. Business ID 3435671-8",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3435671-8",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    }
+   ],
+   "kind": "northern lights tour",
+   "lat": 68.65617655872282,
+   "lng": 27.536121475595206,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-ivaloreindeerfarm-com",
+   "name": "Ivalo Reindeer Farm",
+   "town": "Ivalo",
+   "website": "https://ivaloreindeerfarm.com",
+   "offers": [
+    {
+     "name": "Moment with reindeers",
+     "price": "157€ / adult"
+    },
+    {
+     "name": "Aurora reindeer experience",
+     "price": "213€ / adult"
+    },
+    {
+     "name": "Reindeer Farm Visit",
+     "price": "40€ / adult"
+    },
+    {
+     "name": "Meet Santa",
+     "price": "€ 490 / 2 - 4 persons"
+    }
+   ],
+   "phone": "+358 45 258 3849",
+   "email": "info@ivaloreindeerfarm.com",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ivalo Reindeer Farm",
+     "sourceUrl": "https://www.ivaloreindeerfarm.com/en/",
+     "readAt": "2026-12-04T12:53:28.962Z"
+    },
+    {
+     "about": "town",
+     "value": "Ivalo",
+     "sourceUrl": "https://www.ivaloreindeerfarm.com/en/",
+     "readAt": "2026-12-04T12:53:28.962Z"
+    },
+    {
+     "about": "area",
+     "value": "Lapland",
+     "sourceUrl": "https://www.ivaloreindeerfarm.com/en/",
+     "readAt": "2026-12-04T12:53:28.962Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 45 258 3849",
+     "sourceUrl": "https://www.ivaloreindeerfarm.com/en/",
+     "readAt": "2026-12-04T12:53:28.962Z"
+    },
+    {
+     "about": "email",
+     "value": "info@ivaloreindeerfarm.com",
+     "sourceUrl": "https://www.ivaloreindeerfarm.com/en/yhteystiedot/",
+     "readAt": "2026-12-04T12:53:28.962Z"
+    },
+    {
+     "about": "offer",
+     "value": "Moment with reindeers, 157€ / adult",
+     "sourceUrl": "https://www.ivaloreindeerfarm.com/en/experiences/",
+     "readAt": "2026-12-04T12:53:28.962Z"
+    },
+    {
+     "about": "offer",
+     "value": "Aurora reindeer experience, 213€ / adult",
+     "sourceUrl": "https://www.ivaloreindeerfarm.com/en/experiences/",
+     "readAt": "2026-12-04T12:53:28.962Z"
+    },
+    {
+     "about": "offer",
+     "value": "Reindeer Farm Visit, 40€ / adult",
+     "sourceUrl": "https://www.ivaloreindeerfarm.com/en/experiences/",
+     "readAt": "2026-12-04T12:53:28.962Z"
+    },
+    {
+     "about": "offer",
+     "value": "Meet Santa, € 490 / 2 - 4 persons",
+     "sourceUrl": "https://www.ivaloreindeerfarm.com/en/experiences/",
+     "readAt": "2026-12-04T12:53:28.962Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Book your tour in advance through the calendar below, and come join us in Lapland for a once-in-a-lifetime experience!",
+     "sourceUrl": "https://www.ivaloreindeerfarm.com/en/",
+     "readAt": "2026-12-04T12:53:28.962Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "100% refund for cancellations made at least 30 days before the start of the booked program.",
+     "sourceUrl": "https://www.ivaloreindeerfarm.com/en/yhteystiedot/",
+     "readAt": "2026-12-04T12:53:28.962Z"
+    }
+   ],
+   "kind": "reindeer farm",
+   "lat": 68.65800508728505,
+   "lng": 27.533037470822297,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-ivalorivercamping-com",
+   "name": "Ivalo River Camping",
+   "town": "Ivalo",
+   "website": "https://ivalorivercamping.com",
+   "offers": [
+    {
+     "name": "Aurora Camp by Snowmobile"
+    },
+    {
+     "name": "Snowmobile Safari 1 h"
+    },
+    {
+     "name": "Snowshoe Walk in the Arctic"
+    }
+   ],
+   "phone": "+358 400 395 046",
+   "email": "ivalorivercamping.com",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ivalo River Camping",
+     "sourceUrl": "https://ivalorivercamping.com/",
+     "readAt": "2026-12-04T12:53:22.075Z"
+    },
+    {
+     "about": "town",
+     "value": "Ivalo",
+     "sourceUrl": "https://ivalorivercamping.com/",
+     "readAt": "2026-12-04T12:53:22.075Z"
+    },
+    {
+     "about": "area",
+     "value": "Ivalo",
+     "sourceUrl": "https://ivalorivercamping.com/",
+     "readAt": "2026-12-04T12:53:22.075Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 400 395 046",
+     "sourceUrl": "https://ivalorivercamping.com/activity-booking-terms/",
+     "readAt": "2026-12-04T12:53:22.075Z"
+    },
+    {
+     "about": "email",
+     "value": "ivalorivercamping.com",
+     "sourceUrl": "https://ivalorivercamping.com/booking-terms/",
+     "readAt": "2026-12-04T12:53:22.075Z"
+    },
+    {
+     "about": "offer",
+     "value": "Aurora Camp by Snowmobile",
+     "sourceUrl": "https://ivalorivercamping.com/",
+     "readAt": "2026-12-04T12:53:22.075Z"
+    },
+    {
+     "about": "offer",
+     "value": "Snowmobile Safari 1 h",
+     "sourceUrl": "https://ivalorivercamping.com/",
+     "readAt": "2026-12-04T12:53:22.075Z"
+    },
+    {
+     "about": "offer",
+     "value": "Snowshoe Walk in the Arctic",
+     "sourceUrl": "https://ivalorivercamping.com/",
+     "readAt": "2026-12-04T12:53:22.075Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Verkkovaraus maksetaan kokonaisuudessaan varauksen yhteydessä.",
+     "sourceUrl": "https://ivalorivercamping.com/fi/activity-booking-terms/",
+     "readAt": "2026-12-04T12:53:22.075Z"
+    },
+    {
+     "about": "payment",
+     "value": "Online bookings are paid in full at the time of booking.",
+     "sourceUrl": "https://ivalorivercamping.com/activity-booking-terms/",
+     "readAt": "2026-12-04T12:53:22.075Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "More than 168 hours before the excursion's confirmed start time — free cancellation and a full refund.",
+     "sourceUrl": "https://ivalorivercamping.com/activity-booking-terms/",
+     "readAt": "2026-12-04T12:53:22.075Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2026, status active. Business ID 3647989-3",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3647989-3",
+     "readAt": "2026-12-04T12:53:22.184Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6244708",
+     "sourceUrl": "https://www.openstreetmap.org/way/763194420",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5404247",
+     "sourceUrl": "https://www.openstreetmap.org/way/763194420",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2026, status active. Business ID 3647989-3",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3647989-3",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    }
+   ],
+   "kind": "snowmobile tour",
+   "lat": 68.6244708,
+   "lng": 27.5404247,
+   "placed": "osm",
+   "source": "keenable+osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-ivalosafaris-fi",
+   "name": "Ivalo Safaris",
+   "town": "Ivalo",
+   "website": "https://ivalosafaris.fi",
+   "offers": [
+    {
+     "name": "Ice Fishing tours in Lake Inari"
+    },
+    {
+     "name": "Northern lights Tours in Lake Inari"
+    },
+    {
+     "name": "Snowmobile Safaris"
+    },
+    {
+     "name": "Husky Safaris"
+    },
+    {
+     "name": "Reindeer Safaris"
+    },
+    {
+     "name": "Husky Safari 2 hours",
+     "price": "adult 205 €, childer under 10 years 160 €"
+    },
+    {
+     "name": "PRIVATE Boat tour, Sauna & Hot Tub experience and BBQ in Ivalo River"
+    },
+    {
+     "name": "Rental of thermal clothing and shoes",
+     "price": "20 € / first day, following days 15 € / day, 95 € / week"
+    }
+   ],
+   "phone": "+358 401589515",
+   "email": "info@ivalosafaris.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ivalo Safaris",
+     "sourceUrl": "https://www.ivalosafaris.fi/",
+     "readAt": "2026-12-04T12:53:14.183Z"
+    },
+    {
+     "about": "town",
+     "value": "Ivalo",
+     "sourceUrl": "https://www.ivalosafaris.fi/",
+     "readAt": "2026-12-04T12:53:14.183Z"
+    },
+    {
+     "about": "area",
+     "value": "Saariselkä and Kakslauttanen / Kiilopää area",
+     "sourceUrl": "https://www.ivalosafaris.fi/",
+     "readAt": "2026-12-04T12:53:14.183Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 401589515",
+     "sourceUrl": "https://www.ivalosafaris.fi/contact",
+     "readAt": "2026-12-04T12:53:14.183Z"
+    },
+    {
+     "about": "email",
+     "value": "info@ivalosafaris.fi",
+     "sourceUrl": "https://www.ivalosafaris.fi/tour/husky-safari-2-hours",
+     "readAt": "2026-12-04T12:53:14.183Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ice Fishing tours in Lake Inari",
+     "sourceUrl": "https://www.ivalosafaris.fi/",
+     "readAt": "2026-12-04T12:53:14.183Z"
+    },
+    {
+     "about": "offer",
+     "value": "Northern lights Tours in Lake Inari",
+     "sourceUrl": "https://www.ivalosafaris.fi/",
+     "readAt": "2026-12-04T12:53:14.183Z"
+    },
+    {
+     "about": "offer",
+     "value": "Snowmobile Safaris",
+     "sourceUrl": "https://www.ivalosafaris.fi/",
+     "readAt": "2026-12-04T12:53:14.183Z"
+    },
+    {
+     "about": "offer",
+     "value": "Husky Safaris",
+     "sourceUrl": "https://www.ivalosafaris.fi/",
+     "readAt": "2026-12-04T12:53:14.183Z"
+    },
+    {
+     "about": "offer",
+     "value": "Reindeer Safaris",
+     "sourceUrl": "https://www.ivalosafaris.fi/",
+     "readAt": "2026-12-04T12:53:14.183Z"
+    },
+    {
+     "about": "offer",
+     "value": "Husky Safari 2 hours, adult 205 €, childer under 10 years 160 €",
+     "sourceUrl": "https://www.ivalosafaris.fi/tour/husky-safari-2-hours",
+     "readAt": "2026-12-04T12:53:14.183Z"
+    },
+    {
+     "about": "offer",
+     "value": "PRIVATE Boat tour, Sauna & Hot Tub experience and BBQ in Ivalo River",
+     "sourceUrl": "https://www.ivalosafaris.fi/tour/private-boat-tour-sauna-hot-tub-experience-and-bbq-in-ivalo-river",
+     "readAt": "2026-12-04T12:53:14.183Z"
+    },
+    {
+     "about": "offer",
+     "value": "Rental of thermal clothing and shoes, 20 € / first day, following days 15 € / day, 95 € / week",
+     "sourceUrl": "https://www.ivalosafaris.fi/tour/rental-of-thermal-clothing-and-shoes",
+     "readAt": "2026-12-04T12:53:14.183Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "email: If you wish to book, please send us request: info@ivalosafaris.fi",
+     "sourceUrl": "https://www.ivalosafaris.fi/tour/husky-safari-2-hours",
+     "readAt": "2026-12-04T12:53:14.183Z"
+    },
+    {
+     "about": "payment",
+     "value": "You can make the payment at our office.",
+     "sourceUrl": "https://www.ivalosafaris.fi/tour/rental-of-thermal-clothing-and-shoes",
+     "readAt": "2026-12-04T12:53:14.183Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2008, status active. Business ID 2196195-1",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2196195-1",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    }
+   ],
+   "kind": "husky safari",
+   "lat": 68.65724849025953,
+   "lng": 27.53890089859391,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-ivalotaksi-com",
+   "name": "Ivalo Taxi",
+   "town": "Ivalo",
+   "website": "https://ivalotaksi.com",
+   "offers": [
+    {
+     "name": "Ivalo Taxi",
+     "price": "95 € — Ivalo centre–Saariselkä, 1–3 passengers"
+    },
+    {
+     "name": "Ivalo Airport transfers",
+     "price": "85 € — Ivalo Airport–Saariselkä, 1–3 passengers"
+    },
+    {
+     "name": "Saariselkä transfers",
+     "price": "85 €–100 € — 1–8 passengers, per vehicle"
+    },
+    {
+     "name": "Kakslauttanen transfers",
+     "price": "110 € — Ivalo Airport–Kakslauttanen East, 1–3 passengers"
+    },
+    {
+     "name": "Kiilopää transfers",
+     "price": "120 € — Ivalo Airport–Kiilopää, 1–3 passengers"
+    },
+    {
+     "name": "Inari taxi & transfers",
+     "price": "Ivalo Airport–Inari — price confirmed on request"
+    },
+    {
+     "name": "Long-distance transfers",
+     "price": "650 € — Saariselkä–Rovaniemi, 1–3 passengers"
+    },
+    {
+     "name": "Northern Lights tours",
+     "price": "128 € per person — 3-hour public tour"
+    },
+    {
+     "name": "Corporate & VIP",
+     "price": "950 € — full-day VIP transfer, 8 hours"
+    },
+    {
+     "name": "Ivalo Airport – Saariselkä",
+     "price": "85 €"
+    },
+    {
+     "name": "Ivalo Airport – Kakslauttanen East",
+     "price": "110 €"
+    },
+    {
+     "name": "Ivalo Airport – Kakslauttanen West",
+     "price": "120 €"
+    }
+   ],
+   "hours": "24/7",
+   "phone": "+358 400 990 664",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ivalo Taxi",
+     "sourceUrl": "https://ivalotaksi.com/",
+     "readAt": "2026-12-04T12:53:36.417Z"
+    },
+    {
+     "about": "town",
+     "value": "Ivalo",
+     "sourceUrl": "https://ivalotaksi.com/",
+     "readAt": "2026-12-04T12:53:36.417Z"
+    },
+    {
+     "about": "hours",
+     "value": "24/7",
+     "sourceUrl": "https://ivalotaksi.com/prices/",
+     "readAt": "2026-12-04T12:53:36.417Z"
+    },
+    {
+     "about": "area",
+     "value": "Ivalo, Saariselkä, Kakslauttanen, Kiilopää, Inari and destinations throughout Northern Finnish Lapland",
+     "sourceUrl": "https://ivalotaksi.com/",
+     "readAt": "2026-12-04T12:53:36.417Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 400 990 664",
+     "sourceUrl": "https://ivalotaksi.com/",
+     "readAt": "2026-12-04T12:53:36.417Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ivalo Taxi, 95 € — Ivalo centre–Saariselkä, 1–3 passengers",
+     "sourceUrl": "https://ivalotaksi.com/",
+     "readAt": "2026-12-04T12:53:36.417Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ivalo Airport transfers, 85 € — Ivalo Airport–Saariselkä, 1–3 passengers",
+     "sourceUrl": "https://ivalotaksi.com/",
+     "readAt": "2026-12-04T12:53:36.417Z"
+    },
+    {
+     "about": "offer",
+     "value": "Saariselkä transfers, 85 €–100 € — 1–8 passengers, per vehicle",
+     "sourceUrl": "https://ivalotaksi.com/",
+     "readAt": "2026-12-04T12:53:36.417Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kakslauttanen transfers, 110 € — Ivalo Airport–Kakslauttanen East, 1–3 passengers",
+     "sourceUrl": "https://ivalotaksi.com/",
+     "readAt": "2026-12-04T12:53:36.417Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kiilopää transfers, 120 € — Ivalo Airport–Kiilopää, 1–3 passengers",
+     "sourceUrl": "https://ivalotaksi.com/",
+     "readAt": "2026-12-04T12:53:36.417Z"
+    },
+    {
+     "about": "offer",
+     "value": "Inari taxi & transfers, Ivalo Airport–Inari — price confirmed on request",
+     "sourceUrl": "https://ivalotaksi.com/",
+     "readAt": "2026-12-04T12:53:36.417Z"
+    },
+    {
+     "about": "offer",
+     "value": "Long-distance transfers, 650 € — Saariselkä–Rovaniemi, 1–3 passengers",
+     "sourceUrl": "https://ivalotaksi.com/",
+     "readAt": "2026-12-04T12:53:36.417Z"
+    },
+    {
+     "about": "offer",
+     "value": "Northern Lights tours, 128 € per person — 3-hour public tour",
+     "sourceUrl": "https://ivalotaksi.com/",
+     "readAt": "2026-12-04T12:53:36.417Z"
+    },
+    {
+     "about": "offer",
+     "value": "Corporate & VIP, 950 € — full-day VIP transfer, 8 hours",
+     "sourceUrl": "https://ivalotaksi.com/",
+     "readAt": "2026-12-04T12:53:36.417Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ivalo Airport – Saariselkä, 85 €",
+     "sourceUrl": "https://ivalotaksi.com/",
+     "readAt": "2026-12-04T12:53:36.417Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ivalo Airport – Kakslauttanen East, 110 €",
+     "sourceUrl": "https://ivalotaksi.com/",
+     "readAt": "2026-12-04T12:53:36.417Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ivalo Airport – Kakslauttanen West, 120 €",
+     "sourceUrl": "https://ivalotaksi.com/",
+     "readAt": "2026-12-04T12:53:36.417Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: The easiest way is to book online: choose \"Ivalo Airport Transfer\", select your date and pay securely.",
+     "sourceUrl": "https://ivalotaksi.com/",
+     "readAt": "2026-12-04T12:53:36.417Z"
+    },
+    {
+     "about": "payment",
+     "value": "Choose a date, pay securely and receive your confirmation instantly.",
+     "sourceUrl": "https://ivalotaksi.com/",
+     "readAt": "2026-12-04T12:53:36.417Z"
+    }
+   ],
+   "kind": "taxi",
+   "lat": 68.65720155157501,
+   "lng": 27.539554613798934,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-ivalotrek-com",
+   "name": "Ivalo Trek Lapland",
+   "town": "Ivalo",
+   "website": "https://ivalotrek.com",
+   "offers": [
+    {
+     "name": "Northern Lights excursions"
+    },
+    {
+     "name": "king crab tours"
+    },
+    {
+     "name": "snowmobile safaris"
+    },
+    {
+     "name": "Sámi culture excursions"
+    },
+    {
+     "name": "ice fishing trips"
+    },
+    {
+     "name": "revontuliretkiä"
+    },
+    {
+     "name": "valokuvausretkiä"
+    },
+    {
+     "name": "moottorikelkkasafareita"
+    },
+    {
+     "name": "saamelaiseen kulttuuriin tutustumista"
+    },
+    {
+     "name": "pilkkiretkiä"
+    },
+    {
+     "name": "huskysafarin"
+    },
+    {
+     "name": "porotilavierailun"
+    }
+   ],
+   "hours": "The season of Northern Lights lasts from the beginning of September until the end of March.",
+   "phone": "+358 40 843 3794",
+   "email": "info@ivalotrek.com",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ivalo Trek Lapland",
+     "sourceUrl": "https://www.ivalotrek.com/",
+     "readAt": "2026-12-04T12:54:03.112Z"
+    },
+    {
+     "about": "town",
+     "value": "Ivalo",
+     "sourceUrl": "https://ivalotrek.com/ota-yhteytta",
+     "readAt": "2026-12-04T12:54:03.112Z"
+    },
+    {
+     "about": "hours",
+     "value": "The season of Northern Lights lasts from the beginning of September until the end of March.",
+     "sourceUrl": "https://www.ivalotrek.com/",
+     "readAt": "2026-12-04T12:54:03.112Z"
+    },
+    {
+     "about": "area",
+     "value": "Ivalo and Inari districts",
+     "sourceUrl": "https://www.ivalotrek.com/",
+     "readAt": "2026-12-04T12:54:03.112Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 843 3794",
+     "sourceUrl": "https://www.ivalotrek.com/contact-us/",
+     "readAt": "2026-12-04T12:54:03.112Z"
+    },
+    {
+     "about": "email",
+     "value": "info@ivalotrek.com",
+     "sourceUrl": "https://www.ivalotrek.com/contact-us/",
+     "readAt": "2026-12-04T12:54:03.112Z"
+    },
+    {
+     "about": "offer",
+     "value": "Northern Lights excursions",
+     "sourceUrl": "https://www.ivalotrek.com/",
+     "readAt": "2026-12-04T12:54:03.112Z"
+    },
+    {
+     "about": "offer",
+     "value": "king crab tours",
+     "sourceUrl": "https://www.ivalotrek.com/",
+     "readAt": "2026-12-04T12:54:03.112Z"
+    },
+    {
+     "about": "offer",
+     "value": "snowmobile safaris",
+     "sourceUrl": "https://www.ivalotrek.com/",
+     "readAt": "2026-12-04T12:54:03.112Z"
+    },
+    {
+     "about": "offer",
+     "value": "Sámi culture excursions",
+     "sourceUrl": "https://www.ivalotrek.com/",
+     "readAt": "2026-12-04T12:54:03.112Z"
+    },
+    {
+     "about": "offer",
+     "value": "ice fishing trips",
+     "sourceUrl": "https://www.ivalotrek.com/",
+     "readAt": "2026-12-04T12:54:03.112Z"
+    },
+    {
+     "about": "offer",
+     "value": "revontuliretkiä",
+     "sourceUrl": "https://www.ivalotrek.com/northern-lights-and-midnight-sun/",
+     "readAt": "2026-12-04T12:54:03.112Z"
+    },
+    {
+     "about": "offer",
+     "value": "valokuvausretkiä",
+     "sourceUrl": "https://www.ivalotrek.com/northern-lights-and-midnight-sun/",
+     "readAt": "2026-12-04T12:54:03.112Z"
+    },
+    {
+     "about": "offer",
+     "value": "moottorikelkkasafareita",
+     "sourceUrl": "https://www.ivalotrek.com/northern-lights-and-midnight-sun/",
+     "readAt": "2026-12-04T12:54:03.112Z"
+    },
+    {
+     "about": "offer",
+     "value": "saamelaiseen kulttuuriin tutustumista",
+     "sourceUrl": "https://www.ivalotrek.com/northern-lights-and-midnight-sun/",
+     "readAt": "2026-12-04T12:54:03.112Z"
+    },
+    {
+     "about": "offer",
+     "value": "pilkkiretkiä",
+     "sourceUrl": "https://www.ivalotrek.com/northern-lights-and-midnight-sun/",
+     "readAt": "2026-12-04T12:54:03.112Z"
+    },
+    {
+     "about": "offer",
+     "value": "huskysafarin",
+     "sourceUrl": "https://www.ivalotrek.com/northern-lights-and-midnight-sun/",
+     "readAt": "2026-12-04T12:54:03.112Z"
+    },
+    {
+     "about": "offer",
+     "value": "porotilavierailun",
+     "sourceUrl": "https://www.ivalotrek.com/northern-lights-and-midnight-sun/",
+     "readAt": "2026-12-04T12:54:03.112Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "email: All information in the register is provided by the customers themselves upon bookings by email or telephone.",
+     "sourceUrl": "https://ivalotrek.com/meistaabout-us",
+     "readAt": "2026-12-04T12:54:03.112Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 1995, status active. Business ID 1017351-1",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1017351-1",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "address",
+     "value": "Kalottikuja 1, 99800 IVALO",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1017351-1",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    }
+   ],
+   "kind": "northern lights tour",
+   "lat": 68.66137862102451,
+   "lng": 27.543989536038325,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-osm-node-7770105131",
+   "name": "Ivalon autokoulu",
+   "town": "Ivalo",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ivalon autokoulu",
+     "sourceUrl": "https://www.openstreetmap.org/node/7770105131",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "driving school",
+     "sourceUrl": "https://www.openstreetmap.org/node/7770105131",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.652297",
+     "sourceUrl": "https://www.openstreetmap.org/node/7770105131",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.543965",
+     "sourceUrl": "https://www.openstreetmap.org/node/7770105131",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "driving school",
+   "lat": 68.652297,
+   "lng": 27.543965,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-osm-node-1664020335",
+   "name": "Ivalon taimitupa",
+   "town": "Ivalo",
+   "website": "https://taimitupa.fi/",
+   "offers": [],
+   "hours": "Mo-Fr 09:00-18:00; Sa 09:00-15:00; Su off",
+   "phone": "+358 40 834 8269",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ivalon taimitupa",
+     "sourceUrl": "https://www.openstreetmap.org/node/1664020335",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "garden centre shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/1664020335",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6561556",
+     "sourceUrl": "https://www.openstreetmap.org/node/1664020335",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5391972",
+     "sourceUrl": "https://www.openstreetmap.org/node/1664020335",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://taimitupa.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/1664020335",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 834 8269",
+     "sourceUrl": "https://www.openstreetmap.org/node/1664020335",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 09:00-18:00; Sa 09:00-15:00; Su off",
+     "sourceUrl": "https://www.openstreetmap.org/node/1664020335",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "garden centre shop",
+   "lat": 68.6561556,
+   "lng": 27.5391972,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-osm-node-7769584530",
+   "name": "Ivalon taksipalvelu",
+   "town": "Ivalo",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ivalon taksipalvelu",
+     "sourceUrl": "https://www.openstreetmap.org/node/7769584530",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "taxi",
+     "sourceUrl": "https://www.openstreetmap.org/node/7769584530",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6593931",
+     "sourceUrl": "https://www.openstreetmap.org/node/7769584530",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.544654",
+     "sourceUrl": "https://www.openstreetmap.org/node/7769584530",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "taxi",
+   "lat": 68.6593931,
+   "lng": 27.544654,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-ivalontaksit-fi",
+   "name": "Ivalon Taksit Oy",
+   "town": "Ivalo",
+   "website": "https://ivalontaksit.fi",
+   "offers": [
+    {
+     "name": "Aurora hunting – revontuliajot"
+    },
+    {
+     "name": "lentokenttäkuljetuspalvelua"
+    },
+    {
+     "name": "koulukuljetuksia"
+    },
+    {
+     "name": "Taksipalvelut"
+    },
+    {
+     "name": "Hinnasto"
+    },
+    {
+     "name": "Yhteystiedot"
+    },
+    {
+     "name": "Lähtömaksu",
+     "price": "9,50 €"
+    },
+    {
+     "name": "Matkataksa 1–3 henkeä",
+     "price": "1,28 € / km"
+    },
+    {
+     "name": "Matkataksa 4–8 henkeä",
+     "price": "1,88 € / km"
+    },
+    {
+     "name": "+Aikaveloitus",
+     "price": "1,16 € / min"
+    },
+    {
+     "name": "Ennakkotilausmaksu",
+     "price": "8,50 €"
+    },
+    {
+     "name": "Tavaralisä (turvaistuin, sukset, isokokoinen tavara)",
+     "price": "8,50 €"
+    }
+   ],
+   "hours": "kellon ympäri kaikkina vuorokaudenaikoina, joka päivä sekä läpi vuoden",
+   "phone": "0100 87 888",
+   "bookingMethod": "form",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ivalon Taksit Oy",
+     "sourceUrl": "https://www.ivalontaksit.fi/",
+     "readAt": "2026-12-04T12:53:44.446Z"
+    },
+    {
+     "about": "town",
+     "value": "Ivalo",
+     "sourceUrl": "https://www.ivalontaksit.fi/",
+     "readAt": "2026-12-04T12:53:44.446Z"
+    },
+    {
+     "about": "hours",
+     "value": "kellon ympäri kaikkina vuorokaudenaikoina, joka päivä sekä läpi vuoden",
+     "sourceUrl": "https://www.ivalontaksit.fi/",
+     "readAt": "2026-12-04T12:53:44.446Z"
+    },
+    {
+     "about": "area",
+     "value": "Ivalon alueella",
+     "sourceUrl": "https://www.ivalontaksit.fi/",
+     "readAt": "2026-12-04T12:53:44.446Z"
+    },
+    {
+     "about": "phone",
+     "value": "0100 87 888",
+     "sourceUrl": "https://www.ivalontaksit.fi/hinnasto/",
+     "readAt": "2026-12-04T12:53:44.446Z"
+    },
+    {
+     "about": "offer",
+     "value": "Aurora hunting – revontuliajot",
+     "sourceUrl": "https://www.ivalontaksit.fi/",
+     "readAt": "2026-12-04T12:53:44.446Z"
+    },
+    {
+     "about": "offer",
+     "value": "lentokenttäkuljetuspalvelua",
+     "sourceUrl": "https://www.ivalontaksit.fi/",
+     "readAt": "2026-12-04T12:53:44.446Z"
+    },
+    {
+     "about": "offer",
+     "value": "koulukuljetuksia",
+     "sourceUrl": "https://www.ivalontaksit.fi/",
+     "readAt": "2026-12-04T12:53:44.446Z"
+    },
+    {
+     "about": "offer",
+     "value": "Taksipalvelut",
+     "sourceUrl": "https://www.ivalontaksit.fi/",
+     "readAt": "2026-12-04T12:53:44.446Z"
+    },
+    {
+     "about": "offer",
+     "value": "Hinnasto",
+     "sourceUrl": "https://www.ivalontaksit.fi/",
+     "readAt": "2026-12-04T12:53:44.446Z"
+    },
+    {
+     "about": "offer",
+     "value": "Yhteystiedot",
+     "sourceUrl": "https://www.ivalontaksit.fi/",
+     "readAt": "2026-12-04T12:53:44.446Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lähtömaksu, 9,50 €",
+     "sourceUrl": "https://www.ivalontaksit.fi/hinnasto/",
+     "readAt": "2026-12-04T12:53:44.446Z"
+    },
+    {
+     "about": "offer",
+     "value": "Matkataksa 1–3 henkeä, 1,28 € / km",
+     "sourceUrl": "https://www.ivalontaksit.fi/hinnasto/",
+     "readAt": "2026-12-04T12:53:44.446Z"
+    },
+    {
+     "about": "offer",
+     "value": "Matkataksa 4–8 henkeä, 1,88 € / km",
+     "sourceUrl": "https://www.ivalontaksit.fi/hinnasto/",
+     "readAt": "2026-12-04T12:53:44.446Z"
+    },
+    {
+     "about": "offer",
+     "value": "+Aikaveloitus, 1,16 € / min",
+     "sourceUrl": "https://www.ivalontaksit.fi/hinnasto/",
+     "readAt": "2026-12-04T12:53:44.446Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ennakkotilausmaksu, 8,50 €",
+     "sourceUrl": "https://www.ivalontaksit.fi/hinnasto/",
+     "readAt": "2026-12-04T12:53:44.446Z"
+    },
+    {
+     "about": "offer",
+     "value": "Tavaralisä (turvaistuin, sukset, isokokoinen tavara), 8,50 €",
+     "sourceUrl": "https://www.ivalontaksit.fi/hinnasto/",
+     "readAt": "2026-12-04T12:53:44.446Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "phone: Varaa meiltä taksi käyttöösi joko Lapin lomasi ajalle tai arkipäivän kiireisiin.",
+     "sourceUrl": "https://www.ivalontaksit.fi/",
+     "readAt": "2026-12-04T12:53:44.446Z"
+    },
+    {
+     "about": "payment",
+     "value": "Huom. laskutuskuljetuksista perimme laskutuslisän 5 euroa sis. ALV.",
+     "sourceUrl": "https://www.ivalontaksit.fi/hinnasto/",
+     "readAt": "2026-12-04T12:53:44.446Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6586743",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662566784",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5462889",
+     "sourceUrl": "https://www.openstreetmap.org/node/1662566784",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "taxi",
+   "lat": 68.6586743,
+   "lng": 27.5462889,
+   "placed": "osm",
+   "source": "keenable+osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-osm-node-2290201842",
+   "name": "Kaijan kukka",
+   "town": "Ivalo",
+   "offers": [],
+   "hours": "Mo-Fr 09:00-17:00; Sa 09:00-14:00",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kaijan kukka",
+     "sourceUrl": "https://www.openstreetmap.org/node/2290201842",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "florist shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/2290201842",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.657156",
+     "sourceUrl": "https://www.openstreetmap.org/node/2290201842",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5407214",
+     "sourceUrl": "https://www.openstreetmap.org/node/2290201842",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 09:00-17:00; Sa 09:00-14:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/2290201842",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2005, status active. Business ID 2005159-3",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2005159-3",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "address",
+     "value": "Ivalontie 9, 99800 IVALO",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2005159-3",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    }
+   ],
+   "kind": "florist shop",
+   "lat": 68.657156,
+   "lng": 27.5407214,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-osm-node-4221443605",
+   "name": "KELA",
+   "town": "Ivalo",
+   "offers": [],
+   "hours": "We 10:00-12:00,13:00-15:00",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "KELA",
+     "sourceUrl": "https://www.openstreetmap.org/node/4221443605",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "government",
+     "sourceUrl": "https://www.openstreetmap.org/node/4221443605",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6599676",
+     "sourceUrl": "https://www.openstreetmap.org/node/4221443605",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5427736",
+     "sourceUrl": "https://www.openstreetmap.org/node/4221443605",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "We 10:00-12:00,13:00-15:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/4221443605",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "government",
+   "lat": 68.6599676,
+   "lng": 27.5427736,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-osm-way-152678082",
+   "name": "Kirkkoherranvirasto",
+   "town": "Ivalo",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kirkkoherranvirasto",
+     "sourceUrl": "https://www.openstreetmap.org/way/152678082",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "religion",
+     "sourceUrl": "https://www.openstreetmap.org/way/152678082",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6588704",
+     "sourceUrl": "https://www.openstreetmap.org/way/152678082",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5305039",
+     "sourceUrl": "https://www.openstreetmap.org/way/152678082",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "religion",
+   "lat": 68.6588704,
+   "lng": 27.5305039,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-osm-node-1663104498",
+   "name": "Kuuputti",
+   "town": "Ivalo",
+   "website": "https://www.kuuputti.fi/",
+   "offers": [],
+   "hours": "Mo-Fr 08:00-16:30",
+   "bookingMethod": "phone",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kuuputti",
+     "sourceUrl": "https://www.openstreetmap.org/node/1663104498",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "cafe",
+     "sourceUrl": "https://www.openstreetmap.org/node/1663104498",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6533339",
+     "sourceUrl": "https://www.openstreetmap.org/node/1663104498",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.541002",
+     "sourceUrl": "https://www.openstreetmap.org/node/1663104498",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.kuuputti.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/1663104498",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 08:00-16:30",
+     "sourceUrl": "https://www.openstreetmap.org/node/1663104498",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "cafe",
+   "lat": 68.6533339,
+   "lng": 27.541002,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-osm-node-4221391947",
+   "name": "Lahjatalo Ivalo",
+   "town": "Ivalo",
+   "offers": [],
+   "hours": "Mo-Fr 10:00-17:00; Sa 10:00-15:00; Su off",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lahjatalo Ivalo",
+     "sourceUrl": "https://www.openstreetmap.org/node/4221391947",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "souvenir shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/4221391947",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6582239",
+     "sourceUrl": "https://www.openstreetmap.org/node/4221391947",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5409346",
+     "sourceUrl": "https://www.openstreetmap.org/node/4221391947",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 10:00-17:00; Sa 10:00-15:00; Su off",
+     "sourceUrl": "https://www.openstreetmap.org/node/4221391947",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "souvenir shop",
+   "lat": 68.6582239,
+   "lng": 27.5409346,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-lapland-crepes-2788290-4",
+   "name": "Lapland Crepes",
+   "town": "Ivalo",
+   "website": "https://www.primitifaventure.fi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lapland Crepes",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2788290-4",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "kind",
+     "value": "Other reservation service and related activities",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2788290-4",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.primitifaventure.fi",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2788290-4",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "address",
+     "value": "Inarijärventie 402, 99800 IVALO",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2788290-4",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2016, status active. Business ID 2788290-4",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2788290-4",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    }
+   ],
+   "kind": "tour office",
+   "lat": 68.65671982975365,
+   "lng": 27.53409382441677,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-osm-node-1663104483",
+   "name": "Lauran Grilli",
+   "town": "Ivalo",
+   "website": "https://www.laurangrilli.fi/",
+   "offers": [],
+   "hours": "11:00-22:00",
+   "phone": "+358 40 632 9783",
+   "email": "lauran.grilli@gmail.com",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lauran Grilli",
+     "sourceUrl": "https://www.openstreetmap.org/node/1663104483",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "fast food",
+     "sourceUrl": "https://www.openstreetmap.org/node/1663104483",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6561948",
+     "sourceUrl": "https://www.openstreetmap.org/node/1663104483",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5413394",
+     "sourceUrl": "https://www.openstreetmap.org/node/1663104483",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.laurangrilli.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/1663104483",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 632 9783",
+     "sourceUrl": "https://www.openstreetmap.org/node/1663104483",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "email",
+     "value": "lauran.grilli@gmail.com",
+     "sourceUrl": "https://www.openstreetmap.org/node/1663104483",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "11:00-22:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/1663104483",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "fast food",
+   "lat": 68.6561948,
+   "lng": 27.5413394,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-osm-node-2290291166",
+   "name": "Maali-Konekota Oy",
+   "town": "Ivalo",
+   "offers": [],
+   "hours": "Mo-Fr 08:00-17:30; Sa 09:00-14:00; Su off",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Maali-Konekota Oy",
+     "sourceUrl": "https://www.openstreetmap.org/node/2290291166",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "doityourself shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/2290291166",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.657986",
+     "sourceUrl": "https://www.openstreetmap.org/node/2290291166",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.538996",
+     "sourceUrl": "https://www.openstreetmap.org/node/2290291166",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 08:00-17:30; Sa 09:00-14:00; Su off",
+     "sourceUrl": "https://www.openstreetmap.org/node/2290291166",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "doityourself shop",
+   "lat": 68.657986,
+   "lng": 27.538996,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-nangu-arctic-retreat-oy-3302466-6",
+   "name": "Nangu Arctic Retreat Oy",
+   "town": "Ivalo",
+   "website": "https://www.villanangu.com",
+   "offers": [],
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Nangu Arctic Retreat Oy",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3302466-6",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "kind",
+     "value": "Short-stay accommodation in apartments and rooms",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3302466-6",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.villanangu.com",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3302466-6",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "address",
+     "value": "Romovaarantie 296, 99800 IVALO",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3302466-6",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2022, status active. Business ID 3302466-6",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3302466-6",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 68.65716111680706,
+   "lng": 27.528072279958057,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-nomadic-naali-oy-3118614-3",
+   "name": "Nomadic Naali Oy",
+   "town": "Ivalo",
+   "website": "https://www.naalitours.com",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Nomadic Naali Oy",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3118614-3",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "kind",
+     "value": "Short-stay accommodation in apartments and rooms",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3118614-3",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.naalitours.com",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3118614-3",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "address",
+     "value": "Koppelontie 379, 99800 IVALO",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3118614-3",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2020, status active. Business ID 3118614-3",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3118614-3",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 68.65345549775401,
+   "lng": 27.531325239486623,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-norcota-oy-3542920-2",
+   "name": "Norcota Oy",
+   "town": "Ivalo",
+   "website": "https://www.norcota.com",
+   "offers": [],
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Norcota Oy",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3542920-2",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "kind",
+     "value": "Short-stay accommodation in apartments and rooms",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3542920-2",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.norcota.com",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3542920-2",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "address",
+     "value": "Savukuja 2, 99800 IVALO",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3542920-2",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2025, status active. Business ID 3542920-2",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3542920-2",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 68.65851705424848,
+   "lng": 27.539292567035954,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-north-frontier-fi",
+   "name": "North Frontier",
+   "town": "Ivalo",
+   "website": "https://north-frontier.fi",
+   "offers": [
+    {
+     "name": "SNOWMOBILE SAFARI",
+     "price": "140€/person"
+    },
+    {
+     "name": "ADVENTURE SNOWMOBILE TOUR",
+     "price": "160€/person"
+    },
+    {
+     "name": "EVENING SNOWMOBILE SAFARI"
+    },
+    {
+     "name": "HUSKY ADVENTURE",
+     "price": "210€/person"
+    },
+    {
+     "name": "HUSKY sLED RIDE",
+     "price": "140€/person"
+    },
+    {
+     "name": "FOREST SNOWSHOE WALK",
+     "price": "85€/person"
+    },
+    {
+     "name": "GUIDED SNOWSHOE TOUR",
+     "price": "120€/person"
+    },
+    {
+     "name": "GUIDED EVENING\n SNOWSHOES",
+     "price": "120€/person"
+    }
+   ],
+   "phone": "+358 40 158 7492",
+   "email": "info@north-frontier.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "North Frontier",
+     "sourceUrl": "https://www.north-frontier.fi/",
+     "readAt": "2026-12-04T12:54:05.250Z"
+    },
+    {
+     "about": "town",
+     "value": "Saariselkä",
+     "sourceUrl": "https://www.north-frontier.fi/",
+     "readAt": "2026-12-04T12:54:05.250Z"
+    },
+    {
+     "about": "area",
+     "value": "Ivalo",
+     "sourceUrl": "https://www.north-frontier.fi/activities-snowmobile",
+     "readAt": "2026-12-04T12:54:05.250Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 158 7492",
+     "sourceUrl": "https://www.north-frontier.fi/_files/ugd/aed72d_ddee9f068b3340d9ae5258c862c5c03e.pdf",
+     "readAt": "2026-12-04T12:54:05.250Z"
+    },
+    {
+     "about": "email",
+     "value": "info@north-frontier.fi",
+     "sourceUrl": "https://www.north-frontier.fi/_files/ugd/aed72d_ddee9f068b3340d9ae5258c862c5c03e.pdf",
+     "readAt": "2026-12-04T12:54:05.250Z"
+    },
+    {
+     "about": "offer",
+     "value": "SNOWMOBILE SAFARI, 140€/person",
+     "sourceUrl": "https://www.north-frontier.fi/activities-snowmobile",
+     "readAt": "2026-12-04T12:54:05.250Z"
+    },
+    {
+     "about": "offer",
+     "value": "ADVENTURE SNOWMOBILE TOUR, 160€/person",
+     "sourceUrl": "https://www.north-frontier.fi/activities-snowmobile",
+     "readAt": "2026-12-04T12:54:05.250Z"
+    },
+    {
+     "about": "offer",
+     "value": "EVENING SNOWMOBILE SAFARI",
+     "sourceUrl": "https://www.north-frontier.fi/activities-snowmobile",
+     "readAt": "2026-12-04T12:54:05.250Z"
+    },
+    {
+     "about": "offer",
+     "value": "HUSKY ADVENTURE, 210€/person",
+     "sourceUrl": "https://www.north-frontier.fi/activities-husky-dog-sledding",
+     "readAt": "2026-12-04T12:54:05.250Z"
+    },
+    {
+     "about": "offer",
+     "value": "HUSKY sLED RIDE, 140€/person",
+     "sourceUrl": "https://www.north-frontier.fi/activities-husky-dog-sledding",
+     "readAt": "2026-12-04T12:54:05.250Z"
+    },
+    {
+     "about": "offer",
+     "value": "FOREST SNOWSHOE WALK, 85€/person",
+     "sourceUrl": "https://www.north-frontier.fi/activities-snowshoetours",
+     "readAt": "2026-12-04T12:54:05.250Z"
+    },
+    {
+     "about": "offer",
+     "value": "GUIDED SNOWSHOE TOUR, 120€/person",
+     "sourceUrl": "https://www.north-frontier.fi/activities-snowshoetours",
+     "readAt": "2026-12-04T12:54:05.250Z"
+    },
+    {
+     "about": "offer",
+     "value": "GUIDED EVENING\n SNOWSHOES, 120€/person",
+     "sourceUrl": "https://www.north-frontier.fi/activities-snowshoetours",
+     "readAt": "2026-12-04T12:54:05.250Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Bookings can be made in writing, through our booking system, or by email.",
+     "sourceUrl": "https://www.north-frontier.fi/_files/ugd/aed72d_ddee9f068b3340d9ae5258c862c5c03e.pdf",
+     "readAt": "2026-12-04T12:54:05.250Z"
+    },
+    {
+     "about": "payment",
+     "value": "The reservation is confirmed upon full prepayment.",
+     "sourceUrl": "https://www.north-frontier.fi/_files/ugd/aed72d_ddee9f068b3340d9ae5258c862c5c03e.pdf",
+     "readAt": "2026-12-04T12:54:05.250Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "All reservations are non-refundable by default unless otherwise stated below.",
+     "sourceUrl": "https://www.north-frontier.fi/_files/ugd/aed72d_ddee9f068b3340d9ae5258c862c5c03e.pdf",
+     "readAt": "2026-12-04T12:54:05.250Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 1990, status active. Business ID 0795980-4",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/0795980-4",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "address",
+     "value": "Alatörmäsentie 41, 99800 IVALO",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/0795980-4",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    }
+   ],
+   "kind": "snowmobile tour",
+   "lat": 68.6564927229151,
+   "lng": 27.534452166848766,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-northernlightsriders-fi",
+   "name": "Northern Lights Riders",
+   "town": "Ivalo",
+   "website": "https://northernlightsriders.fi",
+   "offers": [
+    {
+     "name": "Northern Lights, Ice Fishing & Altai Skiing in Ivalo"
+    },
+    {
+     "name": "Northern Lights Tour"
+    },
+    {
+     "name": "Ice Fishing on Lake Inari"
+    },
+    {
+     "name": "Altai Skiing"
+    }
+   ],
+   "phone": "+358 45 262 9975",
+   "email": "info@northernlightsriders.fi",
+   "bookingMethod": "form",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Northern Lights Riders",
+     "sourceUrl": "https://northernlightsriders.fi/",
+     "readAt": "2026-12-04T12:54:15.783Z"
+    },
+    {
+     "about": "town",
+     "value": "Ivalo",
+     "sourceUrl": "https://northernlightsriders.fi/",
+     "readAt": "2026-12-04T12:54:15.783Z"
+    },
+    {
+     "about": "area",
+     "value": "Ivalo, Inari and Saariselkä",
+     "sourceUrl": "https://northernlightsriders.fi/",
+     "readAt": "2026-12-04T12:54:15.783Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 45 262 9975",
+     "sourceUrl": "https://northernlightsriders.fi/contact/",
+     "readAt": "2026-12-04T12:54:15.783Z"
+    },
+    {
+     "about": "email",
+     "value": "info@northernlightsriders.fi",
+     "sourceUrl": "https://northernlightsriders.fi/contact/",
+     "readAt": "2026-12-04T12:54:15.783Z"
+    },
+    {
+     "about": "offer",
+     "value": "Northern Lights, Ice Fishing & Altai Skiing in Ivalo",
+     "sourceUrl": "https://northernlightsriders.fi/",
+     "readAt": "2026-12-04T12:54:15.783Z"
+    },
+    {
+     "about": "offer",
+     "value": "Northern Lights Tour",
+     "sourceUrl": "https://northernlightsriders.fi/contact/",
+     "readAt": "2026-12-04T12:54:15.783Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ice Fishing on Lake Inari",
+     "sourceUrl": "https://northernlightsriders.fi/contact/",
+     "readAt": "2026-12-04T12:54:15.783Z"
+    },
+    {
+     "about": "offer",
+     "value": "Altai Skiing",
+     "sourceUrl": "https://northernlightsriders.fi/contact/",
+     "readAt": "2026-12-04T12:54:15.783Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Pick a date in the tour's booking calendar and send a booking request – no payment needed.",
+     "sourceUrl": "https://northernlightsriders.fi/",
+     "readAt": "2026-12-04T12:54:15.783Z"
+    },
+    {
+     "about": "payment",
+     "value": "Payment by card or cash on the day of the tour.",
+     "sourceUrl": "https://northernlightsriders.fi/",
+     "readAt": "2026-12-04T12:54:15.783Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "Cancellation policy has been informed in your booking confirmation.",
+     "sourceUrl": "https://northernlightsriders.fi/faq/",
+     "readAt": "2026-12-04T12:54:15.783Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2017, status active. Business ID 2857088-1",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2857088-1",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "address",
+     "value": "Piiskuntie 7, 99800 IVALO",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2857088-1",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    }
+   ],
+   "kind": "northern lights tour",
+   "lat": 68.6558882146644,
+   "lng": 27.5445399463297,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-northernpolar-com",
+   "name": "Northern Polar",
+   "town": "Ivalo",
+   "website": "https://northernpolar.com",
+   "offers": [
+    {
+     "name": "Saariselkä northern lights tour"
+    },
+    {
+     "name": "northern lights proposal packages"
+    },
+    {
+     "name": "ice fishing on Lake Inari"
+    },
+    {
+     "name": "snowshoe walk in the snowy forests"
+    },
+    {
+     "name": "Person driving alone",
+     "price": "190€ per person"
+    },
+    {
+     "name": "Person sharing a snowmobile",
+     "price": "140€ per person"
+    },
+    {
+     "name": "Northern Lights Proposals",
+     "price": "1,099 €"
+    },
+    {
+     "name": "Guaranteed Aurora Hunting Tour in Inari, Ivalo or Kaamanen",
+     "price": "49€ / person"
+    }
+   ],
+   "hours": "Late August to early April",
+   "phone": "+358 50 374 7574",
+   "email": "info@northernpolar.com",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Northern Polar",
+     "sourceUrl": "https://northernpolar.com/",
+     "readAt": "2026-12-04T12:53:12.777Z"
+    },
+    {
+     "about": "town",
+     "value": "Inari",
+     "sourceUrl": "https://northernpolar.com/",
+     "readAt": "2026-12-04T12:53:12.777Z"
+    },
+    {
+     "about": "hours",
+     "value": "Late August to early April",
+     "sourceUrl": "https://northernpolar.com/activities/northern-lights-tours/",
+     "readAt": "2026-12-04T12:53:12.777Z"
+    },
+    {
+     "about": "area",
+     "value": "Inari, Saariselkä and Ivalo",
+     "sourceUrl": "https://northernpolar.com/",
+     "readAt": "2026-12-04T12:53:12.777Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 50 374 7574",
+     "sourceUrl": "https://northernpolar.com/",
+     "readAt": "2026-12-04T12:53:12.777Z"
+    },
+    {
+     "about": "email",
+     "value": "info@northernpolar.com",
+     "sourceUrl": "https://northernpolar.com/",
+     "readAt": "2026-12-04T12:53:12.777Z"
+    },
+    {
+     "about": "offer",
+     "value": "Saariselkä northern lights tour",
+     "sourceUrl": "https://northernpolar.com/",
+     "readAt": "2026-12-04T12:53:12.777Z"
+    },
+    {
+     "about": "offer",
+     "value": "northern lights proposal packages",
+     "sourceUrl": "https://northernpolar.com/activities/northern-lights-tours/",
+     "readAt": "2026-12-04T12:53:12.777Z"
+    },
+    {
+     "about": "offer",
+     "value": "ice fishing on Lake Inari",
+     "sourceUrl": "https://northernpolar.com/activities/northern-lights-tours/",
+     "readAt": "2026-12-04T12:53:12.777Z"
+    },
+    {
+     "about": "offer",
+     "value": "snowshoe walk in the snowy forests",
+     "sourceUrl": "https://northernpolar.com/activities/northern-lights-tours/",
+     "readAt": "2026-12-04T12:53:12.777Z"
+    },
+    {
+     "about": "offer",
+     "value": "Person driving alone, 190€ per person",
+     "sourceUrl": "https://northernpolar.com/activities/snowmobiling-tours-in-inari/",
+     "readAt": "2026-12-04T12:53:12.777Z"
+    },
+    {
+     "about": "offer",
+     "value": "Person sharing a snowmobile, 140€ per person",
+     "sourceUrl": "https://northernpolar.com/activities/snowmobiling-tours-in-inari/",
+     "readAt": "2026-12-04T12:53:12.777Z"
+    },
+    {
+     "about": "offer",
+     "value": "Northern Lights Proposals, 1,099 €",
+     "sourceUrl": "https://northernpolar.com/activities/northern-lights-tours/proposals/",
+     "readAt": "2026-12-04T12:53:12.777Z"
+    },
+    {
+     "about": "offer",
+     "value": "Guaranteed Aurora Hunting Tour in Inari, Ivalo or Kaamanen, 49€ / person",
+     "sourceUrl": "https://northernpolar.com/northern-lights-forecast/",
+     "readAt": "2026-12-04T12:53:12.777Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: You can also do the booking by sending us a WhatsApp message / iMessage to +358 50 374 7574 or emailing info@northernpolar.com.",
+     "sourceUrl": "https://northernpolar.com/",
+     "readAt": "2026-12-04T12:53:12.777Z"
+    },
+    {
+     "about": "payment",
+     "value": "When you book, you pay only the 49 € booking fee per person.",
+     "sourceUrl": "https://northernpolar.com/activities/northern-lights-tours/",
+     "readAt": "2026-12-04T12:53:12.777Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "Cancel at least 72 hours before your tour and you get your booking fee back in full.",
+     "sourceUrl": "https://northernpolar.com/activities/northern-lights-tours/",
+     "readAt": "2026-12-04T12:53:12.777Z"
+    }
+   ],
+   "kind": "northern lights tour",
+   "lat": 68.6556205280166,
+   "lng": 27.54668002608899,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-osm-way-1512566194",
+   "name": "Panorama Sauna",
+   "town": "Ivalo",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Panorama Sauna",
+     "sourceUrl": "https://www.openstreetmap.org/way/1512566194",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "sauna",
+     "sourceUrl": "https://www.openstreetmap.org/way/1512566194",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6503676",
+     "sourceUrl": "https://www.openstreetmap.org/way/1512566194",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5034126",
+     "sourceUrl": "https://www.openstreetmap.org/way/1512566194",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "sauna",
+   "lat": 68.6503676,
+   "lng": 27.5034126,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-polaris-point-horses-ky-2977222-3",
+   "name": "Polaris Point Horses Ky",
+   "town": "Ivalo",
+   "website": "https://www.polarispointhorses.com",
+   "offers": [],
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Polaris Point Horses Ky",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2977222-3",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "kind",
+     "value": "Other reservation service and related activities",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2977222-3",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.polarispointhorses.com",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2977222-3",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "address",
+     "value": "Auskottivaarantie 60, 99800 IVALO",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2977222-3",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2019, status active. Business ID 2977222-3",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2977222-3",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    }
+   ],
+   "kind": "tour office",
+   "lat": 68.6580836336053,
+   "lng": 27.535807805926332,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-osm-node-14142386909",
+   "name": "Portti Motors",
+   "town": "Ivalo",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Portti Motors",
+     "sourceUrl": "https://www.openstreetmap.org/node/14142386909",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "snowmobile shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/14142386909",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6793574",
+     "sourceUrl": "https://www.openstreetmap.org/node/14142386909",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4946007",
+     "sourceUrl": "https://www.openstreetmap.org/node/14142386909",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "snowmobile shop",
+   "lat": 68.6793574,
+   "lng": 27.4946007,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-arcticcrusade-com",
+   "name": "Premium & Private Adventures",
+   "town": "Ivalo",
+   "website": "https://arcticcrusade.com",
+   "offers": [
+    {
+     "name": "Aurora hunting tours"
+    },
+    {
+     "name": "National park tours"
+    },
+    {
+     "name": "Boat cruises"
+    },
+    {
+     "name": "Fishing tours"
+    },
+    {
+     "name": "Ice fishing"
+    },
+    {
+     "name": "Hunting"
+    },
+    {
+     "name": "Boat taxi service"
+    },
+    {
+     "name": "Museum visits"
+    },
+    {
+     "name": "Wilderness concierge"
+    },
+    {
+     "name": "Curated nature experiences"
+    },
+    {
+     "name": "National Park Walk with \"Cowboy Coffee\""
+    },
+    {
+     "name": "National Park Snowshoe Experience with \"Cowboy Coffee\""
+    }
+   ],
+   "hours": "all year round",
+   "phone": "+358465550639",
+   "email": "contact@arcticcrusade.com",
+   "bookingMethod": "email",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Premium & Private Adventures",
+     "sourceUrl": "https://www.arcticcrusade.com/en/",
+     "readAt": "2026-12-04T12:53:26.796Z"
+    },
+    {
+     "about": "town",
+     "value": "Inari",
+     "sourceUrl": "https://www.arcticcrusade.com/en/",
+     "readAt": "2026-12-04T12:53:26.796Z"
+    },
+    {
+     "about": "hours",
+     "value": "all year round",
+     "sourceUrl": "https://www.arcticcrusade.com/en/",
+     "readAt": "2026-12-04T12:53:26.796Z"
+    },
+    {
+     "about": "area",
+     "value": "Inari and Saariselkä area, and operate across all of Northern Finland",
+     "sourceUrl": "https://www.arcticcrusade.com/en/",
+     "readAt": "2026-12-04T12:53:26.796Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358465550639",
+     "sourceUrl": "https://www.arcticcrusade.com/en/national-park-tours/",
+     "readAt": "2026-12-04T12:53:26.796Z"
+    },
+    {
+     "about": "email",
+     "value": "contact@arcticcrusade.com",
+     "sourceUrl": "https://www.arcticcrusade.com/en/national-park-tours/",
+     "readAt": "2026-12-04T12:53:26.796Z"
+    },
+    {
+     "about": "offer",
+     "value": "Aurora hunting tours",
+     "sourceUrl": "https://www.arcticcrusade.com/en/",
+     "readAt": "2026-12-04T12:53:26.796Z"
+    },
+    {
+     "about": "offer",
+     "value": "National park tours",
+     "sourceUrl": "https://www.arcticcrusade.com/en/",
+     "readAt": "2026-12-04T12:53:26.796Z"
+    },
+    {
+     "about": "offer",
+     "value": "Boat cruises",
+     "sourceUrl": "https://www.arcticcrusade.com/en/",
+     "readAt": "2026-12-04T12:53:26.796Z"
+    },
+    {
+     "about": "offer",
+     "value": "Fishing tours",
+     "sourceUrl": "https://www.arcticcrusade.com/en/",
+     "readAt": "2026-12-04T12:53:26.796Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ice fishing",
+     "sourceUrl": "https://www.arcticcrusade.com/en/",
+     "readAt": "2026-12-04T12:53:26.796Z"
+    },
+    {
+     "about": "offer",
+     "value": "Hunting",
+     "sourceUrl": "https://www.arcticcrusade.com/en/",
+     "readAt": "2026-12-04T12:53:26.796Z"
+    },
+    {
+     "about": "offer",
+     "value": "Boat taxi service",
+     "sourceUrl": "https://www.arcticcrusade.com/en/",
+     "readAt": "2026-12-04T12:53:26.796Z"
+    },
+    {
+     "about": "offer",
+     "value": "Museum visits",
+     "sourceUrl": "https://www.arcticcrusade.com/en/",
+     "readAt": "2026-12-04T12:53:26.796Z"
+    },
+    {
+     "about": "offer",
+     "value": "Wilderness concierge",
+     "sourceUrl": "https://www.arcticcrusade.com/en/",
+     "readAt": "2026-12-04T12:53:26.796Z"
+    },
+    {
+     "about": "offer",
+     "value": "Curated nature experiences",
+     "sourceUrl": "https://www.arcticcrusade.com/en/",
+     "readAt": "2026-12-04T12:53:26.796Z"
+    },
+    {
+     "about": "offer",
+     "value": "National Park Walk with \"Cowboy Coffee\"",
+     "sourceUrl": "https://www.arcticcrusade.com/en/national-park-tours/",
+     "readAt": "2026-12-04T12:53:26.796Z"
+    },
+    {
+     "about": "offer",
+     "value": "National Park Snowshoe Experience with \"Cowboy Coffee\"",
+     "sourceUrl": "https://www.arcticcrusade.com/en/national-park-tours/",
+     "readAt": "2026-12-04T12:53:26.796Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Book from our booking calendar or send us an enquiry to contact@arcticcrusade.com or on WhatsApp +358465550639.",
+     "sourceUrl": "https://www.arcticcrusade.com/en/national-park-tours/",
+     "readAt": "2026-12-04T12:53:26.796Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "Bookings are non-refundable and non-changeable after confirmation.",
+     "sourceUrl": "https://www.arcticcrusade.com/en/national-park-tours/",
+     "readAt": "2026-12-04T12:53:26.796Z"
+    }
+   ],
+   "kind": "northern lights tour",
+   "lat": 68.6582279296689,
+   "lng": 27.54129570547803,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-osm-node-1663104496",
+   "name": "pubi.fi",
+   "town": "Ivalo",
+   "website": "https://www.pubi.fi/",
+   "offers": [],
+   "hours": "14:00-21:00",
+   "phone": "+358 40 500 8518",
+   "email": "ivalo@pubi.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "pubi.fi",
+     "sourceUrl": "https://www.openstreetmap.org/node/1663104496",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "pub",
+     "sourceUrl": "https://www.openstreetmap.org/node/1663104496",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6560244",
+     "sourceUrl": "https://www.openstreetmap.org/node/1663104496",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5397276",
+     "sourceUrl": "https://www.openstreetmap.org/node/1663104496",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.pubi.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/1663104496",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 500 8518",
+     "sourceUrl": "https://www.openstreetmap.org/node/1663104496",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "email",
+     "value": "ivalo@pubi.fi",
+     "sourceUrl": "https://www.openstreetmap.org/node/1663104496",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "14:00-21:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/1663104496",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "pub",
+   "lat": 68.6560244,
+   "lng": 27.5397276,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-raahen-tunturimaja-oy-0189342-9",
+   "name": "Raahen Tunturimaja Oy",
+   "town": "Ivalo",
+   "website": "https://www.raahenmaja.fi",
+   "offers": [],
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Raahen Tunturimaja Oy",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/0189342-9",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "kind",
+     "value": "Hostels",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/0189342-9",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.raahenmaja.fi",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/0189342-9",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "address",
+     "value": "Vahtamantie 11, 99830 SAARISELKÄ",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/0189342-9",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 1978, status active. Business ID 0189342-9",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/0189342-9",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 68.65781644497663,
+   "lng": 27.525498950996404,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-osm-relation-9376655",
+   "name": "Ravirata",
+   "town": "Ivalo",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ravirata",
+     "sourceUrl": "https://www.openstreetmap.org/relation/9376655",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "track",
+     "sourceUrl": "https://www.openstreetmap.org/relation/9376655",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6814904",
+     "sourceUrl": "https://www.openstreetmap.org/relation/9376655",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.6337818",
+     "sourceUrl": "https://www.openstreetmap.org/relation/9376655",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "track",
+   "lat": 68.6814904,
+   "lng": 27.6337818,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-osm-node-2290138431",
+   "name": "RTG Ready To Go",
+   "town": "Ivalo",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "RTG Ready To Go",
+     "sourceUrl": "https://www.openstreetmap.org/node/2290138431",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hotel",
+     "sourceUrl": "https://www.openstreetmap.org/node/2290138431",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6579914",
+     "sourceUrl": "https://www.openstreetmap.org/node/2290138431",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5404454",
+     "sourceUrl": "https://www.openstreetmap.org/node/2290138431",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "hotel",
+   "lat": 68.6579914,
+   "lng": 27.5404454,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-osm-way-153273771",
+   "name": "Saamelaisalueen koulutuskeskus",
+   "town": "Ivalo",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Saamelaisalueen koulutuskeskus",
+     "sourceUrl": "https://www.openstreetmap.org/way/153273771",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "educational institution",
+     "sourceUrl": "https://www.openstreetmap.org/way/153273771",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6627462",
+     "sourceUrl": "https://www.openstreetmap.org/way/153273771",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5248227",
+     "sourceUrl": "https://www.openstreetmap.org/way/153273771",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "educational institution",
+   "lat": 68.6627462,
+   "lng": 27.5248227,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-saariselkahuskysafari-com",
+   "name": "Saariselkä husky safari",
+   "town": "Ivalo",
+   "website": "https://saariselkahuskysafari.com",
+   "offers": [
+    {
+     "name": "Saariselkä husky safari, you hold the handlebar",
+     "price": "$287"
+    },
+    {
+     "name": "Husky safari",
+     "price": "$287"
+    },
+    {
+     "name": "Snowmobile safari",
+     "price": "$154"
+    },
+    {
+     "name": "Reindeer sleigh",
+     "price": "$218"
+    },
+    {
+     "name": "10 km kennel safari",
+     "price": "From $287"
+    },
+    {
+     "name": "Evening runs",
+     "price": "From $248"
+    },
+    {
+     "name": "Without a sled",
+     "price": "From $213"
+    },
+    {
+     "name": "Summer",
+     "price": "From $70"
+    },
+    {
+     "name": "10 km safari",
+     "price": "$287"
+    },
+    {
+     "name": "Evening run, longer",
+     "price": "$300"
+    },
+    {
+     "name": "Evening run, 5 km",
+     "price": "$248"
+    },
+    {
+     "name": "Husky walk, Ivalo",
+     "price": "$213"
+    }
+   ],
+   "phone": "+49 176 8392 7461",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Saariselkä husky safari",
+     "sourceUrl": "https://saariselkahuskysafari.com/",
+     "readAt": "2026-12-04T12:53:22.247Z"
+    },
+    {
+     "about": "town",
+     "value": "Saariselkä",
+     "sourceUrl": "https://saariselkahuskysafari.com/",
+     "readAt": "2026-12-04T12:53:22.247Z"
+    },
+    {
+     "about": "area",
+     "value": "Saariselkä or Ivalo",
+     "sourceUrl": "https://saariselkahuskysafari.com/",
+     "readAt": "2026-12-04T12:53:22.247Z"
+    },
+    {
+     "about": "phone",
+     "value": "+49 176 8392 7461",
+     "sourceUrl": "https://saariselkahuskysafari.com/contact/",
+     "readAt": "2026-12-04T12:53:22.247Z"
+    },
+    {
+     "about": "offer",
+     "value": "Saariselkä husky safari, you hold the handlebar, $287",
+     "sourceUrl": "https://saariselkahuskysafari.com/",
+     "readAt": "2026-12-04T12:53:22.247Z"
+    },
+    {
+     "about": "offer",
+     "value": "Husky safari, $287",
+     "sourceUrl": "https://saariselkahuskysafari.com/husky-snowmobile-or-reindeer-saariselka/",
+     "readAt": "2026-12-04T12:53:22.247Z"
+    },
+    {
+     "about": "offer",
+     "value": "Snowmobile safari, $154",
+     "sourceUrl": "https://saariselkahuskysafari.com/husky-snowmobile-or-reindeer-saariselka/",
+     "readAt": "2026-12-04T12:53:22.247Z"
+    },
+    {
+     "about": "offer",
+     "value": "Reindeer sleigh, $218",
+     "sourceUrl": "https://saariselkahuskysafari.com/husky-snowmobile-or-reindeer-saariselka/",
+     "readAt": "2026-12-04T12:53:22.247Z"
+    },
+    {
+     "about": "offer",
+     "value": "10 km kennel safari, From $287",
+     "sourceUrl": "https://saariselkahuskysafari.com/saariselka-husky-safari-price/",
+     "readAt": "2026-12-04T12:53:22.247Z"
+    },
+    {
+     "about": "offer",
+     "value": "Evening runs, From $248",
+     "sourceUrl": "https://saariselkahuskysafari.com/saariselka-husky-safari-price/",
+     "readAt": "2026-12-04T12:53:22.247Z"
+    },
+    {
+     "about": "offer",
+     "value": "Without a sled, From $213",
+     "sourceUrl": "https://saariselkahuskysafari.com/saariselka-husky-safari-price/",
+     "readAt": "2026-12-04T12:53:22.247Z"
+    },
+    {
+     "about": "offer",
+     "value": "Summer, From $70",
+     "sourceUrl": "https://saariselkahuskysafari.com/saariselka-husky-safari-price/",
+     "readAt": "2026-12-04T12:53:22.247Z"
+    },
+    {
+     "about": "offer",
+     "value": "10 km safari, $287",
+     "sourceUrl": "https://saariselkahuskysafari.com/saariselka-husky-safari-price/",
+     "readAt": "2026-12-04T12:53:22.247Z"
+    },
+    {
+     "about": "offer",
+     "value": "Evening run, longer, $300",
+     "sourceUrl": "https://saariselkahuskysafari.com/saariselka-husky-safari-price/",
+     "readAt": "2026-12-04T12:53:22.247Z"
+    },
+    {
+     "about": "offer",
+     "value": "Evening run, 5 km, $248",
+     "sourceUrl": "https://saariselkahuskysafari.com/saariselka-husky-safari-price/",
+     "readAt": "2026-12-04T12:53:22.247Z"
+    },
+    {
+     "about": "offer",
+     "value": "Husky walk, Ivalo, $213",
+     "sourceUrl": "https://saariselkahuskysafari.com/saariselka-husky-safari-price/",
+     "readAt": "2026-12-04T12:53:22.247Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: the listing lets you hold a place now and pay later.",
+     "sourceUrl": "https://saariselkahuskysafari.com/",
+     "readAt": "2026-12-04T12:53:22.247Z"
+    },
+    {
+     "about": "payment",
+     "value": "Reserve today, pay closer to the date",
+     "sourceUrl": "https://saariselkahuskysafari.com/",
+     "readAt": "2026-12-04T12:53:22.247Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "Cancel a full day before the sled leaves and the full amount comes back, and the listing lets you hold a place now and pay later.",
+     "sourceUrl": "https://saariselkahuskysafari.com/",
+     "readAt": "2026-12-04T12:53:22.247Z"
+    }
+   ],
+   "kind": "husky safari",
+   "lat": 68.65776390238443,
+   "lng": 27.53929427568395,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-saariselkataxi-fi",
+   "name": "Saariselkä Taxi",
+   "town": "Ivalo",
+   "website": "https://saariselkataxi.fi",
+   "offers": [
+    {
+     "name": "Saariselkä Taxi",
+     "price": "20 €"
+    },
+    {
+     "name": "Ivalo Airport transfers",
+     "price": "85 €"
+    },
+    {
+     "name": "Kakslauttanen",
+     "price": "60 €"
+    },
+    {
+     "name": "Kiilopää",
+     "price": "60 €"
+    },
+    {
+     "name": "Long-distance transfers",
+     "price": "650 €"
+    },
+    {
+     "name": "Northern Lights tours",
+     "price": "128 € per person"
+    },
+    {
+     "name": "Corporate & VIP",
+     "price": "950 €"
+    },
+    {
+     "name": "Ivalo Airport Transfer",
+     "price": "From 85 € for 1–3 passengers (Saariselkä)"
+    },
+    {
+     "name": "Aurora hunting by car — public tour, 3 h",
+     "price": "128 € per person, children under 12 −50 %"
+    },
+    {
+     "name": "Private aurora hunting by car",
+     "price": "From 600 € for 1–3 persons"
+    },
+    {
+     "name": "King Crab Safari transfer, 10–12 hours",
+     "price": "850 € for 1–3 passengers"
+    },
+    {
+     "name": "Full-day VIP transfer & host service",
+     "price": "950 € for 8 hours, then 100 € per hour"
+    }
+   ],
+   "hours": "24/7",
+   "phone": "+358 400 990 664",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Saariselkä Taxi",
+     "sourceUrl": "https://saariselkataxi.fi/",
+     "readAt": "2026-12-04T12:53:39.815Z"
+    },
+    {
+     "about": "town",
+     "value": "Saariselkä",
+     "sourceUrl": "https://saariselkataxi.fi/",
+     "readAt": "2026-12-04T12:53:39.815Z"
+    },
+    {
+     "about": "hours",
+     "value": "24/7",
+     "sourceUrl": "https://saariselkataxi.fi/booking/",
+     "readAt": "2026-12-04T12:53:39.815Z"
+    },
+    {
+     "about": "area",
+     "value": "Ivalo Airport, Saariselkä, Kakslauttanen, Kiilopää and destinations throughout Northern Finland.",
+     "sourceUrl": "https://saariselkataxi.fi/",
+     "readAt": "2026-12-04T12:53:39.815Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 400 990 664",
+     "sourceUrl": "https://saariselkataxi.fi/",
+     "readAt": "2026-12-04T12:53:39.815Z"
+    },
+    {
+     "about": "offer",
+     "value": "Saariselkä Taxi, 20 €",
+     "sourceUrl": "https://saariselkataxi.fi/",
+     "readAt": "2026-12-04T12:53:39.815Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ivalo Airport transfers, 85 €",
+     "sourceUrl": "https://saariselkataxi.fi/",
+     "readAt": "2026-12-04T12:53:39.815Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kakslauttanen, 60 €",
+     "sourceUrl": "https://saariselkataxi.fi/",
+     "readAt": "2026-12-04T12:53:39.815Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kiilopää, 60 €",
+     "sourceUrl": "https://saariselkataxi.fi/",
+     "readAt": "2026-12-04T12:53:39.815Z"
+    },
+    {
+     "about": "offer",
+     "value": "Long-distance transfers, 650 €",
+     "sourceUrl": "https://saariselkataxi.fi/",
+     "readAt": "2026-12-04T12:53:39.815Z"
+    },
+    {
+     "about": "offer",
+     "value": "Northern Lights tours, 128 € per person",
+     "sourceUrl": "https://saariselkataxi.fi/",
+     "readAt": "2026-12-04T12:53:39.815Z"
+    },
+    {
+     "about": "offer",
+     "value": "Corporate & VIP, 950 €",
+     "sourceUrl": "https://saariselkataxi.fi/",
+     "readAt": "2026-12-04T12:53:39.815Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ivalo Airport Transfer, From 85 € for 1–3 passengers (Saariselkä)",
+     "sourceUrl": "https://saariselkataxi.fi/booking/",
+     "readAt": "2026-12-04T12:53:39.815Z"
+    },
+    {
+     "about": "offer",
+     "value": "Aurora hunting by car — public tour, 3 h, 128 € per person, children under 12 −50 %",
+     "sourceUrl": "https://saariselkataxi.fi/booking/",
+     "readAt": "2026-12-04T12:53:39.815Z"
+    },
+    {
+     "about": "offer",
+     "value": "Private aurora hunting by car, From 600 € for 1–3 persons",
+     "sourceUrl": "https://saariselkataxi.fi/booking/",
+     "readAt": "2026-12-04T12:53:39.815Z"
+    },
+    {
+     "about": "offer",
+     "value": "King Crab Safari transfer, 10–12 hours, 850 € for 1–3 passengers",
+     "sourceUrl": "https://saariselkataxi.fi/booking/",
+     "readAt": "2026-12-04T12:53:39.815Z"
+    },
+    {
+     "about": "offer",
+     "value": "Full-day VIP transfer & host service, 950 € for 8 hours, then 100 € per hour",
+     "sourceUrl": "https://saariselkataxi.fi/booking/",
+     "readAt": "2026-12-04T12:53:39.815Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: The easiest way is to book online: choose \"Ivalo Airport Transfer\", select your date and pay securely.",
+     "sourceUrl": "https://saariselkataxi.fi/",
+     "readAt": "2026-12-04T12:53:39.815Z"
+    },
+    {
+     "about": "payment",
+     "value": "Choose a date, pay securely and receive your confirmation instantly.",
+     "sourceUrl": "https://saariselkataxi.fi/",
+     "readAt": "2026-12-04T12:53:39.815Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "If poor weather is forecast, you can manage your booking through FareHarbor or by contacting us.",
+     "sourceUrl": "https://saariselkataxi.fi/northern-lights/",
+     "readAt": "2026-12-04T12:53:39.815Z"
+    }
+   ],
+   "kind": "taxi",
+   "lat": 68.65635753948261,
+   "lng": 27.536903011506347,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-saunakammari-fi",
+   "name": "Saunakammari",
+   "town": "Ivalo",
+   "website": "https://saunakammari.fi",
+   "offers": [
+    {
+     "name": "Hoitosaunat",
+     "price": "98€/hlö"
+    },
+    {
+     "name": "Hemmottelusaunat",
+     "price": "128€/hlö"
+    },
+    {
+     "name": "Työpajasaunat",
+     "price": "138€/hlö"
+    },
+    {
+     "name": "Treaments saunas",
+     "price": "98€/person"
+    },
+    {
+     "name": "Pampering sauna",
+     "price": "128€/person"
+    },
+    {
+     "name": "Workshop saunas",
+     "price": "138€/person"
+    },
+    {
+     "name": "PUHDISTUSSAUNA",
+     "price": "138 €/henkilö, min. 552 € (1- 4 henkilöä)"
+    },
+    {
+     "name": "STRESSINPOISTOSAUNA",
+     "price": "138 €/henkilö, min. 552 € (1-4 henkilöä)"
+    },
+    {
+     "name": "TURVESAUNA (kasvot ja jalat)",
+     "price": "98 €/henkilö, min. 392 € (1-4 henkilöä)"
+    },
+    {
+     "name": "TURVESAUNA (koko vartalo)",
+     "price": "118 €/henkilö, min. 472 € (1-4 henkilöä)"
+    },
+    {
+     "name": "SAVISAUNA (koko vartalo)",
+     "price": "128 €/henkilö, min. 510 € (1-4 henkilöä)"
+    }
+   ],
+   "hours": "Sopimuksen mukaan",
+   "phone": "050 304 5926",
+   "email": "saunakammari@gmail.com",
+   "bookingMethod": "email",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Saunakammari",
+     "sourceUrl": "https://www.saunakammari.fi/",
+     "readAt": "2026-12-04T12:53:35.716Z"
+    },
+    {
+     "about": "town",
+     "value": "Ivalo",
+     "sourceUrl": "https://www.saunakammari.fi/en/yhteydenotto/",
+     "readAt": "2026-12-04T12:53:35.716Z"
+    },
+    {
+     "about": "hours",
+     "value": "Sopimuksen mukaan",
+     "sourceUrl": "https://www.saunakammari.fi/",
+     "readAt": "2026-12-04T12:53:35.716Z"
+    },
+    {
+     "about": "phone",
+     "value": "050 304 5926",
+     "sourceUrl": "https://www.saunakammari.fi/",
+     "readAt": "2026-12-04T12:53:35.716Z"
+    },
+    {
+     "about": "email",
+     "value": "saunakammari@gmail.com",
+     "sourceUrl": "https://www.saunakammari.fi/",
+     "readAt": "2026-12-04T12:53:35.716Z"
+    },
+    {
+     "about": "offer",
+     "value": "Hoitosaunat, 98€/hlö",
+     "sourceUrl": "https://www.saunakammari.fi/",
+     "readAt": "2026-12-04T12:53:35.716Z"
+    },
+    {
+     "about": "offer",
+     "value": "Hemmottelusaunat, 128€/hlö",
+     "sourceUrl": "https://www.saunakammari.fi/",
+     "readAt": "2026-12-04T12:53:35.716Z"
+    },
+    {
+     "about": "offer",
+     "value": "Työpajasaunat, 138€/hlö",
+     "sourceUrl": "https://www.saunakammari.fi/",
+     "readAt": "2026-12-04T12:53:35.716Z"
+    },
+    {
+     "about": "offer",
+     "value": "Treaments saunas, 98€/person",
+     "sourceUrl": "https://www.saunakammari.fi/en/",
+     "readAt": "2026-12-04T12:53:35.716Z"
+    },
+    {
+     "about": "offer",
+     "value": "Pampering sauna, 128€/person",
+     "sourceUrl": "https://www.saunakammari.fi/en/",
+     "readAt": "2026-12-04T12:53:35.716Z"
+    },
+    {
+     "about": "offer",
+     "value": "Workshop saunas, 138€/person",
+     "sourceUrl": "https://www.saunakammari.fi/en/",
+     "readAt": "2026-12-04T12:53:35.716Z"
+    },
+    {
+     "about": "offer",
+     "value": "PUHDISTUSSAUNA, 138 €/henkilö, min. 552 € (1- 4 henkilöä)",
+     "sourceUrl": "https://www.saunakammari.fi/hoitosaunat/",
+     "readAt": "2026-12-04T12:53:35.716Z"
+    },
+    {
+     "about": "offer",
+     "value": "STRESSINPOISTOSAUNA, 138 €/henkilö, min. 552 € (1-4 henkilöä)",
+     "sourceUrl": "https://www.saunakammari.fi/hoitosaunat/",
+     "readAt": "2026-12-04T12:53:35.716Z"
+    },
+    {
+     "about": "offer",
+     "value": "TURVESAUNA (kasvot ja jalat), 98 €/henkilö, min. 392 € (1-4 henkilöä)",
+     "sourceUrl": "https://www.saunakammari.fi/hoitosaunat/",
+     "readAt": "2026-12-04T12:53:35.716Z"
+    },
+    {
+     "about": "offer",
+     "value": "TURVESAUNA (koko vartalo), 118 €/henkilö, min. 472 € (1-4 henkilöä)",
+     "sourceUrl": "https://www.saunakammari.fi/hoitosaunat/",
+     "readAt": "2026-12-04T12:53:35.716Z"
+    },
+    {
+     "about": "offer",
+     "value": "SAVISAUNA (koko vartalo), 128 €/henkilö, min. 510 € (1-4 henkilöä)",
+     "sourceUrl": "https://www.saunakammari.fi/hoitosaunat/",
+     "readAt": "2026-12-04T12:53:35.716Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "email",
+     "sourceUrl": "https://www.saunakammari.fi/en/",
+     "readAt": "2026-12-04T12:53:35.716Z"
+    }
+   ],
+   "kind": "sauna",
+   "lat": 68.65728576804291,
+   "lng": 27.53868151826005,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-snowstorm-huskies-2657082-9",
+   "name": "Snowstorm huskies",
+   "town": "Ivalo",
+   "website": "https://www.arcticadventures.eu",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Snowstorm huskies",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2657082-9",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "kind",
+     "value": "Other reservation service and related activities",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2657082-9",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.arcticadventures.eu",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2657082-9",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "address",
+     "value": "Veskoniementie 530, 99800 IVALO",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2657082-9",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2014, status active. Business ID 2657082-9",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2657082-9",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    }
+   ],
+   "kind": "tour office",
+   "lat": 68.65729843223083,
+   "lng": 27.538753211837196,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-osm-node-2293763458",
+   "name": "souvenire",
+   "town": "Ivalo",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "souvenire",
+     "sourceUrl": "https://www.openstreetmap.org/node/2293763458",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "toys shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/2293763458",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6538641",
+     "sourceUrl": "https://www.openstreetmap.org/node/2293763458",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5407895",
+     "sourceUrl": "https://www.openstreetmap.org/node/2293763458",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "toys shop",
+   "lat": 68.6538641,
+   "lng": 27.5407895,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-sovintovaaran-huippu-oy-2332651-3",
+   "name": "Sovintovaaran Huippu Oy",
+   "town": "Ivalo",
+   "website": "https://sovintovaaranhuippu.fi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Sovintovaaran Huippu Oy",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2332651-3",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "kind",
+     "value": "Coffee houses and other non-alcoholic beverage serving activities",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2332651-3",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "website",
+     "value": "https://sovintovaaranhuippu.fi",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2332651-3",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "address",
+     "value": "Ukonjärventie 20, 99800 IVALO",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2332651-3",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2010, status active. Business ID 2332651-3",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2332651-3",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 68.65368862141663,
+   "lng": 27.536890831836757,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-osm-node-7767477721",
+   "name": "Suutari-Sepolta",
+   "town": "Ivalo",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Suutari-Sepolta",
+     "sourceUrl": "https://www.openstreetmap.org/node/7767477721",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "fishing shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/7767477721",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6414801",
+     "sourceUrl": "https://www.openstreetmap.org/node/7767477721",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5423512",
+     "sourceUrl": "https://www.openstreetmap.org/node/7767477721",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "fishing shop",
+   "lat": 68.6414801,
+   "lng": 27.5423512,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-osm-node-2337382817",
+   "name": "Suutari-Seppo Tmi",
+   "town": "Ivalo",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Suutari-Seppo Tmi",
+     "sourceUrl": "https://www.openstreetmap.org/node/2337382817",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "shoemaker",
+     "sourceUrl": "https://www.openstreetmap.org/node/2337382817",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6414922",
+     "sourceUrl": "https://www.openstreetmap.org/node/2337382817",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5424465",
+     "sourceUrl": "https://www.openstreetmap.org/node/2337382817",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "shoemaker",
+   "lat": 68.6414922,
+   "lng": 27.5424465,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-t-l-koivisto-oy-0950551-5",
+   "name": "T&L Koivisto Oy",
+   "town": "Ivalo",
+   "website": "https://www.kuttura.fi",
+   "offers": [],
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "T&L Koivisto Oy",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/0950551-5",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "kind",
+     "value": "Restaurants and cafeterias",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/0950551-5",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.kuttura.fi",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/0950551-5",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 1993, status active. Business ID 0950551-5",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/0950551-5",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 68.65892894712832,
+   "lng": 27.5439708793704,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-taivo-planetarium-3171319-3",
+   "name": "Taivo Planetarium",
+   "town": "Ivalo",
+   "website": "https://www.taivo.fi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Taivo Planetarium",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3171319-3",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "kind",
+     "value": "Other reservation service and related activities",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3171319-3",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.taivo.fi",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3171319-3",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2020, status active. Business ID 3171319-3",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3171319-3",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    }
+   ],
+   "kind": "tour office",
+   "lat": 68.6586057130776,
+   "lng": 27.547452000181412,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-ivalotaxi-fi",
+   "name": "Taksikuljetukset Ivalossa",
+   "town": "Ivalo",
+   "website": "https://ivalotaxi.fi",
+   "offers": [
+    {
+     "name": "Ennakkotilaukset"
+    },
+    {
+     "name": "Lentokenttäkuljetukset"
+    },
+    {
+     "name": "Revontuliretket"
+    },
+    {
+     "name": "Sopimusajot"
+    },
+    {
+     "name": "Kela-kyydit"
+    },
+    {
+     "name": "1–3 henkilöä (2 tuntia)",
+     "price": "300 €"
+    },
+    {
+     "name": "1–3 henkilöä (3 tuntia)",
+     "price": "400 €"
+    },
+    {
+     "name": "4–7 henkilöä (2 tuntia)",
+     "price": "380 €"
+    },
+    {
+     "name": "4–7 henkilöä (3 tuntia)",
+     "price": "480 €"
+    },
+    {
+     "name": "Yksityinen revontuliretki 1–7 henkilölle"
+    },
+    {
+     "name": "Private Aurora Hunting Tours"
+    },
+    {
+     "name": "Base fee",
+     "price": "9,50†"
+    }
+   ],
+   "email": "ivalotaxi@gmail.com",
+   "bookingMethod": "email",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Taksikuljetukset Ivalossa",
+     "sourceUrl": "https://www.ivalotaxi.fi/",
+     "readAt": "2026-12-04T12:53:39.602Z"
+    },
+    {
+     "about": "town",
+     "value": "Ivalo",
+     "sourceUrl": "https://www.ivalotaxi.fi/",
+     "readAt": "2026-12-04T12:53:39.602Z"
+    },
+    {
+     "about": "area",
+     "value": "Ivalossa, Inarissa, Saariselällä ja koko Pohjois-Lapin alueella",
+     "sourceUrl": "https://www.ivalotaxi.fi/",
+     "readAt": "2026-12-04T12:53:39.602Z"
+    },
+    {
+     "about": "email",
+     "value": "ivalotaxi@gmail.com",
+     "sourceUrl": "https://www.ivalotaxi.fi/",
+     "readAt": "2026-12-04T12:53:39.602Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ennakkotilaukset",
+     "sourceUrl": "https://www.ivalotaxi.fi/",
+     "readAt": "2026-12-04T12:53:39.602Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lentokenttäkuljetukset",
+     "sourceUrl": "https://www.ivalotaxi.fi/",
+     "readAt": "2026-12-04T12:53:39.602Z"
+    },
+    {
+     "about": "offer",
+     "value": "Revontuliretket",
+     "sourceUrl": "https://www.ivalotaxi.fi/",
+     "readAt": "2026-12-04T12:53:39.602Z"
+    },
+    {
+     "about": "offer",
+     "value": "Sopimusajot",
+     "sourceUrl": "https://www.ivalotaxi.fi/",
+     "readAt": "2026-12-04T12:53:39.602Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kela-kyydit",
+     "sourceUrl": "https://www.ivalotaxi.fi/",
+     "readAt": "2026-12-04T12:53:39.602Z"
+    },
+    {
+     "about": "offer",
+     "value": "1–3 henkilöä (2 tuntia), 300 €",
+     "sourceUrl": "https://www.ivalotaxi.fi/revontuliretket/",
+     "readAt": "2026-12-04T12:53:39.602Z"
+    },
+    {
+     "about": "offer",
+     "value": "1–3 henkilöä (3 tuntia), 400 €",
+     "sourceUrl": "https://www.ivalotaxi.fi/revontuliretket/",
+     "readAt": "2026-12-04T12:53:39.602Z"
+    },
+    {
+     "about": "offer",
+     "value": "4–7 henkilöä (2 tuntia), 380 €",
+     "sourceUrl": "https://www.ivalotaxi.fi/revontuliretket/",
+     "readAt": "2026-12-04T12:53:39.602Z"
+    },
+    {
+     "about": "offer",
+     "value": "4–7 henkilöä (3 tuntia), 480 €",
+     "sourceUrl": "https://www.ivalotaxi.fi/revontuliretket/",
+     "readAt": "2026-12-04T12:53:39.602Z"
+    },
+    {
+     "about": "offer",
+     "value": "Yksityinen revontuliretki 1–7 henkilölle",
+     "sourceUrl": "https://www.ivalotaxi.fi/revontuliretket/",
+     "readAt": "2026-12-04T12:53:39.602Z"
+    },
+    {
+     "about": "offer",
+     "value": "Private Aurora Hunting Tours",
+     "sourceUrl": "https://www.ivalotaxi.fi/contactus/",
+     "readAt": "2026-12-04T12:53:39.602Z"
+    },
+    {
+     "about": "offer",
+     "value": "Base fee, 9,50†",
+     "sourceUrl": "https://www.ivalotaxi.fi/pricelist/",
+     "readAt": "2026-12-04T12:53:39.602Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Valitse vapaa päivä kalenterista ja täytä yhteystietosi sekä nouto-osoitteesi.",
+     "sourceUrl": "https://www.ivalotaxi.fi/revontuliretket/",
+     "readAt": "2026-12-04T12:53:39.602Z"
+    },
+    {
+     "about": "payment",
+     "value": "Varauksesta veloitetaan 80 € varausmaksu maksulinkillä etukäteen.",
+     "sourceUrl": "https://www.ivalotaxi.fi/revontuliretket/",
+     "readAt": "2026-12-04T12:53:39.602Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "Varauksen voi perua maksutta viimeistään 2 tuntia ennen retken alkua.",
+     "sourceUrl": "https://www.ivalotaxi.fi/revontuliretket/",
+     "readAt": "2026-12-04T12:53:39.602Z"
+    }
+   ],
+   "kind": "northern lights tour",
+   "lat": 68.65624397187875,
+   "lng": 27.542993724617983,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-osm-node-1667365902",
+   "name": "Tarvike Center",
+   "town": "Ivalo",
+   "website": "https://www.tarvikecenter.com/",
+   "offers": [],
+   "phone": "+358 40 4855 181",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Tarvike Center",
+     "sourceUrl": "https://www.openstreetmap.org/node/1667365902",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hardware shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/1667365902",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6546885",
+     "sourceUrl": "https://www.openstreetmap.org/node/1667365902",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5403039",
+     "sourceUrl": "https://www.openstreetmap.org/node/1667365902",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.tarvikecenter.com/",
+     "sourceUrl": "https://www.openstreetmap.org/node/1667365902",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 4855 181",
+     "sourceUrl": "https://www.openstreetmap.org/node/1667365902",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "hardware shop",
+   "lat": 68.6546885,
+   "lng": 27.5403039,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-osm-node-14142386914",
+   "name": "Tuovilan Gummi Oy",
+   "town": "Ivalo",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Tuovilan Gummi Oy",
+     "sourceUrl": "https://www.openstreetmap.org/node/14142386914",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "snowmobile shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/14142386914",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6797804",
+     "sourceUrl": "https://www.openstreetmap.org/node/14142386914",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.4939167",
+     "sourceUrl": "https://www.openstreetmap.org/node/14142386914",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "snowmobile shop",
+   "lat": 68.6797804,
+   "lng": 27.4939167,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-osm-node-9663607814",
+   "name": "Ulosottolaitos - Inarin toimipiste, 2 krs.",
+   "town": "Ivalo",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ulosottolaitos - Inarin toimipiste, 2 krs.",
+     "sourceUrl": "https://www.openstreetmap.org/node/9663607814",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "government",
+     "sourceUrl": "https://www.openstreetmap.org/node/9663607814",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6590209",
+     "sourceUrl": "https://www.openstreetmap.org/node/9663607814",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.5318211",
+     "sourceUrl": "https://www.openstreetmap.org/node/9663607814",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "government",
+   "lat": 68.6590209,
+   "lng": 27.5318211,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-huskyfarm-fi",
+   "name": "Veskoniemi Husky Farm",
+   "town": "Ivalo",
+   "website": "https://huskyfarm.fi",
+   "offers": [
+    {
+     "name": "Husky adventure 10km",
+     "price": "From 199€"
+    },
+    {
+     "name": "Husky Safari 10 km",
+     "price": "199€"
+    },
+    {
+     "name": "husky farm visit",
+     "price": "99,5€"
+    },
+    {
+     "name": "Arctic Log Cabins"
+    },
+    {
+     "name": "Arctic Timetravels"
+    }
+   ],
+   "phone": "+358 40 072 4566",
+   "email": "arctic@timetravels.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Veskoniemi Husky Farm",
+     "sourceUrl": "https://www.huskyfarm.fi/",
+     "readAt": "2026-12-04T12:53:20.342Z"
+    },
+    {
+     "about": "town",
+     "value": "Veskoniemi",
+     "sourceUrl": "https://www.huskyfarm.fi/",
+     "readAt": "2026-12-04T12:53:20.342Z"
+    },
+    {
+     "about": "area",
+     "value": "Saariselkä & Ivalo",
+     "sourceUrl": "https://www.huskyfarm.fi/",
+     "readAt": "2026-12-04T12:53:20.342Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 072 4566",
+     "sourceUrl": "https://huskyfarm.fi/contact-us",
+     "readAt": "2026-12-04T12:53:20.342Z"
+    },
+    {
+     "about": "email",
+     "value": "arctic@timetravels.fi",
+     "sourceUrl": "https://huskyfarm.fi/contact-us",
+     "readAt": "2026-12-04T12:53:20.342Z"
+    },
+    {
+     "about": "offer",
+     "value": "Husky adventure 10km, From 199€",
+     "sourceUrl": "https://www.huskyfarm.fi/",
+     "readAt": "2026-12-04T12:53:20.342Z"
+    },
+    {
+     "about": "offer",
+     "value": "Husky Safari 10 km, 199€",
+     "sourceUrl": "https://www.huskyfarm.fi/husky-safari/",
+     "readAt": "2026-12-04T12:53:20.342Z"
+    },
+    {
+     "about": "offer",
+     "value": "husky farm visit, 99,5€",
+     "sourceUrl": "https://www.huskyfarm.fi/husky-safari/",
+     "readAt": "2026-12-04T12:53:20.342Z"
+    },
+    {
+     "about": "offer",
+     "value": "Arctic Log Cabins",
+     "sourceUrl": "https://huskyfarm.fi/contact-us",
+     "readAt": "2026-12-04T12:53:20.342Z"
+    },
+    {
+     "about": "offer",
+     "value": "Arctic Timetravels",
+     "sourceUrl": "https://huskyfarm.fi/contact-us",
+     "readAt": "2026-12-04T12:53:20.342Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Reserve your husky experience right from our website.",
+     "sourceUrl": "https://www.huskyfarm.fi/",
+     "readAt": "2026-12-04T12:53:20.342Z"
+    },
+    {
+     "about": "payment",
+     "value": "All major credit cards accepted.",
+     "sourceUrl": "https://www.huskyfarm.fi/",
+     "readAt": "2026-12-04T12:53:20.342Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "Cancelled less than 3 days before the start: 100% of the price is charged.",
+     "sourceUrl": "https://www.huskyfarm.fi/husky-safari/",
+     "readAt": "2026-12-04T12:53:20.342Z"
+    }
+   ],
+   "kind": "husky safari",
+   "lat": 68.65856405182768,
+   "lng": 27.535526809905967,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-villa-bearmound-oy-3430109-8",
+   "name": "Villa Bearmound Oy",
+   "town": "Ivalo",
+   "website": "https://villakarhukumpu.fi",
+   "offers": [],
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Villa Bearmound Oy",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3430109-8",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "kind",
+     "value": "Short-stay accommodation in holiday cottages and cabins",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3430109-8",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "website",
+     "value": "https://villakarhukumpu.fi",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3430109-8",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2024, status active. Business ID 3430109-8",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3430109-8",
+     "readAt": "2026-12-04T12:52:58.388Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 68.6563390609313,
+   "lng": 27.544930296207742,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Inari"
+  },
+  {
+   "id": "door-ivalo-osm-way-247515156",
+   "name": "Wildspiritpark (Huskys & Co)",
+   "town": "Ivalo",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Wildspiritpark (Huskys & Co)",
+     "sourceUrl": "https://www.openstreetmap.org/way/247515156",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "dog park",
+     "sourceUrl": "https://www.openstreetmap.org/way/247515156",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.6874879",
+     "sourceUrl": "https://www.openstreetmap.org/way/247515156",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.479039",
+     "sourceUrl": "https://www.openstreetmap.org/way/247515156",
+     "readAt": "2026-12-04T12:54:04.000Z"
+    }
+   ],
+   "kind": "dog park",
+   "lat": 68.6874879,
+   "lng": 27.479039,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Inari"
+  }
+ ]
+}

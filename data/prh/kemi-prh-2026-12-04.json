@@ -1,0 +1,704 @@
+{
+ "town": "kemi",
+ "source": "Finnish Patent and Registration Office (PRH), open data of the Business Information System (YTJ), CC BY 4.0",
+ "sourceUrl": "https://avoindata.prh.fi/opendata-ytj-api/v3/companies?postCode=94100,94200,94300",
+ "readAt": "2026-12-04T12:55:04.243Z",
+ "listed": 759,
+ "inactive": 34,
+ "kept": 62,
+ "companies": [
+  {
+   "businessId": "0107064-1",
+   "name": "Blackhill Oy",
+   "line": "55201",
+   "lineText": "Hostels",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Keskuspuistokatu 1, 94100 KEMI",
+   "registered": "1978-03-15"
+  },
+  {
+   "businessId": "0424229-3",
+   "name": "JR-Ravintolat Oy",
+   "tradeNames": [
+    "Kemin karaokepub Ramona"
+   ],
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.ravintolaramona.com",
+   "address": "Keskuspuistokatu 15, 94100 KEMI",
+   "registered": "1981-08-18"
+  },
+  {
+   "businessId": "0594963-7",
+   "name": "Lapin Ratsastuskeskus Oy",
+   "line": "93199",
+   "lineText": "Other sport activities n.e.c.",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Lukkarilankatu 4, 94100 KEMI",
+   "registered": "1985-06-18"
+  },
+  {
+   "businessId": "0651592-9",
+   "name": "Luppo-Pallas Oy",
+   "line": "55203",
+   "lineText": "Short-stay accommodation in holiday cottages and cabins",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "1987-03-20"
+  },
+  {
+   "businessId": "0681239-2",
+   "name": "The Icebreaking Company Oy",
+   "tradeNames": [
+    "Sampo Tours",
+    "Kemin Teatteriravintola",
+    "Lumilinna Camping",
+    "Kemin Lumilinna"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.icebreaking.com",
+   "registered": "1988-01-06"
+  },
+  {
+   "businessId": "0803384-3",
+   "name": "Naatsukka Oy",
+   "line": "55202",
+   "lineText": "Short-stay accommodation in apartments and rooms",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "ÄMMINTIE 18, 94500 LAUTIOSAARI",
+   "registered": "1990-06-26"
+  },
+  {
+   "businessId": "0807515-4",
+   "name": "Kemin Puistopaviljonki Ky",
+   "tradeNames": [
+    "Baari Mainio-Kaleva",
+    "Pizzeria San Milano"
+   ],
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited partnership",
+   "formCode": "13",
+   "address": "Urheilukatu 1, 94100 KEMI",
+   "registered": "1990-08-20"
+  },
+  {
+   "businessId": "0840122-0",
+   "name": "Kemin Seudun Golf Oy",
+   "line": "93120",
+   "lineText": "Activities of sports clubs",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "JUNGONKATU 2, 94600 KEMI",
+   "registered": "1991-05-10"
+  },
+  {
+   "businessId": "0916212-9",
+   "name": "Levin Villa Piccolo Oy",
+   "line": "55202",
+   "lineText": "Short-stay accommodation in apartments and rooms",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "1993-02-05"
+  },
+  {
+   "businessId": "0936542-8",
+   "name": "Marjatta Valikainen Ky",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited partnership",
+   "formCode": "13",
+   "registered": "1993-09-06"
+  },
+  {
+   "businessId": "1473190-4",
+   "name": "Phung Oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited partnership",
+   "formCode": "13",
+   "registered": "1998-06-17"
+  },
+  {
+   "businessId": "1809980-3",
+   "name": "Kallen grilli Avoin yhtiö",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Partnership",
+   "formCode": "5",
+   "address": "Hallituskatu 35, 90100 OULU",
+   "registered": "2003-02-04"
+  },
+  {
+   "businessId": "1099473-1",
+   "name": "Kemin Burger-Talo Oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.hesburger.fi",
+   "address": "ASEMAKATU 3, 94100 KEMI",
+   "registered": "1997-09-23"
+  },
+  {
+   "businessId": "1956688-0",
+   "name": "Kemin Kahvila-Ravintolat ky",
+   "tradeNames": [
+    "Café Q"
+   ],
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited partnership",
+   "formCode": "13",
+   "registered": "2005-03-30"
+  },
+  {
+   "businessId": "1975603-5",
+   "name": "Corner Ravintolat Oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited partnership",
+   "formCode": "13",
+   "website": "www.corner-inn.fi",
+   "address": "Kauppakatu 10, 94100 KEMI",
+   "registered": "2005-07-18"
+  },
+  {
+   "businessId": "1983275-5",
+   "name": "Vesmar Oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2005-09-02"
+  },
+  {
+   "businessId": "2036510-3",
+   "name": "Ravintola Kemin Di Mare Oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Keskuspuistokatu 15-17, 94100 KEMI",
+   "registered": "2006-05-08"
+  },
+  {
+   "businessId": "2041788-2",
+   "name": "Lapinmeren Melontakeskus Oy",
+   "tradeNames": [
+    "Lapin-Meri",
+    "Mummon Murkinatupa",
+    "Lapland Sea"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Etelärantakatu 19, 94100 KEMI",
+   "registered": "2006-06-05"
+  },
+  {
+   "businessId": "2370875-7",
+   "name": "CHillout Oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.cafechillout.fi",
+   "address": "Kauppakatu 8, 94100 KEMI",
+   "registered": "2010-11-15"
+  },
+  {
+   "businessId": "2444825-6",
+   "name": "Kivapa Oy",
+   "line": "93130",
+   "lineText": "Activities of fitness centres",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Valtakatu 7-9, 94100 KEMI",
+   "registered": "2011-11-28"
+  },
+  {
+   "businessId": "3085266-9",
+   "name": "Lippokala Oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Valtakatu 53, 94100 KEMI",
+   "registered": "2019-09-07"
+  },
+  {
+   "businessId": "3090527-3",
+   "name": "Ipe' s Herkku Oy",
+   "line": "56112",
+   "lineText": "Fast food restaurants and kiosks",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2019-10-01"
+  },
+  {
+   "businessId": "3157881-7",
+   "name": "Vuokratassu Oy",
+   "tradeNames": [
+    "Kultaturkki"
+   ],
+   "line": "47782",
+   "lineText": "Retail sale of other new goods n.e.c.",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "https://www.kultaturkki.fi",
+   "address": "Keskuspuistokatu 15, 94100 KEMI",
+   "registered": "2020-09-14"
+  },
+  {
+   "businessId": "3178363-4",
+   "name": "Suomen lemmikkitarvikkeet Oy",
+   "tradeNames": [
+    "Kemin lemmikkitukku"
+   ],
+   "line": "47763",
+   "lineText": "Retail sale of pets and pet food",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "https://suomenlemmikkitukku.fi/",
+   "address": "Keskuspuistokatu 15, 94100 KEMI",
+   "registered": "2020-12-18"
+  },
+  {
+   "businessId": "3194245-5",
+   "name": "Suomen Projekti-asunnot Oy",
+   "line": "55203",
+   "lineText": "Short-stay accommodation in holiday cottages and cabins",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Sankarikatu 19, 94100 KEMI",
+   "registered": "2021-02-28"
+  },
+  {
+   "businessId": "3224133-5",
+   "name": "Varmtec Oy",
+   "tradeNames": [
+    "Tavara ja Outlet"
+   ],
+   "line": "47782",
+   "lineText": "Retail sale of other new goods n.e.c.",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.varmtec.fi",
+   "address": "Autoilijantie 9, 94600 KEMI",
+   "registered": "2021-07-16"
+  },
+  {
+   "businessId": "3250624-1",
+   "name": "Da Roberto Oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Nahkurinkatu 15, 94100 KEMI",
+   "registered": "2021-11-24"
+  },
+  {
+   "businessId": "3290279-7",
+   "name": "Mori Kemi Oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Valtakatu 12, 94100 KEMI",
+   "registered": "2022-05-27"
+  },
+  {
+   "businessId": "3312904-6",
+   "name": "Kemin Paussi Oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2022-09-19"
+  },
+  {
+   "businessId": "3313879-4",
+   "name": "Meri-Lapin kuntapalvelut Oy",
+   "line": "56220",
+   "lineText": "Contract catering service activities and other food service activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Sairaalakatu 2, 94100 KEMI",
+   "registered": "2022-09-21"
+  },
+  {
+   "businessId": "3316926-7",
+   "name": "Cafe Haidi Oy",
+   "line": "56302",
+   "lineText": "Coffee houses and other non-alcoholic beverage serving activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Valtakatu 32, 94100 KEMI",
+   "registered": "2022-10-07"
+  },
+  {
+   "businessId": "3324266-3",
+   "name": "Joulupukin juna Oy",
+   "tradeNames": [
+    "Lapland Spirit Rail"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.joulupukinjuna.fi",
+   "registered": "2022-11-10"
+  },
+  {
+   "businessId": "2552790-9",
+   "name": "Fumei Oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Keskuspuistokatu 28, 94100 KEMI",
+   "registered": "2013-06-03"
+  },
+  {
+   "businessId": "2619357-6",
+   "name": "Kemi Gym Oy",
+   "line": "93130",
+   "lineText": "Activities of fitness centres",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "bckgsalit.fi",
+   "address": "Asemakatu 9, 94100 KEMI",
+   "registered": "2014-04-30"
+  },
+  {
+   "businessId": "2661130-1",
+   "name": "LV Nuotta Oy",
+   "tradeNames": [
+    "Lävistäjä Laura Emilia"
+   ],
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2014-12-17"
+  },
+  {
+   "businessId": "2695386-2",
+   "name": "Huusko Enterprise Oy",
+   "tradeNames": [
+    "Kalles Burger"
+   ],
+   "line": "85510",
+   "lineText": "Sports and recreation education",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Pohjoisrantakatu Täikönpuisto 1, 94100 KEMI",
+   "registered": "2015-06-09"
+  },
+  {
+   "businessId": "2782119-1",
+   "name": "Kemin Asemanpuisto Oy",
+   "tradeNames": [
+    "Cafe Hertta Kemi",
+    "Putikki Hotelli Kemi",
+    "Ratapihan Ruustinna"
+   ],
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.keminasemanpuisto.com",
+   "registered": "2016-09-15"
+  },
+  {
+   "businessId": "2803634-7",
+   "name": "JC Ravintolat Oy",
+   "line": "56301",
+   "lineText": "Bars and other alcoholic beverage serving activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Valtakatu 10, 94100 KEMI",
+   "registered": "2017-01-02"
+  },
+  {
+   "businessId": "2833951-6",
+   "name": "Festit Oy",
+   "tradeNames": [
+    "Unionin Baari",
+    "Ravintola Meritähti"
+   ],
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Rantabulevardi 27, 94100 KEMI",
+   "registered": "2017-05-15"
+  },
+  {
+   "businessId": "2837784-6",
+   "name": "Hyvän Tuulen Seilit Oy",
+   "tradeNames": [
+    "HTSeilit"
+   ],
+   "line": "93290",
+   "lineText": "Amusement and recreation activities n.e.c.",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Lehtokatu 19, 94100 KEMI",
+   "registered": "2017-06-02"
+  },
+  {
+   "businessId": "2845253-5",
+   "name": "Villa Kemi Oy",
+   "tradeNames": [
+    "Kotisi Kemissä Asunnot",
+    "Kotisi apartments",
+    "Kotisi asunnot"
+   ],
+   "line": "55100",
+   "lineText": "Hotels and similar accommodation",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.villakemi.fi",
+   "address": "Etelärantakatu 8, 94100 KEMI",
+   "registered": "2017-07-17"
+  },
+  {
+   "businessId": "2852796-3",
+   "name": "Tilausliikenne Tasataksa Oy",
+   "line": "49320",
+   "lineText": "Non-scheduled passenger transport by road",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Lehtokatu 12, 94100 KEMI",
+   "registered": "2017-08-30"
+  },
+  {
+   "businessId": "2887146-5",
+   "name": "DuoGreen Oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Valtakatu 5, 94100 KEMI",
+   "registered": "2018-01-25"
+  },
+  {
+   "businessId": "2904479-5",
+   "name": "Jatan Burger Oy",
+   "tradeNames": [
+    "Ilja Tan Grilli"
+   ],
+   "line": "56112",
+   "lineText": "Fast food restaurants and kiosks",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Valtakatu 6, 94100 KEMI",
+   "registered": "2018-03-20"
+  },
+  {
+   "businessId": "2927069-6",
+   "name": "Seacafe Oy",
+   "line": "56302",
+   "lineText": "Coffee houses and other non-alcoholic beverage serving activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Kemin Rantatie 1, 94100 KEMI",
+   "registered": "2018-07-16"
+  },
+  {
+   "businessId": "3363233-8",
+   "name": "Arctic Seasons Oy",
+   "tradeNames": [
+    "ANHI"
+   ],
+   "line": "55100",
+   "lineText": "Hotels and similar accommodation",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.arcticseasons.com",
+   "address": "Koulukatu 14, 94100 KEMI",
+   "registered": "2023-05-06"
+  },
+  {
+   "businessId": "3377820-6",
+   "name": "Thai Onzon Oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.thaionzon.fi",
+   "address": "Valtakatu 5, 94100 KEMI",
+   "registered": "2023-07-14"
+  },
+  {
+   "businessId": "3387061-9",
+   "name": "Kemin Liikuntapaikat Oy",
+   "tradeNames": [
+    "Perämeren Jäähalli",
+    "Kemin Keilatalo"
+   ],
+   "line": "93120",
+   "lineText": "Activities of sports clubs",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Meripuistokatu 28, 94100 KEMI",
+   "registered": "2023-08-29"
+  },
+  {
+   "businessId": "3443230-3",
+   "name": "Playfamily Oy",
+   "line": "85510",
+   "lineText": "Sports and recreation education",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2024-04-19"
+  },
+  {
+   "businessId": "3468946-7",
+   "name": "Gastro Pub Lähelläsi Oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Keskuspuistokatu 1, 94100 KEMI",
+   "registered": "2024-08-16"
+  },
+  {
+   "businessId": "3532507-5",
+   "name": "Valttari Housing & Sales Oy",
+   "line": "55100",
+   "lineText": "Hotels and similar accommodation",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2025-05-05"
+  },
+  {
+   "businessId": "3577152-6",
+   "name": "Reverie Invest Oy",
+   "tradeNames": [
+    "Reverie Igloos Oy"
+   ],
+   "line": "55203",
+   "lineText": "Short-stay accommodation in holiday cottages and cabins",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2025-11-04"
+  },
+  {
+   "businessId": "3618112-2",
+   "name": "Pizzeria Captain- Kemi Oy",
+   "line": "56112",
+   "lineText": "Fast food restaurants and kiosks",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Keskuspuistokatu 17, 94100 KEMI",
+   "registered": "2026-04-18"
+  },
+  {
+   "businessId": "3619305-1",
+   "name": "Lipposiika Oy",
+   "line": "79120",
+   "lineText": "Tour operator activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2026-04-22"
+  },
+  {
+   "businessId": "3628239-6",
+   "name": "Jiao Oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Keskuspuistokatu 1, 94100 KEMI",
+   "registered": "2026-05-27"
+  },
+  {
+   "businessId": "3655579-6",
+   "name": "Ninnin ravintolapalvelut oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.ninninlounaskahvila.fi",
+   "address": "Valtakatu 26, 94100 KEMI",
+   "registered": "2026-09-15"
+  },
+  {
+   "businessId": "0680773-7",
+   "name": "Saafe Oy",
+   "tradeNames": [
+    "Kahvila-Ravintola Sufé",
+    "Ravintola Paapuuri"
+   ],
+   "line": "56301",
+   "lineText": "Bars and other alcoholic beverage serving activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "1987-12-31"
+  },
+  {
+   "businessId": "0870524-0",
+   "name": "Kuntosali Ykkös-Kunto Ky",
+   "line": "93120",
+   "lineText": "Activities of sports clubs",
+   "form": "Limited partnership",
+   "formCode": "13",
+   "registered": "1992-01-02"
+  },
+  {
+   "businessId": "1570818-3",
+   "name": "Palloseura Kemi Kings ry",
+   "tradeNames": [
+    "Palloseura Kemi Kings ry",
+    "Cafe Laine"
+   ],
+   "line": "93120",
+   "lineText": "Activities of sports clubs",
+   "form": "Non-profit association",
+   "formCode": "6",
+   "website": "https://pskemikings.fi",
+   "registered": "1999-12-23"
+  },
+  {
+   "businessId": "3251907-7",
+   "name": "IASA EUROPE OY",
+   "line": "93120",
+   "lineText": "Activities of sports clubs",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Pasasentie 29, 94200 KEMI",
+   "registered": "2021-12-01"
+  },
+  {
+   "businessId": "2555653-1",
+   "name": "Scanhammer Ky",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited partnership",
+   "formCode": "13",
+   "address": "Uitontie 18, 94300 KEMI",
+   "registered": "2013-06-19"
+  },
+  {
+   "businessId": "3629610-6",
+   "name": "Uitto Kahvila Oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2026-06-02"
+  }
+ ]
+}

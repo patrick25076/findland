@@ -1,0 +1,400 @@
+{
+ "town": "Rovaniemi",
+ "readBy": "FindlandBot/1.0 (+https://findland.app; reads public pages only, one page every 2 seconds)",
+ "updatedAt": "2026-12-04T12:56:47.228Z",
+ "doors": {
+  "door-inari-kalastusopas-inari-2843935-7": {
+   "name": "Kalastusopas Inari",
+   "kind": "tour office",
+   "website": "https://www.galddoaivi.com",
+   "readAt": "2026-12-04T12:56:39.838Z",
+   "engine": "bokun",
+   "engineName": "Bokun",
+   "bookUrl": "https://galddoaivi.com/",
+   "ids": {
+    "channelUuid": "5fbc7355-7a50-4521-bf3f-3612dfd39649",
+    "activityIds": [
+     "675948"
+    ]
+   },
+   "evidence": "Inari, Finland</p> <script type=\"text/javascript\" src=\"https://widgets.bokun.io/assets/javascripts/apps/build/BokunWidgetsLoader.js?bookingChannelUUID=5fbc7355-7a50-4521-bf3f-3612dfd39649\" async=\"\"></script> <div class=\"bokunWidget\" data",
+   "sourceUrl": "https://galddoaivi.com/",
+   "pagesRead": [
+    "https://galddoaivi.com/"
+   ],
+   "also": [
+    {
+     "engine": "viator",
+     "engineName": "Viator",
+     "url": "https://galddoaivi.com/",
+     "evidence": "m-html-widget\"><div><a id=\"vsw58097\" data-sid=\"89981\" href=\"https://www.viator.com?mcid=58097\"><img src=\"https://cache.vtrcdn.com//orion/images/widgets/w",
+     "sourceUrl": "https://galddoaivi.com/"
+    }
+   ]
+  },
+  "door-inari-muotkanruoktu-fi": {
+   "name": "Muotkan Ruoktu",
+   "kind": "northern lights tour",
+   "website": "https://muotkanruoktu.fi",
+   "readAt": "2026-12-04T12:56:39.826Z",
+   "engine": "moder",
+   "engineName": "Moder (ModerBooking)",
+   "bookUrl": "https://app.moder.fi/api/availabilities/room-types/{id}/free?date_start={start}&date_end={end}&people={people}&quot;,&quot;winterSeason&quot;:{&quot;fromMonth&quot;:12,&quot;fromDay&quot;:1,&quot;toMonth&quot;:4,&quot;toDay&quot;:11}}",
+   "evidence": ";:&quot;{n} nights&quot;},&quot;availabilityUrl&quot;:&quot;https://app.moder.fi/api/availabilities/room-types/{id}/free?date_start={start}&date_end={end}&people={people}&quot;,&quot;winterSeason&quot;:{&quot;fromMonth&quot;:12,&quot;fromDay&quot;:1,&quot;toMonth&quot;:4,&quot;toDay&quot;:11}}\" data-variant=\"hero\" data-hero-primary class=\"tc tc-hero lg",
+   "sourceUrl": "https://muotkanruoktu.fi/",
+   "pagesRead": [
+    "https://muotkanruoktu.fi/"
+   ]
+  },
+  "door-inari-northernpolar-com": {
+   "name": "Northern Polar",
+   "kind": "northern lights tour",
+   "website": "https://northernpolar.com",
+   "readAt": "2026-12-04T12:56:39.827Z",
+   "engine": "bokun",
+   "engineName": "Bokun",
+   "bookUrl": "https://northernpolar.com/",
+   "ids": {
+    "channelUuid": "4961e5e1-5ea2-400e-8fd4-b1660e9183ef",
+    "productListIds": [
+     "71428"
+    ]
+   },
+   "evidence": "ring check-out!</h4> <script type=\"text/javascript\" src=\"https://widgets.bokun.io/assets/javascripts/apps/build/BokunWidgetsLoader.js?bookingChannelUUID=4961e5e1-5ea2-400e-8fd4-b1660e9183ef\" async></script> <div class=\"bokunWidget\" data-sr",
+   "sourceUrl": "https://northernpolar.com/",
+   "pagesRead": [
+    "https://northernpolar.com/"
+   ]
+  },
+  "door-inari-laplandwelcome-fi": {
+   "name": "Lapland Welcome",
+   "kind": "northern lights tour",
+   "website": "https://laplandwelcome.fi",
+   "readAt": "2026-12-04T12:56:39.822Z",
+   "engine": "fareharbor",
+   "engineName": "FareHarbor",
+   "bookUrl": "https://fareharbor.com/embeds/book/laplandwelcome/?full-items=yes&flow=1644781",
+   "ids": {
+    "shortname": "laplandwelcome"
+   },
+   "evidence": "tem menu-item-type-custom menu-item-object-custom\"><a href=\"https://fareharbor.com/embeds/book/laplandwelcome/?full-items=yes&flow=1644781\">Rovaniemi</a></li> <li class=\"menu-item menu-item-type-c",
+   "sourceUrl": "https://www.laplandwelcome.fi/",
+   "pagesRead": [
+    "https://www.laplandwelcome.fi/"
+   ]
+  },
+  "door-inari-angelireindeer-fi": {
+   "name": "Visit our family´s Reindeer farm in Inari",
+   "kind": "reindeer farm",
+   "website": "https://angelireindeer.fi",
+   "readAt": "2026-12-04T12:56:39.819Z",
+   "engine": "bokun",
+   "engineName": "Bokun",
+   "bookUrl": "https://www.angelireindeer.fi/en/",
+   "ids": {
+    "channelUuid": "d287f444-e2a6-4071-b2ce-782ed5b81948",
+    "activityIds": [
+     "1281261"
+    ]
+   },
+   "evidence": "<div class=\"b-c\"> <script type=\"text/javascript\" src=\"https://widgets.bokun.io/assets/javascripts/apps/build/BokunWidgetsLoader.js?bookingChannelUUID=d287f444-e2a6-4071-b2ce-782ed5b81948\" async=\"\"></script> <style> #bokun_e792064f_3333_45b3",
+   "sourceUrl": "https://www.angelireindeer.fi/en/",
+   "pagesRead": [
+    "https://www.angelireindeer.fi/en/"
+   ]
+  },
+  "door-inari-renniina-reindeer-family-and-workshop-oy-3107325-3": {
+   "name": "Renniina - Reindeer Family and Workshop Oy",
+   "kind": "reindeer farm",
+   "website": "https://www.reindeerworkshop.fi",
+   "readAt": "2026-12-04T12:56:39.813Z",
+   "engine": "bokun",
+   "engineName": "Bokun",
+   "bookUrl": "https://widgets.bokun.io/online-sales/2c00a202-f5eb-48c1-98f8-a2bc6ef4f0cd/experience/1119394?partialView=1",
+   "ids": {
+    "channelUuid": "2c00a202-f5eb-48c1-98f8-a2bc6ef4f0cd",
+    "activityIds": [
+     "1119394",
+     "1143193"
+    ]
+   },
+   "evidence": "d=bokun_dd35cb9c_0411_44b5_abf1_3d8529fe7152 data-src=\\u0022https://widgets.bokun.io/online-sales/2c00a202-f5eb-48c1-98f8-a2bc6ef4f0cd/experience/1119394?partialView=1\\u0022 data-testid=\\u0022widget-book-button\\u0022 \\u003E Boo",
+   "sourceUrl": "https://www.reindeerinari.fi/en/",
+   "pagesRead": [
+    "https://www.reindeerinari.fi/en/"
+   ]
+  },
+  "door-inari-osm-node-4189338160": {
+   "name": "Aanar",
+   "kind": "restaurant",
+   "website": "https://www.restaurantaanaar.fi/",
+   "readAt": "2026-12-04T12:56:39.836Z",
+   "engine": "dinnerbooking",
+   "engineName": "DinnerBooking",
+   "bookUrl": "https://book.dinnerbooking.com/fi/en-US/book/index/3892/2",
+   "evidence": "entor-button elementor-button-link elementor-size-sm\" href=\"https://book.dinnerbooking.com/fi/en-US/book/index/3892/2\" target=\"_blank\"> <span class=\"elementor-button-conte",
+   "sourceUrl": "https://www.restaurantaanaar.fi/",
+   "pagesRead": [
+    "https://www.restaurantaanaar.fi/"
+   ]
+  },
+  "door-inari-giellajohka-com": {
+   "name": "Giellajohka",
+   "kind": "reindeer farm",
+   "website": "https://giellajohka.com",
+   "readAt": "2026-12-04T12:56:39.757Z",
+   "engine": "lodgify",
+   "engineName": "Lodgify",
+   "bookUrl": "https://checkout.lodgify.com/fi/giellajohka/180891/reservation?_ga=2.175936802.1614715690.1701361573-1720074204.1695631857&_gl=1*plx696*_ga*MTcyMDA3NDIwNC4xNjk1NjMxODU3*_ga_GTQS7L994W*MTcwMTM2MTU3Mi4yMi4wLjE3MDEzNjE1NzIuMC4wLjA.*_ga_EL9L5W6HX6*MTcwMTM2MTU3Mi4yMS4wLjE3MDEzNjE1NzIuMC4wLjA.&currency=EUR&adults=1",
+   "evidence": "ilder-button-size-\"><a class=\"ast-custom-button-link\" href=\"https://checkout.lodgify.com/fi/giellajohka/180891/reservation?_ga=2.175936802.1614715690.1701361573-1720074204.1695631857&_gl=1*plx696*_ga*MTcyMDA3NDIwNC4xNjk1NjMxODU3*_ga_GTQS7L994W*MTcwMTM2MTU3Mi4yMi4wLjE3MDEzNjE1NzIuMC4wLjA.*_ga_EL9L5W6HX6*MTcwMTM2MTU3Mi4yMS4wLjE3MDEzNjE1NzIuMC4wLjA.&currency=EU",
+   "sourceUrl": "https://giellajohka.com/",
+   "pagesRead": [
+    "https://giellajohka.com/"
+   ],
+   "also": [
+    {
+     "engine": "woocommerce",
+     "engineName": "own web shop (WooCommerce)",
+     "url": "https://giellajohka.com/",
+     "evidence": "ommerce #reviews #respond input#submit:focus,.woocommerce a.add_to_cart_button:focus,.woocommerce .button.single_add_to_cart_button:focus,.w",
+     "sourceUrl": "https://giellajohka.com/"
+    }
+   ]
+  },
+  "door-inari-ivalotrek-com": {
+   "name": "Ivalo Trek Lapland",
+   "kind": "northern lights tour",
+   "website": "https://ivalotrek.com",
+   "readAt": "2026-12-04T12:56:39.820Z",
+   "engine": "bokun",
+   "engineName": "Bokun",
+   "bookUrl": "https://www.ivalotrek.com/snowmobile-safaris/",
+   "ids": {
+    "channelUuid": "ffeb568c-b790-4cc4-a975-13663ffef0bf",
+    "productListIds": [
+     "5120"
+    ]
+   },
+   "evidence": "el uk-margin\"><script type=\"litespeed/javascript\" data-src=\"https://widgets.bokun.io/assets/javascripts/apps/build/BokunWidgetsLoader.js?bookingChannelUUID=ffeb568c-b790-4cc4-a975-13663ffef0bf\"></script><div class=\"bokunWidget\" data-src=\"https://widget",
+   "sourceUrl": "https://www.ivalotrek.com/snowmobile-safaris/",
+   "pagesRead": [
+    "https://www.ivalotrek.com/",
+    "https://www.ivalotrek.com/snowmobile-safaris/"
+   ]
+  },
+  "door-inari-osm-way-1239159685": {
+   "name": "Crow Creek cabins",
+   "kind": "resort",
+   "website": "https://visitinari.fi/accommodation/#holiday-village",
+   "readAt": "2026-12-04T12:56:42.444Z",
+   "engine": "profitroom",
+   "engineName": "Profitroom",
+   "bookUrl": "https://booking.profitroom.com/en/kultahippuhotelappartments/home?currency=EUR",
+   "evidence": "default uk-button-small\" aria-label=\"Book hotel room\" href=\"https://booking.profitroom.com/en/kultahippuhotelappartments/home?currency=EUR\" target=\"_blank\"> Book Stay & Packages </a></div><div><ul c",
+   "sourceUrl": "https://visitinari.fi/accommodation/",
+   "pagesRead": [
+    "https://visitinari.fi/accommodation/"
+   ],
+   "also": [
+    {
+     "engine": "fareharbor",
+     "engineName": "FareHarbor",
+     "url": "https://fareharbor.com/embeds/book/visitinari/?full-items=yes&lang=en",
+     "evidence": "idget\"><a class=\"el-link uk-button uk-button-primary\" href=\"https://fareharbor.com/embeds/book/visitinari/?full-items=yes&lang=en\" target=\"_blank\" rel=\"noopener\"> Book Activities </a></",
+     "sourceUrl": "https://visitinari.fi/accommodation/"
+    }
+   ]
+  },
+  "door-inari-osm-way-1215590632": {
+   "name": "Wilderness Hotel Inari",
+   "kind": "resort",
+   "website": "https://wildernesshotels.fi/wilderness-hotel-inari",
+   "readAt": "2026-12-04T12:56:42.918Z",
+   "engine": "profitroom",
+   "engineName": "Profitroom",
+   "bookUrl": "https://wildernesshotels.wa.profitroom.com/contact",
+   "evidence": "class=\"map__btn section-btn wa-primary-color--hover\" href='https://wildernesshotels.wa.profitroom.com/contact' target='_self' > <span class=\"text\" > Contact us </span> <",
+   "sourceUrl": "https://wildernesshotels.fi/wilderness-hotel-inari",
+   "pagesRead": [
+    "https://wildernesshotels.fi/wilderness-hotel-inari"
+   ],
+   "also": [
+    {
+     "engine": "fareharbor",
+     "engineName": "FareHarbor",
+     "url": "https://fareharbor.com/embeds/book/wildernesshotel-inari/items/?full-items=yes",
+     "evidence": "ack wa-primary-background-color--hover js-popup-item\" href='https://fareharbor.com/embeds/book/wildernesshotel-inari/items/?full-items=yes' target='_blank' > <span class=\"text\" > BOOK DIRECTLY </spa",
+     "sourceUrl": "https://wildernesshotels.fi/wilderness-hotel-inari"
+    },
+    {
+     "engine": "quandoo",
+     "engineName": "Quandoo",
+     "url": "https://wildernesshotels.fi/wilderness-hotel-inari",
+     "evidence": "div id=\"quandoo-booking-widget\"></div> <script src=\"https://booking-widget.quandoo.com/index.js\" data-merchant-id=\"98345\" data-theme=\"light\" data-primary-c",
+     "sourceUrl": "https://wildernesshotels.fi/wilderness-hotel-inari"
+    }
+   ]
+  },
+  "door-inari-osm-way-155508560": {
+   "name": "Hotelli Inari",
+   "kind": "hotel",
+   "website": "http://www.hotelliinari.fi/",
+   "readAt": "2026-12-04T12:56:43.102Z",
+   "engine": "fareharbor",
+   "engineName": "FareHarbor",
+   "bookUrl": "https://fareharbor.com/embeds/book/visitinari/?full-items=yes&lang=en",
+   "ids": {
+    "shortname": "visitinari"
+   },
+   "evidence": "idget\"><a class=\"el-link uk-button uk-button-primary\" href=\"https://fareharbor.com/embeds/book/visitinari/?full-items=yes&lang=en\" target=\"_blank\" rel=\"noopener\"> Book Activities </a></",
+   "sourceUrl": "https://visitinari.fi/",
+   "pagesRead": [
+    "https://visitinari.fi/"
+   ],
+   "also": [
+    {
+     "engine": "profitroom",
+     "engineName": "Profitroom",
+     "url": "https://booking.profitroom.com/en/kultahippuhotelappartments/home?currency=EUR",
+     "evidence": "default uk-button-small\" aria-label=\"Book hotel room\" href=\"https://booking.profitroom.com/en/kultahippuhotelappartments/home?currency=EUR\" target=\"_blank\"> Book Stay & Packages </a></div><div><ul c",
+     "sourceUrl": "https://visitinari.fi/"
+    }
+   ]
+  },
+  "door-inari-uruniemi-fi": {
+   "name": "Uruniemi",
+   "kind": "guesthouse",
+   "website": "https://uruniemi.fi",
+   "readAt": "2026-12-04T12:56:43.108Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://uruniemi.fi/",
+   "pagesRead": [
+    "https://uruniemi.fi/"
+   ],
+   "note": "No booking system seen on 1 page read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-inari-oulasreindeer-fi": {
+   "name": "Oula's Reindeer & Adventure",
+   "kind": "reindeer farm",
+   "website": "https://oulasreindeer.fi",
+   "readAt": "2026-12-04T12:56:39.808Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:info@oulasreindeer.fi",
+   "evidence": "f=\"tel:+358 45 855 1580\">+358 45 855 1580</a><br /><a href=\"mailto:info@oulasreindeer.fi\">info@oulasreindeer.fi</a></p><p><strong>Book your experien",
+   "sourceUrl": "https://oulasreindeer.fi/",
+   "pagesRead": [
+    "https://oulasreindeer.fi/",
+    "https://oulasreindeer.fi/booking-and-cancellation/",
+    "https://oulasreindeer.fi/reindeer-experiences/"
+   ],
+   "note": "No booking system seen on 3 pages read. The site gives an email address."
+  },
+  "door-inari-osm-node-4347773147": {
+   "name": "PaPaNa",
+   "kind": "bar",
+   "website": "https://www.papanabar.fi/",
+   "readAt": "2026-12-04T12:56:44.228Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://www.papanabar.fi/",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (answer 503)."
+  },
+  "door-inari-westreindeer-fi": {
+   "name": "Sámi Reindeer Experiences in Inari",
+   "kind": "reindeer farm",
+   "website": "https://westreindeer.fi",
+   "readAt": "2026-12-04T12:56:39.816Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:info@westreindeer.fi",
+   "evidence": "-button-secondary uk-button-large\" aria-label=\"email\" href=\"mailto:info@westreindeer.fi\"> info@westreindeer.fi </a></div></div></div></div></div></",
+   "sourceUrl": "https://westreindeer.fi/",
+   "pagesRead": [
+    "https://westreindeer.fi/",
+    "https://westreindeer.fi/reindeer-moment/",
+    "https://westreindeer.fi/reindeer-farm-visit/"
+   ],
+   "note": "No booking system seen on 3 pages read. The site gives an email address."
+  },
+  "door-inari-mobile-cabins-finland-2850829-5": {
+   "name": "Mobile Cabins Finland",
+   "kind": "tour office",
+   "website": "https://www.lakeinari.com",
+   "readAt": "2026-12-04T12:56:42.349Z",
+   "engine": "woocommerce",
+   "engineName": "own web shop (WooCommerce)",
+   "bookUrl": "https://www.lakeinari.com/",
+   "evidence": "https://ecom.wix.com/storefront/add-to-cart\",\"tpaWidgetId\":\"add_to_cart_button\",\"appPage\":{},\"applicationId\":31,\"appDefinitionName\":\"Checkou",
+   "sourceUrl": "https://www.lakeinari.com/",
+   "pagesRead": [
+    "https://www.lakeinari.com/",
+    "https://www.lakeinari.com/aurora-cabins"
+   ]
+  },
+  "door-inari-saariselkatourism-com": {
+   "name": "Saariselkä Tourism",
+   "kind": "northern lights tour",
+   "website": "https://saariselkatourism.com",
+   "readAt": "2026-12-04T12:56:39.831Z",
+   "engine": "getyourguide",
+   "engineName": "GetYourGuide",
+   "bookUrl": "https://www.getyourguide.com/en-us/saariselka-l181615/saariselka-aurora-hunting-tour-with-northern-lights-experts-t826892/?partner_id=B0910&psrc=partner_api&currency=EUR&cmp=saariselkatourism&mkt_cmp=true",
+   "evidence": "3\"><article class=\"sa-pick\"><a class=\"sa-pick__media\" href=\"https://www.getyourguide.com/en-us/saariselka-l181615/saariselka-aurora-hunting-tour-with-northern-lights-experts-t826892/?partner_id=B0910&psrc=partner_api&currency=EUR&cmp=saariselkatourism&mkt_cmp=true\" target=\"_blank\" rel=\"sponsored noopener\" tabindex=\"-1\" ari",
+   "sourceUrl": "https://www.saariselkatourism.com/",
+   "pagesRead": [
+    "https://www.saariselkatourism.com/",
+    "https://www.saariselkatourism.com/husky-sledding/",
+    "https://www.saariselkatourism.com/northern-lights/"
+   ],
+   "also": [
+    {
+     "engine": "viator",
+     "engineName": "Viator",
+     "url": "https://www.viator.com/tours/Saariselka/Lapland-Reindeer-Safari-From-Saariselka/d50501-13975P14?mcid=42383&campaign=saariselkatourism&pid=P00038884&medium=api&api_version=2.0",
+     "evidence": "le><article class=\"sa-pick\"><a class=\"sa-pick__media\" href=\"https://www.viator.com/tours/Saariselka/Lapland-Reindeer-Safari-From-Saariselka/d50501-13975P14?mcid=42383&campaign=saariselkatourism&pid=P00038884&medium=api&api_version=2.0\" target=\"_blank\" rel=\"sponsored noopener\" tabindex=\"-1\" ari",
+     "sourceUrl": "https://www.saariselkatourism.com/"
+    }
+   ],
+   "note": "Only a link to GetYourGuide was seen. No booking system of its own on 3 pages read."
+  },
+  "door-inari-ivalotaksi-com": {
+   "name": "Ivalo Taxi",
+   "kind": "taxi",
+   "website": "https://ivalotaksi.com",
+   "readAt": "2026-12-04T12:56:44.330Z",
+   "engine": "fareharbor",
+   "engineName": "FareHarbor",
+   "bookUrl": "https://fareharbor.com/embeds/book/artic-tours/?full-items=yes&from-ssl=yes&g4=no&cp=no&csp=no",
+   "ids": {
+    "shortname": "artic-tours",
+    "itemIds": [
+     "747205",
+     "748336",
+     "500913"
+    ]
+   },
+   "evidence": "st</a> <a class=\"btn btn-gold btn-sm fh-link\" href=\"https://fareharbor.com/embeds/book/artic-tours/?full-items=yes&from-ssl=yes&g4=no&cp=no&csp=no\" target=\"_blank\" rel=\"noopener\" data-track=\"book_now\">Book",
+   "sourceUrl": "https://ivalotaksi.com/",
+   "pagesRead": [
+    "https://ivalotaksi.com/"
+   ]
+  },
+  "door-inari-lapland-delight-1872277-3": {
+   "name": "Lapland Delight",
+   "kind": "tour office",
+   "website": "https://www.laplanddelight.fi",
+   "readAt": "2026-12-04T12:56:42.024Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://www.laplanddelight.fi/en/",
+   "pagesRead": [
+    "https://www.laplanddelight.fi/en/",
+    "https://www.laplanddelight.fi/en/yhteydenotto/"
+   ],
+   "note": "No booking system seen on 2 pages read. The page may build itself in the browser, which this reader does not run."
+  }
+ }
+}

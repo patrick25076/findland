@@ -1,0 +1,447 @@
+{
+ "town": "tornio",
+ "source": "Finnish Patent and Registration Office (PRH), open data of the Business Information System (YTJ), CC BY 4.0",
+ "sourceUrl": "https://avoindata.prh.fi/opendata-ytj-api/v3/companies?postCode=95400,95430",
+ "readAt": "2026-12-04T12:55:10.476Z",
+ "listed": 546,
+ "inactive": 17,
+ "kept": 41,
+ "companies": [
+  {
+   "businessId": "0587736-2",
+   "name": "Tornion Keilahalli Oy",
+   "line": "93120",
+   "lineText": "Activities of sports clubs",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Teollisuuskatu 18-20, 95420 TORNIO",
+   "registered": "1985-04-02"
+  },
+  {
+   "businessId": "0895608-2",
+   "name": "Nicoburger Oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.hesburger.fi",
+   "address": "Länsiranta 10, 95400 TORNIO",
+   "registered": "1992-08-19"
+  },
+  {
+   "businessId": "0980362-7",
+   "name": "Puotikarin satama Oy",
+   "line": "93290",
+   "lineText": "Amusement and recreation activities n.e.c.",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.puotikari.fi",
+   "address": "Selleenkatu 181, 95450 TORNIO",
+   "registered": "1994-10-04"
+  },
+  {
+   "businessId": "1068708-8",
+   "name": "MAJOITUSPALVELUT VOK OY",
+   "tradeNames": [
+    "HOTELLI OLOF TORNIO",
+    "RAVINTOLA OLOF TORNIO"
+   ],
+   "line": "55100",
+   "lineText": "Hotels and similar accommodation",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Hallituskatu 16, 95400 TORNIO",
+   "registered": "1996-11-26"
+  },
+  {
+   "businessId": "1871930-4",
+   "name": "Café Tiramisu Ky",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited partnership",
+   "formCode": "13",
+   "address": "Laivurinkatu 5, 95400 TORNIO",
+   "registered": "2004-01-05"
+  },
+  {
+   "businessId": "1942313-4",
+   "name": "Kake Container Oy",
+   "line": "77120",
+   "lineText": "Rental and leasing of trucks",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.kakeoy.com",
+   "address": "Tullipuistonkatu 2, 95400 TORNIO",
+   "registered": "2005-01-19"
+  },
+  {
+   "businessId": "1973026-5",
+   "name": "SePen Ralliautoilu ja Elämys Oy",
+   "tradeNames": [
+    "Ratec"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Tullipuistonkatu 2, 95400 TORNIO",
+   "registered": "2005-06-29"
+  },
+  {
+   "businessId": "2046484-9",
+   "name": "Chir Phin Oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Eliaksenkatu 8, 95400 TORNIO",
+   "registered": "2006-06-30"
+  },
+  {
+   "businessId": "2069895-2",
+   "name": "STUDIO E-CITY KY",
+   "tradeNames": [
+    "E-City Landscape & Art",
+    "Saarenpään Krouvi"
+   ],
+   "line": "55203",
+   "lineText": "Short-stay accommodation in holiday cottages and cabins",
+   "form": "Limited partnership",
+   "formCode": "13",
+   "website": "www.ecity.fi",
+   "address": "Saarenpäänkatu 39, 95400 TORNIO",
+   "registered": "2006-10-25"
+  },
+  {
+   "businessId": "2111562-4",
+   "name": "Tilausliikenne Pekka Jussila Ky",
+   "line": "49320",
+   "lineText": "Non-scheduled passenger transport by road",
+   "form": "Limited partnership",
+   "formCode": "13",
+   "address": "Pitkäkatu 6, 95400 TORNIO",
+   "registered": "2007-04-19"
+  },
+  {
+   "businessId": "2114468-7",
+   "name": "Tornio City Hotel & Restaurants Oy",
+   "tradeNames": [
+    "Pikku Berliini",
+    "Tampereen Kasvisravintola Las Vegan",
+    "Umpitunneli",
+    "Midnight Sun Golf 90 Holes Marathon Tournament"
+   ],
+   "line": "55100",
+   "lineText": "Hotels and similar accommodation",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Hallituskatu 6, 95400 TORNIO",
+   "registered": "2007-05-04"
+  },
+  {
+   "businessId": "2190201-1",
+   "name": "LAPPIAHALLI OY",
+   "line": "93120",
+   "lineText": "Activities of sports clubs",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2008-04-16"
+  },
+  {
+   "businessId": "2244942-3",
+   "name": "Ravintola Jetset Oy",
+   "line": "56301",
+   "lineText": "Bars and other alcoholic beverage serving activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Satamakatu 3, 95400 TORNIO",
+   "registered": "2009-01-15"
+  },
+  {
+   "businessId": "2305708-5",
+   "name": "Utopia Pizzeria Oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2009-12-16"
+  },
+  {
+   "businessId": "2349054-0",
+   "name": "Ryhmäliikuntakeskus Hyväfiilis Oy",
+   "line": "93130",
+   "lineText": "Activities of fitness centres",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Vesaisenkatu 1, 95400 TORNIO",
+   "registered": "2010-07-29"
+  },
+  {
+   "businessId": "2463544-9",
+   "name": "Cafe Rohkifiini Oy",
+   "line": "56302",
+   "lineText": "Coffee houses and other non-alcoholic beverage serving activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Keskikatu 17-19, 95400 TORNIO",
+   "registered": "2012-02-21"
+  },
+  {
+   "businessId": "2473039-0",
+   "name": "Malatya Avoin Yhtiö",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Partnership",
+   "formCode": "5",
+   "registered": "2012-04-13"
+  },
+  {
+   "businessId": "2497687-6",
+   "name": "Rälläkkä-viihde Oy",
+   "line": "93290",
+   "lineText": "Amusement and recreation activities n.e.c.",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "VÄLIKATU 22, 95400 TORNIO",
+   "registered": "2012-09-10"
+  },
+  {
+   "businessId": "2513685-2",
+   "name": "Cafe Katariina Oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Länsiranta 10/1390, 95400 TORNIO",
+   "registered": "2012-11-23"
+  },
+  {
+   "businessId": "2525576-3",
+   "name": "Yöväenliike Oy Ab",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Hallituskatu 6, 95400 TORNIO",
+   "registered": "2013-01-18"
+  },
+  {
+   "businessId": "2550185-6",
+   "name": "Monax Consulting Oy",
+   "line": "55203",
+   "lineText": "Short-stay accommodation in holiday cottages and cabins",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Keskikatu 60, 95400 TORNIO",
+   "registered": "2013-05-20"
+  },
+  {
+   "businessId": "2602923-1",
+   "name": "Perämeren Piraatti Oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Hallituskatu 6, 95400 TORNIO",
+   "registered": "2014-02-04"
+  },
+  {
+   "businessId": "2657265-6",
+   "name": "Meri-Lapin Golfhalli Oy",
+   "line": "93120",
+   "lineText": "Activities of sports clubs",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "https://greenzonegolf.com",
+   "address": "Vesaisenkatu 1, 95400 TORNIO",
+   "registered": "2014-12-01"
+  },
+  {
+   "businessId": "2693369-3",
+   "name": "Arctic Action Oy",
+   "line": "93210",
+   "lineText": "Activities of amusement parks and theme parks",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.dap.fi",
+   "address": "Vesaisenkatu 1, 95400 TORNIO",
+   "registered": "2015-05-28"
+  },
+  {
+   "businessId": "2858992-9",
+   "name": "Tornion Tennishalli Oy",
+   "tradeNames": [
+    "Ellot Capital"
+   ],
+   "line": "93199",
+   "lineText": "Other sport activities n.e.c.",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.torniontennishalli.fi",
+   "address": "Vesaisenkatu 1, 95400 TORNIO",
+   "registered": "2017-09-27"
+  },
+  {
+   "businessId": "3017349-8",
+   "name": "Lappi Padel Oy",
+   "line": "93120",
+   "lineText": "Activities of sports clubs",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Vesaisenkatu 1, 95400 TORNIO",
+   "registered": "2019-08-09"
+  },
+  {
+   "businessId": "3114639-5",
+   "name": "Sammalpeuhan Fysiikkavalmennus Oy",
+   "line": "85510",
+   "lineText": "Sports and recreation education",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.peuhanfysiikka.fi",
+   "address": "Keskikatu 70, 95400 TORNIO",
+   "registered": "2020-01-27"
+  },
+  {
+   "businessId": "3142089-2",
+   "name": "nopea pizza kebab oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "https://www.turkinpippuritornio.fi/",
+   "address": "laivurinkatu 5, 95400 TORNIO",
+   "registered": "2020-06-15"
+  },
+  {
+   "businessId": "3257308-1",
+   "name": "Ravintola La Matta avoin yhtiö",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Partnership",
+   "formCode": "5",
+   "registered": "2021-12-28"
+  },
+  {
+   "businessId": "3276298-2",
+   "name": "Pizzeria Romana Tornio Oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Laivurinkatu 2-4, 95400 TORNIO",
+   "registered": "2022-03-23"
+  },
+  {
+   "businessId": "3387766-9",
+   "name": "Synttärisankari Oy",
+   "line": "93290",
+   "lineText": "Amusement and recreation activities n.e.c.",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Länsiranta 9, 95400 TORNIO",
+   "registered": "2023-09-04"
+  },
+  {
+   "businessId": "3436174-4",
+   "name": "Foxin Kerho Oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Puutarhakatu 9, 95400 TORNIO",
+   "registered": "2024-03-20"
+  },
+  {
+   "businessId": "3500256-7",
+   "name": "Tornion Keskusgrilli Oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2025-01-02"
+  },
+  {
+   "businessId": "3509607-3",
+   "name": "Sauna på Gränsen Oy",
+   "line": "93290",
+   "lineText": "Amusement and recreation activities n.e.c.",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2025-02-09"
+  },
+  {
+   "businessId": "3539294-8",
+   "name": "Tornio Thai Restaurant Oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Torikatu 10, 95400 TORNIO",
+   "registered": "2025-05-27"
+  },
+  {
+   "businessId": "2914107-7",
+   "name": "Samenta Avoin yhtiö",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Partnership",
+   "formCode": "5",
+   "registered": "2018-05-07"
+  },
+  {
+   "businessId": "3571480-4",
+   "name": "NurNe Oy",
+   "tradeNames": [
+    "365golfsimu"
+   ],
+   "line": "93199",
+   "lineText": "Other sport activities n.e.c.",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2025-10-12"
+  },
+  {
+   "businessId": "3630413-7",
+   "name": "Raate Road Ltd Oy",
+   "line": "93290",
+   "lineText": "Amusement and recreation activities n.e.c.",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2026-06-04"
+  },
+  {
+   "businessId": "3669218-4",
+   "name": "Between Two Worlds Oy",
+   "line": "55203",
+   "lineText": "Short-stay accommodation in holiday cottages and cabins",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2026-11-10"
+  },
+  {
+   "businessId": "2327170-0",
+   "name": "Tornio Golf Oy",
+   "tradeNames": [
+    "Green Zone Golf"
+   ],
+   "line": "93120",
+   "lineText": "Activities of sports clubs",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.greenzonegolf.com",
+   "address": "Näräntie 26, 95430 TORNIO",
+   "registered": "2010-03-24"
+  },
+  {
+   "businessId": "2946832-8",
+   "name": "Meerin Grilli Oy",
+   "line": "56112",
+   "lineText": "Fast food restaurants and kiosks",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Länsirannankatu 22, 95430 TORNIO",
+   "registered": "2018-10-17"
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "town": "inari",
+ "businesses": 45,
+ "byKind": {
+  "northern lights tour": 7,
+  "reindeer farm": 5,
+  "tour office": 5,
+  "restaurant": 4,
+  "business": 3,
+  "resort": 2,
+  "hotel": 2,
+  "taxi": 2,
+  "pitch": 1,
+  "cafe": 1,
+  "handicraft": 1,
+  "sports shop": 1,
+  "campsite": 1,
+  "jewelry shop": 1,
+  "marina": 1,
+  "bar": 1,
+  "camping": 1,
+  "college": 1,
+  "archive": 1,
+  "government": 1,
+  "guesthouse": 1,
+  "sauna": 1,
+  "telecommunication": 1
+ },
+ "website": 33,
+ "phone": 26,
+ "email": 19,
+ "bookingMethodKnown": 24,
+ "sourcedFact": 45,
+ "dropped": {
+  "its own address is in Ivalo, not Inari": 1,
+  "its own address is in Rovaniemi, not Inari": 1,
+  "its own address is in Rantsila, not Inari": 1,
+  "OpenStreetMap place is not a traveller business (library)": 1,
+  "OpenStreetMap place is not a traveller business (place of worship)": 1,
+  "OpenStreetMap place is not a traveller business (parking)": 4,
+  "OpenStreetMap place is not a traveller business (school)": 1,
+  "register company with no website, phone or email we can source": 14
+ },
+ "joined": {
+  "osmToSite": 4,
+  "registerToDoor": 4,
+  "registerOnly": 5
+ }
+}

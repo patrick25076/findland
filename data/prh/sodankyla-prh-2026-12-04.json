@@ -1,0 +1,435 @@
+{
+ "town": "sodankyla",
+ "source": "Finnish Patent and Registration Office (PRH), open data of the Business Information System (YTJ), CC BY 4.0",
+ "sourceUrl": "https://avoindata.prh.fi/opendata-ytj-api/v3/companies?postCode=99600",
+ "readAt": "2026-12-04T12:54:59.382Z",
+ "listed": 361,
+ "inactive": 25,
+ "kept": 41,
+ "companies": [
+  {
+   "businessId": "0555200-7",
+   "name": "Vajusuvannon Leirintä, avoin yhtiö",
+   "line": "55300",
+   "lineText": "Camping grounds and recreational vehicle parks",
+   "form": "Partnership",
+   "formCode": "5",
+   "address": "Petkulantie 389, 99600 SODANKYLÄ",
+   "registered": "1984-04-24"
+  },
+  {
+   "businessId": "0575394-1",
+   "name": "Ravintola Revontuli Hietala Oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "1984-12-20"
+  },
+  {
+   "businessId": "0682175-8",
+   "name": "Kommattivaara Ky",
+   "line": "77210",
+   "lineText": "Rental and leasing of recreational and sports goods",
+   "form": "Limited partnership",
+   "formCode": "13",
+   "registered": "1988-01-12"
+  },
+  {
+   "businessId": "0760981-2",
+   "name": "Summasen Lomahuolto Oy",
+   "line": "55202",
+   "lineText": "Short-stay accommodation in apartments and rooms",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "1989-10-10"
+  },
+  {
+   "businessId": "0910592-5",
+   "name": "Sompion Silmä, avoin yhtiö",
+   "line": "79110",
+   "lineText": "Travel agency activities",
+   "form": "Partnership",
+   "formCode": "5",
+   "registered": "1992-12-11"
+  },
+  {
+   "businessId": "0946696-6",
+   "name": "Jokkerin Hiihtomesta Oy",
+   "tradeNames": [
+    "Jokkerin Kone- ja Maatyöt"
+   ],
+   "line": "93111",
+   "lineText": "Skiing centre activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.kommatti.fi",
+   "address": "KOMMATTIVAARA, 99600 SODANKYLÄ",
+   "registered": "1993-11-15"
+  },
+  {
+   "businessId": "0992111-3",
+   "name": "Polar Gym Oy",
+   "line": "93130",
+   "lineText": "Activities of fitness centres",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "SOMPIONTIE 4, 99600 SODANKYLÄ",
+   "registered": "1995-01-20"
+  },
+  {
+   "businessId": "1020253-8",
+   "name": "Nilijoen Erä ja Loma Oy",
+   "line": "55202",
+   "lineText": "Short-stay accommodation in apartments and rooms",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "1995-09-27"
+  },
+  {
+   "businessId": "1567340-0",
+   "name": "Arctic Bison Oy",
+   "line": "79110",
+   "lineText": "Travel agency activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "1999-12-02"
+  },
+  {
+   "businessId": "1902359-5",
+   "name": "Nilimella Oy",
+   "tradeNames": [
+    "Piitsi Pub",
+    "Camping Sodankylä",
+    "Camping Nilimella",
+    "Piitsi Pubi"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.nilimella.fi",
+   "address": "Kelukoskentie 5, 99600 SODANKYLÄ",
+   "registered": "2004-06-07"
+  },
+  {
+   "businessId": "2082802-4",
+   "name": "Niesta Catering Oy",
+   "line": "56210",
+   "lineText": "Event catering activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Tähteläntie 112, 99600 SODANKYLÄ",
+   "registered": "2006-12-20"
+  },
+  {
+   "businessId": "2120437-9",
+   "name": "Päivin Kammari Ky",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited partnership",
+   "formCode": "13",
+   "address": "Kasarmintie 24, 99600 SODANKYLÄ",
+   "registered": "2007-06-04"
+  },
+  {
+   "businessId": "2312723-1",
+   "name": "Vuontistuvat Avoin yhtiö",
+   "tradeNames": [
+    "Orra Lapland"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Partnership",
+   "formCode": "5",
+   "address": "Sarviniementie 77, 99600 SODANKYLÄ",
+   "registered": "2010-01-21"
+  },
+  {
+   "businessId": "2546320-4",
+   "name": "Iloksi - Hyvinvointia keholle ja mielelle Ky",
+   "line": "93199",
+   "lineText": "Other sport activities n.e.c.",
+   "form": "Limited partnership",
+   "formCode": "13",
+   "website": "www.iloksi.com",
+   "registered": "2013-04-25"
+  },
+  {
+   "businessId": "3099105-2",
+   "name": "Sodankylän Voima & Voimistelu Oy",
+   "line": "93130",
+   "lineText": "Activities of fitness centres",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.crossfitjanka.fi",
+   "address": "Sompiontie 2, 99600 SODANKYLÄ",
+   "registered": "2019-11-13"
+  },
+  {
+   "businessId": "3180009-4",
+   "name": "Rasval Oy",
+   "line": "93290",
+   "lineText": "Amusement and recreation activities n.e.c.",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Rakovalkeantie 4, 99600 SODANKYLÄ",
+   "registered": "2020-12-29"
+  },
+  {
+   "businessId": "3203867-9",
+   "name": "Clouds and Berries Avoin yhtiö",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Partnership",
+   "formCode": "5",
+   "address": "Ivalontie 5086, 99600 SODANKYLÄ",
+   "registered": "2021-04-09"
+  },
+  {
+   "businessId": "3230489-3",
+   "name": "Loito Oy",
+   "line": "93290",
+   "lineText": "Amusement and recreation activities n.e.c.",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Hampputörmäntie 26, 99600 SODANKYLÄ",
+   "registered": "2021-08-21"
+  },
+  {
+   "businessId": "3239277-4",
+   "name": "YLIVOIMALAITOS OY",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Hallitie 5, 99600 SODANKYLÄ",
+   "registered": "2021-09-30"
+  },
+  {
+   "businessId": "3245829-4",
+   "name": "Ravintola RuusuSuola Oy",
+   "tradeNames": [
+    "Ravintola Loijakka"
+   ],
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2021-11-02"
+  },
+  {
+   "businessId": "3280188-1",
+   "name": "Hunna Hosting Oy",
+   "line": "55202",
+   "lineText": "Short-stay accommodation in apartments and rooms",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.hunnahosting.fi",
+   "address": "Vasantie 3, 99600 SODANKYLÄ",
+   "registered": "2022-04-11"
+  },
+  {
+   "businessId": "3304306-6",
+   "name": "Katram Oy",
+   "line": "55203",
+   "lineText": "Short-stay accommodation in holiday cottages and cabins",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Metsähannuksentie 7, 99600 SODANKYLÄ",
+   "registered": "2022-08-09"
+  },
+  {
+   "businessId": "3314514-2",
+   "name": "Sodankylän Olohuone Oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Jäämerentie 11, 99600 SODANKYLÄ",
+   "registered": "2022-09-26"
+  },
+  {
+   "businessId": "3316996-1",
+   "name": "Pohjois-Lapin Ruoka Oy",
+   "line": "56220",
+   "lineText": "Contract catering service activities and other food service activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2022-10-07"
+  },
+  {
+   "businessId": "2617533-5",
+   "name": "Punainen Kettu Oy",
+   "tradeNames": [
+    "Punaisen ketun tupa"
+   ],
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.punakettu.fi",
+   "address": "Luostontie 4, 99555 LUOSTO",
+   "registered": "2014-04-17"
+  },
+  {
+   "businessId": "2772846-4",
+   "name": "Tanser Oy",
+   "line": "56112",
+   "lineText": "Fast food restaurants and kiosks",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Jäämerentie 11, 99600 SODANKYLÄ",
+   "registered": "2016-07-21"
+  },
+  {
+   "businessId": "3335190-7",
+   "name": "Kahvila Smak Oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Jäämerentie 14, 99600 SODANKYLÄ",
+   "registered": "2023-01-02"
+  },
+  {
+   "businessId": "3356813-7",
+   "name": "Eda-Yasa Oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Jääkärintie 7, 99600 SODANKYLÄ",
+   "registered": "2023-04-05"
+  },
+  {
+   "businessId": "3383084-4",
+   "name": "Mervan oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "https://north-pizza-kebab-pizza-restaurant.business.site/",
+   "address": "Jäämerentie 13, 99600 SODANKYLÄ",
+   "registered": "2023-08-14"
+  },
+  {
+   "businessId": "3402308-3",
+   "name": "Ukko Lapland Oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Poromiehentie 15, 99600 SODANKYLÄ",
+   "registered": "2023-10-30"
+  },
+  {
+   "businessId": "3450186-6",
+   "name": "LuostoLiving Holiday Homes Oy",
+   "line": "55202",
+   "lineText": "Short-stay accommodation in apartments and rooms",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.pyhaluostoliving.com",
+   "registered": "2024-05-18"
+  },
+  {
+   "businessId": "3469658-7",
+   "name": "maritta pizza oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Jäämerentie 11, 99600 SODANKYLÄ",
+   "registered": "2024-08-20"
+  },
+  {
+   "businessId": "3502934-8",
+   "name": "Taika Lapland Oy",
+   "tradeNames": [
+    "Taika Resort",
+    "Taika Lodge"
+   ],
+   "line": "55100",
+   "lineText": "Hotels and similar accommodation",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2025-01-14"
+  },
+  {
+   "businessId": "3555593-8",
+   "name": "Pohjantähti Pizza Oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Jäämerentie 13, 99600 SODANKYLÄ",
+   "registered": "2025-08-08"
+  },
+  {
+   "businessId": "3589464-9",
+   "name": "Taksi- ja Bussipalvelu Immonen Oy",
+   "line": "49320",
+   "lineText": "Non-scheduled passenger transport by road",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.taksipalveluimmonen.com",
+   "registered": "2025-12-30"
+  },
+  {
+   "businessId": "3603984-7",
+   "name": "Afra Arctic Oy",
+   "line": "55203",
+   "lineText": "Short-stay accommodation in holiday cottages and cabins",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "jääkärintie 5, 99600 SODANKYLÄ",
+   "registered": "2026-02-25"
+  },
+  {
+   "businessId": "3632736-3",
+   "name": "Easewise Oy",
+   "line": "55900",
+   "lineText": "Other accommodation",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2026-06-15"
+  },
+  {
+   "businessId": "3645585-9",
+   "name": "J Väyrynen Oy",
+   "line": "49320",
+   "lineText": "Non-scheduled passenger transport by road",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2026-08-10"
+  },
+  {
+   "businessId": "3650907-9",
+   "name": "Läikähdys Oy",
+   "line": "85510",
+   "lineText": "Sports and recreation education",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2026-08-28"
+  },
+  {
+   "businessId": "3654150-3",
+   "name": "Kaamos Wellness Oy",
+   "line": "93130",
+   "lineText": "Activities of fitness centres",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2026-09-07"
+  },
+  {
+   "businessId": "3670039-1",
+   "name": "Frozen Events Oy",
+   "line": "93199",
+   "lineText": "Other sport activities n.e.c.",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2026-11-13"
+  }
+ ]
+}
