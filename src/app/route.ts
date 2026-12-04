@@ -14,7 +14,7 @@ const BODY = `    <section class="hero" aria-labelledby="headline">
         <p class="launch-dek enter">Any business, bookable by AI.<br> Even the ones that only answer the phone.</p>
         <div class="try-row enter">
           <a class="button bright" href="${ADD_TO_CLAUDE}" target="_blank" rel="noopener" data-copy-mcp="claude">Try in Claude</a>
-          <a class="button ghost" href="https://chatgpt.com/#settings/Connectors" target="_blank" rel="noopener" data-copy-mcp="chatgpt">Try in ChatGPT</a>
+          <a class="button ghost" href="/connect" data-copy-mcp="chatgpt">Try in ChatGPT</a>
           <a class="button ghost" href="#connect" data-copy-mcp="agent">Try in your agent</a>
         </div>
       </div>

@@ -63,7 +63,7 @@ export function nav(path: string): string {
     <div class="wrap nav-row">
       <a class="brand-home" href="/" aria-label="FindLand home"><img class="nav-logo" src="/edition/assets/findland.svg" alt="FindLand" width="118" height="27"></a>
       <nav aria-label="Main navigation">${links.map(item).join("")}</nav>
-      <a class="nav-cta" href="https://chatgpt.com/#settings/Connectors" target="_blank" rel="noopener" data-copy-mcp="chatgpt">Add to ChatGPT</a><button class="menu-button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button>
+      <a class="nav-cta" href="/connect" data-copy-mcp="chatgpt">Add to ChatGPT</a><button class="menu-button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button>
     </div>
     <nav id="mobile-menu" class="mobile-menu" aria-label="Mobile navigation" hidden>${links.map(item).join("")}<a href="/#connect">Connect</a></nav>
   </header>`;
