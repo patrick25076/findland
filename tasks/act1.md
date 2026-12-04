@@ -3,6 +3,14 @@ status: doing
 folders: src/act (new), browser/boat, src/app/live, src/app/api/act (new), one small block in src/app/api/mcp, one named exception in src/safety/no-contact.test.ts and new-code.test.ts, src/safety/act-rules.test.ts (new, so `pnpm check` runs it), tasks/act1.md, tasks/NOTE-for-sec1-act1.md, tasks/NOTE-for-mcp-server-act1.md
 on the demo path: tonight's pitch, 21:15: a cloud browser books for the traveller and stops for their yes
 
+# STOPPED AT THE PAYMENT PAGE, waiting for the owner's card (13:48 Finnish time, 4 December)
+
+1. **The thing:** Rovaniemi: Arktikum Science Centre and Museum Entry Ticket (Arktikum), Saturday 10 April 2027, 1 adult, **EUR 22.00** ("All taxes and fees included"), the cheapest in Rovaniemi I found with both words. Open tab: "Payment Checkout: Rovaniemi: Arktikum Science Centre and Museum Entry Ticket" in the window at /live/session. The 340 euro sleigh ride was dropped.
+2. **What is charged and when, quoted:** I chose "Pay later": "No charge today. The payment will be initiated on Wednesday, April 7, 2027." Due now EUR 0.00, due on April 7, 2027 EUR 22.00. Free cancellation: "Until 10:00 AM on April 9" (the page's own default was "Pay now": I changed it to Pay later). Guest: Patrick Neicu, his account email, the team phone, all filled by me, nothing in any picture or log.
+3. **The payment page shows these fields:** currency choice (EUR 22.00 or RON 117.57), Pay now or Pay later, payment method (Debit or credit card, PayPal and Google Pay before Pay later; card only after), then "Enter your card details": Card number, Expiry (MM/YY), CVV, Name on card, and the button "Complete booking". **A card IS needed even for Pay later.** I have not touched, read or photographed the card fields and take no picture while they are on the page.
+
+**Owner: type the card in that tab, do not press "Complete booking". Then the lead says "card added".** The hold is 30 minutes from about 13:48 Finnish time. Note: the charge of EUR 22 is set for 7 April 2027, so the booking must be cancelled before then to cost nothing (the plan is to cancel it straight away).
+
 # LIVE PROGRESS: the walk on GetYourGuide in the owner's signed in Chrome (4 December, afternoon)
 
 **1. His sign in is saved.** The Chrome profile is on the machine's disk (`/home/user/session-profile`, 47 cookies of

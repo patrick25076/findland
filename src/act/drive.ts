@@ -6,6 +6,7 @@ import { fakeActMachines } from "@/act/fake-machine";
 import type { Target } from "@/act/recipes";
 import { DRIVE_SECONDS, MACHINE_SECONDS, YES_SECONDS, guestStrings } from "@/act/rules";
 import { TERMINAL, isOver, getMeta, getRemote, saveLastGood, saveMeta, saveRemote, saveShot, statusOf, type RunMeta } from "@/act/run";
+import { SESSION_PROFILE, SESSION_SECONDS, useSession } from "@/act/session";
 import { ACT_DIR, WARM_CDP_PORT, ensureWarm, extendForRun, takeWarm } from "@/act/warm";
 import { whichElement } from "@/act/which";
 import type { FindCache } from "@/find/fast-find";
@@ -71,9 +72,10 @@ export async function startMachine(meta: RunMeta, job: ActJob, machines = actMac
   const t = Date.now();
   let id: string | undefined;
   let fromWarm = false;
+  const session = Boolean(meta.viaSession);
   try {
     // While the stage switch is on, a machine with the driver installed is waiting. A dead one is dropped and a new one is started.
-    const ready = await takeWarm(limits, warm).catch(() => null);
+    const ready = session ? null : await takeWarm(limits, warm).catch(() => null);
     if (ready) {
       try {
         await extendForRun(machines, ready);
@@ -83,6 +85,13 @@ export async function startMachine(meta: RunMeta, job: ActJob, machines = actMac
         await machines.remove(ready).catch(() => {});
       }
     }
+    if (session) {
+      // The owner's signed in browser. Its machine is never started or deleted by a run, and a run uses a tab of its own.
+      id = await useSession(machines, meta.key);
+      fromWarm = true;
+      await machines.writeFile(id, `${DIR}/act-remote.mjs`, actRemoteScript());
+      await machines.run(id, `cd ${DIR} && rm -f state.json state.tmp cmd.json *.jpg`, { timeoutSeconds: 10 });
+    }
     if (!id) id = await machines.start({ label: `act-${meta.id}`, idempotencyKey: `findland-act-${meta.id}`, ttlSeconds: MACHINE_SECONDS });
     // The run may have been cancelled or given up while the machine was starting. Then nothing goes to the machine.
     const stopped = async (): Promise<RunMeta | null> => {
@@ -91,7 +100,7 @@ export async function startMachine(meta: RunMeta, job: ActJob, machines = actMac
     };
     const early = await stopped();
     if (early) {
-      await machines.remove(id).catch(() => {});
+      if (!session) await machines.remove(id).catch(() => {});
       return { ...early, failedToStart: early.failedToStart ?? "Stopped before the browser started. Nothing was sent." };
     }
     meta = { ...((await getMeta(meta.id)) ?? meta), machineId: id, started: true };
@@ -103,11 +112,11 @@ export async function startMachine(meta: RunMeta, job: ActJob, machines = actMac
     }
     const late = await stopped();
     if (late) {
-      await machines.remove(id).catch(() => {});
+      if (!session) await machines.remove(id).catch(() => {});
       return { ...late, failedToStart: late.failedToStart ?? "Stopped before the browser started. Nothing was sent." };
     }
     // The job, with the guest's details, travels in stdin: boat keeps no stdin in its command history.
-    await machines.runDetached(id, `cd ${DIR} && node act-remote.mjs`, { stdin: JSON.stringify(fromWarm ? { ...job, cdpPort: WARM_CDP_PORT } : job) });
+    await machines.runDetached(id, `cd ${DIR} && node act-remote.mjs`, { stdin: JSON.stringify(fromWarm ? { ...job, cdpPort: WARM_CDP_PORT, ...(session ? { ownTab: true, profileDir: SESSION_PROFILE } : {}) } : job) });
     console.log(`[act] start ${meta.id} ${Date.now() - t}ms ok${fromWarm ? " warm" : ""}`);
     return meta;
   } catch (e) {
@@ -200,7 +209,10 @@ export async function finish(meta: RunMeta, machines = actMachines(), limits: Li
     next = { ...next, credit: await chargeRunCredit(meta.id) };
   }
   await saveMeta(next);
-  if (meta.machineId) {
+  if (meta.machineId && meta.viaSession) {
+    // His browser stays: only its lifetime is set back to the session's.
+    await machines.extend(meta.machineId, SESSION_SECONDS).catch(() => {});
+  } else if (meta.machineId) {
     await machines.remove(meta.machineId).catch((err: Error) => console.log(`[act] MACHINE LEFT RUNNING ${meta.machineId}: ${err.message.split("\n")[0]}`));
   }
   await limits.release(LOCK_KEY).catch(() => {});

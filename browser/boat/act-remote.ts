@@ -41,6 +41,8 @@ export type ActJob = {
   profileDir?: string;
   /** A warm machine already runs Chrome with this debugging port, on its own empty profile. The script joins it. */
   cdpPort?: number;
+  /** The signed in session of the owner: the run works in a tab of its own and leaves his tabs and his browser alone. */
+  ownTab?: boolean;
 };
 
 export type ActRemoteState = {
@@ -354,6 +356,8 @@ async function pressFinal() {
 async function end() {
   clearInterval(ticker);
   for (let i = 0; i < 10 && shooting; i++) await sleep(100);
+  // A run in the owner's browser closes only its own tab. The browser stays open and signed in.
+  if (job.ownTab && page) await page.close().catch(() => {});
   if (joined) await joined.close().catch(() => {});
   else if (ctx) await ctx.close().catch(() => {});
   // The guest's details were typed into this profile's pages. Nothing of it stays, unless it is a kept signed in session.
@@ -377,14 +381,14 @@ try {
     });
   }
   ctx.setDefaultTimeout(8000);
-  page = ctx.pages()[0] || (await ctx.newPage());
+  page = job.ownTab ? await ctx.newPage() : (ctx.pages()[0] || (await ctx.newPage()));
   // The tab stays on the approved sites. Anything the page opens in a new tab is closed.
   await ctx.route("**/*", (route) => {
     const r = route.request();
     if (r.isNavigationRequest() && r.frame() === page.mainFrame() && r.url().startsWith("http") && !allowed(r.url())) return route.abort();
     return route.continue();
   });
-  ctx.on("page", (p) => { if (p !== page) p.close().catch(() => {}); });
+  if (!job.ownTab) ctx.on("page", (p) => { if (p !== page) p.close().catch(() => {}); });
 
   for (let i = 0; i < recipe.steps.length; i++) await runStep(recipe.steps[i], i);
   await guardPage();

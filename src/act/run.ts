@@ -25,6 +25,8 @@ export const RunMetaSchema = z.object({
   kick: z.string(),
   confirmToken: z.string(),
   machineId: z.string().optional(),
+  /** The run works in the owner's signed in browser (his session machine), which is never deleted by a run. */
+  viaSession: z.boolean().optional(),
   started: z.boolean().default(false),
   cancelled: z.boolean().default(false),
   /** Set once, when the machine was deleted and the lock given back. */

@@ -257,6 +257,7 @@ export async function bookForMe(input: z.infer<typeof BookForMeInput>, deps: Act
     pricePerPerson: target.pricePerPerson,
     kick: randomBytes(16).toString("hex"),
     confirmToken: randomBytes(16).toString("hex"),
+    viaSession: Boolean(target.session),
     started: false,
     cancelled: false,
     ended: false,

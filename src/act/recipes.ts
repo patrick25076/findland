@@ -18,6 +18,8 @@ export type Target = {
   pricePerPerson?: number;
   /** Guest details this form cannot do without. book_for_me asks for them before a browser starts. */
   needs?: ("email" | "phone" | "hotel")[];
+  /** The run works in the owner's signed in browser (his session machine) instead of a fresh one. */
+  session?: boolean;
   /** More values the recipe types, made from the wish (a date in the form's own format). Never a guest detail. */
   extra?: Record<string, string>;
   /** The form has no field for a time: the business answers with one. */

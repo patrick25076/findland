@@ -18,6 +18,7 @@ export const SESSION_PROFILE = "/home/user/session-profile";
 /** The machine stops by itself after this and the disk is saved. */
 export const SESSION_HOURS = 3;
 const TTL = SESSION_HOURS * 3600;
+export const SESSION_SECONDS = TTL;
 
 export type Site = { key: string; name: string; startUrl: string; note: string };
 
@@ -145,4 +146,17 @@ export async function deleteSession(machines: BoatMachines, cache: FindCache = s
   if (saved) await machines.remove(saved.machineId);
   await write(cache, null);
   return sessionView(machines, cache);
+}
+
+/** The owner's session machine for a run: brought back if it was stopped, Chrome up, the run script fresh. Never a new machine. */
+export async function useSession(machines: BoatMachines, siteKey: string, cache: FindCache = sharedStore): Promise<string> {
+  const saved = await read(cache);
+  if (!saved || saved.site !== siteKey) throw new Error("No signed in browser for this site is open. The owner starts one at /live/session and signs in first.");
+  const state = await machines.stateOf(saved.machineId);
+  if (state === "gone") throw new Error("The signed in browser is gone. The owner starts a new one at /live/session.");
+  if (state !== "ready") await machines.resume(saved.machineId, TTL);
+  await startChrome(machines, saved.machineId, saved.startUrl ?? "about:blank");
+  await machines.extend(saved.machineId, TTL);
+  await write(cache, { ...saved, stopped: false });
+  return saved.machineId;
 }
