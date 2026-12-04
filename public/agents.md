@@ -12,13 +12,14 @@ Every fact comes from the business's own website or an open public source, with 
 - Agent card (A2A): `https://mcp.findland.app/.well-known/agent-card.json`
 - For people: [findland.app/connect](https://findland.app/connect) has the steps for Claude and ChatGPT.
 
-## Tools (18)
+## Tools (19)
 
 ### Find and book
 
 | Tool | Arguments | Use |
 |---|---|---|
 | `find_businesses` | `query`, `town`, `when`, `party_size` | Up to 5 businesses that fit, best first. Places are never sold. |
+| `recommend` | `need`, `traveller`, `pass` | When the person asks what to book or which is best: the best pick for them, a cheaper pick and a different kind, each with why and its sources. |
 | `get_business` | `id`, `when` | All facts about one business, whether it can be asked now, open times, its business register entry, and the weather for `when`. |
 | `ask_business` | `id`, `question` | One question answered from the business's own website, read now (pickup, children, what to wear). Does not contact the owner. |
 | `check_availability` | `business_id`, `date`, `people` | Starts a check of free places in the operator's own booking calendar. Returns a check id. |

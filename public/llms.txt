@@ -11,7 +11,7 @@
 
 ## Connect
 
-- [MCP server](https://mcp.findland.app/mcp): Streamable HTTP, no sign in. 18 tools. Find and book: find_businesses, get_business, ask_business, check_availability, get_availability, request_booking, get_booking, answer_offer, cancel_booking. Plan a trip: plan_weekend, get_there, aurora_outlook, local_conditions, town_now, find_outdoor_places, compare_offers, price_outlook, local_tips.
+- [MCP server](https://mcp.findland.app/mcp): Streamable HTTP, no sign in. 19 tools. Find and book: find_businesses, recommend, get_business, ask_business, check_availability, get_availability, request_booking, get_booking, answer_offer, cancel_booking. Plan a trip: plan_weekend, get_there, aurora_outlook, local_conditions, town_now, find_outdoor_places, compare_offers, price_outlook, local_tips.
 - [MCP server llms.txt](https://mcp.findland.app/llms.txt): tool details for agents
 - [MCP Server Card](https://mcp.findland.app/mcp/server-card)
 - [A2A agent card](https://mcp.findland.app/.well-known/agent-card.json)
