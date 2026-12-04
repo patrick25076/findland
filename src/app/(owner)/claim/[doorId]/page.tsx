@@ -11,6 +11,7 @@ import { TestModeLabel } from "@/pay/test-label";
 import { claimDoor, saveSettings, sendTestRequest, setDoorOn, topUp } from "./actions";
 import { PaymentField } from "./payment-field";
 import { engineView } from "@/engines/engines";
+import { requireStagePage } from "@/safety/stage-gate";
 
 const DAYS: [Weekday, string][] = [
   ["mon", "Mon"],
@@ -57,6 +58,9 @@ async function Claim({
   const { store, wallet, flow } = await services();
   const door = await store.getDoor(doorId);
   if (!door) notFound();
+  // A claimed business and every demo business is run by the team today: its owner page asks for the stage key.
+  // The page of an unclaimed real business stays open, so its owner can read how to claim it.
+  if (door.status !== "unclaimed" || isDemoDoorId(door.id)) await requireStagePage(`/claim/${encodeURIComponent(door.id)}`);
   await flow.settleDue();
   const unclaimed = door.status === "unclaimed";
   // An unclaimed door has no wallet: asking for its balance would open one in CREEM.

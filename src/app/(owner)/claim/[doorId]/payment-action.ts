@@ -4,9 +4,11 @@ import { refresh } from "next/cache";
 import { DoorSchema } from "@/contracts/door";
 import { howToPayFromText, howToPayView } from "@/payment/pay-block";
 import { services } from "../../services";
+import { requireStageAction } from "@/safety/stage-gate";
 
 // The owner's one payment field: a link to their own payment page, "on arrival", or empty.
 export async function savePayment(formData: FormData) {
+  await requireStageAction();
   const { store } = await services();
   const door = await store.getDoor(String(formData.get("doorId")));
   if (!door || door.status === "unclaimed") return;

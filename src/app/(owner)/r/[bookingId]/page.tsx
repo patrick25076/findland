@@ -8,6 +8,7 @@ import { PayBlockView } from "@/payment/pay-block-view";
 import { AutoRefresh } from "../../auto-refresh";
 import { formatWhen, services } from "../../services";
 import { confirmBooking, declineBooking, offerOtherTime } from "./actions";
+import { requireStagePage } from "@/safety/stage-gate";
 
 const bigButton = "w-full rounded-xl px-4 py-5 text-2xl font-semibold";
 
@@ -27,6 +28,7 @@ function helsinkiInput(iso: string) {
 async function Request({ params }: { params: Promise<{ bookingId: string }> }) {
   const { bookingId } = await params;
   const { store, flow } = await services();
+  await requireStagePage(`/r/${encodeURIComponent(bookingId)}`);
   const booking = await flow.get(bookingId).catch(() => notFound());
   const door = await store.getDoor(booking.doorId);
   const others = (await store.listBookings(booking.doorId)).filter(

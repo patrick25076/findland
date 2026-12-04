@@ -4,8 +4,10 @@ import { refresh } from "next/cache";
 import type { OwnerAnswer } from "@/contracts/owner-answer";
 import { FlowError } from "@/flow/booking-flow";
 import { services } from "../../services";
+import { requireStageAction } from "@/safety/stage-gate";
 
 async function answer(formData: FormData, ownerAnswer: OwnerAnswer) {
+  await requireStageAction();
   const { flow } = await services();
   try {
     await flow.answer(String(formData.get("bookingId")), ownerAnswer);

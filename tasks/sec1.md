@@ -32,8 +32,8 @@ what other users see, or burn credits. medium = leaks or abuse with a limit. low
 | 1.3 | high | Burn Keenable credits: rebuild the demo door, re-read any business, create a Keenable monitor for any business, build a whole town of up to 20 businesses for any town name | `POST /api/keenable/refresh {}`, `/api/keenable/watch {}`, `/api/town/build {"town":"1"}` all answered 400 from the body check, no key asked | stage key on demo-door, refresh, watch, town/build | fixed, ship 1 |
 | 1.4 | medium | Change the price on the demo plumber page | `POST /api/keenable/demo-price {"price":0}` answered 400 from the body check; /demo-business/edit answered 200 | stage key on the page, the action and the route (reading the price stays open) | fixed, ship 1 |
 | 1.5 | medium | Create CREEM checkouts for any business id | `GET /api/creem/top-up?doorId=...` redirects to a new checkout | stage key | fixed, ship 1 |
-| 1.6 | high | Owner pages of the demo businesses have no key: /claim/door-demo-husky lets anyone change how the guest pays (a stranger's own https link then shows as the farm's payment link in every assistant), limits, reach and on or off; /r/<bookingId> lets anyone with the id confirm or decline | `GET /claim/door-demo-husky` answered 200 with the howToPay field | stage key on every owner action | next ship |
-| 1.7 | high | Remove any business from Findland: /owners/remove/<doorId> has one button and no check, so a script can switch off all 459 | read in code: `removeListing` in src/doors/card/actions.ts | keep the honest removal, cap it per caller and per day, log each one | next ship |
+| 1.6 | high | Owner pages of the demo businesses have no key: /claim/door-demo-husky lets anyone change how the guest pays (a stranger's own https link then shows as the farm's payment link in every assistant), limits, reach and on or off; /r/<bookingId> lets anyone with the id confirm or decline | `GET /claim/door-demo-husky` answered 200 with the howToPay field | stage key on every owner action and on the owner pages of claimed and demo businesses. The page of an unclaimed real business stays open (it only explains how to claim) | fixed, ship 2 |
+| 1.7 | high | Remove any business from Findland: /owners/remove/<doorId> has one button and no check, so a script can switch off all 459 | read in code: `removeListing` in src/doors/card/actions.ts | the honest removal stays, with no login: 2 a day per address, 15 a day in total, each refusal logged. A demo business is removed only with the stage key | fixed, ship 2 |
 
 Left open on purpose, with the reason:
 - `POST /api/form/fill` and `POST /api/availability/browse`: our own server calls them. Each starts a browser
@@ -55,6 +55,11 @@ Checks run for ship 1:
   right key 303 back to the reset page, which then loads; with the cookie or the header the routes read the body again (400).
 - The switch action itself, pressed with curl: no cookie 303 to /stage and nothing changed; posted to the home
   page 405; with the cookie 200 and the page shows the state.
+
+Checks run for ship 2 (owner pages and listing removal):
+- `pnpm dlx tsx --test src/safety/owner-pages.test.ts`: 5 pass, 0 fail (the caps, counter down refuses, and every owner action and page carries the key check).
+- Local server with `STAGE_KEY` set, no cookie: /claim/door-demo-husky, /earnings/door-demo-husky and /r/<id> send the browser to /stage and the answer holds no wallet, payment field or booking. /claim/door-huskypoint-fi (unclaimed, real) and /owners/remove/door-huskypoint-fi still load. With the cookie the owner pages load.
+- Feature change: an owner who wants more than 2 listings removed in a day, or the 16th removal of the day, is not removed and the log says so. The team does it by hand.
 
 Feature change to know about: the "Build a town" box on /live calls /api/town/build, so it now works only in
 a browser that has the stage key. A stranger who tries it sees "HTTP 401".

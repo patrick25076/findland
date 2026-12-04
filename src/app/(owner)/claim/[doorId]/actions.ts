@@ -5,10 +5,11 @@ import { redirect } from "next/navigation";
 import { DoorSchema, OwnerReachSchema, WeekdaySchema, type Door } from "@/contracts/door";
 import type { WalletService } from "@/contracts/wallet-service";
 import { creemWallet } from "@/creem/instance";
-import { mayClaim } from "@/claim/guard";
+import { isDemoDoorId, mayClaim } from "@/claim/guard";
 import { BASE_FEE, feeFor, FREE_BOOKINGS, lowered, PACK_SIZES, withFee } from "@/pricing/fee";
 import { sharedStore } from "@/store/shared";
 import { services } from "../../services";
+import { requireStageAction } from "@/safety/stage-gate";
 
 async function loadDoor(formData: FormData) {
   const { store } = await services();
@@ -29,6 +30,7 @@ const isFake = (w: WalletService): w is FakeTopUp => "topUp" in w && typeof w.to
 
 export async function claimDoor(formData: FormData) {
   const door = await loadDoor(formData);
+  if (isDemoDoorId(door.id)) await requireStageAction();
   if (door.status !== "unclaimed") return;
   const { wallet, store } = await services();
   const allowed = await mayClaim(door, { code: String(formData.get("code") ?? "") }, sharedStore);
@@ -52,6 +54,7 @@ export async function claimDoor(formData: FormData) {
 }
 
 export async function askLowerLevel(formData: FormData) {
+  await requireStageAction();
   const door = await loadDoor(formData);
   if (door.status === "unclaimed") return;
   const next = lowered(door);
@@ -60,6 +63,7 @@ export async function askLowerLevel(formData: FormData) {
 }
 
 export async function setDoorOn(formData: FormData) {
+  await requireStageAction();
   const door = await loadDoor(formData);
   if (door.status === "unclaimed") return;
   const on = formData.get("on") === "1";
@@ -67,6 +71,7 @@ export async function setDoorOn(formData: FormData) {
 }
 
 export async function saveSettings(formData: FormData) {
+  await requireStageAction();
   const door = await loadDoor(formData);
   if (door.status === "unclaimed") return;
   const limits = {
@@ -85,6 +90,7 @@ export async function saveSettings(formData: FormData) {
 }
 
 export async function topUp(formData: FormData) {
+  await requireStageAction();
   const door = await loadDoor(formData);
   if (door.status === "unclaimed") return;
   const { wallet, store } = await services();
@@ -100,6 +106,7 @@ export async function topUp(formData: FormData) {
 }
 
 export async function sendTestRequest(formData: FormData) {
+  await requireStageAction();
   const door = await loadDoor(formData);
   if (door.status === "unclaimed") return;
   const { flow } = await services();

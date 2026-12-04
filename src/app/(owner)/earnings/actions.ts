@@ -3,8 +3,10 @@
 import { refresh } from "next/cache";
 import { BookingSchema } from "@/contracts/booking";
 import { services } from "../services";
+import { requireStageAction } from "@/safety/stage-gate";
 
 export async function setJobValue(formData: FormData) {
+  await requireStageAction();
   const { store } = await services();
   const booking = await store.getBooking(String(formData.get("bookingId")));
   if (!booking) throw new Error("booking not found");

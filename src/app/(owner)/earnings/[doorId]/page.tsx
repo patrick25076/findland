@@ -11,6 +11,7 @@ import { AutoRefresh } from "../../auto-refresh";
 import { formatWhen, services } from "../../services";
 import { setJobValue } from "../actions";
 import { euro, thisWeek, type Receipt } from "../earnings";
+import { requireStagePage } from "@/safety/stage-gate";
 
 const card = "rounded-2xl bg-white p-4 shadow-sm";
 
@@ -25,6 +26,7 @@ export default function EarningsPage({ params }: PageProps<"/earnings/[doorId]">
 async function Earnings({ params }: { params: Promise<{ doorId: string }> }) {
   const { doorId } = await params;
   const { store, wallet, flow } = await services();
+  await requireStagePage(`/earnings/${encodeURIComponent(doorId)}`);
   const door = await store.getDoor(decodeURIComponent(doorId));
   if (!door) notFound();
   await flow.settleDue();
