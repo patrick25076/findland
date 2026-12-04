@@ -81,7 +81,8 @@ export function liveCacheKey(query: string, town?: string) {
 
 const message = (e: unknown) => (e instanceof Error ? e.message : String(e));
 
-export async function fastFind(input: { query: string; town?: string }, deps: FastFindDeps): Promise<Found[]> {
+// include: ids that belong in the list whatever the words say (kn1: businesses whose tags match the filters).
+export async function fastFind(input: { query: string; town?: string; include?: Set<string> }, deps: FastFindDeps): Promise<Found[]> {
   const started = performance.now();
   const town = townOf(input.town);
   const townWords = new Set(town ? words(town) : []);
@@ -112,12 +113,12 @@ export async function fastFind(input: { query: string; town?: string }, deps: Fa
   const found = new Map<string, Found>();
   for (const t of fromFile) {
     const door = storedById.get(t.id) ?? plainDoor(t);
-    const s = score(door, t.kind);
+    const s = score(door, t.kind) || (input.include?.has(door.id) ? 1 : 0);
     if (s > 0) found.set(door.id, { door, score: s, inStore: storedById.has(t.id) });
   }
   for (const door of stored) {
     if (found.has(door.id) || (town && door.town.toLowerCase() !== town)) continue;
-    const s = score(door);
+    const s = score(door) || (input.include?.has(door.id) ? 1 : 0);
     if (s > 0) found.set(door.id, { door, score: s, inStore: true });
   }
   const fromFileAndStore = found.size;

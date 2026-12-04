@@ -24,6 +24,8 @@ import { engineView } from "@/engines/engines";
 import { isPlanId, makePlan, planFor, readPlan, savePlan } from "@/safe/plan";
 import { STAGE_OFF_WHY, stageCallsOn } from "@/safe/stage-calls";
 import { priceOutlook, type PriceOutlookArgs } from "@/prices/outlook";
+import { filteredFind, TagFilterShape } from "@/tags/find-filter";
+import { tagsView } from "@/tags/filter";
 
 // The five tools, as plain functions. The MCP route and the /chat page both call these.
 
@@ -45,6 +47,8 @@ export const FindInput = z.object({
   town: z.string().optional().describe("Town in Finland, e.g. Rovaniemi"),
   when: z.string().optional().describe("ISO date-time the guest wants, e.g. 2026-12-04T09:00"),
   partySize: z.number().int().positive().optional().describe("Number of people"),
+  // kn1: optional filters from the tags file. A business passes only when its own pages state it.
+  ...TagFilterShape,
 });
 
 export const DoorIdInput = z.object({
@@ -228,6 +232,8 @@ function doorView(door: Door) {
     // engine1: the booking system the business's own site uses (bookingEngine) and the exact address where a
     // guest books (bookUrl), with the piece of page source it rests on. Missing when the site was not read.
     ...engineView(door.id),
+    // kn1: what the business is like, each value with the sentence it rests on, its page and the time read. A missing field is unknown.
+    tags: tagsView(door.id),
     facts: door.facts.map((f) => ({ about: f.about, value: f.value, source: f.sourceUrl, readAt: f.readAt })),
   };
 }
@@ -294,11 +300,13 @@ export async function findBusinesses(input: z.infer<typeof FindInput>, s = defau
   // the businesses that run huskies lead the list, the team's demo farm first.
   const husky = isHuskySearch(input.query);
   const rank = (door: Door) => (husky ? huskyRank(door) : 0);
-  const found = await fastFind(husky ? { ...input, query: huskyQuery(input.query) } : input, {
-    store: s.store,
-    doorBuilder: s.doorBuilder,
-    cache: s.cache ?? sharedStore,
-  });
+  // kn1: filters the caller set, plus the ones the guest's own words ask for ("free", "restaurant", "indoor").
+  const tagged = filteredFind(input);
+  const everyone = await fastFind(
+    { ...(husky ? { ...input, query: huskyQuery(input.query) } : input), include: tagged.include },
+    { store: s.store, doorBuilder: s.doorBuilder, cache: s.cache ?? sharedStore },
+  );
+  const found = tagged.keep(everyone);
 
   // The stage switch is read once, and only when one of the team's demo businesses is in the list.
   let stageRead: Promise<boolean> | undefined;
@@ -316,6 +324,7 @@ export async function findBusinesses(input: z.infer<typeof FindInput>, s = defau
     .sort(
       (a, b) =>
         rank(b.door) - rank(a.door) ||
+        tagged.order(b.door.id) - tagged.order(a.door.id) ||
         Number(b.why === null) - Number(a.why === null) ||
         // Among bookable ones, a business whose owner has claimed the profile answers for itself: it goes
         // first, but only when it offers what was searched. A claimed husky farm does not lead "reindeer farm".
@@ -333,8 +342,8 @@ export async function findBusinesses(input: z.infer<typeof FindInput>, s = defau
       .map((f) => s.store.saveDoor(f.door).catch((e: unknown) => console.log(`find saveDoor ${f.door.id} error ${String(e)}`))),
   );
 
-  const results = top.map(({ door, why }) => ({ ...doorView(door), canBook: why === null, whyNot: why ?? undefined }));
-  return { count: results.length, businesses: results };
+  const results = top.map(({ door, why }) => ({ ...doorView(door), ...tagged.view(door.id), canBook: why === null, whyNot: why ?? undefined }));
+  return { count: results.length, ...(await tagged.report(results.length, input.town)), businesses: results };
 }
 
 export async function getDoor(input: z.infer<typeof DoorIdInput>, s = defaultServices()) {
