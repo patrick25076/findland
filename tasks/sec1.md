@@ -156,6 +156,44 @@ or his server drops to one ordinary caller's budget.
 Not capped, known: the 20,000 Keenable requests are my guess at a busy honest day (100 people, 30 questions,
 4 requests each, plus search). The lead can lower `KEENABLE_PER_DAY` in src/safety/spend.ts.
 
+### 5. Payments (review of pay1's code, commits up to 39924a7)
+
+Full review with the table of what holds and what does not: `tasks/NOTE-for-pay1-security.md`.
+Short version: the webhook signature is checked in constant time with the secret of the right mode, a test
+event can never hand out anything on a live site, a replayed event changes nothing (the order is made from
+what CREEM's own API says, and the same checkout always gives the same order), no price or product id comes
+from the caller, /sales shows time, product and amount only, and pass codes cannot be listed.
+
+pay1's task says done, so I fixed the three quick findings myself (ship 6):
+
+| # | Severity | What | Fix | State |
+|---|---|---|---|---|
+| P1 | medium | /pass/stop?code= said whether a pass code exists with no limit on tries, and a hit deletes that buyer's email from the pass | 20 tries an hour per address, every try counted; no-store, noindex, no-referrer | fixed, ship 6 |
+| P2 | medium | The 20 checkouts an hour limit was keyed on address plus client name: a new name, a new count, until CREEM refuses real buyers | counted on the address alone | fixed, ship 6 |
+| P3 | medium | /sales read CREEM on every load, so a reload loop could use up our CREEM requests while buyers try to pay | one read kept 45 seconds | fixed, ship 6 |
+| P4 to P7 | low | code length, amount check, cron secret compare, privacy wording | in the note | lead decides |
+
+Checks run for ship 6:
+- `pnpm dlx tsx --test src/safety/pay-guards.test.ts` and pay1's four test files: 24 pass, 0 fail.
+- Local server: /pass/stop with an unknown code answers "Code not found" with the three headers; /sales loads
+  in 0.16 s and the second load in 0.015 s from the kept read, orders 0 in test mode as before.
+
+### The stage key on the live site (asked by the lead after STAGE_KEY was set)
+
+Checked on findland.app after the deploy, without the key:
+- /demo-business/reset shows no switch and no button, and sends the browser to /stage. /stage shows the "Stage key" field.
+- A wrong key answers 401 "That key is not right".
+- All seven team routes answer 401. Owner pages of the demo businesses send the browser to /stage.
+
+**Not checked by me: opening it WITH the key.** The command that reads `.env.local` was refused by this
+session's permission rules (the repo rule "never read .env.local"), and I did not work around a refusal.
+The check is ready as one command. Lead or owner, run it from the repo root (it prints lengths and status
+codes, never the key, and presses nothing):
+`ENVF=.env.local bash scripts/safety/live-key.sh`
+Expected: "right key: 303", "reset page with the cookie: 200", "switch shown: 2" (the ON button and the
+sentence under it), "POST /api/demo/reset bad body, cookie: 400" and "header: 400".
+Or by hand: open https://findland.app/demo-business/reset, type the key, the page with "Stage calls" opens.
+
 ### 6. Data (first look)
 
 | # | Severity | What | Shown by | Fix |

@@ -1,4 +1,5 @@
-import { callerOf, defaultCounter } from "@/safe/limits";
+import { defaultCounter } from "@/safe/limits";
+import { addressOf } from "@/safety/pay-guards";
 
 const PER_HOUR = 20;
 
@@ -6,7 +7,8 @@ const PER_HOUR = 20;
 export async function buyLimit(headers: Headers): Promise<boolean> {
   try {
     const hour = Math.floor(Date.now() / 3_600_000);
-    return (await defaultCounter().incr(`findland:limit:buy:${callerOf(headers).id}:${hour}`, 7200)) > PER_HOUR;
+    // sec1: counted on the address alone, so a new client name does not start a new count.
+    return (await defaultCounter().incr(`findland:limit:buy:${addressOf(headers, "buy")}:${hour}`, 7200)) > PER_HOUR;
   } catch {
     return false;
   }

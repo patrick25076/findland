@@ -2,6 +2,10 @@
 import { page } from "@/edition-site/shell";
 import { PAY_STYLE, esc } from "@/pay/pages";
 import { readSales, type Sales } from "@/pay/sales";
+import { keptFor } from "@/safety/pay-guards";
+
+// sec1: one read of CREEM is kept 45 seconds, so reloading this page in a loop cannot use up our CREEM requests.
+const kept = { real: keptFor(45, () => readSales({ includeTest: false })), preview: keptFor(45, () => readSales({ includeTest: true })) };
 
 const timeFmt = new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Helsinki", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", hourCycle: "h23" });
 const money = (cents: number, currency: string) => `${(cents / 100).toFixed(2)} ${currency === "EUR" ? "€" : esc(currency)}`;
@@ -41,7 +45,7 @@ export async function GET(request: Request) {
   const preview = new URL(request.url).searchParams.get("preview") === "test";
   let html: string;
   try {
-    html = body(await readSales({ includeTest: preview }), preview);
+    html = body(await (preview ? kept.preview() : kept.real()), preview);
   } catch (e) {
     console.log(`sales error ${e instanceof Error ? e.message : String(e)}`);
     html = `${PAY_STYLE}<section class="page-head"><div class="wrap"><h1>Sales through CREEM.</h1><p class="lede">CREEM could not be read just now, so no number is shown. Load the page again in a minute.</p></div></section>`;
