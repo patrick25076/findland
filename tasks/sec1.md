@@ -138,6 +138,12 @@ What exists now, per outside service (the same table is at the top of `src/safet
 | 4.3 | high | No daily limit on tools that cost money: one caller at 30 a minute could send 43,000 ask_business a day, each 3 to 5 Keenable requests | read in code | a count per person and day for 9 tools (`TOOL_PER_DAY`), with a plain answer and the seconds to wait | fixed, ship 5 |
 | 4.4 | high | Keenable had a speed limit and no daily cap | src/keenable/limit.ts | 20,000 requests a day for the whole site, in code. It answers from memory and counts in the shared store behind the answer, so an honest call waits for nothing | fixed, ship 5 |
 
+Added in ship 9 (second pass): the daily counts per person could be dodged by sending a new client name on
+every call, because a "person" is address plus client name. Each daily count now also runs per address, at 15
+people's worth (a train or a hotel shares one address): for example 300 plan_weekend and 150 booking plans a
+day from one address. Test: 325 plan_weekend calls under 325 names from one address, 25 refused.
+`pnpm dlx tsx --test src/safety/spend.test.ts src/safe/limits.test.ts src/safe/safe.test.ts`: 25 pass, 0 fail.
+
 Checks run for ship 5:
 - `pnpm dlx tsx --test src/safety/spend.test.ts src/safe/limits.test.ts`: 17 pass, 0 fail. 260 calls under 260
   client names from one address: 20 refused. 615 calls as "findland-mcp/N": 15 refused. With `MCP_PROXY_KEY`

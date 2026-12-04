@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";
 import { ADDRESS_PER_MINUTE, PER_MINUTE, PROXY_PER_MINUTE, callerOf, checkLimit, type Counter } from "@/safe/limits";
-import { PROXY_PEOPLE, TOOL_PER_DAY, resetSpendGates, spendGate } from "./spend";
+import { ADDRESS_PEOPLE, PROXY_PEOPLE, TOOL_PER_DAY, resetSpendGates, spendGate } from "./spend";
 
 function counter(): Counter & { keys: Map<string, number> } {
   const keys = new Map<string, number>();
@@ -82,6 +82,23 @@ test("one person gets 60 ask_business a day, then a plain refusal, and other too
   assert.equal(await checkLimit(me, "get_door", c, new Date(now.getTime() + 3_600_000)), null);
   assert.equal(await checkLimit(from("203.0.113.9", "Claude"), "ask_business", c, now), null, "another person is not touched");
   for (const key of c.keys.keys()) assert.ok(!key.includes("203.0.113"), key);
+});
+
+test("a new client name on every call does not dodge the daily count: the address has its own", async () => {
+  const c = counter();
+  const cap = TOOL_PER_DAY.plan_weekend * ADDRESS_PEOPLE;
+  let ok = 0;
+  for (let i = 0; i < cap + 25; i++) {
+    const at = new Date(now.getTime() + Math.floor(i / 200) * 60_000);
+    if (!(await checkLimit(from("203.0.113.7", `rotating-${i}`), "plan_weekend", c, at))) ok++;
+  }
+  assert.equal(ok, cap);
+  let plans = 0;
+  for (let i = 0; i < 10 * ADDRESS_PEOPLE + 25; i++) {
+    const at = new Date(now.getTime() + 3_600_000 + Math.floor(i / 200) * 60_000);
+    if (!(await checkLimit(from("203.0.113.50", `rotating-${i}`), "request_booking", c, at))) plans++;
+  }
+  assert.equal(plans, 10 * ADDRESS_PEOPLE);
 });
 
 test("our public server without a user id gets many people's worth, not one person's", async () => {

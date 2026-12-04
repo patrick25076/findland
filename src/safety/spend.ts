@@ -31,6 +31,9 @@ export const TOOL_PER_DAY: Record<string, number> = {
 /** Our own public server, when it does not say who its user is: this many people's worth in total. */
 export const PROXY_PEOPLE = 40;
 
+/** One address (a train, a hotel) gets this many people's worth of each daily count, whatever names it sends. */
+export const ADDRESS_PEOPLE = 15;
+
 export const KEENABLE_PER_DAY = 20_000;
 
 const helsinkiDay = (now: Date) => new Intl.DateTimeFormat("sv-SE", { timeZone: "Europe/Helsinki" }).format(now);

@@ -1,7 +1,7 @@
 import { createHash, timingSafeEqual } from "node:crypto";
 import { Redis } from "@upstash/redis";
 import { redisEnv } from "@/store/redis-client";
-import { PROXY_PEOPLE, TOOL_PER_DAY, toolDayMessage } from "@/safety/spend";
+import { ADDRESS_PEOPLE, PROXY_PEOPLE, TOOL_PER_DAY, toolDayMessage } from "@/safety/spend";
 
 // LIMITS on /api/mcp, counted in the shared Upstash store (keys findland:limit:*).
 // Per caller: 30 tool calls a minute and 10 request_booking a day. The caller is a hash of the IP and the
@@ -124,10 +124,13 @@ export async function checkLimit(caller: Caller | undefined, tool: string, count
     if (perDay) {
       const hit: Limited = { limited: true, retryAfterSeconds: secondsToMidnight(now), message: toolDayMessage(tool, perDay) };
       if (person) add(`t:${tool}:${person}:${day}`, 2 * 86400, perDay, hit);
-      else add(`pt:${tool}:${address}:${day}`, 2 * 86400, perDay * PROXY_PEOPLE, hit);
+      // A new client name is a new "person", so the address has its own count: 15 people's worth.
+      if (!caller.proxy) add(`ta:${tool}:${address}:${day}`, 2 * 86400, perDay * ADDRESS_PEOPLE, hit);
+      if (!person) add(`pt:${tool}:${address}:${day}`, 2 * 86400, perDay * PROXY_PEOPLE, hit);
     }
     if (write && person) add(`d:${person}:${day}`, 2 * 86400, BOOKINGS_PER_DAY, tooMany);
     if (write && caller.proxy) add(`pd:${address}:${day}`, 2 * 86400, PROXY_BOOKINGS_PER_DAY, tooMany);
+    if (write && !caller.proxy) add(`da:${address}:${day}`, 2 * 86400, BOOKINGS_PER_DAY * ADDRESS_PEOPLE, tooMany);
     const timeout = new Promise<never>((_, reject) => setTimeout(() => reject(new Error(`no answer in ${STORE_WAIT_MS}ms`)), STORE_WAIT_MS).unref?.());
     const hits = await Promise.race([Promise.all(checks), timeout]);
     const hit = hits.find((h) => h !== null) ?? null;
