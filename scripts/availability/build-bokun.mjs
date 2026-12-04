@@ -1,25 +1,28 @@
 // Builds data/availability/rovaniemi.bokun.json: for each operator that sells through a Bokun widget, the
 // tours it runs itself (id, title, list price, duration). Reads the same public search the operator's product
-// list widget runs. Read only, one call every 2 seconds.
-// node scripts/availability/build-bokun.mjs
+// list widget runs. Read only, one call every 2 seconds. Operators already in the file are skipped.
+// node scripts/availability/build-bokun.mjs [door id ...]
 import { readFile, writeFile, mkdir } from "node:fs/promises";
 
-// Channel ids as printed in each operator's own page source (the address of its Bokun widget), 4 December 2026.
-const OPERATORS = [
-  { site: "beyondarctic.com", channel: "05c75c5d-031d-4c35-9577-3fc9b5360573", seenOn: "https://beyondarctic.com" },
-  { site: "sunnysafari.fi", channel: "55074cab-228d-4d58-9339-f6357ea6380b", seenOn: "https://sunnysafari.fi" },
-  { site: "yoganature.fi", channel: "c2421520-eaf9-4e7d-942e-b1f742e50aaa", seenOn: "https://yoganature.fi" },
-  // auroraemotion.com (channel ad40552e-df2d-4be1-bff0-3252edef3166) is left out: its channel sells Safartica Oy's
-  // tours across Lapland, and we could not tie the seller to the business by name.
-  { site: "porofarmi.fi", channel: "67527ba8-cbc5-473a-88f6-7c1f42cc6142", seenOn: "https://porofarmi.fi" },
-  { site: "snowride-lapland.com", channel: "58689a08-8633-4b88-87b1-f8c37497652d", seenOn: "https://snowride-lapland.com" },
-  ...JSON.parse(process.env.MORE_OPERATORS ?? "[]"),
-];
+// Channel ids come from engine1's file (data/towns/rovaniemi.engines.json): the address of the Bokun widget
+// on each operator's own pages, with the tour ids seen there.
+const engines = JSON.parse(await readFile("data/towns/rovaniemi.engines.json", "utf8")).doors;
+const only = process.argv.slice(2);
+const OPERATORS = Object.entries(engines)
+  .filter(([id, d]) => d.engine === "bokun" && d.ids?.channelUuid && (only.length === 0 || only.includes(id)))
+  .map(([doorId, d]) => ({
+    doorId,
+    name: d.name,
+    site: new URL(d.website).hostname.replace(/^www\./, ""),
+    channel: d.ids.channelUuid,
+    seenOn: d.sourceUrl,
+    activityIds: d.ids.activityIds ?? [],
+  }));
 
 const headers = { "User-Agent": "FindlandBot/0.1 (+https://findland.app; read only availability check)", "Content-Type": "application/json" };
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-const built = JSON.parse(await readFile("data/towns/rovaniemi.tours.built.json", "utf8")).sites;
 const outPath = "data/availability/rovaniemi.bokun.json";
+await mkdir("data/availability", { recursive: true });
 const out = await readFile(outPath, "utf8").then(JSON.parse, () => ({ operators: {} }));
 
 async function search(channel, page) {
@@ -35,41 +38,48 @@ async function search(channel, page) {
   return res.json();
 }
 
+const words = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, "");
 for (const op of OPERATORS) {
-  const door = built[op.site]?.profile;
-  if (!door) {
-    console.log(`skip ${op.site}: not in the town file`);
-    continue;
+  if (out.operators[op.doorId] && !only.length) continue;
+  try {
+    const items = [];
+    for (let page = 1; page <= 8; page++) {
+      const j = await search(op.channel, page);
+      items.push(...(j.items ?? []));
+      await sleep(2000);
+      if (items.length >= j.totalHits || !(j.items ?? []).length) break;
+    }
+    // A channel also resells other companies' tours. Which seller is this business? In order: the seller of the
+    // tours shown on its own pages, a seller with its name, or the only seller there is. Otherwise it is left out.
+    const sellers = new Map();
+    for (const i of items) sellers.set(i.vendor?.id, (sellers.get(i.vendor?.id) ?? 0) + 1);
+    const shown = items.find((i) => op.activityIds.includes(String(i.id)));
+    const named = items.find(
+      (i) => i.vendor?.title && words(op.name).length > 3 && (words(i.vendor.title).includes(words(op.name).slice(0, 8)) || words(op.name).includes(words(i.vendor.title).slice(0, 8))),
+    );
+    const vendorId = shown?.vendor?.id ?? named?.vendor?.id ?? (sellers.size === 1 ? [...sellers.keys()][0] : undefined);
+    if (vendorId === undefined) {
+      console.log(`LEFT OUT ${op.doorId} ${op.name}: ${items.length} tours from ${sellers.size} sellers, none tied to the business`);
+      continue;
+    }
+    const own = items.filter((i) => i.vendor?.id === vendorId);
+    out.operators[op.doorId] = {
+      doorId: op.doorId,
+      name: op.name,
+      site: op.site,
+      system: "bokun",
+      channel: op.channel,
+      channelSeenOn: op.seenOn,
+      vendorId,
+      vendorName: own[0]?.vendor?.title,
+      sellerTiedBy: shown ? "tour on its own page" : named ? "name" : "only seller",
+      readAt: new Date().toISOString(),
+      products: own.map((i) => ({ id: Number(i.id), title: String(i.title).trim(), fromPrice: i.price ?? null, duration: i.durationText || null })),
+    };
+    console.log(`${op.doorId} ${op.name}: seller ${own[0]?.vendor?.title} (${out.operators[op.doorId].sellerTiedBy}), ${own.length} of ${items.length} tours`);
+    out.builtAt = new Date().toISOString();
+    await writeFile(outPath, JSON.stringify(out, null, 1));
+  } catch (e) {
+    console.log(`FAILED ${op.doorId}: ${e.message}`);
   }
-  const items = [];
-  for (let page = 1; page <= 8; page++) {
-    const j = await search(op.channel, page);
-    items.push(...(j.items ?? []));
-    await sleep(2000);
-    if (items.length >= j.totalHits || !(j.items ?? []).length) break;
-  }
-  // A channel also resells other companies' tours. The operator's own vendor is the one that has the most tours here.
-  const count = new Map();
-  for (const i of items) count.set(i.vendor?.id, (count.get(i.vendor?.id) ?? 0) + 1);
-  const words = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, "");
-  const named = items.find((i) => i.vendor?.title && (words(i.vendor.title).includes(words(door.name).slice(0, 8)) || words(door.name).includes(words(i.vendor.title).slice(0, 8))));
-  const vendorId = named?.vendor.id ?? [...count.entries()].sort((a, b) => b[1] - a[1])[0]?.[0];
-  const own = items.filter((i) => i.vendor?.id === vendorId);
-  out.operators[door.id] = {
-    doorId: door.id,
-    name: door.name,
-    site: op.site,
-    system: "bokun",
-    channel: op.channel,
-    channelSeenOn: op.seenOn,
-    vendorId,
-    vendorName: own[0]?.vendor?.title,
-    vendorMatchedByName: Boolean(named),
-    readAt: new Date().toISOString(),
-    products: own.map((i) => ({ id: Number(i.id), title: String(i.title).trim(), fromPrice: i.price ?? null, duration: i.durationText || null })),
-  };
-  console.log(`${door.id}: vendor ${vendorId} ${own[0]?.vendor?.title} (${named ? "by name" : "by count"}), ${own.length} of ${items.length} tours`);
 }
-out.builtAt = new Date().toISOString();
-await mkdir("data/availability", { recursive: true });
-await writeFile(outPath, JSON.stringify(out, null, 1));

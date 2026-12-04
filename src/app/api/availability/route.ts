@@ -1,6 +1,7 @@
 import { CheckIdInput, CheckInput, checkAvailability, getAvailability } from "@/availability/check";
+import { offerList, operatorFor } from "@/availability/operators";
 
-// The same check the connector runs, for the "Check a date" box on a business page and for /live.
+// The same check the connector runs, for the "Check a date" box on a business card and for /live.
 export const maxDuration = 60;
 
 export async function POST(req: Request) {
@@ -9,9 +10,20 @@ export async function POST(req: Request) {
   return Response.json(await checkAvailability(parsed.data));
 }
 
+// ?checkId= : the result of a check. ?businessId= : whether we can read this business's calendar, and what it sells there.
 export async function GET(req: Request) {
-  const parsed = CheckIdInput.safeParse({ checkId: new URL(req.url).searchParams.get("checkId") ?? "" });
-  if (!parsed.success) return Response.json({ error: "Send checkId." }, { status: 400 });
+  const q = new URL(req.url).searchParams;
+  const businessId = q.get("businessId");
+  if (businessId) {
+    const op = operatorFor(businessId);
+    const today = new Date().toISOString().slice(0, 10);
+    return Response.json(
+      { businessId, canCheck: Boolean(op), system: op ? "Bokun" : undefined, offers: op ? offerList(op, q.get("date") ?? today) : [] },
+      { headers: { "cache-control": "public, max-age=300" } },
+    );
+  }
+  const parsed = CheckIdInput.safeParse({ checkId: q.get("checkId") ?? "" });
+  if (!parsed.success) return Response.json({ error: "Send checkId or businessId." }, { status: 400 });
   const out = await getAvailability(parsed.data);
-  return Response.json(out, { status: "error" in out ? 404 : 200 });
+  return Response.json(out, { status: "error" in out ? 404 : 200, headers: { "cache-control": "no-store" } });
 }

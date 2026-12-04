@@ -61,8 +61,11 @@ export function pickProduct(op: Operator, offer: string | undefined, date: strin
 export function offerList(op: Operator, date: string) {
   const month = Number(date.slice(5, 7));
   const winter = month >= 11 || month <= 4;
+  // The four things most travellers ask for come first.
+  const TOP = /husky|reindeer|northern lights|aurora|snowmobile/i;
   return op.products
     .filter((p) => !(winter && SUMMER.test(p.title)))
+    .sort((a, b) => Number(TOP.test(b.title) && !NOT_A_TOUR.test(b.title)) - Number(TOP.test(a.title) && !NOT_A_TOUR.test(a.title)))
     .slice(0, 40)
     .map((p) => ({ name: p.title, fromPrice: p.fromPrice ?? undefined, duration: p.duration ?? undefined }));
 }

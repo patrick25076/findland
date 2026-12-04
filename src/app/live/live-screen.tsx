@@ -11,6 +11,7 @@ import { TonightStrip } from "@/tonight/strip";
 import { TownFactsLine } from "@/opendata/town-facts-line";
 import { UsageLine } from "@/stats/usage-line";
 import { ComparePanel } from "@/compare/compare-panel";
+import { CheckDateBox } from "@/availability/check-date-box";
 import { PixelSky } from "@/app/live/pixel-sky";
 import "@/app/live/live.css";
 
@@ -125,6 +126,7 @@ export function LiveScreen() {
           focusId={state?.focus?.door.id ?? null}
           hint={state?.focus ? `${state.focus.door.name} ${state.focus.door.offers.map((o) => o.name).join(" ")}` : ""}
         />
+        <CheckDateBox key={state?.focus?.door.id ?? "none"} focusId={state?.focus?.door.id ?? null} focusName={state?.focus?.door.name} />
         <FormBrowser key={state?.form?.bookingId ?? "none"} form={state?.form} now={clock + skew.current} />
       </section>
 
