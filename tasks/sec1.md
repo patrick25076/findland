@@ -415,11 +415,18 @@ stranger, 12 harmless requests:
 - B2, medium, open with act1: after a real booking the confirmation number and the business's cancel link go
   to everyone who has the run id, and the id is in the address bar on the big screen.
 - Five low points in the note.
+FINAL review (ship 14), of act1's recipe for Huskypoint (c487e71). Nothing critical or high is open.
+B1 and B2 are closed by me, in act1's state and picture routes, only for runs on a real site: without the stage
+key `id=last` finds nothing there, and the confirmation number, the cancel link and the credits are left out.
+The demo farm stays open, so the stage needs no login. WHEN A REAL SITE GOES ON THE LIST the presenter must open
+`/stage` once in the browser that shows `/live/run?id=last`. 4 low points stay with act1 (B4, B6, B7, B8).
+Full table and the answers to the lead's questions (confirm step, watch address, signed in page) in
+tasks/NOTE-for-act1-security.md. Safety tests: 128 of 128.
 Not tested: a full run with a team pass, because I may not read the pass. The replay of a yes and two yeses at
 once are safe by reading the code and by act1's own 19 tests.
 
 ## Not done yet
-- act1's open points B1 and B2 (section 9): I look again when act1 ships.
+- act1's four low points B4, B6, B7, B8 (tasks/NOTE-for-act1-security.md). I stop here, as asked.
 - Opening the reset page WITH the key on the live site (see "The stage key on the live site" above): I may not read .env.local, so this is one command for the lead.
 - A live call with a real team code: same reason. The code path is tested with made up codes.
 

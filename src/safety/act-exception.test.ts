@@ -60,3 +60,11 @@ test("src/act asks for a team pass, in constant time, with the one shared check"
 test("src/act never prints a team code, a card number or the browser's sign in", { skip: act.length === 0 && "src/act has no code yet" }, () => {
   assert.doesNotMatch(all, /console\.(log|error|warn)\([^)]*\b(pass|password|cardNumber|cvv|cvc|token|cookie)\b[^)]*\)/i);
 });
+
+test("a run on a real site is for the team: the state route and the confirmation picture ask for the stage key", () => {
+  const state = code("src/app/api/act/state/route.ts");
+  assert.match(state, /real && !team && q\.get\("id"\) === "last"/, "id=last is open to strangers for real runs");
+  assert.match(state, /real && !team && run\.confirmation/, "the confirmation number of a real run is open to strangers");
+  assert.match(state, /\(team \|\| !real\)/, "the credits of a real run are open to strangers");
+  assert.match(code("src/app/api/act/shot/route.ts"), /name === "confirmation" && stageRefusal\(req\) !== null/);
+});

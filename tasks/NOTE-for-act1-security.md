@@ -4,7 +4,7 @@ The owner decided: tonight a cloud browser completes a REAL booking on a real si
 the one exception to the rule that nothing is submitted to a real business. This note says what I will attack
 as your code lands, so you can build it right the first time. Findings go at the bottom, newest first.
 
-State: review 2 done, of f071123 and febd189. Review 1 is closed. Open: B1 and B2 (medium), five low. B3 (high) fixed by sec1. See Findings.
+State: final review done, of c487e71. Nothing critical or high is open. B1, B2, B3 fixed by sec1. Four low points open with act1.
 
 ## What already guards you, and what will stop your ship
 
@@ -89,7 +89,75 @@ State: review 2 done, of f071123 and febd189. Review 1 is closed. Open: B1 and B
 
 ## Findings
 
-Newest first. Severity is for tonight's demo: high = fix before a real site goes on the list.
+Newest first. High = fix before a real site goes on `ACT_ALLOWED_SITES`.
+
+### Final review (sec1, 4 December), of c487e71 and the earlier ships
+
+Read: src/act (all), browser/boat/act-remote.ts and act-guard.ts, the three routes under src/app/api/act, the
+four tools in the connector route, the Huskypoint recipe. Attacked the live site as a stranger: 12 harmless
+requests, no pass, no stage key. Nothing I sent could start a browser. I may not read the team pass, so I never
+ran a full run: the confirm step is judged by the code and by act1's 19 tests, and I say so below.
+
+#### The confirm step
+| Question | Answer | How I know |
+|---|---|---|
+| Can a stranger confirm someone else's run? | No. confirm_booking_run needs a team pass first, before any lookup, and answers the same words for a run that exists and one that does not | live: no pass and a made up pass both answer "private testing" |
+| Can a yes be replayed? | No. `pressed` is written to disk before the click, our side checks `pressed` too, and a second confirm writes a command the machine ignores | code: act-remote.ts `pressFinal`, rules.ts `yesRefusal` |
+| Can the stop be skipped? | No. The recipe has no step for the final button, and the page can only be driven by our server through files in the machine. The model that picks fields may never pick a click | code, and review 1 fix A6 |
+| Does the yes mean what the human saw? | Yes. Before the click the page is read again; a changed price, total, selection, pay-now or address stops the click and asks again for 10 minutes | code, fix A4 |
+| Can it reach another site? | No. The address comes from our recipe, never the caller. The list `ACT_ALLOWED_SITES` is empty and is read in the tool and again in the start route. Inside the machine only https and the exact host are allowed, other tabs are closed | code, fixes A7 A8 |
+| Can the pass be skipped? | No. book_for_me, confirm and cancel check `isTeamPass` first. get_booking_run needs only the run id (128 random bits) | live and code |
+| Can a booking page talk the assistant into confirming? | It could. FIXED, see B3 | `scripts/safety/act-inject.mts` |
+| Can a stranger start a run through the open route? | No. POST /api/act/run needs that run's secret, once, in constant time | live: 404 |
+
+#### The watch address
+- The run id is `run_` plus 128 random bits. It is not guessable and it is in no log line of the tools.
+- The pictures have the guest's fields painted over, and so is any text that repeats a detail. Seen on a live picture.
+- The step lines, the summary and the confirmation text are cleaned of the guest's details, in the machine and again on our side.
+- The live desktop address (full control of the browser, including the final button) is given only with the stage key. Not in any tool answer.
+- The big screen's `id=last` used to give any stranger the last run. Now closed for real sites, see B1.
+
+#### The signed in browser page
+There is none: the run uses a fresh Chrome profile that is deleted at the end, and no login is ever typed.
+`profileDir` exists in the job type for later; nothing sets it. If someone adds a kept profile, the page that
+shows it must use `requireStagePage`, and `src/safety/act-exception.test.ts` should get a line for it.
+
+#### Table of findings
+| # | Severity | What | State |
+|---|---|---|---|
+| A1 pictures show guest details | high | painted over | fixed by act1, seen live |
+| A2 live desktop address in reach of anyone | high | stage key only | fixed by act1 |
+| A3 confirmation text keeps guest details | medium | cleaned | fixed by act1 |
+| A4 yes not bound to what the human saw | medium | page read again before the click | fixed by act1 |
+| A5 lock freed by the wrong run | medium | one atomic claim for the end of a run; the late release is B4 | half fixed |
+| A6 a model may click "Continue" | medium | a model never picks a click | fixed by act1 |
+| A7 http allowed in the machine | low | https only | fixed by act1 |
+| A8 subdomains of an approved site | low | exact host | fixed by act1 |
+| A9 watch token from the run id | low | the id is 128 random bits and kept out of logs | accepted |
+| A10 Huskypoint's invisible Google check | for the owner | see below | the owner decides |
+| B1 `id=last` open to strangers | medium, high once a real site is approved | for a run on a real site it needs the stage key; the demo farm stays open so the stage works with no login | FIXED by sec1 in src/app/api/act/state/route.ts |
+| B2 confirmation number and cancel link to everyone with the id | medium, high with a real site | left out for a real run unless the stage key; the confirmation picture too | FIXED by sec1, same files |
+| B3 a page's sentence told the assistant to confirm | high | the answer guard removes it | FIXED by sec1, `src/safety/act-inject.test.ts` |
+| B4 late `finish` of an old run frees a new run's lock | low | open, act1: read `act:current` and release only for this run's id | open |
+| B5 credits shown to anyone | low | now for the team only on real runs | partly fixed |
+| B6 model picked field not masked in the picture | low | open, act1: add the used locator to the mask | open |
+| B7 `howToCancel` quotes not cleaned of guest details | low | open, act1: `clean()` each quote | open |
+| B8 a business found by part of its name | low | open, act1: doorId only, before a second recipe | open |
+| B9 new, Huskypoint recipe: the message typed in the form names the guest and says an AI sent it | none | by design and honest; noted so nobody removes the sentence | accepted |
+
+I changed act1's files only where a real site would make the fix high: the state route and the picture route.
+Fixes B1 and B2 keep our own demo farm open on purpose, because the stage needs no login there. THE MOMENT A
+REAL SITE GOES ON `ACT_ALLOWED_SITES`, the presenter needs the stage cookie in the browser that shows
+`/live/run?id=last` (the page `/stage`, once). Tell the presenter.
+
+A10, for the owner, unchanged: Huskypoint has an invisible Google bot check that scores the visitor when
+Submit is pressed. We do not solve it and we do not hide, but a script presses a button that the site guards
+against scripts. The first real confirmation should be the owner's own, with the live window open.
+
+Not tested, plainly: a full run with the team pass (I may not read it), and a run on Huskypoint (not on the
+list). Tests: \`pnpm -s test:safety\` 128 of 128. Live attack: all held except the two doors above, now closed.
+
+## Earlier reviews
 
 ### Review 2, of commits f071123 and febd189 (the four tools, the start route, the watch page, your fixes)
 

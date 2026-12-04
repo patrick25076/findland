@@ -11,14 +11,23 @@ const HEADERS = { "cache-control": "no-store", "x-robots-tag": "noindex", "refer
 // can click and type, goes only to the team: it needs the stage key.
 export async function GET(req: Request) {
   const q = new URL(req.url).searchParams;
+  const team = stageRefusal(req) === null;
   let id = q.get("id") ?? "";
   // "last" shows the last run that reached the stop, for the stage when a live run fails.
   if (id === "last") id = (await getLastGood(q.get("key") ?? "demo-husky-farm")) ?? "";
+  const meta = await getMeta(id);
+  // sec1 (review 2, B1 and B2): a run on a real site is for the team. Without the stage key "last" finds nothing,
+  // and the confirmation number, the cancel link and the credits are left out. Our own demo farm stays open.
+  const real = Boolean(meta && !meta.own);
+  if (real && !team && q.get("id") === "last") return Response.json({ error: "No booking run with this runId. Runs are kept for 3 days." }, { status: 404, headers: HEADERS });
   const run = await getBookingRun({ runId: id });
   if ("error" in run) return Response.json(run, { status: 404, headers: HEADERS });
+  if (real && !team && run.confirmation) {
+    run.confirmation = { ...run.confirmation, confirmationNumber: null, noNumber: "Shown to the team only.", howToCancel: { ...run.confirmation.howToCancel, cancelUrl: null } };
+  }
   const live = ["working", "needs_your_yes", "confirming", "handed_over"].includes(run.status);
-  const team = stageRefusal(req) === null;
-  const meta = team && live && q.get("live") === "1" ? await getMeta(id) : null;
-  const [liveUrl, credits] = await Promise.all([meta ? liveUrlFor(meta) : null, q.get("credits") === "1" ? teamCredits() : undefined]);
+  const liveMeta = team && live && q.get("live") === "1" ? meta : null;
+  const wantCredits = q.get("credits") === "1" && (team || !real);
+  const [liveUrl, credits] = await Promise.all([liveMeta ? liveUrlFor(liveMeta) : null, wantCredits ? teamCredits() : undefined]);
   return Response.json({ run, liveUrl, credits }, { headers: HEADERS });
 }
