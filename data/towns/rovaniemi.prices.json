@@ -1,6 +1,6 @@
 {
  "town": "Rovaniemi",
- "builtAt": "2026-12-04T08:25:20.471Z",
+ "builtAt": "2026-12-04T08:30:39.204Z",
  "how": "Price per adult of one named product on the operator's own page: every monthly copy kept by Keenable Time Machine since November 2024, plus the page read live on the build day. A number counts only when the product name is on the copy and the price line matches.",
  "keenableCalls": {
   "versions": 432,
@@ -251,6 +251,7 @@
      "sourceUrl": "https://bearhillhusky.com/winter-tours/born-to-run-early-winter",
      "snapshotAt": "2025-04-26T17:47:45Z",
      "evidence": "ription **Available 03.11. – 29.11.2025 Price: starting from 196,00€ / adult (17+ years old) ** Huskies are not born",
+     "startingFrom": true,
      "season": "03.11. – 29.11.2025"
     },
     {
@@ -260,6 +261,7 @@
      "sourceUrl": "https://bearhillhusky.com/winter-tours/born-to-run-early-winter",
      "snapshotAt": "2025-07-17T00:07:37Z",
      "evidence": "ription **Available 03.11. – 29.11.2025 Price: starting from 196,00€ / adult (17+ years old) ** Huskies are not born",
+     "startingFrom": true,
      "season": "03.11. – 29.11.2025"
     },
     {
@@ -269,6 +271,7 @@
      "sourceUrl": "https://bearhillhusky.com/winter-tours/born-to-run-early-winter",
      "snapshotAt": "2025-11-09T04:15:20Z",
      "evidence": "ription **Available 03.11. – 29.11.2025 Price: starting from 196,00€ / adult (17+ years old) ** Small group, adults",
+     "startingFrom": true,
      "season": "03.11. – 29.11.2025"
     },
     {
@@ -278,6 +281,7 @@
      "sourceUrl": "https://bearhillhusky.com/winter-tours/born-to-run-early-winter",
      "snapshotAt": "2026-03-13T08:47:04Z",
      "evidence": "ription **Available 03.11. – 29.11.2025 Price: starting from 196,00€ / adult (17+ years old) ** Small group, adults",
+     "startingFrom": true,
      "season": "03.11. – 29.11.2025"
     },
     {
@@ -287,6 +291,7 @@
      "sourceUrl": "https://bearhillhusky.com/winter-tours/born-to-run-early-winter",
      "snapshotAt": "2026-05-24T17:07:05Z",
      "evidence": "scription Available 12.10. – 29.11.2026 Price: starting from 169,00€ / adult (17+ years old), 135,00€ / teen (12-16)",
+     "startingFrom": true,
      "season": "12.10. – 29.11.2026"
     },
     {
@@ -296,6 +301,7 @@
      "sourceUrl": "https://bearhillhusky.com/winter-tours/born-to-run-early-winter",
      "snapshotAt": "2026-10-29T11:50:50Z",
      "evidence": "scription Available 12.10. – 29.11.2026 Price: starting from 169,00€ / adult (17+ years old), 135,00€ / teen (12-16)",
+     "startingFrom": true,
      "season": "12.10. – 29.11.2026"
     },
     {
@@ -305,6 +311,7 @@
      "sourceUrl": "https://bearhillhusky.com/winter-tours/born-to-run-early-winter",
      "snapshotAt": "2026-11-29T15:01:52Z",
      "evidence": "scription Available 12.10. – 29.11.2026 Price: starting from 169,00€ / adult (17+ years old), 135,00€ / teen (12-16)",
+     "startingFrom": true,
      "season": "12.10. – 29.11.2026"
     },
     {
@@ -315,6 +322,7 @@
      "snapshotAt": "2026-12-04T08:06:10.840Z",
      "live": true,
      "evidence": "ription **Available 12.10. – 29.11.2026 Price: starting from 169,00€ / adult (17+ years old), 135,00€ / teen (12-16)",
+     "startingFrom": true,
      "season": "12.10. – 29.11.2026"
     }
    ],
@@ -488,6 +496,7 @@
      "sourceUrl": "https://aurorahunting.fi/aurora-tours/",
      "snapshotAt": "2024-11-03T03:45:43Z",
      "evidence": ": Until 9-10th Jan 2025 300€ per person From 10th Jan 2025 to 10th Apr 2025 275€ per person Part of the fee, 125€ per person, is pa",
+     "startingFrom": true,
      "peakPrice": 300,
      "peakEvidence": "Until 9-10th Jan 2025 300€ per person From 10th Jan 2025"
     },
@@ -498,6 +507,7 @@
      "sourceUrl": "https://aurorahunting.fi/aurora-tours/",
      "snapshotAt": "2025-03-18T07:31:03Z",
      "evidence": "2024 to 9-10th Jan 2025 300€ per person From 10th Jan 2025 to 6th Apr 2025 275€ per person Part of the fee, 125€ per person, is pa",
+     "startingFrom": true,
      "peakPrice": 300,
      "peakEvidence": "to 9-10th Jan 2025 300€ per person From 10th Jan 2025"
     },
@@ -508,6 +518,7 @@
      "sourceUrl": "https://aurorahunting.fi/aurora-tours/",
      "snapshotAt": "2025-05-20T00:33:26Z",
      "evidence": "he successful ones! Pricing & schedule: From 1st Sep to 31st Oct 2025 250€ per person From 1st Nov to 30th Dec 2025 300€ per",
+     "startingFrom": true,
      "peakPrice": 300,
      "peakEvidence": "30th Dec 2025 300€ per person From 5th Jan to 5 A"
     },
@@ -613,6 +624,7 @@
      "sourceUrl": "https://arcticroadtrips.com/aurora-trips/aurora-hunting-tour-rovaniemi/",
      "snapshotAt": "2025-07-15T06:53:17Z",
      "evidence": "s per person for September and October. From November to the end of the season (early April) the price is 210 euros per person. For Christmas and New Years Holiday (2",
+     "startingFrom": true,
      "peakPrice": 250,
      "peakEvidence": "22nd of December – 06th of January) the price is 250 Euros per person. All pri"
     },
@@ -623,6 +635,7 @@
      "sourceUrl": "https://arcticroadtrips.com/aurora-trips/aurora-hunting-tour-rovaniemi/",
      "snapshotAt": "2025-10-10T09:02:00Z",
      "evidence": "s per person for September and October. From November to the end of the season (early April) the price is 210 euros per person. For Christmas and New Years Holiday (2",
+     "startingFrom": true,
      "peakPrice": 250,
      "peakEvidence": "22nd of December – 06th of January) the price is 250 Euros per person. All pri"
     },
@@ -642,7 +655,8 @@
      "currency": "EUR",
      "sourceUrl": "https://arcticroadtrips.com/aurora-trips/aurora-hunting-tour-rovaniemi/",
      "snapshotAt": "2026-05-19T22:39:35Z",
-     "evidence": "s per person for September and October. From November until the end of the season (early April) the price is 200 Euros per person. All prices include 25,5 % VAT We want"
+     "evidence": "s per person for September and October. From November until the end of the season (early April) the price is 200 Euros per person. All prices include 25,5 % VAT We want",
+     "startingFrom": true
     },
     {
      "date": "2026-12-03",
@@ -650,7 +664,8 @@
      "currency": "EUR",
      "sourceUrl": "https://arcticroadtrips.com/aurora-trips/aurora-hunting-tour-rovaniemi/",
      "snapshotAt": "2026-12-03T04:06:45Z",
-     "evidence": "s per person for September and October. From November until the end of the season (early April) the price is 200 Euros per person. All prices include 25,5 % VAT We want"
+     "evidence": "s per person for September and October. From November until the end of the season (early April) the price is 200 Euros per person. All prices include 25,5 % VAT We want",
+     "startingFrom": true
     },
     {
      "date": "2026-12-04",
@@ -659,7 +674,8 @@
      "sourceUrl": "https://arcticroadtrips.com/aurora-trips/aurora-hunting-tour-rovaniemi/",
      "snapshotAt": "2026-12-04T08:07:10.596Z",
      "live": true,
-     "evidence": "per person for September and October. - From November until the end of the season (early April) the price is 200 Euros per person. - All prices include 25,5 % VAT **We w"
+     "evidence": "per person for September and October. - From November until the end of the season (early April) the price is 200 Euros per person. - All prices include 25,5 % VAT **We w",
+     "startingFrom": true
     }
    ],
    "dropped": []
@@ -855,6 +871,7 @@
      "sourceUrl": "https://bearhillhusky.com/winter-tours/northern-exposure",
      "snapshotAt": "2025-02-14T14:16:01Z",
      "evidence": "ion **Available 02.12.2024 – 30.03.2025 Price: starting from 222,00€ / adult ** Expose yourself to the northern elem",
+     "startingFrom": true,
      "season": "02.12.2024 – 30.03.2025"
     },
     {
@@ -864,6 +881,7 @@
      "sourceUrl": "https://bearhillhusky.com/winter-tours/northern-exposure",
      "snapshotAt": "2025-05-14T14:13:13Z",
      "evidence": "ion **Available 01.12.2025 – 04.04.2026 Price: starting from 259,00€ / adult ** Expose yourself to the northern elem",
+     "startingFrom": true,
      "season": "01.12.2025 – 04.04.2026"
     },
     {
@@ -873,6 +891,7 @@
      "sourceUrl": "https://bearhillhusky.com/winter-tours/northern-exposure",
      "snapshotAt": "2025-09-13T16:47:38Z",
      "evidence": "ion **Available 01.12.2025 – 04.04.2026 Price: starting from 259,00€ / adult ** Expose yourself to the northern elem",
+     "startingFrom": true,
      "season": "01.12.2025 – 04.04.2026"
     },
     {
@@ -882,6 +901,7 @@
      "sourceUrl": "https://bearhillhusky.com/winter-tours/northern-exposure",
      "snapshotAt": "2025-12-05T02:13:15Z",
      "evidence": "ion **Available 01.12.2025 – 04.04.2026 Price: starting from 259,00€ / adult ** Expose yourself to the northern elem",
+     "startingFrom": true,
      "season": "01.12.2025 – 04.04.2026"
     }
    ],
@@ -915,6 +935,7 @@
      "sourceUrl": "https://bearhillhusky.com/winter-tours/taiga-husky-tour",
      "snapshotAt": "2025-03-24T23:41:07Z",
      "evidence": "ription **Available 08.01. – 30.03.2025 Price: starting from 339,00€ / adult ** The perfect way to experience the ma",
+     "startingFrom": true,
      "season": "08.01. – 30.03.2025"
     },
     {
@@ -924,6 +945,7 @@
      "sourceUrl": "https://bearhillhusky.com/winter-tours/taiga-husky-tour",
      "snapshotAt": "2025-06-14T05:20:08Z",
      "evidence": "ription **Available 13.01. – 04.04.2026 Price: starting from 369,00€ / adult ** The perfect way to experience the ma",
+     "startingFrom": true,
      "season": "13.01. – 04.04.2026"
     },
     {
@@ -933,6 +955,7 @@
      "sourceUrl": "https://bearhillhusky.com/winter-tours/taiga-husky-tour",
      "snapshotAt": "2025-09-13T17:37:23Z",
      "evidence": "ription **Available 13.01. – 04.04.2026 Price: starting from 369,00€ / adult ** The perfect way to experience the ma",
+     "startingFrom": true,
      "season": "13.01. – 04.04.2026"
     },
     {
@@ -942,6 +965,7 @@
      "sourceUrl": "https://bearhillhusky.com/winter-tours/taiga-husky-tour",
      "snapshotAt": "2025-12-05T03:05:08Z",
      "evidence": "ription **Available 13.01. – 04.04.2026 Price: starting from 369,00€ / adult ** The perfect way to experience the ma",
+     "startingFrom": true,
      "season": "13.01. – 04.04.2026"
     },
     {
@@ -951,6 +975,7 @@
      "sourceUrl": "https://bearhillhusky.com/winter-tours/taiga-husky-tour",
      "snapshotAt": "2026-03-13T08:47:17Z",
      "evidence": "ription **Available 13.01. – 04.04.2026 Price: starting from 369,00€ / adult ** The perfect way to experience the ma",
+     "startingFrom": true,
      "season": "13.01. – 04.04.2026"
     }
    ],
@@ -1024,7 +1049,8 @@
      "currency": "EUR",
      "sourceUrl": "https://santapark.fi",
      "snapshotAt": "2024-12-11T02:12:33Z",
-     "evidence": "is December – check them out! More info Tickets Starting from 39 € / adult 33 € / child 3-12 years old Buy tickets"
+     "evidence": "is December – check them out! More info Tickets Starting from 39 € / adult 33 € / child 3-12 years old Buy tickets",
+     "startingFrom": true
     },
     {
      "date": "2025-01-14",
@@ -1032,7 +1058,8 @@
      "currency": "EUR",
      "sourceUrl": "https://santapark.fi",
      "snapshotAt": "2025-01-14T11:49:45Z",
-     "evidence": "y 11.01.2025 from 10:00-17:00 More info Tickets Starting from 39 € / adult 33 € / child 3-12 years old Buy tickets"
+     "evidence": "y 11.01.2025 from 10:00-17:00 More info Tickets Starting from 39 € / adult 33 € / child 3-12 years old Buy tickets",
+     "startingFrom": true
     }
    ],
    "dropped": [
@@ -1582,7 +1609,8 @@
      "currency": "EUR",
      "sourceUrl": "https://polarlapland.com/tour/5km-self-drive-husky-safari",
      "snapshotAt": "2026-07-26T06:01:31Z",
-     "evidence": "-Restroom on board -Alcoholic beverages From 179€/ person Winter season Nov to Apr · small groups"
+     "evidence": "-Restroom on board -Alcoholic beverages From 179€/ person Winter season Nov to Apr · small groups",
+     "startingFrom": true
     },
     {
      "date": "2026-10-23",
@@ -1800,7 +1828,8 @@
      "currency": "EUR",
      "sourceUrl": "https://www.laplandescape.com/activity/1-hour-family-snowmobile-safari-in-the-arctic-forest/",
      "snapshotAt": "2026-09-16T04:46:05Z",
-     "evidence": "vaniemi 5 (1 Review) Rovaniemi | Winter From: €115.00 5 (1 review) Duration 2.5 Hours Cancell"
+     "evidence": "vaniemi 5 (1 Review) Rovaniemi | Winter From: €115.00 5 (1 review) Duration 2.5 Hours Cancell",
+     "startingFrom": true
     },
     {
      "date": "2026-12-03",
@@ -1808,7 +1837,8 @@
      "currency": "EUR",
      "sourceUrl": "https://www.laplandescape.com/activity/1-hour-family-snowmobile-safari-in-the-arctic-forest/",
      "snapshotAt": "2026-12-03T13:06:16Z",
-     "evidence": "vaniemi 5 (1 Review) Rovaniemi | Winter From: €115.00 5 (1 review) Duration 2.5 Hours Cancell"
+     "evidence": "vaniemi 5 (1 Review) Rovaniemi | Winter From: €115.00 5 (1 review) Duration 2.5 Hours Cancell",
+     "startingFrom": true
     },
     {
      "date": "2026-12-04",
@@ -1817,7 +1847,8 @@
      "sourceUrl": "https://www.laplandescape.com/activity/1-hour-family-snowmobile-safari-in-the-arctic-forest/",
      "snapshotAt": "2026-12-04T08:20:55.037Z",
      "live": true,
-     "evidence": "vaniemi 5 (1 Review) Rovaniemi | Winter From: €115.00 5 (1 review) Duration 2.5 Hours Cancell"
+     "evidence": "vaniemi 5 (1 Review) Rovaniemi | Winter From: €115.00 5 (1 review) Duration 2.5 Hours Cancell",
+     "startingFrom": true
     }
    ],
    "dropped": []
@@ -2049,7 +2080,8 @@
      "currency": "EUR",
      "sourceUrl": "https://wildnordic.fi/husky-park-visit-and-2-km-husky-ride/",
      "snapshotAt": "2026-06-01T07:56:07Z",
-     "evidence": "Husky Park Visit with 2 km Husky Ride Starting from 65 € per person Available: December – March Duration: a"
+     "evidence": "Husky Park Visit with 2 km Husky Ride Starting from 65 € per person Available: December – March Duration: a",
+     "startingFrom": true
     },
     {
      "date": "2026-09-25",
@@ -2057,7 +2089,8 @@
      "currency": "EUR",
      "sourceUrl": "https://wildnordic.fi/husky-park-visit-and-2-km-husky-ride/",
      "snapshotAt": "2026-09-25T20:21:09Z",
-     "evidence": "Husky Park Visit with 2 km Husky Ride Starting from 65 € per person Available: December – March Duration: a"
+     "evidence": "Husky Park Visit with 2 km Husky Ride Starting from 65 € per person Available: December – March Duration: a",
+     "startingFrom": true
     },
     {
      "date": "2026-11-14",
@@ -2065,7 +2098,8 @@
      "currency": "EUR",
      "sourceUrl": "https://wildnordic.fi/husky-park-visit-and-2-km-husky-ride/",
      "snapshotAt": "2026-11-14T19:12:07Z",
-     "evidence": "Husky Park Visit with 2 km Husky Ride Starting from 65 € per person Available: December – March Duration: a"
+     "evidence": "Husky Park Visit with 2 km Husky Ride Starting from 65 € per person Available: December – March Duration: a",
+     "startingFrom": true
     },
     {
      "date": "2026-12-04",
@@ -2074,7 +2108,8 @@
      "sourceUrl": "https://wildnordic.fi/husky-park-visit-and-2-km-husky-ride/",
      "snapshotAt": "2026-12-04T08:23:32.891Z",
      "live": true,
-     "evidence": "Husky Park Visit with 2 km Husky Ride **Starting from 65 € per person** **Available:** December – March **Dur"
+     "evidence": "Husky Park Visit with 2 km Husky Ride **Starting from 65 € per person** **Available:** December – March **Dur",
+     "startingFrom": true
     }
    ],
    "dropped": []
@@ -2096,7 +2131,8 @@
      "currency": "EUR",
      "sourceUrl": "https://wildnordic.fi/visit-to-a-local-reindeer-farm/",
      "snapshotAt": "2026-06-01T02:00:02Z",
-     "evidence": "Visit a Local Reindeer Farm Starting from 89,00 € / person Available: November – April Duration: 1"
+     "evidence": "Visit a Local Reindeer Farm Starting from 89,00 € / person Available: November – April Duration: 1",
+     "startingFrom": true
     },
     {
      "date": "2026-11-08",
@@ -2104,7 +2140,8 @@
      "currency": "EUR",
      "sourceUrl": "https://wildnordic.fi/visit-to-a-local-reindeer-farm/",
      "snapshotAt": "2026-11-08T10:11:04Z",
-     "evidence": "Visit a Local Reindeer Farm Starting from 89,00 € / person Available: November – April Duration: 1"
+     "evidence": "Visit a Local Reindeer Farm Starting from 89,00 € / person Available: November – April Duration: 1",
+     "startingFrom": true
     },
     {
      "date": "2026-12-04",
@@ -2112,7 +2149,8 @@
      "currency": "EUR",
      "sourceUrl": "https://wildnordic.fi/visit-to-a-local-reindeer-farm/",
      "snapshotAt": "2026-12-04T02:41:15Z",
-     "evidence": "Visit a Local Reindeer Farm Starting from 89,00 € / person Available: November – April Duration: 1"
+     "evidence": "Visit a Local Reindeer Farm Starting from 89,00 € / person Available: November – April Duration: 1",
+     "startingFrom": true
     },
     {
      "date": "2026-12-04",
@@ -2121,7 +2159,8 @@
      "sourceUrl": "https://wildnordic.fi/visit-to-a-local-reindeer-farm/",
      "snapshotAt": "2026-12-04T08:23:39.627Z",
      "live": true,
-     "evidence": "# Visit a Local Reindeer Farm **Starting from 89,00 € / person** **Available:** November – April **Dur"
+     "evidence": "# Visit a Local Reindeer Farm **Starting from 89,00 € / person** **Available:** November – April **Dur",
+     "startingFrom": true
     }
    ],
    "dropped": []
@@ -2334,7 +2373,8 @@
      "currency": "EUR",
      "sourceUrl": "https://experiencetours.fi/northern-lights-tour",
      "snapshotAt": "2026-12-04T03:27:56Z",
-     "evidence": "tour day Vehicle Warm, comfortable bus From €99 / Per Person Check Availability How We Hunt The Ligh"
+     "evidence": "tour day Vehicle Warm, comfortable bus From €99 / Per Person Check Availability How We Hunt The Ligh",
+     "startingFrom": true
     },
     {
      "date": "2026-12-04",
@@ -2343,7 +2383,8 @@
      "sourceUrl": "https://experiencetours.fi/northern-lights-tour",
      "snapshotAt": "2026-12-04T08:07:56.781Z",
      "live": true,
-     "evidence": "our day - Vehicle Warm, comfortable bus From €99 / Per Person Check Availability How We Hunt The Ligh"
+     "evidence": "our day - Vehicle Warm, comfortable bus From €99 / Per Person Check Availability How We Hunt The Ligh",
+     "startingFrom": true
     }
    ],
    "dropped": [

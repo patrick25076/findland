@@ -12,6 +12,7 @@ const PointSchema = z.object({
   snapshotAt: z.string(),
   live: z.boolean().optional(),
   evidence: z.string(),
+  startingFrom: z.boolean().optional(),
   season: z.string().optional(),
   peakPrice: z.number().optional(),
   peakEvidence: z.string().optional(),
@@ -198,6 +199,14 @@ export function outlookFor(o: PriceOffer, date?: string) {
     facts.push("Your date is around Christmas and New Year: check christmasEvidence for the exact dates the higher price applies.");
   }
 
+  // Some pages switch from a fixed price to "starting from": the newer number is then a lower bound.
+  const fromCount = pts.filter((p) => p.startingFrom).length;
+  const mixed = fromCount > 0 && fromCount < n;
+  if (mixed) {
+    const firstFrom = pts.find((p) => p.startingFrom)!;
+    facts.push(`Since the reading of ${month(firstFrom.date)} the page gives a "starting from" price, before that a fixed price. The two are not fully comparable, so we give no advice.`);
+  }
+
   const spanMonths = Math.round(days(first.snapshotAt, now.snapshotAt) / 30.4);
   const basis = `${n} readings of the operator's own page between ${month(first.date)} and ${month(now.date)}`;
   let advice: string | null = null;
@@ -205,6 +214,8 @@ export function outlookFor(o: PriceOffer, date?: string) {
   let confidence: "none" | "low" | "medium" = "none";
   if (stale) {
     facts.push("Without a current price we give no advice.");
+  } else if (mixed) {
+    // facts already say why
   } else if (n < MIN_POINTS_FOR_ADVICE) {
     facts.push(`We only have ${n} reading${n === 1 ? "" : "s"}, so we give no advice.`);
   } else {
@@ -237,7 +248,7 @@ export function outlookFor(o: PriceOffer, date?: string) {
     business: o.business,
     doorId: o.doorId,
     product: o.product,
-    priceMeans: o.priceMeans,
+    priceMeans: fromCount === n && !/from/.test(o.priceMeans) ? `${o.priceMeans}, starting from` : o.priceMeans,
     source: o.sourceUrl,
     readings: n,
     firstReading: first.date,

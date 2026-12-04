@@ -31,7 +31,8 @@ function extract(offer, copy) {
   const price = toNumber(first(m));
   if (!(price >= 5 && price <= 5000)) return { drop: `price ${first(m)} is out of range` };
   const from = Math.max(0, m.index - 40);
-  const point = { price, evidence: text.slice(from, Math.min(text.length, m.index + m[0].length + 40)).trim().slice(0, 300) };
+  const startingFrom = /starting from|^from\b/i.test(m[0]) || undefined;
+  const point = { price, startingFrom, evidence: text.slice(from, Math.min(text.length, m.index + m[0].length + 40)).trim().slice(0, 300) };
   if (offer.peakRe) {
     const p = new RegExp(offer.peakRe, "i").exec(text);
     if (p) {
@@ -84,6 +85,7 @@ for (const offer of offers) {
       snapshotAt: copy.acquiredAt,
       live: copy.live || undefined,
       evidence: r.point.evidence,
+      startingFrom: r.point.startingFrom,
       season: r.point.season,
       peakPrice: r.point.peakPrice,
       peakEvidence: r.point.peakEvidence,
