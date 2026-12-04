@@ -421,7 +421,8 @@ test("gyg) the recipe books the date and the number of adults of the call, and t
   assert.equal(gygIdFor("Hankikoira Husky Farm"), null, "the demo farm keeps its own page");
   for (const [date, people, usDate, words] of [["2027-02-13", 2, "February 13, 2027", "2 adults"], ["2027-02-20", 1, "February 20, 2027", "1 adult"], ["2027-04-10", 3, "April 10, 2027", "3 adults"]] as const) {
     const t = targetFor(gygDoorFixed("gyg-husky-sleigh"), { date, time: "10:00", people })!;
-    const first = t.recipe.steps[0];
+    assert.equal(t.recipe.steps[0].do, "search", "the husky tour starts with the search, like a person");
+    const first = t.recipe.steps.find((x) => x.do === "goto")!;
     assert.match(first.do === "goto" ? first.url : "", /t434393\/\?date_from=\{date\}$/);
     assert.equal(t.extra?.dateUs, usDate);
     assert.equal(t.extra?.adultsWord, words);

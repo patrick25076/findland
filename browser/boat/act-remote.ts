@@ -474,9 +474,9 @@ async function runStep(step, id) {
   }
   if (step.do === "search") {
     // The way a person would: the home page, the search typed at a pace the eye can follow, the results, the tour opened.
-    // 15 seconds in all. If the tour is not found by then, the tour address is opened directly by the next step. No second try.
+    // 10 seconds in all. If the tour is not found by then, the tour address is opened directly by the next step. No second try.
     const t0 = Date.now();
-    const left = () => Math.max(1000, 15000 - (Date.now() - t0));
+    const left = () => Math.max(800, 10000 - (Date.now() - t0));
     let found = false;
     try {
       if (!allowed(step.home)) throw new Error("not allowed");
@@ -486,15 +486,15 @@ async function runStep(step, id) {
       const box = page.locator(step.input).first();
       await box.waitFor({ state: "visible", timeout: Math.min(6000, left()) });
       await box.click({ timeout: 3000 });
-      await box.pressSequentially(step.query, { delay: 110 });
+      await box.pressSequentially(step.query, { delay: 45 });
       await say("Typed the search: " + step.query);
-      await sleep(700);
+      await sleep(250);
       await box.press("Enter");
       const link = page.locator(step.link).first();
       await link.waitFor({ state: "visible", timeout: left() });
       await guardPage();
       await say("The results are showing");
-      await sleep(1200);
+      await sleep(500);
       await link.evaluate((e) => e.removeAttribute("target"));
       await link.click({ timeout: 4000 });
       await page.waitForURL((u) => u.href.includes(step.tourId), { timeout: left() });
@@ -503,7 +503,7 @@ async function runStep(step, id) {
     } catch (e) {
       if (e instanceof Stop) throw e;
     }
-    if (!found) await say("The search did not find the tour in 15 seconds, so the tour address is opened directly");
+    if (!found) await say("The search did not find the tour in 10 seconds, so the tour address is opened directly");
     return;
   }
   if (step.do === "count") {
@@ -668,6 +668,8 @@ try {
     });
   }
   ctx.setDefaultTimeout(8000);
+  // A run in the owner's browser starts with one clean tab: old GetYourGuide tabs of earlier runs are closed. Any other tab (his Card for tonight page, his own pages) is left alone.
+  if (job.ownTab) for (const old of ctx.pages()) { try { if (/(^|\.)getyourguide\.com$/.test(new URL(old.url()).hostname)) await old.close(); } catch {} }
   page = job.ownTab ? await ctx.newPage() : (ctx.pages()[0] || (await ctx.newPage()));
   if (job.card) await page.addInitScript(COVER_SCRIPT);
   // The tab stays on the approved sites. Anything the page opens in a new tab is closed.

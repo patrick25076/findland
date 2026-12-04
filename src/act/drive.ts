@@ -11,7 +11,6 @@ import { ACT_DIR, WARM_CDP_PORT, ensureWarm, extendForRun, takeWarm } from "@/ac
 import { whichElement } from "@/act/which";
 import type { FindCache } from "@/find/fast-find";
 import { sharedStore } from "@/store/shared";
-import { withSearchStart } from "@/act/recipes";
 
 // Our side of a booking run: start the machine, hand it the job, read what it did once a second, pass on a
 // confirm or a cancel, and delete the machine at the end. The rules live in src/act/rules.ts and inside the machine.
@@ -124,7 +123,6 @@ export async function startMachine(meta: RunMeta, job: ActJob, machines = actMac
     if (recordFlag) {
       await sharedStore.setCached("act:record", "", 1).catch(() => {});
       job.record = true;
-      if (recordFlag === "search" && job.card) job.recipe = withSearchStart(job.recipe, "husky sleigh ride Rovaniemi");
     }
     await machines.runDetached(id, `cd ${DIR} && node act-remote.mjs`, { stdin: JSON.stringify(fromWarm ? { ...job, cdpPort: WARM_CDP_PORT, ...(session ? { ownTab: true, profileDir: SESSION_PROFILE } : {}) } : job) });
     console.log(`[act] start ${meta.id} ${Date.now() - t}ms ok${fromWarm ? " warm" : ""}`);

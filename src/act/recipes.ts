@@ -162,6 +162,12 @@ export function gygIdFor(business: string): string | null {
  * pressed before the human's yes.
  */
 function getyourguide(id: string, wish: Wish): Target | null {
+  const direct = getyourguideDirect(id, wish);
+  // The husky tour starts like a person: the home page, the search, the tour from the results. If the search fails the tour address is opened.
+  return direct && id === GYG_HUSKY_ID ? { ...direct, recipe: withSearchStart(direct.recipe, "husky sleigh ride Rovaniemi") } : direct;
+}
+
+function getyourguideDirect(id: string, wish: Wish): Target | null {
   const t = GYG_TOURS[id as keyof typeof GYG_TOURS];
   if (!t || wish.people < 1 || wish.people > 6) return null;
   const url = `${gygUrl(id)}?date_from={date}`;
@@ -204,7 +210,7 @@ function getyourguide(id: string, wish: Wish): Target | null {
   };
 }
 
-/** For a screen recording only: the same recipe, but it starts on the home page and searches like a person. The stage recipe stays on the direct address. */
+/** The same recipe, but it starts on the home page and searches like a person (10 seconds at most, then the direct address, once). */
 export function withSearchStart(recipe: ActRecipe, query: string): ActRecipe {
   const first = recipe.steps[0];
   if (first?.do !== "goto") return recipe;
