@@ -12,10 +12,10 @@ Rule (the lead's decision, live since commit cb44bf3): word match first, then th
 
 | 1,000 callers on 4 December | Different operators in first place | Who, and how often | Quality of the first pick (0 to 1) |
 |---|---|---|---|
-| Before today | 1, and it was our made up demo farm | Hankikoira Husky Farm 100% | not a real business |
+| Before today (live check at 09:00 UTC, husky searches) | 1, and it was our made up demo farm | Hankikoira Husky Farm 100% | not a real business |
 | Each caller from their own address | 2 | Pure Lapland 51.2%, Polar Lapland 48.8% | mean 0.890, best possible 0.897 (0.8% under) |
 | Through the public connector, with the per user mark (ChatGPT) | 2 | Pure Lapland 50.8%, Polar Lapland 49.2% | mean 0.890 (0.8% under) |
-| Through the public connector, no mark (Claude today) | 1 | Polar Lapland 100% today, the other one on other days | 0.897 |
+| Through the public connector, no mark (Claude today) | 1 | one of the two for everybody, all day (Polar Lapland in the simulation, Pure Lapland on the live site today) | 0.897 or 0.883 |
 | Through the public connector, with the new rotation mark | 2 | Polar Lapland 51.4%, Pure Lapland 48.6% | mean 0.890 (0.8% under) |
 
 In plain words: two husky operators are equal on evidence today (0.897 and 0.883, within 2%), so they share the first
@@ -68,6 +68,10 @@ What this shows for the public connector: with ChatGPT's person id the first pla
 every caller is one caller, so everybody gets one order per day. The connector also moves places 3 to 5 and drops the
 `closeCall` sentence. All three are in `tasks/NOTE-for-mcp-server-rank1.md`, point 3. The app now accepts a rotation
 mark (`x-findland-rotate`) for clients with no person id. Ioan has to send it.
+
+The rotation mark, checked live after the deploy of d17320c: 30 calls as the connector with 30 different marks gave
+Polar Lapland first 19 times and Pure Lapland 11 times. The same header from a caller that is not the connector is
+ignored (10 of 10 the same), so nobody else can use it to shop for an order.
 
 Found on the way and fixed: the word "best" in the question matched one operator's own marketing text and put it first
 for everybody (quality 0.624, ahead of 0.897). Praise words no longer take part in the word match.
