@@ -72,7 +72,8 @@ export function nav(path: string): string {
 
 export const FOOTER = `<footer><div class="wrap footer-row"><a href="/" aria-label="FindLand home"><img src="/edition/assets/findland.svg" alt="FindLand" width="110" height="25"></a>
     <nav class="footer-links" aria-label="Footer"><a href="/how-it-works">How it works</a><a href="/features">Features</a><a href="/pricing">Pricing</a><a href="/map">Live map</a><a href="/live">Live screen</a><a href="/owners">For owners</a><a href="/vision">Vision</a><a href="/llms.txt">llms.txt</a><a href="/agents.md">agents.md</a></nav>
-    <button class="quiet-action" data-motion-control type="button">Pause motion</button></div></footer>`;
+    <button class="quiet-action" data-motion-control type="button">Pause motion</button></div>
+    <div class="wrap footer-note"><p><b>Data and answers.</b> FindLand reads open data and businesses’ own pages, and shows each fact with its source and the time it was read. Sources can be wrong, late or change without notice, and an assistant can misread them. Treat every answer as information to check with the business or the official source before you rely on it. Ice, road, weather and aurora readings are measurements at one place and time, never a safety promise. A booking is between the traveller and the business.</p></div></footer>`;
 
 export function page(o: PageOptions): Response {
   const url = `${SITE}${o.path === "/" ? "/" : o.path}`;

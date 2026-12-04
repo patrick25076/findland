@@ -73,6 +73,9 @@
 .footer-links{display:flex;flex-wrap:wrap;gap:.2rem 1.4rem}
 .footer-links a{display:inline-flex;align-items:center;min-height:44px;color:#c4cac4}
 .footer-links a:hover{color:#fff}
+.footer-note{padding-bottom:clamp(96px,9vw,110px)}
+.footer-note p{margin:0;max-width:110ch;padding-top:16px;border-top:1px solid var(--line);color:#8f9aa3;font:400 .76rem/1.6 var(--ui)}
+.footer-note b{color:#c4cac4;font-weight:600}
 
 :focus-visible{outline:2px solid #b6dfc6;outline-offset:3px}
 
