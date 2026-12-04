@@ -71,3 +71,42 @@ Answer (shortened):
   ]
 }
 ```
+
+# Round 2 (kn1, 4 December afternoon): tags per tour
+
+Nothing breaks if you do nothing. Three things are new in the app's answers. Please pass them on.
+
+## find_businesses: `matchingOffer` on each business
+
+When a filter is on, price, duration, age, pickup, season and group size are answered by ONE tour of the
+business, the one that is the activity asked for. Before, the cheapest thing the business sells could pass
+"under 100 euros" for a tour that costs 240.
+
+```json
+"matchesFilters": "yes",
+"matchingOffer": {
+  "title": "<name of the tour>",
+  "page": "<address of the tour's own page>",
+  "tags": {
+    "pricePerAdultEur": { "value": 65, "evidence": "<the sentence on the page>", "source": "<page address>", "readAt": "2026-12-04T..." },
+    "durationHours":    { "value": 0.5, "evidence": "<the sentence on the page>", "source": "<page address>", "readAt": "2026-12-04T..." }
+  }
+}
+```
+Keys in `tags`: pricePerAdultEur, durationHours, minimumAge, setting, hotelPickup, season, groupSizeMax. A
+missing key is unknown. Show the tour's title and price in the card, not the business's "from" price.
+Two more filters are now read from the guest's words: "shorter than 2 hours" (maxDurationHours) and
+"group of 10" (groupSize).
+
+## compare_offers: 7 optional filters and `tourTags` on each row
+
+New optional arguments: `maxPriceEur`, `childAge`, `pickupIncluded`, `maxDurationHours`, `groupSize`,
+`season` ("winter" or "summer"), `setting` ("indoor" or "outdoor"). Each row is one tour and is checked by
+its own page. Rows that state otherwise are left out. New in the answer: `filtersApplied`, `filterNote`, and
+on each row `tourTags` (same shape as matchingOffer), `matchesFilters` ("yes" or "not stated").
+
+Example call: `{ "name": "compare_offers", "arguments": { "kind": "husky safari", "maxPriceEur": 100 } }`
+
+## get_door: `tourTags`
+
+A list of up to 30 tours of the business, each `{ title, page, tags }` as above.

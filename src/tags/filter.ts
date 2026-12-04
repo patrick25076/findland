@@ -1,5 +1,7 @@
 import { z } from "zod";
 import file from "../../data/towns/rovaniemi.tags.json";
+import type { OfferTags } from "@/tags/offer-tags";
+import { doorsWithOfferTags, offersOf, relevantOffers, withoutOfferFields } from "@/tags/offers";
 import { ACTIVITIES, activityFromKind, type Activity, type Tags, type TagsFile } from "@/tags/tags";
 
 // Filters on find_businesses, read from data/towns/rovaniemi.tags.json. A business matches a filter only when
@@ -35,7 +37,7 @@ export function tagsFor(doorId: string): { tags: Tags; kind?: string } | undefin
 
 /** Ids of the businesses whose pages state a match for every filter. */
 export function idsMatching(filters: TagFilters): string[] {
-  return Object.keys(tagsFile.doors).filter((id) => matchAll(id, filters).match === "yes");
+  return [...new Set([...Object.keys(tagsFile.doors), ...doorsWithOfferTags()])].filter((id) => matchAll(id, filters).match === "yes");
 }
 
 // ---- what a guest's own words ask for, read carefully: a filter is set only on a plain signal ----
@@ -84,6 +86,11 @@ export function filtersFromQuery(query: string): TagFilters & { strictPlace?: bo
   if (/without (a |my |our )?car|no car|don'?t have a car|by bus|on foot/i.test(q)) f.noCarNeeded = true;
   const price = q.match(/(?:under|below|less than|max(?:imum)?|up to)\s*(?:€|eur |euro )?\s*(\d{1,4})\s*(?:€|eur|euro)/);
   if (price) f.maxPriceEur = Number(price[1]);
+  const hours = q.match(/(?:under|below|less than|shorter than|max(?:imum)?|up to|at most|no longer than)\s*(\d{1,2}(?:\.\d)?)\s*(?:h\b|hours?|hrs?)/);
+  if (hours) f.maxDurationHours = Number(hours[1]);
+  const group = q.match(/group of (\d{1,3})|for (\d{1,3}) (?:people|persons|adults|guests)|\b(\d{1,3}) (?:people|persons|guests)\b/);
+  const size = group ? Number(group[1] ?? group[2] ?? group[3]) : 0;
+  if (size > 1) f.groupSize = size;
   return f;
 }
 
@@ -103,6 +110,8 @@ function one(key: Key, want: unknown, tags: Tags, kind?: string): Match {
     case "freeOnly":
       return want ? yn(tags.priceFromEur && tags.priceFromEur.value === 0) : "yes";
     case "maxPriceEur":
+      // A lowest price above the limit is a sure no. Below it, the adult price is still unknown.
+      if (tags.priceFromEur?.lowest) return tags.priceFromEur.value > (want as number) ? "no" : "not stated";
       return yn(tags.priceFromEur && tags.priceFromEur.value <= (want as number));
     case "goodWithSmallChildren":
       if (!want) return "yes";
@@ -132,19 +141,62 @@ function one(key: Key, want: unknown, tags: Tags, kind?: string): Match {
   }
 }
 
-/** yes: its pages state a match for every filter. no: its pages state otherwise for one. Else not stated, with the list of what is missing. */
-export function matchAll(doorId: string, filters: TagFilters, fallbackKind?: string): { match: Match; notStated: Key[] } {
-  const known = tagsFor(doorId);
-  const tags = known?.tags ?? {};
-  const kind = known?.kind ?? fallbackKind;
+function matchTagsWith(tags: Tags, filters: TagFilters, kind: string | undefined, skip?: Key): { match: Match; notStated: Key[] } {
   const notStated: Key[] = [];
   for (const key of Object.keys(filters) as Key[]) {
-    if (filters[key] === undefined) continue;
+    if (filters[key] === undefined || key === skip) continue;
     const m = one(key, filters[key], tags, kind);
     if (m === "no") return { match: "no", notStated: [] };
     if (m === "not stated") notStated.push(key);
   }
   return { match: notStated.length ? "not stated" : "yes", notStated };
+}
+
+/** The same check on a set of tags that is not in the file, such as one row of a compare table. */
+export const matchTags = (tags: Tags, filters: TagFilters) => matchTagsWith(tags, filters, undefined);
+
+// The filters a single tour answers. A business level value would be wrong here: the cheapest thing a
+// business sells is not the price of the tour that was asked for.
+const TOUR_KEYS: Key[] = ["maxPriceEur", "freeOnly", "childAge", "setting", "pickupIncluded", "season", "maxDurationHours", "groupSize"];
+
+export type MatchResult = { match: Match; notStated: Key[]; offer?: OfferTags };
+
+/**
+ * yes: stated for every filter. no: stated otherwise for one. Else not stated, with the list of what is missing.
+ * When we hold tags for the business's tours, a tour filter is answered by the best tour of the activity asked
+ * for, and never by the business as a whole. With no tour tags the business level tags answer, as before.
+ */
+export function matchAll(doorId: string, filters: TagFilters, fallbackKind?: string, tourActivity?: Activity): MatchResult {
+  const known = tagsFor(doorId);
+  const business = known?.tags ?? {};
+  const kind = known?.kind ?? fallbackKind;
+  const asksTour = TOUR_KEYS.some((k) => filters[k] !== undefined && filters[k] !== false);
+  if (!asksTour || offersOf(doorId).length === 0) return matchTagsWith(business, filters, kind);
+
+  // tourActivity: the activity the guest's words name, when it is not a filter itself. It still picks the tour.
+  const wanted = filters.activity ?? tourActivity;
+  const activity = wanted && !PLACES.has(wanted) ? wanted : undefined;
+  const base = withoutOfferFields(business);
+  // An age question is answered by the tour's own minimum age, not by "children welcome" somewhere on the site.
+  if (filters.childAge !== undefined) delete base.smallChildren;
+  const tours = relevantOffers(doorId, activity);
+  // We hold this business's tours and none is the activity asked for: the tour fields stay unknown.
+  if (tours.length === 0) return matchTagsWith(base, filters, kind);
+
+  let best: MatchResult | undefined;
+  const rank = (r: MatchResult) => (r.match === "yes" ? 2 : r.match === "not stated" ? 1 : 0);
+  const price = (r: MatchResult) => r.offer?.tags.priceFromEur?.value ?? Number.MAX_SAFE_INTEGER;
+  for (const offer of tours) {
+    const r: MatchResult = { ...matchTagsWith({ ...base, ...offer.tags }, filters, kind, activity && filters.activity ? "activity" : undefined), offer };
+    if (
+      !best ||
+      rank(r) > rank(best) ||
+      (rank(r) === rank(best) && (r.notStated.length < best.notStated.length || (r.notStated.length === best.notStated.length && price(r) < price(best))))
+    ) {
+      best = r;
+    }
+  }
+  return best!;
 }
 
 /** The tags of one business for a tool answer: each value with its sentence, its page and the time it was read. */

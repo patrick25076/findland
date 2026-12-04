@@ -1,5 +1,6 @@
 import { findOutdoor } from "@/outdoor/outdoor";
 import { filtersFromQuery, hasFilters, idsMatching, matchAll, TagFilters, tagsBuiltAt } from "@/tags/filter";
+import { offerView } from "@/tags/offers";
 
 export { TagFilterShape } from "@/tags/filter";
 
@@ -26,11 +27,12 @@ export function filteredFind(input: { query: string } & TagFilters) {
   const marked: TagFilters = soft ? { ...filters, activity: undefined } : filters;
   const mark = hasFilters(marked);
   const cache = new Map<string, ReturnType<typeof matchAll>>();
+  const priceOf = (id: string) => match(id).offer?.tags.priceFromEur?.value;
   const match = (id: string) => {
     let m = cache.get(id);
     if (!m) {
       const full = matchAll(id, filters);
-      cache.set(id, (m = full.match === "no" || !soft ? full : matchAll(id, marked)));
+      cache.set(id, (m = full.match === "no" || !soft ? full : matchAll(id, marked, undefined, filters.activity)));
     }
     return m;
   };
@@ -53,13 +55,22 @@ export function filteredFind(input: { query: string } & TagFilters) {
       if (strict) leftOut += notStated;
       return kept;
     },
-    order: (id: string) => (mark && match(id).match === "yes" ? 1 : 0),
+    order: (id: string) => (mark && match(id).match === "yes" ? (match(id).offer ? 2 : 1) : 0),
+    /** Price of the tour that matched, for the cheapest first order among equal matches. */
+    priceOf,
     view(id: string) {
       if (!mark) return {};
       const m = match(id);
+      // The one tour of this business the filters were answered by, with its own price, duration, age, pickup.
+      const matchingOffer = m.offer ? offerView(m.offer) : undefined;
       return m.match === "yes"
-        ? { matchesFilters: "yes" as const }
-        : { matchesFilters: "not stated" as const, notStatedOnItsPages: m.notStated, filterNote: "Its pages do not say. Do not present it as a match: say it is unknown, or check with ask_business." };
+        ? { matchesFilters: "yes" as const, matchingOffer }
+        : {
+            matchesFilters: "not stated" as const,
+            notStatedOnItsPages: m.notStated,
+            matchingOffer,
+            filterNote: "Its pages do not say. Do not present it as a match: say it is unknown, or check with ask_business.",
+          };
     },
     async report(shown: number, town?: string) {
       if (!mark) return {};
@@ -67,7 +78,9 @@ export function filteredFind(input: { query: string } & TagFilters) {
         filtersApplied: filters,
         filtersReadFromTheQuery: Object.keys(fromWords).length ? fromWords : undefined,
         filterNote:
-          `Filters are answered from the businesses' own pages, read on ${tagsBuiltAt.slice(0, 10)}. A business passes only when its pages state it. ` +
+          `Filters are answered from the businesses' own pages, read on ${tagsBuiltAt.slice(0, 10)}. Price, duration, age, pickup, season and group size are answered ` +
+          "by one tour of the business (matchingOffer), not by the business as a whole. A business passes only when the page states it. " +
+          "lowestPriceEur is the lowest price in the operator's booking system and can be a child's price: it is not the adult price. " +
           `${leftOut} businesses were left out${strict ? "" : `, ${notStated} more are listed after the matches because their pages do not say`}.` +
           (shown === 0 ? " Nothing we hold states a match. Say so plainly and do not offer other businesses as if they matched." : ""),
       };

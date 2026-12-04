@@ -26,6 +26,7 @@ import { STAGE_OFF_WHY, stageCallsOn } from "@/safe/stage-calls";
 import { priceOutlook, type PriceOutlookArgs } from "@/prices/outlook";
 import { filteredFind, TagFilterShape } from "@/tags/find-filter";
 import { tagsView } from "@/tags/filter";
+import { offersOf, offerView } from "@/tags/offers";
 import { realOnly } from "@/recommend/real-only";
 import { evidenceOrder, forTraveller } from "@/recommend/for-traveller";
 import { CLOSE_NOTE } from "@/recommend/rotate";
@@ -396,7 +397,15 @@ export async function getDoor(input: z.infer<typeof DoorIdInput>, s = defaultSer
   if (!door) return { error: `No door with id ${input.doorId}. Use find_businesses first.` };
   const why = await whyNotBookable(s, door);
   // intel1: what travellers wrote about this business on public pages. Missing when we hold nothing.
-  return { ...doorView(door), canBook: why === null, whyNot: why ?? undefined, travellersSay: travellersSay(door.id, door.name) };
+  // kn1: the tags of each single tour (price per adult, duration, minimum age, pickup, season, group size), up to 30.
+  const tours = offersOf(door.id).slice(0, 30).map(offerView);
+  return {
+    ...doorView(door),
+    tourTags: tours.length ? tours : undefined,
+    canBook: why === null,
+    whyNot: why ?? undefined,
+    travellersSay: travellersSay(door.id, door.name),
+  };
 }
 
 export async function requestBooking(input: z.infer<typeof RequestInput>, s = defaultServices()) {

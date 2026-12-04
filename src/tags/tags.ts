@@ -21,7 +21,8 @@ export function priceBand(eur: number): PriceBand {
   return "over 200";
 }
 
-export type Tag<T> = { value: T; evidence: string; sourceUrl: string; readAt: string };
+/** lowest: a price that is the lowest one in the operator's booking system. It can be a child's price, so it is a floor and not the adult price. */
+export type Tag<T> = { value: T; evidence: string; sourceUrl: string; readAt: string; lowest?: true };
 
 export type Tags = {
   activity?: Tag<Activity[]>;

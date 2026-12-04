@@ -3,10 +3,13 @@ import type { CompareRow, CompareValue } from "@/contracts/compare";
 import { COMPARE_KINDS, COMPARE_TOWN, kindFor } from "@/compare/kinds";
 import { readTable } from "@/compare/table-store";
 import { realOnlyNow } from "@/recommend/real-only";
+import { compareFilter, CompareFilterShape } from "@/tags/compare-filter";
 
 export const CompareInput = z.object({
   kind: z.string().min(1).describe('Kind of offer: "husky safari", "northern lights tour", "reindeer farm" or "sauna"'),
   town: z.string().optional().describe("Town in Finland. Only Rovaniemi has tables today"),
+  // kn1: optional filters. Each row is one tour and is checked by that tour's own page.
+  ...CompareFilterShape,
 });
 
 export const COMPARE_NOTE =
@@ -81,6 +84,8 @@ export async function compareOffers(input: z.infer<typeof CompareInput>, canBook
     howToBook: cell(r.howToBook),
     offersRead: r.offersRead,
   }));
+  // kn1: every row carries the tags of its own tour, and the optional filters are answered by them.
+  const filtered = compareFilter(input).apply(rows);
   return {
     kind: kind.kind,
     town: table.town,
@@ -104,7 +109,8 @@ export async function compareOffers(input: z.infer<typeof CompareInput>, canBook
     buildSeconds: table.buildSeconds,
     resultSetId: table.resultSetId,
     note: COMPARE_NOTE,
-    rows,
+    ...filtered.report,
+    rows: filtered.rows,
   };
 }
 

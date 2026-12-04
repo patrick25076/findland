@@ -1,16 +1,25 @@
 // Asks find_businesses on a running site the five check queries and prints the top answers in one line each.
 //   pnpm dlx tsx scripts/keenable/find-check.mts [https://findland.app]
 // The calls carry x-findland-internal: 1, so they stay out of the usage numbers.
-const base = process.argv[2] ?? "https://findland.app";
-const QUERIES: Record<string, unknown>[] = [
+const base = process.argv.slice(2).find((a) => a.startsWith("http")) ?? "https://findland.app";
+const ROUND1: Record<string, unknown>[] = [
   { query: "restaurant with reindeer near the centre", town: "Rovaniemi" },
   { query: "free outdoor activity", town: "Rovaniemi" },
   { query: "indoor activity for small children", town: "Rovaniemi" },
   { query: "husky safari with hotel pickup for a 4 year old", town: "Rovaniemi" },
   { query: "northern lights tour under 100 euros", town: "Rovaniemi" },
 ];
+// Round 2: questions only a tag on the single tour can answer.
+const ROUND2: Record<string, unknown>[] = [
+  { query: "husky safari under 100 euros", town: "Rovaniemi" },
+  { query: "northern lights tour for a 3 year old", town: "Rovaniemi" },
+  { query: "snowmobile safari with hotel pickup under 150 euros", town: "Rovaniemi" },
+  { query: "reindeer sleigh ride shorter than 2 hours", town: "Rovaniemi" },
+  { query: "ice fishing for a group of 10", town: "Rovaniemi" },
+];
+const QUERIES = process.argv.includes("--round1") ? ROUND1 : ROUND2;
 
-type Biz = { name: string; offers?: { name: string; price?: string }[]; matchesFilters?: string; tags?: Record<string, { value: unknown }> };
+type Biz = { matchingOffer?: { title: string; priceAdultEur?: number; durationHours?: number; minimumAge?: number; hotelPickup?: string; groupSizeMax?: number }; name: string; offers?: { name: string; price?: string }[]; matchesFilters?: string; tags?: Record<string, { value: unknown }> };
 
 for (const args of QUERIES) {
   const t0 = performance.now();
@@ -35,6 +44,7 @@ for (const args of QUERIES) {
     const t = b.tags ?? {};
     const tags = ["activity", "priceBand", "smallChildren", "minimumAge", "setting", "hotelPickup"].filter((k) => t[k]).map((k) => `${k}=${JSON.stringify(t[k].value)}`).join(" ");
     const price = b.offers?.find((o) => o.price)?.price ?? "";
+    if (b.matchingOffer) console.log(`      offer: ${JSON.stringify(b.matchingOffer).slice(0, 230)}`);
     console.log(`  - ${b.name}${price ? ` (${price.slice(0, 20)})` : ""}${b.matchesFilters ? ` [${b.matchesFilters}]` : ""}${tags ? `  ${tags}` : ""}`);
   }
   if (out.freePublicPlaces) console.log(`  free public places: ${out.freePublicPlaces.places.map((p) => `${p.name} (${p.type})`).join("; ")}`);

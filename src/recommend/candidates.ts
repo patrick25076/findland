@@ -5,6 +5,7 @@ import { allPriceOffers } from "@/prices/outlook";
 import type { Candidate, Context, Sourced } from "@/recommend/score";
 import { travellersSay as intelSays } from "@/recommend/travellers-say";
 import { tagsFor } from "@/tags/filter";
+import { tagsForOffer } from "@/tags/offers";
 import type { Tag } from "@/tags/tags";
 
 // Every tour we can recommend, with the facts the score reads. Built from data other parts of Findland
@@ -34,7 +35,9 @@ export function loadCandidates(today: string, travellersSay: TravellersSay | und
     if (isOurs({ id: t.doorId }) || NOT_A_PICK.test(t.title)) continue;
     const op = keyOf.get(t.doorId);
     const operatorKey = op?.key ?? t.doorId;
-    const tags = tagsFor(t.doorId)?.tags ?? {};
+    // kn1: the tour's own tags (minimum age, pickup, season, group size, setting) come first. A field the
+    // tour's page does not state falls back to the business level tag.
+    const tags = tagsForOffer(t.doorId, t.title, tagsFor(t.doorId)?.tags ?? {}).tags;
     const c: Candidate = {
       id: `${operatorKey}|${t.title}`,
       operatorKey,
