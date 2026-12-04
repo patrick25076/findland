@@ -226,11 +226,51 @@ Checks run for ship 7:
 - Feature change: a visitor of /live without the stage key no longer sees the screenshots and video of a form
   fill, the live browser desktop, or the search text in the log. The big screen has the key and shows all of it.
 
+### 7. The Thursday rule: no code path can phone, email, message or submit a form to a real business
+
+The rule held before today (safe1's gate, `src/safe/gate.ts`). What was missing was a test on the real wiring
+that fails when someone breaks it, and one gap:
+
+| # | Severity | What | Shown by | Fix | State |
+|---|---|---|---|---|---|
+| 7.1 | medium | Our code treats any id that starts with `door-demo` as a team demo business (callable while stage calls are on, claimable by the team). Ids are made from the web address, so a real site at `demo-something.fi` would have become `door-demo-something-fi`. The call would still have gone to the team's phone only, but a real business must never count as ours | read in code: `doorId` in src/doors/keenable-door-builder.ts, `isOurs` in src/outreach/mode.ts. No such business is in the town file today | a real site whose address starts with "demo" gets `door-site-demo...`. The gate also drops the email before a call is handed on, next to the phone and the owner contact | fixed, ship 8 |
+
+The test, `src/safety/no-contact.test.ts` (8 tests, 0.8 seconds):
+- It uses the real wiring (`getServices()`) with the worst case set: live mode, real voice channel, the form
+  and email keys present, and stage calls ON. The network is replaced by a spy.
+- It sends a request for every real business in the town file in five shapes each (as found, and claimed with
+  reach by call, form, email and link, with the form allowed): 82 businesses, more than 240 sends. Any network
+  request at all fails the test and names the business and the address that was called.
+- It proves the spy works: a demo business with stage calls on makes exactly one call, to the team's voice
+  server, carrying OWNER_TEST_PHONE and not the business's number. With stage calls off, no call.
+- It scans src for anything that can call, write or fill a form (Resend, Twilio, the voice and form servers,
+  other mail and message services). A file that is not on the checked list of six fails the test with the
+  sentence "new code that can contact someone".
+- It checks that the wiring still wraps the call and the form in the gate.
+
+Proof that it fails when the rule is broken: I switched the gate's check off by hand and ran it. Output:
+"not ok 2 ... a request for the real business door-reindeerjourney-fi (reachBy none, unclaimed) reached the
+network: https://voice.team.test/calls" and "not ok 8". Put back: 8 pass.
+
+All safety tests in one command, about 3 seconds:
+`pnpm dlx tsx --test src/safety/*.test.ts src/safe/*.test.ts`
+
+Seen in someone else's folder, not touched: `src/safe/engine-plan.test.ts` has 1 failing test ("the engine
+file's bookUrl is the first choice..."). It fails on main without my changes, most likely since the engine
+data was read again. For safe1 or engine1.
+
 ## Not done yet
-Point 7 (the test that no code path contacts a real business) is next. Then a second pass over tools that landed today.
+- A second pass over the tools that landed today (plan_weekend, local_tips, town_now on the public server).
+- Opening the reset page WITH the key on the live site (see "The stage key on the live site" above): one command for the lead.
 
 ## What the lead must decide
-- Set `STAGE_KEY` on Vercel now (see top).
-- While "stage calls" is ON, any stranger who asks their assistant for a husky safari can make the test phone
-  ring (the farm is first in the results, up to 10 requests a day each). Say if you want a cap, for example at
-  most one call in flight and 6 calls per ON window.
+1. Run the live check with the key once: `ENVF=.env.local bash scripts/safety/live-key.sh` (or open the reset page and type the key).
+2. While "stage calls" is ON, any stranger who asks their assistant for a husky safari at that moment can make
+   the test phone ring, up to 10 requests a day each. rank1 now hides the demo farm from search unless stage
+   calls are on, so the window is the 30 minutes on stage. Say if you want a cap, for example one call in
+   flight and 6 calls per ON window.
+3. `MCP_PROXY_KEY` (optional): set it on Vercel only after Ioan's server sends it. See tasks/NOTE-for-mcp-server-sec1.md.
+4. Add the safety tests to `pnpm check`? They take about 3 seconds and would stop a ship that breaks a rule. It touches package.json.
+5. /api/health shows the names of the key variables (no values). Leave, or put behind the stage key.
+6. Pass code length and the amount check (P4, P5 in tasks/NOTE-for-pay1-security.md).
+7. The Keenable cap of 20,000 requests a day is my estimate of a busy honest day. Lower it in src/safety/spend.ts if the credits say so.

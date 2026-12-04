@@ -24,7 +24,7 @@ export function gated(
       if (way !== "call") return channel.send(door, booking);
       // The only number a call may carry is the team's own test phone.
       const teamPhone = process.env.OWNER_TEST_PHONE?.trim() || undefined;
-      return channel.send({ ...door, phone: teamPhone, ownerContact: undefined }, booking);
+      return channel.send({ ...door, phone: teamPhone, ownerContact: undefined, email: undefined }, booking);
     },
   };
 }

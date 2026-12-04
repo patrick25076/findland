@@ -108,8 +108,11 @@ function onPage(page: Page, about: "phone" | "email", value: string): boolean {
   return want.length >= 6 && digits(page.content).includes(want);
 }
 
-function doorId(website: string): string {
-  return `door-${hostOf(website).replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}`;
+export function doorId(website: string): string {
+  const slug = hostOf(website).replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  // sec1: ids that start with door-demo are the team's own demo businesses, which may be called on stage. A real
+  // site whose address starts with "demo" must never get such an id.
+  return slug.startsWith("demo") ? `door-site-${slug}` : `door-${slug}`;
 }
 
 function sleep(ms: number) {
