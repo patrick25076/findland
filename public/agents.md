@@ -10,7 +10,14 @@ Every fact comes from the business's own website or an open public source, with 
 - Tool details for agents: [mcp.findland.app/llms.txt](https://mcp.findland.app/llms.txt)
 - MCP Server Card: [mcp.findland.app/mcp/server-card](https://mcp.findland.app/mcp/server-card)
 - Agent card (A2A): `https://mcp.findland.app/.well-known/agent-card.json`
+- Plain HTTP: `GET https://mcp.findland.app/v1/{tool}?arg=value` for every read tool, described in
+  [openapi.json](https://mcp.findland.app/openapi.json) (OpenAPI 3.1, open CORS).
+- WebMCP: every findland.app page registers the read tools with `navigator.modelContext` when the browser has it.
+- AG-UI: `POST https://mcp.findland.app/ag-ui` streams AG-UI events. A2A answers also carry A2UI parts.
+- MCP Registry: [server.json](https://mcp.findland.app/server.json). Signed tool list (Ed25519):
+  [findland-tools.json](https://mcp.findland.app/.well-known/findland-tools.json).
 - For people: [findland.app/connect](https://findland.app/connect) has the steps for Claude and ChatGPT.
+- Everything on one page: [findland.app/features](https://findland.app/features).
 
 ## Tools (19)
 

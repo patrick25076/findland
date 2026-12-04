@@ -13,6 +13,12 @@
 
 - [MCP server](https://mcp.findland.app/mcp): Streamable HTTP, no sign in. 19 tools. Find and book: find_businesses, recommend, get_business, ask_business, check_availability, get_availability, request_booking, get_booking, answer_offer, cancel_booking. Plan a trip: plan_weekend, get_there, aurora_outlook, local_conditions, town_now, find_outdoor_places, compare_offers, price_outlook, local_tips.
 - [MCP server llms.txt](https://mcp.findland.app/llms.txt): tool details for agents
+- Cards: the tools that show something return MCP Apps cards (ranked list, business, booking, recommendation, aurora map, outdoor places map, Rovaniemi right now, trip, plan, tips, weather).
+- [Plain HTTP](https://mcp.findland.app/openapi.json): GET https://mcp.findland.app/v1/{tool}?arg=value for every read tool, OpenAPI 3.1, open CORS.
+- WebMCP: every findland.app page registers the read tools with navigator.modelContext when the browser has it.
+- [AG-UI](https://mcp.findland.app/ag-ui): POST for an AG-UI event stream; A2A answers also carry A2UI parts.
+- [MCP Registry server.json](https://mcp.findland.app/server.json)
+- [Signed tool list](https://mcp.findland.app/.well-known/findland-tools.json): Ed25519 over the tools list.
 - [MCP Server Card](https://mcp.findland.app/mcp/server-card)
 - [A2A agent card](https://mcp.findland.app/.well-known/agent-card.json)
 
@@ -29,10 +35,15 @@
 - [agents.md](https://findland.app/agents.md): every tool and step-by-step use for AI agents
 - [Connect](https://findland.app/connect): add FindLand to Claude or ChatGPT in a minute
 - [How it works](https://findland.app/how-it-works): the four steps and every channel
+- [Features](https://findland.app/features): everything FindLand does, every tool, protocol and data source
 - [Pricing](https://findland.app/pricing): 3 euro per confirmed booking, first 5 free
 - [Live map](https://findland.app/map): every business in Rovaniemi, and which ones take bookings
 - [For owners](https://findland.app/owners): find your business and claim it
 - [Live screen](https://findland.app/live): bookings moving through the system
+
+## Where facts come from
+
+Each business's own website (read by Keenable), Finland's business register (PRH), operators' own booking calendars, OpenStreetMap, Lipas, MET Norway, the Finnish Meteorological Institute, NOAA Space Weather, Fintraffic (CC BY 4.0), Kiwi.com flight quotes and Wikivoyage (CC BY-SA 4.0). Every fact keeps its link and the time it was read.
 
 ## Rules for agents
 
