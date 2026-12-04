@@ -263,6 +263,10 @@ export function fitOf(c: Candidate, t: Traveller | undefined, ctx: Context): { v
     }
   }
 
+  if (t.budget !== undefined && t.budget !== "high" && c.priceEur === null && PRIVATE_TITLE.test(c.title)) {
+    add("budget", 0.2, 0.3, "It is a private tour and its price is not stated. Private tours usually cost more, and your budget is not high.");
+  }
+
   const young = youngest(t);
   const mayNotSuit = young !== undefined && ((f.minimumAge && f.minimumAge.value > young) || (young < 7 && f.smallChildren?.value === "no"));
   if (young !== undefined && mayNotSuit) {

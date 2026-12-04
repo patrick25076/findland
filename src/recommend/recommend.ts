@@ -42,10 +42,11 @@ export type RecommendDeps = {
 // Operators on the same booking system are read one after the other, 2 seconds apart, so a round reads three.
 // When a full tour drops out the order is made again and the new best and cheaper pick are read, round after
 // round, until both are read or the time is up. A repeat call finds the earlier reads in the cache and goes further.
+// At most 9 calendars per call, so this tool cannot use up the day's shared limit of live reads on its own.
 const TOTAL_MS = 14_000;
 const ROUND_MS = 8000;
 const PER_ROUND = 3;
-const MAX_ROUNDS = 6;
+const MAX_ROUNDS = 3;
 
 const defaults = (): RecommendDeps => ({
   now: () => Date.now(),
@@ -86,12 +87,16 @@ function readCheck(a: Availability | null, date: string, people: number): Checke
   };
 }
 
-function pickView(s: Scored, next: Scored | undefined, checked: Checked | undefined, role: string, against?: string) {
+function pickView(s: Scored, next: Scored | undefined, checked: Checked | undefined, role: string, against?: string, date?: string) {
   const engine = engineView(s.c.doorId);
   return {
     role,
     ...view(s, next, against),
-    availability: checked ?? { status: "not checked" as const, line: s.c.live ? "Its calendar was not read in this call. Call recommend again in 20 seconds, or call check_availability with this doorId, the date and the tour title as offer." : "This operator has no calendar we can read. Ask them about your date." },
+    availability: checked ?? { status: "not checked" as const, line: !s.c.live
+        ? "This operator has no calendar we can read. Ask them about your date."
+        : date
+          ? `Its calendar for ${date} was not read in this call. Call recommend again in 20 seconds, or call check_availability with this doorId, the date and the tour title as offer.`
+          : "No date was given, so its calendar was not read. Call check_availability with this doorId, a date and the tour title as offer." },
     bookingUrl: checked?.bookingUrl ?? engine.bookUrl ?? s.c.sourceUrl,
     nextStep: s.c.live
       ? "To see the times and the booking link for a date, call check_availability with this doorId and the tour title as offer. To book, the traveller opens bookingUrl and pays the operator directly."
@@ -181,9 +186,9 @@ export async function recommend(input: RecommendArgs, deps: Partial<RecommendDep
   const different = others[0];
 
   const nextOf = (s: Scored) => list[list.indexOf(s) + 1];
-  const bestView = pickView(best, nextOf(best), checks.get(best.c.id), "best for you");
-  const cheaperView = cheaper ? pickView(cheaper, best, checks.get(cheaper.c.id), "a cheaper pick", "the best pick") : undefined;
-  const differentView = different ? pickView(different, best, undefined, "a different kind of pick", "the best pick") : undefined;
+  const bestView = pickView(best, nextOf(best), checks.get(best.c.id), "best for you", undefined, date);
+  const cheaperView = cheaper ? pickView(cheaper, best, checks.get(cheaper.c.id), "a cheaper pick", "the best pick", date) : undefined;
+  const differentView = different ? pickView(different, best, undefined, "a different kind of pick", "the best pick", date) : undefined;
 
   // What to book first: among the ones read live, the one with the fewest free start times.
   const free = list.flatMap((s) => {
