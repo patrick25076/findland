@@ -28,6 +28,7 @@ import { ConditionsInput, localConditions } from "./tools";
 import { PlanInput, planWeekend } from "./tools";
 import { TipsInput, localTips } from "./tools";
 import { RecommendInput, recommend, withRotationCaller } from "./tools";
+import { TRAVELLER_ARG, TRAVELLER_HELP, compareForTraveller, planArgsFor } from "./tools";
 
 
 // Whether a row of the compare table can be booked: the full check, and a quick one used when that is slow.
@@ -85,6 +86,8 @@ const handler = createMcpHandler(
           "Returns up to 5 businesses with their offers, prices where their site states them, hours, phone, email and bookingPlan: how each one takes bookings and its own booking link when we know it. " +
           "Findland does not contact these businesses, so canBook is false for them: call request_booking to get the full booking plan. " +
           "A result with demoBusiness true is a sample business of the Findland team, not a real company: say so. " +
+          TRAVELLER_HELP +
+          "With traveller the order follows that person and each business has forYou (why it fits, with sources). For one clear pick call recommend. " +
           SOURCES,
         inputSchema: FindInput,
         annotations: { readOnlyHint: true, destructiveHint: false, openWorldHint: true },
@@ -169,11 +172,16 @@ const handler = createMcpHandler(
           "One stored table for a whole town: every business that sells one kind of offer (husky safari, northern lights tour, reindeer farm, sauna in Rovaniemi), " +
           "with the price per adult, duration, group size, what is included and how to book, each with its source page. " +
           "Also the median price, the cheapest and the price range. For how to book a row, call request_booking with its doorId: it returns a booking plan. Answers at once from a table built in the background (see builtAt). " +
-          "Extraction does not fact-check its sources: show the source link with every value.",
-        inputSchema: CompareInput,
+          "Extraction does not fact-check its sources: show the source link with every value. " +
+          TRAVELLER_HELP +
+          "With traveller the rows are ordered for that person and each has forYou.",
+        inputSchema: CompareInput.extend(TRAVELLER_ARG),
         annotations: { readOnlyHint: true, destructiveHint: false, openWorldHint: true },
       },
-      run("compare_offers", (input: z.infer<typeof CompareInput>) => compareOffers(input, compareCanBook)),
+      run("compare_offers", async ({ traveller, ...input }: z.infer<typeof CompareInput> & { traveller?: Parameters<typeof compareForTraveller>[1] }) => {
+        const out = await compareOffers(input, compareCanBook);
+        return traveller && !("error" in out) ? compareForTraveller(out, traveller) : out;
+      }),
     );
 
     server.registerTool(
@@ -320,11 +328,13 @@ const handler = createMcpHandler(
           "cost.activitiesForEverybodyEur is a range for the paid activities only: read cost.how and cost.notIncluded to the user. " +
           "A line that says the calendar was not read in time: call plan_weekend again with the same input in 20 seconds. " +
           "Nothing is booked and nobody is contacted: to book, the user opens the line's bookingUrl and pays the operator directly. Tour prices are per adult unless the line says otherwise. " +
+          TRAVELLER_HELP +
+          "From traveller the plan takes the number of people, children's ages, interests and budget when those arguments are not set. " +
           SOURCES,
-        inputSchema: PlanInput,
+        inputSchema: PlanInput.extend(TRAVELLER_ARG),
         annotations: { readOnlyHint: true, destructiveHint: false, openWorldHint: true },
       },
-      run("plan_weekend", (input: z.infer<typeof PlanInput>) => planWeekend(input)),
+      run("plan_weekend", (input: z.infer<typeof PlanInput> & { traveller?: Parameters<typeof compareForTraveller>[1] }) => planWeekend(planArgsFor(input))),
     );
 
     // intel1: one block, the code is in src/intel.

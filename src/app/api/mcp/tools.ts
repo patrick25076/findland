@@ -27,6 +27,8 @@ import { priceOutlook, type PriceOutlookArgs } from "@/prices/outlook";
 import { filteredFind, TagFilterShape } from "@/tags/find-filter";
 import { tagsView } from "@/tags/filter";
 import { realOnly } from "@/recommend/real-only";
+import { forTraveller } from "@/recommend/for-traveller";
+import { TRAVELLER_ARG } from "@/recommend/traveller";
 
 // The five tools, as plain functions. The MCP route and the /chat page both call these.
 
@@ -50,6 +52,8 @@ export const FindInput = z.object({
   partySize: z.number().int().positive().optional().describe("Number of people"),
   // kn1: optional filters from the tags file. A business passes only when its own pages state it.
   ...TagFilterShape,
+  // rank1: who is travelling. With it the order follows the traveller and each result says why.
+  ...TRAVELLER_ARG,
 });
 
 export const DoorIdInput = z.object({
@@ -323,7 +327,7 @@ export async function findBusinesses(input: z.infer<typeof FindInput>, s = defau
   const claimedMatch = (f: (typeof checked)[number]) =>
     // A claimed real business keeps its place although nothing is sent to it: its owner stands behind the profile.
     (f.why === null || !isOurs(f.door)) && f.door.status === "claimed" && offersTheSearch(f.door, input.query, input.town);
-  const top = checked
+  const sorted = checked
     .sort(
       (a, b) =>
         rank(b.door) - rank(a.door) ||
@@ -334,8 +338,10 @@ export async function findBusinesses(input: z.infer<typeof FindInput>, s = defau
         Number(claimedMatch(b)) - Number(claimedMatch(a)) ||
         b.score - a.score ||
         Number(Boolean(steadyFor(b.door))) - Number(Boolean(steadyFor(a.door))),
-    )
-    .slice(0, 5);
+    );
+  // rank1: with a traveller the best matches (up to 12, as good a word match as the first) are ordered for that person below.
+  const pool = input.traveller ? sorted.filter((f, i) => i < 12 && rank(f.door) === rank(sorted[0].door) && f.score >= sorted[0].score * 0.7) : [];
+  const top = pool.length >= 5 ? pool : sorted.slice(0, 5);
 
   // A door that so far lived only in the town file or a live build goes into the store,
   // so get_door, request_booking and the claim page can read it.
@@ -346,6 +352,11 @@ export async function findBusinesses(input: z.infer<typeof FindInput>, s = defau
   );
 
   const results = top.map(({ door, why }) => ({ ...doorView(door), ...tagged.view(door.id), canBook: why === null, whyNot: why ?? undefined }));
+  if (input.traveller) {
+    const mine = forTraveller(results, input.traveller);
+    const businesses = mine.ordered.slice(0, 5);
+    return { count: businesses.length, ...(await tagged.report(businesses.length, input.town)), forTraveller: mine.forTraveller, businesses };
+  }
   return { count: results.length, ...(await tagged.report(results.length, input.town)), businesses: results };
 }
 
@@ -470,3 +481,5 @@ import { travellersSay } from "@/intel/tips";
 // rank1: recommendations. The code lives in src/recommend, this block only passes it on.
 export { RecommendInput, recommend } from "@/recommend/recommend";
 export { withRotationCaller } from "@/recommend/caller";
+export { compareForTraveller, planArgsFor } from "@/recommend/for-traveller";
+export { TRAVELLER_ARG, TRAVELLER_HELP } from "@/recommend/traveller";
