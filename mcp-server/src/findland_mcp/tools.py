@@ -29,7 +29,7 @@ from findland_mcp.limits import Cache, Limiter
 from findland_mcp.log import REQUEST_ID, emit
 from findland_mcp.rank import Ask, Local, helsinki_time, normalise, rank
 from findland_mcp.receipts import Receipts
-from findland_mcp.upstream import DEADLINE, Failed, Reply, Upstream
+from findland_mcp.upstream import ASSISTANT, DEADLINE, Failed, Reply, Upstream, assistant_of
 from findland_mcp.views import CHANNELS, GUEST_REASONS, NOT_NOW, booking_view, business_view, comparison_view, line, made_up, said, sample
 
 ISO: Final = r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(:\d{2}(\.\d+)?)?(Z|[+-]\d{2}:\d{2})?$"
@@ -439,6 +439,7 @@ class FindLand:
         request_id = f"req_{uuid.uuid4().hex[:16]}"
         token = REQUEST_ID.set(request_id)  # every log line of this call, upstream ones too, carries it
         deadline = DEADLINE.set(started + self.handler_timeout - 1)  # each upstream try fits inside the handler's time
+        assistant = ASSISTANT.set(assistant_of(client))
         tool = TOOLS[name]
         env: Envelope | None = None
         field: str | None = None
@@ -471,6 +472,7 @@ class FindLand:
             )
             REQUEST_ID.reset(token)
             DEADLINE.reset(deadline)
+            ASSISTANT.reset(assistant)
 
     async def _run(self, name: str, tool: ToolDef, args: Args, request_id: str) -> Envelope:
         try:

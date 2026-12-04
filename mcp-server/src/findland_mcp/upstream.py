@@ -36,6 +36,19 @@ MIN_WRITE: Final = 8.0  # a write is only started with this much of the tool cal
 # When the current tool call must be done by (time.monotonic()), set once per call in FindLand.call. Each try is
 # cut to what is left, so a write is never started too late and then cut off half way by the host.
 DEADLINE: ContextVar[float | None] = ContextVar("deadline", default=None)
+# The assistant the person uses, as one word, passed on so the app's usage counts can tell ChatGPT and Claude apart.
+# Never a per-person mark: the app would then give each person their own, smaller rate limit.
+ASSISTANT: ContextVar[str | None] = ContextVar("assistant", default=None)
+
+
+def assistant_of(user_agent: str | None) -> str | None:
+    """ChatGPT or Claude from a client's User-Agent, else nothing."""
+    a = (user_agent or "").lower()
+    if "openai" in a or "chatgpt" in a:
+        return "ChatGPT"
+    if "claude" in a or "anthropic" in a:
+        return "Claude"
+    return None
 
 
 @dataclass(frozen=True)
@@ -151,7 +164,13 @@ class HttpUpstream:
             body = {"jsonrpc": "2.0", "id": rpc_id, "method": "tools/call", "params": {"name": tool, "arguments": dict(args)}}
             try:
                 async with asyncio.timeout(limit):
-                    resp = await self._client.post(self.url, json=body, timeout=httpx.Timeout(limit, connect=min(CONNECT, limit)))
+                    who = ASSISTANT.get()
+                    resp = await self._client.post(
+                        self.url,
+                        json=body,
+                        headers={"x-findland-client": who} if who else None,
+                        timeout=httpx.Timeout(limit, connect=min(CONNECT, limit)),
+                    )
             except (httpx.ConnectError, httpx.ConnectTimeout) as e:  # the request never left: nothing was sent
                 self.breaker.failure()
                 last = Failed("unavailable", type(e).__name__)

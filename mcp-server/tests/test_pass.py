@@ -61,3 +61,22 @@ async def test_a_failed_read_is_a_refusal_never_an_empty_answer() -> None:
 
     env = await FindLand(Down()).call("aurora_outlook", {})
     assert not env.ok and env.type == "aurora" and env.refusal is not None
+
+
+async def test_the_app_is_told_which_assistant_calls_but_never_who() -> None:
+    import httpx
+
+    from findland_mcp.upstream import HttpUpstream
+
+    seen: list[httpx.Headers] = []
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        seen.append(request.headers)
+        return httpx.Response(200, json={"jsonrpc": "2.0", "id": 1, "result": {"structuredContent": {"summary": "Clear tonight."}}})
+
+    f = FindLand(HttpUpstream("https://up.example/mcp", transport=httpx.MockTransport(handler)))
+    await f.call("aurora_outlook", {}, client="openai-mcp/1.0.0", caller="203.0.113.7")
+    await f.call("aurora_outlook", {}, client="Claude-User", caller="203.0.113.8")
+    await f.call("aurora_outlook", {}, client="curl/8", caller="203.0.113.9")
+    assert [h.get("x-findland-client") for h in seen] == ["ChatGPT", "Claude", None]
+    assert all("x-findland-caller" not in h and h["user-agent"].startswith("findland-mcp/") for h in seen)
