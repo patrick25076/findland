@@ -39,7 +39,7 @@ const niceDate = (d: string) => new Date(`${d}T12:00:00Z`).toLocaleDateString("e
 export function ShareScreen({ token }: { token: string }) {
   const [state, setState] = useState<ShareState | null>(null);
   const [ended, setEnded] = useState(false);
-  const [receivedAt, setReceivedAt] = useState(() => Date.now());
+  const [receivedAt, setReceivedAt] = useState(0);
   const [tick, setTick] = useState(0);
   const [left, setLeft] = useState<number | null>(null);
   const logBox = useRef<HTMLOListElement | null>(null);

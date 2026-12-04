@@ -55,7 +55,7 @@ export function RunScreen() {
   const [missing, setMissing] = useState(false);
   const [liveUrl, setLiveUrl] = useState<string | null>(null);
   const [tick, setTick] = useState(0);
-  const [receivedAt, setReceivedAt] = useState(() => Date.now());
+  const [receivedAt, setReceivedAt] = useState(0);
   const [share, setShare] = useState<{ sharing: boolean; url: string | null; endsAt: number | null } | null | undefined>(undefined);
   const [sharing, setSharing] = useState(false);
   const [replay, setReplay] = useState<number | null>(null);

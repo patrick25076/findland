@@ -23,8 +23,9 @@ export type Marks = {
 };
 
 export function LiveMarks({ marks, big }: { marks: Marks; big?: boolean }) {
-  const [now, setNow] = useState(() => Date.now());
+  const [now, setNow] = useState(0);
   useEffect(() => {
+    setNow(Date.now());
     const timer = setInterval(() => setNow(Date.now()), 100);
     return () => clearInterval(timer);
   }, []);
@@ -37,7 +38,7 @@ export function LiveMarks({ marks, big }: { marks: Marks; big?: boolean }) {
     <div className={big ? "marks marks-big" : "marks"} aria-live="off">
       <span className={isLive ? "mark mark-live" : "mark mark-replay"}>{isLive ? "LIVE" : `REPLAY${recorded ? ` · recorded ${day.format(recorded)} ${fin.format(recorded)}` : ""}`}</span>
       <span className="marks-clock" title={isLive ? "The clock of the cloud machine, Finnish time" : "Finnish time now"}>
-        {fin.format(machineClock)}
+        {now ? fin.format(machineClock) : "--:--:--"}
       </span>
       <span className="marks-note">{isLive ? "Finnish time, from the cloud machine's own clock" : "Finnish time now"}</span>
       {age !== null ? <span className="marks-age">picture {age.toFixed(1)} s old</span> : null}
