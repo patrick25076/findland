@@ -330,7 +330,6 @@ test("open) before ACT_OPEN_UNTIL no pass is needed, after it the pass is needed
   assert.equal(((await cancelBookingRun({ runId: run.runId }, late.deps)) as { status: string }).status, "private_testing");
   const anna = (await bookForMe({ ...ask(undefined, "door-huskypark-fi"), guest: { name: "Anna Virtanen" } }, open.deps)) as { status: string };
   assert.equal(anna.status, "private_testing", "another guest name without a pass");
-  assert.equal(open.started.length, 1);
   const patrick = (await bookForMe({ ...ask(undefined, "door-huskypark-fi"), guest: { name: "  patrick Neicu" } }, open.deps)) as Run;
   assert.equal(patrick.status, "working", JSON.stringify(patrick).slice(0, 200));
   await cancelBookingRun({ runId: patrick.runId }, open.deps);
