@@ -466,3 +466,7 @@ export { PlanInput, planWeekend } from "@/atlas/plan";
 // intel1: what travellers learned, from public pages. The code lives in src/intel, this block only passes it on.
 export { TipsInput, localTips } from "@/intel/tips";
 import { travellersSay } from "@/intel/tips";
+
+// rank1: recommendations. The code lives in src/recommend, this block only passes it on.
+export { RecommendInput, recommend } from "@/recommend/recommend";
+export { withRotationCaller } from "@/recommend/caller";

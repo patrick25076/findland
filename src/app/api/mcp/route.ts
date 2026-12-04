@@ -27,6 +27,7 @@ import { GetThereInput, getThere } from "./tools";
 import { ConditionsInput, localConditions } from "./tools";
 import { PlanInput, planWeekend } from "./tools";
 import { TipsInput, localTips } from "./tools";
+import { RecommendInput, recommend, withRotationCaller } from "./tools";
 
 
 // Whether a row of the compare table can be booked: the full check, and a quick one used when that is slow.
@@ -345,6 +346,25 @@ const handler = createMcpHandler(
       },
       run("local_tips", (input: z.infer<typeof TipsInput>) => localTips(input)),
     );
+
+    // rank1: one block, the code is in src/recommend.
+    server.registerTool(
+      "recommend",
+      {
+        title: "What a local expert would pick for this traveller",
+        description:
+          "Use this when the user asks what they should book, which one is best, or what you would pick: a husky safari, northern lights tour, reindeer, snowmobile, sauna, ice fishing, snowshoe or ice floating tour in Rovaniemi. " +
+          "Returns the best pick for this traveller, a cheaper pick and a different kind of pick, each with whyThisForYou (two or three lines with sources), the trade off against the next one, " +
+          "bookFirst (what sells out first, from the operators' own calendars read now, only when traveller.dates is given), skip (what to leave out and the stated fact behind it) and summary. " +
+          "Fill traveller from what the user already said in this chat (adults, children's ages, budget, interests, pace, car, dates, languages, things to avoid) and never guess a field. Nothing is stored. " +
+          "The answer is built by rules from facts with sources, not written by a model. No operator can pay for a place in it. " +
+          "Read closeCall and thin to the user when present: they say when results were close and what was not checked. " +
+          SOURCES,
+        inputSchema: RecommendInput,
+        annotations: { readOnlyHint: true, openWorldHint: true },
+      },
+      run("recommend", (input: z.infer<typeof RecommendInput>) => recommend(input)),
+    );
   },
   {
     serverInfo: { name: "findland", version: "0.1.0" },
@@ -357,5 +377,5 @@ const handler = createMcpHandler(
   },
 );
 
-const POST = withPassCaller(withCaller(countCalls(handler)));
+const POST = withRotationCaller(withPassCaller(withCaller(countCalls(handler))));
 export { handler as GET, POST, handler as DELETE };
