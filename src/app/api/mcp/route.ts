@@ -184,7 +184,8 @@ const handler = createMcpHandler(
           "(expected Kp against the Kp this latitude needs, cloud percent), the best hours in Finnish time, cloud in those hours, how dark it is (sun, moon phase and moonrise) and one sentence of advice. " +
           "Also what is happening now (NOAA aurora model, FMI magnetic activity) and the season answer for 'when should I come' (season.months). " +
           "Past the third night only a rough outlook exists (rough: true): say so. If missing is not empty, say which source was down. " +
-          "Sources: NOAA Space Weather Prediction Center, Finnish Meteorological Institute, Open-Meteo as a fallback. A forecast, not a promise. " +
+          "tours.placesTonightAndTomorrow says which aurora tours have free places tonight and tomorrow, with times and price, read from the operator's own calendar: give readAt, and when its status is reading call again in 30 seconds. " +
+          "Sources: NOAA Space Weather Prediction Center and the Finnish Meteorological Institute. A forecast, not a promise. " +
           SOURCES,
         inputSchema: AuroraInput,
         annotations: { readOnlyHint: true, openWorldHint: true },

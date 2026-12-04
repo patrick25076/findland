@@ -158,7 +158,7 @@ function buildNight(place: AuroraPlace, data: AuroraData, nowMs: number, noon: n
     kp === undefined
       ? "no Kp forecast was available"
       : `${rough ? "largest Kp of the day about" : "Kp"} ${kp} expected (${place.name} needs ${need} for aurora overhead)`;
-  const cloudWords = cloudMean === undefined ? "no cloud forecast for these hours" : `${cloudMean} % cloud`;
+  const cloudWords = cloudMean === undefined ? "cloud cover unknown" : `${cloudMean} % cloud`;
   const chanceLine = `${chance[0].toUpperCase()}${chance.slice(1)}: ${kpWords}, ${cloudWords} at ${bestFrom} to ${bestTo}.`;
 
   const act = activity ? `activity is ${activity}` : "the activity forecast is missing";
@@ -166,7 +166,8 @@ function buildNight(place: AuroraPlace, data: AuroraData, nowMs: number, noon: n
   if (solidAllNight) {
     advice = `Solid cloud over ${place.name} all night. Do not pay for a tour ${index === 0 ? "tonight" : "that night"} unless the guide can say where the sky is clear.`;
   } else if (cloudMean === undefined) {
-    advice = `We have no cloud forecast for this night and ${act}. Look at the sky before you decide.`;
+    const why = data.cloud ? "FMI's cloud forecast does not reach this night yet" : "the FMI forecast did not answer";
+    advice = `Cloud cover is unknown ${index === 0 ? "tonight" : "that night"} because ${why}. ${act[0].toUpperCase()}${act.slice(1)} and it is dark from ${local(hours[0].at).hhmm} to ${local(hours[hours.length - 1].at + HOUR).hhmm}. Look at the sky before you decide.`;
   } else if (cloudMean <= 30) {
     advice =
       activity === "low"
@@ -308,8 +309,7 @@ export function missingOf(data: AuroraData): Missing[] {
   const out: Missing[] = [];
   if (!data.kp) out.push({ source: "NOAA 3 day Kp forecast", effect: data.outlook ? "activity comes from the rougher 27 day table" : "no activity forecast" });
   if (!data.outlook) out.push({ source: "NOAA 27 day outlook", effect: "no outlook beyond the 3 day forecast" });
-  if (!data.cloud) out.push({ source: "FMI cloud forecast and the Open-Meteo fallback", effect: "no cloud forecast, so the chance counts activity only" });
-  else if (data.cloud.source.startsWith("Open-Meteo")) out.push({ source: "FMI cloud forecast", effect: "cloud comes from Open-Meteo instead" });
+  if (!data.cloud) out.push({ source: "FMI cloud forecast", effect: "cloud cover is unknown, so the chance counts activity and darkness only" });
   if (!data.nowcast) out.push({ source: "NOAA OVATION aurora model", effect: "no reading of the aurora right now" });
   if (!data.magnetic) out.push({ source: "FMI R-index", effect: "no reading of magnetic activity in Finland right now" });
   return out;

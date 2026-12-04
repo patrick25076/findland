@@ -28,8 +28,6 @@ export const URLS = {
   rindex: "https://space.fmi.fi/MIRACLE/RWC/data/r_index_latest_en.json",
   fmiCloud: (lat: number, lng: number, end: string) =>
     `https://opendata.fmi.fi/wfs?service=WFS&version=2.0.0&request=getFeature&storedquery_id=fmi::forecast::edited::weather::scandinavia::point::simple&latlon=${lat},${lng}&parameters=TotalCloudCover&timestep=60&endtime=${end}`,
-  openMeteo: (lat: number, lng: number) =>
-    `https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lng}&hourly=cloud_cover&forecast_days=7&timezone=UTC`,
 };
 
 const NOAA = { source: "NOAA Space Weather Prediction Center", licence: "US government public data, credit NOAA SWPC" };
@@ -73,18 +71,6 @@ export function parseFmiCloud(xml: string, url: string, readAt: string): Cloud {
   const hours = [...xml.matchAll(re)].flatMap((m) => (Number.isFinite(Number(m[2])) ? [{ at: utc(m[1]), cloud: Math.round(Number(m[2])) }] : []));
   if (hours.length === 0) throw new Error("fmi forecast: no cloud values in the answer");
   return { ...FMI, source: `${FMI.source} open data, weather forecast`, sourceUrl: url, readAt, hours };
-}
-
-const OpenMeteo = z.object({ hourly: z.object({ time: z.array(z.string()), cloud_cover: z.array(z.number().nullable()) }) });
-
-export function parseOpenMeteo(raw: unknown, url: string, readAt: string): Cloud {
-  const h = OpenMeteo.parse(raw).hourly;
-  const hours = h.time.flatMap((t, i) => {
-    const c = h.cloud_cover[i];
-    return typeof c === "number" ? [{ at: utc(t), cloud: Math.round(c) }] : [];
-  });
-  if (hours.length === 0) throw new Error("open-meteo: no cloud values in the answer");
-  return { source: "Open-Meteo (used because the FMI forecast did not answer)", licence: "CC BY 4.0", sourceUrl: url, readAt, hours };
 }
 
 const Ovation = z.object({

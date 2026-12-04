@@ -1,5 +1,6 @@
 // findland.app/aurora: the northern lights outlook for Rovaniemi, the same answer the aurora_outlook tool gives.
 import { connection } from "next/server";
+import { defaultPlacesDeps, tourPlaces } from "@/aurora/places";
 import { auroraOutlook } from "@/aurora/tool";
 import { ADD_TO_CLAUDE, page } from "@/edition-site/shell";
 
@@ -50,7 +51,7 @@ function nightCard(n: Night): string {
   facts.push(["Moon", esc(n.darkness.moon.line.replace(/^Moon: /, "").replace(/\.$/, ""))]);
   const sources = [
     "kpSource" in n && n.kpSource ? `${link(n.kpSource.sourceUrl, "Kp: NOAA")} ${readAt(n.kpSource.readAt)}` : "",
-    "cloud" in n && n.cloud && "sourceUrl" in n.cloud ? `${link(n.cloud.sourceUrl, `Cloud: ${n.cloud.source?.startsWith("Open-Meteo") ? "Open-Meteo" : "FMI"}`)} ${readAt(n.cloud.readAt)}` : "",
+    "cloud" in n && n.cloud && "sourceUrl" in n.cloud ? `${link(n.cloud.sourceUrl, "Cloud: FMI")} ${readAt(n.cloud.readAt)}` : "",
     "Sun and moon: computed",
   ].filter(Boolean);
   return `<li class="au-night"><h3>${esc(n.label)}${n.rough ? " · rough outlook" : ""}</h3>
@@ -59,6 +60,19 @@ function nightCard(n: Night): string {
         <p class="au-advice">${esc(n.advice)}</p>
         <dl class="au-facts">${facts.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join("")}</dl>
         <p class="au-src">${sources.join(" · ")}</p></li>`;
+}
+
+function placesBlock(o: Out): string {
+  const p = o.tours.placesTonightAndTomorrow;
+  if (!p) return "";
+  if (p.status !== "done") return `<p class="au-text">${esc(p.line)}</p>`;
+  return `<p class="au-text"><b>Places for ${p.people} people tonight and tomorrow</b>, read from each operator's own booking calendar at ${timeFmt.format(new Date(p.readAt))}. Seats are not held and can sell.</p>
+      <ul class="au-list">${p.checked
+        .map(
+          (c) =>
+            `<li><span><b>${esc(c.business)}</b>: ${link(c.bookingUrl, c.tour)}</span><span>${c.nights.some((n) => n.available) ? "has places" : "no places read"}</span><small>${c.nights.map((n) => esc(n.line)).join(" ")} ${link(c.sourceUrl, "source")}</small></li>`,
+        )
+        .join("")}</ul>`;
 }
 
 function body(o: Out): string {
@@ -95,6 +109,7 @@ function body(o: Out): string {
       tours && tours.tours.length
         ? `<section class="au-sec" aria-labelledby="au-tours"><div class="wrap">
       <h2 id="au-tours">Aurora tours in ${esc(o.place)}.</h2>
+      ${placesBlock(o)}
       <p class="au-text">${tours.count} businesses here sell one. These are 8 of them, the ones whose main trade is aurora tours first, then by name. ${esc("whichNights" in tours ? tours.whichNights.split(". ")[0] : "")}.</p>
       <ul class="au-list">${tours.tours
         .map((x) => `<li><span><b>${esc(x.business)}</b>: ${link(x.source ?? x.link, x.offer)}</span><span>${esc(x.price ?? "no price on the page")}</span><small>${link(x.link, x.link ?? "")} · ${readAt(x.readAt)}</small></li>`)
@@ -136,7 +151,8 @@ function body(o: Out): string {
 
 export async function GET() {
   await connection();
-  const o = await auroraOutlook({ nights: 6 });
+  // The page waits only 1.5 seconds for the calendars. A read that takes longer goes on and shows on the next load.
+  const o = await auroraOutlook({ nights: 6 }, { places: (nights, people) => tourPlaces(nights, people, defaultPlacesDeps(1500)) });
   if ("error" in o) return new Response("The aurora outlook could not be built right now.", { status: 503 });
   return page({
     path: "/aurora",

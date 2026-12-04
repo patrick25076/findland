@@ -5,7 +5,6 @@ import {
   URLS,
   parseFmiCloud,
   parseKp,
-  parseOpenMeteo,
   parseOutlook,
   parseOvation,
   parseRIndex,
@@ -27,7 +26,6 @@ const FIXTURES: [RegExp, string][] = [
   [/ovation_aurora_latest/, "ovation.json"],
   [/r_index_latest/, "r-index.json"],
   [/opendata\.fmi\.fi/, "fmi-cloud.xml"],
-  [/open-meteo/, "openmeteo.json"],
 ];
 
 async function get(service: string, what: string, url: string, ms: number): Promise<string> {
@@ -75,15 +73,11 @@ export async function loadAurora(place: AuroraPlace): Promise<AuroraData> {
   const [kp, outlook, cloud, nowcast, magnetic] = await Promise.all([
     cached("kp", FORECAST_SECONDS, async () => parseKp(JSON.parse(await get("noaa", "kp forecast", URLS.kp, 8000)), now())),
     cached("outlook27", FORECAST_SECONDS, async () => parseOutlook(await get("noaa", "27 day outlook", URLS.outlook, 8000), now())),
-    cached(`cloud:${at}`, FORECAST_SECONDS, async () => {
+    // FMI only. When it does not answer, cloud cover is unknown and the answer says so.
+    cached(`fmi-cloud:${at}`, FORECAST_SECONDS, async () => {
       const end = new Date(Date.now() + 5 * 86_400_000).toISOString().slice(0, 13) + ":00:00Z";
       const fmi = URLS.fmiCloud(place.lat, place.lng, end);
-      try {
-        return parseFmiCloud(await get("fmi", `cloud forecast ${place.name}`, fmi, 10000), fmi, now());
-      } catch {
-        const om = URLS.openMeteo(place.lat, place.lng);
-        return parseOpenMeteo(JSON.parse(await get("open-meteo", `cloud forecast ${place.name}`, om, 8000)), om, now());
-      }
+      return parseFmiCloud(await get("fmi", `cloud forecast ${place.name}`, fmi, 10000), fmi, now());
     }),
     cached(`ovation:${at}`, NOW_SECONDS, async () => parseOvation(JSON.parse(await get("noaa", "ovation nowcast", URLS.ovation, 12000)), place, now())),
     cached(`rindex:${at}`, NOW_SECONDS, async () => parseRIndex(JSON.parse(await get("fmi", "r-index latest", URLS.rindex, 10000)), place, now())),

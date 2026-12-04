@@ -4,11 +4,13 @@ Code: `src/aurora/` (tool in `src/aurora/tool.ts`). Page with the same answer: h
 
 ## Name and arguments
 
-`aurora_outlook({ place?: string, nights?: number })`
+`aurora_outlook({ place?: string, nights?: number, people?: number })`
 - `place`: default "Rovaniemi". Known: Rovaniemi, Sodankylä, Levi, Ylläs, Luosto, Saariselkä, Inari, Kilpisjärvi, Kemi, Kuusamo.
   Any other place gives `{ error }` with the list. Tours and dark spots exist only for Rovaniemi.
 - `nights`: 1 to 7, default 3. Past the third night the night has `rough: true`.
-Annotations: `readOnlyHint: true, openWorldHint: true`. Takes about 0.5 seconds, under 0.1 from cache.
+- `people`: 1 to 30, default 2. Used only for the check of free places on aurora tours tonight and tomorrow.
+Annotations: `readOnlyHint: true, openWorldHint: true`. Takes about 0.5 seconds. Once an hour the first call also reads the
+operators' calendars: it waits at most 6 seconds, then answers with `placesTonightAndTomorrow.status: "reading"`.
 
 ## Result (structuredContent)
 
@@ -36,7 +38,14 @@ Annotations: `readOnlyHint: true, openWorldHint: true`. Takes about 0.5 seconds,
     kpSource?: { source, sourceUrl, licence, readAt }
   }],
   threshold: { magneticLatitude, kpForOverhead, line, local, sources: [{ about, url, publisher, readAt }] },
-  tours: { count, tours: [{ doorId, business, offer, price?, link, source, readAt }], whichNights, more, note },
+  tours: {
+    placesTonightAndTomorrow?: {               // live, from the operator's own calendar (book1's check_availability, Bokun today)
+      status: "done"|"reading"|"none", line,   // reading: call again in 30 seconds. none: use the plain list
+      people, readAt, withPlaces: string[],    // business names that have places on at least one of the two nights
+      checked: [{ doorId, business, tour, system, bookingUrl, sourceUrl,
+        nights: [{ night, label, available: true|false|null, times: [{ time, free, seatsLeft? }], pricePerPerson?, total?, currency?, line, readAt }] }],
+      note },                                  // available null: that calendar could not be read, never a guess
+    count, tours: [{ doorId, business, offer, price?, link, source, readAt }], whichNights, more, note },   // the plain list
   darkSpots: { spots: [{ name, type, kmFromCentre, direction, townLights, lat, lng, map, free, sourceUrl, readAt }], closest?, why, whatIsThin, source, licence },
   season: { line, whatIsThin, usualHours, age, months: [{ month, year, darkNights, darkHoursPerNight, auroraNightsIfEveryNightWereClear: { from, to }, fmiBestMonth }], sources },
   missing: [{ source, effect }], missingLine?: string,   // a feed was down: say which
@@ -75,4 +84,8 @@ cloud, Kp against `kpNeededOverhead`, moon (`darkness.moon.line`). A badge "roug
 
 NOAA Space Weather Prediction Center (3 day Kp forecast, 27 day outlook, OVATION model; US public data, credit NOAA SWPC),
 Finnish Meteorological Institute (open data cloud forecast and R-index, CC BY 4.0; aurora statistics pages),
-Open-Meteo (CC BY 4.0, only when the FMI forecast does not answer), Lipas (CC BY 4.0) for the dark spots.
+Lipas (CC BY 4.0) for the dark spots, each operator's own Bokun calendar for free places.
+No Open-Meteo: when the FMI cloud forecast is down the night says "Cloud cover is unknown tonight" and still gives activity and darkness.
+
+For the card: under the nights, one row per entry of `placesTonightAndTomorrow.checked`: business, tour, each night's `line`,
+a button to `bookingUrl`, and "read HH:MM" from `readAt`.

@@ -7,9 +7,12 @@ import { test } from "node:test";
 import { moonAltitude, moonLit, sunAltitude } from "@/aurora/astro";
 import { findPlace, kpForOverhead, magneticLatitude, thresholdFor } from "@/aurora/facts";
 import { buildOutlook, buildSeason } from "@/aurora/outlook";
-import { parseFmiCloud, parseKp, parseOpenMeteo, parseOutlook, parseOvation, parseRIndex, type AuroraData } from "@/aurora/sources";
+import { parseFmiCloud, parseKp, parseOutlook, parseOvation, parseRIndex, type AuroraData } from "@/aurora/sources";
 import { auroraOutlook } from "@/aurora/tool";
+import { plainAuroraTour, tourPlaces, type PlacesDeps } from "@/aurora/places";
 import { auroraTours, darkSpots } from "@/aurora/town";
+import { allOperators } from "@/availability/operators";
+import type { Availability } from "@/contracts/availability";
 
 const fx = (name: string) => readFileSync(path.join(process.cwd(), "src", "aurora", "fixtures", name), "utf8");
 const ROI = findPlace("Rovaniemi")!;
@@ -59,9 +62,6 @@ test("parsers read the recorded answers", () => {
   assert.deepEqual(d.nowcast!.north, { percent: 4, km: 777 });
   assert.deepEqual(d.magnetic!.stations.map((s) => s.station), ["Ranua", "Pello"]);
   assert.equal(d.magnetic!.stations[0].lower, 70);
-  const om = parseOpenMeteo(JSON.parse(fx("openmeteo.json")), "https://api.open-meteo.com/v1/forecast", READ);
-  assert.equal(om.hours.length, 120);
-  assert.ok(om.source.startsWith("Open-Meteo"));
 });
 
 test("outlook: three nights, each with chance, hours, cloud, darkness and advice", () => {
@@ -121,12 +121,14 @@ test("outlook: any one source down still answers and names it", () => {
   assert.ok(none.nights[0].darkness.darkHours! > 10);
 });
 
-test("outlook: the FMI forecast down, Open-Meteo answers and the answer says so", () => {
-  const d = recorded();
-  d.cloud = parseOpenMeteo(JSON.parse(fx("openmeteo.json")), "https://api.open-meteo.com/v1/forecast", READ);
-  const o = buildOutlook(ROI, d, NOW, 2);
-  assert.deepEqual(o.missing, [{ source: "FMI cloud forecast", effect: "cloud comes from Open-Meteo instead" }]);
-  assert.ok(o.nights[0].cloud);
+test("outlook: FMI cloud down says cloud cover is unknown tonight and still gives activity and darkness", () => {
+  const o = buildOutlook(ROI, { ...recorded(), cloud: null }, NOW, 2);
+  const n = o.nights[0];
+  assert.deepEqual(o.missing, [{ source: "FMI cloud forecast", effect: "cloud cover is unknown, so the chance counts activity and darkness only" }]);
+  assert.match(n.advice, /^Cloud cover is unknown tonight because the FMI forecast did not answer\. Activity is (high|moderate|low) and it is dark from 17:00 to 08:00\./);
+  assert.equal(n.cloud, undefined);
+  assert.ok(n.numbers!.kp! > 0 && n.darkness.darkHours === 15 && n.bestHours);
+  assert.match(n.chanceLine, /cloud cover unknown/);
 });
 
 test("outlook: a midsummer night has no chance", () => {
@@ -147,7 +149,7 @@ test("season: dark months have aurora nights, summer has none", () => {
 });
 
 test("tool: unknown place is an error, the default is Rovaniemi", async () => {
-  const deps = { load: async () => recorded(), now: () => NOW };
+  const deps = { load: async () => recorded(), now: () => NOW, places: async () => ({ status: "none" as const, line: "not read in this test" }) };
   const bad = await auroraOutlook({ place: "Lisbon" }, deps);
   assert.ok("error" in bad);
   const ok = await auroraOutlook({}, deps);
@@ -170,4 +172,80 @@ test("town data: aurora tours with links and three dark spots with distances", a
     assert.ok(x.sourceUrl.startsWith("https://api.lipas.fi/") && x.readAt);
   }
   assert.equal((await darkSpots(findPlace("Levi")!)).spots.length, 0);
+});
+
+function placesDeps(answer: (date: string, businessId: string) => Availability | Error, budgetMs = 1000): PlacesDeps & { calls: string[]; kept: Map<string, string> } {
+  const kept = new Map<string, string>();
+  const calls: string[] = [];
+  return {
+    calls,
+    kept,
+    operators: allOperators,
+    check: async (i) => {
+      calls.push(`${i.businessId} ${i.date} ${i.offer}`);
+      const a = answer(i.date, i.businessId);
+      if (a instanceof Error) throw a;
+      return a;
+    },
+    store: { getCached: async (k) => kept.get(k) ?? null, setCached: async (k, v) => void kept.set(k, v) },
+    now: () => NOW,
+    budgetMs,
+    later: () => {},
+  };
+}
+const TWO = [
+  { date: "2026-12-04", label: "Tonight" },
+  { date: "2026-12-05", label: "Tomorrow night" },
+];
+const base = (date: string, businessId: string) => ({ businessId, date, people: 2, bookingUrl: "https://widgets.bokun.io/online-sales/x/experience/1", sourceUrl: "https://widgets.bokun.io/x", readAt: READ });
+
+test("places: one ordinary aurora tour per Bokun operator, never a private one", () => {
+  const picked = allOperators().flatMap((op) => (plainAuroraTour(op) ? [`${op.name}: ${plainAuroraTour(op)!.title}`] : []));
+  assert.ok(picked.length >= 2, picked.join(" | "));
+  assert.ok(picked.every((t) => /aurora|northern light/i.test(t) && !/private|workshop|levi/i.test(t)), picked.join(" | "));
+});
+
+test("places: marks the tours with free places tonight and tomorrow, with times, and keeps the read", async () => {
+  const d = placesDeps((date, id) =>
+    date === "2026-12-04"
+      ? { ...base(date, id), status: "done", available: true, times: [{ time: "20:00", free: true, seatsLeft: 6 }, { time: "09:00", free: true }], pricePerPerson: 89, total: 178, currency: "EUR", note: "Free." }
+      : { ...base(date, id), status: "done", available: false, times: [{ time: "20:00", free: false, seatsLeft: 1 }], note: `No room for 2 on ${date}. 20:00: only 1 left.` },
+  );
+  const p = await tourPlaces(TWO, 2, d);
+  assert.equal(p.status, "done");
+  if (p.status !== "done") return;
+  assert.ok(p.checked.length >= 2 && p.withPlaces.length === p.checked.length);
+  const first = p.checked[0];
+  assert.equal(first.nights[0].available, true);
+  // 09:00 today has already left at 10:00 Finnish time, 20:00 has not.
+  assert.deepEqual(first.nights[0].times, [{ time: "20:00", free: true, seatsLeft: 6 }]);
+  assert.equal(first.nights[0].line, "Tonight: places at 20:00 (6 left), €89 each.");
+  assert.equal(first.nights[1].available, false);
+  assert.match(first.nights[1].line, /^Tomorrow night: No room for 2/);
+  assert.ok(first.bookingUrl && p.readAt);
+  const calls = d.calls.length;
+  const again = await tourPlaces(TWO, 2, d);
+  assert.equal(again.status, "done");
+  assert.equal(d.calls.length, calls, "the second answer comes from the stored read");
+});
+
+test("places: a calendar that cannot be read is not guessed and not kept", async () => {
+  const d = placesDeps(() => new Error("their system is down"));
+  const p = await tourPlaces(TWO, 2, d);
+  assert.equal(p.status, "done");
+  if (p.status !== "done") return;
+  assert.deepEqual(p.withPlaces, []);
+  assert.ok(p.checked.every((c) => c.nights.every((n) => n.available === null && /not read/.test(n.line))));
+  assert.ok(![...d.kept.keys()].some((k) => !k.endsWith(":lock")));
+});
+
+test("places: a slow read answers 'reading' at once, and no nights means the plain list", async () => {
+  const slow = placesDeps((date, id) => ({ ...base(date, id), status: "done", available: true, times: [{ time: "20:00", free: true }], note: "Free." }), 5);
+  slow.check = () => new Promise((r) => setTimeout(() => r({ ...base("2026-12-04", "x"), status: "done", available: true, times: [], note: "" }), 60));
+  const p = await tourPlaces(TWO, 2, slow);
+  assert.equal(p.status, "reading");
+  assert.match(p.line, /again in 30 seconds/);
+  await new Promise((r) => setTimeout(r, 120));
+  assert.equal((await tourPlaces(TWO, 2, slow)).status, "done");
+  assert.equal((await tourPlaces([], 2, slow)).status, "none");
 });
