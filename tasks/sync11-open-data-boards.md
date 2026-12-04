@@ -18,3 +18,5 @@ on the demo path: no (more answers in the chat)
 
 ## Result
 make check (263). Boards rendered with live events, sights, parks and roads.
+- After the deploy: the first tool list could miss the app's newer tools (a 3 s wait on a cold start). Now 6 s, and
+  the list is read once at start. town_signals says the warning and the first road.

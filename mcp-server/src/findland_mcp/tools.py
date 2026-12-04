@@ -963,7 +963,7 @@ class FindLand:
         lister = getattr(self.upstream, "list_tools", None)
         if lister is not None and time.monotonic() - self._extra_at > 300:
             try:  # a slow app never holds up the tool list: the tools this server names are listed anyway
-                got = await asyncio.wait_for(lister(), 3)
+                got = await asyncio.wait_for(lister(), 6)
             except Exception:  # noqa: BLE001  timeout or a broken answer
                 got = None
             if got is None:
@@ -1415,6 +1415,13 @@ def pass_sentence(name: str, d: Mapping[str, Any]) -> str:
             middle = f", middle €{mid}" if isinstance(mid, int | float) else ""
             return f"{line(d.get('kind'), 60).capitalize()} in {line(d.get('town'), 60) or 'town'}: €{low} to €{high} per adult{middle}, {rows} tours."
         return f"{rows} tours compared."
+    if name == "town_signals":
+        warnings = [w for w in d.get("weatherWarnings") or [] if isinstance(w, Mapping)]
+        lines = [x for x in d.get("lines") or [] if isinstance(x, Mapping)]
+        parts = [line(warnings[0].get("headline"), 120)] if warnings else []
+        if lines:
+            parts.append(line(lines[0].get("line"), 200).split(". ")[0])
+        return ". ".join(p.rstrip(".") for p in parts if p) + "." if parts else "Roads and weather in Rovaniemi right now."
     if name == "price_outlook":
         outlook = next((o for o in d.get("outlooks") or [] if isinstance(o, Mapping)), None)
         advice = line(outlook.get("advice"), 300) if outlook else ""

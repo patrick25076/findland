@@ -126,6 +126,7 @@ def app(settings: Settings | None = None, upstream: Upstream | None = None) -> S
     async def lifespan(_: Starlette) -> AsyncIterator[None]:
         emit("config.resolved", cfg.public_view())
         warm = asyncio.create_task(feeds.warm(datetime.now(HELSINKI).date()))  # events, sights and parks, read once
+        await findland.extras()  # the app's newer tools, so the very first tool list after a deploy names them all
         async with server.session_manager.run():
             yield
         if not warm.done():

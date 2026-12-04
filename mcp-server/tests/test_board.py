@@ -149,3 +149,14 @@ def test_town_signals_board() -> None:
 
 def test_short_day() -> None:
     assert short_day("2026-12-12") == "Sat 12 Dec" and short_day("2026-12-12T18:00") == "Sat 12 Dec 18:00" and short_day("soon") == "soon"
+
+
+def test_town_signals_says_the_warning_and_the_first_road() -> None:
+    from findland_mcp.tools import pass_sentence
+
+    d = {
+        "weatherWarnings": [{"headline": "Yellow traffic weather warning: Western Lapland"}],
+        "lines": [{"line": "Road 4: poor at 14:00. Surface -9 °C."}],
+    }
+    assert pass_sentence("town_signals", d) == "Yellow traffic weather warning: Western Lapland. Road 4: poor at 14:00."
+    assert pass_sentence("town_signals", {}) == "Roads and weather in Rovaniemi right now."
