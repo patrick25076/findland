@@ -315,15 +315,34 @@ void main() {
       const href = at >= 0 ? items[at].href : undefined;
       if (href) window.location.assign(href);
     });
-    // Only a sideways scroll moves the strip; an up or down scroll is the page.
+    // The page always scrolls. Each wheel or trackpad gesture is read once at its start: only a clearly sideways
+    // swipe moves the strip (and is kept from the page); anything else, even a straight-down scroll with a little
+    // sideways wobble, scrolls the page as usual.
+    let wheelAxis = '', wheelT = 0, wx = 0, wy = 0;
     pane.addEventListener('wheel', (e) => {
-      if (reduced || Math.abs(e.deltaX) <= Math.abs(e.deltaY)) return;
+      const now = performance.now();
+      if (now - wheelT > 180) { wheelAxis = ''; wx = 0; wy = 0; }
+      wheelT = now;
+      if (!wheelAxis) {
+        wx += Math.abs(e.deltaX); wy += Math.abs(e.deltaY);
+        if (wx + wy > 10) wheelAxis = wx > wy * 2 ? 'x' : 'y';
+      }
+      if (reduced || wheelAxis !== 'x') return;
       e.preventDefault();
       const unit = e.deltaMode === 1 ? 16 : e.deltaMode === 2 ? H : 1;
       drag.vel = 0;
       drag.off += ((e.deltaX * unit) / Math.max(1, size.w + gap)) * 0.9;
       wake();
     }, { passive: false });
+    // Scrolling the page past the section drifts the strip along with it, so it swells as you go by.
+    let lastY = window.scrollY;
+    addEventListener('scroll', () => {
+      const y = window.scrollY, dy = y - lastY;
+      lastY = y;
+      if (reduced || !visible || drag.down) return;
+      drag.off += (dy / Math.max(1, size.w + gap)) * 0.35;
+      wake();
+    }, { passive: true });
   }
 
   const near = new IntersectionObserver(([e]) => { if (e.isIntersecting) { near.disconnect(); start(); } }, { rootMargin: '600px 0px' });
