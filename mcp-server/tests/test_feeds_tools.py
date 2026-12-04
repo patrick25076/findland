@@ -141,7 +141,10 @@ async def test_whats_on_elsewhere_links_the_towns_own_page_and_reads_nothing() -
     f = app(Feeds(events=Never()))
     levi = await f.call("whats_on", {"town": "Levi"})
     assert levi.ok and levi.type == "board"
-    assert levi.say == "Levi's events are listed on Levi. FindLand reads only Visit Rovaniemi's calendar for now."
+    assert (
+        levi.say
+        == "Levi's events are listed on its own events page (linked below). FindLand reads only Visit Rovaniemi's calendar for now."
+    )
     rows = data(levi)["board"]["rows"]
     assert len(rows) == 1 and rows[0]["url"] == "https://www.levi.fi/en/events/"
     posio = await f.call("whats_on", {"town": "Posio"})  # no page of its own: the region's

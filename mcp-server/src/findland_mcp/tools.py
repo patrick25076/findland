@@ -1020,7 +1020,10 @@ class FindLand:
             return self._refused("board", Code.INPUT_INVALID, rid, field="town", hint=hint)
         if town is not None and town.key != "rovaniemi":  # their calendars have no open licence: a link, nothing read
             page = town.events or REGION
-            say = f"{clip(town.name, 40)}'s events are listed on {clip(page['name'], 80)}. FindLand reads only Visit Rovaniemi's calendar for now."
+            where = (
+                "its own events page" if page["name"].strip().lower() == town.name.lower() else f"the {clip(page['name'], 80)} events page"
+            )
+            say = f"{clip(town.name, 40)}'s events are listed on {where} (linked below). FindLand reads only Visit Rovaniemi's calendar for now."
             told = {"place": town.name, "events": [], "page": page}
             return self._board(feed, say, {**told, "board": events_page_board(town.name, page)}, rid)
         if feed is None:
