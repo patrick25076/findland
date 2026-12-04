@@ -26,8 +26,8 @@ export type Where = {
 const ALIASES: { re: RegExp; label: string; find: (d: SpotData) => (Pt & { sourceUrl: string; approx?: boolean }) | undefined }[] = [
   { re: /\b(railway|train) station\b|\bstation\b|\brautatie/, label: "the railway station", find: (d) => d.starts.find((s) => /railway station/i.test(s.name)) },
   { re: /\bairport\b|\blentoasema|\bRVN\b/i, label: "Rovaniemi Airport", find: (d) => d.starts.find((s) => s.kind === "airport") },
-  { re: /santa claus village|santa s village|napapiiri|arctic circle/, label: "Santa Claus Village", find: (d) => d.places.find((p) => p.id === "known-santa-claus-village") && { ...d.places.find((p) => p.id === "known-santa-claus-village")!, sourceUrl: d.places.find((p) => p.id === "known-santa-claus-village")!.sourceUrl } },
-  { re: /ounasvaara/, label: "Ounasvaara", find: (d) => d.places.find((p) => p.id === "known-ounasvaara") },
+  { re: /santa claus village|santa s village|napapiiri|arctic circle/, label: "Santa Claus Village", find: (d) => d.starts.find((s) => s.id === "known-santa-claus-village") },
+  { re: /ounasvaara/, label: "Ounasvaara", find: (d) => d.starts.find((s) => s.id === "known-ounasvaara") },
   { re: /\b(city centre|city center|town centre|town center|downtown|centre|center|lordi)/, label: "the city centre", find: (d) => d.starts.find((s) => s.kind === "centre") },
 ];
 

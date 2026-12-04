@@ -17,7 +17,7 @@ export type Place = {
   lightNorth: number;
   view: { elevationM: number; meanDeg: number; maxDeg: number } | null;
 } & Sourced;
-export type Start = { name: string; lat: number; lng: number; kind: string; sourceUrl: string; approx?: boolean };
+export type Start = { id?: string; name: string; lat: number; lng: number; kind: string; sourceUrl: string; approx?: boolean };
 export type SpotData = {
   builtAt: string;
   centre: { lat: number; lng: number };

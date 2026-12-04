@@ -160,6 +160,7 @@ for (const e of osm.elements) {
   if (/^(hotel|chalet|resort|hostel|guest_house|motel|apartment|attraction|museum|camp_site|theme_park)$/.test(t.tourism ?? "") || t.leisure === "resort" || /railway station/i.test(t.name))
     starts.push({ name: t.name, lat: +lat.toFixed(5), lng: +lng.toFixed(5), kind: t.tourism ?? t.leisure ?? "place", sourceUrl: `https://www.openstreetmap.org/${e.type}/${e.id}` });
 }
+for (const k of KNOWN) starts.push({ id: k.id, name: k.name, lat: k.lat, lng: k.lng, kind: "sight", sourceUrl: "https://www.openstreetmap.org/#map=14/" + k.lat + "/" + k.lng });
 starts.push({ name: "Rovaniemi Airport", lat: 66.5648, lng: 25.8305, kind: "airport", sourceUrl: "https://www.finavia.fi/en/airports/rovaniemi-airport", approx: true });
 starts.push({ name: "Lordi's Square, city centre", lat: 66.5025, lng: 25.7304, kind: "centre", sourceUrl: "https://www.openstreetmap.org/#map=17/66.5025/25.7304", approx: true });
 
