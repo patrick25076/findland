@@ -1,7 +1,7 @@
 import type { Door } from "@/contracts/door";
 import { chooseChannel } from "@/owner-channel/router/choose-channel";
 import { FREE_BOOKINGS, freeBookingsLeft } from "@/outreach/free-bookings";
-import { isDemoCall, isRedirected } from "@/outreach/mode";
+import { isOurs, isRedirected } from "@/outreach/mode";
 
 export type ReachWords = {
   // Green on the map: an assistant can book it now (a request can go out, or its own booking link is handed over).
@@ -16,13 +16,14 @@ export type ReachWords = {
 
 // The card's words for how a business is reached. Built on the server, so the mode is read from the server's env.
 export function reachWords(door: Door): ReachWords {
-  if (isDemoCall(door)) {
-    const left = freeBookingsLeft(door);
+  // safe1, 4 December: a real business is never contacted. An assistant gets a booking plan for it.
+  if (!isOurs(door)) {
+    const direct = door.bookingMethod === "online" || door.bookingMethod === "form" || Boolean(door.phone || door.email);
     return {
-      bookable: true,
-      status: "Can be asked now: in demo mode every request is a phone call to the Findland team",
-      free: door.status === "unclaimed" ? { left, of: FREE_BOOKINGS } : undefined,
-      demo: `Demo mode: requests are answered by the Findland team, not sent to ${door.name}`,
+      bookable: direct,
+      status: direct
+        ? "Booked directly with the business: assistants get a booking plan with its own booking page, phone or email. Findland does not contact it"
+        : "Found. No booking page, phone or email is known yet",
     };
   }
   if (door.status === "off") return { bookable: false, status: "Claimed. Switched off by its owner" };

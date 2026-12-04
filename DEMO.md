@@ -8,7 +8,9 @@ A tourist asks their own ChatGPT or Claude to book a husky safari in Rovaniemi. 
 and sends the request, the owner's phone rings, he says yes, the chat shows the confirmed booking and one
 fee leaves the farm's CREEM wallet. The business is Hankikoira Husky Farm (`door-demo-husky`, ours).
 
-Before you start: press "Set wallet to 30 credits" in the first block of https://findland.app/demo-business/reset
+Before you start: switch "Stage calls" to ON at the top of https://findland.app/demo-business/reset (task safe1,
+4 December). It is OFF by default and turns itself off after 30 minutes. While it is off no phone rings and the
+farm answers "this demo business answers by phone during live demos only". Then press "Set wallet to 30 credits" in the first block of https://findland.app/demo-business/reset
 (it also puts the farm back on phone call). Open https://findland.app/live on the big screen. The connector
 https://mcp.findland.app/mcp is added in the assistant. The teammate who plays the owner holds the test phone.
 
@@ -33,7 +35,15 @@ confirmation, one fee from the wallet. Plumbers print no prices, so there is no 
 Only if task e1 passed its proof three times: change a price on a page we control, the profile updates on
 screen. (Keenable Monitor)
 
-## Any business: in demo mode every request calls the team's phone (project owner, 3 December 16:10, task husky2)
+## Real businesses: a booking plan, never a call (project owner, 4 December, task safe1)
+
+Since 4 December a request for a real business never rings a phone, fills a form or sends an email. The
+connector answers at once with a booking plan, status `handoff`: how the business takes bookings, its own
+booking page, phone, email and prices, each with its source. Only the team's demo businesses (`door-demo-*`)
+can be called, on OWNER_TEST_PHONE, and only while "Stage calls" is ON. The section below describes the rule
+of 3 December and no longer applies to the connector.
+
+## Replaced on 4 December. Any business: in demo mode every request calls the team's phone (project owner, 3 December 16:10, task husky2)
 
 Anyone who adds the connector and says "book me anything", or presses "Ask the owner" on any card, makes the
 test phone ring. In demo mode (`OUTREACH_MODE` is not `live`, which is today) the rule `DEMO_ALL_CALLS` is on:

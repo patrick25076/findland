@@ -126,8 +126,9 @@ test("demo mode: every real business can be booked and the way is call", () => {
     assert.equal(choice.bookingLink, undefined, shape);
     assert.match(choice.reason, /^demo mode, every request is a call to the Findland team's phone/, shape);
     assert.equal(canBook(door), true, shape);
-    assert.equal(reachWords(door).bookable, true, shape);
-    assert.match(reachWords(door).demo ?? "", /answered by the Findland team, not sent to Arctic Real Tours/, shape);
+    // safe1, 4 December: the map no longer says a request is answered by the team. Nothing is sent at all.
+    assert.equal(reachWords(door).demo, undefined, shape);
+    assert.match(reachWords(door).status, /Findland does not contact it|No booking page, phone or email/, shape);
   }
 });
 
