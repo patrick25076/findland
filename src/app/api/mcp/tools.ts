@@ -441,3 +441,5 @@ export { PriceOutlookInput } from "@/prices/outlook";
 export async function priceOutlookTool(input: PriceOutlookArgs, s = defaultServices()) {
   return priceOutlook(input, (id) => s.store.getDoor(id));
 }
+// pay1: the Findland Pass. The code lives in src/pay, this block only passes it on.
+export { PASS_ARG, PassInput, gated, passStatus, withPassCaller } from "@/pay/gate";

@@ -84,7 +84,7 @@ async function productId(kind: ProductKind, deps: OrderDeps): Promise<string> {
 }
 
 export type CheckoutAsk =
-  | { kind: "pass" }
+  | { kind: "pass"; auroraBox?: boolean }
   | { kind: "listing"; doorId: string; bookingLink: string; phone: string };
 
 /** Makes a CREEM checkout and returns its address. The buyer types their own email on CREEM's page. */
@@ -98,7 +98,7 @@ export async function checkoutLink(ask: CheckoutAsk, requestId: string, deps: Or
       request_id: requestId,
       success_url: `${appUrlOf(deps)}${pass ? "/pass/thanks" : "/owners/listing/thanks"}`,
       metadata: pass ? { product: "pass" } : { product: "listing", doorId: ask.doorId, bookingLink: ask.bookingLink, phone: ask.phone },
-      ...(pass
+      ...(ask.kind === "pass" && ask.auroraBox
         ? { custom_fields: [{ type: "checkbox", key: AURORA_FIELD, label: "Email me if the northern lights look good", optional: true }] }
         : {}),
     },

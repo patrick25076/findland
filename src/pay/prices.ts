@@ -6,15 +6,14 @@ export const PRICES = {
     cents: 500,
     name: "Findland Pass",
     description:
-      "Software access for one traveller, valid 30 days: unlimited live availability checks and price history in the Findland connector, " +
-      "and an email on a night when the northern lights outlook for Rovaniemi turns good, if you ask for it at checkout.",
+      "Software access for one traveller, valid 30 days: unlimited live availability checks and price history of Rovaniemi tours in the Findland connector for AI assistants.",
   },
   listing: {
     cents: 1900,
     name: "Findland claimed listing, winter season 2026 to 2027",
     description:
-      "Software access for one business until 30 April 2027: your own booking link and phone, confirmed by you, shown in the Findland connector as " +
-      "confirmed by the business, and your listing shown first within its own category, always labelled as featured.",
+      "Software access for one business until 30 April 2027: you set your own booking link and phone number for your Findland listing, " +
+      "and AI assistants show them to travellers as confirmed by the business.",
   },
 } as const;
 

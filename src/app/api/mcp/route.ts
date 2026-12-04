@@ -21,6 +21,7 @@ import { AuroraInput, auroraOutlook } from "@/aurora/tool";
 import { countCalls } from "@/stats/count-calls";
 import { refusalFor, withCaller } from "@/safe/guard";
 import { CheckIdInput, CheckInput, checkAvailability, getAvailability } from "./tools";
+import { PASS_ARG, PassInput, gated, passStatus, withPassCaller } from "./tools";
 
 
 // Whether a row of the compare table can be booked: the full check, and a quick one used when that is slow.
@@ -204,10 +205,10 @@ const handler = createMcpHandler(
           "Read right now from the business's own booking system (sourceUrl, readAt), kept 15 minutes. Seats are not held: say when it was read. " +
           'status "done": available is true or false and note says it in one line. "choose_offer": pick a name from offers and call again with offer. ' +
           '"checking": call get_availability with checkId every 10 seconds. "no_live_check" or "could_not_read": we do not know, say so and give bookingUrl. Never guess availability.',
-        inputSchema: CheckInput,
+        inputSchema: CheckInput.extend(PASS_ARG),
         annotations: { readOnlyHint: true, openWorldHint: true },
       },
-      run("check_availability", (input: z.infer<typeof CheckInput>) => checkAvailability(input)),
+      run("check_availability", gated("check_availability", (input: z.infer<typeof CheckInput>) => checkAvailability(input))),
     );
 
     server.registerTool(
@@ -234,10 +235,25 @@ const handler = createMcpHandler(
           "advice is null when fewer than 4 readings exist: then say only the facts. Advice describes what happened before, never a forecast: say how many readings stand behind it. " +
           "count 0 means we hold no price history for it: say so and do not guess. " +
           SOURCES,
-        inputSchema: PriceOutlookInput,
+        inputSchema: PriceOutlookInput.extend(PASS_ARG),
         annotations: { readOnlyHint: true },
       },
-      run("price_outlook", priceOutlookTool),
+      run("price_outlook", gated("price_outlook", (input: z.infer<typeof PriceOutlookInput>) => priceOutlookTool(input))),
+    );
+
+    // pay1: one block, the code is in src/pay.
+    server.registerTool(
+      "findland_pass",
+      {
+        title: "The Findland Pass: check a code, or where to get one",
+        description:
+          "Checks a Findland Pass code the user gave you, or with no code says what the pass is, what it costs and the link to get it. " +
+          'A tool answer with passNeeded true means the free use for today is over: tell the user in plain words, give them getPass.url, and when they come back with a code send it as the "pass" argument. ' +
+          "Never ask for a code before a tool asks for it. Findland takes no money for tours: the pass pays for this service only.",
+        inputSchema: PassInput,
+        annotations: { readOnlyHint: true },
+      },
+      run("findland_pass", passStatus),
     );
   },
   {
@@ -251,5 +267,5 @@ const handler = createMcpHandler(
   },
 );
 
-const POST = withCaller(countCalls(handler));
+const POST = withPassCaller(withCaller(countCalls(handler)));
 export { handler as GET, POST, handler as DELETE };
