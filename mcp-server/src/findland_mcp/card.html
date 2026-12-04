@@ -383,6 +383,16 @@ font:700 10px/1 var(--f-ui);box-shadow:0 0 0 2px var(--night),0 0 14px rgba(189,
     if (typeof party === "number" && party > 0 && party < 51) parts.push("for " + party);
     return parts.join(", ") + ".";
   }
+  // A business FindLand does not ask for you: the guest books it on its own site (its FareHarbor, Bokun or form).
+  function directButton(b, big) {
+    var d = obj(b.book_direct), url = str(d.url);
+    if (b.bookable || !/^https:\/\//.test(url)) return null;
+    var btn = el("button", big ? "ask" : "go", d.form ? "Their booking form" : big ? "Book on their site" : "Book");
+    btn.type = "button";
+    btn.setAttribute("aria-label", "Book " + str(b.name) + " on their own site");
+    btn.addEventListener("click", function () { openLink(url); });
+    return btn;
+  }
   function askButton(b, whenOf, party, said, big) {
     if (!canMessage() || !askText(b, "", null)) return el("span");
     var btn = el("button", big ? "ask" : "pill", "Ask the owner");
@@ -418,7 +428,7 @@ font:700 10px/1 var(--f-ui);box-shadow:0 0 0 2px var(--night),0 0 14px rgba(189,
         if (r.bookable) add(name, el("i"));
         add(name, document.createTextNode(str(r.name)));
         add(who, name, el("p", "", offerLine(r)));
-        var act = askButton(r, function () { return when; }, party, said);
+        var act = directButton(r, false) || askButton(r, function () { return when; }, party, said);
         add(list, add(li, el("span", "c-n num", String(i + 1)), who, act));
       });
       add(s, list, said);
@@ -439,8 +449,9 @@ font:700 10px/1 var(--f-ui);box-shadow:0 0 0 2px var(--night),0 0 14px rgba(189,
     add(s, text);
     var said = el("p", "said"), chosen = arr(b.times)[0];
     add(s, add(el("div", "f-offer"), el("p", "", offerLine(b))));
-    var cta = el("div", "f-cta");
-    add(cta, askButton(b, function () { return str(obj(chosen).when_label); }, null, said, true));
+    var cta = el("div", "f-cta"), direct = directButton(b, true);
+    add(cta, direct || askButton(b, function () { return str(obj(chosen).when_label); }, null, said, true));
+    if (direct && str(obj(b.book_direct).engine) && !obj(b.book_direct).form) add(cta, el("span", "info", "via " + str(obj(b.book_direct).engine)));
     if (b.bookable && arr(b.times).length) {
       var book = el("div", "f-book"), times = el("div", "times");
       times.setAttribute("role", "group");
@@ -458,7 +469,7 @@ font:700 10px/1 var(--f-ui);box-shadow:0 0 0 2px var(--night),0 0 14px rgba(189,
         add(times, btn);
       });
       add(s, add(book, times));
-    } else if (!b.bookable) {
+    } else if (!b.bookable && !direct) {
       var site = str(b.website);
       if (/^https:\/\//.test(site)) {
         var open = el("button", "go", "Open their website");

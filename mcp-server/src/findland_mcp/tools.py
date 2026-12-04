@@ -30,7 +30,19 @@ from findland_mcp.log import REQUEST_ID, emit
 from findland_mcp.rank import Ask, Local, helsinki_time, normalise, rank
 from findland_mcp.receipts import Receipts
 from findland_mcp.upstream import ASSISTANT, DEADLINE, Failed, Reply, Upstream, assistant_of
-from findland_mcp.views import CHANNELS, GUEST_REASONS, NOT_NOW, booking_view, business_view, comparison_view, line, made_up, said, sample
+from findland_mcp.views import (
+    CHANNELS,
+    GUEST_REASONS,
+    NOT_NOW,
+    book_direct,
+    booking_view,
+    business_view,
+    comparison_view,
+    line,
+    made_up,
+    said,
+    sample,
+)
 
 ISO: Final = r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(:\d{2}(\.\d+)?)?(Z|[+-]\d{2}:\d{2})?$"
 ID: Final = r"^[A-Za-z0-9_.:-]{1,120}$"
@@ -556,8 +568,9 @@ class FindLand:
         if isinstance(found, Failed) or found.is_error:
             return self._failed(found, "booking", rid, tool="get_business")
         if found.data.get("canBook") is not True:
-            why = plain_why(found.data.get("whyNot"))
-            return self._refused("booking", Code.NOT_BOOKABLE, rid, reason=why, mode=self._mode([sample(found.data)]))
+            why, direct = plain_why(found.data.get("whyNot")), book_direct(found.data)
+            hint = f"Give the guest the link where they book it on its own site: {direct['url']}" if direct and not why else None
+            return self._refused("booking", Code.NOT_BOOKABLE, rid, reason=why, hint=hint, mode=self._mode([sample(found.data)]))
         broken = rules.check(found.data, when=a.when, party_size=a.party_size, area=a.area, now=self.clock())
         if broken is not None:  # the owner's rules, checked before anything reaches the owner
             return self._refused(
@@ -926,6 +939,8 @@ def text_answer(env: Envelope) -> str:
             lines.append(f"{f['about']}: {f['value']}{src}")
         if d.get("times") and d.get("bookable"):
             lines.append("Times that fit the owner's hours: " + ", ".join(t["label"] for t in d["times"]) + ".")
+        if d.get("book_direct"):
+            lines.append(f"Book directly on their own site: {d['book_direct']['url']}")
         lines.append(f"id: {d.get('id')}")
     elif env.type == "booking" and d:
         lines.append(f"Booking id: {d.get('id')}.")

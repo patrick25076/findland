@@ -75,6 +75,8 @@ BUSINESSES: Final[list[dict[str, Any]]] = [
         "name": "Aurora Sleds",
         "town": "Rovaniemi",
         "website": "https://aurora-sleds.example",
+        "bookUrl": "https://aurora-sleds.example/book",
+        "bookingEngine": "FareHarbor",
         "offers": [{"name": "Husky sled ride, 1 hour", "price": "€95 per adult"}],
         "hours": "Mon to Fri 10:00 to 16:00",
         "phone": "+358 40 000 0002",

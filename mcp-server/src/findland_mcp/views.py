@@ -82,6 +82,19 @@ def https(url: object) -> str | None:
     return u if u.startswith("https://") and len(u) <= 2048 and not re.search(r"[\s\"'<>\\`]", u) else None
 
 
+def book_direct(b: Mapping[str, Any]) -> dict[str, Any] | None:
+    """For a business FindLand does not ask for you: the address where a guest books it on its own site (read from its
+    booking system, e.g. FareHarbor or Bokun), so the card can offer "Book on their site". None when no link is known."""
+    if b.get("canBook") is True:
+        return None
+    link = b.get("bookingLink")
+    url = https(b.get("bookUrl")) or (https(link.get("url")) if isinstance(link, Mapping) else None)
+    if not url:
+        return None
+    engine = line(b.get("bookingEngine"), 40) or None
+    return {"url": url, "engine": engine, "form": bool(engine and re.search(r"form|enquiry|contact", engine, re.I))}
+
+
 def short_source(url: str) -> str:
     short = re.sub(r"^https?://(www\.)?", "", url).split("?")[0].rstrip("/")
     return short if len(short) <= 48 else short.split("/")[0]
@@ -282,6 +295,7 @@ def business_view(
         "limits": dict(lim) if lim else None,
         "bookable": bookable,
         "why_not": said(b.get("whyNot")) or None,
+        "book_direct": book_direct(b),
         "claimed": b.get("claimed") if isinstance(b.get("claimed"), bool) else None,
         "reach_by": channel_of(b),
         "register": register,

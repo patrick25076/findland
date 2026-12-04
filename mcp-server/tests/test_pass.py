@@ -80,3 +80,13 @@ async def test_the_app_is_told_which_assistant_calls_but_never_who() -> None:
     await f.call("aurora_outlook", {}, client="curl/8", caller="203.0.113.9")
     assert [h.get("x-findland-client") for h in seen] == ["ChatGPT", "Claude", None]
     assert all("x-findland-caller" not in h and h["user-agent"].startswith("findland-mcp/") for h in seen)
+
+
+def test_a_business_findland_does_not_ask_offers_its_own_booking_page() -> None:
+    from findland_mcp.views import book_direct
+
+    real = {"canBook": False, "bookUrl": "https://fareharbor.com/embeds/book/babahusky/?full-items=yes", "bookingEngine": "FareHarbor"}
+    assert book_direct(real) == {"url": real["bookUrl"], "engine": "FareHarbor", "form": False}
+    assert book_direct({**real, "bookingEngine": "enquiry form"})["form"] is True  # type: ignore[index]
+    assert book_direct({**real, "canBook": True}) is None  # FindLand asks the owner instead
+    assert book_direct({**real, "bookUrl": "http://plain.example"}) is None
