@@ -3,6 +3,12 @@
 Two things are live on https://findland.app/api/mcp. Please expose both on https://mcp.findland.app/mcp.
 Nothing in mcp-server/ was touched.
 
+Checked on 4 December after the last deploy:
+- `local_tips` already answers on https://mcp.findland.app/mcp: HTTP 200 in 0.72 s, 8 tips with links and
+  dates. Thank you. Nothing more to do for point 1, only compare the fields you pass with the list below.
+- `get_business` with id `door-apukkaresort-fi` answers, but **without `travellersSay`**. On /api/mcp the
+  same business has the block with 48 sites. Point 2 is the one thing still open.
+
 ## 1. New tool: local_tips
 
 What it is: what travellers and guide writers learned about visiting Rovaniemi, from forum threads, trip
@@ -30,7 +36,7 @@ Answer shape:
   "understoodAs": { "topics": ["santa_claus_village", "getting_around"], "business": null },
   "note": "These are things travellers and guide writers said on public pages, rewritten in our words. ...",
   "builtAt": "2026-12-04T08:59:58.375Z",
-  "indexed": { "tips": 3110, "businesses": 208 },
+  "indexed": { "tips": 13844, "businesses": 778 },
   "count": 8,
   "thin": true,
   "thinWhy": "We hold little on this exact question. Say so plainly ...",
@@ -83,7 +89,7 @@ line, then the site names as links. The business name links to its Findland card
 
 ## 2. get_door has a new optional field: travellersSay
 
-Present only for a business we hold tips about (208 businesses today, 88 of them tied to a doorId).
+Present only for a business we hold tips about (778 businesses today, 217 of them tied to a doorId).
 
 ```json
 "travellersSay": {
