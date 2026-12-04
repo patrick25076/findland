@@ -171,6 +171,8 @@ that wrote most of the code, Twilio for the phone line, Next.js on Vercel, Upsta
 Railway, boat for the cloud browser, Resend for email. Open-source libraries are listed in
 [`package.json`](package.json) and [`mcp-server/pyproject.toml`](mcp-server/pyproject.toml).
 
+**Videos:** the short videos and the 20 second booking demo are made with code in [`video/`](video) (Remotion, OpenAI text to speech, NASA night lights, Wikimedia photos). The files are in [`video/out/`](video/out). It is its own project, outside the site's build.
+
 **Built during the event:** the first commit is 3 December 2026, 10:31 Finnish time. One part existed before:
 the voice bridge in [`voice-bridge/`](voice-bridge) is adapted from our own earlier voice work and reused with
 the organisers' permission. Its [README](voice-bridge/README.md) lists what was kept and what changed today.

@@ -1,0 +1,81 @@
+{
+ "id": "tips",
+ "still": 1.0,
+ "voice": {
+  "voice": "marin"
+ },
+ "scenes": [
+  {
+   "kind": "question",
+   "say": "What do travellers wish they knew?",
+   "data": {
+    "text": "What do travellers wish they knew?"
+   }
+  },
+  {
+   "kind": "chat",
+   "say": "Ask anything. Answers come from thousands of sourced tips. For example: bus 8 runs to Santa Claus Village all year.",
+   "show": "Ask anything. Answers come from thousands of sourced tips. For example: bus 8 runs to Santa Claus Village all year.",
+   "source": "Example read 4 Dec 2026. 13,844 tips from public pages, rewritten in our words. Newest page 30 Nov 2026",
+   "data": {
+    "question": "How do I get to Santa Claus Village without a car?",
+    "card": {
+     "label": "Travellers say",
+     "big": "8 pages",
+     "bigLabel": "say bus 8 runs all year",
+     "color": "#bdefd9",
+     "rows": [
+      [
+       "Bus 8",
+       "City centre to the village"
+      ],
+      [
+       "Time",
+       "15 to 25 minutes"
+      ],
+      [
+       "Newest page",
+       "30 Nov 2026"
+      ]
+     ],
+     "dated": "Example: 4 Dec 2026"
+    }
+   }
+  },
+  {
+   "kind": "tip",
+   "say": "Meeting Santa is free. The photo costs 35 euro.",
+   "show": "Meeting Santa is free. The photo costs 35 euro.",
+   "source": "Example: 6 pages say this, newest 13 Nov 2026. Travellers and guide writers say, not checked facts",
+   "data": {
+    "n": 2,
+    "text": "Entry, parking and meeting Santa are free. The official photo is 35 €.",
+    "pages": 6,
+    "newest": "13 Nov 2026"
+   }
+  },
+  {
+   "kind": "tip",
+   "say": "A taxi from the airport is about 35 to 40 euro. Ask the price first.",
+   "show": "A taxi from the airport is about 35 to 40 euro. Ask the price first.",
+   "source": "Example: 5 pages say this, newest 25 Oct 2026. One article's estimate, not a fixed fare",
+   "data": {
+    "n": 3,
+    "text": "Airport taxi to the centre: about 35 to 40 €. Ask the price first.",
+    "pages": 5,
+    "newest": "25 Oct 2026"
+   }
+  },
+  {
+   "kind": "connect",
+   "say": "Connect FindLand once. Open ChatGPT or Claude, add findland dot app, and ask.",
+   "show": "Connect FindLand once. Open ChatGPT or Claude, add findland.app, and ask.",
+   "data": {}
+  },
+  {
+   "kind": "series",
+   "say": "Then ask it any night, any trip.",
+   "data": {}
+  }
+ ]
+}

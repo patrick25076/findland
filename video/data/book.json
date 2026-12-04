@@ -1,0 +1,91 @@
+{
+ "id": "book",
+ "still": 1.0,
+ "voice": {
+  "voice": "marin"
+ },
+ "scenes": [
+  {
+   "kind": "question",
+   "say": "What if your AI chat could book it for you?",
+   "data": {
+    "text": "What if your AI chat could book it for you?"
+   }
+  },
+  {
+   "kind": "shots",
+   "say": "It opens the booking page, picks the date and fills in the form. Eighteen seconds.",
+   "show": "It opens the booking page, picks the date and fills in the form. 18 seconds.",
+   "source": "A real run on our own demo farm, 4 Dec 2026. Name and phone are covered",
+   "data": {
+    "chat": "Book me a husky safari on 13 February, 2 people, 14:00",
+    "demoTag": "Demo farm run by us. Not a real company",
+    "shots": [
+     {
+      "img": "run/step-2.jpg",
+      "text": "Chose the tour",
+      "t": 10,
+      "fx": 0.7
+     },
+     {
+      "img": "run/step-4.jpg",
+      "text": "Picked 14:00",
+      "t": 11,
+      "fx": 0.85
+     },
+     {
+      "img": "run/step-8.jpg",
+      "text": "Typed the form. The message says an AI sent it",
+      "t": 17,
+      "fx": 0.85
+     }
+    ]
+   }
+  },
+  {
+   "kind": "shots",
+   "say": "Then it stops. Nothing is sent until you say yes.",
+   "source": "A real run on our own demo farm, 4 Dec 2026",
+   "data": {
+    "demoTag": "Demo farm run by us. Not a real company",
+    "shots": [
+     {
+      "img": "run/step-9.jpg",
+      "text": "Stopped on the last page. Nothing is sent until you say yes",
+      "t": 18,
+      "fx": 0.85,
+      "stop": true
+     }
+    ]
+   }
+  },
+  {
+   "kind": "shots",
+   "say": "You say yes. It sends, and reads the confirmation.",
+   "source": "A real run on our own demo farm, 4 Dec 2026. The farm answers every request itself",
+   "data": {
+    "demoTag": "Demo farm run by us. Not a real company",
+    "shots": [
+     {
+      "img": "run/step-11.jpg",
+      "text": "Request received",
+      "t": 22,
+      "fx": 0.55,
+      "yes": true
+     }
+    ]
+   }
+  },
+  {
+   "kind": "connect",
+   "say": "Connect FindLand once. Open ChatGPT or Claude, add findland dot app, and ask.",
+   "show": "Connect FindLand once. Open ChatGPT or Claude, add findland.app, and ask.",
+   "data": {}
+  },
+  {
+   "kind": "series",
+   "say": "Then ask it any night, any trip.",
+   "data": {}
+  }
+ ]
+}

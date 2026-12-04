@@ -1,0 +1,154 @@
+{
+ "id": "price-daily",
+ "still": 1.2,
+ "voice": {
+  "voice": "marin"
+ },
+ "scenes": [
+  {
+   "kind": "big",
+   "say": "This husky safari cost two hundred and ten euro two winters ago. Now it is two hundred and forty nine.",
+   "show": "This husky safari cost 210 euro two winters ago. Now it is 249.",
+   "photo": "photos/husky.webp",
+   "source": "Bearhill Husky, Call of the Wild, per adult. Operator's own page, bearhillhusky.com, read 4 Dec 2026. Jan 2025 copy: Keenable Time Machine",
+   "credit": "Photo: dog sled at Saariselkä by KotaiB, CC BY-SA 4.0, Wikimedia Commons. Not this operator.",
+   "data": {
+    "kicker": "Husky safari, per adult",
+    "items": [
+     {
+      "label": "January 2025",
+      "value": 210,
+      "suffix": " €",
+      "color": "#adb2ae"
+     },
+     {
+      "label": "Today",
+      "value": 249,
+      "suffix": " €",
+      "color": "#f2c46b"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "line",
+   "say": "January 2025: two ten. May: two twenty nine. June 2026: two forty nine. That is nineteen percent more.",
+   "show": "January 2025: 210. May: 229. June 2026: 249. That is 19 percent more.",
+   "source": "Operator's own price page, 8 readings, 14 Jan 2025 to 4 Dec 2026. Source: bearhillhusky.com/winter-tours/call-of-the-wild",
+   "data": {
+    "title": "Call of the Wild, price per adult",
+    "unit": " €",
+    "min": 200,
+    "max": 260,
+    "points": [
+     {
+      "date": "2025-01-14",
+      "price": 210,
+      "label": "210"
+     },
+     {
+      "date": "2025-05-14",
+      "price": 229,
+      "label": "229"
+     },
+     {
+      "date": "2025-07-17",
+      "price": 229
+     },
+     {
+      "date": "2026-02-26",
+      "price": 229
+     },
+     {
+      "date": "2026-06-01",
+      "price": 249,
+      "label": "249"
+     },
+     {
+      "date": "2026-10-23",
+      "price": 249
+     },
+     {
+      "date": "2026-11-23",
+      "price": 249
+     },
+     {
+      "date": "2026-12-04",
+      "price": 249
+     }
+    ],
+    "foot": "+39 € in two winters. +19 %."
+   }
+  },
+  {
+   "kind": "big",
+   "say": "We checked forty six Rovaniemi tours. Eleven went up at some point. Only three went down.",
+   "show": "We checked 46 Rovaniemi tours. 11 went up at some point. Only 3 went down.",
+   "source": "FindLand price history: operators' own pages, Nov 2024 to 4 Dec 2026. Counted 4 Dec 2026",
+   "data": {
+    "kicker": "46 tours, 203 prices, 2 years",
+    "items": [
+     {
+      "label": "Tours that went up",
+      "value": 11,
+      "color": "#f2c46b"
+     },
+     {
+      "label": "Tours that went down",
+      "value": 3,
+      "color": "#7ff0c3"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "big",
+   "say": "At Christmas, one northern lights tour goes from two fifty to three hundred euro.",
+   "show": "At Christmas, one northern lights tour goes from 250 to 300 euro.",
+   "source": "Aurora Hunting, northern lights tour. Operator's own page, read 4 Dec 2026",
+   "data": {
+    "kicker": "Aurora Hunting, northern lights tour",
+    "items": [
+     {
+      "label": "Usual price",
+      "value": 250,
+      "suffix": " €",
+      "small": true,
+      "color": "#adb2ae"
+     },
+     {
+      "label": "Christmas price",
+      "value": 300,
+      "suffix": " €",
+      "color": "#f2c46b",
+      "sub": "20 % more"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "say",
+   "say": "Only six tours go back two winters. This is the past, not a forecast.",
+   "show": "Only 6 tours go back two winters. This is the past, not a forecast.",
+   "source": "A short sale between two copies of a page is not seen. FindLand price history, 4 Dec 2026",
+   "data": {
+    "kicker": "The small print",
+    "lines": [
+     "Only 6 tours",
+     "go back 2 winters."
+    ],
+    "color": "#f2c46b",
+    "small": "Readings are about monthly. This is what happened, not a forecast."
+   }
+  },
+  {
+   "kind": "end",
+   "say": "Ask it in ChatGPT or Claude, at findland dot app.",
+   "show": "Ask it in ChatGPT or Claude. findland.app",
+   "data": {
+    "ask": "Is it cheaper if I wait to book a husky safari?",
+    "note": "Prices read 4 Dec 2026. Voice: AI generated."
+   }
+  }
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "id": "rooms",
+ "still": 1.0,
+ "voice": {
+  "voice": "marin"
+ },
+ "scenes": [
+  {
+   "kind": "question",
+   "say": "Is it already sold out?",
+   "data": {
+    "text": "Is it already sold out?",
+    "accent": "#f2c46b"
+   }
+  },
+  {
+   "kind": "chat",
+   "say": "Ask your AI chat. It reads the operators' own booking calendars, live.",
+   "source": "Example read 4 Dec 2026, 15:05 Finnish time, from Bearhill Husky's own booking system. Seats are not held",
+   "data": {
+    "question": "Husky safari for 2 tomorrow, is there room?",
+    "card": {
+     "label": "Husky safari, Sat 5 Dec, 2 people",
+     "big": "0 seats",
+     "bigLabel": "of 6 departures",
+     "color": "#f2c46b",
+     "rows": [
+      [
+       "Call of the Wild",
+       "09:00, 11:30 sold out"
+      ],
+      [
+       "Happy Trail",
+       "12:00 sold out, 13:30 1 left"
+      ],
+      [
+       "Next free",
+       "Tue 8 Dec"
+      ]
+     ],
+     "dated": "Example: 4 Dec 2026, 15:05"
+    }
+   }
+  },
+  {
+   "kind": "matrix",
+   "say": "For example, one big husky operator, tomorrow: six departures, no seats for two.",
+   "source": "Example read 4 Dec 2026, 15:05 Finnish time, from the operator's own booking calendar. Seats are not held and can sell",
+   "data": {
+    "title": "Example: Sat 5 Dec, 2 people",
+    "rows": [
+     {
+      "name": "Call of the Wild",
+      "cells": [
+       {
+        "label": "09:00",
+        "status": "full"
+       },
+       {
+        "label": "11:30",
+        "status": "full"
+       }
+      ]
+     },
+     {
+      "name": "Happy Trail",
+      "cells": [
+       {
+        "label": "12:00",
+        "status": "full"
+       },
+       {
+        "label": "13:30",
+        "status": "left"
+       }
+      ]
+     },
+     {
+      "name": "Running with the Pack",
+      "cells": [
+       {
+        "label": "10:30",
+        "status": "full"
+       },
+       {
+        "label": "12:00",
+        "status": "full"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "kind": "nextfree",
+   "say": "And it tells you the next free day.",
+   "source": "Example read 4 Dec 2026, 15:05. Bearhill Husky booking calendar. Born to Run has no room for 2 in December",
+   "data": {
+    "title": "Example: next free for 2",
+    "rows": [
+     {
+      "name": "Happy Trail",
+      "date": "Tue 8 Dec",
+      "days": 4
+     },
+     {
+      "name": "Call of the Wild",
+      "date": "Wed 9 Dec",
+      "days": 5
+     },
+     {
+      "name": "Running with the Pack",
+      "date": "Fri 18 Dec",
+      "days": 14
+     }
+    ]
+   }
+  },
+  {
+   "kind": "connect",
+   "say": "Connect FindLand once. Open ChatGPT or Claude, add findland dot app, and ask.",
+   "show": "Connect FindLand once. Open ChatGPT or Claude, add findland.app, and ask.",
+   "data": {}
+  },
+  {
+   "kind": "series",
+   "say": "Then ask it any night, any trip.",
+   "data": {}
+  }
+ ]
+}

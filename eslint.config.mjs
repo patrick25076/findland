@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // The video project has its own package.json and is not part of the site.
+    "video/**",
   ]),
 ]);
 

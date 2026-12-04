@@ -1,0 +1,174 @@
+{
+ "id": "aurora-daily",
+ "still": 1.2,
+ "voice": {
+  "voice": "marin"
+ },
+ "scenes": [
+  {
+   "kind": "big",
+   "say": "Tonight's aurora forecast: Kp 4 point 7. Rovaniemi needs 1 point 5. But two forecasts disagree about the clouds.",
+   "show": "Tonight's aurora forecast: Kp 4.7. Rovaniemi needs 1.5. But two forecasts disagree about the clouds.",
+   "photo": "photos/aurora.webp",
+   "source": "Kp: NOAA SWPC forecast, read 4 Dec, 14:12 Finnish time",
+   "credit": "Photo: northern lights over Inari, 2018, by Ximonic (Simo Räsänen), CC BY-SA 4.0, Wikimedia Commons. Not tonight's sky.",
+   "data": {
+    "kicker": "Rovaniemi, tonight, Fri 4 Dec",
+    "items": [
+     {
+      "label": "Aurora strength (Kp)",
+      "value": 4.7,
+      "decimals": 1,
+      "color": "#bdefd9"
+     },
+     {
+      "label": "Rovaniemi needs",
+      "value": 1.5,
+      "decimals": 1,
+      "small": true,
+      "color": "#adb2ae"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "clock",
+   "say": "Best hours: 1 to 4 in the morning. The moon is a thin crescent.",
+   "show": "Best hours: 1 to 4 in the morning. The moon is a thin crescent.",
+   "source": "Best hours: NOAA SWPC Kp and FMI cloud forecast, read 4 Dec, 14:12 to 15:04. Moon: computed by FindLand",
+   "data": {
+    "from": 17,
+    "to": 32,
+    "winFrom": 25,
+    "winTo": 28,
+    "title": "Best hours tonight",
+    "winLabel": "01:00 to 04:00",
+    "note": "Dark from 17:00 to 08:00. Moon 15 % lit, rises 05:46."
+   }
+  },
+  {
+   "kind": "bars",
+   "say": "The Finnish Met Institute says 23 percent cloud. MET Norway says 87.",
+   "show": "The Finnish Met Institute says 23 percent cloud. MET Norway says 87.",
+   "source": "Cloud at the best spot, 03:00 to 05:00. FMI open data and MET Norway, both CC BY 4.0, read 4 Dec, 14:43",
+   "data": {
+    "title": "Cloud tonight, 03:00 to 05:00",
+    "items": [
+     {
+      "label": "Finnish Met Institute",
+      "value": 23,
+      "color": "#bdefd9"
+     },
+     {
+      "label": "MET Norway",
+      "value": 87,
+      "color": "#f2c46b"
+     }
+    ],
+    "foot": "Average of the two: 55 %"
+   }
+  },
+  {
+   "kind": "map",
+   "say": "If you go, go north: Norvajärvi lake shore, 26 minutes by car. Very dark.",
+   "show": "If you go, go north: Norvajärvi lake shore, 26 minutes by car. Very dark.",
+   "source": "Darkness: NASA night lights (public domain, credit NASA GIBS). Places: Lipas (CC BY 4.0), OpenStreetMap. Drive time is an estimate, read 4 Dec",
+   "data": {
+    "centre": {
+     "lat": 66.5,
+     "lng": 25.73,
+     "label": "City centre"
+    },
+    "rows": [
+     "0000000000000000000000000000000000000000",
+     "0000000000000000011100000000000000000000",
+     "0000000000000000101000100000000010000000",
+     "0000010000000000100110000000000000000000",
+     "0000001000000101000111000000000000000001",
+     "0000000000000101000000000000000000000010",
+     "0000000000000100010100100000000000000000",
+     "0000000000000100000000000000000000000010",
+     "0000000000001110000000000000000000000100",
+     "0000000000000100000000000000000000001002",
+     "0000000000000110010000000000001000001000",
+     "0000000000010561011000000001103000000010",
+     "0000000000001050011000000001104000100000",
+     "0000000000100010011001100100000000000000",
+     "0000000000100000061113310001000100100000",
+     "0000000110010010012346620000001100000000",
+     "0000100110010000135568840000011100000000",
+     "0100000011100002147779951000001000010000",
+     "0000000000000000258899962000000000000001",
+     "0100000000110010279999873000000000000000",
+     "0110000000110110269998745000000000000000",
+     "0111100000100101278888630000000000000000",
+     "1111111100000001556666400016100000000000",
+     "1001211000000366024444200004000000000000",
+     "0001011000002435001221000000000000000000",
+     "1100000100011010000000000000000000000000",
+     "0000000000016000000000000000000000000000",
+     "0000000000046000000000100000000000000000",
+     "0110000000010000000000000000000000000000",
+     "1000000000000000000000101000000000000000",
+     "1100010000051000000000000000000000000000",
+     "0100000000030000000000000000000000000000",
+     "0000000000250000110000000000000000000000",
+     "0000000000160000001000000000000000000001",
+     "0021000000161101000000000000000000110000",
+     "0000000001130000011000000000000000000000",
+     "0000000101302200000000000000011100000010",
+     "0000000004100000000000110000001000000010",
+     "0111102335100000000000000000001000000000",
+     "1022102110000010000000010000011100000000"
+    ],
+    "spots": [
+     {
+      "name": "Norvajärven uimapaikka",
+      "lat": 66.6294343,
+      "lng": 25.7853259,
+      "best": true
+     },
+     {
+      "name": "Mellavaaran laavu",
+      "lat": 66.5286,
+      "lng": 25.53597,
+      "best": false
+     },
+     {
+      "name": "Säynäjäojan laavu",
+      "lat": 66.577227,
+      "lng": 26.1058568,
+      "best": false
+     }
+    ],
+    "title": "Yellow is city light. Dark is good.",
+    "bestLine": "Norvajärven uimapaikka",
+    "bestSub": "14 km north · 26 min by car · dark 100/100"
+   }
+  },
+  {
+   "kind": "say",
+   "say": "Decide at the last minute. Step outside, look up. Stay off the ice.",
+   "source": "Aurora comes in bursts of 10 to 20 minutes. This is a forecast, not a promise. No source says the lake ice is safe.",
+   "data": {
+    "kicker": "The plan",
+    "lines": [
+     "Step outside.",
+     "Look up.",
+     "Go if it clears."
+    ],
+    "color": "#3dffa2",
+    "small": "Stay on the shore. Never walk on the ice."
+   }
+  },
+  {
+   "kind": "end",
+   "say": "Ask it in ChatGPT or Claude, at findland dot app.",
+   "show": "Ask it in ChatGPT or Claude. findland.app",
+   "data": {
+    "ask": "Should I go out for the northern lights tonight?",
+    "note": "Data read 4 Dec 2026. Voice: AI generated."
+   }
+  }
+ ]
+}

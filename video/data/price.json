@@ -1,0 +1,131 @@
+{
+ "id": "price",
+ "still": 1.0,
+ "voice": {
+  "voice": "marin"
+ },
+ "scenes": [
+  {
+   "kind": "question",
+   "say": "Book my Lapland tours now, or wait?",
+   "photo": "photos/husky.webp",
+   "credit": "Photo: dog sled at Saariselkä by KotaiB, CC BY-SA 4.0, Wikimedia Commons",
+   "data": {
+    "text": "Book my Lapland tours now, or wait?",
+    "accent": "#f2c46b"
+   }
+  },
+  {
+   "kind": "chat",
+   "say": "Ask your AI chat. It reads two years of the operators' own price pages.",
+   "source": "Example read 4 Dec 2026. Operator's own page, bearhillhusky.com; earlier copies from Keenable Time Machine",
+   "data": {
+    "question": "Should I book the husky safari now or wait?",
+    "card": {
+     "label": "Husky safari, per adult",
+     "big": "249 €",
+     "bigLabel": "today (210 € in Jan 2025)",
+     "color": "#f2c46b",
+     "rows": [
+      [
+       "Jan 2025",
+       "210 €"
+      ],
+      [
+       "May 2025",
+       "229 €"
+      ],
+      [
+       "Since Jun 2026",
+       "249 €"
+      ]
+     ],
+     "dated": "Example: 4 Dec 2026, 8 readings"
+    }
+   }
+  },
+  {
+   "kind": "line",
+   "say": "For example, one husky safari: 210 euro in January 2025, 249 now.",
+   "show": "For example, one husky safari: 210 euro in January 2025, 249 now.",
+   "source": "Example: Bearhill Husky, Call of the Wild. Operator's own page, 8 readings, 14 Jan 2025 to 4 Dec 2026",
+   "data": {
+    "title": "Example: price per adult",
+    "unit": " €",
+    "min": 200,
+    "max": 260,
+    "foot": "+19 % in two winters",
+    "points": [
+     {
+      "date": "2025-01-14",
+      "price": 210,
+      "label": "210"
+     },
+     {
+      "date": "2025-05-14",
+      "price": 229,
+      "label": "229"
+     },
+     {
+      "date": "2025-07-17",
+      "price": 229
+     },
+     {
+      "date": "2026-02-26",
+      "price": 229
+     },
+     {
+      "date": "2026-06-01",
+      "price": 249,
+      "label": "249"
+     },
+     {
+      "date": "2026-10-23",
+      "price": 249
+     },
+     {
+      "date": "2026-11-23",
+      "price": 249
+     },
+     {
+      "date": "2026-12-04",
+      "price": 249
+     }
+    ]
+   }
+  },
+  {
+   "kind": "big",
+   "say": "Across 46 tours, 11 went up at some point. Only 3 went down.",
+   "source": "FindLand price history, operators' own pages, Nov 2024 to 4 Dec 2026, counted 4 Dec 2026. Past prices, not a forecast",
+   "data": {
+    "kicker": "46 tours, 203 prices",
+    "items": [
+     {
+      "label": "Went up",
+      "value": 11,
+      "color": "#f2c46b",
+      "small": true
+     },
+     {
+      "label": "Went down",
+      "value": 3,
+      "color": "#7ff0c3",
+      "small": true
+     }
+    ]
+   }
+  },
+  {
+   "kind": "connect",
+   "say": "Connect FindLand once. Open ChatGPT or Claude, add findland dot app, and ask.",
+   "show": "Connect FindLand once. Open ChatGPT or Claude, add findland.app, and ask.",
+   "data": {}
+  },
+  {
+   "kind": "series",
+   "say": "Then ask it any night, any trip.",
+   "data": {}
+  }
+ ]
+}

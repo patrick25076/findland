@@ -1,0 +1,72 @@
+{
+ "id": "aurora",
+ "still": 1.0,
+ "voice": {
+  "voice": "marin"
+ },
+ "scenes": [
+  {
+   "kind": "question",
+   "say": "Will I see the northern lights tonight?",
+   "photo": "photos/aurora.webp",
+   "credit": "Photo: northern lights over Inari, 2018, by Ximonic (Simo Räsänen), CC BY-SA 4.0, Wikimedia Commons",
+   "data": {
+    "text": "Will I see the northern lights tonight?"
+   }
+  },
+  {
+   "kind": "checks",
+   "say": "Ask your AI chat. It checks the activity, the clouds, the darkness, and the best place near you.",
+   "data": {
+    "title": "It checks for you",
+    "items": [
+     "Aurora activity",
+     "Cloud, two forecasts",
+     "Darkness",
+     "Best place near you"
+    ]
+   }
+  },
+  {
+   "kind": "chat",
+   "say": "For example, tonight in Rovaniemi: high activity, but two cloud forecasts disagree.",
+   "show": "For example, tonight in Rovaniemi: high activity, but two cloud forecasts disagree.",
+   "source": "Example read 4 Dec, 15:04. Kp: NOAA SWPC. Cloud: FMI and MET Norway (CC BY 4.0). Darkness: NASA night lights. Places: Lipas, OpenStreetMap",
+   "data": {
+    "question": "Will I see the northern lights tonight? I am in Rovaniemi.",
+    "card": {
+     "label": "Northern lights, tonight",
+     "big": "Kp 4.7",
+     "bigLabel": "high (needs 1.5)",
+     "color": "#bdefd9",
+     "rows": [
+      [
+       "Best hours",
+       "01:00 to 04:00"
+      ],
+      [
+       "Cloud, 03:00 to 05:00",
+       "FMI 23 %, MET 87 %"
+      ],
+      [
+       "Best spot",
+       "Norvajärvi, 14 km north"
+      ]
+     ],
+     "dated": "Example: 4 Dec 2026, 15:04 Finnish time"
+    }
+   }
+  },
+  {
+   "kind": "connect",
+   "say": "Connect FindLand once. Open ChatGPT or Claude, add findland dot app, and ask.",
+   "show": "Connect FindLand once. Open ChatGPT or Claude, add findland.app, and ask.",
+   "data": {}
+  },
+  {
+   "kind": "series",
+   "say": "Then ask it any night, any trip.",
+   "data": {}
+  }
+ ]
+}
