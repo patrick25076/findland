@@ -73,7 +73,7 @@ export function rank(candidates: Candidate[], traveller: Traveller | undefined, 
 }
 
 /** One result the way a tool answer shows it. */
-export function view(s: Scored, next?: Scored) {
+export function view(s: Scored, next?: Scored, against?: string) {
   return {
     business: s.c.business,
     doorId: s.c.doorId,
@@ -84,7 +84,7 @@ export function view(s: Scored, next?: Scored) {
     durationMinutes: s.c.durationMinutes,
     score: { total: s.total, quality: s.quality, fitToYou: s.fit },
     whyThisForYou: whyLines(s),
-    tradeOff: next ? tradeOff(s, next) : undefined,
+    tradeOff: next ? tradeOff(s, next, against) : undefined,
     confirmFirst: s.confirmFirst.length ? s.confirmFirst : undefined,
     notKnown: s.missing.length ? s.missing : undefined,
     sourceUrl: s.c.sourceUrl,

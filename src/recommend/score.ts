@@ -264,7 +264,12 @@ export function fitOf(c: Candidate, t: Traveller | undefined, ctx: Context): { v
   }
 
   const young = youngest(t);
-  if (young !== undefined) {
+  const mayNotSuit = young !== undefined && ((f.minimumAge && f.minimumAge.value > young) || (young < 7 && f.smallChildren?.value === "no"));
+  if (young !== undefined && mayNotSuit) {
+    // The limit was read on a page that may be about another tour, so it removes nothing. It still counts against the fit.
+    const limit = f.minimumAge && f.minimumAge.value > young ? f.minimumAge : f.smallChildren!;
+    add("children", 0.2, 0.25, `One of their pages states an age limit that your youngest (${young}) does not meet. It may be about another tour.`, limit);
+  } else if (young !== undefined) {
     if (young < 7) {
       if (f.smallChildren?.value === "yes") add("children", 1, 0.25, `Their pages say it suits small children, your youngest is ${young}.`, f.smallChildren);
       else if (FAMILY_TITLE.test(c.title)) add("children", 0.9, 0.25, `The tour's name says it is made for families or is short, your youngest is ${young}.`);
@@ -351,7 +356,7 @@ export function whyLines(s: Scored): WhyLine[] {
 }
 
 /** What you give up by taking a instead of b, in one line. */
-export function tradeOff(a: Scored, b: Scored): string {
+export function tradeOff(a: Scored, b: Scored, against = "the next one"): string {
   const bits: string[] = [];
   const pa = a.c.priceEur;
   const pb = b.c.priceEur;
@@ -365,6 +370,6 @@ export function tradeOff(a: Scored, b: Scored): string {
   const otherStrong = weak && b.fitParts.find((p) => p.name === weak.name && p.value >= 0.6);
   if (weak && otherStrong) bits.push(`the other fits better on ${weak.name}`);
   const next = `${b.c.title} (${b.c.business})`;
-  if (bits.length === 0) return `Against the next one, ${next}: no clear difference in the facts we hold.`;
-  return `Against the next one, ${next}: ${bits.slice(0, 3).join(", ")}.`;
+  if (bits.length === 0) return `Against ${against}, ${next}: no clear difference in the facts we hold.`;
+  return `Against ${against}, ${next}: ${bits.slice(0, 3).join(", ")}.`;
 }

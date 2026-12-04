@@ -73,7 +73,10 @@ test("recommend: best, cheaper, different, what to book first from live calendar
     },
   )) as Record<string, any>;
   assert.equal(out.kind, "husky safari");
-  assert.equal(seen.length, 4);
+  // Three calendars in the first round, then the new best and cheaper pick when they were not read yet.
+  assert.ok(seen.length >= 3 && seen.length <= 5, `${seen.length} calendars read`);
+  assert.equal(out.best.availability.status, "free");
+  assert.match(out.best.availability.line, /Free for 3 on 2026-12-05 at 10:00/);
   // The full one is not the pick, and it is listed under skip with the calendar as its source.
   assert.notEqual(out.best.doorId, seen[0]);
   assert.ok(out.skip.some((x: { doorId: string; why: string; sourceUrl: string }) => x.doorId === seen[0] && /No places on 2026-12-05/.test(x.why) && x.sourceUrl === "https://booking.example/cal"));

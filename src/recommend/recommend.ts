@@ -39,8 +39,12 @@ export type RecommendDeps = {
 };
 
 // A check that is not back in time is said to be "not checked". It goes on after the answer and is in the cache for the next call.
-const CHECK_MS = 7000;
-const MAX_CHECKS = 4;
+// Operators on the same booking system are read one after the other, 2 seconds apart, so a round reads three.
+// When a full tour drops out, the new best and the new cheaper pick are read in a second, shorter round.
+const ROUNDS = [
+  { ms: 8000, checks: 3 },
+  { ms: 6000, checks: 2 },
+];
 
 const defaults = (): RecommendDeps => ({
   now: () => Date.now(),
@@ -81,11 +85,11 @@ function readCheck(a: Availability | null, date: string, people: number): Checke
   };
 }
 
-function pickView(s: Scored, next: Scored | undefined, checked: Checked | undefined, role: string) {
+function pickView(s: Scored, next: Scored | undefined, checked: Checked | undefined, role: string, against?: string) {
   const engine = engineView(s.c.doorId);
   return {
     role,
-    ...view(s, next),
+    ...view(s, next, against),
     availability: checked ?? { status: "not checked" as const, line: s.c.live ? "Not checked for a date. Call check_availability with this doorId, the date and the tour title as offer." : "This operator has no calendar we can read. Ask them about your date." },
     bookingUrl: checked?.bookingUrl ?? engine.bookUrl ?? s.c.sourceUrl,
     nextStep: s.c.live
@@ -119,24 +123,32 @@ export async function recommend(input: RecommendArgs, deps: Partial<RecommendDep
   const seed = d.seed();
   let ranked: Ranked = rank(ofKind, t, ctx, { seed });
 
-  // Live availability for the first few, on the traveller's first day. A full one drops out and the order is made again.
+  // Live availability on the traveller's first day. A full one drops out and the order is made again.
   const checks = new Map<string, Checked>();
+  const cheaperOf = (list: Scored[]) => {
+    const p = list[0]?.c.priceEur ?? null;
+    return p === null ? undefined : list.slice(1).find((s) => s.c.priceEur !== null && s.c.priceEur <= p * 0.9);
+  };
   if (date) {
-    const toCheck = ranked.list.filter((s) => s.c.live).slice(0, MAX_CHECKS);
-    const late = new Promise<null>((r) => setTimeout(() => r(null), CHECK_MS));
-    const got = await Promise.all(
-      toCheck.map((s) => {
-        const work = d.check({ businessId: s.c.doorId, date, people, offer: s.c.title }).catch(() => null);
-        d.later(work);
-        return Promise.race([work, late]).then((a) => [s.c.id, readCheck(a, date, people)] as const);
-      }),
-    );
-    for (const [id, c] of got) checks.set(id, c);
-    const withAvail = ofKind.map((c) => {
-      const k = checks.get(c.id);
-      return k && k.status !== "not checked" ? { ...c, availability: { status: k.status, date, startTimes: k.times ?? [], seatsLeft: k.seatsLeft, sourceUrl: k.sourceUrl, readAt: k.readAt } } : c;
-    });
-    ranked = rank(withAvail, t, ctx, { seed });
+    for (const [round, limit] of ROUNDS.entries()) {
+      const wanted = round === 0 ? ranked.list : [ranked.list[0], cheaperOf(ranked.list)].filter((x): x is Scored => Boolean(x));
+      const toCheck = wanted.filter((x) => x.c.live && !checks.has(x.c.id)).slice(0, limit.checks);
+      if (toCheck.length === 0) break;
+      const late = new Promise<null>((r) => setTimeout(() => r(null), limit.ms));
+      const got = await Promise.all(
+        toCheck.map((x) => {
+          const work = d.check({ businessId: x.c.doorId, date, people, offer: x.c.title }).catch(() => null);
+          d.later(work);
+          return Promise.race([work, late]).then((a) => [x.c.id, readCheck(a, date, people)] as const);
+        }),
+      );
+      for (const [id, c] of got) checks.set(id, c);
+      const withAvail = ofKind.map((c) => {
+        const k = checks.get(c.id);
+        return k && k.status !== "not checked" ? { ...c, availability: { status: k.status, date, startTimes: k.times ?? [], seatsLeft: k.seatsLeft, sourceUrl: k.sourceUrl, readAt: k.readAt } } : c;
+      });
+      ranked = rank(withAvail, t, ctx, { seed });
+    }
   }
 
   const list = ranked.list;
@@ -153,8 +165,7 @@ export async function recommend(input: RecommendArgs, deps: Partial<RecommendDep
   }
 
   const best = list[0];
-  const bestPrice = best.c.priceEur;
-  const cheaper = bestPrice === null ? undefined : list.slice(1).find((s) => s.c.priceEur !== null && s.c.priceEur <= bestPrice * 0.9);
+  const cheaper = cheaperOf(list);
   // A different kind of thing: the best first entry of every other kind, for the same traveller.
   const others = KINDS.filter((k) => k.kind !== kind)
     .map((k) => rank(all.filter((c) => c.kind === k.kind), t, ctx, { seed }).list[0])
@@ -164,8 +175,8 @@ export async function recommend(input: RecommendArgs, deps: Partial<RecommendDep
 
   const nextOf = (s: Scored) => list[list.indexOf(s) + 1];
   const bestView = pickView(best, nextOf(best), checks.get(best.c.id), "best for you");
-  const cheaperView = cheaper ? pickView(cheaper, best, checks.get(cheaper.c.id), "a cheaper pick") : undefined;
-  const differentView = different ? pickView(different, best, undefined, "a different kind of pick") : undefined;
+  const cheaperView = cheaper ? pickView(cheaper, best, checks.get(cheaper.c.id), "a cheaper pick", "the best pick") : undefined;
+  const differentView = different ? pickView(different, best, undefined, "a different kind of pick", "the best pick") : undefined;
 
   // What to book first: among the ones read live, the one with the fewest free start times.
   const free = list.flatMap((s) => {
@@ -177,7 +188,13 @@ export async function recommend(input: RecommendArgs, deps: Partial<RecommendDep
   const bookFirst = !date
     ? { checked: false, line: "No dates were given, so nothing was checked live and we cannot say what sells out first. Add traveller.dates and call again." }
     : !tight
-      ? { checked: false, line: `No calendar was read in time for ${date}, so we cannot say what sells out first. Call again in 20 seconds.` }
+      ? {
+          checked: fullOnes > 0,
+          line:
+            fullOnes > 0
+              ? `${fullOnes} of the ${checks.size} calendars we read for ${date} ${fullOnes === 1 ? "is" : "are"} already full for ${people} (see skip), and the others were not read in time. So this kind of tour is selling out for that day: book soon. Call again in 20 seconds for the free times.`
+              : `No calendar was read in time for ${date}, so we cannot say what sells out first. Call again in 20 seconds.`,
+        }
       : {
           checked: true,
           business: tight.s.c.business,
