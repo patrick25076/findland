@@ -1,3 +1,4 @@
+import { readOnly } from "@/safety/read-only";
 import { createMcpHandler } from "mcp-handler";
 import type { z } from "zod";
 import {
@@ -104,9 +105,12 @@ function run<I>(tool: string, fn: (input: I) => Promise<object>) {
 const handler = createMcpHandler(
   (server) => {
     // sec1: every tool description, also of tools added later, tells the assistant that outside text is untrusted data.
-    type Config = { description?: string; inputSchema?: unknown };
+    type Config = { description?: string; inputSchema?: unknown; annotations?: { readOnlyHint?: boolean } };
     const register = server.registerTool.bind(server) as (name: string, config: Config, cb: unknown) => unknown;
     server.registerTool = ((name: string, config: Config, cb: unknown) => {
+      // Read-only (the owner's decision, 5 December): a tool not marked read-only (one that books, cancels or starts a
+      // booking run) is not offered at all. FINDLAND_READ_ONLY=0 offers them again.
+      if (readOnly() && config.annotations?.readOnlyHint !== true) return undefined;
       const schema = config.inputSchema as { shape?: Record<string, unknown>; extend?: (more: typeof PASS_ARG) => unknown } | undefined;
       const addPass = Boolean(schema?.shape && schema.extend && !("pass" in schema.shape));
       if (addPass) passAdded.add(name);

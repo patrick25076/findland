@@ -43,7 +43,10 @@ def main() -> None:
         health = h.get(f"{base}/healthz").json()
         check("healthz", health.get("ok") is True, f"mode {health.get('mode')}, receipt key {health.get('receipt_key')}")
         tools = {t["name"]: t for t in rpc(h, base, "tools/list")["tools"]}
-        check("tools/list", TOOLS <= set(tools), ", ".join(sorted(tools)))  # the app's newer read-only tools may follow
+        want = {n for n, t in DEFINED.items() if t.kind == "read"} if health.get("read_only") else TOOLS
+        writes = {n for n, t in tools.items() if not t.get("annotations", {}).get("readOnlyHint")}
+        ok = want <= set(tools) and not (health.get("read_only") and writes)  # read-only: nothing that books is offered
+        check("tools/list", ok, ", ".join(sorted(tools)))  # the app's newer read-only tools may follow
         uri = tools["find_businesses"].get("_meta", {}).get("ui", {}).get("resourceUri", "")
         card = rpc(h, base, "resources/read", {"uri": uri})["contents"][0]
         check("card", card.get("mimeType") == "text/html;profile=mcp-app" and "ui/initialize" in card.get("text", ""), uri)

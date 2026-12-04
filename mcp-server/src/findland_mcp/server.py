@@ -31,7 +31,7 @@ from findland_mcp.config import VERSION
 from findland_mcp.contracts import Envelope
 from findland_mcp.limits import client_ip
 from findland_mcp.log import emit
-from findland_mcp.tools import EXTRA_CARDS, TOOLS, UNTRUSTED, FindLand, text_answer
+from findland_mcp.tools import EXTRA_CARDS, TOOLS, UNTRUSTED, FindLand, offered, text_answer
 
 INSTRUCTIONS: Final = (
     "FindLand is a travel agent for Rovaniemi and all of Finnish Lapland, inside the chat. A question that names no place is "
@@ -81,7 +81,7 @@ def inline(schema: dict[str, Any]) -> dict[str, Any]:
 OUTPUT_SCHEMA: Final = inline(Envelope.model_json_schema(mode="serialization"))
 
 
-def listed_tools() -> list[Tool]:
+def listed_tools(read_only: bool = False) -> list[Tool]:
     return [
         Tool(
             name=t.name,
@@ -98,7 +98,7 @@ def listed_tools() -> list[Tool]:
             ),
             _meta=cards.tool_meta(t.card, card_calls=t.name == "get_booking"),
         )
-        for t in TOOLS.values()
+        for t in offered(read_only).values()
     ]
 
 
@@ -179,7 +179,7 @@ def location_hint(params: Any) -> dict[str, Any] | None:
 
 
 def build_server(app: FindLand) -> Server[Any]:
-    tools = listed_tools()
+    tools = listed_tools(app.read_only)
     schemas = {t.name: t.input_schema for t in tools}
 
     async def on_list_tools(ctx: ServerRequestContext[Any], params: PaginatedRequestParams | None) -> ListToolsResult:

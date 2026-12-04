@@ -377,3 +377,35 @@ async def test_a_child_in_another_town_keeps_the_traveller_and_says_age_limits_a
     assert env.ok and env.say.endswith(
         "Age limits are not on record for most operators in Levi yet: with a child of 0, ask each one before booking."
     )
+
+
+async def test_read_only_offers_and_runs_nothing_that_books() -> None:
+    from findland_mcp.fixtures import FakeUpstream
+    from findland_mcp.server import listed_tools
+
+    names = {t.name for t in listed_tools(read_only=True)}
+    assert "find_businesses" in names and not names & {"request_booking", "answer_offer", "cancel_booking"}
+    assert {"request_booking", "cancel_booking"} <= {t.name for t in listed_tools()}
+
+    up = FakeUpstream()
+    f = FindLand(up, read_only=True)
+    assert "book_for_me" not in {x["name"] for x in await f.extras()}  # the app's booking run is not offered either
+    for name, args in (
+        (
+            "request_booking",
+            {
+                "business_id": "door-northwind-huskies",
+                "what": "Husky safari",
+                "when": "2026-12-11T09:00",
+                "party_size": 2,
+                "guest_name": "Aino",
+            },
+        ),
+        ("book_for_me", {"business": "door-demo-aurora"}),
+    ):
+        before = len(up.calls)
+        env = await f.call(name, args)
+        assert env.refusal is not None and env.refusal.code == Code.RULE_BLOCKED, name
+        assert env.say.startswith("Refused: FindLand is read-only for now") and len(up.calls) == before, name  # nothing sent
+    found = await f.call("find_businesses", {"query": "husky safari", "town": "Rovaniemi"})
+    assert found.ok

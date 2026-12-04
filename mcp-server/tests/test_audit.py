@@ -181,7 +181,7 @@ async def test_listing_reads_a_tool_error_as_a_failure_not_as_absent() -> None:
 
 
 async def test_an_oversized_a2a_body_is_refused_before_it_is_read() -> None:
-    a = service(Settings(fixture=True), upstream=FakeUpstream())
+    a = service(Settings(fixture=True, read_only=False), upstream=FakeUpstream())
     async with a.router.lifespan_context(a), httpx.AsyncClient(transport=httpx.ASGITransport(app=a), base_url="http://localhost:8080") as h:
         r = await h.post("/a2a", content=b"{" + b" " * 70_000 + b"}", headers={"content-type": "application/json", "a2a-version": "1.0"})
         assert r.json()["error"]["code"] == -32700
@@ -198,7 +198,7 @@ async def test_every_sample_answer_matches_the_published_output_schema() -> None
 
 
 async def test_pages_carry_security_headers_and_the_receipt_page_a_strict_policy() -> None:
-    a = service(Settings(fixture=True), upstream=FakeUpstream())
+    a = service(Settings(fixture=True, read_only=False), upstream=FakeUpstream())
     async with a.router.lifespan_context(a), httpx.AsyncClient(transport=httpx.ASGITransport(app=a), base_url="http://localhost:8080") as h:
         page = await h.get("/preview")
         assert "frame-ancestors 'self'" in page.headers["content-security-policy"]

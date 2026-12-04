@@ -20,7 +20,7 @@ from starlette.responses import RedirectResponse, Response
 from starlette.routing import Route
 
 from findland_mcp.config import VERSION, Settings
-from findland_mcp.tools import TOOLS
+from findland_mcp.tools import offered
 
 CARD_TYPE: Final = "application/mcp-server-card+json"
 CATALOG_TYPE: Final = "application/ai-catalog+json"
@@ -47,6 +47,7 @@ NOTES: Final = (
 class Discovery:
     def __init__(self, settings: Settings, extras: Callable[[], Awaitable[list[dict[str, Any]]]] | None = None) -> None:
         self.extras = extras  # the engine's tools the connector offers as they are, so every list names all of them
+        self.tools = offered(settings.read_only)  # without the ones that book or cancel while read-only
         self.base = settings.public_url.rstrip("/")
         host = settings.host.split(":")[0] or "localhost"
         self.host = host
@@ -72,7 +73,7 @@ class Discovery:
             "description": "A travel agent for Rovaniemi: plan, aurora, trips, and booking businesses that only take phone or email.",
             "websiteUrl": "https://findland.app/",
             "remotes": [{"type": "streamable-http", "url": f"{self.base}/mcp", "supportedProtocolVersions": list(PROTOCOL_VERSIONS)}],
-            "_meta": {"app.findland/tools": list(TOOLS)},
+            "_meta": {"app.findland/tools": list(self.tools)},
         }
 
     def catalog_of(self) -> dict[str, Any]:
@@ -104,7 +105,7 @@ class Discovery:
 
     def llms_of(self, extra: list[dict[str, Any]] | None = None) -> str:
         u = self.base
-        tools = [f"- {t.name}: {t.description.split('. ')[0]}." for t in TOOLS.values()]
+        tools = [f"- {t.name}: {t.description.split('. ')[0]}." for t in self.tools.values()]
         tools += [f"- {x['name']}: {str(x.get('description') or x['name']).split('. ')[0]}." for x in extra or []]
         return "\n".join(
             [
@@ -140,7 +141,7 @@ class Discovery:
         if request.method == "OPTIONS":
             return Response(status_code=204, headers=CORS)
         doc = self.card()
-        doc["_meta"]["app.findland/tools"] = [*TOOLS, *(x["name"] for x in await self.extra_tools())]
+        doc["_meta"]["app.findland/tools"] = [*self.tools, *(x["name"] for x in await self.extra_tools())]
         return answer(request, _json(doc), CARD_TYPE)
 
     async def catalog(self, request: Request) -> Response:

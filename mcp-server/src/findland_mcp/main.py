@@ -88,6 +88,7 @@ def app(settings: Settings | None = None, upstream: Upstream | None = None) -> S
         live=live,
         sky=sky,
         feeds=feeds,
+        read_only=cfg.read_only,
     )
     server = build_server(findland)
     mcp_app = server.streamable_http_app(
@@ -111,6 +112,7 @@ def app(settings: Settings | None = None, upstream: Upstream | None = None) -> S
                 "upstream": urlsplit(cfg.upstream_url).netloc,
                 "receipt_key": "ephemeral" if receipts.signer.ephemeral else "set",
                 "receipts": "file" if receipts.path else "memory",
+                "read_only": cfg.read_only,
                 "commit": (os.environ.get("RAILWAY_GIT_COMMIT_SHA") or "")[:7] or None,
             }
         )

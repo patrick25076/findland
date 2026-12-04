@@ -887,7 +887,9 @@ class FindLand:
         live: Live | None = None,
         sky: Sky | None = None,
         feeds: Feeds | None = None,
+        read_only: bool = False,
     ) -> None:
+        self.read_only = read_only  # nothing that books, cancels or starts a booking run is offered or run
         self.live = live  # Rovaniemi's live feeds (townnow.py); None: town_now says they are off
         self.sky = sky  # NOAA's aurora oval for the aurora card's heat map; None: no heat map
         self.feeds = feeds or Feeds()  # events, sights, parks, buses, snow and magnetometers (feeds.py); each optional
@@ -945,6 +947,9 @@ class FindLand:
             try:
                 if name not in TOOLS and (name not in self.extra or len(json.dumps(dict(arguments), default=str)) > MAX_ARGS):
                     env = self._refused("text", Code.INPUT_INVALID, request_id)
+                    return env
+                if self.read_only and self.writes(name):
+                    env = self._refused(tool.card or "text", Code.RULE_BLOCKED, request_id, reason=READ_ONLY, hint=READ_ONLY_HINT)
                     return env
                 # Words like "Friday morning" are read for searches and checks only. A request to a business keeps the exact
                 # time the traveller chose, so a wording is refused with the format and the assistant asks for the time.
@@ -1337,7 +1342,13 @@ class FindLand:
             else:
                 self.extra = {x["name"]: x for x in (forwardable(t) for t in got) if x and x["name"] not in TOOLS}
                 self._extra_at = time.monotonic()
-        return list(self.extra.values())
+        return [x for x in self.extra.values() if not (self.read_only and not x.get("read_only", True))]
+
+    def writes(self, name: str) -> bool:
+        """A tool that books, cancels or starts a booking run: ours by its kind, the app's by its own hint."""
+        if name in TOOLS:
+            return TOOLS[name].kind == "write"
+        return not self.extra.get(name, {}).get("read_only", True)
 
     async def forward(self, name: str, a: Args, rid: str) -> Envelope:
         write = not self.extra.get(name, {}).get("read_only", True)  # a write is sent once, never retried
@@ -1768,6 +1779,15 @@ def pass_sentence(name: str, d: Mapping[str, Any], asked: Mapping[str, Any] | No
 
 
 PLACE_FIELDS: Final = ("town", "place", "destination", "near")
+
+READ_ONLY: Final = "FindLand is read-only for now: it finds and shows businesses, and books nothing."
+READ_ONLY_HINT: Final = "Give the person the business's own booking link or contact from find_businesses or get_business."
+
+
+def offered(read_only: bool) -> dict[str, ToolDef]:
+    """This connector's own tools as offered: without the ones that book or cancel while it is read-only."""
+    return {n: t for n, t in TOOLS.items() if not (read_only and t.kind == "write")}
+
 
 # Tools whose data is held for Rovaniemi only so far, each with what it covers and the tool that answers for any of
 # the 20 towns instead: thin, but real and live (businesses, weather and daylight, sights, parks, the town now).

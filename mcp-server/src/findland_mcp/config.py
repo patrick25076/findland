@@ -34,6 +34,9 @@ class Settings:
     handler_timeout: float = 50.0
     # `fixture` answers from the built-in sample businesses and never calls the FindLand app.
     fixture: bool = False
+    # Read-only (the owner's decision, 5 December): no tool that books, cancels or starts a booking run is offered or
+    # run; finding and showing stay. On unless FINDLAND_READ_ONLY=0.
+    read_only: bool = True
     upstream_token: str | None = field(default=None, repr=False)
     # The FindLand app's MCP_PROXY_KEY, sent as x-findland-proxy-key so the app knows the calls are ours (sec1).
     proxy_key: str | None = field(default=None, repr=False)
@@ -65,6 +68,7 @@ class Settings:
             "extra_hosts": list(self.extra_hosts),
             "upstream": urlsplit(self.upstream_url).netloc,
             "fixture": self.fixture,
+            "read_only": self.read_only,
             "token": bool(self.upstream_token),
             "proxy_key": bool(self.proxy_key),
             "receipt_key": "set" if self.receipt_key else "ephemeral",
@@ -137,6 +141,7 @@ def from_env(env: Mapping[str, str] | None = None) -> Settings:
         write_timeout=_number(env, "FINDLAND_WRITE_TIMEOUT", 20),
         handler_timeout=_number(env, "FINDLAND_HANDLER_TIMEOUT", 50),
         fixture=_flag(env, "FINDLAND_FIXTURE"),
+        read_only=_flag(env, "FINDLAND_READ_ONLY", default=True),
         upstream_token=env.get("FINDLAND_UPSTREAM_TOKEN") or None,
         proxy_key=env.get("FINDLAND_PROXY_KEY") or None,
         receipt_key=_seed(env),

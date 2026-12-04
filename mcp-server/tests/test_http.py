@@ -18,7 +18,7 @@ BASE = "http://localhost:8080"
 
 
 def service() -> Starlette:
-    return app(Settings(public_url=BASE, fixture=True), upstream=FakeUpstream())
+    return app(Settings(public_url=BASE, fixture=True, read_only=False), upstream=FakeUpstream())
 
 
 @asynccontextmanager
@@ -151,7 +151,17 @@ async def test_the_icon_is_the_site_icon() -> None:
     from findland_mcp.config import Settings
     from findland_mcp.fixtures import FakeUpstream
 
-    a = app(Settings(fixture=True), upstream=FakeUpstream())
+    a = app(Settings(fixture=True, read_only=False), upstream=FakeUpstream())
     async with a.router.lifespan_context(a), httpx.AsyncClient(transport=httpx.ASGITransport(app=a), base_url="http://localhost:8080") as h:
         r = await h.get("/favicon.ico")
     assert r.status_code == 308 and r.headers["location"] == "https://findland.app/favicon.ico"
+
+
+async def test_by_default_nothing_that_books_is_listed_over_http() -> None:
+    a = app(Settings(public_url=BASE, fixture=True), upstream=FakeUpstream())
+    async with a.router.lifespan_context(a), httpx2.AsyncClient(transport=httpx2.ASGITransport(app=a), base_url=BASE) as h:
+        async with Client(streamable_http_client(f"{BASE}/mcp", http_client=h)) as c:
+            names = {t.name for t in (await c.list_tools()).tools}
+        health = (await h.get("/healthz")).json()
+    assert health["read_only"] is True
+    assert "find_businesses" in names and not names & {"request_booking", "answer_offer", "cancel_booking", "book_for_me"}
