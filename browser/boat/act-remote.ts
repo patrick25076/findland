@@ -213,7 +213,7 @@ async function outline() {
 
 // The page differs from the recipe: ask our server which element is meant. It may pick one or say none.
 async function askWhich(step, id) {
-  S.ask = { id, want: put(step.say, safeValues), kind: step.do, elements: await outline() };
+  S.ask = { id, want: put(step.say, safeValues), kind: step.do, elements: (await outline()).map((e) => ({ ...e, text: clean(e.text), label: clean(e.label) })) };
   save();
   const until = Date.now() + 30000;
   let pick = null;
@@ -305,7 +305,7 @@ async function readSummary() {
   return {
     operator: clean(await textOf(r.operator, 160)), tour: clean(await textOf(r.tour, 200)), selection: clean(await textOf(r.selection, 400)),
     prices: clean(await textOf(r.prices, 600)), total: clean(await textOf(r.total, 160)), payNow: clean(await textOf(r.payNow, 400)),
-    cancellation: freeTerms(terms), finalButton: finalText, pageUrl: page.url().split("?")[0],
+    cancellation: freeTerms(clean(terms)), finalButton: finalText, pageUrl: page.url().split("?")[0],
   };
 }
 
@@ -343,7 +343,7 @@ async function pressFinal() {
     if (href && /^https:/.test(href)) cancelUrl = href;
   }
   await shot("confirmation", 60);
-  S.confirmation = { text: clean(text), number, cancelUrl, pageUrl: page.url().split("?")[0], howToCancel: freeTerms(await textOf("body", 20000)).quotes };
+  S.confirmation = { text: clean(text), number, cancelUrl, pageUrl: page.url().split("?")[0], howToCancel: freeTerms(clean(await textOf("body", 20000))).quotes };
   S.status = "booked";
   await say("Read the confirmation page");
 }

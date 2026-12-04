@@ -5,7 +5,7 @@ import { chargeRunCredit } from "@/act/credit";
 import { fakeActMachines } from "@/act/fake-machine";
 import type { Target } from "@/act/recipes";
 import { DRIVE_SECONDS, MACHINE_SECONDS, YES_SECONDS, guestStrings } from "@/act/rules";
-import { TERMINAL, getMeta, getRemote, saveLastGood, saveMeta, saveRemote, saveShot, statusOf, type RunMeta } from "@/act/run";
+import { TERMINAL, isOver, getMeta, getRemote, saveLastGood, saveMeta, saveRemote, saveShot, statusOf, type RunMeta } from "@/act/run";
 import { whichElement } from "@/act/which";
 import { sharedStore } from "@/store/shared";
 
@@ -64,11 +64,26 @@ export async function startMachine(meta: RunMeta, job: ActJob, machines = actMac
   let id: string | undefined;
   try {
     id = await machines.start({ label: `act-${meta.id}`, idempotencyKey: `findland-act-${meta.id}`, ttlSeconds: MACHINE_SECONDS });
-    meta = { ...meta, machineId: id, started: true };
+    // The run may have been cancelled or given up while the machine was starting. Then nothing goes to the machine.
+    const stopped = async (): Promise<RunMeta | null> => {
+      const now = await getMeta(meta.id);
+      return now && (now.cancelled || now.ended || now.failedToStart) ? now : null;
+    };
+    const early = await stopped();
+    if (early) {
+      await machines.remove(id).catch(() => {});
+      return { ...early, failedToStart: early.failedToStart ?? "Stopped before the browser started. Nothing was sent." };
+    }
+    meta = { ...((await getMeta(meta.id)) ?? meta), machineId: id, started: true };
     await saveMeta(meta);
     await machines.writeFile(id, `${DIR}/act-remote.mjs`, actRemoteScript());
     const install = await machines.run(id, `cd ${DIR} && npm i playwright-core@1.65.2 --no-audit --no-fund --silent`, { timeoutSeconds: 60 });
     if (install.exitCode !== 0) throw new Error(`the browser driver did not install (exit ${install.exitCode})`);
+    const late = await stopped();
+    if (late) {
+      await machines.remove(id).catch(() => {});
+      return { ...late, failedToStart: late.failedToStart ?? "Stopped before the browser started. Nothing was sent." };
+    }
     // The job, with the guest's details, travels in stdin: boat keeps no stdin in its command history.
     await machines.runDetached(id, `cd ${DIR} && node act-remote.mjs`, { stdin: JSON.stringify(job) });
     console.log(`[act] start ${meta.id} ${Date.now() - t}ms ok`);
@@ -129,7 +144,7 @@ export async function watch(id: string, whileIn: string[], maxMs: number, machin
     const t = Date.now();
     const remote = await tick(meta, machines, guest);
     const status = statusOf(meta, remote);
-    if (TERMINAL.has(status)) return void (await finish(meta, machines, limits));
+    if (isOver(meta, remote)) return void (await finish(meta, machines, limits));
     if (remote && !whileIn.includes(status)) {
       if (status === "needs_your_yes") await saveLastGood(meta.key, meta.id).catch(() => {});
       return;

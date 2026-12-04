@@ -14,7 +14,7 @@ import { driveToTheStop } from "@/act/drive";
 import { fakeActLog, fakeActMachines } from "@/act/fake-machine";
 import { targetFor } from "@/act/recipes";
 import { DRIVE_SECONDS, RUNS_PER_DAY, YES_SECONDS, approvedSites, runsPerDay, siteVerdict, yesRefusal } from "@/act/rules";
-import { getMeta, getRemote } from "@/act/run";
+import { getMeta, getRemote, saveMeta } from "@/act/run";
 import { bookForMe, cancelBookingRun, confirmBookingRun, getBookingRun, type ActDeps } from "@/act/tool";
 import { huskyDoorFixed } from "@/demo-husky/farm";
 
@@ -295,4 +295,37 @@ test("h) at most 12 runs a day, and 4 minutes of browser time each", async () =>
   assert.equal(w.started.length, 12);
   const script = actRemoteScript();
   assert.match(script, /> job\.driveSeconds \* 1000\) throw new Stop\("failed"/);
+});
+
+// ---- found by review ----
+test("c) a sentence with the good words that says the opposite counts against, also in a long paragraph", () => {
+  for (const text of ["Free cancellation is not available for this rate.", "A full refund is not possible after booking.", "Pay later is unavailable on this date."]) {
+    const t = freeTerms(text);
+    assert.equal(t.found, false, text);
+    assert.equal(t.against.length, 1, text);
+  }
+  assert.equal(freeTerms(`${"This rate has many conditions and words, ".repeat(12)}and it is non-refundable.\nFree cancellation up to 24 hours before.`).found, false);
+  assert.equal(freeTerms("Pay on arrival at the farm, by card or cash. No deposit. Free cancellation up to 24 hours before the start.").found, true);
+});
+
+test("b) a run cancelled while its machine was starting never gets the guest's details and cannot be confirmed", async () => {
+  const w = world();
+  const inner = w.deps.machines.start;
+  let removed = 0;
+  w.deps.machines = {
+    ...w.deps.machines,
+    start: async (o) => {
+      const machineId = await inner(o);
+      const meta = (await getMeta(o.label.replace(/^act-/, "")))!;
+      await saveMeta({ ...meta, cancelled: true });
+      return machineId;
+    },
+    remove: async () => void removed++,
+    runDetached: async () => assert.fail("the job, with the guest's details, went to a machine of a cancelled run"),
+  };
+  const out = (await bookForMe(ask(TEAM_PASS), w.deps)) as Run;
+  assert.ok(removed >= 1, "the machine was not deleted");
+  const after = (await getBookingRun({ runId: out.runId }, w.deps)) as Run;
+  assert.equal(after.status, "cancelled");
+  assert.match(JSON.stringify(await confirmBookingRun({ runId: out.runId, pass: TEAM_PASS }, w.deps)), /notConfirmed/);
 });

@@ -53,6 +53,7 @@ export function RunScreen() {
   const [replay, setReplay] = useState<number | null>(null);
   const [credits, setCredits] = useState<number | null | undefined>(undefined);
   const askedLive = useRef(false);
+  const askedCredits = useRef(false);
   const logBox = useRef<HTMLOListElement | null>(null);
 
   useEffect(() => {
@@ -68,14 +69,19 @@ export function RunScreen() {
     let stop = false;
     const load = async () => {
       const wantLive = !askedLive.current;
+      const wantCredits = !askedCredits.current;
       try {
-        const res = await fetch(`/api/act/state?id=${encodeURIComponent(id)}${wantLive ? "&live=1&credits=1" : ""}`, { cache: "no-store" });
+        const res = await fetch(`/api/act/state?id=${encodeURIComponent(id)}${wantLive ? "&live=1" : ""}${wantCredits ? "&credits=1" : ""}`, { cache: "no-store" });
         if (res.status === 404) return setMissing(true);
         const next = (await res.json()) as State;
         if (stop) return;
-        if (wantLive) {
+        // The machine may not be up at the first look, so the live browser is asked for until it is there.
+        if (wantLive && (next.liveUrl || !LIVE.includes(next.run.status))) {
           askedLive.current = true;
           setLiveUrl(next.liveUrl);
+        }
+        if (wantCredits) {
+          askedCredits.current = true;
           setCredits(next.credits);
         }
         setState(next);

@@ -57,16 +57,19 @@ export function freeTerms(pageText: string): FreeTerms {
   const lines = pageText
     .split(/\n+|(?<=[.!?])\s+(?=[A-ZÅÄÖ0-9"])/)
     .map((l) => l.replace(/\s+/g, " ").trim())
-    .filter((l) => l.length >= 8 && l.length <= 400);
+    .filter((l) => l.length >= 8);
   const good =
     /free cancell?ation|cancel(l?ation)?( is)? (for )?free|cancel free of charge|free of charge.{0,40}cancel|full refund|reserve now.{0,30}pay later|book now.{0,30}pay later|pay later|pay at the property|pay at property|pay on arrival|pay on site|no prepayment|no deposit|pay nothing (today|now)|maksuton peruutus|ilmainen peruutus|maksu paikan päällä/i;
   const bad = /non[- ]?refundable|no free cancell?ation|not refundable|no refunds?\b|cannot be cancell?ed|can ?not be cancell?ed|ei peruutusoikeutta/i;
   const quotes: string[] = [];
   const against: string[] = [];
-  for (const line of lines) {
-    if (bad.test(line)) {
+  // "Free cancellation is not available" has the good words and means the opposite.
+  const negated = /(^|[^\p{L}])(not|never|unavailable|isn't|cannot|can't|ei)([^\p{L}]|$)/iu;
+  for (const long of lines) {
+    const line = long.slice(0, 400);
+    if (bad.test(long) || (good.test(long) && negated.test(long))) {
       if (!against.includes(line) && against.length < 3) against.push(line);
-    } else if (good.test(line)) {
+    } else if (long.length <= 400 && good.test(line)) {
       if (!quotes.includes(line) && quotes.length < 4) quotes.push(line);
     }
   }

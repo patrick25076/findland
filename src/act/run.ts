@@ -91,9 +91,18 @@ export function statusOf(meta: RunMeta, remote: ActRemoteState | null, now = Dat
   if (remote?.status === "booked") return "booked";
   if (remote?.pressed && remote.status !== "confirming") return "handed_over";
   if (meta.cancelled) return "cancelled";
-  if (!remote) return "working";
+  // The machine never said a word: its script did not start.
+  if (!remote) return now - Date.parse(meta.createdAt) > 150_000 ? "failed" : "working";
   if ((remote.status === "needs_your_yes" || remote.status === "handed_over") && remote.yesBy && now > remote.yesBy + 5_000) return "expired";
   // The machine went quiet in the middle of the work: it is gone.
   if ((remote.status === "working" || remote.status === "confirming") && now - remote.updatedAt > 90_000) return remote.pressed ? "handed_over" : "failed";
   return remote.status;
+}
+
+/** True when a run needs its machine no longer: it ended, or it was handed over and the time for the human is up. */
+export function isOver(meta: RunMeta, remote: ActRemoteState | null, now = Date.now()): boolean {
+  const status = statusOf(meta, remote, now);
+  if (TERMINAL.has(status)) return true;
+  if (status !== "handed_over" || !remote) return false;
+  return now > (remote.yesBy ?? remote.updatedAt + 600_000) + 5_000;
 }

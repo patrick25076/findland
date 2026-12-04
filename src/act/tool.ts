@@ -7,7 +7,7 @@ import { teamCredits } from "@/act/credit";
 import { LOCK_KEY, actMachines, finish, sendCmd, tick, watch, type Guest } from "@/act/drive";
 import { targetFor } from "@/act/recipes";
 import { MACHINE_SECONDS, appUrl, helsinkiDay, runsPerDay, siteVerdict, teamOnly, yesRefusal } from "@/act/rules";
-import { RUN_ID, TERMINAL, getMeta, getRemote, saveMeta, statusOf, type RunMeta } from "@/act/run";
+import { RUN_ID, TERMINAL, isOver, getMeta, getRemote, saveMeta, statusOf, type RunMeta } from "@/act/run";
 import type { ActRemoteState } from "../../browser/boat/act-remote";
 import type { BoatMachines } from "../../browser/boat/machines";
 import { HUSKY_DOOR_ID, huskyDoorFixed } from "@/demo-husky/farm";
@@ -206,8 +206,11 @@ async function takeLock(deps: ActDeps): Promise<boolean> {
   const current = currentId ? await getMeta(String(currentId)) : null;
   if (!current) return false;
   const status = statusOf(current, await getRemote(current.id), deps.now().getTime());
-  if (!TERMINAL.has(status)) return false;
+  if (!isOver(current, await getRemote(current.id), deps.now().getTime())) return false;
   await finish(current, deps.machines, deps.limits);
+  if (await deps.limits.claim(LOCK_KEY, MACHINE_SECONDS).catch(() => false)) return true;
+  // The shared store frees a key a second after it is given back.
+  await new Promise((r) => setTimeout(r, 1200));
   return deps.limits.claim(LOCK_KEY, MACHINE_SECONDS).catch(() => false);
 }
 
@@ -279,7 +282,7 @@ async function fresh(runId: string, deps: ActDeps): Promise<{ meta: RunMeta; rem
   if (!meta.ended && meta.machineId && (await deps.limits.claim(`act:tick:${runId}`, 2).catch(() => false))) {
     remote = await tick(meta, deps.machines).catch(() => remote);
   }
-  if (!meta.ended && TERMINAL.has(statusOf(meta, remote, deps.now().getTime()))) {
+  if (!meta.ended && isOver(meta, remote, deps.now().getTime())) {
     await finish(meta, deps.machines, deps.limits);
     meta = (await getMeta(runId)) ?? meta;
   }
