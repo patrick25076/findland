@@ -256,7 +256,7 @@ export function fitOf(c: Candidate, t: Traveller | undefined, ctx: Context): { v
       const prices = ctx.pricesByKind[c.kind] ?? [];
       if (prices.length >= MIN_PRICES_FOR_MIDDLE) {
         const p = shareBelow(prices, c.priceEur);
-        const v = t.budget === "low" ? 1 - p : t.budget === "mid" ? 1 - Math.abs(p - 0.5) * 1.4 : 0.5 + 0.5 * p;
+        const v = t.budget === "low" ? 1 - p : t.budget === "mid" ? 1 - Math.abs(p - 0.5) * 1.4 : 0.4 + 0.6 * p;
         const where = p < 0.34 ? "in the cheaper third" : p > 0.66 ? "in the dearer third" : "in the middle third";
         add("budget", priv && t.budget !== "high" ? v * 0.5 : v, 0.3, `${eur(c.priceEur)} is ${where} of ${c.kind} tours, and your budget is ${t.budget}.${priv && t.budget !== "high" ? " It is a private tour." : ""}`);
       }

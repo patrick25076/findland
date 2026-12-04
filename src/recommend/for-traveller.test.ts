@@ -82,7 +82,7 @@ test("recommend: best, cheaper, different, what to book first from live calendar
   assert.ok(out.skip.some((x: { doorId: string; why: string; sourceUrl: string }) => x.doorId === seen[0] && /No places on 2026-12-05/.test(x.why) && x.sourceUrl === "https://booking.example/cal"));
   assert.equal(out.bookFirst.checked, true);
   assert.equal(out.bookFirst.doorId, seen[1]);
-  assert.match(out.bookFirst.line, /1 free start time left on 2026-12-05.*1 of the tours we read is already full/);
+  assert.match(out.bookFirst.line, /1 free start time left on 2026-12-05.*1 of the \d calendars we read is already full/);
   for (const pick of [out.best, out.cheaper, out.different].filter((x) => x.tour)) {
     assert.ok(pick.sourceUrl.startsWith("http") && pick.readAt, "a pick without a source or a read time");
     assert.ok(pick.whyThisForYou.length >= 2 && pick.whyThisForYou.length <= 3);

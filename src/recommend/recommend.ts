@@ -40,11 +40,12 @@ export type RecommendDeps = {
 
 // A check that is not back in time is said to be "not checked". It goes on after the answer and is in the cache for the next call.
 // Operators on the same booking system are read one after the other, 2 seconds apart, so a round reads three.
-// When a full tour drops out, the new best and the new cheaper pick are read in a second, shorter round.
-const ROUNDS = [
-  { ms: 8000, checks: 3 },
-  { ms: 6000, checks: 2 },
-];
+// When a full tour drops out the order is made again and the new best and cheaper pick are read, round after
+// round, until both are read or the time is up. A repeat call finds the earlier reads in the cache and goes further.
+const TOTAL_MS = 14_000;
+const ROUND_MS = 8000;
+const PER_ROUND = 3;
+const MAX_ROUNDS = 6;
 
 const defaults = (): RecommendDeps => ({
   now: () => Date.now(),
@@ -90,7 +91,7 @@ function pickView(s: Scored, next: Scored | undefined, checked: Checked | undefi
   return {
     role,
     ...view(s, next, against),
-    availability: checked ?? { status: "not checked" as const, line: s.c.live ? "Not checked for a date. Call check_availability with this doorId, the date and the tour title as offer." : "This operator has no calendar we can read. Ask them about your date." },
+    availability: checked ?? { status: "not checked" as const, line: s.c.live ? "Its calendar was not read in this call. Call recommend again in 20 seconds, or call check_availability with this doorId, the date and the tour title as offer." : "This operator has no calendar we can read. Ask them about your date." },
     bookingUrl: checked?.bookingUrl ?? engine.bookUrl ?? s.c.sourceUrl,
     nextStep: s.c.live
       ? "To see the times and the booking link for a date, call check_availability with this doorId and the tour title as offer. To book, the traveller opens bookingUrl and pays the operator directly."
@@ -130,11 +131,17 @@ export async function recommend(input: RecommendArgs, deps: Partial<RecommendDep
     return p === null ? undefined : list.slice(1).find((s) => s.c.priceEur !== null && s.c.priceEur <= p * 0.9);
   };
   if (date) {
-    for (const [round, limit] of ROUNDS.entries()) {
-      const wanted = round === 0 ? ranked.list : [ranked.list[0], cheaperOf(ranked.list)].filter((x): x is Scored => Boolean(x));
-      const toCheck = wanted.filter((x) => x.c.live && !checks.has(x.c.id)).slice(0, limit.checks);
-      if (toCheck.length === 0) break;
-      const late = new Promise<null>((r) => setTimeout(() => r(null), limit.ms));
+    const started = Date.now();
+    for (let round = 0; round < MAX_ROUNDS; round++) {
+      const left = TOTAL_MS - (Date.now() - started);
+      if (left < 1500) break;
+      const first = [ranked.list[0], cheaperOf(ranked.list)].filter((x): x is Scored => Boolean(x));
+      const wanted = [...first, ...ranked.list.filter((x) => !first.includes(x))];
+      const open = wanted.filter((x) => x.c.live && !checks.has(x.c.id));
+      // Done when the best and the cheaper pick are read. The first round also reads the next ones, to compare.
+      if (open.length === 0 || (round > 0 && first.every((x) => !x.c.live || checks.has(x.c.id)))) break;
+      const toCheck = open.slice(0, PER_ROUND);
+      const late = new Promise<null>((r) => setTimeout(() => r(null), Math.min(ROUND_MS, left)));
       const got = await Promise.all(
         toCheck.map((x) => {
           const work = d.check({ businessId: x.c.doorId, date, people, offer: x.c.title }).catch(() => null);
@@ -202,8 +209,9 @@ export async function recommend(input: RecommendArgs, deps: Partial<RecommendDep
           tour: { title: tight.s.c.title },
           line:
             `${tight.s.c.title} (${tight.s.c.business}) has ${tight.k.times?.length ?? 0} free start time${tight.k.times?.length === 1 ? "" : "s"} left on ${date}` +
-            `${tight.k.seatsLeft !== undefined ? ` and at most ${tight.k.seatsLeft} seats in one of them` : ""}, the fewest of the ${free.length} we read` +
-            `${fullOnes ? `, and ${fullOnes} of the tours we read ${fullOnes === 1 ? "is" : "are"} already full that day` : ""}. Book it first. Seats are not held.`,
+            `${tight.k.seatsLeft !== undefined ? ` with at most ${tight.k.seatsLeft} seats` : ""}` +
+            `${free.length > 1 ? `, the fewest of the ${free.length} tours we read with room` : ""}` +
+            `${fullOnes ? `. ${fullOnes} of the ${checks.size} calendars we read ${fullOnes === 1 ? "is" : "are"} already full that day` : ""}. Book it first. Seats are not held.`,
           bookingUrl: tight.k.bookingUrl,
           sourceUrl: tight.k.sourceUrl,
           readAt: tight.k.readAt,

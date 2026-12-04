@@ -29,7 +29,7 @@ export function loadCandidates(today: string, travellersSay: TravellersSay | und
 
   const seen = new Map<string, Candidate>();
   // Not something to recommend on its own: add-ons, copies of a tour made for a reseller or a test, other language copies.
-  const NOT_A_PICK = /upgrade|add[- ]?on|\btesting\b|\btest\b|viator|getyourguide|\bgyg\b|\bTO\/TA\b|for combo|\bb2b\b|\bagent|\((fi|fr|de|es|it|cn|zh)\)|voucher|deposit|supplement|extra night/i;
+  const NOT_A_PICK = /upgrade|add[- ]?on|\btesting\b|\btest\b|viator|getyourguide|\bgyg\b|\bOTA\b|\bTO\/TA\b|^pack_|^TO\s*[–-]|for combo|\bb2b\b|\bagent|\((fi|fr|de|es|it|cn|zh)\)|voucher|deposit|supplement|extra night|protection|insurance|damage|waiver|photo package|gift ?card/i;
   for (const t of catalogue(today)) {
     if (isOurs({ id: t.doorId }) || NOT_A_PICK.test(t.title)) continue;
     const op = keyOf.get(t.doorId);
@@ -67,7 +67,14 @@ export function loadCandidates(today: string, travellersSay: TravellersSay | und
     const named = (x: Candidate) => Boolean(op?.label && plain(x.business).includes(plain(op.label).slice(0, 12)));
     if (!had || (!named(had) && named(c))) seen.set(c.id, c);
   }
-  return [...seen.values()];
+  // A price under a quarter of the middle price of its kind is an extra or a ticket, not the tour itself: left out.
+  const all = [...seen.values()];
+  const mid: Record<string, number> = {};
+  for (const kind of new Set(all.map((c) => c.kind))) {
+    const prices = all.filter((c) => c.kind === kind && c.priceEur !== null).map((c) => c.priceEur!).sort((a, b) => a - b);
+    if (prices.length >= 5) mid[kind] = prices[Math.floor(prices.length / 2)];
+  }
+  return all.filter((c) => c.priceEur === null || mid[c.kind] === undefined || c.priceEur >= mid[c.kind] * 0.25);
 }
 
 export function contextFor(all: Candidate[], today: string, date?: string): Context {
