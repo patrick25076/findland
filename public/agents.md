@@ -23,6 +23,8 @@ Every fact comes from the business's own website or an open public source, with 
 
 ## Tools (29)
 
+The connector lists 34: these 29, `findland_pass` (checks a Findland Pass code, read only) and 4 booking-run tools for the team pass only.
+
 ### Find and book
 
 | Tool | Arguments | Use |
@@ -47,13 +49,13 @@ Every fact comes from the business's own website or an open public source, with 
 | `aurora_outlook` | `place`, `nights` | The aurora tonight and the next nights: chance, best hours, clouds, darkness, NOAA's live nowcast, the live magnetic field, and free dark spots. |
 | `aurora_spot` | `near`, `hasCar`, `onFoot`, `when` | Where to stand right now to see the northern lights near Rovaniemi: the 3 best places, each with why. |
 | `local_conditions` | `place`, `days`, `date` | Weather by day (MET Norway): temperature, feels like, wind, snow, sunrise, sunset, what to wear, public holidays. |
-| `town_now` | `place` | A Lapland town right now (Rovaniemi by default, 20 towns and resorts): the live road camera, roads and weather now, snow depth, daylight or polar night, and the next trains with their delay (Fintraffic). |
+| `town_now` | `place` | A Lapland town right now (Rovaniemi by default, 20 towns and resorts): the live road camera, roads and weather now, snow depth wherever FMI has a sensor, daylight or polar night, and the next trains with their delay (Fintraffic). |
 | `town_busy` | `town`, `month` | How busy a Lapland town is in a month: hotel nights, how full the rooms are, the average room price, month by month (Visit Finland, Statistics Finland). |
-| `coach_route` | `origin`, `destination`, `when` | Coaches and trains between Lapland towns, e.g. Rovaniemi to Levi or Kittilä airport to Levi: the next trips with times, changes and operators (Digitransit). |
+| `coach_route` | `origin`, `destination`, `when` | Coaches and trains between Lapland towns, e.g. Rovaniemi to Levi or Kittilä airport to Levi: the next trips with times, changes and operators (Digitransit). With no timetable, it links Finavia's buses and taxis page. |
 | `ski_areas` | `near`, `km` | Ski areas near a Lapland resort: km of downhill runs, lifts and ski trails, on a map (OpenSkiMap). The runs as mapped, not today's openings. |
 | `ice_near` | `near` | The latest measured ice thickness on lakes and rivers near a Lapland town, with the day it was measured (SYKE). A measurement, never a promise that ice is safe. |
 | `town_signals` | `topics`, `near` | What matters on the ground right now, as short lines each with its source, licence and the time it was read. |
-| `whats_on` | `start`, `days`, `about` | Events on the coming days from Visit Rovaniemi's calendar: names, dates, places and a link to each event's page. |
+| `whats_on` | `start`, `days`, `about`, `town` | Events on the coming days from Visit Rovaniemi's calendar: names, dates, places and a link to each event's page. For another town it links that town's own events page. |
 | `sights_near` | `near` | Museums, landmarks, bridges, churches and viewpoints near a spot, nearest first, on a map, with credited photos (Wikidata, Wikimedia Commons). |
 | `nature_near` | `town`, `km` | National parks, wilderness areas and nature reserves within reach, nearest first, on a map (SYKE and Metsähallitus). |
 | `bus_route` | `origin`, `destination`, `when` | The next city buses between the centre, the railway station and Santa Claus Village, with times and walking (Digitransit). |
