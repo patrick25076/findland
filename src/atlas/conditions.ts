@@ -107,13 +107,8 @@ type HolidayFile = { source: string; sourceUrl: string; licence: string; readAt:
 type ClimateFile = { source: string; sourceUrl: string; licence: string; readAt: string; typicalDailyHighC: number[]; rainMmPerDay: number[] };
 const dataFile = async <T>(name: string) => JSON.parse(await readFile(path.join(process.cwd(), "data", "atlas", name), "utf8")) as T;
 
-const NagerRow = z.object({ date: z.string(), name: z.string() });
-
-/** Finnish public holidays for a year: read live from Nager.Date, else from the kept file. */
-export async function holidays(year: number) {
-  const url = `https://date.nager.at/api/v3/PublicHolidays/${year}/FI`;
-  const live = await cached(`holidays:${year}`, 7 * 86_400, async () => z.array(NagerRow).min(5).parse(JSON.parse(await getText("nager.date", `holidays FI ${year}`, url, { ms: 5000 }))));
-  if (live) return { list: live.value, source: "Nager.Date public holidays", licence: "open source project, free API", sourceUrl: url, readAt: live.readAt };
+/** Finnish public holidays: only from the kept file. Nager.Date asks for sponsorship for commercial use of its API, so it is never called. */
+export async function holidays(_year: number) {
   const kept = await dataFile<HolidayFile>("holidays-fi.json");
   return { list: kept.holidays, source: kept.source, licence: kept.licence, sourceUrl: kept.sourceUrl, readAt: kept.readAt };
 }

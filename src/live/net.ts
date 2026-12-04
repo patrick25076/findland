@@ -29,7 +29,7 @@ export async function fetchBody(source: Source): Promise<Buffer> {
   const started = Date.now();
   try {
     const res = await fetch(source.url, {
-      headers: { "User-Agent": UA, "Digitraffic-User": "FindLand/mcp", ...source.headers },
+      headers: { "User-Agent": UA, "Digitraffic-User": "Findland/findland.app 0.1", ...source.headers },
       signal: AbortSignal.timeout(source.ms ?? 6000),
       cache: "no-store",
     });

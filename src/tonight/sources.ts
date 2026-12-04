@@ -40,7 +40,7 @@ const RAIL_URL =
 
 export async function fetchTrains(): Promise<Trains> {
   const raw = await call("digitraffic", "live-trains ROI", RAIL_URL, 6000, (r) => r.json(), {
-    "Digitraffic-User": "findland-hack",
+    "Digitraffic-User": "Findland/findland.app 0.1",
     "Accept-Encoding": "gzip",
   });
   const arrivals = z
