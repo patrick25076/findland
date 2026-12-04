@@ -1,15 +1,38 @@
 owner: Patrick's agent (sec1)
-status: doing
-folders: src/safety (new), src/app/stage (new), one guard line in each team page, action and route that writes, tasks/sec1.md, tasks/NOTE-for-all-untrusted-text.md, tasks/NOTE-for-pay1-security.md, tasks/NOTE-for-mcp-server-sec1.md
-on the demo path: the stage switch page (must still work in two clicks) and every stranger's call to the connector
+status: done
+folders: src/safety (new), src/app/stage (new), scripts/safety (new), one guard line in each team page, action and route that writes, small blocks in src/safe/limits.ts, src/safe/gate.ts, src/keenable/limit.ts, src/app/api/mcp/route.ts, src/app/live/state/route.ts, tasks/sec1.md, tasks/NOTE-for-all-untrusted-text.md, tasks/NOTE-for-pay1-security.md, tasks/NOTE-for-mcp-server-sec1.md
+on the demo path: the stage switch page (still two clicks, after the key is typed once) and every stranger's call to the connector
 
 ## What
 Security of the public connector and the site. Work as an attacker first, then fix each real hole with a test,
 one ship per fix. Findings below with severity, the request that shows it, and the fix.
 
-## THE LEAD MUST DO THIS NOW
+## What shipped (4 December, 10 ships, all on main and live on findland.app)
 
-Set one variable on Vercel (production), then redeploy: **`STAGE_KEY`**, 12 characters or more, random
+| Ship | Commit | Point | In one line |
+|---|---|---|---|
+| 1 | 68afa56 | 1 | One stage key guards the stage calls switch, wallet resets, the demo price, rebuilds and top-ups. Closed in production without the key |
+| 2 | 5ed4a46 | 1 | Owner pages of demo and claimed businesses ask for the key. Removing a listing: 2 a day per address, 15 in total |
+| 3 | c60bb29 | 2 | One checked way to open an outside address. The logo route uses it and can no longer run script as findland.app |
+| 4 | ede8d9b | 3 | Every tool answer is cleaned of hidden characters, instructions aimed at an assistant and unknown links, and labelled |
+| 5 | 4f09268 | 4 | A daily count per person for 9 tools, a daily cap on Keenable, no wide budget for a caller that only claims to be our server |
+| 6 | 8372c48 | 5 | Payments review and note, three fixes: pass code tries, checkout limit per address, one CREEM read per 45 s for /sales |
+| 7 | 65292c9 | 6 | /live/state and the farm inbox give strangers no names, booking ids or call text. Plain tool errors. Key shaped text never leaves |
+| 8 | a61d6c4 | 7 | A test on the real wiring that fails if any path can contact a real business. A real site cannot get a demo id |
+| 9 | c2e56b0 | 4 | The daily counts also run per address |
+| 10 | this ship | 6 | The tool log keeps no guest name, question or traveller profile. A test flags any new route that can write |
+
+All safety tests, one command, about 3 seconds: `pnpm dlx tsx --test src/safety/*.test.ts src/safe/*.test.ts`
+Last run of `src/safety/*.test.ts`: 67 pass, 0 fail.
+
+How later tools stay covered without me: the answer guard and the description note sit in `run()`, so they
+apply to every tool. Three tests fail when someone adds a route that can write, a file that can contact
+someone, or removes a guard: `new-code.test.ts`, `no-contact.test.ts`, `stage-key.test.ts`. They only help
+if they are run (see "What the lead must decide", point 4).
+
+## STAGE_KEY (set by the lead on 4 December, live)
+
+One variable on Vercel: **`STAGE_KEY`**, 12 characters or more, random
 (for example the output of `openssl rand -hex 16`). Until it is set, /demo-business/reset and every team
 route below are CLOSED on findland.app: that is the fail closed rule you asked for. Nothing else breaks:
 search, plans, availability, aurora, prices, the pass and /live all work without it.
@@ -210,6 +233,13 @@ Or by hand: open https://findland.app/demo-business/reset, type the key, the pag
 | 6.4 | low | Nothing stopped a key from leaving if an upstream error ever echoed one | none seen in 2,878 real texts | the answer guard removes text shaped like our keys (CREEM, OpenAI, Anthropic, Resend, Google, bearer tokens) from every answer | fixed, ship 7 |
 | 6.5 | low | /api/health lists the names of the key variables and which are set. Names only, no values | live `GET /api/health` | not changed: /live and the proof scripts read it | lead decides |
 | 6.6 | low | No test runs in `pnpm check` or `pnpm ship`, so a test that guards a rule fails only when someone runs it | package.json, scripts/ship.mjs | one command runs all safety tests in about 2 seconds: `pnpm dlx tsx --test src/safety/*.test.ts src/safe/*.test.ts`. Adding it to `check` is the lead's call (it touches package.json) | lead decides |
+
+Added in ship 10: the store log of a tool call held the whole input, so a guest's name, a question about a
+business and a traveller profile (rank1's new argument) sat in the log that the live screen reads. It now keeps
+only the business, the booking, the search words, the town, the date and the number of people. Checked on the
+local server: a plan asked for a guest called "Secretname Testperson" leaves no trace of the name in the log, and
+the search line still shows on the big screen. `src/safety/new-code.test.ts` (3 tests) also lists all 21 files
+that can write and fails when a new one appears.
 
 Checked and fine:
 - Booking ids and plan ids are random (UUID). get_booking needs the id; there is no tool or route that lists
