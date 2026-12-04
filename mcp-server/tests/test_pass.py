@@ -320,3 +320,10 @@ def test_an_answer_about_another_town_or_none_says_so_first() -> None:
     )
     assert pass_sentence("local_tips", tips, {"town": "rovaniemi"}) == "Travellers say: Book the husky ride early."
     assert pass_sentence("local_tips", tips, {}) == "Travellers say: Book the husky ride early."
+
+
+async def test_tips_asked_for_another_town_say_they_are_about_rovaniemi() -> None:
+    up = Recorder({"town": "Rovaniemi", "tips": [{"tip": "Book the husky ride early."}]})
+    env = await FindLand(up).call("local_tips", {"question": "best husky safari", "town": "Levi"})
+    assert up.sent[-1] == ("local_tips", {"question": "best husky safari", "town": "Levi"}, False)
+    assert env.ok and env.say == "FindLand holds this for Rovaniemi only for now, not Levi. Travellers say: Book the husky ride early."

@@ -276,7 +276,7 @@ PASS: Final[dict[str, tuple[str, dict[str, str]]]] = {
             "budget": "budget",
         },
     ),
-    "local_tips": ("local_tips", {"question": "question", "business": "business", "topic": "topic"}),
+    "local_tips": ("local_tips", {"question": "question", "business": "business", "topic": "topic", "town": "town"}),
     "local_conditions": ("local_conditions", {"place": "place", "days": "days", "date": "date"}),
     "get_there": ("get_there", {"origin": "from", "date": "date", "date_to": "dateTo", "return_date": "returnDate", "people": "people"}),
 }
@@ -462,6 +462,12 @@ class TipsArgs(Args):
     question: str = Field(min_length=2, max_length=300, description="The visitor's question in plain words.")
     business: str | None = Field(default=None, max_length=120, description="A business id from find_businesses, or its name.")
     topic: str | None = Field(default=None, pattern="^(" + "|".join(TOPICS) + ")$", description="One subject: " + ", ".join(TOPICS) + ".")
+    town: str | None = Field(
+        default=None,
+        min_length=2,
+        max_length=60,
+        description="The town asked about. Tips cover Rovaniemi only for now, and the answer says so.",
+    )
 
 
 class ConditionsArgs(Args):
