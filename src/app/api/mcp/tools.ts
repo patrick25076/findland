@@ -350,7 +350,8 @@ export async function getDoor(input: z.infer<typeof DoorIdInput>, s = defaultSer
   const door = await s.store.getDoor(input.doorId);
   if (!door) return { error: `No door with id ${input.doorId}. Use find_businesses first.` };
   const why = await whyNotBookable(s, door);
-  return { ...doorView(door), canBook: why === null, whyNot: why ?? undefined };
+  // intel1: what travellers wrote about this business on public pages. Missing when we hold nothing.
+  return { ...doorView(door), canBook: why === null, whyNot: why ?? undefined, travellersSay: travellersSay(door.id, door.name) };
 }
 
 export async function requestBooking(input: z.infer<typeof RequestInput>, s = defaultServices()) {
@@ -458,3 +459,7 @@ export { withConfirmed } from "@/pay/listing";
 export { GetThereInput, getThere } from "@/atlas/get-there";
 export { ConditionsInput, localConditions } from "@/atlas/conditions";
 export { PlanInput, planWeekend } from "@/atlas/plan";
+
+// intel1: what travellers learned, from public pages. The code lives in src/intel, this block only passes it on.
+export { TipsInput, localTips } from "@/intel/tips";
+import { travellersSay } from "@/intel/tips";

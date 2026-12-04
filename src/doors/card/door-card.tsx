@@ -6,6 +6,7 @@ import type { Fact } from "@/contracts/fact";
 import { registeredLine } from "@/register/line";
 import { steadyFor } from "@/keenable/time-machine/steady";
 import { PriceLines } from "@/prices/price-line";
+import { TravellersSay } from "@/intel/travellers-say";
 import { reachLine } from "@/owner-channel/router/choose-channel";
 import { accentFromImage } from "./accent";
 import { removeListing } from "./actions";
@@ -122,6 +123,7 @@ export function DoorCard({ door, requestHref, onRequest, showRemove = true }: Pr
         )}
 
         <PriceLines door={door} />
+        <TravellersSay door={door} />
 
         <p className="text-sm text-zinc-600" data-testid="reach-line">
           {reachLine(door)}

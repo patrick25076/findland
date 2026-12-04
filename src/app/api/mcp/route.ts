@@ -25,6 +25,7 @@ import { PASS_ARG, PassInput, gated, passStatus, withConfirmed, withPassCaller }
 import { GetThereInput, getThere } from "./tools";
 import { ConditionsInput, localConditions } from "./tools";
 import { PlanInput, planWeekend } from "./tools";
+import { TipsInput, localTips } from "./tools";
 
 
 // Whether a row of the compare table can be booked: the full check, and a quick one used when that is slow.
@@ -315,6 +316,26 @@ const handler = createMcpHandler(
         annotations: { readOnlyHint: true, openWorldHint: true },
       },
       run("plan_weekend", (input: z.infer<typeof PlanInput>) => planWeekend(input)),
+    );
+
+    // intel1: one block, the code is in src/intel.
+    server.registerTool(
+      "local_tips",
+      {
+        title: "What travellers say about Rovaniemi",
+        description:
+          "What real travellers and guide writers learned about visiting Rovaniemi, from forum threads, trip reports, travel guides, review pages and local news that we read and indexed ahead of time. Answers at once. " +
+          "Ask a plain question: is a husky safari worth it, which month has snow, how to reach Santa Claus Village without a car, what to wear at minus 20, what disappointed people, how far ahead to book. " +
+          "Give business (a doorId or a name) for tips about one business, or topic to stay on one subject. Returns the 5 to 8 best tips, each in our own words with its feeling (praise, warning or neutral), " +
+          "its sources with links, the date, and sourceCount: how many separate pages say the same. " +
+          "These are experiences and opinions, not checked facts: say 'travellers say', show the source link and the date with each tip, and say so when old is true. " +
+          "A tip with someTravellersReport true is a serious claim made on at least two separate sites: keep the words 'some travellers report' and give the links. " +
+          "thin true means we hold little on the question: say so and do not fill the gap from general knowledge. " +
+          "For prices, opening hours and how to book use find_businesses and get_door, for live weather local_conditions, for the northern lights tonight aurora_outlook.",
+        inputSchema: TipsInput,
+        annotations: { readOnlyHint: true },
+      },
+      run("local_tips", (input: z.infer<typeof TipsInput>) => localTips(input)),
     );
   },
   {
