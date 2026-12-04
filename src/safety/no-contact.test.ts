@@ -1,4 +1,8 @@
 // THE THURSDAY RULE: no code path can phone, email, message or submit a form to a real business.
+// ONE EXCEPTION, named here and nowhere else (owner's decision, 4 December): src/act, built by act1. A cloud
+// browser completes a real booking on an allow listed site for a team member, only with a team pass and only
+// after a human confirmed that exact run. It is fenced in by src/safety/act-exception.test.ts. Everything below
+// stays as strict as before: the booking flow, the channels and the gate have no exception.
 // Run: pnpm dlx tsx --test src/safety/no-contact.test.ts
 //
 // This test uses the real wiring (getServices) with every outside channel switched on, live mode, stage calls
@@ -124,7 +128,8 @@ function files(dir: string): string[] {
 }
 
 test("every file that can call, write to or fill a form for someone is on the checked list", () => {
-  const found = files("src").filter((f) => SENDER_MARKS.test(readFileSync(f, "utf8")) && !f.startsWith("src/safety/"));
+  // src/act is the one named exception. It has its own, stricter test: src/safety/act-exception.test.ts.
+  const found = files("src").filter((f) => SENDER_MARKS.test(readFileSync(f, "utf8")) && !f.startsWith("src/safety/") && !f.startsWith("src/act/"));
   const unknown = found.filter((f) => !(f in SENDERS));
   assert.deepEqual(unknown, [], `new code that can contact someone: ${unknown.join(", ")}. Check it sits behind src/safe/gate.ts, then add it to SENDERS in this test.`);
 });

@@ -1,5 +1,5 @@
 owner: Patrick's agent (sec1)
-status: done
+status: doing
 folders: src/safety (new), src/app/stage (new), scripts/safety (new), one guard line in each team page, action and route that writes, small blocks in src/safe/limits.ts, src/safe/gate.ts, src/keenable/limit.ts, src/app/api/mcp/route.ts, src/app/live/state/route.ts, tasks/sec1.md, tasks/NOTE-for-all-untrusted-text.md, tasks/NOTE-for-pay1-security.md, tasks/NOTE-for-mcp-server-sec1.md
 on the demo path: the stage switch page (still two clicks, after the key is typed once) and every stranger's call to the connector
 
@@ -369,7 +369,27 @@ Not proved live: the same through mcp.findland.app. Its own limiter (60 a minute
 Local server: 18 of 18 tools list the `pass` argument; get_door and find_businesses with a made up pass answer
 as before.
 
+### 9. The one exception: act1's real booking run (owner's decision, 4 December)
+
+Tonight a cloud browser completes a real booking on a real site for a team member (act1, folder src/act, tools
+book_for_me, get_booking_run, confirm_booking_run, cancel_booking_run). This weakens the Thursday rule on
+purpose, for this one path only. What I did before any of its code landed:
+
+- `src/safety/no-contact.test.ts` names the exception in its first lines and stays strict for every other
+  path: the booking flow, the channels and the gate have no exception.
+- `src/safety/act-exception.test.ts` (5 tests, in `pnpm check`) fences the exception: only files under
+  src/app may import src/act; src/act may not use the call, email or owner channel code; the four tool names
+  can be registered only in the connector route; once src/act has code it must use the shared constant time
+  team pass check and must not log a pass, token, cookie or card field. 2 of the 5 are skipped until there is code.
+- `tasks/NOTE-for-act1-security.md`: what I will attack (pass on every tool, the allow list, the stop before
+  the final click, replay of a yes, the watch address, the signed in browser page) written as what to build.
+  Findings go at its bottom as the code lands.
+- `pnpm -s test:safety`: 100 tests, 98 pass, 0 fail, 2 skipped (no act code yet).
+
+State: no act1 code on main yet. The review starts with its first ship.
+
 ## Not done yet
+- The review of act1's code (section 9): waiting for its first ship.
 - Opening the reset page WITH the key on the live site (see "The stage key on the live site" above): I may not read .env.local, so this is one command for the lead.
 - A live call with a real team code: same reason. The code path is tested with made up codes.
 
