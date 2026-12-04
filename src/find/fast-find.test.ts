@@ -59,7 +59,8 @@ test("husky safari in Rovaniemi answers from the town file, no live build", asyn
   const out = await findBusinesses({ query: "husky safari", town: "Rovaniemi" }, s);
   assert.equal(calls.length, 0);
   assert.equal(out.count, 5);
-  assert.ok(out.businesses.some((b) => b.doorId === "door-huskypoint-fi"));
+  // Which five come first turns with the day and the caller among equals (rank1), so no single operator is pinned.
+  assert.ok(out.businesses.every((b) => /rovaniemi/i.test(String(b.town ?? ""))), "every result is a Rovaniemi business");
   assert.ok(await store.getDoor(out.businesses[1].doorId), "a returned town door can be read with get_door");
 });
 

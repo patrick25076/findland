@@ -23,9 +23,12 @@ const door = (id: string, extra: Partial<Door> = {}): Door => ({
 const req = (doorId: string) => ({ doorId, what: "Husky safari", when: "2026-12-05T11:00", partySize: 2, guestName: "Anna" });
 
 test("the engine file's bookUrl is the first choice for the booking link, with its system, source and time", () => {
-  const id = "door-babahusky-com";
+  // An operator with a booking address in the engine file and no calendar book1 can read (Babahusky, used before,
+  // is now read live by book1, so its next step is check_availability).
+  const id = "door-reindeerjourney-fi";
   const engine = engineView(id);
   assert.ok(engine.bookUrl?.startsWith("https://"), "engine1 has a booking address for this operator");
+  assert.equal(operatorFor(id), null, "book1 cannot read this operator's calendar");
   const plan = planFor(door(id));
   assert.equal(plan.bookingLink?.url, engine.bookUrl);
   assert.equal(plan.bookingLink?.source, engine.bookingEngineDetail?.source);
