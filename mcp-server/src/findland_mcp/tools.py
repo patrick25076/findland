@@ -292,7 +292,9 @@ class AnyArgs(Args):
 COVERED: Final = frozenset(
     {"find_businesses", "get_door", "request_booking", "get_booking", "cancel_booking", *(v[0] for v in PASS.values())}
 )
-NEVER: Final[frozenset[str]] = frozenset()  # none today: findland_pass is read-only (checks a code, or says what the pass is)
+NEVER: Final[frozenset[str]] = frozenset()  # none by name today: findland_pass is read-only (checks a code, or says what the pass is)
+# An app tool whose name says it moves money is never offered, whatever ships in the app later (decided 4 Dec).
+PAYMENT: Final = re.compile(r"pay|buy|charge|card|wallet|checkout|purchase|refund|invoice|billing|subscri", re.IGNORECASE)
 TOOL_NAME: Final = re.compile(r"^[a-z][a-z0-9_]{1,63}$")
 MAX_ARGS: Final = 16_000
 # A pass code (the `pass` argument) goes to the app as given, and is never logged nor kept in an answer: wherever the
@@ -320,7 +322,7 @@ def forwardable(t: Mapping[str, Any]) -> dict[str, Any] | None:
     included (the app's server decides who may use them, e.g. book_for_me needs the team's code), never payments."""
     name, notes = t.get("name"), t.get("annotations")
     hints: Mapping[str, Any] = notes if isinstance(notes, Mapping) else {}
-    if not isinstance(name, str) or not TOOL_NAME.match(name) or name in COVERED or name in NEVER:
+    if not isinstance(name, str) or not TOOL_NAME.match(name) or name in COVERED or name in NEVER or PAYMENT.search(name):
         return None
     schema = t.get("inputSchema")
     read_only = hints.get("readOnlyHint") is True and hints.get("destructiveHint") is not True

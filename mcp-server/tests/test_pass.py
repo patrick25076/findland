@@ -268,3 +268,14 @@ async def test_a_finished_booking_run_that_is_gone_is_not_found() -> None:
     gone.call = lambda tool, args, *, write: _error(gone.answer)  # type: ignore[method-assign]
     env = await FindLand(gone).call("get_booking", {"id": "req_0123456789abcdef"})
     assert env.refusal is not None and env.refusal.code == Code.NOT_FOUND
+
+
+def test_an_app_tool_that_moves_money_is_never_offered_but_the_pass_check_is() -> None:
+    from findland_mcp.tools import forwardable
+
+    hints = {"readOnlyHint": False}
+    for name in ("pay_listing", "buy_pass", "charge_card", "wallet_top_up", "checkout_order", "refund_booking", "save_card"):
+        assert forwardable({"name": name, "description": "x", "inputSchema": {"type": "object"}, "annotations": hints}) is None, name
+    assert forwardable(
+        {"name": "findland_pass", "description": "x", "inputSchema": {"type": "object"}, "annotations": {"readOnlyHint": True}}
+    )

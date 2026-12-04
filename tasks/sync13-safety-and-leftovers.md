@@ -19,3 +19,4 @@ on the demo path: yes
 ## Result
 Connector make check (399). App: pnpm check, all app tests 402 of 404 (the two old stale tests).
 - whats_on for another town: "listed on its own events page (linked below)"; README counts 34 tools.
+- An app tool whose name says it moves money (pay, buy, charge, card, wallet, checkout, purchase, refund, invoice, billing, subscribe) is never offered by the connector; findland_pass stays.
