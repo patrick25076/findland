@@ -66,7 +66,7 @@ shows only what was asked.
 | The northern lights | Tonight's chance, best hours, Kp, cloud and moon; one map with three views: NOAA's live aurora oval as a heat map (by day, tonight's band estimated from the Kp forecast), last night from space (NASA's night satellite picture), and a live sky camera; dark spots, "Find a tour for tonight" |
 | A stay | A plan day by day: tours with live prices and free places from each operator's own booking system, food, weather, the total, Book on each line |
 | Getting there | The cheapest and fastest flight with price and Book, the direct trains from Helsinki, the airport bus |
-| Right now | The road camera at Santa Claus Village with a Watch live video, air and road temperature, daylight, the next trains in with their delay |
+| Right now | The road camera at Santa Claus Village three ways: the newest picture (refreshed every minute), the last 3 hours as a time-lapse, and the city's live video; air and road temperature, daylight, the next trains in with their delay |
 | The weather | Each day's high and low, sky, sun up, holidays, what to wear |
 | What travellers say | Tips from public pages, each with how many sites said it, its age and the links |
 | Free things to do | Ski tracks, trails and lean-tos on a map, from Finland's national register |

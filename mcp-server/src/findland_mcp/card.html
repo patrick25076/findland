@@ -184,7 +184,7 @@ filter:invert(1) hue-rotate(180deg) brightness(.78) contrast(.92) saturate(.45)}
 .seg button{height:26px;padding:0 11px;border:0;border-radius:999px;background:none;color:rgba(255,255,255,.72);font:600 12px var(--f-ui);cursor:pointer}
 .seg button.on{background:rgba(255,255,255,.16);color:#fff}
 iframe.live{position:absolute;inset:0;width:100%;height:100%;border:0;z-index:3;background:#000}
-.n-cam .lv{position:absolute;right:8px;top:8px;z-index:4;height:30px;padding:0 12px;font-size:12px;background:rgba(6,8,13,.66);color:#fff;border:1px solid rgba(255,255,255,.18);border-radius:999px;cursor:pointer}
+.n-cam img.tl{z-index:2;transition:opacity .45s linear}
 .map .chip,.n-cam .chip{z-index:4}
 .map .m{position:absolute;width:18px;height:18px;margin:-9px 0 0 -9px;display:grid;place-items:center;background:var(--mist);color:var(--night);
 font:700 10px/1 var(--f-ui);box-shadow:0 0 0 2px var(--night),0 0 14px rgba(189,239,217,.75)}
@@ -1003,19 +1003,66 @@ html[data-mode=fullscreen] .map,html[data-mode=fullscreen] .map.wide{height:min(
       img.onerror = function () { box.remove(); resize(); };
       img.src = src;
       var still = "Santa Claus Village" + (str(cam.at) ? " · " + str(cam.at) : ""), camChip = el("span", "chip"), camText = document.createTextNode(still);
+      var fresh = src.split("?")[0];  // the camera's newest picture, asked for again every minute while the card is open
+      setInterval(function () {
+        if (box.querySelector("iframe, img.tl.on") || document.hidden) return;
+        var next = new Image();
+        next.onload = function () { img.src = next.src; };
+        next.src = fresh + "?t=" + Math.floor(Date.now() / 60000);
+      }, 60000);
       add(box, img, add(camChip, el("i", "r"), camText));
-      var tv = liveOf(d.live);
-      if (tv) {
-        var watch = el("button", "go lv", "Watch live");
-        watch.type = "button";
-        watch.addEventListener("click", function () {
+      var tv = liveOf(d.live), frames = arr(d.timelapse).map(obj).filter(function (f) {
+        return /^https:\/\/weathercam\.digitraffic\.fi\/C\d{7}\.jpg\?versionId=[A-Za-z0-9._-]{8,80}$/.test(str(f.image));
+      });
+      var views = [{ key: "now", label: "Now" }];
+      if (frames.length >= 6) views.push({ key: "lapse", label: "Last 3 h" });
+      if (tv) views.push({ key: "live", label: "Live" });
+      if (views.length > 1) {  // the still picture, Fintraffic's own pictures as a time-lapse, or the owner's live video
+        var seg = el("div", "seg"), timer = null, lapse = null;
+        var stop = function () {
+          if (timer) clearInterval(timer);
+          timer = null;
+          if (lapse) { lapse[0].remove(); lapse[1].remove(); }
+          lapse = null;
           var f = box.querySelector("iframe");
-          if (f) { f.remove(); watch.textContent = "Watch live"; camText.textContent = still; return; }
-          box.insertBefore(liveFrame(tv), camChip);
-          watch.textContent = "Still picture";
-          camText.textContent = "Live · " + tv.name + (tv.by ? " · " + tv.by : "");
+          if (f) f.remove();
+        };
+        views.forEach(function (v, k) {
+          var b = el("button", k ? "" : "on", v.label);
+          b.type = "button";
+          b.addEventListener("click", function () {
+            seg.querySelectorAll("button").forEach(function (x) { x.classList.toggle("on", x === b); });
+            stop();
+            camText.textContent = still;
+            if (v.key === "live") {
+              box.insertBefore(liveFrame(tv), camChip);
+              camText.textContent = "Live · " + tv.name + (tv.by ? " · " + tv.by : "");
+            }
+            if (v.key === "lapse") {  // played here like a video: two pictures crossfading, each once it has arrived
+              var shots = frames.map(function (f) { var i = new Image(); i.decoding = "async"; i.src = str(f.image); return { img: i, at: str(f.at) }; });
+              var n = 0, front = 0;
+              lapse = [el("img", "tl"), el("img", "tl")];
+              lapse.forEach(function (x) { x.alt = "The last 3 hours at Santa Claus Village"; box.insertBefore(x, camChip); });
+              timer = setInterval(function () {
+                for (var t = 0; t < shots.length; t++) {
+                  var s2 = shots[(n + t) % shots.length];
+                  if (s2.img.complete && s2.img.naturalWidth) {
+                    n = (n + t + 1) % shots.length;
+                    var back = lapse[1 - front];
+                    back.src = s2.img.src;
+                    back.classList.add("on");
+                    lapse[front].classList.remove("on");
+                    front = 1 - front;
+                    camText.textContent = "Last 3 h · " + s2.at + (n === 0 ? " · now" : "");
+                    return;
+                  }
+                }
+              }, 650);
+            }
+          });
+          add(seg, b);
         });
-        add(box, watch);
+        add(box, seg);
       }
       add(s, box);
     }

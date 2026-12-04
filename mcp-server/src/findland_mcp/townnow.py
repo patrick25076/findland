@@ -7,6 +7,7 @@ error, never a wait past `timeout`. Answers are kept 60 seconds. One log line pe
 
 import asyncio
 import math
+import re
 import time
 from collections.abc import Mapping
 from datetime import UTC, date, datetime, timedelta
@@ -28,6 +29,8 @@ TRAINS_URL: Final = (
 CAMERA: Final = {"id": "C14568", "preset": "C1456801", "name": "Road 4 at Santa Claus Village, looking north"}
 CAMERA_DATA: Final = f"https://tie.digitraffic.fi/api/weathercam/v1/stations/{CAMERA['id']}/data"
 CAMERA_IMAGE: Final = f"https://weathercam.digitraffic.fi/{CAMERA['preset']}.jpg"
+CAMERA_HISTORY: Final = f"https://tie.digitraffic.fi/api/weathercam/v1/stations/{CAMERA['id']}/history"
+FRAMES: Final = 18  # a time-lapse of the last 3 hours: every picture (the camera takes one every 10 minutes)
 ROAD_WEATHER: Final = "https://tie.digitraffic.fi/api/weather/v1/stations/14068/data"
 SOURCE: Final = {"name": "Fintraffic Digitraffic", "url": "https://www.digitraffic.fi/en/", "licence": "CC BY 4.0"}
 # Where a train starts, for the line "from Helsinki". Other stations show their code.
@@ -118,6 +121,20 @@ def camera_view(raw: object) -> dict[str, Any] | None:
     return {"name": CAMERA["name"], "image": f"{CAMERA_IMAGE}?t={stamp}", "at": clock(taken)}
 
 
+def timelapse_view(raw: object, frames: int = FRAMES) -> list[dict[str, str]]:
+    """The camera's own pictures of the last hours, oldest first, as a low-frame time-lapse the card plays itself.
+    Fintraffic keeps one every 10 minutes for 24 hours (CC BY 4.0); the oldest one is skipped, it may be expiring."""
+    presets = raw.get("presets") if isinstance(raw, dict) else None
+    shot = next((p for p in presets or [] if isinstance(p, dict) and p.get("id") == CAMERA["preset"]), None)
+    history = shot.get("history") if isinstance(shot, dict) else None
+    if not isinstance(history, list):
+        return []
+    pattern = re.compile(rf"^{re.escape(CAMERA_IMAGE)}\?versionId=[A-Za-z0-9._-]{{8,80}}$")
+    kept = [h for h in history[1:] if isinstance(h, dict) and pattern.match(str(h.get("imageUrl") or ""))]
+    picked = kept[-frames:]  # the newest ones, oldest first
+    return [{"image": str(h["imageUrl"]), "at": clock(h.get("lastModified")) or ""} for h in picked]
+
+
 class Live(Protocol):
     async def now(self) -> dict[str, Any]: ...
 
@@ -139,10 +156,19 @@ class Digitraffic:
         found, hit = self._cache.get("now")
         if found and hit is not None:
             return hit
-        trains, camera, road = await asyncio.gather(
-            self._get("trains", TRAINS_URL), self._get("camera", CAMERA_DATA), self._get("road_weather", ROAD_WEATHER)
+        trains, camera, road, history = await asyncio.gather(
+            self._get("trains", TRAINS_URL),
+            self._get("camera", CAMERA_DATA),
+            self._get("road_weather", ROAD_WEATHER),
+            self._get("camera_history", CAMERA_HISTORY),
         )
-        out = assemble(self._clock(), trains_view(trains) if trains is not None else None, camera_view(camera), road_view(road))
+        out = assemble(
+            self._clock(),
+            trains_view(trains) if trains is not None else None,
+            camera_view(camera),
+            road_view(road),
+            timelapse_view(history),
+        )
         if len(out["missing"]) < 3:  # a minute of nothing is not kept: the next ask tries again
             self._cache.put("now", out)
         return out
@@ -166,7 +192,11 @@ class Digitraffic:
 
 
 def assemble(
-    now: datetime, trains: list[dict[str, Any]] | None, camera: dict[str, Any] | None, road: dict[str, Any] | None
+    now: datetime,
+    trains: list[dict[str, Any]] | None,
+    camera: dict[str, Any] | None,
+    road: dict[str, Any] | None,
+    timelapse: list[dict[str, str]] | None = None,
 ) -> dict[str, Any]:
     local = now.astimezone(HELSINKI)
     light = daylight(local.date())
@@ -182,6 +212,7 @@ def assemble(
         "camera": camera,
         "road": road,
         "live": LIVE_TOWN,
+        "timelapse": timelapse or [],
         "missing": missing,
         "source": SOURCE,
     }
@@ -221,7 +252,10 @@ class FakeLive:
         ]
         camera = {"name": CAMERA["name"], "image": f"{CAMERA_IMAGE}?t=202612040852", "at": "10:52"}
         road = {"air_c": -10.2, "road_c": -8.9, "wind_ms": 0.8, "at": "10:55"}
-        return assemble(self._clock(), trains, camera, road)
+        timelapse = [
+            {"image": f"{CAMERA_IMAGE}?versionId=sample{i:04d}x", "at": f"{3 + i // 3:02d}:{(i % 3) * 20:02d}"} for i in range(FRAMES)
+        ]
+        return assemble(self._clock(), trains, camera, road, timelapse)
 
 
 # ---------- the aurora oval over Lapland (NOAA SWPC OVATION, every 5 minutes) ----------

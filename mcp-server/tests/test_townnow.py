@@ -129,3 +129,19 @@ async def test_the_now_and_aurora_answers_carry_an_owners_live_camera() -> None:
     for env in (now, sky):
         live = (env.data or {})["live"]
         assert len(live["video"]) == 11 and live["url"].endswith(live["video"]) and live["by"]
+
+
+def test_the_timelapse_keeps_every_picture_of_the_last_three_hours_oldest_first() -> None:
+    from findland_mcp.townnow import CAMERA_IMAGE, timelapse_view
+
+    history = [
+        {"lastModified": f"2026-12-04T{h:02d}:{m:02d}:00Z", "imageUrl": f"{CAMERA_IMAGE}?versionId=v{h:02d}{m:02d}abcdef"}
+        for h in range(24)
+        for m in (2, 12, 22, 32, 42, 52)
+    ]
+    history.append({"lastModified": "2026-12-04T23:59:00Z", "imageUrl": "https://evil.example/x.jpg"})
+    raw = {"presets": [{"id": "C1456801", "history": history}, {"id": "C1456802", "history": history}]}
+    frames = timelapse_view(raw)
+    assert len(frames) == 18 and frames[-1]["image"].endswith("v2352abcdef") and frames[-2]["image"].endswith("v2342abcdef")
+    assert all("evil" not in f["image"] for f in frames) and frames[0]["image"] < frames[-1]["image"]  # oldest first
+    assert timelapse_view(None) == [] and timelapse_view({"presets": []}) == []
