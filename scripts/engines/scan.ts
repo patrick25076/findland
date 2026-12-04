@@ -42,7 +42,7 @@ export type EngineRow = {
   // Said plainly when the answer is thin.
   note?: string;
 };
-type Saved = { town: string; readBy: string; updatedAt: string; doors: Record<string, EngineRow> };
+export type Saved = { town: string; readBy: string; updatedAt: string; doors: Record<string, EngineRow> };
 
 const KIND_ORDER = [
   "husky safari", "reindeer farm", "northern lights tour", "snowmobile tour", "attraction", "theme park", "ice fishing", "sauna",
@@ -126,7 +126,7 @@ const clean = (html: string) =>
     .replace(/&#0?38;/g, "&")
     .replace(/&#x2F;/gi, "/");
 
-const site = (h: string) => h.replace(/^www\./, "").split(".").slice(-2).join(".");
+export const site = (h: string) => h.replace(/^www\./, "").split(".").slice(-2).join(".");
 
 function snippet(html: string, index: number, length: number): string {
   const from = Math.max(0, index - 60);
@@ -139,18 +139,19 @@ type Hit = { print: Print; url: string; evidence: string; sourceUrl: string; cou
 const BOOK_LINK = /online-sales\/|\/embeds\/book\/|\/items\/\d|johku\.(?:com|fi)\/|\/book|\/shop|checkout|reserv|varaa/i;
 const ASSET = /\.(?:js|css|png|jpe?g|svg|gif|webp|woff2?|ico|json)(?:\?|$)/i;
 
-function printsIn(html: string, pageUrl: string, ownSite: string): Hit[] {
+export function printsIn(html: string, pageUrl: string, ownSite: string): Hit[] {
   const hits: Hit[] = [];
   for (const print of PRINTS) {
     const found = [...html.matchAll(print.re)];
     if (!found.length) continue;
     // A link a person can open beats a script or a style file.
-    const weak = (t: string) => ASSET.test(t) || /static\.|cdn\.|\/assets\/|www\.bokun\.io|\/embeds\/(?:api|script)\/|portable-search-bar/.test(t);
+    // A vendor's bare home page is never where a guest books.
+    const weak = (t: string) => ASSET.test(t) || /^(?:https?:)?\/\/(?:www\.)?[a-z0-9-]+\.[a-z]+\/?(?:\?.*)?$/i.test(t) ||/static\.|cdn\.|fonts\.|uploads\.|maps\.|\/\/(?:www\.)?profitroom\.com\/|privacy|tietosuoja|\/terms|\/legal|support\.|\/assets\/|www\.bokun\.io|\/embeds\/(?:api|script)\/|portable-search-bar/.test(t);
     const best =
       found.find((m) => /^(?:https?:)?\/\//.test(m[0]) && BOOK_LINK.test(m[0]) && !weak(m[0])) ??
       found.find((m) => /^https?:/.test(m[0]) && !weak(m[0])) ??
       found[0];
-    const text = best[0];
+    const text = best[0].replace(/&amp;/g, "&");
     // The operator's own pages are not a marketplace listing of itself.
     if (/^https?:/.test(text) && site(new URL(text).host) === ownSite && print.rank === 3) continue;
     hits.push({
@@ -302,6 +303,26 @@ async function readSite(door: TownDoor): Promise<EngineRow> {
   return { ...base, engine: "unknown", engineName: "not found", sourceUrl: first.url, pagesRead, note: `${thin} The page may build itself in the browser, which this reader does not run.` };
 }
 
+const EAT = new Set(["restaurant", "cafe", "pub", "bar"]);
+const STAY_SYSTEMS = new Set(["profitroom", "mews", "cloudbeds", "sirvoy", "beds24", "lodgify", "smoobu", "bookvisit", "moder", "hotellinx", "nettihotelli", "hotelrunner", "booking-com", "airbnb"]);
+const SYSTEM_ROWS = (r: EngineRow) => !["form", "email", "phone", "unknown", "unreadable"].includes(r.engine);
+
+// Says plainly where a row is thinner than it looks.
+function tidy(r: EngineRow): EngineRow {
+  const notes: string[] = r.note ? [r.note] : [];
+  if (r.engine === "wix-bookings" && r.bookUrl === r.sourceUrl) {
+    const route = /"\.\/book-online"/.test(r.evidence ?? "");
+    if (route) r.bookUrl = new URL("/book-online", r.sourceUrl).toString();
+    else notes.push("The site has Wix Bookings installed. We did not see the page where a guest uses it, so the link is the page we read.");
+  } else if (SYSTEM_ROWS(r) && r.bookUrl === r.sourceUrl && !r.ids && !/^own /.test(r.engineName)) {
+    notes.push(`The ${r.engineName} script is on this page. We did not see a direct booking address, so the link is the page itself.`);
+  }
+  if (EAT.has(r.kind) && STAY_SYSTEMS.has(r.engine)) {
+    notes.push(`${r.engineName} is the room booking system of the site this place belongs to. No table booking of its own was seen.`);
+  }
+  return { ...r, note: notes.length ? [...new Set(notes)].join(" ") : undefined };
+}
+
 async function main() {
   const saved: Saved = existsSync(OUT) ? JSON.parse(readFileSync(OUT, "utf8")) : { town: "Rovaniemi", readBy: UA, updatedAt: "", doors: {} };
   const doors = loadDoors();
@@ -333,7 +354,7 @@ async function main() {
         console.log(`[scan] ${g![0].id} error ${(e as Error).message}`);
         return null;
       });
-      if (row) for (const d of g) saved.doors[d.id] = { ...row, name: d.name, kind: d.kind };
+      if (row) for (const d of g) saved.doors[d.id] = tidy({ ...row, name: d.name, kind: d.kind });
       done += 1;
       if (row) console.log(`[scan] ${done}/${bySite.size} ${g[0].name}: ${row.engineName}${row.bookUrl ? ` ${row.bookUrl}` : ""}`);
       if (done % 10 === 0) save();
@@ -348,4 +369,4 @@ async function main() {
   for (const [name, n] of [...count].sort((a, b) => b[1] - a[1])) console.log(`${String(n).padStart(4)}  ${name}`);
 }
 
-main();
+if (process.argv[1]?.endsWith("scan.ts")) main();

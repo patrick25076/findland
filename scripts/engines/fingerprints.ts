@@ -39,10 +39,12 @@ export const PRINTS: Print[] = [
     rank: 1,
     re: host("johku\\.(?:com|fi)"),
     ids: (html) => {
-      const shops = all(html, /https?:\/\/(?:www\.)?johku\.(?:com|fi)\/([a-z0-9_-]+)/gi).filter((s) => !/^(static|assets|js|css|img|api|fi|en)$/i.test(s));
-      const hosts = all(html, /https?:\/\/([a-z0-9-]+\.johku\.(?:com|fi))/gi).filter((h) => !/^(static|cdn|assets|www|api)\./i.test(h));
-      const shop = shops.length ? `https://johku.com/${shops[0]}` : hosts.length ? `https://${hosts[0]}` : undefined;
-      return shop ? { shop } : undefined;
+      const hosts = all(html, /https?:\/\/([a-z0-9-]+\.johku\.(?:com|fi))/gi).filter((h) => !/^(static|cdn|assets|www|api|analytics|widget|maps)\./i.test(h));
+      const shops = all(html, /https?:\/\/(?:www\.)?johku\.(?:com|fi)\/([a-z0-9_-]+)/gi).filter((s) => !/^(static|assets|js|css|img|api|fi|en|widget|widgets)$/i.test(s));
+      const shop = hosts.length ? `https://${hosts[0]}` : shops.length ? `https://johku.com/${shops[0]}` : undefined;
+      const shopId = all(html, /\bshop-id="([a-z0-9_-]+)"/gi);
+      if (!shop && !shopId.length) return undefined;
+      return { ...(shop ? { shop } : {}), ...(shopId.length ? { shopId: shopId[0] } : {}) };
     },
   },
   {
@@ -51,7 +53,7 @@ export const PRINTS: Print[] = [
     rank: 1,
     re: host("fareharbor\\.com"),
     ids: (html) => {
-      const short = all(html, /fareharbor\.com\/(?:embeds\/(?:book|script|calendar|api\/v1\/companies)\/)?([a-z0-9_-]+)\//gi).filter((s) => !/^(embeds|static|api|images?|js|css)$/i.test(s));
+      const short = all(html, /fareharbor\.com\/(?:embeds\/(?:book|calendar)\/|embeds\/script\/(?:items|calendar|book|tickets)\/|api\/v1\/companies\/)([a-z0-9_-]+)\//gi).filter((s) => !/^(embeds|static|api|images?|js|css|items|calendar|book)$/i.test(s));
       const items = all(html, /fareharbor\.com\/[^\s"'<>]*items\/(\d+)/gi);
       if (!short.length) return undefined;
       return { shortname: short[0], ...(items.length ? { itemIds: items } : {}) };
