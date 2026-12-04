@@ -452,6 +452,8 @@ async function pressFinal() {
     }
   }
   await sleep(600);
+  // Some sites show "Booking your activity..." for a moment first: the reference comes after it.
+  for (let i = 0; i < 40 && /booking your activity|processing/i.test(await textOf("body", 3000)); i++) await sleep(1000);
   const text = await textOf(recipe.after.text || "body", 1800);
   let number = null;
   if (recipe.after.number) { const m = text.match(new RegExp(recipe.after.number, "i")); if (m) number = m[1] || m[0]; }
