@@ -305,5 +305,743 @@
    "sauna Kemijärvi"
   ],
   "readAt": "2026-12-04T13:03:08.624Z"
+ },
+ "saunat.fi": {
+  "dropped": "its pages do not mention Kemijärvi or Kemijärvi",
+  "foundBy": [
+   "sauna Kemijärvi"
+  ],
+  "readAt": "2026-12-04T13:03:10.778Z"
+ },
+ "manawa.com": {
+  "dropped": "its pages do not mention Kemijärvi or Kemijärvi",
+  "foundBy": [
+   "northern lights tour Kemijärvi"
+  ],
+  "readAt": "2026-12-04T13:03:00.003Z"
+ },
+ "ski.fi": {
+  "dropped": "its pages do not mention Kemijärvi or Kemijärvi",
+  "foundBy": [
+   "ski rental Kemijärvi"
+  ],
+  "readAt": "2026-12-04T13:03:17.971Z"
+ },
+ "pyha.fi": {
+  "dropped": "its pages do not mention Kemijärvi or Kemijärvi",
+  "foundBy": [
+   "ski rental Kemijärvi",
+   "ice fishing snowshoe fatbike tour Kemijärvi"
+  ],
+  "readAt": "2026-12-04T13:03:19.304Z"
+ },
+ "saunaatlas.com": {
+  "dropped": "its pages do not mention Kemijärvi or Kemijärvi",
+  "foundBy": [
+   "sauna Kemijärvi"
+  ],
+  "readAt": "2026-12-04T13:03:10.666Z"
+ },
+ "suomutunturi.fi": {
+  "door": {
+   "id": "door-suomutunturi-fi",
+   "name": "Suomutunturi",
+   "town": "Kemijärvi",
+   "website": "https://suomutunturi.fi",
+   "offers": [
+    {
+     "name": "Aurora Villat"
+    },
+    {
+     "name": "Ravintola Takka"
+    },
+    {
+     "name": "Ravintola Ailo"
+    },
+    {
+     "name": "Arctic Ski Bistro"
+    },
+    {
+     "name": "Yksityistunnit"
+    },
+    {
+     "name": "Ryhmätunnit"
+    },
+    {
+     "name": "2 h",
+     "price": "120 € + petrol"
+    },
+    {
+     "name": "3 h",
+     "price": "150 € + gas"
+    },
+    {
+     "name": "1 day (10am-5pm)",
+     "price": "26 € + gas"
+    },
+    {
+     "name": "1 day extra day",
+     "price": "320 € + gas +200 €"
+    },
+    {
+     "name": "Sukset, sauvat ja monot"
+    },
+    {
+     "name": "Lumilauta ja kengät"
+    }
+   ],
+   "hours": "7:00 – 21:00",
+   "phone": "+358 207 199 110",
+   "email": "vuokraamo@suomutunturi.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Suomutunturi",
+     "sourceUrl": "https://www.suomutunturi.fi/",
+     "readAt": "2026-12-04T13:03:26.876Z"
+    },
+    {
+     "about": "town",
+     "value": "Kemijärvi",
+     "sourceUrl": "https://www.suomutunturi.fi/",
+     "readAt": "2026-12-04T13:03:26.876Z"
+    },
+    {
+     "about": "hours",
+     "value": "7:00 – 21:00",
+     "sourceUrl": "https://www.suomutunturi.fi/",
+     "readAt": "2026-12-04T13:03:26.876Z"
+    },
+    {
+     "about": "area",
+     "value": "Itä-Lapin",
+     "sourceUrl": "https://www.suomutunturi.fi/valinevuokraamo/",
+     "readAt": "2026-12-04T13:03:26.876Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 207 199 110",
+     "sourceUrl": "https://www.suomutunturi.fi/hiihtokoulu/",
+     "readAt": "2026-12-04T13:03:26.876Z"
+    },
+    {
+     "about": "email",
+     "value": "vuokraamo@suomutunturi.fi",
+     "sourceUrl": "https://www.suomutunturi.fi/hiihtokoulu/",
+     "readAt": "2026-12-04T13:03:26.876Z"
+    },
+    {
+     "about": "offer",
+     "value": "Aurora Villat",
+     "sourceUrl": "https://www.suomutunturi.fi/",
+     "readAt": "2026-12-04T13:03:26.876Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ravintola Takka",
+     "sourceUrl": "https://www.suomutunturi.fi/",
+     "readAt": "2026-12-04T13:03:26.876Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ravintola Ailo",
+     "sourceUrl": "https://www.suomutunturi.fi/",
+     "readAt": "2026-12-04T13:03:26.876Z"
+    },
+    {
+     "about": "offer",
+     "value": "Arctic Ski Bistro",
+     "sourceUrl": "https://www.suomutunturi.fi/",
+     "readAt": "2026-12-04T13:03:26.876Z"
+    },
+    {
+     "about": "offer",
+     "value": "Yksityistunnit",
+     "sourceUrl": "https://www.suomutunturi.fi/hiihtokoulu/",
+     "readAt": "2026-12-04T13:03:26.876Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ryhmätunnit",
+     "sourceUrl": "https://www.suomutunturi.fi/hiihtokoulu/",
+     "readAt": "2026-12-04T13:03:26.876Z"
+    },
+    {
+     "about": "offer",
+     "value": "2 h, 120 € + petrol",
+     "sourceUrl": "https://www.suomutunturi.fi/en/moottorikelkkailu-ja-vuokraus/",
+     "readAt": "2026-12-04T13:03:26.876Z"
+    },
+    {
+     "about": "offer",
+     "value": "3 h, 150 € + gas",
+     "sourceUrl": "https://www.suomutunturi.fi/en/moottorikelkkailu-ja-vuokraus/",
+     "readAt": "2026-12-04T13:03:26.876Z"
+    },
+    {
+     "about": "offer",
+     "value": "1 day (10am-5pm), 26 € + gas",
+     "sourceUrl": "https://www.suomutunturi.fi/en/moottorikelkkailu-ja-vuokraus/",
+     "readAt": "2026-12-04T13:03:26.876Z"
+    },
+    {
+     "about": "offer",
+     "value": "1 day extra day, 320 € + gas +200 €",
+     "sourceUrl": "https://www.suomutunturi.fi/en/moottorikelkkailu-ja-vuokraus/",
+     "readAt": "2026-12-04T13:03:26.876Z"
+    },
+    {
+     "about": "offer",
+     "value": "Sukset, sauvat ja monot",
+     "sourceUrl": "https://www.suomutunturi.fi/valinevuokraamo/",
+     "readAt": "2026-12-04T13:03:26.876Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lumilauta ja kengät",
+     "sourceUrl": "https://www.suomutunturi.fi/valinevuokraamo/",
+     "readAt": "2026-12-04T13:03:26.876Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Voit ostaa Suomun hissiliput verkosta tai paikan päältä.",
+     "sourceUrl": "https://www.suomutunturi.fi/hinnasto/",
+     "readAt": "2026-12-04T13:03:26.876Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://www.suomutunturi.fi/favicon.ico",
+     "sourceUrl": "https://www.suomutunturi.fi/",
+     "readAt": "2026-12-04T13:03:26.876Z"
+    },
+    {
+     "about": "image",
+     "value": "https://www.suomutunturi.fi/wp-content/uploads/2025/05/main_snowy_scenery.jpg",
+     "sourceUrl": "https://www.suomutunturi.fi/",
+     "readAt": "2026-12-04T13:03:26.876Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "ski rental Kemijärvi",
+   "moottorikelkkasafari Kemijärvi"
+  ],
+  "readAt": "2026-12-04T13:03:21.116Z"
+ },
+ "huts.fi": {
+  "dropped": "its pages do not mention Kemijärvi or Kemijärvi",
+  "foundBy": [
+   "ski rental Kemijärvi"
+  ],
+  "readAt": "2026-12-04T13:03:22.048Z"
+ },
+ "snowmobilerent.com": {
+  "dropped": "its pages do not mention Kemijärvi or Kemijärvi",
+  "foundBy": [
+   "ski rental Kemijärvi"
+  ],
+  "readAt": "2026-12-04T13:03:23.472Z"
+ },
+ "pyhasafaris.com": {
+  "dropped": "its pages do not mention Kemijärvi or Kemijärvi",
+  "foundBy": [
+   "ice fishing snowshoe fatbike tour Kemijärvi",
+   "moottorikelkkasafari Kemijärvi"
+  ],
+  "readAt": "2026-12-04T13:03:26.876Z"
+ },
+ "lappicreative.fi": {
+  "door": {
+   "id": "door-lappicreative-fi",
+   "name": "Plan your private experience",
+   "town": "Kemijärvi",
+   "website": "https://lappicreative.fi",
+   "offers": [
+    {
+     "name": "Private Lapland Day Experience",
+     "price": "1290 € (1-4 person)"
+    },
+    {
+     "name": "Evening Snowshoe to a Fell in Lapland",
+     "price": "150 euroa"
+    },
+    {
+     "name": "Evening ice fishing with a local guide in Lapland and a chance to see the Northern Lights",
+     "price": "100 euroa"
+    },
+    {
+     "name": "Evening Campfire Experience in Lapland",
+     "price": "100 euroa"
+    }
+   ],
+   "phone": "+ 358 402173588",
+   "email": "lappicreative@gmail.com",
+   "bookingMethod": "form",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Plan your private experience",
+     "sourceUrl": "https://www.lappicreative.fi/private-experiences-lapland",
+     "readAt": "2026-12-04T13:03:33.021Z"
+    },
+    {
+     "about": "town",
+     "value": "Kemijärvi",
+     "sourceUrl": "https://www.lappicreative.fi/",
+     "readAt": "2026-12-04T13:03:33.021Z"
+    },
+    {
+     "about": "area",
+     "value": "Pyhä, Luosto and Kemijärvi",
+     "sourceUrl": "https://www.lappicreative.fi/",
+     "readAt": "2026-12-04T13:03:33.021Z"
+    },
+    {
+     "about": "phone",
+     "value": "+ 358 402173588",
+     "sourceUrl": "https://www.lappicreative.fi/private-experiences-lapland",
+     "readAt": "2026-12-04T13:03:33.021Z"
+    },
+    {
+     "about": "email",
+     "value": "lappicreative@gmail.com",
+     "sourceUrl": "https://www.lappicreative.fi/service-page/evening-snowshoe-to-a-fell-in-lapland",
+     "readAt": "2026-12-04T13:03:33.021Z"
+    },
+    {
+     "about": "offer",
+     "value": "Private Lapland Day Experience, 1290 € (1-4 person)",
+     "sourceUrl": "https://www.lappicreative.fi/private-experiences-lapland",
+     "readAt": "2026-12-04T13:03:33.021Z"
+    },
+    {
+     "about": "offer",
+     "value": "Evening Snowshoe to a Fell in Lapland, 150 euroa",
+     "sourceUrl": "https://www.lappicreative.fi/service-page/evening-snowshoe-to-a-fell-in-lapland",
+     "readAt": "2026-12-04T13:03:33.021Z"
+    },
+    {
+     "about": "offer",
+     "value": "Evening ice fishing with a local guide in Lapland and a chance to see the Northern Lights, 100 euroa",
+     "sourceUrl": "https://www.lappicreative.fi/service-page/evening-ice-fishing-under-arctic-sky",
+     "readAt": "2026-12-04T13:03:33.021Z"
+    },
+    {
+     "about": "offer",
+     "value": "Evening Campfire Experience in Lapland, 100 euroa",
+     "sourceUrl": "https://www.lappicreative.fi/service-page/evening-campfire-experience-in-lapland",
+     "readAt": "2026-12-04T13:03:33.021Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "form: Send request and we will get back to you personally to plan your experience",
+     "sourceUrl": "https://www.lappicreative.fi/private-experiences-lapland",
+     "readAt": "2026-12-04T13:03:33.021Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "Cancellations must be made at least 7 days before the tour for a full refund.",
+     "sourceUrl": "https://www.lappicreative.fi/service-page/evening-snowshoe-to-a-fell-in-lapland",
+     "readAt": "2026-12-04T13:03:33.021Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://www.lappicreative.fi/favicon.ico",
+     "sourceUrl": "https://www.lappicreative.fi/",
+     "readAt": "2026-12-04T13:03:33.021Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "ice fishing snowshoe fatbike tour Kemijärvi",
+   "ice fishing snowshoe fatbike tour Kemijärvi",
+   "Kemijärvi Kemijärvi activities company Lapland"
+  ],
+  "readAt": "2026-12-04T13:03:28.341Z"
+ },
+ "uptransfers.com": {
+  "dropped": "its pages do not mention Kemijärvi or Kemijärvi",
+  "foundBy": [
+   "taxi airport transfer Kemijärvi"
+  ],
+  "readAt": "2026-12-04T13:03:33.022Z"
+ },
+ "guossi.com": {
+  "dropped": "its pages do not mention Kemijärvi or Kemijärvi",
+  "foundBy": [
+   "ice fishing snowshoe fatbike tour Kemijärvi"
+  ],
+  "readAt": "2026-12-04T13:03:33.004Z"
+ },
+ "centraltaxi.fi": {
+  "door": {
+   "id": "door-centraltaxi-fi",
+   "name": "Central Taxi",
+   "town": "Kemijärvi",
+   "website": "https://centraltaxi.fi",
+   "offers": [
+    {
+     "name": "Paikalliset palvelut ja Kela-kuljetukset"
+    },
+    {
+     "name": "Fixed-price transfers to popular resorts"
+    },
+    {
+     "name": "Northern Lights Aurora Tours"
+    }
+   ],
+   "phone": "+358 400 137 250",
+   "bookingMethod": "phone",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Central Taxi",
+     "sourceUrl": "https://www.centraltaxi.fi/",
+     "readAt": "2026-12-04T13:03:38.975Z"
+    },
+    {
+     "about": "town",
+     "value": "Kemijärvi",
+     "sourceUrl": "https://www.centraltaxi.fi/",
+     "readAt": "2026-12-04T13:03:38.975Z"
+    },
+    {
+     "about": "area",
+     "value": "Kemijärvi, Rovaniemi, and Eastern Lapland",
+     "sourceUrl": "https://www.centraltaxi.fi/",
+     "readAt": "2026-12-04T13:03:38.975Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 400 137 250",
+     "sourceUrl": "https://www.centraltaxi.fi/",
+     "readAt": "2026-12-04T13:03:38.975Z"
+    },
+    {
+     "about": "offer",
+     "value": "Paikalliset palvelut ja Kela-kuljetukset",
+     "sourceUrl": "https://www.centraltaxi.fi/",
+     "readAt": "2026-12-04T13:03:38.975Z"
+    },
+    {
+     "about": "offer",
+     "value": "Fixed-price transfers to popular resorts",
+     "sourceUrl": "https://www.centraltaxi.fi/",
+     "readAt": "2026-12-04T13:03:38.975Z"
+    },
+    {
+     "about": "offer",
+     "value": "Northern Lights Aurora Tours",
+     "sourceUrl": "https://www.centraltaxi.fi/",
+     "readAt": "2026-12-04T13:03:38.975Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "phone: Book your transfer: +358 400 137 250",
+     "sourceUrl": "https://www.centraltaxi.fi/",
+     "readAt": "2026-12-04T13:03:38.975Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://www.centraltaxi.fi/favicon.ico",
+     "sourceUrl": "https://www.centraltaxi.fi/",
+     "readAt": "2026-12-04T13:03:38.975Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "taxi airport transfer Kemijärvi"
+  ],
+  "readAt": "2026-12-04T13:03:37.418Z"
+ },
+ "rukasafaris.fi": {
+  "dropped": "its pages do not mention Kemijärvi or Kemijärvi",
+  "foundBy": [
+   "ice fishing snowshoe fatbike tour Kemijärvi"
+  ],
+  "readAt": "2026-12-04T13:03:30.252Z"
+ },
+ "gobytaxi.com": {
+  "dropped": "its pages do not mention Kemijärvi or Kemijärvi",
+  "foundBy": [
+   "taxi airport transfer Kemijärvi"
+  ],
+  "readAt": "2026-12-04T13:03:38.976Z"
+ },
+ "kontiokoskioy.fi": {
+  "door": {
+   "id": "door-kontiokoskioy-fi",
+   "name": "Taksi Kontiokoski",
+   "town": "Kemijärvi",
+   "website": "https://kontiokoskioy.fi",
+   "offers": [
+    {
+     "name": "Kela-taksi"
+    },
+    {
+     "name": "taksipalvelut"
+    },
+    {
+     "name": "tilauskuljetukset"
+    },
+    {
+     "name": "TAKSI-KEMIJÄRVI"
+    },
+    {
+     "name": "Kela-taksi – AUTO #9525"
+    },
+    {
+     "name": "Taksipalvelut Kontiokoski"
+    },
+    {
+     "name": "TAKSI – KEMIJÄRVI"
+    },
+    {
+     "name": "Taxi services"
+    },
+    {
+     "name": "Asuntovaunu",
+     "price": "Kysy hintaa!"
+    },
+    {
+     "name": "Moottorikelkka",
+     "price": "400 €/vrk (9-16) tai 300 €/4h"
+    }
+   ],
+   "phone": "040 354 8391",
+   "email": "info@kontiokoskioy.fi",
+   "bookingMethod": "phone",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Taksi Kontiokoski",
+     "sourceUrl": "https://www.kontiokoskioy.fi/",
+     "readAt": "2026-12-04T13:03:44.103Z"
+    },
+    {
+     "about": "town",
+     "value": "Kemijärvi",
+     "sourceUrl": "https://www.kontiokoskioy.fi/",
+     "readAt": "2026-12-04T13:03:44.103Z"
+    },
+    {
+     "about": "area",
+     "value": "Kemijärvi, Pyhätunturi, Pelkosenniemi ja Suomutunturi",
+     "sourceUrl": "https://www.kontiokoskioy.fi/",
+     "readAt": "2026-12-04T13:03:44.103Z"
+    },
+    {
+     "about": "phone",
+     "value": "040 354 8391",
+     "sourceUrl": "https://www.kontiokoskioy.fi/",
+     "readAt": "2026-12-04T13:03:44.103Z"
+    },
+    {
+     "about": "email",
+     "value": "info@kontiokoskioy.fi",
+     "sourceUrl": "https://www.kontiokoskioy.fi/taxi-services/",
+     "readAt": "2026-12-04T13:03:44.103Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kela-taksi",
+     "sourceUrl": "https://www.kontiokoskioy.fi/",
+     "readAt": "2026-12-04T13:03:44.103Z"
+    },
+    {
+     "about": "offer",
+     "value": "taksipalvelut",
+     "sourceUrl": "https://www.kontiokoskioy.fi/",
+     "readAt": "2026-12-04T13:03:44.103Z"
+    },
+    {
+     "about": "offer",
+     "value": "tilauskuljetukset",
+     "sourceUrl": "https://www.kontiokoskioy.fi/",
+     "readAt": "2026-12-04T13:03:44.103Z"
+    },
+    {
+     "about": "offer",
+     "value": "TAKSI-KEMIJÄRVI",
+     "sourceUrl": "https://www.kontiokoskioy.fi/",
+     "readAt": "2026-12-04T13:03:44.103Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kela-taksi – AUTO #9525",
+     "sourceUrl": "https://www.kontiokoskioy.fi/taksipalvelut/",
+     "readAt": "2026-12-04T13:03:44.103Z"
+    },
+    {
+     "about": "offer",
+     "value": "Taksipalvelut Kontiokoski",
+     "sourceUrl": "https://www.kontiokoskioy.fi/taksipalvelut/",
+     "readAt": "2026-12-04T13:03:44.103Z"
+    },
+    {
+     "about": "offer",
+     "value": "TAKSI – KEMIJÄRVI",
+     "sourceUrl": "https://www.kontiokoskioy.fi/taksipalvelut/",
+     "readAt": "2026-12-04T13:03:44.103Z"
+    },
+    {
+     "about": "offer",
+     "value": "Taxi services",
+     "sourceUrl": "https://www.kontiokoskioy.fi/taxi-services/",
+     "readAt": "2026-12-04T13:03:44.103Z"
+    },
+    {
+     "about": "offer",
+     "value": "Asuntovaunu, Kysy hintaa!",
+     "sourceUrl": "https://www.kontiokoskioy.fi/vuokraus/",
+     "readAt": "2026-12-04T13:03:44.103Z"
+    },
+    {
+     "about": "offer",
+     "value": "Moottorikelkka, 400 €/vrk (9-16) tai 300 €/4h",
+     "sourceUrl": "https://www.kontiokoskioy.fi/vuokraus/",
+     "readAt": "2026-12-04T13:03:44.103Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "phone: Meidät saat kiinni numerosta 040 354 8391 tai Kemijärven Taksikeskuskesta.",
+     "sourceUrl": "https://www.kontiokoskioy.fi/",
+     "readAt": "2026-12-04T13:03:44.103Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://www.kontiokoskioy.fi/favicon.ico",
+     "sourceUrl": "https://www.kontiokoskioy.fi/",
+     "readAt": "2026-12-04T13:03:44.103Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2020, status active. Business ID 3118357-5",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3118357-5",
+     "readAt": "2026-12-04T13:03:44.187Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "taxi airport transfer Kemijärvi",
+   "taxi airport transfer Kemijärvi",
+   "taxi airport transfer Kemijärvi"
+  ],
+  "readAt": "2026-12-04T13:03:38.686Z"
+ },
+ "kemijoki.fi": {
+  "dropped": "its pages do not mention Kemijärvi or Kemijärvi",
+  "foundBy": [
+   "Kemijärvi Kemijärvi activities company Lapland"
+  ],
+  "readAt": "2026-12-04T13:03:42.497Z"
+ },
+ "apukkaresort.fi": {
+  "dropped": "its pages do not mention Kemijärvi or Kemijärvi",
+  "foundBy": [
+   "glass igloo cabins accommodation Kemijärvi",
+   "glass igloo cabins accommodation Kemijärvi"
+  ],
+  "readAt": "2026-12-04T13:03:44.188Z"
+ },
+ "ranuaresort.com": {
+  "dropped": "its pages do not mention Kemijärvi or Kemijärvi",
+  "foundBy": [
+   "glass igloo cabins accommodation Kemijärvi",
+   "glass igloo cabins accommodation Kemijärvi"
+  ],
+  "readAt": "2026-12-04T13:03:44.910Z"
+ },
+ "welcomepickups.com": {
+  "dropped": "its pages do not mention Kemijärvi or Kemijärvi",
+  "foundBy": [
+   "taxi airport transfer Kemijärvi"
+  ],
+  "readAt": "2026-12-04T13:03:40.174Z"
+ },
+ "online.santashotels.fi": {
+  "dropped": "its pages do not mention Kemijärvi or Kemijärvi",
+  "foundBy": [
+   "glass igloo cabins accommodation Kemijärvi"
+  ],
+  "readAt": "2026-12-04T13:03:46.489Z"
+ },
+ "arcticsnowhotel.fi": {
+  "dropped": "its pages do not mention Kemijärvi or Kemijärvi",
+  "foundBy": [
+   "glass igloo cabins accommodation Kemijärvi"
+  ],
+  "readAt": "2026-12-04T13:03:51.921Z"
+ },
+ "utsjokiresort.fi": {
+  "dropped": "its pages do not mention Kemijärvi or Kemijärvi",
+  "foundBy": [
+   "glass igloo cabins accommodation Kemijärvi"
+  ],
+  "readAt": "2026-12-04T13:03:49.528Z"
+ },
+ "johka.fi": {
+  "dropped": "its pages do not mention Kemijärvi or Kemijärvi",
+  "foundBy": [
+   "glass igloo cabins accommodation Kemijärvi"
+  ],
+  "readAt": "2026-12-04T13:03:47.552Z"
+ },
+ "kj-experience.com": {
+  "dropped": "its pages do not mention Kemijärvi or Kemijärvi",
+  "foundBy": [
+   "moottorikelkkasafari Kemijärvi"
+  ],
+  "readAt": "2026-12-04T13:03:56.171Z"
+ },
+ "kolaextreme.fi": {
+  "dropped": "its pages do not mention Kemijärvi or Kemijärvi",
+  "foundBy": [
+   "moottorikelkkasafari Kemijärvi"
+  ],
+  "readAt": "2026-12-04T13:04:00.596Z"
+ },
+ "retkikohteet.fi": {
+  "dropped": "its pages do not mention Kemijärvi or Kemijärvi",
+  "foundBy": [
+   "moottorikelkkasafari Kemijärvi"
+  ],
+  "readAt": "2026-12-04T13:04:00.310Z"
+ },
+ "mokkielamaa.fi": {
+  "dropped": "its pages do not mention Kemijärvi or Kemijärvi",
+  "foundBy": [
+   "majoitus mökit Kemijärvi",
+   "majoitus mökit Kemijärvi",
+   "majoitus mökit Kemijärvi",
+   "majoitus mökit Kemijärvi"
+  ],
+  "readAt": "2026-12-04T13:04:03.110Z"
+ },
+ "laplandstays.com": {
+  "dropped": "its pages do not mention Kemijärvi or Kemijärvi",
+  "foundBy": [
+   "majoitus mökit Kemijärvi"
+  ],
+  "readAt": "2026-12-04T13:04:05.193Z"
+ },
+ "nettimokki.com": {
+  "dropped": "its pages do not mention Kemijärvi or Kemijärvi",
+  "foundBy": [
+   "majoitus mökit Kemijärvi"
+  ],
+  "readAt": "2026-12-04T13:04:03.792Z"
+ },
+ "luosto.fi": {
+  "dropped": "could not read: the Keenable API did not respond within 20000 ms",
+  "foundBy": [
+   "moottorikelkkasafari Kemijärvi"
+  ],
+  "readAt": "2026-12-04T13:03:57.226Z"
  }
 }

@@ -1,0 +1,236 @@
+{
+ "town": "Rovaniemi",
+ "readBy": "FindlandBot/1.0 (+https://findland.app; reads public pages only, one page every 2 seconds)",
+ "updatedAt": "2026-12-04T13:04:36.372Z",
+ "doors": {
+  "door-kemijarvi-osm-node-4019711215": {
+   "name": "Hostel Kemijärvi",
+   "kind": "hostel",
+   "website": "http://www.lohenlomakeskus.fi/retkeilymaja/",
+   "readAt": "2026-12-04T13:04:22.833Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "http://www.lohenlomakeskus.fi/retkeilymaja/",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (ENOTFOUND)."
+  },
+  "door-kemijarvi-osm-node-2298167104": {
+   "name": "Kemijärven taksikeskus Oy",
+   "kind": "taxi",
+   "website": "http://personal.inet.fi/palvelu/taksikemijarvi/index.html",
+   "readAt": "2026-12-04T13:04:22.839Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "http://personal.inet.fi/palvelu/taksikemijarvi/index.html",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (ENOTFOUND)."
+  },
+  "door-kemijarvi-centraltaxi-fi": {
+   "name": "Central Taxi",
+   "kind": "taxi",
+   "website": "https://centraltaxi.fi",
+   "readAt": "2026-12-04T13:04:22.839Z",
+   "engine": "phone",
+   "engineName": "phone only",
+   "bookUrl": "tel:+358400137250",
+   "evidence": "gb(255, 249, 249)\"><strong>Soita Esalle:</strong> </span><a href=\"tel:+358400137250\" target=\"\" style=\"cursor: pointer \"><span style=\"color: rgb",
+   "sourceUrl": "https://www.centraltaxi.fi/",
+   "pagesRead": [
+    "https://www.centraltaxi.fi/"
+   ],
+   "note": "No booking system seen on 1 page read. The site gives a phone number."
+  },
+  "door-kemijarvi-osm-node-8313059321": {
+   "name": "Mokkatupa",
+   "kind": "cafe",
+   "website": "https://www.mokkatupa.fi/fi/",
+   "readAt": "2026-12-04T13:04:22.838Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://www.mokkatupa.fi/fi/",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (answer 404)."
+  },
+  "door-kemijarvi-jauriresort-com": {
+   "name": "Jauri Resort",
+   "kind": "sauna",
+   "website": "https://jauriresort.com",
+   "readAt": "2026-12-04T13:04:22.829Z",
+   "engine": "fareharbor",
+   "engineName": "FareHarbor",
+   "bookUrl": "https://fareharbor.com/embeds/book/jauriresort/?full-items=yes",
+   "ids": {
+    "shortname": "jauriresort"
+   },
+   "evidence": "ral-cta\" id=\"\" role=\"button\">Book accommodation</a><a href=\"https://fareharbor.com/embeds/book/jauriresort/?full-items=yes\" target=\"_self\" class=\"btn -cta-link -normal a-general-cta",
+   "sourceUrl": "https://www.jauriresort.com/",
+   "pagesRead": [
+    "https://www.jauriresort.com/"
+   ],
+   "also": [
+    {
+     "engine": "moder",
+     "engineName": "Moder (ModerBooking)",
+     "url": "https://app.moder.fi/jauri-resort-accommodation?lang=en",
+     "evidence": "multiple\" aria-label=\"Common actions\"> <a href=\"https://app.moder.fi/jauri-resort-accommodation?lang=en\" target=\"_self\" class=\"btn -cta-link -normal a-general-cta",
+     "sourceUrl": "https://www.jauriresort.com/"
+    }
+   ]
+  },
+  "door-kemijarvi-osm-node-2077608569": {
+   "name": "Hotelli Mestarin Kievari",
+   "kind": "hotel",
+   "website": "https://www.mestarinkievari.fi/",
+   "readAt": "2026-12-04T13:04:22.830Z",
+   "engine": "wix-bookings",
+   "engineName": "Wix Bookings",
+   "bookUrl": "https://www.mestarinkievari.fi/yhteystiedot",
+   "evidence": ".modal.tooltip.kb-link\":\"https://support.wix.com/en/article/wix-bookings-syncing-staff-members-personal-calendars-with-the-bookings-calendar",
+   "sourceUrl": "https://www.mestarinkievari.fi/yhteystiedot",
+   "pagesRead": [
+    "https://www.mestarinkievari.fi/",
+    "https://www.mestarinkievari.fi/yhteystiedot"
+   ],
+   "note": "The site has Wix Bookings installed. We did not see the page where a guest uses it, so the link is the page we read."
+  },
+  "door-kemijarvi-hotelli-kemijarven-kievari-oy-2390817-7": {
+   "name": "Hotelli Kemijärven Kievari Oy",
+   "kind": "guesthouse",
+   "website": "https://www.mestarinkievari.fi/",
+   "readAt": "2026-12-04T13:04:22.830Z",
+   "engine": "wix-bookings",
+   "engineName": "Wix Bookings",
+   "bookUrl": "https://www.mestarinkievari.fi/yhteystiedot",
+   "evidence": ".modal.tooltip.kb-link\":\"https://support.wix.com/en/article/wix-bookings-syncing-staff-members-personal-calendars-with-the-bookings-calendar",
+   "sourceUrl": "https://www.mestarinkievari.fi/yhteystiedot",
+   "pagesRead": [
+    "https://www.mestarinkievari.fi/",
+    "https://www.mestarinkievari.fi/yhteystiedot"
+   ],
+   "note": "The site has Wix Bookings installed. We did not see the page where a guest uses it, so the link is the page we read."
+  },
+  "door-kemijarvi-osm-node-10719724506": {
+   "name": "Kiuaspulla",
+   "kind": "cafe",
+   "website": "https://www.kiuaspulla.fi/",
+   "readAt": "2026-12-04T13:04:22.836Z",
+   "engine": "form",
+   "engineName": "enquiry form",
+   "bookUrl": "https://kiuaspulla.fi/yhteystiedot/",
+   "evidence": "ircle&quot;}\" data-widget_type=\"form.default\"> <form class=\"elementor-form\" method=\"post\" name=\"New Form\" aria-label=\"New Form\"> <in",
+   "sourceUrl": "https://kiuaspulla.fi/yhteystiedot/",
+   "pagesRead": [
+    "https://kiuaspulla.fi/",
+    "https://kiuaspulla.fi/yhteystiedot/"
+   ],
+   "note": "No booking system seen on 2 pages read. The site has a form to fill in."
+  },
+  "door-kemijarvi-osm-way-399231021": {
+   "name": "Hotelli Uitonniemi",
+   "kind": "hotel",
+   "website": "https://www.uitonniemi.fi/",
+   "readAt": "2026-12-04T13:04:22.831Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:info.uitonniemi@gmail.com",
+   "evidence": "+358 (0)41 317 8893</a><br />S&auml;hk&ouml;posti: <a href=\"mailto:info.uitonniemi@gmail.com\">info.uitonniemi@gmail.com</a></p> </div> </div> </div>",
+   "sourceUrl": "https://www.uitonniemi.fi/",
+   "pagesRead": [
+    "https://www.uitonniemi.fi/",
+    "https://www.uitonniemi.fi/index/hotel-uitonniemi-yhteystiedot-ja-sijainti.html"
+   ],
+   "note": "No booking system seen on 2 pages read. The site gives an email address."
+  },
+  "door-kemijarvi-lappicreative-fi": {
+   "name": "Plan your private experience",
+   "kind": "northern lights tour",
+   "website": "https://lappicreative.fi",
+   "readAt": "2026-12-04T13:04:22.796Z",
+   "engine": "wix-bookings",
+   "engineName": "Wix Bookings",
+   "bookUrl": "https://www.lappicreative.fi/book-online",
+   "evidence": "2byv\"},\"./popup-j3rwu\":{\"type\":\"Static\",\"pageId\":\"j3rwu\"},\"./book-online\":{\"type\":\"Static\",\"pageId\":\"s7525\"},\"./book-online-1\":{\"type\":\"Stat",
+   "sourceUrl": "https://www.lappicreative.fi/",
+   "pagesRead": [
+    "https://www.lappicreative.fi/",
+    "https://www.lappicreative.fi/lapland-experiences",
+    "https://www.lappicreative.fi/private-experiences-lapland"
+   ],
+   "also": [
+    {
+     "engine": "woocommerce",
+     "engineName": "own web shop (WooCommerce)",
+     "url": "https://www.lappicreative.fi/",
+     "evidence": "https://ecom.wix.com/storefront/add-to-cart\",\"tpaWidgetId\":\"add_to_cart_button\",\"appPage\":{},\"applicationId\":10988,\"appDefinitionName\":\"Chec",
+     "sourceUrl": "https://www.lappicreative.fi/"
+    }
+   ]
+  },
+  "door-kemijarvi-suomu-cabins-oy-3398732-3": {
+   "name": "Suomu Cabins Oy",
+   "kind": "guesthouse",
+   "website": "https://www.suomunmokit.fi",
+   "readAt": "2026-12-04T13:04:22.832Z",
+   "engine": "lomarengas",
+   "engineName": "Lomarengas",
+   "bookUrl": "https://www.lomarengas.fi/varaamo/suomu",
+   "evidence": "l=\"noreferrer\" target=\"_blank\" class=\"button-primary\" href=\"https://www.lomarengas.fi/varaamo/suomu\">Varaa mökki</a></div><div class=\"mobile-header-actions\"><d",
+   "sourceUrl": "https://www.suomunmokit.fi/fi",
+   "pagesRead": [
+    "https://www.suomunmokit.fi/fi",
+    "https://www.suomunmokit.fi/fi/varausehdot",
+    "https://www.suomunmokit.fi/fi/yhteys"
+   ],
+   "note": "Only a link to Lomarengas was seen. No booking system of its own on 3 pages read."
+  },
+  "door-kemijarvi-kontiokoskioy-fi": {
+   "name": "Taksi Kontiokoski",
+   "kind": "taxi",
+   "website": "https://kontiokoskioy.fi",
+   "readAt": "2026-12-04T13:04:22.840Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:Fennoa.513927@erin.posti.com",
+   "evidence": "T</p> <p><strong>Laskut pdf-muodossa<br /></strong><a href=\"mailto:Fennoa.513927@erin.posti.com\" target=\"_blank\" rel=\"noopener\">Fennoa.513927@erin.posti.co",
+   "sourceUrl": "https://www.kontiokoskioy.fi/yhteystiedot/",
+   "pagesRead": [
+    "https://www.kontiokoskioy.fi/",
+    "https://www.kontiokoskioy.fi/yhteystiedot/"
+   ],
+   "note": "No booking system seen on 2 pages read. The site gives an email address."
+  },
+  "door-kemijarvi-osm-way-220728391": {
+   "name": "Camping Kemijärvi / Pyhä Safaris",
+   "kind": "campsite",
+   "website": "https://www.campingkemijarvi.fi/",
+   "readAt": "2026-12-04T13:04:22.834Z",
+   "engine": "wp-travel-engine",
+   "engineName": "own web shop (WP Travel Engine)",
+   "bookUrl": "https://campingkemijarvi.fi/",
+   "evidence": "='wp-travel-frontend-css' href='https://campingkemijarvi.fi/wp-content/plugins/wp-travel/app/build/wp-travel-front-end.css?ver=12.1.0' media='all' /> <link rel='stylesheet' id='font-awesome-css",
+   "sourceUrl": "https://campingkemijarvi.fi/",
+   "pagesRead": [
+    "https://campingkemijarvi.fi/",
+    "https://campingkemijarvi.fi/?page_id=160",
+    "https://campingkemijarvi.fi/?page_id=2"
+   ]
+  },
+  "door-kemijarvi-suomutunturi-fi": {
+   "name": "Suomutunturi",
+   "kind": "northern lights tour",
+   "website": "https://suomutunturi.fi",
+   "readAt": "2026-12-04T13:04:22.828Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://www.suomutunturi.fi/",
+   "pagesRead": [
+    "https://www.suomutunturi.fi/",
+    "https://www.suomutunturi.fi/majoitus/aurora-villa/",
+    "https://www.suomutunturi.fi/hinnasto/",
+    "https://www.suomutunturi.fi/majoitus/hotelli-suomutunturi/",
+    "https://www.suomutunturi.fi/en/majoitus/hotelli-suomutunturi/"
+   ],
+   "note": "No booking system seen on 5 pages read. The page may build itself in the browser, which this reader does not run."
+  }
+ }
+}

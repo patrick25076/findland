@@ -1,0 +1,146 @@
+{
+ "town": "hetta",
+ "source": "Finnish Patent and Registration Office (PRH), open data of the Business Information System (YTJ), CC BY 4.0",
+ "sourceUrl": "https://avoindata.prh.fi/opendata-ytj-api/v3/companies?postCode=99400",
+ "readAt": "2026-12-04T13:04:37.571Z",
+ "listed": 48,
+ "inactive": 1,
+ "kept": 13,
+ "companies": [
+  {
+   "businessId": "0424906-5",
+   "name": "Enodak-lomakylä Ky",
+   "line": "55202",
+   "lineText": "Short-stay accommodation in apartments and rooms",
+   "form": "Limited partnership",
+   "formCode": "13",
+   "registered": "1981-09-08"
+  },
+  {
+   "businessId": "0612618-1",
+   "name": "Ounasloma Oy",
+   "line": "55202",
+   "lineText": "Short-stay accommodation in apartments and rooms",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.ounasloma.fi",
+   "address": "Ounastie 1, 99400 ENONTEKIÖ",
+   "registered": "1986-02-06"
+  },
+  {
+   "businessId": "0675649-0",
+   "name": "Hetan Majatalo Oy",
+   "tradeNames": [
+    "Hotelli Enontekiö"
+   ],
+   "line": "79110",
+   "lineText": "Travel agency activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.hetan-majatalo.fi",
+   "address": "Riekontie 8, 99400 ENONTEKIÖ",
+   "registered": "1987-11-03"
+  },
+  {
+   "businessId": "0733251-8",
+   "name": "Äkäsjärven Loma Oy",
+   "line": "55202",
+   "lineText": "Short-stay accommodation in apartments and rooms",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "1989-03-08"
+  },
+  {
+   "businessId": "1550365-5",
+   "name": "Hetan Lomakylä Avoin yhtiö",
+   "line": "55202",
+   "lineText": "Short-stay accommodation in apartments and rooms",
+   "form": "Partnership",
+   "formCode": "5",
+   "registered": "1999-09-08"
+  },
+  {
+   "businessId": "1735466-5",
+   "name": "Hetan Lumilinnan Elämysreissut Oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2001-11-28"
+  },
+  {
+   "businessId": "1761214-2",
+   "name": "Kultiman Liikenne Ky",
+   "line": "49320",
+   "lineText": "Non-scheduled passenger transport by road",
+   "form": "Limited partnership",
+   "formCode": "13",
+   "website": "www.kultimanliikenne.fi",
+   "address": "Hetantie 105, 99400 ENONTEKIÖ",
+   "registered": "2002-04-22"
+  },
+  {
+   "businessId": "2447921-2",
+   "name": "Tunturituulet Oy",
+   "tradeNames": [
+    "Hetta Safaris"
+   ],
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.hettasafaris.com",
+   "registered": "2011-12-13"
+  },
+  {
+   "businessId": "3199058-8",
+   "name": "Hetta Travel Oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.hettatravel.com",
+   "address": "Hetantie 211, 99400 ENONTEKIÖ",
+   "registered": "2021-03-21"
+  },
+  {
+   "businessId": "3408679-7",
+   "name": "Roima rantasavu Oy",
+   "line": "93290",
+   "lineText": "Amusement and recreation activities n.e.c.",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2023-11-27"
+  },
+  {
+   "businessId": "2552884-8",
+   "name": "Kyrön Loma Oy",
+   "line": "55300",
+   "lineText": "Camping grounds and recreational vehicle parks",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Kyrö 25, 99400 ENONTEKIÖ",
+   "registered": "2013-06-04"
+  },
+  {
+   "businessId": "2839188-3",
+   "name": "HetanKota Oy",
+   "line": "55100",
+   "lineText": "Hotels and similar accommodation",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.hetankota.fi",
+   "address": "Ounastie 583, 99400 ENONTEKIÖ",
+   "registered": "2017-06-12"
+  },
+  {
+   "businessId": "3600290-5",
+   "name": "Pineback Oy",
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2026-02-11"
+  }
+ ]
+}

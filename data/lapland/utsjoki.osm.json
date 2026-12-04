@@ -1,0 +1,1519 @@
+{
+ "town": "Utsjoki",
+ "centre": {
+  "lat": 69.9075,
+  "lng": 27.0286
+ },
+ "builtAt": "2026-12-04T13:04:12.025Z",
+ "doors": [
+  {
+   "id": "door-osm-node-8596198454",
+   "name": "Áitesavu",
+   "town": "Utsjoki",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Áitesavu",
+     "sourceUrl": "https://www.openstreetmap.org/node/8596198454",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "waste basket",
+     "sourceUrl": "https://www.openstreetmap.org/node/8596198454",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.9240668",
+     "sourceUrl": "https://www.openstreetmap.org/node/8596198454",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0096986",
+     "sourceUrl": "https://www.openstreetmap.org/node/8596198454",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    }
+   ],
+   "kind": "waste basket",
+   "lat": 69.9240668,
+   "lng": 27.0096986,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Utsjoki"
+  },
+  {
+   "id": "door-osm-node-1676021152",
+   "name": "Annukan grilli",
+   "town": "Utsjoki",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Annukan grilli",
+     "sourceUrl": "https://www.openstreetmap.org/node/1676021152",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "fast food",
+     "sourceUrl": "https://www.openstreetmap.org/node/1676021152",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.9069635",
+     "sourceUrl": "https://www.openstreetmap.org/node/1676021152",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0262078",
+     "sourceUrl": "https://www.openstreetmap.org/node/1676021152",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    }
+   ],
+   "kind": "fast food",
+   "lat": 69.9069635,
+   "lng": 27.0262078,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Utsjoki"
+  },
+  {
+   "id": "door-osm-way-163125174",
+   "name": "Aspa-koti Goahti",
+   "town": "Utsjoki",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Aspa-koti Goahti",
+     "sourceUrl": "https://www.openstreetmap.org/way/163125174",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "social facility",
+     "sourceUrl": "https://www.openstreetmap.org/way/163125174",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.9009849",
+     "sourceUrl": "https://www.openstreetmap.org/way/163125174",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0154726",
+     "sourceUrl": "https://www.openstreetmap.org/way/163125174",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    }
+   ],
+   "kind": "social facility",
+   "lat": 69.9009849,
+   "lng": 27.0154726,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Utsjoki"
+  },
+  {
+   "id": "door-osm-node-12498117989",
+   "name": "Aurora Service Tours",
+   "town": "Utsjoki",
+   "website": "https://tours.aurora-service.eu/",
+   "offers": [],
+   "phone": "+358 41 4763366",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Aurora Service Tours",
+     "sourceUrl": "https://www.openstreetmap.org/node/12498117989",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "tour office",
+     "sourceUrl": "https://www.openstreetmap.org/node/12498117989",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.8880359",
+     "sourceUrl": "https://www.openstreetmap.org/node/12498117989",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0213911",
+     "sourceUrl": "https://www.openstreetmap.org/node/12498117989",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://tours.aurora-service.eu/",
+     "sourceUrl": "https://www.openstreetmap.org/node/12498117989",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 41 4763366",
+     "sourceUrl": "https://www.openstreetmap.org/node/12498117989",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    }
+   ],
+   "kind": "tour office",
+   "lat": 69.8880359,
+   "lng": 27.0213911,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Utsjoki"
+  },
+  {
+   "id": "door-osm-node-12912116901",
+   "name": "Camping Lapinkylä Utsjoki Oy",
+   "town": "Utsjoki",
+   "offers": [],
+   "phone": "+35840 5591542",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Camping Lapinkylä Utsjoki Oy",
+     "sourceUrl": "https://www.openstreetmap.org/node/12912116901",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "campsite",
+     "sourceUrl": "https://www.openstreetmap.org/node/12912116901",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.905089",
+     "sourceUrl": "https://www.openstreetmap.org/node/12912116901",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0202278",
+     "sourceUrl": "https://www.openstreetmap.org/node/12912116901",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+35840 5591542",
+     "sourceUrl": "https://www.openstreetmap.org/node/12912116901",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    }
+   ],
+   "kind": "campsite",
+   "lat": 69.905089,
+   "lng": 27.0202278,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Utsjoki"
+  },
+  {
+   "id": "door-osm-node-12645235687",
+   "name": "Davvenásti",
+   "town": "Utsjoki",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Davvenásti",
+     "sourceUrl": "https://www.openstreetmap.org/node/12645235687",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "cinema",
+     "sourceUrl": "https://www.openstreetmap.org/node/12645235687",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.8946228",
+     "sourceUrl": "https://www.openstreetmap.org/node/12645235687",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0137556",
+     "sourceUrl": "https://www.openstreetmap.org/node/12645235687",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    }
+   ],
+   "kind": "cinema",
+   "lat": 69.8946228,
+   "lng": 27.0137556,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Utsjoki"
+  },
+  {
+   "id": "door-osm-node-6118871718",
+   "name": "Deatnu",
+   "town": "Utsjoki",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Deatnu",
+     "sourceUrl": "https://www.openstreetmap.org/node/6118871718",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/6118871718",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.9263389",
+     "sourceUrl": "https://www.openstreetmap.org/node/6118871718",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.998948",
+     "sourceUrl": "https://www.openstreetmap.org/node/6118871718",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 69.9263389,
+   "lng": 26.998948,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Utsjoki"
+  },
+  {
+   "id": "door-osm-way-163125156",
+   "name": "Eräkone",
+   "town": "Utsjoki",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Eräkone",
+     "sourceUrl": "https://www.openstreetmap.org/way/163125156",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "car repair",
+     "sourceUrl": "https://www.openstreetmap.org/way/163125156",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.8993769",
+     "sourceUrl": "https://www.openstreetmap.org/way/163125156",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0126914",
+     "sourceUrl": "https://www.openstreetmap.org/way/163125156",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    }
+   ],
+   "kind": "car repair",
+   "lat": 69.8993769,
+   "lng": 27.0126914,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Utsjoki"
+  },
+  {
+   "id": "door-osm-way-1383564984",
+   "name": "Geologinen polku pysäköintialue",
+   "town": "Utsjoki",
+   "website": "https://www.luontoon.fi/fi/palvelut/geologinen-polku-pysakointialue-pysakointi-120374",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Geologinen polku pysäköintialue",
+     "sourceUrl": "https://www.openstreetmap.org/way/1383564984",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "parking",
+     "sourceUrl": "https://www.openstreetmap.org/way/1383564984",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.9027118",
+     "sourceUrl": "https://www.openstreetmap.org/way/1383564984",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0144027",
+     "sourceUrl": "https://www.openstreetmap.org/way/1383564984",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.luontoon.fi/fi/palvelut/geologinen-polku-pysakointialue-pysakointi-120374",
+     "sourceUrl": "https://www.openstreetmap.org/way/1383564984",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    }
+   ],
+   "kind": "parking",
+   "lat": 69.9027118,
+   "lng": 27.0144027,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Utsjoki"
+  },
+  {
+   "id": "door-osm-node-12498117988",
+   "name": "Haraldin Paja",
+   "town": "Utsjoki",
+   "offers": [],
+   "phone": "+358 40 7240406",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Haraldin Paja",
+     "sourceUrl": "https://www.openstreetmap.org/node/12498117988",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "jewelry shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/12498117988",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.8898291",
+     "sourceUrl": "https://www.openstreetmap.org/node/12498117988",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0203304",
+     "sourceUrl": "https://www.openstreetmap.org/node/12498117988",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 7240406",
+     "sourceUrl": "https://www.openstreetmap.org/node/12498117988",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    }
+   ],
+   "kind": "jewelry shop",
+   "lat": 69.8898291,
+   "lng": 27.0203304,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Utsjoki"
+  },
+  {
+   "id": "door-osm-node-3426879993",
+   "name": "Hotel Utsjoki",
+   "town": "Utsjoki",
+   "website": "https://www.hotelutsjoki.fi/",
+   "offers": [],
+   "phone": "+358 40 580 1770",
+   "email": "hotel@hotelutsjoki.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hotel Utsjoki",
+     "sourceUrl": "https://www.openstreetmap.org/node/3426879993",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hotel",
+     "sourceUrl": "https://www.openstreetmap.org/node/3426879993",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.9059381",
+     "sourceUrl": "https://www.openstreetmap.org/node/3426879993",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0351152",
+     "sourceUrl": "https://www.openstreetmap.org/node/3426879993",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.hotelutsjoki.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/3426879993",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 580 1770",
+     "sourceUrl": "https://www.openstreetmap.org/node/3426879993",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "email",
+     "value": "hotel@hotelutsjoki.fi",
+     "sourceUrl": "https://www.openstreetmap.org/node/3426879993",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    }
+   ],
+   "kind": "hotel",
+   "lat": 69.9059381,
+   "lng": 27.0351152,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Utsjoki"
+  },
+  {
+   "id": "door-osm-node-12498117991",
+   "name": "Jyri Kiuru Design",
+   "town": "Utsjoki",
+   "website": "https://www.jyrikiuru.fi/",
+   "offers": [],
+   "phone": "+358 40 0740040",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Jyri Kiuru Design",
+     "sourceUrl": "https://www.openstreetmap.org/node/12498117991",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "carpenter",
+     "sourceUrl": "https://www.openstreetmap.org/node/12498117991",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.889373",
+     "sourceUrl": "https://www.openstreetmap.org/node/12498117991",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.030281",
+     "sourceUrl": "https://www.openstreetmap.org/node/12498117991",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.jyrikiuru.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/12498117991",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 0740040",
+     "sourceUrl": "https://www.openstreetmap.org/node/12498117991",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    }
+   ],
+   "kind": "carpenter",
+   "lat": 69.889373,
+   "lng": 27.030281,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Utsjoki"
+  },
+  {
+   "id": "door-osm-way-1473694967",
+   "name": "Kelo Glass Igloo",
+   "town": "Utsjoki",
+   "website": "https://utsjokiresort.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kelo Glass Igloo",
+     "sourceUrl": "https://www.openstreetmap.org/way/1473694967",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "guesthouse",
+     "sourceUrl": "https://www.openstreetmap.org/way/1473694967",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.9101945",
+     "sourceUrl": "https://www.openstreetmap.org/way/1473694967",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0528114",
+     "sourceUrl": "https://www.openstreetmap.org/way/1473694967",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://utsjokiresort.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/way/1473694967",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 69.9101945,
+   "lng": 27.0528114,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Utsjoki"
+  },
+  {
+   "id": "door-osm-node-13520230094",
+   "name": "Kesänavetta",
+   "town": "Utsjoki",
+   "website": "https://utsjokiresort.fi/fi/ravintolat/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kesänavetta",
+     "sourceUrl": "https://www.openstreetmap.org/node/13520230094",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/13520230094",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.909743",
+     "sourceUrl": "https://www.openstreetmap.org/node/13520230094",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0508071",
+     "sourceUrl": "https://www.openstreetmap.org/node/13520230094",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://utsjokiresort.fi/fi/ravintolat/",
+     "sourceUrl": "https://www.openstreetmap.org/node/13520230094",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 69.909743,
+   "lng": 27.0508071,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Utsjoki"
+  },
+  {
+   "id": "door-osm-way-163145188",
+   "name": "Kylätalo Giisa",
+   "town": "Utsjoki",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kylätalo Giisa",
+     "sourceUrl": "https://www.openstreetmap.org/way/163145188",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "community centre",
+     "sourceUrl": "https://www.openstreetmap.org/way/163145188",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.9045544",
+     "sourceUrl": "https://www.openstreetmap.org/way/163145188",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.021546",
+     "sourceUrl": "https://www.openstreetmap.org/way/163145188",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    }
+   ],
+   "kind": "community centre",
+   "lat": 69.9045544,
+   "lng": 27.021546,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Utsjoki"
+  },
+  {
+   "id": "door-osm-node-5761857142",
+   "name": "Loganjárga",
+   "town": "Utsjoki",
+   "offers": [],
+   "hours": "May 15-Oct 1",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Loganjárga",
+     "sourceUrl": "https://www.openstreetmap.org/node/5761857142",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "toilets",
+     "sourceUrl": "https://www.openstreetmap.org/node/5761857142",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.912805",
+     "sourceUrl": "https://www.openstreetmap.org/node/5761857142",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0344047",
+     "sourceUrl": "https://www.openstreetmap.org/node/5761857142",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "May 15-Oct 1",
+     "sourceUrl": "https://www.openstreetmap.org/node/5761857142",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    }
+   ],
+   "kind": "toilets",
+   "lat": 69.912805,
+   "lng": 27.0344047,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Utsjoki"
+  },
+  {
+   "id": "door-osm-node-13522699237",
+   "name": "Luonnonvarakeskus",
+   "town": "Utsjoki",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Luonnonvarakeskus",
+     "sourceUrl": "https://www.openstreetmap.org/node/13522699237",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "research",
+     "sourceUrl": "https://www.openstreetmap.org/node/13522699237",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.9095994",
+     "sourceUrl": "https://www.openstreetmap.org/node/13522699237",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0443287",
+     "sourceUrl": "https://www.openstreetmap.org/node/13522699237",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    }
+   ],
+   "kind": "research",
+   "lat": 69.9095994,
+   "lng": 27.0443287,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Utsjoki"
+  },
+  {
+   "id": "door-osm-way-1350908644",
+   "name": "Nisulammen uimapaikka",
+   "town": "Utsjoki",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Nisulammen uimapaikka",
+     "sourceUrl": "https://www.openstreetmap.org/way/1350908644",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "bathing place",
+     "sourceUrl": "https://www.openstreetmap.org/way/1350908644",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.8865402",
+     "sourceUrl": "https://www.openstreetmap.org/way/1350908644",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0265967",
+     "sourceUrl": "https://www.openstreetmap.org/way/1350908644",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    }
+   ],
+   "kind": "bathing place",
+   "lat": 69.8865402,
+   "lng": 27.0265967,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Utsjoki"
+  },
+  {
+   "id": "door-osm-way-230772269",
+   "name": "Ovdalsdasvarri naturreservat",
+   "town": "Utsjoki",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ovdalsdasvarri naturreservat",
+     "sourceUrl": "https://www.openstreetmap.org/way/230772269",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "nature reserve",
+     "sourceUrl": "https://www.openstreetmap.org/way/230772269",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.9692986",
+     "sourceUrl": "https://www.openstreetmap.org/way/230772269",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.9757746",
+     "sourceUrl": "https://www.openstreetmap.org/way/230772269",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    }
+   ],
+   "kind": "nature reserve",
+   "lat": 69.9692986,
+   "lng": 26.9757746,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Utsjoki"
+  },
+  {
+   "id": "door-osm-node-12144440708",
+   "name": "Pedar Jalvi -pääkirjasto",
+   "town": "Utsjoki",
+   "website": "https://www.utsjoki.fi/kirjasto",
+   "offers": [],
+   "phone": "+358 40 181 0261",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Pedar Jalvi -pääkirjasto",
+     "sourceUrl": "https://www.openstreetmap.org/node/12144440708",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "library",
+     "sourceUrl": "https://www.openstreetmap.org/node/12144440708",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.8939432",
+     "sourceUrl": "https://www.openstreetmap.org/node/12144440708",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0136479",
+     "sourceUrl": "https://www.openstreetmap.org/node/12144440708",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.utsjoki.fi/kirjasto",
+     "sourceUrl": "https://www.openstreetmap.org/node/12144440708",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 181 0261",
+     "sourceUrl": "https://www.openstreetmap.org/node/12144440708",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    }
+   ],
+   "kind": "library",
+   "lat": 69.8939432,
+   "lng": 27.0136479,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Utsjoki"
+  },
+  {
+   "id": "door-osm-node-12809657019",
+   "name": "Pisara",
+   "town": "Utsjoki",
+   "website": "https://utsjokiresort.fi/fi/ravintolat/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Pisara",
+     "sourceUrl": "https://www.openstreetmap.org/node/12809657019",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/12809657019",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.9099914",
+     "sourceUrl": "https://www.openstreetmap.org/node/12809657019",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0507989",
+     "sourceUrl": "https://www.openstreetmap.org/node/12809657019",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://utsjokiresort.fi/fi/ravintolat/",
+     "sourceUrl": "https://www.openstreetmap.org/node/12809657019",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 69.9099914,
+   "lng": 27.0507989,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Utsjoki"
+  },
+  {
+   "id": "door-osm-node-2168864742",
+   "name": "Pub Rastigaisa",
+   "town": "Utsjoki",
+   "website": "https://www.rastigaisa.net/PUB_RASTIGAISA.html",
+   "offers": [],
+   "hours": "Mo-Th 08:00-21:00; Fr 08:00-02:00; Sa 14:00-02:00; Su 14:00-21:00",
+   "phone": "+358 40 7008154",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Pub Rastigaisa",
+     "sourceUrl": "https://www.openstreetmap.org/node/2168864742",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/2168864742",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.9069847",
+     "sourceUrl": "https://www.openstreetmap.org/node/2168864742",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0242875",
+     "sourceUrl": "https://www.openstreetmap.org/node/2168864742",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.rastigaisa.net/PUB_RASTIGAISA.html",
+     "sourceUrl": "https://www.openstreetmap.org/node/2168864742",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 7008154",
+     "sourceUrl": "https://www.openstreetmap.org/node/2168864742",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Th 08:00-21:00; Fr 08:00-02:00; Sa 14:00-02:00; Su 14:00-21:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/2168864742",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 69.9069847,
+   "lng": 27.0242875,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Utsjoki"
+  },
+  {
+   "id": "door-osm-node-8596173300",
+   "name": "Roavvegieddi",
+   "town": "Utsjoki",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Roavvegieddi",
+     "sourceUrl": "https://www.openstreetmap.org/node/8596173300",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "waste basket",
+     "sourceUrl": "https://www.openstreetmap.org/node/8596173300",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.9161244",
+     "sourceUrl": "https://www.openstreetmap.org/node/8596173300",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0382956",
+     "sourceUrl": "https://www.openstreetmap.org/node/8596173300",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    }
+   ],
+   "kind": "waste basket",
+   "lat": 69.9161244,
+   "lng": 27.0382956,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Utsjoki"
+  },
+  {
+   "id": "door-osm-node-8596229099",
+   "name": "Sámediggi",
+   "town": "Utsjoki",
+   "website": "https://www.samediggi.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Sámediggi",
+     "sourceUrl": "https://www.openstreetmap.org/node/8596229099",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "government",
+     "sourceUrl": "https://www.openstreetmap.org/node/8596229099",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.9078097",
+     "sourceUrl": "https://www.openstreetmap.org/node/8596229099",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0282528",
+     "sourceUrl": "https://www.openstreetmap.org/node/8596229099",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.samediggi.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/8596229099",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    }
+   ],
+   "kind": "government",
+   "lat": 69.9078097,
+   "lng": 27.0282528,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Utsjoki"
+  },
+  {
+   "id": "door-osm-way-162618521",
+   "name": "Utsjoen kirkko",
+   "town": "Utsjoki",
+   "website": "https://www.utsjoenseurakunta.fi/kirkot-ja-tilat/utsjoen-kirkko",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Utsjoen kirkko",
+     "sourceUrl": "https://www.openstreetmap.org/way/162618521",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "place of worship",
+     "sourceUrl": "https://www.openstreetmap.org/way/162618521",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.8636975",
+     "sourceUrl": "https://www.openstreetmap.org/way/162618521",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.006223",
+     "sourceUrl": "https://www.openstreetmap.org/way/162618521",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.utsjoenseurakunta.fi/kirkot-ja-tilat/utsjoen-kirkko",
+     "sourceUrl": "https://www.openstreetmap.org/way/162618521",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    }
+   ],
+   "kind": "place of worship",
+   "lat": 69.8636975,
+   "lng": 27.006223,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Utsjoki"
+  },
+  {
+   "id": "door-osm-way-428305009",
+   "name": "Utsjoen kirkkotuvat",
+   "town": "Utsjoki",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Utsjoen kirkkotuvat",
+     "sourceUrl": "https://www.openstreetmap.org/way/428305009",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "parking",
+     "sourceUrl": "https://www.openstreetmap.org/way/428305009",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.862983",
+     "sourceUrl": "https://www.openstreetmap.org/way/428305009",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0076702",
+     "sourceUrl": "https://www.openstreetmap.org/way/428305009",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    }
+   ],
+   "kind": "parking",
+   "lat": 69.862983,
+   "lng": 27.0076702,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Utsjoki"
+  },
+  {
+   "id": "door-osm-node-1676025517",
+   "name": "Utsjoen kunnantalo",
+   "town": "Utsjoki",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Utsjoen kunnantalo",
+     "sourceUrl": "https://www.openstreetmap.org/node/1676025517",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "townhall",
+     "sourceUrl": "https://www.openstreetmap.org/node/1676025517",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.9082241",
+     "sourceUrl": "https://www.openstreetmap.org/node/1676025517",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0284072",
+     "sourceUrl": "https://www.openstreetmap.org/node/1676025517",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    }
+   ],
+   "kind": "townhall",
+   "lat": 69.9082241,
+   "lng": 27.0284072,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Utsjoki"
+  },
+  {
+   "id": "door-osm-way-163145339",
+   "name": "Utsjoen paloasema",
+   "town": "Utsjoki",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Utsjoen paloasema",
+     "sourceUrl": "https://www.openstreetmap.org/way/163145339",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "fire station",
+     "sourceUrl": "https://www.openstreetmap.org/way/163145339",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.9080127",
+     "sourceUrl": "https://www.openstreetmap.org/way/163145339",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0403206",
+     "sourceUrl": "https://www.openstreetmap.org/way/163145339",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    }
+   ],
+   "kind": "fire station",
+   "lat": 69.9080127,
+   "lng": 27.0403206,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Utsjoki"
+  },
+  {
+   "id": "door-osm-way-428276154",
+   "name": "Utsjoen terveyskeskus",
+   "town": "Utsjoki",
+   "offers": [],
+   "phone": "+358 40 181 0285",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Utsjoen terveyskeskus",
+     "sourceUrl": "https://www.openstreetmap.org/way/428276154",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "clinic",
+     "sourceUrl": "https://www.openstreetmap.org/way/428276154",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.9008515",
+     "sourceUrl": "https://www.openstreetmap.org/way/428276154",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0164885",
+     "sourceUrl": "https://www.openstreetmap.org/way/428276154",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 181 0285",
+     "sourceUrl": "https://www.openstreetmap.org/way/428276154",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    }
+   ],
+   "kind": "clinic",
+   "lat": 69.9008515,
+   "lng": 27.0164885,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Utsjoki"
+  },
+  {
+   "id": "door-osm-way-1473694984",
+   "name": "Utsjoki Arctic Resort",
+   "town": "Utsjoki",
+   "website": "https://utsjokiresort.fi/",
+   "offers": [],
+   "phone": "+358 16 667100",
+   "email": "hotel@kakslauttanen.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Utsjoki Arctic Resort",
+     "sourceUrl": "https://www.openstreetmap.org/way/1473694984",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hotel",
+     "sourceUrl": "https://www.openstreetmap.org/way/1473694984",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.9100741",
+     "sourceUrl": "https://www.openstreetmap.org/way/1473694984",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0531149",
+     "sourceUrl": "https://www.openstreetmap.org/way/1473694984",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://utsjokiresort.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/way/1473694984",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 16 667100",
+     "sourceUrl": "https://www.openstreetmap.org/way/1473694984",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "email",
+     "value": "hotel@kakslauttanen.fi",
+     "sourceUrl": "https://www.openstreetmap.org/way/1473694984",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    }
+   ],
+   "kind": "hotel",
+   "lat": 69.9100741,
+   "lng": 27.0531149,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Utsjoki"
+  },
+  {
+   "id": "door-osm-node-12498117993",
+   "name": "Utsjoki DiscGolfPark",
+   "town": "Utsjoki",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Utsjoki DiscGolfPark",
+     "sourceUrl": "https://www.openstreetmap.org/node/12498117993",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "disc golf course",
+     "sourceUrl": "https://www.openstreetmap.org/node/12498117993",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.88586",
+     "sourceUrl": "https://www.openstreetmap.org/node/12498117993",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0253702",
+     "sourceUrl": "https://www.openstreetmap.org/node/12498117993",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    }
+   ],
+   "kind": "disc golf course",
+   "lat": 69.88586,
+   "lng": 27.0253702,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Utsjoki"
+  },
+  {
+   "id": "door-osm-way-163145289",
+   "name": "Villa Kinos",
+   "town": "Utsjoki",
+   "website": "https://www.booking.com/hotel/fi/villa-kinos.en-gb.html",
+   "offers": [],
+   "email": "villakinos@gmail.com",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Villa Kinos",
+     "sourceUrl": "https://www.openstreetmap.org/way/163145289",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "guesthouse",
+     "sourceUrl": "https://www.openstreetmap.org/way/163145289",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.9125616",
+     "sourceUrl": "https://www.openstreetmap.org/way/163145289",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0566842",
+     "sourceUrl": "https://www.openstreetmap.org/way/163145289",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.booking.com/hotel/fi/villa-kinos.en-gb.html",
+     "sourceUrl": "https://www.openstreetmap.org/way/163145289",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "email",
+     "value": "villakinos@gmail.com",
+     "sourceUrl": "https://www.openstreetmap.org/way/163145289",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 69.9125616,
+   "lng": 27.0566842,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Utsjoki"
+  },
+  {
+   "id": "door-osm-node-12500301440",
+   "name": "Yhteispalvelupiste",
+   "town": "Utsjoki",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Yhteispalvelupiste",
+     "sourceUrl": "https://www.openstreetmap.org/node/12500301440",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "government",
+     "sourceUrl": "https://www.openstreetmap.org/node/12500301440",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.908142",
+     "sourceUrl": "https://www.openstreetmap.org/node/12500301440",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "27.0279972",
+     "sourceUrl": "https://www.openstreetmap.org/node/12500301440",
+     "readAt": "2026-12-04T13:02:21.000Z"
+    }
+   ],
+   "kind": "government",
+   "lat": 69.908142,
+   "lng": 27.0279972,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Utsjoki"
+  }
+ ]
+}
