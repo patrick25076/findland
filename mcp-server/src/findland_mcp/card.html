@@ -226,6 +226,40 @@ html[data-mode=fullscreen] .map,html[data-mode=fullscreen] .map.wide{height:min(
 .n-trains strong{font:400 21px/1 var(--f-text);font-weight:400;color:var(--frost);text-align:right}
 .n-trains small{display:block;margin-top:4px;font:500 11.5px/1 var(--f-ui);color:var(--mist);text-align:right}
 .n-trains small.late{color:var(--ember)}
+
+/* ---------- plan, tips, weather ---------- */
+.p-note{font:500 12px/1.4 var(--f-ui);color:var(--faint)}
+.p-day{display:grid;gap:2px}
+.p-day h2{display:flex;justify-content:space-between;gap:12px;font:700 15px/1.2 var(--f-display);margin:6px 0 2px}
+.p-day h2 span{font:500 12.5px/1.2 var(--f-ui);color:var(--stone);text-align:right}
+.p-lines{list-style:none;padding:0;display:grid}
+.p-lines li{display:grid;grid-template-columns:58px minmax(0,1fr) auto;gap:12px;align-items:center;padding:9px 0;border-top:1px solid var(--rule)}
+.p-lines li:first-child{border-top:0}
+.p-when{font:400 16px/1.1 var(--f-text);color:var(--frost);font-variant-numeric:lining-nums tabular-nums}
+.p-when.soft{font:500 12px/1.2 var(--f-ui);color:var(--stone)}
+.p-what b{display:block;font:600 14.5px/1.25 var(--f-ui);overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.p-what em{display:block;margin-top:3px;font:500 12px/1.3 var(--f-ui);font-style:normal;color:var(--stone)}
+.p-what em i{font-style:normal;color:var(--mist)}
+.p-what em i.full{color:var(--ember)}
+.p-what em i.nc{color:var(--faint)}
+.p-total{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding-top:10px;border-top:1px solid var(--rule-2)}
+.p-total b{font:400 24px/1 var(--f-text);color:var(--frost)}
+.p-total span{font:500 12px/1.4 var(--f-ui);color:var(--stone);max-width:36ch}
+.tips{list-style:none;padding:0;display:grid;gap:12px}
+.tips li{display:grid;grid-template-columns:14px minmax(0,1fr);gap:10px}
+.tips li>i{width:8px;height:8px;margin-top:8px;border-radius:50%;background:var(--stone)}
+.tips li>i.praise{background:var(--mist);box-shadow:0 0 8px rgba(189,239,217,.6)}
+.tips li>i.warning{background:var(--ember)}
+.tips p{font:400 16px/1.45 var(--f-text);color:var(--paper)}
+.tips small{display:block;margin-top:4px;font:500 12px/1.4 var(--f-ui);color:var(--faint)}
+.tips small a{color:var(--stone);border-bottom:1px solid var(--rule-2);cursor:pointer}
+.w-days{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px}
+.w-day{padding:12px;border-radius:14px;background:rgba(238,242,246,.045);box-shadow:inset 0 0 0 1px var(--rim);display:grid;gap:4px}
+.w-day b{font:700 14px/1.2 var(--f-display)}
+.w-day strong{font:400 26px/1 var(--f-text);font-weight:400;color:var(--frost);font-variant-numeric:lining-nums tabular-nums}
+.w-day strong small{font-size:15px;color:var(--stone)}
+.w-day span{font:500 12px/1.35 var(--f-ui);color:var(--stone)}
+.w-day span.hol{color:var(--ember)}
 </style>
 </head>
 <body>
@@ -968,7 +1002,90 @@ html[data-mode=fullscreen] .map,html[data-mode=fullscreen] .map.wide{height:min(
     add(s, folio());
   }
 
-  var RENDER = { comparison: contents, business: feature, booking: dateline, aurora: aurora, places: places, now: nowCard, trip: trip };
+  var STATUS = { free: ["Free places", ""], full: ["Full", "full"] };
+  function plan(env) {
+    var d = obj(env.data), days = arr(d.days).map(obj), people = Number(d.people) || 2;
+    var s = sheet("plan");
+    var a = Date.parse(str(d.arrival).slice(0, 10) + "T12:00:00Z"), b = Date.parse(str(d.departure).slice(0, 10) + "T12:00:00Z");
+    var fmt = function (t) { return new Date(t).toLocaleDateString("en-GB", { day: "numeric", month: "short", timeZone: "UTC" }); };
+    add(s, add(el("div", "a-head"), el("h1", "a-night", "Your stay in " + (str(d.town) || "Rovaniemi")),
+      el("span", "a-place", (isNaN(a) ? "" : fmt(a) + (isNaN(b) || a === b ? "" : "–" + fmt(b)) + " · ") + people + (people === 1 ? " person" : " people"))));
+    add(s, el("p", "p-note", "A plan, not a booking. Nothing is booked yet."));
+    days.forEach(function (day) {
+      var t = Date.parse(str(day.date) + "T12:00:00Z"), w = obj(day.weather), box = el("div", "p-day");
+      var temp = /(-?\d+) to (-?\d+) C/.exec(str(w.line));
+      add(box, add(el("h2"), document.createTextNode(isNaN(t) ? str(day.weekday) : new Date(t).toLocaleDateString("en-GB", { weekday: "long", day: "numeric", timeZone: "UTC" })),
+        el("span", "", [temp ? temp[1] + "° to " + temp[2] + "°" : "", str(obj(day.daylight).sunUp) ? "sun " + str(obj(day.daylight).sunUp) : "", str(day.holiday)].filter(Boolean).join(" · "))));
+      var ol = el("ol", "p-lines");
+      arr(day.lines).map(obj).forEach(function (l) {
+        var when = clockOf(l.when) || cap(str(l.when).split(",")[0]), av = obj(l.availability), st = STATUS[str(av.status)];
+        var meta = el("em");
+        var bits = [str(l["with"]), typeof l.priceTotalEur === "number" ? "€" + Math.round(l.priceTotalEur) + (people > 1 ? " for " + people : "") : ""].filter(Boolean);
+        meta.appendChild(document.createTextNode(bits.join(" · ")));
+        if (l.type !== "food" && l.type !== "sight") {
+          if (bits.length) meta.appendChild(document.createTextNode(" · "));
+          add(meta, el("i", st ? st[1] : "nc", st ? st[0] : "Not checked"));
+        }
+        var li = add(el("li"), el("span", "p-when" + (/^\d{2}:\d{2}$/.test(when) ? "" : " soft"), when), add(el("div", "p-what"), el("b", "", str(l.what)), meta));
+        var url = str(l.bookingUrl);
+        if (/^https:\/\//.test(url)) { var bk = el("button", "go", l.type === "food" || l.type === "sight" ? "Open" : "Book"); bk.type = "button"; bk.addEventListener("click", function () { openLink(url); }); add(li, bk); }
+        else add(li, el("span"));
+        add(ol, li);
+      });
+      add(box, ol);
+      add(s, box);
+    });
+    var eur = obj(obj(d.cost).activitiesForEverybodyEur);
+    if (typeof eur.low === "number") {
+      var lo = Math.round(eur.low), hi = Math.round(typeof eur.high === "number" ? eur.high : eur.low);
+      add(s, add(el("div", "p-total"), el("b", "num", "€" + lo + (hi !== lo ? "–" + hi : "")), el("span", "", "Activities for " + people + ". Food and travel not included.")));
+    }
+    var srcs = sources([{ name: "Wikivoyage (CC BY-SA 4.0)", url: "https://en.wikivoyage.org/wiki/Rovaniemi" }, { name: "MET Norway", url: "https://www.met.no/en" }]);
+    if (srcs) add(s, srcs);
+    add(s, folio());
+  }
+
+  function tips(env) {
+    var d = obj(env.data), list = arr(d.tips).map(obj).filter(function (t) { return str(t.tip) && arr(t.sources).length; }).slice(0, 5);
+    var s = sheet("tips");
+    add(s, add(el("div", "a-head"), el("h1", "a-night", "Travellers say"), el("span", "a-place", str(d.town))));
+    if (d.thin) add(s, el("p", "p-note", "We hold little on this exact question."));
+    var ol = el("ol", "tips");
+    list.forEach(function (t) {
+      var small = el("small"), srcs = arr(t.sources).map(obj).filter(function (x) { return /^https:\/\//.test(str(x.url)); }).slice(0, 2);
+      small.appendChild(document.createTextNode([Number(t.sourceCount) > 1 ? t.sourceCount + " sites" : "1 site", str(t.age)].filter(Boolean).join(" · ") + (srcs.length ? " · " : "")));
+      srcs.forEach(function (x, i) { if (i) small.appendChild(document.createTextNode(", ")); add(small, link(str(x.site) || "source", str(x.url))); });
+      add(ol, add(el("li"), el("i", str(t.feeling)), add(el("div"), el("p", "", str(t.tip)), small)));
+    });
+    add(s, ol);
+    add(s, folio());
+  }
+
+  function weather(env) {
+    var d = obj(env.data), days = arr(d.days).map(obj).slice(0, 5), w = obj(d.weather);
+    var s = sheet("weather");
+    add(s, add(el("div", "a-head"), el("h1", "a-night", str(d.place) || "Rovaniemi"), el("span", "a-place", days.length + " days")));
+    var row = el("div", "w-days");
+    days.forEach(function (day, i) {
+      var t = Date.parse(str(day.date) + "T12:00:00Z"), sun = obj(day.daylight), deg = function (v) { return typeof v === "number" ? Math.round(v) + "°" : "—"; };
+      var sky = arr(day.hours).map(obj).map(function (h) { return str(h.sky); }).filter(Boolean);
+      var top = el("strong", "num", deg(day.tempMaxC));
+      add(top, el("small", "", " / " + deg(day.tempMinC)));
+      var box = add(el("div", "w-day"), el("b", "", i === 0 ? "Today" : isNaN(t) ? str(day.weekday) : new Date(t).toLocaleDateString("en-GB", { weekday: "short", day: "numeric", timeZone: "UTC" })), top);
+      if (sky.length) add(box, el("span", "", cap(sky[Math.floor(sky.length / 2)])));
+      if (str(sun.sunUp)) add(box, el("span", "", "Sun " + str(sun.sunUp)));
+      if (str(day.holiday)) add(box, el("span", "hol", str(day.holiday)));
+      add(row, box);
+    });
+    add(s, row);
+    var wear = str(obj(days[0]).wear);
+    if (wear) add(s, el("p", "f-why", "Wear: " + wear.charAt(0).toLowerCase() + wear.slice(1)));
+    var srcs = sources([{ name: str(w.credit) || "Weather data from MET Norway.", url: str(w.sourceUrl) || "https://www.met.no/en", licence: str(w.licence) }]);
+    if (srcs) add(s, srcs);
+    add(s, folio());
+  }
+
+  var RENDER = { comparison: contents, business: feature, booking: dateline, aurora: aurora, places: places, now: nowCard, trip: trip, plan: plan, tips: tips, weather: weather };
 
   // A tool result's envelope and its first text. A host that drops structuredContent still has the second text
   // block: the same envelope as JSON.

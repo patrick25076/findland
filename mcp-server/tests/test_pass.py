@@ -90,3 +90,24 @@ def test_a_business_findland_does_not_ask_offers_its_own_booking_page() -> None:
     assert book_direct({**real, "bookingEngine": "enquiry form"})["form"] is True  # type: ignore[index]
     assert book_direct({**real, "canBook": True}) is None  # FindLand asks the owner instead
     assert book_direct({**real, "bookUrl": "http://plain.example"}) is None
+
+
+async def test_a_plan_tips_and_weather_each_have_their_card_and_one_line() -> None:
+    from findland_mcp.fixtures import FakeUpstream
+
+    f = FindLand(FakeUpstream())
+    plan = await f.call("plan_weekend", {"arrival": "2026-12-05T16:00", "departure": "2026-12-06T18:00", "people": 2, "child_ages": [6]})
+    assert plan.ok and plan.type == "plan"
+    assert plan.say == "A plan for 2 days in Rovaniemi: 4 things, activities about 450 euro to 528 euro for 2. Nothing is booked yet."
+    tips = await f.call("local_tips", {"question": "is a husky safari worth it", "topic": "husky"})
+    assert tips.ok and tips.type == "tips" and tips.say.startswith("Travellers say: Two hours")
+    weather = await f.call("local_conditions", {"days": 3})
+    assert weather.ok and weather.type == "weather" and weather.say == "Rovaniemi, Friday, -11 to -4 °C, sun 10:24 to 13:49."
+    bad = await f.call("local_tips", {"question": "x?", "topic": "politics"})
+    assert not bad.ok
+
+
+async def test_the_plan_sends_the_apps_own_argument_names() -> None:
+    up = Recorder({"days": []})
+    await FindLand(up).call("plan_weekend", {"arrival": "2026-12-05", "departure": "2026-12-07", "child_ages": [4], "budget": "low"})
+    assert up.sent == [("plan_weekend", {"arrival": "2026-12-05", "departure": "2026-12-07", "childAges": [4], "budget": "low"}, False)]

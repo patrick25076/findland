@@ -167,6 +167,13 @@ async def samples() -> list[dict[str, Any]]:
     )
     await take("Aurora tonight, a question: no businesses, no prices", "aurora_outlook", {"nights": 3})
     await take("Rovaniemi right now: road camera, daylight, trains", "town_now", {})
+    await take(
+        "A plan for the stay: day by day, live prices, free places",
+        "plan_weekend",
+        {"arrival": "2026-12-05T16:00", "departure": "2026-12-06T18:00", "people": 2},
+    )
+    await take("Travellers say: tips with their sources", "local_tips", {"question": "is a husky safari worth the money", "topic": "husky"})
+    await take("Weather and daylight for the days ahead", "local_conditions", {"days": 3})
     await take("Getting there: flights, trains, the airport bus", "get_there", {"origin": "London", "date": "2026-12-10", "people": 2})
     await take("Free outdoor places on a map", "find_outdoor_places", {"query": "lean-to", "town": "Rovaniemi", "limit": 5})
     await take("Refusal, a bad argument", "get_business", {"id": "not a valid id!"})

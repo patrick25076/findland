@@ -161,6 +161,19 @@ PASS: Final[dict[str, tuple[str, dict[str, str]]]] = {
     "check_availability": ("check_availability", {"business_id": "businessId", "date": "date", "people": "people"}),
     "get_availability": ("get_availability", {"check_id": "checkId"}),
     "price_outlook": ("price_outlook", {"business_id": "businessId", "query": "query", "date": "date"}),
+    "plan_weekend": (
+        "plan_weekend",
+        {
+            "arrival": "arrival",
+            "departure": "departure",
+            "people": "people",
+            "child_ages": "childAges",
+            "interests": "interests",
+            "budget": "budget",
+        },
+    ),
+    "local_tips": ("local_tips", {"question": "question", "business": "business", "topic": "topic"}),
+    "local_conditions": ("local_conditions", {"place": "place", "days": "days", "date": "date"}),
     "get_there": ("get_there", {"origin": "from", "date": "date", "date_to": "dateTo", "return_date": "returnDate", "people": "people"}),
 }
 QUESTION: Final = "For a question it shows no businesses and no prices."
@@ -180,6 +193,37 @@ class TripArgs(Args):
     )
     return_date: str | None = Field(default=None, pattern=r"^\d{4}-\d{2}-\d{2}$", description="Day of the trip back, YYYY-MM-DD.")
     people: int | None = Field(default=None, ge=1, le=9, description="How many people travel. Default 1.")
+
+
+DAY_OR_TIME: Final = r"^\d{4}-\d{2}-\d{2}(T\d{2}:\d{2})?$"
+TOPICS: Final = (
+    "husky", "reindeer", "aurora", "snowmobile", "santa_claus_village", "ice_hotel", "sauna", "food", "getting_around",
+    "getting_there", "what_to_wear", "budget", "children", "scams_disappointments", "booking_tips", "crowds_best_time",
+    "accommodation", "other_activities", "practical",
+)  # fmt: skip
+
+
+class PlanArgs(Args):
+    arrival: str = Field(pattern=DAY_OR_TIME, description='When the person arrives, "2026-12-05" or "2026-12-05T14:30", Finnish time.')
+    departure: str = Field(pattern=DAY_OR_TIME, description="When they leave, same form, at most 7 days after arrival.")
+    people: int | None = Field(default=None, ge=1, le=12, description="How many people, children included. Default 2.")
+    child_ages: list[int] | None = Field(default=None, max_length=8, description="Ages of the children, e.g. [4, 9].")
+    interests: list[str] | None = Field(
+        default=None, max_length=8, description="Most wanted first, e.g. husky, northern lights, snowmobile, reindeer, santa, sauna."
+    )
+    budget: Literal["low", "mid", "high"] | None = Field(default=None, description="Default mid.")
+
+
+class TipsArgs(Args):
+    question: str = Field(min_length=2, max_length=300, description="The visitor's question in plain words.")
+    business: str | None = Field(default=None, max_length=120, description="A business id from find_businesses, or its name.")
+    topic: str | None = Field(default=None, pattern="^(" + "|".join(TOPICS) + ")$", description="One subject: " + ", ".join(TOPICS) + ".")
+
+
+class ConditionsArgs(Args):
+    place: str | None = Field(default=None, min_length=2, max_length=60, description="A place in Finnish Lapland. Default Rovaniemi.")
+    days: int | None = Field(default=None, ge=1, le=9, description="How many days, 1 to 9. Default 3.")
+    date: str | None = Field(default=None, pattern=r"^\d{4}-\d{2}-\d{2}$", description="The first day, YYYY-MM-DD. Default today.")
 
 
 class NowArgs(Args):
@@ -292,6 +336,37 @@ TOOLS: Final[dict[str, ToolDef]] = {
             PlacesArgs,
             "read",
             "places",
+        ),
+        ToolDef(
+            "plan_weekend",
+            "Plan a stay in Rovaniemi",
+            "A day-by-day plan for a stay in Rovaniemi (up to 7 days): tours with live prices and free places read from "
+            "each operator's own booking system, sights and places to eat, the weather and daylight each day, and what it "
+            "all costs. Each line has a link to book it on the operator's own page. A plan, not a booking: nothing is "
+            "booked and nobody is contacted. Lines may say 'not checked': keep those words.",
+            PlanArgs,
+            "read",
+            "plan",
+        ),
+        ToolDef(
+            "local_tips",
+            "What travellers say",
+            "What travellers and guide writers said about visiting Rovaniemi (forums, trip reports, guides, reviews), in "
+            "our words, each tip with its source links and date. Say 'travellers say': these are opinions, not checked "
+            "facts. When thin is true, say we hold little and do not fill the gap from general knowledge.",
+            TipsArgs,
+            "read",
+            "tips",
+        ),
+        ToolDef(
+            "local_conditions",
+            "Weather and daylight",
+            "The weather by day in Finnish Lapland (default Rovaniemi, up to 9 days): temperature, feels-like, wind, snow, "
+            "sunrise and sunset, what to wear, and public holidays when shops close. Weather data from MET Norway. "
+            "For the northern lights call aurora_outlook.",
+            ConditionsArgs,
+            "read",
+            "weather",
         ),
         ToolDef(
             "get_there",
@@ -910,10 +985,46 @@ def pass_sentence(name: str, d: Mapping[str, Any]) -> str:
             return line(v, 400)
     if name == "get_there":
         return trip_sentence(d)
+    if name == "plan_weekend":
+        return plan_sentence(d)
+    if name == "local_tips":
+        tips = [t for t in d.get("tips") or [] if isinstance(t, Mapping)]
+        first = line(tips[0].get("tip"), 200) if tips else ""
+        return f"Travellers say: {first}" if first else "We hold little on this question."
+    if name == "local_conditions":
+        return conditions_sentence(d)
     if name == "find_outdoor_places":
         n = len(d.get("places") or [])
         return f"{n} free outdoor place{'s' if n != 1 else ''} in {line(d.get('town'), 60) or 'town'}."
     return "Here is what FindLand found."
+
+
+def plan_sentence(d: Mapping[str, Any]) -> str:
+    """A plan in one line: how many days and things, and the cost range for everybody."""
+    days = [x for x in d.get("days") or [] if isinstance(x, Mapping)]
+    things = sum(len(x.get("lines") or []) for x in days)
+    cost = d.get("cost")
+    eur = cost.get("activitiesForEverybodyEur") if isinstance(cost, Mapping) else None
+    money = ""
+    if isinstance(eur, Mapping) and isinstance(eur.get("low"), (int, float)):
+        lo, hi = round(eur["low"]), round(eur.get("high") or eur["low"])
+        money = f", activities about {lo} euro" + (f" to {hi} euro" if hi != lo else "") + f" for {d.get('people') or 2}"
+    return f"A plan for {len(days)} day{'s' if len(days) != 1 else ''} in {line(d.get('town'), 40) or 'Rovaniemi'}: {things} things{money}. Nothing is booked yet."
+
+
+def conditions_sentence(d: Mapping[str, Any]) -> str:
+    days = [x for x in d.get("days") or [] if isinstance(x, Mapping)]
+    if not days:
+        return "No forecast right now."
+    t = days[0]
+    raw = t.get("daylight")
+    sun: Mapping[str, Any] = raw if isinstance(raw, Mapping) else {}
+    parts = [f"{line(d.get('place'), 40) or 'Rovaniemi'}, {line(t.get('weekday'), 12) or 'today'}"]
+    if isinstance(t.get("tempMinC"), (int, float)) and isinstance(t.get("tempMaxC"), (int, float)):
+        parts.append(f"{round(t['tempMinC'])} to {round(t['tempMaxC'])} °C")
+    if sun.get("sunrise"):
+        parts.append(f"sun {sun['sunrise']} to {sun.get('sunset')}")
+    return ", ".join(parts) + "."
 
 
 def trip_sentence(d: Mapping[str, Any]) -> str:
@@ -1037,7 +1148,7 @@ def text_answer(env: Envelope) -> str:
         lines.append(f"Booking id: {d.get('id')}.")
         if d.get("next_step"):
             lines.append(f"Next: {d['next_step']}")
-    elif env.type in ("aurora", "places", "now", "trip", "text") and env.ok and d:
+    elif env.type in ("aurora", "places", "now", "trip", "plan", "tips", "weather", "text") and env.ok and d:
         lines.append(json.dumps(d, ensure_ascii=False)[:6000])  # the app's answer as it is, for a host without cards
     if sample_note:  # text-only hosts have no card to say it; live answers never carry it
         lines.append("These are sample businesses, not real ones.")

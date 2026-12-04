@@ -36,6 +36,8 @@ MIN_WRITE: Final = 8.0  # a write is only started with this much of the tool cal
 # When the current tool call must be done by (time.monotonic()), set once per call in FindLand.call. Each try is
 # cut to what is left, so a write is never started too late and then cut off half way by the host.
 DEADLINE: ContextVar[float | None] = ContextVar("deadline", default=None)
+# Reads that search live (flights, operators' calendars) and need more than the usual read time on a first ask.
+SLOW: Final = {"plan_weekend": 25.0, "get_there": 20.0}
 # The assistant the person uses, as one word, passed on so the app's usage counts can tell ChatGPT and Claude apart.
 # Never a per-person mark: the app would then give each person their own, smaller rate limit.
 ASSISTANT: ContextVar[str | None] = ContextVar("assistant", default=None)
@@ -136,10 +138,10 @@ class HttpUpstream:
                 },
             )
 
-    def _limit(self, write: bool) -> float | None:
+    def _limit(self, write: bool, tool: str = "") -> float | None:
         """Seconds this try may take: the configured timeout, cut to what is left of the tool call's deadline.
         None when too little is left to start (a write needs `MIN_WRITE`, so it is never cut off by the host)."""
-        limit = self._write if write else self._read
+        limit = self._write if write else max(self._read, SLOW.get(tool, 0.0))
         deadline = DEADLINE.get()
         if deadline is None:
             return limit
@@ -149,14 +151,14 @@ class HttpUpstream:
         return min(limit, left)
 
     async def _call(self, tool: str, args: Mapping[str, Any], *, write: bool) -> tuple[Outcome, int]:
-        if self._limit(write) is None:
+        if self._limit(write, tool) is None:
             return Failed("unavailable", "no time left"), 0  # checked before the breaker: no probe is spent
         if not self.breaker.allow():
             return Failed("unavailable", "circuit open"), 0
         attempts = 1 if write else 2
         last: Failed = Failed("unavailable", "not tried")
         for attempt in range(attempts):
-            limit = self._limit(write)
+            limit = self._limit(write, tool)
             if limit is None:  # no time for a second try
                 self.breaker.failure()
                 return last, attempt

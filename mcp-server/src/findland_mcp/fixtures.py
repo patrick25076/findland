@@ -228,6 +228,12 @@ class FakeUpstream:
             return aurora
         if tool == "find_outdoor_places":
             return {**PLACES, "places": PLACES["places"][: int(a.get("limit") or 10)]}
+        if tool == "plan_weekend":
+            return {**PLAN, "people": a.get("people", 2)}
+        if tool == "local_tips":
+            return TIPS
+        if tool == "local_conditions":
+            return CONDITIONS
         if tool == "get_there":
             return {**TRIP, "from": a.get("from", "London"), "date": a.get("date", "2026-12-10"), "people": a.get("people", 1)}
         return {"error": "Unknown tool."}
@@ -430,4 +436,132 @@ TRIP: Final[dict[str, Any]] = {
     },
     "airportBus": {"name": "Airport Express bus", "priceAdultEur": 8, "priceSource": "https://www.airportbus.fi/"},
     "thin": ["Train prices are not checked."],
+}
+
+# plan_weekend, local_tips and local_conditions in the app's shapes; sample businesses and made-up prices.
+_WX: Final = {"source": "MET Norway", "sourceUrl": "https://api.met.no/", "licence": "CC BY 4.0", "credit": "Weather data from MET Norway."}
+PLAN: Final[dict[str, Any]] = {
+    "notice": "A plan, not a booking. Findland booked nothing and contacted nobody.",
+    "town": "Rovaniemi",
+    "arrival": "2026-12-05T16:00",
+    "departure": "2026-12-06T18:00",
+    "budget": "mid",
+    "days": [
+        {
+            "date": "2026-12-05",
+            "weekday": "Saturday",
+            "weather": {"line": "-8 to -3 C, feels like -14 C at the coldest, wind up to 4 m/s."},
+            "daylight": {"sunUp": "3 h 27 min"},
+            "lines": [
+                {
+                    "n": 1,
+                    "when": "evening, start time not checked",
+                    "type": "food",
+                    "what": "Dinner by the river",
+                    "with": "Sample restaurant",
+                    "availability": {"status": "not checked"},
+                    "bookingUrl": "https://northwind-huskies.example/food",
+                },
+                {
+                    "n": 2,
+                    "when": "20:00",
+                    "type": "northern lights",
+                    "what": "Northern lights tour by minibus",
+                    "with": "Aurora Sleds",
+                    "priceTotalEur": 238,
+                    "availability": {"status": "free", "freeTimes": ["20:00"]},
+                    "bookingUrl": "https://aurora-sleds.example/book",
+                },
+            ],
+        },
+        {
+            "date": "2026-12-06",
+            "weekday": "Sunday",
+            "weather": {"line": "-11 to -6 C, feels like -17 C at the coldest."},
+            "daylight": {"sunUp": "3 h 21 min"},
+            "holiday": "Independence Day",
+            "lines": [
+                {
+                    "n": 3,
+                    "when": "10:00",
+                    "type": "activity",
+                    "what": "Husky safari, 2 hours",
+                    "with": "Northwind Husky Farm",
+                    "priceTotalEur": 290,
+                    "availability": {"status": "full"},
+                    "bookingUrl": "https://northwind-huskies.example/book",
+                },
+                {
+                    "n": 4,
+                    "when": "lunch",
+                    "type": "food",
+                    "what": "Reindeer stew in the old town",
+                    "availability": {"status": "not checked"},
+                },
+            ],
+        },
+    ],
+    "cost": {
+        "activitiesForEverybodyEur": {"low": 450, "high": 528, "ofThePicksAsShown": 528},
+        "how": "Only the paid activities in the plan.",
+    },
+    "credits": ["Sights and places to eat: Wikivoyage, CC BY-SA 4.0.", "Weather: MET Norway, CC BY 4.0."],
+}
+TIPS: Final[dict[str, Any]] = {
+    "question": "is a husky safari worth the money",
+    "town": "Rovaniemi",
+    "count": 2,
+    "tips": [
+        {
+            "tip": "Two hours on the sled is enough for most families; longer rides get cold for small children.",
+            "topic": "husky",
+            "feeling": "praise",
+            "sourceCount": 3,
+            "age": "2 months ago",
+            "sources": [
+                {"url": "https://travel-notes.example/husky", "site": "travel-notes.example"},
+                {"url": "https://lapland-forum.example/t/1", "site": "lapland-forum.example"},
+            ],
+        },
+        {
+            "tip": "Book the morning ride: the light is gone by two in December.",
+            "topic": "husky",
+            "feeling": "warning",
+            "sourceCount": 1,
+            "age": "1 year ago",
+            "sources": [{"url": "https://guide.example/rovaniemi", "site": "guide.example"}],
+        },
+    ],
+}
+CONDITIONS: Final[dict[str, Any]] = {
+    "place": "Rovaniemi",
+    "weather": _WX,
+    "days": [
+        {
+            "date": "2026-12-04",
+            "weekday": "Friday",
+            "tempMinC": -11,
+            "tempMaxC": -4,
+            "daylight": {"sunrise": "10:24", "sunset": "13:49", "sunUp": "3 h 25 min"},
+            "wear": "Base layer, warm mid layer, winter jacket, lined trousers, hat and mittens.",
+            "hours": [{"sky": "clear"}, {"sky": "partly cloudy"}, {"sky": "cloudy"}],
+        },
+        {
+            "date": "2026-12-05",
+            "weekday": "Saturday",
+            "tempMinC": -8,
+            "tempMaxC": -3,
+            "daylight": {"sunUp": "3 h 27 min"},
+            "hours": [{"sky": "cloudy"}, {"sky": "light snow"}, {"sky": "light snow"}],
+        },
+        {
+            "date": "2026-12-06",
+            "weekday": "Sunday",
+            "tempMinC": -11,
+            "tempMaxC": -6,
+            "daylight": {"sunUp": "3 h 21 min"},
+            "holiday": "Independence Day",
+            "hours": [{"sky": "clear"}],
+        },
+    ],
 }
