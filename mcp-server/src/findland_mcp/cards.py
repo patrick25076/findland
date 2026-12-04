@@ -24,7 +24,7 @@ from findland_mcp.contracts import Kind
 
 EXTENSION: Final = "io.modelcontextprotocol/ui"
 MIME: Final = "text/html;profile=mcp-app"
-VERSION: Final = 17
+VERSION: Final = 18
 KINDS: Final[tuple[Kind, ...]] = (
     "comparison",
     "business",

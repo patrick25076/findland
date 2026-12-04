@@ -18,6 +18,7 @@ import httpx
 from findland_mcp.limits import Cache
 from findland_mcp.log import emit
 from findland_mcp.rank import HELSINKI
+from findland_mcp.towns import Town
 
 LAT: Final = 66.5039
 LNG: Final = 25.7294
@@ -72,14 +73,14 @@ def clock(iso: object) -> str | None:
         return None
 
 
-def trains_view(raw: object) -> list[dict[str, Any]]:
-    """The next arrivals into Rovaniemi, soonest first: train, where it started, when, how late."""
+def trains_view(raw: object, code: str = "ROI") -> list[dict[str, Any]]:
+    """The next arrivals into a station (Rovaniemi by default), soonest first: train, where it started, when, how late."""
     out: list[dict[str, Any]] = []
     for t in raw if isinstance(raw, list) else []:
         if not isinstance(t, dict) or t.get("cancelled"):
             continue
         rows = [r for r in t.get("timeTableRows") or [] if isinstance(r, dict)]
-        here = next((r for r in rows if r.get("stationShortCode") == "ROI" and r.get("type") == "ARRIVAL"), None)
+        here = next((r for r in rows if r.get("stationShortCode") == code and r.get("type") == "ARRIVAL"), None)
         if not here or here.get("actualTime"):
             continue
         start = str(rows[0].get("stationShortCode") or "") if rows else ""
@@ -91,11 +92,19 @@ def trains_view(raw: object) -> list[dict[str, Any]]:
                 "at": clock(here.get("scheduledTime")),
                 "expected": clock(here.get("liveEstimateTime") or here.get("scheduledTime")),
                 "late_minutes": late if isinstance(late, int) else 0,
+                "on": local_day(here.get("liveEstimateTime") or here.get("scheduledTime")),
                 "_sort": str(here.get("liveEstimateTime") or here.get("scheduledTime") or ""),
             }
         )
     out.sort(key=lambda x: x.pop("_sort"))
     return out[:4]
+
+
+def local_day(iso: object) -> str | None:
+    try:
+        return datetime.fromisoformat(str(iso).replace("Z", "+00:00")).astimezone(HELSINKI).date().isoformat()
+    except ValueError:
+        return None
 
 
 def road_view(raw: object) -> dict[str, Any] | None:
@@ -111,32 +120,67 @@ def road_view(raw: object) -> dict[str, Any] | None:
     }
 
 
-def camera_view(raw: object) -> dict[str, Any] | None:
+def camera_view(raw: object, camera: Mapping[str, Any] = CAMERA) -> dict[str, Any] | None:
     presets = raw.get("presets") if isinstance(raw, dict) else None
-    shot = next((p for p in presets or [] if isinstance(p, dict) and p.get("id") == CAMERA["preset"]), None)
+    shot = next((p for p in presets or [] if isinstance(p, dict) and p.get("id") == camera["preset"]), None)
     if not shot:
         return None
     taken = str(shot.get("measuredTime") or "")
     stamp = "".join(ch for ch in taken if ch.isdigit())[:12]
-    return {"name": CAMERA["name"], "image": f"{CAMERA_IMAGE}?t={stamp}", "at": clock(taken)}
+    return {"name": camera["name"], "image": f"{image_of(camera)}?t={stamp}", "at": clock(taken)}
 
 
-def timelapse_view(raw: object, frames: int = FRAMES) -> list[dict[str, str]]:
+def image_of(camera: Mapping[str, Any]) -> str:
+    return f"https://weathercam.digitraffic.fi/{camera['preset']}.jpg"
+
+
+def timelapse_view(raw: object, frames: int = FRAMES, camera: Mapping[str, Any] = CAMERA) -> list[dict[str, str]]:
     """The camera's own pictures of the last hours, oldest first, as a low-frame time-lapse the card plays itself.
     Fintraffic keeps one every 10 minutes for 24 hours (CC BY 4.0); the oldest one is skipped, it may be expiring."""
     presets = raw.get("presets") if isinstance(raw, dict) else None
-    shot = next((p for p in presets or [] if isinstance(p, dict) and p.get("id") == CAMERA["preset"]), None)
+    shot = next((p for p in presets or [] if isinstance(p, dict) and p.get("id") == camera["preset"]), None)
     history = shot.get("history") if isinstance(shot, dict) else None
     if not isinstance(history, list):
         return []
-    pattern = re.compile(rf"^{re.escape(CAMERA_IMAGE)}\?versionId=[A-Za-z0-9._-]{{8,80}}$")
+    pattern = re.compile(rf"^{re.escape(image_of(camera))}\?versionId=[A-Za-z0-9._-]{{8,80}}$")
     kept = [h for h in history[1:] if isinstance(h, dict) and pattern.match(str(h.get("imageUrl") or ""))]
     picked = kept[-frames:]  # the newest ones, oldest first
     return [{"image": str(h["imageUrl"]), "at": clock(h.get("lastModified")) or ""} for h in picked]
 
 
 class Live(Protocol):
-    async def now(self) -> dict[str, Any]: ...
+    async def now(self, town: Town | None = None) -> dict[str, Any]: ...
+
+
+def spot_of(town: Town | None) -> dict[str, Any]:
+    """What the live feeds read for a town: its place, the nearest long-distance station, its road camera and road
+    weather station, and the owner's own live stream. No town: Rovaniemi, as before."""
+    if town is None or town.key == "rovaniemi":
+        return {
+            "key": "rovaniemi",
+            "place": PLACE,
+            "station": {"code": "ROI", "name": "Rovaniemi"},
+            "camera": CAMERA,
+            "road": 14068,
+            "live": LIVE_TOWN,
+        }
+    camera = None
+    if town.camera and re.fullmatch(r"C\d{7}", str(town.camera.get("preset") or "")):
+        preset = str(town.camera["preset"])
+        camera = {"id": preset[:-2], "preset": preset, "name": str(town.camera.get("name") or town.name)}
+    station = town.station if town.station and re.fullmatch(r"[A-Z]{2,4}", str(town.station.get("code") or "")) else None
+    return {
+        "key": town.key,
+        "place": {"name": town.name, "lat": town.lat, "lng": town.lng},
+        "station": {"code": station["code"], "name": str(station.get("name") or station["code"])} if station else None,
+        "camera": camera,
+        "road": town.road_weather if isinstance(town.road_weather, int) else None,
+        "live": town.live,
+    }
+
+
+def trains_url(code: str) -> str:
+    return TRAINS_URL.replace("/station/ROI?", f"/station/{code}?")
 
 
 class Digitraffic:
@@ -147,30 +191,36 @@ class Digitraffic:
         self._clock = clock or (lambda: datetime.now(UTC))
         headers = {"accept-encoding": "gzip", "digitraffic-user": "FindLand/mcp", "user-agent": "findland-mcp/0.1"}
         self._client = httpx.AsyncClient(transport=transport, headers=headers, follow_redirects=False)
-        self._cache: Cache[dict[str, Any]] = Cache(seconds=60, size=2)
+        self._cache: Cache[dict[str, Any]] = Cache(seconds=60, size=32)
 
     async def aclose(self) -> None:
         await self._client.aclose()
 
-    async def now(self) -> dict[str, Any]:
-        found, hit = self._cache.get("now")
+    async def now(self, town: Town | None = None) -> dict[str, Any]:
+        spot = spot_of(town)
+        found, hit = self._cache.get(spot["key"])
         if found and hit is not None:
             return hit
+        station, cam = spot["station"], spot["camera"]
+        base = "https://tie.digitraffic.fi/api/weathercam/v1/stations"
         trains, camera, road, history = await asyncio.gather(
-            self._get("trains", TRAINS_URL),
-            self._get("camera", CAMERA_DATA),
-            self._get("road_weather", ROAD_WEATHER),
-            self._get("camera_history", CAMERA_HISTORY),
+            self._get("trains", trains_url(station["code"])) if station else _nothing(),
+            self._get("camera", f"{base}/{cam['id']}/data") if cam else _nothing(),
+            self._get("road_weather", f"https://tie.digitraffic.fi/api/weather/v1/stations/{spot['road']}/data")
+            if spot["road"]
+            else _nothing(),
+            self._get("camera_history", f"{base}/{cam['id']}/history") if cam else _nothing(),
         )
         out = assemble(
             self._clock(),
-            trains_view(trains) if trains is not None else None,
-            camera_view(camera),
+            trains_view(trains, station["code"]) if trains is not None and station else None,
+            camera_view(camera, cam) if cam else None,
             road_view(road),
-            timelapse_view(history),
+            timelapse_view(history, camera=cam) if cam else [],
+            spot=spot,
         )
         if len(out["missing"]) < 3:  # a minute of nothing is not kept: the next ask tries again
-            self._cache.put("now", out)
+            self._cache.put(spot["key"], out)
         return out
 
     async def _get(self, what: str, url: str) -> Any:
@@ -191,27 +241,40 @@ class Digitraffic:
             )
 
 
+async def _nothing() -> None:
+    return None
+
+
 def assemble(
     now: datetime,
     trains: list[dict[str, Any]] | None,
     camera: dict[str, Any] | None,
     road: dict[str, Any] | None,
     timelapse: list[dict[str, str]] | None = None,
+    spot: Mapping[str, Any] | None = None,
 ) -> dict[str, Any]:
+    spot = spot or spot_of(None)
+    place = spot["place"]
     local = now.astimezone(HELSINKI)
-    light = daylight(local.date())
+    light = daylight(local.date(), place["lat"], place["lng"])
+    today = local.date()
+    for t in trains or []:  # a night train that comes in tomorrow morning says so
+        on = t.pop("on", None)
+        if on and on != today.isoformat():
+            t["day"] = "tomorrow" if on == (today + timedelta(days=1)).isoformat() else date.fromisoformat(on).strftime("%A")
     missing = [name for name, v in (("trains", trains), ("camera", camera), ("road weather", road)) if v is None]
     d: dict[str, Any] = {
-        "place": PLACE["name"],
-        "lat": PLACE["lat"],
-        "lng": PLACE["lng"],
+        "place": place["name"],
+        "lat": place["lat"],
+        "lng": place["lng"],
+        "station": (spot.get("station") or {}).get("name"),
         "local_time": local.strftime("%H:%M"),
         "day": f"{local.strftime('%A')} {local.day} {local.strftime('%B')}",
         "daylight": light,
         "trains": trains or [],
         "camera": camera,
         "road": road,
-        "live": LIVE_TOWN,
+        "live": spot.get("live"),
         "timelapse": timelapse or [],
         "missing": missing,
         "source": SOURCE,
@@ -234,7 +297,9 @@ def sentence(d: dict[str, Any]) -> str:
     first = (d.get("trains") or [None])[0]
     if first:
         late = f", {first['late_minutes']} min late" if first["late_minutes"] > 0 else ", on time"
-        parts.append(f"next train in: {first['train']} at {first['expected']}{late}")
+        into = f"into {d['station']}" if d.get("station") and d["station"] != d["place"] else "in"
+        day = f"{first['day']} " if first.get("day") else ""
+        parts.append(f"next train {into}: {first['train']} {day}at {first['expected']}{late}")
     return "; ".join(parts) + "."
 
 
@@ -244,7 +309,7 @@ class FakeLive:
     def __init__(self, clock: Any = None) -> None:
         self._clock = clock or (lambda: datetime(2026, 12, 4, 9, 0, tzinfo=UTC))
 
-    async def now(self) -> dict[str, Any]:
+    async def now(self, town: Town | None = None) -> dict[str, Any]:
         trains = [
             {"train": "IC 35", "from": "Helsinki", "at": "14:41", "expected": "14:41", "late_minutes": 0},
             {"train": "IC 23", "from": "Helsinki", "at": "16:46", "expected": "16:52", "late_minutes": 6},
@@ -255,6 +320,9 @@ class FakeLive:
         timelapse = [
             {"image": f"{CAMERA_IMAGE}?versionId=sample{i:04d}x", "at": f"{3 + i // 3:02d}:{(i % 3) * 20:02d}"} for i in range(FRAMES)
         ]
+        spot = spot_of(town)
+        if spot["key"] != "rovaniemi":  # another town: only its name and daylight are made up from Rovaniemi's morning
+            return assemble(self._clock(), trains if spot["station"] else None, None, road if spot["road"] else None, [], spot=spot)
         return assemble(self._clock(), trains, camera, road, timelapse)
 
 

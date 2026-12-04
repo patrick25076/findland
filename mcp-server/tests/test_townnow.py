@@ -35,8 +35,8 @@ def test_trains_show_the_next_arrivals_with_their_delay_and_skip_arrived_or_canc
         {**train(25, "2026-12-04T18:23:00.000Z"), "cancelled": True},
     ]
     assert trains_view(raw) == [
-        {"train": "IC 35", "from": "Helsinki", "at": "14:41", "expected": "14:41", "late_minutes": 0},
-        {"train": "IC 23", "from": "Helsinki", "at": "16:46", "expected": "16:52", "late_minutes": 6},
+        {"train": "IC 35", "from": "Helsinki", "at": "14:41", "expected": "14:41", "late_minutes": 0, "on": "2026-12-04"},
+        {"train": "IC 23", "from": "Helsinki", "at": "16:46", "expected": "16:52", "late_minutes": 6, "on": "2026-12-04"},
     ]
 
 

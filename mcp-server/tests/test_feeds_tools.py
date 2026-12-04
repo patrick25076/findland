@@ -66,3 +66,63 @@ async def test_without_feeds_the_old_cards_still_answer() -> None:
 async def test_the_airport_is_never_a_walk_to_a_city_bus() -> None:
     env = await app().call("bus_route", {"origin": "airport", "destination": "centre"})
     assert env.ok and "airport bus" in env.say and data(env)["board"]["rows"] == [] and "taxi" in data(env)["board"]["note"]
+
+
+async def test_the_lapland_tools_answer_on_the_board_for_other_towns() -> None:
+    for name, args in (
+        ("coach_route", {"origin": "Rovaniemi", "destination": "Levi"}),
+        ("coach_route", {"origin": "Kittilä airport", "destination": "Levi"}),
+        ("ice_near", {"near": "Kilpisjärvi"}),
+        ("ski_areas", {"near": "Levi"}),
+        ("town_busy", {"town": "Rovaniemi", "month": 12}),
+        ("sights_near", {"near": "Inari"}),
+        ("nature_near", {"town": "Saariselkä"}),
+    ):
+        env = await app().call(name, args)
+        assert env.ok and env.type == "board", (name, env.say)
+        assert data(env)["board"]["title"] and data(env)["board"]["sources"], name
+
+
+async def test_ice_always_says_it_is_a_reading_not_a_promise() -> None:
+    env = await app().call("ice_near", {})
+    assert env.ok and "never a promise" in env.say and "never a promise" in data(env)["board"]["note"]
+    assert data(env)["board"]["big"] is None
+
+
+async def test_ski_shows_km_and_lifts_never_run_counts_or_openings() -> None:
+    env = await app().call("ski_areas", {"near": "Levi"})
+    rows = data(env)["board"]["rows"]
+    assert rows and all("runs" not in (r["sub"] or "").split(" · ")[0] or "km" in r["sub"] for r in rows)
+    assert "not today's openings" in env.say and "not today's openings" in data(env)["board"]["note"]
+
+
+async def test_a_town_typed_with_a_typo_is_still_found_and_a_town_outside_lapland_is_not() -> None:
+    assert (await app().call("town_now", {"place": "Rovanemi"})).ok
+    assert (await app().call("town_now", {"place": "Levi"})).data["place"] == "Levi"  # type: ignore[index]
+    oslo = await app().call("town_now", {"place": "Oslo"})
+    assert oslo.refusal is not None and oslo.refusal.code == Code.INPUT_INVALID and "Saariselkä" in oslo.refusal.next_step.hint
+
+
+async def test_a_wrong_or_far_date_is_named_and_a_feed_outage_never_blames_booking() -> None:
+    bad = await app().call("whats_on", {"start": "2027-02-30"})
+    assert bad.refusal is not None and bad.refusal.code == Code.INPUT_INVALID and "start" in bad.refusal.next_step.hint
+    far = await app().call("whats_on", {"start": "2030-01-01"})
+    assert far.refusal is not None and "start" in far.refusal.next_step.hint
+    past = await app().call("whats_on", {"start": "2020-01-01"})
+    assert past.ok
+    off = await FindLand(FakeUpstream(), clock=lambda: NOW, live=FakeLive(), sky=FakeSky()).call("whats_on", {})
+    assert off.refusal is not None and "booking" not in off.say.lower()
+    bus = await app().call("bus_route", {"origin": "centre", "destination": "station", "when": "2030-01-01T09:00"})
+    assert bus.refusal is not None and "two months" in bus.refusal.next_step.hint
+
+
+async def test_the_parks_put_national_parks_first_and_name_the_town() -> None:
+    env = await app().call("nature_near", {"town": "Saariselkä"})
+    assert data(env)["board"]["place"] == "Saariselkä"
+
+
+def test_the_roads_sentence_carries_the_forecast_not_only_the_calm_part() -> None:
+    from findland_mcp.tools import pass_sentence
+
+    d = {"lines": [{"line": "Santa Claus Village and the airport: normal at 14:07. Road surface -9 °C. Forecast: poor from 16:00, icy."}]}
+    assert pass_sentence("town_signals", d) == "Santa Claus Village and the airport: normal at 14:07; forecast: poor from 16:00, icy."

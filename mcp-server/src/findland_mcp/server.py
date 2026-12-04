@@ -34,15 +34,18 @@ from findland_mcp.log import emit
 from findland_mcp.tools import EXTRA_CARDS, TOOLS, UNTRUSTED, FindLand, text_answer
 
 INSTRUCTIONS: Final = (
-    "FindLand is a travel agent for Rovaniemi in Finnish Lapland, inside the chat. One question, one tool, one card: "
+    "FindLand is a travel agent for Rovaniemi and all of Finnish Lapland, inside the chat. A question that names no place is "
+    "about Lapland: Rovaniemi, or the town the person named earlier; never answer it about another country. One "
+    "question, one tool, one card: "
     "call only the tool that answers what was asked, and do not add others (aurora, weather, tips, places) unless the "
     "person asks for them. The aurora or the sky tonight, aurora_outlook; what it is like there now, town_now; how to "
     "get there, get_there (only with a starting city); the weather and what to wear, local_conditions; a plan for their "
     "stay, plan_weekend; what travellers say, local_tips; free things to do outdoors or 'what can I do there', "
     "find_outdoor_places, once; which one to book, recommend; prices across town, compare_offers; events on the "
-    "coming days, whats_on; sights near a spot, sights_near; national parks and nature reserves, nature_near; a bus "
-    "between the airport, the centre, the station and Santa Claus Village, bus_route; roads, weather warnings and "
-    "the line 8 bus right now, town_signals. Find a tour or a "
+    "coming days, whats_on; sights near a spot or a town, sights_near; national parks and nature reserves, "
+    "nature_near; a city bus between the centre, the station and Santa Claus Village, bus_route; a coach or train "
+    "between Lapland towns, coach_route; ice on lakes and rivers, ice_near; ski areas, ski_areas; how busy a town is "
+    "in a month, town_busy; roads, weather warnings and the line 8 bus right now, town_signals. Find a tour or a "
     "local business: find_businesses. "
     "To book: when the person gives the team's pass or asks FindLand to book on the business's own page, call "
     "book_for_me with the pass and let its card follow the run; call confirm_booking_run only after the person says "

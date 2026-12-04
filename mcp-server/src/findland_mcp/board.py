@@ -170,7 +170,7 @@ def sights_board(d: Mapping[str, Any], near: str) -> dict[str, Any]:
     )
 
 
-def nature_board(d: Mapping[str, Any]) -> dict[str, Any]:
+def nature_board(d: Mapping[str, Any], place: str = "Rovaniemi") -> dict[str, Any]:
     areas = [a for a in d.get("areas") or [] if isinstance(a, Mapping)]
     rows = []
     for i, a in enumerate(areas, 1):
@@ -189,19 +189,29 @@ def nature_board(d: Mapping[str, Any]) -> dict[str, Any]:
     parks = sum(1 for a in areas if a.get("kind") == "national park")
     return board(
         "National parks and reserves",
-        what="Protected nature within reach of Rovaniemi, nearest first.",
+        place=line(place, 40) or "Rovaniemi",
+        what=f"Protected nature within reach of {line(place, 40) or 'Rovaniemi'}, nearest first.",
         chips=[f"{parks} national park{'s' if parks != 1 else ''}"] if parks else None,
         rows=rows,
         sources=[d.get("source") or {}],
     )
 
 
-def transit_board(d: Mapping[str, Any]) -> dict[str, Any]:
+def ride(g: Mapping[str, Any]) -> str:
+    """ "bus 8", "rail IC 27", "bus (OnniBus)": the mode, then the line, or the operator when there is no line."""
+    mode = {"RAIL": "train", "COACH": "coach"}.get(line(g.get("mode"), 10), line(g.get("mode"), 10).lower())
+    name = line(g.get("line"), 10)
+    who = line(g.get("operator"), 40)
+    return f"{mode} {name}".strip() if name else f"{mode} ({who})" if who else mode
+
+
+def transit_board(d: Mapping[str, Any], title: str = "By bus") -> dict[str, Any]:
     trips = [t for t in d.get("trips") or [] if isinstance(t, Mapping)]
+    today = line(d.get("today"), 10)
     rows = []
     for t in trips:
         legs = [g for g in t.get("legs") or [] if isinstance(g, Mapping)]
-        rides = [f"{line(g.get('mode'), 10).lower()} {line(g.get('line'), 10)}".strip() for g in legs if g.get("mode") != "WALK"]
+        rides = [ride(g) for g in legs if g.get("mode") != "WALK"]
         walks = [g for g in legs if g.get("mode") == "WALK"]
         walked = sum(minutes_between(g.get("leave"), g.get("arrive")) for g in walks)
         how = " then ".join(rides) or "walk"
@@ -212,9 +222,11 @@ def transit_board(d: Mapping[str, Any]) -> dict[str, Any]:
         elif walks and rides:
             sub += " · a short walk"
         minutes = number(t.get("minutes"))
+        day = line(t.get("day"), 10)
+        on = f"{short_day(day)} " if day and today and day != today else ""  # a coach tomorrow says the day
         rows.append(
             row(
-                f"{line(t.get('leave'), 5)} → {line(t.get('arrive'), 5)}",
+                f"{on}{line(t.get('leave'), 5)} → {line(t.get('arrive'), 5)}",
                 sub=sub,
                 right=f"{round(minutes)} min" if minutes is not None else None,
             )
@@ -224,10 +236,126 @@ def transit_board(d: Mapping[str, Any]) -> dict[str, Any]:
         f" · read {read[11:16]}" if re.match(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}", read) else ""
     )  # Digitransit's terms: say when it was received
     return board(
-        "By bus",
+        title,
         what=f"{line(d.get('from'), 60)} to {line(d.get('to'), 60)}{at}",
         rows=rows,
         note=line(d.get("note"), 200) or (None if trips else "No bus found for that time. A taxi is the other way."),
+        sources=[d.get("source") or {}],
+    )
+
+
+def ice_board(d: Mapping[str, Any], place: str) -> dict[str, Any]:
+    """Measured ice at the nearest stations. No big number: a thickness is a reading, never a promise of safe ice."""
+    stations = [s for s in d.get("stations") or [] if isinstance(s, Mapping)]
+    rows = []
+    for i, s in enumerate(stations, 1):
+        cm, km = number(s.get("cm")), number(s.get("km"))
+        water = line(s.get("water"), 60)
+        name = line(s.get("name"), 60)
+        reading = "weak ice, not measurable" if cm == 0 else f"{round(cm)} cm" if cm is not None else ""
+        rows.append(
+            row(
+                water if water and water.lower() not in name.lower() else name,
+                sub=" · ".join(
+                    x for x in (name if water and water.lower() not in name.lower() else "", f"measured {short_day(s.get('date'))}") if x
+                ),
+                right=" · ".join(x for x in (reading, f"{km:g} km" if km is not None else "") if x),
+                n=i,
+                at=point(s),
+            )
+        )
+    return board(
+        "Ice on lakes and rivers",
+        place=line(place, 40),
+        what=f"The latest measured ice thickness near {line(place, 40)}, nearest first.",
+        rows=rows,
+        note=line(d.get("safety"), 300) or None,
+        sources=[d.get("source") or {}],
+    )
+
+
+# Ski areas the map lists in Lapland's box that lie just south of the region (Kuusamo, Pudasjärvi, Taivalkoski).
+SOUTH_OF_LAPLAND: Final = frozenset({"Ruka", "Iso-Syöte", "Pikku-Syöte", "Taivalvaara"})
+MONTHS: Final = (
+    "",
+    "January",
+    "February",
+    "March",
+    "April",
+    "May",
+    "June",
+    "July",
+    "August",
+    "September",
+    "October",
+    "November",
+    "December",
+)
+
+
+def ski_board(d: Mapping[str, Any], place: str) -> dict[str, Any]:
+    """Ski areas as mapped: km of downhill and lifts. No run counts (the map cuts runs into sections) and no
+    openings (no resort publishes them openly)."""
+    areas = [a for a in d.get("areas") or [] if isinstance(a, Mapping)]
+    rows = []
+    for i, a in enumerate(areas, 1):
+        name = line(a.get("name"), 60)
+        down, lifts, km, nordic = number(a.get("downhillKm")), number(a.get("lifts")), number(a.get("km")), number(a.get("nordicKm"))
+        sub = [f"{down:g} km of downhill runs" if down else "", f"{round(lifts)} lift{'s' if lifts != 1 else ''}" if lifts else ""]
+        if nordic and nordic >= 5:
+            sub.append(f"about {round(nordic)} km of ski trails")
+        if name in SOUTH_OF_LAPLAND:
+            sub.append("just south of Lapland")
+        rows.append(
+            row(
+                name,
+                sub=" · ".join(x for x in sub if x),
+                right=f"{km:g} km" if km is not None else None,
+                url=a.get("website"),
+                n=i,
+                at=point(a),
+            )
+        )
+    return board(
+        "Ski areas",
+        place=line(place, 40),
+        what=f"Ski areas near {line(place, 40)}, nearest first: the runs and lifts on the map.",
+        rows=rows,
+        note="The runs and lifts as mapped, not today's openings. The resort's own page says what is open today.",
+        sources=[d.get("source") or {}],
+    )
+
+
+def busy_board(d: Mapping[str, Any]) -> dict[str, Any]:
+    """How full a town is in a month: hotel nights, rooms, price, against the year before, and the year by month."""
+    nights, before = number(d.get("nights")), number(d.get("nightsYearBefore"))
+    occupancy, price, foreign = number(d.get("occupancy")), number(d.get("price")), number(d.get("foreignShare"))
+    month = int(number(d.get("month")) or 0)
+    when = f"{MONTHS[month] if 1 <= month <= 12 else ''} {line(d.get('year'), 4)}".strip()
+    chips = [
+        f"{occupancy:.0%} of rooms full" if occupancy is not None else "",
+        f"about €{price:.0f} a room a night" if price is not None else "",
+        f"{foreign:.0%} from abroad" if foreign is not None else "",
+        f"{(nights - before) / before:+.0%} on a year before" if nights and before else "",
+    ]
+    by = [x for x in d.get("byMonth") or [] if isinstance(x, Mapping) and number(x.get("nights")) is not None]
+    spark = None
+    if len(by) >= 2:
+        first, last = by[0], by[-1]
+        spark = (
+            [float(number(x.get("nights")) or 0) for x in by],
+            f"{MONTHS[int(first.get('month') or 0)][:3]} {first.get('year')}",
+            f"{MONTHS[int(last.get('month') or 0)][:3]} {last.get('year')}",
+        )
+    area = line(d.get("area"), 20)
+    return board(
+        "How busy",
+        place=line(d.get("municipality"), 60),
+        what=f"Nights in hotels and other paid stays, {when}.",
+        big=(f"{round(nights):,}", "nights") if nights else None,
+        chips=[c for c in chips if c],
+        spark=spark,
+        note=None if area in ("", "municipality") else f"Published for {line(d.get('municipality'), 60)}, not for the town alone.",
         sources=[d.get("source") or {}],
     )
 

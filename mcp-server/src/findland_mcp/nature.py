@@ -249,7 +249,8 @@ def nearest(areas: list[dict[str, Any]], lat: float, lng: float, limit: int = 8)
         }
         for a in areas
     ]
-    placed.sort(key=lambda a: (rank_km(a), -(a["hectares"] or 0), a["name"]))
+    group = {"national park": 0, "wilderness area": 1}  # what travellers ask for first, then the rest by reach
+    placed.sort(key=lambda a: (group.get(a["kind"], 2), a["km"] if a["kind"] in group else rank_km(a), a["name"]))
     out: list[dict[str, Any]] = []
     seen: set[str] = set()
     for a in placed:

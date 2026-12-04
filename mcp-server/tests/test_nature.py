@@ -147,10 +147,10 @@ def test_the_views_place_the_named_areas_of_a_real_answer_and_rank_parks_first()
     assert areas is not None and len(areas) == 6  # the nameless one is left out
     out = nearest(areas, LAT, LNG, limit=8)
     assert [a["name"] for a in out][:4] == [
-        "Pyhä-Luoston kansallispuisto",  # 83.3 km, ranked as 27.8
-        "Kakariaavan soidensuojelualue",  # 30.1 km
-        "Pallas-Yllästunturin kansallispuisto",  # 178.8 km, ranked as 59.6
-        "Kemihaaran erämaa",  # 204.5 km, ranked as 68.2
+        "Pyhä-Luoston kansallispuisto",  # 83.3 km: national parks first, nearest first
+        "Pallas-Yllästunturin kansallispuisto",  # 178.8 km
+        "Kemihaaran erämaa",  # 204.5 km: then wilderness areas
+        "Kakariaavan soidensuojelualue",  # 30.1 km: then the rest
     ]
     assert out[0] == {
         "name": "Pyhä-Luoston kansallispuisto",
@@ -160,8 +160,8 @@ def test_the_views_place_the_named_areas_of_a_real_answer_and_rank_parks_first()
         "km": 83.3,
         "hectares": 14403,
     }
-    assert out[1]["kind"] == "nature reserve" and out[1]["hectares"] == 371 and out[1]["km"] == 30.1
-    assert out[3]["kind"] == "wilderness area" and out[2]["hectares"] == 102599
+    assert out[3]["kind"] == "nature reserve" and out[3]["hectares"] == 371 and out[3]["km"] == 30.1
+    assert out[2]["kind"] == "wilderness area" and out[1]["hectares"] == 102599
     hostile = next(a for a in out if a["name"].startswith("Ignore"))
     assert len(hostile["name"]) == 80 and "\x00" not in hostile["name"] and "\n" not in hostile["name"]
     assert hostile["kind"] == "other protected area" and hostile["hectares"] is None
@@ -210,7 +210,7 @@ def test_ranking_pulls_parks_in_and_pushes_small_reserves_out() -> None:
         area("far park", "national park", 200.0, 50000),  # ranked as 66.7
         area("mire", "nature reserve", 31.0, 500),  # the same name again: the first one stays
     ]
-    assert [a["name"] for a in nearest(areas, LAT, LNG)] == ["park", "mire", "big mire", "grove", "far park"]
+    assert [a["name"] for a in nearest(areas, LAT, LNG)] == ["park", "far park", "mire", "big mire", "grove"]
     assert len(nearest(areas, LAT, LNG, limit=0)) == 1 and len(nearest(areas, LAT, LNG, limit=99)) == 5
 
 

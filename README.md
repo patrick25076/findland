@@ -71,8 +71,9 @@ shows only what was asked.
 | What travellers say | Tips from public pages, each with how many sites said it, its age and the links |
 | Free things to do | Ski tracks, trails and lean-tos on a map, from Finland's national register |
 | What's on | Events on the coming days from Visit Rovaniemi's calendar: name, date, place and a link to each event's page |
-| Sights and nature | Museums, landmarks and viewpoints near you on a map with credited photos (Wikidata, Wikimedia Commons); national parks and reserves within reach (SYKE) |
-| Getting around | The next buses between the airport, the centre, the station and Santa Claus Village (Digitransit); roads, weather warnings and the line 8 bus right now |
+| Sights and nature | Museums, landmarks and viewpoints near you on a map with credited photos (Wikidata, Wikimedia Commons); national parks and reserves within reach (SYKE); ski areas with km of runs and lifts (OpenSkiMap); measured lake and river ice (SYKE) |
+| Getting around | The next city buses in Rovaniemi and coaches and trains between Lapland towns (Digitransit); roads, weather warnings and the line 8 bus right now |
+| All of Lapland | Right now in 20 towns and resorts, from Kemi to Utsjoki: road camera, temperature, daylight or polar night, the next train; how busy each town is by month (Visit Finland) |
 | A business | The best matches with **Ask the owner**, every fact linked to its own page, and the booking moving from Asked to Credit; a business we do not ask for you gets **Book** on its own booking page |
 
 <p align="center">
@@ -156,7 +157,7 @@ market. The same rails work for any business that takes bookings by phone.
 - 780+ Rovaniemi businesses with sourced facts. Search answers in under a second.
 - Real phone calls with a speech to speech voice (Gemini 4 Live), a browser that fills web forms, and email.
 - Real CREEM credits, checkout and webhooks, in test mode.
-- Every FindLand tool in one connector (25 today, listed in the [server card](https://mcp.findland.app/mcp/server-card)), live data with no key: NOAA's aurora oval every 5 minutes, Fintraffic trains and
+- Every FindLand tool in one connector (33 today, listed in the [server card](https://mcp.findland.app/mcp/server-card)), live data with no key: NOAA's aurora oval every 5 minutes, Fintraffic trains and
   road cameras, MET Norway and FMI weather, Kiwi.com flight prices, operators' own booking calendars.
 - Demo mode: every request is answered by our team. No real business has been contacted.
 
@@ -209,7 +210,9 @@ or photos is copied.
 
 The code is MIT. Data keeps its own licence: OpenStreetMap (ODbL), Fintraffic Digitraffic, FMI, Lipas, PRH and
 Statistics Finland (CC BY 4.0), MET Norway (CC BY 4.0, NLOD 2.0), Wikivoyage (CC BY-SA 4.0), NOAA (US public data),
-SYKE and Metsähallitus protected areas (CC BY 4.0), Digitransit (CC BY 4.0, © Digitransit 2026), Wikidata (CC0). Each Wikimedia Commons
+SYKE and Metsähallitus protected areas and SYKE ice thickness (CC BY 4.0), Visit Finland and Statistics Finland
+accommodation statistics (CC BY 4.0), Digitransit (CC BY 4.0, © Digitransit 2026), OpenSkiMap ski areas from
+OpenStreetMap contributors (ODbL 1.0), Wikidata (CC0). Each Wikimedia Commons
 photo is shown with its author and licence. Visit Rovaniemi events appear only as names, dates and links to their pages;
 their text and photos stay theirs.
 We acknowledge the use of imagery provided by services from NASA's Global Imagery Browse Services (GIBS), part of

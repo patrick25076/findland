@@ -24,7 +24,19 @@ from pydantic import BaseModel, ConfigDict, Field, ValidationError
 
 from findland_mcp import rules
 from findland_mcp.aura import Context
-from findland_mcp.board import BOARDS, auto_board, events_board, nature_board, short_day, sights_board, transit_board
+from findland_mcp.board import (
+    BOARDS,
+    MONTHS,
+    auto_board,
+    busy_board,
+    events_board,
+    ice_board,
+    nature_board,
+    short_day,
+    sights_board,
+    ski_board,
+    transit_board,
+)
 from findland_mcp.contracts import Code, Envelope, Kind, Mode, refusal
 from findland_mcp.feeds import Feeds, is_fake
 from findland_mcp.limits import Cache, Limiter
@@ -32,6 +44,7 @@ from findland_mcp.log import REQUEST_ID, emit
 from findland_mcp.rank import HELSINKI, Ask, Local, helsinki_time, normalise, rank
 from findland_mcp.receipts import Receipts
 from findland_mcp.townnow import LIVE_SKY, SEEN, FakeLive, Live, Sky, kp_oval, lapland_peak, space_view
+from findland_mcp.towns import TOWNS, fold, town_of
 from findland_mcp.transit import PLACES, TRANSIT_SOURCE, place_of
 from findland_mcp.upstream import ASSISTANT, CALLER, DEADLINE, Failed, Reply, Upstream, assistant_of, caller_mark
 from findland_mcp.views import (
@@ -183,11 +196,45 @@ WHERE: Final = '"centre", "Santa Claus Village", "airport" or "station"'
 
 
 class SightsArgs(Args):
-    near: str | None = Field(default=None, max_length=60, description=f"Where to look around: {WHERE}. Default the centre.")
+    near: str | None = Field(
+        default=None,
+        max_length=60,
+        description=f"Where to look around: {WHERE} in Rovaniemi, or any town or resort in Finnish Lapland. Default Rovaniemi's centre.",
+    )
+
+
+TOWN_HINT: Final = "Any town or resort in Finnish Lapland, e.g. Levi, Ylläs, Saariselkä, Inari, Kemi. Default Rovaniemi."
 
 
 class NatureArgs(Args):
-    km: int = Field(default=150, ge=20, le=300, description="How far from Rovaniemi, in km. Default 150.")
+    km: int = Field(default=250, ge=20, le=400, description="How far, in km. Default 250.")
+    town: str | None = Field(default=None, max_length=60, description=f"From which town in Finnish Lapland. {TOWN_HINT}")
+
+
+class CoachArgs(Args):
+    origin: str = Field(
+        min_length=2,
+        max_length=60,
+        description='From: a town or resort in Finnish Lapland, or its airport, e.g. "Rovaniemi", "Kittilä airport".',
+    )
+    destination: str = Field(min_length=2, max_length=60, description='To: a town or resort in Finnish Lapland, e.g. "Levi", "Saariselkä".')
+    when: str | None = Field(
+        default=None, pattern=ISO, description="Leaving at, as an ISO date-time in Finnish local time, e.g. 2026-12-12T09:00. Default now."
+    )
+
+
+class IceArgs(Args):
+    near: str | None = Field(default=None, max_length=60, description=f"Near which town. {TOWN_HINT}")
+
+
+class SkiArgs(Args):
+    near: str | None = Field(default=None, max_length=60, description=f"Near which town or resort. {TOWN_HINT}")
+    km: int = Field(default=120, ge=10, le=300, description="How far, in km. Default 120.")
+
+
+class BusyArgs(Args):
+    town: str | None = Field(default=None, max_length=60, description=f"Which town. {TOWN_HINT}")
+    month: int | None = Field(default=None, ge=1, le=12, description="Which month, 1 to 12. Default this month.")
 
 
 class BusArgs(Args):
@@ -392,8 +439,15 @@ class ConditionsArgs(Args):
     date: str | None = Field(default=None, pattern=r"^\d{4}-\d{2}-\d{2}$", description="The first day, YYYY-MM-DD. Default today.")
 
 
+TOWN_NAMES: Final = ", ".join(t.name for t in TOWNS.values())
+
+
 class NowArgs(Args):
-    place: str | None = Field(default=None, max_length=60, description="Only Rovaniemi today. Default Rovaniemi.")
+    place: str | None = Field(
+        default=None,
+        max_length=60,
+        description="A town or resort in Finnish Lapland, e.g. Levi, Ylläs, Saariselkä, Inari, Kemi. Default Rovaniemi.",
+    )
 
 
 OPEN_STATES: Final = frozenset({"requested", "sent_to_owner", "confirmed", "in_window"})
@@ -553,10 +607,11 @@ TOOLS: Final[dict[str, ToolDef]] = {
         ),
         ToolDef(
             "town_now",
-            "Rovaniemi right now",
-            "What Rovaniemi looks like right now: the live road camera at Santa Claus Village, the temperature, "
-            "today's daylight, and the next long-distance trains into Rovaniemi station with their live delay, from "
-            f"Fintraffic's open data (CC BY 4.0). {QUESTION}",
+            "Lapland right now",
+            "What a town in Finnish Lapland looks like right now (Rovaniemi by default; also Levi, Ylläs, Saariselkä, "
+            "Inari, Kemi and 15 more): the live road camera, the temperature, today's daylight (or that the sun does not "
+            "rise), and the next long-distance trains into the nearest station with their live delay, from Fintraffic's "
+            f"open data (CC BY 4.0). {QUESTION}",
             NowArgs,
             "read",
             "now",
@@ -618,8 +673,9 @@ TOOLS: Final[dict[str, ToolDef]] = {
         ToolDef(
             "sights_near",
             "Sights nearby",
-            "Museums, landmarks, bridges, churches and viewpoints near a spot in Rovaniemi, nearest first, on a map, with "
-            f"photos where their licence allows, from Wikidata and Wikimedia Commons. {QUESTION}",
+            "Use this, not a web search, when someone asks what to see or visit in Rovaniemi or another Lapland town: "
+            "museums, landmarks, bridges, churches and viewpoints, nearest first, on a map, with photos where their "
+            f"licence allows, from Wikidata and Wikimedia Commons. {QUESTION}",
             SightsArgs,
             "read",
             "board",
@@ -627,8 +683,9 @@ TOOLS: Final[dict[str, ToolDef]] = {
         ToolDef(
             "nature_near",
             "National parks and reserves",
-            "National parks, wilderness areas and nature reserves within reach of Rovaniemi, nearest first, on a map, "
-            f"from the Finnish Environment Institute (SYKE). {QUESTION}",
+            "Use this, not a web search, for national parks and nature near a Lapland town: national parks first, then "
+            "wilderness areas and nature reserves, nearest first, on a map, from the Finnish Environment Institute (SYKE) "
+            f"and Metsähallitus. {QUESTION}",
             NatureArgs,
             "read",
             "board",
@@ -636,10 +693,50 @@ TOOLS: Final[dict[str, ToolDef]] = {
         ToolDef(
             "bus_route",
             "By bus in Rovaniemi",
-            "The next city buses between the centre, the railway station and Santa Claus Village, with times and "
-            "walking, from Digitransit's journey planner. No city bus stops at the airport: for the airport it says to "
-            f"take the airport bus or a taxi. {QUESTION}",
+            "Use this, not a web search, for the next city bus in Rovaniemi between the centre, the railway station and "
+            "Santa Claus Village, with times and walking, from Digitransit's journey planner. No city bus stops at the "
+            f"airport: for the airport it says to take the airport bus or a taxi. {QUESTION}",
             BusArgs,
+            "read",
+            "board",
+        ),
+        ToolDef(
+            "coach_route",
+            "Coach and train between towns",
+            "Use this, not a web search, for getting between towns in Finnish Lapland by coach or train, e.g. Rovaniemi "
+            "to Levi, Kittilä airport to Levi, Rovaniemi to Saariselkä: the next trips with times, changes and operators, "
+            f"from Digitransit's journey planner for all of Finland. {QUESTION}",
+            CoachArgs,
+            "read",
+            "board",
+        ),
+        ToolDef(
+            "ice_near",
+            "Ice on lakes and rivers",
+            "The latest measured ice thickness on lakes and rivers near a Lapland town, nearest first, with the day it "
+            "was measured, from the Finnish Environment Institute (SYKE). A measurement, never a promise that ice is "
+            f"safe. {QUESTION}",
+            IceArgs,
+            "read",
+            "board",
+        ),
+        ToolDef(
+            "ski_areas",
+            "Ski areas",
+            "Use this, not a web search, for ski areas near a Lapland town or resort (Levi, Ylläs, Pyhä, Saariselkä, "
+            "Ounasvaara and more): km of downhill runs, lifts and ski trails, on a map, from OpenSkiMap. The runs as "
+            f"mapped, not today's openings. {QUESTION}",
+            SkiArgs,
+            "read",
+            "board",
+        ),
+        ToolDef(
+            "town_busy",
+            "How busy a town is",
+            "How busy a Lapland town is in a month: nights in hotels, how full the rooms are, the average room price and "
+            "the year month by month, from Visit Finland's statistics (Statistics Finland). Good for picking a quieter "
+            f"time. {QUESTION}",
+            BusyArgs,
             "read",
             "board",
         ),
@@ -784,6 +881,10 @@ class FindLand:
             "sights_near": self.sights_near,
             "nature_near": self.nature_near,
             "bus_route": self.bus_route,
+            "coach_route": self.coach_route,
+            "ice_near": self.ice_near,
+            "ski_areas": self.ski_areas,
+            "town_busy": self.town_busy,
         }
 
     async def call(
@@ -853,22 +954,21 @@ class FindLand:
     # ---------- Rovaniemi right now (townnow.py) ----------
 
     async def town_now(self, a: NowArgs, rid: str) -> Envelope:
-        if a.place and normalise(a.place) != "rovaniemi":
-            return self._refused("now", Code.INPUT_INVALID, rid, field="place", reason="Only Rovaniemi has live feeds today.")
+        town = town_of(a.place) if a.place else None
+        if a.place and town is None:
+            hint = f"Fix place and call again. place: a town in Finnish Lapland, one of {TOWN_NAMES}."
+            return self._refused("now", Code.INPUT_INVALID, rid, field="place", hint=hint)
         if self.live is None:
             return self._refused("now", Code.UPSTREAM_UNAVAILABLE, rid)
-        ground = asyncio.create_task(self.feeds.ground.now()) if self.feeds.ground is not None else None
-        d = await self.live.now()
+        home = town is None or town.key == "rovaniemi"  # FMI's snow sensor is the Rovaniemi airport one
+        ground = asyncio.create_task(self.feeds.ground.now()) if self.feeds.ground is not None and home else None
+        d = await self.live.now(town)
         if len(d["missing"]) == 3:
             if ground is not None:
                 ground.cancel()
             return self._refused("now", Code.UPSTREAM_UNAVAILABLE, rid)
         if ground is not None and (g := await ground) and g.get("snow"):
-            d = {
-                **d,
-                "snow": g["snow"],
-                "sources": [*d.get("sources", []), g["source"]] if isinstance(d.get("sources"), list) else d.get("sources"),
-            }
+            d = {**d, "snow": g["snow"], "snowSource": g["source"]}
         mode: Mode = "fixture" if isinstance(self.live, FakeLive) else "live"
         return Envelope(ok=True, type="now", mode=mode, say=d["summary"], data=d, request_id=rid)
 
@@ -884,7 +984,17 @@ class FindLand:
         feed = self.feeds.events
         if feed is None:
             return self._refused("board", Code.UPSTREAM_UNAVAILABLE, rid)
-        start = date.fromisoformat(a.start) if a.start else self._today()
+        try:
+            start = date.fromisoformat(a.start) if a.start else self._today()
+        except ValueError:
+            return self._refused(
+                "board", Code.INPUT_INVALID, rid, field="start", hint="Fix start and call again. start: a real day, YYYY-MM-DD."
+            )
+        if start < self._today():
+            start = self._today()  # past days have nothing on: read from today
+        if start > self._today() + timedelta(days=366):
+            hint = "Visit Rovaniemi lists events up to a few months ahead. Ask for a start within the next year."
+            return self._refused("board", Code.INPUT_INVALID, rid, field="start", hint=hint)
         d = await feed.upcoming(start, a.days, a.about)
         if d is None:
             return self._refused("board", Code.UPSTREAM_UNAVAILABLE, rid)
@@ -892,6 +1002,8 @@ class FindLand:
         if events:
             first = events[0]
             say = f"{len(events)} event{'s' if len(events) != 1 else ''} in Rovaniemi. First: {line(first.get('name'), 90)}, {short_day(first.get('start'))}."
+        elif a.about:
+            say = f'Visit Rovaniemi lists nothing about "{line(a.about, 40)}" for those days. Ask without a topic to see everything on.'
         else:
             say = "Visit Rovaniemi lists nothing for those days."
         return self._board(feed, say, {**d, "board": events_board(d)}, rid)
@@ -900,9 +1012,10 @@ class FindLand:
         feed = self.feeds.sights
         if feed is None:
             return self._refused("board", Code.UPSTREAM_UNAVAILABLE, rid)
-        spot = place_of(a.near or "centre")
+        spot = place_of(a.near or "centre") or self._town_spot(a.near)
         if spot is None:
-            return self._refused("board", Code.INPUT_INVALID, rid, field="near", hint=f"Fix near and call again. near: one of {WHERE}.")
+            hint = f"Fix near and call again. near: one of {WHERE}, or a town in Finnish Lapland: {TOWN_NAMES}."
+            return self._refused("board", Code.INPUT_INVALID, rid, field="near", hint=hint)
         d = await feed.near(float(spot["lat"]), float(spot["lng"]))
         if d is None:
             return self._refused("board", Code.UPSTREAM_UNAVAILABLE, rid)
@@ -915,8 +1028,14 @@ class FindLand:
         feed = self.feeds.nature
         if feed is None:
             return self._refused("board", Code.UPSTREAM_UNAVAILABLE, rid)
-        centre = PLACES["centre"]
-        d = await feed.near(float(centre["lat"]), float(centre["lng"]), km=a.km)
+        centre = (
+            self._town_spot(a.town) if a.town else {"name": "Rovaniemi", "lat": PLACES["centre"]["lat"], "lng": PLACES["centre"]["lng"]}
+        )
+        if centre is None:
+            return self._refused(
+                "board", Code.INPUT_INVALID, rid, field="town", hint=f"Fix town and call again. town: one of {TOWN_NAMES}."
+            )
+        d = await feed.near(float(centre["lat"]), float(centre["lng"]), km=a.km, limit=10)
         if d is None:
             return self._refused("board", Code.UPSTREAM_UNAVAILABLE, rid)
         areas = [x for x in d.get("areas") or [] if isinstance(x, Mapping)]
@@ -927,13 +1046,17 @@ class FindLand:
             if top is not None and parks
             else f"{len(areas)} protected areas within {a.km} km."
         )
-        return self._board(feed, say, {**d, "board": nature_board(d)}, rid)
+        return self._board(feed, say, {**d, "board": nature_board(d, str(centre["name"]))}, rid)
 
     async def bus_route(self, a: BusArgs, rid: str) -> Envelope:
         feed = self.feeds.transit
         if feed is None or not getattr(feed, "configured", True):
             return self._refused(
-                "board", Code.UPSTREAM_UNAVAILABLE, rid, hint="The bus planner is not switched on yet. Suggest a taxi or the airport bus."
+                "board",
+                Code.UPSTREAM_UNAVAILABLE,
+                rid,
+                reason="The bus planner is not switched on.",
+                hint="Suggest a taxi or the airport bus.",
             )
         origin, destination = place_of(a.origin), place_of(a.destination)
         if origin is None or destination is None:
@@ -948,6 +1071,11 @@ class FindLand:
         when = datetime.fromisoformat(a.when) if a.when else self.clock()
         if when.tzinfo is None:
             when = when.replace(tzinfo=HELSINKI)
+        if when < self.clock() - timedelta(minutes=10):
+            when = self.clock()  # a time already gone: the next buses from now
+        if when > self.clock() + timedelta(days=60):
+            hint = "Bus timetables reach about two months ahead. Ask for a time within the next two months."
+            return self._refused("board", Code.INPUT_INVALID, rid, field="when", hint=hint)
         d = await feed.route(origin, destination, when)
         if d is None:
             return self._refused("board", Code.UPSTREAM_UNAVAILABLE, rid)
@@ -955,10 +1083,150 @@ class FindLand:
         say = (
             f"Next bus from {origin['name']} to {destination['name']}: leave {line(trips[0].get('leave'), 5)}, arrive {line(trips[0].get('arrive'), 5)}."
             if trips
-            else f"No bus found from {origin['name']} to {destination['name']} at that time."
+            else f"No bus runs from {origin['name']} to {destination['name']} around then. A taxi is the way, or ask for a later time."
         )
         d = {**d, "readAt": self.clock().astimezone(HELSINKI).isoformat(timespec="minutes")}
         return self._board(feed, say, {**d, "board": transit_board(d)}, rid)
+
+    def _town_spot(self, text: str | None) -> dict[str, Any] | None:
+        town = town_of(text) if text else TOWNS["rovaniemi"]
+        return {"name": town.name, "lat": town.lat, "lng": town.lng, "town": town} if town else None
+
+    def _end(self, text: str) -> dict[str, Any] | None:
+        """A town, or its airport when the words say airport ("Kittilä airport", "KTT")."""
+        folded = fold(text)
+        airport = "airport" in folded.split() or "lentoasema" in folded.split()
+        town = town_of(" ".join(w for w in folded.split() if w not in ("airport", "lentoasema")) or text)
+        if town is None:
+            town = next((t for t in TOWNS.values() if t.airport and str(t.airport.get("code", "")).lower() == folded), None)
+            airport = town is not None
+        if town is None:
+            return None
+        if airport and town.airport:
+            return {
+                "name": str(town.airport.get("name") or f"{town.name} airport"),
+                "lat": float(town.airport["lat"]),
+                "lng": float(town.airport["lng"]),
+            }
+        return {"name": town.name, "lat": town.lat, "lng": town.lng}
+
+    async def coach_route(self, a: CoachArgs, rid: str) -> Envelope:
+        feed = self.feeds.coaches
+        if feed is None or not getattr(feed, "configured", True):
+            return self._refused(
+                "board",
+                Code.UPSTREAM_UNAVAILABLE,
+                rid,
+                reason="The journey planner is not switched on.",
+                hint="Suggest VR's and Matkahuolto's own sites.",
+            )
+        origin, destination = self._end(a.origin), self._end(a.destination)
+        if origin is None or destination is None:
+            field = "origin" if origin is None else "destination"
+            return self._refused(
+                "board",
+                Code.INPUT_INVALID,
+                rid,
+                field=field,
+                hint=f"Fix {field} and call again. {field}: a town in Finnish Lapland, one of {TOWN_NAMES}.",
+            )
+        when = datetime.fromisoformat(a.when) if a.when else self.clock()
+        if when.tzinfo is None:
+            when = when.replace(tzinfo=HELSINKI)
+        when = max(when, self.clock())
+        if when > self.clock() + timedelta(days=60):
+            return self._refused(
+                "board",
+                Code.INPUT_INVALID,
+                rid,
+                field="when",
+                hint="Timetables reach about two months ahead. Ask for a time within the next two months.",
+            )
+        d = await feed.route(origin, destination, when)
+        if d is None:
+            return self._refused("board", Code.UPSTREAM_UNAVAILABLE, rid)
+        trips = [t for t in d.get("trips") or [] if isinstance(t, Mapping)]
+        today = self._today().isoformat()
+        if trips:
+            t0 = trips[0]
+            day = f"{short_day(t0.get('day'))} " if t0.get("day") and t0.get("day") != today else ""
+            say = f"Next from {origin['name']} to {destination['name']}: leave {day}{line(t0.get('leave'), 5)}, arrive {line(t0.get('arrive'), 5)}."
+        else:
+            say = f"No coach or train found from {origin['name']} to {destination['name']} in the next day. Check Matkahuolto and VR, or a taxi."
+        d = {**d, "today": today, "readAt": self.clock().astimezone(HELSINKI).isoformat(timespec="minutes")}
+        return self._board(feed, say, {**d, "board": transit_board(d, "Coach and train")}, rid)
+
+    async def ice_near(self, a: IceArgs, rid: str) -> Envelope:
+        feed = self.feeds.ice
+        if feed is None:
+            return self._refused("board", Code.UPSTREAM_UNAVAILABLE, rid)
+        spot = self._town_spot(a.near)
+        if spot is None:
+            return self._refused(
+                "board", Code.INPUT_INVALID, rid, field="near", hint=f"Fix near and call again. near: one of {TOWN_NAMES}."
+            )
+        d = await feed.near(float(spot["lat"]), float(spot["lng"]))
+        if d is None:
+            return self._refused("board", Code.UPSTREAM_UNAVAILABLE, rid)
+        stations = [x for x in d.get("stations") or [] if isinstance(x, Mapping)]
+        safety = line(d.get("safety"), 300)
+        if stations:
+            s0 = stations[0]
+            cm = s0.get("cm")
+            reading = "weak ice, too thin to measure" if cm == 0 else f"{cm} cm of ice"
+            say = f"Nearest reading: {line(s0.get('name'), 60)}, {reading} on {short_day(s0.get('date'))}, {s0.get('km')} km from {spot['name']}. {safety}"
+        else:
+            say = f"No ice measured near {spot['name']} in the last 45 days. {safety}"
+        return self._board(feed, say, {**d, "board": ice_board(d, str(spot["name"]))}, rid)
+
+    async def ski_areas(self, a: SkiArgs, rid: str) -> Envelope:
+        feed = self.feeds.slopes
+        if feed is None:
+            return self._refused("board", Code.UPSTREAM_UNAVAILABLE, rid)
+        spot = self._town_spot(a.near)
+        if spot is None and a.near:
+            hit = await feed.area(a.near)  # a ski area by its own name, e.g. "Ruka"
+            spot = {"name": hit["name"], "lat": hit["lat"], "lng": hit["lng"]} if hit else None
+        if spot is None:
+            return self._refused(
+                "board", Code.INPUT_INVALID, rid, field="near", hint=f"Fix near and call again. near: one of {TOWN_NAMES}."
+            )
+        d = await feed.near(float(spot["lat"]), float(spot["lng"]), km=a.km, limit=8)
+        if d is None:
+            return self._refused("board", Code.UPSTREAM_UNAVAILABLE, rid)
+        areas = [x for x in d.get("areas") or [] if isinstance(x, Mapping)]
+        top = ", ".join(f"{line(x.get('name'), 40)} ({x.get('downhillKm')} km of runs, {x.get('lifts')} lifts)" for x in areas[:3])
+        say = (
+            f"Ski areas near {spot['name']}: {top}. The runs as mapped, not today's openings."
+            if areas
+            else f"No ski area within {a.km} km of {spot['name']}."
+        )
+        return self._board(feed, say, {**d, "board": ski_board(d, str(spot["name"]))}, rid)
+
+    async def town_busy(self, a: BusyArgs, rid: str) -> Envelope:
+        feed = self.feeds.busy
+        if feed is None:
+            return self._refused("board", Code.UPSTREAM_UNAVAILABLE, rid)
+        spot = self._town_spot(a.town)
+        if spot is None:
+            return self._refused(
+                "board", Code.INPUT_INVALID, rid, field="town", hint=f"Fix town and call again. town: one of {TOWN_NAMES}."
+            )
+        month = a.month or self._today().month
+        d = await feed.month(spot["town"].municipality, month)
+        if d is None:
+            return self._refused(
+                "board", Code.UPSTREAM_UNAVAILABLE, rid, reason="The statistics did not answer in time. Try again in a minute."
+            )
+        nights, occ, price = d.get("nights"), d.get("occupancy"), d.get("price")
+        bits = [
+            f"{nights:,} hotel nights" if isinstance(nights, int) else "",
+            f"rooms {occ:.0%} full" if isinstance(occ, float) else "",
+            f"about €{price:.0f} a room" if isinstance(price, float) else "",
+        ]
+        place = line(d.get("municipality"), 60) or spot["name"]
+        say = f"{place}, {MONTHS[month]} {d.get('year')}: " + ", ".join(b for b in bits if b) + "."
+        return self._board(feed, say, {**d, "board": busy_board(d)}, rid)
 
     # ---------- tools that read from the FindLand app as they are ----------
 
@@ -1325,6 +1593,8 @@ class FindLand:
         hint: str | None = None,
         mode: Mode | None = None,
     ) -> Envelope:
+        if code == Code.UPSTREAM_UNAVAILABLE and reason is None and kind not in ("booking", "run"):
+            reason = "The source this reads from did not answer just now. Nothing was changed."
         r = refusal(code, field=field, reason=reason, hint=hint)
         return Envelope(
             ok=False, type=kind, mode=mode or self.upstream.mode, say=say_refusal(r.reason, r.next_step.hint), refusal=r, request_id=rid
@@ -1425,7 +1695,9 @@ def pass_sentence(name: str, d: Mapping[str, Any]) -> str:
         lines = [x for x in d.get("lines") or [] if isinstance(x, Mapping)]
         parts = [line(warnings[0].get("headline"), 120)] if warnings else []
         if lines:
-            parts.append(line(lines[0].get("line"), 200).split(". ")[0])
+            said = line(lines[0].get("line"), 300).split(". ")
+            ahead = next((x for x in said if x.startswith("Forecast")), "")
+            parts.append(said[0] + (f"; {ahead[0].lower()}{ahead[1:]}" if ahead else ""))
         return ". ".join(p.rstrip(".") for p in parts if p) + "." if parts else "Roads and weather in Rovaniemi right now."
     if name == "price_outlook":
         outlook = next((o for o in d.get("outlooks") or [] if isinstance(o, Mapping)), None)

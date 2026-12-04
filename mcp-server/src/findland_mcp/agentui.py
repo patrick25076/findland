@@ -64,8 +64,16 @@ def route_text(text: str, now: datetime | None = None) -> tuple[str, dict[str, A
         return "nature_near", {}
     if re.search(r"\bsights?\b|museum|landmark|sightseeing", low):
         return "sights_near", {}
+    if re.search(r"\bcoach\b|between towns|to levi|to yll[aä]s|to saariselk", low):
+        return "coach_route", {"origin": "Rovaniemi", "destination": "Levi"}
+    if re.search(r"ice thickness|thick is the ice|lake ice|frozen lake|ice on the", low):
+        return "ice_near", {}
+    if re.search(r"\bski(ing)?\b|slopes?\b|piste", low):
+        return "ski_areas", {}
+    if re.search(r"how busy|crowded|quiet(er)? time|occupancy", low):
+        return "town_busy", {}
     if re.search(r"\bbus\b", low):
-        return "bus_route", {"origin": "airport", "destination": "centre"}
+        return "bus_route", {"origin": "centre", "destination": "Santa Claus Village"}
     if re.search(r"road|traffic|warning", low):
         return "town_signals", {}
     if re.search(r"right now|webcam|camera|\blive\b", low):

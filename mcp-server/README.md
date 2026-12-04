@@ -42,11 +42,16 @@ Every FindLand tool, at one address (`/mcp/server-card` lists them all). One que
 | Find and book | `find_businesses`, `get_business`, `recommend`, `compare_offers`, `ask_business`, `check_availability`, `get_availability`, `price_outlook`, `request_booking`, `get_booking`, `answer_offer`, `cancel_booking` |
 | Booked for you in a cloud browser (team pass) | `book_for_me`, `get_booking_run`, `confirm_booking_run`, `cancel_booking_run` |
 | A trip | `plan_weekend`, `get_there`, `local_conditions`, `local_tips` |
-| The town now | `town_now`, `town_signals`, `aurora_outlook`, `aurora_spot` |
-| Out and about | `find_outdoor_places`, `whats_on`, `sights_near`, `nature_near`, `bus_route` |
+| The town now (any of 20 Lapland towns) | `town_now`, `town_signals`, `aurora_outlook`, `aurora_spot`, `town_busy` |
+| Out and about | `find_outdoor_places`, `whats_on`, `sights_near`, `nature_near`, `ski_areas`, `ice_near` |
+| Getting around | `bus_route` (Rovaniemi city buses), `coach_route` (coaches and trains between Lapland towns) |
+
+`towns.py` lists 20 towns and resorts (Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ivalo, Luosto, Pyhä, Sodankylä,
+Kemi, Tornio, Kemijärvi, Muonio, Hetta, Kilpisjärvi, Utsjoki, Salla, Ranua, Pello, Posio) with their Finnish, Sámi
+and Swedish spellings, nearest station, road camera and weather station. A tool that takes a town takes any of them.
 
 The connector reads some open data itself (`townnow.py`, `fmi.py`, `events.py`, `sights.py`, `nature.py`,
-`transit.py`, bundled in `feeds.py`); the rest comes from the FindLand app's MCP. An app tool this server has no
+`transit.py`, `coaches.py`, `ice.py`, `ski.py`, `stats.py`, bundled in `feeds.py`); the rest comes from the FindLand app's MCP. An app tool this server has no
 name for yet is offered as it is, with the app's own hints, the minute it ships. Days in plain words ("Friday
 morning") are read for searches and checks only; a booking request always needs the exact time.
 
@@ -112,7 +117,6 @@ The forecast comes through [Aura](https://github.com/trotor/aura) (MIT, by Futua
 Finland's open data at `https://aura.futuai.fi/mcp`, called as an MCP client (`query_source` on FMI's edited
 point forecast). The register lookup uses the PRH search that Aura's catalogue lists (`prh-ytj-yrityshaku`), called
 at `avoindata.prh.fi` directly, because Aura's `query_source` can only fetch that dataset's example search.
-Public transport routes (Digitransit) are not added: its API needs a key.
 
 ## Cards
 
@@ -153,7 +157,7 @@ Every value is read once at start (`config.py`). A bad one stops the server with
 | `FINDLAND_AURA_MCP` | `https://aura.futuai.fi/mcp` | Aura's MCP, for the forecast |
 | `FINDLAND_PUBLIC_DATA_WAIT` | 4 s | the longest a business card waits for public data |
 | `FINDLAND_READ_TIMEOUT` / `_WRITE_TIMEOUT` / `_HANDLER_TIMEOUT` | 10 / 20 / 50 s | one upstream try < the handler < the host; a write starts only with 8 s of the handler left |
-| `DIGITRANSIT_KEY` | unset: `bus_route` says the planner is off | Digitransit's subscription key (secret), from portal-api.digitransit.fi |
+| `DIGITRANSIT_KEY` | unset: `bus_route` and `coach_route` say the planner is off | Digitransit's subscription key (secret), from portal-api.digitransit.fi |
 | `PORT` | 8080 | set by Railway |
 
 Make a receipt key: `python3 -c "import os,base64;print(base64.b64encode(os.urandom(32)).decode())"`, paste it
@@ -219,7 +223,10 @@ result names is on the reserved `.example` domain (the FindLand app's sample bus
   We call its public server for the weather forecast and used its catalogue to find the PRH search.
 - Data: Finnish Patent and Registration Office (PRH), CC BY 4.0; Finnish Meteorological Institute (weather, snow,
   magnetometers), CC BY 4.0; Fintraffic Digitraffic, CC BY 4.0; NOAA SWPC (US public data); NASA GIBS imagery;
-  SYKE and Metsähallitus protected areas, CC BY 4.0; Digitransit, CC BY 4.0 (© Digitransit 2026, with the time read); Wikidata, CC0,
+  SYKE and Metsähallitus protected areas, CC BY 4.0; SYKE ice thickness, CC BY 4.0; Visit Finland (Rudolf) and
+  Statistics Finland accommodation statistics, CC BY 4.0; Digitransit, CC BY 4.0 (© Digitransit 2026, with the time
+  read); OpenSkiMap ski areas from OpenStreetMap contributors, ODbL 1.0 (`data/ski_lapland.json` is a derived
+  database and is offered under ODbL 1.0 too, rebuilt with `python -m findland_mcp.ski_build`); Wikidata, CC0,
   and Wikimedia Commons photos, each shown with its author and licence; OpenStreetMap tiles, ODbL. Visit Rovaniemi
   events appear only as names, dates and links to their pages, read with a 5 s pause between pages as their
   robots.txt asks.

@@ -8,6 +8,7 @@ be embedded). Nothing found is None, never a guess. Town centres are OpenStreetM
 keeps townnow.py's.
 """
 
+import difflib
 import math
 import re
 import unicodedata
@@ -434,6 +435,9 @@ def town_of(text: str | None) -> Town | None:
         return None
     if words in _NAMES:
         return TOWNS[_NAMES[words]]
+    close = difflib.get_close_matches(words, list(_NAMES), n=1, cutoff=0.85)  # "Rovanemi", "Saariselka" typed fast
+    if close and len(words) >= 4:
+        return TOWNS[_NAMES[close[0]]]
     padded = f" {words} "
     found = {key for name, key in _NAMES.items() if f" {name} " in padded}
     names = {key: {fold(n) for n in (TOWNS[key].name, *TOWNS[key].aliases)} for key in found}

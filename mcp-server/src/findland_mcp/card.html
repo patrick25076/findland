@@ -1134,15 +1134,16 @@ html[data-mode=fullscreen] .map,html[data-mode=fullscreen] .map.wide{height:min(
     add(s, stats);
     var trains = arr(d.trains).map(obj);
     if (trains.length) {
-      add(s, el("p", "label", "Trains in"));
+      add(s, el("p", "label", str(d.station) && str(d.station) !== str(d.place) ? "Trains into " + str(d.station) : "Trains in"));
       var ol = el("ol", "n-trains");
       trains.slice(0, 3).forEach(function (t) {
-        var late = Number(t.late_minutes) > 0, when = add(el("div"), el("strong", "num", str(t.expected)), el("small", late ? "late" : "", late ? "+" + t.late_minutes + " min" : "On time"));
+        var late = Number(t.late_minutes) > 0, when = add(el("div"), el("strong", "num", (str(t.day) ? str(t.day).slice(0, 3) + " " : "") + str(t.expected)), el("small", late ? "late" : "", late ? "+" + t.late_minutes + " min" : "On time"));
         add(ol, add(el("li"), el("b", "", str(t.train)), el("em", "", str(t.from) ? "from " + str(t.from) : ""), when));
       });
       add(s, ol);
     }
-    var srcs = sources([{ name: "Fintraffic", url: str(obj(d.source).url), licence: str(obj(d.source).licence) }]);
+    var srcs = sources([{ name: "Fintraffic", url: str(obj(d.source).url), licence: str(obj(d.source).licence) }].concat(
+      obj(d.snow).cm !== undefined && str(obj(d.snowSource).url) ? [{ name: str(obj(d.snowSource).name) || "FMI", url: str(obj(d.snowSource).url), licence: str(obj(d.snowSource).licence) }] : []));
     if (srcs) add(s, srcs);
     add(s, folio());
   }

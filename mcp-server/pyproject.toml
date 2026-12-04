@@ -12,7 +12,7 @@ dependencies = [
   "httpx>=0.28,<1",
   "pydantic>=2.14,<3",
   "tzdata==2026.6",
-  "cryptography>=45",
+  "cryptography>=50",
 ]
 
 [dependency-groups]
