@@ -115,12 +115,46 @@ Checks run for ship 4:
   before shipping). Outside text fields are cut at 600 characters; the longest real one today is 267.
 - The note for all agents: `tasks/NOTE-for-all-untrusted-text.md`.
 
-### 4. Spend (first look, fixes to come)
+### 4. Spend
 
-| # | Severity | What | Shown by | Fix |
-|---|---|---|---|---|
-| 4.1 | high | The wide budget for our own public server (600 calls a minute, 300 plans a day) goes to anyone whose User-Agent starts with `findland-mcp/`, and that caller can invent a new `x-findland-caller` id per call | read in code: `callerOf` in src/safe/limits.ts | trust the public server only with a shared secret header; count per address as well | next ship |
-| 4.2 | medium | The per caller count is a hash of address plus User-Agent: a new User-Agent string gives a fresh 30 a minute and 10 plans a day | same function | add a count per address alone, wide enough for a shared train network | next ship |
+What exists now, per outside service (the same table is at the top of `src/safety/spend.ts`):
+
+| Service | Per day, whole site | Per person | Added by |
+|---|---|---|---|
+| Keenable | 20,000 requests, in code, in the one gate every Keenable request passes | ask_business 60 a day, find_businesses 300 a day | sec1, ship 5 |
+| boat cloud browsers | 400 checks, 4 at once, one visit per site every 2 seconds | check_availability 60 a day | book1, sec1 ship 5 |
+| Kiwi flight search | 300 searches | get_there 30 a day, plan_weekend 20 a day | atlas1, sec1 ship 5 |
+| OpenAI | 5 dollars and 5,000 calls, build scripts only: no tool calls it | not reachable by a caller | kn1 |
+| Anthropic | only the answer reader of a booking for a demo business | 10 request_booking a day | safe1 |
+| Twilio and the voice servers | only while "stage calls" is on, only to OWNER_TEST_PHONE | 10 request_booking a day | safe1 |
+| Resend | off unless three variables are set; then one email a night per pass and the cron secret is needed | none needed | pay1 |
+| Google | voice-live only, behind the stage switch | none needed | |
+| every tool | | 30 calls a minute per person, 240 a minute per address | safe1, sec1 ship 5 |
+
+| # | Severity | What | Shown by | Fix | State |
+|---|---|---|---|---|---|
+| 4.1 | high | The wide budget for our own public server (600 calls a minute, 300 plans a day) went to anyone whose client name starts with `findland-mcp/`, and each new name or invented `x-findland-caller` started a fresh budget | read in code: `callerOf` in src/safe/limits.ts | the wide budget is counted on the address alone, so names do not multiply it. When `MCP_PROXY_KEY` is set, only a caller that sends it in `x-findland-proxy-key` gets the wide budget at all | fixed, ship 5. The second half waits for the variable |
+| 4.2 | medium | The per caller count was a hash of address plus client name: a new name gave a fresh 30 a minute and 10 plans a day | same function | one address gets 240 calls a minute whatever names it sends. Wide on purpose: a train shares one address | fixed, ship 5 |
+| 4.3 | high | No daily limit on tools that cost money: one caller at 30 a minute could send 43,000 ask_business a day, each 3 to 5 Keenable requests | read in code | a count per person and day for 9 tools (`TOOL_PER_DAY`), with a plain answer and the seconds to wait | fixed, ship 5 |
+| 4.4 | high | Keenable had a speed limit and no daily cap | src/keenable/limit.ts | 20,000 requests a day for the whole site, in code. It answers from memory and counts in the shared store behind the answer, so an honest call waits for nothing | fixed, ship 5 |
+
+Checks run for ship 5:
+- `pnpm dlx tsx --test src/safety/spend.test.ts src/safe/limits.test.ts`: 17 pass, 0 fail. 260 calls under 260
+  client names from one address: 20 refused. 615 calls as "findland-mcp/N": 15 refused. With `MCP_PROXY_KEY`
+  set the name alone is an ordinary caller. The 61st ask_business of a day is refused in plain words and
+  get_door still works. The service cap refuses at the cap, learns the shared count, and works with the counter down.
+- Local server: ask_business and get_door answer as before.
+- Honest users: no new wait. The address count and the daily count ride in the same store round trip as
+  safe1's counts; the Keenable cap does not wait for the store at all.
+- Not weakened, but new: a person who asks more than 60 questions about businesses in a day gets "Daily limit
+  reached" for that tool until midnight Finnish time.
+
+Variable for the lead (optional, default works without it): `MCP_PROXY_KEY`, any random value of 20
+characters or more. Set it on Vercel only AFTER Ioan's server sends it (see tasks/NOTE-for-mcp-server-sec1.md),
+or his server drops to one ordinary caller's budget.
+
+Not capped, known: the 20,000 Keenable requests are my guess at a busy honest day (100 people, 30 questions,
+4 requests each, plus search). The lead can lower `KEENABLE_PER_DAY` in src/safety/spend.ts.
 
 ### 6. Data (first look)
 

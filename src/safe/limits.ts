@@ -1,6 +1,7 @@
-import { createHash } from "node:crypto";
+import { createHash, timingSafeEqual } from "node:crypto";
 import { Redis } from "@upstash/redis";
 import { redisEnv } from "@/store/redis-client";
+import { PROXY_PEOPLE, TOOL_PER_DAY, toolDayMessage } from "@/safety/spend";
 
 // LIMITS on /api/mcp, counted in the shared Upstash store (keys findland:limit:*).
 // Per caller: 30 tool calls a minute and 10 request_booking a day. The caller is a hash of the IP and the
@@ -13,10 +14,13 @@ export const BOOKINGS_PER_DAY = 10;
 // budget, and each of its users is counted alone when it passes their id on in the x-findland-caller header.
 export const PROXY_PER_MINUTE = 600;
 export const PROXY_BOOKINGS_PER_DAY = 300;
+// sec1: one address, whatever client name it sends, gets this many calls a minute. Wide on purpose: a train
+// or a hotel shares one address between many people.
+export const ADDRESS_PER_MINUTE = 240;
 const STORE_WAIT_MS = 1500;
 
 export type Counter = { incr(key: string, seconds: number): Promise<number> };
-export type Caller = { id: string; proxy: boolean; forwarded?: string };
+export type Caller = { id: string; proxy: boolean; forwarded?: string; address?: string };
 export type Limited = { limited: true; message: string; retryAfterSeconds: number };
 
 /** Who is calling, as a hash. Vercel sets x-forwarded-for itself, so the first address is the real one. */
@@ -24,10 +28,20 @@ export function callerOf(headers: Headers): Caller {
   const ip = headers.get("x-real-ip")?.trim() || headers.get("x-forwarded-for")?.split(",")[0]?.trim() || "unknown";
   const client = (headers.get("user-agent") ?? "").slice(0, 80);
   const hash = (text: string) => createHash("sha256").update(text).digest("hex").slice(0, 20);
-  const proxy = client.startsWith("findland-mcp/");
+  // sec1: the client name alone can be typed by anyone. When MCP_PROXY_KEY is set, only a caller that also sends
+  // it in x-findland-proxy-key is our public server. Without the variable the name is still believed, and the
+  // counts per address below keep the wide budget from multiplying.
+  const proxy = client.startsWith("findland-mcp/") && proxyKeyOk(headers.get("x-findland-proxy-key"));
   const passed = headers.get("x-findland-caller")?.trim();
   const forwarded = proxy && passed && /^[A-Za-z0-9_.:-]{6,80}$/.test(passed) ? hash(`${ip}|${client}|${passed}`) : undefined;
-  return { id: hash(`${ip}|${client}`), proxy, forwarded };
+  return { id: hash(`${ip}|${client}`), proxy, forwarded, address: hash(`address|${ip}`) };
+}
+
+function proxyKeyOk(given: string | null, env: Record<string, string | undefined> = process.env): boolean {
+  const want = env.MCP_PROXY_KEY?.trim();
+  if (!want) return true;
+  const sha = (t: string) => createHash("sha256").update(t).digest();
+  return Boolean(given) && timingSafeEqual(sha(given!.trim()), sha(want));
 }
 
 function memoryCounter(): Counter {
@@ -102,9 +116,18 @@ export async function checkLimit(caller: Caller | undefined, tool: string, count
     const checks: Promise<Limited | null>[] = [];
     const add = (key: string, seconds: number, max: number, hit: Limited) => checks.push(over(counter, key, seconds, max).then((o) => (o ? hit : null)));
     if (person) add(`m:${person}:${minute}`, 120, PER_MINUTE, tooFast);
-    if (caller.proxy) add(`pm:${caller.id}:${minute}`, 120, PROXY_PER_MINUTE, tooFast);
+    // sec1: counted on the address alone, so a new client name does not start a new budget.
+    const address = caller.address ?? caller.id;
+    add(`${caller.proxy ? "pm" : "am"}:${address}:${minute}`, 120, caller.proxy ? PROXY_PER_MINUTE : ADDRESS_PER_MINUTE, tooFast);
+    // sec1: tools that cost money or another site's patience have a count per person and day (src/safety/spend.ts).
+    const perDay = TOOL_PER_DAY[tool];
+    if (perDay) {
+      const hit: Limited = { limited: true, retryAfterSeconds: secondsToMidnight(now), message: toolDayMessage(tool, perDay) };
+      if (person) add(`t:${tool}:${person}:${day}`, 2 * 86400, perDay, hit);
+      else add(`pt:${tool}:${address}:${day}`, 2 * 86400, perDay * PROXY_PEOPLE, hit);
+    }
     if (write && person) add(`d:${person}:${day}`, 2 * 86400, BOOKINGS_PER_DAY, tooMany);
-    if (write && caller.proxy) add(`pd:${caller.id}:${day}`, 2 * 86400, PROXY_BOOKINGS_PER_DAY, tooMany);
+    if (write && caller.proxy) add(`pd:${address}:${day}`, 2 * 86400, PROXY_BOOKINGS_PER_DAY, tooMany);
     const timeout = new Promise<never>((_, reject) => setTimeout(() => reject(new Error(`no answer in ${STORE_WAIT_MS}ms`)), STORE_WAIT_MS).unref?.());
     const hits = await Promise.race([Promise.all(checks), timeout]);
     const hit = hits.find((h) => h !== null) ?? null;

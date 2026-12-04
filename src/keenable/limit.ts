@@ -3,6 +3,13 @@
 // pages counts as one request. When Keenable answers 429 it says how long to wait: every request of this
 // process waits that long, then the refused one is sent again.
 
+import { defaultCounter } from "@/safe/limits";
+import { KEENABLE_PER_DAY, spendGate } from "@/safety/spend";
+
+// sec1: a hard cap per day for the whole site, in code. Past it Keenable is not called and the caller sees the
+// same answer as when Keenable itself says "too many": the tool says it could not read right now.
+const daily = spendGate("keenable", KEENABLE_PER_DAY, defaultCounter);
+
 const DEFAULT_RPS = 10;
 const MAX_WAIT_MS = 10_000;
 const MAX_AGAIN = 2;
@@ -66,6 +73,7 @@ export function limitKeenable(): void {
     if (!isKeenable(input)) return original(input, init);
     // A Request object can be sent only once, so only a plain address with its options is sent again.
     const canRepeat = typeof input === "string" || input instanceof URL;
+    if (!daily.allow()) return Response.json({ code: "daily_cap", message: `Findland's own cap of ${KEENABLE_PER_DAY} Keenable requests a day is reached` }, { status: 429 });
     for (let again = 0; ; again++) {
       await acquire();
       const res = await original(input, init);
