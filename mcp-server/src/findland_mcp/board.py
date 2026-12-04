@@ -7,7 +7,7 @@ from __future__ import annotations
 
 import re
 from collections.abc import Callable, Mapping
-from datetime import date
+from datetime import date, datetime, timedelta
 from typing import Any, Final
 
 from findland_mcp.views import line
@@ -230,6 +230,18 @@ def ride(g: Mapping[str, Any]) -> str:
     return f"{mode} {name}".strip() if name else f"{mode} ({who})" if who else mode
 
 
+def arrival_day(t: Mapping[str, Any]) -> str:
+    """The day a trip arrives, YYYY-MM-DD, from its leaving day, leaving time and minutes; "" when unknown."""
+    day, leave, minutes = clip(t.get("day"), 10), clip(t.get("leave"), 5), number(t.get("minutes"))
+    if not re.match(r"^\d{4}-\d{2}-\d{2}$", day) or not re.match(r"^\d{1,2}:\d{2}$", leave) or minutes is None:
+        return ""
+    try:
+        start = datetime.fromisoformat(f"{day}T{leave.zfill(5)}")
+    except ValueError:
+        return ""
+    return (start + timedelta(minutes=minutes)).date().isoformat()
+
+
 def transit_board(d: Mapping[str, Any], title: str = "By bus", links: list[dict[str, Any]] | None = None) -> dict[str, Any]:
     """The trips as rows, then `links` (rows from `row`, e.g. an airport's own page on buses and taxis)."""
     trips = [t for t in d.get("trips") or [] if isinstance(t, Mapping)]
@@ -250,9 +262,11 @@ def transit_board(d: Mapping[str, Any], title: str = "By bus", links: list[dict[
         minutes = number(t.get("minutes"))
         day = clip(t.get("day"), 10)
         on = f"{short_day(day)} " if day and today and day != today else ""  # a coach tomorrow says the day
+        lands = arrival_day(t)
+        late = f"{short_day(lands)} " if lands and lands != (day or today) else ""  # an overnight trip says the arrival day
         rows.append(
             row(
-                f"{on}{clip(t.get('leave'), 5)} → {clip(t.get('arrive'), 5)}",
+                f"{on}{clip(t.get('leave'), 5)} → {late}{clip(t.get('arrive'), 5)}",
                 sub=sub,
                 right=f"{round(minutes)} min" if minutes is not None else None,
             )

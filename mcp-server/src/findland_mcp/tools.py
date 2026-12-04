@@ -27,6 +27,7 @@ from findland_mcp.aura import Context
 from findland_mcp.board import (
     BOARDS,
     MONTHS,
+    arrival_day,
     auto_board,
     busy_board,
     clip,
@@ -1200,7 +1201,9 @@ class FindLand:
         if trips:
             t0 = trips[0]
             day = f"{short_day(t0.get('day'))} " if t0.get("day") and t0.get("day") != today else ""
-            say = f"Next from {origin['name']} to {destination['name']}: leave {day}{line(t0.get('leave'), 5)}, arrive {line(t0.get('arrive'), 5)}."
+            lands = arrival_day(t0)
+            late = f"{short_day(lands)} " if lands and lands != (t0.get("day") or today) else ""
+            say = f"Next from {origin['name']} to {destination['name']}: leave {day}{line(t0.get('leave'), 5)}, arrive {late}{line(t0.get('arrive'), 5)}."
         else:
             by_air = "airport" in f"{origin['name']} {destination['name']}".lower()
             # Airport buses are not in the national timetable: the airport's own page on buses and taxis. Never a time.

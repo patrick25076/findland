@@ -177,3 +177,20 @@ def test_a_shortened_text_ends_after_a_whole_word_with_an_ellipsis() -> None:
     b = events_page_board("Levi", {"name": "Levi", "url": "https://www.levi.fi/en/events/"})
     assert b["rows"][0]["url"] == "https://www.levi.fi/en/events/" and b["sources"][0]["url"] == "https://www.levi.fi/en/events/"
     assert b["note"] == "FindLand reads only Visit Rovaniemi's calendar for now." and b["place"] == "Levi"
+
+
+def test_an_overnight_coach_says_the_day_it_arrives() -> None:
+    from findland_mcp.board import arrival_day
+
+    trip = {
+        "day": "2026-12-05",
+        "leave": "09:34",
+        "arrive": "17:46",
+        "minutes": 1932,
+        "legs": [{"mode": "BUS", "line": None, "operator": "Eskelisen"}],
+    }
+    assert arrival_day(trip) == "2026-12-06"
+    rows = transit_board({"from": "Utsjoki", "to": "Kilpisjärvi", "trips": [trip], "today": "2026-12-04"}, "Coach and train")["rows"]
+    assert rows[0]["title"] == "Sat 5 Dec 09:34 → Sun 6 Dec 17:46"
+    same_day = {**trip, "minutes": 492}
+    assert transit_board({"trips": [same_day], "today": "2026-12-05"})["rows"][0]["title"] == "09:34 → 17:46"

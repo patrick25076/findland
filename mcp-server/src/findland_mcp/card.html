@@ -1061,7 +1061,8 @@ html[data-mode=fullscreen] .map,html[data-mode=fullscreen] .map.wide{height:min(
       img.onload = function () { img.classList.add("on"); resize(); };
       img.onerror = function () { box.remove(); resize(); };
       img.src = src;
-      var still = "Santa Claus Village" + (str(cam.at) ? " · " + str(cam.at) : ""), camChip = el("span", "chip"), camText = document.createTextNode(still);
+      var camName = !str(d.place) || str(d.place) === "Rovaniemi" ? "Santa Claus Village" : (str(cam.name).split(",")[0] || str(d.place)).slice(0, 48);
+      var still = camName + (str(cam.at) ? " · " + str(cam.at) : ""), camChip = el("span", "chip"), camText = document.createTextNode(still);
       var fresh = src.split("?")[0];  // the camera's newest picture, asked for again every minute while the card is open
       setInterval(function () {
         if (box.querySelector(".live, img.tl.on") || document.hidden) return;
@@ -1101,7 +1102,7 @@ html[data-mode=fullscreen] .map,html[data-mode=fullscreen] .map.wide{height:min(
               var shots = frames.map(function (f) { var i = new Image(); i.decoding = "async"; i.src = str(f.image); return { img: i, at: str(f.at) }; });
               var n = 0, front = 0;
               lapse = [el("img", "tl"), el("img", "tl")];
-              lapse.forEach(function (x) { x.alt = "The last 3 hours at Santa Claus Village"; box.insertBefore(x, camChip); });
+              lapse.forEach(function (x) { x.alt = "The last 3 hours at " + camName; box.insertBefore(x, camChip); });
               timer = setInterval(function () {
                 for (var t = 0; t < shots.length; t++) {
                   var s2 = shots[(n + t) % shots.length];
