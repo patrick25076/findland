@@ -20,6 +20,25 @@
   <br><b>Press the picture to watch the demo on YouTube</b> · <a href="https://findland.app/demo/findland-demo.mp4">or play the video file directly</a>
 </p>
 
+## What changed since Thursday
+
+| | Thursday | Today (Friday 4 December) |
+|---|---|---|
+| Towns | 1 (Rovaniemi) | 20 Lapland towns and resorts, 2,036 businesses |
+| Tools on the connector | 6 | 34 (29 for everyone, 5 for the team and the Findland Pass), each with a card |
+| Reaching a business | A phone call | A booking plan with the operator's own link, live calendars, and a cloud browser that books and stops for your yes |
+| Data | Business profiles | 13,844 sourced traveller tips (from 778 businesses), tags for 1,004 tours, 203 price readings for 47 tours since November 2024, live roads, weather and trains |
+| Northern lights | None | The outlook and the best place to stand |
+| Guides | None | 97 published at [/guides](https://findland.app/guides) |
+| Commits on main | 1 | 590+ |
+
+## It acts
+
+On 4 December the cloud browser did a booking run on a real site, GetYourGuide: a boat browser on a husky sleigh ride, 13 February 2027, 2 adults. It chose Pay later, reached the payment page and **stopped before the final button**. The card fields are hidden on screen (shown as "card hidden") and nothing was pressed; the press stays with the traveller's yes.
+
+- Watch it: [screen-motion.mp4](video/out/screen-motion.mp4) (held shots with labels) and [screen-2x.mp4](video/out/screen-2x.mp4) (the real recording at double speed). The unedited one is [screen-real.mp4](video/out/screen-real.mp4).
+- It is for the team only today. A marketplace's terms forbid bots, and it showed us a bot check, so we do not offer this run to the public connector. Real businesses are still contacted only in demo mode.
+
 ## The problem
 
 AI assistants can find a husky farm. They cannot book it. Most small businesses have no booking system an
@@ -45,12 +64,14 @@ into the chat.
 ## Try it
 
 1. Add the connector `https://mcp.findland.app/mcp` in Claude or ChatGPT. No sign-in. The steps for both: [findland.app/connect](https://findland.app/connect).
-2. Say: **"Book me a husky safari in Rovaniemi for two, tomorrow at 10."**
-3. A voice assistant phones the owner, asks like a customer would, and your chat shows the answer.
-
-Or ask what a traveller asks: "Will we see the northern lights tonight?", "Plan our weekend in Rovaniemi, we land
-Saturday at 16:00", "How do I get there from London on the 10th?", "What is it like there right now?", "Is a husky
-safari worth the money?". Each answer is one card with its sources.
+2. Ask one of these:
+   - "Will we see the northern lights tonight in Rovaniemi?"
+   - "Plan our weekend in Rovaniemi, we land Saturday at 16:00."
+   - "How do I get there from London on the 10th?"
+   - "What is it like in Rovaniemi right now?"
+   - "Is a husky safari worth the money?"
+   - "Book me a husky safari in Rovaniemi for two, tomorrow at 10."
+3. Each answer is one card with its sources. The last one starts the owner flow.
 
 Today runs in demo mode: the call goes to our own phone, not to the farm, and payments use CREEM test mode.
 No real business is contacted. If your network blocks the new domain, use
@@ -229,6 +250,15 @@ Data credits: flight quotes from Kiwi.com's public MCP server; train times from 
 (CC BY 4.0); weather from MET Norway (CC BY 4.0 and NLOD 2.0); sights and places to eat from Wikivoyage (CC BY-SA
 4.0); public holidays from Nager.Date; usual temperatures from NASA POWER (open data, credit NASA
 POWER); the airport bus from the operator's own pages.
+
+## Where it stands
+
+- No paying customers yet. CREEM runs in test mode and live payments are not switched on.
+- Booking requests are answered by our team: no real business is contacted.
+- Rovaniemi only: picks, price comparisons and history, weekend plans, travellers' tips, dark sky spots, free outdoor places, roads and warnings, city buses. Asked about another town, they say so.
+- The booking run on a real site is for the team only.
+- The 97 guides are files in the repository, not a live content system.
+- Today's usage is small and mostly our own testing; see [findland.app/stats](https://findland.app/stats).
 
 ## For engineers
 
