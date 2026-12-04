@@ -100,7 +100,7 @@ export function actRemoteScript(): string {
 // The payment area is painted over ON the machine, inside the page itself, before any live frame or picture can show it:
 // this panel covers the whole tab on the pages that hold the guest's contact details, the card and the confirmation.
 // It ignores the mouse, so the run still clicks through it. Nothing is read from the card frames.
-const COVER_SCRIPT = "(function(){if(window.top!==window)return;var rx=/\\/(pay|checkout|booking|confirmation)/;var id='__findland_cover';function tick(){var on=rx.test(location.pathname);var d=document.getElementById(id);if(on&&!d&&document.documentElement){d=document.createElement('div');d.id=id;d.style.cssText='position:fixed;left:0;top:0;right:0;bottom:0;z-index:2147483647;background:#0b0f17;color:#f3f4f1;font:600 38px system-ui,sans-serif;display:flex;align-items:center;justify-content:center;pointer-events:none';d.textContent='Payment step, hidden';document.documentElement.appendChild(d);}else if(!on&&d){d.remove();}}setInterval(tick,40);tick();})();";
+const COVER_SCRIPT = "(function(){if(window.top!==window)return;var rx=/\\/(pay|checkout|booking|confirmation)/;var known=/primer\\.io|getyourguide\\.com|pay\\.google|usercentrics|recaptcha|about:blank/;var id='__findland_cover';var sid='__findland_cover_style';var A='html{background:#0b0f17!important}body{opacity:0!important}';var B='html{background:#0b0f17!important}body{visibility:hidden!important}iframe:not([src*=\"primer.io\"]):not([src*=\"getyourguide\"]):not([src*=\"pay.google\"]){visibility:visible!important}';function tick(){var on=rx.test(location.pathname)||location.pathname==='/bank-step';var d=document.getElementById(id);var st=document.getElementById(sid);var root=document.documentElement;if(on&&root){var bank=false;var fr=document.querySelectorAll('iframe');for(var i=0;i<fr.length;i++){var u=fr[i].src||'';if(u&&!known.test(u))bank=true;}if(!st){st=document.createElement('style');st.id=sid;root.appendChild(st);}var css=bank?B:A;if(st.textContent!==css)st.textContent=css;if(!d){d=document.createElement('div');d.id=id;d.style.cssText='position:fixed;left:0;top:0;right:0;bottom:0;z-index:2147483647;background:#0b0f17;color:#f3f4f1;font:600 38px system-ui,sans-serif;display:flex;align-items:center;justify-content:center;pointer-events:none';d.textContent='Payment step, hidden';root.appendChild(d);}d.style.display=bank?'none':'flex';}else if(!on){if(d)d.remove();if(st)st.remove();}}setInterval(tick,30);tick();})();";
 
 // No template literals in here: this text is sent as it is.
 const REMOTE_MAIN = String.raw`
@@ -148,8 +148,11 @@ let ctx = null;
 let joined = null;
 let page = null;
 let shooting = false;
+const bankFrame = () => page.frames().some((f) => { const u = f.url(); return u && !/getyourguide\.com|primer\.io|pay\.google|usercentrics|recaptcha|about:blank/.test(u); });
 const shot = async (name, quality) => {
   if (!page || shooting) return false;
+  // The bank's own approval step may show card details: no picture is taken while it is on the page.
+  if (bankFrame()) return false;
   shooting = true;
   try {
     await page.screenshot({ path: dir + "/" + name + ".tmp.jpg", type: "jpeg", quality: quality || 50, timeout: 3000, mask: masks(), maskColor: "#1b2430" });

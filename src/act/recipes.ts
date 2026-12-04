@@ -191,10 +191,11 @@ function getyourguide(id: string, wish: Wish): Target | null {
       ],
       expect: ["{dateUs}", "{adultsWord}"],
       read: {
-        operator: 'xpath=//*[starts-with(normalize-space(text()),"Provided by")]',
+        operator: 'xpath=//*[starts-with(normalize-space(text()),"Provided by")]/..',
+        terms: [row("Free cancellation", 1)],
         selection: 'xpath=//*[contains(text(),", 20") and (contains(text(),"opens at") or contains(text(),"starts at"))]',
         prices: row("Due now", 2),
-        total: row("Total", 1),
+        total: row("Total", 1) + "/..",
         payNow: row("Due now", 2),
       },
       final: { selector: btn("Complete booking"), text: "Complete booking" },
