@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";
 import { ADDRESS_PER_MINUTE, BOOKINGS_PER_DAY, PER_MINUTE, PROXY_PER_MINUTE, callerOf, checkLimit, type Counter } from "@/safe/limits";
+import { sharedTurn, StoreDown, TooBusy } from "@/keenable/limit";
 import { ADDRESS_PEOPLE, PROXY_PEOPLE, TOOL_PER_DAY, resetSpendGates, spendGate } from "./spend";
 
 function counter(): Counter & { keys: Map<string, number> } {
@@ -148,5 +149,45 @@ test("counter down: the service still works and is counted in memory", () => {
 test("the Keenable gate asks the daily cap before every request", () => {
   const gate = readFileSync("src/keenable/limit.ts", "utf8");
   assert.match(gate, /spendGate\("keenable", KEENABLE_PER_DAY/);
-  assert.match(gate, /if \(!daily\.allow\(\)\) return Response\.json\(/);
+  assert.match(gate, /if \(!\(await daily\.take\(\)\)\) return Response\.json\(/);
+});
+
+test("a paid call with the shared store: counted before it is sent, refused when the store does not answer", async () => {
+  resetSpendGates();
+  const store = new Map<string, number>();
+  const up: Counter = { incr: async (k) => (store.set(k, (store.get(k) ?? 0) + 1), store.get(k)!) };
+  const one = spendGate("test-shared", 2, () => up, () => now, () => true);
+  assert.deepEqual([await one.take(), await one.take(), await one.take()], [true, true, false]);
+  resetSpendGates();
+  const down: Counter = { incr: async () => Promise.reject(new Error("store down")) };
+  assert.equal(await spendGate("test-shared-down", 5, () => down, () => now, () => true).take(), false, "fail closed");
+  resetSpendGates();
+  assert.equal(await spendGate("test-local", 5, () => down, () => now, () => false).take(), true, "no shared store: memory decides");
+});
+
+test("Keenable: every server instance takes its turn from one count a second, and a down store refuses", async () => {
+  const store = new Map<string, number>();
+  const shared: Counter = { incr: async (k) => (store.set(k, (store.get(k) ?? 0) + 1), store.get(k)!) };
+  let clock = 1_000_000;
+  // Every waiter sleeps to the same next second: the clock moves to the latest target, not by the sum of the waits.
+  const tick = async (ms: number) => {
+    const target = clock + ms;
+    await Promise.resolve();
+    clock = Math.max(clock, target);
+  };
+  const turns: number[] = [];
+  // Two instances, 12 requests each, all at once: at most 10 a second in all.
+  await Promise.all(
+    Array.from({ length: 24 }, async () => {
+      await sharedTurn(shared, 10, () => clock, tick);
+      turns.push(Math.floor(clock / 1000));
+    }),
+  );
+  const perSecond = new Map<number, number>();
+  for (const s of turns) perSecond.set(s, (perSecond.get(s) ?? 0) + 1);
+  assert.ok([...perSecond.values()].every((n) => n <= 10), JSON.stringify([...perSecond]));
+  const down: Counter = { incr: async () => Promise.reject(new Error("store down")) };
+  await assert.rejects(sharedTurn(down, 10, () => clock, tick), StoreDown);
+  const full: Counter = { incr: async () => 99 };
+  await assert.rejects(sharedTurn(full, 10, () => clock, tick), TooBusy);
 });

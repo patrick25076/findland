@@ -8,7 +8,8 @@ import { ADDRESS_PEOPLE, PROXY_PEOPLE, TOOL_PER_DAY, toolDayMessage } from "@/sa
 // must never slow a real person, a whole train on one wifi or the team testing hard.
 // Per caller: 120 tool calls a minute and 60 request_booking a day. The caller is a hash of the IP and the
 // client name. The raw IP is never stored or logged.
-// Store down or slow: everything goes through (fail open), request_booking too; the gate still guards real businesses.
+// Store down or slow: a read goes through (fail open, it costs nothing); a booking request is held (fail closed),
+// since its daily cap cannot be counted (owner's decision, 5 December).
 
 export const PER_MINUTE = 120;
 export const BOOKINGS_PER_DAY = 60;
@@ -20,6 +21,8 @@ export const PROXY_BOOKINGS_PER_DAY = 5000;
 // or a hotel shares one address between many people.
 export const ADDRESS_PER_MINUTE = 1500;
 const STORE_WAIT_MS = 1500;
+export const STORE_DOWN =
+  "Our limit counter did not answer, so this booking request is held. Try again in a minute. The other tools still work.";
 
 export type Counter = { incr(key: string, seconds: number): Promise<number> };
 export type Caller = { id: string; proxy: boolean; forwarded?: string; address?: string };
@@ -142,9 +145,12 @@ export async function checkLimit(caller: Caller | undefined, tool: string, count
     if (hit) console.log(`limit ${tool} caller ${(person ?? caller.id).slice(0, 8)} refused`);
     return hit;
   } catch (e) {
-    // Let through: a slow counter must not fail a booking on stage. The stage switch and the gate (gate.ts) still
-    // keep every real business out of reach, whatever the counter says.
-    console.log(`limit store error on ${tool}: ${e instanceof Error ? e.message : String(e)}. let through (fail open)`);
+    const why = e instanceof Error ? e.message : String(e);
+    if (write) {
+      console.log(`limit store error on ${tool}: ${why}. held (fail closed)`);
+      return { limited: true, retryAfterSeconds: 60, message: STORE_DOWN };
+    }
+    console.log(`limit store error on ${tool}: ${why}. let through (fail open)`);
     return null;
   }
 }

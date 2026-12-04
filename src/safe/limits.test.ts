@@ -2,7 +2,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { inputProblem, isPast } from "./input";
-import { BOOKINGS_PER_DAY, PER_MINUTE, callerOf, checkLimit, type Counter } from "./limits";
+import { BOOKINGS_PER_DAY, PER_MINUTE, STORE_DOWN, callerOf, checkLimit, type Counter } from "./limits";
 
 function counter(): Counter & { keys: Map<string, number> } {
   const keys = new Map<string, number>();
@@ -53,11 +53,13 @@ test("60 request_booking a day per caller, reads still work after that", async (
   assert.equal(await checkLimit(me, "request_booking", store, new Date("2026-12-05T10:00:00Z")), null, "the next day is open again");
 });
 
-test("store down: everything goes through, request_booking too (the gate still guards real businesses)", async () => {
+test("store down: reads go through, a booking request is held (its daily cap cannot be counted)", async () => {
   const me = callerOf(headers({ "x-forwarded-for": "203.0.113.7", "user-agent": "ChatGPT" }));
   assert.equal(await checkLimit(me, "find_businesses", down, now), null);
   assert.equal(await checkLimit(me, "get_booking", down, now), null);
-  assert.equal(await checkLimit(me, "request_booking", down, now), null);
+  const held = await checkLimit(me, "request_booking", down, now);
+  assert.equal(held?.message, STORE_DOWN);
+  assert.equal(held?.retryAfterSeconds, 60);
 });
 
 test("our own public server: its users are counted one by one when it passes their id on", async () => {

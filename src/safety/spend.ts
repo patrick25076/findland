@@ -15,6 +15,7 @@
 // | Google             | used by voice-live only, behind the stage switch                                        | none needed  |
 
 import type { Counter } from "@/safe/limits";
+import { redisEnv } from "@/store/redis-client";
 
 /** Calls one person may make to a tool in a day. A tool that is not here has only the 120 a minute. */
 export const TOOL_PER_DAY: Record<string, number> = {
@@ -55,8 +56,42 @@ const gates = new Map<string, Gate>();
  * count with its next call, so the cap can be passed by a few calls, never by many.
  * Counter down: calls go through and are counted in memory only.
  */
-export function spendGate(service: string, perDay: number, counter: () => Counter, now: () => Date = () => new Date()) {
+export function spendGate(
+  service: string,
+  perDay: number,
+  counter: () => Counter,
+  now: () => Date = () => new Date(),
+  shared: () => boolean = () => redisEnv() !== null,
+) {
   return {
+    /**
+     * For a paid call: counted in the shared store before it is sent, across every server instance. When the shared
+     * store is set up but does not answer, the call is refused (fail closed): the day's spend cannot be counted.
+     * Without a shared store (a laptop, the tests) the count in memory decides, as allow() does.
+     */
+    async take(): Promise<boolean> {
+      const day = helsinkiDay(now());
+      let g = gates.get(service);
+      if (!g || g.day !== day) gates.set(service, (g = { day, seen: 0, logged: false }));
+      if (g.seen >= perDay) {
+        if (!g.logged) console.log(`spend ${service}: daily cap of ${perDay} reached, calls are refused until midnight Finnish time`);
+        g.logged = true;
+        return false;
+      }
+      g.seen++;
+      if (!shared()) return true;
+      try {
+        const n = await Promise.race([
+          counter().incr(`findland:spend:${service}:${day}`, 2 * 86_400),
+          new Promise<never>((_, reject) => setTimeout(() => reject(new Error("no answer in 1500ms")), 1500).unref?.()),
+        ]);
+        if (n > g.seen) g.seen = n;
+        return n <= perDay;
+      } catch (e) {
+        console.log(`spend ${service}: the shared count did not answer (${e instanceof Error ? e.message : String(e)}), call refused (fail closed)`);
+        return false;
+      }
+    },
     allow(): boolean {
       const day = helsinkiDay(now());
       let g = gates.get(service);
