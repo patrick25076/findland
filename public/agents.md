@@ -51,7 +51,7 @@ The connector lists 34: these 29, `findland_pass` (checks a Findland Pass code, 
 | `local_conditions` | `place`, `days`, `date` | Weather by day (MET Norway): temperature, feels like, wind, snow, sunrise, sunset, what to wear, public holidays. |
 | `town_now` | `place` | A Lapland town right now (Rovaniemi by default, 20 towns and resorts): the live road camera, roads and weather now, snow depth wherever FMI has a sensor, daylight or polar night, and the next trains with their delay (Fintraffic). |
 | `town_busy` | `town`, `month` | How busy a Lapland town is in a month: hotel nights, how full the rooms are, the average room price, month by month (Visit Finland, Statistics Finland). |
-| `coach_route` | `origin`, `destination`, `when` | Coaches and trains between Lapland towns, e.g. Rovaniemi to Levi or Kittilä airport to Levi: the next trips with times, changes and operators (Digitransit). With no timetable, it links Finavia's buses and taxis page. |
+| `coach_route` | `origin`, `destination`, `when` | Coaches and trains between Lapland towns, e.g. Rovaniemi to Levi or Kittilä airport to Levi: the next trips with times, changes and operators (Digitransit). From an airport with no timetabled trip, it links Finavia's buses and taxis page. |
 | `ski_areas` | `near`, `km` | Ski areas near a Lapland resort: km of downhill runs, lifts and ski trails, on a map (OpenSkiMap). The runs as mapped, not today's openings. |
 | `ice_near` | `near` | The latest measured ice thickness on lakes and rivers near a Lapland town, with the day it was measured (SYKE). A measurement, never a promise that ice is safe. |
 | `town_signals` | `topics`, `near` | What matters on the ground right now, as short lines each with its source, licence and the time it was read. |
