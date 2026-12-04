@@ -336,6 +336,7 @@ const CENTRE = { lat: 66.5039, lng: 25.7294 };
 // Read-only. A day by day plan built only from facts Findland holds or reads now.
 export async function planWeekend(input: PlanArgs, deps: Partial<PlanDeps> = {}) {
   const d = { ...defaults(), ...deps };
+  const startedMs = Date.now();
   const nowMs = d.now();
   const today = finnish(nowMs).date;
   const arr = parseWhen(input.arrival);
@@ -365,14 +366,20 @@ export async function planWeekend(input: PlanArgs, deps: Partial<PlanDeps> = {})
   const nightsAhead = nightDates.length > 0 ? Math.round((Date.parse(nightDates.at(-1)!) - Date.parse(today)) / 86_400_000) + 1 : 0;
   const daysAhead = Math.round((Date.parse(arr.date) - Date.parse(today)) / 86_400_000);
 
+  const took: Record<string, number> = {};
+  const timed = <T,>(name: string, work: Promise<T>): Promise<T> => {
+    const t = Date.now();
+    return work.finally(() => void (took[name] = Date.now() - t));
+  };
   const [outlook, weather, guide, town, bus, boardRead] = await Promise.all([
-    nightsAhead >= 1 && nightsAhead <= 7 ? d.aurora(nightsAhead).catch(() => null) : null,
-    daysAhead <= 9 ? d.conditions({ date: arr.date, days: Math.min(9, days.length) }).catch(() => null) : null,
-    d.guide().catch(() => null),
-    d.town().catch(() => ({ doors: [] as MapDoor[], centre: null })),
-    airportBus().catch(() => null),
-    d.board().catch(() => null),
+    nightsAhead >= 1 && nightsAhead <= 7 ? timed("northern lights outlook", d.aurora(nightsAhead).catch(() => null)) : null,
+    daysAhead <= 9 ? timed("weather", d.conditions({ date: arr.date, days: Math.min(9, days.length) }).catch(() => null)) : null,
+    timed("guide", d.guide().catch(() => null)),
+    timed("town", d.town().catch(() => ({ doors: [] as MapDoor[], centre: null }))),
+    timed("airport bus", airportBus().catch(() => null)),
+    timed("tour calendars", d.board().catch(() => null)),
   ]);
+  const factsMs = Date.now() - startedMs;
   const doorOf = new Map(town.doors.map((x) => [x.id, x]));
   const auroraNights = outlook && !("error" in outlook) ? outlook.nights : [];
   const nightOf = (date: string) => auroraNights.find((n) => n.night === date);
@@ -798,6 +805,13 @@ export async function planWeekend(input: PlanArgs, deps: Partial<PlanDeps> = {})
       `Sights and places to eat: ${WIKIVOYAGE.source}, licence ${WIKIVOYAGE.licence} (${WIKIVOYAGE.licenceUrl}). Text shortened.`,
       "Weather: MET Norway, CC BY 4.0. Northern lights: NOAA SWPC and the Finnish Meteorological Institute (CC BY 4.0).",
     ],
+    tourCalendars: usableBoard
+      ? (() => {
+          const reads = Object.values(usableBoard.tours).filter((t) => !t.failed).map((t) => t.readAt).sort();
+          return { line: `Free places come from ${reads.length} tour calendars read ahead of time, between ${finnish(Date.parse(reads[0])).time} and ${finnish(Date.parse(reads.at(-1)!)).time} Finnish time. Each line says when its own was read.`, toursRead: reads.length, oldestReadAt: reads[0], newestReadAt: reads.at(-1) };
+        })()
+      : { line: "No tour calendars read ahead of time were at hand, so a few were read live for this answer.", toursRead: 0 },
     builtAt: new Date(nowMs).toISOString(),
+    builtInMs: { total: Date.now() - startedMs, readingFacts: factsMs, ...took },
   };
 }
