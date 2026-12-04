@@ -95,7 +95,14 @@ function checkCap() {
   if (s.calls >= MAX_CALLS || s.usd >= MAX_USD) throw new CapReached(`OpenAI daily cap reached: ${s.calls} calls, $${s.usd.toFixed(2)}`);
 }
 
-async function openai(path: string, body: unknown, timeoutMs: number): Promise<any> {
+type ResponsesReply = {
+  output_text?: string;
+  output?: { content?: { type: string; text?: string }[] }[];
+  usage?: { input_tokens?: number; output_tokens?: number };
+};
+type EmbeddingsReply = { data: { index: number; embedding: number[] }[]; usage?: { total_tokens?: number } };
+
+async function openai(path: string, body: unknown, timeoutMs: number): Promise<unknown> {
   checkCap();
   const key = process.env.OPENAI_API_KEY;
   if (!key) throw new Error("OPENAI_API_KEY is not set");
@@ -129,7 +136,7 @@ async function openai(path: string, body: unknown, timeoutMs: number): Promise<a
 /** One structured answer from the small model. Returns the parsed object, token counts and the time. */
 export async function structured<T>(system: string, user: string, name: string, schema: object, model = INTEL_MODEL) {
   const started = Date.now();
-  const json = await openai(
+  const json = (await openai(
     "responses",
     {
       model,
@@ -142,13 +149,13 @@ export async function structured<T>(system: string, user: string, name: string, 
       store: false,
     },
     90_000,
-  );
+  )) as ResponsesReply;
   const text: string =
     json.output_text ??
     (json.output ?? [])
-      .flatMap((o: any) => o.content ?? [])
-      .filter((c: any) => c.type === "output_text")
-      .map((c: any) => c.text)
+      .flatMap((o) => o.content ?? [])
+      .filter((c) => c.type === "output_text")
+      .map((c) => c.text)
       .join("");
   const inTok = json.usage?.input_tokens ?? 0;
   const outTok = json.usage?.output_tokens ?? 0;
@@ -157,7 +164,7 @@ export async function structured<T>(system: string, user: string, name: string, 
 }
 
 export async function embed(texts: string[], dimensions = 512): Promise<number[][]> {
-  const json = await openai("embeddings", { model: EMBED_MODEL, input: texts, dimensions }, 60_000);
+  const json = (await openai("embeddings", { model: EMBED_MODEL, input: texts, dimensions }, 60_000)) as EmbeddingsReply;
   addSpend(0, 0, json.usage?.total_tokens ?? 0);
-  return (json.data as { index: number; embedding: number[] }[]).sort((a, b) => a.index - b.index).map((d) => d.embedding);
+  return json.data.sort((a, b) => a.index - b.index).map((d) => d.embedding);
 }

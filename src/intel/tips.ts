@@ -283,7 +283,7 @@ export function lookupTips(args: { question: string; business?: string; topic?: 
   }
   const allowed = (t: Tip) =>
     (!args.topic || t.topic === args.topic) && (!args.business || (business ? (t.doorId && t.doorId === business.doorId) || (t.business && nameKey(t.business) === nameKey(business.name)) : false));
-  let cand: Scored[] = [];
+  const cand: Scored[] = [];
   for (let i = 0; i < docs.length; i++) {
     const t = tips[i];
     if (!allowed(t)) continue;

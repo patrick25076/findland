@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { LiveMarks } from "@/app/live/run/live-marks";
 import "@/app/live/run/run.css";
 
@@ -34,20 +34,21 @@ const LABEL: Record<string, string> = {
   expired: "Timed out",
 };
 const LIVE = ["working", "needs_your_yes", "confirming", "handed_over"];
+// The address does not change while the screen is open, so there is nothing to subscribe to.
+const noSubscribe = () => () => {};
+const tokenInPath = () => window.location.pathname.split("/").filter(Boolean).pop() ?? "";
+
 const niceDate = (d: string) => new Date(`${d}T12:00:00Z`).toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
 
 export function ShareScreen() {
-  const [token, setToken] = useState<string | null>(null);
+  // null on the server render: the token is read from the address in the browser.
+  const token = useSyncExternalStore(noSubscribe, tokenInPath, () => null);
   const [state, setState] = useState<ShareState | null>(null);
   const [ended, setEnded] = useState(false);
   const [receivedAt, setReceivedAt] = useState(0);
   const [tick, setTick] = useState(0);
   const [left, setLeft] = useState<number | null>(null);
   const logBox = useRef<HTMLOListElement | null>(null);
-
-  useEffect(() => {
-    setToken(window.location.pathname.split("/").filter(Boolean).pop() ?? "");
-  }, []);
 
   useEffect(() => {
     if (!token) return;

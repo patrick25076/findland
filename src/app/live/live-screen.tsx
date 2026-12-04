@@ -1,7 +1,7 @@
 "use client";
 
 import { steadyFor } from "@/keenable/time-machine/steady";
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState, useSyncExternalStore } from "react";
 import type { Booking } from "@/contracts/booking";
 import type { Dot, FormFillView, LiveState, LogLine } from "@/app/live/live-state";
 import { reachLine } from "@/owner-channel/router/choose-channel";
@@ -17,16 +17,19 @@ import "@/app/live/live.css";
 
 type Built = { town: string; dots: Dot[]; note: string; running: boolean };
 
+// The address does not change while the screen is open, so there is nothing to subscribe to.
+const noSubscribe = () => () => {};
+const askedToBuild = () => new URLSearchParams(window.location.search).has("build");
+
 export function LiveScreen() {
   const [state, setState] = useState<LiveState | null>(null);
   const [offline, setOffline] = useState(false);
   const [focus, setFocus] = useState<string | null>(null);
   const [built, setBuilt] = useState<Built | null>(null);
   const [clock, setClock] = useState(0);
-  // The town builder shows only with ?build, so it never covers the map on stage.
-  const [canBuild, setCanBuild] = useState(false);
-  useEffect(() => setCanBuild(new URLSearchParams(window.location.search).has("build")), []);
-  const skew = useRef(0);
+  // The town builder shows only with ?build, so it never covers the map on stage. Off on the server render.
+  const canBuild = useSyncExternalStore(noSubscribe, askedToBuild, () => false);
+  const [skew, setSkew] = useState(0);
   const town = useRef<string | null>(null);
 
   useEffect(() => {
@@ -47,7 +50,7 @@ export function LiveScreen() {
         if (!res.ok) throw new Error(String(res.status));
         const s = (await res.json()) as LiveState;
         if (stop) return;
-        skew.current = Date.parse(s.now) - Date.now();
+        setSkew(Date.parse(s.now) - Date.now());
         setState(s);
         setOffline(false);
       } catch {
@@ -127,13 +130,13 @@ export function LiveScreen() {
           hint={state?.focus ? `${state.focus.door.name} ${state.focus.door.offers.map((o) => o.name).join(" ")}` : ""}
         />
         <CheckDateBox key={state?.focus?.door.id ?? "none"} focusId={state?.focus?.door.id ?? null} focusName={state?.focus?.door.name} />
-        <FormBrowser key={state?.form?.bookingId ?? "none"} form={state?.form} now={clock + skew.current} />
+        <FormBrowser key={state?.form?.bookingId ?? "none"} form={state?.form} now={clock + skew} />
       </section>
 
       <LogPanel log={state?.log ?? []} />
 
       <DoorCard focus={state?.focus ?? null} />
-      <WalletPanel focus={state?.focus ?? null} now={clock + skew.current} />
+      <WalletPanel focus={state?.focus ?? null} now={clock + skew} />
     </div>
   );
 }

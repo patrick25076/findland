@@ -6,7 +6,7 @@ import { fakeActMachines } from "@/act/fake-machine";
 import type { Target } from "@/act/recipes";
 import { DRIVE_SECONDS, MACHINE_SECONDS, YES_SECONDS, guestStrings } from "@/act/rules";
 import { TERMINAL, isOver, getMeta, getRemote, saveLastGood, saveMeta, saveRemote, saveShot, statusOf, type RunMeta } from "@/act/run";
-import { SESSION_PROFILE, SESSION_SECONDS, useSession } from "@/act/session";
+import { SESSION_PROFILE, SESSION_SECONDS, takeSession } from "@/act/session";
 import { ACT_DIR, WARM_CDP_PORT, ensureWarm, extendForRun, takeWarm } from "@/act/warm";
 import { whichElement } from "@/act/which";
 import type { FindCache } from "@/find/fast-find";
@@ -89,7 +89,7 @@ export async function startMachine(meta: RunMeta, job: ActJob, machines = actMac
     }
     if (session) {
       // The owner's signed in browser. Its machine is never started or deleted by a run, and a run uses a tab of its own.
-      id = await useSession(machines, meta.key.split("-")[0]);
+      id = await takeSession(machines, meta.key.split("-")[0]);
       fromWarm = true;
       await machines.writeFile(id, `${DIR}/act-remote.mjs`, actRemoteScript());
       await machines.run(id, `cd ${DIR} && rm -f state.json state.tmp cmd.json *.jpg`, { timeoutSeconds: 10 });

@@ -71,6 +71,19 @@ function hostOf(url?: string) {
   }
 }
 
+// The doors in the store, or null when it does not answer. Timed here, outside render.
+async function listDoors(): Promise<Door[] | null> {
+  const started = Date.now();
+  try {
+    return await getServices().store.listDoors();
+  } catch (e) {
+    console.log(
+      `owners store listDoors ${Date.now() - started}ms error ${(e as Error).message}`,
+    );
+    return null;
+  }
+}
+
 async function Search({ searchParams }: { searchParams: Query }) {
   await connection();
   const params = await searchParams;
@@ -79,15 +92,7 @@ async function Search({ searchParams }: { searchParams: Query }) {
     .slice(0, 80);
   const removing = params.remove !== undefined;
 
-  const started = Date.now();
-  let doors: Door[] | null = null;
-  try {
-    doors = await getServices().store.listDoors();
-  } catch (e) {
-    console.log(
-      `owners store listDoors ${Date.now() - started}ms error ${(e as Error).message}`,
-    );
-  }
+  const doors = await listDoors();
   const town = await readTown(townSlug(null));
   const kinds = new Map(
     town.doors.map((d) => [d.id, (d as { kind?: string }).kind ?? ""]),

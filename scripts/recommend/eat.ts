@@ -15,22 +15,22 @@ const asks: [string, object | undefined][] = [
 const places = loadPlaces();
 console.log(`${places.length} places held`);
 for (const [need, t] of asks) {
-  const a = eatAnswer(need, t as never, today, "script", places) as Record<string, any>;
+  const a = eatAnswer(need, t as never, today, "script", places);
   console.log(`\n=== ${need}`);
-  if (a.thin === true) {
+  if (!("best" in a)) {
     console.log("THIN:", a.summary);
     continue;
   }
-  for (const k of ["best", "cheaper", "different"]) {
+  for (const k of ["best", "cheaper", "different"] as const) {
     const v = a[k];
-    if (!v || v.none) {
+    if (!v || "none" in v) {
       console.log(`${k}: none`);
       continue;
     }
     console.log(`${k}: ${v.business} [${v.kindOfPlace}] total ${v.score.total} fit ${v.score.fitToYou}`);
     for (const w of v.whyThisForYou) console.log(`   - ${w.line} | ${w.sourceUrl} | ${w.readAt}`);
     if (v.tradeOff) console.log(`   trade: ${v.tradeOff}`);
-    if (v.confirmFirst) console.log(`   confirm: ${v.confirmFirst.map((c: any) => c.line).join(" / ")}`);
+    if (v.confirmFirst) console.log(`   confirm: ${v.confirmFirst.map((c) => c.line).join(" / ")}`);
   }
   if (a.closeCall) console.log("closeCall yes");
 }

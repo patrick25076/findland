@@ -28,18 +28,20 @@ export function SessionScreen() {
   const [confirmDelete, setConfirmDelete] = useState(false);
   const [address, setAddress] = useState("");
 
-  const load = useCallback(async (live: boolean) => {
-    try {
-      const res = await fetch(`/api/act/session${live ? "?live=1" : ""}`, { cache: "no-store" });
-      if (res.status === 401) return setNote("Open /stage and enter the stage key first.");
-      const j = (await res.json()) as { session: Session; sites: Site[]; card?: boolean | null };
-      setCard(j.card ?? null);
-      setSession((old) => ({ ...j.session, liveUrl: j.session.liveUrl ?? (j.session.state === "running" ? (old?.liveUrl ?? null) : null) }));
-      setSites(j.sites);
-    } catch {
-      setNote("No answer. Try again.");
-    }
-  }, []);
+  // The state is set in the answer's callback, never before the request goes out.
+  const load = useCallback(
+    (live: boolean) =>
+      fetch(`/api/act/session${live ? "?live=1" : ""}`, { cache: "no-store" })
+        .then(async (res) => {
+          if (res.status === 401) return setNote("Open /stage and enter the stage key first.");
+          const j = (await res.json()) as { session: Session; sites: Site[]; card?: boolean | null };
+          setCard(j.card ?? null);
+          setSession((old) => ({ ...j.session, liveUrl: j.session.liveUrl ?? (j.session.state === "running" ? (old?.liveUrl ?? null) : null) }));
+          setSites(j.sites);
+        })
+        .catch(() => setNote("No answer. Try again.")),
+    [],
+  );
 
   useEffect(() => {
     void load(true);

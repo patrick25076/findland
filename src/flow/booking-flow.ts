@@ -179,7 +179,7 @@ export function createBookingFlow(deps: FlowDeps) {
   }
 
   // One free booking is taken when the owner confirms. Read fresh, so two confirms cannot use the same one.
-  async function useFreeBooking(b: Booking): Promise<{ door: Door; left: number } | { door: Door | null; left: -1 }> {
+  async function spendFreeBooking(b: Booking): Promise<{ door: Door; left: number } | { door: Door | null; left: -1 }> {
     const door = await store.getDoor(b.doorId);
     if (!door) return { door, left: -1 };
     const left = freeBookingsLeft(door);
@@ -208,7 +208,7 @@ export function createBookingFlow(deps: FlowDeps) {
       if (left > 0) await store.saveDoor({ ...door, freeBookingsLeft: left - 1 });
       await log("wallet", b, "demo mode: answered by the Findland team, nothing charged");
     } else if (door?.status === "unclaimed") {
-      const used = await useFreeBooking(b);
+      const used = await spendFreeBooking(b);
       if (used.left < 0) return hold(b, door, { ownerAnswer: ans });
       paidBy = "free";
       await log(

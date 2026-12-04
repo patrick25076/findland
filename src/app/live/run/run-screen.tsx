@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { LiveMarks } from "@/app/live/run/live-marks";
 import "@/app/live/run/run.css";
 
@@ -48,10 +48,19 @@ const LABEL: Record<Run["status"], string> = {
 };
 const LIVE = ["working", "needs_your_yes", "confirming", "handed_over"];
 
+// The address does not change while the screen is open, so there is nothing to subscribe to.
+const noSubscribe = () => () => {};
+const readSearch = () => window.location.search;
+
 const niceDate = (d: string) => new Date(`${d}T12:00:00Z`).toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long", timeZone: "UTC" });
 
 export function RunScreen() {
-  const [id, setId] = useState<string | null>(null);
+  // null on the server render: the address is read in the browser.
+  const search = useSyncExternalStore(noSubscribe, readSearch, () => null);
+  const query = search === null ? null : new URLSearchParams(search);
+  const id = query ? (query.get("id") ?? "") : null;
+  // /live/run?id=last plays the last good run again by itself: the stage fallback when a live run fails.
+  const autoplay = query ? query.get("id") === "last" || query.get("replay") === "1" : false;
   const [state, setState] = useState<State | null>(null);
   const [missing, setMissing] = useState(false);
   const [liveUrl, setLiveUrl] = useState<string | null>(null);
@@ -60,25 +69,13 @@ export function RunScreen() {
   const [share, setShare] = useState<{ sharing: boolean; url: string | null; endsAt: number | null } | null | undefined>(undefined);
   const [sharing, setSharing] = useState(false);
   const [replay, setReplay] = useState<number | null>(null);
-  const [autoplay, setAutoplay] = useState(false);
   const [credits, setCredits] = useState<number | null | undefined>(undefined);
   const askedLive = useRef(false);
   const askedCredits = useRef(false);
   const logBox = useRef<HTMLOListElement | null>(null);
 
   useEffect(() => {
-    const q = new URLSearchParams(window.location.search);
-    setId(q.get("id") ?? "");
-    // /live/run?id=last plays the last good run again by itself: the stage fallback when a live run fails.
-    setAutoplay(q.get("id") === "last" || q.get("replay") === "1");
-  }, []);
-
-  useEffect(() => {
-    if (id === null) return;
-    if (!id) {
-      setMissing(true);
-      return;
-    }
+    if (!id) return;
     let stop = false;
     const load = async () => {
       const wantLive = !askedLive.current;
@@ -148,11 +145,10 @@ export function RunScreen() {
 
   // A finished run on autoplay starts its replay once the pictures are there.
   const finished = run ? !LIVE.includes(run.status) : false;
-  useEffect(() => {
-    if (autoplay && finished && replay === null && shots.length > 1) setReplay(0);
-  }, [autoplay, finished, replay, shots.length]);
+  if (autoplay && finished && replay === null && shots.length > 1) setReplay(0);
 
-  if (missing) {
+  // An address without an id has no run to show.
+  if (missing || id === "") {
     return (
       <main className="run">
         <p className="run-kicker">FindLand books for you</p>

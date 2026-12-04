@@ -17,6 +17,29 @@ async function services(cache = offCache) {
   return { store, wallet: new FakeWallet(30), doorBuilder: new FakeDoorBuilder(), cache } as unknown as Parameters<typeof findBusinesses>[1];
 }
 type Found = { businesses: { doorId: string; forYou?: { whyThisForYou: { line: string; sourceUrl?: string }[] } }[]; forTraveller?: { leftOut: unknown[]; method: string } };
+// The parts of a recommend answer these tests read. "cheaper" can be a none line with no tour.
+type TourPick = {
+  doorId: string;
+  tour: { title: string };
+  kindOfTour: string;
+  pricePerAdultEur: number;
+  sourceUrl: string;
+  readAt: string;
+  whyThisForYou: { line: string; sourceUrl?: string }[];
+  tradeOff: string;
+  availability: { status: string; line: string };
+};
+type NoPick = { none: true; line: string; tour?: undefined };
+type Answered = {
+  kind: string;
+  best: TourPick;
+  cheaper: TourPick | NoPick;
+  different: TourPick;
+  bookFirst: { checked: boolean; doorId?: string; line: string };
+  skip: { doorId: string; why: string; sourceUrl?: string }[];
+  method: string;
+};
+type Thin = { thin?: boolean; best?: unknown };
 
 test("find_businesses: the team's demo farm is not shown to a traveller, stage calls on shows it, its exact id finds it", async () => {
   const off = (await findBusinesses({ query: "husky safari", town: "Rovaniemi" }, await services())) as Found;
@@ -71,7 +94,7 @@ test("recommend: best, cheaper, different, what to book first from live calendar
         return { ...base, status: "done" as const, available: true, times: (n === 2 ? ["10:00"] : ["10:00", "12:00", "14:00"]).map((time) => ({ time, free: true, seatsLeft: 6 })) };
       },
     },
-  )) as Record<string, any>;
+  )) as Answered;
   assert.equal(out.kind, "husky safari");
   // Three calendars in the first round, then the new best and cheaper pick when they were not read yet.
   assert.ok(seen.length >= 3 && seen.length <= 5, `${seen.length} calendars read`);
@@ -79,11 +102,11 @@ test("recommend: best, cheaper, different, what to book first from live calendar
   assert.match(out.best.availability.line, /Free for 3 on 2026-12-05 at 10:00/);
   // The full one is not the pick, and it is listed under skip with the calendar as its source.
   assert.notEqual(out.best.doorId, seen[0]);
-  assert.ok(out.skip.some((x: { doorId: string; why: string; sourceUrl: string }) => x.doorId === seen[0] && /No places on 2026-12-05/.test(x.why) && x.sourceUrl === "https://booking.example/cal"));
+  assert.ok(out.skip.some((x) => x.doorId === seen[0] && /No places on 2026-12-05/.test(x.why) && x.sourceUrl === "https://booking.example/cal"));
   assert.equal(out.bookFirst.checked, true);
   assert.equal(out.bookFirst.doorId, seen[1]);
   assert.match(out.bookFirst.line, /1 free start time left on 2026-12-05.*1 of the \d calendars we read is already full/);
-  for (const pick of [out.best, out.cheaper, out.different].filter((x) => x.tour)) {
+  for (const pick of [out.best, out.cheaper, out.different].filter((x): x is TourPick => Boolean(x.tour))) {
     assert.ok(pick.sourceUrl.startsWith("http") && pick.readAt, "a pick without a source or a read time");
     assert.ok(pick.whyThisForYou.length >= 2 && pick.whyThisForYou.length <= 3);
     assert.equal(String(pick.doorId).startsWith("door-demo"), false);
@@ -96,10 +119,10 @@ test("recommend: best, cheaper, different, what to book first from live calendar
 });
 
 test("recommend says so plainly when it holds nothing, and guesses nothing", async () => {
-  const none = (await recommend({ need: "best pizza" })) as Record<string, any>;
+  const none = (await recommend({ need: "best pizza" })) as Thin;
   assert.equal(none.thin, true);
   assert.equal(none.best, undefined);
-  const noDates = (await recommend({ need: "northern lights" }, { seed: () => "s" })) as Record<string, any>;
+  const noDates = (await recommend({ need: "northern lights" }, { seed: () => "s" })) as Answered;
   assert.equal(noDates.bookFirst.checked, false);
   assert.match(noDates.bookFirst.line, /No dates were given/);
   assert.equal(noDates.best.availability.status, "not checked");

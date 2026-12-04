@@ -1,9 +1,13 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { eatAnswer, loadPlaces, readAsk, WIKIVOYAGE_LINE } from "@/recommend/eat";
+import { eatAnswer, loadPlaces, readAsk, WIKIVOYAGE_LINE, type eatView } from "@/recommend/eat";
+
+// The parts of an eat answer these tests read. A thin answer has no picks; "cheaper" can be a none line.
+type Pick = ReturnType<typeof eatView> & { none?: true };
+type EatOut = { thin: true | string[]; summary: string; licence: string; best: Pick; cheaper: Pick; different?: Pick; skip: { why: string }[] };
 
 const places = loadPlaces();
-const ask = (need: string, t?: object, day = "2026-12-04") => eatAnswer(need, t as never, day, "test", places) as Record<string, any>;
+const ask = (need: string, t?: object, day = "2026-12-04") => eatAnswer(need, t as never, day, "test", places) as EatOut;
 
 test("a family dinner gets picks with two or three why lines, each with a source, and the licence line", () => {
   const a = ask("family dinner with local food, child of 6", { adults: 2, children: [6] });
@@ -34,7 +38,7 @@ test("a place closed on the day asked is left out and said so", () => {
 });
 
 test("thin says thin: no place, no recommendation", () => {
-  const a = eatAnswer("dinner", undefined, "2026-12-04", "t", []) as Record<string, any>;
+  const a = eatAnswer("dinner", undefined, "2026-12-04", "t", []) as EatOut;
   assert.equal(a.thin, true);
   assert.equal(a.best, undefined);
 });
@@ -55,6 +59,6 @@ test("no demo business is among the places", () => {
 
 test("rotation only among equals: the first pick of a clear winner does not change with the seed", () => {
   const firsts = new Set<string>();
-  for (let i = 0; i < 30; i++) firsts.add((eatAnswer("cheap lunch near the station", { budget: "low" } as never, "2026-12-04", `s${i}`, places) as Record<string, any>).best.business);
+  for (let i = 0; i < 30; i++) firsts.add((eatAnswer("cheap lunch near the station", { budget: "low" } as never, "2026-12-04", `s${i}`, places) as EatOut).best.business);
   assert.ok(firsts.size <= 3);
 });

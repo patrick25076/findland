@@ -18,12 +18,23 @@ export const PROFILES: { name: string; traveller: Traveller }[] = [
 ];
 export const NEEDS = ["husky safari", "northern lights tour", "reindeer sleigh ride", "snowmobile safari", "sauna"];
 
+// The parts of a recommend answer printed here. A thin answer has none of the picks.
+type Pick = { tour: { title: string }; business: string; pricePerAdultEur: number | null; score: { total: number }; kindOfTour: string; whyThisForYou: { line: string }[] };
+type Answer = {
+  best?: Pick;
+  cheaper?: Partial<Pick>;
+  different?: Pick;
+  skip?: { what: string; why: string }[];
+  closeCall?: string;
+  compared?: { tours: number; leftOutByFacts: number };
+};
+
 async function main() {
   const full = process.argv.includes("full");
   let n = 0;
   for (const p of PROFILES) {
     for (const need of NEEDS) {
-      const a = (await recommend({ need, traveller: p.traveller }, { seed: () => `2026-12-04|${p.name}` })) as Record<string, any>;
+      const a = (await recommend({ need, traveller: p.traveller }, { seed: () => `2026-12-04|${p.name}` })) as Answer;
       n++;
       if (full) console.log(`\n### ${n}. ${need} for: ${p.name}\n${JSON.stringify(a, null, 1)}`);
       else

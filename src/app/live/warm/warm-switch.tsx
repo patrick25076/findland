@@ -4,29 +4,39 @@ import { useCallback, useEffect, useState } from "react";
 import "@/app/live/run/run.css";
 
 type State = { on: boolean; until: string | null; ready: boolean };
+type Action = "on" | "off" | "ensure" | "read";
 
 export function WarmSwitch() {
   const [state, setState] = useState<State | null>(null);
   const [busy, setBusy] = useState(false);
   const [note, setNote] = useState("");
 
-  const call = useCallback(async (action: "on" | "off" | "ensure" | "read") => {
-    setBusy(action !== "read" && action !== "ensure");
-    try {
-      const res = await fetch("/api/act/warm", action === "read" ? { cache: "no-store" } : { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ action }) });
-      if (res.status === 401) return setNote("Open /stage and enter the stage key first.");
-      setState((await res.json()) as State);
-      setNote("");
-    } catch {
-      setNote("No answer. Try again.");
-    } finally {
-      setBusy(false);
-    }
-  }, []);
+  // The request alone: the state is set in the answer's callback, never before the request goes out.
+  const send = useCallback(
+    (action: Action) =>
+      fetch("/api/act/warm", action === "read" ? { cache: "no-store" } : { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ action }) })
+        .then(async (res) => {
+          if (res.status === 401) return setNote("Open /stage and enter the stage key first.");
+          setState((await res.json()) as State);
+          setNote("");
+        })
+        .catch(() => setNote("No answer. Try again."))
+        .finally(() => setBusy(false)),
+    [],
+  );
 
+  const call = useCallback(
+    (action: Action) => {
+      setBusy(action !== "read" && action !== "ensure");
+      return send(action);
+    },
+    [send],
+  );
+
+  // The first read. busy starts false, so it is not set here.
   useEffect(() => {
-    void call("read");
-  }, [call]);
+    void send("read");
+  }, [send]);
 
   // While this page is open and the switch is on, a machine that went away is replaced.
   useEffect(() => {

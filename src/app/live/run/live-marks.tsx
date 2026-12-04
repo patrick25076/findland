@@ -25,9 +25,14 @@ export type Marks = {
 export function LiveMarks({ marks, big }: { marks: Marks; big?: boolean }) {
   const [now, setNow] = useState(0);
   useEffect(() => {
-    setNow(Date.now());
-    const timer = setInterval(() => setNow(Date.now()), 100);
-    return () => clearInterval(timer);
+    const tick = () => setNow(Date.now());
+    // The first tick right after mount, so the clock shows at once; then every 100 ms.
+    const first = setTimeout(tick, 0);
+    const timer = setInterval(tick, 100);
+    return () => {
+      clearTimeout(first);
+      clearInterval(timer);
+    };
   }, []);
   const isLive = marks.live && !marks.replay && marks.machineNow !== undefined;
   const sinceReport = now - marks.receivedAt;

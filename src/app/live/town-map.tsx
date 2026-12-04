@@ -25,7 +25,9 @@ export function TownMap({
   const markers = useRef(new Map<string, { marker: maplibregl.Marker; el: HTMLDivElement }>());
   const fitted = useRef("");
   const pick = useRef(onPick);
-  pick.current = onPick;
+  useEffect(() => {
+    pick.current = onPick;
+  }, [onPick]);
 
   useEffect(() => {
     if (!box.current) return;

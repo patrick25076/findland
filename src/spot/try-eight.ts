@@ -26,7 +26,7 @@ async function main() {
   for (const [i, r] of RUNS.entries()) {
     if (only && only !== i + 1) continue;
     const t0 = Date.now();
-    const a: any = await auroraSpot(r.args, undefined, r.deps);
+    const a = await auroraSpot(r.args, undefined, r.deps);
     console.log(`\n### ${r.name}  (${Date.now() - t0} ms)`);
     console.log(`headline: ${a.headline}`);
     console.log(`location: ${a.locationUsed.howExact}${a.locationUsed.note ? " | " + a.locationUsed.note : ""}`);

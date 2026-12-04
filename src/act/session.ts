@@ -149,7 +149,7 @@ export async function deleteSession(machines: BoatMachines, cache: FindCache = s
 }
 
 /** The owner's session machine for a run: brought back if it was stopped, Chrome up, the run script fresh. Never a new machine. */
-export async function useSession(machines: BoatMachines, siteKey: string, cache: FindCache = sharedStore): Promise<string> {
+export async function takeSession(machines: BoatMachines, siteKey: string, cache: FindCache = sharedStore): Promise<string> {
   const saved = await read(cache);
   if (!saved || saved.site !== siteKey) throw new Error("No signed in browser for this site is open. The owner starts one at /live/session and signs in first.");
   const state = await machines.stateOf(saved.machineId);
