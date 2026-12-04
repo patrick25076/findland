@@ -1,0 +1,35 @@
+/* The photo strip on the home page (arc.js). Colours, type and buttons come from the shared edition styles. */
+.arc-s{position:relative;border-top:1px solid var(--line);outline:none}
+.arc-pane{position:relative;height:min(92svh,940px);min-height:600px;overflow:hidden;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.arc-pane canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.arc-head{position:absolute;left:0;right:0;top:clamp(44px,6vw,84px);z-index:1;display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:14px 24px;pointer-events:none}
+.arc-side{display:flex;align-items:center;gap:18px;pointer-events:auto}
+.arc-head h2{margin:0;font:800 clamp(2rem,3.6vw,3.6rem)/.98 var(--display);letter-spacing:-.04em;color:var(--ink)}
+.arc-hint{margin:0;font:400 clamp(1rem,1.3vw,1.25rem)/1.3 var(--text);color:#9aa5b1}
+.arc-coarse{display:none}
+@media(hover:none){.arc-fine{display:none}.arc-coarse{display:inline}}
+.arc-foot{position:absolute;left:0;right:0;bottom:clamp(18px,2.4vw,30px);z-index:1;display:flex;justify-content:flex-end}
+.arc-nav{display:flex;gap:8px}
+.arc-nav button{all:unset;box-sizing:border-box;cursor:pointer;display:grid;place-items:center;width:48px;height:48px;border-radius:50%;border:1px solid #e4efe42b;background:rgba(10,14,22,.5);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:var(--ink);font:500 1.1rem/1 var(--ui);transition:transform .2s,border-color .2s,background .2s}
+.arc-nav button:hover{transform:translateY(-1px);border-color:rgba(238,242,246,.35);background:rgba(20,26,38,.7)}
+.arc-nav button:active{transform:translateY(0) scale(.96)}
+.arc-nav button:focus-visible{outline:2px solid #b8d1ff;outline-offset:4px}
+.arc-credits{margin:0;max-width:78ch;text-align:right;color:#7d8996;font:400 .72rem/1.5 var(--ui)}
+.arc-credits a{color:#9aa5b1;text-decoration:underline;text-underline-offset:3px}
+.arc-cursor{position:absolute;top:0;left:0;z-index:2;pointer-events:none;will-change:transform;transform:scale(0)}
+.arc-cursor span{display:grid;place-items:center;width:72px;height:72px;border-radius:50%;background:var(--ink);color:#101419;font:600 .82rem/1 var(--ui);box-shadow:0 16px 36px -12px rgba(0,0,0,.7)}
+/* The same panels as plain links: for screen readers always, and on screen when WebGL is missing. */
+.arc-list{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;list-style:none;padding:0}
+.arc-flat .arc-pane{height:auto;min-height:0;padding:clamp(150px,16vw,200px) 0 clamp(90px,9vw,120px)}
+.arc-flat canvas,.arc-flat .arc-side,.arc-flat .arc-cursor{display:none}
+.arc-flat .arc-list{position:static;width:auto;height:auto;margin:0;clip:auto;white-space:normal;display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 var(--edge)}
+.arc-flat .arc-list li{flex:0 0 min(78vw,440px);scroll-snap-align:center}
+.arc-flat .arc-list a,.arc-flat .arc-list div{display:grid;gap:8px;color:inherit;text-decoration:none}
+.arc-flat .arc-list b{order:-1;font:800 1.3rem/1.1 var(--display);color:var(--ink)}
+.arc-flat .arc-list img{width:100%;height:auto;aspect-ratio:1.48;object-fit:cover;border-radius:16px}
+.arc-flat .arc-list span{font:400 1.05rem/1.35 var(--text);color:#cdd3cd}
+@media(max-width:760px){
+  .arc-pane{height:min(88svh,760px);min-height:540px}
+  .arc-credits{text-align:left}
+  .arc-side{width:100%;justify-content:space-between}
+}

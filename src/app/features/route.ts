@@ -13,27 +13,35 @@ const ASKS: { id: string; ask: string; tools: string; w: number; h: number; alt:
   { id: "trip", ask: "Fly us in from London.", tools: "get_there", w: 850, h: 929, alt: "A FindLand card: the cheapest and the fastest flight from London to Rovaniemi with prices and Book buttons, and the trains from Helsinki." },
 ];
 
-const TOOLS: [string, string, "book" | "trip"][] = [
-  ["find_businesses", "Find who fits", "book"],
-  ["recommend", "The best pick for you", "book"],
-  ["get_business", "Facts with their sources", "book"],
-  ["ask_business", "Ask the website a question", "book"],
-  ["check_availability", "Look for free places", "book"],
-  ["get_availability", "Read the booking calendar", "book"],
-  ["compare_offers", "Prices side by side", "book"],
-  ["price_outlook", "Is today’s price usual", "book"],
-  ["request_booking", "Ask the owner", "book"],
-  ["get_booking", "Follow the answer", "book"],
-  ["answer_offer", "Take another time", "book"],
-  ["cancel_booking", "Cancel in time", "book"],
-  ["plan_weekend", "A plan for each day", "trip"],
-  ["get_there", "Flights and trains in", "trip"],
-  ["aurora_outlook", "The aurora tonight", "trip"],
-  ["local_conditions", "Weather and what to wear", "trip"],
-  ["town_now", "Rovaniemi right now", "trip"],
-  ["find_outdoor_places", "Trails, lean-tos, ice rinks", "trip"],
-  ["local_tips", "What travellers say", "trip"],
+// Every tool: its short name on the page and one plain line. The live list from /features/tools adds any tool that
+// is not here yet, so a new tool shows up without a change to this file.
+const TOOLS: [string, string, string, "book" | "trip"][] = [
+  ["find_businesses", "Find who fits", "Up to five businesses that fit what you asked, best first. Places are never sold.", "book"],
+  ["recommend", "The best pick for you", "The best pick for this traveller, a cheaper one and a different kind, each with the reason.", "book"],
+  ["get_business", "Facts with their sources", "Everything about one business, each fact with its link and the time it was read.", "book"],
+  ["ask_business", "Ask the website", "One question answered from the business’s own website, read now.", "book"],
+  ["check_availability", "Look for free places", "Starts a check of free places in the operator’s own booking calendar.", "book"],
+  ["get_availability", "Read the calendar", "The answer of that check: the free places for each time.", "book"],
+  ["compare_offers", "Prices side by side", "Every listed price for one kind of tour, side by side, as each operator prints it.", "book"],
+  ["price_outlook", "Is today’s price usual", "How a tour’s price moved over time, and whether today’s price is a usual one.", "book"],
+  ["request_booking", "Ask the owner", "Asks the owner for the booking. The answer comes back to the same chat.", "book"],
+  ["get_booking", "Follow the answer", "The booking’s status and the owner’s answer, as soon as it changes.", "book"],
+  ["answer_offer", "Take another time", "Accepts or turns down another time the owner offered.", "book"],
+  ["cancel_booking", "Cancel in time", "Cancels for the guest until the cancel window ends.", "book"],
+  ["plan_weekend", "A plan for each day", "A day by day plan for up to 7 days, with live prices, free places and a link to book each line.", "trip"],
+  ["get_there", "Flights and trains in", "The cheapest and the fastest flight to Rovaniemi, and the day and night trains from Helsinki.", "trip"],
+  ["aurora_outlook", "The aurora tonight", "Tonight’s chance, the best hours, clouds, the moon and free dark spots away from the lights.", "trip"],
+  ["local_conditions", "Weather and what to wear", "The weather by day, what to wear, sunrise, sunset and public holidays.", "trip"],
+  ["town_now", "Rovaniemi right now", "The live road camera, the temperature, daylight and the next trains in.", "trip"],
+  ["find_outdoor_places", "Trails, lean-tos, rinks", "Free trails, lean-tos, ski tracks and ice rinks from Finland’s national register, on a map.", "trip"],
+  ["local_tips", "What travellers say", "What travellers and guide writers said, with sources and dates. Opinions, marked as opinions.", "trip"],
+  ["aurora_spot", "Where to stand tonight", "The three best places near Rovaniemi to see the aurora right now, each with the reason.", "trip"],
+  ["town_signals", "What matters right now", "What matters on the ground in Rovaniemi right now, each line with its source.", "trip"],
 ];
+const GROUP = { book: "Find and book", trip: "Plan the trip" } as const;
+const toolTab = ([n, label, line, g]: (typeof TOOLS)[number], i: number) =>
+  `<button type="button" role="tab" class="${g}" data-tool="${n}" data-label="${label}" data-line="${line}" data-group="${g}" aria-selected="${i === 0}" tabindex="${i === 0 ? 0 : -1}" aria-controls="ft-x-panel"><span>${label}</span><code>${n}</code></button>`;
+
 
 const WAYS: [string, string, string][] = [
   ["MCP", "Streamable HTTP, no sign in", "https://mcp.findland.app/mcp"],
@@ -90,9 +98,25 @@ const BODY = `    <link rel="stylesheet" href="/features/features.css">
       ).join("")}</div>
     </div></section>
 
-    <section class="story" aria-labelledby="ft-tools"><div class="wrap">
-      <div class="ft-tools-head"><h2 id="ft-tools">19 tools, one address.</h2><p class="ft-legend"><span class="book">Find and book</span><span class="trip">Plan the trip</span></p></div>
-      <ul class="ft-wall">${TOOLS.map(([n, l, g]) => `<li class="${g}"><code>${n}</code><span>${l}</span></li>`).join("")}</ul>
+    <section class="story ft-x-s" aria-labelledby="ft-tools"><div class="wrap">
+      <div class="ft-tools-head"><h2 id="ft-tools"><span data-tool-count>${TOOLS.length}</span> tools, one address.</h2><p class="ft-legend"><span class="book">Find and book</span><span class="trip">Plan the trip</span></p></div>
+      <div class="ft-x">
+        <div class="ft-x-list" role="tablist" aria-label="Tools" aria-orientation="vertical">${(["book", "trip"] as const)
+          .map((g) => `<p class="ft-x-group" role="presentation">${GROUP[g]}</p>${TOOLS.map((t, i) => (t[3] === g ? toolTab(t, i) : "")).join("")}`)
+          .join("")}</div>
+        <div class="ft-x-panel" id="ft-x-panel" role="tabpanel" aria-labelledby="ft-x-label">
+          <p class="ft-x-kind"><span class="chip on" data-x="group">${GROUP[TOOLS[0][3]]}</span></p>
+          <h3 id="ft-x-label" data-x="label">${TOOLS[0][1]}</h3>
+          <code class="ft-x-name" data-x="name">${TOOLS[0][0]}</code>
+          <p class="ft-x-line" data-x="line">${TOOLS[0][2]}</p>
+          <div class="ft-x-inputs" data-x="inputs"></div>
+          <div class="ft-x-run">
+            <p class="ft-x-req" data-x="req"><span>GET</span>/v1/find_businesses?query=husky+safari&amp;town=Rovaniemi</p>
+            <button class="button bright small" type="button" data-x="run">Run it live</button>
+          </div>
+          <div class="ft-x-out" data-x="out" aria-live="polite" hidden><p class="ft-x-say" data-x="say"></p><p class="ft-x-meta" data-x="meta"></p></div>
+        </div>
+      </div>
     </div></section>
 
     <section class="story" aria-labelledby="ft-dev"><div class="wrap ft-dev-grid">
