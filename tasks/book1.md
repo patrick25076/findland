@@ -1,5 +1,5 @@
 owner: Patrick's agent (book1)
-status: doing
+status: done
 folders: src/availability, src/app/api/availability, src/contracts/availability.ts (new file), data/availability, scripts/availability, browser/boat/read-guard.ts and read-visit.ts (new files), src/app/api/mcp/tools.ts (one block), src/app/api/mcp/route.ts (two tools), src/app/live/live-screen.tsx (two lines)
 on the demo path: the public connector, used on the train to Rovaniemi on 4 December
 
@@ -158,4 +158,16 @@ many requests at once, as it does for any visitor. The fast path sends one reque
   the User-Agent.
 
 ## Result
-(in progress)
+Done. check_availability and get_availability are live on https://findland.app/api/mcp for 70 Rovaniemi
+businesses (53 Bokun, 17 FareHarbor). Nothing is faked, so DEMO.md "mocked" needs no line.
+
+Definition of done, what I ran:
+1. `pnpm check`: green inside every `pnpm ship` (last one 541b4b4), and the GitHub check on main is green.
+2. Ran for real: 16 operators through the fast path, 3 browser visits on boat, the box on /live in a browser.
+3. Live after the last deploy (`node scripts/availability/prove-live.mjs`, 4 December):
+   - Bokun, PolarMax, 8 December, 2 people: HTTP 200 in 3.0 s, free at 19:00, €438.
+   - FareHarbor, 66 Arctic Adventures, 7 December, 2 people: 4.4 s, open at 10:00, 8 seats left, from €203.20.
+   - FareHarbor, Arctic Attitude, 7 December, 6 people: 6.1 s, "No room for 6 online. 08:45: only 2 left."
+   - Browser, Sunny Safari, 12 December, 3 people: "checking" in 0.6 s, done 16 s later, free at 20:00, €477,
+     read by browser, screenshot https://findland.app/api/availability/shot?checkId=chk_84968942c20e3f (JPEG, 35 KB).
+4. This file says done.
