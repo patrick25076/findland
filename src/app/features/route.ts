@@ -151,7 +151,7 @@ const BODY = `    <link rel="stylesheet" href="/features/features.css">
 
     <section class="story page-cta" aria-label="Next"><div class="wrap">
       <div class="page-cta-row"><a class="button bright" href="${ADD_TO_CLAUDE}" target="_blank" rel="noopener">Add FindLand to Claude</a><a class="button ghost" href="/connect">All the steps</a></div>
-      <p class="ft-credits">Live data: Fintraffic Digitraffic (CC BY 4.0), NOAA Space Weather Prediction Center, Finnish Meteorological Institute (CC BY 4.0), MET Norway, Lipas, OpenStreetMap, Kiwi.com, Wikivoyage (CC BY-SA 4.0), Finland’s business register (PRH), and each business’s own website, read by Keenable.</p>
+      <p class="ft-credits">Live data: Fintraffic Digitraffic (CC BY 4.0), NOAA Space Weather Prediction Center, Finnish Meteorological Institute (CC BY 4.0), MET Norway, Lipas, OpenStreetMap, Kiwi.com, Wikivoyage (CC BY-SA 4.0), Digitransit (CC BY 4.0), SYKE and Metsähallitus (CC BY 4.0), Wikidata (CC0), Wikimedia Commons (each photo with its author and licence), Visit Rovaniemi events (names, dates and links only), Finland’s business register (PRH), and each business’s own website, read by Keenable.</p>
     </div></section>`;
 
 export function GET() {

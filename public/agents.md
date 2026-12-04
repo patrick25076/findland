@@ -19,7 +19,7 @@ Every fact comes from the business's own website or an open public source, with 
 - For people: [findland.app/connect](https://findland.app/connect) has the steps for Claude and ChatGPT.
 - Everything on one page: [findland.app/features](https://findland.app/features).
 
-## Tools (19)
+## Tools (25)
 
 ### Find and book
 
@@ -42,9 +42,15 @@ Every fact comes from the business's own website or an open public source, with 
 |---|---|---|
 | `plan_weekend` | `arrival`, `departure`, `people`, `child_ages`, `interests`, `budget` | A day by day plan for up to 7 days: tours with live prices and free places, sights, food, weather, daylight and cost, each line with a link to book it. |
 | `get_there` | `origin`, `date`, `date_to`, `return_date`, `people` | The cheapest and the fastest flight to Rovaniemi with price and booking link, and the day and night trains from Helsinki. |
-| `aurora_outlook` | `place`, `nights` | The aurora tonight and the next nights: chance, best hours, clouds, darkness, NOAA's live nowcast, and free dark spots. |
+| `aurora_outlook` | `place`, `nights` | The aurora tonight and the next nights: chance, best hours, clouds, darkness, NOAA's live nowcast, the live magnetic field, and free dark spots. |
+| `aurora_spot` | `near`, `hasCar`, `onFoot`, `when` | Where to stand right now to see the northern lights near Rovaniemi: the 3 best places, each with why. |
 | `local_conditions` | `place`, `days`, `date` | Weather by day (MET Norway): temperature, feels like, wind, snow, sunrise, sunset, what to wear, public holidays. |
-| `town_now` | `place` | Rovaniemi right now: the live Santa Claus Village road camera, temperature, daylight, and the next trains with their delay (Fintraffic). |
+| `town_now` | `place` | Rovaniemi right now: the live Santa Claus Village road camera, roads and weather now, snow depth, daylight, and the next trains with their delay (Fintraffic). |
+| `town_signals` | `topics`, `near` | What matters on the ground right now, as short lines each with its source, licence and the time it was read. |
+| `whats_on` | `start`, `days`, `about` | Events on the coming days from Visit Rovaniemi's calendar: names, dates, places and a link to each event's page. |
+| `sights_near` | `near` | Museums, landmarks, bridges, churches and viewpoints near a spot, nearest first, on a map, with credited photos (Wikidata, Wikimedia Commons). |
+| `nature_near` | `km` | National parks, wilderness areas and nature reserves within reach, nearest first, on a map (SYKE and Metsähallitus). |
+| `bus_route` | `origin`, `destination`, `when` | The next city buses between the centre, the railway station and Santa Claus Village, with times and walking (Digitransit). |
 | `find_outdoor_places` | `query`, `town`, `limit` | Free public outdoor places from Finland's national register (Lipas) on a map: ski tracks, trails, lean-tos, ice rinks, viewpoints. |
 | `compare_offers` | `kind`, `town` | Every listed price for one kind of offer, side by side, as printed on each operator's page. |
 | `price_outlook` | `business_id`, `query`, `date` | How a tour's price moved over time and whether today's price is usual. |
