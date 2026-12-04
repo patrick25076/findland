@@ -17,6 +17,7 @@ import { OutdoorInput, findOutdoorPlaces } from "@/outdoor/tool";
 import { CompareInput, compareOffers } from "@/compare/answer";
 import { AskInput, askBusiness } from "@/ask/ask-business";
 import { AuroraInput, auroraOutlook } from "@/aurora/tool";
+import { countCalls } from "@/stats/count-calls";
 
 
 // Whether a row of the compare table can be booked: the full check, and a quick one used when that is slow.
@@ -192,4 +193,5 @@ const handler = createMcpHandler(
   },
 );
 
-export { handler as GET, handler as POST, handler as DELETE };
+const POST = countCalls(handler);
+export { handler as GET, POST, handler as DELETE };

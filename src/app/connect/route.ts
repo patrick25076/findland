@@ -43,7 +43,7 @@ const BODY = `    <link rel="stylesheet" href="/connect/connect.css">
         <li>“Compare two snowmobile tours in Rovaniemi for Saturday.”</li>
         <li>“Find a reindeer farm visit for a family of four on Sunday.”</li>
       </ul>
-      <p class="connect-fine">Searching is real. This weekend FindLand runs as a demo: a booking request is answered by the FindLand team, not by the business, and your assistant tells you so. Nothing is charged.</p>
+      <p class="connect-fine">Searching is real. This weekend FindLand runs as a demo: a booking request is answered by the FindLand team, not by the business, and your assistant tells you so. Nothing is charged. <a href="/stats">How many people use it today.</a></p>
     </div></section>`;
 
 export function GET() {
