@@ -1,12 +1,12 @@
 import type { Booking } from "@/contracts/booking";
 import type { Door } from "@/contracts/door";
 import type { OwnerAnswer } from "@/contracts/owner-answer";
+import { withHelsinkiOffset } from "@/time/helsinki";
 
 const TIME_ZONE = "Europe/Helsinki";
 
 function asDate(iso: string): Date {
-  const hasOffset = /(Z|[+-]\d{2}:?\d{2})$/.test(iso);
-  return new Date(hasOffset ? iso : `${iso}+02:00`);
+  return new Date(withHelsinkiOffset(iso));
 }
 
 // "Friday 4 December at 9 AM": written so a speech voice reads it the way a person would say it.

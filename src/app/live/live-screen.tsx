@@ -78,9 +78,9 @@ export function LiveScreen() {
   const funnel = showBuilt ? undefined : state?.funnel;
 
   return (
-    <div className="fixed inset-0 grid grid-cols-[minmax(0,1fr)_minmax(360px,30vw)] grid-rows-[auto_auto_minmax(0,1fr)_minmax(220px,32vh)] live-root font-sans">
+    <div className="fixed inset-0 grid auto-rows-max grid-cols-1 overflow-y-auto md:grid-cols-[minmax(0,1fr)_minmax(360px,30vw)] md:grid-rows-[auto_auto_minmax(0,1fr)_minmax(220px,32vh)] md:overflow-hidden live-root font-sans">
       <PixelSky className="live-sky-back" strength={0.8} />
-      <header className="live-head col-span-2 flex items-center justify-between gap-6 live-panel">
+      <header className="live-head flex flex-col items-start gap-4 md:col-span-2 md:flex-row md:items-center md:justify-between md:gap-6 live-panel">
         <PixelSky strength={1.1} />
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src="/brand/wordmark-frost.png" alt="FindLand" className="relative h-8 w-auto shrink-0" />
@@ -106,13 +106,13 @@ export function LiveScreen() {
         </span>
       </header>
 
-      <div className="col-span-2 live-panel">
+      <div className="md:col-span-2 live-panel">
         <TonightStrip />
         <TownFactsLine />
         <UsageLine />
       </div>
 
-      <section className="relative overflow-hidden live-panel">
+      <section className="relative h-[60vh] min-h-[320px] overflow-hidden md:h-auto md:min-h-0 live-panel">
         <TownMap
           dots={dots}
           centre={state?.centre ?? null}
@@ -285,8 +285,8 @@ function DoorCard({ focus }: { focus: LiveState["focus"] }) {
           ? "Claimed. Switched off by its owner"
           : "Takes requests through FindLand";
   return (
-    <section className="flex min-h-0 gap-6 overflow-hidden live-panel px-8 py-5">
-      <div className="flex min-h-0 w-[38%] shrink-0 flex-col gap-2 overflow-hidden">
+    <section className="flex min-h-0 flex-col gap-6 overflow-hidden live-panel px-6 py-5 md:flex-row md:px-8">
+      <div className="flex min-h-0 w-full shrink-0 flex-col gap-2 overflow-hidden md:w-[38%]">
         <div className="flex items-center gap-4">
           {d.logo ? (
             // eslint-disable-next-line @next/next/no-img-element

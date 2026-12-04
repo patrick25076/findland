@@ -5,6 +5,7 @@ import type { OwnerAnswer } from "@/contracts/owner-answer";
 import { FlowError } from "@/flow/booking-flow";
 import { services } from "../../services";
 import { requireStageAction } from "@/safety/stage-gate";
+import { withHelsinkiOffset } from "@/time/helsinki";
 
 async function answer(formData: FormData, ownerAnswer: OwnerAnswer) {
   await requireStageAction();
@@ -27,7 +28,7 @@ export async function declineBooking(formData: FormData) {
 
 export async function offerOtherTime(formData: FormData) {
   const raw = String(formData.get("otherTime") ?? "");
-  // The owner types Finnish time; December in Finland is UTC+2.
-  const otherTime = raw.length === 16 ? `${raw}:00+02:00` : raw;
+  // The owner types Finnish time: UTC+2 in winter, UTC+3 in summer, read for that date.
+  const otherTime = raw.length === 16 ? withHelsinkiOffset(raw) : raw;
   await answer(formData, { kind: "other_time", otherTime, readBy: "confirm page" });
 }
