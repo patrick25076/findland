@@ -1,0 +1,688 @@
+{
+ "laplandhandbook.com": {
+  "dropped": "its pages do not mention Muonio or Muonio",
+  "foundBy": [
+   "reindeer farm visit Muonio",
+   "reindeer farm visit Muonio",
+   "snowmobile safari Muonio",
+   "husky safari Muonio",
+   "husky safari Muonio",
+   "husky safari Muonio",
+   "husky safari Muonio",
+   "northern lights tour Muonio",
+   "northern lights tour Muonio",
+   "northern lights tour Muonio"
+  ],
+  "readAt": "2026-12-04T13:06:18.539Z"
+ },
+ "authentic-scandinavia.com": {
+  "dropped": "its pages do not mention Muonio or Muonio",
+  "foundBy": [
+   "reindeer farm visit Muonio",
+   "snowmobile safari Muonio",
+   "husky safari Muonio",
+   "northern lights tour Muonio",
+   "ice fishing snowshoe fatbike tour Muonio",
+   "glass igloo cabins accommodation Muonio",
+   "moottorikelkkasafari Muonio"
+  ],
+  "readAt": "2026-12-04T13:06:18.540Z"
+ },
+ "polarisvillas.fi": {
+  "door": {
+   "id": "door-polarisvillas-fi",
+   "name": "Polaris Villas",
+   "town": "Muonio",
+   "website": "https://polarisvillas.fi",
+   "offers": [
+    {
+     "name": "DELUXE VILLAS"
+    },
+    {
+     "name": "VILLA BLÄKK"
+    },
+    {
+     "name": "DAY SNOWMOBILE SAFARI - 2HRS SAFARI - SHARED SNOWMOBILE",
+     "price": "180€ / person"
+    },
+    {
+     "name": "DAY SNOWMOBILE SAFARI - 2HRS SAFARI - SINGLE SNOWMOBILE",
+     "price": "220€ / person"
+    },
+    {
+     "name": "DAY SNOWMOBILE SAFARI - 3-4 HRS SAFARI - SHARED SNOWMOBILE",
+     "price": "210€ / person"
+    },
+    {
+     "name": "DAY SNOWMOBILE SAFARI - 3-4 HRS SAFARI - SINGLE SNOWMOBILE",
+     "price": "250€ / person"
+    },
+    {
+     "name": "PRIVATE SAFARI - 2HRS SAFARI - SHARED SNOWMOBILE",
+     "price": "260€ / person"
+    },
+    {
+     "name": "PRIVATE SAFARI - 2HRS SAFARI - SINGLE SNOWMOBILE",
+     "price": "310€ / person"
+    },
+    {
+     "name": "PRIVATE SAFARI - 3HRS SAFARI - SHARED SNOWMOBILE",
+     "price": "280€ / person"
+    },
+    {
+     "name": "PRIVATE SAFARI - 3HRS SAFARI - SINGLE SNOWMOBILE",
+     "price": "330€ / person"
+    },
+    {
+     "name": "SNOWMOBILING TO HALTI - The highest point in Finland",
+     "price": "1500€"
+    },
+    {
+     "name": "TWO DAYS SNOWMOBILE SAFARI from Muonio to the Enontekiö Wilderness",
+     "price": "2100€"
+    }
+   ],
+   "phone": "+358 409232815",
+   "email": "sales@polarisvillas.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Polaris Villas",
+     "sourceUrl": "https://www.polarisvillas.fi/",
+     "readAt": "2026-12-04T13:06:22.143Z"
+    },
+    {
+     "about": "town",
+     "value": "Muonio",
+     "sourceUrl": "https://www.polarisvillas.fi/",
+     "readAt": "2026-12-04T13:06:22.143Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 409232815",
+     "sourceUrl": "https://www.polarisvillas.fi/snowmobile-safari/",
+     "readAt": "2026-12-04T13:06:22.143Z"
+    },
+    {
+     "about": "email",
+     "value": "sales@polarisvillas.fi",
+     "sourceUrl": "https://www.polarisvillas.fi/snowmobile-safari/",
+     "readAt": "2026-12-04T13:06:22.143Z"
+    },
+    {
+     "about": "offer",
+     "value": "DELUXE VILLAS",
+     "sourceUrl": "https://www.polarisvillas.fi/",
+     "readAt": "2026-12-04T13:06:22.143Z"
+    },
+    {
+     "about": "offer",
+     "value": "VILLA BLÄKK",
+     "sourceUrl": "https://www.polarisvillas.fi/",
+     "readAt": "2026-12-04T13:06:22.143Z"
+    },
+    {
+     "about": "offer",
+     "value": "DAY SNOWMOBILE SAFARI - 2HRS SAFARI - SHARED SNOWMOBILE, 180€ / person",
+     "sourceUrl": "https://www.polarisvillas.fi/snowmobile-safari/",
+     "readAt": "2026-12-04T13:06:22.143Z"
+    },
+    {
+     "about": "offer",
+     "value": "DAY SNOWMOBILE SAFARI - 2HRS SAFARI - SINGLE SNOWMOBILE, 220€ / person",
+     "sourceUrl": "https://www.polarisvillas.fi/snowmobile-safari/",
+     "readAt": "2026-12-04T13:06:22.143Z"
+    },
+    {
+     "about": "offer",
+     "value": "DAY SNOWMOBILE SAFARI - 3-4 HRS SAFARI - SHARED SNOWMOBILE, 210€ / person",
+     "sourceUrl": "https://www.polarisvillas.fi/snowmobile-safari/",
+     "readAt": "2026-12-04T13:06:22.143Z"
+    },
+    {
+     "about": "offer",
+     "value": "DAY SNOWMOBILE SAFARI - 3-4 HRS SAFARI - SINGLE SNOWMOBILE, 250€ / person",
+     "sourceUrl": "https://www.polarisvillas.fi/snowmobile-safari/",
+     "readAt": "2026-12-04T13:06:22.143Z"
+    },
+    {
+     "about": "offer",
+     "value": "PRIVATE SAFARI - 2HRS SAFARI - SHARED SNOWMOBILE, 260€ / person",
+     "sourceUrl": "https://www.polarisvillas.fi/snowmobile-safari/",
+     "readAt": "2026-12-04T13:06:22.143Z"
+    },
+    {
+     "about": "offer",
+     "value": "PRIVATE SAFARI - 2HRS SAFARI - SINGLE SNOWMOBILE, 310€ / person",
+     "sourceUrl": "https://www.polarisvillas.fi/snowmobile-safari/",
+     "readAt": "2026-12-04T13:06:22.143Z"
+    },
+    {
+     "about": "offer",
+     "value": "PRIVATE SAFARI - 3HRS SAFARI - SHARED SNOWMOBILE, 280€ / person",
+     "sourceUrl": "https://www.polarisvillas.fi/snowmobile-safari/",
+     "readAt": "2026-12-04T13:06:22.143Z"
+    },
+    {
+     "about": "offer",
+     "value": "PRIVATE SAFARI - 3HRS SAFARI - SINGLE SNOWMOBILE, 330€ / person",
+     "sourceUrl": "https://www.polarisvillas.fi/snowmobile-safari/",
+     "readAt": "2026-12-04T13:06:22.143Z"
+    },
+    {
+     "about": "offer",
+     "value": "SNOWMOBILING TO HALTI - The highest point in Finland, 1500€",
+     "sourceUrl": "https://www.polarisvillas.fi/snowmobile-safari/",
+     "readAt": "2026-12-04T13:06:22.143Z"
+    },
+    {
+     "about": "offer",
+     "value": "TWO DAYS SNOWMOBILE SAFARI from Muonio to the Enontekiö Wilderness, 2100€",
+     "sourceUrl": "https://www.polarisvillas.fi/snowmobile-safari/",
+     "readAt": "2026-12-04T13:06:22.143Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://www.polarisvillas.fi/favicon.ico",
+     "sourceUrl": "https://www.polarisvillas.fi/",
+     "readAt": "2026-12-04T13:06:22.143Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "reindeer farm visit Muonio",
+   "snowmobile safari Muonio",
+   "husky safari Muonio",
+   "northern lights tour Muonio",
+   "ice fishing snowshoe fatbike tour Muonio",
+   "ski rental Muonio",
+   "moottorikelkkasafari Muonio"
+  ],
+  "readAt": "2026-12-04T13:06:18.539Z"
+ },
+ "enonvene.com": {
+  "dropped": "its pages do not mention Muonio or Muonio",
+  "foundBy": [
+   "snowmobile safari Muonio"
+  ],
+  "readAt": "2026-12-04T13:06:21.413Z"
+ },
+ "harriniva.fi": {
+  "door": {
+   "id": "door-harriniva-fi",
+   "name": "Harriniva Hotels & Safaris",
+   "town": "Muonio",
+   "website": "https://harriniva.fi",
+   "offers": [
+    {
+     "name": "Arctic Sky Nest & Arctic Glass Suite"
+    },
+    {
+     "name": "Arctic Sauna World"
+    },
+    {
+     "name": "Discover the Wilderness Muonio",
+     "price": "3 022 €"
+    },
+    {
+     "name": "Summit Adventure Muonio",
+     "price": "4 266 €"
+    },
+    {
+     "name": "Best of Northern Lights Muonio (7 Nights)",
+     "price": "2135 € per person"
+    },
+    {
+     "name": "Aurora Christmas Adventure Muonio (3–4 Nights)"
+    },
+    {
+     "name": "Authentic Lapland Adventure Muonio (5–7 Nights)"
+    },
+    {
+     "name": "Aurora Winter Adventure Muonio (3–4 Nights)",
+     "price": "1139 € per person"
+    },
+    {
+     "name": "Harriniva Arctic Deluxe Muonio (3-4 nights)",
+     "price": "2453 € per person"
+    },
+    {
+     "name": "Discover the Wilderness 5-day Husky Expedition Muonio (6 nights)",
+     "price": "3022 € per person"
+    },
+    {
+     "name": "Summit Adventure Snowmobile Expedition Muonio (6 nights)",
+     "price": "4266 € per person"
+    },
+    {
+     "name": "Best of Lapland Muonio (7 nights)",
+     "price": "2870 € per person"
+    }
+   ],
+   "hours": "Harriniva Adventure Resort is open until 31.3.2027.",
+   "phone": "+358 400 155 110",
+   "email": "sales@harriniva.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Harriniva Hotels & Safaris",
+     "sourceUrl": "https://harriniva.fi/en/",
+     "readAt": "2026-12-04T13:06:26.873Z"
+    },
+    {
+     "about": "town",
+     "value": "Muonio",
+     "sourceUrl": "https://harriniva.fi/en/",
+     "readAt": "2026-12-04T13:06:26.873Z"
+    },
+    {
+     "about": "hours",
+     "value": "Harriniva Adventure Resort is open until 31.3.2027.",
+     "sourceUrl": "https://harriniva.fi/en/offer/husky-snowmobile-expeditions-lapland/",
+     "readAt": "2026-12-04T13:06:26.873Z"
+    },
+    {
+     "about": "area",
+     "value": "Lapland",
+     "sourceUrl": "https://harriniva.fi/en/",
+     "readAt": "2026-12-04T13:06:26.873Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 400 155 110",
+     "sourceUrl": "https://harriniva.fi/en/offer/husky-snowmobile-expeditions-lapland/",
+     "readAt": "2026-12-04T13:06:26.873Z"
+    },
+    {
+     "about": "email",
+     "value": "sales@harriniva.fi",
+     "sourceUrl": "https://harriniva.fi/en/offer/husky-snowmobile-expeditions-lapland/",
+     "readAt": "2026-12-04T13:06:26.873Z"
+    },
+    {
+     "about": "offer",
+     "value": "Arctic Sky Nest & Arctic Glass Suite",
+     "sourceUrl": "https://harriniva.fi/en/",
+     "readAt": "2026-12-04T13:06:26.873Z"
+    },
+    {
+     "about": "offer",
+     "value": "Arctic Sauna World",
+     "sourceUrl": "https://harriniva.fi/en/",
+     "readAt": "2026-12-04T13:06:26.873Z"
+    },
+    {
+     "about": "offer",
+     "value": "Discover the Wilderness Muonio, 3 022 €",
+     "sourceUrl": "https://harriniva.fi/en/offer/husky-snowmobile-expeditions-lapland/",
+     "readAt": "2026-12-04T13:06:26.873Z"
+    },
+    {
+     "about": "offer",
+     "value": "Summit Adventure Muonio, 4 266 €",
+     "sourceUrl": "https://harriniva.fi/en/offer/husky-snowmobile-expeditions-lapland/",
+     "readAt": "2026-12-04T13:06:26.873Z"
+    },
+    {
+     "about": "offer",
+     "value": "Best of Northern Lights Muonio (7 Nights), 2135 € per person",
+     "sourceUrl": "https://harriniva.fi/en/holiday-packages-muonio-lapland/",
+     "readAt": "2026-12-04T13:06:26.873Z"
+    },
+    {
+     "about": "offer",
+     "value": "Aurora Christmas Adventure Muonio (3–4 Nights)",
+     "sourceUrl": "https://harriniva.fi/en/holiday-packages-muonio-lapland/",
+     "readAt": "2026-12-04T13:06:26.873Z"
+    },
+    {
+     "about": "offer",
+     "value": "Authentic Lapland Adventure Muonio (5–7 Nights)",
+     "sourceUrl": "https://harriniva.fi/en/holiday-packages-muonio-lapland/",
+     "readAt": "2026-12-04T13:06:26.873Z"
+    },
+    {
+     "about": "offer",
+     "value": "Aurora Winter Adventure Muonio (3–4 Nights), 1139 € per person",
+     "sourceUrl": "https://harriniva.fi/en/holiday-packages-muonio-lapland/",
+     "readAt": "2026-12-04T13:06:26.873Z"
+    },
+    {
+     "about": "offer",
+     "value": "Harriniva Arctic Deluxe Muonio (3-4 nights), 2453 € per person",
+     "sourceUrl": "https://harriniva.fi/en/holiday-packages-muonio-lapland/",
+     "readAt": "2026-12-04T13:06:26.873Z"
+    },
+    {
+     "about": "offer",
+     "value": "Discover the Wilderness 5-day Husky Expedition Muonio (6 nights), 3022 € per person",
+     "sourceUrl": "https://harriniva.fi/en/holiday-packages-muonio-lapland/",
+     "readAt": "2026-12-04T13:06:26.873Z"
+    },
+    {
+     "about": "offer",
+     "value": "Summit Adventure Snowmobile Expedition Muonio (6 nights), 4266 € per person",
+     "sourceUrl": "https://harriniva.fi/en/holiday-packages-muonio-lapland/",
+     "readAt": "2026-12-04T13:06:26.873Z"
+    },
+    {
+     "about": "offer",
+     "value": "Best of Lapland Muonio (7 nights), 2870 € per person",
+     "sourceUrl": "https://harriniva.fi/en/holiday-packages-muonio-lapland/",
+     "readAt": "2026-12-04T13:06:26.873Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Check dates and book online in the expedition cards on this page, or fill in our booking request form, send us your preferred Sunday arrival and the number of guests by email at sales@harriniva.fi or call +358 400 155 110.",
+     "sourceUrl": "https://harriniva.fi/en/offer/husky-snowmobile-expeditions-lapland/",
+     "readAt": "2026-12-04T13:06:26.873Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "Bookings follow our General Terms & Conditions.",
+     "sourceUrl": "https://harriniva.fi/en/offer/husky-snowmobile-expeditions-lapland/",
+     "readAt": "2026-12-04T13:06:26.873Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://harriniva.fi/favicon.ico",
+     "sourceUrl": "https://harriniva.fi/en/",
+     "readAt": "2026-12-04T13:06:26.873Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "reindeer farm visit Muonio",
+   "snowmobile safari Muonio",
+   "snowmobile safari Muonio",
+   "snowmobile safari Muonio",
+   "snowmobile safari Muonio",
+   "husky safari Muonio",
+   "northern lights tour Muonio",
+   "northern lights tour Muonio",
+   "sauna Muonio",
+   "taxi airport transfer Muonio",
+   "taxi airport transfer Muonio",
+   "Muonio Muonio activities company Lapland",
+   "Muonio Muonio activities company Lapland",
+   "Muonio Muonio activities company Lapland",
+   "Muonio Muonio activities company Lapland",
+   "Muonio Muonio activities company Lapland",
+   "moottorikelkkasafari Muonio",
+   "moottorikelkkasafari Muonio",
+   "moottorikelkkasafari Muonio"
+  ],
+  "readAt": "2026-12-04T13:06:21.335Z"
+ },
+ "inghams.co.uk": {
+  "dropped": "its pages do not mention Muonio or Muonio",
+  "foundBy": [
+   "snowmobile safari Muonio"
+  ],
+  "readAt": "2026-12-04T13:06:24.277Z"
+ },
+ "arcora.fi": {
+  "door": {
+   "id": "door-arcora-fi",
+   "name": "Arcora",
+   "town": "Muonio",
+   "website": "https://arcora.fi",
+   "offers": [
+    {
+     "name": "Junior Suite Kalle"
+    },
+    {
+     "name": "Executive Suite Jussi"
+    },
+    {
+     "name": "Sky Villa Antti"
+    },
+    {
+     "name": "Deluxe Villa Jouni"
+    },
+    {
+     "name": "Restaurant 8"
+    },
+    {
+     "name": "Kajo Bar & Artisan Bakery"
+    },
+    {
+     "name": "Pyry Champagne Bar"
+    },
+    {
+     "name": "Saunas & Arctic Bathing"
+    },
+    {
+     "name": "Rooftop Infinity Pool"
+    },
+    {
+     "name": "Treatments & Quiet Movement"
+    },
+    {
+     "name": "Northern Traditions"
+    },
+    {
+     "name": "Arctic Adventures"
+    }
+   ],
+   "hours": "Opening 14 December 2026",
+   "email": "sales@arcora.fi",
+   "bookingMethod": "email",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Arcora",
+     "sourceUrl": "https://arcora.fi/en",
+     "readAt": "2026-12-04T13:06:28.796Z"
+    },
+    {
+     "about": "town",
+     "value": "Muonio",
+     "sourceUrl": "https://arcora.fi/en",
+     "readAt": "2026-12-04T13:06:28.796Z"
+    },
+    {
+     "about": "hours",
+     "value": "Opening 14 December 2026",
+     "sourceUrl": "https://arcora.fi/en",
+     "readAt": "2026-12-04T13:06:28.796Z"
+    },
+    {
+     "about": "area",
+     "value": "Torassieppi in Muonio",
+     "sourceUrl": "https://arcora.fi/en",
+     "readAt": "2026-12-04T13:06:28.796Z"
+    },
+    {
+     "about": "email",
+     "value": "sales@arcora.fi",
+     "sourceUrl": "https://arcora.fi/experiences/under-the-northern-lights/",
+     "readAt": "2026-12-04T13:06:28.796Z"
+    },
+    {
+     "about": "offer",
+     "value": "Junior Suite Kalle",
+     "sourceUrl": "https://arcora.fi/en",
+     "readAt": "2026-12-04T13:06:28.796Z"
+    },
+    {
+     "about": "offer",
+     "value": "Executive Suite Jussi",
+     "sourceUrl": "https://arcora.fi/en",
+     "readAt": "2026-12-04T13:06:28.796Z"
+    },
+    {
+     "about": "offer",
+     "value": "Sky Villa Antti",
+     "sourceUrl": "https://arcora.fi/en",
+     "readAt": "2026-12-04T13:06:28.796Z"
+    },
+    {
+     "about": "offer",
+     "value": "Deluxe Villa Jouni",
+     "sourceUrl": "https://arcora.fi/en",
+     "readAt": "2026-12-04T13:06:28.796Z"
+    },
+    {
+     "about": "offer",
+     "value": "Restaurant 8",
+     "sourceUrl": "https://arcora.fi/en",
+     "readAt": "2026-12-04T13:06:28.796Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kajo Bar & Artisan Bakery",
+     "sourceUrl": "https://arcora.fi/en",
+     "readAt": "2026-12-04T13:06:28.796Z"
+    },
+    {
+     "about": "offer",
+     "value": "Pyry Champagne Bar",
+     "sourceUrl": "https://arcora.fi/en",
+     "readAt": "2026-12-04T13:06:28.796Z"
+    },
+    {
+     "about": "offer",
+     "value": "Saunas & Arctic Bathing",
+     "sourceUrl": "https://arcora.fi/en",
+     "readAt": "2026-12-04T13:06:28.796Z"
+    },
+    {
+     "about": "offer",
+     "value": "Rooftop Infinity Pool",
+     "sourceUrl": "https://arcora.fi/en",
+     "readAt": "2026-12-04T13:06:28.796Z"
+    },
+    {
+     "about": "offer",
+     "value": "Treatments & Quiet Movement",
+     "sourceUrl": "https://arcora.fi/en",
+     "readAt": "2026-12-04T13:06:28.796Z"
+    },
+    {
+     "about": "offer",
+     "value": "Northern Traditions",
+     "sourceUrl": "https://arcora.fi/en",
+     "readAt": "2026-12-04T13:06:28.796Z"
+    },
+    {
+     "about": "offer",
+     "value": "Arctic Adventures",
+     "sourceUrl": "https://arcora.fi/en",
+     "readAt": "2026-12-04T13:06:28.796Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "email: [Book This Experience](mailto:sales@arcora.fi)",
+     "sourceUrl": "https://arcora.fi/experiences/under-the-northern-lights/",
+     "readAt": "2026-12-04T13:06:28.796Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://arcora.fi/favicon.ico",
+     "sourceUrl": "https://arcora.fi/en",
+     "readAt": "2026-12-04T13:06:28.796Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "snowmobile safari Muonio"
+  ],
+  "readAt": "2026-12-04T13:06:22.144Z"
+ },
+ "pahkalaranch.fi": {
+  "door": {
+   "id": "door-pahkalaranch-fi",
+   "name": "Pahkala Ranch",
+   "town": "Yli-Muonio",
+   "website": "https://pahkalaranch.fi",
+   "offers": [
+    {
+     "name": "A short ride, half-day",
+     "price": "€150"
+    }
+   ],
+   "phone": "+358 50 572 5628",
+   "email": "pahkalaranch@gmail.com",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Pahkala Ranch",
+     "sourceUrl": "https://pahkalaranch.fi/fi",
+     "readAt": "2026-12-04T13:06:31.370Z"
+    },
+    {
+     "about": "town",
+     "value": "Yli-Muonio",
+     "sourceUrl": "https://pahkalaranch.fi/fi",
+     "readAt": "2026-12-04T13:06:31.370Z"
+    },
+    {
+     "about": "area",
+     "value": "Tunturi-Lapissa",
+     "sourceUrl": "https://pahkalaranch.fi/fi",
+     "readAt": "2026-12-04T13:06:31.370Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 50 572 5628",
+     "sourceUrl": "https://pahkalaranch.fi/fi",
+     "readAt": "2026-12-04T13:06:31.370Z"
+    },
+    {
+     "about": "email",
+     "value": "pahkalaranch@gmail.com",
+     "sourceUrl": "https://pahkalaranch.fi/fi",
+     "readAt": "2026-12-04T13:06:31.370Z"
+    },
+    {
+     "about": "offer",
+     "value": "A short ride, half-day, €150",
+     "sourceUrl": "https://pahkalaranch.fi/en",
+     "readAt": "2026-12-04T13:06:31.370Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Valitse päivämäärä ja kerro meille toiveesi.",
+     "sourceUrl": "https://pahkalaranch.fi/fi",
+     "readAt": "2026-12-04T13:06:31.370Z"
+    },
+    {
+     "about": "payment",
+     "value": "Kortilla varauksen yhteydessä",
+     "sourceUrl": "https://pahkalaranch.fi/fi",
+     "readAt": "2026-12-04T13:06:31.370Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "90 % palautus 30 vrk ennen",
+     "sourceUrl": "https://pahkalaranch.fi/fi",
+     "readAt": "2026-12-04T13:06:31.370Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://pahkalaranch.fi/favicon.ico",
+     "sourceUrl": "https://pahkalaranch.fi/fi",
+     "readAt": "2026-12-04T13:06:31.370Z"
+    },
+    {
+     "about": "image",
+     "value": "https://pahkalaranch.fi/images/og-home.jpg",
+     "sourceUrl": "https://pahkalaranch.fi/fi",
+     "readAt": "2026-12-04T13:06:31.370Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "husky safari Muonio"
+  ],
+  "readAt": "2026-12-04T13:06:28.796Z"
+ }
+}

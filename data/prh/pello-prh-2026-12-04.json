@@ -1,0 +1,205 @@
+{
+ "town": "pello",
+ "source": "Finnish Patent and Registration Office (PRH), open data of the Business Information System (YTJ), CC BY 4.0",
+ "sourceUrl": "https://avoindata.prh.fi/opendata-ytj-api/v3/companies?postCode=95700",
+ "readAt": "2026-12-04T13:05:55.391Z",
+ "listed": 168,
+ "inactive": 6,
+ "kept": 17,
+ "companies": [
+  {
+   "businessId": "0355999-3",
+   "name": "Kartano Rativa Tuula Vanhapiha, kommandiittiyhtiö",
+   "line": "55201",
+   "lineText": "Hostels",
+   "form": "Limited partnership",
+   "formCode": "13",
+   "registered": "1980-05-19"
+  },
+  {
+   "businessId": "0400148-1",
+   "name": "Ylitalot Oy",
+   "line": "79120",
+   "lineText": "Tour operator activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "KOLARINTIE 7, 95700 PELLO",
+   "registered": "1981-03-19"
+  },
+  {
+   "businessId": "0518632-6",
+   "name": "Pellon Laskettelurinteet Oy",
+   "tradeNames": [
+    "Suomen Lapsellisin Laskettelurinne"
+   ],
+   "line": "93111",
+   "lineText": "Skiing centre activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "1983-07-20"
+  },
+  {
+   "businessId": "0888263-4",
+   "name": "Polarväylä avoin yhtiö",
+   "line": "93290",
+   "lineText": "Amusement and recreation activities n.e.c.",
+   "form": "Partnership",
+   "formCode": "5",
+   "registered": "1992-05-29"
+  },
+  {
+   "businessId": "1567832-4",
+   "name": "Polar Dreams Oy",
+   "tradeNames": [
+    "Kahvila Ravintola Granni"
+   ],
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited partnership",
+   "formCode": "13",
+   "website": "www.granni.fi",
+   "address": "KOLARINTIE 9, 95700 PELLO",
+   "registered": "1999-12-07"
+  },
+  {
+   "businessId": "1885320-4",
+   "name": "Taxi- ja Bussiliikenne E. Hartikainen Oy",
+   "line": "49320",
+   "lineText": "Non-scheduled passenger transport by road",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.eerohartikainen.net",
+   "registered": "2004-03-05"
+  },
+  {
+   "businessId": "1956385-8",
+   "name": "Liikenne Lohiniva Oy",
+   "tradeNames": [
+    "Traffic Lohiniva Ltd",
+    "Trafik Lohiniva Ab"
+   ],
+   "line": "49320",
+   "lineText": "Non-scheduled passenger transport by road",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.lohiniva.fi",
+   "registered": "2005-03-29"
+  },
+  {
+   "businessId": "2047614-5",
+   "name": "Ruskalinna Oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Museotie 33, 95700 PELLO",
+   "registered": "2006-07-07"
+  },
+  {
+   "businessId": "2323324-5",
+   "name": "Lempeän Suvanto Oy",
+   "line": "55202",
+   "lineText": "Short-stay accommodation in apartments and rooms",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2010-03-05"
+  },
+  {
+   "businessId": "1769509-9",
+   "name": "Valkea Lapland Oy",
+   "tradeNames": [
+    "Valkea Arctic Lodge",
+    "Westribe"
+   ],
+   "line": "55202",
+   "lineText": "Short-stay accommodation in apartments and rooms",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.valkea.net",
+   "address": "Rovaniementie 56, 95700 PELLO",
+   "registered": "2002-06-13"
+  },
+  {
+   "businessId": "2420865-8",
+   "name": "Savutaival Oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.savutaival.fi",
+   "address": "Väylänvarrentie 89, 95700 PELLO",
+   "registered": "2011-07-29"
+  },
+  {
+   "businessId": "2503584-0",
+   "name": "Päivi Heikkala Oy",
+   "tradeNames": [
+    "Kahvila-Ravintola Joppari"
+   ],
+   "line": "56111",
+   "lineText": "Restaurants and cafeterias",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "paivi.heikkala@pp1.inet.fi",
+   "address": "Pellontie 31, 95700 PELLO",
+   "registered": "2012-10-11"
+  },
+  {
+   "businessId": "3239073-6",
+   "name": "PP Pello Travel Oy",
+   "tradeNames": [
+    "Pello Basecamp"
+   ],
+   "line": "55202",
+   "lineText": "Short-stay accommodation in apartments and rooms",
+   "form": "Limited company",
+   "formCode": "16",
+   "address": "Sampantie 6, 95700 PELLO",
+   "registered": "2021-09-30"
+  },
+  {
+   "businessId": "3405512-2",
+   "name": "Soulmate Huskies Oy",
+   "line": "79900",
+   "lineText": "Other reservation service and related activities",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.soulmatehuskies.com",
+   "address": "Rovaniementie 56, 95700 PELLO",
+   "registered": "2023-11-13"
+  },
+  {
+   "businessId": "3491806-3",
+   "name": "Tepon Koiratarvike Oy",
+   "line": "47763",
+   "lineText": "Retail sale of pets and pet food",
+   "form": "Limited company",
+   "formCode": "16",
+   "website": "www.teponkoiratarvike.fi",
+   "address": "Kauppatie 48, 95700 PELLO",
+   "registered": "2024-11-21"
+  },
+  {
+   "businessId": "2793691-7",
+   "name": "Pellon Helmi Lomamökit Kommandiittiyhtiö",
+   "tradeNames": [
+    "Pellon Helmi Holiday cottages Limited Partnership"
+   ],
+   "line": "55202",
+   "lineText": "Short-stay accommodation in apartments and rooms",
+   "form": "Partnership",
+   "formCode": "5",
+   "address": "Vaaranperä 3b, 95700 PELLO",
+   "registered": "2016-11-08"
+  },
+  {
+   "businessId": "3622030-4",
+   "name": "Villa schoolhouse Oy",
+   "line": "55100",
+   "lineText": "Hotels and similar accommodation",
+   "form": "Limited company",
+   "formCode": "16",
+   "registered": "2026-05-04"
+  }
+ ]
+}

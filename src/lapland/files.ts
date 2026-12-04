@@ -42,8 +42,11 @@ import kemijarviEngines from "../../data/towns/kemijarvi.engines.json";
 import tornio from "../../data/towns/tornio.merged.json";
 import tornioEngines from "../../data/towns/tornio.engines.json";
 
-export const LAPLAND_FILES: Record<string, LaplandFile> = { levi, yllas, saariselka, inari, ivalo, luosto, pyha, sodankyla, kemi, kilpisjarvi, kemijarvi, tornio };
-export const LAPLAND_ENGINES: { doors: unknown }[] = [leviEngines, yllasEngines, saariselkaEngines, inariEngines, ivaloEngines, luostoEngines, pyhaEngines, sodankylaEngines, kemiEngines, kilpisjarviEngines, kemijarviEngines, tornioEngines];
+import utsjoki from "../../data/towns/utsjoki.merged.json";
+import utsjokiEngines from "../../data/towns/utsjoki.engines.json";
+
+export const LAPLAND_FILES: Record<string, LaplandFile> = { levi, yllas, saariselka, inari, ivalo, luosto, pyha, sodankyla, kemi, kilpisjarvi, kemijarvi, tornio, utsjoki };
+export const LAPLAND_ENGINES: { doors: unknown }[] = [leviEngines, yllasEngines, saariselkaEngines, inariEngines, ivaloEngines, luostoEngines, pyhaEngines, sodankylaEngines, kemiEngines, kilpisjarviEngines, kemijarviEngines, tornioEngines, utsjokiEngines];
 
 /** For tests: put a fixture file in place of a town's file. Pass undefined to remove it again. */
 export function injectLaplandFile(key: string, file: LaplandFile | undefined) {

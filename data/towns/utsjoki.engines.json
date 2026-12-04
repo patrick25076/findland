@@ -1,7 +1,7 @@
 {
  "town": "Rovaniemi",
  "readBy": "FindlandBot/1.0 (+https://findland.app; reads public pages only, one page every 2 seconds)",
- "updatedAt": "2026-12-04T13:05:36.786Z",
+ "updatedAt": "2026-12-04T13:05:53.055Z",
  "doors": {
   "door-utsjoki-aurora-travel-services-2300935-8": {
    "name": "Aurora Travel Services",
@@ -161,6 +161,126 @@
     "https://www.utsjokitours.fi/",
     "https://www.utsjokitours.fi/aurora-chasing/"
    ]
+  },
+  "door-utsjoki-travelutsjoki-com": {
+   "name": "TRAVEL UTSJOKI",
+   "kind": "husky safari",
+   "website": "https://travelutsjoki.com",
+   "readAt": "2026-12-04T13:05:28.680Z",
+   "engine": "bokun",
+   "engineName": "Bokun",
+   "bookUrl": "https://www.travelutsjoki.com/",
+   "evidence": "t('https://' + widgetHost + '/assets/javascripts/apps/build/BokunWidgetsLoader.js?bookingChannelUUID=' + bookingChannelId + '&isDuda=true', function() { var",
+   "sourceUrl": "https://www.travelutsjoki.com/",
+   "pagesRead": [
+    "https://www.travelutsjoki.com/",
+    "https://www.travelutsjoki.com/reindeer-activities",
+    "https://www.travelutsjoki.com/northern-lights-tours",
+    "https://www.travelutsjoki.com/contact"
+   ],
+   "note": "The Bokun script is on this page. We did not see a direct booking address, so the link is the page itself."
+  },
+  "door-utsjoki-osm-node-12498117989": {
+   "name": "Aurora Service Tours",
+   "kind": "tour office",
+   "website": "https://tours.aurora-service.eu/",
+   "readAt": "2026-12-04T13:05:28.750Z",
+   "engine": "bookeo",
+   "engineName": "Bookeo",
+   "bookUrl": "https://tours.aurora-service.eu/booking-enquiry/",
+   "evidence": "entry-content\"> <p><script type=\"text/javascript\" src=\"https://bookeo.com/widget.js?a=223FRR76X145B6A2E4B1\"></script></p> <p style=\"text-align: center;\"><a title=\"Ter",
+   "sourceUrl": "https://tours.aurora-service.eu/booking-enquiry/",
+   "pagesRead": [
+    "https://tours.aurora-service.eu/",
+    "https://tours.aurora-service.eu/booking-enquiry/",
+    "https://tours.aurora-service.eu/faqs/climate-weather/",
+    "https://tours.aurora-service.eu/northern-lights-holiday-finland-asgard/"
+   ],
+   "note": "The Bookeo script is on this page. We did not see a direct booking address, so the link is the page itself."
+  },
+  "door-utsjoki-guossi-com": {
+   "name": "Hotelli Guossi",
+   "kind": "northern lights tour",
+   "website": "https://guossi.com",
+   "readAt": "2026-12-04T13:05:28.743Z",
+   "engine": "booking-com",
+   "engineName": "Booking.com",
+   "bookUrl": "https://www.booking.com/hotel/fi/kalastajan-majatalo-oy.en-gb.html?;",
+   "evidence": "opener\"><div class=\"some-icon instagram\"></div></a><a href=\"https://www.booking.com/hotel/fi/kalastajan-majatalo-oy.en-gb.html?;\" class=\"some-icon-wrapper\" target=\"_blank\" rel=\"noopener\"><",
+   "sourceUrl": "https://guossi.com/",
+   "pagesRead": [
+    "https://guossi.com/",
+    "https://guossi.com/yhteystiedot/",
+    "https://guossi.com/majoitus/hotellihuoneet/",
+    "https://guossi.com/aktiviteetit/pilkkiminen/"
+   ],
+   "note": "Only a link to Booking.com was seen. No booking system of its own on 4 pages read."
+  },
+  "door-utsjoki-osm-node-3426879993": {
+   "name": "Hotel Utsjoki",
+   "kind": "hotel",
+   "website": "https://www.hotelutsjoki.fi/",
+   "readAt": "2026-12-04T13:05:28.759Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://www.hotelutsjoki.fi/",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (EAI_AGAIN)."
+  },
+  "door-utsjoki-auroraholidays-net": {
+   "name": "Aurora Holidays",
+   "kind": "northern lights tour",
+   "website": "https://auroraholidays.net",
+   "readAt": "2026-12-04T13:05:28.736Z",
+   "engine": "bookeo",
+   "engineName": "Bookeo",
+   "bookUrl": "https://bookeo.com/auroraholidays?devent=42552KHJP4E17DC21DD5A9_2022-05-17_z9K81hM6DNeh",
+   "evidence": "ementor-widget-container\"> <a class=\"oew-cta\" href=\"https://bookeo.com/auroraholidays?devent=42552KHJP4E17DC21DD5A9_2022-05-17_z9K81hM6DNeh\"> <div class=\"oew-cta-inner\"> <h3 class=\"o",
+   "sourceUrl": "https://auroraholidays.net/arctic-wildlife-photography-workshop-with-ossi-saarinen-soosseli-in-may-2022/",
+   "pagesRead": [
+    "https://auroraholidays.net/",
+    "https://auroraholidays.net/book-now/",
+    "https://auroraholidays.net/spring-light-in-arctic-lapland-photography-workshop/",
+    "https://auroraholidays.net/activities/northern-lights-chasing-utsjoki/",
+    "https://auroraholidays.net/arctic-wildlife-photography-workshop-with-ossi-saarinen-soosseli-in-may-2022/"
+   ]
+  },
+  "door-utsjoki-holidayvillagevalle-fi": {
+   "name": "Holiday Village Valle",
+   "kind": "snowmobile tour",
+   "website": "https://holidayvillagevalle.fi",
+   "readAt": "2026-12-04T13:05:28.748Z",
+   "engine": "form",
+   "engineName": "enquiry form",
+   "bookUrl": "https://www.holidayvillagevalle.fi/en/contact/",
+   "evidence": "pforms-container wpforms-container-full\" id=\"wpforms-14284\"><form id=\"wpforms-form-14284\" class=\"wpforms-validate wpforms-form wpforms-ajax-form\" data-formid=\"14284\" method=\"post\" enctype=\"multipart/form-data\" action=\"/en/contact/\" data-token=\"83fa9f8c16e0c4cab86d93f56a1d8f38\" data-token-time=\"1796389550\"><noscript class=\"wpforms-error-noscript\">Please enabl",
+   "sourceUrl": "https://www.holidayvillagevalle.fi/en/contact/",
+   "pagesRead": [
+    "https://www.holidayvillagevalle.fi/en/",
+    "https://www.holidayvillagevalle.fi/en/booking-terms/",
+    "https://www.holidayvillagevalle.fi/en/accommodation/",
+    "https://www.holidayvillagevalle.fi/en/twin-doublerooms-in-hotel-deatnu/",
+    "https://www.holidayvillagevalle.fi/en/contact/"
+   ],
+   "note": "No booking system seen on 5 pages read. The site has a form to fill in."
+  },
+  "door-utsjoki-lomatarppi-fi": {
+   "name": "Lomatärppi",
+   "kind": "guesthouse",
+   "website": "https://lomatarppi.fi",
+   "readAt": "2026-12-04T13:05:28.760Z",
+   "engine": "form",
+   "engineName": "enquiry form",
+   "bookUrl": "https://lomatarppi.fi/yhteydenotto-ja-varaukset/",
+   "evidence": "ms-embed-e5b27212 wpforms-render-modern\" id=\"wpforms-18580\"><form id=\"wpforms-form-18580\" class=\"wpforms-validate wpforms-form wpforms-ajax-form\" data-formid=\"18580\" method=\"post\" enctype=\"multipart/form-data\" action=\"/yhteydenotto-ja-varaukset/\" data-token=\"48c33bfceb74fa3fde5d8c34da745695\" data-token-time=\"1796389552\"><noscript class=\"wpforms-error-noscrip",
+   "sourceUrl": "https://lomatarppi.fi/yhteydenotto-ja-varaukset/",
+   "pagesRead": [
+    "https://lomatarppi.fi/",
+    "https://lomatarppi.fi/hinnasto/",
+    "https://lomatarppi.fi/aktiviteetit/",
+    "https://lomatarppi.fi/yhteydenotto-ja-varaukset/"
+   ],
+   "note": "No booking system seen on 4 pages read. The site has a form to fill in."
   }
  }
 }

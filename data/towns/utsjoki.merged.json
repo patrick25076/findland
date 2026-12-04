@@ -4,7 +4,7 @@
   "lat": 69.9075,
   "lng": 27.0286
  },
- "builtAt": "2026-12-04T13:05:28.363Z",
+ "builtAt": "2026-12-04T13:06:31.935Z",
  "doors": [
   {
    "id": "door-utsjoki-osm-node-1676021152",
@@ -96,7 +96,7 @@
    "hours": "1.6.-30.9.2026",
    "phone": "+358 40 838 8617",
    "email": "info@arcticwildriver.com",
-   "bookingMethod": "online",
+   "bookingMethod": "email",
    "status": "unclaimed",
    "facts": [
     {
@@ -417,7 +417,7 @@
    "website": "https://tours.aurora-service.eu/",
    "offers": [],
    "phone": "+358 41 4763366",
-   "bookingMethod": "unknown",
+   "bookingMethod": "online",
    "status": "unclaimed",
    "facts": [
     {
@@ -523,7 +523,7 @@
    "town": "Utsjoki",
    "website": "https://www.autenticboreal.fi",
    "offers": [],
-   "bookingMethod": "unknown",
+   "bookingMethod": "email",
    "status": "unclaimed",
    "facts": [
     {
@@ -800,7 +800,7 @@
    "hours": "À la carte: Monday to Saturday 16:00 – 21:00\nLunch: Monday to Friday 12:00-14:00\nBreakfast: Monday to Saturday 8:00-10:00",
    "phone": "+358400948210",
    "email": "info@holidayvillagevalle.fi",
-   "bookingMethod": "phone",
+   "bookingMethod": "form",
    "status": "unclaimed",
    "facts": [
     {
@@ -1039,7 +1039,7 @@
    "hours": "vuoden ympäri",
    "phone": "+358 404196742",
    "email": "toimisto@guossi.com",
-   "bookingMethod": "email",
+   "bookingMethod": "online",
    "status": "unclaimed",
    "facts": [
     {
@@ -1265,7 +1265,7 @@
    "hours": "vuoden ympäri",
    "phone": "+358 400 632 714",
    "email": "info@lohi-aslakinlomamokit.fi",
-   "bookingMethod": "phone",
+   "bookingMethod": "email",
    "status": "unclaimed",
    "facts": [
     {
@@ -1682,7 +1682,7 @@
    "offers": [],
    "hours": "Mo-Th 08:00-21:00; Fr 08:00-02:00; Sa 14:00-02:00; Su 14:00-21:00",
    "phone": "+358 40 7008154",
-   "bookingMethod": "unknown",
+   "bookingMethod": "email",
    "status": "unclaimed",
    "facts": [
     {
@@ -1788,7 +1788,7 @@
    "town": "Utsjoki",
    "website": "https://www.tenonlohituvat.fi",
    "offers": [],
-   "bookingMethod": "unknown",
+   "bookingMethod": "email",
    "status": "unclaimed",
    "facts": [
     {
@@ -2275,7 +2275,7 @@
    "town": "Utsjoki",
    "website": "https://www.utsjokitours.fi",
    "offers": [],
-   "bookingMethod": "unknown",
+   "bookingMethod": "online",
    "status": "unclaimed",
    "facts": [
     {

@@ -1,0 +1,1427 @@
+{
+ "town": "Hetta",
+ "centre": {
+  "lat": 68.3822,
+  "lng": 23.6208
+ },
+ "builtAt": "2026-12-04T13:05:43.024Z",
+ "doors": [
+  {
+   "id": "door-osm-way-650366828",
+   "name": "Anna  McCormack",
+   "town": "Hetta",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Anna  McCormack",
+     "sourceUrl": "https://www.openstreetmap.org/way/650366828",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "park",
+     "sourceUrl": "https://www.openstreetmap.org/way/650366828",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.383192",
+     "sourceUrl": "https://www.openstreetmap.org/way/650366828",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.5539416",
+     "sourceUrl": "https://www.openstreetmap.org/way/650366828",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "park",
+   "lat": 68.383192,
+   "lng": 23.5539416,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-osm-node-11891352209",
+   "name": "Elämys Edit",
+   "town": "Hetta",
+   "offers": [],
+   "phone": "+358 40 836 6093",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Elämys Edit",
+     "sourceUrl": "https://www.openstreetmap.org/node/11891352209",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "massage shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/11891352209",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.3850093",
+     "sourceUrl": "https://www.openstreetmap.org/node/11891352209",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6369025",
+     "sourceUrl": "https://www.openstreetmap.org/node/11891352209",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 836 6093",
+     "sourceUrl": "https://www.openstreetmap.org/node/11891352209",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "massage shop",
+   "lat": 68.3850093,
+   "lng": 23.6369025,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-osm-way-210425653",
+   "name": "Enontekiön kunnantalo",
+   "town": "Hetta",
+   "website": "https://enontekio.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Enontekiön kunnantalo",
+     "sourceUrl": "https://www.openstreetmap.org/way/210425653",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "townhall",
+     "sourceUrl": "https://www.openstreetmap.org/way/210425653",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.385197",
+     "sourceUrl": "https://www.openstreetmap.org/way/210425653",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6437719",
+     "sourceUrl": "https://www.openstreetmap.org/way/210425653",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://enontekio.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/way/210425653",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "townhall",
+   "lat": 68.385197,
+   "lng": 23.6437719,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-osm-node-7800801397",
+   "name": "Enontekiön Sanomat",
+   "town": "Hetta",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Enontekiön Sanomat",
+     "sourceUrl": "https://www.openstreetmap.org/node/7800801397",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "newspaper",
+     "sourceUrl": "https://www.openstreetmap.org/node/7800801397",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.3849174",
+     "sourceUrl": "https://www.openstreetmap.org/node/7800801397",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6369845",
+     "sourceUrl": "https://www.openstreetmap.org/node/7800801397",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "newspaper",
+   "lat": 68.3849174,
+   "lng": 23.6369845,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-osm-node-1512767497",
+   "name": "Enontekiön sivuapteekki",
+   "town": "Hetta",
+   "website": "https://www.muonionapteekki.com/",
+   "offers": [],
+   "hours": "Mo-Fr 09:30-16:30",
+   "phone": "+358 16 521 321",
+   "email": "enontekion.apteekki@apteekit.net",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Enontekiön sivuapteekki",
+     "sourceUrl": "https://www.openstreetmap.org/node/1512767497",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "pharmacy",
+     "sourceUrl": "https://www.openstreetmap.org/node/1512767497",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.3844251",
+     "sourceUrl": "https://www.openstreetmap.org/node/1512767497",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6379101",
+     "sourceUrl": "https://www.openstreetmap.org/node/1512767497",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.muonionapteekki.com/",
+     "sourceUrl": "https://www.openstreetmap.org/node/1512767497",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 16 521 321",
+     "sourceUrl": "https://www.openstreetmap.org/node/1512767497",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "email",
+     "value": "enontekion.apteekki@apteekit.net",
+     "sourceUrl": "https://www.openstreetmap.org/node/1512767497",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 09:30-16:30",
+     "sourceUrl": "https://www.openstreetmap.org/node/1512767497",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "pharmacy",
+   "lat": 68.3844251,
+   "lng": 23.6379101,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-osm-node-2204930690",
+   "name": "Erämaakota",
+   "town": "Hetta",
+   "website": "https://www.joensafarijakone.fi/eramaakota",
+   "offers": [],
+   "hours": "Mo-Fr 10:00-17:00",
+   "phone": "+358 16 521052",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Erämaakota",
+     "sourceUrl": "https://www.openstreetmap.org/node/2204930690",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "cafe",
+     "sourceUrl": "https://www.openstreetmap.org/node/2204930690",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.3854482",
+     "sourceUrl": "https://www.openstreetmap.org/node/2204930690",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6198942",
+     "sourceUrl": "https://www.openstreetmap.org/node/2204930690",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.joensafarijakone.fi/eramaakota",
+     "sourceUrl": "https://www.openstreetmap.org/node/2204930690",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 16 521052",
+     "sourceUrl": "https://www.openstreetmap.org/node/2204930690",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 10:00-17:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/2204930690",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "cafe",
+   "lat": 68.3854482,
+   "lng": 23.6198942,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-osm-way-39242484",
+   "name": "Fell Lapland Visitor Centre parking",
+   "town": "Hetta",
+   "website": "https://nationalparks.fi/pallas-yllastunturi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Fell Lapland Visitor Centre parking",
+     "sourceUrl": "https://www.openstreetmap.org/way/39242484",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "parking",
+     "sourceUrl": "https://www.openstreetmap.org/way/39242484",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.3944109",
+     "sourceUrl": "https://www.openstreetmap.org/way/39242484",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6681936",
+     "sourceUrl": "https://www.openstreetmap.org/way/39242484",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://nationalparks.fi/pallas-yllastunturi",
+     "sourceUrl": "https://www.openstreetmap.org/way/39242484",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "parking",
+   "lat": 68.3944109,
+   "lng": 23.6681936,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-osm-node-12128162046",
+   "name": "Hetan frisbeegolfrata",
+   "town": "Hetta",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hetan frisbeegolfrata",
+     "sourceUrl": "https://www.openstreetmap.org/node/12128162046",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "disc golf course",
+     "sourceUrl": "https://www.openstreetmap.org/node/12128162046",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.3955394",
+     "sourceUrl": "https://www.openstreetmap.org/node/12128162046",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6644577",
+     "sourceUrl": "https://www.openstreetmap.org/node/12128162046",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "disc golf course",
+   "lat": 68.3955394,
+   "lng": 23.6644577,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-osm-way-431049357",
+   "name": "Hetan Hiihtomaa parking",
+   "town": "Hetta",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hetan Hiihtomaa parking",
+     "sourceUrl": "https://www.openstreetmap.org/way/431049357",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "parking",
+     "sourceUrl": "https://www.openstreetmap.org/way/431049357",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.3957196",
+     "sourceUrl": "https://www.openstreetmap.org/way/431049357",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6633808",
+     "sourceUrl": "https://www.openstreetmap.org/way/431049357",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "parking",
+   "lat": 68.3957196,
+   "lng": 23.6633808,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-osm-way-210425633",
+   "name": "Hetan kirkko",
+   "town": "Hetta",
+   "website": "https://enontekionseurakunta.fi/tietoa-meista/kirkko-tilat-ja-hautausmaat/hetan-kirkko/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hetan kirkko",
+     "sourceUrl": "https://www.openstreetmap.org/way/210425633",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "place of worship",
+     "sourceUrl": "https://www.openstreetmap.org/way/210425633",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.3845514",
+     "sourceUrl": "https://www.openstreetmap.org/way/210425633",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6321618",
+     "sourceUrl": "https://www.openstreetmap.org/way/210425633",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://enontekionseurakunta.fi/tietoa-meista/kirkko-tilat-ja-hautausmaat/hetan-kirkko/",
+     "sourceUrl": "https://www.openstreetmap.org/way/210425633",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "place of worship",
+   "lat": 68.3845514,
+   "lng": 23.6321618,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-osm-way-721901183",
+   "name": "Hetan Kota",
+   "town": "Hetta",
+   "website": "https://hetankota.joikubooking.com/fi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hetan Kota",
+     "sourceUrl": "https://www.openstreetmap.org/way/721901183",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "guesthouse",
+     "sourceUrl": "https://www.openstreetmap.org/way/721901183",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.397176",
+     "sourceUrl": "https://www.openstreetmap.org/way/721901183",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.7291471",
+     "sourceUrl": "https://www.openstreetmap.org/way/721901183",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://hetankota.joikubooking.com/fi",
+     "sourceUrl": "https://www.openstreetmap.org/way/721901183",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 68.397176,
+   "lng": 23.7291471,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-osm-way-320785223",
+   "name": "Hetan koulukeskus",
+   "town": "Hetta",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hetan koulukeskus",
+     "sourceUrl": "https://www.openstreetmap.org/way/320785223",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "school",
+     "sourceUrl": "https://www.openstreetmap.org/way/320785223",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.385002",
+     "sourceUrl": "https://www.openstreetmap.org/way/320785223",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6338219",
+     "sourceUrl": "https://www.openstreetmap.org/way/320785223",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "school",
+   "lat": 68.385002,
+   "lng": 23.6338219,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-osm-way-659137348",
+   "name": "Hetan Lomakylä",
+   "town": "Hetta",
+   "website": "https://www.hetanlomakyla.fi/",
+   "offers": [],
+   "hours": "Jun 1-Sep 30",
+   "phone": "+358 400 205 408",
+   "email": "info@hetanlomakyla.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hetan Lomakylä",
+     "sourceUrl": "https://www.openstreetmap.org/way/659137348",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "campsite",
+     "sourceUrl": "https://www.openstreetmap.org/way/659137348",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.3848009",
+     "sourceUrl": "https://www.openstreetmap.org/way/659137348",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6094485",
+     "sourceUrl": "https://www.openstreetmap.org/way/659137348",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.hetanlomakyla.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/way/659137348",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 400 205 408",
+     "sourceUrl": "https://www.openstreetmap.org/way/659137348",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "email",
+     "value": "info@hetanlomakyla.fi",
+     "sourceUrl": "https://www.openstreetmap.org/way/659137348",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Jun 1-Sep 30",
+     "sourceUrl": "https://www.openstreetmap.org/way/659137348",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "campsite",
+   "lat": 68.3848009,
+   "lng": 23.6094485,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-osm-way-320785228",
+   "name": "Hetan terveysasema",
+   "town": "Hetta",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hetan terveysasema",
+     "sourceUrl": "https://www.openstreetmap.org/way/320785228",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "clinic",
+     "sourceUrl": "https://www.openstreetmap.org/way/320785228",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.3840037",
+     "sourceUrl": "https://www.openstreetmap.org/way/320785228",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6382439",
+     "sourceUrl": "https://www.openstreetmap.org/way/320785228",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "clinic",
+   "lat": 68.3840037,
+   "lng": 23.6382439,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-osm-node-4302949744",
+   "name": "Hetan venesatama",
+   "town": "Hetta",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hetan venesatama",
+     "sourceUrl": "https://www.openstreetmap.org/node/4302949744",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "marina",
+     "sourceUrl": "https://www.openstreetmap.org/node/4302949744",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.3835381",
+     "sourceUrl": "https://www.openstreetmap.org/node/4302949744",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6438535",
+     "sourceUrl": "https://www.openstreetmap.org/node/4302949744",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "marina",
+   "lat": 68.3835381,
+   "lng": 23.6438535,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-osm-way-608097134",
+   "name": "Hetta Hiihtomaa",
+   "town": "Hetta",
+   "website": "http://www.hettahiihtomaa.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hetta Hiihtomaa",
+     "sourceUrl": "https://www.openstreetmap.org/way/608097134",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "sports centre",
+     "sourceUrl": "https://www.openstreetmap.org/way/608097134",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.3984916",
+     "sourceUrl": "https://www.openstreetmap.org/way/608097134",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6614527",
+     "sourceUrl": "https://www.openstreetmap.org/way/608097134",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "http://www.hettahiihtomaa.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/way/608097134",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "sports centre",
+   "lat": 68.3984916,
+   "lng": 23.6614527,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-osm-node-6801928680",
+   "name": "Hetta Huskies",
+   "town": "Hetta",
+   "website": "https://hettahuskies.com/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hetta Huskies",
+     "sourceUrl": "https://www.openstreetmap.org/node/6801928680",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "tour office",
+     "sourceUrl": "https://www.openstreetmap.org/node/6801928680",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.3816091",
+     "sourceUrl": "https://www.openstreetmap.org/node/6801928680",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.5577184",
+     "sourceUrl": "https://www.openstreetmap.org/node/6801928680",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://hettahuskies.com/",
+     "sourceUrl": "https://www.openstreetmap.org/node/6801928680",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "tour office",
+   "lat": 68.3816091,
+   "lng": 23.5577184,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-osm-node-470204727",
+   "name": "Hetta Silver",
+   "town": "Hetta",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hetta Silver",
+     "sourceUrl": "https://www.openstreetmap.org/node/470204727",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "souvenir shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/470204727",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.3873572",
+     "sourceUrl": "https://www.openstreetmap.org/node/470204727",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.605042",
+     "sourceUrl": "https://www.openstreetmap.org/node/470204727",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "souvenir shop",
+   "lat": 68.3873572,
+   "lng": 23.605042,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-osm-node-3369715454",
+   "name": "Hotelli Hetan majatalo",
+   "town": "Hetta",
+   "website": "https://www.hetan-majatalo.fi/",
+   "offers": [],
+   "phone": "+358 16 554 0400",
+   "email": "info@hetan-majatalo.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hotelli Hetan majatalo",
+     "sourceUrl": "https://www.openstreetmap.org/node/3369715454",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hotel",
+     "sourceUrl": "https://www.openstreetmap.org/node/3369715454",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.3872769",
+     "sourceUrl": "https://www.openstreetmap.org/node/3369715454",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6404535",
+     "sourceUrl": "https://www.openstreetmap.org/node/3369715454",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.hetan-majatalo.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/3369715454",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 16 554 0400",
+     "sourceUrl": "https://www.openstreetmap.org/node/3369715454",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "email",
+     "value": "info@hetan-majatalo.fi",
+     "sourceUrl": "https://www.openstreetmap.org/node/3369715454",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "hotel",
+   "lat": 68.3872769,
+   "lng": 23.6404535,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-osm-way-320785332",
+   "name": "Hotelli Jussan Tupa",
+   "town": "Hetta",
+   "website": "https://www.jussantupa.fi/",
+   "offers": [],
+   "phone": "+358 40 6882200",
+   "email": "jussantupa@jussantupa.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hotelli Jussan Tupa",
+     "sourceUrl": "https://www.openstreetmap.org/way/320785332",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hotel",
+     "sourceUrl": "https://www.openstreetmap.org/way/320785332",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.3851718",
+     "sourceUrl": "https://www.openstreetmap.org/way/320785332",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6384528",
+     "sourceUrl": "https://www.openstreetmap.org/way/320785332",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.jussantupa.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/way/320785332",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 6882200",
+     "sourceUrl": "https://www.openstreetmap.org/way/320785332",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "email",
+     "value": "jussantupa@jussantupa.fi",
+     "sourceUrl": "https://www.openstreetmap.org/way/320785332",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "hotel",
+   "lat": 68.3851718,
+   "lng": 23.6384528,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-osm-node-6428212331",
+   "name": "Kino Hetta",
+   "town": "Hetta",
+   "website": "https://nationalparks.fi/felllaplandvisitorcentre",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kino Hetta",
+     "sourceUrl": "https://www.openstreetmap.org/node/6428212331",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "cinema",
+     "sourceUrl": "https://www.openstreetmap.org/node/6428212331",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.3952493",
+     "sourceUrl": "https://www.openstreetmap.org/node/6428212331",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6679251",
+     "sourceUrl": "https://www.openstreetmap.org/node/6428212331",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://nationalparks.fi/felllaplandvisitorcentre",
+     "sourceUrl": "https://www.openstreetmap.org/node/6428212331",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "cinema",
+   "lat": 68.3952493,
+   "lng": 23.6679251,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-osm-way-320785300",
+   "name": "Kirkkoherranvirasto",
+   "town": "Hetta",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kirkkoherranvirasto",
+     "sourceUrl": "https://www.openstreetmap.org/way/320785300",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "religion",
+     "sourceUrl": "https://www.openstreetmap.org/way/320785300",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.3836883",
+     "sourceUrl": "https://www.openstreetmap.org/way/320785300",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6328181",
+     "sourceUrl": "https://www.openstreetmap.org/way/320785300",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "religion",
+   "lat": 68.3836883,
+   "lng": 23.6328181,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-osm-node-4302846600",
+   "name": "Koru laakso",
+   "town": "Hetta",
+   "website": "http://www.korulaakso.com/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Koru laakso",
+     "sourceUrl": "https://www.openstreetmap.org/node/4302846600",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "cafe",
+     "sourceUrl": "https://www.openstreetmap.org/node/4302846600",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.3856782",
+     "sourceUrl": "https://www.openstreetmap.org/node/4302846600",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6425144",
+     "sourceUrl": "https://www.openstreetmap.org/node/4302846600",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "http://www.korulaakso.com/",
+     "sourceUrl": "https://www.openstreetmap.org/node/4302846600",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "cafe",
+   "lat": 68.3856782,
+   "lng": 23.6425144,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-osm-node-6802267221",
+   "name": "Lapland Safaris Hetta",
+   "town": "Hetta",
+   "website": "https://www.laplandhotels.com/FI/lapin-hotellit/hetta/lapland-hotels-hetta/aktiviteetit.html",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lapland Safaris Hetta",
+     "sourceUrl": "https://www.openstreetmap.org/node/6802267221",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "tour office",
+     "sourceUrl": "https://www.openstreetmap.org/node/6802267221",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.3914025",
+     "sourceUrl": "https://www.openstreetmap.org/node/6802267221",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.665088",
+     "sourceUrl": "https://www.openstreetmap.org/node/6802267221",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.laplandhotels.com/FI/lapin-hotellit/hetta/lapland-hotels-hetta/aktiviteetit.html",
+     "sourceUrl": "https://www.openstreetmap.org/node/6802267221",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "tour office",
+   "lat": 68.3914025,
+   "lng": 23.665088,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-osm-way-320785333",
+   "name": "Luppokoti",
+   "town": "Hetta",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Luppokoti",
+     "sourceUrl": "https://www.openstreetmap.org/way/320785333",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "social facility",
+     "sourceUrl": "https://www.openstreetmap.org/way/320785333",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.3839301",
+     "sourceUrl": "https://www.openstreetmap.org/way/320785333",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6358543",
+     "sourceUrl": "https://www.openstreetmap.org/way/320785333",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "social facility",
+   "lat": 68.3839301,
+   "lng": 23.6358543,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-osm-node-906931135",
+   "name": "Paavontalo",
+   "town": "Hetta",
+   "offers": [],
+   "phone": "+35816521021",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Paavontalo",
+     "sourceUrl": "https://www.openstreetmap.org/node/906931135",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hotel",
+     "sourceUrl": "https://www.openstreetmap.org/node/906931135",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.3949847",
+     "sourceUrl": "https://www.openstreetmap.org/node/906931135",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6774895",
+     "sourceUrl": "https://www.openstreetmap.org/node/906931135",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+35816521021",
+     "sourceUrl": "https://www.openstreetmap.org/node/906931135",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "hotel",
+   "lat": 68.3949847,
+   "lng": 23.6774895,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-osm-node-14333344860",
+   "name": "Roima Rantasavu",
+   "town": "Hetta",
+   "website": "https://roimarantasavu.fi/",
+   "offers": [],
+   "phone": "+358 45 134 8720",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Roima Rantasavu",
+     "sourceUrl": "https://www.openstreetmap.org/node/14333344860",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "sauna",
+     "sourceUrl": "https://www.openstreetmap.org/node/14333344860",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.3946871",
+     "sourceUrl": "https://www.openstreetmap.org/node/14333344860",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6898011",
+     "sourceUrl": "https://www.openstreetmap.org/node/14333344860",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://roimarantasavu.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/14333344860",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 45 134 8720",
+     "sourceUrl": "https://www.openstreetmap.org/node/14333344860",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "sauna",
+   "lat": 68.3946871,
+   "lng": 23.6898011,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-osm-node-2204930989",
+   "name": "Tunturi-Lapin Leipä",
+   "town": "Hetta",
+   "offers": [],
+   "hours": "Mo-Fr 09:00-17:00",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Tunturi-Lapin Leipä",
+     "sourceUrl": "https://www.openstreetmap.org/node/2204930989",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "bakery shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/2204930989",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.3854679",
+     "sourceUrl": "https://www.openstreetmap.org/node/2204930989",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6195777",
+     "sourceUrl": "https://www.openstreetmap.org/node/2204930989",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 09:00-17:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/2204930989",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "bakery shop",
+   "lat": 68.3854679,
+   "lng": 23.6195777,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-osm-node-7798798173",
+   "name": "Vaatehuone",
+   "town": "Hetta",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Vaatehuone",
+     "sourceUrl": "https://www.openstreetmap.org/node/7798798173",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "clothes shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/7798798173",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.3872327",
+     "sourceUrl": "https://www.openstreetmap.org/node/7798798173",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6052684",
+     "sourceUrl": "https://www.openstreetmap.org/node/7798798173",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "clothes shop",
+   "lat": 68.3872327,
+   "lng": 23.6052684,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-osm-node-7800801400",
+   "name": "YLE",
+   "town": "Hetta",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "YLE",
+     "sourceUrl": "https://www.openstreetmap.org/node/7800801400",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "telecommunication",
+     "sourceUrl": "https://www.openstreetmap.org/node/7800801400",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.3849677",
+     "sourceUrl": "https://www.openstreetmap.org/node/7800801400",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6369333",
+     "sourceUrl": "https://www.openstreetmap.org/node/7800801400",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "telecommunication",
+   "lat": 68.3849677,
+   "lng": 23.6369333,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  }
+ ]
+}

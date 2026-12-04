@@ -1,0 +1,1785 @@
+{
+ "town": "Muonio",
+ "centre": {
+  "lat": 67.9561,
+  "lng": 23.6817
+ },
+ "builtAt": "2026-12-04T13:06:16.849Z",
+ "doors": [
+  {
+   "id": "door-osm-node-2453834957",
+   "name": "Ammattiopisto Lappia, Tunturi-Lapin osaamiskeskus",
+   "town": "Muonio",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ammattiopisto Lappia, Tunturi-Lapin osaamiskeskus",
+     "sourceUrl": "https://www.openstreetmap.org/node/2453834957",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "school",
+     "sourceUrl": "https://www.openstreetmap.org/node/2453834957",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.9658238",
+     "sourceUrl": "https://www.openstreetmap.org/node/2453834957",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6758293",
+     "sourceUrl": "https://www.openstreetmap.org/node/2453834957",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "school",
+   "lat": 67.9658238,
+   "lng": 23.6758293,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Muonio"
+  },
+  {
+   "id": "door-osm-way-356136647",
+   "name": "Ampumahiihtorata",
+   "town": "Muonio",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ampumahiihtorata",
+     "sourceUrl": "https://www.openstreetmap.org/way/356136647",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "pitch",
+     "sourceUrl": "https://www.openstreetmap.org/way/356136647",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.9277225",
+     "sourceUrl": "https://www.openstreetmap.org/way/356136647",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.7948845",
+     "sourceUrl": "https://www.openstreetmap.org/way/356136647",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "pitch",
+   "lat": 67.9277225,
+   "lng": 23.7948845,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Muonio"
+  },
+  {
+   "id": "door-osm-node-10712368901",
+   "name": "Asema 62",
+   "town": "Muonio",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Asema 62",
+     "sourceUrl": "https://www.openstreetmap.org/node/10712368901",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "fire station",
+     "sourceUrl": "https://www.openstreetmap.org/node/10712368901",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.9645393",
+     "sourceUrl": "https://www.openstreetmap.org/node/10712368901",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.685026",
+     "sourceUrl": "https://www.openstreetmap.org/node/10712368901",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "fire station",
+   "lat": 67.9645393,
+   "lng": 23.685026,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Muonio"
+  },
+  {
+   "id": "door-osm-way-324541685",
+   "name": "Harriniva",
+   "town": "Muonio",
+   "website": "https://harriniva.fi/en/holiday-destination/harriniva/",
+   "offers": [],
+   "hours": "08:00-22:00",
+   "phone": "+358 400155100",
+   "email": "info@harriniva.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Harriniva",
+     "sourceUrl": "https://www.openstreetmap.org/way/324541685",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "campsite",
+     "sourceUrl": "https://www.openstreetmap.org/way/324541685",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.9340971",
+     "sourceUrl": "https://www.openstreetmap.org/way/324541685",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6567828",
+     "sourceUrl": "https://www.openstreetmap.org/way/324541685",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://harriniva.fi/en/holiday-destination/harriniva/",
+     "sourceUrl": "https://www.openstreetmap.org/way/324541685",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 400155100",
+     "sourceUrl": "https://www.openstreetmap.org/way/324541685",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "email",
+     "value": "info@harriniva.fi",
+     "sourceUrl": "https://www.openstreetmap.org/way/324541685",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "08:00-22:00",
+     "sourceUrl": "https://www.openstreetmap.org/way/324541685",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "campsite",
+   "lat": 67.9340971,
+   "lng": 23.6567828,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Muonio"
+  },
+  {
+   "id": "door-osm-node-3974758603",
+   "name": "Jehovan todistajien valtakunnansali",
+   "town": "Muonio",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Jehovan todistajien valtakunnansali",
+     "sourceUrl": "https://www.openstreetmap.org/node/3974758603",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "place of worship",
+     "sourceUrl": "https://www.openstreetmap.org/node/3974758603",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.9506105",
+     "sourceUrl": "https://www.openstreetmap.org/node/3974758603",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6986717",
+     "sourceUrl": "https://www.openstreetmap.org/node/3974758603",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "place of worship",
+   "lat": 67.9506105,
+   "lng": 23.6986717,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Muonio"
+  },
+  {
+   "id": "door-osm-node-1171968150",
+   "name": "Jerisjoen melontareittien lähtö- ja päätepiste",
+   "town": "Muonio",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Jerisjoen melontareittien lähtö- ja päätepiste",
+     "sourceUrl": "https://www.openstreetmap.org/node/1171968150",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "slipway",
+     "sourceUrl": "https://www.openstreetmap.org/node/1171968150",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.9554747",
+     "sourceUrl": "https://www.openstreetmap.org/node/1171968150",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6723155",
+     "sourceUrl": "https://www.openstreetmap.org/node/1171968150",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "slipway",
+   "lat": 67.9554747,
+   "lng": 23.6723155,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Muonio"
+  },
+  {
+   "id": "door-osm-node-278536516",
+   "name": "Jesus Holy Land",
+   "town": "Muonio",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Jesus Holy Land",
+     "sourceUrl": "https://www.openstreetmap.org/node/278536516",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/278536516",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.9555072",
+     "sourceUrl": "https://www.openstreetmap.org/node/278536516",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6805989",
+     "sourceUrl": "https://www.openstreetmap.org/node/278536516",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 67.9555072,
+   "lng": 23.6805989,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Muonio"
+  },
+  {
+   "id": "door-osm-node-315574621",
+   "name": "Kammari",
+   "town": "Muonio",
+   "website": "https://www.ravintolakammari.fi/",
+   "offers": [],
+   "hours": "Mo-Sa 16:00-22:00",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kammari",
+     "sourceUrl": "https://www.openstreetmap.org/node/315574621",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/315574621",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.9324215",
+     "sourceUrl": "https://www.openstreetmap.org/node/315574621",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.8109033",
+     "sourceUrl": "https://www.openstreetmap.org/node/315574621",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.ravintolakammari.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/315574621",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Sa 16:00-22:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/315574621",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 67.9324215,
+   "lng": 23.8109033,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Muonio"
+  },
+  {
+   "id": "door-osm-way-372224920",
+   "name": "Kela",
+   "town": "Muonio",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kela",
+     "sourceUrl": "https://www.openstreetmap.org/way/372224920",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "government",
+     "sourceUrl": "https://www.openstreetmap.org/way/372224920",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.9560086",
+     "sourceUrl": "https://www.openstreetmap.org/way/372224920",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6825226",
+     "sourceUrl": "https://www.openstreetmap.org/way/372224920",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "government",
+   "lat": 67.9560086,
+   "lng": 23.6825226,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Muonio"
+  },
+  {
+   "id": "door-osm-way-677696677",
+   "name": "Kielan leikkipuisto",
+   "town": "Muonio",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kielan leikkipuisto",
+     "sourceUrl": "https://www.openstreetmap.org/way/677696677",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "playground",
+     "sourceUrl": "https://www.openstreetmap.org/way/677696677",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.9560664",
+     "sourceUrl": "https://www.openstreetmap.org/way/677696677",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6861525",
+     "sourceUrl": "https://www.openstreetmap.org/way/677696677",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "playground",
+   "lat": 67.9560664,
+   "lng": 23.6861525,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Muonio"
+  },
+  {
+   "id": "door-osm-node-6352235299",
+   "name": "Kirkkoherranvirasto",
+   "town": "Muonio",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kirkkoherranvirasto",
+     "sourceUrl": "https://www.openstreetmap.org/node/6352235299",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "religion",
+     "sourceUrl": "https://www.openstreetmap.org/node/6352235299",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.9588459",
+     "sourceUrl": "https://www.openstreetmap.org/node/6352235299",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6747453",
+     "sourceUrl": "https://www.openstreetmap.org/node/6352235299",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "religion",
+   "lat": 67.9588459,
+   "lng": 23.6747453,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Muonio"
+  },
+  {
+   "id": "door-osm-way-421637506",
+   "name": "Kolström",
+   "town": "Muonio",
+   "website": "https://www.kolstrom.info/",
+   "offers": [],
+   "hours": "Mo-Fr 08:00-16:00",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kolström",
+     "sourceUrl": "https://www.openstreetmap.org/way/421637506",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "sports shop",
+     "sourceUrl": "https://www.openstreetmap.org/way/421637506",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.9571717",
+     "sourceUrl": "https://www.openstreetmap.org/way/421637506",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6776568",
+     "sourceUrl": "https://www.openstreetmap.org/way/421637506",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.kolstrom.info/",
+     "sourceUrl": "https://www.openstreetmap.org/way/421637506",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 08:00-16:00",
+     "sourceUrl": "https://www.openstreetmap.org/way/421637506",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "sports shop",
+   "lat": 67.9571717,
+   "lng": 23.6776568,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Muonio"
+  },
+  {
+   "id": "door-osm-way-372224927",
+   "name": "Kunnantalo",
+   "town": "Muonio",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kunnantalo",
+     "sourceUrl": "https://www.openstreetmap.org/way/372224927",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "townhall",
+     "sourceUrl": "https://www.openstreetmap.org/way/372224927",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.9599809",
+     "sourceUrl": "https://www.openstreetmap.org/way/372224927",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6761785",
+     "sourceUrl": "https://www.openstreetmap.org/way/372224927",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "townhall",
+   "lat": 67.9599809,
+   "lng": 23.6761785,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Muonio"
+  },
+  {
+   "id": "door-osm-way-677959255",
+   "name": "Lehtojensuojelualue",
+   "town": "Muonio",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lehtojensuojelualue",
+     "sourceUrl": "https://www.openstreetmap.org/way/677959255",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "nature reserve",
+     "sourceUrl": "https://www.openstreetmap.org/way/677959255",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.9388741",
+     "sourceUrl": "https://www.openstreetmap.org/way/677959255",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.8053063",
+     "sourceUrl": "https://www.openstreetmap.org/way/677959255",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "nature reserve",
+   "lat": 67.9388741,
+   "lng": 23.8053063,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Muonio"
+  },
+  {
+   "id": "door-osm-way-421620882",
+   "name": "Lomamaja Pekonen",
+   "town": "Muonio",
+   "website": "https://lomamajapekonen.fi/",
+   "offers": [],
+   "phone": "+358 40 550 8436",
+   "email": "info@lomamajapekonen.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lomamaja Pekonen",
+     "sourceUrl": "https://www.openstreetmap.org/way/421620882",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "campsite",
+     "sourceUrl": "https://www.openstreetmap.org/way/421620882",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.9542306",
+     "sourceUrl": "https://www.openstreetmap.org/way/421620882",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6738856",
+     "sourceUrl": "https://www.openstreetmap.org/way/421620882",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://lomamajapekonen.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/way/421620882",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 550 8436",
+     "sourceUrl": "https://www.openstreetmap.org/way/421620882",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "email",
+     "value": "info@lomamajapekonen.fi",
+     "sourceUrl": "https://www.openstreetmap.org/way/421620882",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "campsite",
+   "lat": 67.9542306,
+   "lng": 23.6738856,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Muonio"
+  },
+  {
+   "id": "door-osm-way-421669882",
+   "name": "Luonnonsuojelualue",
+   "town": "Muonio",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Luonnonsuojelualue",
+     "sourceUrl": "https://www.openstreetmap.org/way/421669882",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "nature reserve",
+     "sourceUrl": "https://www.openstreetmap.org/way/421669882",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.9209979",
+     "sourceUrl": "https://www.openstreetmap.org/way/421669882",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.7934603",
+     "sourceUrl": "https://www.openstreetmap.org/way/421669882",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "nature reserve",
+   "lat": 67.9209979,
+   "lng": 23.7934603,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Muonio"
+  },
+  {
+   "id": "door-osm-node-1954493847",
+   "name": "Matin väri ja rauta",
+   "town": "Muonio",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Matin väri ja rauta",
+     "sourceUrl": "https://www.openstreetmap.org/node/1954493847",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "doityourself shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/1954493847",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.9554058",
+     "sourceUrl": "https://www.openstreetmap.org/node/1954493847",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6781409",
+     "sourceUrl": "https://www.openstreetmap.org/node/1954493847",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "doityourself shop",
+   "lat": 67.9554058,
+   "lng": 23.6781409,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Muonio"
+  },
+  {
+   "id": "door-osm-node-304600107",
+   "name": "Mirvan lounas ja kahvila",
+   "town": "Muonio",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Mirvan lounas ja kahvila",
+     "sourceUrl": "https://www.openstreetmap.org/node/304600107",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/304600107",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.9459752",
+     "sourceUrl": "https://www.openstreetmap.org/node/304600107",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.67576",
+     "sourceUrl": "https://www.openstreetmap.org/node/304600107",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 67.9459752,
+   "lng": 23.67576,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Muonio"
+  },
+  {
+   "id": "door-osm-node-10712398188",
+   "name": "Muonion Apteekki",
+   "town": "Muonio",
+   "website": "https://muonionapteekki.com/",
+   "offers": [],
+   "hours": "Mo-Fr 09:00-17:00; Sa 10:00-14:00",
+   "phone": "+35816532321",
+   "email": "muonion_apteekki.muonio@apteekit.net",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Muonion Apteekki",
+     "sourceUrl": "https://www.openstreetmap.org/node/10712398188",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "pharmacy",
+     "sourceUrl": "https://www.openstreetmap.org/node/10712398188",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.956018",
+     "sourceUrl": "https://www.openstreetmap.org/node/10712398188",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6832732",
+     "sourceUrl": "https://www.openstreetmap.org/node/10712398188",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://muonionapteekki.com/",
+     "sourceUrl": "https://www.openstreetmap.org/node/10712398188",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+35816532321",
+     "sourceUrl": "https://www.openstreetmap.org/node/10712398188",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "email",
+     "value": "muonion_apteekki.muonio@apteekit.net",
+     "sourceUrl": "https://www.openstreetmap.org/node/10712398188",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 09:00-17:00; Sa 10:00-14:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/10712398188",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "pharmacy",
+   "lat": 67.956018,
+   "lng": 23.6832732,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Muonio"
+  },
+  {
+   "id": "door-osm-node-1954493836",
+   "name": "Muonion autotarvike",
+   "town": "Muonio",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Muonion autotarvike",
+     "sourceUrl": "https://www.openstreetmap.org/node/1954493836",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "car parts shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/1954493836",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.9561015",
+     "sourceUrl": "https://www.openstreetmap.org/node/1954493836",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6817274",
+     "sourceUrl": "https://www.openstreetmap.org/node/1954493836",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "car parts shop",
+   "lat": 67.9561015,
+   "lng": 23.6817274,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Muonio"
+  },
+  {
+   "id": "door-osm-node-315767338",
+   "name": "Muonion kirkko",
+   "town": "Muonio",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Muonion kirkko",
+     "sourceUrl": "https://www.openstreetmap.org/node/315767338",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "place of worship",
+     "sourceUrl": "https://www.openstreetmap.org/node/315767338",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.9528775",
+     "sourceUrl": "https://www.openstreetmap.org/node/315767338",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6698175",
+     "sourceUrl": "https://www.openstreetmap.org/node/315767338",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "place of worship",
+   "lat": 67.9528775,
+   "lng": 23.6698175,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Muonio"
+  },
+  {
+   "id": "door-osm-node-2613502673",
+   "name": "Muonion konepiste",
+   "town": "Muonio",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Muonion konepiste",
+     "sourceUrl": "https://www.openstreetmap.org/node/2613502673",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hifi shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/2613502673",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.9554317",
+     "sourceUrl": "https://www.openstreetmap.org/node/2613502673",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6784058",
+     "sourceUrl": "https://www.openstreetmap.org/node/2613502673",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "hifi shop",
+   "lat": 67.9554317,
+   "lng": 23.6784058,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Muonio"
+  },
+  {
+   "id": "door-osm-way-258414352",
+   "name": "Muonion kunnankirjasto",
+   "town": "Muonio",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Muonion kunnankirjasto",
+     "sourceUrl": "https://www.openstreetmap.org/way/258414352",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "library",
+     "sourceUrl": "https://www.openstreetmap.org/way/258414352",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.9589689",
+     "sourceUrl": "https://www.openstreetmap.org/way/258414352",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6811038",
+     "sourceUrl": "https://www.openstreetmap.org/way/258414352",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "library",
+   "lat": 67.9589689,
+   "lng": 23.6811038,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Muonio"
+  },
+  {
+   "id": "door-osm-node-13282699768",
+   "name": "Muonion paloasema",
+   "town": "Muonio",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Muonion paloasema",
+     "sourceUrl": "https://www.openstreetmap.org/node/13282699768",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "fire station",
+     "sourceUrl": "https://www.openstreetmap.org/node/13282699768",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.9654215",
+     "sourceUrl": "https://www.openstreetmap.org/node/13282699768",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6840805",
+     "sourceUrl": "https://www.openstreetmap.org/node/13282699768",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "fire station",
+   "lat": 67.9654215,
+   "lng": 23.6840805,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Muonio"
+  },
+  {
+   "id": "door-osm-node-2688952137",
+   "name": "Muonion Pesula",
+   "town": "Muonio",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Muonion Pesula",
+     "sourceUrl": "https://www.openstreetmap.org/node/2688952137",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "laundry shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/2688952137",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.9700577",
+     "sourceUrl": "https://www.openstreetmap.org/node/2688952137",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6796373",
+     "sourceUrl": "https://www.openstreetmap.org/node/2688952137",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "laundry shop",
+   "lat": 67.9700577,
+   "lng": 23.6796373,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Muonio"
+  },
+  {
+   "id": "door-osm-way-258414355",
+   "name": "Muonion poliisiasema",
+   "town": "Muonio",
+   "website": "https://poliisi.fi/yhteystiedot/asema/-/asema/5808",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Muonion poliisiasema",
+     "sourceUrl": "https://www.openstreetmap.org/way/258414355",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "police",
+     "sourceUrl": "https://www.openstreetmap.org/way/258414355",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.9584866",
+     "sourceUrl": "https://www.openstreetmap.org/way/258414355",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6820376",
+     "sourceUrl": "https://www.openstreetmap.org/way/258414355",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://poliisi.fi/yhteystiedot/asema/-/asema/5808",
+     "sourceUrl": "https://www.openstreetmap.org/way/258414355",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "police",
+   "lat": 67.9584866,
+   "lng": 23.6820376,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Muonio"
+  },
+  {
+   "id": "door-osm-node-1954493845",
+   "name": "Muonion rakennustarvike",
+   "town": "Muonio",
+   "website": "https://www.muonionrakennustarvike.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Muonion rakennustarvike",
+     "sourceUrl": "https://www.openstreetmap.org/node/1954493845",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "doityourself shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/1954493845",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.9599394",
+     "sourceUrl": "https://www.openstreetmap.org/node/1954493845",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6748926",
+     "sourceUrl": "https://www.openstreetmap.org/node/1954493845",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.muonionrakennustarvike.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/1954493845",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "doityourself shop",
+   "lat": 67.9599394,
+   "lng": 23.6748926,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Muonio"
+  },
+  {
+   "id": "door-osm-way-372224930",
+   "name": "Muonion seurakuntatalo",
+   "town": "Muonio",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Muonion seurakuntatalo",
+     "sourceUrl": "https://www.openstreetmap.org/way/372224930",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "place of worship",
+     "sourceUrl": "https://www.openstreetmap.org/way/372224930",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.9589075",
+     "sourceUrl": "https://www.openstreetmap.org/way/372224930",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.677434",
+     "sourceUrl": "https://www.openstreetmap.org/way/372224930",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "place of worship",
+   "lat": 67.9589075,
+   "lng": 23.677434,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Muonio"
+  },
+  {
+   "id": "door-osm-node-4213958740",
+   "name": "Muonion Shoppi",
+   "town": "Muonio",
+   "website": "https://discovermuonio.fi/kohde/muonion-shoppi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Muonion Shoppi",
+     "sourceUrl": "https://www.openstreetmap.org/node/4213958740",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "sewing shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/4213958740",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.9557681",
+     "sourceUrl": "https://www.openstreetmap.org/node/4213958740",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6802436",
+     "sourceUrl": "https://www.openstreetmap.org/node/4213958740",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://discovermuonio.fi/kohde/muonion-shoppi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/4213958740",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "sewing shop",
+   "lat": 67.9557681,
+   "lng": 23.6802436,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Muonio"
+  },
+  {
+   "id": "door-osm-node-3974630599",
+   "name": "Muonion Sähköosuuskunta",
+   "town": "Muonio",
+   "website": "https://www.muonionsahkoosuuskunta.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Muonion Sähköosuuskunta",
+     "sourceUrl": "https://www.openstreetmap.org/node/3974630599",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "electricity",
+     "sourceUrl": "https://www.openstreetmap.org/node/3974630599",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.9429645",
+     "sourceUrl": "https://www.openstreetmap.org/node/3974630599",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6722353",
+     "sourceUrl": "https://www.openstreetmap.org/node/3974630599",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.muonionsahkoosuuskunta.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/3974630599",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "electricity",
+   "lat": 67.9429645,
+   "lng": 23.6722353,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Muonio"
+  },
+  {
+   "id": "door-osm-way-421653826",
+   "name": "Muonion terveyskeskus",
+   "town": "Muonio",
+   "website": "https://www.muonio.fi/fi/hallinto/terveyskeskus.html",
+   "offers": [],
+   "phone": "+358 16 534111",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Muonion terveyskeskus",
+     "sourceUrl": "https://www.openstreetmap.org/way/421653826",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hospital",
+     "sourceUrl": "https://www.openstreetmap.org/way/421653826",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.9626602",
+     "sourceUrl": "https://www.openstreetmap.org/way/421653826",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6830847",
+     "sourceUrl": "https://www.openstreetmap.org/way/421653826",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.muonio.fi/fi/hallinto/terveyskeskus.html",
+     "sourceUrl": "https://www.openstreetmap.org/way/421653826",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 16 534111",
+     "sourceUrl": "https://www.openstreetmap.org/way/421653826",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "hospital",
+   "lat": 67.9626602,
+   "lng": 23.6830847,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Muonio"
+  },
+  {
+   "id": "door-osm-way-421653815",
+   "name": "Muonion yhtemäiskoulu",
+   "town": "Muonio",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Muonion yhtemäiskoulu",
+     "sourceUrl": "https://www.openstreetmap.org/way/421653815",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "school",
+     "sourceUrl": "https://www.openstreetmap.org/way/421653815",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.9616641",
+     "sourceUrl": "https://www.openstreetmap.org/way/421653815",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6752712",
+     "sourceUrl": "https://www.openstreetmap.org/way/421653815",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "school",
+   "lat": 67.9616641,
+   "lng": 23.6752712,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Muonio"
+  },
+  {
+   "id": "door-osm-way-421653808",
+   "name": "Muonion yläkoulu",
+   "town": "Muonio",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Muonion yläkoulu",
+     "sourceUrl": "https://www.openstreetmap.org/way/421653808",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "school",
+     "sourceUrl": "https://www.openstreetmap.org/way/421653808",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.96182",
+     "sourceUrl": "https://www.openstreetmap.org/way/421653808",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6779173",
+     "sourceUrl": "https://www.openstreetmap.org/way/421653808",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "school",
+   "lat": 67.96182,
+   "lng": 23.6779173,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Muonio"
+  },
+  {
+   "id": "door-osm-node-3965050759",
+   "name": "Sauna 1",
+   "town": "Muonio",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Sauna 1",
+     "sourceUrl": "https://www.openstreetmap.org/node/3965050759",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "sauna",
+     "sourceUrl": "https://www.openstreetmap.org/node/3965050759",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.9334904",
+     "sourceUrl": "https://www.openstreetmap.org/node/3965050759",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.655598",
+     "sourceUrl": "https://www.openstreetmap.org/node/3965050759",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "sauna",
+   "lat": 67.9334904,
+   "lng": 23.655598,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Muonio"
+  },
+  {
+   "id": "door-osm-node-3965050760",
+   "name": "Sauna 2",
+   "town": "Muonio",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Sauna 2",
+     "sourceUrl": "https://www.openstreetmap.org/node/3965050760",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "sauna",
+     "sourceUrl": "https://www.openstreetmap.org/node/3965050760",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.9334322",
+     "sourceUrl": "https://www.openstreetmap.org/node/3965050760",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6554683",
+     "sourceUrl": "https://www.openstreetmap.org/node/3965050760",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "sauna",
+   "lat": 67.9334322,
+   "lng": 23.6554683,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Muonio"
+  },
+  {
+   "id": "door-osm-node-2453834951",
+   "name": "Swiss Café Konditoria",
+   "town": "Muonio",
+   "website": "https://www.swisscafemuonio.com/",
+   "offers": [],
+   "hours": "Mo-Su 10:00-17:00",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Swiss Café Konditoria",
+     "sourceUrl": "https://www.openstreetmap.org/node/2453834951",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "cafe",
+     "sourceUrl": "https://www.openstreetmap.org/node/2453834951",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.9571493",
+     "sourceUrl": "https://www.openstreetmap.org/node/2453834951",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6794428",
+     "sourceUrl": "https://www.openstreetmap.org/node/2453834951",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.swisscafemuonio.com/",
+     "sourceUrl": "https://www.openstreetmap.org/node/2453834951",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Su 10:00-17:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/2453834951",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "cafe",
+   "lat": 67.9571493,
+   "lng": 23.6794428,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Muonio"
+  },
+  {
+   "id": "door-osm-node-9612616916",
+   "name": "True North",
+   "town": "Muonio",
+   "website": "https://truenorth.shop/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "True North",
+     "sourceUrl": "https://www.openstreetmap.org/node/9612616916",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "outdoor shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/9612616916",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.9559198",
+     "sourceUrl": "https://www.openstreetmap.org/node/9612616916",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6800577",
+     "sourceUrl": "https://www.openstreetmap.org/node/9612616916",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://truenorth.shop/",
+     "sourceUrl": "https://www.openstreetmap.org/node/9612616916",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "outdoor shop",
+   "lat": 67.9559198,
+   "lng": 23.6800577,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Muonio"
+  },
+  {
+   "id": "door-osm-way-258573403",
+   "name": "Tulli",
+   "town": "Muonio",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Tulli",
+     "sourceUrl": "https://www.openstreetmap.org/way/258573403",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "customs",
+     "sourceUrl": "https://www.openstreetmap.org/way/258573403",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.9391401",
+     "sourceUrl": "https://www.openstreetmap.org/way/258573403",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6659468",
+     "sourceUrl": "https://www.openstreetmap.org/way/258573403",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "customs",
+   "lat": 67.9391401,
+   "lng": 23.6659468,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Muonio"
+  },
+  {
+   "id": "door-osm-node-1954493837",
+   "name": "Tunturilapin autohuolto",
+   "town": "Muonio",
+   "website": "https://www.tunturilapinautohuolto.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Tunturilapin autohuolto",
+     "sourceUrl": "https://www.openstreetmap.org/node/1954493837",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "car repair",
+     "sourceUrl": "https://www.openstreetmap.org/node/1954493837",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.9546902",
+     "sourceUrl": "https://www.openstreetmap.org/node/1954493837",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6830485",
+     "sourceUrl": "https://www.openstreetmap.org/node/1954493837",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.tunturilapinautohuolto.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/1954493837",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "car repair",
+   "lat": 67.9546902,
+   "lng": 23.6830485,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Muonio"
+  },
+  {
+   "id": "door-osm-node-9663628076",
+   "name": "Ulosottolaitos - Muonion toimipiste",
+   "town": "Muonio",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ulosottolaitos - Muonion toimipiste",
+     "sourceUrl": "https://www.openstreetmap.org/node/9663628076",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "government",
+     "sourceUrl": "https://www.openstreetmap.org/node/9663628076",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.9584101",
+     "sourceUrl": "https://www.openstreetmap.org/node/9663628076",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6819631",
+     "sourceUrl": "https://www.openstreetmap.org/node/9663628076",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "government",
+   "lat": 67.9584101,
+   "lng": 23.6819631,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Muonio"
+  }
+ ]
+}
