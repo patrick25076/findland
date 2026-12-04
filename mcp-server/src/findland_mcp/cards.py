@@ -24,9 +24,9 @@ from findland_mcp.contracts import Kind
 
 EXTENSION: Final = "io.modelcontextprotocol/ui"
 MIME: Final = "text/html;profile=mcp-app"
-VERSION: Final = 13
-KINDS: Final[tuple[Kind, ...]] = ("comparison", "business", "booking", "aurora", "places", "now", "trip", "plan", "tips", "weather")
-OLD: Final = re.compile(r"ui://findland/(comparison|business|booking|aurora|places|now|trip|plan|tips|weather)-v\d+\.html")
+VERSION: Final = 14
+KINDS: Final[tuple[Kind, ...]] = ("comparison", "business", "booking", "aurora", "places", "now", "trip", "plan", "tips", "weather", "run")
+OLD: Final = re.compile(r"ui://findland/(comparison|business|booking|aurora|places|now|trip|plan|tips|weather|run)-v\d+\.html")
 TEMPLATE: Final = (Path(__file__).parent / "card.html").read_text(encoding="utf-8")
 SLOT: Final = '<script id="findland-card" type="application/json">{}</script>'
 if TEMPLATE.count(SLOT) != 1:
@@ -48,6 +48,7 @@ TITLES: Final[dict[str, tuple[str, str]]] = {
     "plan": ("A plan for the stay", "Day by day: tours with live prices and free places, food and sights, the weather, the cost."),
     "tips": ("Travellers say", "What travellers wrote on public pages, each tip with its sources and date."),
     "weather": ("Weather and daylight", "The days ahead: temperature, sun up, snow, what to wear."),
+    "run": ("Booking for you", "A browser fills the business's own booking page, stops before sending, and books only on your yes."),
     "now": ("Rovaniemi right now", "The live road camera at Santa Claus Village, the temperature, daylight and the next trains in."),
 }
 WAITING: Final = {
@@ -61,6 +62,7 @@ WAITING: Final = {
     "plan": "Planning the days.",
     "tips": "Reading what travellers say.",
     "weather": "Reading the forecast.",
+    "run": "Opening the booking page.",
 }
 
 

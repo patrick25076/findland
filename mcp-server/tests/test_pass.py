@@ -80,6 +80,8 @@ async def test_the_app_is_told_which_assistant_calls_and_no_mark_without_a_perso
     await f.call("aurora_outlook", {}, client="curl/8", caller="203.0.113.9")
     assert [h.get("x-findland-client") for h in seen] == ["ChatGPT", "Claude", None]
     assert all("x-findland-caller" not in h for h in seen)  # an address is many people: no mark without a person id
+    rotate = [h.get("x-findland-rotate", "") for h in seen]
+    assert all(len(r) == 16 for r in rotate) and len(set(rotate)) == len(rotate)  # a fresh random mark per request
     assert all(h["user-agent"].startswith("findland-mcp/") and "x-findland-proxy-key" not in h for h in seen)
 
 
@@ -159,3 +161,22 @@ async def test_the_traveller_and_the_tour_choice_reach_the_app() -> None:
     await f.call("check_availability", {"business_id": "door-kuura", "date": "2026-12-05", "people": 2, "offer": "husky safari"})
     assert up.sent[0][1] == {"kind": "husky safari", "traveller": me}
     assert up.sent[1][1]["offer"] == "husky safari"
+
+
+async def test_a_booking_run_is_drawn_with_the_run_card_and_says_its_status() -> None:
+    from findland_mcp.cards import tool_meta
+    from findland_mcp.fixtures import FakeUpstream
+    from findland_mcp.server import extra_tool
+    from findland_mcp.tools import run_sentence
+
+    up = FakeUpstream()
+    f = FindLand(up)
+    extras = {x["name"]: x for x in await f.extras()}
+    sample = "sample-team-code"  # not a real code
+    env = await f.call("book_for_me", {"business": "door-demo-husky", "pass": sample})
+    assert env.type == "run" and up.calls[-1][1].get("pass") == sample and up.calls[-1][2] is True  # sent once, as given
+    tool = extra_tool(extras["book_for_me"])
+    assert tool.meta == tool_meta("run") and tool.annotations is not None and tool.annotations.read_only_hint is False
+    assert run_sentence({"status": "needs_your_yes", "nextStep": "Show needsYourYes and ask."}).startswith("The browser stopped")
+    assert run_sentence({"status": "booked", "confirmation": {"confirmationNumber": "HK-1"}}) == "Booked, confirmation HK-1."
+    assert run_sentence({"status": "private_testing", "message": "Team only."}) == "Team only."

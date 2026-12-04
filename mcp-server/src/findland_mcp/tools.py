@@ -722,11 +722,13 @@ class FindLand:
 
     async def forward(self, name: str, a: Args, rid: str) -> Envelope:
         write = not self.extra.get(name, {}).get("read_only", True)  # a write is sent once, never retried
-        got = await self.upstream.call(name, a.model_dump(exclude_none=True), write=write)
+        card: Kind = "run" if name in RUN_TOOLS else "text"
+        got = await self.upstream.call(name, a.model_dump(exclude_none=True), write=write)  # `pass` goes as given, never kept
         if isinstance(got, Failed) or got.is_error:
-            return self._failed(got, "text", rid, tool=name)
+            return self._failed(got, card, rid, tool=name)
         data = dict(got.data)
-        return Envelope(ok=True, type="text", mode=self.upstream.mode, say=pass_sentence(name, data), data=data, request_id=rid)
+        say = run_sentence(data) if card == "run" else pass_sentence(name, data)
+        return Envelope(ok=True, type=card, mode=self.upstream.mode, say=say, data=data, request_id=rid)
 
     def _pass_handler(self, name: str) -> Callable[[Any, str], Awaitable[Envelope]]:
         async def run(a: Args, rid: str) -> Envelope:
@@ -1067,6 +1069,30 @@ class FindLand:
 # ---------- the sentences ----------
 
 
+RUN_TOOLS: Final = frozenset({"book_for_me", "get_booking_run", "confirm_booking_run", "cancel_booking_run"})
+RUN_SAY: Final = {
+    "working": "The browser is filling the booking page. Nothing is sent yet.",
+    "needs_your_yes": "The browser stopped on the last page. Nothing is sent until the person says yes.",
+    "confirming": "The final button was pressed; reading the confirmation.",
+    "booked": "Booked.",
+    "handed_over": "The page needs the person: they can finish in the live window.",
+    "failed": "The run stopped before anything was sent.",
+    "cancelled": "Stopped. Nothing was sent.",
+    "expired": "No yes within 10 minutes; the browser closed. Nothing was sent.",
+}
+
+
+def run_sentence(d: Mapping[str, Any]) -> str:
+    """One line on a booking run for the assistant: its status in plain words, then the app's own next step."""
+    status = str(d.get("status") or "")
+    head = RUN_SAY.get(status) or line(d.get("message") or d.get("reason") or d.get("error") or "No answer.", 200)
+    if status == "booked" and isinstance(d.get("confirmation"), Mapping):
+        number = d["confirmation"].get("confirmationNumber")
+        head = f"Booked{', confirmation ' + line(number, 40) if number else ''}."
+    step = line(d.get("nextStep"), 300)
+    return f"{head} {step}".strip() if step and step not in head else head
+
+
 def tonight_band(now: dict[str, Any] | None, data: Mapping[str, Any]) -> dict[str, Any] | None:
     """NOAA's grid when it shows something over Lapland; else (by day) tonight's band estimated from the Kp forecast."""
     if lapland_peak(now) >= SEEN:
@@ -1260,7 +1286,7 @@ def text_answer(env: Envelope) -> str:
         lines.append(f"Booking id: {d.get('id')}.")
         if d.get("next_step"):
             lines.append(f"Next: {d['next_step']}")
-    elif env.type in ("aurora", "places", "now", "trip", "plan", "tips", "weather", "text") and env.ok and d:
+    elif env.type in ("aurora", "places", "now", "trip", "plan", "tips", "weather", "run", "text") and env.ok and d:
         lines.append(json.dumps(d, ensure_ascii=False)[:6000])  # the app's answer as it is, for a host without cards
     if sample_note:  # text-only hosts have no card to say it; live answers never carry it
         lines.append("These are sample businesses, not real ones.")

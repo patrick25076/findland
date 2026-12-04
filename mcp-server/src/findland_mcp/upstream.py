@@ -17,6 +17,7 @@ import asyncio
 import hashlib
 import itertools
 import json
+import secrets
 import time
 from collections.abc import Mapping
 from contextvars import ContextVar
@@ -209,6 +210,8 @@ class HttpUpstream:
                 async with asyncio.timeout(limit):
                     who, mark = ASSISTANT.get(), CALLER.get()
                     per_call = {k: v for k, v in (("x-findland-client", who), ("x-findland-caller", mark)) if v}
+                    if not mark:  # rank1: no person id, so a random mark per request lets equal results take turns
+                        per_call["x-findland-rotate"] = secrets.token_hex(8)
                     resp = await self._client.post(
                         self.url,
                         json=body,

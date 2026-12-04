@@ -184,6 +184,22 @@ filter:invert(1) hue-rotate(180deg) brightness(.78) contrast(.92) saturate(.45)}
 .seg button{height:26px;padding:0 11px;border:0;border-radius:999px;background:none;color:rgba(255,255,255,.72);font:600 12px var(--f-ui);cursor:pointer}
 .seg button.on{background:rgba(255,255,255,.16);color:#fff}
 iframe.live{position:absolute;inset:0;width:100%;height:100%;border:0;z-index:3;background:#000}
+.r-what{font:500 13px/1.4 var(--f-ui);color:var(--stone);margin:-4px 0 14px}
+.r-shot{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#0a0e15;box-shadow:inset 0 0 0 1px var(--rim);margin-bottom:14px}
+.r-shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;opacity:0;transition:opacity .4s}
+.r-shot img.on{opacity:1}
+.r-steps{list-style:none;margin:0 0 14px;padding:0;font:400 14px/1.45 var(--f-text);color:var(--paper)}
+.r-steps li{display:flex;gap:10px;padding:5px 0;border-top:1px solid var(--rule)}
+.r-steps li span{font:500 12px/1.7 var(--f-ui);color:var(--faint);min-width:34px}
+.r-big{font:400 34px/1.1 var(--f-text);color:var(--mist);margin:2px 0 6px}
+.r-big.ok{color:var(--glacier)}
+.r-small{font:400 13.5px/1.45 var(--f-text);color:var(--stone);margin:0 0 12px}
+.r-terms{list-style:none;margin:6px 0 12px;padding:0;font:400 15px/1.45 var(--f-text);color:var(--paper)}
+.r-terms li{padding:2px 0}
+.r-warn{font:500 13.5px/1.45 var(--f-ui);color:#ffd2a8;background:rgba(255,160,90,.1);border:1px solid rgba(255,160,90,.35);border-radius:12px;padding:10px 12px;margin:0 0 12px}
+.r-act{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:8px 0 10px}
+.r-yes{height:44px;padding:0 22px;font-size:15px}
+.r-link{font:500 13px/1.4 var(--f-ui);margin:4px 0 0}
 .n-cam img.tl{z-index:2;transition:opacity .45s linear}
 .map .chip,.n-cam .chip{z-index:4}
 .map .m{position:absolute;width:18px;height:18px;margin:-9px 0 0 -9px;display:grid;place-items:center;background:var(--mist);color:var(--night);
@@ -1219,7 +1235,98 @@ html[data-mode=fullscreen] .map,html[data-mode=fullscreen] .map.wide{height:min(
     add(s, folio());
   }
 
-  var RENDER = { comparison: contents, business: feature, booking: dateline, aurora: aurora, places: places, now: nowCard, trip: trip, plan: plan, tips: tips, weather: weather };
+  // ---------- a booking run: the cloud browser on the business's own page ----------
+  // While it works: the live picture (one a second) and the steps, followed with get_booking_run every 5 s. At the stop:
+  // what will be booked, the total, the page's own cancellation words, and "Yes, book it", which says yes in the chat as
+  // the person's own words, so the assistant confirms with the team code (the code never reaches the card).
+  var RUN_ID = /^run_[a-f0-9]{8,40}$/, RUN_SHOT = /^https:\/\/findland\.app\/api\/act\/shot\?id=run_[a-f0-9]{8,40}&name=[a-z0-9-]{1,24}$/;
+  var RUN_WATCH = /^https:\/\/findland\.app\/live\/run\?id=run_[a-f0-9]{8,40}(&replay=1)?$/, runTimers = [];
+  function stopRun() { runTimers.forEach(function (t) { clearInterval(t); }); runTimers = []; }
+  function runCard(env) {
+    stopRun();
+    var d = obj(env.data), st = str(d.status), id = str(d.runId), yes = obj(d.needsYourYes), done = obj(d.confirmation);
+    var s = sheet("run" + (st === "booked" ? " ok" : ""));
+    add(s, add(el("div", "a-head"), el("h1", "a-night", "Booking for you"), el("span", "a-place", str(d.business) || str(yes.business))));
+    if (!RUN_ID.test(id)) { add(s, el("p", "r-big", str(d.message) || str(d.reason) || str(env.say) || "Nothing was opened.")); return; }
+    var when = [str(d.tour) || str(yes.tour), str(d.date) ? dayOf(str(d.date)) : "", str(d.time), d.people ? d.people + (d.people === 1 ? " person" : " people") : ""].filter(Boolean);
+    add(s, el("p", "r-what", when.join(" · ") + (d.demoBusiness ? " · Demo business" : "")));
+    var live = st === "working" || st === "confirming", shotUrl = st === "needs_your_yes" ? str(yes.screenshotUrl) : st === "booked" ? str(done.screenshotUrl) : str(d.screenshotUrl);
+    if (RUN_SHOT.test(shotUrl)) {
+      var box = el("div", "r-shot"), img = el("img"), n = 0;
+      img.alt = "The booking page in the browser";
+      img.onload = function () { img.classList.add("on"); };
+      img.src = shotUrl + (live ? "&t=" + Date.now() : "");
+      add(box, img, add(el("span", "chip"), el("i", live ? "r" : "g"), document.createTextNode(live ? "Live browser" : st === "booked" ? "Confirmation page" : "Stopped before sending")));
+      add(s, box);
+      if (live) runTimers.push(setInterval(function () {  // a new picture each second, swapped in once it has arrived
+        var next = new Image();
+        next.onload = function () { img.src = next.src; };
+        next.src = shotUrl + "&t=" + Date.now() + "-" + (++n);
+      }, 1000));
+    }
+    if (live) {
+      var steps = arr(d.steps).map(obj).filter(function (x) { return str(x.text); }).slice(-4), ol = el("ol", "r-steps");
+      steps.forEach(function (x) { add(ol, add(el("li"), el("span", "", typeof x.atSecond === "number" ? x.atSecond.toFixed(0) + " s" : ""), document.createTextNode(str(x.text)))); });
+      if (!steps.length) add(ol, add(el("li"), el("span", "", "0 s"), document.createTextNode(st === "confirming" ? "Pressing the final button." : "Opening the booking page.")));
+      add(s, ol);
+    }
+    if (st === "needs_your_yes") {
+      var total = str(yes.totalOnPage) || str(yes.ourSum), main = total.split(" (")[0];
+      add(s, el("p", "r-big", main || "Total not shown"));
+      if (main !== total) add(s, el("p", "r-small", total.slice(main.length + 2, -1)));
+      var c = obj(yes.cancellation), terms = arr(c.terms).map(str).filter(Boolean).slice(0, 3);
+      if (terms.length) { var q = el("ul", "r-terms"); terms.forEach(function (t) { add(q, el("li", "", "“" + t + "”")); }); add(s, q); }
+      if (str(c.warning)) add(s, el("p", "r-warn", str(c.warning)));
+      var noFree = c.freeCancellationOrPayLaterFound === false, row = el("div", "r-act");
+      var go = el("button", "pill r-yes", noFree ? "Yes, book it without free cancellation" : "Yes, book it"), stop = el("button", "go", "Stop");
+      go.type = stop.type = "button";
+      var say = function (button, text) {
+        button.disabled = true;
+        request("ui/message", { role: "user", content: [{ type: "text", text: text }] }, function (ok) { if (!ok) button.disabled = false; }, 8000);
+      };
+      go.addEventListener("click", function () { say(go, "Yes, book it. Confirm booking run " + id + (noFree ? ". I accept that there is no free cancellation." : ".")); });
+      stop.addEventListener("click", function () { say(stop, "Stop booking run " + id + "."); });
+      if (canMessage()) add(row, go, stop);
+      var left = typeof yes.secondsLeft === "number" ? yes.secondsLeft : 0, count = el("span", "info");
+      var tick = function () { count.textContent = left > 0 ? "Yes good for " + Math.floor(left / 60) + ":" + ("0" + (left % 60)).slice(-2) : "The 10 minutes are over"; left--; };
+      tick();
+      runTimers.push(setInterval(tick, 1000));
+      add(row, count);
+      add(s, row);
+      if (str(yes.whatHappensOnYes)) add(s, el("p", "r-small", str(yes.whatHappensOnYes)));
+    }
+    if (st === "booked") {
+      add(s, el("p", "r-big ok", str(done.confirmationNumber) ? "Booked · " + str(done.confirmationNumber) : "Booked"));
+      var credit = obj(d.credit);
+      if (credit.charged) add(s, el("p", "r-what", "1 credit charged" + (typeof credit.creditsLeft === "number" ? " · " + credit.creditsLeft + " left" : "")));
+      if (str(obj(done.howToCancel).how)) add(s, el("p", "r-small", str(obj(done.howToCancel).how)));
+    }
+    if (/^(handed_over|failed|cancelled|expired)$/.test(st)) add(s, el("p", "r-big", str(d.reason) || "Nothing was sent."));
+    var watch = str(d.watchUrl);
+    if (RUN_WATCH.test(watch)) add(s, add(el("p", "r-link"), link(st === "handed_over" ? "Finish in the live window" : "Watch the browser", watch)));
+    if (live) {  // follow the run until it stops, 10 minutes at most
+      var started = Date.now();
+      runTimers.push(setInterval(function () {
+        if (Date.now() - started > 600000) { stopRun(); return; }
+        request("tools/call", { name: "get_booking_run", arguments: { runId: id } }, function (res) {
+          var next = read(res).env, nd = obj(next.data);
+          if (next.type !== "run" || str(nd.runId) !== id || str(nd.status) === st && str(nd.status) !== "working") return;
+          if (str(nd.status) !== st) tell("FindLand's card saw booking run " + id + " reach status " + str(nd.status) + ".");
+          if (str(nd.status) === "working") { var ol2 = s.querySelector(".r-steps"); if (ol2 && arr(nd.steps).length === arr(d.steps).length) return; }
+          runCard(next);
+          resize();
+        });
+      }, 5000));
+    }
+  }
+  function dayOf(iso) {
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso);
+    if (!m) return iso;
+    var t = new Date(Date.UTC(+m[1], +m[2] - 1, +m[3]));
+    return ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"][t.getUTCDay()] + " " + (+m[3]) + " " + ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"][+m[2] - 1];
+  }
+
+  var RENDER = { comparison: contents, business: feature, booking: dateline, aurora: aurora, places: places, now: nowCard, trip: trip, plan: plan, tips: tips, weather: weather, run: runCard };
 
   // A tool result's envelope and its first text. A host that drops structuredContent still has the second text
   // block: the same envelope as JSON.
@@ -1240,6 +1347,7 @@ html[data-mode=fullscreen] .map,html[data-mode=fullscreen] .map.wide{height:min(
     // A booking this card already followed to an answer keeps it if the host replays the first result.
     if (env.type === "booking" && settled[str(d.id)]) env = settled[str(d.id)];
     stopFollow();
+    stopRun();
     try {
       if (!Object.keys(env).length) throw new Error("no envelope");
       var draw = env.data ? RENDER[str(env.type)] : null;
