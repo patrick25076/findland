@@ -164,6 +164,8 @@ async def samples() -> list[dict[str, Any]]:
         "request_booking",
         {"business_id": "door-aurora-sleds", "what": "Husky sled ride", "when": FRI_9, "party_size": 2, "guest_name": "Aino"},
     )
+    await take("Aurora tonight, a question: no businesses, no prices", "aurora_outlook", {"nights": 3})
+    await take("Free outdoor places on a map", "find_outdoor_places", {"query": "lean-to", "town": "Rovaniemi", "limit": 5})
     await take("Refusal, a bad argument", "get_business", {"id": "not a valid id!"})
     return out
 

@@ -7,7 +7,8 @@ cancel_booking). The card reads the envelope's `type`; the text answer stays com
 Checked against the MCP Apps spec 2026-01-26 (`io.modelcontextprotocol/ui`): a tool links
 its card in `_meta.ui.resourceUri` (and the flat `ui/resourceUri` older SDKs read; `openai/outputTemplate` is
 ChatGPT's alias); the card is served by `resources/read` as `text/html;profile=mcp-app`; `_meta.ui.prefersBorder`
-is false because the card draws its own sheet. The card fetches nothing, so it declares no outside origin.
+is false because the card draws its own sheet. The only outside origin is the map tiles (OpenStreetMap's tile images),
+declared in `_meta.ui.csp` and `openai/widgetCSP`.
 Every address carries the version: a host that cached an older card asks for the new one, and any old version
 is answered with the current document (ChatGPT kept the old address, 15 Nov).
 """
@@ -23,9 +24,9 @@ from findland_mcp.contracts import Kind
 
 EXTENSION: Final = "io.modelcontextprotocol/ui"
 MIME: Final = "text/html;profile=mcp-app"
-VERSION: Final = 4
-KINDS: Final[tuple[Kind, ...]] = ("comparison", "business", "booking")
-OLD: Final = re.compile(r"ui://findland/(comparison|business|booking)-v\d+\.html")
+VERSION: Final = 5
+KINDS: Final[tuple[Kind, ...]] = ("comparison", "business", "booking", "aurora", "places")
+OLD: Final = re.compile(r"ui://findland/(comparison|business|booking|aurora|places)-v\d+\.html")
 TEMPLATE: Final = (Path(__file__).parent / "card.html").read_text(encoding="utf-8")
 SLOT: Final = '<script id="findland-card" type="application/json">{}</script>'
 if TEMPLATE.count(SLOT) != 1:
@@ -35,8 +36,19 @@ TITLES: Final[dict[str, tuple[str, str]]] = {
     "comparison": ("Businesses that fit", "Up to five businesses in order of fit, each with its matching offer and an Ask button."),
     "business": ("One business", "Its facts in one paragraph with numbered sources, its offer with an Ask button, and times that fit."),
     "booking": ("The booking", "Where the request is: asked, sent, yes, window, credit; or why it was refused."),
+    "aurora": (
+        "The aurora tonight",
+        "The chance of northern lights tonight, the best hours, cloud, darkness and moon, the next nights, and free dark spots on a map.",
+    ),
+    "places": ("Outdoor places", "Free public outdoor places on a map: trails, ski tracks, lean-tos, ice rinks, viewpoints."),
 }
-WAITING: Final = {"comparison": "Finding businesses.", "business": "Reading the business.", "booking": "Asking the owner."}
+WAITING: Final = {
+    "comparison": "Finding businesses.",
+    "business": "Reading the business.",
+    "booking": "Asking the owner.",
+    "aurora": "Reading the sky.",
+    "places": "Finding places.",
+}
 
 
 def uri(kind: str) -> str:
@@ -57,7 +69,12 @@ def tool_meta(kind: str | None, *, card_calls: bool = False) -> dict[str, Any] |
     return meta
 
 
-CONTENT_META: Final = {"ui": {"prefersBorder": False}}
+# The map cards show OpenStreetMap's own tiles as plain images (credited on the map); nothing else is fetched.
+TILES: Final = ("https://tile.openstreetmap.org",)
+CONTENT_META: Final = {
+    "ui": {"prefersBorder": False, "csp": {"resourceDomains": list(TILES)}},
+    "openai/widgetCSP": {"connect_domains": [], "resource_domains": list(TILES)},
+}
 
 
 def resource(kind: str) -> types.Resource:

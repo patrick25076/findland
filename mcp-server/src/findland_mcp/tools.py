@@ -96,6 +96,61 @@ class FollowArgs(BookingArgs):
     seen: str | None = Field(default=None, pattern=r"^[a-z_]{3,20}$", description="The status you last saw for this booking.")
 
 
+class AuroraArgs(Args):
+    place: str | None = Field(default=None, min_length=2, max_length=60, description="A place in Finnish Lapland. Default Rovaniemi.")
+    nights: int | None = Field(default=None, ge=1, le=7, description="How many nights from tonight, 1 to 7. Default 3.")
+
+
+class PlacesArgs(Args):
+    query: str = Field(
+        min_length=2,
+        max_length=80,
+        description='What to do outdoors, e.g. "ski track", "hiking trail", "lean-to", "ice rink", "viewpoint".',
+    )
+    town: str | None = Field(default=None, max_length=80, description="Town in Finland. Default Rovaniemi.")
+    limit: int | None = Field(default=None, ge=1, le=20, description="How many places, 1 to 20. Default 10.")
+
+
+class CompareArgs(Args):
+    kind: str = Field(
+        min_length=3, max_length=40, description='The kind of offer: "husky safari", "northern lights tour", "reindeer farm" or "sauna".'
+    )
+    town: str | None = Field(default=None, max_length=80, description="Town in Finland. Only Rovaniemi has tables today.")
+
+
+class QuestionArgs(Args):
+    id: str = Field(pattern=ID, description="The business id from find_businesses.")
+    question: str = Field(min_length=3, max_length=300, description='One question about this business, e.g. "Is hotel pickup included?"')
+
+
+class AvailabilityArgs(Args):
+    business_id: str = Field(pattern=ID, description="The business id from find_businesses.")
+    date: str = Field(pattern=r"^\d{4}-\d{2}-\d{2}$", description="The day, YYYY-MM-DD, local time in Finland.")
+    people: int = Field(ge=1, le=30, description="How many people.")
+
+
+class CheckArgs(Args):
+    check_id: str = Field(pattern=ID, description="The check id from check_availability.")
+
+
+class PriceArgs(Args):
+    business_id: str | None = Field(default=None, pattern=ID, description="The business id from find_businesses. Give this or query.")
+    query: str | None = Field(default=None, min_length=2, max_length=120, description='The tour in plain words, e.g. "husky safari".')
+    date: str | None = Field(default=None, pattern=r"^\d{4}-\d{2}-\d{2}$", description="The day the guest wants to go, YYYY-MM-DD.")
+
+
+# Tools that read from the FindLand app as they are: our name -> (the app's name, our argument -> the app's argument).
+PASS: Final[dict[str, tuple[str, dict[str, str]]]] = {
+    "aurora_outlook": ("aurora_outlook", {"place": "place", "nights": "nights"}),
+    "find_outdoor_places": ("find_outdoor_places", {"query": "query", "town": "town", "limit": "limit"}),
+    "compare_offers": ("compare_offers", {"kind": "kind", "town": "town"}),
+    "ask_business": ("ask_business", {"id": "doorId", "question": "question"}),
+    "check_availability": ("check_availability", {"business_id": "businessId", "date": "date", "people": "people"}),
+    "get_availability": ("get_availability", {"check_id": "checkId"}),
+    "price_outlook": ("price_outlook", {"business_id": "businessId", "query": "query", "date": "date"}),
+}
+QUESTION: Final = "For a question it shows no businesses and no prices."
+
 OPEN_STATES: Final = frozenset({"requested", "sent_to_owner", "confirmed", "in_window"})
 
 
@@ -117,7 +172,9 @@ TOOLS: Final[dict[str, ToolDef]] = {
             "find_businesses",
             "Find local businesses in Finland",
             "Find local businesses in Finland that take bookings only by phone or email: plumbers, electricians, "
-            "tours, saunas, small shops. Returns up to 5, best fit first: fits the time asked (Helsinki time) and the "
+            "tours, saunas, small shops. Only when the person wants to find, compare or book a place: for a question "
+            "about the aurora, the sky or the dark call aurora_outlook, and for free outdoor places find_outdoor_places. "
+            "Returns up to 5, best fit first: fits the time asked (Helsinki time) and the "
             "party size, then can be asked now, then how reliably the owner answers; ties keep the FindLand app's relevance order; places are "
             f"never sold. Each result says why it is placed where it is. {SOURCES} Use a result's id with "
             "get_business or request_booking.",
@@ -179,6 +236,71 @@ TOOLS: Final[dict[str, ToolDef]] = {
             "write",
             "booking",
             destructive=True,
+        ),
+        ToolDef(
+            "aurora_outlook",
+            "Will we see the northern lights?",
+            "The aurora tonight and the next nights in Finnish Lapland (default Rovaniemi): the chance, the best hours, "
+            "cloud cover, darkness and the moon, NOAA's live aurora nowcast, and free dark spots away from the town "
+            f"lights. {QUESTION} If the person then wants a tour, call find_businesses with the night's best hour. {SOURCES}",
+            AuroraArgs,
+            "read",
+            "aurora",
+        ),
+        ToolDef(
+            "find_outdoor_places",
+            "Free outdoor places",
+            "Free public outdoor places from Finland's national register (Lipas): ski tracks, trails, lean-tos with a "
+            f"fireplace, ice rinks, viewpoints, with distance from the centre and a map. They are not businesses and "
+            f"cannot be booked. {QUESTION} {SOURCES}",
+            PlacesArgs,
+            "read",
+            "places",
+        ),
+        ToolDef(
+            "compare_offers",
+            "Compare prices across town",
+            "Every listed price for one kind of offer in town, side by side (husky safari, northern lights tour, reindeer "
+            f"farm, sauna), as printed on each operator's own page. Call it only when the person asks about prices. {SOURCES}",
+            CompareArgs,
+            "read",
+            None,
+        ),
+        ToolDef(
+            "ask_business",
+            "Ask about one business",
+            "Answer one question about a business from its own website, read now (e.g. pickup included, children, "
+            f"what to wear). It does not contact the owner. {SOURCES}",
+            QuestionArgs,
+            "read",
+            None,
+        ),
+        ToolDef(
+            "check_availability",
+            "Check places on a day",
+            "Start a check of free places on a day in the operator's own booking calendar, for businesses whose booking "
+            "system shows it. Returns a check id at once; call get_availability with it for the answer.",
+            AvailabilityArgs,
+            "read",
+            None,
+        ),
+        ToolDef(
+            "get_availability",
+            "Read a places check",
+            "The answer of a check_availability check: free places per time, read from the operator's own calendar. "
+            "Call again while it says the check is still running.",
+            CheckArgs,
+            "read",
+            None,
+        ),
+        ToolDef(
+            "price_outlook",
+            "Price history of a tour",
+            "How a tour's price moved over time on the operator's own page (from saved copies of the page), and whether "
+            f"now is a usual price. Call it only when the person asks about prices. {SOURCES}",
+            PriceArgs,
+            "read",
+            None,
         ),
     )
 }
@@ -307,6 +429,7 @@ class FindLand:
             "get_booking": self.get_booking,
             "cancel_booking": self.cancel_booking,
             "answer_offer": self.answer_offer,
+            **{name: self._pass_handler(name) for name in PASS},
         }
 
     async def call(self, name: str, arguments: Mapping[str, Any], *, client: str | None = None, caller: str | None = None) -> Envelope:
@@ -357,6 +480,27 @@ class FindLand:
             if tool.kind == "write":
                 return self._refused(tool.card or "text", Code.OUTCOME_UNKNOWN, request_id, hint=UNKNOWN_HINT[name])
             return self._refused(tool.card or "text", Code.UPSTREAM_UNAVAILABLE, request_id)
+
+    # ---------- tools that read from the FindLand app as they are ----------
+
+    def _pass_handler(self, name: str) -> Callable[[Any, str], Awaitable[Envelope]]:
+        async def run(a: Args, rid: str) -> Envelope:
+            return await self.pass_through(name, a, rid)
+
+        return run
+
+    async def pass_through(self, name: str, a: Args, rid: str) -> Envelope:
+        upstream_name, fields = PASS[name]
+        given = a.model_dump(exclude_none=True)
+        up = {fields[k]: v for k, v in given.items() if k in fields}
+        card: Kind = TOOLS[name].card or "text"
+        got = await self.upstream.call(upstream_name, up, write=False)
+        if isinstance(got, Failed) or got.is_error:
+            return self._failed(got, card, rid, tool=name)
+        data = dict(got.data)
+        if name == "aurora_outlook":
+            data = without_tours(data)  # a question about the sky shows no businesses and no prices
+        return Envelope(ok=True, type=card, mode=self.upstream.mode, say=pass_sentence(name, data), data=data, request_id=rid)
 
     # ---------- the five tools ----------
 
@@ -666,6 +810,27 @@ class FindLand:
 # ---------- the sentences ----------
 
 
+def without_tours(d: Mapping[str, Any]) -> dict[str, Any]:
+    """The aurora answer without the tour list: only how many sell a tour, so the assistant can offer to find one."""
+    out = dict(d)
+    tours = d.get("tours")
+    if isinstance(tours, Mapping):
+        out["tours"] = {"count": tours.get("count"), "more": "Ask the person whether they want a tour; then call find_businesses."}
+    return out
+
+
+def pass_sentence(name: str, d: Mapping[str, Any]) -> str:
+    """The first sentence of a pass-through answer: the app's own summary line when it has one."""
+    for key in ("summary", "line", "answer", "headline"):
+        v = d.get(key)
+        if isinstance(v, str) and v.strip():
+            return line(v, 400)
+    if name == "find_outdoor_places":
+        n = len(d.get("places") or [])
+        return f"{n} free outdoor place{'s' if n != 1 else ''} in {line(d.get('town'), 60) or 'town'}."
+    return "Here is what FindLand found."
+
+
 def say_refusal(reason: str, hint: str) -> str:
     return f"Refused: {reason} Next: {hint}"
 
@@ -764,6 +929,8 @@ def text_answer(env: Envelope) -> str:
         lines.append(f"Booking id: {d.get('id')}.")
         if d.get("next_step"):
             lines.append(f"Next: {d['next_step']}")
+    elif env.type in ("aurora", "places", "text") and env.ok and d:
+        lines.append(json.dumps(d, ensure_ascii=False)[:6000])  # the app's answer as it is, for a host without cards
     if sample_note:  # text-only hosts have no card to say it; live answers never carry it
         lines.append("These are sample businesses, not real ones.")
     return "\n".join(lines)

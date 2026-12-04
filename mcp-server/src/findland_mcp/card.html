@@ -150,6 +150,44 @@ border:1px solid var(--rule-2);transition:background .4s,border-color .4s,box-sh
 @media (max-width:440px){:root{--pad:16px;--r-sheet:20px;--sky:26px}.f-name{font-size:26px}.d-top .d-time{font-size:48px}.c-title{font-size:20px}
 .c-list li{grid-template-columns:20px minmax(0,1fr) auto;gap:10px}.times button{font-size:21px}}
 @media (prefers-reduced-motion:reduce){.sheet,.sheet::before{animation:none!important}*{transition-duration:1ms!important}}
+
+/* ---------- aurora and places: the sky tonight, free spots on a map ---------- */
+.sheet.aurora{--sky:56px}
+.a-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.a-night{font:800 21px/1.15 var(--f-display);letter-spacing:-.01em;text-wrap:balance}
+.a-place{font:500 12.5px/1 var(--f-ui);color:var(--faint);white-space:nowrap}
+.a-chance{font:400 46px/1 var(--f-text);letter-spacing:-.015em;color:var(--mist)}
+.a-chance.mid{color:var(--glacier)}
+.a-chance.low{color:var(--stone)}
+.a-line{font:400 16px/1.45 var(--f-text);color:var(--paper);max-width:56ch}
+.a-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.a-stat{padding:10px 12px;border-radius:14px;background:rgba(238,242,246,.045);box-shadow:inset 0 0 0 1px var(--rim)}
+.a-stat b{display:block;font:400 23px/1.1 var(--f-text);color:var(--frost);white-space:nowrap}
+.a-stat span{display:block;margin-top:3px;font:500 11.5px/1.3 var(--f-ui);color:var(--stone)}
+.a-kp{position:relative;height:6px;margin:2px 0 4px;border-radius:99px;background:rgba(238,242,246,.08)}
+.a-kp i{position:absolute;left:0;top:0;bottom:0;border-radius:99px;background:linear-gradient(90deg,var(--glacier),var(--mist));transform-origin:left;animation:grow 1s var(--ease) both}
+.a-kp em{position:absolute;top:-5px;width:2px;height:16px;border-radius:2px;background:var(--frost);opacity:.75}
+@keyframes grow{from{transform:scaleX(0)}}
+.a-nights{display:flex;gap:8px;flex-wrap:wrap}
+.a-n{padding:8px 12px;border-radius:999px;background:rgba(238,242,246,.055);box-shadow:inset 0 0 0 1px var(--rim);font:500 13px/1 var(--f-ui);color:var(--paper)}
+.a-n b{margin-left:7px;font-weight:600;color:var(--mist)}
+.a-n b.mid{color:var(--glacier)}
+.a-n b.low{color:var(--stone)}
+.map{position:relative;height:230px;border-radius:16px;overflow:hidden;background:#0a0e15;box-shadow:inset 0 0 0 1px var(--rim)}
+.map img.t{position:absolute;width:256px;height:256px;max-width:none;user-select:none;pointer-events:none;opacity:0;transition:opacity .5s;
+filter:invert(1) hue-rotate(180deg) brightness(.78) contrast(.92) saturate(.45)}
+.map img.t.on{opacity:.9}
+.map .m{position:absolute;width:18px;height:18px;margin:-9px 0 0 -9px;padding:0;border:0;display:grid;place-items:center;background:var(--mist);color:var(--night);
+font:700 10px/1 var(--f-ui);box-shadow:0 0 0 2px var(--night),0 0 14px rgba(189,239,217,.75);cursor:pointer;transition:transform .15s var(--ease)}
+.map .m:hover{transform:scale(1.18)}
+.map .m.c{width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:50%;background:var(--frost);box-shadow:0 0 0 2px var(--night),0 0 10px rgba(238,242,246,.7);cursor:default}
+.map .attr{position:absolute;right:8px;bottom:6px;font:400 10px/1.2 var(--f-ui);color:rgba(238,242,246,.55)}
+.spots{list-style:none;padding:0;display:grid;gap:7px}
+.spots li{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font:400 14.5px/1.35 var(--f-ui);color:var(--paper)}
+.spots li b{display:flex;align-items:baseline;gap:9px;font-weight:600;min-width:0;overflow-wrap:anywhere}
+.spots li .n{flex:none;width:18px;height:18px;display:inline-grid;place-items:center;background:var(--mist);color:var(--night);font:700 10px/1 var(--f-ui)}
+.spots li>span{flex:none;color:var(--stone);font-size:13px;white-space:nowrap}
+@media (max-width:460px){.a-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.a-chance{font-size:38px}.spots li{flex-direction:column;gap:2px}}
 </style>
 </head>
 <body>
@@ -584,7 +622,172 @@ border:1px solid var(--rule-2);transition:background .4s,border-color .4s,box-sh
     add(s, folio());
   }
 
-  var RENDER = { comparison: contents, business: feature, booking: dateline };
+
+  // ---------- the sky tonight and free places, on a map ----------
+
+  function cap(t) { t = str(t); return t ? t.charAt(0).toUpperCase() + t.slice(1) : t; }
+  var GOOD = /^(very good|good|excellent|high)/i, FAIR = /^(fair|possible|moderate|some|ok)/i;
+  function tone(chance) { return GOOD.test(chance) ? "" : FAIR.test(chance) ? "mid" : "low"; }
+  function mapsUrl(lat, lng) { return isFinite(lat) && isFinite(lng) ? "https://www.google.com/maps/search/?api=1&query=" + lat + "," + lng : ""; }
+
+  // A small map from OpenStreetMap's own tiles, turned to night with a filter: plain images, no script and no worker. When the tiles
+  // cannot load, the numbered squares still sit in their right places on the dark ground.
+  function merc(lat, lng, z) {
+    var n = 256 * Math.pow(2, z), r = lat * Math.PI / 180;
+    return { x: (lng + 180) / 360 * n, y: (1 - Math.log(Math.tan(r) + 1 / Math.cos(r)) / Math.PI) / 2 * n };
+  }
+  function tileMap(s, points, centre) {
+    var pts = points.filter(function (p) { return isFinite(p.lat) && isFinite(p.lng) && Math.abs(p.lat) < 85; });
+    if (centre && isFinite(centre[0]) && isFinite(centre[1])) pts = pts.concat([{ lat: centre[0], lng: centre[1], centre: true }]);
+    if (!pts.length) return null;
+    var box = el("div", "map");
+    add(s, box);
+    var W = box.clientWidth || 560, H = box.clientHeight || 230, z = 14, P;
+    function span(z) { P = pts.map(function (p) { return merc(p.lat, p.lng, z); }); var xs = P.map(function (q) { return q.x; }), ys = P.map(function (q) { return q.y; });
+      return { x0: Math.min.apply(null, xs), x1: Math.max.apply(null, xs), y0: Math.min.apply(null, ys), y1: Math.max.apply(null, ys) }; }
+    var b = span(z);
+    while (z > 4 && (b.x1 - b.x0 > W - 56 || b.y1 - b.y0 > H - 56)) b = span(--z);
+    var left = (b.x0 + b.x1) / 2 - W / 2, top = (b.y0 + b.y1) / 2 - H / 2, n = Math.pow(2, z);
+    for (var tx = Math.floor(left / 256); tx <= Math.floor((left + W) / 256); tx++) {
+      for (var ty = Math.floor(top / 256); ty <= Math.floor((top + H) / 256); ty++) {
+        if (ty < 0 || ty >= n) continue;
+        var wx = ((tx % n) + n) % n, img = el("img", "t");
+        img.alt = ""; img.decoding = "async";
+        img.onload = function () { this.classList.add("on"); };
+        img.onerror = function () { this.remove(); };
+        img.src = "https://tile.openstreetmap.org/" + z + "/" + wx + "/" + ty + ".png";
+        img.style.left = (tx * 256 - left) + "px"; img.style.top = (ty * 256 - top) + "px";
+        box.appendChild(img);
+      }
+    }
+    pts.forEach(function (p, i) {
+      var m = el(p.centre ? "span" : "button", "m" + (p.centre ? " c" : ""), p.centre ? "" : String(p.n || ""));
+      m.style.left = (P[i].x - left) + "px"; m.style.top = (P[i].y - top) + "px";
+      var label = p.centre ? "Town centre" : str(p.name);
+      m.title = label; m.setAttribute("aria-label", label);
+      if (!p.centre) { m.type = "button"; if (/^https:\/\//.test(str(p.url))) m.addEventListener("click", function () { openLink(p.url); }); }
+      box.appendChild(m);
+    });
+    add(box, el("span", "attr", "\u00a9 OpenStreetMap contributors"));
+    return box;
+  }
+  function spotList(list, meta) {
+    var ol = el("ol", "spots");
+    list.forEach(function (x, i) {
+      var name = add(el("b"), el("span", "n num", String(i + 1)), document.createTextNode(str(x.name)));
+      add(ol, add(el("li"), name, el("span", "", meta(x))));
+    });
+    return ol;
+  }
+  function sourceNotes(list) {
+    var notes = el("ol", "notes"), k = 0, seen = {};
+    list.forEach(function (x) {
+      var url = str(x.url), name = str(x.name);
+      if (!/^https:\/\//.test(url) || !name || seen[url]) return;
+      seen[url] = true;
+      var a = el("a", "", name);
+      a.href = url;
+      a.addEventListener("click", function (e) { e.preventDefault(); openLink(url); });
+      var body = add(el("span"), a);
+      if (str(x.licence)) body.appendChild(document.createTextNode(" \u00b7 " + str(x.licence).slice(0, 48)));
+      add(notes, add(el("li"), el("span", "", String(++k)), body));
+    });
+    return k ? notes : null;
+  }
+  function firstUrl(t) { var m = /https:\/\/[^\s,)]+/.exec(str(t)); return m ? m[0] : ""; }
+  function stat(value, label) { return add(el("div", "a-stat"), el("b", "num", value), el("span", "", label)); }
+  function nightLabel(iso, i) {
+    if (i === 0) return "Tonight";
+    var t = Date.parse(str(iso) + "T12:00:00Z");
+    return isNaN(t) ? str(iso) : new Date(t).toLocaleDateString("en-GB", { weekday: "short", day: "numeric", timeZone: "UTC" });
+  }
+
+  function aurora(env) {
+    var d = obj(env.data), nights = arr(d.nights).map(obj), n0 = obj(nights[0]), num = obj(n0.numbers), best = obj(n0.bestHours);
+    var dark = obj(n0.darkness), now = obj(d.now), cloud = obj(n0.cloud), chance = str(n0.chance), t = tone(chance);
+    var s = sheet("aurora" + (t === "" ? " ok" : t === "low" ? " off" : ""));  // the pixel sky glows with the chance
+    add(s, add(el("div", "a-head"), el("h1", "a-night", cap(str(n0.label)) || "Tonight"), el("span", "a-place", str(d.place))));
+    add(s, el("p", "a-chance " + t, cap(chance) || "No forecast"));
+    if (str(n0.advice) || str(env.say)) add(s, el("p", "a-line", str(n0.advice) || str(env.say)));
+    var kp = typeof num.kp === "number" ? num.kp : null, need = typeof num.kpNeededOverhead === "number" ? num.kpNeededOverhead : null;
+    var stats = el("div", "a-stats");
+    add(stats, stat(best.from && best.to ? best.from + "\u2013" + best.to : "\u2014", "Best hours"));
+    add(stats, stat(kp !== null ? kp.toFixed(1) : "\u2014", need !== null ? "Kp, needs " + need : "Kp"));
+    add(stats, stat(typeof num.cloudPercent === "number" ? num.cloudPercent + "%" : "\u2014", "Cloud"));
+    add(stats, stat(typeof num.moonLitPercent === "number" ? num.moonLitPercent + "%" : "\u2014", "Moon lit"));
+    add(s, stats);
+    if (kp !== null) {
+      var bar = el("div", "a-kp"), fill = el("i");
+      fill.style.width = Math.min(100, kp / 9 * 100) + "%";
+      add(bar, fill);
+      if (need !== null) { var at = el("em"); at.style.left = Math.min(100, need / 9 * 100) + "%"; at.title = "Kp " + need + " brings the aurora overhead here"; add(bar, at); }
+      bar.setAttribute("role", "img");
+      bar.setAttribute("aria-label", "Kp " + kp + (need !== null ? " against " + need + " needed" : ""));
+      add(s, bar);
+    }
+    if (nights.length > 1) {
+      var row = el("div", "a-nights");
+      nights.slice(0, 7).forEach(function (n, i) { add(row, add(el("span", "a-n"), document.createTextNode(nightLabel(n.night, i)), el("b", tone(str(n.chance)), cap(str(n.chance))))); });
+      add(s, row);
+    }
+    var sky = [];
+    if (dark.darkFrom && dark.darkTo) sky.push("Dark from " + dark.darkFrom + " to " + dark.darkTo + (now.darkNow ? ", and it is dark now." : "."));
+    if (str(now.line)) sky.push(str(now.line));
+    if (sky.length) add(s, el("p", "f-why", sky.join(" ")));
+    var ds = obj(d.darkSpots), close = obj(ds.closest), spots = [];
+    if (close.name) spots.push(close);
+    arr(ds.spots).map(obj).forEach(function (x) { if (x.name && x.name !== close.name) spots.push(x); });
+    spots = spots.slice(0, 4);
+    if (spots.length) {
+      add(s, el("p", "f-why", "Free dark spots, away from the town lights:"));
+      tileMap(s, spots.map(function (x, i) { return { lat: Number(x.lat), lng: Number(x.lng), name: str(x.name), url: str(x.map) || mapsUrl(x.lat, x.lng), n: i + 1 }; }),
+        typeof d.lat === "number" && typeof d.lng === "number" ? [d.lat, d.lng] : null);
+      add(s, spotList(spots, function (x) { var km = Number(x.kmFromCentre); return (isFinite(km) ? Math.round(km) + " km " : "") + str(x.direction).replace(/ of the centre$/, ""); }));
+    }
+    var said = el("p", "said"), cta = el("div", "f-cta");
+    if (canMessage()) {
+      var from = str(best.from), place = str(d.place) || "Rovaniemi";
+      var text = "Find a northern lights tour in " + place + " tonight" + (/^\d{2}:\d{2}$/.test(from) ? ", around " + from : "") + ".";
+      var go = el("button", "ask", "Find a tour for tonight");
+      go.type = "button";
+      go.addEventListener("click", function () {
+        go.disabled = true;
+        request("ui/message", { role: "user", content: [{ type: "text", text: text }] }, function (ok) {
+          if (ok) { go.textContent = "Asked"; return; }
+          go.disabled = false;
+          said.textContent = "Tell your assistant: " + text.charAt(0).toLowerCase() + text.slice(1);
+          resize();
+        }, 8000);
+      });
+      add(cta, go);
+    }
+    add(s, cta, said);
+    var notes = sourceNotes([
+      { name: "NOAA, 3 day Kp forecast", url: str(obj(n0.kpSource).sourceUrl), licence: str(obj(n0.kpSource).licence) },
+      { name: "FMI, cloud forecast", url: str(cloud.sourceUrl), licence: str(cloud.licence) },
+      { name: "NOAA, aurora nowcast", url: str(obj(now.nowcast).sourceUrl), licence: str(obj(now.nowcast).licence) },
+      { name: "Lipas, outdoor places", url: firstUrl(ds.source), licence: str(ds.licence) },
+    ]);
+    if (notes) add(s, notes);
+    add(s, folio());
+  }
+
+  function places(env) {
+    var d = obj(env.data), list = arr(d.places).map(obj).filter(function (p) { return str(p.name); }).slice(0, 8);
+    var s = sheet("places");
+    add(s, el("h1", "c-title", str(env.say) || "Outdoor places"));
+    if (list.length) {
+      tileMap(s, list.map(function (p, i) { return { lat: Number(p.lat), lng: Number(p.lng), name: str(p.name), url: mapsUrl(p.lat, p.lng), n: i + 1 }; }), null);
+      add(s, spotList(list, function (p) { var km = Number(p.kmFromCentre); return (isFinite(km) ? Math.round(km) + " km \u00b7 " : "") + str(p.type).split(/[,(]/)[0].trim(); }));
+    }
+    var note = str(d.note).split(/(?<=\.)\s+/).filter(function (x) { return !/\b[a-z]+_[a-z_]+\b/.test(x); }).join(" ");  // no tool names for people
+    if (note) add(s, el("p", "f-why", note));
+    var notes = sourceNotes([{ name: "Lipas, Finland's register of outdoor places", url: firstUrl(d.source), licence: str(d.licence) }]);
+    if (notes) add(s, notes);
+    add(s, folio());
+  }
+
+  var RENDER = { comparison: contents, business: feature, booking: dateline, aurora: aurora, places: places };
 
   // A tool result's envelope and its first text. A host that drops structuredContent still has the second text
   // block: the same envelope as JSON.

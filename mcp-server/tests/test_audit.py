@@ -3,7 +3,7 @@
 import asyncio
 import json
 import time
-from datetime import UTC, datetime
+from datetime import UTC, datetime, timedelta
 from typing import Any
 
 import httpx
@@ -203,7 +203,8 @@ async def test_pages_carry_security_headers_and_the_receipt_page_a_strict_policy
         page = await h.get("/preview")
         assert "frame-ancestors 'self'" in page.headers["content-security-policy"]
         assert page.headers["x-content-type-options"] == "nosniff"
-        body = {"jsonrpc": "2.0", "id": 1, "method": "tools/call", "params": {"name": "request_booking", "arguments": BOOK}}
+        tomorrow = {**BOOK, "when": (datetime.now(UTC) + timedelta(days=1)).strftime("%Y-%m-%dT12:00")}  # the real clock runs here
+        body = {"jsonrpc": "2.0", "id": 1, "method": "tools/call", "params": {"name": "request_booking", "arguments": tomorrow}}
         head = {"accept": "application/json, text/event-stream", "content-type": "application/json"}
         booked = (await h.post("/mcp", json=body, headers=head)).json()
         url = booked["result"]["structuredContent"]["data"]["receipt"]["url"]

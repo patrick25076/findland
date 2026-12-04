@@ -1,0 +1,63 @@
+"""The tools that read from the FindLand app as they are: names mapped to the app's, no tours or prices on a sky question."""
+
+from collections.abc import Mapping
+from typing import Any, Literal
+
+from findland_mcp.tools import FindLand
+from findland_mcp.upstream import Failed, Outcome, Reply
+
+
+class Recorder:
+    """An upstream that answers every tool with `answer` and keeps what it was sent."""
+
+    mode: Literal["live", "fixture"] = "live"
+
+    def __init__(self, answer: dict[str, Any]) -> None:
+        self.answer = answer
+        self.sent: list[tuple[str, dict[str, Any], bool]] = []
+
+    async def call(self, tool: str, args: Mapping[str, Any], *, write: bool) -> Outcome:
+        self.sent.append((tool, dict(args), write))
+        return Reply(data=self.answer, is_error=False, text="")
+
+
+AURORA = {
+    "summary": "Rovaniemi, tonight: clear from 02:00 to 05:00 and activity is high.",
+    "nights": [{"night": "2026-12-04", "chance": "very good"}],
+    "tours": {"count": 140, "tours": [{"business": "Arctic Road Trips", "price": "180 Euros per person"}], "more": "..."},
+}
+
+
+async def test_aurora_keeps_the_sky_and_drops_the_tour_prices() -> None:
+    up = Recorder(AURORA)
+    env = await FindLand(up).call("aurora_outlook", {"nights": 3})
+    assert env.ok and env.type == "aurora" and env.say.startswith("Rovaniemi, tonight")
+    assert up.sent == [("aurora_outlook", {"nights": 3}, False)]
+    assert env.data is not None and env.data["tours"]["count"] == 140 and "tours" not in env.data["tours"]
+    assert "180" not in str(env.data)
+
+
+async def test_names_are_mapped_to_the_apps_and_places_get_their_card() -> None:
+    up = Recorder({"town": "Rovaniemi", "places": [{"name": "Olkkajärven laavu", "lat": 66.53, "lng": 26.13}]})
+    f = FindLand(up)
+    places = await f.call("find_outdoor_places", {"query": "lean-to", "town": "Rovaniemi", "limit": 3})
+    assert places.ok and places.type == "places" and places.say == "1 free outdoor place in Rovaniemi."
+    await f.call("ask_business", {"id": "door-kuura", "question": "Is pickup included?"})
+    await f.call("check_availability", {"business_id": "door-kuura", "date": "2026-12-05", "people": 2})
+    await f.call("get_availability", {"check_id": "chk_1"})
+    assert [s[:2] for s in up.sent[1:]] == [
+        ("ask_business", {"doorId": "door-kuura", "question": "Is pickup included?"}),
+        ("check_availability", {"businessId": "door-kuura", "date": "2026-12-05", "people": 2}),
+        ("get_availability", {"checkId": "chk_1"}),
+    ]
+
+
+async def test_a_failed_read_is_a_refusal_never_an_empty_answer() -> None:
+    class Down:
+        mode: Literal["live", "fixture"] = "live"
+
+        async def call(self, tool: str, args: Mapping[str, Any], *, write: bool) -> Outcome:
+            return Failed(kind="unavailable", detail="no answer")
+
+    env = await FindLand(Down()).call("aurora_outlook", {})
+    assert not env.ok and env.type == "aurora" and env.refusal is not None

@@ -221,6 +221,11 @@ class FakeUpstream:
                 if bk["status"] == "in_window":
                     bk["cancelUntil"] = "2026-12-04T09:10:00+02:00"
             return self._view(bk)
+        if tool == "aurora_outlook":
+            aurora: dict[str, Any] = json.loads(json.dumps(AURORA))
+            return aurora
+        if tool == "find_outdoor_places":
+            return {**PLACES, "places": PLACES["places"][: int(a.get("limit") or 10)]}
         return {"error": "Unknown tool."}
 
     @staticmethod
@@ -237,3 +242,99 @@ class FakeUpstream:
         }
         out["nextStep"] = steps.get(str(bk["status"]), "")
         return out
+
+
+# The FindLand app's aurora_outlook and find_outdoor_places, in its own shapes, for the preview and the tests. The
+# places are real public places from Lipas; the forecast numbers are a sample night.
+LIPAS: Final = "Lipas, the national register of sports and outdoor facilities (University of Jyv\u00e4skyl\u00e4), https://www.lipas.fi"
+_SPOTS: Final[list[dict[str, Any]]] = [
+    {
+        "name": "Paavalniemen lintutorni",
+        "type": "bird or nature tower",
+        "kmFromCentre": 5.4,
+        "direction": "south-west of the centre",
+        "lat": 66.4660162,
+        "lng": 25.6415192,
+    },
+    {
+        "name": "Olkkaj\u00e4rven laavu",
+        "type": "lean-to shelter with a fireplace",
+        "kmFromCentre": 18.1,
+        "direction": "east of the centre",
+        "lat": 66.5340474,
+        "lng": 26.1294676,
+    },
+    {
+        "name": "Vaattunkiv\u00e4\u00e4ra laavu",
+        "type": "lean-to shelter with a fireplace",
+        "kmFromCentre": 9.6,
+        "direction": "north-east of the centre",
+        "lat": 66.5726,
+        "lng": 25.8886,
+    },
+]
+AURORA: Final[dict[str, Any]] = {
+    "place": "Rovaniemi",
+    "lat": 66.5,
+    "lng": 25.73,
+    "summary": "Rovaniemi, tonight, Friday 4 December: clear from 02:00 to 05:00 and activity is high. Go north of the city lights.",
+    "now": {
+        "darkNow": False,
+        "line": "NOAA's model for 11:06: 0 % chance of visible aurora over Rovaniemi right now; it is still daylight.",
+        "nowcast": {"sourceUrl": "https://services.swpc.noaa.gov/json/ovation_aurora_latest.json", "licence": "US government public data"},
+    },
+    "nights": [
+        {
+            "night": "2026-12-04",
+            "label": "tonight, Friday 4 December",
+            "chance": "very good",
+            "numbers": {"kp": 3.7, "kpNeededOverhead": 1.5, "cloudPercent": 25, "moonLitPercent": 15},
+            "bestHours": {"from": "02:00", "to": "05:00"},
+            "darkness": {"darkFrom": "17:00", "darkTo": "08:00", "darkHours": 15},
+            "advice": "Clear from 02:00 to 05:00 and activity is high. Go north of the city lights.",
+            "cloud": {"sourceUrl": "https://opendata.fmi.fi/wfs", "licence": "CC BY 4.0"},
+            "kpSource": {
+                "sourceUrl": "https://services.swpc.noaa.gov/products/noaa-planetary-k-index-forecast.json",
+                "licence": "US government public data",
+            },
+        },
+        {
+            "night": "2026-12-05",
+            "label": "Saturday 5 December",
+            "chance": "fair",
+            "numbers": {"kp": 2.3, "kpNeededOverhead": 1.5, "cloudPercent": 60, "moonLitPercent": 8},
+        },
+        {
+            "night": "2026-12-06",
+            "label": "Sunday 6 December",
+            "chance": "low",
+            "numbers": {"kp": 1.3, "kpNeededOverhead": 1.5, "cloudPercent": 95, "moonLitPercent": 3},
+        },
+    ],
+    "darkSpots": {
+        "closest": {**_SPOTS[0], "map": "https://www.google.com/maps/search/?api=1&query=66.4660162,25.6415192"},
+        "spots": [{**x, "map": f"https://www.google.com/maps/search/?api=1&query={x['lat']},{x['lng']}"} for x in _SPOTS[1:]],
+        "source": LIPAS,
+        "licence": "CC BY 4.0",
+    },
+    "tours": {"count": 140, "tours": [{"business": "Sample tours", "price": "99 euro per person"}]},
+}
+PLACES: Final[dict[str, Any]] = {
+    "town": "Rovaniemi",
+    "source": LIPAS,
+    "licence": "CC BY 4.0",
+    "total": len(_SPOTS),
+    "places": [
+        {
+            "id": f"lipas-{i}",
+            "name": x["name"],
+            "type": x["type"],
+            "kmFromCentre": round(float(x["kmFromCentre"])),
+            "lat": x["lat"],
+            "lng": x["lng"],
+            "bookable": False,
+        }
+        for i, x in enumerate(_SPOTS)
+    ],
+    "note": "Public outdoor places, information only. They are not businesses and cannot be booked. For guided tours use find_businesses.",
+}
