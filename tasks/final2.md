@@ -5,6 +5,22 @@ on the demo path: the review before the 19:00 submission
 
 # final2: review before submission (4 December, 17:10 to 18:15 Finnish time)
 
+## The five likeliest demo failures tonight, and what to do
+
+1. **A cold, slow call on stage** (`whats_on` 13 s, `aurora_outlook` 6.6 s, `get_there` 3 s even warm). Call whats_on, aurora_outlook, town_now and find_businesses once at 21:00 and demo only warm ones.
+2. **/live shows "0 credits, Wallet empty" or an empty header.** At 21:00 open /demo-business/reset, Stage calls ON, "Set wallet to 30 credits", reload /live, wait 10 s. Stage calls switch off by themselves after 30 minutes: switch on again.
+3. **book_for_me meets a bot check or a bank approval** (act1 met both). Never run it live without the owner at the window. Have the recording ready and say "we stop before paying" first.
+4. **A judge asks about users or money.** Say: "ChatGPT and Claude made 89 calls today, mostly our own testing; no paying customers; CREEM is in test mode." Do not say "89 callers" (the caller figure is probably inflated). /stats now shows small numbers for the filtered counter and the earlier counter beside it, both labelled.
+5. **A judge opens /owners, /map or asks about Levi's outdoor places.** /owners and the map now list the town files only. find_outdoor_places for another town still refuses vaguely (note to Ioan); avoid asking it for Levi on stage. A deploy landing mid-pitch can also break a page: freeze main at 20:30.
+
+## Lead's fixes at 17:45 (A to D)
+
+- **A, /stats.** My change started a fresh counter (`findland:usage2:`) and left the old one untouched; it did not delete or filter real calls. The old counter is read again and shown on /stats as "Earlier today, from ChatGPT 46 / Claude 43 / other clients 1,261, 89 callers", labelled as counted before our own test clients were split out. Read from the store, nothing estimated. **True numbers for today: ChatGPT 46 calls, Claude 43 calls (counter client names, read at 17:15 before my change, and unchanged since); they include the team's own testing in both apps, and the number of real outside people is not known.** After the split: ChatGPT 2, Claude 0, other 2 (counted apart). Shipped 517eef0.
+- **B, junk and demo businesses.** `mergedDoors()` (src/landing/town-count.ts) used the town file plus every door in the store, so a stray search or a demo door landed in /owners, the map list, the home page ring and the town count. It now keeps only doors the town file has (a stored copy still overrides). The /owners no-JS list uses the same set. `/live` reads the store itself (the demo farm must stay on it) and was left alone. Shipped 91a7c6d.
+- **C, figures.** `src/site/figures.ts`: 34 tools (29 for everyone, 5 for the pass), 20 towns; /features and /vision read it, and the two scripts that overwrote the count with a shorter live list are cut. README, llms.txt and agents.md already say 29 plus 5 (34). Business counts, checked live after the deploy: /map 2,036 in 20 towns, Rovaniemi 846 (the town files); README and llms.txt now say 2,036 and 846; /owners and /features /vision read clean (no Forbes, no lost dog, no demo business; 34 tools). /live still counts from the store (706 / 943): Ioan's page, listed above.
+- **D, /vision** title and headline: "How assistants get things done in the physical economy."
+- **E, F** left alone: the sitemap (guides1) and /live. /live problems for Ioan: at 390 px the header block is clipped; empty for about 6 s; broken logo (huskypark.fi/favicon.ico); "0 credits, Wallet empty" until reset; its counts (706 can be booked, 943 found, 688 + 237 + 18 email) do not add up to each other.
+
 Believed nothing in the task files. Everything below was called or opened. My own test calls used client names that now count as "our tests" on /stats.
 
 ## Top findings (ranked by what a judge sees)

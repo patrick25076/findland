@@ -106,7 +106,7 @@ Keenable is how Findland knows a business exists and what it sells. Nothing is t
 | **Find** | Keenable Search finds a business's own website from a name or a need ("husky safari Rovaniemi") |
 | **Read** | Keenable Fetch reads the right pages into a typed profile: offers, prices, hours, phone, how they take bookings |
 | **Prove** | Every fact keeps a link to the page it came from. 9,300+ facts, all sourced |
-| **Scale** | The same build ran over a whole town (780+ businesses in Rovaniemi in one day), then over 19 more Lapland towns and resorts: about 2,000 businesses |
+| **Scale** | The same build ran over a whole town (846 businesses in Rovaniemi in one day), then over 19 more Lapland towns and resorts: 2,036 businesses in all |
 | **Compare** | Keenable SELECT builds price tables across the town (15 husky safaris, €65 to €328) |
 | **Stay true** | Keenable Monitors watch a page and update the profile when it changes. Shown live on our own demo business page, not run over the real businesses |
 | **Answer** | "Do they take children under five?" is answered from the business's own site, read at that moment |
@@ -154,7 +154,7 @@ market. The same rails work for any business that takes bookings by phone.
 ## What is real today
 
 - Live at [findland.app](https://findland.app), with a public connector anyone can add.
-- About 2,000 businesses in 20 Lapland towns and resorts with sourced facts, 780+ of them in Rovaniemi. Search answers in under a second.
+- 2,036 businesses in 20 Lapland towns and resorts with sourced facts, 846 of them in Rovaniemi (the town files, as /map counts them). Search answers in under a second.
 - Real phone calls with a speech to speech voice (Gemini 4 Live), a browser that fills web forms, and email.
 - Real CREEM credits, checkout and webhooks, in test mode.
 - Every FindLand tool in one connector (34 today: 29 for everyone and 5 for the team pass and the Findland Pass, listed in the [server card](https://mcp.findland.app/mcp/server-card)), live data with no key: NOAA's aurora oval every 5 minutes, Fintraffic trains and
