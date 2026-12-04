@@ -1,6 +1,7 @@
 // Runs check_availability for real against operators' booking systems and prints one table row each.
 // pnpm dlx tsx scripts/availability/prove.mts [date] [people] [bokun|fareharbor|more]
 import { checkAvailability, defaultDeps } from "@/availability/check";
+import { memoryLimitStore } from "@/availability/limits";
 
 const date = process.argv[2] ?? "2026-12-06";
 const people = Number(process.argv[3] ?? 2);
@@ -30,8 +31,7 @@ const SETS: Record<string, [string, string][]> = {
   ],
 };
 // The proof does not write to the shared store: its own memory, no browser.
-const mem = new Map<string, string>();
-const store = { getCached: async (k: string) => mem.get(k) ?? null, setCached: async (k: string, v: string) => void mem.set(k, v) };
+const store = memoryLimitStore();
 const deps = { ...defaultDeps(), store, startBrowser: undefined, getDoor: async () => null };
 
 console.log("| Operator | System | Date, people | What came back | Seconds |\n|---|---|---|---|---|");

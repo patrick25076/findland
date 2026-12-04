@@ -73,16 +73,20 @@ export async function readFareharbor(op: FareharborOperator, product: Product, d
   const from = typeof low === "number" ? low / 10 ** (preview?.details?.currency_decimal_places ?? 2) : undefined;
 
   const hhmm = (s: string) => s.slice(11, 16);
-  const times: AvailabilityTime[] = day.availabilities
+  const sorted = day.availabilities
     .map((s, i) => {
       const isOpen = open.includes(s);
       const first = s === open[0];
-      const fits = isOpen && (!first || seats === undefined || seats >= people);
+      // Seats are known for the first open time only. For one person an open time is enough; for more we say
+      // "free" only where the seats were read.
+      const known = first && seats !== undefined;
+      const fits = isOpen && (known ? seats! >= people : people === 1);
+      const unsure = isOpen && !known && people > 1;
       return {
         time: hhmm(s.start_at),
         free: fits,
         seatsLeft: first ? seats : undefined,
-        bookingUrl: fits ? slotPage(op, product.id, s.pk) : undefined,
+        bookingUrl: fits || unsure ? slotPage(op, product.id, s.pk) : undefined,
         note: s.is_sold_out
           ? "sold out"
           : s.is_bookable_only_by_phone
@@ -91,21 +95,29 @@ export async function readFareharbor(op: FareharborOperator, product: Product, d
               ? "waiting list only"
               : !s.is_bookable
                 ? "not bookable online"
-                : !fits
-                  ? `only ${seats} left`
-                  : !first || seats === undefined
-                    ? "open on their page, seats not shown"
-                    : undefined,
+                : unsure
+                  ? `open on their page, room for ${people} not confirmed`
+                  : !fits
+                    ? `only ${seats} left`
+                    : !known
+                      ? "open on their page, seats not shown"
+                      : undefined,
+        unsure,
         order: i,
       };
     })
-    .sort((a, b) => a.time.localeCompare(b.time) || a.order - b.order)
-    .map(({ order: _order, ...t }) => t);
-  const free = times.filter((t) => t.free);
-  const available = free.length > 0;
+    .sort((a, b) => a.time.localeCompare(b.time) || a.order - b.order);
+  const free = sorted.filter((t) => t.free);
+  const maybe = sorted.filter((t) => t.unsure);
+  const times: AvailabilityTime[] = sorted.map((t) => ({ time: t.time, free: t.free, seatsLeft: t.seatsLeft, bookingUrl: t.bookingUrl, note: t.note }));
+  // null: some times are open but we did not read how many seats they have.
+  const available = free.length > 0 ? true : maybe.length > 0 ? null : false;
 
   let note: string;
-  if (available) note = `Open on ${date}: ${free.map((t) => t.time).join(", ")}.${seats !== undefined ? ` ${seats} seats left at ${hhmm(open[0].start_at)}.` : ""}`;
+  const also = maybe.length ? ` Also open, room for ${people} not confirmed: ${maybe.map((t) => t.time).join(", ")}.` : "";
+  if (available) note = `Open on ${date}: ${free.map((t) => t.time).join(", ")}.${seats !== undefined ? ` ${seats} seats left at ${hhmm(open[0].start_at)}.` : ""}${also}`;
+  else if (available === null)
+    note = `Open online on ${date} at ${maybe.map((t) => t.time).join(", ")}, but we could not confirm there is room for ${people}: their page shows the seats when you pick the time.${seats !== undefined ? ` ${hhmm(open[0].start_at)} has only ${seats} left.` : ""}`;
   else if (times.length > 0) note = `No room for ${people} online on ${date}. ${times.map((t) => `${t.time}: ${t.note ?? "not free"}`).join(", ")}.`;
   else note = `Not bookable online on ${date}: their calendar shows nothing on sale that day. It does not say if that means sold out, closed or not running.`;
 
@@ -121,8 +133,8 @@ export async function readFareharbor(op: FareharborOperator, product: Product, d
         : "Their page shows the price after you pick the tickets.",
     otherFreeDates: [],
     sourceUrl: page,
-    bookingUrl: free[0]?.bookingUrl ?? page,
-    bookingUrlOpens: free[0]?.bookingUrl ? `${op.name}'s own booking page, already on ${date} at ${free[0].time}. Choose the tickets there and pay ${op.name} directly. Findland takes no money.` : undefined,
+    bookingUrl: (free[0] ?? maybe[0])?.bookingUrl ?? page,
+    bookingUrlOpens: (free[0] ?? maybe[0])?.bookingUrl ? `${op.name}'s own booking page, already on ${date} at ${(free[0] ?? maybe[0]).time}. Choose the tickets there and pay ${op.name} directly. Findland takes no money.` : undefined,
     note,
   };
 }

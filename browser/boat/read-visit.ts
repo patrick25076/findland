@@ -76,16 +76,19 @@ const browser = await chromium.launch({
   args: ["--no-first-run", "--no-default-browser-check", "--window-position=0,0", "--window-size=1920,1080", "--start-maximized"],
 });
 try {
-  const ctx = await browser.newContext({ viewport: null });
+  const ctx = await browser.newContext({ viewport: null, serviceWorkers: "block" });
   ctx.setDefaultTimeout(4000);
   await ctx.route("**/*", (route) => {
     const r = route.request();
     const why = r.url().startsWith("http") ? blockedRequest(r.method(), r.url(), rules) : null;
     if (why) { out.blockedRequests++; return route.abort(); }
-    if (page && r.isNavigationRequest() && r.frame() === page.mainFrame() && !hosts.includes(hostOf(r.url()))) { out.blockedRequests++; return route.abort(); }
+    // No frame, tab or popup may load a page from a site that is not on the read list.
+    if (r.isNavigationRequest() && r.url().startsWith("http") && !hosts.includes(hostOf(r.url()))) { out.blockedRequests++; return route.abort(); }
     return route.continue();
   });
   page = await ctx.newPage();
+  // One tab only: anything the page opens is closed at once.
+  ctx.on("page", (p) => { if (p !== page) { out.blockedRequests++; p.close().catch(() => {}); } });
   page.on("response", async (res) => {
     for (const c of capture) {
       if (!new RegExp(c.pattern).test(res.url())) continue;
@@ -113,7 +116,7 @@ try {
     if (n === 0) return "missing";
     const el = pick === "last" ? all.last() : all.first();
     const target = await el.evaluate((e) => ({
-      tag: e.tagName, type: e.getAttribute("type") ?? "", text: (e.innerText ?? e.textContent ?? "").slice(0, 120),
+      tag: e.tagName, type: e.getAttribute("type") ?? "", submits: e.tagName === "BUTTON" && e.type === "submit" && Boolean(e.closest("form")), text: (e.innerText ?? e.textContent ?? "").slice(0, 120),
       label: e.getAttribute("aria-label") ?? "", name: e.getAttribute("name") ?? "", id: e.id ?? "",
       placeholder: e.getAttribute("placeholder") ?? "", href: e.getAttribute("href") ?? "",
       editable: e.isContentEditable, inForm: Boolean(e.closest("form")), disabled: Boolean(e.disabled),
@@ -189,13 +192,13 @@ export async function readPageOnBoat(input: ReadInput): Promise<ReadVisit> {
       machines.liveUrl(machineId).catch(() => ""),
       machines
         .writeFile(machineId, `${REMOTE_DIR}/remote-read.mjs`, remoteScript())
-        .then(() => machines.run(machineId!, `cd ${REMOTE_DIR} && npm i playwright-core@1.65.2 --no-audit --no-fund --silent`, { timeoutSeconds: 60 })),
+        .then(() => machines.run(machineId!, `cd ${REMOTE_DIR} && npm i playwright-core@1.65.2 --no-audit --no-fund --silent`, { timeoutSeconds: 40 })),
     ]);
     if (liveUrl) onLive?.(liveUrl);
     const shotPath = `${REMOTE_DIR}/shot.jpg`;
     const run = await machines.run(machineId, `cd ${REMOTE_DIR} && node remote-read.mjs`, {
       stdin: JSON.stringify({ url: job.url, steps: job.steps, capture: job.capture, rules, hosts: READ_ONLY_HOSTS, shotPath }),
-      timeoutSeconds: 75,
+      timeoutSeconds: 50,
     });
     const lastLine = run.stdout.trim().split("\n").pop() ?? "";
     let parsed;

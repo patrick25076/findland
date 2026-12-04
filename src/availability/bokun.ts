@@ -55,7 +55,7 @@ export type BokunDeps = {
 
 export type BokunRead = {
   offer: { id: string; name: string; duration?: string };
-  available: boolean;
+  available: boolean | null;
   times: AvailabilityTime[];
   pricePerPerson?: number;
   total?: number;

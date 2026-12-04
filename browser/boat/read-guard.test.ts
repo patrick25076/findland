@@ -49,6 +49,11 @@ test("blocked: pay, buy, confirm, submit order, add to cart, checkout, book now,
   assert.ok(blockedAction(click({ tag: "A", text: "", href: "/cart" }), rules));
 });
 
+test("blocked: a button with no type inside a form, because the browser would submit the form", () => {
+  assert.equal(blockedAction({ do: "click", target: { tag: "BUTTON", type: "", text: "15", inForm: true, submits: true } }, READ_RULES), "a submit button");
+  assert.equal(blockedAction({ do: "click", target: { tag: "BUTTON", type: "", text: "15", inForm: false, submits: false } }, READ_RULES), null);
+});
+
 test("allowed: a day, a time, plus and minus people, next month, back to the calendar", () => {
   const ok: ReadAction["target"][] = [
     { tag: "BUTTON", type: "button", text: "9\n€159.00" },

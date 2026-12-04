@@ -16,6 +16,8 @@ Arguments:
 Answer (structuredContent), fields you can count on:
 - `status`: `done` | `choose_offer` | `checking` | `could_not_read` | `no_live_check` | `limit`
 - `available`: `true`, `false`, or `null` when we could not read it. Never show "free" or "full" when it is null.
+  With `status: done` and `available: null` (FareHarbor, groups): times are open online but room for the
+  group is not confirmed. Show `note` and the link.
 - `note`: one plain line, ready to show
 - `times`: `[{ time: "20:00", free: true, seatsLeft: 6, note?: "only 1 left", bookingUrl?: "..." }]`.
   `bookingUrl` on a time opens the operator's page already on that date and time (FareHarbor operators).

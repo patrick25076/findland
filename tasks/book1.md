@@ -107,6 +107,31 @@ in 5.1 s, open at 08:45, 2 seats left, link to that time. For Santa Claus Reinde
 
 Tests now: `pnpm dlx tsx --test browser/boat/read-guard.test.ts src/availability/check.test.ts`: 19 pass, 0 fail.
 
+## Shipped 5: fixes from an independent review of the read only rule
+A second agent reviewed the guard and the limits without my notes. What it found and what changed:
+- The daily cap, the 4 browser slots and "one browser per check" were read-then-write: 50 calls at the same
+  instant could pass all three. Now each is taken with "set if not there yet" in Redis. Test: 20 calls at once
+  against a cap of 5 take exactly 5; 10 at once take exactly 4 browser slots.
+- When their booking system refused us (an error status such as 403 or 429) the code fell back to a browser.
+  That is a way round a no. Now it answers `could_not_read` and starts no browser. Test added.
+- A "checking" answer could hang for 15 minutes when the server cut the visit off. Now it is kept 150 seconds
+  and the visit's own time limits fit inside the 120 second server limit.
+- FareHarbor said "free" for a group at times whose seats we had not read. Now a time is "free" for more than
+  one person only where the seats were read. Other open times say "room for N not confirmed", and when no
+  time is confirmed the answer is `available: null` with that sentence. Test added. Real run for 6 people on
+  7 December: Arctic Attitude "No room for 6 online. 08:45: only 2 left".
+- The browser could report "not available" from the wrong month. Now, when the page never showed the asked
+  day, the answer is `could_not_read`.
+- Guard: a button with no type inside a form counts as a submit button and is refused. Service workers are
+  blocked. No frame, tab or popup may load a page from a site off the read list, and extra tabs are closed.
+- Real browser run after the changes (Sunny Safari, 11 December, 3 people): done in 18.2 s, free at 20:00,
+  €477, clicks "one more person" twice and "day 11", 0 refused, 7 requests stopped, 0 machines left.
+
+Tests now: `pnpm dlx tsx --test browser/boat/read-guard.test.ts src/availability/check.test.ts`: 23 pass, 0 fail.
+
+Known and left as it is: the 2 second rule counts visits. One browser visit loads a page, and a page makes
+many requests at once, as it does for any visitor. The fast path sends one request every 2 seconds.
+
 ## Not done yet
 - Bokun links do not preselect the date and people: Bokun's page has no address parameter for it that I could
   find. The answer says "Pick the date and people there". FareHarbor links do open the chosen date and time.
@@ -119,8 +144,9 @@ Tests now: `pnpm dlx tsx --test browser/boat/read-guard.test.ts src/availability
   seller to the business: Christmas House Safaris, Northern Lights Experience, Aurora eMotion, Séjour de Rêve
   Laponie, Lapland Glow Chalets.
 - People are counted as adults. Child prices are named in priceNote, not calculated.
-- Limits are kept with read-then-write in the store, not an atomic counter: two servers at the same instant
-  could let one extra request through.
+- The 2 second gap per site is still read-then-write across servers: two servers at the same instant could
+  each send one request. The daily cap and the browser slots are exact.
+- FareHarbor: seats are read for the first open time only, to stay under 8 seconds.
 
 ## The lead must decide
 - Nothing to set on Vercel. Optional off switch: `AVAILABILITY_BROWSER=off`.

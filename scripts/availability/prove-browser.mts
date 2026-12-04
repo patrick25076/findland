@@ -5,14 +5,15 @@ import { readPageOnBoat } from "../../browser/boat/read-visit";
 import { getBoat } from "../../browser/boat/machines";
 import { runBrowserCheck } from "@/availability/browser-check";
 import { checkIdFor } from "@/availability/check";
+import { memoryLimitStore } from "@/availability/limits";
 import { operatorFor, pickProduct } from "@/availability/operators";
 
 const [businessId = "door-sunnysafari-fi", offer = "chasing aurora with photographer", date = "2026-12-09", peopleArg = "2", shot = ""] = process.argv.slice(2);
 const people = Number(peopleArg);
 const op = operatorFor(businessId)!;
 const product = pickProduct(op, offer, date)!;
-const mem = new Map<string, string>();
-const store = { getCached: async (k: string) => mem.get(k) ?? null, setCached: async (k: string, v: string) => void mem.set(k, v) };
+const store = memoryLimitStore();
+const mem = store.mem;
 const checkId = checkIdFor(businessId, String(product.id), date, people);
 let visitSeen: unknown;
 const out = await runBrowserCheck(

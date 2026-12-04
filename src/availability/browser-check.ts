@@ -37,6 +37,13 @@ export function bokunJob(op: Operator, product: Product, date: string, people: n
   };
 }
 
+/** True when the calendar the page loaded has the asked day in it. */
+export function showsDay(monthJson: unknown, date: string): boolean {
+  const weeks = (monthJson as { calendar?: { weeks?: { days?: { dateObj?: number }[] }[] } } | undefined)?.calendar?.weeks;
+  if (!Array.isArray(weeks)) return false;
+  return weeks.some((w) => (w.days ?? []).some((d) => typeof d.dateObj === "number" && new Date(d.dateObj).toISOString().slice(0, 10) === date));
+}
+
 export type BrowserDeps = {
   store: LimitStore;
   read: typeof readPageOnBoat;
@@ -91,7 +98,7 @@ export async function runBrowserCheck(pending: Availability, appUrl: string, dep
   });
   if (!op || !product) return failed("we have no steps for their booking system");
 
-  const slot = await takeBrowserSlot(deps.store, checkId);
+  const slot = await takeBrowserSlot(deps.store);
   if (slot === null) return failed("all 4 of our browsers are busy, try again in a minute");
   const latest: LatestCheck = { checkId, businessName: pending.businessName, offer: pending.offer?.name, date: pending.date, people: pending.people, status: "checking", startedAt: deps.now().toISOString() };
   try {
@@ -108,6 +115,12 @@ export async function runBrowserCheck(pending: Availability, appUrl: string, dep
       return out;
     }
     const asked = visit.captured.monthQuantity === pending.people;
+    // The page may have opened on another month than we counted from: then it never showed the day we asked.
+    if (asked && !showsDay(visit.captured.month, pending.date)) {
+      const out = { ...failed("their page did not show that day", visit), screenshotUrl };
+      await setLatest(deps.store, { ...latest, status: out.status, note: out.note, screenshot: kept });
+      return out;
+    }
     const read = asked ? summarizeBokunRaw(op, product, pending.date, pending.people, visit.captured.tour, visit.captured.month) : null;
     if (!read) {
       const out = { ...failed(asked ? "their page loaded in a form we could not read" : `their page would not take ${pending.people} people`, visit), screenshotUrl };

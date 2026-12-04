@@ -4,7 +4,7 @@ import { AvailabilitySchema, type Availability } from "@/contracts/availability"
 import type { Door } from "@/contracts/door";
 import { bokunPage, readBokun, type BokunDeps } from "@/availability/bokun";
 import { fareharborPage, readFareharbor } from "@/availability/fareharbor";
-import { takeDailyCheck, waitForSite, type LimitStore } from "@/availability/limits";
+import { sharedLimitStore, takeDailyCheck, waitForSite, type LimitStore } from "@/availability/limits";
 import { offerList, operatorFor, pickProduct, type Operator, type Product } from "@/availability/operators";
 import { appUrl } from "@/owner-channel/form/boat-channel";
 import { sharedStore } from "@/store/shared";
@@ -26,6 +26,8 @@ export const CheckInput = z.object({
 export const CheckIdInput = z.object({ checkId: z.string().min(1).describe("checkId from check_availability") });
 
 export const CACHE_SECONDS = 15 * 60;
+// A browser visit is cut off after 2 minutes. A "checking" answer older than that is dropped, so it cannot hang.
+export const PENDING_SECONDS = 150;
 const SYSTEM_NAME = { bokun: "Bokun", fareharbor: "FareHarbor" } as const;
 
 /** The operator's own booking page for one tour, nothing filled in. */
@@ -56,7 +58,7 @@ async function cached(store: LimitStore, checkId: string): Promise<Availability 
 }
 
 const keep = (store: LimitStore, a: Availability) =>
-  store.setCached(checkKey(a.checkId!), JSON.stringify(a), CACHE_SECONDS).catch((e: unknown) => console.log(`[availability] cache set error ${String(e)}`));
+  store.setCached(checkKey(a.checkId!), JSON.stringify(a), a.status === "checking" ? PENDING_SECONDS : CACHE_SECONDS).catch((e: unknown) => console.log(`[availability] cache set error ${String(e)}`));
 
 const plainLink = (door: Door | null) => door?.website;
 
@@ -166,13 +168,18 @@ export async function checkAvailability(input: z.infer<typeof CheckInput>, deps:
       note: read.note,
       nextStep: read.available
         ? "Give the traveller the times, the price and bookingUrl. Seats are not held: say when it was read."
-        : "Offer another date from otherFreeDates, or another business.",
+        : read.available === null
+          ? "Say the times are open online but room for the group is not confirmed, and give bookingUrl to see the seats."
+          : "Offer another date from otherFreeDates, or another business.",
     };
     await keep(deps.store, out);
     return out;
   } catch (e) {
     const why = e instanceof Error && e.name === "TimeoutError" ? "their booking system did not answer in time" : e instanceof Error ? e.message : String(e);
-    const pending = input.useBrowser ? null : await viaBrowser();
+    // A browser is the fallback only when their system was slow or answered in a new form. When it refuses us
+    // (an error status such as 403 or 429) we stop: a browser would be a way round their no.
+    const refused = e instanceof Error && /answered \d{3}/.test(e.message);
+    const pending = input.useBrowser || refused ? null : await viaBrowser();
     if (pending) return pending;
     const out: Availability = {
       ...common,
@@ -226,8 +233,8 @@ export async function getAvailability(input: z.infer<typeof CheckIdInput>, deps:
 export function defaultDeps(): CheckDeps {
   return {
     getDoor: (id) => sharedStore.getDoor(id),
-    store: sharedStore,
-    bokun: { fetch, gate: (site) => waitForSite(sharedStore, site) },
+    store: sharedLimitStore(),
+    bokun: { fetch, gate: (site) => waitForSite(sharedLimitStore(), site) },
     now: () => new Date(),
     startBrowser: startBrowserVisit,
   };

@@ -2,7 +2,8 @@ import { after } from "next/server";
 import { z } from "zod";
 import { readPageOnBoat } from "../../../../../browser/boat/read-visit";
 import { runBrowserCheck } from "@/availability/browser-check";
-import { browserAllowed, storeCheck, storedCheck } from "@/availability/check";
+import { PENDING_SECONDS, browserAllowed, storeCheck, storedCheck } from "@/availability/check";
+import { sharedLimitStore } from "@/availability/limits";
 import { appUrl } from "@/owner-channel/form/boat-channel";
 import { sharedStore } from "@/store/shared";
 
@@ -18,22 +19,22 @@ export async function POST(req: Request) {
   if (!parsed.success) return Response.json({ error: "Send { checkId }" }, { status: 400 });
   const { checkId } = parsed.data;
   if (!browserAllowed()) return Response.json({ error: "No browser can be used here" }, { status: 503 });
-  const pending = await storedCheck(sharedStore, checkId);
+  const store = sharedLimitStore();
+  const pending = await storedCheck(store, checkId);
   if (!pending || pending.status !== "checking") return Response.json({ error: "No waiting check with this id" }, { status: 404 });
-  const claim = `avail:browsing:${checkId}`;
-  if (await sharedStore.getCached(claim).catch(() => null)) return Response.json({ checkId, started: false }, { status: 202 });
-  await sharedStore.setCached(claim, "1", 120);
+  // One browser per check: the claim outlives the stored "checking" answer, so the same check cannot start a second one.
+  if (!(await store.claim(`avail:browsing:${checkId}`, PENDING_SECONDS + 30).catch(() => false))) return Response.json({ checkId, started: false }, { status: 202 });
 
   after(async () => {
     try {
-      const out = await runBrowserCheck(pending, appUrl(), { store: sharedStore, read: readPageOnBoat, now: () => new Date() });
-      await storeCheck(sharedStore, out);
+      const out = await runBrowserCheck(pending, appUrl(), { store, read: readPageOnBoat, now: () => new Date() });
+      await storeCheck(store, out);
       await sharedStore
         .log({ kind: "owner", doorId: pending.businessId, text: `A browser read ${pending.businessName}'s own booking page for ${pending.date}, ${pending.people} people, and stopped there: ${out.note}` })
         .catch(() => {});
     } catch (e) {
       console.log(`[availability] browser ${checkId} error ${(e as Error).message}`);
-      await storeCheck(sharedStore, {
+      await storeCheck(store, {
         ...pending,
         status: "could_not_read",
         note: `We could not read ${pending.businessName}'s booking page, so we do not know if ${pending.date} is free. Check on their own page.`,

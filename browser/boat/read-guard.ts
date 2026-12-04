@@ -17,6 +17,8 @@ export type ReadAction = {
     href?: string;
     editable?: boolean;
     inForm?: boolean;
+    // A button inside a form with no type set: the browser treats it as a submit button.
+    submits?: boolean;
   };
 };
 
@@ -55,7 +57,7 @@ export function blockedAction(action: ReadAction, rules: ReadRules): string | nu
   const typing = ["text", "email", "tel", "password", "search", "url", "number", "date", "time", "datetime-local", "month", "week", ""];
   if (tag === "textarea" || t.editable === true || (tag === "input" && typing.includes(type))) return "a field you type into";
   if (tag === "input" && ["submit", "image", "file"].includes(type)) return "a submit control";
-  if (tag === "button" && type === "submit" && t.inForm !== false) return "a submit button";
+  if (tag === "button" && ((type === "submit" && t.inForm !== false) || t.submits === true)) return "a submit button";
   const said = [t.text, t.label, t.name, t.id, t.placeholder].map((v) => (v || "").toLowerCase().replace(/\s+/g, " ").trim());
   const visible = [said[0], said[1]].join(" | ");
   for (const w of rules.blockedWords) {

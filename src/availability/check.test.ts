@@ -2,7 +2,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { checkAvailability, getAvailability, type CheckDeps } from "@/availability/check";
-import { DAILY_CAP, MAX_BROWSERS, SITE_GAP_MS, freeBrowserSlot, takeBrowserSlot, takeDailyCheck, waitForSite } from "@/availability/limits";
+import { DAILY_CAP, MAX_BROWSERS, SITE_GAP_MS, freeBrowserSlot, memoryLimitStore, takeBrowserSlot, takeDailyCheck, waitForSite } from "@/availability/limits";
 import { operatorFor, pickProduct } from "@/availability/operators";
 
 const DAY = Date.UTC(2026, 11, 6);
@@ -27,11 +27,12 @@ const activity = {
 };
 
 function deps(slots: ReturnType<typeof slot>[]) {
-  const mem = new Map<string, string>();
+  const store = memoryLimitStore();
+  const mem = store.mem;
   const calls: { url: string; method: string; body?: string }[] = [];
   const d: CheckDeps = {
     getDoor: async () => null,
-    store: { getCached: async (k) => mem.get(k) ?? null, setCached: async (k, v) => void mem.set(k, v) },
+    store,
     now: () => new Date("2026-12-04T10:00:00Z"),
     bokun: {
       gate: async () => 0,
@@ -168,9 +169,46 @@ test("FareHarbor: times, seats of the first open time, a link that opens that ti
   for (const c of calls) assert.equal(c.method, "GET");
 });
 
+test("FareHarbor: a group is told free only where the seats were read", async () => {
+  const { d } = deps([]);
+  d.bokun.fetch = (async (url: string) => {
+    if (url.includes("/availabilities/date/"))
+      return Response.json({
+        availabilities: [
+          { pk: 11, start_at: "2026-12-06T08:45:00", is_bookable: true },
+          { pk: 12, start_at: "2026-12-06T13:00:00", is_bookable: true },
+        ],
+      });
+    if (url.includes("/availabilities/11/")) return Response.json({ availability: { bookable_capacity: 2 } });
+    return Response.json({ items: [] });
+  }) as typeof fetch;
+  const r = await checkAvailability({ businessId: "door-arcticattitude-com", date: "2026-12-06", people: 6, offer: "5km husky sledding tour" }, d);
+  assert.equal(r.available, null);
+  assert.deepEqual(r.times.map((t) => [t.time, t.free]), [["08:45", false], ["13:00", false]]);
+  assert.match(r.note, /could not confirm there is room for 6/);
+  assert.match(r.bookingUrl!, /availability\/12\/book/);
+});
+
+test("a refusal from their booking system does not start a browser", async () => {
+  const { d } = deps([slot("20:00", 6)]);
+  let started = 0;
+  d.startBrowser = async () => (started++, true);
+  d.bokun.fetch = (async () => new Response("no", { status: 403 })) as typeof fetch;
+  const r = await checkAvailability(ask, d);
+  assert.equal(r.status, "could_not_read");
+  assert.equal(started, 0);
+});
+
+test("a burst of checks at the same instant cannot pass the daily cap or the 4 browsers", async () => {
+  const store = memoryLimitStore();
+  const taken = await Promise.all(Array.from({ length: 20 }, () => takeDailyCheck(store, 5)));
+  assert.equal(taken.filter(Boolean).length, 5);
+  const slots = await Promise.all(Array.from({ length: 10 }, () => takeBrowserSlot(store)));
+  assert.equal(slots.filter((s) => s !== null).length, MAX_BROWSERS);
+});
+
 test("one request per site every 2 seconds", async () => {
-  const mem = new Map<string, string>();
-  const store = { getCached: async (k: string) => mem.get(k) ?? null, setCached: async (k: string, v: string) => void mem.set(k, v) };
+  const store = memoryLimitStore();
   const t0 = Date.now();
   await waitForSite(store, "example.test");
   await waitForSite(store, "example.test");
@@ -178,14 +216,13 @@ test("one request per site every 2 seconds", async () => {
 });
 
 test("at most 4 browsers at once, and a daily count", async () => {
-  const mem = new Map<string, string>();
-  const store = { getCached: async (k: string) => mem.get(k) ?? null, setCached: async (k: string, v: string) => void mem.set(k, v) };
+  const store = memoryLimitStore();
   const slots = [];
-  for (let i = 0; i < MAX_BROWSERS; i++) slots.push(await takeBrowserSlot(store, `c${i}`));
+  for (let i = 0; i < MAX_BROWSERS; i++) slots.push(await takeBrowserSlot(store));
   assert.deepEqual(slots, [0, 1, 2, 3]);
-  assert.equal(await takeBrowserSlot(store, "c5"), null);
+  assert.equal(await takeBrowserSlot(store), null);
   await freeBrowserSlot(store, 2);
-  assert.equal(await takeBrowserSlot(store, "c6"), 2);
+  assert.equal(await takeBrowserSlot(store), 2);
   assert.equal(await takeDailyCheck(store, 1), true);
   assert.equal(await takeDailyCheck(store, 1), false);
 });
