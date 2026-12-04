@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "id": "f46c83d86f0bcf3b",
+  "slug": "how-to-find-better-travel-prices-a-lapland-booking-checklist",
+  "status": "published",
+  "createdAt": "2026-12-04T09:33:50.003620Z",
+  "updatedAt": "2026-12-04T09:33:50.003620Z",
+  "publishAt": "2026-12-04T15:16:40.802Z",
+  "researchedAt": "2026-12-04T09:33:50.003620Z",
+  "country": "Finland",
+  "businesses": [],
+  "review": {
+    "approved": true,
+    "checkedAt": "2026-12-04T09:33:50.003620Z",
+    "method": "manual-source-check",
+    "reviewer": "travel-research"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.finnair.com/en/finnair-ticket-types",
+      "title": "Finnair: fare families and included services",
+      "checkedAt": "2026-12-04T09:33:50.003620Z"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.finnair.com/en/baggage-on-finnair-flights/extra-baggage-fees",
+      "title": "Finnair: extra baggage fees and purchase conditions",
+      "checkedAt": "2026-12-04T09:33:50.003620Z"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.levi.fi/en/stay/booking-terms-and-conditions-accommodation/",
+      "title": "Visit Levi: booking, payment and arrival conditions",
+      "checkedAt": "2026-12-04T09:33:50.003620Z"
+    },
+    {
+      "id": "s4",
+      "url": "https://blissadventure.fi/activity/scenic-snowshoeing-on-the-top-of-pyha-fell/",
+      "title": "Bliss Adventure: activity inclusions and optional extras",
+      "checkedAt": "2026-12-04T09:33:50.003620Z"
+    },
+    {
+      "id": "s5",
+      "url": "https://www.matkahuolto.fi/passengers/timetables",
+      "title": "Matkahuolto: dated routes and tickets",
+      "checkedAt": "2026-12-04T09:33:50.003620Z"
+    }
+  ],
+  "title": "How to find better travel prices: a Lapland booking checklist",
+  "city": "Lapland",
+  "category": "trip-planning",
+  "description": "Use a consistent Lapland quote checklist to compare like-for-like travel prices and avoid missing required extras.",
+  "intro": "Better travel prices come from comparing options that deliver the same trip. Before searching, define what you need, what can change and which extras are essential. This checklist helps you turn several attractive-looking results into a complete, understandable comparison. It is not a live price feed, a guarantee of savings or a claim that FindLand currently issues flight tickets.",
+  "selectionCriteria": "The checks are grounded in airline fare and baggage guidance, accommodation booking terms, bus search information and an operator's activity description. The comparison workflow is our editorial method. Every final price and availability decision belongs to a fresh quote for your party.",
+  "sections": [
+    {
+      "heading": "Write down the trip before the prices",
+      "paragraphs": [
+        {
+          "text": "Record your possible dates, party size and ages, departure point, destination base and required baggage. Separate essentials from preferences, such as a private transfer or a room with a particular view. Airline ticket families can contain different services and flexibility, as Finnair's comparison shows. Without a fixed set of requirements, the first number on a results page is not a reliable basis for choosing between products.",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Create a quote record with the seller, provider, product name, date checked, travel dates, inclusions and final payable total. Keep a direct link to the current booking page where possible. If one option uses different dates or a different room arrangement, label the difference rather than silently treating it as equivalent. The record should make clear what you would receive and which company would take the booking.",
+          "sourceIds": [
+            "s1",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Add the items left outside the headline",
+      "paragraphs": [
+        {
+          "text": "For a flight, check bags in both directions and the operating carrier's rules. Finnair publishes baggage fees separately from some fare prices, with conditions around advance purchase. Use the fee that applies to your actual itinerary, not an amount copied from another route. If a connecting journey uses another airline, verify how its baggage arrangement works before assuming the same allowance follows every segment.",
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "text": "For a stay, ask for the complete reservation total and read its inclusions and terms. For an activity, compare duration, transfer, equipment and clothing on the actual product page. Bliss Adventure's Pyhä snowshoe description, for example, distinguishes included services from extras. Use that distinction to compare two experiences fairly; a higher quoted activity price can include items you would otherwise need to purchase separately.",
+          "sourceIds": [
+            "s3",
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Test the timetable and ground journey",
+      "paragraphs": [
+        {
+          "text": "Search the route from the arrival point to the exact accommodation, then repeat it for the return. Matkahuolto offers dated journey information and operator ticket comparison. A route that appears in general destination advice still needs checking for your day and stop. Record waiting time and the final distance from the stop, and obtain a separate quote if you need a taxi or private pickup.",
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "text": "Check the boundaries between bookings: arrival versus check-in, departure versus checkout and transfer time versus an activity's meeting time. Visit Levi's conditions explain why arrival and key arrangements need attention. Include an extra night or additional transport only where the itinerary actually requires it. This turns the cheapest isolated component into a comparison of complete options that your group could realistically use.",
+          "sourceIds": [
+            "s3",
+            "s5"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Refresh and confirm the chosen option",
+      "paragraphs": [
+        {
+          "text": "Return to the selected seller with the correct travelers, dates and essential extras before paying. Read change and cancellation conditions, confirm currency and total, and save the booking confirmation. If the refreshed quote differs, update the worksheet rather than relying on an earlier screenshot. A better price is a verified option that meets your requirements; it does not depend on a universal cheapest booking day or an invented percentage saving.",
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    }
+  ]
+}

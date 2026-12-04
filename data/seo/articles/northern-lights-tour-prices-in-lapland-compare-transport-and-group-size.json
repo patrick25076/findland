@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "id": "e2ecebdd18d87201",
+  "slug": "northern-lights-tour-prices-in-lapland-compare-transport-and-group-size",
+  "title": "Northern lights tour prices in Lapland: compare transport and group size",
+  "description": "Compare published aurora tour formats, group sizes and transport without assuming a sighting.",
+  "city": "Lapland",
+  "country": "Finland",
+  "category": "aurora",
+  "status": "published",
+  "createdAt": "2026-12-04T09:42:27.515Z",
+  "updatedAt": "2026-12-04T09:42:27.515Z",
+  "researchedAt": "2026-12-04T09:42:27.515Z",
+  "publishAt": "2026-12-04T15:17:12.802Z",
+  "intro": "Northern lights tours in Finnish Lapland sell transport, guiding and time outdoors; the sky remains outside an operator's control. Published examples range from large coaches to private vehicles and shorter local excursions. Price comparisons become useful when you identify the transport, maximum group size and possible evening length behind each headline.",
+  "selectionCriteria": "Official operator pages were checked on 4 December 2026. Rovaniemi and Saariselkä examples show different formats rather than interchangeable departures. Any promotional amount, guarantee condition or dated availability needs to be checked again before purchase.",
+  "sections": [
+    {
+      "heading": "Read the capacity beside the fare",
+      "paragraphs": [
+        {
+          "text": "Polar Lapland lists a coach format for up to 48 people from €119 per person, a small-group format for up to eight from €199 per adult, and a private vehicle for up to eight from €1,800 per group. These are starting prices on the operator's page. The coach programme is described as four to six hours, while the smaller formats can run four to twelve hours.",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Private pricing needs a party total",
+      "paragraphs": [
+        {
+          "text": "A private group amount cannot be compared directly with a per-person headline. Dividing the published €1,800 starting group price by four gives €450 each; divided by eight it gives €225 each. Those are illustrative calculations, not quotes for your date. Compare the complete party cost and confirmed passenger limit, then decide whether exclusive use and a potentially longer evening justify the difference for your group.",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "A shorter programme may fit your itinerary",
+      "paragraphs": [
+        {
+          "text": "Lapland Safaris lists a three-hour northern lights bus programme from Saariselkä from €121. Its description includes a thermal outfit, an English-speaking guide and a warm drink. It explicitly warns that sightings cannot be guaranteed. Someone planning an early departure the next morning may value a shorter stated programme differently from a long chase, so assess the evening's practical demands as well as the headline fare.",
+          "sourceIds": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Treat promotional banners as dated information",
+      "paragraphs": [
+        {
+          "text": "Experience Tours distinguishes buses carrying up to 55 passengers from a smaller minibus format carrying up to 19. Its page also displayed a promotion restricted to 1–15 November. That past promotion should not be used as a current December price. Open the dated booking option or request a written quote, and check whether collection is from your accommodation or a shared meeting point.",
+          "sourceIds": [
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Compare what happens during the evening",
+      "paragraphs": [
+        {
+          "text": "Ask each operator how far the group may travel, whether the guide takes photographs, and how the return time is communicated. Confirm which clothing is supplied and what you must bring yourself. For families, obtain the applicable minimum age and any child-seat arrangements. A photograph on a sales page does not answer these operational questions, and a smaller group label does not by itself establish an exclusive vehicle.",
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "text": "Finally, read any refund or sighting-related terms in full. Find out what counts as a sighting, what evidence is used and which weather or safety exceptions apply; keep those terms with the booking confirmation. Choose an evening whose duration and meeting arrangement suit your party even if there is no visible aurora. That approach compares the service you can buy without treating a natural event as a promised result.",
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "businesses": [
+    {
+      "name": "Polar Lapland",
+      "website": "https://polarlapland.com/",
+      "summary": "Coach, small-group and private aurora formats.",
+      "sourceIds": [
+        "s1"
+      ],
+      "bookingMethod": "online"
+    },
+    {
+      "name": "Lapland Safaris",
+      "website": "https://www.laplandsafaris.com/",
+      "summary": "Shorter Saariselkä bus outing with a stated no-sighting caveat.",
+      "sourceIds": [
+        "s2"
+      ],
+      "bookingMethod": "online"
+    },
+    {
+      "name": "Experience Tours",
+      "website": "https://experiencetours.fi/",
+      "summary": "Different bus capacities; verify the dated price rather than an expired promotion.",
+      "sourceIds": [
+        "s3"
+      ],
+      "bookingMethod": "online"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://polarlapland.com/northern-lights",
+      "title": "Polar Lapland: Northern lights formats",
+      "checkedAt": "2026-12-04T09:42:27.515Z"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.laplandsafaris.com/en/destinations/saariselka/activities/SAWF020",
+      "title": "Lapland Safaris: Northern lights by bus in Saariselkä",
+      "checkedAt": "2026-12-04T09:42:27.515Z"
+    },
+    {
+      "id": "s3",
+      "url": "https://experiencetours.fi/northern-lights-tour/",
+      "title": "Experience Tours: Northern lights tour",
+      "checkedAt": "2026-12-04T09:42:27.515Z"
+    }
+  ],
+  "review": {
+    "approved": true,
+    "checkedAt": "2026-12-04T09:42:27.515Z",
+    "method": "manual-source-check",
+    "reviewer": "business_index"
+  },
+  "verification": {
+    "sourceType": "official-primary-pages",
+    "proseWordCount": 482
+  }
+}

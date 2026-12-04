@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "id": "f3882ca95ae7479d",
+  "slug": "where-to-stay-in-ranua-compare-rooms-cabins-and-transport",
+  "title": "Where to stay in Ranua: compare rooms, cabins and transport",
+  "description": "Compare Ranua guesthouse rooms, wildlife-park villas and lakeside igloos with meals, space and travel in one budget.",
+  "city": "Ranua",
+  "country": "Finland",
+  "category": "accommodation",
+  "status": "published",
+  "createdAt": "2026-12-04T09:45:02.184Z",
+  "updatedAt": "2026-12-04T09:45:02.184Z",
+  "researchedAt": "2026-12-04T09:45:02.184Z",
+  "publishAt": "2026-12-04T15:18:24.802Z",
+  "intro": "Ranua accommodation is spread across different settings, so choose the property location before comparing its room price. A wildlife-park villa, a guesthouse room and a lakeside igloo offer different combinations of space, food arrangements and daily convenience. Build the comparison around the main reason for your visit and the number of people sharing, then request a complete quote for the exact dates.",
+  "selectionCriteria": "Official accommodation, destination and transport pages inform this practical comparison. Examples are not a live-price ranking or a claim that one property is always cheapest.",
+  "sections": [
+    {
+      "heading": "Start with the location of the experience",
+      "paragraphs": [
+        {
+          "text": "Ranua Resort distinguishes holiday villas directly opposite the wildlife park from Arctic Igloos by Lake Ranuanjärvi. Its accommodation information gives separate locations for these products. This matters when an itinerary includes repeated visits to the park, evening activities or restaurant meals. Do not infer the journey from a shared operator name. Ask where your selected unit is, where check-in happens and whether the transport you need is included. Keep those answers beside the room quote so a location difference remains visible in the budget.",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Compare a villa with a guesthouse room",
+      "paragraphs": [
+        {
+          "text": "The resort describes villas with kitchens, saunas and fireplaces, while Arctic Guesthouse and Igloos publishes traditional guesthouse rooms and a two-bedroom apartment. A larger self-catering unit may suit a party that wants communal space, whereas a room can be practical when you expect to spend most of the day elsewhere. Compare the actual bedroom arrangement and bathrooms, especially if several adults share. Use the complete group price rather than dividing a maximum-capacity villa quote by people who are not actually traveling.",
+          "sourceIds": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Account for meals and included facilities",
+      "paragraphs": [
+        {
+          "text": "Arctic Guesthouse and Igloos states that its guesthouse booking rates include breakfast, sheets, towels and use of the electric sauna. These are useful comparison points, but the statement does not make every igloo or every accommodation product identical. Confirm the selected category and what the written offer includes. For a villa, ask which kitchen equipment you need for your planned meals and where you will buy supplies. Count the meals you really expect to prepare instead of assuming a kitchen automatically creates a saving.",
+          "sourceIds": [
+            "s2",
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Keep seasonal accommodation categories separate",
+      "paragraphs": [
+        {
+          "text": "Ranua Finland’s official accommodation directory distinguishes cabins, villas, guesthouses, camping and different igloo experiences. Ranua Resort also identifies summer-only availability for one of its camping areas. When researching a winter visit, check that the specific option is open and bookable for your dates. Do not use a summer camping description as evidence of winter room availability or price. Ask operators to confirm the accommodation product and site in the offer, particularly where a business sells several very different kinds of stay.",
+          "sourceIds": [
+            "s3",
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Request transport as part of the comparison",
+      "paragraphs": [
+        {
+          "text": "Give each finalist your arrival point, arrival time and intended activity locations. Ask for the total room or cabin price and a separate quote for any necessary transfers. Check the departure journey as well as arrival, and confirm what happens if a connection changes. Keep activity tickets, meals and transfer services separate unless the offer explicitly packages them together. You can then choose a guesthouse, villa or special overnight experience with a realistic total, while preserving the features that motivated the Ranua trip in the first place.",
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "businesses": [
+    {
+      "name": "Ranua Resort",
+      "website": "https://ranuaresort.com/en/accommodation/",
+      "summary": "Villas, Arctic Igloos and camping products in separately identified locations.",
+      "sourceIds": [
+        "s1"
+      ],
+      "bookingMethod": "online"
+    },
+    {
+      "name": "Arctic Guesthouse and Igloos",
+      "website": "https://arcticguesthouseandigloos.com/",
+      "summary": "Guesthouse and experiential accommodation operator in Ranua.",
+      "sourceIds": [
+        "s2"
+      ],
+      "bookingMethod": "online"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ranuaresort.com/en/accommodation/",
+      "title": "Ranua Resort: accommodation",
+      "checkedAt": "2026-12-04T09:45:02.184Z"
+    },
+    {
+      "id": "s2",
+      "url": "https://arcticguesthouseandigloos.com/guesthouse-booking-rates/",
+      "title": "Arctic Guesthouse and Igloos: guesthouse inclusions",
+      "checkedAt": "2026-12-04T09:45:02.184Z"
+    },
+    {
+      "id": "s3",
+      "url": "https://ranuafinland.com/en/majoitus/",
+      "title": "Ranua Finland: accommodation",
+      "checkedAt": "2026-12-04T09:45:02.184Z"
+    }
+  ],
+  "review": {
+    "approved": true,
+    "method": "manual-source-check",
+    "reviewer": "accommodation-research",
+    "checkedAt": "2026-12-04T09:45:02.184Z"
+  }
+}

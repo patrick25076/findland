@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": "d2de2e0533333b15",
+  "slug": "lapland-holiday-packages-or-separate-bookings-what-to-compare",
+  "status": "ready",
+  "createdAt": "2026-12-04T09:49:57.872Z",
+  "updatedAt": "2026-12-04T09:49:57.872Z",
+  "publishAt": null,
+  "researchedAt": "2026-12-04T09:49:57.872Z",
+  "country": "Finland",
+  "businesses": [],
+  "review": {
+    "approved": true,
+    "checkedAt": "2026-12-04T09:49:57.872Z",
+    "method": "manual-source-check",
+    "reviewer": "travel-research"
+  },
+  "title": "Lapland holiday packages or separate bookings: what to compare",
+  "city": "Lapland",
+  "category": "trip-planning",
+  "description": "Compare included services, total costs and booking responsibilities when choosing a Lapland package or separate travel arrangements.",
+  "intro": "A Lapland package can simplify planning, while separate bookings can give you more control over individual choices. Neither format is automatically cheaper or better. Begin with the holiday you want, then compare what each offer actually includes, what you must arrange yourself and which business is responsible for delivering it.",
+  "selectionCriteria": "This guide uses official Finnish consumer, airline and accommodation sources. Contract classification and rights depend on the actual arrangement; confirm the seller's written information rather than relying on a marketing label.",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.kkv.fi/en/consumer-affairs/travel-and-accommodation/travel-packages-and-linked-travel-arrangements/general-terms-and-conditions-for-package-travel/",
+      "title": "Finnish Competition and Consumer Authority: package travel terms",
+      "checkedAt": "2026-12-04T09:49:57.872Z"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.kkv.fi/en/consumer-affairs/travel-and-accommodation/travel-packages-and-linked-travel-arrangements/travel-guarantee-register/",
+      "title": "Finnish Competition and Consumer Authority: Travel Guarantee Register",
+      "checkedAt": "2026-12-04T09:49:57.872Z"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.finnair.com/en/finnair-ticket-types",
+      "title": "Finnair: ticket types",
+      "checkedAt": "2026-12-04T09:49:57.872Z"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.levi.fi/en/stay/booking-terms-and-conditions-accommodation/",
+      "title": "Visit Levi: accommodation booking terms",
+      "checkedAt": "2026-12-04T09:49:57.872Z"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Compare the same holiday",
+      "paragraphs": [
+        {
+          "text": "List the package's dates, departure airport, accommodation, room type, nights and named activities. Then construct a separate-booking version with genuinely comparable components. Include the outward and return journey, baggage you need, local transfers and meals that would otherwise be included. If an exact match is unavailable, state the difference rather than presenting two unlike experiences as a clean price comparison.",
+          "sourceIds": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "text": "Check descriptions behind broad labels such as safari, visit or premium stay. The useful details are the actual duration, service and room purchased. For flights, Finnair's ticket information shows why baggage and flexibility need to be identified. For accommodation, read the property's confirmation and included services. An offer missing a preferred feature may still suit you, but its lower total should be understood in that context.",
+          "sourceIds": [
+            "s3",
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Understand who you are buying from",
+      "paragraphs": [
+        {
+          "text": "Ask the seller to identify the contracting business, organiser where relevant and the written terms for the arrangement. Finnish consumer guidance distinguishes the responsibilities associated with package travel, including delivery of agreed services by the organiser. Do not assume that every website displaying several travel products sells a package, or that a single payment by itself explains the legal position.",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "text": "For an arrangement subject to Finland's travel-security requirements, use the authority's Travel Guarantee Register and the business's official identity. The authority explains that the requirement applies to specified arrangements and circumstances. A missing search result is therefore not, by itself, proof that every independent hotel or activity business is doing something wrong. Ask for clarification when the seller's identity or stated protection is unclear.",
+          "sourceIds": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Compare changes and payments",
+      "paragraphs": [
+        {
+          "text": "Review payment dates, cancellation rules and what happens if one component changes. With separate bookings, you may need to coordinate with several businesses under different contracts. The reviewed Visit Levi terms apply to accommodation booked through that service; they cannot be assumed for another channel. Record the relevant deadlines beside each component so the apparently simpler price does not conceal several different commitments.",
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "text": "Compare restrictive and flexible choices explicitly. A separate-flight quote may have fewer change or refund options than the transport included in a package, or the reverse. Use the actual fare rules and seller's terms rather than assigning a guessed value to protection. Decide which arrangements suit the certainty of your dates and how much coordination you are comfortable handling yourself.",
+          "sourceIds": [
+            "s1",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Make a transparent choice",
+      "paragraphs": [
+        {
+          "text": "Add all necessary extras to both totals, then note the practical differences that remain. Those may include a guided schedule, more independent time, one organiser or several separate contacts. Choose a package when its defined services, terms and total suit you; choose separate bookings when the selected components do. Keep the written inclusions and confirmations so you can check delivery against what you actually purchased.",
+          "sourceIds": [
+            "s1",
+            "s3",
+            "s4"
+          ]
+        }
+      ]
+    }
+  ]
+}

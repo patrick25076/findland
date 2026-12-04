@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": "ca1918e3f6327a6d",
+  "slug": "rebooking-and-cancellation-terms-for-lapland-accommodation",
+  "title": "Rebooking and cancellation terms for Lapland accommodation",
+  "description": "Compare the actual cancellation and rebooking conditions of a Lapland room or cabin before choosing a rate.",
+  "city": "Lapland",
+  "country": "Finland",
+  "category": "accommodation",
+  "status": "published",
+  "createdAt": "2026-12-04T09:49:26.917Z",
+  "updatedAt": "2026-12-04T09:49:26.917Z",
+  "researchedAt": "2026-12-04T09:49:26.917Z",
+  "publishAt": "2026-12-04T15:17:26.802Z",
+  "intro": "Two accommodation quotes can look similar while placing different conditions on changing or cancelling the trip. Compare the exact rate and booking channel before deciding which offer gives you useful flexibility. Keep the confirmation, payment dates and cancellation instructions together. The examples below show why there is no single cancellation rule that can be applied to every Lapland hotel, cabin or sales portal.",
+  "selectionCriteria": "Official accommodation, destination and transport pages inform this practical comparison. Examples are not a live-price ranking or a claim that one property is always cheapest.",
+  "sections": [
+    {
+      "heading": "Start with the exact rate rather than a general label",
+      "paragraphs": [
+        {
+          "text": "Lapland Hotels’ published conditions explain that terms depend on the booked price type and are stated in the confirmation. They distinguish non-refundable reservations from other rate arrangements. This means a property’s general description cannot answer the question for every offer. Save the rate name and its displayed conditions before paying. Ask the seller to explain any unclear change or cancellation wording. Compare a restrictive price with a flexible price as two different products, rather than treating the lower figure as an equivalent stay.",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Identify who sold the accommodation",
+      "paragraphs": [
+        {
+          "text": "Holiday in Lapland’s booking terms say that reservations made through another sales portal follow that portal’s conditions. The same property can therefore require a different booking conversation depending on where the reservation was made. Record the company that takes payment and the channel where you must request a change. Do not assume that emailing the property automatically completes a cancellation made through another seller. Ask for a written acknowledgement and keep it with the original confirmation so the status of the booking remains clear.",
+          "sourceIds": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Check the payment schedule and cancellation process",
+      "paragraphs": [
+        {
+          "text": "Destination Lapland publishes cabin reservation conditions covering payment, cancellation and arrival arrangements. Use the actual conditions attached to your chosen offer to identify the relevant dates and any charges. Distinguish the final payment deadline from the deadline for a particular cancellation outcome. Ask how a request must be submitted and when it is regarded as received. Do not treat an unpaid invoice or a decision not to travel as proof that the reservation has been cancelled. Confirm the booking’s status directly with the responsible seller.",
+          "sourceIds": [
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Treat a date change as a specific request",
+      "paragraphs": [
+        {
+          "text": "Ask whether moving the stay is permitted under the booked rate, whether it depends on new availability and whether the price will be recalculated. A request to change dates is not automatically equivalent to a cancellation or a guaranteed credit. For a cabin with a particular layout, check that the replacement accommodation still meets the needs of your party. Keep flights, transport and separately booked activities in view, because changing the room alone does not establish that the other arrangements can also move on the same terms.",
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Compare flexibility as part of the total value",
+      "paragraphs": [
+        {
+          "text": "Create a short record for each finalist: total price, amount payable now, later payment dates, change conditions, cancellation terms and the person or channel to contact. Use the terms shown for your dates rather than a cached general advertisement. If different documents conflict, ask the seller to resolve that before booking. A higher rate may be worthwhile when its specific flexibility matches uncertain plans, but the decision should be based on the written offer. These provider examples are comparison prompts; they do not replace the conditions of your own reservation.",
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "businesses": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.laplandhotels.com/en/terms-and-conditions/booking-terms",
+      "title": "Lapland Hotels: booking conditions",
+      "checkedAt": "2026-12-04T09:49:26.917Z"
+    },
+    {
+      "id": "s2",
+      "url": "https://holidayinlapland.fi/en/varausehdot/",
+      "title": "Holiday in Lapland: booking terms",
+      "checkedAt": "2026-12-04T09:49:26.917Z"
+    },
+    {
+      "id": "s3",
+      "url": "https://destinationlapland.com/online-bookings/terms-of-reservation/?lang=en",
+      "title": "Destination Lapland: reservation conditions",
+      "checkedAt": "2026-12-04T09:49:26.917Z"
+    }
+  ],
+  "review": {
+    "approved": true,
+    "method": "manual-source-check",
+    "reviewer": "accommodation-research",
+    "checkedAt": "2026-12-04T09:49:26.917Z"
+  }
+}

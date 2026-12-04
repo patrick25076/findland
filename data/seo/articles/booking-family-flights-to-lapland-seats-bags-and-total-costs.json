@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "id": "fcad7b41e774b218",
+  "slug": "booking-family-flights-to-lapland-seats-bags-and-total-costs",
+  "title": "Booking family flights to Lapland: seats, bags and total costs",
+  "description": "Compare family flights to Lapland using the total for the whole household. Passenger ages, seating arrangements, baggage and the airport transfer can affect",
+  "city": "Lapland",
+  "country": "Finland",
+  "category": "flights",
+  "status": "published",
+  "createdAt": "2026-12-04T09:47:12.320Z",
+  "updatedAt": "2026-12-04T09:47:12.320Z",
+  "researchedAt": "2026-12-04T09:47:12.320Z",
+  "publishAt": "2026-12-04T15:15:34.802Z",
+  "intro": "Compare family flights to Lapland using the total for the whole household. Passenger ages, seating arrangements, baggage and the airport transfer can affect what you need to buy, so an adult headline fare is only the beginning of a useful comparison.",
+  "selectionCriteria": "We use Finnair’s family preparation, seat selection and baggage guidance as documented examples. Check the rules of the airline operating your actual flights and compare the same party, dates and practical requirements across every quote.",
+  "sections": [
+    {
+      "heading": "Enter the entire passenger group",
+      "paragraphs": [
+        {
+          "text": "Start every flight search with the correct number of adults, children and infants and their ages on the travel dates. Keep the same group in each comparison. Finnair publishes different guidance for infants and children, including baggage and seating considerations, so do not estimate a family total by multiplying one adult quote. Check the displayed total for the actual group and verify the names and ages before reaching payment.",
+          "sourceIds": [
+            "family",
+            "fares"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Decide what seating arrangement you need",
+      "paragraphs": [
+        {
+          "text": "Finnair states that children under twelve on the same reservation are assigned next to at least one adult if seats are not purchased in advance. That is different from promising the whole family a chosen row. Decide whether you need that larger grouping or specific seats, then price the appropriate selection. Apply another airline’s own family seating rules to its quote rather than copying Finnair’s policy to every flight in the comparison.",
+          "sourceIds": [
+            "seats",
+            "family"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Build a household baggage plan",
+      "paragraphs": [
+        {
+          "text": "List the bags your family will actually use and assign them to the booked allowances. Finnair’s guidance says children’s tickets have the same allowance as adults in the same ticket type, while infants have separate provisions. Check the fare family and every operating carrier. Compare the base fare plus the missing bags with a fare that includes them. Keep outbound and return baggage visible so an allowance in one direction does not hide a second purchase.",
+          "sourceIds": [
+            "family",
+            "checked",
+            "carry"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Check pushchairs and child-seat handling",
+      "paragraphs": [
+        {
+          "text": "Finnair’s family guidance describes the carriage of pushchairs and safety seats, including how a cabin pushchair interacts with the carry-on allowance. Inspect dimensions and the rules that apply to the equipment you own. Also confirm how you will use the equipment during any connection and after arrival. Ask a ground-transfer provider about the correct child seats instead of assuming airline carriage rules establish what will be available in the pickup vehicle.",
+          "sourceIds": [
+            "family",
+            "carry",
+            "rbus"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Compare the timetable as a family decision",
+      "paragraphs": [
+        {
+          "text": "Record the time you must leave home, the connection if any and the arrival at your accommodation. For Helsinki, Finnair distinguishes same-ticket connections from separate-ticket travel. Decide whether your group can comfortably manage each proposed transfer with its luggage and children. Add an overnight stay only when the actual itinerary needs it. Compare the whole journey with your plans for the first day, rather than choosing from flight duration or adult fare alone.",
+          "sourceIds": [
+            "conn",
+            "times",
+            "family"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Finish with one complete family total",
+      "paragraphs": [
+        {
+          "text": "Add the full flight quote, bags, seats you choose, airport access, Finnish transfers and any unavoidable hotel. Use an actual vehicle or bus quote for the entire party. Keep the change and refund conditions next to the total, especially if dates are uncertain. Refresh availability for the full group immediately before purchase. The useful saving is between workable family itineraries with the required seating and luggage, not between individual starting fares that buy different things.",
+          "sourceIds": [
+            "fares",
+            "checked",
+            "rbus"
+          ]
+        }
+      ]
+    }
+  ],
+  "businesses": [],
+  "sources": [
+    {
+      "id": "family",
+      "url": "https://www.finnair.com/gb-en/travelling-with-kids/family-travel-preparations",
+      "title": "Finnair: family preparation",
+      "checkedAt": "2026-12-04T09:47:12.320Z"
+    },
+    {
+      "id": "fares",
+      "url": "https://www.finnair.com/en/finnair-ticket-types",
+      "title": "Finnair: ticket types",
+      "checkedAt": "2026-12-04T09:47:12.320Z"
+    },
+    {
+      "id": "seats",
+      "url": "https://www.finnair.com/fi-en/seat-selection",
+      "title": "Finnair: seat selection",
+      "checkedAt": "2026-12-04T09:47:12.320Z"
+    },
+    {
+      "id": "checked",
+      "url": "https://www.finnair.com/en/baggage-on-finnair-flights/checked-baggage",
+      "title": "Finnair: checked baggage",
+      "checkedAt": "2026-12-04T09:47:12.320Z"
+    },
+    {
+      "id": "carry",
+      "url": "https://www.finnair.com/en/baggage-on-finnair-flights/carry-on-baggage",
+      "title": "Finnair: carry-on baggage",
+      "checkedAt": "2026-12-04T09:47:12.320Z"
+    },
+    {
+      "id": "rbus",
+      "url": "https://www.finavia.fi/en/airports/rovaniemi/parking-access/public-transport",
+      "title": "Finavia: Rovaniemi airport buses",
+      "checkedAt": "2026-12-04T09:47:12.320Z"
+    },
+    {
+      "id": "conn",
+      "url": "https://www.finnair.com/gb-en/smooth-travelling-at-helsinki-airport/connecting-flights",
+      "title": "Finnair: connections at Helsinki",
+      "checkedAt": "2026-12-04T09:47:12.320Z"
+    },
+    {
+      "id": "times",
+      "url": "https://www.finnair.com/en/timetables",
+      "title": "Finnair: route timetables",
+      "checkedAt": "2026-12-04T09:47:12.320Z"
+    }
+  ],
+  "review": {
+    "approved": true,
+    "checkedAt": "2026-12-04T09:47:12.320Z",
+    "method": "manual-source-check",
+    "reviewer": "transport-research"
+  }
+}

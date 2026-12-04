@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "id": "173a3896c53c836b",
+  "slug": "santa-claus-village-on-a-budget-visits-activities-and-booking-choices",
+  "title": "Santa Claus Village on a budget: visits, activities and booking choices",
+  "description": "Plan a Santa Claus Village visit around free experiences, paid extras and confirmed transport.",
+  "city": "Rovaniemi",
+  "country": "Finland",
+  "category": "activities",
+  "status": "published",
+  "createdAt": "2026-12-04T09:46:06.351Z",
+  "updatedAt": "2026-12-04T09:46:06.351Z",
+  "researchedAt": "2026-12-04T09:46:06.351Z",
+  "publishAt": "2026-12-04T15:17:34.802Z",
+  "intro": "Santa Claus Village in Finnish Lapland can be planned around meeting Santa and exploring the Arctic Circle area, with paid activities added separately. The practical budget question is which experience your group actually wants, how you will travel there and which extras you are willing to purchase rather than treating every advertised package as essential.",
+  "selectionCriteria": "This guide uses the Village's official information and Santa Claus Office's own booking guidance, checked on 4 December 2026. Individual businesses set their own hours and prices. Confirm the rules for the specific Santa venue or activity you intend to visit.",
+  "sections": [
+    {
+      "heading": "Start with the free meeting option",
+      "paragraphs": [
+        {
+          "text": "Santa Claus Office says its regular Santa meeting is free and does not require advance booking. Paid photographs are optional, although personal cameras are not allowed during the meeting. Decide in advance whether your group wants to buy professional pictures, then keep that separate from the cost of seeing Santa. This prevents a photo package from being mistaken for a compulsory admission charge.",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Understand the peak-season queue",
+      "paragraphs": [
+        {
+          "text": "The Office's peak-season arrangements include a free Entrance Time collected from elves at the small red cabin. That time concerns entry to the lobby, followed by a queue; it is not an appointment to meet Santa. The provider warns that available entrance times can fill. Check the current instructions and leave flexibility in your day instead of booking another activity immediately after an assumed meeting time.",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "A paid pass buys a different arrangement",
+      "paragraphs": [
+        {
+          "text": "The same provider offers a paid Christmas Express Pass with advance booking and a private meeting arrangement, including digital photography. Treat that as an optional service with its own terms. Ask whether its confirmed time and inclusions are worth the additional amount to your party. A standard free meeting remains a different choice, so compare the services rather than assuming a paid pass is required to visit.",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Choose transport before adding activities",
+      "paragraphs": [
+        {
+          "text": "The Village's official arrival page places it around eight kilometres north of central Rovaniemi and identifies local bus number 8 as a year-round connection. It also lists seasonal private bus services and taxis. Compare the current return fares and timetable for your actual travel date, particularly for several passengers, before adding a transfer package. A city-to-Village journey and admission to a separately operated activity are different purchases.",
+          "sourceIds": [
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Build the day around named businesses",
+      "paragraphs": [
+        {
+          "text": "Official Village information says the destination is open every day of the year and provides a map and individual visitor links. That does not mean every restaurant, shop and activity has identical opening times. Pick the specific places you want to enter and check each one's hours before paying for anything. Use the map to organise your walking route and leave room for queues, food and warming breaks.",
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "text": "Keep a small written budget with travel, food, optional photos and any booked activity on separate lines. For a paid ride or tour, ask for the participant ages, duration and transfer inclusions in the confirmation. Save the return-bus information separately and identify where you will board. This gives your group a clear day plan while leaving the number of paid additions under your control.",
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "businesses": [
+    {
+      "name": "Santa Claus Office",
+      "website": "https://santaclausoffice.com/",
+      "summary": "Free standard meeting and separately sold paid meeting arrangements.",
+      "sourceIds": [
+        "s1"
+      ],
+      "bookingMethod": "unknown"
+    },
+    {
+      "name": "Santa Claus Village",
+      "website": "https://santaclausvillage.info/",
+      "summary": "Official map, business information and transport links.",
+      "sourceIds": [
+        "s2",
+        "s3"
+      ],
+      "bookingMethod": "unknown"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://santaclausoffice.com/faq-frequently-asked-questions/",
+      "title": "Santa Claus Office: Frequently asked questions",
+      "checkedAt": "2026-12-04T09:46:06.351Z"
+    },
+    {
+      "id": "s2",
+      "url": "https://santaclausvillage.info/info-and-tips/",
+      "title": "Santa Claus Village: Official visitor information",
+      "checkedAt": "2026-12-04T09:46:06.351Z"
+    },
+    {
+      "id": "s3",
+      "url": "https://santaclausvillage.info/info-and-tips/getting-here-and-moving-around/",
+      "title": "Santa Claus Village: Getting here and moving around",
+      "checkedAt": "2026-12-04T09:46:06.351Z"
+    }
+  ],
+  "review": {
+    "approved": true,
+    "checkedAt": "2026-12-04T09:46:06.351Z",
+    "method": "manual-source-check",
+    "reviewer": "business_index"
+  },
+  "verification": {
+    "sourceType": "official-primary-pages",
+    "proseWordCount": 491
+  }
+}

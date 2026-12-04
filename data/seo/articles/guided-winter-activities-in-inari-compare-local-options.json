@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "id": "c5ed053e7fa5f136",
+  "slug": "guided-winter-activities-in-inari-compare-local-options",
+  "title": "Guided winter activities in Inari: compare local options",
+  "description": "Compare guided Inari winter formats, shared snowmobile fares and an indoor cultural alternative.",
+  "city": "Inari",
+  "country": "Finland",
+  "category": "activities",
+  "status": "published",
+  "createdAt": "2026-12-04T09:51:43.143Z",
+  "updatedAt": "2026-12-04T09:51:43.143Z",
+  "researchedAt": "2026-12-04T09:51:43.143Z",
+  "publishAt": "2026-12-04T15:16:34.802Z",
+  "intro": "Inari in Finnish Lapland offers several ways to spend a winter day, from snowmobile programmes and snowshoe outings to guided museum interpretation. These choices have different physical demands and booking arrangements. Decide whether your group wants an active outdoor excursion or a cultural visit, then compare the selected programme's requirements and complete cost.",
+  "selectionCriteria": "Official Visit Inari and Siida pages were checked on 4 December 2026. Any prices below are published examples as of that date. Check the current dated checkout or obtain a confirmed quote; seasonal listings do not establish live availability.",
+  "sections": [
+    {
+      "heading": "Begin with the programme format",
+      "paragraphs": [
+        {
+          "text": "Visit Inari's winter list separates snowmobile outings, car-based aurora searches, snowshoe trips, reindeer programmes and craft workshops. It says winter activities begin when conditions permit safe operation and that dated availability is opened closer to confirmed operating periods. Use the list to identify the format you want, then inspect its specific product. A winter category page does not mean every listed activity runs every day.",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Compare shared and single snowmobile use",
+      "paragraphs": [
+        {
+          "text": "The operator's Touch of Snowmobiling page lists €125 per person with two participants sharing a machine or €162 for single use. It describes an introduction to driving, with English guiding, thermal equipment and fuel included, and excludes children under 12. Ask how driving positions work for your party and confirm the applicable driver requirements before purchase. The lower shared fare is not the price of an exclusive machine.",
+          "sourceIds": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The route remains a conditions question",
+      "paragraphs": [
+        {
+          "text": "That snowmobile product describes a forest route or travel onto frozen Lake Inari depending on weather. A lake photograph should therefore not be treated as a guaranteed route. The operator also publishes machine-damage liability information. Read the current contractual terms and ask about any options or participation needs rather than assuming thermal clothing and insurance remove every personal responsibility or make every route appropriate for every visitor.",
+          "sourceIds": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Consider guided interpretation indoors",
+      "paragraphs": [
+        {
+          "text": "Siida offers advance-booked guided museum programmes, including a main-exhibition tour lasting about an hour. Its guiding fee is charged for the group, while admission is separate. This creates a different comparison from a per-person safari: ask for the guide fee, each participant's admission and the confirmed visiting time. It can suit a group whose main interest is cultural interpretation, but requires its own reservation rather than being included in an outdoor tour.",
+          "sourceIds": [
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Check the meeting point and the actual total",
+      "paragraphs": [
+        {
+          "text": "Visit Inari identifies its Safari Office in the village as the starting base for winter activities. Confirm the exact meeting or pickup arrangement for your chosen product and send your accommodation address if you need transport. For any indoor alternative, check Siida's separate booking instructions. Add transfers, equipment and admission where relevant, and compare the time needed away from your accommodation instead of only the guided portion.",
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "text": "Send dates, party size, ages and activity preferences in one clear request. Ask which option fits the least experienced participant and what happens if conditions change the programme. Keep the written confirmation and meeting instructions together, and avoid booking another timed activity against an assumed return. Comparing a named excursion with a named cultural programme gives your group a practical choice without implying that one operator covers every winter experience in Inari.",
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "businesses": [
+    {
+      "name": "Visit Inari",
+      "website": "https://visitinari.fi/",
+      "summary": "Local winter operator with distinct activity formats and dated booking calendars.",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ],
+      "bookingMethod": "online"
+    },
+    {
+      "name": "Siida",
+      "website": "https://siida.fi/en/",
+      "summary": "Advance-booked guided cultural visit with separate admission.",
+      "sourceIds": [
+        "s3"
+      ],
+      "bookingMethod": "email"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://visitinari.fi/activities/winter-activities/",
+      "title": "Visit Inari: Winter activity formats",
+      "checkedAt": "2026-12-04T09:51:43.143Z"
+    },
+    {
+      "id": "s2",
+      "url": "https://visitinari.fi/touch-of-snowmobiling/",
+      "title": "Visit Inari: Touch of Snowmobiling",
+      "checkedAt": "2026-12-04T09:51:43.143Z"
+    },
+    {
+      "id": "s3",
+      "url": "https://siida.fi/en/visitors/guided-tours/",
+      "title": "Siida: Guided cultural visits",
+      "checkedAt": "2026-12-04T09:51:43.143Z"
+    }
+  ],
+  "review": {
+    "approved": true,
+    "checkedAt": "2026-12-04T09:51:43.143Z",
+    "method": "manual-source-check",
+    "reviewer": "business_index"
+  },
+  "verification": {
+    "sourceType": "official-primary-pages",
+    "proseWordCount": 503
+  },
+  "priceDataAsOf": "2026-12-04"
+}

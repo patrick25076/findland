@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": "60ac77bdb7706cc1",
+  "slug": "lapland-airport-transfers-compare-buses-taxis-and-private-pickups",
+  "title": "Lapland airport transfers: compare buses, taxis and private pickups",
+  "description": "Compare Lapland airport transfers for the exact arrival airport, accommodation and party size. A bus, metered taxi and prearranged pickup can serve differen",
+  "city": "Lapland",
+  "country": "Finland",
+  "category": "flights",
+  "status": "published",
+  "createdAt": "2026-12-04T09:41:38.477Z",
+  "updatedAt": "2026-12-04T09:41:38.477Z",
+  "researchedAt": "2026-12-04T09:41:38.477Z",
+  "publishAt": "2026-12-04T15:16:48.802Z",
+  "intro": "Compare Lapland airport transfers for the exact arrival airport, accommodation and party size. A bus, metered taxi and prearranged pickup can serve different needs, so request like-for-like information before deciding which offers the best total journey.",
+  "selectionCriteria": "We use Finavia’s official public transport pages for Rovaniemi, Kittilä and Ivalo, plus published bus booking guidance. Transfer availability and prices need confirmation with the operator for your travel date; no fixed regional tariff is assumed.",
+  "sections": [
+    {
+      "heading": "Begin with airport and accommodation details",
+      "paragraphs": [
+        {
+          "text": "Write the airport, flight number, scheduled arrival, passenger count and full destination address in one request. Include children needing seats and any large cases or sports equipment. Finavia’s airport pages list different providers and destinations, so a transfer advertised for one Lapland airport is not evidence for another. Use the same specification when checking buses and asking private operators for quotes. This prevents a central stop being mistaken for a door-to-door service.",
+          "sourceIds": [
+            "rbus",
+            "kbus",
+            "ibus"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Compare the Rovaniemi bus with your final stop",
+      "paragraphs": [
+        {
+          "text": "Finavia identifies the Airport Express and Santa’s Express connection to Santa Claus Village and the railway station. Check current stops and times through the operator linked by the airport. Work out how you will complete the journey from the useful stop, particularly if your accommodation is away from the centre. Add that final segment to the cost. The bus quote is a complete alternative only when the full route works for your group and luggage.",
+          "sourceIds": [
+            "rbus"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Check Levi and Ylläs arrangements separately",
+      "paragraphs": [
+        {
+          "text": "Kittilä Airport lists Tunturilinjat for Levi and Liikenne Rundgren for Ylläs. Finavia also notes on-request, advance-booked services during summer and outside peak tourism periods. Verify what applies to your date and destination instead of assuming every arriving flight has the same connection. For a late arrival, ask the provider what reservation is needed and what happens if the flight is delayed. Keep the return booking as a separate confirmed step.",
+          "sourceIds": [
+            "kbus"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Confirm the service towards your Ivalo-area base",
+      "paragraphs": [
+        {
+          "text": "Ivalo Airport’s information identifies an Eskelisen service towards Saariselkä and an on-request service to Inari by Kuljetusliike Ilmari Slant. Ask the relevant operator to confirm the stop and date for your accommodation. A place described as near Inari or near Saariselkä may still require a local pickup. If you use Matkahuolto to buy a ticket, check the exact departure and ticket conditions shown for that service before paying.",
+          "sourceIds": [
+            "ibus",
+            "mbuy"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Make taxi and private quotes comparable",
+      "paragraphs": [
+        {
+          "text": "For a taxi or private pickup, ask for a total covering the complete route and passenger group. Clarify vehicle capacity, child seats, luggage, waiting, flight delays and cancellation. Ask whether the quote is fixed or an estimate and which extras can change it. Then compare it with all bus tickets plus any final local journey. This is a practical quotation checklist, not a claim that either service category always has lower prices.",
+          "sourceIds": [
+            "rbus",
+            "kbus",
+            "ibus"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Book the return and retain the conditions",
+      "paragraphs": [
+        {
+          "text": "Check the pickup time against your flight’s check-in requirements and confirm the exact meeting point. Save the provider’s confirmation and contact method where you can access them during travel. Bus ticket conditions can depend on the product and sales channel, so read the terms displayed with your purchase. Compare the complete return total and service conditions before deciding. A slightly different arrival time or party size can change which option is most useful.",
+          "sourceIds": [
+            "mbuy",
+            "mterms",
+            "rbus"
+          ]
+        }
+      ]
+    }
+  ],
+  "businesses": [],
+  "sources": [
+    {
+      "id": "rbus",
+      "url": "https://www.finavia.fi/en/airports/rovaniemi/parking-access/public-transport",
+      "title": "Finavia: Rovaniemi airport buses",
+      "checkedAt": "2026-12-04T09:41:38.477Z"
+    },
+    {
+      "id": "kbus",
+      "url": "https://www.finavia.fi/en/airports/kittila/parking-access/public-transport",
+      "title": "Finavia: Kittilä airport buses",
+      "checkedAt": "2026-12-04T09:41:38.477Z"
+    },
+    {
+      "id": "ibus",
+      "url": "https://www.finavia.fi/en/airports/ivalo/parking-access/public-transport",
+      "title": "Finavia: Ivalo airport buses",
+      "checkedAt": "2026-12-04T09:41:38.477Z"
+    },
+    {
+      "id": "mbuy",
+      "url": "https://www.matkahuolto.fi/customer-service/passengers/how-do-i-buy-a-ticket",
+      "title": "Matkahuolto: buying bus tickets",
+      "checkedAt": "2026-12-04T09:41:38.477Z"
+    },
+    {
+      "id": "mterms",
+      "url": "https://www.matkahuolto.fi/general-conditions-of-travel",
+      "title": "Matkahuolto: bus conditions",
+      "checkedAt": "2026-12-04T09:41:38.477Z"
+    }
+  ],
+  "review": {
+    "approved": true,
+    "checkedAt": "2026-12-04T09:41:38.477Z",
+    "method": "manual-source-check",
+    "reviewer": "transport-research"
+  }
+}

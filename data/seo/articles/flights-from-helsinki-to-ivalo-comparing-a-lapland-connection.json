@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "id": "7995d4ceaeb6f5f5",
+  "slug": "flights-from-helsinki-to-ivalo-comparing-a-lapland-connection",
+  "title": "Flights from Helsinki to Ivalo: comparing a Lapland connection",
+  "description": "A Helsinki–Ivalo flight can serve several different northern itineraries. Price it together with the journey to Saariselkä, Inari or your final accommodatio",
+  "city": "Lapland",
+  "country": "Finland",
+  "category": "flights",
+  "status": "published",
+  "createdAt": "2026-12-04T09:36:58.842Z",
+  "updatedAt": "2026-12-04T09:36:58.842Z",
+  "researchedAt": "2026-12-04T09:36:58.842Z",
+  "publishAt": "2026-12-04T15:16:22.802Z",
+  "intro": "A Helsinki–Ivalo flight can serve several different northern itineraries. Price it together with the journey to Saariselkä, Inari or your final accommodation, and distinguish a through-ticket connection from a separately purchased domestic flight.",
+  "selectionCriteria": "Use the official Helsinki–Ivalo booking page, the airline’s connection and baggage rules, and Ivalo Airport’s ground transport information. Compare your particular date, destination address and full passenger group rather than a generic Lapland fare.",
+  "sections": [
+    {
+      "heading": "Verify the Helsinki–Ivalo service for your date",
+      "paragraphs": [
+        {
+          "text": "Finnair has a dedicated Helsinki–Ivalo booking page, and Finavia’s winter 2026–2027 route listing names Helsinki at Ivalo Airport. Use those sources to begin the search, then inspect the bookable itinerary and operating airline for your dates. Do not treat a sample fare displayed on a route page as an offer for every departure. Record your arrival time and the return departure before reserving activities or a remote cabin.",
+          "sourceIds": [
+            "ivalo",
+            "routes",
+            "times"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Separate an airport connection from a Helsinki stay",
+      "paragraphs": [
+        {
+          "text": "If you are arriving in Helsinki on another flight, establish whether both legs are issued on one ticket. Finnair’s published minimum connection times apply to same-ticket itineraries; separate tickets require significantly longer. Check baggage handling and the consequences of a missed domestic flight. If you intend to spend a night in Helsinki, enter the hotel and city transport explicitly. That is a different trip from a simple airport connection.",
+          "sourceIds": [
+            "conn",
+            "checked"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Choose the correct Ivalo ground service",
+      "paragraphs": [
+        {
+          "text": "Finavia lists a bus link to Saariselkä operated by Eskelisen Lapin Linjat and an on-request airport–Inari service operated by Kuljetusliike Ilmari Slant. These are different destinations and arrangements. Confirm the current service with the relevant operator and give your accommodation address. An itinerary labelled Ivalo does not by itself establish that the bus will take you to a particular lodge, village or activity meeting point.",
+          "sourceIds": [
+            "ibus"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Request a complete transfer price",
+      "paragraphs": [
+        {
+          "text": "For a shared bus, check the stop, passenger category, luggage arrangements and return service. For a private pickup, request a total for the party, its bags and the exact accommodation. Establish whether the price includes waiting for a delayed flight and any onward stop you need. Keep these questions beside the flight comparison. They help distinguish an attractive airport fare from a complete arrival plan that you can actually use.",
+          "sourceIds": [
+            "ibus",
+            "checked"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Compare baggage and ticket conditions",
+      "paragraphs": [
+        {
+          "text": "An Ivalo winter trip may involve bulky clothes, but price the luggage you will actually bring. Finnair’s published pages distinguish the small bag, a larger cabin bag and checked baggage, with inclusions tied to fare type. Compare the same packing list across every quote. Read the selected fare’s change and cancellation conditions separately: extra baggage, a preferred seat and flexibility are different benefits, and a higher total should buy something you value.",
+          "sourceIds": [
+            "carry",
+            "checked",
+            "fares"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Finish with the cost to your northern base",
+      "paragraphs": [
+        {
+          "text": "Build a final comparison containing all flight legs, required bags, Helsinki access or accommodation where relevant, and the transfer at Ivalo. Add the scheduled arrival at your accommodation and the time you must leave it on return day. If another airport is under consideration, repeat the ground calculation for that airport instead of comparing airfares alone. Refresh the actual flight and transfer availability together before paying for either part.",
+          "sourceIds": [
+            "ivalo",
+            "ibus",
+            "fares"
+          ]
+        }
+      ]
+    }
+  ],
+  "businesses": [],
+  "sources": [
+    {
+      "id": "ivalo",
+      "url": "https://www.finnair.com/gb-en/flights/city-to-city/hel/ivl/flights-from-Helsinki-to-Ivalo",
+      "title": "Finnair: Helsinki to Ivalo flight search",
+      "checkedAt": "2026-12-04T09:36:58.842Z"
+    },
+    {
+      "id": "routes",
+      "url": "https://www.finavia.fi/en/newsroom/2026/route-listing-where-can-you-fly-finavia-airports-during-winter-season-2026-2027?navref=related",
+      "title": "Finavia: winter 2026–2027 route listing",
+      "checkedAt": "2026-12-04T09:36:58.842Z"
+    },
+    {
+      "id": "times",
+      "url": "https://www.finnair.com/en/timetables",
+      "title": "Finnair: route timetables",
+      "checkedAt": "2026-12-04T09:36:58.842Z"
+    },
+    {
+      "id": "conn",
+      "url": "https://www.finnair.com/gb-en/smooth-travelling-at-helsinki-airport/connecting-flights",
+      "title": "Finnair: connecting flights at Helsinki",
+      "checkedAt": "2026-12-04T09:36:58.842Z"
+    },
+    {
+      "id": "checked",
+      "url": "https://www.finnair.com/en/baggage-on-finnair-flights/checked-baggage",
+      "title": "Finnair: checked baggage",
+      "checkedAt": "2026-12-04T09:36:58.842Z"
+    },
+    {
+      "id": "ibus",
+      "url": "https://www.finavia.fi/en/airports/ivalo/parking-access/public-transport",
+      "title": "Finavia: public transport at Ivalo Airport",
+      "checkedAt": "2026-12-04T09:36:58.842Z"
+    },
+    {
+      "id": "carry",
+      "url": "https://www.finnair.com/en/baggage-on-finnair-flights/carry-on-baggage",
+      "title": "Finnair: carry-on baggage",
+      "checkedAt": "2026-12-04T09:36:58.842Z"
+    },
+    {
+      "id": "fares",
+      "url": "https://www.finnair.com/en/finnair-ticket-types",
+      "title": "Finnair: ticket types and conditions",
+      "checkedAt": "2026-12-04T09:36:58.842Z"
+    }
+  ],
+  "review": {
+    "approved": true,
+    "checkedAt": "2026-12-04T09:36:58.842Z",
+    "method": "manual-source-check",
+    "reviewer": "transport-research"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "id": "6301126cbe41994c",
+  "slug": "lapland-with-friends-when-group-bookings-make-sense",
+  "status": "published",
+  "createdAt": "2026-12-04T09:47:37.961Z",
+  "updatedAt": "2026-12-04T09:47:37.961Z",
+  "publishAt": "2026-12-04T15:17:02.802Z",
+  "researchedAt": "2026-12-04T09:47:37.961Z",
+  "country": "Finland",
+  "businesses": [],
+  "review": {
+    "approved": true,
+    "checkedAt": "2026-12-04T09:47:37.961Z",
+    "method": "manual-source-check",
+    "reviewer": "travel-research"
+  },
+  "title": "Lapland with friends: when group bookings make sense",
+  "city": "Lapland",
+  "category": "trip-planning",
+  "description": "Compare group quotes, individual tickets and shared accommodation without assuming that more travellers always means a lower price.",
+  "intro": "Travelling with friends creates opportunities to share rooms, cabins and transfers, but group pricing is not automatically a discount. Your first task is to agree who is definitely going, which costs can be shared and what happens if someone withdraws. Then compare suitable offers for that exact group.",
+  "selectionCriteria": "These checks use official rail, accommodation and private-tour information. Group rules depend on the supplier; a threshold used by one company should never be applied to another.",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.vr.fi/en/facilities-and-services/group-services",
+      "title": "VR: services for groups",
+      "checkedAt": "2026-12-04T09:47:37.961Z"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.levi.fi/en/stay/booking-terms-and-conditions-accommodation/",
+      "title": "Visit Levi: accommodation booking terms",
+      "checkedAt": "2026-12-04T09:47:37.961Z"
+    },
+    {
+      "id": "s3",
+      "url": "https://blissadventure.fi/activity/private-northern-lights-photography-tour/",
+      "title": "Bliss Adventure: private Northern Lights photography tour",
+      "checkedAt": "2026-12-04T09:47:37.961Z"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.levi.fi/en/info/general/faq/",
+      "title": "Visit Levi: frequently asked questions",
+      "checkedAt": "2026-12-04T09:47:37.961Z"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Establish the real group size",
+      "paragraphs": [
+        {
+          "text": "Collect definite names and practical requirements before requesting quotes: dates, ages, sleeping preferences and any equipment needs. VR's group-ticket service starts at nineteen passengers; smaller parties can buy normal single tickets. That is a useful reminder that a friends' holiday and a supplier's formal group product are different things. Ask each operator which booking channel applies to your actual party.",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Compare the total for individual tickets with a formal group offer where you qualify. VR explicitly notes that individual tickets can be cheaper than a group ticket. Its group product also comes with its own arrangements and conditions. Assess the services and flexibility you need alongside the price, rather than treating the word group as evidence that the quote is the lowest available.",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Share accommodation fairly",
+      "paragraphs": [
+        {
+          "text": "Check the real sleeping layout before dividing a cabin price by the maximum advertised occupancy. Friends may value separate bedrooms differently from sofa beds or shared spaces. Ask whether linen and cleaning are included in the particular accommodation quote; Visit Levi's FAQ explains that these arrangements can vary. Include the agreed extras before showing everyone a realistic per-person amount.",
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "text": "Read the cancellation and payment rules applying to that booking channel. Visit Levi publishes accommodation terms for bookings through its service, including written cancellation arrangements. Do not assume those terms cover every property in the region. Agree who makes the booking and how friends reimburse that person, while keeping the supplier's contract distinct from your internal arrangement about shared costs.",
+          "sourceIds": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Request useful activity and transport quotes",
+      "paragraphs": [
+        {
+          "text": "A private excursion can make sense if you want to stay together or need a different schedule. The reviewed Bliss Adventure photography product describes flexibility around a private party's wishes, but it does not guarantee Northern Lights. Ask for the complete party price, vehicle capacity, pickup location and any exclusions. Divide only after checking that every friend can participate on the stated terms.",
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "text": "Avoid an attractive per-person total that relies on every possible place being filled. Calculate the same plan with one fewer traveller and identify which costs stay fixed. For rail group offers, read the specific passenger-change and payment conditions; for accommodation, read the property's terms. A modest contingency agreed before booking is easier to manage than a surprise transfer of costs between friends.",
+          "sourceIds": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Choose and document one version",
+      "paragraphs": [
+        {
+          "text": "Circulate a short final plan with the total price, each person's share, payment dates and the exact cancellation rules. Include the meeting locations and any decisions still awaiting supplier confirmation. Compare that version with separate tickets and rooms offering similar comfort. Group booking makes sense when the combined price, coordination and conditions suit your friends, rather than because a headline promises collective savings.",
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ]
+        }
+      ]
+    }
+  ]
+}

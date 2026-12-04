@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": "582899e933fbea05",
+  "slug": "a-night-train-or-an-extra-hotel-night-compare-lapland-itineraries",
+  "status": "published",
+  "createdAt": "2026-12-04T09:47:37.961Z",
+  "updatedAt": "2026-12-04T09:47:37.961Z",
+  "publishAt": "2026-12-04T15:15:26.802Z",
+  "researchedAt": "2026-12-04T09:47:37.961Z",
+  "country": "Finland",
+  "businesses": [],
+  "review": {
+    "approved": true,
+    "checkedAt": "2026-12-04T09:47:37.961Z",
+    "method": "manual-source-check",
+    "reviewer": "travel-research"
+  },
+  "title": "A night train or an extra hotel night: compare Lapland itineraries",
+  "city": "Lapland",
+  "category": "trip-planning",
+  "description": "Compare a private sleeper cabin with daytime travel and accommodation using complete journey costs and arrival timings.",
+  "intro": "A Lapland night train combines travel and an overnight stay, but that does not automatically make it cheaper than travelling by day and booking a room. Compare complete itineraries between the same starting point and accommodation. Include the nights actually needed, the onward transfer and what happens between arrival and check-in.",
+  "selectionCriteria": "Official rail, accommodation and connection information supports the comparison. No current fares are quoted, and any hotel night avoided must genuinely disappear from your own itinerary.",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.vr.fi/en/night-trains/sleeper-cars",
+      "title": "VR: sleeper cars",
+      "checkedAt": "2026-12-04T09:47:37.961Z"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.vr.fi/en/to-lapland-by-train",
+      "title": "VR: to Lapland by train",
+      "checkedAt": "2026-12-04T09:47:37.961Z"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.vr.fi/en/timetables",
+      "title": "VR: timetables",
+      "checkedAt": "2026-12-04T09:47:37.961Z"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.levi.fi/en/info/general/faq/",
+      "title": "Visit Levi: frequently asked questions",
+      "checkedAt": "2026-12-04T09:47:37.961Z"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Define two complete journeys",
+      "paragraphs": [
+        {
+          "text": "Begin with one overnight-rail option and one daytime option arriving at the same holiday base. VR serves Lapland by routes that require different onward connections depending on the destination. Do not compare arrival at a railway station with arrival at a hotel as if they were identical. Add any bus or booked transfer needed to reach your final address, including the return journey.",
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "text": "Count hotel nights on a simple calendar. A night spent on the train replaces a room only if you would otherwise have paid for that room. Conversely, an early departure or awkward connection might require accommodation elsewhere. Keep a transit hotel separate from the nights at your main base so that each alternative contains every paid overnight stop and no imagined saving.",
+          "sourceIds": [
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Price the cabin you would use",
+      "paragraphs": [
+        {
+          "text": "VR reserves sleeper cabins privately, and cabin pricing does not depend on whether one or two people use the space. Compare the total for the actual party rather than multiplying a promotional per-person figure. Check the cabin type on your selected train: facilities and layouts differ. A lower-level cabin with corridor facilities is a different product from an upper-level cabin with its own shower.",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Decide how much the sleeping arrangement matters to your next day. Beds, privacy and bathroom access have value, but a train cabin is not the same space or experience as a hotel room. Review the published cabin details and your own requirements before comparing prices. If travelling with more people, check the available cabin combinations instead of assuming everyone fits in one unit.",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Check the time between connections",
+      "paragraphs": [
+        {
+          "text": "Search the actual departure date and station in VR's timetable. A connection that appears in general destination advice still needs a dated check, especially when transferring onward to a resort. Record the planned arrival at accommodation and ask about luggage storage or early access. Never schedule an expensive activity immediately after arrival solely because a map makes the transfer distance look short.",
+          "sourceIds": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "text": "Accommodation check-in can leave a gap after a morning train. Visit Levi's FAQ gives check-in guidance but also explains that property arrangements may differ. Ask your specific accommodation what can be done before the room is ready and whether any requested service costs extra. Add food, luggage arrangements and local travel during that interval when they are part of your actual plan.",
+          "sourceIds": [
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Choose by price and usable holiday time",
+      "paragraphs": [
+        {
+          "text": "Add cabin or daytime fare, all required hotel nights, station transfers and meals you expect to purchase. Then compare usable time at your destination and the flexibility of each booking. A sleeper may remove one hotel stay or simply create a more convenient journey; a daytime option may suit your sleep needs better. Choose on the complete quoted total and a timetable that you can realistically follow.",
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ]
+        }
+      ]
+    }
+  ]
+}

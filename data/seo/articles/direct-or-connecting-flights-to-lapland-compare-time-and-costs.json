@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "id": "e7d961b2d2cb975c",
+  "slug": "direct-or-connecting-flights-to-lapland-compare-time-and-costs",
+  "title": "Direct or connecting flights to Lapland: compare time and costs",
+  "description": "Compare a direct flight with a connecting Lapland itinerary using the time and money required for the complete trip. The most useful comparison includes bag",
+  "city": "Lapland",
+  "country": "Finland",
+  "category": "flights",
+  "status": "published",
+  "createdAt": "2026-12-04T09:41:38.475Z",
+  "updatedAt": "2026-12-04T09:41:38.475Z",
+  "researchedAt": "2026-12-04T09:41:38.475Z",
+  "publishAt": "2026-12-04T15:16:14.802Z",
+  "intro": "Compare a direct flight with a connecting Lapland itinerary using the time and money required for the complete trip. The most useful comparison includes baggage, connection arrangements, airport transport and how much of the holiday remains after arrival.",
+  "selectionCriteria": "Only compare services available for the intended dates and airport. Official timetables, connection guidance and fare conditions establish what to verify; no generic routing is assumed to be cheaper or available throughout the year.",
+  "sections": [
+    {
+      "heading": "Start with a dated route search",
+      "paragraphs": [
+        {
+          "text": "Finavia’s winter route listing shows that Lapland airports have different international and domestic services. Use it to identify candidates, then check the airline timetable and booking flow. A direct route may operate only during a specific season or on particular dates. Record the arrival airport and every operating carrier. A journey advertised under one city pair can include a connection, so inspect its segments before labelling the result direct.",
+          "sourceIds": [
+            "routes",
+            "times"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Compare door-to-door time",
+      "paragraphs": [
+        {
+          "text": "For both options, write down when you must leave home and when you expect to reach the accommodation. Include check-in time, any transfer wait and the final ground journey. Finavia provides separate airport transport information for Rovaniemi and Kittilä, so use the page for the airport actually booked. Keep local times in the itinerary and avoid comparing only flight duration; a short flight with an inconvenient arrival may consume more usable holiday time.",
+          "sourceIds": [
+            "rbus",
+            "kbus",
+            "times"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Distinguish a through ticket from a self-connection",
+      "paragraphs": [
+        {
+          "text": "Finnair states that its minimum connection times apply only when flights are issued on the same ticket. For separate tickets it calls for significantly more time. Ask how the itinerary is ticketed and how checked bags will reach the final destination. Norwegian also distinguishes a booked connecting service from separate bookings. Put that distinction in the comparison itself, because a small apparent saving can involve taking on an additional connection responsibility.",
+          "sourceIds": [
+            "conn",
+            "norconn"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Price the extras on every segment",
+      "paragraphs": [
+        {
+          "text": "Build one luggage specification for your party and check its treatment across all flight segments. Add required cabin bags, checked baggage and any seats you actively want. Finnair’s allowances depend on ticket type, and partner-operated travel can require checking another airline’s rules. Confirm whether an extra is priced for a complete direction or separately. Avoid comparing a direct fare with included baggage against a connecting quote that still lacks the same bags.",
+          "sourceIds": [
+            "carry",
+            "checked",
+            "fares"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Show schedule-driven expenses separately",
+      "paragraphs": [
+        {
+          "text": "A long connection or a late arrival may create expenses you would not incur on another itinerary. Add a hotel only when you would really need it, and obtain an actual quote for the dates and party size. Do the same for an airport pickup if the usual bus is unsuitable. Show these figures separately from the airfare so you can see exactly which timetable feature changes the total, rather than assigning a guessed universal connection surcharge.",
+          "sourceIds": [
+            "times",
+            "rbus",
+            "kbus"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Choose a saving you can use",
+      "paragraphs": [
+        {
+          "text": "Compare total cash cost, usable holiday time and the ticket conditions you would rely on if plans change. A direct flight may justify a higher quote for a short break, while a longer connecting itinerary may suit a flexible visit. Use your own value for those differences. Before paying, recheck both the fare rules and final ground journey. Book the option that meets the holiday requirements at the best verified complete cost.",
+          "sourceIds": [
+            "fares",
+            "conn",
+            "times"
+          ]
+        }
+      ]
+    }
+  ],
+  "businesses": [],
+  "sources": [
+    {
+      "id": "routes",
+      "url": "https://www.finavia.fi/en/newsroom/2026/route-listing-where-can-you-fly-finavia-airports-during-winter-season-2026-2027?navref=related",
+      "title": "Finavia: winter 2026–2027 routes",
+      "checkedAt": "2026-12-04T09:41:38.475Z"
+    },
+    {
+      "id": "times",
+      "url": "https://www.finnair.com/en/timetables",
+      "title": "Finnair: route timetables",
+      "checkedAt": "2026-12-04T09:41:38.475Z"
+    },
+    {
+      "id": "rbus",
+      "url": "https://www.finavia.fi/en/airports/rovaniemi/parking-access/public-transport",
+      "title": "Finavia: Rovaniemi airport buses",
+      "checkedAt": "2026-12-04T09:41:38.475Z"
+    },
+    {
+      "id": "kbus",
+      "url": "https://www.finavia.fi/en/airports/kittila/parking-access/public-transport",
+      "title": "Finavia: Kittilä airport buses",
+      "checkedAt": "2026-12-04T09:41:38.475Z"
+    },
+    {
+      "id": "conn",
+      "url": "https://www.finnair.com/gb-en/smooth-travelling-at-helsinki-airport/connecting-flights",
+      "title": "Finnair: connections at Helsinki",
+      "checkedAt": "2026-12-04T09:41:38.475Z"
+    },
+    {
+      "id": "norconn",
+      "url": "https://www.norwegian.com/en/booking/helpful-booking-info/connecting-flights/",
+      "title": "Norwegian: connecting flights",
+      "checkedAt": "2026-12-04T09:41:38.475Z"
+    },
+    {
+      "id": "carry",
+      "url": "https://www.finnair.com/en/baggage-on-finnair-flights/carry-on-baggage",
+      "title": "Finnair: carry-on baggage",
+      "checkedAt": "2026-12-04T09:41:38.475Z"
+    },
+    {
+      "id": "checked",
+      "url": "https://www.finnair.com/en/baggage-on-finnair-flights/checked-baggage",
+      "title": "Finnair: checked baggage",
+      "checkedAt": "2026-12-04T09:41:38.475Z"
+    },
+    {
+      "id": "fares",
+      "url": "https://www.finnair.com/en/finnair-ticket-types",
+      "title": "Finnair: ticket types",
+      "checkedAt": "2026-12-04T09:41:38.475Z"
+    }
+  ],
+  "review": {
+    "approved": true,
+    "checkedAt": "2026-12-04T09:41:38.475Z",
+    "method": "manual-source-check",
+    "reviewer": "transport-research"
+  }
+}

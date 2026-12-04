@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "id": "290255bfb0dbadaa",
+  "slug": "helsinki-to-rovaniemi-by-train-compare-daytime-and-sleeper-options",
+  "title": "Helsinki to Rovaniemi by train: compare daytime and sleeper options",
+  "description": "Compare Helsinki–Rovaniemi train journeys by the day they use, the sleeping arrangements and the total for your party. A daytime service and an overnight ca",
+  "city": "Lapland",
+  "country": "Finland",
+  "category": "transport",
+  "status": "published",
+  "createdAt": "2026-12-04T09:47:12.324Z",
+  "updatedAt": "2026-12-04T09:47:12.324Z",
+  "researchedAt": "2026-12-04T09:47:12.324Z",
+  "publishAt": "2026-12-04T15:16:36.802Z",
+  "intro": "Compare Helsinki–Rovaniemi train journeys by the day they use, the sleeping arrangements and the total for your party. A daytime service and an overnight cabin can fit different itineraries even when both arrive at the same railway station.",
+  "selectionCriteria": "The comparison uses VR’s timetable, night-train, luggage and station information. Exact departures, journey durations and fares must come from the current journey search for your chosen date; this guide does not promise a fixed timetable.",
+  "sections": [
+    {
+      "heading": "Search the same travel window",
+      "paragraphs": [
+        {
+          "text": "Enter Helsinki and Rovaniemi in VR’s journey search with the full passenger group. Compare the daytime and overnight options actually offered across a travel window you can use. Note the departure station, arrival date, train changes and journey duration for each result. A sleeper arriving the next morning needs to be compared with the relevant daytime itinerary, rather than matched mechanically to a departure date that changes your accommodation plans.",
+          "sourceIds": [
+            "rt",
+            "night"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Give the daytime journey a clear purpose",
+      "paragraphs": [
+        {
+          "text": "A daytime train uses waking hours, which can suit travelers who enjoy the journey or want to avoid sleeping aboard. Write down what you would otherwise do during those hours and whether arriving later changes the first evening’s plans. Price the selected seat and class for the entire group. If the result includes a change or replacement service, inspect it carefully and include the time and effort of moving your baggage.",
+          "sourceIds": [
+            "rt",
+            "lug"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Choose the sleeper category deliberately",
+      "paragraphs": [
+        {
+          "text": "VR lists private sleeper cabins, including options with a shower. Check which category is available on the selected departure and how your passengers fit it. Record the total cabin arrangement, not just a starting price from a general page. A different cabin category can change both comfort and cost. Decide whether a private shower, separate sleeping spaces or a particular arrangement matters before comparing the quote with a daytime seat.",
+          "sourceIds": [
+            "night",
+            "tips"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Match arrival to your first northern day",
+      "paragraphs": [
+        {
+          "text": "Use VR’s Rovaniemi station information to locate the arrival point, then check your onward bus, pickup or walk to the accommodation. Consider luggage storage and the time you will gain access to your room. For an overnight train, plan a realistic first activity after arrival. For a day train, check whether you can still reach your accommodation and eat comfortably. Neither train arrival alone nor a central destination name completes the itinerary.",
+          "sourceIds": [
+            "rstation",
+            "laptrain"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Include baggage and the genuine hotel difference",
+      "paragraphs": [
+        {
+          "text": "VR provides guidance on ordinary luggage, skis and storage on daytime and night trains. Compare how easily your party can handle the planned bags in each option. Then add accommodation only where the itinerary actually requires it. A sleeper can displace a hotel night in some plans, but you should not subtract a hotel you were never going to buy or assume an existing nonrefundable reservation will be recoverable.",
+          "sourceIds": [
+            "lug",
+            "night",
+            "tickets"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Keep the final choice in one worksheet",
+      "paragraphs": [
+        {
+          "text": "For each available train option, record ticket or cabin total, meals, station transfers, any required hotel and the waking or sleeping hours used. Add the ticket-change and cancellation conditions from the product you will purchase. The result should explain the difference between the two journeys in terms you value. Refresh the actual departure and price before booking, then save the train confirmation and the separate onward arrangement together.",
+          "sourceIds": [
+            "tickets",
+            "rt",
+            "rstation"
+          ]
+        }
+      ]
+    }
+  ],
+  "businesses": [],
+  "sources": [
+    {
+      "id": "rt",
+      "url": "https://www.vr.fi/en/timetables",
+      "title": "VR: timetables",
+      "checkedAt": "2026-12-04T09:47:12.324Z"
+    },
+    {
+      "id": "night",
+      "url": "https://www.vr.fi/en/night-trains",
+      "title": "VR: night trains",
+      "checkedAt": "2026-12-04T09:47:12.324Z"
+    },
+    {
+      "id": "lug",
+      "url": "https://www.vr.fi/en/facilities-and-services/luggage",
+      "title": "VR: luggage and skis",
+      "checkedAt": "2026-12-04T09:47:12.324Z"
+    },
+    {
+      "id": "tips",
+      "url": "https://www.vr.fi/en/tips-for-rail-travel/night-train-tips",
+      "title": "VR: sleeper tips",
+      "checkedAt": "2026-12-04T09:47:12.324Z"
+    },
+    {
+      "id": "rstation",
+      "url": "https://www.vr.fi/en/railway-stations-and-routes/rovaniemi",
+      "title": "VR: Rovaniemi station",
+      "checkedAt": "2026-12-04T09:47:12.324Z"
+    },
+    {
+      "id": "laptrain",
+      "url": "https://www.vr.fi/en/to-lapland-by-train",
+      "title": "VR: Lapland rail connections",
+      "checkedAt": "2026-12-04T09:47:12.324Z"
+    },
+    {
+      "id": "tickets",
+      "url": "https://www.vr.fi/en/train-tickets",
+      "title": "VR: ticket conditions",
+      "checkedAt": "2026-12-04T09:47:12.324Z"
+    }
+  ],
+  "review": {
+    "approved": true,
+    "checkedAt": "2026-12-04T09:47:12.324Z",
+    "method": "manual-source-check",
+    "reviewer": "transport-research"
+  }
+}

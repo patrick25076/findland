@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": "392106209f029c0f",
+  "slug": "a-solo-trip-to-lapland-compare-transport-and-tour-costs",
+  "status": "published",
+  "createdAt": "2026-12-04T09:47:37.960Z",
+  "updatedAt": "2026-12-04T09:47:37.960Z",
+  "publishAt": "2026-12-04T15:15:32.802Z",
+  "researchedAt": "2026-12-04T09:47:37.960Z",
+  "country": "Finland",
+  "businesses": [],
+  "review": {
+    "approved": true,
+    "checkedAt": "2026-12-04T09:47:37.960Z",
+    "method": "manual-source-check",
+    "reviewer": "travel-research"
+  },
+  "title": "A solo trip to Lapland: compare transport and tour costs",
+  "city": "Lapland",
+  "category": "trip-planning",
+  "description": "Build a realistic solo Lapland budget by checking cabin pricing, tour minimums and transport access.",
+  "intro": "Solo travel changes the arithmetic of a Lapland holiday. A room, private transfer or sleeper cabin may be priced as a unit, while a shared excursion may need other bookings before it can operate. Compare an itinerary that is confirmed for one traveller, with all necessary connections included.",
+  "selectionCriteria": "The guidance draws on official rail, destination and tour-operator information. Operator examples illustrate questions to ask; minimum group sizes and confirmation policies vary between individual products.",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.vr.fi/en/night-trains/sleeper-cars",
+      "title": "VR: sleeper cars",
+      "checkedAt": "2026-12-04T09:47:37.960Z"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.nordicadventures.fi/adventures",
+      "title": "Nordic Adventures: tours and booking FAQ",
+      "checkedAt": "2026-12-04T09:47:37.960Z"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.visitrovaniemi.fi/plan/getting-around/",
+      "title": "Visit Rovaniemi: getting around",
+      "checkedAt": "2026-12-04T09:47:37.960Z"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.matkahuolto.fi/passengers/timetables",
+      "title": "Matkahuolto: timetables and route search",
+      "checkedAt": "2026-12-04T09:47:37.960Z"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Check prices intended for one traveller",
+      "paragraphs": [
+        {
+          "text": "Enter one adult and the correct room occupancy in every accommodation search. Keep the final room total separate from any advertised price based on two people sharing. For rail, VR sells private sleeper cabins rather than individual berths in those cabins. Its cabin price does not decrease simply because you travel alone. Compare that whole amount with a seat or an alternative itinerary.",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Do not let a per-person excursion headline stand in for confirmation. Nordic Adventures says most of its tours need two paying adults, with product-specific exceptions. A solo booking may be confirmed later, offered alternatives or changed to a private option. Ask whether your chosen departure is already operating and what happens if the minimum is not reached before paying for other dependent arrangements.",
+          "sourceIds": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Choose a base that supports independence",
+      "paragraphs": [
+        {
+          "text": "Compare accommodation by the journeys you will actually make alone: station or airport arrival, grocery shopping, meals and activity meeting points. Visit Rovaniemi distinguishes its compact centre from attractions farther away. A central location may reduce some trips, but check your particular accommodation address and preferred excursions. Do not assume a location described as Rovaniemi is walkable from every city-centre service.",
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "text": "For each day using public transport, search the actual date, direction and stop in Matkahuolto. Record the last usable return as well as the outward departure. A bus journey that works for an independent daytime visit might not fit a guided activity's fixed finish time. If the alternatives require a solo taxi or private transfer, add that quote before comparing accommodation locations.",
+          "sourceIds": [
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Spend on the support you value",
+      "paragraphs": [
+        {
+          "text": "A shared guided outing can provide both an organised experience and company, but compare what is included rather than assuming all shared tours are alike. Nordic Adventures categorises products by activity and season and publishes individual descriptions. Check duration, pickup, meals, equipment and suitability for your plans. Ask how much time is actually spent on the main activity rather than travelling between stops.",
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "text": "Keep at least one plan that does not depend on a particular tour minimum. That might be a city visit or an independent outing with confirmed transport, subject to local conditions. It is not a reason to take on a remote activity beyond your experience. Use the operator's cancellation and confirmation terms to decide how much of your schedule can safely depend on an unconfirmed departure.",
+          "sourceIds": [
+            "s2",
+            "s3",
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Compare the final solo itinerary",
+      "paragraphs": [
+        {
+          "text": "List full-unit costs, individual tickets and optional experiences in separate rows, then add them for one traveller. Include both arrival and departure transfers, luggage and any additional accommodation night caused by timing. The best-value choice may be a simpler room with a confirmed shared outing, or a more expensive base that removes repeated transport. Make the choice using actual quotes and practical availability.",
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "city": "Rovaniemi",
+  "country": "Finland",
+  "status": "published",
+  "createdAt": "2026-12-04T09:13:27.582Z",
+  "updatedAt": "2026-12-04T09:13:27.582Z",
+  "researchedAt": "2026-12-04T09:13:27.582Z",
+  "publishAt": "2026-12-04T15:16:08.802Z",
+  "review": {
+    "approved": true,
+    "checkedAt": "2026-12-04T09:13:27.582Z",
+    "method": "manual-source-check",
+    "reviewer": "business_index"
+  },
+  "id": "1e0e13fbd479a551",
+  "slug": "comparing-restaurant-menus-and-reservation-options-in-rovaniemi",
+  "title": "Comparing restaurant menus and reservation options in Rovaniemi",
+  "category": "restaurants",
+  "description": "Compare four Rovaniemi restaurants using their official menu and reservation information, including online booking and direct enquiries.",
+  "intro": "A restaurant shortlist becomes more useful when you compare both the food and the reservation process. These four Rovaniemi options publish different menus, locations and ways to request a table. Use their official information to narrow the choice, then check the date and group requirements before finalizing dinner plans.",
+  "selectionCriteria": "The restaurants below are comparison candidates with readable official information about dining and contact or reservation routes. They are not ranked or presented as firsthand recommendations. No table availability, dietary suitability or booking confirmation has been established.",
+  "sections": [
+    {
+      "heading": "Arctic Restaurant: compare the published menu with your occasion",
+      "paragraphs": [
+        {
+          "text": "Arctic Restaurant describes northern ingredients interpreted through contemporary cooking and international influences. Its published menu contains individual dishes and set-menu formats, including an Arctic Menu and a Light Menu. That gives you more than one way to plan the meal. Read the current menu itself when deciding between a set experience and separate dishes, rather than assuming a single format applies to every visit.",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The restaurant links to DinnerBooking for table reservations and publishes direct phone and email contacts. It gives a separate sales contact for groups of more than ten guests and events. If your party falls into that category, use the group enquiry route to establish the arrangement. A normal table-booking form should not be treated as confirmation of a group event or a special menu.",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Rakas: distinguish dinner, other meals and private dining",
+      "paragraphs": [
+        {
+          "text": "Rakas Restaurant & Bar is in the main building of Arctic TreeHouse Hotel. Its website separates breakfast, lunch, à la carte dining, a tasting menu and private dining information. It describes meals based on local ingredients with a modern interpretation. Choose the meal and format you are considering before looking for a reservation, because the website presents these as distinct dining options.",
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "text": "The official contact page links to DinnerBooking and publishes a table-reservations phone and email. It also describes the restaurant’s location outside the centre, near Santa Claus Village. Account for that location when arranging dinner around activities, and ask directly about private dining instead of assuming it follows the same process as an ordinary table. The site provides dedicated private-function information for that purpose.",
+          "sourceIds": [
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Monte Rosa: use the restaurant and event contacts appropriately",
+      "paragraphs": [
+        {
+          "text": "Monte Rosa’s contact page identifies its location on Maakuntakatu in Rovaniemi and presents an à la carte evening service. It links to DinnerBooking and gives a direct restaurant email and telephone number. That makes it possible to use the online reservation route for an ordinary request while still having a direct contact when a point needs clarification.",
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "text": "The same page separates special events and meetings from the restaurant contact, listing a sales email and a different telephone number for them. If you are comparing an event meal with a regular dinner, ask which route and menu apply before making assumptions. Check the linked dinner information for the food you intend to order; the contact page alone does not establish a particular menu’s inclusions or dietary suitability.",
+          "sourceIds": [
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Hook Rovaniemi: timing changes the reservation channel",
+      "paragraphs": [
+        {
+          "text": "Hook Rovaniemi advertises wings, ribs and burgers at its Koskikatu location, together with a glazed rooftop terrace and screens for sports. Its official page offers table and private-room enquiries. This provides a different food and setting comparison from the other restaurants here, rather than another version of a set-menu evening. Match that advertised format to the kind of dinner your group wants.",
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "text": "Hook gives a specific instruction about timing: during opening hours and for the hour before opening, reservations and enquiries are by telephone. Requests sent through the web or email receive a separate confirmation. Its page also says that some small-party bookings are limited on Fridays and Saturdays. If dinner is close, follow the phone instruction; a submitted online request is not the same as a confirmed table.",
+          "sourceIds": [
+            "s5"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Finish with the exact meal and reservation status",
+      "paragraphs": [
+        {
+          "text": "Keep the chosen restaurant, meal format and booking status together in your itinerary. Arctic Restaurant separates large-group enquiries, Rakas presents several dining formats, Monte Rosa distinguishes event sales, and Hook changes the channel for immediate requests. Use the route the restaurant publishes for your situation, and resolve outstanding questions directly before relying on the reservation.",
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s4",
+            "s5"
+          ]
+        }
+      ]
+    }
+  ],
+  "businesses": [
+    {
+      "name": "Arctic Restaurant",
+      "website": "https://www.arcticrestaurant.fi",
+      "summary": "Northern-inspired menu with DinnerBooking and a separate large-group enquiry route.",
+      "sourceIds": [
+        "s1"
+      ],
+      "bookingMethod": "online"
+    },
+    {
+      "name": "Rakas Restaurant & Bar",
+      "website": "https://rakasrestaurant.com",
+      "summary": "Dining at Arctic TreeHouse Hotel with several meal formats and private-dining information.",
+      "sourceIds": [
+        "s2",
+        "s3"
+      ],
+      "bookingMethod": "online"
+    },
+    {
+      "name": "Monte Rosa",
+      "website": "https://www.monterosa.fi",
+      "summary": "À la carte evening service with separate restaurant and event-sales contacts.",
+      "sourceIds": [
+        "s4"
+      ],
+      "bookingMethod": "online"
+    },
+    {
+      "name": "Hook Rovaniemi",
+      "website": "https://www.ravintolahook.fi/ravintolat/rovaniemi/",
+      "summary": "Wings, ribs and burgers; immediate reservation enquiries require a phone call.",
+      "sourceIds": [
+        "s5"
+      ],
+      "bookingMethod": "phone"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.arcticrestaurant.fi/",
+      "title": "Arctic Restaurant: menu, reservations and group contact",
+      "checkedAt": "2026-12-04T09:13:27.582Z"
+    },
+    {
+      "id": "s2",
+      "url": "https://rakasrestaurant.com/",
+      "title": "Rakas: dining formats and online booking",
+      "checkedAt": "2026-12-04T09:13:27.582Z"
+    },
+    {
+      "id": "s3",
+      "url": "https://rakasrestaurant.com/contact-us/",
+      "title": "Rakas: location and reservations contact",
+      "checkedAt": "2026-12-04T09:13:27.582Z"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.monterosa.fi/contact-us-en",
+      "title": "Monte Rosa: restaurant reservations and event sales",
+      "checkedAt": "2026-12-04T09:13:27.582Z"
+    },
+    {
+      "id": "s5",
+      "url": "https://www.ravintolahook.fi/ravintolat/rovaniemi/",
+      "title": "Hook Rovaniemi: food, reservations and timing requirements",
+      "checkedAt": "2026-12-04T09:13:27.582Z"
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 1,
+  "id": "df704fc06243562c",
+  "slug": "husky-safari-prices-in-lapland-compare-duration-and-inclusions",
+  "title": "Husky safari prices in Lapland: compare duration and inclusions",
+  "description": "Compare published husky safari prices near Rovaniemi, distinguishing sled time, transfers and equipment.",
+  "city": "Lapland",
+  "country": "Finland",
+  "category": "husky",
+  "status": "published",
+  "createdAt": "2026-12-04T09:42:27.513Z",
+  "updatedAt": "2026-12-04T09:42:27.513Z",
+  "researchedAt": "2026-12-04T09:42:27.513Z",
+  "publishAt": "2026-12-04T15:16:42.802Z",
+  "intro": "A husky safari in Finnish Lapland can combine a short sled ride with several hours of transfers, preparation and conversation. Three operators near Rovaniemi publish different combinations. Use the examples below to compare the actual ride and the complete outing, rather than treating every advertised hour as time behind a sled.",
+  "selectionCriteria": "These examples come from official operator pages checked on 4 December 2026. Prices describe the published products, not a market ranking or a promise of availability. Recheck the calendar for your date and passenger ages.",
+  "sections": [
+    {
+      "heading": "Compare sled time first",
+      "paragraphs": [
+        {
+          "text": "Bearhill's Happy Trail describes a 2.5-hour programme with approximately 45 minutes of self-driven sledding over 6–10 kilometres. Its standard adult price is €196, while the published peak period from 30 November 2026 to 10 January 2027 lists €201. This is a useful reference for someone who places particular value on the driving portion. The route distance remains an approximation, rather than a fixed distance guarantee.",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Check the whole programme",
+      "paragraphs": [
+        {
+          "text": "Polar Lapland advertises a five-hour programme built around a five-kilometre self-drive safari. Its detailed description estimates the sled ride itself at 10–15 minutes, with groups switching between riding and the kota programme. The headline starts at €179 per adult, but the page also explains that dated prices vary. Compare the selected departure's final amount, rather than assuming five hours of sledding or a universally fixed headline fare.",
+          "sourceIds": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Allow for shared driving",
+      "paragraphs": [
+        {
+          "text": "Apukka's two-hour Husky Adventure lists a six-kilometre guest-driven ride and adult prices of €199–219. Children aged 4–14 are listed separately at €159–179. The operator says that balance and physical ability are needed and that guides do not drive guests' sleds. Ask how your party will divide driver and passenger positions before choosing this format, especially if one adult expects someone else to do all the driving.",
+          "sourceIds": [
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Read the transfer boundary",
+      "paragraphs": [
+        {
+          "text": "Bearhill includes selected Rovaniemi pickups and outer clothing, but specifies additional transfer charges for Apukka and Vaattunki locations. Polar Lapland lists transport and winter clothing among its inclusions. Apukka offers transfers when needed from designated central Rovaniemi and Santa Claus Village points. An included transfer therefore needs a named collection point: send your accommodation address and check the meeting instructions before comparing totals.",
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Build a like-for-like quote",
+      "paragraphs": [
+        {
+          "text": "Request one quote showing every adult and child, the exact date, pickup location and any extra transfer charges. Then record programme duration and sled duration in separate columns. Also note included clothing, refreshments and the driving arrangement. This makes a shorter outing with more riding directly comparable with a longer programme that includes more time around the kennel, without declaring either format inherently better value.",
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "text": "Before paying, read the selected departure's cancellation terms and ask how route changes are handled when conditions affect the activity. Keep a buffer between pickup and your next reservation: a tour's stated programme length does not necessarily describe the complete hotel-to-hotel interval. Save the confirmation with the collection point and passenger ages so that your group arrives with the same expectations as the operator.",
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "businesses": [
+    {
+      "name": "Bearhill Husky",
+      "website": "https://bearhillhusky.com/",
+      "summary": "Happy Trail combines a longer stated driving portion with selected transfers.",
+      "sourceIds": [
+        "s1"
+      ],
+      "bookingMethod": "online"
+    },
+    {
+      "name": "Polar Lapland",
+      "website": "https://polarlapland.com/",
+      "summary": "Five-hour programme with a separately described short sled ride.",
+      "sourceIds": [
+        "s2"
+      ],
+      "bookingMethod": "online"
+    },
+    {
+      "name": "Apukka Resort",
+      "website": "https://apukkaresort.fi/",
+      "summary": "Two-hour guest-driven husky programme with age-based fares.",
+      "sourceIds": [
+        "s3"
+      ],
+      "bookingMethod": "online"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://bearhillhusky.com/winter-tours/the-happy-trail-tour/",
+      "title": "Bearhill Husky: Happy Trail Tour",
+      "checkedAt": "2026-12-04T09:42:27.513Z"
+    },
+    {
+      "id": "s2",
+      "url": "https://polarlapland.com/tour/5km-self-drive-husky-safari",
+      "title": "Polar Lapland: 5 km self-drive husky safari",
+      "checkedAt": "2026-12-04T09:42:27.513Z"
+    },
+    {
+      "id": "s3",
+      "url": "https://apukkaresort.fi/activities/winter-activities/husky-tours-in-winter/apukka-husky-adventure",
+      "title": "Apukka Husky Adventure",
+      "checkedAt": "2026-12-04T09:42:27.513Z"
+    }
+  ],
+  "review": {
+    "approved": true,
+    "checkedAt": "2026-12-04T09:42:27.513Z",
+    "method": "manual-source-check",
+    "reviewer": "business_index"
+  },
+  "verification": {
+    "sourceType": "official-primary-pages",
+    "proseWordCount": 476
+  }
+}

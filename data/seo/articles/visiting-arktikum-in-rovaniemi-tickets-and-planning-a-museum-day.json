@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "7b0586b7adedd545",
+  "slug": "visiting-arktikum-in-rovaniemi-tickets-and-planning-a-museum-day",
+  "title": "Visiting Arktikum in Rovaniemi: tickets and planning a museum day",
+  "description": "Compare Arktikum tickets, exhibition themes and seasonal hours before planning a Rovaniemi museum visit.",
+  "city": "Rovaniemi",
+  "country": "Finland",
+  "category": "culture",
+  "status": "published",
+  "createdAt": "2026-12-04T09:46:06.354Z",
+  "updatedAt": "2026-12-04T09:46:06.354Z",
+  "researchedAt": "2026-12-04T09:46:06.354Z",
+  "publishAt": "2026-12-04T15:18:00.802Z",
+  "intro": "Arktikum combines a science centre and museum in Rovaniemi, making it a way to explore Finnish Lapland through northern nature, history and culture. A practical visit starts with the exhibitions you want to see, the correct admission category and enough time before closing. A combined cultural pass may also suit a longer stay.",
+  "selectionCriteria": "Official Arktikum pages were checked on 4 December 2026. The published admission list covers 2026–2027; opening hours contain seasonal and holiday exceptions. Recheck both the selected ticket terms and the calendar before fixing your museum day.",
+  "sections": [
+    {
+      "heading": "Use the correct ticket category",
+      "paragraphs": [
+        {
+          "text": "Arktikum publishes standard admission at €22, reduced admission at €17, children's admission for ages 7–17 at €10 and a family ticket for two adults and two children at €54. Under-sevens enter free. Discount eligibility needs evidence. Read the selected online ticket before buying because the museum notes that some advance ticket types can cost slightly less than on-site admission; the published standard list is not a universal checkout quote.",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Compare a second museum before buying a pass",
+      "paragraphs": [
+        {
+          "text": "The adult Culture Pass is listed at €30 and includes Arktikum and Korundi, with repeated visits during seven days from first use. Against a €22 standard Arktikum ticket, that is an additional €8 for the combined pass at the published adult rates. This calculation is useful only if you intend to visit the second attraction. Check the qualifying ticket category and both venues' calendars before choosing it.",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Choose the exhibitions that interest your party",
+      "paragraphs": [
+        {
+          "text": "Arktikum's exhibition information distinguishes the Arctic Centre's science perspective from the Regional Museum of Lapland's history and cultural collections. Permanent themes include Arctic Opposites and Northern Ways. That combination can suit a group with different interests, so identify a few priorities rather than trying to read everything at the same pace. Check the current exhibition page for temporary displays instead of relying on an old visitor itinerary.",
+          "sourceIds": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Leave time for a slower indoor visit",
+      "paragraphs": [
+        {
+          "text": "The permanent programme also includes the ten-minute Arctic Seasons film, described as playing repeatedly, and an exhibition about Petsamo's history. Use those options to shape the visit around your interests rather than treating the building as a single short stop. If detailed interpretation matters, ask about a guided visit in advance; ordinary admission and the Culture Pass do not include a privately arranged guide.",
+          "sourceIds": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Match the day to seasonal hours",
+      "paragraphs": [
+        {
+          "text": "For December 2026 through February 2027, Arktikum lists daily exhibition opening from 10:00 to 18:00, with Christmas Eve closure. Outside that winter period the published schedule includes Monday closures. Ticket sales finish one hour before exhibition closing. The café and lunch service have their own dated hours, so a museum booking does not establish that food will be available at the time you arrive.",
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "text": "Save the ticket, proof of any discount and the current opening information together. If combining Arktikum with another reservation, allow room for the exhibitions you want to explore and the journey between venues. Decide whether lunch belongs inside the museum visit or elsewhere, then check its separate service window. A clear plan leaves space for the museum rather than squeezing it between two tightly timed activities.",
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "businesses": [
+    {
+      "name": "Arktikum",
+      "website": "https://arktikum.fi/en/",
+      "summary": "Science centre and museum with standard admission and a two-venue Culture Pass.",
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "bookingMethod": "online"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://arktikum.fi/en/visit/tickets/",
+      "title": "Arktikum: Admission and Culture Pass",
+      "checkedAt": "2026-12-04T09:46:06.354Z"
+    },
+    {
+      "id": "s2",
+      "url": "https://arktikum.fi/en/explore/exhibitions/",
+      "title": "Arktikum: Exhibitions",
+      "checkedAt": "2026-12-04T09:46:06.354Z"
+    },
+    {
+      "id": "s3",
+      "url": "https://arktikum.fi/en/visit/opening-hours/",
+      "title": "Arktikum: Seasonal opening hours",
+      "checkedAt": "2026-12-04T09:46:06.354Z"
+    }
+  ],
+  "review": {
+    "approved": true,
+    "checkedAt": "2026-12-04T09:46:06.354Z",
+    "method": "manual-source-check",
+    "reviewer": "business_index"
+  },
+  "verification": {
+    "sourceType": "official-primary-pages",
+    "proseWordCount": 486
+  }
+}

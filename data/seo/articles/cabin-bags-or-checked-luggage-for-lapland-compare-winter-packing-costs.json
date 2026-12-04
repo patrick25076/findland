@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "id": "6f44e4654e19d885",
+  "slug": "cabin-bags-or-checked-luggage-for-lapland-compare-winter-packing-costs",
+  "title": "Cabin bags or checked luggage for Lapland: compare winter packing costs",
+  "description": "Choose Lapland flight baggage by pricing a real packing list against the fare you plan to buy. A small under-seat bag, a larger cabin bag and a checked suit",
+  "city": "Lapland",
+  "country": "Finland",
+  "category": "flights",
+  "status": "published",
+  "createdAt": "2026-12-04T09:41:38.476Z",
+  "updatedAt": "2026-12-04T09:41:38.476Z",
+  "researchedAt": "2026-12-04T09:41:38.476Z",
+  "publishAt": "2026-12-04T15:15:36.802Z",
+  "intro": "Choose Lapland flight baggage by pricing a real packing list against the fare you plan to buy. A small under-seat bag, a larger cabin bag and a checked suitcase are different products, and the best choice depends on what your party will actually carry.",
+  "selectionCriteria": "The comparison uses Finnair as a documented example and requires checking the operating airline for each alternative. Compare total return-trip costs, dimensions, weight limits and practical transfers without assuming all basic fares include the same bags.",
+  "sections": [
+    {
+      "heading": "Separate the three baggage categories",
+      "paragraphs": [
+        {
+          "text": "Start by listing the bags you own and their packed dimensions. Finnair distinguishes the small bag placed under the seat from a larger carry-on bag, and its Superlight fare does not include that larger bag as standard. Checked baggage is governed by another allowance table. Use these categories to read the offer precisely. A description such as hand luggage is too vague to establish whether your winter packing will fit the fare.",
+          "sourceIds": [
+            "carry",
+            "checked"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Pack before estimating the saving",
+      "paragraphs": [
+        {
+          "text": "Make a list covering the actual length of your stay, footwear, spare layers and anything you will borrow or rent at the destination. Try a practice pack and weigh it. The comparison should reflect the dimensions and weight you will present at the airport, not an optimistic shopping list. If the trip has partner-operated flights, check their allowance too. Keep necessary everyday items accessible so the packing plan remains workable through the journey.",
+          "sourceIds": [
+            "carry",
+            "checked"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Compare the complete fare combinations",
+      "paragraphs": [
+        {
+          "text": "Price the cheapest suitable ticket with the necessary bag added, then compare the fare family that already contains the required allowance. Finnair’s ticket-type table also distinguishes flexibility and other services. Keep each extra visible: an included suitcase can matter to you without making every other feature of a higher fare valuable. Repeat the calculation for the return. A one-way baggage price or one person’s allowance does not establish the cost for the party.",
+          "sourceIds": [
+            "fares",
+            "checked"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Check shared packing and family allowances",
+      "paragraphs": [
+        {
+          "text": "For families, compare the number of cases genuinely needed rather than automatically buying one bag per person. Keep every individual bag within the applicable allowance and confirm any airline rules before relying on pooling. Finnair publishes specific child and infant baggage guidance and separate treatment for pushchairs and child seats. Record the ages and ticket types used in the quote. An infant’s allowance should not be inferred from that of a child with a reserved seat.",
+          "sourceIds": [
+            "family",
+            "carry",
+            "checked"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Include handling during the ground journey",
+      "paragraphs": [
+        {
+          "text": "Consider how the bags will move between the airport, bus and accommodation. If you also travel by train, VR provides its own luggage and storage guidance, including restrictions on safe placement. More baggage can create practical problems even when the air allowance is affordable. Check storage and vehicle capacity with your transfer provider if necessary. Compare the luggage plan for the whole itinerary so you do not solve the flight segment and leave the onward journey unresolved.",
+          "sourceIds": [
+            "lug",
+            "rbus",
+            "checked"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Keep the final packing decision measurable",
+      "paragraphs": [
+        {
+          "text": "Create two rows: your workable cabin-only pack and your workable checked-bag pack. For each, enter the actual return flight total, any required baggage extras and the number of bags each traveler handles. Exclude an option if your packed bags exceed its rules. Then choose using the cash difference and the convenience you personally value. Save the airline’s allowance with your booking and measure again after any last-minute additions to the packing list.",
+          "sourceIds": [
+            "carry",
+            "checked",
+            "fares"
+          ]
+        }
+      ]
+    }
+  ],
+  "businesses": [],
+  "sources": [
+    {
+      "id": "carry",
+      "url": "https://www.finnair.com/en/baggage-on-finnair-flights/carry-on-baggage",
+      "title": "Finnair: carry-on baggage",
+      "checkedAt": "2026-12-04T09:41:38.476Z"
+    },
+    {
+      "id": "checked",
+      "url": "https://www.finnair.com/en/baggage-on-finnair-flights/checked-baggage",
+      "title": "Finnair: checked baggage",
+      "checkedAt": "2026-12-04T09:41:38.476Z"
+    },
+    {
+      "id": "fares",
+      "url": "https://www.finnair.com/en/finnair-ticket-types",
+      "title": "Finnair: ticket types",
+      "checkedAt": "2026-12-04T09:41:38.476Z"
+    },
+    {
+      "id": "family",
+      "url": "https://www.finnair.com/gb-en/travelling-with-kids/family-travel-preparations",
+      "title": "Finnair: family preparation",
+      "checkedAt": "2026-12-04T09:41:38.476Z"
+    },
+    {
+      "id": "lug",
+      "url": "https://www.vr.fi/en/facilities-and-services/luggage",
+      "title": "VR: luggage and skis",
+      "checkedAt": "2026-12-04T09:41:38.476Z"
+    },
+    {
+      "id": "rbus",
+      "url": "https://www.finavia.fi/en/airports/rovaniemi/parking-access/public-transport",
+      "title": "Finavia: Rovaniemi airport buses",
+      "checkedAt": "2026-12-04T09:41:38.476Z"
+    }
+  ],
+  "review": {
+    "approved": true,
+    "checkedAt": "2026-12-04T09:41:38.476Z",
+    "method": "manual-source-check",
+    "reviewer": "transport-research"
+  }
+}

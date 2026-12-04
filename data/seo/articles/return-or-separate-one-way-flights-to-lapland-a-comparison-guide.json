@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "id": "0527d750fa97961c",
+  "slug": "return-or-separate-one-way-flights-to-lapland-a-comparison-guide",
+  "title": "Return or separate one-way flights to Lapland: a comparison guide",
+  "description": "Compare a return ticket with two one-way bookings using the same dates, passengers and required extras. Separate one-ways can offer different combinations o",
+  "city": "Lapland",
+  "country": "Finland",
+  "category": "flights",
+  "status": "published",
+  "createdAt": "2026-12-04T09:41:38.477Z",
+  "updatedAt": "2026-12-04T09:41:38.477Z",
+  "researchedAt": "2026-12-04T09:41:38.477Z",
+  "publishAt": "2026-12-04T15:17:30.802Z",
+  "intro": "Compare a return ticket with two one-way bookings using the same dates, passengers and required extras. Separate one-ways can offer different combinations of timing and airlines, but the useful result is the complete price and conditions of the journey you intend to take.",
+  "selectionCriteria": "This guide uses official ticket, baggage and connection guidance. It provides a booking comparison method, with no assumption that one-way or return pricing always wins and no live fare claim.",
+  "sections": [
+    {
+      "heading": "Build a like-for-like pair of searches",
+      "paragraphs": [
+        {
+          "text": "Search the return itinerary first, then price the outbound and homeward flights separately for the identical dates and passenger list. Record the actual airports, airlines and fare names. If a separate one-way changes your return airport or length of stay, price that as an alternative itinerary rather than silently treating it as the same trip. Use airline timetables to confirm the services and the booking screen to confirm their availability.",
+          "sourceIds": [
+            "times",
+            "fares"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Add baggage and seats in both directions",
+      "paragraphs": [
+        {
+          "text": "Apply the same packing requirements to every quote. Finnair’s carry-on and checked-baggage rules demonstrate how allowances can vary with fare type, so record the actual inclusions in each direction. A seat or suitcase paid for on the outbound does not by itself establish what is included on the return booking. Add the extras you need before summing the two one-way purchases and comparing that total with a return fare.",
+          "sourceIds": [
+            "carry",
+            "checked"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Read the conditions for each purchase",
+      "paragraphs": [
+        {
+          "text": "Separate one-way bookings can have different change and refund conditions. Record the rules for each flight rather than applying the more flexible fare’s label to the whole holiday. Finnair’s ticket-type information separates change permission from refund eligibility. Ask the issuing airline or agency how a partly used return booking would be handled if you change plans. The point is to know which purchase would need changing and what conditions would apply.",
+          "sourceIds": [
+            "fares"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Keep connections distinct from return structure",
+      "paragraphs": [
+        {
+          "text": "Two one-way bookings for your outbound and homeward travel are different from splitting the connecting legs within one direction. For a Helsinki connection, Finnair says minimum connection times apply only when the flights are issued on the same ticket. Norwegian also distinguishes its connecting service from separate reservations. If either one-way requires a self-connection, show that clearly and add any buffer time or overnight stay you would need to make it workable.",
+          "sourceIds": [
+            "conn",
+            "norconn"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Include changed airport access and transfers",
+      "paragraphs": [
+        {
+          "text": "A mixed-airline combination can produce different arrival times or airports. Add the ground journey at both ends for the particular flights you selected. At Rovaniemi, Finavia identifies a bus connection serving Santa Claus Village and the railway station; check whether its current timetable suits your arrival and departure. If the combination needs another pickup or an airport hotel, use actual quotes. Those costs belong in the comparison alongside the flights.",
+          "sourceIds": [
+            "rbus",
+            "times"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Compare the final two totals and responsibilities",
+      "paragraphs": [
+        {
+          "text": "Keep the completed return quote beside the combined price of both one-ways. Under each, note the baggage, airport access, transfer arrangements, timing and purchase conditions. Choose the combination that meets your plans at an acceptable total, not merely the one with the lowest single advertised leg. Refresh all quotes before buying and keep both confirmations if purchasing separately, so a later itinerary change does not leave an overlooked reservation unchanged.",
+          "sourceIds": [
+            "fares",
+            "checked",
+            "conn"
+          ]
+        }
+      ]
+    }
+  ],
+  "businesses": [],
+  "sources": [
+    {
+      "id": "times",
+      "url": "https://www.finnair.com/en/timetables",
+      "title": "Finnair: route timetables",
+      "checkedAt": "2026-12-04T09:41:38.477Z"
+    },
+    {
+      "id": "fares",
+      "url": "https://www.finnair.com/en/finnair-ticket-types",
+      "title": "Finnair: ticket types",
+      "checkedAt": "2026-12-04T09:41:38.477Z"
+    },
+    {
+      "id": "carry",
+      "url": "https://www.finnair.com/en/baggage-on-finnair-flights/carry-on-baggage",
+      "title": "Finnair: carry-on baggage",
+      "checkedAt": "2026-12-04T09:41:38.477Z"
+    },
+    {
+      "id": "checked",
+      "url": "https://www.finnair.com/en/baggage-on-finnair-flights/checked-baggage",
+      "title": "Finnair: checked baggage",
+      "checkedAt": "2026-12-04T09:41:38.477Z"
+    },
+    {
+      "id": "conn",
+      "url": "https://www.finnair.com/gb-en/smooth-travelling-at-helsinki-airport/connecting-flights",
+      "title": "Finnair: connections at Helsinki",
+      "checkedAt": "2026-12-04T09:41:38.477Z"
+    },
+    {
+      "id": "norconn",
+      "url": "https://www.norwegian.com/en/booking/helpful-booking-info/connecting-flights/",
+      "title": "Norwegian: connecting flights",
+      "checkedAt": "2026-12-04T09:41:38.477Z"
+    },
+    {
+      "id": "rbus",
+      "url": "https://www.finavia.fi/en/airports/rovaniemi/parking-access/public-transport",
+      "title": "Finavia: Rovaniemi airport buses",
+      "checkedAt": "2026-12-04T09:41:38.477Z"
+    }
+  ],
+  "review": {
+    "approved": true,
+    "checkedAt": "2026-12-04T09:41:38.477Z",
+    "method": "manual-source-check",
+    "reviewer": "transport-research"
+  }
+}

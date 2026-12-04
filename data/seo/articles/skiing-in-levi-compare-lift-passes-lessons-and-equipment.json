@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "a1373690f8dc4954",
+  "slug": "skiing-in-levi-compare-lift-passes-lessons-and-equipment",
+  "title": "Skiing in Levi: compare lift passes, lessons and equipment",
+  "description": "Compare Levi ski-day costs using official pass, ski-school and rental information for winter 2026–2027.",
+  "city": "Levi",
+  "country": "Finland",
+  "category": "skiing",
+  "status": "published",
+  "createdAt": "2026-12-04T09:48:30.936Z",
+  "updatedAt": "2026-12-04T09:48:30.936Z",
+  "researchedAt": "2026-12-04T09:48:30.936Z",
+  "publishAt": "2026-12-04T15:17:44.802Z",
+  "intro": "A ski day in Levi, Finnish Lapland, can involve three separate bookings: access to the slopes, equipment and instruction. A low lesson headline does not necessarily cover the other two. Start with your group's experience and planned time skiing, then build a total that matches the actual lesson and rental arrangements.",
+  "selectionCriteria": "Official Levi pass, school and Zero Point rental pages were checked on 4 December 2026. Examples below come from the published 2026–2027 season information. Check selected dates, age categories and current conditions before paying.",
+  "sections": [
+    {
+      "heading": "Choose the access you need",
+      "paragraphs": [
+        {
+          "text": "For adults aged 12–64, Levi lists a one-day pass at €60 on-site or €58.80 online, with a published €57 online price when bought at least 14 days ahead under the stated seasonal terms. A three-hour adult pass is €54 on-site. The physical keycard is listed separately at €8. Compare your intended skiing window and any existing compatible card rather than assuming a short lesson requires a full-day purchase.",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Check the lesson's required pass",
+      "paragraphs": [
+        {
+          "text": "Levi Ski School offers private lessons and group courses, with the required slope pass or Leevilandia area access depending on the participant and lesson. Equipment is also needed separately. Tell the school each person's experience and age before buying access, particularly for beginners. Ask for the exact pass required by the booked course so that a general skiing ticket does not become an unnecessary or unsuitable additional purchase.",
+          "sourceIds": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Reserve instruction with a realistic lead time",
+      "paragraphs": [
+        {
+          "text": "The school directs online buyers to book group courses at least two days ahead and private lessons at least three days ahead, with nearer-term availability handled through the office. Its guidance also distinguishes meeting locations. Save the confirmed starting point with the lesson time, and allow time for fitting equipment before you meet the instructor. Arriving at a rental counter when the lesson begins does not leave time to prepare.",
+          "sourceIds": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Compare complete equipment sets",
+      "paragraphs": [
+        {
+          "text": "Zero Point's standard rental table lists a one-day set at €45.50 and a three-hour set at €34.50. Its adult helmet rental is listed separately, including €9.50 for a day; the page says helmets are free for children under 12. Check what the selected set contains and which category suits your ability before comparing totals. Ask about boots and sizing rather than selecting equipment only by its headline price.",
+          "sourceIds": [
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Make collection and travel fit together",
+      "paragraphs": [
+        {
+          "text": "Zero Point is at the Front Slopes, while Levi also has South Point services. Confirm which pickup point matches your lesson and booked equipment. From the 2026–2027 season, Levi says Ski Bus travel is included with ski passes and Leevilandia passes, excluding sightseeing lift tickets. Check the current bus route and departure times instead of assuming every rental location is next to your accommodation or instructor.",
+          "sourceIds": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "text": "Before checkout, list the pass, card, lesson, rental set and any helmet charge for every participant. Compare the same number of days and confirm equipment return deadlines. Keep separate confirmations together with the meeting location and time. This gives a first-time family and an experienced skier different but equally clear budgets, without treating a pass, lesson and equipment rental as one automatically inclusive product.",
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "businesses": [
+    {
+      "name": "Levi Ski Resort",
+      "website": "https://www.levi.fi/en/ski/",
+      "summary": "Published slope passes, instruction and rental services.",
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "bookingMethod": "online"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.levi.fi/en/ski/levi-ski-resort-services/skipasses/",
+      "title": "Levi: Ski passes 2026–2027",
+      "checkedAt": "2026-12-04T09:48:30.936Z"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.levi.fi/en/ski/ski-school/",
+      "title": "Levi: Ski School",
+      "checkedAt": "2026-12-04T09:48:30.936Z"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.levi.fi/en/services/zero-point-rental/",
+      "title": "Levi: Zero Point Rental",
+      "checkedAt": "2026-12-04T09:48:30.936Z"
+    }
+  ],
+  "review": {
+    "approved": true,
+    "checkedAt": "2026-12-04T09:48:30.936Z",
+    "method": "manual-source-check",
+    "reviewer": "business_index"
+  },
+  "verification": {
+    "sourceType": "official-primary-pages",
+    "proseWordCount": 489
+  },
+  "priceDataAsOf": "2026-12-04"
+}

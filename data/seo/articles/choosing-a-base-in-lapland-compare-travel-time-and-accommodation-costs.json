@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "id": "33aad0ab8e117f7b",
+  "slug": "choosing-a-base-in-lapland-compare-travel-time-and-accommodation-costs",
+  "title": "Choosing a base in Lapland: compare travel time and accommodation costs",
+  "description": "Choose a Lapland base by comparing the accommodation with arrival connections, daily plans and the cost of changing locations.",
+  "city": "Lapland",
+  "country": "Finland",
+  "category": "accommodation",
+  "status": "published",
+  "createdAt": "2026-12-04T09:49:26.917Z",
+  "updatedAt": "2026-12-04T09:49:26.917Z",
+  "researchedAt": "2026-12-04T09:49:26.917Z",
+  "publishAt": "2026-12-04T15:16:04.802Z",
+  "intro": "A cheaper room in the wrong base can add journeys that consume both money and holiday time. Start with the places and activities that matter most, then compare accommodation in bases that realistically support them. The useful choice combines the room arrangement, arrival connection and everyday travel. A destination name on an itinerary is not enough to establish a workable transport plan.",
+  "selectionCriteria": "Official accommodation, destination and transport pages inform this practical comparison. Examples are not a live-price ranking or a claim that one property is always cheapest.",
+  "sections": [
+    {
+      "heading": "Begin with the gateway that fits your route",
+      "paragraphs": [
+        {
+          "text": "Finavia publishes distinct onward-travel information for Rovaniemi and Ivalo airports. Rovaniemi’s page identifies city, Santa Claus Village and Pyhä-Luosto connections, while Ivalo’s page lists services towards Saariselkä and Inari. Use these as starting points to verify an actual timetable for your dates. Do not treat two airports as interchangeable simply because both serve Lapland. Compare the full journey from arrival to the accommodation entrance, including the final leg and any waiting time, before choosing a room based only on its nightly price.",
+          "sourceIds": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Match the base to the main holiday days",
+      "paragraphs": [
+        {
+          "text": "Write down the specific activities or places you intend to prioritize, then ask providers where their outings begin. Hotel Inari describes a village-centre base, while other accommodation products may be positioned for a different style of stay. This distinction matters more than a generic claim that one town is best for every traveler. Compare the number of journeys each base requires for your actual plans. If a day depends on a transfer, obtain a current arrangement rather than assuming that a destination-wide service reaches the exact meeting point.",
+          "sourceIds": [
+            "s3",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Consider a fell base with a verified connection",
+      "paragraphs": [
+        {
+          "text": "Luosto’s official bus page describes regional services from Rovaniemi with seasonal timetables and links for advance tickets. That makes Pyhä-Luosto a possible base to investigate for a trip centred on that area, provided the actual connection fits. Check arrival and departure dates, the accommodation stop and any final transfer. Avoid building a schedule around a service simply because it appears on a general travel page. Keep a written plan for a delayed arrival and verify who to contact if your connection changes.",
+          "sourceIds": [
+            "s4",
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Compare one base with a move between two",
+      "paragraphs": [
+        {
+          "text": "Changing accommodation can bring you closer to a second part of the itinerary, but it also creates another journey, check-out and check-in. Request quotes for those transfers and check what happens to luggage between stays. Compare the extra time with the journeys you would make by staying put. For a short holiday, a single well-chosen base may simplify the trip; for a longer itinerary, a move can be sensible when it serves clear priorities. Decide from the actual route rather than the number of destinations you can list.",
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Put room and transport totals on the same sheet",
+      "paragraphs": [
+        {
+          "text": "For each candidate base, record the complete accommodation price, meal arrangements, arrival journey, departure and the local travel needed by your planned days. Compare the same dates and guest count, and keep different cancellation conditions visible. Ask the property for its exact address and arrival instructions before paying. Select the base that supports the experiences you want with a manageable schedule and clear cost. This approach gives a more useful answer than naming a universally cheapest Lapland base without knowing the travelers, arrival point or activities involved.",
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s4",
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "businesses": [
+    {
+      "name": "Hotel Inari",
+      "website": "https://visitinari.fi/accommodation/hotel-inari/",
+      "summary": "Village-centre accommodation example for an Inari-based itinerary.",
+      "sourceIds": [
+        "s3"
+      ],
+      "bookingMethod": "online"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.finavia.fi/en/airports/rovaniemi/parking-access/public-transport",
+      "title": "Finavia: Rovaniemi airport buses",
+      "checkedAt": "2026-12-04T09:49:26.917Z"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.finavia.fi/en/airports/ivalo/parking-access/public-transport",
+      "title": "Finavia: Ivalo airport buses",
+      "checkedAt": "2026-12-04T09:49:26.917Z"
+    },
+    {
+      "id": "s3",
+      "url": "https://visitinari.fi/accommodation/hotel-inari/",
+      "title": "Hotel Inari",
+      "checkedAt": "2026-12-04T09:49:26.917Z"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.luosto.fi/en/bus",
+      "title": "Luosto: bus transport",
+      "checkedAt": "2026-12-04T09:49:26.917Z"
+    }
+  ],
+  "review": {
+    "approved": true,
+    "method": "manual-source-check",
+    "reviewer": "accommodation-research",
+    "checkedAt": "2026-12-04T09:49:26.917Z"
+  }
+}

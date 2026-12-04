@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "id": "ea3f46f9f8ddb167",
+  "slug": "glass-igloos-or-cabins-in-lapland-compare-value-and-inclusions",
+  "title": "Glass igloos or cabins in Lapland: compare value and inclusions",
+  "description": "Compare a glass-roofed stay with a cabin through room layout, kitchens, location, packages and the experiences you want from the trip.",
+  "city": "Lapland",
+  "country": "Finland",
+  "category": "accommodation",
+  "status": "published",
+  "createdAt": "2026-12-04T09:47:08.929Z",
+  "updatedAt": "2026-12-04T09:47:08.929Z",
+  "researchedAt": "2026-12-04T09:47:08.929Z",
+  "publishAt": "2026-12-04T15:16:30.802Z",
+  "intro": "A glass-roofed room can be an experience in its own right, while a cabin may give your group a different kind of space. Compare them on the parts of the holiday you value, rather than assuming an unusual roof automatically improves every night. Ask for a complete offer for the exact accommodation and dates, with the same guest count and booking flexibility.",
+  "selectionCriteria": "Official accommodation, destination and transport pages inform this practical comparison. Examples are not a live-price ranking or a claim that one property is always cheapest.",
+  "sections": [
+    {
+      "heading": "Decide whether the accommodation is the experience",
+      "paragraphs": [
+        {
+          "text": "Ranua Resort describes both Arctic Igloos by Lake Ranuanjärvi and holiday villas opposite the wildlife park. Its official information makes clear that these are separate accommodation products in different settings. Start by deciding whether your priority is the special overnight experience, convenient access to daytime plans or shared living space. A particular roof or window view cannot promise specific sky conditions. Compare what the room reliably provides, such as layout and facilities, while treating natural conditions as something outside the accommodation’s control.",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Inspect the interior rather than the label",
+      "paragraphs": [
+        {
+          "text": "Apukka’s official material distinguishes glass igloos, glass-roof suites and lakeside accommodation. These names do not tell you everything about bedroom separation, bathroom space or cooking facilities. Ask for the exact category and floor plan before comparing it with a cabin. Identify where everyone sleeps and whether an additional bed changes the use of the living area. For a group, compare a single larger property with the number of individual units you would need, rather than comparing one igloo quote with an entire multi-bedroom cabin.",
+          "sourceIds": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Check whether the offer bundles other services",
+      "paragraphs": [
+        {
+          "text": "Apukka’s winter package page lists airport or train-station transfers, breakfast and thermal clothing among package inclusions. These are package details, not a basis for assuming every standalone accommodation booking includes the same services. Ask what the selected rate covers and list any activities separately. A packaged stay can be compared with independent accommodation only after you add the services you actually want. Do not value an included experience at an arbitrary price or assume that a package is cheaper without comparing matching dates and arrangements.",
+          "sourceIds": [
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Compare a conventional cabin’s practical advantages",
+      "paragraphs": [
+        {
+          "text": "Ounasvaara Chalets’ accommodation information identifies kitchens and private saunas in its cabins and apartments, with departure cleaning and linen included. Such features can matter to a family or group that expects to spend time inside and prepare some meals. Ask about the chosen unit’s precise layout and location. Compare the total after meals and necessary local travel. A cabin that fits the way your party spends the holiday may offer better practical value even if a glass-roofed night remains a special experience you would like to add.",
+          "sourceIds": [
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Price a split stay before deciding",
+      "paragraphs": [
+        {
+          "text": "If the special room is important, request a quote for a shorter portion of the trip as well as every night. Compare this with staying in one place throughout. Add the transfer between properties, luggage storage and the time between check-out and the next check-in. Confirm whether each booking has a minimum stay and different cancellation terms. A split stay is useful only when its extra logistics remain worthwhile. Keep the final decision tied to the experiences and comfort you want, with every paid inclusion clearly identified in writing.",
+          "sourceIds": [
+            "s1",
+            "s3",
+            "s4"
+          ]
+        }
+      ]
+    }
+  ],
+  "businesses": [
+    {
+      "name": "Ranua Resort Arctic Igloos and Holiday Villas",
+      "website": "https://ranuaresort.com/en/accommodation/",
+      "summary": "Separate igloo and villa products in different Ranua locations.",
+      "sourceIds": [
+        "s1"
+      ],
+      "bookingMethod": "online"
+    },
+    {
+      "name": "Apukka Resort",
+      "website": "https://apukkaresort.fi/",
+      "summary": "Several accommodation formats and published winter packages.",
+      "sourceIds": [
+        "s2"
+      ],
+      "bookingMethod": "online"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ranuaresort.com/en/accommodation/",
+      "title": "Ranua Resort: accommodation",
+      "checkedAt": "2026-12-04T09:47:08.929Z"
+    },
+    {
+      "id": "s2",
+      "url": "https://apukkaresort.fi/lapland-holiday-packages/winter-holiday-packages/",
+      "title": "Apukka Resort: winter packages",
+      "checkedAt": "2026-12-04T09:47:08.929Z"
+    },
+    {
+      "id": "s3",
+      "url": "https://apukkaresort.fi/about/faq/",
+      "title": "Apukka Resort: FAQ",
+      "checkedAt": "2026-12-04T09:47:08.929Z"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.laplandhotels.com/en/hotels-and-destinations/rovaniemi/lapland-hotels-ounasvaara-chalets/accommodation",
+      "title": "Ounasvaara Chalets: accommodation",
+      "checkedAt": "2026-12-04T09:47:08.929Z"
+    }
+  ],
+  "review": {
+    "approved": true,
+    "method": "manual-source-check",
+    "reviewer": "accommodation-research",
+    "checkedAt": "2026-12-04T09:47:08.929Z"
+  }
+}

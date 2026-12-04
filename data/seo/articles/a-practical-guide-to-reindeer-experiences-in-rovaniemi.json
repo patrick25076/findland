@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "city": "Rovaniemi",
+  "country": "Finland",
+  "status": "published",
+  "createdAt": "2026-12-04T09:12:58.472Z",
+  "updatedAt": "2026-12-04T09:12:58.472Z",
+  "researchedAt": "2026-12-04T09:12:58.472Z",
+  "publishAt": "2026-12-04T15:15:30.802Z",
+  "review": {
+    "approved": true,
+    "checkedAt": "2026-12-04T09:12:58.472Z",
+    "method": "manual-source-check",
+    "reviewer": "business_index"
+  },
+  "id": "aff275669af30c94",
+  "slug": "a-practical-guide-to-reindeer-experiences-in-rovaniemi",
+  "title": "A practical guide to reindeer experiences in Rovaniemi",
+  "category": "reindeer",
+  "description": "Compare farm visits, reindeer safaris and combination experiences around Rovaniemi, with practical notes on direct and online booking.",
+  "intro": "A reindeer outing can mean a visit to a working farm, a sleigh safari or a programme combined with another activity. Before choosing, decide which part matters most to you. The official pages below offer a way to compare formats and identify questions that need an answer before you reserve.",
+  "selectionCriteria": "This guide uses published information from four operators serving the Rovaniemi area. It compares advertised experiences and booking processes, without ranking quality, claiming firsthand knowledge or auditing animal welfare. Availability has not been checked for any particular travel date.",
+  "sections": [
+    {
+      "heading": "Reindeer Journey: focus on the farm and the herding story",
+      "paragraphs": [
+        {
+          "text": "Reindeer Journey describes itself as a genuine reindeer-herding family in the Rovaniemi countryside. Its homepage emphasizes small groups, farm life and the role of animal welfare in its work. It presents visiting the farm as a way to learn about reindeer husbandry and the family’s daily life. That description makes it a relevant starting point if meeting herders and understanding the animals are central to your plans.",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The same site includes adoption and farm-shop products alongside experiences. When you enquire, name the visit you want and distinguish it from those other products. Ask what interaction is included and whether the programme matches your group’s interests. A business’s account of its own welfare practices is useful background, but it does not replace your questions about the particular visit.",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Sieriporo: compare a farm visit with a safari",
+      "paragraphs": [
+        {
+          "text": "Sieriporo’s official site separates reindeer farm visits from its safari options. Its navigation also lists a night safari, a combination with ice fishing and a Lapland-style restaurant for groups. Those labels describe substantially different ways to spend the day or evening. Start with the specific programme name so that a farm visit is not confused with a longer combination outing.",
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "text": "The official contact page publishes a farm address in Rovaniemi, an email and named telephone contacts. A direct enquiry can establish which programme suits your group and how to arrive. If you are interested in dining as part of the visit, ask whether it is included in the activity or needs a separate arrangement; the presence of a restaurant in the operator’s services does not establish an inclusion.",
+          "sourceIds": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Porohaka: an online reservation and a direct enquiry serve different needs",
+      "paragraphs": [
+        {
+          "text": "Reindeer Farm Porohaka explains its online process in its FAQ: choose the date and tour, reserve and pay online, then receive the booking confirmation. The same page says that guests wanting to pay cash should use a contact form or email. It also invites enquiries about private tours. Use the published online route for a clearly specified product, and enquire directly when your requirements fall outside it.",
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "text": "Porohaka specifically asks visitors to call before driving to the farm, so that staff can ensure they have time to serve them. The FAQ also says that group limits are stated in each activity’s information and that cancellation terms appear in the booking confirmation. Check those details for your own product, rather than borrowing a group size or cancellation rule from another operator’s website.",
+          "sourceIds": [
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Porovaara: look at what surrounds the reindeer activity",
+      "paragraphs": [
+        {
+          "text": "Porovaara lists several reindeer-related formats: a snowy-forest ride, an Arctic-night ride, a farm visit and a snowshoe trip to meet reindeer. Its wider offering includes electric snowmobile experiences and private Santa meetings. For a short visit, decide whether you want the reindeer activity on its own or a combination before comparing it with a single-activity farm visit elsewhere.",
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "text": "Its contact page provides a sales phone and email, and places the destination outside central Rovaniemi. Confirm the named product, arrival arrangements and any separately booked components before constructing a tight itinerary around it. The site’s range of experiences offers choices, but a list of services is not evidence that they can all be combined in one available time slot.",
+          "sourceIds": [
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Make the final comparison at product level",
+      "paragraphs": [
+        {
+          "text": "For each shortlist entry, write down the exact experience, your preferred date and the questions left unanswered. Porohaka directs visitors to product information for group limits; Sieriporo and Porovaara publish multiple formats; Reindeer Journey emphasizes the farm experience. Use those differences to guide your enquiry. Treat a submitted request and a confirmed reservation as separate stages, and keep the operator’s final instructions with your itinerary.",
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ]
+        }
+      ]
+    }
+  ],
+  "businesses": [
+    {
+      "name": "Reindeer Journey",
+      "website": "https://reindeerjourney.fi",
+      "summary": "Herding-family farm experiences emphasizing small groups and farm life.",
+      "sourceIds": [
+        "s1"
+      ],
+      "bookingMethod": "email"
+    },
+    {
+      "name": "Sieriporo Safaris",
+      "website": "https://sieriporo.com",
+      "summary": "Reindeer visits and safaris, with additional combination programmes.",
+      "sourceIds": [
+        "s2"
+      ],
+      "bookingMethod": "unknown"
+    },
+    {
+      "name": "Reindeer Farm Porohaka",
+      "website": "https://reindeerfarmrovaniemi.fi",
+      "summary": "Online reservations with direct enquiries for cash payment and private visits.",
+      "sourceIds": [
+        "s3"
+      ],
+      "bookingMethod": "online"
+    },
+    {
+      "name": "Porovaara",
+      "website": "https://porovaara.fi",
+      "summary": "Farm visits and reindeer rides alongside electric and seasonal experiences.",
+      "sourceIds": [
+        "s4"
+      ],
+      "bookingMethod": "online"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://reindeerjourney.fi/",
+      "title": "Reindeer Journey: farm experiences and family story",
+      "checkedAt": "2026-12-04T09:12:58.472Z"
+    },
+    {
+      "id": "s2",
+      "url": "https://sieriporo.com/contact-information-sieriporo-safaris-reindeer-farm-in-rovaniemi/",
+      "title": "Sieriporo: programmes and direct contact",
+      "checkedAt": "2026-12-04T09:12:58.472Z"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.reindeerfarmrovaniemi.fi/faq/",
+      "title": "Reindeer Farm Porohaka: booking and visitor FAQ",
+      "checkedAt": "2026-12-04T09:12:58.472Z"
+    },
+    {
+      "id": "s4",
+      "url": "https://porovaara.fi/contact/",
+      "title": "Porovaara: experiences, location and sales contact",
+      "checkedAt": "2026-12-04T09:12:58.472Z"
+    }
+  ]
+}

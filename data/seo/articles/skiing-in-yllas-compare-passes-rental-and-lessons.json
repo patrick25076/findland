@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "id": "63ec85640ea2def1",
+  "slug": "skiing-in-yllas-compare-passes-rental-and-lessons",
+  "title": "Skiing in Ylläs: compare passes, rental and lessons",
+  "description": "Plan Ylläs skiing costs across lift access, equipment and the correct side's ski school.",
+  "city": "Ylläs",
+  "country": "Finland",
+  "category": "skiing",
+  "status": "published",
+  "createdAt": "2026-12-04T09:48:30.937Z",
+  "updatedAt": "2026-12-04T09:48:30.937Z",
+  "researchedAt": "2026-12-04T09:48:30.937Z",
+  "publishAt": "2026-12-04T15:17:46.802Z",
+  "intro": "Planning a ski day in Ylläs, Finnish Lapland, involves more than choosing a lift pass. Your equipment pickup and lesson may be on either the Äkäslompolo or Ylläsjärvi side. Match the location and intended skiing time first, then compare admission, rental and instruction as separate parts of the day's budget.",
+  "selectionCriteria": "Official Ylläs price, rental and school pages were checked on 4 December 2026. Pass examples below explicitly distinguish the published early and normal seasons. Prices are planning references; confirm the selected date, equipment category and lesson details before booking.",
+  "sections": [
+    {
+      "heading": "Use the price for your travel dates",
+      "paragraphs": [
+        {
+          "text": "Ylläs lists normal-season adult passes from 12 December 2026 at €60 for one day or €52.50 for three hours, with a keycard listed at €8.50. Its earlier-season table gives different amounts, including €55.50 for an adult day. Do not apply a normal-season figure to an earlier visit or assume the cheapest seasonal table covers Christmas. Children's and senior categories need their own comparison.",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Read the pass's area and duration rules",
+      "paragraphs": [
+        {
+          "text": "The main Ylläs lift pass covers both sides of the fell, but the Kids South and North area tickets have side-specific terms. Ordinary multi-day passes are used on consecutive days, while the named five-in-seven product has a different rule. For a beginner course, ask the school which access is required before buying. The right comparison is the ticket that fits your lesson and days on snow.",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Compare equipment at a named shop",
+      "paragraphs": [
+        {
+          "text": "On the Ylläsjärvi side, HILL Ski Rent is located in the Taiga building and Saaga Ski Rental is at Lapland Hotels Saaga. The published HILL table lists a standard alpine set at €39 for a day or €32 for three hours, alongside more advanced categories. A separate table for another shop can use different amounts. Record the shop and set category beside the price so that the comparison remains meaningful.",
+          "sourceIds": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Match collection to your instruction",
+      "paragraphs": [
+        {
+          "text": "Ylläs has Ski School South at Ylläsjärvi and Ski School North at Äkäslompolo, with separate booking links and contact details. Both private and group instruction are described. Select the side that matches your accommodation and transport, then explain ages, discipline and previous experience. Ask which meeting point and equipment are required; a lesson booked on one side should not be treated as starting outside a rental shop on the other.",
+          "sourceIds": [
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Build a whole-day amount",
+      "paragraphs": [
+        {
+          "text": "Request the lesson price for your actual group and check whether any pass or equipment is included rather than assuming it is. Add the selected lift access, keycard if needed, rental category and any helmet or other extras. Compare equivalent rental periods and ask when gear must be returned. A lower three-hour rental amount may not fit a lesson plus an independent afternoon of skiing.",
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "text": "Save the school confirmation, rental collection point and pass purchase together. Allow time for fitting boots and collecting equipment before the instructor's meeting time, and check current lift operation before setting off. If weather changes the planned day, read each supplier's change terms separately. This makes the practical difference between a workable ski day and three individually valid bookings that do not fit together.",
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "businesses": [
+    {
+      "name": "Ylläs Ski Resort",
+      "website": "https://ski.yllas.fi/en/",
+      "summary": "Two-sided resort with separate school locations and rental tables.",
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "bookingMethod": "online"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ski.yllas.fi/en/lift-tickets/yllas-lift-ticket-price-list/",
+      "title": "Ylläs: Lift pass price list 2026–2027",
+      "checkedAt": "2026-12-04T09:48:30.937Z"
+    },
+    {
+      "id": "s2",
+      "url": "https://ski.yllas.fi/en/equipment-rental/yllasjarvi/",
+      "title": "Ylläs: Equipment rental Ylläsjärvi",
+      "checkedAt": "2026-12-04T09:48:30.937Z"
+    },
+    {
+      "id": "s3",
+      "url": "https://ski.yllas.fi/en/skischool/",
+      "title": "Ylläs: Ski schools North and South",
+      "checkedAt": "2026-12-04T09:48:30.937Z"
+    }
+  ],
+  "review": {
+    "approved": true,
+    "checkedAt": "2026-12-04T09:48:30.937Z",
+    "method": "manual-source-check",
+    "reviewer": "business_index"
+  },
+  "verification": {
+    "sourceType": "official-primary-pages",
+    "proseWordCount": 487
+  },
+  "priceDataAsOf": "2026-12-04"
+}

@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 1,
+  "id": "c874453ac21c0c87",
+  "slug": "cheap-flights-from-london-to-rovaniemi-compare-the-full-journey",
+  "title": "Cheap flights from London to Rovaniemi: compare the full journey",
+  "description": "Compare London to Rovaniemi flights using the cost of reaching your accommodation, including baggage and airport transfers. This guide provides a repeatable",
+  "city": "Lapland",
+  "country": "Finland",
+  "category": "flights",
+  "status": "published",
+  "createdAt": "2026-12-04T09:36:58.842Z",
+  "updatedAt": "2026-12-04T09:36:58.842Z",
+  "researchedAt": "2026-12-04T09:36:58.842Z",
+  "publishAt": "2026-12-04T15:15:54.802Z",
+  "intro": "Compare London to Rovaniemi flights using the cost of reaching your accommodation, including baggage and airport transfers. This guide provides a repeatable comparison for your dates, with official route and transport sources, without treating an advertised fare as a live quote.",
+  "selectionCriteria": "The comparison prioritises confirmed travel dates, the specific London airport, total party cost, arrival time and usable holiday time. Airline and airport sources establish the options; the final booking screens establish availability and price.",
+  "sections": [
+    {
+      "heading": "Start with the exact London airport",
+      "paragraphs": [
+        {
+          "text": "Finavia’s winter 2026–2027 listing identifies several London airports serving Rovaniemi. That is a starting point for a dated search, not evidence that every airport has a flight on your preferred day. Search the individual London airports you can realistically reach, then record the return airport as well. A cheaper outbound loses its appeal if the homeward flight leaves you far from your car or usual rail connection.",
+          "sourceIds": [
+            "routes"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Compare direct flights with a Helsinki connection",
+      "paragraphs": [
+        {
+          "text": "Finnair lists London–Rovaniemi journeys and describes Rovaniemi connections through Helsinki. Put an available nonstop and an available connecting itinerary side by side for the same holiday length. Record each flight’s local departure and arrival time, connection duration, and operating airline. Check the actual itinerary before calling a flight direct: a city-pair sales page can also sell journeys that change aircraft along the way.",
+          "sourceIds": [
+            "lond",
+            "rvn",
+            "times"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Make the fare include your winter luggage",
+      "paragraphs": [
+        {
+          "text": "Prepare one packing list before comparing airlines. Enter the cabin bag, checked suitcase and any other required extras into each booking flow. Finnair distinguishes the small under-seat bag from a larger carry-on bag, and checked baggage depends on the ticket type. Use the policy of the operating airline for each option. Compare the total for your whole party after adding the bags you will actually take in both directions.",
+          "sourceIds": [
+            "carry",
+            "checked"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Price both ends of the airport journey",
+      "paragraphs": [
+        {
+          "text": "Include transport from home to the chosen London airport, plus any parking or overnight stay you would need. At the Finnish end, Finavia identifies the Airport Express and Santa’s Express connection serving Santa Claus Village and Rovaniemi railway station. Check the operator’s current stops and times against your arrival. Use a taxi quote if the bus does not suit your address, and compare the same destination for every flight.",
+          "sourceIds": [
+            "rbus",
+            "routes"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Keep the connection risk visible",
+      "paragraphs": [
+        {
+          "text": "If a Helsinki option is assembled from separate tickets, flag that explicitly. Finnair says its minimum connection times apply only to flights issued on the same ticket and that separate tickets need significantly more time. Ask how checked bags will be handled and what happens if the first flight is late. Include any buffer-night cost before deciding whether the headline saving is worth taking responsibility for the connection.",
+          "sourceIds": [
+            "conn",
+            "checked"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Choose the lowest suitable complete journey",
+      "paragraphs": [
+        {
+          "text": "Build a final row containing flights, required bags, chosen seats, London transport, Finnish transport and any unavoidable hotel. Add a separate note for conditions you value, such as a changeable ticket or arriving before an activity. Recheck availability in the airline’s checkout and the ground operator’s booking system together. The useful saving is the difference between complete, workable journeys that preserve the holiday you intended to take.",
+          "sourceIds": [
+            "fares",
+            "times",
+            "rbus"
+          ]
+        }
+      ]
+    }
+  ],
+  "businesses": [],
+  "sources": [
+    {
+      "id": "routes",
+      "url": "https://www.finavia.fi/en/newsroom/2026/route-listing-where-can-you-fly-finavia-airports-during-winter-season-2026-2027?navref=related",
+      "title": "Finavia: winter 2026–2027 route listing",
+      "checkedAt": "2026-12-04T09:36:58.842Z"
+    },
+    {
+      "id": "lond",
+      "url": "https://www.finnair.com/en/flights/from/lon/flights-from-London",
+      "title": "Finnair: flights from London",
+      "checkedAt": "2026-12-04T09:36:58.842Z"
+    },
+    {
+      "id": "rvn",
+      "url": "https://www.finnair.com/nl-en/destinations/europe/finland/rovaniemi",
+      "title": "Finnair: Rovaniemi destination and Helsinki connections",
+      "checkedAt": "2026-12-04T09:36:58.842Z"
+    },
+    {
+      "id": "times",
+      "url": "https://www.finnair.com/en/timetables",
+      "title": "Finnair: route timetables",
+      "checkedAt": "2026-12-04T09:36:58.842Z"
+    },
+    {
+      "id": "carry",
+      "url": "https://www.finnair.com/en/baggage-on-finnair-flights/carry-on-baggage",
+      "title": "Finnair: carry-on baggage",
+      "checkedAt": "2026-12-04T09:36:58.842Z"
+    },
+    {
+      "id": "checked",
+      "url": "https://www.finnair.com/en/baggage-on-finnair-flights/checked-baggage",
+      "title": "Finnair: checked baggage",
+      "checkedAt": "2026-12-04T09:36:58.842Z"
+    },
+    {
+      "id": "rbus",
+      "url": "https://www.finavia.fi/en/airports/rovaniemi/parking-access/public-transport",
+      "title": "Finavia: public transport at Rovaniemi Airport",
+      "checkedAt": "2026-12-04T09:36:58.842Z"
+    },
+    {
+      "id": "conn",
+      "url": "https://www.finnair.com/gb-en/smooth-travelling-at-helsinki-airport/connecting-flights",
+      "title": "Finnair: connecting flights at Helsinki",
+      "checkedAt": "2026-12-04T09:36:58.842Z"
+    },
+    {
+      "id": "fares",
+      "url": "https://www.finnair.com/en/finnair-ticket-types",
+      "title": "Finnair: ticket types and conditions",
+      "checkedAt": "2026-12-04T09:36:58.842Z"
+    }
+  ],
+  "review": {
+    "approved": true,
+    "checkedAt": "2026-12-04T09:36:58.842Z",
+    "method": "manual-source-check",
+    "reviewer": "transport-research"
+  }
+}

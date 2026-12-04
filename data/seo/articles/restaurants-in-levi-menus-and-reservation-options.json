@@ -1,0 +1,166 @@
+{
+  "schemaVersion": 1,
+  "id": "3bedc5fc66139167",
+  "slug": "restaurants-in-levi-menus-and-reservation-options",
+  "title": "Restaurants in Levi: menus and reservation options",
+  "city": "Levi",
+  "category": "restaurants",
+  "description": "Compare NiliPoro, King Crab House and Pihvipirtti using their official menus, dining formats and table-reservation policies.",
+  "intro": "Restaurant planning in Levi, Finnish Lapland, starts with both the food and the way tables are allocated. A small party, a larger group and an event meal may follow different booking routes. These three restaurants publish useful differences that can help you choose where to enquire.",
+  "selectionCriteria": "The selection uses official restaurant and destination pages. It is a comparison of published formats and policies, without a quality ranking, a firsthand review or a claim that a table is available.",
+  "sections": [
+    {
+      "heading": "NiliPoro: a reindeer-focused restaurant with a specific group policy",
+      "paragraphs": [
+        {
+          "text": "NiliPoro’s owner describes a restaurant in central Levi built around reindeer meat from the family’s herd and recipes passed down by his mother. The published story also mentions locally gathered berries and mushrooms. This is a relevant option to investigate when a meal focused on reindeer and the owner’s local food story is what your group wants.",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Its reservation policy matters as much as that description: the official site says tables are reserved only for groups of six or more, and only one reservation is accepted at a time. A couple should therefore not assume that an ordinary online reservation is available. If your party meets the group threshold, use the public contact route to clarify the arrangement and wait for confirmation.",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "King Crab House: compare the regular menu with group dining",
+      "paragraphs": [
+        {
+          "text": "King Crab House describes red king crab sourced from northern Norway, alongside other seafood, reindeer dishes and vegetarian options. Its site has separate links for the menu and group menus. Choose the appropriate format before asking for a table, particularly if your party wants a shared group arrangement rather than individual choices from the regular menu.",
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "text": "The official booking page links to TableOnline and also publishes phone and email details. That gives you an online route for a standard table request and a direct route for questions. Tell the restaurant when you need a group menu or clarification about the current menu; the existence of a vegetarian option on a homepage does not settle every guest’s dietary requirements.",
+          "sourceIds": [
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Pihvipirtti: understand the advertised steakhouse format",
+      "paragraphs": [
+        {
+          "text": "Pihvipirtti describes dinner as a sequence beginning with a cold buffet containing fish and seafood, followed by a steak chosen from different meats and sizes, and then dessert. The page links to its menu. This makes the dining format a useful comparison point against a reindeer-focused restaurant or a seafood-led meal. Check the current menu for the version offered during your stay.",
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "text": "The official restaurant page provides DinnerBooking for online reservations and a direct restaurant phone during opening hours. It also publishes seasonal opening periods. When planning around a tour, consult the dates on the current page before choosing a reservation time; a general description of an evening restaurant is not enough to establish service on your travel date.",
+          "sourceIds": [
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Build dinner around the reservation you can actually make",
+      "paragraphs": [
+        {
+          "text": "Visit Levi maintains a restaurant-opening information page, which is useful as a starting point for the wider shortlist. Follow through to the chosen restaurant’s own page for the menu, booking rules and any questions about your party. In particular, keep NiliPoro’s group-only reservation policy distinct from the online booking links published by King Crab House and Pihvipirtti.",
+          "sourceIds": [
+            "s5",
+            "s1",
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "text": "Before finalizing the evening, record the restaurant, party size and whether you have a confirmed reservation or an outstanding enquiry. If menu choice or timing is essential, resolve it through the restaurant’s published contact route. This approach lets you compare the three options on the meal you want and the booking conditions that apply to your group.",
+          "sourceIds": [
+            "s1",
+            "s3",
+            "s4"
+          ]
+        }
+      ]
+    }
+  ],
+  "businesses": [
+    {
+      "name": "NiliPoro",
+      "website": "https://www.niliporo.fi",
+      "summary": "Reindeer-focused restaurant with reservations restricted to larger groups.",
+      "sourceIds": [
+        "s1"
+      ],
+      "bookingMethod": "phone"
+    },
+    {
+      "name": "King Crab House",
+      "website": "https://www.kingcrabhouse.fi",
+      "summary": "Seafood-led restaurant with regular and group menus.",
+      "sourceIds": [
+        "s2",
+        "s3"
+      ],
+      "bookingMethod": "online"
+    },
+    {
+      "name": "Pihvipirtti",
+      "website": "https://www.hulluporo.fi/en/restaurants/pihvipirtti/",
+      "summary": "Steakhouse publishing a buffet-and-steak dinner format.",
+      "sourceIds": [
+        "s4"
+      ],
+      "bookingMethod": "online"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.niliporo.fi/en/",
+      "title": "NiliPoro: owner story and reservation policy",
+      "checkedAt": "2026-12-04T09:30:14.014Z"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.kingcrabhouse.fi/",
+      "title": "King Crab House: food and group menus",
+      "checkedAt": "2026-12-04T09:30:14.014Z"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.kingcrabhouse.fi/book-a-table.html",
+      "title": "King Crab House: table booking",
+      "checkedAt": "2026-12-04T09:30:14.014Z"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.hulluporo.fi/en/restaurants/pihvipirtti/",
+      "title": "Pihvipirtti: dining format and reservations",
+      "checkedAt": "2026-12-04T09:30:14.014Z"
+    },
+    {
+      "id": "s5",
+      "url": "https://www.levi.fi/en/info/openinghours/restaurants/",
+      "title": "Visit Levi: restaurant opening information",
+      "checkedAt": "2026-12-04T09:30:14.014Z"
+    }
+  ],
+  "country": "Finland",
+  "status": "ready",
+  "createdAt": "2026-12-04T09:34:54.747Z",
+  "updatedAt": "2026-12-04T09:34:54.747Z",
+  "researchedAt": "2026-12-04T09:34:54.747Z",
+  "publishAt": null,
+  "review": {
+    "approved": true,
+    "checkedAt": "2026-12-04T09:34:54.747Z",
+    "method": "manual-source-check",
+    "reviewer": "business_index"
+  },
+  "verification": {
+    "sourceType": "official-primary-pages",
+    "date": "2026-12-04",
+    "proseWordCount": 551
+  }
+}

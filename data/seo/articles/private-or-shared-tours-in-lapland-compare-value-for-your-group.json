@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "id": "2cb5f2872271f2f9",
+  "slug": "private-or-shared-tours-in-lapland-compare-value-for-your-group",
+  "title": "Private or shared tours in Lapland: compare value for your group",
+  "description": "Compare private group quotes with shared tour fares, capacity, transfers and activity arrangements.",
+  "city": "Lapland",
+  "country": "Finland",
+  "category": "activities",
+  "status": "published",
+  "createdAt": "2026-12-04T09:42:27.517Z",
+  "updatedAt": "2026-12-04T09:42:27.517Z",
+  "researchedAt": "2026-12-04T09:42:27.517Z",
+  "publishAt": "2026-12-04T15:17:20.802Z",
+  "intro": "Private and shared tours in Finnish Lapland can solve different planning problems. A private vehicle may be valuable for a family schedule, while a shared departure can spread transport and guiding costs across unrelated travellers. The useful comparison starts with the entire party, the exact activity and what exclusive use actually covers.",
+  "selectionCriteria": "Official examples checked on 4 December 2026 include an aurora operator, a snowmobile operator and a husky operator. They demonstrate different pricing units and booking questions. They do not establish that one format is universally cheaper or better.",
+  "sections": [
+    {
+      "heading": "Compare the party total",
+      "paragraphs": [
+        {
+          "text": "Polar Lapland lists an aurora small-group format for up to eight from €199 per adult and a private vehicle for up to eight from €1,800 per group. At those starting amounts, four adult small-group tickets total €796, while the private group amount is €1,800. For eight adults the illustrative shared total is €1,592. These calculations compare headline units only; the dated quote and selected programme control the actual purchase.",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Capacity is not the same as exclusivity",
+      "paragraphs": [
+        {
+          "text": "A maximum of eight passengers on a shared tour means other bookings can occupy the remaining places. A private group price describes a different arrangement. Ask whether exclusivity applies to the vehicle, the guide and the whole activity, or only one part of it. Also confirm the possible evening length: Polar Lapland describes its smaller aurora formats as lasting four to twelve hours, which has practical implications for meals and children.",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Private requests need a written scope",
+      "paragraphs": [
+        {
+          "text": "Wild Nordic's snowmobile safari to a reindeer farm is advertised with standard shared-machine adult pricing and also invites private enquiries by email. A private request therefore needs its own confirmed proposal. Ask whether the guide, route and departure time can change, and whether the reindeer-farm portion remains shared with other visitors. Do not assume that emailing about a private departure automatically reserves it or changes every element of the package.",
+          "sourceIds": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Exclusivity does not remove activity requirements",
+      "paragraphs": [
+        {
+          "text": "Apukka's Husky Adventure is driven by guests and requires suitable balance and physical ability; the operator says guides do not drive the sleds for participants. This is a useful reminder when discussing any exclusive arrangement: a private guide is not automatically a replacement driver or personal assistant. Explain your party's needs before requesting a quote, then ask what the operator can explicitly accommodate for that particular activity.",
+          "sourceIds": [
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Make the comparison practical",
+      "paragraphs": [
+        {
+          "text": "Write down the date, accommodation address, number of adults and children's ages before contacting operators. Request a total for the whole party, with transfers, equipment, supplements and the precise exclusive elements listed. For a shared alternative, add every passenger fare and any separate pickup charge. Check the duration and collection arrangement as carefully as the price, because a schedule that suits your group can matter more than an apparently small saving.",
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "text": "Read cancellation and change conditions before choosing either format. Ask what happens if one participant drops out and whether the private amount remains payable in full. Save the written scope with the confirmation so that expectations about guide attention, vehicle use and activity access remain clear. Choose the format that meets your group's actual needs, then assess its total price against a shared departure with comparable inclusions.",
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "businesses": [
+    {
+      "name": "Polar Lapland",
+      "website": "https://polarlapland.com/",
+      "summary": "Published per-person shared and per-group private aurora formats.",
+      "sourceIds": [
+        "s1"
+      ],
+      "bookingMethod": "online"
+    },
+    {
+      "name": "Wild Nordic",
+      "website": "https://wildnordic.fi/",
+      "summary": "Standard safari with private options available by enquiry.",
+      "sourceIds": [
+        "s2"
+      ],
+      "bookingMethod": "email"
+    },
+    {
+      "name": "Apukka Resort",
+      "website": "https://apukkaresort.fi/",
+      "summary": "Guest-driven husky example illustrating participation requirements.",
+      "sourceIds": [
+        "s3"
+      ],
+      "bookingMethod": "online"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://polarlapland.com/northern-lights",
+      "title": "Polar Lapland: Shared and private northern lights tours",
+      "checkedAt": "2026-12-04T09:42:27.517Z"
+    },
+    {
+      "id": "s2",
+      "url": "https://wildnordic.fi/snowmobile-safari-to-a-reindeer-farm/",
+      "title": "Wild Nordic: Reindeer-farm snowmobile safari and private enquiries",
+      "checkedAt": "2026-12-04T09:42:27.517Z"
+    },
+    {
+      "id": "s3",
+      "url": "https://apukkaresort.fi/activities/winter-activities/husky-tours-in-winter/apukka-husky-adventure",
+      "title": "Apukka: Guest-driven husky adventure",
+      "checkedAt": "2026-12-04T09:42:27.517Z"
+    }
+  ],
+  "review": {
+    "approved": true,
+    "checkedAt": "2026-12-04T09:42:27.517Z",
+    "method": "manual-source-check",
+    "reviewer": "business_index"
+  },
+  "verification": {
+    "sourceType": "official-primary-pages",
+    "proseWordCount": 505
+  }
+}

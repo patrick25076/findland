@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "id": "b361877d172e92b8",
+  "slug": "10-booking-checks-before-you-pay-for-a-lapland-holiday",
+  "status": "ready",
+  "createdAt": "2026-12-04T09:49:57.872Z",
+  "updatedAt": "2026-12-04T09:49:57.872Z",
+  "publishAt": null,
+  "researchedAt": "2026-12-04T09:49:57.872Z",
+  "country": "Finland",
+  "businesses": [],
+  "review": {
+    "approved": true,
+    "checkedAt": "2026-12-04T09:49:57.872Z",
+    "method": "manual-source-check",
+    "reviewer": "travel-research"
+  },
+  "title": "10 booking checks before you pay for a Lapland holiday",
+  "city": "Lapland",
+  "category": "trip-planning",
+  "description": "Ten concrete checks for the price, itinerary, inclusions and booking terms of a Lapland holiday before payment.",
+  "intro": "A final payment check is a chance to catch an incorrect date, missing transfer or different room before it becomes part of your holiday. Use these ten questions on the actual booking pages and written offers. If an essential answer is missing, ask the relevant supplier before committing to that arrangement.",
+  "selectionCriteria": "Official transport, destination, accommodation and consumer sources support these checks. This is a practical review of your chosen trip, not a guarantee of availability or a substitute for its specific booking terms.",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.finnair.com/en/finnair-ticket-types",
+      "title": "Finnair: ticket types",
+      "checkedAt": "2026-12-04T09:49:57.872Z"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.vr.fi/en/timetables",
+      "title": "VR: timetables",
+      "checkedAt": "2026-12-04T09:49:57.872Z"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.levi.fi/en/stay/booking-terms-and-conditions-accommodation/",
+      "title": "Visit Levi: accommodation booking terms",
+      "checkedAt": "2026-12-04T09:49:57.872Z"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.matkahuolto.fi/passengers/timetables",
+      "title": "Matkahuolto: timetables and route search",
+      "checkedAt": "2026-12-04T09:49:57.872Z"
+    },
+    {
+      "id": "s5",
+      "url": "https://www.kkv.fi/en/consumer-affairs/travel-and-accommodation/travel-packages-and-linked-travel-arrangements/general-terms-and-conditions-for-package-travel/",
+      "title": "Finnish Competition and Consumer Authority: package travel terms",
+      "checkedAt": "2026-12-04T09:49:57.872Z"
+    },
+    {
+      "id": "s6",
+      "url": "https://www.visitrovaniemi.fi/seasons/early-winter/",
+      "title": "Visit Rovaniemi: early winter",
+      "checkedAt": "2026-12-04T09:49:57.872Z"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Confirm the holiday you are purchasing",
+      "paragraphs": [
+        {
+          "text": "1. Are the travel dates and accommodation nights aligned? Read both outward and return details rather than relying on the search summary. A night train reaches its destination on a different day from departure. Check the actual timetable and make sure the stay begins when you need access to it.",
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "text": "2. Is every traveller included correctly? Review passenger names, party size and the occupancy selected for each room. Then check that the accommodation confirmation describes the stay you intended. Correct a discrepancy with the seller before payment instead of assuming that an advertised capacity automatically guarantees your preferred sleeping arrangement.",
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "text": "3. Does the transport fare include your necessary baggage? Finnair publishes different inclusions for its fare types. Match the exact fare selected to the bags and other services you need. The final total should reflect your real travel requirements, including any separately selected extras rather than just the opening fare.",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "text": "4. Can you reach the accommodation after arrival? Search the onward bus for the correct date, stop and direction, or obtain confirmation of a booked transfer. Include the time to reach its departure point. A cheap arrival ticket is not a complete plan if the last suitable onward journey has already left.",
+          "sourceIds": [
+            "s2",
+            "s4"
+          ]
+        },
+        {
+          "text": "5. Can you complete the return journey? Repeat the connection check from your accommodation back to the departure station or airport. Use the actual travel day rather than copying the outward service assumptions. If the plan needs an earlier transfer or another overnight stop, include it in the budget before paying.",
+          "sourceIds": [
+            "s2",
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Confirm the terms and delivery",
+      "paragraphs": [
+        {
+          "text": "6. Are all accommodation charges and access instructions clear? Ask about included services and the process for getting keys. Visit Levi's published conditions illustrate how arrival coordination can form part of a booking. Use the instructions for your actual accommodation and channel, especially when arriving outside a staffed reception's usual hours.",
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "text": "7. Is the essential activity confirmed for your dates? Read the operator's current description and ask about conditions if needed. Rovaniemi's early-winter guidance describes variable first snow, so a calendar date alone does not guarantee every snow-dependent experience. Decide whether the stated alternative or cancellation arrangement suits the reason for your trip.",
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "text": "8. What can be changed or cancelled? Review the exact flight fare and accommodation terms separately, including deadlines and payment commitments. Do not assume that a flexible component makes every other booking flexible. Keep a note of each policy you rely on and ask the supplier to explain unclear wording before payment.",
+          "sourceIds": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "text": "9. Who is the contracting business? Check the named seller and the arrangement's written terms. For a package, identify the organiser and what services are agreed; official Finnish consumer guidance explains the organiser's delivery responsibilities. For separate bookings, keep the correct supplier contact for each service rather than assuming one contact covers everything.",
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "text": "10. Does the final payable total match your comparison? Review selected extras, dates and inclusions on the payment summary, then save the confirmation and terms afterward. If an expected confirmation does not arrive, contact the seller promptly. Record the next payment or action deadline so a completed booking does not become an overlooked obligation.",
+          "sourceIds": [
+            "s1",
+            "s3",
+            "s5"
+          ]
+        }
+      ]
+    }
+  ]
+}

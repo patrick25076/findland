@@ -1,0 +1,199 @@
+{
+  "schemaVersion": 1,
+  "city": "Rovaniemi",
+  "country": "Finland",
+  "status": "published",
+  "createdAt": "2026-12-04T09:13:27.582Z",
+  "updatedAt": "2026-12-04T09:13:27.582Z",
+  "researchedAt": "2026-12-04T09:13:27.582Z",
+  "publishAt": "2026-12-04T15:15:28.802Z",
+  "review": {
+    "approved": true,
+    "checkedAt": "2026-12-04T09:13:27.582Z",
+    "method": "manual-source-check",
+    "reviewer": "business_index"
+  },
+  "id": "169f31fb908ab8c0",
+  "slug": "a-practical-guide-to-husky-tours-in-rovaniemi",
+  "title": "A practical guide to husky tours in Rovaniemi",
+  "category": "husky",
+  "description": "Compare Rovaniemi husky operators by setting, booking channel and transport arrangements, using their published information.",
+  "intro": "A useful husky shortlist starts with the kind of visit you want: time at a kennel, a short ride or an outing that takes more of the day. The operators below publish different formats and booking routes. Use those differences to choose what to ask before reserving.",
+  "selectionCriteria": "These are comparison candidates with readable official information about their experiences or booking arrangements. They are not ranked, and inclusion does not imply a firsthand visit, a welfare audit or confirmed availability.",
+  "sections": [
+    {
+      "heading": "Bearhill Husky: settle the meeting point before booking",
+      "paragraphs": [
+        {
+          "text": "Bearhill Husky publishes two locations: its main kennel at Viiksojantie 192 and Santa’s Husky Rides in Santa Claus Village at Joulumaantie 4. Its contact page asks guests to book in advance. It also advises against driving independently to the main kennel because winter road conditions can be challenging, and says its kennel tours include transfers. That makes transport part of the decision, rather than a detail to leave until the morning of the outing.",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "text": "When contacting sales, name the specific experience and ask which location and transfer arrangement apply. A kennel outing and a visit in Santa Claus Village can fit differently around the rest of a day. The published address alone should not be treated as an instruction to arrive independently: Bearhill asks visitors to contact it in advance.",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Baba Husky: compare winter and snowless-season formats",
+      "paragraphs": [
+        {
+          "text": "Baba Husky describes a small family business founded by Paulina and Marcin. Its website presents winter husky safaris alongside snowless-season cart safaris and husky trekking. Those are different experiences: trekking involves walking with a harnessed husky, while the cart format uses a wheeled vehicle. Choose the format first, then check whether it is offered for your dates.",
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "text": "The site links to FareHarbor for online booking and separately publishes an email and telephone numbers for enquiries. Use the calendar for the product you intend to book; use a direct enquiry if the page leaves a question about your group or the programme. A booking link does not establish that every advertised activity runs on every date.",
+          "sourceIds": [
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Huskypoint: a kennel outside the city centre",
+      "paragraphs": [
+        {
+          "text": "Huskypoint identifies itself as a family-owned company operating in Rovaniemi, with sled-dog adventures on forest trails in the Sinettä area. Its official website lists winter safaris and snowless-time programmes, plus a separate booking page. This is a useful candidate when you want to compare a kennel setting beyond Santa Claus Village with the experiences available at the village itself.",
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "text": "The contact page gives Käpälämäki, Kittiläntie 1638, Sinettä as the address and publishes both phone and email. Ask about the meeting point and any transport before treating the address as a self-arrival plan. Also identify the exact safari you are considering, rather than asking for a generic husky booking: the site distinguishes its winter programmes.",
+          "sourceIds": [
+            "s4",
+            "s5"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Husky Park: distinguish entry, short rides and booked activities",
+      "paragraphs": [
+        {
+          "text": "Husky Park is located in Santa Claus Village and advertises park visits, meet-and-greet experiences and ride packages. Its website has online booking links but also says that some short rides and passes are sold on site, with rides subject to what remains available. A park visit and a particular ride package therefore need separate attention when you compare options.",
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "text": "If a ride is essential to your day, check its specific booking conditions instead of assuming that entry includes it. If you prefer a flexible visit, check the current opening information and what can be bought on arrival. The operator publishes a general booking email and an office phone for questions about those distinctions.",
+          "sourceIds": [
+            "s6"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Raitola: ask which animal experience your package includes",
+      "paragraphs": [
+        {
+          "text": "Raitola’s official site lists husky safaris, reindeer safaris and combination days, with snowmobile experiences and cabins also offered. Its contact page places the farm near the Arctic Circle, north of Rovaniemi, and invites telephone, email or form enquiries. It is a useful comparison when you want several activities through one operator; confirm the named package, meeting arrangements and inclusions rather than assuming every visit includes both huskies and reindeer.",
+          "sourceIds": [
+            "s7"
+          ]
+        }
+      ]
+    }
+  ],
+  "businesses": [
+    {
+      "name": "Bearhill Husky",
+      "website": "https://bearhillhusky.com",
+      "summary": "Main-kennel and Santa Claus Village experiences with different arrival arrangements.",
+      "sourceIds": [
+        "s1"
+      ],
+      "bookingMethod": "online"
+    },
+    {
+      "name": "Baba Husky",
+      "website": "https://babahusky.com",
+      "summary": "Family husky operator advertising winter safaris, cart outings and trekking.",
+      "sourceIds": [
+        "s2",
+        "s3"
+      ],
+      "bookingMethod": "online"
+    },
+    {
+      "name": "Huskypoint",
+      "website": "https://huskypoint.fi",
+      "summary": "Family-owned operator offering forest-trail adventures in Sinettä.",
+      "sourceIds": [
+        "s4",
+        "s5"
+      ],
+      "bookingMethod": "unknown"
+    },
+    {
+      "name": "Husky Park",
+      "website": "https://huskypark.fi",
+      "summary": "Santa Claus Village visits, meet-and-greet experiences and ride packages.",
+      "sourceIds": [
+        "s6"
+      ],
+      "bookingMethod": "online"
+    },
+    {
+      "name": "Raitola Reindeer & Husky Farm",
+      "website": "https://raitola.fi",
+      "summary": "Operator advertising husky, reindeer and combination experiences.",
+      "sourceIds": [
+        "s7"
+      ],
+      "bookingMethod": "form"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://bearhillhusky.com/contact/",
+      "title": "Bearhill Husky: contact and arrival information",
+      "checkedAt": "2026-12-04T09:13:27.582Z"
+    },
+    {
+      "id": "s2",
+      "url": "https://babahusky.com/",
+      "title": "Baba Husky: safaris and family business",
+      "checkedAt": "2026-12-04T09:13:27.582Z"
+    },
+    {
+      "id": "s3",
+      "url": "https://babahusky.com/contact/",
+      "title": "Baba Husky: enquiries and online booking",
+      "checkedAt": "2026-12-04T09:13:27.582Z"
+    },
+    {
+      "id": "s4",
+      "url": "https://huskypoint.fi/en/",
+      "title": "Huskypoint: programmes and company",
+      "checkedAt": "2026-12-04T09:13:27.582Z"
+    },
+    {
+      "id": "s5",
+      "url": "https://huskypoint.fi/en/about-us/contact/",
+      "title": "Huskypoint: contact and location",
+      "checkedAt": "2026-12-04T09:13:27.582Z"
+    },
+    {
+      "id": "s6",
+      "url": "https://huskypark.fi/",
+      "title": "Husky Park: visits, booking and on-site sales",
+      "checkedAt": "2026-12-04T09:13:27.582Z"
+    },
+    {
+      "id": "s7",
+      "url": "https://raitola.fi/contact-us/",
+      "title": "Raitola: experiences and contact",
+      "checkedAt": "2026-12-04T09:13:27.582Z"
+    }
+  ]
+}

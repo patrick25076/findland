@@ -1,0 +1,177 @@
+{
+  "schemaVersion": 1,
+  "id": "75c5c822e55b369c",
+  "slug": "flights-from-helsinki-to-rovaniemi-compare-air-and-rail",
+  "title": "Flights from Helsinki to Rovaniemi: compare air and rail",
+  "description": "Helsinki–Rovaniemi is a useful journey to compare across transport modes because VR offers northern rail travel and Finnair describes flights to Rovaniemi. ",
+  "city": "Lapland",
+  "country": "Finland",
+  "category": "flights",
+  "status": "published",
+  "createdAt": "2026-12-04T09:36:58.842Z",
+  "updatedAt": "2026-12-04T09:36:58.842Z",
+  "researchedAt": "2026-12-04T09:36:58.842Z",
+  "publishAt": "2026-12-04T15:16:24.802Z",
+  "intro": "Helsinki–Rovaniemi is a useful journey to compare across transport modes because VR offers northern rail travel and Finnair describes flights to Rovaniemi. Choose using your actual start point, arrival deadline, baggage and overnight needs, with separate totals for flights, daytime rail and a sleeper.",
+  "selectionCriteria": "Compare bookable options on the same travel date and for the same passengers. Include local access, accommodation genuinely displaced by an overnight journey, luggage and the onward journey to your final address.",
+  "sections": [
+    {
+      "heading": "Define where the Helsinki journey begins",
+      "paragraphs": [
+        {
+          "text": "Start by deciding whether you will already be at Helsinki Airport or staying in the city. That changes which transfer belongs in the comparison. A flight connection sold as one journey and a fresh domestic booking after a city break are different purchases. Finnair’s Rovaniemi guidance confirms Helsinki connections, while its timetable is the place to check the particular date and service. Record when you can realistically begin travelling.",
+          "sourceIds": [
+            "rvn",
+            "times",
+            "conn"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Build a flight total beyond the airfare",
+      "paragraphs": [
+        {
+          "text": "For a flight option, enter the available fare, the ticket’s baggage allowance and any extras you require. Add the trip to Helsinki Airport if needed, followed by transport from Rovaniemi Airport to your accommodation. Finavia lists the airport bus serving the railway station and Santa Claus Village. Check where it actually stops for your dates. A short flight time alone does not capture those access and waiting periods.",
+          "sourceIds": [
+            "checked",
+            "rbus",
+            "times"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Give daytime rail its own comparison row",
+      "paragraphs": [
+        {
+          "text": "Use VR’s timetable and journey search for Helsinki to Rovaniemi on your chosen day. Record any changes, the departure station and the final arrival time instead of relying on an old example timetable. Add food and the onward station transfer you expect to buy. A daytime journey also occupies waking hours, so compare it against what you planned to do that day, particularly if your northern stay is short.",
+          "sourceIds": [
+            "rt",
+            "rstation"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Compare an overnight cabin as a different product",
+      "paragraphs": [
+        {
+          "text": "VR describes private cabins and night trains to Rovaniemi. Search the actual cabin category and party size, then compare the quoted total with the flight-plus-hotel or day-train-plus-hotel combination you would otherwise buy. Deduct accommodation only if you can genuinely remove that hotel night from your itinerary. An early arrival can still leave a gap before check-in, so plan luggage storage or an activity that fits your arrival.",
+          "sourceIds": [
+            "night",
+            "tips",
+            "rstation"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Consider the luggage and comfort trade-off",
+      "paragraphs": [
+        {
+          "text": "VR publishes allowances for ordinary luggage and guidance on keeping bags in cabins or designated storage. Airlines use their own fare-dependent baggage rules. Compare what you will personally carry, including bulky winter layers or skis, and the number of transfers where you will move it. Check the cabin facilities you are booking and make a deliberate decision about sleeping space; a seated overnight journey should not be priced as equivalent to a private cabin.",
+          "sourceIds": [
+            "lug",
+            "night",
+            "checked"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Choose using a whole-trip worksheet",
+      "paragraphs": [
+        {
+          "text": "Keep the three options in one sheet with total cash cost, door-to-door timing, sleep arrangements and change conditions. Use the same passenger list and final destination for all of them. A train can save an accommodation night in one itinerary while a flight protects valuable daytime hours in another. Recheck the live booking totals and onward connection before payment, then retain the conditions and confirmation for the specific product selected.",
+          "sourceIds": [
+            "tickets",
+            "fares",
+            "rt"
+          ]
+        }
+      ]
+    }
+  ],
+  "businesses": [],
+  "sources": [
+    {
+      "id": "rvn",
+      "url": "https://www.finnair.com/nl-en/destinations/europe/finland/rovaniemi",
+      "title": "Finnair: Rovaniemi destination and Helsinki connections",
+      "checkedAt": "2026-12-04T09:36:58.842Z"
+    },
+    {
+      "id": "times",
+      "url": "https://www.finnair.com/en/timetables",
+      "title": "Finnair: route timetables",
+      "checkedAt": "2026-12-04T09:36:58.842Z"
+    },
+    {
+      "id": "conn",
+      "url": "https://www.finnair.com/gb-en/smooth-travelling-at-helsinki-airport/connecting-flights",
+      "title": "Finnair: connecting flights at Helsinki",
+      "checkedAt": "2026-12-04T09:36:58.842Z"
+    },
+    {
+      "id": "checked",
+      "url": "https://www.finnair.com/en/baggage-on-finnair-flights/checked-baggage",
+      "title": "Finnair: checked baggage",
+      "checkedAt": "2026-12-04T09:36:58.842Z"
+    },
+    {
+      "id": "rbus",
+      "url": "https://www.finavia.fi/en/airports/rovaniemi/parking-access/public-transport",
+      "title": "Finavia: public transport at Rovaniemi Airport",
+      "checkedAt": "2026-12-04T09:36:58.842Z"
+    },
+    {
+      "id": "rt",
+      "url": "https://www.vr.fi/en/timetables",
+      "title": "VR: train timetables",
+      "checkedAt": "2026-12-04T09:36:58.842Z"
+    },
+    {
+      "id": "rstation",
+      "url": "https://www.vr.fi/en/railway-stations-and-routes/rovaniemi",
+      "title": "VR: Rovaniemi railway station",
+      "checkedAt": "2026-12-04T09:36:58.842Z"
+    },
+    {
+      "id": "night",
+      "url": "https://www.vr.fi/en/night-trains",
+      "title": "VR: night trains and cabins",
+      "checkedAt": "2026-12-04T09:36:58.842Z"
+    },
+    {
+      "id": "tips",
+      "url": "https://www.vr.fi/en/tips-for-rail-travel/night-train-tips",
+      "title": "VR: practical night-train tips",
+      "checkedAt": "2026-12-04T09:36:58.842Z"
+    },
+    {
+      "id": "lug",
+      "url": "https://www.vr.fi/en/facilities-and-services/luggage",
+      "title": "VR: luggage, skis and snowboards",
+      "checkedAt": "2026-12-04T09:36:58.842Z"
+    },
+    {
+      "id": "tickets",
+      "url": "https://www.vr.fi/en/train-tickets",
+      "title": "VR: train ticket conditions",
+      "checkedAt": "2026-12-04T09:36:58.842Z"
+    },
+    {
+      "id": "fares",
+      "url": "https://www.finnair.com/en/finnair-ticket-types",
+      "title": "Finnair: ticket types and conditions",
+      "checkedAt": "2026-12-04T09:36:58.842Z"
+    }
+  ],
+  "review": {
+    "approved": true,
+    "checkedAt": "2026-12-04T09:36:58.842Z",
+    "method": "manual-source-check",
+    "reviewer": "transport-research"
+  }
+}

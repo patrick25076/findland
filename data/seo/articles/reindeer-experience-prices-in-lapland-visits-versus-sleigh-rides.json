@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "id": "dcaa4a12e1f12d9d",
+  "slug": "reindeer-experience-prices-in-lapland-visits-versus-sleigh-rides",
+  "title": "Reindeer experience prices in Lapland: visits versus sleigh rides",
+  "description": "Compare farm visits and sleigh experiences using published operator information and booking questions.",
+  "city": "Lapland",
+  "country": "Finland",
+  "category": "reindeer",
+  "status": "published",
+  "createdAt": "2026-12-04T09:42:27.515Z",
+  "updatedAt": "2026-12-04T09:42:27.515Z",
+  "researchedAt": "2026-12-04T09:42:27.515Z",
+  "publishAt": "2026-12-04T15:17:28.802Z",
+  "intro": "Reindeer experiences in Finnish Lapland are sold as farm visits, sleigh outings and combined programmes. Those labels describe different purchases. A lower entry price may exclude transport or contain no sleigh ride at all. Start by deciding whether your priority is time learning about the animals, a ride, or a particular seasonal setting.",
+  "selectionCriteria": "The following examples use official pages checked on 4 December 2026. They illustrate different formats around Rovaniemi. Published prices are examples to verify for your chosen date; an unreadable calendar is not evidence that a tour is free or unavailable.",
+  "sections": [
+    {
+      "heading": "A farm visit is its own activity",
+      "paragraphs": [
+        {
+          "text": "Reindeer Journey lists its farm visit at a €70 base price and describes approximately 1.5 hours at the farm. The programme focuses on meeting and feeding reindeer, observing the herd and hearing about herding. Its description does not make this a sleigh-ride purchase. Choose it on those terms if your group is more interested in the animals and conversation than in travelling by sled.",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Separate travel from admission",
+      "paragraphs": [
+        {
+          "text": "The same farm page offers prebooked transport and says the complete outing with transfers takes around four hours. Transport has a minimum participant requirement and appears as a separate booking option. Ask for the final amount for your party and collection address; do not treat the base farm price as a hotel-to-hotel package. A longer total outing can reflect travel rather than more time with the herd.",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Use a route description to compare rides",
+      "paragraphs": [
+        {
+          "text": "Sieriporo describes a 2.5-kilometre reindeer safari within a two-hour programme, with warm drinks and a Finnish pastry. It specifies a minimum of two adults. Its publicly readable product description did not provide a dependable dated price during this check, so request the selected departure's quote or use its booking calendar. The absence of a readable amount should remain a question, rather than becoming an invented comparison price.",
+          "sourceIds": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Read seasonal product names carefully",
+      "paragraphs": [
+        {
+          "text": "Apukka's winter listing separates its Reindeer Journey, a night sleigh experience and a ride involving Santa. The Journey is listed at €189 per adult and €119 for children aged 4–14; the night ride is €195 and €125 respectively. The Santa combination lists a higher adult range of €317–329. These are different programmes, and a higher fare does not establish a longer ride or a better experience.",
+          "sourceIds": [
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Ask for the details that change your decision",
+      "paragraphs": [
+        {
+          "text": "Before selecting an outing, ask whether the quoted duration includes transfers, how much is spent in a sleigh, and whether your group shares the vehicle. Confirm the children's age bands and whether an infant is accepted on that particular departure. Also request the clothing and refreshment inclusions. These questions turn broad labels such as farm visit or safari into a practical comparison for your actual family.",
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "text": "Keep the final confirmation beside your transport plan. Check where the activity begins, when you must be ready and what happens if conditions change the route or format. If the main purpose of your visit is a sleigh ride, get that inclusion explicitly confirmed rather than relying on a photograph. If learning about reindeer husbandry matters most, ask about the guided conversation and language before booking.",
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "businesses": [
+    {
+      "name": "Reindeer Journey",
+      "website": "https://reindeerjourney.fi/",
+      "summary": "Farm visit with transport offered separately.",
+      "sourceIds": [
+        "s1"
+      ],
+      "bookingMethod": "online"
+    },
+    {
+      "name": "Sieriporo",
+      "website": "https://sieriporo.com/",
+      "summary": "Route-based reindeer safari; obtain the dated booking price.",
+      "sourceIds": [
+        "s2"
+      ],
+      "bookingMethod": "online"
+    },
+    {
+      "name": "Apukka Resort",
+      "website": "https://apukkaresort.fi/",
+      "summary": "Several distinct winter reindeer products with age-based published fares.",
+      "sourceIds": [
+        "s3"
+      ],
+      "bookingMethod": "online"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://reindeerjourney.fi/product/visit-the-reindeer-farm/",
+      "title": "Reindeer Journey: Visit the Reindeer Farm",
+      "checkedAt": "2026-12-04T09:42:27.515Z"
+    },
+    {
+      "id": "s2",
+      "url": "https://sieriporo.com/reindeer-safari-excursion-rovaniemi-lapland/",
+      "title": "Sieriporo: Reindeer safari excursion",
+      "checkedAt": "2026-12-04T09:42:27.515Z"
+    },
+    {
+      "id": "s3",
+      "url": "https://apukkaresort.fi/activities/winter-activities/reindeer-tours-in-winter/",
+      "title": "Apukka: Winter reindeer tours",
+      "checkedAt": "2026-12-04T09:42:27.515Z"
+    }
+  ],
+  "review": {
+    "approved": true,
+    "checkedAt": "2026-12-04T09:42:27.515Z",
+    "method": "manual-source-check",
+    "reviewer": "business_index"
+  },
+  "verification": {
+    "sourceType": "official-primary-pages",
+    "proseWordCount": 489
+  }
+}

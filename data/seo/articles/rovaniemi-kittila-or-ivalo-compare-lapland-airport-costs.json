@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "id": "ace5389a51384a7c",
+  "slug": "rovaniemi-kittila-or-ivalo-compare-lapland-airport-costs",
+  "title": "Rovaniemi, Kittilä or Ivalo: compare Lapland airport costs",
+  "description": "Compare Lapland airports by the cost of reaching the place where you want to stay. Rovaniemi, Kittilä and Ivalo have different onward transport arrangements",
+  "city": "Lapland",
+  "country": "Finland",
+  "category": "flights",
+  "status": "published",
+  "createdAt": "2026-12-04T09:40:46.413Z",
+  "updatedAt": "2026-12-04T09:40:46.413Z",
+  "researchedAt": "2026-12-04T09:40:46.413Z",
+  "publishAt": "2026-12-04T15:17:32.802Z",
+  "intro": "Compare Lapland airports by the cost of reaching the place where you want to stay. Rovaniemi, Kittilä and Ivalo have different onward transport arrangements, so the cheapest flight quote can produce a different result once transfers and usable holiday time are included.",
+  "selectionCriteria": "The method compares the same dates, passenger group and final accommodation across available flights. Airport sources establish onward transport options; live airline and ground-operator quotes establish the total. We make no airport-wide cheapest claim.",
+  "sections": [
+    {
+      "heading": "Fix your destination before comparing airfares",
+      "paragraphs": [
+        {
+          "text": "Write the accommodation address or preferred resort at the top of your comparison. Then search each airport that you would genuinely consider using. Finavia lists different public transport arrangements for Rovaniemi, Kittilä and Ivalo. A flight to another airport is useful only if you can complete the onward journey at an acceptable cost and time. Keep a separate row for any change of resort, because that changes the holiday being priced.",
+          "sourceIds": [
+            "rbus",
+            "kbus",
+            "ibus"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Build the Rovaniemi arrival row",
+      "paragraphs": [
+        {
+          "text": "For Rovaniemi, Finavia identifies the Airport Express and Santa’s Express connection serving Santa Claus Village and the railway station. Check the operator’s current stops against your accommodation, then add a final taxi or pickup if required. Record both directions rather than assuming the outward bus arrangement also suits your return flight. Include waiting time in your schedule; reaching an airport is only one part of reaching a city hotel or cabin.",
+          "sourceIds": [
+            "rbus"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Build the Kittilä arrival row",
+      "paragraphs": [
+        {
+          "text": "For Kittilä, use the separate operator information for Levi and Ylläs. Finavia points to Tunturilinjat for Levi and Liikenne Rundgren for Ylläs, while Matkahuolto covers further connections. Check the date carefully because Finavia notes advance-booked, on-request arrangements outside peak periods and in summer. Use the actual chalet or hotel address in any private-transfer quote. A resort-centre stop and a door-to-door pickup should be compared as different products.",
+          "sourceIds": [
+            "kbus"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Build the Ivalo arrival row",
+      "paragraphs": [
+        {
+          "text": "Ivalo’s airport transport page identifies services towards Saariselkä and an on-request link to Inari. Start with the service for your chosen base and verify its current operation with the provider. Ask where it stops and whether another pickup is needed. If your accommodation is remote, request a complete return transfer quote. This makes the comparison meaningful without assuming that every northern airport provides interchangeable access to every Lapland destination.",
+          "sourceIds": [
+            "ibus"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Normalise the flights and the holiday time",
+      "paragraphs": [
+        {
+          "text": "Compare available flights with the same bags, passenger ages and seat preferences. Finnair’s baggage and ticket pages show why the fare family matters. Include any extra accommodation created by the flight schedule and count the usable nights at your intended destination. If an alternative airport forces an additional travel day, show that beside the cash saving. Keep route availability separate from price: a seasonal airport listing does not establish a bookable departure.",
+          "sourceIds": [
+            "routes",
+            "checked",
+            "fares"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Choose the best complete itinerary",
+      "paragraphs": [
+        {
+          "text": "Total flights, required extras, airport access, transfers and any unavoidable hotel for each airport. Then mark the options that meet your arrival deadline and accommodation plans. Request confirmation of the onward connection before making a nonrefundable purchase. The winning airport is specific to your dates and destination; it can change when flight prices, party size or transfer needs change. Save the final quote details so you can explain what produced the saving.",
+          "sourceIds": [
+            "rbus",
+            "kbus",
+            "ibus",
+            "fares"
+          ]
+        }
+      ]
+    }
+  ],
+  "businesses": [],
+  "sources": [
+    {
+      "id": "rbus",
+      "url": "https://www.finavia.fi/en/airports/rovaniemi/parking-access/public-transport",
+      "title": "Finavia: Rovaniemi airport buses",
+      "checkedAt": "2026-12-04T09:40:46.413Z"
+    },
+    {
+      "id": "kbus",
+      "url": "https://www.finavia.fi/en/airports/kittila/parking-access/public-transport",
+      "title": "Finavia: Kittilä airport buses",
+      "checkedAt": "2026-12-04T09:40:46.413Z"
+    },
+    {
+      "id": "ibus",
+      "url": "https://www.finavia.fi/en/airports/ivalo/parking-access/public-transport",
+      "title": "Finavia: Ivalo airport buses",
+      "checkedAt": "2026-12-04T09:40:46.413Z"
+    },
+    {
+      "id": "routes",
+      "url": "https://www.finavia.fi/en/newsroom/2026/route-listing-where-can-you-fly-finavia-airports-during-winter-season-2026-2027?navref=related",
+      "title": "Finavia: winter 2026–2027 routes",
+      "checkedAt": "2026-12-04T09:40:46.413Z"
+    },
+    {
+      "id": "checked",
+      "url": "https://www.finnair.com/en/baggage-on-finnair-flights/checked-baggage",
+      "title": "Finnair: checked baggage",
+      "checkedAt": "2026-12-04T09:40:46.413Z"
+    },
+    {
+      "id": "fares",
+      "url": "https://www.finnair.com/en/finnair-ticket-types",
+      "title": "Finnair: ticket types",
+      "checkedAt": "2026-12-04T09:40:46.413Z"
+    }
+  ],
+  "review": {
+    "approved": true,
+    "checkedAt": "2026-12-04T09:40:46.413Z",
+    "method": "manual-source-check",
+    "reviewer": "transport-research"
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "id": "0883cd04b64847b5",
+  "slug": "night-trains-to-rovaniemi-compare-seats-cabins-and-a-hotel-night",
+  "title": "Night trains to Rovaniemi: compare seats, cabins and a hotel night",
+  "description": "Price a Rovaniemi night-train journey according to how you plan to sleep. A seat, a private cabin and a flight or day train with accommodation are different",
+  "city": "Lapland",
+  "country": "Finland",
+  "category": "transport",
+  "status": "published",
+  "createdAt": "2026-12-04T09:47:12.322Z",
+  "updatedAt": "2026-12-04T09:47:12.322Z",
+  "researchedAt": "2026-12-04T09:47:12.322Z",
+  "publishAt": "2026-12-04T15:17:10.802Z",
+  "intro": "Price a Rovaniemi night-train journey according to how you plan to sleep. A seat, a private cabin and a flight or day train with accommodation are different products, so compare the actual party total and the hotel night your itinerary genuinely needs.",
+  "selectionCriteria": "Official VR night-train, luggage, station and ticket guidance supports this comparison. Use live journey searches for your dates and compare the facilities of the actual option offered, without assuming advertised starting prices remain available.",
+  "sections": [
+    {
+      "heading": "Find the actual night-train option",
+      "paragraphs": [
+        {
+          "text": "VR lists Rovaniemi among its night-train destinations. Enter your departure station, date and passengers in the journey search and inspect the particular train before pricing it. Check whether a seat or the required cabin is available and record the arrival time. A night-train route existing does not guarantee every accommodation type for every departure. Use your selected service, not a promotional example, as the basis for the comparison.",
+          "sourceIds": [
+            "night",
+            "rt"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Make cabin occupancy explicit",
+      "paragraphs": [
+        {
+          "text": "VR describes several cabin types, including two-person cabins and options with a private shower. Search the combination that fits your group, then check whether the displayed amount covers the cabin or individual passengers. Record any extra cabin your party would need. A solo traveler and a pair sharing sleeping space may get different value from the same quoted cabin total. Compare the facilities you will use rather than treating every sleeper product as interchangeable.",
+          "sourceIds": [
+            "night",
+            "tickets"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Compare a seat on its own merits",
+      "paragraphs": [
+        {
+          "text": "If your selected overnight service offers a seat, evaluate the actual seat booking and your own ability to sleep in it. A lower price may appeal, but it does not purchase the same privacy or bed as a cabin. Consider how the following morning would work if you rest poorly. Keep a seated overnight journey in a separate row so its saving is transparent and your choice reflects the comfort you are willing to trade.",
+          "sourceIds": [
+            "night",
+            "tickets"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Deduct a hotel only when you can remove it",
+      "paragraphs": [
+        {
+          "text": "An overnight journey can replace accommodation in a real itinerary, but the subtraction should be specific. Quote the hotel you would otherwise need for the same party and remove it only if the train lets you avoid paying for it. Check cancellation conditions before counting an existing reservation as a saving. Also plan the gap between arriving at Rovaniemi station and access to your next accommodation; arrival does not establish early check-in.",
+          "sourceIds": [
+            "night",
+            "rstation",
+            "tickets"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Include practical cabin and luggage details",
+      "paragraphs": [
+        {
+          "text": "VR’s sleeper tips state that bedding is provided, while cabin facilities depend on the type booked. Its luggage guidance explains storage in a cabin and designated spaces, with paid options for larger items. Build the packing and meal arrangements around the specific journey. If you need luggage storage at the destination, consult the station’s current information and your accommodation. These smaller practical details can influence whether a cheaper option is comfortable and usable.",
+          "sourceIds": [
+            "tips",
+            "lug",
+            "rstation"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Compare complete overnight costs",
+      "paragraphs": [
+        {
+          "text": "Total the rail booking, any additional cabin, meals you expect to buy, station transport and accommodation still required. Put the result beside the alternative journey plus the hotel night it needs. Keep journey time and sleep arrangements in separate columns, then read the train ticket’s change and cancellation conditions. Recheck availability immediately before purchase and choose the least expensive combination that gives your group the rest and arrival plan it needs.",
+          "sourceIds": [
+            "tickets",
+            "night",
+            "rstation"
+          ]
+        }
+      ]
+    }
+  ],
+  "businesses": [],
+  "sources": [
+    {
+      "id": "night",
+      "url": "https://www.vr.fi/en/night-trains",
+      "title": "VR: night trains",
+      "checkedAt": "2026-12-04T09:47:12.322Z"
+    },
+    {
+      "id": "rt",
+      "url": "https://www.vr.fi/en/timetables",
+      "title": "VR: timetables",
+      "checkedAt": "2026-12-04T09:47:12.322Z"
+    },
+    {
+      "id": "tickets",
+      "url": "https://www.vr.fi/en/train-tickets",
+      "title": "VR: ticket conditions",
+      "checkedAt": "2026-12-04T09:47:12.322Z"
+    },
+    {
+      "id": "rstation",
+      "url": "https://www.vr.fi/en/railway-stations-and-routes/rovaniemi",
+      "title": "VR: Rovaniemi station",
+      "checkedAt": "2026-12-04T09:47:12.322Z"
+    },
+    {
+      "id": "tips",
+      "url": "https://www.vr.fi/en/tips-for-rail-travel/night-train-tips",
+      "title": "VR: sleeper tips",
+      "checkedAt": "2026-12-04T09:47:12.322Z"
+    },
+    {
+      "id": "lug",
+      "url": "https://www.vr.fi/en/facilities-and-services/luggage",
+      "title": "VR: luggage and skis",
+      "checkedAt": "2026-12-04T09:47:12.322Z"
+    }
+  ],
+  "review": {
+    "approved": true,
+    "checkedAt": "2026-12-04T09:47:12.322Z",
+    "method": "manual-source-check",
+    "reviewer": "transport-research"
+  }
+}

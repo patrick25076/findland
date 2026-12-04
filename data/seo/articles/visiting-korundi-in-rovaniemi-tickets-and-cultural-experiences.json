@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "id": "ee9a5a50574677de",
+  "slug": "visiting-korundi-in-rovaniemi-tickets-and-cultural-experiences",
+  "title": "Visiting Korundi in Rovaniemi: tickets and cultural experiences",
+  "description": "Plan Korundi exhibitions, optional concerts and café time with the correct tickets and opening hours.",
+  "city": "Rovaniemi",
+  "country": "Finland",
+  "category": "culture",
+  "status": "published",
+  "createdAt": "2026-12-04T09:46:06.354Z",
+  "updatedAt": "2026-12-04T09:46:06.354Z",
+  "researchedAt": "2026-12-04T09:46:06.354Z",
+  "publishAt": "2026-12-04T15:18:02.802Z",
+  "intro": "Korundi House of Culture in Rovaniemi brings art exhibitions and live music into a Finnish Lapland itinerary. It houses Rovaniemi Art Museum and the Lapland Chamber Orchestra, alongside other events. These activities have different ticket and scheduling arrangements, so decide whether your visit is about the exhibitions, a performance or both.",
+  "selectionCriteria": "This guide uses official Korundi information checked on 4 December 2026. Admission examples reflect the published ticket page, while exhibition and café hours vary by date. Verify the actual concert listing rather than treating a museum ticket as an event reservation.",
+  "sections": [
+    {
+      "heading": "Select exhibition admission separately",
+      "paragraphs": [
+        {
+          "text": "Korundi lists Rovaniemi Art Museum admission at €13 for adults, €10 for eligible reduced categories and €7 for children aged 7–17. Under-sevens enter free. The published family ticket is €33 under its stated family definition, and the Finnish Museum Card is accepted. Check eligibility and the current exhibition information before choosing the category; these prices concern museum admission rather than a seat at an evening performance.",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Consider the combined Culture Pass",
+      "paragraphs": [
+        {
+          "text": "The adult Culture Pass is listed at €30 and includes Korundi and Arktikum. Compare it with the visits you actually intend to make and confirm the current validity terms at purchase. If you only want Korundi's exhibitions, the €13 standard adult admission is a different purchase. If your party includes children or discounted travellers, compare those categories directly rather than multiplying the adult difference across everybody.",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "A concert needs its own decision",
+      "paragraphs": [
+        {
+          "text": "Korundi's programme includes the Lapland Chamber Orchestra and other gigs, alongside the art museum. Use the specific event listing to choose a performance, time and ticket category. Do not infer the musical programme from the exhibition schedule. If combining both on one day, confirm the gap between the museum closing and the performance start and decide whether you want a meal before returning for the concert.",
+          "sourceIds": [
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Use Art Thursday if it suits the day",
+      "paragraphs": [
+        {
+          "text": "Korundi publishes free entry to exhibitions on Thursdays from 16:00 to 18:00, excluding public holidays. That is a defined exhibition window, not a general free concert offer. Check the date and current notice before planning around it. A visitor wanting more time or a different day should compare ordinary admission rather than forcing the whole visit into a short free period that does not suit their schedule.",
+          "sourceIds": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Check the exhibition and café calendars",
+      "paragraphs": [
+        {
+          "text": "For 31 August to 27 December 2026, the published exhibition schedule is Tuesday–Sunday from 11:00 to 18:00, with Monday closure and additional Christmas exceptions. The Kitchen & Café follows different hours and has its own holiday closures. Check both if food is part of the plan; an open exhibition does not guarantee a full restaurant service, while a concert may have event-specific refreshment arrangements.",
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "text": "Keep the museum ticket and any performance booking clearly labelled so your party knows which purchase covers which activity. Before travelling, reopen the exhibition and event pages to confirm the programme and exceptions for that day. Leave time to move between art, refreshments and the concert without assuming they form one inclusive package. This makes Korundi a deliberate cultural visit rather than an uncertain gap-filler in a winter itinerary.",
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "businesses": [
+    {
+      "name": "Korundi House of Culture",
+      "website": "https://korundi.fi/en/",
+      "summary": "Art museum, orchestra and events with separate admission arrangements.",
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "bookingMethod": "online"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://korundi.fi/en/korundi/korundi-house-of-culture/tickets",
+      "title": "Korundi: Tickets and Culture Pass",
+      "checkedAt": "2026-12-04T09:46:06.354Z"
+    },
+    {
+      "id": "s2",
+      "url": "https://korundi.fi/en/korundi/opening-hours",
+      "title": "Korundi: Opening hours and Art Thursday",
+      "checkedAt": "2026-12-04T09:46:06.354Z"
+    },
+    {
+      "id": "s3",
+      "url": "https://korundi.fi/en/",
+      "title": "Korundi: Art museum, orchestra and cultural programme",
+      "checkedAt": "2026-12-04T09:46:06.354Z"
+    }
+  ],
+  "review": {
+    "approved": true,
+    "checkedAt": "2026-12-04T09:46:06.354Z",
+    "method": "manual-source-check",
+    "reviewer": "business_index"
+  },
+  "verification": {
+    "sourceType": "official-primary-pages",
+    "proseWordCount": 490
+  }
+}

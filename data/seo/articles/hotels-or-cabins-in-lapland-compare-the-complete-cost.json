@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "1e7296aaef12a059",
+  "slug": "hotels-or-cabins-in-lapland-compare-the-complete-cost",
+  "title": "Hotels or cabins in Lapland: compare the complete cost",
+  "description": "Compare a Lapland hotel and cabin using meals, space, cleaning, transport and booking flexibility rather than nightly price alone.",
+  "city": "Lapland",
+  "country": "Finland",
+  "category": "accommodation",
+  "status": "published",
+  "createdAt": "2026-12-04T09:47:08.929Z",
+  "updatedAt": "2026-12-04T09:47:08.929Z",
+  "researchedAt": "2026-12-04T09:47:08.929Z",
+  "publishAt": "2026-12-04T15:16:38.802Z",
+  "intro": "A hotel-versus-cabin comparison works best when both offers solve the same holiday needs. The useful figure is your party’s total accommodation, food and necessary transport cost. Start with the nights, guest count and activities already chosen, then compare the services you will actually use. A cabin is not automatically cheaper, and a hotel rate does not automatically include everything.",
+  "selectionCriteria": "Official accommodation, destination and transport pages inform this practical comparison. Examples are not a live-price ranking or a claim that one property is always cheapest.",
+  "sections": [
+    {
+      "heading": "Identify what each accommodation product contains",
+      "paragraphs": [
+        {
+          "text": "Lapland Hotels Ounasvaara Chalets publishes cabin and apartment accommodation with kitchens, private saunas, departure cleaning and bed linen. In Levi, Sirkantähti describes rooms and apartments with breakfast, bedding and final cleaning included. These examples show why the broad labels hotel and cabin are insufficient. Write down the exact product name and rate, then compare its inclusions. You may find two apartments with very different service arrangements, or a hotel-supported cabin that removes costs usually associated with a self-catering stay.",
+          "sourceIds": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Compare the sleeping arrangement before the price",
+      "paragraphs": [
+        {
+          "text": "K5 Villas publishes several layouts designed for different group sizes, including bedrooms and loft beds. Use a floor plan to work out whether a shared property fits your real party. Ask where each person sleeps and whether bathrooms, living areas and kitchen space remain practical at the occupancy you need. Do not divide a large cabin’s price by its maximum advertised capacity unless that many people are actually traveling. Compare the resulting group total with the number of hotel rooms needed for a similarly comfortable arrangement.",
+          "sourceIds": [
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Build a food budget that matches the itinerary",
+      "paragraphs": [
+        {
+          "text": "List the meals you expect to prepare and the ones you want to eat elsewhere. A kitchen may help with breakfasts and simple dinners, but its theoretical capacity is not a saving by itself. Conversely, an included breakfast has little value on a day when your departure is too early to use it. Ask the chosen accommodation about the actual meal arrangements and kitchen equipment. Include grocery shopping and any required journeys, rather than assuming that a self-catering stay eliminates food or transport costs.",
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Add cleaning, linen and arrival arrangements",
+      "paragraphs": [
+        {
+          "text": "Use written inclusions to identify costs that remain outside a quote. If cleaning and linen are included, do not add them again; if they are unclear, request a final figure before comparing. Ask whether beds are made and what departure tasks you still need to complete. Confirm where keys are collected and how a late arrival is handled. A remotely located property can also introduce additional transfers. Compare those journeys with the activities and restaurants you plan to use, not with a generic map pin for the destination.",
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Choose against one complete comparison sheet",
+      "paragraphs": [
+        {
+          "text": "Keep columns for the whole-party accommodation total, meals, transport, optional experiences and cancellation flexibility. Separate a refundable offer from a restrictive rate so the comparison remains meaningful. If a cabin provides space that matters to your party, record that benefit explicitly; if hotel services simplify a short trip, record that too. Ask the seller to resolve unclear inclusions in writing. The right choice is the arrangement that fits your holiday with the fewest unpriced assumptions, rather than a universal rule that one accommodation format offers better value throughout Lapland.",
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "businesses": [
+    {
+      "name": "Lapland Hotels Ounasvaara Chalets",
+      "website": "https://www.laplandhotels.com/en/hotels-and-destinations/rovaniemi/lapland-hotels-ounasvaara-chalets",
+      "summary": "Cabins with published kitchen and cleaning inclusions.",
+      "sourceIds": [
+        "s1"
+      ],
+      "bookingMethod": "online"
+    },
+    {
+      "name": "K5 Villas",
+      "website": "https://www.kassiopeia.fi/hotel-k5-levi/en/accommodation/villas/",
+      "summary": "Levi apartments with several group layouts.",
+      "sourceIds": [
+        "s3"
+      ],
+      "bookingMethod": "online"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.laplandhotels.com/en/hotels-and-destinations/rovaniemi/lapland-hotels-ounasvaara-chalets/accommodation",
+      "title": "Ounasvaara Chalets: accommodation",
+      "checkedAt": "2026-12-04T09:47:08.929Z"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.laplandhotels.com/en/hotels-and-destinations/levi/lapland-hotels-sirkantahti/accommodation",
+      "title": "Sirkantähti: accommodation",
+      "checkedAt": "2026-12-04T09:47:08.929Z"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.kassiopeia.fi/hotel-k5-levi/en/accommodation/villas/",
+      "title": "K5 Villas: accommodation",
+      "checkedAt": "2026-12-04T09:47:08.929Z"
+    }
+  ],
+  "review": {
+    "approved": true,
+    "method": "manual-source-check",
+    "reviewer": "accommodation-research",
+    "checkedAt": "2026-12-04T09:47:08.929Z"
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "id": "fde98cc60218108c",
+  "slug": "local-experiences-in-inari-culture-museums-and-guided-visits",
+  "title": "Local experiences in Inari: culture, museums and guided visits",
+  "city": "Inari",
+  "category": "inari-activities",
+  "description": "Plan an Inari visit around Siida’s exhibitions and outdoor museum, plus a guided visit to the Sámi Cultural Centre Sajos.",
+  "intro": "Inari adds museum and cultural visits to a Finnish Lapland itinerary. Siida and Sajos offer different experiences, with separate opening arrangements and booking requirements. Decide whether you want exhibition time, a guided interpretation or a visit focused on the cultural centre, then build the day around the confirmed programme.",
+  "selectionCriteria": "This guide uses the institutions’ own visitor and tour information. It does not rank cultural experiences or imply that a tour has been booked. Opening exceptions and available guide languages should be checked for your date.",
+  "sections": [
+    {
+      "heading": "Start with Siida’s visitor calendar",
+      "paragraphs": [
+        {
+          "text": "Siida publishes separate winter and summer opening arrangements, together with holiday exceptions and maintenance closures. Its visitor page also states that ticket sales end before the museum closes. Check the calendar before choosing your arrival time, especially if you are combining the museum with travel or another guided visit. A general opening-hour result is less useful than the date-specific information on the institution’s page.",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The visitor information includes admission categories and links to group and guided-tour information. Begin by deciding whether you want an independent exhibition visit or an arranged tour. Keep the entrance ticket and any guided service as separate items in your plan until you have checked what your chosen reservation includes.",
+          "sourceIds": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Book a guided museum visit for the subject you want to explore",
+      "paragraphs": [
+        {
+          "text": "Siida offers guided interpretations of its main exhibition and Open-Air Museum, along with a Bures boahtin programme introducing aspects of Sámi language and clothing. Its tour page lists different language options for different formats. Ask about the particular tour and language you want, rather than assuming one language list applies to every visit.",
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "text": "The institution says guided tours must be booked in advance and confirmed by its customer service. It also states that the guided-tour price does not include admission. When you enquire, give the date, party and preferred interpretation, then clarify both components of the visit. Keep the confirmation’s start time with the rest of the itinerary.",
+          "sourceIds": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Give the Open-Air Museum its own place in the plan",
+      "paragraphs": [
+        {
+          "text": "Siida’s Open-Air Museum presents buildings and structures relating to the cultural heritage and livelihoods of Finland’s three Sámi cultures. The institution describes a marked outdoor trail and a mobile guide containing additional archive images, recordings and interpretation. It is a different part of the visit from an indoor exhibition, so decide how much outdoor time your group wants to include.",
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "text": "Its opening depends on the museum’s hours and prevailing weather conditions. Siida specifically asks winter visitors to consider conditions and suitable clothing, and to stay on the marked routes. Check with the museum if outdoor access is essential to your day. The mobile interpretation can add context, but it does not establish that the outdoor area is accessible in every condition.",
+          "sourceIds": [
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Sajos: reserve a visit focused on the cultural centre",
+      "paragraphs": [
+        {
+          "text": "Sajos describes guided tours of the building, its architecture and the way its spaces are used. The programme also introduces the Sámi Parliament of Finland, which is the main tenant, and ends with a short film about contemporary life in Sápmi. This offers a different focus from choosing another museum exhibition: the visit concerns the centre and the institutions working there.",
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "text": "Sajos publishes individual tour times, exceptions and a separate advance-reservation route for groups. It says a tour may not take place when the relevant spaces are in other use, and asks visitors to confirm availability by phone or email. Make that confirmation before arranging the rest of the day around a tour. If combining Sajos and Siida, allow each institution’s actual confirmed timing to determine the order.",
+          "sourceIds": [
+            "s4",
+            "s1"
+          ]
+        }
+      ]
+    }
+  ],
+  "businesses": [
+    {
+      "name": "Siida",
+      "website": "https://siida.fi",
+      "summary": "Museum visits, an Open-Air Museum and advance-booked guided interpretations.",
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "bookingMethod": "email"
+    },
+    {
+      "name": "Sámi Cultural Centre Sajos",
+      "website": "https://www.sajos.fi",
+      "summary": "Guided cultural-centre visits introducing its architecture and institutions.",
+      "sourceIds": [
+        "s4"
+      ],
+      "bookingMethod": "email"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://siida.fi/en/visitors/",
+      "title": "Siida: visitor calendar and admission information",
+      "checkedAt": "2026-12-04T09:34:11.939Z"
+    },
+    {
+      "id": "s2",
+      "url": "https://siida.fi/en/visitors/guided-tours/",
+      "title": "Siida: guided formats and reservation terms",
+      "checkedAt": "2026-12-04T09:34:11.939Z"
+    },
+    {
+      "id": "s3",
+      "url": "https://siida.fi/en/exhibitions/siidas-open-air-museum/",
+      "title": "Siida: Open-Air Museum and conditions",
+      "checkedAt": "2026-12-04T09:34:11.939Z"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.sajos.fi/en/sajos/opastetut-kierrokset",
+      "title": "Sajos: guided programme and availability checks",
+      "checkedAt": "2026-12-04T09:34:11.939Z"
+    }
+  ],
+  "country": "Finland",
+  "status": "published",
+  "createdAt": "2026-12-04T09:34:54.747Z",
+  "updatedAt": "2026-12-04T09:34:54.747Z",
+  "researchedAt": "2026-12-04T09:34:54.747Z",
+  "publishAt": "2026-12-04T15:17:06.802Z",
+  "review": {
+    "approved": true,
+    "checkedAt": "2026-12-04T09:34:54.747Z",
+    "method": "manual-source-check",
+    "reviewer": "business_index"
+  },
+  "verification": {
+    "sourceType": "official-primary-pages",
+    "date": "2026-12-04",
+    "proseWordCount": 556
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "id": "ad14c52fc78c7e82",
+  "slug": "flights-versus-trains-to-lapland-compare-total-trip-costs",
+  "title": "Flights versus trains to Lapland: compare total trip costs",
+  "description": "Compare flying and taking the train to Lapland using the same final destination, passenger group and holiday length. The answer changes with the available f",
+  "city": "Lapland",
+  "country": "Finland",
+  "category": "transport",
+  "status": "published",
+  "createdAt": "2026-12-04T09:49:21.960Z",
+  "updatedAt": "2026-12-04T09:49:21.960Z",
+  "researchedAt": "2026-12-04T09:49:21.960Z",
+  "publishAt": "2026-12-04T15:16:28.802Z",
+  "intro": "Compare flying and taking the train to Lapland using the same final destination, passenger group and holiday length. The answer changes with the available fares, cabin needs, baggage and ground travel, so a useful comparison reaches the accommodation rather than stopping at an airport or station.",
+  "selectionCriteria": "This method uses official Finnair, Finavia and VR information. Obtain live quotations for the actual dates and keep time, comfort and change conditions visible beside the cash totals. Neither transport mode is presumed universally cheaper.",
+  "sections": [
+    {
+      "heading": "Compare arrival points that serve the same holiday",
+      "paragraphs": [
+        {
+          "text": "Choose your resort or accommodation first, then identify the airports and railway stations that can serve it. VR describes onward journeys from Rovaniemi, Kolari and other northern stations, while Finavia publishes airport-specific transport information. A flight to Rovaniemi and a train to Kolari can be valid alternatives for some plans, but their final journeys differ. Price the route to the same address before comparing them as ways to buy the same holiday.",
+          "sourceIds": [
+            "laptrain",
+            "rbus",
+            "kbus"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Build the full flight row",
+      "paragraphs": [
+        {
+          "text": "Take the actual flight quote for the entire party and add the baggage and seats you need. Finnair publishes fare-dependent allowances, so include the missing items in the booking total. Add transport to the departure airport and from the arrival airport to your accommodation. Inspect each connection and the operating airlines. If the itinerary requires a hotel because of timing, use an actual quote and show it separately rather than hiding it inside an estimated airfare.",
+          "sourceIds": [
+            "checked",
+            "carry",
+            "conn",
+            "rbus"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Build separate day-train and sleeper rows",
+      "paragraphs": [
+        {
+          "text": "Search VR for the actual stations, dates and passengers. A daytime seat and a private overnight cabin buy different travel and rest arrangements, so compare them separately. Include the cabin configuration your party needs, meals you expect to purchase and local station transport. Check the arrival date carefully for an overnight journey. The train quote should cover the people and accommodation you will actually use, not a starting price for an unrelated date or smaller party.",
+          "sourceIds": [
+            "rt",
+            "night",
+            "tickets"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Count accommodation and time consistently",
+      "paragraphs": [
+        {
+          "text": "Subtract a hotel night only if the sleeper genuinely removes a night you would otherwise pay for. Keep an existing nonrefundable reservation in the total unless you know it can be recovered. Record the waking holiday hours and sleep arrangements each journey leaves you. An early arrival can still require luggage storage or waiting for check-in. Treat these as practical itinerary choices and give them your own value rather than inventing a universal cash value for travel time.",
+          "sourceIds": [
+            "night",
+            "tips",
+            "rstation"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Include luggage and onward travel",
+      "paragraphs": [
+        {
+          "text": "VR publishes storage and special-luggage guidance for trains, while airlines have their own allowances. Compare your actual winter packing across both modes and check the onward bus or pickup independently. A large case or ski bag can affect which transfer vehicle you need. Ask the final provider for a quote based on the same party and equipment, then add it to the relevant row. One segment’s baggage allowance does not settle another operator’s capacity.",
+          "sourceIds": [
+            "lug",
+            "checked",
+            "laptrain",
+            "rbus"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Choose the lowest suitable complete plan",
+      "paragraphs": [
+        {
+          "text": "For each workable option, total tickets, required extras, airport or station access, onward travel, food and accommodation genuinely required. Show change and cancellation conditions next to the figures. Compare the resulting cash difference with your preferences for sleep, transfer effort and usable holiday time. Refresh the actual flight, rail and transfer availability before paying. Select the complete journey that satisfies the holiday requirements at the best verified cost, and keep the booking conditions with the confirmations.",
+          "sourceIds": [
+            "fares",
+            "tickets",
+            "laptrain"
+          ]
+        }
+      ]
+    }
+  ],
+  "businesses": [],
+  "sources": [
+    {
+      "id": "laptrain",
+      "url": "https://www.vr.fi/en/to-lapland-by-train",
+      "title": "VR: Lapland rail connections",
+      "checkedAt": "2026-12-04T09:49:21.960Z"
+    },
+    {
+      "id": "rbus",
+      "url": "https://www.finavia.fi/en/airports/rovaniemi/parking-access/public-transport",
+      "title": "Finavia: Rovaniemi airport buses",
+      "checkedAt": "2026-12-04T09:49:21.960Z"
+    },
+    {
+      "id": "kbus",
+      "url": "https://www.finavia.fi/en/airports/kittila/parking-access/public-transport",
+      "title": "Finavia: Kittilä airport buses",
+      "checkedAt": "2026-12-04T09:49:21.960Z"
+    },
+    {
+      "id": "checked",
+      "url": "https://www.finnair.com/en/baggage-on-finnair-flights/checked-baggage",
+      "title": "Finnair: checked baggage",
+      "checkedAt": "2026-12-04T09:49:21.960Z"
+    },
+    {
+      "id": "carry",
+      "url": "https://www.finnair.com/en/baggage-on-finnair-flights/carry-on-baggage",
+      "title": "Finnair: carry-on baggage",
+      "checkedAt": "2026-12-04T09:49:21.960Z"
+    },
+    {
+      "id": "conn",
+      "url": "https://www.finnair.com/gb-en/smooth-travelling-at-helsinki-airport/connecting-flights",
+      "title": "Finnair: connections at Helsinki",
+      "checkedAt": "2026-12-04T09:49:21.960Z"
+    },
+    {
+      "id": "rt",
+      "url": "https://www.vr.fi/en/timetables",
+      "title": "VR: timetables",
+      "checkedAt": "2026-12-04T09:49:21.960Z"
+    },
+    {
+      "id": "night",
+      "url": "https://www.vr.fi/en/night-trains",
+      "title": "VR: night trains",
+      "checkedAt": "2026-12-04T09:49:21.960Z"
+    },
+    {
+      "id": "tickets",
+      "url": "https://www.vr.fi/en/train-tickets",
+      "title": "VR: ticket conditions",
+      "checkedAt": "2026-12-04T09:49:21.960Z"
+    },
+    {
+      "id": "tips",
+      "url": "https://www.vr.fi/en/tips-for-rail-travel/night-train-tips",
+      "title": "VR: sleeper tips",
+      "checkedAt": "2026-12-04T09:49:21.960Z"
+    },
+    {
+      "id": "rstation",
+      "url": "https://www.vr.fi/en/railway-stations-and-routes/rovaniemi",
+      "title": "VR: Rovaniemi station",
+      "checkedAt": "2026-12-04T09:49:21.960Z"
+    },
+    {
+      "id": "lug",
+      "url": "https://www.vr.fi/en/facilities-and-services/luggage",
+      "title": "VR: luggage and skis",
+      "checkedAt": "2026-12-04T09:49:21.960Z"
+    },
+    {
+      "id": "fares",
+      "url": "https://www.finnair.com/en/finnair-ticket-types",
+      "title": "Finnair: ticket types",
+      "checkedAt": "2026-12-04T09:49:21.960Z"
+    }
+  ],
+  "review": {
+    "approved": true,
+    "checkedAt": "2026-12-04T09:49:21.960Z",
+    "method": "manual-source-check",
+    "reviewer": "transport-research"
+  }
+}

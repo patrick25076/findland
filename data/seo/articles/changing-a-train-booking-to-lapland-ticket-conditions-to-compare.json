@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "id": "d04993e3e5908c95",
+  "slug": "changing-a-train-booking-to-lapland-ticket-conditions-to-compare",
+  "title": "Changing a train booking to Lapland: ticket conditions to compare",
+  "description": "Understand the conditions of your Lapland train booking before choosing a cheaper ticket or changing an existing reservation. A passenger seat, sleeper cabi",
+  "city": "Lapland",
+  "country": "Finland",
+  "category": "transport",
+  "status": "published",
+  "createdAt": "2026-12-04T09:49:21.957Z",
+  "updatedAt": "2026-12-04T09:49:21.957Z",
+  "researchedAt": "2026-12-04T09:49:21.957Z",
+  "publishAt": "2026-12-04T15:15:40.802Z",
+  "intro": "Understand the conditions of your Lapland train booking before choosing a cheaper ticket or changing an existing reservation. A passenger seat, sleeper cabin, vehicle space and onward bus can carry different arrangements, so first identify exactly what you have bought.",
+  "selectionCriteria": "This guide uses VR’s current customer service, ticket and car-carrier information. Check the particular booking and sales channel for applicable fees, deadlines and available alternatives; changing plans and a disruption caused by the operator are separate situations.",
+  "sections": [
+    {
+      "heading": "Identify every part of the booking",
+      "paragraphs": [
+        {
+          "text": "Find the confirmation and list the passenger tickets, cabin, vehicle space, luggage extras and any onward bus reservation. Note which seller issued each part and whether you bought while logged in. VR explains how anonymously purchased tickets can be added to an account using their order and reference details. Keep those details private and available when managing the booking. Start from the products actually purchased, not a general assumption that everything follows one rail ticket.",
+          "sourceIds": [
+            "change",
+            "tickets",
+            "cart"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Check changes before the scheduled departure",
+      "paragraphs": [
+        {
+          "text": "VR’s customer-service information describes changes to long-distance single tickets before scheduled departure and explains that a ticket activated through self-service is considered used. Read the conditions that apply to your specific ticket before acting. Search the replacement train for the actual date and required class or cabin. Permission to change does not establish that the alternative accommodation is available, so confirm the new option and total before you give up a workable reservation.",
+          "sourceIds": [
+            "change",
+            "rt"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Include fees and any fare difference",
+      "paragraphs": [
+        {
+          "text": "VR describes a change fee and a charge for the price difference when moving to a more expensive train or class. It also says the difference is not paid back as money when moving to a cheaper ticket. Check the amount shown in the current change flow and any service charge for assistance. Compare that complete change cost with the benefit of the new plan. A lower advertised replacement fare alone does not establish that changing saves money.",
+          "sourceIds": [
+            "change",
+            "tickets"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Treat cancellation as a separate decision",
+      "paragraphs": [
+        {
+          "text": "VR’s ticket guidance describes cancellation cover purchased with the booking and the need to cancel before the scheduled departure for the relevant refund arrangement. A ticket being changeable does not itself establish a cash refund if you abandon the trip. Read the exact product terms and ask the seller if uncertain. If the problem is an operator cancellation or disruption, use its disruption process rather than assuming the voluntary-change rules answer that different situation.",
+          "sourceIds": [
+            "tickets",
+            "change"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Review car and onward reservations independently",
+      "paragraphs": [
+        {
+          "text": "Vehicle spaces have their own conditions and deadlines, described on VR’s car-carrier page. Check these before changing the passenger train, particularly if your car or dimensions have changed. An onward bus or private pickup may also require its own amendment. Contact the relevant provider using the actual booking details and ask for confirmation of the revised arrival. Changing the rail segment is not proof that the rest of the itinerary has been moved successfully.",
+          "sourceIds": [
+            "cart",
+            "change",
+            "laptrain"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Confirm the replacement journey completely",
+      "paragraphs": [
+        {
+          "text": "Before completing a change, compare the new departure, arrival date, passenger list, cabin category and vehicle information with your intended itinerary. Recalculate any hotel or transfer cost created by the new time. Save the updated confirmation and verify which original reservations are now replaced or still active. If an amendment cannot be completed online, use the issuing seller’s support channel before the applicable deadline. The useful outcome is a confirmed complete journey, not simply a submitted change request.",
+          "sourceIds": [
+            "change",
+            "tickets",
+            "cart"
+          ]
+        }
+      ]
+    }
+  ],
+  "businesses": [],
+  "sources": [
+    {
+      "id": "change",
+      "url": "https://www.vr.fi/en/customer-service",
+      "title": "VR: changes and cancellations",
+      "checkedAt": "2026-12-04T09:49:21.957Z"
+    },
+    {
+      "id": "tickets",
+      "url": "https://www.vr.fi/en/train-tickets",
+      "title": "VR: ticket conditions",
+      "checkedAt": "2026-12-04T09:49:21.957Z"
+    },
+    {
+      "id": "cart",
+      "url": "https://www.vr.fi/en/carcarrier",
+      "title": "VR: car-carrier trains",
+      "checkedAt": "2026-12-04T09:49:21.957Z"
+    },
+    {
+      "id": "rt",
+      "url": "https://www.vr.fi/en/timetables",
+      "title": "VR: timetables",
+      "checkedAt": "2026-12-04T09:49:21.957Z"
+    },
+    {
+      "id": "laptrain",
+      "url": "https://www.vr.fi/en/to-lapland-by-train",
+      "title": "VR: Lapland rail connections",
+      "checkedAt": "2026-12-04T09:49:21.957Z"
+    }
+  ],
+  "review": {
+    "approved": true,
+    "checkedAt": "2026-12-04T09:49:21.957Z",
+    "method": "manual-source-check",
+    "reviewer": "transport-research"
+  }
+}

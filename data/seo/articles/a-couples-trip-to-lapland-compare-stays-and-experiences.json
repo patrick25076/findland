@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "id": "6a83c1e99f3e8860",
+  "slug": "a-couples-trip-to-lapland-compare-stays-and-experiences",
+  "status": "published",
+  "createdAt": "2026-12-04T09:47:37.960Z",
+  "updatedAt": "2026-12-04T09:47:37.960Z",
+  "publishAt": "2026-12-04T15:15:20.802Z",
+  "researchedAt": "2026-12-04T09:47:37.960Z",
+  "country": "Finland",
+  "businesses": [],
+  "review": {
+    "approved": true,
+    "checkedAt": "2026-12-04T09:47:37.960Z",
+    "method": "manual-source-check",
+    "reviewer": "travel-research"
+  },
+  "title": "A couples trip to Lapland: compare stays and experiences",
+  "city": "Lapland",
+  "category": "trip-planning",
+  "description": "Compare privacy, transport and experience inclusions when budgeting a Lapland holiday for two.",
+  "intro": "A Lapland trip for two can mean a central hotel and shared outings, a quiet cabin, or one special night under a glass roof. Start by agreeing which moments matter to both of you. Then compare complete itineraries for two people rather than choosing whichever room photograph looks most romantic.",
+  "selectionCriteria": "These comparisons use official accommodation, transport and activity information. Suggested trade-offs are planning methods, not promises that a particular accommodation type or private experience costs less.",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://laplandnorth.fi/en/aurora-accommodation/",
+      "title": "Lapland North: aurora accommodation",
+      "checkedAt": "2026-12-04T09:47:37.960Z"
+    },
+    {
+      "id": "s2",
+      "url": "https://blissadventure.fi/activity/private-northern-lights-photography-tour/",
+      "title": "Bliss Adventure: private Northern Lights photography tour",
+      "checkedAt": "2026-12-04T09:47:37.960Z"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.vr.fi/en/night-trains/sleeper-cars",
+      "title": "VR: sleeper cars",
+      "checkedAt": "2026-12-04T09:47:37.960Z"
+    },
+    {
+      "id": "s4",
+      "url": "https://laplandnorth.fi/en/how-to-get-here/",
+      "title": "Lapland North: how to get here",
+      "checkedAt": "2026-12-04T09:47:37.960Z"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Choose what you are paying for",
+      "paragraphs": [
+        {
+          "text": "Separate privacy, location and unusual accommodation into different wishes. Lapland North lists glass-roofed accommodation across several destinations, rather than one interchangeable hotel district. Compare the room's facilities, restaurant access and transfer requirements for the actual property. A remote setting may be exactly what you want, but the cost of reaching meals or excursions belongs in the same comparison as the room rate.",
+          "sourceIds": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "text": "A glass roof gives a view of the sky; it does not reserve a Northern Lights display. The regional tourism description itself makes sightings conditional on luck. Consider whether one special accommodation night would satisfy your wish, with other nights in a simpler base. Price both versions, including any extra transfer and the time spent checking out, carrying luggage and checking in again.",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Compare shared and private experiences",
+      "paragraphs": [
+        {
+          "text": "Ask what a private booking changes for your particular couple: departure time, other passengers, photography assistance or route flexibility. The reviewed private photography tour from Bliss Adventure describes travel by jeep or minivan and planning around conditions. It also explicitly says sightings cannot be guaranteed. Compare the purchased guiding service and arrangements, rather than treating an aurora sighting as an included outcome.",
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "text": "Read pickup coverage carefully before comparing two experiences. The same operator specifies selected pickup locations outside the centre and a meeting office in Rovaniemi. A hotel with a beautiful setting is not automatically inside every operator's pickup area. Request the final meeting instructions and the price of reaching that location, especially for an evening outing when your normal transport options may be limited.",
+          "sourceIds": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Build the two-person total",
+      "paragraphs": [
+        {
+          "text": "If travelling by night train, compare the total cabin quote rather than assuming two separate berth prices. VR reserves sleeper cabins privately and says the cabin price is the same regardless of passenger count. Cabin facilities differ: some have an en-suite shower and toilet while others use corridor facilities. Decide together whether that distinction is worth the quoted difference on your chosen departure.",
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "text": "For northern destinations, confirm the whole arrival chain before committing to a remote stay. Lapland North's access information covers Ivalo Airport and onward transport, while rail requires a further journey from a southern station. Put both travellers' flights or train fares, transfers and accommodation into one total. A different arrival point is useful only if the resulting timetable still suits your stay.",
+          "sourceIds": [
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Make a decision together",
+      "paragraphs": [
+        {
+          "text": "Create two realistic options with the same travel dates and trip length: one prioritising the room, the other prioritising experiences. Add meals, local travel and any room change to both. Keep a little unscheduled time so an evening activity does not make the next morning unpleasant. Choose the combination that serves your shared priorities, then reread the actual supplier terms before paying.",
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "id": "62bb9515a1bf8152",
+  "slug": "visiting-the-luosto-amethyst-mine-tours-and-transport-choices",
+  "title": "Visiting the Luosto amethyst mine: tours and transport choices",
+  "description": "Compare Lampivaara mine tour joining points, seasonal prices and travel arrangements.",
+  "city": "Luosto",
+  "country": "Finland",
+  "category": "activities",
+  "status": "published",
+  "createdAt": "2026-12-04T09:48:30.938Z",
+  "updatedAt": "2026-12-04T09:48:30.938Z",
+  "researchedAt": "2026-12-04T09:48:30.938Z",
+  "publishAt": "2026-12-04T15:18:06.802Z",
+  "intro": "Lampivaara Amethyst Mine near Luosto, Finnish Lapland, offers guided visits with several winter joining points. The headline price changes with the transport included, so the cheapest entry is not automatically the cheapest complete day. Decide how you will reach the joining point and how much time the full outing needs before booking.",
+  "selectionCriteria": "Official winter, location and visitor FAQ pages were checked on 4 December 2026. Winter examples below reflect the published 2026–2027 programme. Transport type depends on snow conditions, and Christmas Eve is listed as closed; reconfirm your date before travelling.",
+  "sections": [
+    {
+      "heading": "Compare three joining points",
+      "paragraphs": [
+        {
+          "text": "The winter page lists adult tours at €98 from central Luosto, €78 from Ukko-Luosto parking and €41 from Lampivaara café, with separate child prices. These products include different amounts of travel to the mine. Write down the chosen departure point beside the fare rather than comparing the amounts as identical admissions. A booking beginning at the café still requires you to reach that café first.",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The café cannot be reached by private car",
+      "paragraphs": [
+        {
+          "text": "The location information places Lampivaara about five kilometres from central Luosto, within Pyhä-Luosto National Park, and says private motoring to the site is not allowed. The nearest parking is at Ukko-Luosto, around 2.5 kilometres from the café. For an independent approach, check the actual winter route and your group's ability to make the return journey; a road address in a map app does not create vehicle access.",
+          "sourceIds": [
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Allow for the complete visit",
+      "paragraphs": [
+        {
+          "text": "The operator's FAQ describes roughly one hour for the mine visit itself, including an introduction to amethyst and a chance to search for a stone. Its indicative overall duration increases to around two hours from Ukko-Luosto or three hours from central Luosto once transport is included. Keep those programme lengths separate from travel to Luosto, equipment collection or a walk to your selected joining point.",
+          "sourceIds": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "A mine visit is always guided",
+      "paragraphs": [
+        {
+          "text": "The FAQ says the mining area is private and visits are always guided. It also explains that this is an open-air surface mine, with a covered digging area rather than a warm underground attraction. Dress for the outdoor temperature and check any participation needs before paying. The ticket permits a small stone under the operator's stated size rule; it should not be interpreted as unlimited collecting.",
+          "sourceIds": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Fit regional travel around the booking",
+      "paragraphs": [
+        {
+          "text": "The official location page points visitors from Rovaniemi toward the Skibus or a rental car and identifies the stop by Lapland Hotels Luostotunturi opposite the mine shop. Check the actual bus timetable and return service for your date before selecting a tour. Regional transport to Luosto and the mine's own transfer are different legs, so neither should be assumed to include the other.",
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "text": "For a family booking, enter every participant and check the operator's current child and family-ticket instructions so that transport seats are correctly counted. Save the exact departure point and meeting time with your confirmation. If approaching independently, ask which route is permitted and remember that walking on a groomed cross-country ski track is prohibited under the mine's published guidance. Compare the full travel plan before choosing the lower café-start price.",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    }
+  ],
+  "businesses": [
+    {
+      "name": "Lampivaara Amethyst Mine",
+      "website": "https://www.amethystmine.fi/",
+      "summary": "Guided winter visits with transport options from different joining points.",
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "bookingMethod": "online"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.amethystmine.fi/visits/winter/",
+      "title": "Lampivaara Amethyst Mine: Winter tours",
+      "checkedAt": "2026-12-04T09:48:30.938Z"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.amethystmine.fi/visits/frequently-asked-questions/",
+      "title": "Lampivaara Amethyst Mine: Visitor FAQ",
+      "checkedAt": "2026-12-04T09:48:30.938Z"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.amethystmine.fi/visits/location/",
+      "title": "Lampivaara Amethyst Mine: Location and arrival",
+      "checkedAt": "2026-12-04T09:48:30.938Z"
+    }
+  ],
+  "review": {
+    "approved": true,
+    "checkedAt": "2026-12-04T09:48:30.938Z",
+    "method": "manual-source-check",
+    "reviewer": "business_index"
+  },
+  "verification": {
+    "sourceType": "official-primary-pages",
+    "proseWordCount": 487
+  },
+  "priceDataAsOf": "2026-12-04"
+}

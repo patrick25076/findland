@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "id": "0693c069b0de4f8f",
+  "slug": "lapland-accommodation-with-transfers-what-is-included-in-the-price",
+  "title": "Lapland accommodation with transfers: what is included in the price",
+  "description": "Check the difference between package transfers, paid airport buses and activity pickup before comparing Lapland accommodation prices.",
+  "city": "Lapland",
+  "country": "Finland",
+  "category": "accommodation",
+  "status": "published",
+  "createdAt": "2026-12-04T09:47:08.929Z",
+  "updatedAt": "2026-12-04T09:47:08.929Z",
+  "researchedAt": "2026-12-04T09:47:08.929Z",
+  "publishAt": "2026-12-04T15:16:46.802Z",
+  "intro": "An offer that mentions transfers needs a precise definition before it can be compared with another stay. Airport arrival, station pickup, a shuttle to town and collection for an activity are separate journeys. List the journeys your itinerary requires and ask which ones the selected rate includes. Then compare the complete cost for your party rather than assuming that one transfer promise covers the holiday.",
+  "selectionCriteria": "Official accommodation, destination and transport pages inform this practical comparison. Examples are not a live-price ranking or a claim that one property is always cheapest.",
+  "sections": [
+    {
+      "heading": "Start with an explicitly packaged example",
+      "paragraphs": [
+        {
+          "text": "Apukka’s winter holiday package page lists airport or train-station transfers among its inclusions. That is a useful example of how accommodation can be sold with arrival services. Confirm the exact package, nights and guest count in your offer, and ask which arrival and departure points are covered. Do not extend package inclusions to a standalone room booking without written confirmation. Keep any optional activity or additional journey separate, so you can compare the package with independently purchased accommodation on the same practical basis.",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Separate activity pickup from arrival transport",
+      "paragraphs": [
+        {
+          "text": "Apukka’s FAQ discusses both travel to the resort and transfers connected with activities. This distinction matters whenever a tour seller offers collection from a specified meeting point. A transfer for an excursion does not necessarily cover your initial journey from the airport, grocery shopping or a later move to another hotel. Ask where and when each included pickup begins and ends. Give the operator your exact accommodation address rather than only the destination name, and confirm whether collection is included for every member of your party.",
+          "sourceIds": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Compare a public airport connection accurately",
+      "paragraphs": [
+        {
+          "text": "Finavia lists airport bus connections in both Rovaniemi and Ivalo, directing passengers to the relevant operators for current details. These services can form part of an independent travel plan, but they are not automatically included in an accommodation booking. Match your flight to the operator’s current timetable, then check the stop and any final journey to the property. Compare the total for your group with a private-transfer quote. A public service that reaches the destination still needs to fit the time and precise address of your stay.",
+          "sourceIds": [
+            "s3",
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Get a quote for the real group and luggage",
+      "paragraphs": [
+        {
+          "text": "Tell the transport provider the number of adults and children, flight or train details and the luggage you will carry. Ask how child equipment, sports bags and any extra stop are handled. Request the return journey explicitly, including the pickup time and meeting point. If your stay includes more than one accommodation address, price the move between them as well. Keep the provider’s confirmation with your accommodation documents, so responsibility for each journey remains clear rather than being spread across several assumed promises.",
+          "sourceIds": [
+            "s2",
+            "s3",
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Compare the entire arrangement before paying",
+      "paragraphs": [
+        {
+          "text": "Use one line for the accommodation and separate lines for arrival, departure, local travel and activity collection. Mark each as included, optional or separately booked based on the written offer. Ask what happens if a flight is delayed and how to contact the operator on the travel day. Do not assign value to a transfer you cannot use because its point or timing does not fit. Choose the offer that covers your actual itinerary at a clear total, whether that is a package, independent transport or a combination of both.",
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ]
+        }
+      ]
+    }
+  ],
+  "businesses": [
+    {
+      "name": "Apukka Resort",
+      "website": "https://apukkaresort.fi/lapland-holiday-packages/winter-holiday-packages/",
+      "summary": "Winter packages with specified arrival-transfer inclusions.",
+      "sourceIds": [
+        "s1"
+      ],
+      "bookingMethod": "online"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://apukkaresort.fi/lapland-holiday-packages/winter-holiday-packages/",
+      "title": "Apukka Resort: winter packages",
+      "checkedAt": "2026-12-04T09:47:08.929Z"
+    },
+    {
+      "id": "s2",
+      "url": "https://apukkaresort.fi/about/faq/",
+      "title": "Apukka Resort: FAQ",
+      "checkedAt": "2026-12-04T09:47:08.929Z"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.finavia.fi/en/airports/rovaniemi/parking-access/public-transport",
+      "title": "Finavia: Rovaniemi airport buses",
+      "checkedAt": "2026-12-04T09:47:08.929Z"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.finavia.fi/en/airports/ivalo/parking-access/public-transport",
+      "title": "Finavia: Ivalo airport buses",
+      "checkedAt": "2026-12-04T09:47:08.929Z"
+    }
+  ],
+  "review": {
+    "approved": true,
+    "method": "manual-source-check",
+    "reviewer": "accommodation-research",
+    "checkedAt": "2026-12-04T09:47:08.929Z"
+  }
+}

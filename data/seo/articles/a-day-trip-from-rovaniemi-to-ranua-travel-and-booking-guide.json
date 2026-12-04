@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "id": "00cb9b80c5fff2fe",
+  "slug": "a-day-trip-from-rovaniemi-to-ranua-travel-and-booking-guide",
+  "title": "A day trip from Rovaniemi to Ranua: travel and booking guide",
+  "city": "Ranua",
+  "category": "day-trips",
+  "description": "Plan a Rovaniemi–Ranua wildlife-park day trip using official park information, transport guidance and operator timetables.",
+  "intro": "A day trip to Ranua can add a wildlife-park visit to a Finnish Lapland stay based in Rovaniemi. Plan the outward journey, the return and the park visit as one day. The key choice is whether to arrange public transport and admission separately or use an advertised transport-and-ticket package.",
+  "selectionCriteria": "This guide uses Ranua Resort’s own information and a bus operator’s published route page. It does not establish live seats, departure availability or a confirmed transfer. Timetables and park conditions should be checked for the travel date.",
+  "sections": [
+    {
+      "heading": "Choose the visit before arranging the travel window",
+      "paragraphs": [
+        {
+          "text": "Ranua Wildlife Park describes its focus as Arctic and northern animal species. Its official site provides a park map, ticket information and seasonal opening details. Use those resources to decide what you want from the visit and how it fits into your day. Check the closing information before choosing the return journey; the park explains that closing time varies between summer and winter.",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "text": "If a guided interpretation is important, the park says guided tours can be arranged in advance through its published email. Settle that request before treating it as part of your visit. Park admission and a confirmed guiding arrangement are separate planning details, even when both relate to the same destination.",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Public transport: search for the park stop and both directions",
+      "paragraphs": [
+        {
+          "text": "Ranua Resort’s arrival page describes bus connections from Rovaniemi and identifies a stop in front of the wildlife park’s parking area. It directs visitors to Matkahuolto for current timetables and tickets, noting that the number of departures changes with the season. Search for the stop serving the park, then check a workable return before completing the outward booking.",
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "text": "The same arrival page says Rovaniemi has the nearest airport and railway station. A flight or rail arrival therefore needs an onward journey to Ranua. If you are visiting from a Rovaniemi base, keep the day-trip bus plan separate from any airport or railway connection, and check the actual stops rather than assuming every service follows the same city route.",
+          "sourceIds": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Read the operator’s timetable notes, not just its route title",
+      "paragraphs": [
+        {
+          "text": "Kutilan Liikenne publishes routes in both directions between Rovaniemi and Ranua, alongside longer services continuing towards Oulu. The timetable distinguishes daily services, school-day departures and holiday exceptions. It also uses symbols for different stop arrangements. Choose the travel date and read the notes attached to the relevant departure before relying on a general statement that buses run between the towns.",
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "text": "The operator links individual stops and ticket searches to Matkahuolto. Use that detail to confirm the park stop, boarding point and return journey. If a holiday exception or stop symbol is unclear, ask the operator through its published contact route. Avoid constructing a tight itinerary from a timetable heading that does not show the conditions applying to the specific bus.",
+          "sourceIds": [
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "A package can combine tickets and travel, but check its exact scope",
+      "paragraphs": [
+        {
+          "text": "Ranua Resort advertises a Saaga Travel package containing round-trip transport from Rovaniemi and wildlife-park admission, and links to the seller’s store. This is a different booking structure from buying a public-bus ticket and admission separately. Follow the actual package to check the date, pickup and included services; its presence on the park website does not confirm availability for your own day.",
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "text": "Before departure, keep the travel confirmation, entry arrangement and any guide booking together. The park FAQ also explains that some services, such as kiosks, are seasonal. Check current visitor information if a particular service is important to your group. A complete day plan should end with a confirmed route back to Rovaniemi, rather than leaving the return as a decision for after the visit.",
+          "sourceIds": [
+            "s1",
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "businesses": [
+    {
+      "name": "Ranua Resort Wildlife Park",
+      "website": "https://ranuaresort.com",
+      "summary": "Wildlife-park visitor information, admission and advance guiding enquiries.",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ],
+      "bookingMethod": "online"
+    },
+    {
+      "name": "Kutilan Liikenne",
+      "website": "https://www.kutilan.fi",
+      "summary": "Operator publishing Rovaniemi–Ranua routes and timetable conditions.",
+      "sourceIds": [
+        "s3"
+      ],
+      "bookingMethod": "online"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ranuaresort.com/en/wildlife-park/",
+      "title": "Ranua Wildlife Park: visit, tickets and FAQ",
+      "checkedAt": "2026-12-04T09:34:11.939Z"
+    },
+    {
+      "id": "s2",
+      "url": "https://ranuaresort.com/en/info/how-to-arrive/",
+      "title": "Ranua Resort: arrival options and package link",
+      "checkedAt": "2026-12-04T09:34:11.939Z"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.kutilan.fi/en/routes",
+      "title": "Kutilan Liikenne: routes, stops and timetable notes",
+      "checkedAt": "2026-12-04T09:34:11.939Z"
+    }
+  ],
+  "country": "Finland",
+  "status": "published",
+  "createdAt": "2026-12-04T09:34:54.747Z",
+  "updatedAt": "2026-12-04T09:34:54.747Z",
+  "researchedAt": "2026-12-04T09:34:54.747Z",
+  "publishAt": "2026-12-04T15:15:22.802Z",
+  "review": {
+    "approved": true,
+    "checkedAt": "2026-12-04T09:34:54.747Z",
+    "method": "manual-source-check",
+    "reviewer": "business_index"
+  },
+  "verification": {
+    "sourceType": "official-primary-pages",
+    "date": "2026-12-04",
+    "proseWordCount": 562
+  }
+}

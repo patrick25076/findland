@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": "9ae6c0f3f64eca78",
+  "slug": "a-family-trip-to-lapland-building-a-complete-budget",
+  "status": "published",
+  "createdAt": "2026-12-04T09:41:03.659Z",
+  "updatedAt": "2026-12-04T09:41:03.659Z",
+  "publishAt": "2026-12-04T15:15:24.802Z",
+  "researchedAt": "2026-12-04T09:41:03.659Z",
+  "country": "Finland",
+  "businesses": [],
+  "review": {
+    "approved": true,
+    "checkedAt": "2026-12-04T09:41:03.659Z",
+    "method": "manual-source-check",
+    "reviewer": "travel-research"
+  },
+  "title": "A family trip to Lapland: building a complete budget",
+  "city": "Lapland",
+  "category": "trip-planning",
+  "description": "Build a family Lapland budget with correct passenger ages, sleeping arrangements, activity suitability, clothing and transfer needs.",
+  "intro": "A family budget should describe the holiday your children and adults can comfortably use. Start with ages, sleeping needs and a realistic daily pace, then compare transport, stays and activities for that exact party. Child prices, included bags and equipment differ by product, so a simple adult price multiplied by headcount is rarely a complete planning method.",
+  "selectionCriteria": "We reviewed Finnair's family preparations, VR's child travel guidance, Visit Finland's family information and Visit Levi's accommodation FAQ. Current eligibility and product conditions should be checked directly before payment.",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.finnair.com/en/travelling-with-kids/family-travel-preparations",
+      "title": "Finnair: family travel preparations",
+      "checkedAt": "2026-12-04T09:41:03.659Z"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.vr.fi/en/facilities-and-services/travelling-with-children",
+      "title": "VR: traveling with children",
+      "checkedAt": "2026-12-04T09:41:03.659Z"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.visitfinland.com/en/articles/family-holiday-in-finland-everything-you-need-to-know/",
+      "title": "Visit Finland: family holiday guidance",
+      "checkedAt": "2026-12-04T09:41:03.659Z"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.levi.fi/en/info/general/faq/",
+      "title": "Visit Levi: practical accommodation details",
+      "checkedAt": "2026-12-04T09:41:03.659Z"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Price the actual travelers",
+      "paragraphs": [
+        {
+          "text": "Enter every child's age correctly in flight and activity searches and check which rules apply on the travel dates. Finnair publishes separate family information covering child and infant bookings, baggage, pushchairs and safety seats. Use that guidance for its products rather than assuming children always receive the same baggage as an adult on every fare. Add only the extra bags or services your own party needs.",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "text": "For a rail option, compare seating and sleeping arrangements that fit your family. VR explains different child travel rules and the practical features of daytime and night trains. A child sharing a berth and a child with a separate bed create different arrangements. Choose what is appropriate for your family and confirm the current ticket process, instead of treating the lowest possible configuration as automatically suitable.",
+          "sourceIds": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Match the property to family life",
+      "paragraphs": [
+        {
+          "text": "Check the exact sleeping layout, space for a travel cot if needed, kitchen facilities and access to food. Visit Finland discusses why cabins can be practical for families, but facilities still need verifying property by property. A low rate is less useful if the room arrangement or daily journey makes the holiday difficult. Compare the total required for the number of rooms or units you would genuinely book.",
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "text": "Ask what the stay includes, including linen, cleaning, cot arrangements and any requested extra services. Visit Levi's FAQ emphasizes the property description and confirmation for practical details. Check arrival and key collection against your transport, and plan the gap before check-in or after checkout. The family budget should include a workable first and last day, not only the nights between them.",
+          "sourceIds": [
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Choose a pace and suitable activities",
+      "paragraphs": [
+        {
+          "text": "Shortlist experiences by the children's interests and the operator's stated age, size and participation requirements. Ask about the activity length, time outdoors, warm clothing and the point where you meet. Visit Finland's family guidance highlights planning around the season and practical clothing. Do not purchase an adult-style day of consecutive excursions simply because several child tickets fit inside the budget.",
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "text": "For transfers, explain the party, luggage and any child-seat requirement when asking for a quote. Keep meals, snacks and the clothing you must supply in the budget, while avoiding a second charge for items already included by an activity provider. Leave some time uncommitted for breaks or changing plans. A smaller number of well-chosen experiences can be a deliberate family preference rather than an inferior holiday.",
+          "sourceIds": [
+            "s1",
+            "s3",
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Review the complete family total",
+      "paragraphs": [
+        {
+          "text": "Add all necessary transport, the real sleeping arrangement, food, selected activities and required extras for the family. Compare packages or alternative dates on that same basis. Refresh large quotes and save eligibility, booking and cancellation details. The goal is a holiday that meets the family's needs within its budget, without assuming every child discount, berth-sharing arrangement or optional excursion suits every household.",
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ]
+        }
+      ]
+    }
+  ]
+}

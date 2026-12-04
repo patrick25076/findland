@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "id": "8a722d6b212f32fe",
+  "slug": "visiting-siida-in-inari-tickets-exhibits-and-practical-planning",
+  "title": "Visiting Siida in Inari: tickets, exhibits and practical planning",
+  "description": "Plan a Siida visit using official admission, guided-tour and seasonal open-air museum information.",
+  "city": "Inari",
+  "country": "Finland",
+  "category": "culture",
+  "status": "published",
+  "createdAt": "2026-12-04T09:46:06.353Z",
+  "updatedAt": "2026-12-04T09:46:06.353Z",
+  "researchedAt": "2026-12-04T09:46:06.353Z",
+  "publishAt": "2026-12-04T15:18:04.802Z",
+  "intro": "Siida in Inari brings Sámi museum interpretation and an open-air museum into a Finnish Lapland itinerary. It can be visited independently, while guided programmes offer a different level of explanation and require separate planning. Compare admission, the kind of visit you want and the seasonal hours before building the rest of your Inari day.",
+  "selectionCriteria": "This guide uses three official Siida visitor pages checked on 4 December 2026. Ticket examples and winter hours reflect the published information at that check. Reconfirm holiday exceptions and the current condition of outdoor areas for your travel date.",
+  "sections": [
+    {
+      "heading": "Choose the right admission category",
+      "paragraphs": [
+        {
+          "text": "Siida lists adult admission at €18, reduced admission at €15 and tickets for children aged 7–17 at €7, with under-sevens entering free. Its family ticket is €36 for two adults and their children under 18. Check the current eligibility rules for a reduced ticket and your household's fit with the family definition before buying. The published ticket categories are more useful than assuming one price applies to every traveller.",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Check the winter calendar first",
+      "paragraphs": [
+        {
+          "text": "For 5 October 2026 to 31 May 2027, Siida publishes Monday–Saturday opening from 10:00 to 17:00, with Sunday closure and additional exceptions. Ticket sales finish 45 minutes before closing. A Sunday arrival or Christmas-period stay therefore needs particular attention. Select a visiting window first, then arrange meals and transport around it rather than treating a museum stop as something that fits any spare hour.",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "A guide has a separate group cost",
+      "paragraphs": [
+        {
+          "text": "The official guided-tour page describes a main-exhibition tour lasting about one hour. Its published guiding fee is €130 per group on Monday–Saturday and €165 on Sundays or public holidays, with admission charged separately and a maximum of 25 visitors per guide. A listed Sunday guiding tariff does not itself mean the museum is normally open on Sundays. Request a confirmed date, language and complete price directly.",
+          "sourceIds": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Select the programme, not just a guide",
+      "paragraphs": [
+        {
+          "text": "Siida offers more than one guided format, including open-air interpretation and a longer programme introducing Sámi language and clothing. Ask which programme suits your group and how much time it needs; do not assume the standard exhibition-tour fee buys every option. For a family or organised group, explain the ages and preferred language so that the museum can confirm an appropriate visit and its availability.",
+          "sourceIds": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Treat the open-air museum as seasonal planning",
+      "paragraphs": [
+        {
+          "text": "The open-air museum's roughly 800-metre route contains around 50 structures representing Finland's three Sámi cultures. Its official page describes summer and autumn accessibility for wheelchairs and prams, rather than promising the same conditions throughout winter. Check which outdoor parts are accessible during your visit and ask about weather or snow restrictions. The indoor visit and outdoor route should have separate expectations in a winter itinerary.",
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "text": "Save the ticket choice, entry window and any guide confirmation in one place. If you have booked a guided programme, arrive with enough time for admission and meeting the guide rather than using the start time as your arrival target. Leave flexibility for the exhibits you find most interesting, and ask staff about the day's outdoor access instead of assuming a photograph shows current conditions.",
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "businesses": [
+    {
+      "name": "Siida",
+      "website": "https://siida.fi/en/",
+      "summary": "Official admission, exhibition guiding and open-air museum information.",
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "bookingMethod": "email"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://siida.fi/en/visitors/",
+      "title": "Siida: Visitor information and tickets",
+      "checkedAt": "2026-12-04T09:46:06.353Z"
+    },
+    {
+      "id": "s2",
+      "url": "https://siida.fi/en/visitors/guided-tours/",
+      "title": "Siida: Guided tours",
+      "checkedAt": "2026-12-04T09:46:06.353Z"
+    },
+    {
+      "id": "s3",
+      "url": "https://siida.fi/en/exhibitions/siidas-open-air-museum/",
+      "title": "Siida: Open-air museum",
+      "checkedAt": "2026-12-04T09:46:06.353Z"
+    }
+  ],
+  "review": {
+    "approved": true,
+    "checkedAt": "2026-12-04T09:46:06.353Z",
+    "method": "manual-source-check",
+    "reviewer": "business_index"
+  },
+  "verification": {
+    "sourceType": "official-primary-pages",
+    "proseWordCount": 487
+  }
+}

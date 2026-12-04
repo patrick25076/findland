@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "8e50637a484ce47c",
+  "slug": "where-to-stay-in-inari-on-a-budget-comparing-practical-options",
+  "title": "Where to stay in Inari on a budget: comparing practical options",
+  "description": "Compare Hotel Inari with kitchenette-equipped Holiday Village Inari cabins, including meals, practical location and booking questions.",
+  "city": "Inari",
+  "country": "Finland",
+  "category": "accommodation",
+  "status": "published",
+  "createdAt": "2026-12-04T09:43:25.799Z",
+  "updatedAt": "2026-12-04T09:43:25.799Z",
+  "researchedAt": "2026-12-04T09:43:25.799Z",
+  "publishAt": "2026-12-04T15:18:14.802Z",
+  "intro": "A budget stay in Inari is easier to assess when you separate room services from cabin facilities. The relevant choice is how you want to spend each day and how much you will actually use a kitchen, included breakfast or private sauna. Compare exact accommodation categories and written offers for your dates, rather than assuming every cabin or hotel room includes the same things.",
+  "selectionCriteria": "Options and practical comparisons are based on the official accommodation, destination and transport pages cited below. This is a planning guide, not a live-price ranking or a claim that one property is always cheapest.",
+  "sections": [
+    {
+      "heading": "Compare the village hotel with a cabin",
+      "paragraphs": [
+        {
+          "text": "Hotel Inari describes a central village location and rooms with different features, including some with a private sauna. Holiday Village Inari offers several cabin categories by Lake Inari. Treat these as distinct products, even though they are sold by the same company. Ask for the full room or cabin name and the number of permanent beds. For a brief visit with restaurant meals, a room can be practical. For a longer stay, a cabin’s specific layout may matter more than the broad label on the booking page.",
+          "sourceIds": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Choose the kitchen-equipped category deliberately",
+      "paragraphs": [
+        {
+          "text": "Holiday Village Inari’s accommodation page specifically identifies kitchenettes in its Inari Sauna Studios and Sauna Suites. Do not extend that feature to every room or cabin without checking. The operator’s FAQ also says there is no communal guest kitchen at Hotel Inari or Holiday Village Inari. If cooking is central to your budget, request the kitchen equipment list for the unit you will actually receive. Ask about the hob, refrigerator and utensils needed for your planned meals rather than assuming a kettle or a cabin address is sufficient.",
+          "sourceIds": [
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Compare meals on the same basis",
+      "paragraphs": [
+        {
+          "text": "For each offer, ask whether breakfast is included, where it is served and what arrangements apply during your stay. A rate with a kitchenette and a rate with a breakfast service solve different needs. Write down which lunches and dinners you expect to prepare, then budget only those groceries. If you want restaurant meals most evenings, the kitchen may be more about convenience than savings. Include the practical journey between your accommodation, meals and booked activities when comparing offers, especially for a short trip.",
+          "sourceIds": [
+            "s2",
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Check the details that affect your room choice",
+      "paragraphs": [
+        {
+          "text": "The official hotel page distinguishes rooms with and without a private sauna, while the holiday-village page shows several cabin layouts. Decide which features you need before asking for the lowest available quote. If separate sleeping space matters, request a floor plan. If anyone needs specific access arrangements, obtain a direct answer for the chosen unit. Ask about the entrance, parking or drop-off location, luggage and any steps. A generic description of a property cannot settle those personal requirements, and a cheaper unsuitable room is not a useful saving.",
+          "sourceIds": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Keep your comparison in writing",
+      "paragraphs": [
+        {
+          "text": "Request one total for the whole party and complete date range, with bedding, towels, meals and mandatory charges identified. Confirm the payment and cancellation rules of the channel taking the booking. Ask how you will receive the key and what to do if you arrive after reception hours. Keep those replies beside the accommodation description so you can distinguish confirmed inclusions from assumptions. Select the option whose combination of space, food arrangements and daily convenience suits your trip, rather than relying on an unsupported claim that one Inari property is always the cheapest.",
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "businesses": [
+    {
+      "name": "Hotel Inari",
+      "website": "https://visitinari.fi/accommodation/hotel-inari/",
+      "summary": "Village hotel with different room and sauna options.",
+      "sourceIds": [
+        "s1"
+      ],
+      "bookingMethod": "online"
+    },
+    {
+      "name": "Holiday Village Inari",
+      "website": "https://visitinari.fi/accommodation/holiday-village-inari/",
+      "summary": "Lakeside accommodation with specifically described kitchenette categories.",
+      "sourceIds": [
+        "s2"
+      ],
+      "bookingMethod": "online"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://visitinari.fi/accommodation/hotel-inari/",
+      "title": "Visit Inari: Hotel Inari",
+      "checkedAt": "2026-12-04T09:43:25.799Z"
+    },
+    {
+      "id": "s2",
+      "url": "https://visitinari.fi/accommodation/holiday-village-inari/",
+      "title": "Visit Inari: Holiday Village Inari",
+      "checkedAt": "2026-12-04T09:43:25.799Z"
+    },
+    {
+      "id": "s3",
+      "url": "https://visitinari.fi/frequently-asked-question/",
+      "title": "Visit Inari: accommodation FAQ",
+      "checkedAt": "2026-12-04T09:43:25.799Z"
+    }
+  ],
+  "review": {
+    "approved": true,
+    "method": "manual-source-check",
+    "reviewer": "accommodation-research",
+    "checkedAt": "2026-12-04T09:43:25.799Z"
+  }
+}

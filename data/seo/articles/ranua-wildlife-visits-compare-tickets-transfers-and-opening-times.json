@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 1,
+  "id": "33711ab2c45d8ee1",
+  "slug": "ranua-wildlife-visits-compare-tickets-transfers-and-opening-times",
+  "title": "Ranua wildlife visits: compare tickets, transfers and opening times",
+  "description": "Compare Ranua Wildlife Park admission, guided visits and transfer packages from Rovaniemi.",
+  "city": "Ranua",
+  "country": "Finland",
+  "category": "activities",
+  "status": "published",
+  "createdAt": "2026-12-04T09:46:06.352Z",
+  "updatedAt": "2026-12-04T09:46:06.352Z",
+  "researchedAt": "2026-12-04T09:46:06.352Z",
+  "publishAt": "2026-12-04T15:17:24.802Z",
+  "intro": "A Ranua Wildlife Park visit in Finnish Lapland can be booked as admission alone, a guided visit or a package that includes transport from Rovaniemi. These are different purchases. Start with the amount of time you want inside the park and your return journey, then compare the complete cost for your party.",
+  "selectionCriteria": "Official park, transport and package information was checked on 4 December 2026. Published admission prices below are stated as valid until 31 March 2027. Departure availability, holiday hours and the price of a transfer package need a dated booking check.",
+  "sections": [
+    {
+      "heading": "Admission alone is the starting comparison",
+      "paragraphs": [
+        {
+          "text": "Ranua lists an adult admission of €26.50 at the ticket office or €24.50 online. For children aged 4–14 the respective amounts are €22 and €20, while under-fours enter free. Its family ticket is €80 at the office or €74 online. Check the qualifying family definition before comparing it with individual tickets, and carry the evidence required for any student, senior or other discounted category.",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Guiding changes the purchase",
+      "paragraphs": [
+        {
+          "text": "The park also advertises a guided departure at €75 per person including admission, with advance booking at least two days ahead and limited spaces. Private group guiding is described separately and does not automatically include entrance tickets. If a guide is your priority, confirm the language, date and precise ticket inclusion before paying. An ordinary admission ticket should not be assumed to provide the same guided programme.",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "A transfer package may simplify the day",
+      "paragraphs": [
+        {
+          "text": "Saaga Travel advertises a Ranua outing combining transport and entrance tickets. Its page describes a 2.8-kilometre boardwalk route through the park, but a package headline is not a confirmed timetable or final fare for every date. Open the dated booking option or request the whole-party amount, collection location, time allowed at the park and return arrangement. Check meals and guiding explicitly rather than assuming they are included.",
+          "sourceIds": [
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Independent travel requires both directions",
+      "paragraphs": [
+        {
+          "text": "Kutilan's route information distinguishes daily services, school-day departures and timetable exceptions. When comparing scheduled transport with a package, search your exact outward and return date and verify the stop serving the wildlife park. Add the separate admission cost to both bus fares. Do not select an outward service first and leave the last return connection unresolved, especially when planning around limited winter daylight.",
+          "sourceIds": [
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Plan for the season inside the park",
+      "paragraphs": [
+        {
+          "text": "Ranua says it is open all year, with seasonal closing times, and that the outdoor park has no lighting. It also explains that some services, including route kiosks and stroller rental, are summer-only. Read the current winter hours and allow your group an appropriate walking window. Bring the practical items your party needs instead of relying on a facility shown in a summer photograph.",
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "text": "Before booking, put admission, guiding, transport and food into separate budget lines. Match the return pickup or bus stop to the time you expect to leave the park, allowing a buffer for the walk back to the entrance. Save the relevant tickets and meeting instructions together. This helps you compare a simple independent visit with a more organised day without confusing the two types of purchase.",
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ]
+        }
+      ]
+    }
+  ],
+  "businesses": [
+    {
+      "name": "Ranua Resort",
+      "website": "https://ranuaresort.com/",
+      "summary": "Park admission and separately described guided visits.",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ],
+      "bookingMethod": "online"
+    },
+    {
+      "name": "Saaga Travel",
+      "website": "https://saagatravel.fi/",
+      "summary": "Combined transfer and entrance package.",
+      "sourceIds": [
+        "s3"
+      ],
+      "bookingMethod": "online"
+    },
+    {
+      "name": "Kutilan Liikenne",
+      "website": "https://www.kutilan.fi/",
+      "summary": "Scheduled route alternative requiring a date-specific return check.",
+      "sourceIds": [
+        "s4"
+      ],
+      "bookingMethod": "online"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ranuaresort.com/en/wildlife-park/tickets-admission-fees/",
+      "title": "Ranua Resort: Tickets and admission fees",
+      "checkedAt": "2026-12-04T09:46:06.352Z"
+    },
+    {
+      "id": "s2",
+      "url": "https://ranuaresort.com/en/wildlife-park/",
+      "title": "Ranua Resort: Wildlife Park visitor information",
+      "checkedAt": "2026-12-04T09:46:06.352Z"
+    },
+    {
+      "id": "s3",
+      "url": "https://saagatravel.fi/en/day-trip-to-ranua-wildlife-resort/",
+      "title": "Saaga Travel: Ranua transfer and ticket package",
+      "checkedAt": "2026-12-04T09:46:06.352Z"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.kutilan.fi/en/routes",
+      "title": "Kutilan Liikenne: Scheduled routes",
+      "checkedAt": "2026-12-04T09:46:06.352Z"
+    }
+  ],
+  "review": {
+    "approved": true,
+    "checkedAt": "2026-12-04T09:46:06.352Z",
+    "method": "manual-source-check",
+    "reviewer": "business_index"
+  },
+  "verification": {
+    "sourceType": "official-primary-pages",
+    "proseWordCount": 483
+  }
+}

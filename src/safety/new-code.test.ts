@@ -25,6 +25,7 @@ const KNOWN: Record<string, string> = {
   "src/app/api/keenable/refresh/route.ts": "stage key",
   "src/app/api/keenable/watch/route.ts": "stage key",
   "src/app/api/mcp/route.ts": "limits per caller and per day, input lengths, the answer guard",
+  "src/app/api/seo/revalidate/route.ts": "its own secret FINDLAND_REVALIDATE_SECRET as a bearer token, compared in constant time; 503 when the secret is not set; takes no input, only refreshes the guides cache",
   "src/app/api/town/build/route.ts": "stage key",
   "src/app/demo-business/contact/received/route.ts": "keeps nothing, shows back what was sent, escaped",
   "src/app/demo-business/edit/actions.ts": "stage key",

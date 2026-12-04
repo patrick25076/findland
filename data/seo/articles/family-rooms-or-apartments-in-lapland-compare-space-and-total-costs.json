@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "id": "a5d4532bb80a84ec",
+  "slug": "family-rooms-or-apartments-in-lapland-compare-space-and-total-costs",
+  "title": "Family rooms or apartments in Lapland: compare space and total costs",
+  "description": "Compare family room layouts and apartment facilities using sleeping space, meals, child equipment and the whole-party price.",
+  "city": "Lapland",
+  "country": "Finland",
+  "category": "accommodation",
+  "status": "published",
+  "createdAt": "2026-12-04T09:49:26.917Z",
+  "updatedAt": "2026-12-04T09:49:26.917Z",
+  "researchedAt": "2026-12-04T09:49:26.917Z",
+  "publishAt": "2026-12-04T15:16:16.802Z",
+  "intro": "A family-room label does not explain where everyone sleeps or how the room works after children go to bed. An apartment may provide more separation, but it can also include beds in shared living space. Compare floor plans and complete prices for your actual family, then consider meals, laundry, equipment and the journeys that shape the rest of the holiday.",
+  "selectionCriteria": "Official accommodation, destination and transport pages inform this practical comparison. Examples are not a live-price ranking or a claim that one property is always cheapest.",
+  "sections": [
+    {
+      "heading": "Compare a room that keeps everyone together",
+      "paragraphs": [
+        {
+          "text": "Hostel Café Koti’s quadruple-room page describes four separate beds, a private bathroom and access to a shared kitchen in a different part of the building. This is a useful example of a family room that provides sleeping space without a private apartment kitchen. Ask how that arrangement fits your family’s routine. Consider whether adults need somewhere to sit after bedtime and how comfortable you are using shared facilities. Check access between floors if stairs, a stroller or bulky winter equipment affect your plans.",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Inspect an apartment’s sleeping and living areas",
+      "paragraphs": [
+        {
+          "text": "PyhäLinna33 Studio’s official page describes twin beds, a sofa-bed arrangement, a kitchen and its own sauna. The listing also provides information about child equipment and storage. Confirm the permitted occupancy for your party directly, especially where a headline capacity and a detailed bed description require interpretation. A sofa bed can change how the living area is used in the evening and morning. Ask for the floor plan and identify which parts of the apartment remain available when every sleeping place is occupied.",
+          "sourceIds": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Check whether a larger group property helps",
+      "paragraphs": [
+        {
+          "text": "K5 Villas publishes several layouts, with differences in bedroom numbers and loft sleeping areas. A multi-bedroom apartment may suit two families sharing, but compare the actual allocation of beds and bathrooms before dividing the bill. Decide which adults and children use each space and whether anyone needs a quieter or more accessible bedroom. Count only the people who will genuinely travel. A large advertised capacity is not a reason to compare an artificially low per-person figure with a smaller family room’s actual total.",
+          "sourceIds": [
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Add the family services you will use",
+      "paragraphs": [
+        {
+          "text": "Ask each property about cots, extra beds, bedding, high chairs, laundry arrangements and meal options for the selected rate. Do not assume that an apartment includes breakfast or that a family room has cooking equipment. Koti’s room page and PyhäLinna’s studio description demonstrate different kitchen arrangements, while K5 describes hotel services alongside its villas. Compare those features with a realistic food plan. If your family will eat out most evenings, the private kitchen may be more about convenience than a large reduction in the food budget.",
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Request one quote for the whole family",
+      "paragraphs": [
+        {
+          "text": "Provide the dates, number of adults and ages of children, then request the final total with necessary equipment and compulsory extras. Compare cancellation conditions and the exact room or apartment name. Add transport from the arrival point and to the activities already chosen. Keep any essential access or sleeping requirement in the written confirmation. The most useful choice is the accommodation that works for your family’s daily routine at a clear cost, rather than the largest floor area, the highest maximum occupancy or a generic claim that apartments always save money.",
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "businesses": [
+    {
+      "name": "Hostel Café Koti",
+      "website": "https://hostelcafekoti.fi/rooms/quadruple-room",
+      "summary": "Four-person room with a private bathroom and shared guest kitchen access.",
+      "sourceIds": [
+        "s1"
+      ],
+      "bookingMethod": "online"
+    },
+    {
+      "name": "PyhäLinna33 Studio",
+      "website": "https://www.pyha.fi/en/accommodation/pyhalinna33-studio",
+      "summary": "Studio with a published layout and kitchen facilities.",
+      "sourceIds": [
+        "s2"
+      ],
+      "bookingMethod": "online"
+    },
+    {
+      "name": "K5 Villas",
+      "website": "https://www.kassiopeia.fi/hotel-k5-levi/en/accommodation/villas/",
+      "summary": "Larger apartment layouts for family and group comparisons.",
+      "sourceIds": [
+        "s3"
+      ],
+      "bookingMethod": "online"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://hostelcafekoti.fi/rooms/quadruple-room",
+      "title": "Hostel Café Koti: quadruple room",
+      "checkedAt": "2026-12-04T09:49:26.917Z"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.pyha.fi/en/accommodation/pyhalinna33-studio",
+      "title": "PyhäLinna33 Studio",
+      "checkedAt": "2026-12-04T09:49:26.917Z"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.kassiopeia.fi/hotel-k5-levi/en/accommodation/villas/",
+      "title": "K5 Villas: accommodation",
+      "checkedAt": "2026-12-04T09:49:26.917Z"
+    }
+  ],
+  "review": {
+    "approved": true,
+    "method": "manual-source-check",
+    "reviewer": "accommodation-research",
+    "checkedAt": "2026-12-04T09:49:26.917Z"
+  }
+}

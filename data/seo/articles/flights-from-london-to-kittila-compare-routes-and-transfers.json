@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "id": "ef937d52962904c4",
+  "slug": "flights-from-london-to-kittila-compare-routes-and-transfers",
+  "title": "Flights from London to Kittilä: compare routes and transfers",
+  "description": "For London–Kittilä, the arrival airport and onward resort journey belong in the same decision. Compare date-specific direct options with connecting journeys",
+  "city": "Lapland",
+  "country": "Finland",
+  "category": "flights",
+  "status": "published",
+  "createdAt": "2026-12-04T09:36:58.842Z",
+  "updatedAt": "2026-12-04T09:36:58.842Z",
+  "researchedAt": "2026-12-04T09:36:58.842Z",
+  "publishAt": "2026-12-04T15:16:26.802Z",
+  "intro": "For London–Kittilä, the arrival airport and onward resort journey belong in the same decision. Compare date-specific direct options with connecting journeys, then price the transfer to Levi, Ylläs or your actual accommodation before choosing the flight.",
+  "selectionCriteria": "This guide uses official UK route announcements, seasonal airport listings and Kittilä transfer information. Compare complete party totals, suitable arrival times and the actual ticket conditions; no airline is presumed cheapest.",
+  "sections": [
+    {
+      "heading": "Check the specific London departure airport",
+      "paragraphs": [
+        {
+          "text": "Finavia’s winter listing names London Gatwick and London Luton for Kittilä. Its separate UK announcement describes easyJet’s Luton route for winter 2026–2027. These are seasonal planning sources, so verify your exact dates and operating service in the airline’s booking system. Record the airport and terminal you will use on both legs. Reaching a different London airport can change the total cost and the time you need away from home.",
+          "sourceIds": [
+            "routes",
+            "ukk"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Compare connecting itineraries clearly",
+      "paragraphs": [
+        {
+          "text": "Finnair’s London flight page includes Kittilä journeys, and the airport’s winter listing includes Helsinki. Search a complete London–Kittilä itinerary and inspect every segment before comparing it with a nonstop. Record the connection airport, elapsed time and operating airlines. If the purchase combines separate tickets, keep that clearly marked: a cheap combination assembled independently has different practical responsibilities from a connection sold on one ticket.",
+          "sourceIds": [
+            "lond",
+            "routes",
+            "conn"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Let the resort determine the ground quote",
+      "paragraphs": [
+        {
+          "text": "Kittilä Airport’s public transport page lists Tunturilinjat for Levi and Liikenne Rundgren for Ylläs, with Matkahuolto for other connections. Use the correct destination when requesting a fare or checking a bus. A transfer to a resort centre may leave another journey to a private chalet. Ask which stop is nearest, whether your luggage fits, and whether the accommodation provides a pickup from that point.",
+          "sourceIds": [
+            "kbus"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Check whether advance booking is required",
+      "paragraphs": [
+        {
+          "text": "Finavia notes that Kittilä services outside peak periods and in summer can operate on request and require advance booking. Check the operator’s conditions for the date you will actually arrive, including the return. Do not assume that a flight arrival automatically guarantees a waiting bus. For a private pickup, agree the destination, passenger count, arrival-flight details and what happens if arrival is delayed before treating it as a confirmed transfer.",
+          "sourceIds": [
+            "kbus",
+            "times"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Price winter equipment in both directions",
+      "paragraphs": [
+        {
+          "text": "Compare every flight after adding the bags you need for the resort stay. Finnair separates cabin bags and checked baggage by fare type, so use the booked allowance rather than the airline name as shorthand. If you have unusual equipment, inspect the operating airline’s applicable rules before paying. Also ask the transfer provider about skis and larger cases. A fare saving can disappear when a family or ski group adds missing luggage.",
+          "sourceIds": [
+            "carry",
+            "checked",
+            "kbus"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Choose a complete London-to-resort plan",
+      "paragraphs": [
+        {
+          "text": "Total the flights, London access, baggage, seats you actually want, onward transfer and any necessary overnight stay. Keep the two Finnish destinations separate if you are comparing Levi with Ylläs, because their transport offers are different. Record the usable resort time each option leaves. Before purchase, refresh the flight and ground quotes together and read the change conditions. Select the least expensive plan that satisfies your dates, luggage and arrival requirements.",
+          "sourceIds": [
+            "fares",
+            "kbus",
+            "routes"
+          ]
+        }
+      ]
+    }
+  ],
+  "businesses": [],
+  "sources": [
+    {
+      "id": "routes",
+      "url": "https://www.finavia.fi/en/newsroom/2026/route-listing-where-can-you-fly-finavia-airports-during-winter-season-2026-2027?navref=related",
+      "title": "Finavia: winter 2026–2027 route listing",
+      "checkedAt": "2026-12-04T09:36:58.842Z"
+    },
+    {
+      "id": "ukk",
+      "url": "https://www.finavia.fi/en/newsroom/2026/three-new-direct-flights-uk-kittila-and-rovaniemi-airports-next-winter?navref=related",
+      "title": "Finavia: UK routes to Kittilä and Rovaniemi",
+      "checkedAt": "2026-12-04T09:36:58.842Z"
+    },
+    {
+      "id": "lond",
+      "url": "https://www.finnair.com/en/flights/from/lon/flights-from-London",
+      "title": "Finnair: flights from London",
+      "checkedAt": "2026-12-04T09:36:58.842Z"
+    },
+    {
+      "id": "conn",
+      "url": "https://www.finnair.com/gb-en/smooth-travelling-at-helsinki-airport/connecting-flights",
+      "title": "Finnair: connecting flights at Helsinki",
+      "checkedAt": "2026-12-04T09:36:58.842Z"
+    },
+    {
+      "id": "kbus",
+      "url": "https://www.finavia.fi/en/airports/kittila/parking-access/public-transport",
+      "title": "Finavia: public transport at Kittilä Airport",
+      "checkedAt": "2026-12-04T09:36:58.842Z"
+    },
+    {
+      "id": "times",
+      "url": "https://www.finnair.com/en/timetables",
+      "title": "Finnair: route timetables",
+      "checkedAt": "2026-12-04T09:36:58.842Z"
+    },
+    {
+      "id": "carry",
+      "url": "https://www.finnair.com/en/baggage-on-finnair-flights/carry-on-baggage",
+      "title": "Finnair: carry-on baggage",
+      "checkedAt": "2026-12-04T09:36:58.842Z"
+    },
+    {
+      "id": "checked",
+      "url": "https://www.finnair.com/en/baggage-on-finnair-flights/checked-baggage",
+      "title": "Finnair: checked baggage",
+      "checkedAt": "2026-12-04T09:36:58.842Z"
+    },
+    {
+      "id": "fares",
+      "url": "https://www.finnair.com/en/finnair-ticket-types",
+      "title": "Finnair: ticket types and conditions",
+      "checkedAt": "2026-12-04T09:36:58.842Z"
+    }
+  ],
+  "review": {
+    "approved": true,
+    "checkedAt": "2026-12-04T09:36:58.842Z",
+    "method": "manual-source-check",
+    "reviewer": "transport-research"
+  }
+}

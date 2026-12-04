@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "id": "1a4f5ec7911e10eb",
+  "slug": "icebreaker-cruises-from-kemi-booking-and-travel-guide",
+  "title": "Icebreaker cruises from Kemi: booking and travel guide",
+  "description": "Compare Kemi-area icebreaker embarkation, transfers and cruise inclusions before booking.",
+  "city": "Kemi",
+  "country": "Finland",
+  "category": "activities",
+  "status": "published",
+  "createdAt": "2026-12-04T09:51:43.142Z",
+  "updatedAt": "2026-12-04T09:51:43.142Z",
+  "researchedAt": "2026-12-04T09:51:43.142Z",
+  "publishAt": "2026-12-04T15:16:44.802Z",
+  "intro": "An icebreaker outing connected with Kemi, on the edge of Finnish Lapland, needs a careful travel check. A transfer beginning in Kemi does not necessarily mean the ship leaves from a Finnish harbour. Compare the vessel, embarkation location, cruise duration and complete return journey before choosing a package or arranging independent travel.",
+  "selectionCriteria": "Official Sampo and Polar Explorer information was checked on 4 December 2026. Seasonal dates and programme descriptions are planning references, not promises that every activity operates on your date. Verify the selected cruise's checkout, meeting instructions and conditions before booking.",
+  "sections": [
+    {
+      "heading": "Identify the actual harbour",
+      "paragraphs": [
+        {
+          "text": "Sampo's official page places the ship at Veitsiluoto Port in Kemi and publishes a 2026–2027 season from 18 December to 3 April. It says port access during the cruise is restricted to registered cruise travellers. Read the selected product's check-in instructions rather than navigating straight to an industrial harbour. Your package may begin at a collection point or check-in location before passengers transfer to the vessel.",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "A Kemi pickup can lead to Sweden",
+      "paragraphs": [
+        {
+          "text": "Polar Explorer's FAQ says its Polar Explorer and Arctic Explorer cruises depart from Axelsvik Harbour in Båtskärsnäs, Kalix, Sweden. Kemi is one of the locations from which a return shuttle can be added. If that is the product you choose, ask about the confirmed cross-border journey and required identification. Do not book a taxi to a Kemi harbour on the assumption that the transfer city is also the embarkation port.",
+          "sourceIds": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Compare the programme on the water",
+      "paragraphs": [
+        {
+          "text": "Sampo describes a 3.5-hour morning cruise and a four-hour afternoon cruise. The afternoon programme adds an onboard lunch buffet, while both descriptions include activities such as a vessel tour and floating. Confirm the selected product rather than assuming food is identical on every departure. A longer cruise and a longer hotel-to-hotel day are different measurements, especially when your package includes a substantial road transfer.",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Ice activities depend on conditions",
+      "paragraphs": [
+        {
+          "text": "Polar Explorer lists floating in survival suits and a walk on sea ice only when conditions allow. Its FAQ also describes participation requirements and says the crew decides whether a child can use a suitable suit. Ask about any accessibility or participation needs before paying, and choose a cruise your party would still value if a weather-dependent element could not take place. An activity image does not establish guaranteed conditions.",
+          "sourceIds": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Check the timetable's time zone",
+      "paragraphs": [
+        {
+          "text": "The Polar Explorer pickup page labels Finnish pickup locations in Finnish time and Swedish locations in Swedish time. Read the heading and selected departure column before copying any time into your calendar. Match the return drop-off to your next train, flight or hotel plan and leave a buffer. Use the actual booking confirmation for the meeting point rather than a timetable saved from another cruise or season.",
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "text": "Request a whole-party total covering the cruise, selected transfers, any meal and chosen extras. Save the vessel name, harbour country, pickup point and return location together. Read cancellation terms for the actual operator and departure before purchase. This separates several easily confused decisions and makes a cruise marketed from Kemi into a complete, reviewable travel plan rather than an assumption about where the ship will be waiting.",
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "businesses": [
+    {
+      "name": "The Icebreaking Company",
+      "website": "https://www.icebreaking.com/",
+      "summary": "Sampo cruises depart from Kemi with named transfer packages.",
+      "sourceIds": [
+        "s1"
+      ],
+      "bookingMethod": "online"
+    },
+    {
+      "name": "Polar Explorer",
+      "website": "https://icebreaker.fi/",
+      "summary": "Swedish embarkation with optional transfers including Kemi.",
+      "sourceIds": [
+        "s2",
+        "s3"
+      ],
+      "bookingMethod": "online"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.icebreaking.com/icebreaker-sampo-cruise/",
+      "title": "The Icebreaking Company: Sampo cruise in Kemi",
+      "checkedAt": "2026-12-04T09:51:43.142Z"
+    },
+    {
+      "id": "s2",
+      "url": "https://icebreaker.fi/faqs",
+      "title": "Polar Explorer: Cruise FAQ and departure harbour",
+      "checkedAt": "2026-12-04T09:51:43.142Z"
+    },
+    {
+      "id": "s3",
+      "url": "https://icebreaker.fi/pickup",
+      "title": "Polar Explorer: Shuttle pickup timetable",
+      "checkedAt": "2026-12-04T09:51:43.142Z"
+    }
+  ],
+  "review": {
+    "approved": true,
+    "checkedAt": "2026-12-04T09:51:43.142Z",
+    "method": "manual-source-check",
+    "reviewer": "business_index"
+  },
+  "verification": {
+    "sourceType": "official-primary-pages",
+    "proseWordCount": 496
+  },
+  "priceDataAsOf": "2026-12-04"
+}

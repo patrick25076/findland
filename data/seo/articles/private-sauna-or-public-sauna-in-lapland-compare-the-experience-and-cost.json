@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "id": "1c35b77a5c8f074c",
+  "slug": "private-sauna-or-public-sauna-in-lapland-compare-the-experience-and-cost",
+  "title": "Private sauna or public sauna in Lapland: compare the experience and cost",
+  "description": "Compare an in-room sauna, included shared sauna and separately booked public session without assuming they provide the same experience.",
+  "city": "Lapland",
+  "country": "Finland",
+  "category": "accommodation",
+  "status": "published",
+  "createdAt": "2026-12-04T09:47:08.929Z",
+  "updatedAt": "2026-12-04T09:47:08.929Z",
+  "researchedAt": "2026-12-04T09:47:08.929Z",
+  "publishAt": "2026-12-04T15:17:22.802Z",
+  "intro": "Sauna appears in many Lapland accommodation listings, but it can refer to an in-room facility, a shared hotel sauna or a separately booked experience. Decide which arrangement you want before assigning it a value in your accommodation budget. Compare privacy, timing, group size and travel, then check whether the specific sauna you want is actually included in the rate.",
+  "selectionCriteria": "Official accommodation, destination and transport pages inform this practical comparison. Examples are not a live-price ranking or a claim that one property is always cheapest.",
+  "sections": [
+    {
+      "heading": "Distinguish three different arrangements",
+      "paragraphs": [
+        {
+          "text": "Lapland Hotels Sirkantähti states that its accommodation options have private saunas. At Kiilopää, the official Sauna World page distinguishes hotel sauna access from public smoke-sauna and wood-heated sessions. Kilpisjärven Retkeilykeskus also publishes shared sauna arrangements and separate private rental information. These are different offers even when each listing uses the word sauna. Ask which building or room the facility is in, who can use it and whether a reservation is required. Compare the experience you want rather than counting a generic amenity tick.",
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Consider the convenience of an in-room sauna",
+      "paragraphs": [
+        {
+          "text": "An accommodation category with its own sauna can be useful when your party wants control over timing or privacy. Sirkantähti’s published description is one example of a property where the feature is part of the room and apartment offering. Check the selected category and ask about operating instructions and any limits rather than assuming that every stay works the same way. Decide how often you expect to use it. Paying more for a feature you will use once deserves a different comparison from choosing it for a longer stay.",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Check the character of a public experience",
+      "paragraphs": [
+        {
+          "text": "Kiilopää’s Kuurakaltio page describes public sessions using smoke and wood-heated saunas, open to both staying guests and other visitors. That is a specific outing, rather than simply a substitute for an electric sauna in the accommodation. Review the current booking window, session details and what you need to bring. Check the journey from your accommodation and how you will return afterwards. If the experience is a holiday priority, compare it as a separate activity so its cost does not become confused with the nightly room price.",
+          "sourceIds": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Compare group rental with per-person access",
+      "paragraphs": [
+        {
+          "text": "Retkeilykeskus’s FAQ describes private electric-sauna rental for non-guests by advance arrangement and says availability depends on the season and booking situation. Request a current quote for the actual group and duration. Compare that whole-group figure with individual admissions for the number of people who will attend. Ask about towels, changing facilities and any accommodation-related access already included. A group booking is not automatically economical if only a few people plan to join, and a public session may have a different atmosphere and timetable from a private rental.",
+          "sourceIds": [
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Put the sauna decision into the full budget",
+      "paragraphs": [
+        {
+          "text": "Keep accommodation, sauna admissions or rental, equipment and necessary transport on separate lines. Check whether an included hotel sauna is the one you had in mind; Kiilopää’s information explicitly distinguishes its hotel sauna from separately paid smoke-sauna access. Confirm the final terms directly before booking and follow the operator’s instructions during the visit. The best-value arrangement is the one that matches your preferred experience and use, with the price and logistics understood, rather than the property that uses the broadest sauna description in its advertisement.",
+          "sourceIds": [
+            "s2",
+            "s1",
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "businesses": [
+    {
+      "name": "Kuurakaltio Sauna World, Kiilopää",
+      "website": "https://www.kiilopaa.fi/en/kuurakaltio-savusauna-ja-uintipaikka",
+      "summary": "Public sauna sessions with separately described hotel access.",
+      "sourceIds": [
+        "s2"
+      ],
+      "bookingMethod": "online"
+    },
+    {
+      "name": "Kilpisjärven Retkeilykeskus",
+      "website": "https://www.kilpisjarvicamping.com/about-us/frequently-asked-questions.html",
+      "summary": "Published shared and private sauna arrangements.",
+      "sourceIds": [
+        "s3"
+      ],
+      "bookingMethod": "online"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.laplandhotels.com/en/hotels-and-destinations/levi/lapland-hotels-sirkantahti/accommodation",
+      "title": "Sirkantähti: accommodation",
+      "checkedAt": "2026-12-04T09:47:08.929Z"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.kiilopaa.fi/en/kuurakaltio-savusauna-ja-uintipaikka",
+      "title": "Kiilopää: Kuurakaltio Sauna World",
+      "checkedAt": "2026-12-04T09:47:08.929Z"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.kilpisjarvicamping.com/about-us/frequently-asked-questions.html",
+      "title": "Kilpisjärven Retkeilykeskus: FAQ",
+      "checkedAt": "2026-12-04T09:47:08.929Z"
+    }
+  ],
+  "review": {
+    "approved": true,
+    "method": "manual-source-check",
+    "reviewer": "accommodation-research",
+    "checkedAt": "2026-12-04T09:47:08.929Z"
+  }
+}

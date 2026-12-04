@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "id": "0309f6848f2ca661",
+  "slug": "car-carrier-trains-to-lapland-compare-the-whole-journey",
+  "title": "Car-carrier trains to Lapland: compare the whole journey",
+  "description": "Compare taking your car to Lapland by train with the complete journey you would otherwise make. Price the passenger accommodation, vehicle space, station ac",
+  "city": "Lapland",
+  "country": "Finland",
+  "category": "transport",
+  "status": "published",
+  "createdAt": "2026-12-04T09:49:21.954Z",
+  "updatedAt": "2026-12-04T09:49:21.954Z",
+  "researchedAt": "2026-12-04T09:49:21.954Z",
+  "publishAt": "2026-12-04T15:15:38.802Z",
+  "intro": "Compare taking your car to Lapland by train with the complete journey you would otherwise make. Price the passenger accommodation, vehicle space, station access and driving after arrival together, then check whether the actual vehicle fits the service you intend to book.",
+  "selectionCriteria": "Official VR car-carrier, loading, night-train and station guidance supports this comparison. Use the selected departure and vehicle details for a live quotation, with no assumption that a promotional cabin-and-car price applies to every route or date.",
+  "sections": [
+    {
+      "heading": "Price the passenger and vehicle components",
+      "paragraphs": [
+        {
+          "text": "VR sells the vehicle space as an additional part of a night-train journey, and its car-carrier guidance says vehicle-space prices depend on vehicle size and travel and booking circumstances. Search with the actual passengers and car details. Record the sleeper cabin or seat arrangement separately from the vehicle space so the quote is understandable. An advertised starting amount for one component is not a complete price for your group and car.",
+          "sourceIds": [
+            "cart",
+            "night"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Measure the actual vehicle",
+      "paragraphs": [
+        {
+          "text": "Use VR’s loading instructions to check the permitted dimensions and weight for the service. Include fixed accessories when reporting the size, such as a ski box or towing equipment. Inspect the specific vehicle-space option in the booking flow and ask VR about anything unusual. A different car, roof accessory or trailer can change eligibility. Do not book from the dimensions of a similar vehicle and assume your actual loaded configuration will fit.",
+          "sourceIds": [
+            "load",
+            "cart"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Plan the loading station and deadline",
+      "paragraphs": [
+        {
+          "text": "The loading location and time are stated on the ticket and can differ from a traveler’s intuitive idea of the main passenger station. VR’s instructions direct customers to station-specific information for access and keys. Read the page for the station you will actually use and plan the drive there. Allow time for the loading process and follow the ticket’s deadline; the passenger departure time should not be used as the car’s arrival deadline.",
+          "sourceIds": [
+            "load",
+            "kolari",
+            "rstation"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Compare the driving the train replaces",
+      "paragraphs": [
+        {
+          "text": "For the road alternative, estimate the actual fuel, overnight accommodation and other expenses you would pay on your chosen route. Keep those assumptions visible and use your own vehicle and party size. For the rail option, include the drive to the loading station and the onward drive after unloading. Compare the real rest and time arrangements as well as cash cost. The train moves the car for one section; it does not remove every driving task.",
+          "sourceIds": [
+            "cart",
+            "load",
+            "night"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Read vehicle conditions separately",
+      "paragraphs": [
+        {
+          "text": "VR publishes vehicle-space change and cancellation conditions that are distinct from the passenger arrangements. Check the current deadline, any cancellation cover and the effect of changing vehicle dimensions. Ask how the cabin and car components would be handled if you alter the trip. Keep their confirmations together but do not assume one request automatically changes both. This matters when comparing an inflexible low quote with a plan whose dates or vehicle may still change.",
+          "sourceIds": [
+            "cart",
+            "change",
+            "tickets"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Choose using a full journey total",
+      "paragraphs": [
+        {
+          "text": "Add the passenger rail booking, vehicle space, meals, station access, onward fuel and any hotel still required. Put it beside the genuine road or fly-and-rent alternative for the same stay and group. Compare usable time and the convenience of having your own car in Lapland. Before paying, verify the specific train, loading arrangements and vehicle acceptance. Choose the option that meets the itinerary at the best complete cost for your actual circumstances.",
+          "sourceIds": [
+            "cart",
+            "load",
+            "night"
+          ]
+        }
+      ]
+    }
+  ],
+  "businesses": [],
+  "sources": [
+    {
+      "id": "cart",
+      "url": "https://www.vr.fi/en/carcarrier",
+      "title": "VR: car-carrier trains",
+      "checkedAt": "2026-12-04T09:49:21.954Z"
+    },
+    {
+      "id": "night",
+      "url": "https://www.vr.fi/en/night-trains",
+      "title": "VR: night trains",
+      "checkedAt": "2026-12-04T09:49:21.954Z"
+    },
+    {
+      "id": "load",
+      "url": "https://www.vr.fi/en/night-trains/loading-a-car-to-train",
+      "title": "VR: car loading",
+      "checkedAt": "2026-12-04T09:49:21.954Z"
+    },
+    {
+      "id": "kolari",
+      "url": "https://www.vr.fi/en/railway-stations-and-routes/kolari",
+      "title": "VR: Kolari station",
+      "checkedAt": "2026-12-04T09:49:21.954Z"
+    },
+    {
+      "id": "rstation",
+      "url": "https://www.vr.fi/en/railway-stations-and-routes/rovaniemi",
+      "title": "VR: Rovaniemi station",
+      "checkedAt": "2026-12-04T09:49:21.954Z"
+    },
+    {
+      "id": "change",
+      "url": "https://www.vr.fi/en/customer-service",
+      "title": "VR: changes and cancellations",
+      "checkedAt": "2026-12-04T09:49:21.954Z"
+    },
+    {
+      "id": "tickets",
+      "url": "https://www.vr.fi/en/train-tickets",
+      "title": "VR: ticket conditions",
+      "checkedAt": "2026-12-04T09:49:21.954Z"
+    }
+  ],
+  "review": {
+    "approved": true,
+    "checkedAt": "2026-12-04T09:49:21.954Z",
+    "method": "manual-source-check",
+    "reviewer": "transport-research"
+  }
+}

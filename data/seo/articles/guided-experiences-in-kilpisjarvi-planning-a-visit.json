@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "id": "74146c4b1257a4b3",
+  "slug": "guided-experiences-in-kilpisjarvi-planning-a-visit",
+  "title": "Guided experiences in Kilpisjärvi: planning a visit",
+  "description": "Compare Kilpisjärvi guided experiences by activity format, participation and booking channel.",
+  "city": "Kilpisjärvi",
+  "country": "Finland",
+  "category": "activities",
+  "status": "published",
+  "createdAt": "2026-12-04T09:48:30.938Z",
+  "updatedAt": "2026-12-04T09:48:30.938Z",
+  "researchedAt": "2026-12-04T09:48:30.938Z",
+  "publishAt": "2026-12-04T15:16:32.802Z",
+  "intro": "Kilpisjärvi in Finnish Lapland has guided winter experiences ranging from snowshoe outings to snowmobile journeys and cultural visits. These are different ways to use a day, with different participation demands. Start by choosing the kind of experience your party wants, then check the date, transport and booking method for that particular operator.",
+  "selectionCriteria": "This guide uses Kilpissafaris' official programme and booking pages alongside Enontekiö's destination directory, checked on 4 December 2026. Listed seasons and starting prices are planning references. Request confirmation for your date rather than treating a directory entry as a reserved departure.",
+  "sections": [
+    {
+      "heading": "Choose the activity before comparing prices",
+      "paragraphs": [
+        {
+          "text": "Kilpissafaris lists a 2.5-hour Snowshoe Adventure and a two-hour Sámi Culture and Reindeer Herding experience, each with a published €95 per-person headline. Their descriptions and seasonal periods differ, so an identical starting amount does not make them interchangeable. Decide whether your group wants an active walk or a programme focused on reindeer and cultural interpretation, then read the selected product's current details.",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Snowmobile seating changes the quote",
+      "paragraphs": [
+        {
+          "text": "The operator's winter list separates sleigh-passenger, shared-driving and single-driving prices on several snowmobile programmes. Its Border of Three Countries example lists €120 as a sleigh passenger, €145 with shared driving and €205 with single driving. Check the chosen date and participation requirements rather than assuming the lowest amount means you will drive. If visiting a border area, ask which documents and conditions apply to the exact route.",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Use the correct booking channel",
+      "paragraphs": [
+        {
+          "text": "Kilpissafaris directs tour and e-fatbike buyers to its online shop. Its page says that snowmobile rental, other winter equipment and canoe or kayak hire use electronic forms on the relevant rental pages instead. An embedded calendar can require cookie consent, with a separate FareHarbor link also offered. If a form is used, wait for an explicit confirmation; submitting a request is not the same as completing a dated purchase.",
+          "sourceIds": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Look beyond one programme list",
+      "paragraphs": [
+        {
+          "text": "Enontekiö's official directory identifies several Kilpisjärvi guiding businesses, including Destination Kilpisjärvi, Cahkal Hotel, Kilpisjärvi Reindeer and Kilpissafaris. It describes different areas of work, from privately guided experiences to reindeer programmes and outdoor activities. Use that directory to identify a relevant provider, then open the provider's own current programme or contact it directly. The directory does not establish a common price, live calendar or shared booking policy.",
+          "sourceIds": [
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Clarify what your party needs",
+      "paragraphs": [
+        {
+          "text": "Send an enquiry containing dates, accommodation location, group size, children's ages and the preferred activity. Ask for the required experience, clothing, transport and total time away from your accommodation. For a private request, confirm whether an additional group fee applies and exactly which elements become exclusive. Choose a programme that fits the least experienced participant rather than relying solely on its activity label.",
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "text": "Keep the final confirmation with the meeting point and operator contact details, and leave flexibility for conditions affecting outdoor plans. Recheck the programme near departure, especially if your stay falls at the beginning or end of its advertised season. Separating a guided outing from equipment rental and regional travel makes the whole itinerary easier to assess and prevents an enquiry or directory listing from being mistaken for a confirmed reservation.",
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "businesses": [
+    {
+      "name": "Kilpissafaris",
+      "website": "https://www.kilpissafaris.fi/",
+      "summary": "Winter tour formats with separate online and rental enquiry channels.",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ],
+      "bookingMethod": "online"
+    },
+    {
+      "name": "Enontekiö Arctic Lapland",
+      "website": "https://enontekiolapland.com/en/",
+      "summary": "Official directory for identifying additional local guiding providers.",
+      "sourceIds": [
+        "s3"
+      ],
+      "bookingMethod": "unknown"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.kilpissafaris.fi/tour_category/winter-tours/",
+      "title": "Kilpissafaris: Winter experiences",
+      "checkedAt": "2026-12-04T09:48:30.938Z"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.kilpissafaris.fi/shop/",
+      "title": "Kilpissafaris: Tour and rental booking channels",
+      "checkedAt": "2026-12-04T09:48:30.938Z"
+    },
+    {
+      "id": "s3",
+      "url": "https://enontekiolapland.com/en/tourismservices/guided-tours/",
+      "title": "Enontekiö Arctic Lapland: Guiding companies in Kilpisjärvi",
+      "checkedAt": "2026-12-04T09:48:30.938Z"
+    }
+  ],
+  "review": {
+    "approved": true,
+    "checkedAt": "2026-12-04T09:48:30.938Z",
+    "method": "manual-source-check",
+    "reviewer": "business_index"
+  },
+  "verification": {
+    "sourceType": "official-primary-pages",
+    "proseWordCount": 490
+  },
+  "priceDataAsOf": "2026-12-04"
+}

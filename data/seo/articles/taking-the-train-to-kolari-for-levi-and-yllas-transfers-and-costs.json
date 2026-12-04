@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "id": "3f47b4a8cb8474f7",
+  "slug": "taking-the-train-to-kolari-for-levi-and-yllas-transfers-and-costs",
+  "title": "Taking the train to Kolari for Levi and Ylläs: transfers and costs",
+  "description": "Kolari can be a useful rail arrival point for a Levi or Ylläs holiday, but the station is not the resort. Compare the train and onward transfer together, us",
+  "city": "Lapland",
+  "country": "Finland",
+  "category": "transport",
+  "status": "published",
+  "createdAt": "2026-12-04T09:49:21.949Z",
+  "updatedAt": "2026-12-04T09:49:21.949Z",
+  "researchedAt": "2026-12-04T09:49:21.949Z",
+  "publishAt": "2026-12-04T15:17:56.802Z",
+  "intro": "Kolari can be a useful rail arrival point for a Levi or Ylläs holiday, but the station is not the resort. Compare the train and onward transfer together, using the exact accommodation address and the services offered for your arrival date.",
+  "selectionCriteria": "Official VR sources establish Kolari’s station facilities, night-train options and onward resort connections. Compare live ticket and transfer quotations for the same passengers and dates; no fixed fare or year-round departure frequency is assumed.",
+  "sections": [
+    {
+      "heading": "Search beyond the railway station",
+      "paragraphs": [
+        {
+          "text": "VR identifies Kolari as a night-train destination and describes onward connections towards Levi and Ylläs. Begin with the date and passenger group in the train search, then try the actual resort as the destination to inspect the connections offered. Record where the final bus or pickup will leave you. A ticket to Kolari station and a journey reaching your chalet are different amounts of travel, so keep them distinct in the comparison.",
+          "sourceIds": [
+            "night",
+            "laptrain"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Use the correct resort destination",
+      "paragraphs": [
+        {
+          "text": "Levi and the Ylläs area require different onward journeys. VR’s Lapland guide describes connections from Kolari to both and its station page identifies nearby destinations. Give the operator your exact accommodation address, particularly when deciding between a resort-centre stop and a private pickup. Avoid treating a broad destination name as a promise of door-to-door travel. Check whether a local final leg is still necessary and include its cost for the entire party.",
+          "sourceIds": [
+            "laptrain",
+            "kolari"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Check the station facilities before planning a wait",
+      "paragraphs": [
+        {
+          "text": "VR lists Kolari station at Asematie 7 and says its waiting hall operates around train-service days and times. The station page also states that luggage lockers are unavailable. Plan any wait between your train and accommodation accordingly, especially if you have several cases or skis. Ask the onward operator about the meeting point and ask the accommodation about storing bags. Do not build an itinerary around facilities the station does not list.",
+          "sourceIds": [
+            "kolari",
+            "lug"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Compare a connecting bus with a private pickup",
+      "paragraphs": [
+        {
+          "text": "Check the bus connection offered for the train and your resort, then request a comparable private-transfer quote if needed. Use the same passenger list, luggage and destination for both. Ask whether the service is tied to the train’s actual arrival and how delays are handled. For a private pickup, confirm vehicle capacity and child seats. A comparison is complete only when you understand the final stop and whether another local journey remains.",
+          "sourceIds": [
+            "laptrain",
+            "kolari"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Add the rail accommodation and luggage needs",
+      "paragraphs": [
+        {
+          "text": "Price the actual seat or cabin arrangement available for your party. VR’s night-train and luggage guidance explains cabin choices and storage, including skis and larger items. Confirm any relevant details with the transfer operator as well, because a rail allowance does not establish a vehicle’s capacity. Include meals and an additional hotel only if your selected itinerary needs them. A general advertised cabin starting price does not establish your total trip cost.",
+          "sourceIds": [
+            "night",
+            "lug",
+            "tickets"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Choose the complete resort journey",
+      "paragraphs": [
+        {
+          "text": "Make separate totals for Levi and your chosen Ylläs-area accommodation if you are comparing both. Include the train, cabin requirements, onward tickets or pickup, any final local journey and the arrangements for returning to Kolari. Check change and cancellation conditions before paying. Refresh the actual train and transfer availability together, then retain their confirmations. Select the lowest suitable complete journey that gets your group and bags to the intended accommodation at a workable time.",
+          "sourceIds": [
+            "tickets",
+            "laptrain",
+            "kolari"
+          ]
+        }
+      ]
+    }
+  ],
+  "businesses": [],
+  "sources": [
+    {
+      "id": "night",
+      "url": "https://www.vr.fi/en/night-trains",
+      "title": "VR: night trains",
+      "checkedAt": "2026-12-04T09:49:21.949Z"
+    },
+    {
+      "id": "laptrain",
+      "url": "https://www.vr.fi/en/to-lapland-by-train",
+      "title": "VR: Lapland rail connections",
+      "checkedAt": "2026-12-04T09:49:21.949Z"
+    },
+    {
+      "id": "kolari",
+      "url": "https://www.vr.fi/en/railway-stations-and-routes/kolari",
+      "title": "VR: Kolari station",
+      "checkedAt": "2026-12-04T09:49:21.949Z"
+    },
+    {
+      "id": "lug",
+      "url": "https://www.vr.fi/en/facilities-and-services/luggage",
+      "title": "VR: luggage and skis",
+      "checkedAt": "2026-12-04T09:49:21.949Z"
+    },
+    {
+      "id": "tickets",
+      "url": "https://www.vr.fi/en/train-tickets",
+      "title": "VR: ticket conditions",
+      "checkedAt": "2026-12-04T09:49:21.949Z"
+    }
+  ],
+  "review": {
+    "approved": true,
+    "checkedAt": "2026-12-04T09:49:21.949Z",
+    "method": "manual-source-check",
+    "reviewer": "transport-research"
+  }
+}

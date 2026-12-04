@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "id": "e10e2ee857f991fa",
+  "slug": "where-to-stay-in-yllas-akaslompolo-and-yllasjarvi",
+  "title": "Where to stay in Ylläs: Äkäslompolo and Ylläsjärvi",
+  "city": "Ylläs",
+  "category": "accommodation",
+  "description": "Choose a Ylläs base by comparing the two villages, accommodation formats and published arrival information.",
+  "intro": "For a stay in Ylläs, Finnish Lapland, the accommodation address is part of the itinerary. Äkäslompolo and Ylläsjärvi lie on different sides of the fell. Begin with the activities and services you want nearby, then compare the actual property and room type rather than choosing from a destination name alone.",
+  "selectionCriteria": "This guide uses official destination and hotel pages to explain location and accommodation choices. The two hotel examples illustrate different bases; they are not ranked, and no room availability has been checked.",
+  "sections": [
+    {
+      "heading": "Choose the side of the fell before comparing rooms",
+      "paragraphs": [
+        {
+          "text": "Visit Ylläs identifies Äkäslompolo and Ylläsjärvi as the area’s two villages, on opposite sides of Ylläs fell. Its arrival information links to connections from Kolari railway station and Kittilä Airport. Before reserving a property, check which village and stop your intended connection serves. A ticket to the wider Ylläs area is not by itself a complete plan for reaching an individual cabin.",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The destination page also links to local transport information. Use that alongside the property address when you decide whether to travel independently or arrange a transfer. Ask the accommodation provider to clarify the final arrival instructions if your flight or train reaches the area outside your expected reception hours.",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Äkäslompolo: compare apartments and cabins at property level",
+      "paragraphs": [
+        {
+          "text": "Lapland Hotels Äkäshotelli’s accommodation page places its apartments and cabins in Äkäslompolo near ski trails and hiking paths. It distinguishes apartments within the hotel grounds from cabins nearby. The page advertises kitchens and private saunas for these accommodation formats. This is a useful example when you want to compare a self-catering stay with a conventional room-based holiday.",
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "text": "Read the details of the exact category before relying on a feature. The property publishes specific information about bed linen, cleaning, pet-friendly accommodation and reserving a pet room. Confirm the category and any requested arrangement during booking, rather than treating a hotel’s broad list of services as proof that every unit suits your party.",
+          "sourceIds": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Ylläsjärvi: distinguish the village from a slope-side address",
+      "paragraphs": [
+        {
+          "text": "Lapland Hotels Saaga places itself beside the southern slopes of Ylläs and publishes its own distances to the gondola and Ylläsjärvi village. That distinction is useful: a property described as being in the Ylläsjärvi area is not necessarily beside every village service. Compare the actual address with the places where you expect to spend your mornings and evenings.",
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "text": "Saaga’s page describes a spa hotel with restaurants and publishes arrival, parking and Ski Bus information. If those services affect your choice, read the current property details and the room or apartment conditions before reserving. Ask what is included in your selected booking, instead of assuming that access to every advertised hotel service follows automatically from the property name.",
+          "sourceIds": [
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Compare the whole stay, not just the headline accommodation type",
+      "paragraphs": [
+        {
+          "text": "A practical comparison records the exact unit, village, arrival route and arrangements you need. Äkäshotelli distinguishes apartments from nearby cabins and publishes category-specific notes; Saaga separates its slope-side location from the village and lists transport details. Use those differences to make a shortlist that matches your plans, then compare the terms of the particular booking.",
+          "sourceIds": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "text": "Before paying, resolve any uncertain arrival instructions through the property’s published contact route. Keep those instructions with the confirmed address and accommodation category. For either side of Ylläs, the final step is the same: connect your chosen place to the transport you will use, rather than assuming every Ylläs-labelled stay has the same access.",
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "businesses": [
+    {
+      "name": "Lapland Hotels Äkäshotelli",
+      "website": "https://www.laplandhotels.com/en/hotels-and-destinations/yllas/lapland-hotels-akashotelli",
+      "summary": "Äkäslompolo accommodation with apartment and cabin formats.",
+      "sourceIds": [
+        "s2"
+      ],
+      "bookingMethod": "online"
+    },
+    {
+      "name": "Lapland Hotels Saaga",
+      "website": "https://www.laplandhotels.com/en/hotels-and-destinations/yllas/lapland-hotels-saaga",
+      "summary": "Slope-side hotel in the Ylläsjärvi area publishing detailed arrival information.",
+      "sourceIds": [
+        "s3"
+      ],
+      "bookingMethod": "online"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://yllas.fi/en/info/arrival/",
+      "title": "Visit Ylläs: villages and arrival connections",
+      "checkedAt": "2026-12-04T09:33:00.892Z"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.laplandhotels.com/en/hotels-and-destinations/yllas/lapland-hotels-akashotelli/accommodation",
+      "title": "Äkäshotelli: accommodation formats and conditions",
+      "checkedAt": "2026-12-04T09:33:00.892Z"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.laplandhotels.com/en/hotels-and-destinations/yllas/lapland-hotels-saaga",
+      "title": "Saaga: location, accommodation and arrival information",
+      "checkedAt": "2026-12-04T09:33:00.892Z"
+    }
+  ],
+  "country": "Finland",
+  "status": "published",
+  "createdAt": "2026-12-04T09:34:54.747Z",
+  "updatedAt": "2026-12-04T09:34:54.747Z",
+  "researchedAt": "2026-12-04T09:34:54.747Z",
+  "publishAt": "2026-12-04T15:18:26.802Z",
+  "review": {
+    "approved": true,
+    "checkedAt": "2026-12-04T09:34:54.747Z",
+    "method": "manual-source-check",
+    "reviewer": "business_index"
+  },
+  "verification": {
+    "sourceType": "official-primary-pages",
+    "date": "2026-12-04",
+    "proseWordCount": 530
+  }
+}

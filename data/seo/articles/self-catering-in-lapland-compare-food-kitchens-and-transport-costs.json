@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "id": "8a937928ea62531b",
+  "slug": "self-catering-in-lapland-compare-food-kitchens-and-transport-costs",
+  "title": "Self-catering in Lapland: compare food, kitchens and transport costs",
+  "description": "Assess whether self-catering fits a Lapland trip by checking the exact kitchen, meal plans, shopping journeys and included services.",
+  "city": "Lapland",
+  "country": "Finland",
+  "category": "accommodation",
+  "status": "published",
+  "createdAt": "2026-12-04T09:47:08.929Z",
+  "updatedAt": "2026-12-04T09:47:08.929Z",
+  "researchedAt": "2026-12-04T09:47:08.929Z",
+  "publishAt": "2026-12-04T15:17:40.802Z",
+  "intro": "Self-catering is most useful when the accommodation’s kitchen matches meals you genuinely intend to prepare. Start with a simple food plan and the actual facilities in the selected room or cabin. Then compare groceries, shopping journeys and the time you will spend cooking with a stay that includes some meals. A kitchenette, shared kitchen and full kitchen should be checked as different products.",
+  "selectionCriteria": "Official accommodation, destination and transport pages inform this practical comparison. Examples are not a live-price ranking or a claim that one property is always cheapest.",
+  "sections": [
+    {
+      "heading": "Verify the kitchen in the selected unit",
+      "paragraphs": [
+        {
+          "text": "Visit Inari’s FAQ says there is no communal guest kitchen at Hotel Inari or Holiday Village Inari, although many cabins have their own kitchen arrangements. This is a useful reminder to verify the exact category. A property that sells kitchen-equipped cabins may also sell ordinary rooms. Ask for the equipment you need: cooking surface, microwave or oven, refrigerator, utensils and dining places. Do not infer a self-catering setup from the presence of a kettle, a cabin photograph or the facilities described for a different room.",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Check whether a shared facility is seasonal",
+      "paragraphs": [
+        {
+          "text": "Kilpisjärven Retkeilykeskus’s FAQ identifies a shared kitchen available during summer and kitchenettes in its cabins. A meal plan based on a communal facility therefore needs a date-specific check. Ask whether the kitchen is open during your stay, how access works and which equipment is shared. If you have an early departure or return late from an outing, verify the opening arrangements too. Choose food that you can prepare with the confirmed equipment rather than buying ingredients for facilities you have only assumed are present.",
+          "sourceIds": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Compare a more complete apartment kitchen",
+      "paragraphs": [
+        {
+          "text": "Suomen Latu Kiilopää describes holiday apartments with a kitchenette or kitchen and identifies linen, towels and final cleaning among their inclusions. Use a property-specific list like this to compare an apartment quote with a room or cabin elsewhere. Ask whether the appliances fit your planned meals and whether the refrigerator can hold the groceries your party needs. Consider the dining and living arrangement as well as the cooking equipment, especially when additional guests sleep on a sofa bed or use part of the shared space.",
+          "sourceIds": [
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Estimate the meals you will actually replace",
+      "paragraphs": [
+        {
+          "text": "Plan breakfast, lunch and dinner separately for each day. Your itinerary may include meals with an activity, restaurant visits or a departure before breakfast, so subtract those before estimating grocery needs. Add a first shopping trip and consider food storage, leftovers and the last day’s departure. Avoid treating every meal cooked as a saving of a restaurant’s most expensive menu item. Compare realistic choices that your party would otherwise make, and keep the accommodation price separate so you can see whether the kitchen itself justifies a higher room quote.",
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Choose the arrangement with workable logistics",
+      "paragraphs": [
+        {
+          "text": "Request the exact address, check-in instructions and nearest practical shopping option from the accommodation. Work out how the food reaches the property and whether another journey is needed during the stay. Ask what supplies are already provided and what cleaning tasks remain before departure. For a brief visit, a modest kitchen used for breakfasts can be enough; a longer stay may justify more space and equipment. Choose the combination that fits your days, rather than assuming that all self-catering accommodation produces the same food savings or the same level of convenience.",
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "businesses": [
+    {
+      "name": "Suomen Latu Kiilopää",
+      "website": "https://www.kiilopaa.fi/en/accommodation/holiday-apartments",
+      "summary": "Apartments with kitchen facilities and stated linen and cleaning inclusions.",
+      "sourceIds": [
+        "s3"
+      ],
+      "bookingMethod": "online"
+    },
+    {
+      "name": "Kilpisjärven Retkeilykeskus",
+      "website": "https://www.kilpisjarvicamping.com/accommodation",
+      "summary": "Cabins and shared facilities with seasonal distinctions.",
+      "sourceIds": [
+        "s2"
+      ],
+      "bookingMethod": "online"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://visitinari.fi/frequently-asked-question/",
+      "title": "Visit Inari: accommodation FAQ",
+      "checkedAt": "2026-12-04T09:47:08.929Z"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.kilpisjarvicamping.com/about-us/frequently-asked-questions.html",
+      "title": "Kilpisjärven Retkeilykeskus: FAQ",
+      "checkedAt": "2026-12-04T09:47:08.929Z"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.kiilopaa.fi/en/accommodation/holiday-apartments",
+      "title": "Kiilopää: holiday apartments",
+      "checkedAt": "2026-12-04T09:47:08.929Z"
+    }
+  ],
+  "review": {
+    "approved": true,
+    "method": "manual-source-check",
+    "reviewer": "accommodation-research",
+    "checkedAt": "2026-12-04T09:47:08.929Z"
+  }
+}

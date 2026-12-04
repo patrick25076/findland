@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "id": "d12df97aa42190d8",
+  "slug": "lapland-without-a-car-compare-trains-buses-and-transfers",
+  "status": "published",
+  "createdAt": "2026-12-04T09:33:50.003620Z",
+  "updatedAt": "2026-12-04T09:33:50.003620Z",
+  "publishAt": "2026-12-04T15:17:04.802Z",
+  "researchedAt": "2026-12-04T09:33:50.003620Z",
+  "country": "Finland",
+  "businesses": [],
+  "review": {
+    "approved": true,
+    "checkedAt": "2026-12-04T09:33:50.003620Z",
+    "method": "manual-source-check",
+    "reviewer": "travel-research"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.visitrovaniemi.fi/plan/getting-around/",
+      "title": "Visit Rovaniemi: local transport and airport connections",
+      "checkedAt": "2026-12-04T09:33:50.003620Z"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.vr.fi/en/to-lapland-by-train",
+      "title": "VR: northern stations and onward resort buses",
+      "checkedAt": "2026-12-04T09:33:50.003620Z"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.matkahuolto.fi/passengers/timetables",
+      "title": "Matkahuolto: timetables, stops and tickets",
+      "checkedAt": "2026-12-04T09:33:50.003620Z"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.levi.fi/en/info/services/transfers-and-car-rental/",
+      "title": "Visit Levi: transfers and local transport",
+      "checkedAt": "2026-12-04T09:33:50.003620Z"
+    },
+    {
+      "id": "s5",
+      "url": "https://laplandnorth.fi/en/how-to-get-here/",
+      "title": "Lapland North: airport and regional travel options",
+      "checkedAt": "2026-12-04T09:33:50.003620Z"
+    }
+  ],
+  "title": "Lapland without a car: compare trains, buses and transfers",
+  "city": "Lapland",
+  "category": "transport",
+  "description": "Plan a car-free Lapland trip by connecting the right train or airport with dated buses, local services and realistic transfers.",
+  "intro": "A car-free Lapland holiday starts with the accommodation address and the journeys you need each day. Compare trains, buses and transfers as a complete travel chain, with particular attention to the final leg. A destination can be reachable by public transport without every remote property or early activity meeting point being served by the same ticket.",
+  "selectionCriteria": "We reviewed VR's Lapland connections, Matkahuolto, and official transport guidance for Rovaniemi, Levi and northern Lapland. No route timetable or fare is guaranteed by this guide; check the actual date, stop, passenger requirements and operator conditions before buying.",
+  "sections": [
+    {
+      "heading": "Choose a base that supports the journey",
+      "paragraphs": [
+        {
+          "text": "List the places you need to reach: accommodation, groceries or restaurants, activity meeting points and your departure station or airport. Visit Rovaniemi describes a compact centre alongside transport needs outside town. That distinction is useful when comparing stays. A central property and a remote lodge may offer different experiences, but the cost and time of their daily journeys belong in the accommodation decision.",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Ask the accommodation which stop or pickup point serves the address and whether it offers a transfer. Get the schedule, price, booking requirement and luggage arrangements for the exact service. Lapland North distinguishes airport buses, pre-booked transfers and other transport options, with seasonal differences. Treat a host's confirmed arrangement and a general destination bus description as different levels of information when deciding how much remains to organize.",
+          "sourceIds": [
+            "s5"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Connect the train to the destination",
+      "paragraphs": [
+        {
+          "text": "VR's Lapland guide describes northern rail endpoints and onward buses to several resorts. Search the final destination where the system offers that option, then check every segment it returns. A train ticket ending at Rovaniemi is not itself a journey to every resort in Lapland. Compare departure and arrival stations, the transfer interval and the location of the bus stop before choosing a cheaper-looking rail endpoint.",
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "text": "Use Matkahuolto to investigate the relevant bus route on your actual date. Its tools support timetable searches and comparison between bus operators. Check the precise stop names, travel direction, passenger selection and last useful departure. Save the operator and ticket information as well as a route screenshot. A connection that worked in a previous winter guide may not be the same service for your travel day.",
+          "sourceIds": [
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Plan local journeys as carefully as arrival",
+      "paragraphs": [
+        {
+          "text": "Levi's destination information links airport transfers and buses connecting with Kolari's night trains, and describes local seasonal transport. Check the current timetable and stop near your chosen stay. For a party traveling together, compare the sum of individual tickets with a quoted private transfer. Include child seats, unusual luggage or a second local journey where needed, instead of assuming either public or private transport always costs less.",
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "text": "Confirm whether each booked activity starts at an office, collects from accommodation or offers a paid transfer. Keep the pickup details separate from the wider arrival plan, because they may be operated by different businesses. For northern Lapland, the regional tourism guidance describes a combination of airport services and road connections. Match those services to one sensible base rather than building a week around frequent unverified cross-region transfers.",
+          "sourceIds": [
+            "s4",
+            "s5"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Compare total cost and keep a fallback",
+      "paragraphs": [
+        {
+          "text": "Add all necessary transport for the party, including arrival, departure and the trips created by your daily plans. Compare that with the full quoted cost of a rental car only if you would actually use one, including the applicable extras. Keep a practical fallback for a missed connection or an unavailable pickup. A car-free plan works best when the travel chain is confirmed end to end, not when it relies on a general claim that buses run everywhere.",
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    }
+  ]
+}

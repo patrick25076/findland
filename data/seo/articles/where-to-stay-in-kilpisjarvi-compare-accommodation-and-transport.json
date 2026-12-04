@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "id": "078be46922c52e4d",
+  "slug": "where-to-stay-in-kilpisjarvi-compare-accommodation-and-transport",
+  "title": "Where to stay in Kilpisjärvi: compare accommodation and transport",
+  "description": "Compare Kilpisjärvi rooms, lakeside cabins and Tundrea apartments with kitchen, linen and arrival arrangements clearly separated.",
+  "city": "Kilpisjärvi",
+  "country": "Finland",
+  "category": "accommodation",
+  "status": "published",
+  "createdAt": "2026-12-04T09:45:02.184Z",
+  "updatedAt": "2026-12-04T09:45:02.184Z",
+  "researchedAt": "2026-12-04T09:45:02.184Z",
+  "publishAt": "2026-12-04T15:18:18.802Z",
+  "intro": "In Kilpisjärvi, the important budget question is how the accommodation supports the trip you intend to take. A room with breakfast, a simple cabin and an apartment with a full kitchen can each be sensible in different circumstances. Compare the exact sleeping arrangement, included services and travel needs before choosing on the basis of a nightly headline price.",
+  "selectionCriteria": "Official accommodation, destination and transport pages inform this practical comparison. Examples are not a live-price ranking or a claim that one property is always cheapest.",
+  "sections": [
+    {
+      "heading": "Compare a room and cabin at the same operator",
+      "paragraphs": [
+        {
+          "text": "Kilpisjärven Retkeilykeskus publishes both rooms and lakeside cabins. Its room information includes private bathrooms, breakfast and shared sauna access, while its cabin description identifies bunk beds, a kitchenette and private bathroom facilities. This gives you a practical comparison without assuming that a cabin is simply a larger hotel room. Ask for the exact sleeping layout and room category. For several adults, decide whether bunk beds and a shared living area suit the group before treating the larger stated capacity as a budget advantage.",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Check an apartment alternative",
+      "paragraphs": [
+        {
+          "text": "Tundrea describes apartments with kitchens and private saunas in several settings around its resort. The operator’s apartment page lists practical equipment such as cooking appliances, dishware and a drying cabinet for the described apartments. Compare the precise unit and location rather than assuming every product has an identical layout. A kitchen can support longer stays, while separate sleeping and living areas may matter to a family. Ask for a floor plan and a complete price for your real guest count, including any needed extra bedding or child equipment.",
+          "sourceIds": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Do not assume linen is included in every product",
+      "paragraphs": [
+        {
+          "text": "Retkeilykeskus’s FAQ distinguishes its room arrangements from cabin linen arrangements, with room bedding included and separate cabin linen rental described. This is a useful example of why quotes need to be compared after all required selections. Ask about towels and whether the beds are made on arrival as well. If you plan to bring linen, confirm that this is allowed for the selected booking. Compare the final cost and baggage implications rather than subtracting an assumed linen charge from an unrelated accommodation offer.",
+          "sourceIds": [
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Verify the kitchen you will actually use",
+      "paragraphs": [
+        {
+          "text": "The same FAQ describes a shared kitchen available during summer and small kitchenettes in the cabins. That distinction matters if your plan depends on preparing all meals during a different season. Tundrea’s apartments offer another self-catering model with their own kitchen equipment. Before buying food, ask what is available in the specific unit and whether a shared facility is operating on your dates. Match the facilities to simple meals you intend to prepare, and include the practical shopping journey in your plan.",
+          "sourceIds": [
+            "s3",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Confirm arrival, departure and the full total",
+      "paragraphs": [
+        {
+          "text": "Send the accommodation your arrival point, expected time and party details. Ask how you will reach the entrance, obtain keys and manage a delayed journey, then check the departure arrangements too. Do not infer a transfer from a cabin’s lakeside location or from the availability of other resort services. Request one total for accommodation and compulsory extras, with any transport priced explicitly. Compare written cancellation terms on the same basis. The resulting shortlist will show whether a room, cabin or apartment fits your Kilpisjärvi trip without inventing a cheapest-property ranking.",
+          "sourceIds": [
+            "s1",
+            "s3",
+            "s2"
+          ]
+        }
+      ]
+    }
+  ],
+  "businesses": [
+    {
+      "name": "Kilpisjärven Retkeilykeskus",
+      "website": "https://www.kilpisjarvicamping.com/accommodation",
+      "summary": "Room and lakeside cabin accommodation with published facility distinctions.",
+      "sourceIds": [
+        "s1"
+      ],
+      "bookingMethod": "online"
+    },
+    {
+      "name": "Tundrea",
+      "website": "https://tundrea.com/en/majoitustyypit/apartment-accommodation",
+      "summary": "Apartment accommodation with kitchens and private saunas.",
+      "sourceIds": [
+        "s2"
+      ],
+      "bookingMethod": "online"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.kilpisjarvicamping.com/accommodation",
+      "title": "Kilpisjärven Retkeilykeskus: accommodation",
+      "checkedAt": "2026-12-04T09:45:02.184Z"
+    },
+    {
+      "id": "s2",
+      "url": "https://tundrea.com/en/majoitustyypit/apartment-accommodation",
+      "title": "Tundrea: apartments",
+      "checkedAt": "2026-12-04T09:45:02.184Z"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.kilpisjarvicamping.com/about-us/frequently-asked-questions.html",
+      "title": "Kilpisjärven Retkeilykeskus: FAQ",
+      "checkedAt": "2026-12-04T09:45:02.184Z"
+    }
+  ],
+  "review": {
+    "approved": true,
+    "method": "manual-source-check",
+    "reviewer": "accommodation-research",
+    "checkedAt": "2026-12-04T09:45:02.184Z"
+  }
+}

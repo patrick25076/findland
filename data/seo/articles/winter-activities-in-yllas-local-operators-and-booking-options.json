@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "id": "1731c1d2bf29de97",
+  "slug": "winter-activities-in-yllas-local-operators-and-booking-options",
+  "title": "Winter activities in Ylläs: local operators and booking options",
+  "city": "Ylläs",
+  "category": "yllas-activities",
+  "description": "Compare guided winter outings, direct enquiries and transport arrangements in Ylläs using official operator and destination information.",
+  "intro": "A winter visit to Ylläs in Finnish Lapland can combine guided activities with time on the area’s routes. To keep the plan realistic, compare the activity, the starting point and the booking method together. Two local operators illustrate why an online catalogue and an actual reservation are different things.",
+  "selectionCriteria": "This guide draws on official operator programmes and Visit Ylläs information. It compares published choices without ranking businesses, checking live availability or assuming that every winter route is open.",
+  "sections": [
+    {
+      "heading": "Ylläs Experiences: direct enquiries are part of the service",
+      "paragraphs": [
+        {
+          "text": "Ylläs Experiences lists winter options including snowshoeing, guided skiing, ice fishing, husky safaris, reindeer visits and private guiding. Its day-tour page explicitly says email is the easiest way to obtain information and book. Only a small share of trips is available for online booking. If the activity you want does not appear in an online calendar, a direct enquiry is therefore a normal next step.",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The operator also invites questions about customization. Explain your preferred activity, dates, party and any transport questions together, so the reply can address a specific plan. A catalogue entry is evidence that the operator advertises a format, not that it has a departure suitable for your group on a particular day.",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Seven Fells Up: compare effort, meeting points and booking deadlines",
+      "paragraphs": [
+        {
+          "text": "Seven Fells Up publishes a winter week programme containing snowshoe trips, beginner cross-country lessons and evening outings. The listings distinguish durations and difficulty levels. Use those differences to choose an appropriate outing before comparing it with a short introduction or a longer fell trip from another operator. Ask about any difficulty label you do not understand.",
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "text": "Its programme gives different reservation deadlines for northern-lights trips and other excursions. It also distinguishes the normal snowshoe meeting point from the starting point for ski lessons, and says cabin pickup can be arranged. Check the instructions for the exact activity. Do not assume one address or one booking deadline applies to every item in the programme.",
+          "sourceIds": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Check the route status before planning an independent activity",
+      "paragraphs": [
+        {
+          "text": "Visit Ylläs explains that early-winter ski tracks open gradually as snow conditions allow. Its outdoor guide distinguishes preparatory grooming from a track officially open for skiing, and directs visitors to the digital map. This is useful context when you are deciding between an independent outing, equipment rental and a guided programme.",
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "text": "The same guidance explains that creating winter walking and biking trails requires different snow conditions from preparing ski tracks. A snowy-looking landscape should not be used as evidence that a specific route is ready. Check the current map and choose the route category matching your activity, then ask a local provider if the information leaves an important uncertainty.",
+          "sourceIds": [
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Match the activity to your village and transport",
+      "paragraphs": [
+        {
+          "text": "The winter Ski Bus links Äkäslompolo, Ylläsjärvi and the ski resort, according to Visit Ylläs. The destination page warns that some departures cover only part of the route. Before booking an outing on the other side of the fell, check the exact stops and direction for both your outward and return journey.",
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "text": "Keep any operator-arranged pickup separate from the public bus plan. Seven Fells Up publishes activity-specific meeting arrangements, while Ylläs Experiences encourages a direct discussion of the trip you want. Confirm where you must be ready and how the day finishes before adding another reservation. That keeps the choice of winter activity connected to the transport you will actually use.",
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s4"
+          ]
+        }
+      ]
+    }
+  ],
+  "businesses": [
+    {
+      "name": "Ylläs Experiences",
+      "website": "https://yllasexperiences.com",
+      "summary": "Guided winter activities and customized outings, with email as the main booking route.",
+      "sourceIds": [
+        "s1"
+      ],
+      "bookingMethod": "email"
+    },
+    {
+      "name": "Seven Fells Up",
+      "website": "https://sevenfellsup.com",
+      "summary": "Winter programme with varied trip lengths and activity-specific meeting information.",
+      "sourceIds": [
+        "s2"
+      ],
+      "bookingMethod": "online"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://yllasexperiences.com/en/day-tours",
+      "title": "Ylläs Experiences: day tours and booking methods",
+      "checkedAt": "2026-12-04T09:30:14.014Z"
+    },
+    {
+      "id": "s2",
+      "url": "https://sevenfellsup.com/week-programme/",
+      "title": "Seven Fells Up: winter week programme",
+      "checkedAt": "2026-12-04T09:30:14.014Z"
+    },
+    {
+      "id": "s3",
+      "url": "https://yllas.fi/en/early-winter-outdoor-guide-to-yllas/",
+      "title": "Visit Ylläs: early-winter route guidance",
+      "checkedAt": "2026-12-04T09:30:14.014Z"
+    },
+    {
+      "id": "s4",
+      "url": "https://yllas.fi/en/info/getting-around-in-yllas/",
+      "title": "Visit Ylläs: local transport and Ski Bus",
+      "checkedAt": "2026-12-04T09:30:14.014Z"
+    }
+  ],
+  "country": "Finland",
+  "status": "published",
+  "createdAt": "2026-12-04T09:34:54.747Z",
+  "updatedAt": "2026-12-04T09:34:54.747Z",
+  "researchedAt": "2026-12-04T09:34:54.747Z",
+  "publishAt": "2026-12-04T15:18:28.802Z",
+  "review": {
+    "approved": true,
+    "checkedAt": "2026-12-04T09:34:54.747Z",
+    "method": "manual-source-check",
+    "reviewer": "business_index"
+  },
+  "verification": {
+    "sourceType": "official-primary-pages",
+    "date": "2026-12-04",
+    "proseWordCount": 527
+  }
+}

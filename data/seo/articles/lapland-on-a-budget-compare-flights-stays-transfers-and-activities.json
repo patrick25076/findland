@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "id": "f17568319e58e7b8",
+  "slug": "lapland-on-a-budget-compare-flights-stays-transfers-and-activities",
+  "status": "published",
+  "createdAt": "2026-12-04T09:32:31.496756Z",
+  "updatedAt": "2026-12-04T09:32:31.496756Z",
+  "publishAt": "2026-12-04T15:17:00.802Z",
+  "researchedAt": "2026-12-04T09:32:31.496756Z",
+  "country": "Finland",
+  "businesses": [],
+  "review": {
+    "approved": true,
+    "checkedAt": "2026-12-04T09:32:31.496756Z",
+    "method": "manual-source-check",
+    "reviewer": "travel-research"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.finavia.fi/en/airports/lapland-airports",
+      "title": "Finavia: Lapland airports",
+      "checkedAt": "2026-12-04T09:32:31.496756Z"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.levi.fi/en/news-and-stories/lapland-on-a-budget-your-complete-levi-guide-2026/",
+      "title": "Visit Levi: budget planning guide",
+      "checkedAt": "2026-12-04T09:32:31.496756Z"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.levi.fi/en/info/general/faq/",
+      "title": "Visit Levi: accommodation and travel FAQ",
+      "checkedAt": "2026-12-04T09:32:31.496756Z"
+    },
+    {
+      "id": "s4",
+      "url": "https://blissadventure.fi/activity/scenic-snowshoeing-on-the-top-of-pyha-fell/",
+      "title": "Bliss Adventure: snowshoe tour inclusions and extras",
+      "checkedAt": "2026-12-04T09:32:31.496756Z"
+    },
+    {
+      "id": "s5",
+      "url": "https://www.matkahuolto.fi/passengers/timetables",
+      "title": "Matkahuolto: timetables and ticket comparison",
+      "checkedAt": "2026-12-04T09:32:31.496756Z"
+    },
+    {
+      "id": "s6",
+      "url": "https://www.vr.fi/en/night-trains",
+      "title": "VR: night train travel",
+      "checkedAt": "2026-12-04T09:32:31.496756Z"
+    }
+  ],
+  "title": "Lapland on a budget: compare flights, stays, transfers and activities",
+  "city": "Lapland",
+  "category": "trip-planning",
+  "description": "Build a Lapland budget from comparable quotes for transport, accommodation, meals and the experiences you actually want.",
+  "intro": "Start a Lapland budget with a trip you would enjoy, then compare ways of delivering it. A very cheap flight, an isolated cabin and several activity pickups may form an expensive combination once added together. The aim is to identify the best complete option for your group, with optional comforts separated from the essentials.",
+  "selectionCriteria": "Our checklist draws on official airport, accommodation, rail and activity information. It uses no live fare quotes or universal savings percentages. Prices, package inclusions and dates must come from the provider you are considering, not from an old headline price.",
+  "sections": [
+    {
+      "heading": "Use one worksheet for the entire party",
+      "paragraphs": [
+        {
+          "text": "Create rows for arrival travel, required baggage, both airport or station transfers, accommodation, meals and your main activities. Enter the full amount your party must pay before dividing it per person. Finavia lists several Lapland airports serving different destinations; changing the arrival airport can also change the road journey. Keep that consequence in the same comparison, rather than evaluating an air ticket in isolation.",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "text": "For a package and an independently planned trip, compare the same dates, occupancy and experiences. Visit Levi's budget guidance discusses self-catering and different transport choices, but those suggestions are a shortlist to test, not evidence that every independent booking is cheaper. List included services and anything you must add. A package that includes a required transfer and clothing may compare differently after those items are priced separately.",
+          "sourceIds": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Check the stay beyond its nightly rate",
+      "paragraphs": [
+        {
+          "text": "Accommodation charges need checking at property level. Visit Levi's FAQ explains that linen, cleaning and seasonal inclusions depend on the stay and its terms. Obtain the final booking total for the whole period and party. Ask about any required service charge, key collection arrangement or late arrival issue before paying. Comparing the complete reservation avoids treating a partial nightly amount as the cost of the holiday.",
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "text": "If self-catering appeals, check the kitchen, location and practical access to groceries instead of assuming every cabin offers the same setup. Put a realistic food allowance into your plan and reserve a restaurant budget for the meals that matter to you. Also price travel between the property and activities. A lower room rate can be worthwhile, but only if the resulting timetable and transport bill still work.",
+          "sourceIds": [
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Compare activities on equal terms",
+      "paragraphs": [
+        {
+          "text": "Ask what the quoted experience includes: activity duration, equipment, warm clothing, transfers, meals and group size. The Bliss Adventure snowshoe product in Pyhä is a useful example because it separates included guiding and equipment from some additional services. Apply that question set to the activities you are choosing. A short experience and a longer private trip are different products, even if both carry the same activity name.",
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "text": "Choose the experiences you would most regret missing, then allow time for simpler local plans between them. For transport, price both a shared service and a private option for your actual group where available. Matkahuolto lets travelers research dated connections, while VR offers a distinct overnight journey to northern stations. Neither a bus nor a cabin should be labeled cheaper until the full party's current quote has been compared.",
+          "sourceIds": [
+            "s5",
+            "s6"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Keep room for changes",
+      "paragraphs": [
+        {
+          "text": "Add a separate reserve for changes you might reasonably need, such as a different transfer after a schedule change. Do not spend that reserve twice by also treating every optional upgrade as essential. Before booking, refresh the large quotes and read the terms for each component. The outcome should be a total you can afford and explain, rather than a claimed saving against an itinerary with different dates, services or travelers.",
+          "sourceIds": [
+            "s3",
+            "s4",
+            "s5"
+          ]
+        }
+      ]
+    }
+  ]
+}

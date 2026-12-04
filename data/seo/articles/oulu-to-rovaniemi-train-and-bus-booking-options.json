@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "id": "8257692764e41251",
+  "slug": "oulu-to-rovaniemi-train-and-bus-booking-options",
+  "title": "Oulu to Rovaniemi: train and bus booking options",
+  "description": "Use Oulu–Rovaniemi as a date-specific comparison between station-to-station rail travel and the bus options shown for your stops. The useful choice depends ",
+  "city": "Lapland",
+  "country": "Finland",
+  "category": "transport",
+  "status": "published",
+  "createdAt": "2026-12-04T09:47:12.326Z",
+  "updatedAt": "2026-12-04T09:47:12.326Z",
+  "researchedAt": "2026-12-04T09:47:12.326Z",
+  "publishAt": "2026-12-04T15:17:16.802Z",
+  "intro": "Use Oulu–Rovaniemi as a date-specific comparison between station-to-station rail travel and the bus options shown for your stops. The useful choice depends on where you start in Oulu, where you will stay in Rovaniemi and what departures are available.",
+  "selectionCriteria": "Official VR station and timetable pages establish the rail booking checks, while Matkahuolto explains bus purchasing and ticket conditions. We do not assume a particular bus departure, daily frequency or fare without a live search.",
+  "sections": [
+    {
+      "heading": "Begin with your actual Oulu starting point",
+      "paragraphs": [
+        {
+          "text": "VR lists Oulu railway station at Rautatienkatu 11 A. Use that location when planning rail access, rather than assuming an arrival elsewhere in Oulu puts you at the train. If you arrive at an airport, hotel or another stop, add the first local journey. For bus searches, enter the stop you can realistically reach. Different boarding points can change both the timing and the value of an otherwise attractive ticket.",
+          "sourceIds": [
+            "ostation",
+            "mbuy"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Check train results for the date",
+      "paragraphs": [
+        {
+          "text": "Search Oulu to Rovaniemi through VR’s current timetable and booking system. Inspect each offered result for departure time, arrival time, any changes and possible replacement-bus arrangements. Do not rely on an old example timetable or a general claim about the number of daily services. Record the fare for your passenger group and selected class, then check the time you need to reach the station with your luggage.",
+          "sourceIds": [
+            "rt",
+            "ostation"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Search buses using the right stops",
+      "paragraphs": [
+        {
+          "text": "Matkahuolto directs passengers to its Matkat app and online ticket store. Enter the Oulu and Rovaniemi stops that match your itinerary, then inspect the operators and departures actually returned. A bus option is confirmed only when it is offered for your date and passenger group. Compare its final alighting point with your accommodation. Keep the operator name and ticket product with the quote so you can check the applicable baggage and change conditions.",
+          "sourceIds": [
+            "mbuy",
+            "mterms"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Compare the final Rovaniemi journey",
+      "paragraphs": [
+        {
+          "text": "VR lists Rovaniemi railway station at Ratakatu 3 and identifies facilities including luggage lockers. Use the station location to calculate the last part of the rail journey. For a bus result, use the actual stop shown on the ticket rather than assuming it is the railway station. Ask the accommodation or onward operator for the correct meeting point if necessary. A modest ticket saving can be outweighed by another local transfer you would otherwise avoid.",
+          "sourceIds": [
+            "rstation",
+            "mbuy"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Read luggage and cancellation terms",
+      "paragraphs": [
+        {
+          "text": "VR publishes luggage storage rules for its trains. A bus operator can have different practical arrangements, so check the specific service and ticket before paying. Matkahuolto’s purchasing guidance and general terms distinguish the conditions of its online ticket products; do not assume a bus ticket can be moved to another departure. Check the current cancellation rule shown with your booking, especially when your Oulu arrival is itself dependent on another flight or train.",
+          "sourceIds": [
+            "lug",
+            "mbuy",
+            "mterms"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Choose on the complete travel requirement",
+      "paragraphs": [
+        {
+          "text": "Add the intercity ticket, local access at both ends, required extras and any waiting-time expense you genuinely expect. Record the scheduled arrival at your final destination and the flexibility of each ticket. If you are connecting onward, leave a practical margin and understand which reservations are separate. Refresh both searches before purchasing. The best Oulu–Rovaniemi option is the available journey that meets your stops, bags and schedule at the lowest suitable total cost.",
+          "sourceIds": [
+            "rt",
+            "tickets",
+            "mbuy"
+          ]
+        }
+      ]
+    }
+  ],
+  "businesses": [],
+  "sources": [
+    {
+      "id": "ostation",
+      "url": "https://www.vr.fi/en/railway-stations-and-routes/oulu",
+      "title": "VR: Oulu station",
+      "checkedAt": "2026-12-04T09:47:12.326Z"
+    },
+    {
+      "id": "mbuy",
+      "url": "https://www.matkahuolto.fi/customer-service/passengers/how-do-i-buy-a-ticket",
+      "title": "Matkahuolto: buying bus tickets",
+      "checkedAt": "2026-12-04T09:47:12.326Z"
+    },
+    {
+      "id": "rt",
+      "url": "https://www.vr.fi/en/timetables",
+      "title": "VR: timetables",
+      "checkedAt": "2026-12-04T09:47:12.326Z"
+    },
+    {
+      "id": "mterms",
+      "url": "https://www.matkahuolto.fi/general-conditions-of-travel",
+      "title": "Matkahuolto: bus conditions",
+      "checkedAt": "2026-12-04T09:47:12.326Z"
+    },
+    {
+      "id": "rstation",
+      "url": "https://www.vr.fi/en/railway-stations-and-routes/rovaniemi",
+      "title": "VR: Rovaniemi station",
+      "checkedAt": "2026-12-04T09:47:12.326Z"
+    },
+    {
+      "id": "lug",
+      "url": "https://www.vr.fi/en/facilities-and-services/luggage",
+      "title": "VR: luggage and skis",
+      "checkedAt": "2026-12-04T09:47:12.326Z"
+    },
+    {
+      "id": "tickets",
+      "url": "https://www.vr.fi/en/train-tickets",
+      "title": "VR: ticket conditions",
+      "checkedAt": "2026-12-04T09:47:12.326Z"
+    }
+  ],
+  "review": {
+    "approved": true,
+    "checkedAt": "2026-12-04T09:47:12.326Z",
+    "method": "manual-source-check",
+    "reviewer": "transport-research"
+  }
+}

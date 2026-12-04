@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "id": "51f25bffe198b49e",
+  "slug": "where-to-stay-in-pyha-on-a-budget-compare-the-full-trip",
+  "title": "Where to stay in Pyhä on a budget: compare the full trip",
+  "description": "Compare Pyhä rooms and apartments by kitchens, nearby services, included facilities and the journey from Rovaniemi.",
+  "city": "Pyhä",
+  "country": "Finland",
+  "category": "accommodation",
+  "status": "published",
+  "createdAt": "2026-12-04T09:45:02.184Z",
+  "updatedAt": "2026-12-04T09:45:02.184Z",
+  "researchedAt": "2026-12-04T09:45:02.184Z",
+  "publishAt": "2026-12-04T15:18:22.802Z",
+  "intro": "Pyhä is a useful place to compare the cost of a room with an apartment because several accommodation types sit close to resort services. The best budget choice depends on what you will do each day, who is sharing the space and how you will arrive. Build the comparison around exact units and your complete itinerary, rather than a headline room rate.",
+  "selectionCriteria": "Official accommodation, destination and transport pages inform this practical comparison. Examples are not a live-price ranking or a claim that one property is always cheapest.",
+  "sections": [
+    {
+      "heading": "Start with the type of space you need",
+      "paragraphs": [
+        {
+          "text": "PyhäLinna’s official description identifies apartments and studios beside the Family slopes and the national park entrance. The same resort page distinguishes these from Hotel Pyhätunturi and Kultakero accommodation. Use that distinction to request comparable offers: a room for two people is a different product from an apartment with a living area. Decide how much shared space and privacy your group needs before comparing rates. If someone will sleep in a living area, consider how that affects evenings, early starts and the use of the room.",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Compare the kitchen with included hotel facilities",
+      "paragraphs": [
+        {
+          "text": "The PyhäLinna33 Studio listing describes a kitchen and its own sauna, while the general accommodation information describes included hotel facilities for Hotel Pyhätunturi guests. These are practical differences rather than a simple good-versus-bad ranking. Ask which meals, facilities and extra beds are included in the exact offer you receive. If you plan to cook, check the appliances and dining space. If you would prefer to eat at the hotel, price that arrangement instead of assuming every apartment rate includes breakfast.",
+          "sourceIds": [
+            "s2",
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Map services against the exact accommodation",
+      "paragraphs": [
+        {
+          "text": "Pyhä’s apartment directory identifies several choices, including Parkside Pyhä near the Family slopes and other accommodation in the fell village. A resort name does not settle the walking route from a particular entrance to shops, rentals or an activity meeting point. Ask each property where you should arrive with luggage and where your outings begin. Compare the convenience of the actual address with the space offered inside. This matters when you are trying to avoid buying transport for short everyday journeys.",
+          "sourceIds": [
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Check the arrival journey before committing",
+      "paragraphs": [
+        {
+          "text": "The official Pyhä-Luosto bus information links the region with Rovaniemi and provides seasonal timetables and advance ticket links. Match the current service to your flight or train, then confirm the stop and final leg to the property. Do not treat the existence of a regional bus as a guarantee that every arrival is covered. Ask what to do if the connection changes or you arrive after reception closes. Compare the full public-transport journey with a quoted transfer before deciding which accommodation is more economical.",
+          "sourceIds": [
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Compare one complete quote for the party",
+      "paragraphs": [
+        {
+          "text": "Send the same dates, guest ages and bed requirements to your shortlisted properties. Request the total accommodation price, mandatory extras, meal plan, bedding, cleaning and cancellation conditions. Add any required arrival and activity transport on a separate line. A slightly higher room quote may be sensible if it provides facilities your group actually uses, while an apartment can work well when shared space and cooking suit the trip. Keep the written inclusions with the room description so your final choice reflects the full Pyhä visit rather than one attractive nightly figure.",
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ]
+        }
+      ]
+    }
+  ],
+  "businesses": [
+    {
+      "name": "Ski-Inn PyhäLinna",
+      "website": "https://www.pyha.fi/en/skiresort/accommodation/pyhalinna",
+      "summary": "Apartments and studios near resort facilities.",
+      "sourceIds": [
+        "s1"
+      ],
+      "bookingMethod": "online"
+    },
+    {
+      "name": "Parkside Pyhä",
+      "website": "https://www.pyha.fi/en/accommodation/apartments",
+      "summary": "Apartment option described in the official resort directory.",
+      "sourceIds": [
+        "s3"
+      ],
+      "bookingMethod": "online"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.pyha.fi/en/skiresort/accommodation/pyhalinna",
+      "title": "Pyhä: PyhäLinna accommodation",
+      "checkedAt": "2026-12-04T09:45:02.184Z"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.pyha.fi/en/accommodation/pyhalinna33-studio",
+      "title": "PyhäLinna33 Studio",
+      "checkedAt": "2026-12-04T09:45:02.184Z"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.pyha.fi/en/accommodation/apartments",
+      "title": "Pyhä: apartment accommodation",
+      "checkedAt": "2026-12-04T09:45:02.184Z"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.luosto.fi/en/bus",
+      "title": "Luosto: bus transport",
+      "checkedAt": "2026-12-04T09:45:02.184Z"
+    }
+  ],
+  "review": {
+    "approved": true,
+    "method": "manual-source-check",
+    "reviewer": "accommodation-research",
+    "checkedAt": "2026-12-04T09:45:02.184Z"
+  }
+}

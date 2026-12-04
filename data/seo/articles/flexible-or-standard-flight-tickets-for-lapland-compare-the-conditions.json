@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": "28764f62abb05480",
+  "slug": "flexible-or-standard-flight-tickets-for-lapland-compare-the-conditions",
+  "title": "Flexible or standard flight tickets for Lapland: compare the conditions",
+  "description": "Choose flexibility for a Lapland flight by reading the conditions of the actual fare. A ticket that permits a date change can still differ from a refundable",
+  "city": "Lapland",
+  "country": "Finland",
+  "category": "flights",
+  "status": "published",
+  "createdAt": "2026-12-04T09:47:12.317Z",
+  "updatedAt": "2026-12-04T09:47:12.317Z",
+  "researchedAt": "2026-12-04T09:47:12.317Z",
+  "publishAt": "2026-12-04T15:16:18.802Z",
+  "intro": "Choose flexibility for a Lapland flight by reading the conditions of the actual fare. A ticket that permits a date change can still differ from a refundable ticket, and a more expensive fare may bundle baggage or seat benefits that affect the comparison.",
+  "selectionCriteria": "This guide uses Finnair’s published ticket types as an example and its connection and baggage guidance to frame the questions. Compare the conditions attached to your specific booking, including any partner-operated flights and agency requirements.",
+  "sections": [
+    {
+      "heading": "Define which change you may need",
+      "paragraphs": [
+        {
+          "text": "Write down the uncertainty before comparing fares. You might need to move the departure date, return earlier, cancel the entire journey or correct who is travelling. These are separate requests. Finnair’s fare table separates ticket changes, name changes and refunds. Search the exact product available for your route and ask which of those actions it permits. The label flexible on a comparison site should not replace the conditions attached to the booking.",
+          "sourceIds": [
+            "fares"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Separate date changes from refunds",
+      "paragraphs": [
+        {
+          "text": "Finnair’s published table distinguishes Classic fares, which allow ticket changes, from Flex fares, which also show refund eligibility subject to the stated conditions. Use that distinction when calculating what you are paying for. Ask about deadlines, any fare difference and restrictions once the journey has begun. If your main concern is cancelling, a changeable ticket might not solve it. If you only need a different date, refundability may be a separate benefit.",
+          "sourceIds": [
+            "fares"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Compare the fare after your necessary extras",
+      "paragraphs": [
+        {
+          "text": "Price the lower fare with the bags and seats you actually need, then compare the more flexible fare with the same requirements. Finnair’s baggage tables show that fare family affects inclusions, and the ticket-type page separately describes seat selection. Keep the flexibility premium visible after those adjustments. This prevents a fare upgrade being judged only on its starting price when part of the difference buys a suitcase you would otherwise add separately.",
+          "sourceIds": [
+            "checked",
+            "carry",
+            "fares"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Check the complete itinerary and seller",
+      "paragraphs": [
+        {
+          "text": "For a journey through Helsinki, inspect the ticket structure as well as the fare family. Finnair says minimum connection times apply only to same-ticket travel, and separate tickets require more time. Ask who will handle a change if you book through an agency and whether all segments can move together. A flexible domestic flight cannot automatically change a separate international ticket, accommodation booking or transfer that was purchased under different conditions.",
+          "sourceIds": [
+            "conn",
+            "fares"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Price a realistic changed plan",
+      "paragraphs": [
+        {
+          "text": "Make a second worksheet for the change you genuinely think might happen. Search the alternative dates to see what the replacement journey would look like, while recognising that future availability can differ. Identify the flight, accommodation and transport reservations that would also need adjustment. Use the airline’s terms to check the flight component, then ask each other provider separately. This turns a vague wish for flexibility into a comparison of the parts you would depend on.",
+          "sourceIds": [
+            "times",
+            "fares",
+            "conn"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Keep evidence of the selected conditions",
+      "paragraphs": [
+        {
+          "text": "Before paying, save the fare name, included services, change deadline, refund terms and any agency instructions supplied with the purchase. Compare the total with the value you place on avoiding a particular loss or restriction. There is no universal right premium for flexibility. Select the least expensive ticket that handles your actual uncertainty, then keep the confirmation accessible so any change can be requested before the relevant deadline rather than after the flight is treated as used.",
+          "sourceIds": [
+            "fares",
+            "checked",
+            "conn"
+          ]
+        }
+      ]
+    }
+  ],
+  "businesses": [],
+  "sources": [
+    {
+      "id": "fares",
+      "url": "https://www.finnair.com/en/finnair-ticket-types",
+      "title": "Finnair: ticket types",
+      "checkedAt": "2026-12-04T09:47:12.317Z"
+    },
+    {
+      "id": "checked",
+      "url": "https://www.finnair.com/en/baggage-on-finnair-flights/checked-baggage",
+      "title": "Finnair: checked baggage",
+      "checkedAt": "2026-12-04T09:47:12.317Z"
+    },
+    {
+      "id": "carry",
+      "url": "https://www.finnair.com/en/baggage-on-finnair-flights/carry-on-baggage",
+      "title": "Finnair: carry-on baggage",
+      "checkedAt": "2026-12-04T09:47:12.317Z"
+    },
+    {
+      "id": "conn",
+      "url": "https://www.finnair.com/gb-en/smooth-travelling-at-helsinki-airport/connecting-flights",
+      "title": "Finnair: connections at Helsinki",
+      "checkedAt": "2026-12-04T09:47:12.317Z"
+    },
+    {
+      "id": "times",
+      "url": "https://www.finnair.com/en/timetables",
+      "title": "Finnair: route timetables",
+      "checkedAt": "2026-12-04T09:47:12.317Z"
+    }
+  ],
+  "review": {
+    "approved": true,
+    "checkedAt": "2026-12-04T09:47:12.317Z",
+    "method": "manual-source-check",
+    "reviewer": "transport-research"
+  }
+}

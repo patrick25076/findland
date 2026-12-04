@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "id": "3a41dd0453a67e4f",
+  "slug": "sauna-and-dining-experiences-in-lapland-comparing-a-winter-evening",
+  "title": "Sauna and dining experiences in Lapland: comparing a winter evening",
+  "description": "Compare hosted sauna dinners near Rovaniemi and Pyhä, including timing, meals and transfers.",
+  "city": "Lapland",
+  "country": "Finland",
+  "category": "sauna",
+  "status": "published",
+  "createdAt": "2026-12-04T09:51:43.144Z",
+  "updatedAt": "2026-12-04T09:51:43.144Z",
+  "researchedAt": "2026-12-04T09:51:43.144Z",
+  "publishAt": "2026-12-04T15:17:36.802Z",
+  "intro": "A sauna and dining evening in Finnish Lapland can mean a hosted sequence of bathing and food, a destination package with transfers or a lakeside sauna followed by dinner. These formats are different purchases. Compare the order of the evening, meal inclusions, changing facilities and travel before selecting the option that suits your group.",
+  "selectionCriteria": "Official SUMA, Arctic SnowHotel and Bliss Adventure pages were checked on 4 December 2026. Prices and seasonal dates are published examples as of that date. Verify the current dated checkout before booking, and do not assume river or lake access is available whenever a sauna operates.",
+  "sections": [
+    {
+      "heading": "A hosted sequence may mix bathing and food",
+      "paragraphs": [
+        {
+          "text": "SUMA's Fire Journey is described as a three-hour experience in Rovaniemi, with a host, three saunas and a heated outdoor pool. Food is served in stages, including portions between sauna sessions, rather than as one completely separate dinner afterwards. The provider asks guests to choose a main course in advance. Confirm that this format suits everyone before booking a conventional restaurant reservation immediately before or after it.",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Check the facilities and stated restrictions",
+      "paragraphs": [
+        {
+          "text": "SUMA lists a towel, bathrobe and sauna slippers in its programme and says dietary requirements should be supplied ahead of time. Its page explicitly states that river swimming is not yet open, despite describing possible future hot-and-cold bathing. Treat the current restriction as decisive. Ask about any participation needs and follow the host's on-site directions rather than assuming a cold-water dip is part of every winter booking.",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "A destination package can include the journey",
+      "paragraphs": [
+        {
+          "text": "Arctic SnowHotel's winter page lists a snow-sauna and Kota Restaurant package at €209 per adult, and a snow-sauna and Ice Restaurant package at €229. It describes the winter visiting packages as including admission, a guided introduction and return transfers from central Rovaniemi or Santa Claus Village. Its published winter period begins on 15 December, so compare the date and dinner venue as well as the headline amount.",
+          "sourceIds": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "A lakeside evening has a different setting",
+      "paragraphs": [
+        {
+          "text": "Bliss Adventure's Lucky Ranch programme near Pyhä describes a three-hour experience with a wood-heated sauna and homemade dinner. Its inclusion list contains guiding, towels, slippers and body-care products, while guests bring swimwear. The description says the traditional sauna has no shower and explains the bathing-water arrangement. Read those details before choosing it if your party expects a spa-style changing and shower setup.",
+          "sourceIds": [
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Clarify travel, privacy and the meal",
+      "paragraphs": [
+        {
+          "text": "For any option, ask whether the sauna is shared or private, which spaces your group uses and how the evening is timed. Lucky Ranch's published private-use and group-capacity rules make this especially relevant for larger parties. Confirm transfers separately when they are not explicitly part of the selected product. Give dietary requirements early and ask whether drinks, menu upgrades or other restaurant purchases are additional.",
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "text": "Compare the whole-party amount with transport and selected extras included, then save the meeting time, swimwear instructions and menu choices with your confirmation. Leave room for changing and the return journey rather than treating the meal time as the whole activity. Choose an evening whose sauna and food format fit your group, and confirm any cold-water element directly instead of relying on seasonal promotional images.",
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "businesses": [
+    {
+      "name": "SUMA Sauna & Lounge",
+      "website": "https://sumasauna.com/",
+      "summary": "Hosted sauna programme with dining served in stages.",
+      "sourceIds": [
+        "s1"
+      ],
+      "bookingMethod": "online"
+    },
+    {
+      "name": "Arctic SnowHotel",
+      "website": "https://arcticsnowhotel.fi/en/",
+      "summary": "Seasonal snow-sauna and dinner packages with specified transfers.",
+      "sourceIds": [
+        "s2"
+      ],
+      "bookingMethod": "online"
+    },
+    {
+      "name": "Bliss Adventure / Lucky Ranch",
+      "website": "https://blissadventure.fi/",
+      "summary": "Traditional lakeside sauna followed by homemade dinner near Pyhä.",
+      "sourceIds": [
+        "s3"
+      ],
+      "bookingMethod": "online"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://sumasauna.com/experiences/fire-journey",
+      "title": "SUMA: Fire Journey sauna and dining programme",
+      "checkedAt": "2026-12-04T09:51:43.144Z"
+    },
+    {
+      "id": "s2",
+      "url": "https://arcticsnowhotel.fi/en/visit/visiting-packages/winter/",
+      "title": "Arctic SnowHotel: Winter sauna and dining packages",
+      "checkedAt": "2026-12-04T09:51:43.144Z"
+    },
+    {
+      "id": "s3",
+      "url": "https://blissadventure.fi/activity/authentic-sauna-by-the-lake-and-dinner/",
+      "title": "Bliss Adventure: Lucky Ranch sauna and homemade dinner",
+      "checkedAt": "2026-12-04T09:51:43.144Z"
+    }
+  ],
+  "review": {
+    "approved": true,
+    "checkedAt": "2026-12-04T09:51:43.144Z",
+    "method": "manual-source-check",
+    "reviewer": "business_index"
+  },
+  "verification": {
+    "sourceType": "official-primary-pages",
+    "proseWordCount": 493
+  },
+  "priceDataAsOf": "2026-12-04"
+}

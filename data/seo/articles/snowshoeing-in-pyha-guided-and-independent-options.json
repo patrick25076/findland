@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "id": "9e5fd044c3af56ee",
+  "slug": "snowshoeing-in-pyha-guided-and-independent-options",
+  "title": "Snowshoeing in Pyhä: guided and independent options",
+  "description": "Compare a guided Pyhä snowshoe outing with rental and marked-trail planning.",
+  "city": "Pyhä",
+  "country": "Finland",
+  "category": "snowshoeing",
+  "status": "published",
+  "createdAt": "2026-12-04T09:48:30.938Z",
+  "updatedAt": "2026-12-04T09:48:30.938Z",
+  "researchedAt": "2026-12-04T09:48:30.938Z",
+  "publishAt": "2026-12-04T15:17:50.802Z",
+  "intro": "Snowshoeing in Pyhä, Finnish Lapland, can be a guided outing with equipment and interpretation or an independent trip using rented gear. Those choices transfer different planning responsibilities to you. Compare the route, current conditions, meeting point and supplied clothing rather than treating a pair of rented snowshoes as equivalent to a guided programme.",
+  "selectionCriteria": "This comparison uses official Pyhä destination and rental information plus a Bliss Adventure product page, checked on 4 December 2026. Tour dates, chairlift operation and trail conditions remain date-specific; the examples do not establish that every route is suitable on every winter day.",
+  "sections": [
+    {
+      "heading": "Independent trips begin with a route",
+      "paragraphs": [
+        {
+          "text": "Pyhä's destination page describes roughly 14.6 kilometres of marked snowshoe trails and links to digital maps. It warns that the trails are not separately maintained and that weather affects their condition. Check the selected route and starting point before collecting equipment. Blue snowshoe symbols identify designated routes, and cross-country ski tracks are not automatically permitted snowshoe paths. A map link is a planning aid, not confirmation of current conditions.",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "A guided outing includes more than gear",
+      "paragraphs": [
+        {
+          "text": "Bliss Adventure's Scenic Snowshoeing programme is described as approximately 2.5 hours, with guiding, snowshoes, poles and a warm berry drink. A PyhäExpress chairlift ticket is included subject to weather permitting its use. That is a different purchase from equipment rental: the guide organises the outing and interprets the setting. Confirm the selected departure's route plan and what alternative applies if the lift cannot operate.",
+          "sourceIds": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Check what is outside the tour fare",
+      "paragraphs": [
+        {
+          "text": "The same Bliss product lists transport to the meeting point and warm clothing with winter boots as extras. Its meeting point is at Bliss Adventure & Rental on Kultakeronkatu 4. Ask for the final amount if you need pickup or clothing, and check the listed minimum age before booking children. A tour photograph showing winter equipment does not mean every item worn by participants is included in the base fare.",
+          "sourceIds": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Rental gives you a different responsibility",
+      "paragraphs": [
+        {
+          "text": "Pyhä's Kultakero rental shop lists both snowshoes and gliding snowshoes and provides an online rental link. Explain which activity you intend to do, your party's sizes and the desired rental period before choosing gear. Confirm the collection and return times and ask for fitting instructions. Hiring equipment does not provide a guide, a lift ticket or a tailored route, so budget those separately if you want them.",
+          "sourceIds": [
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Compare the complete outing",
+      "paragraphs": [
+        {
+          "text": "For an independent plan, add equipment, transport and any clothing rental, then check whether everyone can manage the chosen distance and navigate back. For a guided plan, compare the actual duration, participant requirements, meeting instructions and extras. If your party wants a gentle introduction rather than a longer walk, explain that preference to the operator. Difficulty labels should lead to questions about the route, not assumptions about every participant's comfort.",
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "text": "Before leaving, check the day's local advice and keep the route map available when mobile service is inconvenient. Tell your party the turnaround plan and leave enough time to return rented gear. For a booked tour, keep the guide's meeting instructions and notify the operator of any relevant participation needs in advance. The choice becomes clearer when you compare the support included, not only the price of equipment.",
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "businesses": [
+    {
+      "name": "Bliss Adventure",
+      "website": "https://blissadventure.fi/",
+      "summary": "Guided scenic snowshoe outing with separately priced transport and clothing.",
+      "sourceIds": [
+        "s2"
+      ],
+      "bookingMethod": "online"
+    },
+    {
+      "name": "Pyhä Ski Resort",
+      "website": "https://www.pyha.fi/",
+      "summary": "Snowshoe rental and official destination trail links.",
+      "sourceIds": [
+        "s1",
+        "s3"
+      ],
+      "bookingMethod": "online"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.pyha.fi/en/lumikenkaily",
+      "title": "Pyhä: Snowshoe trails and current planning information",
+      "checkedAt": "2026-12-04T09:48:30.938Z"
+    },
+    {
+      "id": "s2",
+      "url": "https://blissadventure.fi/activity/scenic-snowshoeing-on-the-top-of-pyha-fell/",
+      "title": "Bliss Adventure: Scenic Snowshoeing on Pyhä Fell",
+      "checkedAt": "2026-12-04T09:48:30.938Z"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.pyha.fi/en/skiresort/rentalshops",
+      "title": "Pyhä: Rental shops and winter equipment",
+      "checkedAt": "2026-12-04T09:48:30.938Z"
+    }
+  ],
+  "review": {
+    "approved": true,
+    "checkedAt": "2026-12-04T09:48:30.938Z",
+    "method": "manual-source-check",
+    "reviewer": "business_index"
+  },
+  "verification": {
+    "sourceType": "official-primary-pages",
+    "proseWordCount": 504
+  },
+  "priceDataAsOf": "2026-12-04"
+}

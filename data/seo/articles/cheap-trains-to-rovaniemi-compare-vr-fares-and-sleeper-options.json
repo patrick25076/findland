@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "id": "53f01203f05320d6",
+  "slug": "cheap-trains-to-rovaniemi-compare-vr-fares-and-sleeper-options",
+  "status": "published",
+  "createdAt": "2026-12-04T09:32:31.496756Z",
+  "updatedAt": "2026-12-04T09:32:31.496756Z",
+  "publishAt": "2026-12-04T15:16:02.802Z",
+  "researchedAt": "2026-12-04T09:32:31.496756Z",
+  "country": "Finland",
+  "businesses": [],
+  "review": {
+    "approved": true,
+    "checkedAt": "2026-12-04T09:32:31.496756Z",
+    "method": "manual-source-check",
+    "reviewer": "travel-research"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.vr.fi/en/timetables",
+      "title": "VR: timetables and booking periods",
+      "checkedAt": "2026-12-04T09:32:31.496756Z"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.vr.fi/en/night-trains",
+      "title": "VR: night trains",
+      "checkedAt": "2026-12-04T09:32:31.496756Z"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.vr.fi/en/night-trains/sleeper-cars",
+      "title": "VR: sleeper cars and cabin types",
+      "checkedAt": "2026-12-04T09:32:31.496756Z"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.vr.fi/en/discounts-on-train-tickets",
+      "title": "VR: discount eligibility",
+      "checkedAt": "2026-12-04T09:32:31.496756Z"
+    },
+    {
+      "id": "s5",
+      "url": "https://www.vr.fi/en/train-tickets",
+      "title": "VR: tickets, changes and cancellations",
+      "checkedAt": "2026-12-04T09:32:31.496756Z"
+    },
+    {
+      "id": "s6",
+      "url": "https://www.matkahuolto.fi/passengers/timetables",
+      "title": "Matkahuolto: timetables and tickets",
+      "checkedAt": "2026-12-04T09:32:31.496756Z"
+    }
+  ],
+  "title": "Cheap trains to Rovaniemi: compare VR fares and sleeper options",
+  "city": "Rovaniemi",
+  "category": "transport",
+  "description": "Compare VR journeys to Rovaniemi by seats, private sleeper cabins, passenger eligibility and the cost of onward transport.",
+  "intro": "A low train ticket and a private overnight cabin are different purchases. When comparing travel to Rovaniemi, decide whether you want a daytime journey, a seated overnight journey or a bed, then price that product for the people traveling. The sensible choice depends on the current quote, the timetable and what you would otherwise spend on accommodation.",
+  "selectionCriteria": "We checked VR's ticket, sleeper, discount and Lapland information, plus Matkahuolto for onward travel. This guide gives a comparison process rather than today's fare. All departure times, cabin availability and conditions need checking in the operator's booking search.",
+  "sections": [
+    {
+      "heading": "Search the complete journey",
+      "paragraphs": [
+        {
+          "text": "Enter the actual departure station and Rovaniemi as your destination, then compare the days you can genuinely travel. VR's timetable guidance says that schedules vary by date and that its trip search shows services released for sale. A departure missing from a future search is not enough to conclude that every train is sold out. Check the published booking period before changing your whole holiday plan.",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Compare the outward and return legs together, including the time you will spend getting to the departure station. VR describes overnight services to Rovaniemi, Kolari and Kemijärvi, but those stations are not interchangeable for a Rovaniemi stay. If you choose another rail endpoint, add the onward journey and its timetable before calling it a cheaper alternative. Avoid pricing a rail ticket that ends short of your accommodation.",
+          "sourceIds": [
+            "s2",
+            "s6"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Compare cabins with cabins",
+      "paragraphs": [
+        {
+          "text": "VR's sleeper information distinguishes lower-level cabins with facilities along the corridor from upper-level cabins with their own shower and toilet. It also describes different cabin capacities and adjoining options. Use the actual layout and passenger needs when comparing quotes. A private shower, a separate berth for a child or an accessible cabin can change which product is appropriate, even before you consider its price.",
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "text": "A sleeper cabin is sold privately for your party rather than as an individual berth shared with strangers. Compare the total required cabins with the total price of seats for the same travelers. You may then divide by the number of people to understand individual cost. Count an accommodation night as avoided only if your dates really remove that paid night; do not subtract a hotel expense you were never going to incur.",
+          "sourceIds": [
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Check discounts and flexibility",
+      "paragraphs": [
+        {
+          "text": "Use VR's eligibility guidance when selecting passenger types. Student, child and pensioner rules are not a general discount on every product, and VR explicitly excludes social discounts from night-train cabins. Enter eligible travelers correctly and carry the documentation the operator requires. For families, check the separate sleeper guidance before deciding whether a child will share a berth or needs a separate bed.",
+          "sourceIds": [
+            "s4",
+            "s3"
+          ]
+        },
+        {
+          "text": "Read the current change and cancellation conditions before paying. VR's ticket page describes change fees, fare differences and cancellation cover, with conditions depending on the product purchased. Put the cost of flexibility beside the initial fare rather than assuming every train ticket is freely refundable. A lower price is only suitable if its conditions match the uncertainty in your travel plans.",
+          "sourceIds": [
+            "s5"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Include arrival-day costs",
+      "paragraphs": [
+        {
+          "text": "Check the train's arrival against property check-in, breakfast plans and any activity pickup. If you need a connecting bus, use the actual date and stop in the onward search. Add luggage storage or local transport only if you will use them. Save the selected itinerary and ticket conditions after a final price refresh. This produces a realistic comparison without promising that the train will always undercut a flight or a hotel night.",
+          "sourceIds": [
+            "s2",
+            "s6"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "schemaVersion": 1,
+  "id": "78e2fad6bfb7b172",
+  "slug": "sauna-experiences-in-saariselka-what-to-check-before-booking",
+  "title": "Sauna experiences in Saariselkä: what to check before booking",
+  "city": "Saariselkä",
+  "category": "sauna",
+  "description": "Compare public sauna sessions and a booked spa visit around Saariselkä, with current renovation information and practical reservation checks.",
+  "intro": "A sauna plan in Saariselkä, Finnish Lapland, needs a little more detail than choosing a hotel with a spa in its name. Public sessions, external-visitor bookings and hotel facilities can follow different rules. Check the exact service, what is operating and how the session is reserved.",
+  "selectionCriteria": "This guide uses official sauna, spa and resort pages checked in December 2026. It compares published arrangements without ranking venues or making health claims. No session availability has been established.",
+  "sections": [
+    {
+      "heading": "Kiilopää: reserve the particular public session",
+      "paragraphs": [
+        {
+          "text": "Kiilopää describes Kuurakaltio Sauna World beside the Kiilopuro stream, with a smoke sauna, wood-heated saunas and a natural cold-bathing spot. Its public sessions are available to staying guests and outside visitors. The venue’s main page explains that sessions are released within a limited booking window. Use the current session calendar rather than assuming that a date far ahead should already be bookable.",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The operator distinguishes public sessions from hotel-sauna arrangements and group enquiries. Decide whether you want a shared session or a separately arranged visit before comparing it with a private sauna elsewhere. If a particular sauna or facility is essential, confirm what is included in the session you select, especially while the venue is describing additions to its sauna offering.",
+          "sourceIds": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Read the booking conditions before fixing the rest of the day",
+      "paragraphs": [
+        {
+          "text": "Kiilopää’s own booking page asks visitors to collect their ticket at reception before the session and says that tickets booked online cannot be cancelled or moved to another time. It directs same-day bookings to reception. These are practical constraints when fitting a sauna visit around travel or another excursion: confirm the timing first rather than relying on a flexible-arrival assumption.",
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "text": "That booking information also tells guests to bring swimwear and a towel, with rentals available, and recommends swimming shoes. Check the current instructions before leaving your accommodation. Make your plan around the booked sauna service; a cold dip is an additional choice, not a requirement for using the sauna.",
+          "sourceIds": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Gáldu: outside visitors need a booking",
+      "paragraphs": [
+        {
+          "text": "Gáldu’s wellness page advertises a traditional Finnish sauna, a wood-heated panorama sauna and a steam room, with an outdoor warm pool, jacuzzi and cold plunge. It welcomes external visitors but states that they use the spa by booking. This makes it a relevant alternative to investigate if you want several spa facilities within one visit rather than a single public sauna session.",
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "text": "Follow the spa-booking link or use the published contact route to clarify your date and party. The same page advertises massage, yoga and sound bathing by request. Treat those as separately arranged services unless your selected booking explicitly includes them. A list of hotel amenities does not establish that every service is included in an external visitor’s spa booking.",
+          "sourceIds": [
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Holiday Club: distinguish treatments from closed bathing facilities",
+      "paragraphs": [
+        {
+          "text": "Holiday Club’s current Saariselkä information says the water park is temporarily closed for renovation, while Aurora Spa treatment services remain available. Its renovation update also says the spa and saunas remain closed. As checked in December 2026, do not plan a sauna or swimming visit there from an older general description of the resort. Check the operator’s latest update before making arrangements.",
+          "sourceIds": [
+            "s4",
+            "s5"
+          ]
+        },
+        {
+          "text": "The distinction is useful across the whole shortlist: a treatment appointment, a public sauna ticket and an external spa session are different bookings. Confirm the operating facilities, the session conditions and what your reservation includes. That gives you a specific plan for the day instead of a booking based only on the word spa.",
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ]
+        }
+      ]
+    }
+  ],
+  "businesses": [
+    {
+      "name": "Suomen Latu Kiilopää",
+      "website": "https://www.kiilopaa.fi",
+      "summary": "Kuurakaltio public sauna sessions with an operator-run booking calendar.",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ],
+      "bookingMethod": "online"
+    },
+    {
+      "name": "Gáldu Hotel & Spa",
+      "website": "https://galdu.fi",
+      "summary": "Spa welcoming external visitors by reservation.",
+      "sourceIds": [
+        "s3"
+      ],
+      "bookingMethod": "online"
+    },
+    {
+      "name": "Holiday Club Saariselkä",
+      "website": "https://www.holidayclubresorts.com/en/hotels-resorts/saariselka/",
+      "summary": "Resort reporting bathing-facility renovation closures while treatment services continue.",
+      "sourceIds": [
+        "s4",
+        "s5"
+      ],
+      "bookingMethod": "unknown"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.kiilopaa.fi/en/kuurakaltio-savusauna-ja-uintipaikka",
+      "title": "Kiilopää: Kuurakaltio Sauna World",
+      "checkedAt": "2026-12-04T09:33:00.892Z"
+    },
+    {
+      "id": "s2",
+      "url": "https://kiilopaa.johku.com/en_US/winter-activities/sauna-world",
+      "title": "Kiilopää: operator booking page and ticket conditions",
+      "checkedAt": "2026-12-04T09:33:00.892Z"
+    },
+    {
+      "id": "s3",
+      "url": "https://galdu.fi/wellness/",
+      "title": "Gáldu: spa facilities and outside-visitor bookings",
+      "checkedAt": "2026-12-04T09:33:00.892Z"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.holidayclubresorts.com/en/hotels-resorts/saariselka/spa-and-treatments/",
+      "title": "Holiday Club Saariselkä: treatments and water-park closure",
+      "checkedAt": "2026-12-04T09:33:00.892Z"
+    },
+    {
+      "id": "s5",
+      "url": "https://www.holidayclubresorts.com/fi/etusivu/uutiset/Saariselankylpylaremontti/",
+      "title": "Holiday Club Saariselkä: current renovation update",
+      "checkedAt": "2026-12-04T09:33:00.892Z"
+    }
+  ],
+  "country": "Finland",
+  "status": "published",
+  "createdAt": "2026-12-04T09:34:54.747Z",
+  "updatedAt": "2026-12-04T09:34:54.747Z",
+  "researchedAt": "2026-12-04T09:34:54.747Z",
+  "publishAt": "2026-12-04T15:17:38.802Z",
+  "review": {
+    "approved": true,
+    "checkedAt": "2026-12-04T09:34:54.747Z",
+    "method": "manual-source-check",
+    "reviewer": "business_index"
+  },
+  "verification": {
+    "sourceType": "official-primary-pages",
+    "date": "2026-12-04",
+    "proseWordCount": 543
+  }
+}
