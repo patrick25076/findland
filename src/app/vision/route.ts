@@ -4,7 +4,7 @@ import { ADD_TO_CLAUDE, icon, page } from "@/edition-site/shell";
 
 // The compass: four directions the same idea travels in. `now` says whether the status line runs today.
 const DIRS: { k: string; deg: number; name: string; line: string; now: boolean; status: string }[] = [
-  { k: "n", deg: 0, name: "Physical", line: "Places you walk into: a husky farm, a sauna, a table, a room for the night.", now: true, status: "Tours, saunas and stays in Rovaniemi." },
+  { k: "n", deg: 0, name: "Physical", line: "Places you walk into: a husky farm, a sauna, a table, a room for the night.", now: true, status: "Tours, saunas and stays across Lapland." },
   { k: "e", deg: 90, name: "Common", line: "The everyday ones too: the plumber, the dentist, the garage. Anyone who answers the phone.", now: false, status: "Trades, clinics and repairs, the same way." },
   { k: "s", deg: 180, name: "Correct", line: "It acts only on what it can show: each fact with its source and the time it was read.", now: true, status: "Owner rules checked first, a receipt for every change." },
   { k: "w", deg: 270, name: "Portable", line: "Any town, any trade, any assistant. Nothing new for the owner to install.", now: true, status: "One address over MCP, OpenAPI, A2A, WebMCP and AG-UI." },
@@ -44,7 +44,7 @@ const STEPS: [string, string, string][] = [
 
 const ROAD: [boolean, string, string][] = [
   [true, "Rovaniemi, live.", "Tours, saunas and stays, the aurora, trains and flights, in any assistant."],
-  [false, "Lapland’s towns.", "Ski resorts and villages, read the same way."],
+  [true, "Lapland’s towns, live.", "Levi, Ylläs, Saariselkä, Inari, Kemi and 13 more, read the same way."],
   [false, "Every town in Finland.", "Any place on the map, then beyond."],
   [false, "Everyday trades.", "Plumbers, clinics and garages: anyone who answers the phone."],
   [false, "Replies in plain words.", "An owner’s text like “closed on Mondays now” updates the listing."],
@@ -68,8 +68,8 @@ const BODY = `    <link rel="stylesheet" href="/vision/vision.css">
         <div class="vz-cta enter"><a class="button bright" href="${ADD_TO_CLAUDE}" target="_blank" rel="noopener">Add FindLand to Claude</a><a class="button ghost" href="/features">See it running</a></div>
       </div>
       <ul class="vz-proof enter" aria-label="What runs today">
-        <li><b>Rovaniemi</b><span>Live today</span></li>
-        <li><b data-tool-count>25</b><span>Tools in any assistant</span></li>
+        <li><b>19</b><span>Lapland towns live today</span></li>
+        <li><b data-tool-count>29</b><span>Tools in any assistant</span></li>
         <li><b>4</b><span>Ways to reach an owner</span></li>
         <li><b>€3</b><span>Per confirmed booking</span></li>
       </ul>
@@ -94,7 +94,7 @@ const BODY = `    <link rel="stylesheet" href="/vision/vision.css">
     </div></section>
 
     <section class="story vz-road-s" aria-labelledby="road-title"><div class="wrap">
-      <div class="vz-head"><h2 id="road-title">Where it goes.</h2><p class="lede">Rovaniemi first, because its winter is short, busy and booked by phone. Then every town.</p></div>
+      <div class="vz-head"><h2 id="road-title">Where it goes.</h2><p class="lede">Rovaniemi first, because its winter is short, busy and booked by phone. Now Lapland. Then every town.</p></div>
       <ol class="vz-road">${ROAD.map(([now, b, p]) => `<li${now ? ' class="now"' : ""}><span class="chip${now ? " on" : ""}">${now ? "Today" : "Next"}</span><h3>${b}</h3><p>${p}</p></li>`).join("")}</ol>
     </div></section>
 

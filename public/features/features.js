@@ -112,6 +112,10 @@
     sights_near: { args: () => ({ near: 'Rovaniemi centre' }) },
     nature_near: { args: () => ({ km: 150 }) },
     bus_route: { args: () => ({ origin: 'Rovaniemi railway station', destination: 'Santa Claus Village' }) },
+    coach_route: { args: () => ({ origin: 'Rovaniemi', destination: 'Levi' }) },
+    ski_areas: { args: () => ({ near: 'Levi' }) },
+    ice_near: { args: () => ({ near: 'Rovaniemi' }) },
+    town_busy: { args: () => ({ town: 'Levi' }) },
   };
   const CHAT = {
     recommend: 'Runs in your chat, where it knows who is travelling.',
@@ -162,6 +166,8 @@
     find_businesses: ['cross', ['Rovaniemi', 'N', 'E']], recommend: ['cross', ['Best pick', '1', '2']], get_business: ['cross', ['Sourced', 'N', 'E']],
     find_outdoor_places: ['cross', ['Lipas', 'N', 'E']], sights_near: ['cross', ['Wikidata', 'N', 'E']], nature_near: ['cross', ['SYKE', 'N', 'E']],
     get_there: ['cross', ['RVN', 'N', 'E']], bus_route: ['cross', ['Digitransit', 'N', 'E']],
+    coach_route: ['cross', ['Digitransit', 'N', 'E']], ski_areas: ['cross', ['OpenSkiMap', 'N', 'E']],
+    ice_near: ['slider', ['Thin', 'Thick'], 0.62], town_busy: ['slider', ['Quiet', 'Full'], 0.66],
     ask_business: ['wave'], request_booking: ['wave'], get_booking: ['wave'], answer_offer: ['wave'], local_tips: ['wave'], whats_on: ['wave'],
     aurora_outlook: ['ring'], aurora_spot: ['ring'], town_now: ['ring'], town_signals: ['ring'], local_conditions: ['ring'],
     compare_offers: ['slider', ['Lowest', 'Highest'], 0.3], price_outlook: ['slider', ['Usual', 'High'], 0.42],

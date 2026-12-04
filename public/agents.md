@@ -1,7 +1,9 @@
 # FindLand for AI agents
 
 FindLand lets an AI assistant find and book local businesses in Finland, including the ones that only take
-bookings by phone, email or a web form, and plan a trip around them. Rovaniemi is live today, travel first.
+bookings by phone, email or a web form, and plan a trip around them. Finnish Lapland is live today, travel first: Rovaniemi and 18 more towns and resorts.
+recommend, compare_offers, price_outlook, check_availability, plan_weekend, local_tips and aurora_spot hold Rovaniemi
+data only for now and say so for another town.
 Every fact comes from the business's own website or an open public source, with its link and the time it was read.
 
 ## Connect
@@ -19,7 +21,7 @@ Every fact comes from the business's own website or an open public source, with 
 - For people: [findland.app/connect](https://findland.app/connect) has the steps for Claude and ChatGPT.
 - Everything on one page: [findland.app/features](https://findland.app/features).
 
-## Tools (25)
+## Tools (29)
 
 ### Find and book
 
@@ -45,11 +47,15 @@ Every fact comes from the business's own website or an open public source, with 
 | `aurora_outlook` | `place`, `nights` | The aurora tonight and the next nights: chance, best hours, clouds, darkness, NOAA's live nowcast, the live magnetic field, and free dark spots. |
 | `aurora_spot` | `near`, `hasCar`, `onFoot`, `when` | Where to stand right now to see the northern lights near Rovaniemi: the 3 best places, each with why. |
 | `local_conditions` | `place`, `days`, `date` | Weather by day (MET Norway): temperature, feels like, wind, snow, sunrise, sunset, what to wear, public holidays. |
-| `town_now` | `place` | Rovaniemi right now: the live Santa Claus Village road camera, roads and weather now, snow depth, daylight, and the next trains with their delay (Fintraffic). |
+| `town_now` | `place` | A Lapland town right now (Rovaniemi by default, 20 towns and resorts): the live road camera, roads and weather now, snow depth, daylight or polar night, and the next trains with their delay (Fintraffic). |
+| `town_busy` | `town`, `month` | How busy a Lapland town is in a month: hotel nights, how full the rooms are, the average room price, month by month (Visit Finland, Statistics Finland). |
+| `coach_route` | `origin`, `destination`, `when` | Coaches and trains between Lapland towns, e.g. Rovaniemi to Levi or Kittilä airport to Levi: the next trips with times, changes and operators (Digitransit). |
+| `ski_areas` | `near`, `km` | Ski areas near a Lapland resort: km of downhill runs, lifts and ski trails, on a map (OpenSkiMap). The runs as mapped, not today's openings. |
+| `ice_near` | `near` | The latest measured ice thickness on lakes and rivers near a Lapland town, with the day it was measured (SYKE). A measurement, never a promise that ice is safe. |
 | `town_signals` | `topics`, `near` | What matters on the ground right now, as short lines each with its source, licence and the time it was read. |
 | `whats_on` | `start`, `days`, `about` | Events on the coming days from Visit Rovaniemi's calendar: names, dates, places and a link to each event's page. |
 | `sights_near` | `near` | Museums, landmarks, bridges, churches and viewpoints near a spot, nearest first, on a map, with credited photos (Wikidata, Wikimedia Commons). |
-| `nature_near` | `km` | National parks, wilderness areas and nature reserves within reach, nearest first, on a map (SYKE and Metsähallitus). |
+| `nature_near` | `town`, `km` | National parks, wilderness areas and nature reserves within reach, nearest first, on a map (SYKE and Metsähallitus). |
 | `bus_route` | `origin`, `destination`, `when` | The next city buses between the centre, the railway station and Santa Claus Village, with times and walking (Digitransit). |
 | `find_outdoor_places` | `query`, `town`, `limit` | Free public outdoor places from Finland's national register (Lipas) on a map: ski tracks, trails, lean-tos, ice rinks, viewpoints. |
 | `compare_offers` | `kind`, `town` | Every listed price for one kind of offer, side by side, as printed on each operator's page. |

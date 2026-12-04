@@ -6,7 +6,7 @@
 
 <p align="center">
   Any AI assistant can now act in the physical world: plan the trip, read the sky and the roads, and book the
-  businesses that only answer the phone. It starts as a travel agent for Rovaniemi, inside ChatGPT and Claude.
+  businesses that only answer the phone. It starts as a travel agent for Finnish Lapland, inside ChatGPT and Claude.
 </p>
 
 <p align="center">
@@ -106,12 +106,12 @@ Keenable is how Findland knows a business exists and what it sells. Nothing is t
 | **Find** | Keenable Search finds a business's own website from a name or a need ("husky safari Rovaniemi") |
 | **Read** | Keenable Fetch reads the right pages into a typed profile: offers, prices, hours, phone, how they take bookings |
 | **Prove** | Every fact keeps a link to the page it came from. 9,300+ facts, all sourced |
-| **Scale** | The same build ran over a whole town: 780+ businesses in Rovaniemi, built in one day |
+| **Scale** | The same build ran over a whole town (780+ businesses in Rovaniemi in one day), then over 18 more Lapland towns and resorts: about 2,000 businesses |
 | **Compare** | Keenable SELECT builds price tables across the town (16 husky safaris, €65 to €328) |
 | **Stay true** | Keenable Monitors watch a business's page and update its profile when the page changes |
 | **Answer** | "Do they take children under five?" is answered from the business's own site, read at that moment |
 
-**Next:** type any town and get it built the same way. Rovaniemi took a day. Finland is a list of towns.
+**Next:** type any town and get it built the same way. Rovaniemi took a day, and 18 more Lapland towns followed. Finland is a list of towns.
 Time Machine keeps what a page said on the day of a booking, so a dispute has a record.
 
 ## How we use CREEM
@@ -154,7 +154,7 @@ market. The same rails work for any business that takes bookings by phone.
 ## What is real today
 
 - Live at [findland.app](https://findland.app), with a public connector anyone can add.
-- 780+ Rovaniemi businesses with sourced facts. Search answers in under a second.
+- About 2,000 businesses in 19 Lapland towns and resorts with sourced facts, 780+ of them in Rovaniemi. Search answers in under a second.
 - Real phone calls with a speech to speech voice (Gemini 4 Live), a browser that fills web forms, and email.
 - Real CREEM credits, checkout and webhooks, in test mode.
 - Every FindLand tool in one connector (33 today, listed in the [server card](https://mcp.findland.app/mcp/server-card)), live data with no key: NOAA's aurora oval every 5 minutes, Fintraffic trains and

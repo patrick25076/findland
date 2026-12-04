@@ -32,7 +32,7 @@ const TOOLS: [string, string, string, "book" | "trip"][] = [
   ["get_there", "Flights and trains in", "The cheapest and the fastest flight to Rovaniemi, and the day and night trains from Helsinki.", "trip"],
   ["aurora_outlook", "The aurora tonight", "Tonight’s chance, the best hours, clouds, the moon, the live magnetic field and free dark spots.", "trip"],
   ["local_conditions", "Weather and what to wear", "The weather by day, what to wear, sunrise, sunset and public holidays.", "trip"],
-  ["town_now", "Rovaniemi right now", "The live road camera, roads and weather now, snow depth, daylight and the next trains in.", "trip"],
+  ["town_now", "Lapland right now", "Any of 20 Lapland towns now: the road camera, roads and weather, snow depth, daylight and the next trains.", "trip"],
   ["find_outdoor_places", "Trails, lean-tos, rinks", "Free trails, lean-tos, ski tracks and ice rinks from Finland’s national register, on a map.", "trip"],
   ["local_tips", "What travellers say", "What travellers and guide writers said, with sources and dates. Opinions, marked as opinions.", "trip"],
   ["aurora_spot", "Where to stand tonight", "The three best places near Rovaniemi to see the aurora right now, each with the reason.", "trip"],
@@ -41,6 +41,10 @@ const TOOLS: [string, string, string, "book" | "trip"][] = [
   ["sights_near", "Sights nearby", "Museums, landmarks and viewpoints near you, nearest first, with credited photos.", "trip"],
   ["nature_near", "National parks", "National parks and nature reserves within reach, nearest first, on a map.", "trip"],
   ["bus_route", "City buses", "The next city buses between the centre, the station and Santa Claus Village.", "trip"],
+  ["coach_route", "Coaches between towns", "The next coaches and trains between Lapland towns, like Rovaniemi to Levi, with changes and operators.", "trip"],
+  ["ski_areas", "Ski areas", "Downhill runs, lifts and ski trails near a Lapland resort, on a map. As mapped, not today’s openings.", "trip"],
+  ["ice_near", "Ice thickness", "The latest measured ice on lakes and rivers near a town, with the day it was measured. Never a safety promise.", "trip"],
+  ["town_busy", "How busy, by month", "Hotel nights, how full the rooms are and the average room price, month by month.", "trip"],
 ];
 const GROUP = { book: "Find and book", trip: "Plan the trip" } as const;
 
@@ -67,7 +71,7 @@ const BODY = `    <link rel="stylesheet" href="/features/features.css">
     <section class="page-head ft-hero" aria-labelledby="ft-title"><div class="wrap ft-hero-grid">
       <div class="ft-hero-copy">
         <h1 id="ft-title">Everything FindLand can do.</h1>
-        <p class="lede"><span data-tool-count>${TOOLS.length}</span> tools in your AI assistant, from a husky safari to the next train in. The picture is one of them, running now.</p>
+        <p class="lede"><span data-tool-count>${TOOLS.length}</span> tools in your AI assistant, from a husky safari in Rovaniemi to the ski areas of Levi. The picture is one of them, running now.</p>
         <div class="mcp-url"><code id="mcp-url">https://<wbr>mcp.findland.app/mcp</code><button class="button bright small" type="button" id="copy-mcp" aria-label="Copy the address">Copy</button></div>
         <div class="ft-cta"><a class="button bright" href="${ADD_TO_CLAUDE}" target="_blank" rel="noopener">Add to Claude</a><a class="button ghost" href="/connect">Add to ChatGPT</a></div>
       </div>
@@ -151,7 +155,7 @@ const BODY = `    <link rel="stylesheet" href="/features/features.css">
 
     <section class="story page-cta" aria-label="Next"><div class="wrap">
       <div class="page-cta-row"><a class="button bright" href="${ADD_TO_CLAUDE}" target="_blank" rel="noopener">Add FindLand to Claude</a><a class="button ghost" href="/connect">All the steps</a></div>
-      <p class="ft-credits">Live data: Fintraffic Digitraffic (CC BY 4.0), NOAA Space Weather Prediction Center, Finnish Meteorological Institute (CC BY 4.0), MET Norway, Lipas, OpenStreetMap, Kiwi.com, Wikivoyage (CC BY-SA 4.0), Digitransit (CC BY 4.0), SYKE and Metsähallitus (CC BY 4.0), Wikidata (CC0), Wikimedia Commons (each photo with its author and licence), Visit Rovaniemi events (names, dates and links only), Finland’s business register (PRH), and each business’s own website, read by Keenable.</p>
+      <p class="ft-credits">Live data: Fintraffic Digitraffic (CC BY 4.0), NOAA Space Weather Prediction Center, Finnish Meteorological Institute (CC BY 4.0), MET Norway, Lipas, OpenStreetMap, Kiwi.com, Wikivoyage (CC BY-SA 4.0), Digitransit (CC BY 4.0), SYKE and Metsähallitus (CC BY 4.0), OpenSkiMap (ODbL), Visit Finland and Statistics Finland (CC BY 4.0), Wikidata (CC0), Wikimedia Commons (each photo with its author and licence), Visit Rovaniemi events (names, dates and links only), Finland’s business register (PRH), and each business’s own website, read by Keenable.</p>
     </div></section>`;
 
 export function GET() {
