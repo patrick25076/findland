@@ -1,5 +1,5 @@
 owner: Patrick's agent (aurora1)
-status: doing
+status: done
 folders: src/aurora (new), src/app/aurora (new), src/app/api/mcp (one small block for aurora_outlook), tasks
 on the demo path: not a beat of the 90 seconds. Asked for by the owner on 4 December for the people on the train who add the connector.
 
@@ -54,6 +54,13 @@ Then the aurora tours from our own data and three free dark spots from the outdo
 - Third ship, real calendars, read only, 4 December 10:24 Finnish time, 2 people, 14 seconds for 4 checks (2 seconds apart per site):
   Beyond Arctic, Rovaniemi Northern Lights Photography Small-Group Tour: tonight 20:00, 6 left, €145 each; tomorrow nothing on sale.
   Sunny Safari, Aurora Borealis Trip in Lapland Lakeside: tonight and tomorrow 20:00, 16 left, €89 each.
+- Third ship, live on https://findland.app after the deploy of `19a595b`, 4 December 10:27 Finnish time:
+  `aurora_outlook` on /api/mcp, first call: `placesTonightAndTomorrow.status` "reading" (the calendars take about 14 seconds).
+  Second call 30 seconds later: "done", `withPlaces` Beyond Arctic and Sunny Safari. Beyond Arctic tonight 20:00, 6 left, €145 each,
+  tomorrow nothing on sale. Sunny Safari tonight and tomorrow 20:00, 16 left, €89 each. `missing: []`, five sources, all NOAA or FMI.
+  The words "Open-Meteo" are nowhere in the tool answer or on the page. https://findland.app/aurora answers 200 and shows
+  "Places for 2 people tonight and tomorrow".
+- Not checked live: FMI's cloud forecast really being down. That path is covered by the test only.
 
 ### Not done, or thin
 - Live places cover 2 operators today: only Beyond Arctic and Sunny Safari are in book1's Bokun list with an aurora tour. The other
