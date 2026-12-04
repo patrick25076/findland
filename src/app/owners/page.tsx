@@ -235,6 +235,12 @@ async function Search({ searchParams }: { searchParams: Query }) {
                         >
                           {door.status === "unclaimed" ? "Claim" : "Owner page"}
                         </Link>
+                        <a
+                          href={`/owners/listing?doorId=${encodeURIComponent(door.id)}`}
+                          className="button ghost small"
+                        >
+                          Confirm listing
+                        </a>
                         <Link
                           href={`/owners/remove/${door.id}`}
                           className="button ghost small"

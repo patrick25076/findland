@@ -21,7 +21,7 @@ import { AuroraInput, auroraOutlook } from "@/aurora/tool";
 import { countCalls } from "@/stats/count-calls";
 import { refusalFor, withCaller } from "@/safe/guard";
 import { CheckIdInput, CheckInput, checkAvailability, getAvailability } from "./tools";
-import { PASS_ARG, PassInput, gated, passStatus, withPassCaller } from "./tools";
+import { PASS_ARG, PassInput, gated, passStatus, withConfirmed, withPassCaller } from "./tools";
 import { GetThereInput, getThere } from "./tools";
 import { ConditionsInput, localConditions } from "./tools";
 
@@ -75,7 +75,7 @@ const handler = createMcpHandler(
         inputSchema: FindInput,
         annotations: { readOnlyHint: true, openWorldHint: true },
       },
-      run("find_businesses", findBusinesses),
+      run("find_businesses", withConfirmed(findBusinesses)),
     );
 
     server.registerTool(
@@ -86,7 +86,7 @@ const handler = createMcpHandler(
         inputSchema: DoorIdInput,
         annotations: { readOnlyHint: true },
       },
-      run("get_door", getDoor),
+      run("get_door", withConfirmed(getDoor)),
     );
 
     server.registerTool(
@@ -104,7 +104,7 @@ const handler = createMcpHandler(
         inputSchema: RequestInput,
         annotations: { readOnlyHint: false, destructiveHint: false, idempotentHint: true, openWorldHint: true },
       },
-      run("request_booking", requestBooking),
+      run("request_booking", withConfirmed(requestBooking)),
     );
 
     server.registerTool(
