@@ -20,6 +20,7 @@ import { FREE_BOOKINGS, freeBookingsLeft, heldReason } from "@/outreach/free-boo
 import { isDemoCall, isRedirected } from "@/outreach/mode";
 import { reachWays } from "@/outreach/reach";
 import { howToPayView, payBlockFor, payTerms } from "@/payment/pay-block";
+import { engineView } from "@/engines/engines";
 
 // The five tools, as plain functions. The MCP route and the /chat page both call these.
 
@@ -208,6 +209,9 @@ function doorView(door: Door) {
     paymentTerms: payTerms(door).paymentTerms,
     cancellation: payTerms(door).cancellation,
     steady: steadyView(door),
+    // engine1: the booking system the business's own site uses (bookingEngine) and the exact address where a
+    // guest books (bookUrl), with the piece of page source it rests on. Missing when the site was not read.
+    ...engineView(door.id),
     facts: door.facts.map((f) => ({ about: f.about, value: f.value, source: f.sourceUrl, readAt: f.readAt })),
   };
 }

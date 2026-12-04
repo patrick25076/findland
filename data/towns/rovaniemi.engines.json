@@ -1,0 +1,1327 @@
+{
+ "town": "Rovaniemi",
+ "readBy": "FindlandBot/1.0 (+https://findland.app; reads public pages only, one page every 2 seconds)",
+ "updatedAt": "2026-12-04T08:05:33.412Z",
+ "doors": {
+  "door-arcticadventure-fi": {
+   "name": "WOLF Trail",
+   "kind": "husky safari",
+   "website": "https://arcticadventure.fi",
+   "readAt": "2026-12-04T08:05:20.364Z",
+   "engine": "bokun",
+   "engineName": "Bokun",
+   "bookUrl": "https://www.arcticadventure.fi/",
+   "evidence": "t('https://' + widgetHost + '/assets/javascripts/apps/build/BokunWidgetsLoader.js?bookingChannelUUID=' + bookingChannelId + '&isDuda=true', function () {",
+   "sourceUrl": "https://www.arcticadventure.fi/",
+   "pagesRead": [
+    "https://www.arcticadventure.fi/",
+    "https://www.arcticadventure.fi/tours",
+    "https://www.arcticadventure.fi/fi/tours",
+    "https://www.arcticadventure.fi/contact"
+   ]
+  },
+  "door-apukkaresort-fi": {
+   "name": "Apukka Resort",
+   "kind": "husky safari",
+   "website": "https://apukkaresort.fi",
+   "readAt": "2026-12-04T08:05:20.359Z",
+   "engine": "fareharbor",
+   "engineName": "FareHarbor",
+   "bookUrl": "https://apukkaresort.fi/",
+   "evidence": "ion\"></script>--> <script type=\"text/javascript\" async src=\"https://fareharbor.com/embeds/api/v1/?autolightframe=yes\"></script> <script type=\"text/javascript\" async src=\"https:",
+   "sourceUrl": "https://apukkaresort.fi/",
+   "pagesRead": [
+    "https://apukkaresort.fi/",
+    "https://apukkaresort.fi/about/deals/apukka-gift-card/",
+    "https://apukkaresort.fi/holiday-packages/winter-holiday-packages/its-all-about-aurora/",
+    "https://apukkaresort.fi/fi/holiday-packages/winter-holiday-packages/its-all-about-aurora/"
+   ],
+   "also": [
+    {
+     "engine": "woocommerce",
+     "engineName": "own web shop (WooCommerce)",
+     "url": "https://apukkaresort.fi/",
+     "evidence": "efer id=\"wc-jquery-blockui-js\" src=\"https://apukkaresort.fi/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js\"></script> <script defer data-wp-strategy=\"defer\" id=\"wc-js",
+     "sourceUrl": "https://apukkaresort.fi/"
+    }
+   ]
+  },
+  "door-yoganature-fi": {
+   "name": "TUULENPESÄ",
+   "kind": "husky safari",
+   "website": "https://yoganature.fi",
+   "readAt": "2026-12-04T08:05:20.365Z",
+   "engine": "bokun",
+   "engineName": "Bokun",
+   "bookUrl": "https://yoganature.fi/",
+   "ids": {
+    "channelUuid": "c2421520-eaf9-4e7d-942e-b1f742e50aaa",
+    "productListIds": [
+     "25976"
+    ]
+   },
+   "evidence": "lass=\"et_pb_code_inner\"><script type=\"text/javascript\" src=\"https://widgets.bokun.io/assets/javascripts/apps/build/BokunWidgetsLoader.js?bookingChannelUUID=c2421520-eaf9-4e7d-942e-b1f742e50aaa\" async></script> <div class=\"bokunWidget\" data-sr",
+   "sourceUrl": "https://yoganature.fi/",
+   "pagesRead": [
+    "https://yoganature.fi/"
+   ]
+  },
+  "door-christmashousesafaris-com": {
+   "name": "Christmas House Safaris",
+   "kind": "husky safari",
+   "website": "https://christmashousesafaris.com",
+   "readAt": "2026-12-04T08:05:20.369Z",
+   "engine": "bokun",
+   "engineName": "Bokun",
+   "bookUrl": "https://widgets.bokun.io/online-sales/8f4f96d6-aa2a-4a2c-a55e-2d9fdde42592/experience/937923",
+   "ids": {
+    "channelUuid": "8f4f96d6-aa2a-4a2c-a55e-2d9fdde42592",
+    "activityIds": [
+     "937923",
+     "913198"
+    ]
+   },
+   "evidence": "ipt></p> <div style=\"display: flex; gap: 5px;\"> <p><a href=\"https://widgets.bokun.io/online-sales/8f4f96d6-aa2a-4a2c-a55e-2d9fdde42592/experience/937923\" target=\"_blank\" rel=\"noopener noreferrer\"><br /> <img fetc",
+   "sourceUrl": "https://christmashousesafaris.com/",
+   "pagesRead": [
+    "https://christmashousesafaris.com/"
+   ],
+   "also": [
+    {
+     "engine": "fareharbor",
+     "engineName": "FareHarbor",
+     "url": "https://christmashousesafaris.com/",
+     "evidence": "areHarbor item grid of flow #1443148 --><br /> <script src=\"https://fareharbor.com/embeds/script/items/santaclausholidayvillage/?full-items=yes&fallback=simple&ref=chsbooking&flow=1443148\"></script></p> <div style=\"display: flex; gap: 5px;\"> <p><a",
+     "sourceUrl": "https://christmashousesafaris.com/"
+    }
+   ]
+  },
+  "door-babahusky-com": {
+   "name": "Baba Husky",
+   "kind": "husky safari",
+   "website": "https://babahusky.com",
+   "readAt": "2026-12-04T08:05:20.361Z",
+   "engine": "fareharbor",
+   "engineName": "FareHarbor",
+   "bookUrl": "https://fareharbor.com/embeds/book/babahusky/?full-items=yes",
+   "ids": {
+    "shortname": "babahusky"
+   },
+   "evidence": "ype-custom menu-item-object-custom menu-item-2726\"><a href=\"https://fareharbor.com/embeds/book/babahusky/?full-items=yes\">Tours</a></li> <li id=\"menu-item-1656\" class=\"menu-item me",
+   "sourceUrl": "https://babahusky.com/",
+   "pagesRead": [
+    "https://babahusky.com/"
+   ]
+  },
+  "door-huskypark-fi": {
+   "name": "Pure Lapland",
+   "kind": "husky safari",
+   "website": "https://huskypark.fi",
+   "readAt": "2026-12-04T08:05:20.358Z",
+   "engine": "bokun",
+   "engineName": "Bokun",
+   "bookUrl": "https://huskypark.fi/activities/current-activities/husky-park-visit/",
+   "ids": {
+    "channelUuid": "60c71786-983e-4d7c-8723-2f4be9cfb175",
+    "activityIds": [
+     "225109"
+    ]
+   },
+   "evidence": "n the spot daily</p> <script type=\"text/javascript\" src=\"https://widgets.bokun.io/assets/javascripts/apps/build/BokunWidgetsLoader.js?bookingChannelUUID=60c71786-983e-4d7c-8723-2f4be9cfb175\" async></script> <div class=\"bokunWidget\" data-sr",
+   "sourceUrl": "https://huskypark.fi/activities/current-activities/husky-park-visit/",
+   "pagesRead": [
+    "https://huskypark.fi/",
+    "https://huskypark.fi/activities/current-activities/husky-park-visit/"
+   ],
+   "also": [
+    {
+     "engine": "woocommerce",
+     "engineName": "own web shop (WooCommerce)",
+     "url": "https://huskypark.fi/",
+     "evidence": "esheet' id='wc-blocks-style-css' href='https://huskypark.fi/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks.css?ver=wc-11.3.1' media='all' /> <style id=\"wc-blocks-style-inline-css\"> :ro",
+     "sourceUrl": "https://huskypark.fi/"
+    }
+   ]
+  },
+  "door-pinewoodshuskies-fi": {
+   "name": "Pinewood's huskies",
+   "kind": "husky safari",
+   "website": "https://pinewoodshuskies.fi",
+   "readAt": "2026-12-04T08:05:20.370Z",
+   "engine": "bokun",
+   "engineName": "Bokun",
+   "bookUrl": "https://www.pinewoodshuskies.fi/",
+   "evidence": "t('https://' + widgetHost + '/assets/javascripts/apps/build/BokunWidgetsLoader.js?bookingChannelUUID=' + bookingChannelId + '&isDuda=true', function() { var",
+   "sourceUrl": "https://www.pinewoodshuskies.fi/",
+   "pagesRead": [
+    "https://www.pinewoodshuskies.fi/",
+    "https://www.pinewoodshuskies.fi/tours",
+    "https://www.pinewoodshuskies.fi/contact"
+   ]
+  },
+  "door-heliostour-fi": {
+   "name": "HELIOS TOUR",
+   "kind": "husky safari",
+   "website": "https://heliostour.fi",
+   "readAt": "2026-12-04T08:05:20.366Z",
+   "engine": "bokun",
+   "engineName": "Bokun",
+   "bookUrl": "https://heliostour.fi/book-the-tour/",
+   "ids": {
+    "channelUuid": "d8b7e01a-c9c3-4196-87bd-368c0bc7b1a3",
+    "productListIds": [
+     "28126"
+    ]
+   },
+   "evidence": "class=\"wpb_wrapper\"> <script type=\"text/javascript\" src=\"https://widgets.bokun.io/assets/javascripts/apps/build/BokunWidgetsLoader.js?bookingChannelUUID=d8b7e01a-c9c3-4196-87bd-368c0bc7b1a3\" async></script> <div class=\"bokunWidget\" data-",
+   "sourceUrl": "https://heliostour.fi/book-the-tour/",
+   "pagesRead": [
+    "https://heliostour.fi/",
+    "https://heliostour.fi/book-the-tour/"
+   ]
+  },
+  "door-polarlapland-com": {
+   "name": "Polar Lapland",
+   "kind": "husky safari",
+   "website": "https://polarlapland.com",
+   "readAt": "2026-12-04T08:05:20.308Z",
+   "engine": "bokun",
+   "engineName": "Bokun",
+   "bookUrl": "https://widgets.bokun.io/online-sales/51cca01e-230b-4414-a918-b9c9cb576a16/experience-calendar/1150164?partialView=1",
+   "ids": {
+    "channelUuid": "51cca01e-230b-4414-a918-b9c9cb576a16",
+    "activityIds": [
+     "1150164"
+    ]
+   },
+   "evidence": "app\"/></svg></a><button type=\"button\" class=\"btn\" data-src=\"https://widgets.bokun.io/online-sales/51cca01e-230b-4414-a918-b9c9cb576a16/experience-calendar/1150164?partialView=1\" data-booking-cta data-book-modal>Book now</button></div>",
+   "sourceUrl": "https://polarlapland.com/tour/guaranteed-northern-lights-group-tour",
+   "pagesRead": [
+    "https://polarlapland.com/",
+    "https://polarlapland.com/northern-lights",
+    "https://polarlapland.com/tour/guaranteed-northern-lights-group-tour"
+   ],
+   "also": [
+    {
+     "engine": "getyourguide",
+     "engineName": "GetYourGuide",
+     "url": "https://www.getyourguide.com/fi-fi/rovaniemi-l2653/taattu-revontuliretki-pienryhma-ja-valokuvaus-t858875/",
+     "evidence": "22-d28257253-Reviews-Polar_Lapland-Rovaniemi_Lapland.html\",\"https://www.getyourguide.com/fi-fi/rovaniemi-l2653/taattu-revontuliretki-pienryhma-ja-valokuvaus-t858875/\"]} </script> <script type=\"application/ld+json\"> {",
+     "sourceUrl": "https://polarlapland.com/"
+    }
+   ]
+  },
+  "door-laplandescape-com": {
+   "name": "Lapland Escape",
+   "kind": "husky safari",
+   "website": "https://laplandescape.com",
+   "readAt": "2026-12-04T08:05:20.366Z",
+   "engine": "bokun",
+   "engineName": "Bokun",
+   "bookUrl": "https://www.laplandescape.com/",
+   "ids": {
+    "channelUuid": "e54f6863-5dc7-4cb4-a9af-11d5afe2d9ef"
+   },
+   "evidence": "} </style> <script> (function () { var BOKUN_SRC = 'https://widgets.bokun.io/assets/javascripts/apps/build/BokunWidgetsLoader.js?bookingChannelUUID=e54f6863-5dc7-4cb4-a9af-11d5afe2d9ef'; var FALLBACK_MS = 6000; // load anyway after 6 s wit",
+   "sourceUrl": "https://www.laplandescape.com/",
+   "pagesRead": [
+    "https://www.laplandescape.com/"
+   ]
+  },
+  "door-northtoursoy-com": {
+   "name": "North Tours",
+   "kind": "husky safari",
+   "website": "https://northtoursoy.com",
+   "readAt": "2026-12-04T08:04:19.748Z",
+   "engine": "form",
+   "engineName": "enquiry form",
+   "bookUrl": "https://northtoursoy.com/contact-us/",
+   "evidence": "block-10 ffs_default_wrap'><form data-form_id=\"10\" id=\"fluentform_10\" class=\"frm-fluent-form fluent_form_10 ff-el-form-top ff_form_instance_10_1 ff-form-loading ffs_default\" data-form_instance=\"ff_form_instance_10_1\" method=\"POST\" ><fieldset",
+   "sourceUrl": "https://northtoursoy.com/contact-us/",
+   "pagesRead": [
+    "https://northtoursoy.com/",
+    "https://northtoursoy.com/contact-us/"
+   ],
+   "note": "No booking system seen on 2 pages read. The site has a form to fill in."
+  },
+  "door-snowtrailsafaris-com": {
+   "name": "Snowtrail Safaris Oy",
+   "kind": "husky safari",
+   "website": "https://snowtrailsafaris.com",
+   "readAt": "2026-12-04T08:05:20.362Z",
+   "engine": "bokun",
+   "engineName": "Bokun",
+   "bookUrl": "https://snowtrailsafaris.com/tours/reindeer-farm-visit-with-electric-reindeer-safari-lapland/",
+   "ids": {
+    "channelUuid": "55991555-80f1-46fc-a3fc-d91a5a37ecc8",
+    "activityIds": [
+     "1129878"
+    ]
+   },
+   "evidence": "okun-code\"><p><script type=\"litespeed/javascript\" data-src=\"https://widgets.bokun.io/assets/javascripts/apps/build/BokunWidgetsLoader.js?bookingChannelUUID=55991555-80f1-46fc-a3fc-d91a5a37ecc8\"></script></p><p><div class=\"bokunWidget\" data-src=\"https:/",
+   "sourceUrl": "https://snowtrailsafaris.com/tours/reindeer-farm-visit-with-electric-reindeer-safari-lapland/",
+   "pagesRead": [
+    "https://snowtrailsafaris.com/",
+    "https://snowtrailsafaris.com/tours/",
+    "https://snowtrailsafaris.com/activities/electric-reindeer/",
+    "https://snowtrailsafaris.com/tours/reindeer-farm-visit-with-electric-reindeer-safari-lapland/"
+   ],
+   "also": [
+    {
+     "engine": "getyourguide",
+     "engineName": "GetYourGuide",
+     "url": "https://www.getyourguide.com/fi-fi/snowtrail-safaris-s673786/",
+     "evidence": "n btn--m bricks-background-btn--primary btn--primary\" href=\"https://www.getyourguide.com/fi-fi/snowtrail-safaris-s673786/\" target=\"_blank\" aria-describedby=\"brx-new-tab-link-descrip",
+     "sourceUrl": "https://snowtrailsafaris.com/"
+    }
+   ]
+  },
+  "door-oldpinehusky-com": {
+   "name": "Old Pine Husky",
+   "kind": "husky safari",
+   "website": "https://oldpinehusky.com",
+   "readAt": "2026-12-04T08:05:20.371Z",
+   "engine": "bokun",
+   "engineName": "Bokun",
+   "bookUrl": "https://www.oldpinehusky.com/?page_id=346",
+   "ids": {
+    "channelUuid": "2f2f9822-98de-489c-aab1-fa6a038f128c",
+    "activityIds": [
+     "871137"
+    ]
+   },
+   "evidence": "wp-block-code\"><code>&lt;script type=\"text/javascript\" src=\"https://widgets.bokun.io/assets/javascripts/apps/build/BokunWidgetsLoader.js?bookingChannelUUID=2f2f9822-98de-489c-aab1-fa6a038f128c\" async>&lt;/script> &lt;style> #bokun_dc637f4f_119e_4",
+   "sourceUrl": "https://www.oldpinehusky.com/?page_id=346",
+   "pagesRead": [
+    "https://www.oldpinehusky.com/",
+    "https://www.oldpinehusky.com/?page_id=346"
+   ],
+   "also": [
+    {
+     "engine": "booking-com",
+     "engineName": "Booking.com",
+     "url": "https://www.booking.com/hotel/fi/old-pine-husky-lodge.it.html",
+     "evidence": "65€</p> <p><strong>To book Old Pine Husky Lodge <a href=\"https://www.booking.com/hotel/fi/old-pine-husky-lodge.it.html\">click here</a>&nbsp;</strong></p> <div class=\"wp-block-",
+     "sourceUrl": "https://www.oldpinehusky.com/?page_id=346"
+    }
+   ]
+  },
+  "door-rovanieminorthernlightstours-com": {
+   "name": "Rovaniemi Northern Lights Tours",
+   "kind": "husky safari",
+   "website": "https://rovanieminorthernlightstours.com",
+   "readAt": "2026-12-04T08:04:16.862Z",
+   "engine": "form",
+   "engineName": "enquiry form",
+   "bookUrl": "https://rovanieminorthernlightstours.com/contact",
+   "evidence": "y to help plan every detail of your Lapland adventure.</p> <form id=\"contactForm\" onsubmit=\"handleContactSubmit(event)\" novalidate> <div class=\"form-row\"> <div class=\"form-gro",
+   "sourceUrl": "https://rovanieminorthernlightstours.com/contact",
+   "pagesRead": [
+    "https://rovanieminorthernlightstours.com/",
+    "https://rovanieminorthernlightstours.com/tours",
+    "https://rovanieminorthernlightstours.com/zh/tours",
+    "https://rovanieminorthernlightstours.com/contact"
+   ],
+   "note": "No booking system seen on 4 pages read. The site has a form to fill in."
+  },
+  "door-finntation-com": {
+   "name": "Finntation Oy",
+   "kind": "husky safari",
+   "website": "https://finntation.com",
+   "readAt": "2026-12-04T08:05:20.372Z",
+   "engine": "bokun",
+   "engineName": "Bokun",
+   "bookUrl": "https://finntation.com/other-service/ticket-reservication/",
+   "ids": {
+    "channelUuid": "9a106aae-ed07-4e44-ba50-854a0e3fed44",
+    "productListIds": [
+     "107703"
+    ]
+   },
+   "evidence": "is-layout-constrained\"> <script type=\"text/javascript\" src=\"https://widgets.bokun.io/assets/javascripts/apps/build/BokunWidgetsLoader.js?bookingChannelUUID=9a106aae-ed07-4e44-ba50-854a0e3fed44\" async></script> <div class=\"bokunWidget\" data-sr",
+   "sourceUrl": "https://finntation.com/other-service/ticket-reservication/",
+   "pagesRead": [
+    "https://finntation.com/",
+    "https://finntation.com/other-service/ticket-reservication/"
+   ],
+   "also": [
+    {
+     "engine": "woocommerce",
+     "engineName": "own web shop (WooCommerce)",
+     "url": "https://finntation.com/",
+     "evidence": "=\"fl-\"]):not(hestia-scroll-to-top):not(.navbar-toggle):not(.add_to_cart_button):not(.product_type_grouped):not(.product_type_external),div.w",
+     "sourceUrl": "https://finntation.com/"
+    }
+   ]
+  },
+  "door-sledha-com": {
+   "name": "sledha",
+   "kind": "husky safari",
+   "website": "https://sledha.com",
+   "readAt": "2026-12-04T08:04:24.582Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://sledha.com/",
+   "pagesRead": [
+    "https://sledha.com/"
+   ],
+   "note": "No booking system seen on 1 page read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-europaadventure-com": {
+   "name": "Europa Adventure",
+   "kind": "husky safari",
+   "website": "https://europaadventure.com",
+   "readAt": "2026-12-04T08:04:16.873Z",
+   "engine": "form",
+   "engineName": "enquiry form",
+   "bookUrl": "https://www.europaadventure.com/en/baskett/",
+   "evidence": "Complete the form to fisnish your reservation</p> <form action=\"https://www.europaadventure.com/wp-admin/admin-post.php\" method=\"POST\" class=\"booking__form d-flex justify-content-center flex-column\"> <input type=\"hidden\" name=\"action\" value=\"ms_",
+   "sourceUrl": "https://www.europaadventure.com/en/baskett/",
+   "pagesRead": [
+    "https://www.europaadventure.com/en/",
+    "https://www.europaadventure.com/en/baskett/",
+    "https://www.europaadventure.com/en/our-destinations/",
+    "https://www.europaadventure.com/en/destination/tours-in-netherlands/"
+   ],
+   "note": "No booking system seen on 4 pages read. The site has a form to fill in."
+  },
+  "door-hhhusky-fi": {
+   "name": "hhhusky.fi",
+   "kind": "husky safari",
+   "website": "https://hhhusky.fi",
+   "readAt": "2026-12-04T08:04:25.809Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:info@hhhusky.fi",
+   "evidence": "spacing:2px\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:info@hhhusky.fi\" style=\"border-radius:0px\"><img src=\"https://www.hhhusky.fi/wp-conten",
+   "sourceUrl": "https://www.hhhusky.fi/",
+   "pagesRead": [
+    "https://www.hhhusky.fi/"
+   ],
+   "note": "No booking system seen on 1 page read. The site gives an email address."
+  },
+  "door-rovaniemiinsider-com": {
+   "name": "Rovaniemi Insider",
+   "kind": "husky safari",
+   "website": "https://rovaniemiinsider.com",
+   "readAt": "2026-12-04T08:04:16.868Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:info@rovaniemiinsider.com",
+   "evidence": "by travelers.</p><div class=\"flex flex-col gap-1.5 text-sm\"><a href=\"mailto:info@rovaniemiinsider.com\" class=\"inline-flex items-center gap-2 text-inverted-muted transition",
+   "sourceUrl": "https://rovaniemiinsider.com/",
+   "pagesRead": [
+    "https://rovaniemiinsider.com/",
+    "https://rovaniemiinsider.com/services/activity-tickets",
+    "https://rovaniemiinsider.com/activities",
+    "https://rovaniemiinsider.com/accommodation",
+    "https://rovaniemiinsider.com/contact"
+   ],
+   "note": "No booking system seen on 5 pages read. The site gives an email address."
+  },
+  "door-unclealextravel-com": {
+   "name": "Uncle Alex Travel",
+   "kind": "husky safari",
+   "website": "https://unclealextravel.com",
+   "readAt": "2026-12-04T08:05:20.373Z",
+   "engine": "bokun",
+   "engineName": "Bokun",
+   "bookUrl": "https://widgets.bokun.io/online-sales/27d84dab-a85b-4056-af5d-e2470cc8c52a/experience/1162930?partialView=1",
+   "ids": {
+    "channelUuid": "27d84dab-a85b-4056-af5d-e2470cc8c52a",
+    "activityIds": [
+     "1162930",
+     "1162933",
+     "1162932",
+     "1162931",
+     "1162929",
+     "1280641"
+    ]
+   },
+   "evidence": "\" data-src=\"https://widgets.bokun.io/online-sales/27d84dab-a85b-4056-af5d-e2470cc8c52a/experience/1162930?partialView=1\" data-testi",
+   "sourceUrl": "https://unclealextravel.com/",
+   "pagesRead": [
+    "https://unclealextravel.com/"
+   ],
+   "also": [
+    {
+     "engine": "getyourguide",
+     "engineName": "GetYourGuide",
+     "url": "https://www.getyourguide.com/rovaniemi-l2653/from-rovaniemi-northern-lights-tour-with-campfire-snacks-t817307",
+     "evidence": "This tour is also available on <a href=\"https://www.getyourguide.com/rovaniemi-l2653/from-rovaniemi-northern-lights-tour-with-campfire-snacks-t817307\" target=\"_blank\" rel=\"noopener noreferrer\">GetYourGuide</a>",
+     "sourceUrl": "https://unclealextravel.com/"
+    },
+    {
+     "engine": "tripadvisor",
+     "engineName": "Tripadvisor",
+     "url": "https://www.tripadvisor.com/AttractionProductReview-g189922-d28126839-From_Rovaniemi_Northern_Lights_Tour_with_Campfire_Snacks-Rovaniemi_Lapland.html",
+     "evidence": "get=\"_blank\" rel=\"noopener noreferrer\">Viator</a>, <a href=\"https://www.tripadvisor.com/AttractionProductReview-g189922-d28126839-From_Rovaniemi_Northern_Lights_Tour_with_Campfire_Snacks-Rovaniemi_Lapland.html\" target=\"_blank\" rel=\"noopener noreferrer\">TripAdvisor</a>,",
+     "sourceUrl": "https://unclealextravel.com/"
+    },
+    {
+     "engine": "viator",
+     "engineName": "Viator",
+     "url": "https://www.viator.com/tours/Rovaniemi/Northen-lights-hunting-with-Uncle-Alex/d22130-438259P7",
+     "evidence": "blank\" rel=\"noopener noreferrer\">GetYourGuide</a>, <a href=\"https://www.viator.com/tours/Rovaniemi/Northen-lights-hunting-with-Uncle-Alex/d22130-438259P7\" target=\"_blank\" rel=\"noopener noreferrer\">Viator</a>, <a h",
+     "sourceUrl": "https://unclealextravel.com/"
+    }
+   ]
+  },
+  "door-laplandadventuretravels-com": {
+   "name": "Lapland Adventure Travels",
+   "kind": "husky safari",
+   "website": "https://laplandadventuretravels.com",
+   "readAt": "2026-12-04T08:04:16.866Z",
+   "engine": "form",
+   "engineName": "enquiry form",
+   "bookUrl": "https://laplandadventuretravels.com/contact-us-i/",
+   "evidence": "s a test message on this machine; email delivery is not connected.</p><form action=\"/api/requests/\" method=\"post\" class=\"wpcf7-form init\" aria-label=\"Contact form\" aria-describedby=\"contact-preview-note\" data-request-form><input type=\"hidden\" name=\"kind\" value=\"contact\"><input type=\"hidden\"",
+   "sourceUrl": "https://laplandadventuretravels.com/contact-us-i/",
+   "pagesRead": [
+    "https://laplandadventuretravels.com/",
+    "https://laplandadventuretravels.com/booking-conditions/",
+    "https://laplandadventuretravels.com/tours/",
+    "https://laplandadventuretravels.com/ranua-wildlife-park-transfer-entry-ticket/",
+    "https://laplandadventuretravels.com/contact-us-i/"
+   ],
+   "note": "No booking system seen on 5 pages read. The site has a form to fill in."
+  },
+  "door-santashuskyrides-com": {
+   "name": "Santa's Husky Rides",
+   "kind": "husky safari",
+   "website": "https://santashuskyrides.com",
+   "readAt": "2026-12-04T08:05:20.372Z",
+   "engine": "bokun",
+   "engineName": "Bokun",
+   "bookUrl": "https://www.santashuskyrides.com/book-santas-husky-rides/",
+   "ids": {
+    "channelUuid": "f1356d89-0a0e-4449-96dd-7db63b57b1ae",
+    "activityIds": [
+     "442823"
+    ]
+   },
+   "evidence": "ock ' itemprop=\"text\" ><script type=\"text/javascript\" src=\"https://widgets.bokun.io/assets/javascripts/apps/build/BokunWidgetsLoader.js?bookingChannelUUID=f1356d89-0a0e-4449-96dd-7db63b57b1ae\" async></script> <div class=\"bokunWidget\" data-",
+   "sourceUrl": "https://www.santashuskyrides.com/book-santas-husky-rides/",
+   "pagesRead": [
+    "https://www.santashuskyrides.com/",
+    "https://www.santashuskyrides.com/book-santas-husky-rides/"
+   ]
+  },
+  "door-raitola-fi": {
+   "name": "Raitola Reindeer & Husky Farm",
+   "kind": "husky safari",
+   "website": "https://raitola.fi",
+   "readAt": "2026-12-04T08:04:16.867Z",
+   "engine": "form",
+   "engineName": "enquiry form",
+   "bookUrl": "https://raitola.fi/contact-us/",
+   "evidence": "e=\"status\" aria-live=\"polite\" aria-atomic=\"true\"></p> <ul></ul></div> <form action=\"/contact-us/#wpcf7-f625-p601-o1\" method=\"post\" class=\"wpcf7-form init\" aria-label=\"Contact form\" novalidate=\"novalidate\" data-status=\"init\"> <fieldset class=\"hidden-fields-container\"><input type=\"hidden\" name=\"",
+   "sourceUrl": "https://raitola.fi/contact-us/",
+   "pagesRead": [
+    "https://raitola.fi/",
+    "https://raitola.fi/husky-safaris/",
+    "https://raitola.fi/husky-safaris/arctic-animals-adventure/",
+    "https://raitola.fi/fi/huskysafarit/arctic-animals-adventure/",
+    "https://raitola.fi/contact-us/"
+   ],
+   "note": "No booking system seen on 5 pages read. The site has a form to fill in."
+  },
+  "door-sieriporo-com": {
+   "name": "Sieriporo Safaris",
+   "kind": "reindeer farm",
+   "website": "https://sieriporo.com",
+   "readAt": "2026-12-04T08:05:20.374Z",
+   "engine": "bokun",
+   "engineName": "Bokun",
+   "bookUrl": "https://sieriporo.com/",
+   "ids": {
+    "channelUuid": "60d5194d-cd45-41ea-9bc2-ca5b2aaf13d3",
+    "productListIds": [
+     "38431"
+    ]
+   },
+   "evidence": "aniemi, Lapland</h2> <script type=\"text/javascript\" src=\"https://widgets.bokun.io/assets/javascripts/apps/build/BokunWidgetsLoader.js?bookingChannelUUID=60d5194d-cd45-41ea-9bc2-ca5b2aaf13d3\" async><span data-mce-type=\"bookmark\" style=\"display: inlin",
+   "sourceUrl": "https://sieriporo.com/",
+   "pagesRead": [
+    "https://sieriporo.com/"
+   ]
+  },
+  "door-uniquereindeerfarm-fi": {
+   "name": "Unique Reindeer Farm",
+   "kind": "reindeer farm",
+   "website": "https://uniquereindeerfarm.fi",
+   "readAt": "2026-12-04T08:05:23.418Z",
+   "engine": "bokun",
+   "engineName": "Bokun",
+   "bookUrl": "https://uniquereindeerfarm.fi/",
+   "ids": {
+    "channelUuid": "dc8564ab-5b53-49b1-be6f-eb09f16e2e19",
+    "activityIds": [
+     "896903"
+    ]
+   },
+   "evidence": "widget-container\"> <script type=\"text/javascript\" src=\"https://widgets.bokun.io/assets/javascripts/apps/build/BokunWidgetsLoader.js?bookingChannelUUID=dc8564ab-5b53-49b1-be6f-eb09f16e2e19\" async></script> <style> #bokun_fc66f51a_5f7b_41e6_8e",
+   "sourceUrl": "https://uniquereindeerfarm.fi/",
+   "pagesRead": [
+    "https://uniquereindeerfarm.fi/"
+   ]
+  },
+  "door-souloflapland-com": {
+   "name": "Soul of Lapland",
+   "kind": "reindeer farm",
+   "website": "https://souloflapland.com",
+   "readAt": "2026-12-04T08:05:24.169Z",
+   "engine": "bokun",
+   "engineName": "Bokun",
+   "bookUrl": "https://widgets.bokun.io/online-sales/d2bf06d4-1769-4bd4-b79d-d6fc8fac10d2/experience/1260843",
+   "ids": {
+    "channelUuid": "d2bf06d4-1769-4bd4-b79d-d6fc8fac10d2",
+    "activityIds": [
+     "1260843",
+     "1316333",
+     "1318363",
+     "1260840",
+     "1130964",
+     "1261476",
+     "1261477",
+     "1261469",
+     "1165912",
+     "1155014",
+     "1214639",
+     "1261472",
+     "1260765",
+     "1261478",
+     "1150601",
+     "1156467"
+    ]
+   },
+   "evidence": "692062\" class=\"u_1205692062\" show-caption=\"false\"> <a href=\"https://widgets.bokun.io/online-sales/d2bf06d4-1769-4bd4-b79d-d6fc8fac10d2/experience/1260843\" id=\"1319948531\" class=\"\" target=\"_blank\" file=\"false\"><img",
+   "sourceUrl": "https://www.souloflapland.com/tours/winter",
+   "pagesRead": [
+    "https://www.souloflapland.com/",
+    "https://www.souloflapland.com/tours/winter"
+   ]
+  },
+  "door-reindeerfarmrovaniemi-fi": {
+   "name": "Reindeer Farm Porohaka",
+   "kind": "reindeer farm",
+   "website": "https://reindeerfarmrovaniemi.fi",
+   "readAt": "2026-12-04T08:04:27.398Z",
+   "engine": "johku",
+   "engineName": "Johku",
+   "bookUrl": "https://porohaka.johku.com/en_US",
+   "ids": {
+    "shop": "https://johku.com/widget"
+   },
+   "evidence": "<a class=\"btn-1 btn th-btn btn-standard-primary\" href=\"https://porohaka.johku.com/en_US\">",
+   "sourceUrl": "https://www.reindeerfarmrovaniemi.fi/",
+   "pagesRead": [
+    "https://www.reindeerfarmrovaniemi.fi/"
+   ]
+  },
+  "door-laplandromance-com": {
+   "name": "Lapland Romance",
+   "kind": "husky safari",
+   "website": "https://laplandromance.com",
+   "readAt": "2026-12-04T08:04:24.087Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:hello@laplandromance.com",
+   "evidence": "><p style=\"text-align:center;white-space:pre-wrap;\" class=\"\"><a href=\"mailto:hello@laplandromance.com?subject=Inquiry%20about%20Lapland\">HELLO@LAPLANDROMANCE.COM</a></p></",
+   "sourceUrl": "https://laplandromance.com/",
+   "pagesRead": [
+    "https://laplandromance.com/",
+    "https://laplandromance.com/private-tours",
+    "https://laplandromance.com/private-reindeer-transfer"
+   ],
+   "note": "No booking system seen on 3 pages read. The site gives an email address."
+  },
+  "door-rovahusky-com": {
+   "name": "Rova Husky",
+   "kind": "husky safari",
+   "website": "https://rovahusky.com",
+   "readAt": "2026-12-04T08:04:21.979Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://rovahusky.com/",
+   "pagesRead": [
+    "https://rovahusky.com/",
+    "https://rovahusky.com/experience/",
+    "https://rovahusky.com/contact/"
+   ],
+   "note": "No booking system seen on 3 pages read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-santaspets-fi": {
+   "name": "Santa’s Pets",
+   "kind": "reindeer farm",
+   "website": "https://santaspets.fi",
+   "readAt": "2026-12-04T08:05:24.644Z",
+   "engine": "bokun",
+   "engineName": "Bokun",
+   "bookUrl": "https://santaspets.fi/",
+   "ids": {
+    "channelUuid": "c0499153-4952-402b-a024-69639fee6baf",
+    "productListIds": [
+     "6962"
+    ]
+   },
+   "evidence": "div class=\"bokuwrapper\"><script type=\"text/javascript\" src=\"https://widgets.bokun.io/assets/javascripts/apps/build/BokunWidgetsLoader.js?bookingChannelUUID=c0499153-4952-402b-a024-69639fee6baf\" async></script> <div class=\"bokunWidget\" data-",
+   "sourceUrl": "https://santaspets.fi/",
+   "pagesRead": [
+    "https://santaspets.fi/"
+   ],
+   "also": [
+    {
+     "engine": "fareharbor",
+     "engineName": "FareHarbor",
+     "url": "https://santaspets.fi/",
+     "evidence": "07\"></script> <script type=\"text/javascript\" src=\"https://fareharbor.com/embeds/api/v1/?autolightframe=yes\"></script> <script> (function(){if(!window.chatbas",
+     "sourceUrl": "https://santaspets.fi/"
+    }
+   ]
+  },
+  "door-activeholidayfinland-com": {
+   "name": "Skafur-Tour",
+   "kind": "reindeer farm",
+   "website": "https://activeholidayfinland.com",
+   "readAt": "2026-12-04T08:05:24.741Z",
+   "engine": "bokun",
+   "engineName": "Bokun",
+   "bookUrl": "https://www.activeholidayfinland.com/",
+   "evidence": "t('https://' + widgetHost + '/assets/javascripts/apps/build/BokunWidgetsLoader.js?bookingChannelUUID=' + bookingChannelId + '&isDuda=true', function() { BokunW",
+   "sourceUrl": "https://www.activeholidayfinland.com/",
+   "pagesRead": [
+    "https://www.activeholidayfinland.com/",
+    "https://www.activeholidayfinland.com/low-carbon-tours",
+    "https://www.activeholidayfinland.com/ready-made-tours",
+    "https://www.activeholidayfinland.com/fi/ready-made-tours"
+   ]
+  },
+  "door-tours-rovaniemi-com": {
+   "name": "Lapland Outdoor Adventures",
+   "kind": "husky safari",
+   "website": "https://tours-rovaniemi.com",
+   "readAt": "2026-12-04T08:04:21.324Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://tours-rovaniemi.com/",
+   "pagesRead": [
+    "https://tours-rovaniemi.com/",
+    "https://tours-rovaniemi.com/booking-terms/",
+    "https://tours-rovaniemi.com/tours/",
+    "https://tours-rovaniemi.com/aurora-forecast/",
+    "https://tours-rovaniemi.com/contact/"
+   ],
+   "note": "No booking system seen on 5 pages read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-reindeer-orbas-fi": {
+   "name": "reindeer.orbas.fi",
+   "kind": "reindeer farm",
+   "website": "https://reindeer.orbas.fi",
+   "readAt": "2026-12-04T08:04:30.497Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://reindeer.orbas.fi",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (ENOTFOUND)."
+  },
+  "door-porovaara-fi": {
+   "name": "Porovaaran Luontoelämykset Oy",
+   "kind": "reindeer farm",
+   "website": "https://porovaara.fi",
+   "readAt": "2026-12-04T08:05:23.482Z",
+   "engine": "bokun",
+   "engineName": "Bokun",
+   "bookUrl": "https://porovaara.fi/product/electric-fat-biking-at-a-reindeer-farm-in-rovaniemi/",
+   "ids": {
+    "channelUuid": "a19c050e-cdab-4d9f-9229-74401c6ca4ac",
+    "activityIds": [
+     "999042"
+    ]
+   },
+   "evidence": "lass=\"et_pb_code_inner\"><script type=\"text/javascript\" src=\"https://widgets.bokun.io/assets/javascripts/apps/build/BokunWidgetsLoader.js?bookingChannelUUID=a19c050e-cdab-4d9f-9229-74401c6ca4ac\" async></script><div class=\"bokunWidget\" data-src=\"https://",
+   "sourceUrl": "https://porovaara.fi/product/electric-fat-biking-at-a-reindeer-farm-in-rovaniemi/",
+   "pagesRead": [
+    "https://porovaara.fi/",
+    "https://porovaara.fi/product/electric-fat-biking-at-a-reindeer-farm-in-rovaniemi/"
+   ]
+  },
+  "door-laplanddeluxe-fi": {
+   "name": "laplanddeluxe.fi",
+   "kind": "husky safari",
+   "website": "https://laplanddeluxe.fi",
+   "readAt": "2026-12-04T08:04:21.393Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:info@laplanddeluxe.fi",
+   "evidence": "tel:+358413264112\">+358&nbsp;41 326 4112</a></p><p> ✉️ <a href=\"mailto:info@laplanddeluxe.fi\">info@laplanddeluxe.fi</a></p><p> © Lapland Deluxe 2026</p><",
+   "sourceUrl": "https://www.laplanddeluxe.fi/en/",
+   "pagesRead": [
+    "https://www.laplanddeluxe.fi/en/",
+    "https://www.laplanddeluxe.fi/en/traditional-workshops/",
+    "https://www.laplanddeluxe.fi/en/experiences/",
+    "https://www.laplanddeluxe.fi/en/arctic-aurora-experience-rovaniemi/",
+    "https://www.laplanddeluxe.fi/contactus/"
+   ],
+   "note": "No booking system seen on 5 pages read. The site gives an email address."
+  },
+  "door-royalnordic-fi": {
+   "name": "Royal Nordic",
+   "kind": "northern lights tour",
+   "website": "https://royalnordic.fi",
+   "readAt": "2026-12-04T08:04:32.236Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://royalnordic.fi/",
+   "pagesRead": [
+    "https://royalnordic.fi/"
+   ],
+   "note": "No booking system seen on 1 page read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-feelapland-com": {
+   "name": "Feelapland",
+   "kind": "husky safari",
+   "website": "https://feelapland.com",
+   "readAt": "2026-12-04T08:04:23.383Z",
+   "engine": "form",
+   "engineName": "enquiry form",
+   "bookUrl": "https://feelapland.com/contacto/",
+   "evidence": "e=\"form.default\"> <div class=\"elementor-widget-container\"> <form class=\"elementor-form\" method=\"post\" name=\"Formulario de Contacto\" aria-label=\"Formulario de Contacto\"> <input type=\"hidden\" name=\"post_id\" value=\"20\"/> <input type=\"h",
+   "sourceUrl": "https://feelapland.com/contacto/",
+   "pagesRead": [
+    "https://feelapland.com/",
+    "https://feelapland.com/auroras-boreales/",
+    "https://feelapland.com/excursiones-en-rovaniemi-con-guia-espanol/",
+    "https://feelapland.com/contacto/"
+   ],
+   "note": "No booking system seen on 4 pages read. The site has a form to fill in."
+  },
+  "door-wildaboutlapland-com": {
+   "name": "Taava Reindeer Farm",
+   "kind": "reindeer farm",
+   "website": "https://wildaboutlapland.com",
+   "readAt": "2026-12-04T08:05:22.813Z",
+   "engine": "bokun",
+   "engineName": "Bokun",
+   "bookUrl": "https://wildaboutlapland.com/northern-lights-tours-in-rovaniemi/guaranteed-northern-lights-hunting-adventure-in-lapland/",
+   "ids": {
+    "channelUuid": "742e39de-bff2-46aa-a66c-d762ab3b0b85",
+    "activityIds": [
+     "740774"
+    ]
+   },
+   "evidence": "123 bde-code-block\"> <script type=\"text/javascript\" src=\"https://widgets.bokun.io/assets/javascripts/apps/build/BokunWidgetsLoader.js?bookingChannelUUID=742e39de-bff2-46aa-a66c-d762ab3b0b85\" async=\"\"></script> <div class=\"wal-tour-calendar-deferred",
+   "sourceUrl": "https://wildaboutlapland.com/northern-lights-tours-in-rovaniemi/guaranteed-northern-lights-hunting-adventure-in-lapland/",
+   "pagesRead": [
+    "https://wildaboutlapland.com/",
+    "https://wildaboutlapland.com/top-tours/",
+    "https://wildaboutlapland.com/northern-lights-tours-in-rovaniemi/guaranteed-northern-lights-hunting-adventure-in-lapland/"
+   ],
+   "also": [
+    {
+     "engine": "woocommerce",
+     "engineName": "own web shop (WooCommerce)",
+     "url": "https://wildaboutlapland.com/",
+     "evidence": "oocommerce-button.pay,.breakdance-woocommerce button.single_add_to_cart_button,.breakdance-woocommerce a.single_add_to_cart_button,.breakdan",
+     "sourceUrl": "https://wildaboutlapland.com/"
+    }
+   ]
+  },
+  "door-santaclausreindeer-fi": {
+   "name": "Mrs. Santa Claus",
+   "kind": "reindeer farm",
+   "website": "https://santaclausreindeer.fi",
+   "readAt": "2026-12-04T08:05:23.930Z",
+   "engine": "bokun",
+   "engineName": "Bokun",
+   "bookUrl": "https://widgets.bokun.io/online-sales/4009881b-61a0-436f-b2f8-985995aea438/experience-calendar/1212893",
+   "ids": {
+    "channelUuid": "4009881b-61a0-436f-b2f8-985995aea438",
+    "activityIds": [
+     "1212893"
+    ]
+   },
+   "evidence": "ea438/experience-calendar/1212893\"></div><noscript><a href=\"https://widgets.bokun.io/online-sales/4009881b-61a0-436f-b2f8-985995aea438/experience-calendar/1212893\" rel=\"noopener\">Meet Santa Claus Reindeer in Santa Claus Vi",
+   "sourceUrl": "https://www.santaclausreindeer.fi/experience/meet-santa-claus-reindeer-in-santa-claus-village-rovaniemi/",
+   "pagesRead": [
+    "https://www.santaclausreindeer.fi/",
+    "https://www.santaclausreindeer.fi/experiences/",
+    "https://www.santaclausreindeer.fi/experience/meet-santa-claus-reindeer-in-santa-claus-village-rovaniemi/"
+   ]
+  },
+  "door-secretsiida-com": {
+   "name": "Secret Siida Oy",
+   "kind": "reindeer farm",
+   "website": "https://secretsiida.com",
+   "readAt": "2026-12-04T08:04:31.290Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:info@secretsiida.com",
+   "evidence": "framer-ws20qy\"><!--$--><a class=\"framer-1q73v44 framer-10cgzx7\" href=\"mailto:info@secretsiida.com\" target=\"_blank\" style=\"will-change:transform;opacity:0;transform:tra",
+   "sourceUrl": "https://secretsiida.com/contact",
+   "pagesRead": [
+    "https://secretsiida.com/",
+    "https://secretsiida.com/contact"
+   ],
+   "note": "No booking system seen on 2 pages read. The site gives an email address."
+  },
+  "door-beyondarctic-com": {
+   "name": "Beyond Arctic",
+   "kind": "northern lights tour",
+   "website": "https://beyondarctic.com",
+   "readAt": "2026-12-04T08:05:25.415Z",
+   "engine": "bokun",
+   "engineName": "Bokun",
+   "bookUrl": "https://widgets.bokun.io/online-sales/05c75c5d-031d-4c35-9577-3fc9b5360573/experience-calendar/36152",
+   "ids": {
+    "channelUuid": "05c75c5d-031d-4c35-9577-3fc9b5360573",
+    "activityIds": [
+     "36152",
+     "641997",
+     "202685",
+     "156566",
+     "156682",
+     "156619",
+     "156630",
+     "121447",
+     "1212923",
+     "521148",
+     "162163",
+     "792489",
+     "1094460",
+     "146992",
+     "781628",
+     "645875",
+     "147006",
+     "143352",
+     "965727",
+     "121449",
+     "80684",
+     "768385",
+     "1008407",
+     "87909",
+     "22711",
+     "929081",
+     "156567",
+     "51661",
+     "1070785",
+     "223628",
+     "87908",
+     "121439",
+     "1200053",
+     "435317",
+     "929545",
+     "1045080",
+     "65177",
+     "87911",
+     "521547",
+     "526406",
+     "520462",
+     "757705",
+     "725816",
+     "382804",
+     "984233",
+     "1094570",
+     "984367",
+     "725109",
+     "725821",
+     "725786",
+     "725105",
+     "341057",
+     "1094487",
+     "1015893",
+     "381645",
+     "382907",
+     "1003200",
+     "73582",
+     "377149",
+     "22662",
+     "28321",
+     "22666",
+     "20738",
+     "592034",
+     "251697",
+     "790170"
+    ]
+   },
+   "evidence": "</div> </div> <button data-bokun-url=\"https://widgets.bokun.io/online-sales/05c75c5d-031d-4c35-9577-3fc9b5360573/experience-calendar/36152\" class=\"ba-btn ba-btn--mint js-ba-book\" type=\"button\"><span",
+   "sourceUrl": "https://beyondarctic.com/",
+   "pagesRead": [
+    "https://beyondarctic.com/"
+   ]
+  },
+  "door-huskypoint-fi": {
+   "name": "Husky Point",
+   "kind": "husky safari",
+   "website": "https://huskypoint.fi",
+   "readAt": "2026-12-04T08:04:16.821Z",
+   "engine": "form",
+   "engineName": "enquiry form",
+   "bookUrl": "https://huskypoint.fi/en/booking/",
+   "evidence": "-theme' data-form-index='0' id='gform_wrapper_1' style='display:none'><form aria-labelledby='gform1_custom_header' method='post' enctype='multipart/form-data' id='gform_1' action='/en/booking/' data-formid='1' novalidate> <div class='gform-body gform_body'><div id='g",
+   "sourceUrl": "https://huskypoint.fi/en/booking/",
+   "pagesRead": [
+    "https://huskypoint.fi/en/",
+    "https://huskypoint.fi/en/booking/",
+    "https://huskypoint.fi/en/winter-safaris/",
+    "https://huskypoint.fi/en/winter-safaris/general-information/",
+    "https://huskypoint.fi/en/about-us/contact/"
+   ],
+   "note": "No booking system seen on 5 pages read. The site has a form to fill in."
+  },
+  "door-travelrovaniemi-com": {
+   "name": "Kiviranta Resort Oy",
+   "kind": "reindeer farm",
+   "website": "https://travelrovaniemi.com",
+   "readAt": "2026-12-04T08:05:24.759Z",
+   "engine": "lodgify",
+   "engineName": "Lodgify",
+   "bookUrl": "https://travelrovaniemi.com/",
+   "evidence": "ests-breakdown data-hide-location ></div> <script src=\"https://app.lodgify.com/portable-search-bar/stable/renderPortableSearchBar.js\" defer></script></section> </div></div></div></div>",
+   "sourceUrl": "https://travelrovaniemi.com/",
+   "pagesRead": [
+    "https://travelrovaniemi.com/",
+    "https://travelrovaniemi.com/accommodation/villa-lumikko/"
+   ]
+  },
+  "door-nro1tour-com": {
+   "name": "Northern Lights Experience",
+   "kind": "northern lights tour",
+   "website": "https://nro1tour.com",
+   "readAt": "2026-12-04T08:05:25.336Z",
+   "engine": "bokun",
+   "engineName": "Bokun",
+   "bookUrl": "https://nro1tour.com/services/winter-activities/",
+   "ids": {
+    "channelUuid": "a55c097f-a6dc-4fdc-b2ac-b3c745933ef4",
+    "productListIds": [
+     "100378",
+     "96622",
+     "96624",
+     "96623"
+    ]
+   },
+   "evidence": "<div class=\"bokun__product_list__wrapper\"> <div class=\"bokunWidget\" data-src=\"https://widgets.bokun.io/online-sales/a55c097f-a6dc-4fdc-b2ac-b3c745933ef4/product-list/100378\"> <noscript class>Please enable JavaScript t",
+   "sourceUrl": "https://nro1tour.com/services/winter-activities/",
+   "pagesRead": [
+    "https://nro1tour.com/",
+    "https://nro1tour.com/services/winter-activities/"
+   ]
+  },
+  "door-reindeerjourney-fi": {
+   "name": "Reindeer Journey",
+   "kind": "reindeer farm",
+   "website": "https://reindeerjourney.fi",
+   "readAt": "2026-12-04T08:04:25.913Z",
+   "engine": "woocommerce",
+   "engineName": "own web shop (WooCommerce)",
+   "bookUrl": "https://reindeerjourney.fi/",
+   "evidence": "lesheet' id='woocommerce-layout-css' href='https://reindeerjourney.fi/wp-content/plugins/woocommerce/assets/css/woocommerce-layout.min.css?ver=11.3.1' media='all' /><link rel='stylesheet' id='woocommerce-smallscreen-css",
+   "sourceUrl": "https://reindeerjourney.fi/",
+   "pagesRead": [
+    "https://reindeerjourney.fi/",
+    "https://reindeerjourney.fi/terms-and-conditions/experience-booking-terms/",
+    "https://reindeerjourney.fi/product-category/reindeer-farm-shop/reindeer-meat/",
+    "https://reindeerjourney.fi/reindeer-and-reindeer-herding/reindeer/",
+    "https://reindeerjourney.fi/product-category/reindeer-farm-shop/reindeer-hides/"
+   ]
+  },
+  "door-illi-flow-fi": {
+   "name": "Illi Flow",
+   "kind": "reindeer farm",
+   "website": "https://illi-flow.fi",
+   "readAt": "2026-12-04T08:04:31.944Z",
+   "engine": "form",
+   "engineName": "enquiry form",
+   "bookUrl": "https://illi-flow.fi/tour/reindeer-yoga-calm-and-balance-in-the-spirit-of-lapland/",
+   "evidence": "in-participants=\"1\"> <h3>Book This Tour</h3> <form id=\"wtb-booking-form\" class=\"wtb-booking-form\"> <div class=\"wtb-form-row\"> <label",
+   "sourceUrl": "https://illi-flow.fi/tour/reindeer-yoga-calm-and-balance-in-the-spirit-of-lapland/",
+   "pagesRead": [
+    "https://illi-flow.fi/",
+    "https://illi-flow.fi/tour/reindeer-yoga-calm-and-balance-in-the-spirit-of-lapland/",
+    "https://illi-flow.fi/tour/reindeer-farm-visit-hammock-nap-experience-2/"
+   ],
+   "note": "No booking system seen on 3 pages read. The site has a form to fill in."
+  },
+  "door-laplandxtours-com": {
+   "name": "Lapland X Tours",
+   "kind": "northern lights tour",
+   "website": "https://laplandxtours.com",
+   "readAt": "2026-12-04T08:05:26.257Z",
+   "engine": "bokun",
+   "engineName": "Bokun",
+   "bookUrl": "https://widgets.bokun.io/online-sales/e9bcc098-a5a5-450c-b543-7bcc4fd21a0a/product-list/104968",
+   "ids": {
+    "channelUuid": "e9bcc098-a5a5-450c-b543-7bcc4fd21a0a",
+    "productListIds": [
+     "104968"
+    ]
+   },
+   "evidence": "})();</script> <div class=\"bokunWidget lxh-bokun\" data-src=\"https://widgets.bokun.io/online-sales/e9bcc098-a5a5-450c-b543-7bcc4fd21a0a/product-list/104968\"></div> <noscript>Our tours: Northern Lights Photography To",
+   "sourceUrl": "https://laplandxtours.com/",
+   "pagesRead": [
+    "https://laplandxtours.com/"
+   ]
+  },
+  "door-laplandscapes-com": {
+   "name": "LaplandScapes",
+   "kind": "northern lights tour",
+   "website": "https://laplandscapes.com",
+   "readAt": "2026-12-04T08:04:36.933Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://laplandscapes.com/",
+   "pagesRead": [
+    "https://laplandscapes.com/"
+   ],
+   "note": "No booking system seen on 1 page read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-rovaniemireindeer-com": {
+   "name": "rovaniemireindeer.com",
+   "kind": "reindeer farm",
+   "website": "https://rovaniemireindeer.com",
+   "readAt": "2026-12-04T08:04:31.242Z",
+   "engine": "getyourguide",
+   "engineName": "GetYourGuide",
+   "bookUrl": "https://www.getyourguide.com/rovaniemi-l2653/rovaniemi-2km-reindeer-sled-ride-through-the-forest-t595440/?partner_id=7GG5I5H",
+   "evidence": "\": {\"@type\": \"Offer\", \"priceCurrency\": \"USD\", \"price\": \"200\", \"url\": \"https://www.getyourguide.com/rovaniemi-l2653/rovaniemi-2km-reindeer-sled-ride-through-the-forest-t595440/?partner_id=7GG5I5H\", \"availability\": \"https://schema.org/InStock\"}, \"provider\": {\"@type\"",
+   "sourceUrl": "https://rovaniemireindeer.com/",
+   "pagesRead": [
+    "https://rovaniemireindeer.com/",
+    "https://rovaniemireindeer.com/guides/reindeer-ride-rovaniemi-price/",
+    "https://rovaniemireindeer.com/guides/are-reindeer-sleigh-rides-ethical/",
+    "https://rovaniemireindeer.com/contact/"
+   ],
+   "note": "Only a link to GetYourGuide was seen. No booking system of its own on 4 pages read."
+  },
+  "door-laplandexplorers-com": {
+   "name": "Lapland Explorers",
+   "kind": "northern lights tour",
+   "website": "https://laplandexplorers.com",
+   "readAt": "2026-12-04T08:05:25.724Z",
+   "engine": "bokun",
+   "engineName": "Bokun",
+   "bookUrl": "https://widgets.bokun.io/online-sales/fc1602f3-31ec-464e-99ed-27f382cec61c/experience/929814",
+   "ids": {
+    "channelUuid": "fc1602f3-31ec-464e-99ed-27f382cec61c",
+    "activityIds": [
+     "929814"
+    ]
+   },
+   "evidence": "ia-labelledby=\"bk-h\" data-product-booking data-hosted-href=\"https://widgets.bokun.io/online-sales/fc1602f3-31ec-464e-99ed-27f382cec61c/experience/929814\"> <h2 class=\"book-h\" id=\"bk-h\">Your booking</h2> <d",
+   "sourceUrl": "https://www.laplandexplorers.com/tours/private-northern-lights-full-night-rovaniemi",
+   "pagesRead": [
+    "https://www.laplandexplorers.com/",
+    "https://www.laplandexplorers.com/tours/private-northern-lights-full-night-rovaniemi"
+   ],
+   "also": [
+    {
+     "engine": "getyourguide",
+     "engineName": "GetYourGuide",
+     "url": "https://www.getyourguide.com/rovaniemi-l2653/rovaniemi-guaranteed-aurora-hunt-with-local-guides-photos-t846008/",
+     "evidence": "sync\" class=\"rev-logo\" data-astro-cid-qxfhr73z></a><a href=\"https://www.getyourguide.com/rovaniemi-l2653/rovaniemi-guaranteed-aurora-hunt-with-local-guides-photos-t846008/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Read",
+     "sourceUrl": "https://www.laplandexplorers.com/"
+    }
+   ]
+  },
+  "door-northernfuturetravel-com": {
+   "name": "Northern Future Travel",
+   "kind": "reindeer farm",
+   "website": "https://northernfuturetravel.com",
+   "readAt": "2026-12-04T08:04:29.430Z",
+   "engine": "form",
+   "engineName": "enquiry form",
+   "bookUrl": "https://www.northernfuturetravel.com/contact/",
+   "evidence": "591f1ae3a092085a2161ec6d2662d7 av_three_fifth flex_column_div ' ><form action=\"https://www.northernfuturetravel.com/contact/\" method=\"post\" data-fields-with-error=\"Found errors in the following field(s):\" class=\"avia_ajax_form av-form-labels-visible \" data-avia-form-id=\"1\" data-avia-redirect='' aria",
+   "sourceUrl": "https://www.northernfuturetravel.com/contact/",
+   "pagesRead": [
+    "https://www.northernfuturetravel.com/",
+    "https://www.northernfuturetravel.com/2-to-4-hour-tours/",
+    "https://www.northernfuturetravel.com/aurora-borealis-tours/",
+    "https://www.northernfuturetravel.com/contact/"
+   ],
+   "note": "No booking system seen on 4 pages read. The site has a form to fill in."
+  },
+  "door-arcticsafariguides-com": {
+   "name": "Arctic Safari Guides",
+   "kind": "northern lights tour",
+   "website": "https://arcticsafariguides.com",
+   "readAt": "2026-12-04T08:05:26.812Z",
+   "engine": "bokun",
+   "engineName": "Bokun",
+   "bookUrl": "https://widgets.bokun.io/online-sales/f95fb5c7-b210-4ded-95ae-0ee4d987a20d/experience-calendar/983563",
+   "ids": {
+    "channelUuid": "f95fb5c7-b210-4ded-95ae-0ee4d987a20d",
+    "activityIds": [
+     "983563"
+    ]
+   },
+   "evidence": "&lt;div class=\\&quot;bokunWidget\\&quot; data-src=\\&quot;https://widgets.bokun.io/online-sales/f95fb5c7-b210-4ded-95ae-0ee4d987a20d/experience-calendar/983563\\&quot;&gt;&lt;/div&gt;\\n &lt;noscript&gt;Please enable j",
+   "sourceUrl": "https://arcticsafariguides.com/northern-lights-tour-rovaniemi",
+   "pagesRead": [
+    "https://arcticsafariguides.com/",
+    "https://arcticsafariguides.com/northern-lights-tour-rovaniemi"
+   ],
+   "also": [
+    {
+     "engine": "getyourguide",
+     "engineName": "GetYourGuide",
+     "url": "https://www.getyourguide.com/-s693676&quot;],&quot;type&quot;:[0,&quot;GridImage&quot;],&quot;mobile&quot;:[0,{&quot;top&quot;:[0,533],&quot;left&quot;:[0,89],&quot;width&quot;:[0,145],&quot;height&quot;:[0,45]}],&quot;target&quot;:[0,&quot;_blank&quot;],&quot;desktop&quot;:[0,{&quot;top&quot;:[0,127],&quot;left&quot;:[0,1030],&quot;width&quot;:[0,176],&quot;height&quot;:[0,56],&quot;borderRadius&quot;:[0,&quot;0px&quot;]}],&quot;linkType&quot;:[0,&quot;external&quot;],&quot;settings&quot;:[0,{&quot;alt&quot;:[0,&quot;View",
+     "evidence": "el&quot;:[0,&quot;nofollow&quot;],&quot;href&quot;:[0,&quot;https://www.getyourguide.com/-s693676&quot;],&quot;type&quot;:[0,&quot;GridImage&quot;],&quot;mobile&quot;:[0,{&quot;top&quot;:[0,533],&quot;left&quot;:[0,89],&quot;width&quot;:[0,145],&quot;height&quot;:[0,45]}],&quot;target&quot;:[0,&quot;_blank&quot;],&quot;desktop&quot;:[0,{&quot;top&quot;:[0,12",
+     "sourceUrl": "https://arcticsafariguides.com/"
+    }
+   ]
+  },
+  "door-howlanders-com": {
+   "name": "Howlanders",
+   "kind": "northern lights tour",
+   "website": "https://howlanders.com",
+   "readAt": "2026-12-04T08:04:32.831Z",
+   "engine": "phone",
+   "engineName": "phone only",
+   "bookUrl": "tel:+18662404660",
+   "evidence": "play:inline-block;width:1.4em;height:1.4em;vertical-align:middle\"/><a href=\"tel:+18662404660\" class=\"text-white\">+1 (866) 240-4660</a></div><div class=\"flex gap-x",
+   "sourceUrl": "https://www.howlanders.com/en",
+   "pagesRead": [
+    "https://www.howlanders.com/en",
+    "https://www.howlanders.com/en/tours-costa-rica",
+    "https://www.howlanders.com/en/tours-chile/puerto-natales/torres-paine-tours",
+    "https://www.howlanders.com/en/tours-argentina/el-calafate/perito-moreno-boat-tour"
+   ],
+   "note": "No booking system seen on 4 pages read. The site gives a phone number."
+  },
+  "door-experiencetours-fi": {
+   "name": "Experience Tours",
+   "kind": "northern lights tour",
+   "website": "https://experiencetours.fi",
+   "readAt": "2026-12-04T08:04:33.790Z",
+   "engine": "getyourguide",
+   "engineName": "GetYourGuide",
+   "bookUrl": "https://www.getyourguide.com/rovaniemi-l2653/rovaniemi-guaranteed-aurora-hunting-tour-with-photos-t861790/",
+   "evidence": "9\",\"reviewCount\":\"760\",\"bestRating\":\"5\",\"worstRating\":\"1\"},\"sameAs\":[\"https://www.getyourguide.com/rovaniemi-l2653/rovaniemi-guaranteed-aurora-hunting-tour-with-photos-t861790/\",\"https://www.tripadvisor.com/Attraction_Review-g189922-d29011942-Rev",
+   "sourceUrl": "https://experiencetours.fi/",
+   "pagesRead": [
+    "https://experiencetours.fi/",
+    "https://experiencetours.fi/tours/",
+    "https://experiencetours.fi/it/tours/",
+    "https://experiencetours.fi/contact-us/"
+   ],
+   "also": [
+    {
+     "engine": "viator",
+     "engineName": "Viator",
+     "url": "https://www.viator.com/tours/Rovaniemi/Aurora-Hunt-with-Professional-Photgraphy/d22130-5528354P1",
+     "evidence": "2-d29011942-Reviews-Experience_Tours_Lapland-Rovaniemi_Lapland.html\",\"https://www.viator.com/tours/Rovaniemi/Aurora-Hunt-with-Professional-Photgraphy/d22130-5528354P1\",\"https://www.visitrovaniemi.fi/see-do/experience-tours/\",\"https://g.",
+     "sourceUrl": "https://experiencetours.fi/"
+    }
+   ],
+   "note": "Only a link to GetYourGuide was seen. No booking system of its own on 4 pages read."
+  },
+  "door-booklapland-ngmprojektit-fi": {
+   "name": "book lapland",
+   "kind": "northern lights tour",
+   "website": "https://booklapland.ngmprojektit.fi",
+   "readAt": "2026-12-04T08:04:34.652Z",
+   "engine": "woocommerce",
+   "engineName": "own web shop (WooCommerce)",
+   "bookUrl": "https://booklapland.ngmprojektit.fi/",
+   "evidence": "ocus,.woocommerce #reviews #respond input#submit:focus,.woocommerce a.add_to_cart_button:focus,.woocommerce .button.single_add_to_cart_button:focus,.woocommerce",
+   "sourceUrl": "https://booklapland.ngmprojektit.fi/",
+   "pagesRead": [
+    "https://booklapland.ngmprojektit.fi/",
+    "https://booklapland.ngmprojektit.fi/sitemap/"
+   ]
+  },
+  "door-polarisedtours-com": {
+   "name": "Polarised Tours",
+   "kind": "northern lights tour",
+   "website": "https://polarisedtours.com",
+   "readAt": "2026-12-04T08:04:32.108Z",
+   "engine": "form",
+   "engineName": "enquiry form",
+   "bookUrl": "https://polarisedtours.com/contact-us/",
+   "evidence": "-pb-contact-message\"></div> <div class=\"et_pb_contact\"> <form class=\"et_pb_contact_form clearfix\" method=\"post\" action=\"https://polarisedtours.com/contact-us/\"> <p class=\"et_pb_contact_field et_pb_contact_field_0 et_pb_conta",
+   "sourceUrl": "https://polarisedtours.com/contact-us/",
+   "pagesRead": [
+    "https://polarisedtours.com/",
+    "https://polarisedtours.com/contact-us/",
+    "https://polarisedtours.com/northern-lights-tour-rovaniemi/",
+    "https://polarisedtours.com/northern-lights-tour-rovaniemi-gallery/"
+   ],
+   "note": "No booking system seen on 4 pages read. The site has a form to fill in."
+  },
+  "door-amazinglapland-com": {
+   "name": "Amazing Lapland",
+   "kind": "reindeer farm",
+   "website": "https://amazinglapland.com",
+   "readAt": "2026-12-04T08:04:30.370Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://amazinglapland.com/",
+   "pagesRead": [
+    "https://amazinglapland.com/",
+    "https://amazinglapland.com/finland-travel-consultation/",
+    "https://amazinglapland.com/category/aurora/",
+    "https://amazinglapland.com/category/nature-tour/",
+    "https://amazinglapland.com/contact/"
+   ],
+   "note": "No booking system seen on 5 pages read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-lapintaivas-com": {
+   "name": "Lapin Taivas",
+   "kind": "northern lights tour",
+   "website": "https://lapintaivas.com",
+   "readAt": "2026-12-04T08:04:36.147Z",
+   "engine": "tripadvisor",
+   "engineName": "Tripadvisor",
+   "bookUrl": "https://www.tripadvisor.com/AttractionProductReview-g189922-d28000176-Rovaniemi_Northern_Lights_Small_Group_Money_Back_Guarantee-Rovaniemi_Lapland.html",
+   "evidence": "<a href=\"https://www.tripadvisor.com/AttractionProductReview-g189922-d28000176-Rovaniemi_Northern_Lights_Small_Group_Money_Back_Guarantee-Rovaniemi_Lapland.html\" target=\"_blank\" rel=\"noopener\" aria-labe",
+   "sourceUrl": "https://lapintaivas.com/",
+   "pagesRead": [
+    "https://lapintaivas.com/",
+    "https://lapintaivas.com/blog/best-time-to-visit/",
+    "https://lapintaivas.com/tours/?category=northern-lights",
+    "https://lapintaivas.com/contact/"
+   ],
+   "note": "Only a link to Tripadvisor was seen. No booking system of its own on 4 pages read."
+  },
+  "door-johka-fi": {
+   "name": "Johka Oy",
+   "kind": "northern lights tour",
+   "website": "https://johka.fi",
+   "readAt": "2026-12-04T08:04:34.695Z",
+   "engine": "form",
+   "engineName": "enquiry form",
+   "bookUrl": "https://johka.fi/",
+   "evidence": "d='post' enctype='multipart/form-data' id='gform_1' action='/#gf_1' data-formid='1' novalidate> <div class='gform-body gform_body'><div id='",
+   "sourceUrl": "https://johka.fi/",
+   "pagesRead": [
+    "https://johka.fi/",
+    "https://johka.fi/activity/vip-host-service-personalized-care-from-start-to-finish/",
+    "https://johka.fi/accommodation-in-lapland/?txt=&pt=accommodation&activity-location%5B%5D=465"
+   ],
+   "note": "No booking system seen on 3 pages read. The site has a form to fill in."
+  },
+  "door-lupland-fi": {
+   "name": "Lupland",
+   "kind": "northern lights tour",
+   "website": "https://lupland.fi",
+   "readAt": "2026-12-04T08:04:35.297Z",
+   "engine": "johku",
+   "engineName": "Johku",
+   "bookUrl": "https://lupland.johku.com/en_US",
+   "ids": {
+    "shop": "https://lupland.johku.com"
+   },
+   "evidence": "rder-gray-300 px-4 py-2 text-sm hover:bg-gray-50\">Website</a><a href=\"https://lupland.johku.com/en_US\" target=\"_blank\" rel=\"noopener\" class=\"rounded-md border border-gray-",
+   "sourceUrl": "https://lupland.fi/partners",
+   "pagesRead": [
+    "https://lupland.fi/",
+    "https://lupland.fi/activities/group/transport-services",
+    "https://lupland.fi/activities/group/winter-and-spring-activities",
+    "https://lupland.fi/contact",
+    "https://lupland.fi/partners"
+   ]
+  }
+ }
+}

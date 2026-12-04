@@ -9,6 +9,7 @@ import { CODE_MINUTES, isDemoDoorId } from "@/claim/guard";
 import { FEE_TEXT, feeLine, FREE_BOOKINGS, LEVELS, lowerLevel, PACK_SIZES, shownFee } from "@/pricing/fee";
 import { askLowerLevel, claimDoor, saveSettings, sendTestRequest, setDoorOn, topUp } from "./actions";
 import { PaymentField } from "./payment-field";
+import { engineView } from "@/engines/engines";
 
 const DAYS: [Weekday, string][] = [
   ["mon", "Mon"],
@@ -64,6 +65,7 @@ async function Claim({
   ]);
   const free = balance.credits - balance.held;
   const fee = shownFee(door);
+  const books = engineView(door.id);
   const lower = door.status === "unclaimed" ? null : lowerLevel(fee.level);
   const isOn = door.status === "claimed";
   const recent = bookings.sort((a, b) => b.createdAt.localeCompare(a.createdAt)).slice(0, 5);
@@ -75,6 +77,22 @@ async function Claim({
         <p className="text-sm text-zinc-500">Your Findland door</p>
         <h1 className="text-3xl font-bold">{door.name}</h1>
         <p className="text-zinc-600">{door.town}</p>
+        {books.bookingEngine && (
+          <p className="text-sm text-zinc-600" data-testid="books-through">
+            Books through {books.bookingEngine}
+            {books.bookUrl && (
+              <>
+                {": "}
+                <a href={books.bookUrl} target="_blank" rel="noreferrer" className="break-all underline">
+                  {books.bookUrl.replace(/^(https?:\/\/|mailto:|tel:)/, "").slice(0, 70)}
+                </a>
+              </>
+            )}
+            {books.bookingEngineDetail && (
+              <span className="text-zinc-400"> (read from their site on {books.bookingEngineDetail.readAt.slice(0, 10)})</span>
+            )}
+          </p>
+        )}
       </header>
 
       {door.status === "unclaimed" ? (
