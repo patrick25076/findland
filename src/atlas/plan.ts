@@ -45,7 +45,7 @@ const KINDS: { kind: Kind; title: RegExp; asked: RegExp }[] = [
 ];
 const SUMMER = /summer|autumn|midnight sun|canoe|kayak|\bsup\b|berr|mushroom|fatbike|quad|on wheels|cart ride|\bkart\b/i;
 const WINTER_ONLY = /snowmobil|snowshoe|ice |sleigh|winter|frozen/i;
-const NOT_A_TOUR = /rental|clothing|gift ?card|transfer|workshop|photoshoot|wedding|proposal|elope|shuttle|deposit/i;
+const NOT_A_TOUR = /rental|clothing|gift ?card|transfer|workshop|photoshoot|wedding|proposal|elope|shuttle|deposit|\btest(ing)?\b|\bdemo\b/i;
 const PRIVATE = /private|vip|exclusive|charter|luxury/i;
 const FOR_FAMILIES = /family|kid|child|mini|short/i;
 
@@ -369,7 +369,9 @@ export async function planWeekend(input: PlanArgs, deps: Partial<PlanDeps> = {})
     const choice = pick(list, budget, used);
     if (!choice) return void noOffer.push(kind);
     used.add(choice.chosen.doorId);
-    wants.push({ date, part, kind, why, choice, list });
+    // When the pick is full, the other tries may come from the whole kind, not only the family or photo picks.
+    const wide = shortlist(all, kind, { ...pickOpts, smallChild: false, photo: false });
+    wants.push({ date, part, kind, why, choice, list: [...list, ...wide.filter((x) => !list.includes(x))] });
   };
   for (const s of slots) if (s.kind) want(s.date, s.part, s.kind, s.why);
   if (tourNight) {
