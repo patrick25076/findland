@@ -36,7 +36,8 @@ const LABEL: Record<string, string> = {
 const LIVE = ["working", "needs_your_yes", "confirming", "handed_over"];
 const niceDate = (d: string) => new Date(`${d}T12:00:00Z`).toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
 
-export function ShareScreen({ token }: { token: string }) {
+export function ShareScreen() {
+  const [token, setToken] = useState<string | null>(null);
   const [state, setState] = useState<ShareState | null>(null);
   const [ended, setEnded] = useState(false);
   const [receivedAt, setReceivedAt] = useState(0);
@@ -45,6 +46,11 @@ export function ShareScreen({ token }: { token: string }) {
   const logBox = useRef<HTMLOListElement | null>(null);
 
   useEffect(() => {
+    setToken(window.location.pathname.split("/").filter(Boolean).pop() ?? "");
+  }, []);
+
+  useEffect(() => {
+    if (!token) return;
     let stop = false;
     const load = async () => {
       try {
