@@ -47,6 +47,13 @@ export function statsView(u: Usage): StatsView {
       { label: "From ChatGPT", value: String(u.byClient.ChatGPT) },
       { label: "From Claude", value: String(u.byClient.Claude) },
       { label: "Scripts and other clients", value: String(u.byClient.other), small: "Counted apart: left out of every figure on the left" },
+      ...(u.before
+        ? [
+            { label: "Earlier today, from ChatGPT", value: String(u.before.ChatGPT), small: "Counted before our own test clients were split out, so it includes our own tests. Read from the first counter, as it was" },
+            { label: "Earlier today, from Claude", value: String(u.before.Claude), small: "Same: includes our own tests" },
+            { label: "Earlier today, from other clients", value: String(u.before.other), small: "Mostly our own scripts" },
+          ]
+        : []),
     ],
     note:
       "What is counted: every time an assistant uses a FindLand tool, one is added to a counter for that tool, that hour and that assistant. " +

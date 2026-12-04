@@ -19,11 +19,14 @@ export type Usage = {
   unmarked: number;
   shared: boolean;
   readAt: string;
+  // What the first counter of the day held before test clients were split out (the older store key, read as it is).
+  before: { ChatGPT: number; Claude: number; other: number; callers: number } | null;
 };
 
 // usage2: counted again from the day scripts and test tools were split from assistants (4 December). The older
 // "findland:usage:" counters mixed our own test scripts into the tool and caller figures, so they are not read.
 const P = "findland:usage2:";
+const LEGACY = "findland:usage:";
 const KEEP_SECONDS = 40 * 24 * 3600;
 const SALT_SECONDS = 2 * 24 * 3600;
 const TIMEOUT_MS = 3000;
@@ -52,7 +55,7 @@ export function clientNameOf(label: string | null | undefined): ClientName {
 
 type Counts = {
   add(day: string, fields: string[], callerHash: string | null): Promise<void>;
-  read(day: string): Promise<{ fields: Record<string, number>; callers: number }>;
+  read(day: string, prefix?: string): Promise<{ fields: Record<string, number>; callers: number }>;
   salt(day: string): Promise<string>;
   shared: boolean;
 };
@@ -71,8 +74,8 @@ function upstashCounts(env: { url: string; token: string }): Counts {
       }
       await p.exec();
     },
-    async read(day) {
-      const [h, n] = await r.pipeline().hgetall(`${P}${day}`).pfcount(`${P}${day}:callers`).exec<[Record<string, string> | string[] | null, number]>();
+    async read(day, prefix = P) {
+      const [h, n] = await r.pipeline().hgetall(`${prefix}${day}`).pfcount(`${prefix}${day}:callers`).exec<[Record<string, string> | string[] | null, number]>();
       // Inside a pipeline the hash comes back as a flat list: field, count, field, count.
       const pairs = Array.isArray(h) ? h.flatMap((k, i) => (i % 2 === 0 ? [[k, h[i + 1]] as [string, string]] : [])) : Object.entries(h ?? {});
       const fields: Record<string, number> = {};
@@ -150,6 +153,7 @@ export async function readUsage(day = dayAndHour().day): Promise<Usage> {
   const t0 = Date.now();
   const c = counts();
   const { fields, callers } = await c.read(day);
+  const old = c.shared ? await c.read(day, LEGACY).catch(() => null) : null;
   console.log(`usage read ${day} ${Date.now() - t0}ms ok`);
   const u: Usage = {
     day,
@@ -162,6 +166,7 @@ export async function readUsage(day = dayAndHour().day): Promise<Usage> {
     unmarked: fields.unmarked ?? 0,
     shared: c.shared,
     readAt: new Date().toISOString(),
+    before: old && Object.keys(old.fields).length ? { ChatGPT: old.fields["client:ChatGPT"] ?? 0, Claude: old.fields["client:Claude"] ?? 0, other: old.fields["client:other"] ?? 0, callers: old.callers } : null,
   };
   for (const [k, n] of Object.entries(fields)) {
     if (k.startsWith("tool:")) {
