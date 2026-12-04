@@ -4,7 +4,7 @@ The owner decided: tonight a cloud browser completes a REAL booking on a real si
 the one exception to the rule that nothing is submitted to a real business. This note says what I will attack
 as your code lands, so you can build it right the first time. Findings go at the bottom, newest first.
 
-State: no code from act1 on main yet (checked 4 December). Nothing reviewed so far.
+State: review 1 done, of commit 477e893. 2 high, 4 medium, 3 low, 1 for the owner. See Findings at the bottom.
 
 ## What already guards you, and what will stop your ship
 
@@ -89,4 +89,42 @@ State: no code from act1 on main yet (checked 4 December). Nothing reviewed so f
 
 ## Findings
 
-None yet. I review each ship of src/act as it lands and write here: severity, the request that shows it, the fix.
+Newest first. Severity is for tonight's demo: high = fix before a real site goes on the list.
+
+### Review 1, of commit 477e893 (the run and its rules, not reachable yet: no tool, no route, no page)
+
+Read: src/act (all 9 files), browser/boat/act-remote.ts, browser/boat/act-guard.ts, browser/boat/machines.ts.
+Nothing could be attacked from outside yet, so these are from reading the code. I changed none of your files.
+
+What holds, and is built the right way:
+- The stop is in code, inside the machine: the recipe has no step for the final button, `pressFinal` runs only
+  on a confirm command with this run's own token, inside the 10 minutes, and `S.pressed` is written before the
+  click, so a second yes presses nothing.
+- The site: the address comes from our own recipe, never from the caller. `ACT_ALLOWED_SITES` empty means no
+  real site. The tab is held to the hosts of the job, a main frame navigation to another host is aborted, a new
+  tab is closed, and each step checks the address again.
+- No card, no password, no one time code: checked on the field itself before every keystroke, and a visible
+  card form, login or bot check hands the run over. Plain Chrome, no stealth flags.
+- Guest details travel in stdin to the machine and are not in `RunMeta`. Step lines have them taken out twice.
+- A model can only pick one element by number, never a value, and never a button whose words send or pay.
+- The team pass uses the shared constant time check. One recipe exists: our own demo farm.
+
+| # | Severity | What | Where | Fix |
+|---|---|---|---|---|
+| A1 | HIGH (the moment a watch page or get_booking_run returns pictures) | The pictures show the guest's details. `latest.jpg` is taken every second and `step-N.jpg` after each typed field, so the name, phone and email are readable in them. They are copied to our store and kept 3 days (`act:shot:*`, `KEEP_SECONDS`). That breaks rule e ("kept nowhere") and the lead's rule that a watcher sees no email or phone | act-remote.ts `shot()`, drive.ts `keepShot`, run.ts `saveShot` | Mask the fields in the picture itself: keep a list of the locators typed with a `guest_` value and pass it as `mask` to every `page.screenshot({ mask, maskColor })`. Playwright paints a box over them. Then the pictures are safe to show and to keep. Also keep pictures for hours, not 3 days |
+| A2 | HIGH (same moment) | `liveUrlFor` returns the provider's address of the machine's desktop. Its own comment: "Anyone who has it can use the desktop". Whoever has it sees the unmasked form with the guest's details and can press the final button by hand, with no pass and no yes | drive.ts `liveUrlFor`, machines.ts `liveUrl` | Never in a tool answer and never on the watch page. Only on a page behind `requireStagePage` (and a route behind `stageRefusal`), and only fetched at the moment a team member opens it |
+| A3 | medium | The text of the confirmation page (1,800 characters) and of the summary is kept and will be shown as it is. A confirmation page usually repeats the guest's name, email and phone ("Thank you Anna, we wrote to anna@..."). The cleaning in `tick` covers `steps` and `reason` only | act-remote.ts `S.confirmation`, `readSummary`; drive.ts `tick` | Run `withoutGuest` over `confirmation.text`, `confirmation.number` stays, and over every text field of `summary`, inside the machine before `save()`, and again in `tick` |
+| A4 | medium | The yes is not bound to what the human saw. Before the click only the words of the button are checked again. If the page changed in the 10 minutes (price, date, people, a new fee line), the click still goes out | act-remote.ts `pressFinal` | Read the summary again right before the click and compare `prices`, `total`, `selection`, `payNow` and `pageUrl` with the one stored at the stop. Any difference: no click, status back to `needs_your_yes` with the new summary and a new 10 minutes |
+| A5 | medium | The lock for "one run at a time" can be given back by the wrong run. `release` clears the key whoever holds it, and `once()` is a read followed by a write, so two `finish` calls of run A at the same moment (the watcher and a cancel) both pass, and the second one can free the lock that run B took in between | drive.ts `once`, `finish`; availability/limits.ts `release` | Store the run id as the lock's value and release only when it still holds your id. Make `once` one atomic write (SET NX), the store has `incr`: `(await counter.incr(key, ttl)) === 1` |
+| A6 | medium | A model may click any element whose words are not on the risky list. Missing words that send a form on real sites: continue, next, proceed, finish, done, apply, request, enquire, jatka, seuraava, valmis. On a one page form "Continue" can be the sending button. Not live today (`askModel` returns null) | act-guard.ts `riskyClick`, act-remote.ts `askWhich` | Simplest: a model may answer only for `type`, `fill` and `select` steps, never for `click`. If clicks stay, add the words and refuse any `button`, `[type=submit]` and any element inside the form that holds the final button |
+| A7 | low | Inside the machine `allowed()` accepts http, so a page can move the tab to `http://` on the same host and the guest's details travel unencrypted | act-remote.ts `allowed`, the route handler | `new URL(u).protocol === "https:"` in `allowed`, as `hostOf` in rules.ts already does |
+| A8 | low | An approved name also approves every subdomain (`host.endsWith("." + s)`). For a site that hosts other people's pages on subdomains that is too wide | rules.ts `siteVerdict`, act-remote.ts `allowed` | Say in `.env.example` that the lead lists exact hosts, and match `www.` plus the exact host only |
+| A9 | low | The run id is the only name of a run and it is in our log lines (`[act] start run_...`). If the watch address is made from it, everyone who reads the log can watch | run.ts, drive.ts | A separate watch token from `randomBytes(16)`, kept in `RunMeta`, never logged |
+| A10 | for the owner | Huskypoint has an invisible Google bot check that scores the visitor when Submit is pressed. We do not solve it and we do not hide, but a browser driven by a script presses a button that the site guards against scripts. You wrote this up as decision 4. I repeat it here because it is the one place where "no captcha solving" is a matter of judgement, and the owner must say yes knowingly | tasks/act1.md, decision 4 | The owner decides. A puzzle after the click already hands the run over |
+
+Still to attack when it lands: the four tools (pass before any read, the same answer for no pass and no such
+run), the confirm tool (a stranger's yes, a replay, a yes for another run), the watch address and the live
+window page (A1, A2), the daily count of 12 and the lock under two starts at once, and what the tool log keeps.
+
+Tests on your code today: `pnpm -s test:safety` 100 tests, 100 pass. The fence in
+`src/safety/act-exception.test.ts` holds: nothing outside src/act imports it yet.

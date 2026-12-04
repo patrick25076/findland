@@ -386,10 +386,20 @@ purpose, for this one path only. What I did before any of its code landed:
   Findings go at its bottom as the code lands.
 - `pnpm -s test:safety`: 100 tests, 98 pass, 0 fail, 2 skipped (no act code yet).
 
-State: no act1 code on main yet. The review starts with its first ship.
+Review 1, of act1's first ship (477e893: the run and its rules, no tool or page yet). The stop before the final
+click, the site list, the card and password refusal and the team pass are built the right way. 10 findings in
+tasks/NOTE-for-act1-security.md, none reachable from outside yet. The two that must be fixed before a watch
+page or a real site exists:
+- A1 high: the pictures of the run show the guest's name, phone and email and are kept 3 days in our store.
+  Fix: mask the typed fields in every picture.
+- A2 high: the address of the machine's live desktop lets anyone who has it see the form and press the final
+  button by hand. It must stay behind the stage key and never be in a tool answer or on the watch page.
+The rest: confirmation text not cleaned of guest details, the yes not bound to the price the human saw, the
+one-run lock can be freed by the wrong run, a model may click "Continue", http allowed inside the machine.
+I changed none of act1's files. The review goes on with each of its ships.
 
 ## Not done yet
-- The review of act1's code (section 9): waiting for its first ship.
+- The review of act1's code (section 9): review 1 done, the tools, the watch address and the live window page are not on main yet.
 - Opening the reset page WITH the key on the live site (see "The stage key on the live site" above): I may not read .env.local, so this is one command for the lead.
 - A live call with a real team code: same reason. The code path is tested with made up codes.
 
