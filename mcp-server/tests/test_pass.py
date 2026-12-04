@@ -237,5 +237,5 @@ async def test_a_wrong_date_says_the_format_and_an_engine_error_is_not_called_a_
 async def test_a_finished_booking_run_that_is_gone_is_not_found() -> None:
     gone = Recorder({"error": "No booking run with this runId. Runs are kept for 3 days."})
     gone.call = lambda tool, args, *, write: _error(gone.answer)  # type: ignore[method-assign]
-    env = await FindLand(gone).call("get_booking_run", {"runId": "run_0123456789abcdef01234567"})
+    env = await FindLand(gone).call("get_booking", {"id": "req_0123456789abcdef"})
     assert env.refusal is not None and env.refusal.code == Code.NOT_FOUND
