@@ -50,3 +50,6 @@ node_modules
 .claude/settings.local.json
 .playwright-mcp/
 !.env.example
+
+# Full copies of businesses' home pages (their own text): kept on the team's machine only, never published
+data/time-machine/private/

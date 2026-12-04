@@ -100,4 +100,5 @@ is stored in the repo. A door built later gets no line until `measure.ts` and `s
    (30 seconds. Reads are rate limited: run it twice, the second run fills the rows that got HTTP 429.)
 2. `python3 scripts/time-machine/compare.py <out.json>` prints the counts above.
 3. `pnpm dlx tsx scripts/time-machine/steady.ts <out.json>` writes `data/time-machine/rovaniemi-steady.json`
-   and the two copies per door in `data/time-machine/rovaniemi-copies.json`.
+   and what was matched in the two copies per door in `data/time-machine/rovaniemi-matches.json` (short quotes only;
+   the full copies are the businesses' own text and stay on the team's machine in `data/time-machine/private/`, not in git).

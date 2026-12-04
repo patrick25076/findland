@@ -1,32 +1,21 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { SteadySchema } from "@/contracts/steady";
-import { phoneDigits } from "@/keenable/time-machine/steady";
-import copies from "../../../../../data/time-machine/rovaniemi-copies.json";
+import type { Matches } from "@/keenable/time-machine/steady";
+import matches from "../../../../../data/time-machine/rovaniemi-matches.json";
 import steady from "../../../../../data/time-machine/rovaniemi-steady.json";
 
-// One kept copy of a business's home page, as stored when the two copies were compared (task tm2).
-// The page's own text is the business's, so it is never shown here: only what was matched in it (the phone number
-// and the services, each in a short quote), the day it was kept, and a link to the business's live site.
+// One kept copy of a business's home page, as compared in task tm2. The page's own text is the business's, so it is
+// neither shown nor published: the full copies stay on the team's machine (data/time-machine/private/, not in git)
+// and only what was matched in them (the phone number and the services, as short quotes) is read here.
 
 export const metadata: Metadata = { title: "Kept copy of a home page", robots: { index: false } };
 
 export function generateStaticParams() {
-  return Object.keys(copies).flatMap((doorId) => [
+  return Object.keys(matches).flatMap((doorId) => [
     { doorId, which: "oldest" },
     { doorId, which: "newest" },
   ]);
-}
-
-type Kept ={ url: string; oldest: { acquiredAt: string; text: string }; newest: { acquiredAt: string; text: string } };
-
-const escape = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-
-function matcher(phone: string | undefined, offers: string[]): RegExp | null {
-  const parts = offers.map((o) => o.trim().split(/\s+/).map(escape).join("\\s+"));
-  const digits = phoneDigits(phone);
-  if (digits) parts.push(digits.split("").join("\\D{0,3}"));
-  return parts.length ? new RegExp(`(${parts.join("|")})`, "gi") : null;
 }
 
 const day = (iso: string) =>
@@ -34,14 +23,13 @@ const day = (iso: string) =>
 
 export default async function CopyPage({ params }: { params: Promise<{ doorId: string; which: string }> }) {
   const { doorId, which } = await params;
-  const kept = (copies as Record<string, Kept>)[doorId];
+  const kept = (matches as Matches)[doorId];
   const parsed = SteadySchema.safeParse((steady as Record<string, unknown>)[doorId]);
   if (!kept || !parsed.success || (which !== "oldest" && which !== "newest")) notFound();
   const s = parsed.data;
   const copy = kept[which];
   const other = which === "oldest" ? "newest" : "oldest";
-  const re = matcher(s.phone, s.offers);
-  const found = re ? [...new Set((copy.text.match(re) ?? []).map((m) => m.replace(/\s+/g, " ").trim()))].slice(0, 12) : [];
+  const found = copy.found;
 
   return (
     <main className="mx-auto max-w-3xl space-y-4 p-6 text-zinc-900">

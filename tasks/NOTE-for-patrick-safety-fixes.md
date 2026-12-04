@@ -27,3 +27,8 @@ stale tests as this morning: fast-find HuskyPoint top five, engine-plan Babahusk
   price page for a northern lights tour) gets `priceCheck` and is left out of the cheapest and the median.
 - MCP route (src/app/api/mcp/route.ts): logging a call is best effort; a failing log store never turns an answer
   into an error.
+
+## Kept home page copies (added by Ioan's agent, 4 Dec ~17:45)
+- `data/time-machine/rovaniemi-copies.json` is no longer in the repo: the full page text is the businesses' own. `/copy` now reads `data/time-machine/rovaniemi-matches.json` (short matched quotes, made by `matchedIn` in `src/keenable/time-machine/steady.ts`).
+- Your rebuild (`scripts/time-machine/steady.ts`) writes the full copies to `data/time-machine/private/` (gitignored) and the matches file next to the steady file. `show.py` reads the private copy.
+- The old file is still in git history. Removing it from history needs a force push: after the event, together.

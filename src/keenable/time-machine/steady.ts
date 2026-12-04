@@ -12,6 +12,23 @@ export function phoneDigits(phone: string | undefined): string {
   return d.length >= 6 ? d : "";
 }
 
+/**
+ * What a kept copy says that we matched: the phone number and the service names, as short quotes (at most 12).
+ * Only these go public: the full copies are the business's own text and stay on the team's machine
+ * (data/time-machine/private/, not in git).
+ */
+export function matchedIn(text: string, phone: string | undefined, offers: string[]): string[] {
+  const escape = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  const parts = offers.map((o) => o.trim().split(/\s+/).map(escape).join("\\s+"));
+  const digits = phoneDigits(phone);
+  if (digits) parts.push(digits.split("").join("\\D{0,3}"));
+  if (!parts.length) return [];
+  const re = new RegExp(`(${parts.join("|")})`, "gi");
+  return [...new Set((text.match(re) ?? []).map((m) => m.replace(/\s+/g, " ").trim()))].slice(0, 12);
+}
+
+export type Matches = Record<string, { url: string; oldest: { acquiredAt: string; found: string[] }; newest: { acquiredAt: string; found: string[] } }>;
+
 const flat = (s: string) => s.toLowerCase().replace(/\s+/g, " ");
 
 const monthName = (iso: string) =>

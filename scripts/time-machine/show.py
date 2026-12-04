@@ -5,7 +5,7 @@ import re
 import sys
 
 steady = json.load(open("data/time-machine/rovaniemi-steady.json"))
-copies = json.load(open("data/time-machine/rovaniemi-copies.json"))
+copies = json.load(open("data/time-machine/private/rovaniemi-copies.json"))  # local only, not in git
 
 
 def around(text, start, end):
