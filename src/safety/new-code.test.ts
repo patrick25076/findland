@@ -12,6 +12,7 @@ const KNOWN: Record<string, string> = {
   "src/app/(owner)/earnings/actions.ts": "stage key",
   "src/app/(owner)/r/[bookingId]/actions.ts": "stage key",
   "src/app/api/act/session/route.ts": "act1: stage key; a visible Chrome the owner signs in to by hand, no password passes through us",
+  "src/app/api/act/share/route.ts": "act1: stage key; starts or stops a 10 minute read only share of the masked picture and the steps, one at a time",
   "src/app/api/act/warm/route.ts": "act1: stage key; starts only an empty machine (driver installed, no job, no guest detail), 30 minutes",
   "src/app/api/act/run/route.ts": "act1: starts only a run book_for_me made a moment ago (team pass, approved list, limits), with that run's secret, once",
   "src/app/api/availability/browse/route.ts": "only a stored check in state checking, once; daily cap and browser slots",

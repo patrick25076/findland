@@ -66,6 +66,7 @@ const GUARDED: [file: string, mark: string, times: number][] = [
   ["src/app/api/creem/top-up/route.ts", "stageRefusal(request)", 1],
   ["src/app/api/act/warm/route.ts", "stageRefusal(req)", 2],
   ["src/app/api/act/session/route.ts", "stageRefusal(req)", 2],
+  ["src/app/api/act/share/route.ts", "stageRefusal(req)", 2],
   ["src/app/live/session/page.tsx", "await requireStagePage(", 1],
   ["src/app/live/warm/page.tsx", "await requireStagePage(", 1],
 ];
