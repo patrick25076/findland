@@ -20,7 +20,7 @@ one ship per fix. Findings below with severity, the request that shows it, and t
 | 7 | 65292c9 | 6 | /live/state and the farm inbox give strangers no names, booking ids or call text. Plain tool errors. Key shaped text never leaves |
 | 8 | a61d6c4 | 7 | A test on the real wiring that fails if any path can contact a real business. A real site cannot get a demo id |
 | 9 | c2e56b0 | 4 | The daily counts also run per address |
-| 12 | this ship | all | The safety tests run in `pnpm check` (95 tests, 8 seconds) |
+| 12 | 01f1fcd | all | The safety tests run in `pnpm check` (95 tests, 8 seconds) |
 | 11 | a282278 | 4 | The owner's high limits, team passes, the stage calls cap (section 8) |
 | 10 | f1c6977 | 6 | The tool log keeps no guest name, question or traveller profile. A test flags any new route that can write |
 
@@ -359,6 +359,13 @@ all pass, a train of 60 people with 20 calls each in one minute sees no limit, 2
 public server pass, and a script past 120 a minute is refused with the plain message.
 Run of all tests around the change (safety, safe, outreach, availability, atlas, pay, stats): 164 tests,
 163 pass. The 1 failing is the old one in `src/safe/engine-plan.test.ts`, not mine, reported above.
+LIVE PROOF after the deploy (findland.app, 4 December): 200 calls in 8.1 seconds from one address, four client
+names with 50 each, 8 at a time, read only tools (get_door, local_tips, find_businesses), marked internal so
+/stats is not inflated. Result: "calls 200 in 8.1 s | answered ok 200 | limited 0 | other failures 0", median
+189 ms, slowest 3.1 s. With the old 30 a minute per person, 80 of them would have been refused. Live tool list:
+18 of 18 tools take the `pass` argument. Script: one address only, nothing else was touched.
+Not proved live: the same through mcp.findland.app. Its own limiter (60 a minute per address) is Ioan's.
+
 Local server: 18 of 18 tools list the `pass` argument; get_door and find_businesses with a made up pass answer
 as before.
 
