@@ -6,6 +6,7 @@ import { OrderSchema, normalPassCode, passKey, readJson, type Kv, type Order } f
 import { FREE_CHECKS_PER_DAY, PASS_DAYS, PRICES, euros } from "@/pay/prices";
 import { callerOf, defaultCounter, type Caller, type Counter } from "@/safe/limits";
 import { sharedStore } from "@/store/shared";
+import { isTeamPass } from "@/safety/team-pass";
 
 // THE FINDLAND PASS GATE. Off by default (PASS_GATE is not "on"): everything is free, as before.
 // On: free use keeps search, profiles, aurora_outlook and 3 availability checks a day. Unlimited checks and
@@ -81,7 +82,7 @@ const helsinkiDay = (now: Date) => new Intl.DateTimeFormat("sv-SE", { timeZone: 
  */
 export async function passGate(tool: "check_availability" | "price_outlook", pass: string | undefined, d: GateDeps = {}): Promise<PassNeeded | null> {
   if (!passGateOn(envOf(d))) return null;
-  if (await validPass(pass, d)) return null;
+  if (isTeamPass(pass, envOf(d)) || (await validPass(pass, d))) return null;
   const wrong = pass ? "That pass code is not known or has ended. " : "";
   if (tool === "price_outlook") return needed(`${wrong}Price history is part of the Findland Pass.`, d);
 

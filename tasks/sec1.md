@@ -20,7 +20,8 @@ one ship per fix. Findings below with severity, the request that shows it, and t
 | 7 | 65292c9 | 6 | /live/state and the farm inbox give strangers no names, booking ids or call text. Plain tool errors. Key shaped text never leaves |
 | 8 | a61d6c4 | 7 | A test on the real wiring that fails if any path can contact a real business. A real site cannot get a demo id |
 | 9 | c2e56b0 | 4 | The daily counts also run per address |
-| 10 | this ship | 6 | The tool log keeps no guest name, question or traveller profile. A test flags any new route that can write |
+| 11 | this ship | 4 | The owner's high limits, team passes, the stage calls cap (section 8) |
+| 10 | f1c6977 | 6 | The tool log keeps no guest name, question or traveller profile. A test flags any new route that can write |
 
 All safety tests, one command, about 3 seconds: `pnpm dlx tsx --test src/safety/*.test.ts src/safe/*.test.ts`
 Last run of `src/safety/*.test.ts`: 67 pass, 0 fail.
@@ -140,7 +141,9 @@ Checks run for ship 4:
 
 ### 4. Spend
 
-What exists now, per outside service (the same table is at the top of `src/safety/spend.ts`):
+THE NUMBERS BELOW ARE THOSE OF SHIP 5. The owner raised them in ship 11: see section 8 for what holds now.
+
+What existed after ship 5, per outside service:
 
 | Service | Per day, whole site | Per person | Added by |
 |---|---|---|---|
@@ -295,18 +298,66 @@ Seen in someone else's folder, not touched: `src/safe/engine-plan.test.ts` has 1
 file's bookUrl is the first choice..."). It fails on main without my changes, most likely since the engine
 data was read again. For safe1 or engine1.
 
-## Not done yet
-- A second pass over the tools that landed today (plan_weekend, local_tips, town_now on the public server).
-- Opening the reset page WITH the key on the live site (see "The stage key on the live site" above): one command for the lead.
+### 8. The owner's decision on limits (ship 11): really high, only against a very aggressive script
 
-## What the lead must decide
+The numbers in the tables of section 4 above are the old ones. These hold now, pinned by a test:
+
+| What | Before | Now |
+|---|---|---|
+| Tool calls a minute, per person | 30 | 120 |
+| Tool calls a minute, per address | 240 | 1,500 |
+| Tool calls a minute, our public server | 600 | 3,000 |
+| Booking plans a day, per person | 10 | 60 |
+| Booking plans a day, our public server | 300 | 5,000 |
+| find_businesses, local_tips a day per person | 300 | 1,500 |
+| compare_offers, aurora_outlook, price_outlook, recommend a day per person | 150 (recommend had none) | 600 |
+| ask_business, check_availability a day per person | 60 | 200 |
+| get_there, plan_weekend a day per person | 30 and 20 | 60 |
+| Our public server without user ids (PROXY_PEOPLE) | 40 people's worth | 200 |
+| One address, daily counts (ADDRESS_PEOPLE, my choice so a train never sees a limit) | 15 people's worth | 50 |
+| Boat browser checks a day, whole site | 400 | 1,500 |
+| Kiwi flight searches a day, whole site (the stop on a refusal from Kiwi is kept) | 300 | 600 |
+| Keenable requests a day, whole site | 20,000 | 20,000 |
+
+- **Team passes.** Variable `TEAM_PASSES` (comma separated codes). Every tool now takes the optional `pass`
+  argument. A call that carries a team code skips every limit per person and per address, also the free checks
+  of the pass gate, and is left out of /stats like other internal calls. The caps for the whole site and the
+  hard block on contacting real businesses still hold. Codes are compared in constant time, every code in the
+  list each time, and never logged (the tool log does not keep `pass`). A code shorter than 8 characters is
+  ignored. Through mcp.findland.app it works only once Ioan's server passes `pass` on (in the note for him).
+- **When a limit is hit** the message is plain and says when to try again ("Wait a minute, then call again",
+  or "the count starts again at midnight Finnish time", plus `retryAfterSeconds`). A slow or broken store
+  never blocks a call: tested with a store that fails and one that answers after 2.4 seconds.
+- **MCP_PROXY_KEY is not required and must not be set yet.** Ioan's server sends neither
+  `x-findland-proxy-key` nor `x-findland-caller` today. tasks/NOTE-for-mcp-server-sec1.md now starts with
+  exactly what to send, how to make the caller mark with a keyed hash so the address cannot be worked out,
+  and the order: his deploy first, then the lead sets the key on both sides.
+- **Ioan's own limiter** (read in mcp-server config.py, main.py, limits.py, not touched): 60 a minute per
+  caller with a burst of 20, and 600 a minute for everyone with a burst of 150. Both are below the site's new
+  numbers, so his server would refuse honest people the site serves. The note tells him: 120 with a burst of
+  120, and 3,000 with a burst of at least 1,500.
+- **Stage calls cap** (the lead said yes): one call in flight at a time, and 6 calls per ON window. A call
+  counts as in flight until its booking is answered, at most 2 minutes. Every press of the ON switch gives a
+  fresh 6. A call over the cap starts nothing and the request falls back to the confirm page, the same as with
+  stage calls off. If the store that counts does not answer, no call starts.
+  THIS CAN SHOW ON STAGE: if strangers use the 6 calls while the switch is on, press "stage calls ON" again
+  right before the demo call. It gives 6 more and 30 more minutes.
+
+Tests: `src/safety/high-limits.test.ts`, 13 tests. Among them: 200 quick calls from one address in one minute
+all pass, a train of 60 people with 20 calls each in one minute sees no limit, 2,500 calls a minute from our
+public server pass, and a script past 120 a minute is refused with the plain message.
+Run of all tests around the change (safety, safe, outreach, availability, atlas, pay, stats): 164 tests,
+163 pass. The 1 failing is the old one in `src/safe/engine-plan.test.ts`, not mine, reported above.
+Local server: 18 of 18 tools list the `pass` argument; get_door and find_businesses with a made up pass answer
+as before.
+
+## Not done yet
+- Opening the reset page WITH the key on the live site (see "The stage key on the live site" above): I may not read .env.local, so this is one command for the lead.
+- A live call with a real team code: same reason. The code path is tested with made up codes.
+
+## What the lead must decide or do
 1. Run the live check with the key once: `ENVF=.env.local bash scripts/safety/live-key.sh` (or open the reset page and type the key).
-2. While "stage calls" is ON, any stranger who asks their assistant for a husky safari at that moment can make
-   the test phone ring, up to 10 requests a day each. rank1 now hides the demo farm from search unless stage
-   calls are on, so the window is the 30 minutes on stage. Say if you want a cap, for example one call in
-   flight and 6 calls per ON window.
-3. `MCP_PROXY_KEY` (optional): set it on Vercel only after Ioan's server sends it. See tasks/NOTE-for-mcp-server-sec1.md.
-4. Add the safety tests to `pnpm check`? They take about 3 seconds and would stop a ship that breaks a rule. It touches package.json.
-5. /api/health shows the names of the key variables (no values). Leave, or put behind the stage key.
-6. Pass code length and the amount check (P4, P5 in tasks/NOTE-for-pay1-security.md).
-7. The Keenable cap of 20,000 requests a day is my estimate of a busy honest day. Lower it in src/safety/spend.ts if the credits say so.
+2. On stage: press "stage calls ON" again right before the demo call (fresh 6 calls, 30 more minutes).
+3. `MCP_PROXY_KEY`: do NOT set it yet. Only after Ioan's server sends the two headers, then on both sides. See tasks/NOTE-for-mcp-server-sec1.md.
+4. Pass code length and the amount check (P4, P5 in tasks/NOTE-for-pay1-security.md).
+5. Decided by the lead, done: stage calls cap (ship 11), safety tests in `pnpm check` (ship 12), /api/health stays as it is.

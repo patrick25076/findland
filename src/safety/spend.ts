@@ -1,38 +1,39 @@
 // SPEND. Two kinds of cap keep a stranger who loops a tool from burning our credits:
 // 1. per person and day, for each tool that costs money or another site's patience (TOOL_PER_DAY, counted in
-//    checkLimit of src/safe/limits.ts next to the 30 a minute)
+//    checkLimit of src/safe/limits.ts next to the 120 a minute)
 // 2. per outside service and day, for the whole site (spendGate below, and the caps each service already has)
 //
 // What exists, 4 December:
 // | Service            | Per day, whole site                         | Per person                                   |
-// | Keenable           | 20,000 requests (this file, in the gate)    | ask_business 60, find_businesses 300 a day   |
-// | boat browsers      | 400 checks, 4 at once (availability/limits) | check_availability 60 a day                  |
-// | Kiwi flight search | 300 searches (atlas/kiwi)                   | get_there 30, plan_weekend 20 a day          |
+// | Keenable           | 20,000 requests (this file, in the gate)    | ask_business 200, find_businesses 1,500 a day |
+// | boat browsers      | 1,500 checks, 4 at once (availability/limits) | check_availability 200 a day               |
+// | Kiwi flight search | 600 searches (atlas/kiwi)                   | get_there 60, plan_weekend 60 a day          |
 // | OpenAI             | 5 dollars, 5,000 calls, build scripts only  | no tool calls it                             |
-// | Anthropic          | only the answer reader of a demo booking    | 10 request_booking a day (safe1)             |
-// | Twilio, voice      | only while stage calls are on               | 10 request_booking a day (safe1)             |
+// | Anthropic          | only the answer reader of a demo booking    | 60 request_booking a day                     |
+// | Twilio, voice      | only while stage calls are on: 1 call in flight, 6 per ON window (stage-call-cap.ts) | 60 request_booking a day |
 // | Resend             | off unless three variables are set, then one email a night per pass, cron secret needed | none needed  |
 // | Google             | used by voice-live only, behind the stage switch                                        | none needed  |
 
 import type { Counter } from "@/safe/limits";
 
-/** Calls one person may make to a tool in a day. A tool that is not here has only the 30 a minute. */
+/** Calls one person may make to a tool in a day. A tool that is not here has only the 120 a minute. */
 export const TOOL_PER_DAY: Record<string, number> = {
-  ask_business: 60,
-  check_availability: 60,
-  get_there: 30,
-  plan_weekend: 20,
-  find_businesses: 300,
-  compare_offers: 150,
-  aurora_outlook: 150,
-  price_outlook: 150,
-  local_tips: 300,
+  find_businesses: 1500,
+  local_tips: 1500,
+  compare_offers: 600,
+  aurora_outlook: 600,
+  price_outlook: 600,
+  recommend: 600,
+  ask_business: 200,
+  check_availability: 200,
+  get_there: 60,
+  plan_weekend: 60,
 };
 /** Our own public server, when it does not say who its user is: this many people's worth in total. */
-export const PROXY_PEOPLE = 40;
+export const PROXY_PEOPLE = 200;
 
 /** One address (a train, a hotel) gets this many people's worth of each daily count, whatever names it sends. */
-export const ADDRESS_PEOPLE = 15;
+export const ADDRESS_PEOPLE = 50;
 
 export const KEENABLE_PER_DAY = 20_000;
 

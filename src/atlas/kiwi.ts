@@ -8,14 +8,14 @@ import { UA, fake, fixture } from "@/atlas/net";
 // Adapted from lib/kiwi.ts of the owner's Atlas project. The protections are Atlas's, made stricter and
 // shared between all instances through the store:
 // - the same search is answered from a memo for 3 hours and is never sent twice at once,
-// - a hard cap of 300 searches a day for the whole site, counted before a search leaves,
+// - a hard cap of 600 searches a day for the whole site, counted before a search leaves,
 // - any refusal from Kiwi (403, 429 or another 4xx) stops every search for an hour, a failure for 5 minutes,
 // - no retries against a refusal, one fresh session when Kiwi says the session is gone.
 
 const ENDPOINT = "https://mcp.kiwi.com/";
 const HEADERS = { "User-Agent": UA, "Content-Type": "application/json", Accept: "application/json, text/event-stream" };
 
-export const DAILY_CAP = 300;
+export const DAILY_CAP = 600;
 const MEMO_SECONDS = 3 * 3600;
 const REFUSED_SECONDS = 3600;
 const FAILED_SECONDS = 300;

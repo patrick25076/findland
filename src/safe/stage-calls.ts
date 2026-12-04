@@ -1,5 +1,6 @@
 import type { FindCache } from "@/find/fast-find";
 import { sharedStore } from "@/store/shared";
+import { newStageWindow } from "@/safety/stage-call-cap";
 
 // STAGE CALLS: the one switch that lets a booking request start a phone call. Only the team's own demo
 // businesses can be called, the phone that rings is OWNER_TEST_PHONE, and only while this switch is on.
@@ -28,6 +29,8 @@ export async function setStageCalls(on: boolean, cache: FindCache = sharedStore,
   if (!on) return cache.setCached(KEY, "off", 60);
   // Every press gives 30 minutes from that press, so pressing again before the pitch keeps it on.
   await cache.setCached(KEY, new Date(now + STAGE_CALLS_MINUTES * 60_000).toISOString(), STAGE_CALLS_MINUTES * 60);
+  // sec1: every press starts a new window of 6 calls (src/safety/stage-call-cap.ts).
+  await newStageWindow(cache, now);
 }
 
 /** For tests: a cache where stage calls are on and nothing else is kept. */

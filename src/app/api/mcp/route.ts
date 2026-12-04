@@ -58,6 +58,15 @@ function forLog(input: unknown): Record<string, unknown> {
   return out;
 }
 
+// sec1: tools that had no pass argument get one, so a team code (TEAM_PASSES) works on every call. The tool
+// itself never sees it.
+const passAdded = new Set<string>();
+function withoutPass<I>(input: I): I {
+  if (!input || typeof input !== "object" || !("pass" in input)) return input;
+  const { pass: _pass, ...rest } = input as I & { pass?: unknown };
+  return rest as I;
+}
+
 function run<I>(tool: string, fn: (input: I) => Promise<object>) {
   return async (input: I) => {
     const s = defaultServices();
@@ -65,7 +74,7 @@ function run<I>(tool: string, fn: (input: I) => Promise<object>) {
     try {
       // safe1: limits per caller, text lengths and past dates, checked before the tool runs.
       // sec1: text from outside pages is cleaned and labelled before any answer leaves (src/safety/untrusted.ts).
-      const out = guardAnswer((await refusalFor(tool, input)) ?? (await fn(input)));
+      const out = guardAnswer((await refusalFor(tool, input)) ?? (await fn(passAdded.has(tool) ? withoutPass(input) : input)));
       await logToolCall(s, tool, forLog(input), Date.now() - t0, !("error" in out));
       return {
         // A notice leads the text, so an assistant that reads only the text says it first.
@@ -86,9 +95,14 @@ function run<I>(tool: string, fn: (input: I) => Promise<object>) {
 const handler = createMcpHandler(
   (server) => {
     // sec1: every tool description, also of tools added later, tells the assistant that outside text is untrusted data.
-    const register = server.registerTool.bind(server) as (name: string, config: { description?: string }, cb: unknown) => unknown;
-    server.registerTool = ((name: string, config: { description?: string }, cb: unknown) =>
-      register(name, { ...config, description: `${config.description ?? ""} ${UNTRUSTED_NOTE}` }, cb)) as typeof server.registerTool;
+    type Config = { description?: string; inputSchema?: unknown };
+    const register = server.registerTool.bind(server) as (name: string, config: Config, cb: unknown) => unknown;
+    server.registerTool = ((name: string, config: Config, cb: unknown) => {
+      const schema = config.inputSchema as { shape?: Record<string, unknown>; extend?: (more: typeof PASS_ARG) => unknown } | undefined;
+      const addPass = Boolean(schema?.shape && schema.extend && !("pass" in schema.shape));
+      if (addPass) passAdded.add(name);
+      return register(name, { ...config, inputSchema: addPass ? schema!.extend!(PASS_ARG) : config.inputSchema, description: `${config.description ?? ""} ${UNTRUSTED_NOTE}` }, cb);
+    }) as typeof server.registerTool;
     server.registerTool(
       "find_businesses",
       {

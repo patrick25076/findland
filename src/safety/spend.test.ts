@@ -2,7 +2,7 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";
-import { ADDRESS_PER_MINUTE, PER_MINUTE, PROXY_PER_MINUTE, callerOf, checkLimit, type Counter } from "@/safe/limits";
+import { ADDRESS_PER_MINUTE, BOOKINGS_PER_DAY, PER_MINUTE, PROXY_PER_MINUTE, callerOf, checkLimit, type Counter } from "@/safe/limits";
 import { ADDRESS_PEOPLE, PROXY_PEOPLE, TOOL_PER_DAY, resetSpendGates, spendGate } from "./spend";
 
 function counter(): Counter & { keys: Map<string, number> } {
@@ -21,7 +21,7 @@ const from = (ip: string, agent: string, more: Record<string, string> = {}) => c
 test("a new client name from the same address does not start a new budget", async () => {
   const c = counter();
   let refused = 0;
-  // A script that sends every call under a new name: each name has its own 30 a minute, the address has 240.
+  // A script that sends every call under a new name: each name has its own 120 a minute, the address has 1,500.
   for (let i = 0; i < ADDRESS_PER_MINUTE + 20; i++) {
     if (await checkLimit(from("203.0.113.7", `bot-${i}`), "get_door", c, now)) refused++;
   }
@@ -29,7 +29,7 @@ test("a new client name from the same address does not start a new budget", asyn
   assert.equal(await checkLimit(from("203.0.113.8", "Claude"), "get_door", c, now), null, "another address is not touched");
 });
 
-test("one honest user still gets 30 a minute", async () => {
+test("one honest user gets 120 a minute", async () => {
   const c = counter();
   const me = from("203.0.113.7", "Claude");
   for (let i = 0; i < PER_MINUTE; i++) assert.equal(await checkLimit(me, "get_door", c, now), null);
@@ -59,25 +59,25 @@ test("with MCP_PROXY_KEY set, the name alone gives no wide budget", async () => 
     assert.ok(ours.forwarded);
     const c = counter();
     for (let i = 0; i < PER_MINUTE; i++) assert.equal(await checkLimit(liar, "get_door", c, now), null);
-    assert.ok(await checkLimit(liar, "get_door", c, now), "the liar is an ordinary caller: 30 a minute");
+    assert.ok(await checkLimit(liar, "get_door", c, now), "the liar is an ordinary caller: 120 a minute");
   } finally {
     delete process.env.MCP_PROXY_KEY;
   }
 });
 
-test("one person gets 60 ask_business a day, then a plain refusal, and other tools still work", async () => {
+test("one person gets 200 ask_business a day, then a plain refusal, and other tools still work", async () => {
   const c = counter();
   const me = from("203.0.113.7", "Claude");
   let refused: Awaited<ReturnType<typeof checkLimit>> = null;
   let ok = 0;
-  // Spread over minutes so the 30 a minute limit is not what stops it.
+  // Spread over minutes so the limit per minute is not what stops it.
   for (let i = 0; i < TOOL_PER_DAY.ask_business + 1; i++) {
     const at = new Date(now.getTime() + Math.floor(i / 20) * 60_000);
     refused = await checkLimit(me, "ask_business", c, at);
     if (!refused) ok++;
   }
   assert.equal(ok, TOOL_PER_DAY.ask_business);
-  assert.match(refused?.message ?? "", /60 ask_business calls a day/);
+  assert.match(refused?.message ?? "", /200 ask_business calls a day/);
   assert.ok((refused?.retryAfterSeconds ?? 0) > 60);
   assert.equal(await checkLimit(me, "get_door", c, new Date(now.getTime() + 3_600_000)), null);
   assert.equal(await checkLimit(from("203.0.113.9", "Claude"), "ask_business", c, now), null, "another person is not touched");
@@ -94,11 +94,11 @@ test("a new client name on every call does not dodge the daily count: the addres
   }
   assert.equal(ok, cap);
   let plans = 0;
-  for (let i = 0; i < 10 * ADDRESS_PEOPLE + 25; i++) {
+  for (let i = 0; i < BOOKINGS_PER_DAY * ADDRESS_PEOPLE + 25; i++) {
     const at = new Date(now.getTime() + 3_600_000 + Math.floor(i / 200) * 60_000);
     if (!(await checkLimit(from("203.0.113.50", `rotating-${i}`), "request_booking", c, at))) plans++;
   }
-  assert.equal(plans, 10 * ADDRESS_PEOPLE);
+  assert.equal(plans, BOOKINGS_PER_DAY * ADDRESS_PEOPLE);
 });
 
 test("our public server without a user id gets many people's worth, not one person's", async () => {

@@ -15,7 +15,7 @@ export type LimitStore = {
 };
 
 export const SITE_GAP_MS = 2_000;
-export const DAILY_CAP = 400;
+export const DAILY_CAP = 1500;
 export const MAX_BROWSERS = 4;
 const BROWSER_SLOT_SECONDS = 130;
 

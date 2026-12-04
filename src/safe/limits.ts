@@ -4,19 +4,21 @@ import { redisEnv } from "@/store/redis-client";
 import { ADDRESS_PEOPLE, PROXY_PEOPLE, TOOL_PER_DAY, toolDayMessage } from "@/safety/spend";
 
 // LIMITS on /api/mcp, counted in the shared Upstash store (keys findland:limit:*).
-// Per caller: 30 tool calls a minute and 10 request_booking a day. The caller is a hash of the IP and the
+// The numbers are high on purpose (the owner's decision, 4 December): they stop a very aggressive script and
+// must never slow a real person, a whole train on one wifi or the team testing hard.
+// Per caller: 120 tool calls a minute and 60 request_booking a day. The caller is a hash of the IP and the
 // client name. The raw IP is never stored or logged.
 // Store down or slow: reads go through (fail open), request_booking is refused (fail closed).
 
-export const PER_MINUTE = 30;
-export const BOOKINGS_PER_DAY = 10;
+export const PER_MINUTE = 120;
+export const BOOKINGS_PER_DAY = 60;
 // Our own public server (mcp.findland.app) sends everybody's calls from one address. It gets a wider shared
 // budget, and each of its users is counted alone when it passes their id on in the x-findland-caller header.
-export const PROXY_PER_MINUTE = 600;
-export const PROXY_BOOKINGS_PER_DAY = 300;
+export const PROXY_PER_MINUTE = 3000;
+export const PROXY_BOOKINGS_PER_DAY = 5000;
 // sec1: one address, whatever client name it sends, gets this many calls a minute. Wide on purpose: a train
 // or a hotel shares one address between many people.
-export const ADDRESS_PER_MINUTE = 240;
+export const ADDRESS_PER_MINUTE = 1500;
 const STORE_WAIT_MS = 1500;
 
 export type Counter = { incr(key: string, seconds: number): Promise<number> };

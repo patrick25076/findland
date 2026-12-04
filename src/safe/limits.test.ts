@@ -29,26 +29,26 @@ test("the caller is a hash of the IP and the client name, and the raw IP is neve
   for (const key of store.keys.keys()) assert.ok(!key.includes("203.0.113"), key);
 });
 
-test("30 tool calls a minute per caller, then a plain answer; another caller is not touched", async () => {
+test("120 tool calls a minute per caller, then a plain answer; another caller is not touched", async () => {
   const store = counter();
   const me = callerOf(headers({ "x-forwarded-for": "203.0.113.7", "user-agent": "ChatGPT" }));
   const other = callerOf(headers({ "x-forwarded-for": "203.0.113.9", "user-agent": "ChatGPT" }));
   for (let i = 0; i < PER_MINUTE; i++) assert.equal(await checkLimit(me, "find_businesses", store, now), null, `call ${i + 1}`);
   const hit = await checkLimit(me, "find_businesses", store, now);
-  assert.match(hit?.message ?? "", /^Too many requests: this connector takes 30 tool calls a minute/);
+  assert.match(hit?.message ?? "", /^Too many requests: this connector takes 120 tool calls a minute/);
   assert.equal(await checkLimit(other, "find_businesses", store, now), null);
   assert.equal(await checkLimit(me, "find_businesses", store, new Date(now.getTime() + 60_000)), null, "the next minute is open again");
 });
 
-test("10 request_booking a day per caller, reads still work after that", async () => {
+test("60 request_booking a day per caller, reads still work after that", async () => {
   const store = counter();
   const me = callerOf(headers({ "x-forwarded-for": "203.0.113.7", "user-agent": "ChatGPT" }));
   for (let i = 0; i < BOOKINGS_PER_DAY; i++) {
     assert.equal(await checkLimit(me, "request_booking", store, new Date(now.getTime() + i * 61_000)), null, `request ${i + 1}`);
   }
-  const later = new Date(now.getTime() + 20 * 61_000);
+  const later = new Date(now.getTime() + (BOOKINGS_PER_DAY + 5) * 61_000);
   const hit = await checkLimit(me, "request_booking", store, later);
-  assert.match(hit?.message ?? "", /^Daily limit reached: this connector gives 10 booking plans a day/);
+  assert.match(hit?.message ?? "", /^Daily limit reached: this connector gives 60 booking plans a day/);
   assert.equal(await checkLimit(me, "get_door", store, later), null);
   assert.equal(await checkLimit(me, "request_booking", store, new Date("2026-12-05T10:00:00Z")), null, "the next day is open again");
 });

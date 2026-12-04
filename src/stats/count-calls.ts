@@ -2,6 +2,7 @@
 // It reads only the tool name from the request, never the arguments.
 import { after } from "next/server";
 import { callerHash, clientNameOf, recordCall } from "@/stats/usage";
+import { isTeamPass } from "@/safety/team-pass";
 
 type Handler = (req: Request) => Promise<Response> | Response;
 
@@ -28,12 +29,19 @@ function toolNames(body: unknown): string[] {
     .map((m) => (typeof m.params?.name === "string" ? m.params.name : "unknown"));
 }
 
+function byTeam(body: unknown): boolean {
+  const list = Array.isArray(body) ? body : [body];
+  return list.some((m) => isTeamPass((m as { params?: { arguments?: { pass?: unknown } } } | null)?.params?.arguments?.pass));
+}
+
 export function countCalls(handler: Handler): Handler {
   return async (req) => {
     if (req.method === "POST") {
       try {
         const from = whoCalls(req.headers);
-        const tools = from.internal ? [] : toolNames(await req.clone().json());
+        const body: unknown = from.internal ? null : await req.clone().json();
+        // sec1: a call with one of the team's codes (TEAM_PASSES) is internal. Only that one argument is looked at.
+        const tools = from.internal || byTeam(body) ? [] : toolNames(body);
         if (tools.length) {
           after(async () => {
             const client = clientNameOf(from.label);
