@@ -1278,5 +1278,498 @@
    "sauna Hetta"
   ],
   "readAt": "2026-12-04T13:06:27.252Z"
+ },
+ "lavidanewcastle.co.uk": {
+  "dropped": "its pages do not mention Hetta or Enontekiö",
+  "foundBy": [
+   "sauna Hetta"
+  ],
+  "readAt": "2026-12-04T13:06:29.730Z"
+ },
+ "thermae.app": {
+  "dropped": "its pages do not mention Hetta or Enontekiö",
+  "foundBy": [
+   "sauna Hetta"
+  ],
+  "readAt": "2026-12-04T13:06:31.883Z"
+ },
+ "thenorthernecho.co.uk": {
+  "dropped": "its pages do not mention Hetta or Enontekiö",
+  "foundBy": [
+   "sauna Hetta"
+  ],
+  "readAt": "2026-12-04T13:06:33.891Z"
+ },
+ "airport-taxi.co.jp": {
+  "dropped": "its pages do not mention Hetta or Enontekiö",
+  "foundBy": [
+   "taxi airport transfer Hetta"
+  ],
+  "readAt": "2026-12-04T13:06:22.249Z"
+ },
+ "panoramaglasslodge.com": {
+  "dropped": "its pages do not mention Hetta or Enontekiö",
+  "foundBy": [
+   "glass igloo cabins accommodation Hetta"
+  ],
+  "readAt": "2026-12-04T13:06:37.280Z"
+ },
+ "thesaunaguide.co.uk": {
+  "dropped": "its pages do not mention Hetta or Enontekiö",
+  "foundBy": [
+   "sauna Hetta"
+  ],
+  "readAt": "2026-12-04T13:06:36.577Z"
+ },
+ "apukkaresort.fi": {
+  "dropped": "its pages do not mention Hetta or Enontekiö",
+  "foundBy": [
+   "glass igloo cabins accommodation Hetta"
+  ],
+  "readAt": "2026-12-04T13:06:43.968Z"
+ },
+ "booking.northexperience.no": {
+  "dropped": "its pages do not mention Hetta or Enontekiö",
+  "foundBy": [
+   "glass igloo cabins accommodation Hetta"
+  ],
+  "readAt": "2026-12-04T13:06:44.543Z"
+ },
+ "matkakohteet.fi": {
+  "door": {
+   "id": "door-matkakohteet-fi",
+   "name": "Suomi on lähempänä kuin luulet",
+   "town": "Enontekiö",
+   "website": "https://matkakohteet.fi",
+   "offers": [
+    {
+     "name": "Hotelli- ja majatalohuoneita"
+    },
+    {
+     "name": "ravintola"
+    },
+    {
+     "name": "välinevuokraus"
+    },
+    {
+     "name": "Pitopöytä"
+    },
+    {
+     "name": "Yöpyminen huoneissa ja sviiteissä"
+    },
+    {
+     "name": "Ruokailu Puistoravintola Ainossa"
+    },
+    {
+     "name": "Lounas tai ateria Park Bistrossa"
+    },
+    {
+     "name": "Sauna ja uima-allas"
+    },
+    {
+     "name": "Kokous tai juhla auditoriossa, jossa on tilaa 200 hengelle"
+    },
+    {
+     "name": "Tapahtumat tapahtumaravintola Arenassa"
+    },
+    {
+     "name": "Pääsyliput",
+     "price": "14 € aikuiset, 9 € eläkeläiset, 7 € alennettu lippu"
+    },
+    {
+     "name": "alle 18-vuotiaille sisäänpääsy on ilmainen"
+    }
+   ],
+   "hours": "Aukiympäri vuoden",
+   "phone": "016 554 0400",
+   "email": "info@hetan-majatalo.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Suomi on lähempänä kuin luulet",
+     "sourceUrl": "https://matkakohteet.fi/",
+     "readAt": "2026-12-04T13:06:53.198Z"
+    },
+    {
+     "about": "town",
+     "value": "Enontekiö",
+     "sourceUrl": "https://matkakohteet.fi/paikka/hotelli-hetan-majatalo-hetta",
+     "readAt": "2026-12-04T13:06:53.198Z"
+    },
+    {
+     "about": "hours",
+     "value": "Aukiympäri vuoden",
+     "sourceUrl": "https://matkakohteet.fi/paikka/hotelli-hetan-majatalo-hetta",
+     "readAt": "2026-12-04T13:06:53.198Z"
+    },
+    {
+     "about": "area",
+     "value": "Ahvenanmaalta Utsjoelle",
+     "sourceUrl": "https://matkakohteet.fi/",
+     "readAt": "2026-12-04T13:06:53.198Z"
+    },
+    {
+     "about": "phone",
+     "value": "016 554 0400",
+     "sourceUrl": "https://matkakohteet.fi/paikka/hotelli-hetan-majatalo-hetta",
+     "readAt": "2026-12-04T13:06:53.198Z"
+    },
+    {
+     "about": "email",
+     "value": "info@hetan-majatalo.fi",
+     "sourceUrl": "https://matkakohteet.fi/paikka/hotelli-hetan-majatalo-hetta",
+     "readAt": "2026-12-04T13:06:53.198Z"
+    },
+    {
+     "about": "offer",
+     "value": "Hotelli- ja majatalohuoneita",
+     "sourceUrl": "https://matkakohteet.fi/paikka/hotelli-hetan-majatalo-hetta",
+     "readAt": "2026-12-04T13:06:53.198Z"
+    },
+    {
+     "about": "offer",
+     "value": "ravintola",
+     "sourceUrl": "https://matkakohteet.fi/paikka/hotelli-hetan-majatalo-hetta",
+     "readAt": "2026-12-04T13:06:53.198Z"
+    },
+    {
+     "about": "offer",
+     "value": "välinevuokraus",
+     "sourceUrl": "https://matkakohteet.fi/paikka/hotelli-hetan-majatalo-hetta",
+     "readAt": "2026-12-04T13:06:53.198Z"
+    },
+    {
+     "about": "offer",
+     "value": "Pitopöytä",
+     "sourceUrl": "https://matkakohteet.fi/paikka/hotelli-hetan-majatalo-hetta",
+     "readAt": "2026-12-04T13:06:53.198Z"
+    },
+    {
+     "about": "offer",
+     "value": "Yöpyminen huoneissa ja sviiteissä",
+     "sourceUrl": "https://matkakohteet.fi/paikka/park-hotel-tornio-kemi-tornio",
+     "readAt": "2026-12-04T13:06:53.198Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ruokailu Puistoravintola Ainossa",
+     "sourceUrl": "https://matkakohteet.fi/paikka/park-hotel-tornio-kemi-tornio",
+     "readAt": "2026-12-04T13:06:53.198Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lounas tai ateria Park Bistrossa",
+     "sourceUrl": "https://matkakohteet.fi/paikka/park-hotel-tornio-kemi-tornio",
+     "readAt": "2026-12-04T13:06:53.198Z"
+    },
+    {
+     "about": "offer",
+     "value": "Sauna ja uima-allas",
+     "sourceUrl": "https://matkakohteet.fi/paikka/park-hotel-tornio-kemi-tornio",
+     "readAt": "2026-12-04T13:06:53.198Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kokous tai juhla auditoriossa, jossa on tilaa 200 hengelle",
+     "sourceUrl": "https://matkakohteet.fi/paikka/park-hotel-tornio-kemi-tornio",
+     "readAt": "2026-12-04T13:06:53.198Z"
+    },
+    {
+     "about": "offer",
+     "value": "Tapahtumat tapahtumaravintola Arenassa",
+     "sourceUrl": "https://matkakohteet.fi/paikka/park-hotel-tornio-kemi-tornio",
+     "readAt": "2026-12-04T13:06:53.198Z"
+    },
+    {
+     "about": "offer",
+     "value": "Pääsyliput, 14 € aikuiset, 9 € eläkeläiset, 7 € alennettu lippu",
+     "sourceUrl": "https://matkakohteet.fi/paikka/gallen-kallelan-museo-espoo",
+     "readAt": "2026-12-04T13:06:53.198Z"
+    },
+    {
+     "about": "offer",
+     "value": "alle 18-vuotiaille sisäänpääsy on ilmainen",
+     "sourceUrl": "https://matkakohteet.fi/paikka/gallen-kallelan-museo-espoo",
+     "readAt": "2026-12-04T13:06:53.198Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Majoitus varataan hotellin verkkosivujen kautta, joilla on erillinen varauspainike huoneille.",
+     "sourceUrl": "https://matkakohteet.fi/paikka/park-hotel-tornio-kemi-tornio",
+     "readAt": "2026-12-04T13:06:53.198Z"
+    },
+    {
+     "about": "payment",
+     "value": "Museokortti ja Kaikukortti käyvät lipun maksuun.",
+     "sourceUrl": "https://matkakohteet.fi/paikka/gallen-kallelan-museo-espoo",
+     "readAt": "2026-12-04T13:06:53.198Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://matkakohteet.fi/favicon.ico",
+     "sourceUrl": "https://matkakohteet.fi/",
+     "readAt": "2026-12-04T13:06:53.198Z"
+    },
+    {
+     "about": "image",
+     "value": "https://matkakohteet.fi/kuva/dh/ba8b83b0-4d4d-11ee-9fca-6fdb01d69922.jpeg?s=1280",
+     "sourceUrl": "https://matkakohteet.fi/",
+     "readAt": "2026-12-04T13:06:53.198Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "majoitus mökit Hetta",
+   "moottorikelkkasafari Hetta"
+  ],
+  "readAt": "2026-12-04T13:06:51.173Z"
+ },
+ "hetankota.joikubooking.com": {
+  "door": {
+   "id": "door-hetankota-joikubooking-com",
+   "name": "Hetan Kota",
+   "town": "Enontekiö",
+   "website": "https://hetankota.joikubooking.com",
+   "offers": [
+    {
+     "name": "Kävele, hiihdä tai pyöräile lumisessa metsässä"
+    },
+    {
+     "name": "Laskettele hiihtokeskuksessa",
+     "price": "30 € / 24 €"
+    },
+    {
+     "name": "Kävele maisemalaavulle"
+    },
+    {
+     "name": "Taivastele revontulia ja kirkasta tähtitaivasta"
+    },
+    {
+     "name": "Hiihdä tundralla",
+     "price": "80 € / 40 €"
+    },
+    {
+     "name": "Liukulumikenkäretki tunturiin tai Näkkälävaaraan",
+     "price": "85 €"
+    },
+    {
+     "name": "Revontulimetsästystä liukulumikengillä",
+     "price": "85 €"
+    },
+    {
+     "name": "Lumikenkäile hiljaisuudessa",
+     "price": "35 € / 20 €"
+    },
+    {
+     "name": "Tee lumilinna"
+    },
+    {
+     "name": "Pulkkaili laskettelukeskuksessa"
+    },
+    {
+     "name": "Hiihdä tai pyöräile latukahvilaan"
+    },
+    {
+     "name": "Erähiihdä tai lumikenkäile kivikautisella peurapolulla"
+    }
+   ],
+   "hours": "every day in June-September at 9 a.m. till 6 p.m.",
+   "phone": "+358 400 183 020",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hetan Kota",
+     "sourceUrl": "https://hetankota.joikubooking.com/en",
+     "readAt": "2026-12-04T13:06:53.342Z"
+    },
+    {
+     "about": "town",
+     "value": "Enontekiö",
+     "sourceUrl": "https://hetankota.joikubooking.com/en/loppuasiakkaan-sopimusehdot",
+     "readAt": "2026-12-04T13:06:53.342Z"
+    },
+    {
+     "about": "hours",
+     "value": "every day in June-September at 9 a.m. till 6 p.m.",
+     "sourceUrl": "https://hetankota.joikubooking.com/en/services/1081",
+     "readAt": "2026-12-04T13:06:53.342Z"
+    },
+    {
+     "about": "area",
+     "value": "Hetta area and the Pallas-Ylläs National Park",
+     "sourceUrl": "https://hetankota.joikubooking.com/en/loppuasiakkaan-sopimusehdot",
+     "readAt": "2026-12-04T13:06:53.342Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 400 183 020",
+     "sourceUrl": "https://hetankota.joikubooking.com/en/loppuasiakkaan-sopimusehdot",
+     "readAt": "2026-12-04T13:06:53.342Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kävele, hiihdä tai pyöräile lumisessa metsässä",
+     "sourceUrl": "https://hetankota.joikubooking.com/en/hetan-hiihtolomat",
+     "readAt": "2026-12-04T13:06:53.342Z"
+    },
+    {
+     "about": "offer",
+     "value": "Laskettele hiihtokeskuksessa, 30 € / 24 €",
+     "sourceUrl": "https://hetankota.joikubooking.com/en/hetan-hiihtolomat",
+     "readAt": "2026-12-04T13:06:53.342Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kävele maisemalaavulle",
+     "sourceUrl": "https://hetankota.joikubooking.com/en/hetan-hiihtolomat",
+     "readAt": "2026-12-04T13:06:53.342Z"
+    },
+    {
+     "about": "offer",
+     "value": "Taivastele revontulia ja kirkasta tähtitaivasta",
+     "sourceUrl": "https://hetankota.joikubooking.com/en/hetan-hiihtolomat",
+     "readAt": "2026-12-04T13:06:53.342Z"
+    },
+    {
+     "about": "offer",
+     "value": "Hiihdä tundralla, 80 € / 40 €",
+     "sourceUrl": "https://hetankota.joikubooking.com/en/hetan-hiihtolomat",
+     "readAt": "2026-12-04T13:06:53.342Z"
+    },
+    {
+     "about": "offer",
+     "value": "Liukulumikenkäretki tunturiin tai Näkkälävaaraan, 85 €",
+     "sourceUrl": "https://hetankota.joikubooking.com/en/hetan-hiihtolomat",
+     "readAt": "2026-12-04T13:06:53.342Z"
+    },
+    {
+     "about": "offer",
+     "value": "Revontulimetsästystä liukulumikengillä, 85 €",
+     "sourceUrl": "https://hetankota.joikubooking.com/en/hetan-hiihtolomat",
+     "readAt": "2026-12-04T13:06:53.342Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lumikenkäile hiljaisuudessa, 35 € / 20 €",
+     "sourceUrl": "https://hetankota.joikubooking.com/en/hetan-hiihtolomat",
+     "readAt": "2026-12-04T13:06:53.342Z"
+    },
+    {
+     "about": "offer",
+     "value": "Tee lumilinna",
+     "sourceUrl": "https://hetankota.joikubooking.com/en/hetan-hiihtolomat",
+     "readAt": "2026-12-04T13:06:53.342Z"
+    },
+    {
+     "about": "offer",
+     "value": "Pulkkaili laskettelukeskuksessa",
+     "sourceUrl": "https://hetankota.joikubooking.com/en/hetan-hiihtolomat",
+     "readAt": "2026-12-04T13:06:53.342Z"
+    },
+    {
+     "about": "offer",
+     "value": "Hiihdä tai pyöräile latukahvilaan",
+     "sourceUrl": "https://hetankota.joikubooking.com/en/hetan-hiihtolomat",
+     "readAt": "2026-12-04T13:06:53.342Z"
+    },
+    {
+     "about": "offer",
+     "value": "Erähiihdä tai lumikenkäile kivikautisella peurapolulla",
+     "sourceUrl": "https://hetankota.joikubooking.com/en/hetan-hiihtolomat",
+     "readAt": "2026-12-04T13:06:53.342Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: If you do not receive a confirmation e-mail for your booking, please contact us as soon as possible: info@hetankota.com or +358 400 183 020.",
+     "sourceUrl": "https://hetankota.joikubooking.com/en/loppuasiakkaan-sopimusehdot",
+     "readAt": "2026-12-04T13:06:53.342Z"
+    },
+    {
+     "about": "payment",
+     "value": "When booking online the customer pays immediately the payment in full or upon arrival.",
+     "sourceUrl": "https://hetankota.joikubooking.com/en/loppuasiakkaan-sopimusehdot",
+     "readAt": "2026-12-04T13:06:53.342Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "If we receive your cancellation notification more than 30 days before the start of your stay, we will refund the full amount of the payment.",
+     "sourceUrl": "https://hetankota.joikubooking.com/en/loppuasiakkaan-sopimusehdot",
+     "readAt": "2026-12-04T13:06:53.342Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://hetankota.joikubooking.com/favicon.ico",
+     "sourceUrl": "https://hetankota.joikubooking.com/en",
+     "readAt": "2026-12-04T13:06:53.342Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "majoitus mökit Hetta"
+  ],
+  "readAt": "2026-12-04T13:06:48.365Z"
+ },
+ "nietostuvat.com": {
+  "dropped": "no phone or email on its pages",
+  "foundBy": [
+   "majoitus mökit Hetta"
+  ],
+  "readAt": "2026-12-04T13:06:53.442Z"
+ },
+ "leirintaopas.fi": {
+  "dropped": "its pages do not mention Hetta or Enontekiö",
+  "foundBy": [
+   "majoitus mökit Hetta"
+  ],
+  "readAt": "2026-12-04T13:06:54.922Z"
+ },
+ "booking.bestarctic.com": {
+  "dropped": "could not read: the Keenable API did not respond within 20000 ms",
+  "foundBy": [
+   "glass igloo cabins accommodation Hetta",
+   "glass igloo cabins accommodation Hetta",
+   "glass igloo cabins accommodation Hetta",
+   "glass igloo cabins accommodation Hetta"
+  ],
+  "readAt": "2026-12-04T13:06:39.552Z"
+ },
+ "finlandtravel.fi": {
+  "dropped": "its pages do not mention Hetta or Enontekiö",
+  "foundBy": [
+   "majoitus mökit Hetta"
+  ],
+  "readAt": "2026-12-04T13:06:53.199Z"
+ },
+ "suomimajoitus.fi": {
+  "dropped": "its pages do not mention Hetta or Enontekiö",
+  "foundBy": [
+   "majoitus mökit Hetta"
+  ],
+  "readAt": "2026-12-04T13:06:59.750Z"
+ },
+ "explorefinland.org": {
+  "dropped": "its pages do not mention Hetta or Enontekiö",
+  "foundBy": [
+   "majoitus mökit Hetta"
+  ],
+  "readAt": "2026-12-04T13:06:59.105Z"
+ },
+ "kinossafaris.fi": {
+  "dropped": "its pages do not mention Hetta or Enontekiö",
+  "foundBy": [
+   "moottorikelkkasafari Hetta"
+  ],
+  "readAt": "2026-12-04T13:07:02.322Z"
+ },
+ "tokkasafaris.fi": {
+  "dropped": "its pages do not mention Hetta or Enontekiö",
+  "foundBy": [
+   "moottorikelkkasafari Hetta"
+  ],
+  "readAt": "2026-12-04T13:07:02.152Z"
  }
 }

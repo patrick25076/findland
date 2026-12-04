@@ -1,0 +1,2284 @@
+{
+ "town": "Hetta",
+ "centre": {
+  "lat": 68.3822,
+  "lng": 23.6208
+ },
+ "builtAt": "2026-12-04T13:07:52.709Z",
+ "doors": [
+  {
+   "id": "door-hetta-osm-node-11891352209",
+   "name": "Elämys Edit",
+   "town": "Hetta",
+   "offers": [],
+   "phone": "+358 40 836 6093",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Elämys Edit",
+     "sourceUrl": "https://www.openstreetmap.org/node/11891352209",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "massage shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/11891352209",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.3850093",
+     "sourceUrl": "https://www.openstreetmap.org/node/11891352209",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6369025",
+     "sourceUrl": "https://www.openstreetmap.org/node/11891352209",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 836 6093",
+     "sourceUrl": "https://www.openstreetmap.org/node/11891352209",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "massage shop",
+   "lat": 68.3850093,
+   "lng": 23.6369025,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-hetta-enontekiolapland-com",
+   "name": "Enontekiö Lapland",
+   "town": "Hetta",
+   "website": "https://enontekiolapland.com",
+   "offers": [
+    {
+     "name": "Fishing guide services"
+    },
+    {
+     "name": "Arctic Land Adventure"
+    },
+    {
+     "name": "Kilpisjärvi Holiday Village & Camping"
+    },
+    {
+     "name": "Lapinkataja"
+    },
+    {
+     "name": "Villa Kilpisjärvi"
+    },
+    {
+     "name": "Johka Arctic Experience and Villas"
+    },
+    {
+     "name": "Lapland Hotels Kilpis"
+    },
+    {
+     "name": "Tundrea"
+    },
+    {
+     "name": "Käsivarren Erä ja Mökki"
+    },
+    {
+     "name": "Guesthouse Haltinmaa"
+    },
+    {
+     "name": "Santa’s Hotel Rakka"
+    },
+    {
+     "name": "Saivaara-mökit"
+    }
+   ],
+   "phone": "+358 50 348 6078",
+   "email": "teemu@graylingguide.com",
+   "bookingMethod": "email",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Enontekiö Lapland",
+     "sourceUrl": "https://enontekiolapland.com/",
+     "readAt": "2026-12-04T13:06:06.192Z"
+    },
+    {
+     "about": "town",
+     "value": "Enontekiö",
+     "sourceUrl": "https://enontekiolapland.com/en/tourismservices/guided-tours/",
+     "readAt": "2026-12-04T13:06:06.192Z"
+    },
+    {
+     "about": "area",
+     "value": "Northern Finland, Sweden and Norway",
+     "sourceUrl": "https://enontekiolapland.com/en/tourismservices/guided-tours/",
+     "readAt": "2026-12-04T13:06:06.192Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 50 348 6078",
+     "sourceUrl": "https://enontekiolapland.com/en/tourismservices/guided-tours/",
+     "readAt": "2026-12-04T13:06:06.192Z"
+    },
+    {
+     "about": "email",
+     "value": "teemu@graylingguide.com",
+     "sourceUrl": "https://enontekiolapland.com/en/tourismservices/guided-tours/",
+     "readAt": "2026-12-04T13:06:06.192Z"
+    },
+    {
+     "about": "offer",
+     "value": "Fishing guide services",
+     "sourceUrl": "https://enontekiolapland.com/en/tourismservices/guided-tours/",
+     "readAt": "2026-12-04T13:06:06.192Z"
+    },
+    {
+     "about": "offer",
+     "value": "Arctic Land Adventure",
+     "sourceUrl": "https://enontekiolapland.com/en/tourismservices/cabins-and-apartments/",
+     "readAt": "2026-12-04T13:06:06.192Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kilpisjärvi Holiday Village & Camping",
+     "sourceUrl": "https://enontekiolapland.com/en/tourismservices/cabins-and-apartments/",
+     "readAt": "2026-12-04T13:06:06.192Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lapinkataja",
+     "sourceUrl": "https://enontekiolapland.com/en/tourismservices/cabins-and-apartments/",
+     "readAt": "2026-12-04T13:06:06.192Z"
+    },
+    {
+     "about": "offer",
+     "value": "Villa Kilpisjärvi",
+     "sourceUrl": "https://enontekiolapland.com/en/tourismservices/cabins-and-apartments/",
+     "readAt": "2026-12-04T13:06:06.192Z"
+    },
+    {
+     "about": "offer",
+     "value": "Johka Arctic Experience and Villas",
+     "sourceUrl": "https://enontekiolapland.com/en/tourismservices/cabins-and-apartments/",
+     "readAt": "2026-12-04T13:06:06.192Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lapland Hotels Kilpis",
+     "sourceUrl": "https://enontekiolapland.com/en/tourismservices/cabins-and-apartments/",
+     "readAt": "2026-12-04T13:06:06.192Z"
+    },
+    {
+     "about": "offer",
+     "value": "Tundrea",
+     "sourceUrl": "https://enontekiolapland.com/en/tourismservices/cabins-and-apartments/",
+     "readAt": "2026-12-04T13:06:06.192Z"
+    },
+    {
+     "about": "offer",
+     "value": "Käsivarren Erä ja Mökki",
+     "sourceUrl": "https://enontekiolapland.com/en/tourismservices/cabins-and-apartments/",
+     "readAt": "2026-12-04T13:06:06.192Z"
+    },
+    {
+     "about": "offer",
+     "value": "Guesthouse Haltinmaa",
+     "sourceUrl": "https://enontekiolapland.com/en/tourismservices/cabins-and-apartments/",
+     "readAt": "2026-12-04T13:06:06.192Z"
+    },
+    {
+     "about": "offer",
+     "value": "Santa’s Hotel Rakka",
+     "sourceUrl": "https://enontekiolapland.com/en/tourismservices/cabins-and-apartments/",
+     "readAt": "2026-12-04T13:06:06.192Z"
+    },
+    {
+     "about": "offer",
+     "value": "Saivaara-mökit",
+     "sourceUrl": "https://enontekiolapland.com/en/tourismservices/cabins-and-apartments/",
+     "readAt": "2026-12-04T13:06:06.192Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: The appointment booking link can be found on the homepage; www.ristoposio.fi or from Facebook; Trained masseuse Risto Posio. Or make an appointment by phone; +358 400 257679.",
+     "sourceUrl": "https://enontekiolapland.com/en/tourismservices/guided-tours/",
+     "readAt": "2026-12-04T13:06:06.192Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 68.38134660438375,
+   "lng": 23.624812135870513,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-hetta-osm-node-2204930690",
+   "name": "Erämaakota",
+   "town": "Hetta",
+   "website": "https://www.joensafarijakone.fi/eramaakota",
+   "offers": [],
+   "hours": "Mo-Fr 10:00-17:00",
+   "phone": "+358 16 521052",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Erämaakota",
+     "sourceUrl": "https://www.openstreetmap.org/node/2204930690",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "cafe",
+     "sourceUrl": "https://www.openstreetmap.org/node/2204930690",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.3854482",
+     "sourceUrl": "https://www.openstreetmap.org/node/2204930690",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6198942",
+     "sourceUrl": "https://www.openstreetmap.org/node/2204930690",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.joensafarijakone.fi/eramaakota",
+     "sourceUrl": "https://www.openstreetmap.org/node/2204930690",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 16 521052",
+     "sourceUrl": "https://www.openstreetmap.org/node/2204930690",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 10:00-17:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/2204930690",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "cafe",
+   "lat": 68.3854482,
+   "lng": 23.6198942,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-hetta-hetankota-joikubooking-com",
+   "name": "Hetan Kota",
+   "town": "Hetta",
+   "website": "https://hetankota.joikubooking.com",
+   "offers": [
+    {
+     "name": "Kävele, hiihdä tai pyöräile lumisessa metsässä"
+    },
+    {
+     "name": "Laskettele hiihtokeskuksessa",
+     "price": "30 € / 24 €"
+    },
+    {
+     "name": "Kävele maisemalaavulle"
+    },
+    {
+     "name": "Taivastele revontulia ja kirkasta tähtitaivasta"
+    },
+    {
+     "name": "Hiihdä tundralla",
+     "price": "80 € / 40 €"
+    },
+    {
+     "name": "Liukulumikenkäretki tunturiin tai Näkkälävaaraan",
+     "price": "85 €"
+    },
+    {
+     "name": "Revontulimetsästystä liukulumikengillä",
+     "price": "85 €"
+    },
+    {
+     "name": "Lumikenkäile hiljaisuudessa",
+     "price": "35 € / 20 €"
+    },
+    {
+     "name": "Tee lumilinna"
+    },
+    {
+     "name": "Pulkkaili laskettelukeskuksessa"
+    },
+    {
+     "name": "Hiihdä tai pyöräile latukahvilaan"
+    },
+    {
+     "name": "Erähiihdä tai lumikenkäile kivikautisella peurapolulla"
+    }
+   ],
+   "hours": "every day in June-September at 9 a.m. till 6 p.m.",
+   "phone": "+358 400 183 020",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hetan Kota",
+     "sourceUrl": "https://hetankota.joikubooking.com/en",
+     "readAt": "2026-12-04T13:06:53.342Z"
+    },
+    {
+     "about": "town",
+     "value": "Enontekiö",
+     "sourceUrl": "https://hetankota.joikubooking.com/en/loppuasiakkaan-sopimusehdot",
+     "readAt": "2026-12-04T13:06:53.342Z"
+    },
+    {
+     "about": "hours",
+     "value": "every day in June-September at 9 a.m. till 6 p.m.",
+     "sourceUrl": "https://hetankota.joikubooking.com/en/services/1081",
+     "readAt": "2026-12-04T13:06:53.342Z"
+    },
+    {
+     "about": "area",
+     "value": "Hetta area and the Pallas-Ylläs National Park",
+     "sourceUrl": "https://hetankota.joikubooking.com/en/loppuasiakkaan-sopimusehdot",
+     "readAt": "2026-12-04T13:06:53.342Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 400 183 020",
+     "sourceUrl": "https://hetankota.joikubooking.com/en/loppuasiakkaan-sopimusehdot",
+     "readAt": "2026-12-04T13:06:53.342Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kävele, hiihdä tai pyöräile lumisessa metsässä",
+     "sourceUrl": "https://hetankota.joikubooking.com/en/hetan-hiihtolomat",
+     "readAt": "2026-12-04T13:06:53.342Z"
+    },
+    {
+     "about": "offer",
+     "value": "Laskettele hiihtokeskuksessa, 30 € / 24 €",
+     "sourceUrl": "https://hetankota.joikubooking.com/en/hetan-hiihtolomat",
+     "readAt": "2026-12-04T13:06:53.342Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kävele maisemalaavulle",
+     "sourceUrl": "https://hetankota.joikubooking.com/en/hetan-hiihtolomat",
+     "readAt": "2026-12-04T13:06:53.342Z"
+    },
+    {
+     "about": "offer",
+     "value": "Taivastele revontulia ja kirkasta tähtitaivasta",
+     "sourceUrl": "https://hetankota.joikubooking.com/en/hetan-hiihtolomat",
+     "readAt": "2026-12-04T13:06:53.342Z"
+    },
+    {
+     "about": "offer",
+     "value": "Hiihdä tundralla, 80 € / 40 €",
+     "sourceUrl": "https://hetankota.joikubooking.com/en/hetan-hiihtolomat",
+     "readAt": "2026-12-04T13:06:53.342Z"
+    },
+    {
+     "about": "offer",
+     "value": "Liukulumikenkäretki tunturiin tai Näkkälävaaraan, 85 €",
+     "sourceUrl": "https://hetankota.joikubooking.com/en/hetan-hiihtolomat",
+     "readAt": "2026-12-04T13:06:53.342Z"
+    },
+    {
+     "about": "offer",
+     "value": "Revontulimetsästystä liukulumikengillä, 85 €",
+     "sourceUrl": "https://hetankota.joikubooking.com/en/hetan-hiihtolomat",
+     "readAt": "2026-12-04T13:06:53.342Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lumikenkäile hiljaisuudessa, 35 € / 20 €",
+     "sourceUrl": "https://hetankota.joikubooking.com/en/hetan-hiihtolomat",
+     "readAt": "2026-12-04T13:06:53.342Z"
+    },
+    {
+     "about": "offer",
+     "value": "Tee lumilinna",
+     "sourceUrl": "https://hetankota.joikubooking.com/en/hetan-hiihtolomat",
+     "readAt": "2026-12-04T13:06:53.342Z"
+    },
+    {
+     "about": "offer",
+     "value": "Pulkkaili laskettelukeskuksessa",
+     "sourceUrl": "https://hetankota.joikubooking.com/en/hetan-hiihtolomat",
+     "readAt": "2026-12-04T13:06:53.342Z"
+    },
+    {
+     "about": "offer",
+     "value": "Hiihdä tai pyöräile latukahvilaan",
+     "sourceUrl": "https://hetankota.joikubooking.com/en/hetan-hiihtolomat",
+     "readAt": "2026-12-04T13:06:53.342Z"
+    },
+    {
+     "about": "offer",
+     "value": "Erähiihdä tai lumikenkäile kivikautisella peurapolulla",
+     "sourceUrl": "https://hetankota.joikubooking.com/en/hetan-hiihtolomat",
+     "readAt": "2026-12-04T13:06:53.342Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: If you do not receive a confirmation e-mail for your booking, please contact us as soon as possible: info@hetankota.com or +358 400 183 020.",
+     "sourceUrl": "https://hetankota.joikubooking.com/en/loppuasiakkaan-sopimusehdot",
+     "readAt": "2026-12-04T13:06:53.342Z"
+    },
+    {
+     "about": "payment",
+     "value": "When booking online the customer pays immediately the payment in full or upon arrival.",
+     "sourceUrl": "https://hetankota.joikubooking.com/en/loppuasiakkaan-sopimusehdot",
+     "readAt": "2026-12-04T13:06:53.342Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "If we receive your cancellation notification more than 30 days before the start of your stay, we will refund the full amount of the payment.",
+     "sourceUrl": "https://hetankota.joikubooking.com/en/loppuasiakkaan-sopimusehdot",
+     "readAt": "2026-12-04T13:06:53.342Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.397176",
+     "sourceUrl": "https://www.openstreetmap.org/way/721901183",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.7291471",
+     "sourceUrl": "https://www.openstreetmap.org/way/721901183",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2017, status active. Business ID 2839188-3",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2839188-3",
+     "readAt": "2026-12-04T13:04:37.571Z"
+    },
+    {
+     "about": "address",
+     "value": "Ounastie 583, 99400 ENONTEKIÖ",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2839188-3",
+     "readAt": "2026-12-04T13:04:37.571Z"
+    }
+   ],
+   "kind": "northern lights tour",
+   "lat": 68.397176,
+   "lng": 23.7291471,
+   "placed": "osm",
+   "source": "keenable+osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-hetta-osm-way-659137348",
+   "name": "Hetan Lomakylä",
+   "town": "Hetta",
+   "website": "https://www.hetanlomakyla.fi/",
+   "offers": [],
+   "hours": "Jun 1-Sep 30",
+   "phone": "+358 400 205 408",
+   "email": "info@hetanlomakyla.fi",
+   "bookingMethod": "email",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hetan Lomakylä",
+     "sourceUrl": "https://www.openstreetmap.org/way/659137348",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "campsite",
+     "sourceUrl": "https://www.openstreetmap.org/way/659137348",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.3848009",
+     "sourceUrl": "https://www.openstreetmap.org/way/659137348",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6094485",
+     "sourceUrl": "https://www.openstreetmap.org/way/659137348",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.hetanlomakyla.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/way/659137348",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 400 205 408",
+     "sourceUrl": "https://www.openstreetmap.org/way/659137348",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "email",
+     "value": "info@hetanlomakyla.fi",
+     "sourceUrl": "https://www.openstreetmap.org/way/659137348",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Jun 1-Sep 30",
+     "sourceUrl": "https://www.openstreetmap.org/way/659137348",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "campsite",
+   "lat": 68.3848009,
+   "lng": 23.6094485,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-hetta-osm-node-4302949744",
+   "name": "Hetan venesatama",
+   "town": "Hetta",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hetan venesatama",
+     "sourceUrl": "https://www.openstreetmap.org/node/4302949744",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "marina",
+     "sourceUrl": "https://www.openstreetmap.org/node/4302949744",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.3835381",
+     "sourceUrl": "https://www.openstreetmap.org/node/4302949744",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6438535",
+     "sourceUrl": "https://www.openstreetmap.org/node/4302949744",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "marina",
+   "lat": 68.3835381,
+   "lng": 23.6438535,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-hetta-osm-way-608097134",
+   "name": "Hetta Hiihtomaa",
+   "town": "Hetta",
+   "website": "http://www.hettahiihtomaa.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hetta Hiihtomaa",
+     "sourceUrl": "https://www.openstreetmap.org/way/608097134",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "sports centre",
+     "sourceUrl": "https://www.openstreetmap.org/way/608097134",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.3984916",
+     "sourceUrl": "https://www.openstreetmap.org/way/608097134",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6614527",
+     "sourceUrl": "https://www.openstreetmap.org/way/608097134",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "http://www.hettahiihtomaa.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/way/608097134",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "sports centre",
+   "lat": 68.3984916,
+   "lng": 23.6614527,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-hetta-hettahuskies-com",
+   "name": "Hetta Huskies",
+   "town": "Hetta",
+   "website": "https://hettahuskies.com",
+   "offers": [
+    {
+     "name": "Year-Round Guided Farm Visits: 40 mins",
+     "price": "Pre-booked Adults €20, Pre-booked Children and Larger Bus groups (over 8 adults within the party) and tour groups €12pp, Pre-booked families €65 (< 5 people inc. up to 2 adults)."
+    },
+    {
+     "name": "Person on a shared snowmobile",
+     "price": "€90 per person"
+    },
+    {
+     "name": "One person per snowmobile",
+     "price": "€150"
+    },
+    {
+     "name": "Person in an open Snowmobile Sleigh",
+     "price": "€50 per person"
+    },
+    {
+     "name": "Snowmobile-suitable clothing and boots",
+     "price": "€5 / piece"
+    },
+    {
+     "name": "gloves / hats / socks / buffs",
+     "price": "€2.50"
+    },
+    {
+     "name": "Person on a shared snowmobile / in a heated bubble sleigh",
+     "price": "€150 per person."
+    },
+    {
+     "name": "One person / snowmobile in High Season",
+     "price": "€245"
+    },
+    {
+     "name": "One person / snowmobile in Low Season",
+     "price": "€220"
+    },
+    {
+     "name": "Adult or Child in an open Snowmobile Sleigh",
+     "price": "€110"
+    },
+    {
+     "name": "Person in a heated bubble sleigh",
+     "price": "€165 per person"
+    },
+    {
+     "name": "Person in a heated bubble sleigh Northern Lights Safari",
+     "price": "€210 per person"
+    }
+   ],
+   "hours": "mid-December / January onwards",
+   "phone": "+358 16 641 590",
+   "email": "hettahuskies.com",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hetta Huskies",
+     "sourceUrl": "https://hettahuskies.com/en",
+     "readAt": "2026-12-04T13:05:55.152Z"
+    },
+    {
+     "about": "town",
+     "value": "Hetta",
+     "sourceUrl": "https://hettahuskies.com/en/activities/snowmobile-tours/hetta-trails",
+     "readAt": "2026-12-04T13:05:55.152Z"
+    },
+    {
+     "about": "hours",
+     "value": "mid-December / January onwards",
+     "sourceUrl": "https://hettahuskies.com/en/activities/single-day-husky-safaris/longer-day-safaris",
+     "readAt": "2026-12-04T13:05:55.152Z"
+    },
+    {
+     "about": "area",
+     "value": "Hetta",
+     "sourceUrl": "https://hettahuskies.com/en/activities/snowmobile-tours/hetta-trails",
+     "readAt": "2026-12-04T13:05:55.152Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 16 641 590",
+     "sourceUrl": "https://hettahuskies.com/en/contact",
+     "readAt": "2026-12-04T13:05:55.152Z"
+    },
+    {
+     "about": "email",
+     "value": "hettahuskies.com",
+     "sourceUrl": "https://hettahuskies.com/en/contact",
+     "readAt": "2026-12-04T13:05:55.152Z"
+    },
+    {
+     "about": "offer",
+     "value": "Year-Round Guided Farm Visits: 40 mins, Pre-booked Adults €20, Pre-booked Children and Larger Bus groups (over 8 adults within the party) and tour groups €12pp, Pre-booked families €65 (< 5 people inc. up to 2 adults).",
+     "sourceUrl": "https://hettahuskies.com/en/activities/farm-visits-and-activities",
+     "readAt": "2026-12-04T13:05:55.152Z"
+    },
+    {
+     "about": "offer",
+     "value": "Person on a shared snowmobile, €90 per person",
+     "sourceUrl": "https://hettahuskies.com/en/activities/snowmobile-tours/hetta-trails",
+     "readAt": "2026-12-04T13:05:55.152Z"
+    },
+    {
+     "about": "offer",
+     "value": "One person per snowmobile, €150",
+     "sourceUrl": "https://hettahuskies.com/en/activities/snowmobile-tours/hetta-trails",
+     "readAt": "2026-12-04T13:05:55.152Z"
+    },
+    {
+     "about": "offer",
+     "value": "Person in an open Snowmobile Sleigh, €50 per person",
+     "sourceUrl": "https://hettahuskies.com/en/activities/snowmobile-tours/hetta-trails",
+     "readAt": "2026-12-04T13:05:55.152Z"
+    },
+    {
+     "about": "offer",
+     "value": "Snowmobile-suitable clothing and boots, €5 / piece",
+     "sourceUrl": "https://hettahuskies.com/en/activities/snowmobile-tours/hetta-trails",
+     "readAt": "2026-12-04T13:05:55.152Z"
+    },
+    {
+     "about": "offer",
+     "value": "gloves / hats / socks / buffs, €2.50",
+     "sourceUrl": "https://hettahuskies.com/en/activities/snowmobile-tours/hetta-trails",
+     "readAt": "2026-12-04T13:05:55.152Z"
+    },
+    {
+     "about": "offer",
+     "value": "Person on a shared snowmobile / in a heated bubble sleigh, €150 per person.",
+     "sourceUrl": "https://hettahuskies.com/en/activities/snowmobile-tours/hetta-trails",
+     "readAt": "2026-12-04T13:05:55.152Z"
+    },
+    {
+     "about": "offer",
+     "value": "One person / snowmobile in High Season, €245",
+     "sourceUrl": "https://hettahuskies.com/en/activities/snowmobile-tours/hetta-trails",
+     "readAt": "2026-12-04T13:05:55.152Z"
+    },
+    {
+     "about": "offer",
+     "value": "One person / snowmobile in Low Season, €220",
+     "sourceUrl": "https://hettahuskies.com/en/activities/snowmobile-tours/hetta-trails",
+     "readAt": "2026-12-04T13:05:55.152Z"
+    },
+    {
+     "about": "offer",
+     "value": "Adult or Child in an open Snowmobile Sleigh, €110",
+     "sourceUrl": "https://hettahuskies.com/en/activities/snowmobile-tours/hetta-trails",
+     "readAt": "2026-12-04T13:05:55.152Z"
+    },
+    {
+     "about": "offer",
+     "value": "Person in a heated bubble sleigh, €165 per person",
+     "sourceUrl": "https://hettahuskies.com/en/activities/snowmobile-tours/hetta-trails",
+     "readAt": "2026-12-04T13:05:55.152Z"
+    },
+    {
+     "about": "offer",
+     "value": "Person in a heated bubble sleigh Northern Lights Safari, €210 per person",
+     "sourceUrl": "https://hettahuskies.com/en/activities/snowmobile-tours/hetta-trails",
+     "readAt": "2026-12-04T13:05:55.152Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Our online booking system only contains our core products.",
+     "sourceUrl": "https://hettahuskies.com/en",
+     "readAt": "2026-12-04T13:05:55.152Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.3816091",
+     "sourceUrl": "https://www.openstreetmap.org/node/6801928680",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.5577184",
+     "sourceUrl": "https://www.openstreetmap.org/node/6801928680",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "snowmobile tour",
+   "lat": 68.3816091,
+   "lng": 23.5577184,
+   "placed": "osm",
+   "source": "keenable+osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-hetta-hetta-safaris-2447921-2",
+   "name": "Hetta Safaris",
+   "town": "Hetta",
+   "website": "https://www.hettasafaris.com",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hetta Safaris",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2447921-2",
+     "readAt": "2026-12-04T13:04:37.571Z"
+    },
+    {
+     "about": "kind",
+     "value": "Other reservation service and related activities",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2447921-2",
+     "readAt": "2026-12-04T13:04:37.571Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.hettasafaris.com",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2447921-2",
+     "readAt": "2026-12-04T13:04:37.571Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2011, status active. Business ID 2447921-2",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/2447921-2",
+     "readAt": "2026-12-04T13:04:37.571Z"
+    }
+   ],
+   "kind": "tour office",
+   "lat": 68.3808162345457,
+   "lng": 23.619358201712622,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-hetta-osm-node-470204727",
+   "name": "Hetta Silver",
+   "town": "Hetta",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hetta Silver",
+     "sourceUrl": "https://www.openstreetmap.org/node/470204727",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "souvenir shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/470204727",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.3873572",
+     "sourceUrl": "https://www.openstreetmap.org/node/470204727",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.605042",
+     "sourceUrl": "https://www.openstreetmap.org/node/470204727",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "souvenir shop",
+   "lat": 68.3873572,
+   "lng": 23.605042,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-hetta-hetta-travel-oy-3199058-8",
+   "name": "Hetta Travel Oy",
+   "town": "Hetta",
+   "website": "https://www.hettatravel.com",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hetta Travel Oy",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3199058-8",
+     "readAt": "2026-12-04T13:04:37.571Z"
+    },
+    {
+     "about": "kind",
+     "value": "Other reservation service and related activities",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3199058-8",
+     "readAt": "2026-12-04T13:04:37.571Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.hettatravel.com",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3199058-8",
+     "readAt": "2026-12-04T13:04:37.571Z"
+    },
+    {
+     "about": "address",
+     "value": "Hetantie 211, 99400 ENONTEKIÖ",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3199058-8",
+     "readAt": "2026-12-04T13:04:37.571Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2021, status active. Business ID 3199058-8",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3199058-8",
+     "readAt": "2026-12-04T13:04:37.571Z"
+    }
+   ],
+   "kind": "tour office",
+   "lat": 68.38469675099503,
+   "lng": 23.62020708612864,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-hetta-hotelli-enontekio-0675649-0",
+   "name": "Hotelli Enontekiö",
+   "town": "Hetta",
+   "website": "https://www.hetan-majatalo.fi",
+   "offers": [],
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hotelli Enontekiö",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/0675649-0",
+     "readAt": "2026-12-04T13:04:37.571Z"
+    },
+    {
+     "about": "kind",
+     "value": "Travel agency activities",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/0675649-0",
+     "readAt": "2026-12-04T13:04:37.571Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.hetan-majatalo.fi",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/0675649-0",
+     "readAt": "2026-12-04T13:04:37.571Z"
+    },
+    {
+     "about": "address",
+     "value": "Riekontie 8, 99400 ENONTEKIÖ",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/0675649-0",
+     "readAt": "2026-12-04T13:04:37.571Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 1987, status active. Business ID 0675649-0",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/0675649-0",
+     "readAt": "2026-12-04T13:04:37.571Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 68.38250415997182,
+   "lng": 23.618402300217028,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-hetta-osm-node-3369715454",
+   "name": "Hotelli Hetan majatalo",
+   "town": "Hetta",
+   "website": "https://www.hetan-majatalo.fi/",
+   "offers": [],
+   "phone": "+358 16 554 0400",
+   "email": "info@hetan-majatalo.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hotelli Hetan majatalo",
+     "sourceUrl": "https://www.openstreetmap.org/node/3369715454",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hotel",
+     "sourceUrl": "https://www.openstreetmap.org/node/3369715454",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.3872769",
+     "sourceUrl": "https://www.openstreetmap.org/node/3369715454",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6404535",
+     "sourceUrl": "https://www.openstreetmap.org/node/3369715454",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.hetan-majatalo.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/3369715454",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 16 554 0400",
+     "sourceUrl": "https://www.openstreetmap.org/node/3369715454",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "email",
+     "value": "info@hetan-majatalo.fi",
+     "sourceUrl": "https://www.openstreetmap.org/node/3369715454",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "hotel",
+   "lat": 68.3872769,
+   "lng": 23.6404535,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-hetta-osm-way-320785332",
+   "name": "Hotelli Jussan Tupa",
+   "town": "Hetta",
+   "website": "https://www.jussantupa.fi/",
+   "offers": [],
+   "phone": "+358 40 6882200",
+   "email": "jussantupa@jussantupa.fi",
+   "bookingMethod": "form",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hotelli Jussan Tupa",
+     "sourceUrl": "https://www.openstreetmap.org/way/320785332",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hotel",
+     "sourceUrl": "https://www.openstreetmap.org/way/320785332",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.3851718",
+     "sourceUrl": "https://www.openstreetmap.org/way/320785332",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6384528",
+     "sourceUrl": "https://www.openstreetmap.org/way/320785332",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.jussantupa.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/way/320785332",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 6882200",
+     "sourceUrl": "https://www.openstreetmap.org/way/320785332",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "email",
+     "value": "jussantupa@jussantupa.fi",
+     "sourceUrl": "https://www.openstreetmap.org/way/320785332",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "hotel",
+   "lat": 68.3851718,
+   "lng": 23.6384528,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-hetta-osm-way-320785300",
+   "name": "Kirkkoherranvirasto",
+   "town": "Hetta",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kirkkoherranvirasto",
+     "sourceUrl": "https://www.openstreetmap.org/way/320785300",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "religion",
+     "sourceUrl": "https://www.openstreetmap.org/way/320785300",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.3836883",
+     "sourceUrl": "https://www.openstreetmap.org/way/320785300",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6328181",
+     "sourceUrl": "https://www.openstreetmap.org/way/320785300",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "religion",
+   "lat": 68.3836883,
+   "lng": 23.6328181,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-hetta-osm-node-4302846600",
+   "name": "Koru laakso",
+   "town": "Hetta",
+   "website": "http://www.korulaakso.com/",
+   "offers": [],
+   "bookingMethod": "email",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Koru laakso",
+     "sourceUrl": "https://www.openstreetmap.org/node/4302846600",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "cafe",
+     "sourceUrl": "https://www.openstreetmap.org/node/4302846600",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.3856782",
+     "sourceUrl": "https://www.openstreetmap.org/node/4302846600",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6425144",
+     "sourceUrl": "https://www.openstreetmap.org/node/4302846600",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "http://www.korulaakso.com/",
+     "sourceUrl": "https://www.openstreetmap.org/node/4302846600",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "cafe",
+   "lat": 68.3856782,
+   "lng": 23.6425144,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-hetta-kultiman-liikenne-ky-1761214-2",
+   "name": "Kultiman Liikenne Ky",
+   "town": "Hetta",
+   "website": "https://www.kultimanliikenne.fi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kultiman Liikenne Ky",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1761214-2",
+     "readAt": "2026-12-04T13:04:37.571Z"
+    },
+    {
+     "about": "kind",
+     "value": "Non-scheduled passenger transport by road",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1761214-2",
+     "readAt": "2026-12-04T13:04:37.571Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.kultimanliikenne.fi",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1761214-2",
+     "readAt": "2026-12-04T13:04:37.571Z"
+    },
+    {
+     "about": "address",
+     "value": "Hetantie 105, 99400 ENONTEKIÖ",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1761214-2",
+     "readAt": "2026-12-04T13:04:37.571Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2002, status active. Business ID 1761214-2",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/1761214-2",
+     "readAt": "2026-12-04T13:04:37.571Z"
+    }
+   ],
+   "kind": "business",
+   "lat": 68.38363729787999,
+   "lng": 23.627557281466128,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-hetta-osm-node-6802267221",
+   "name": "Lapland Safaris Hetta",
+   "town": "Hetta",
+   "website": "https://www.laplandhotels.com/FI/lapin-hotellit/hetta/lapland-hotels-hetta/aktiviteetit.html",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lapland Safaris Hetta",
+     "sourceUrl": "https://www.openstreetmap.org/node/6802267221",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "tour office",
+     "sourceUrl": "https://www.openstreetmap.org/node/6802267221",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.3914025",
+     "sourceUrl": "https://www.openstreetmap.org/node/6802267221",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.665088",
+     "sourceUrl": "https://www.openstreetmap.org/node/6802267221",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.laplandhotels.com/FI/lapin-hotellit/hetta/lapland-hotels-hetta/aktiviteetit.html",
+     "sourceUrl": "https://www.openstreetmap.org/node/6802267221",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "tour office",
+   "lat": 68.3914025,
+   "lng": 23.665088,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-hetta-nakkalaadventures-joikubooking-com",
+   "name": "Näkkälä Adventures",
+   "town": "Hetta",
+   "website": "https://nakkalaadventures.joikubooking.com",
+   "offers": [
+    {
+     "name": "ICE FISHING TRIP TO FROZEN LAKE",
+     "price": "50€/adult, child under 12-years 25€"
+    },
+    {
+     "name": "warm outfit",
+     "price": "12€/person"
+    },
+    {
+     "name": "Rekipaikka",
+     "price": "45 € / hlö"
+    },
+    {
+     "name": "Jaettu kelkka",
+     "price": "90 € / hlö"
+    },
+    {
+     "name": "Sinkkukelkka",
+     "price": "125 € / hlö"
+    },
+    {
+     "name": "DAY WITH A SAMI REINDEER HERDER",
+     "price": "215€/person"
+    },
+    {
+     "name": "Sleighride",
+     "price": "50 € / person"
+    },
+    {
+     "name": "Shared snowmobile",
+     "price": "95€ / person"
+    },
+    {
+     "name": "Child passenger",
+     "price": "80€/person"
+    },
+    {
+     "name": "Single snowmobile",
+     "price": "130 € / person"
+    }
+   ],
+   "hours": "Excursion dates run from the beginning of January to mid April.",
+   "phone": "+358 503554991",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Näkkälä Adventures",
+     "sourceUrl": "https://nakkalaadventures.joikubooking.com/en",
+     "readAt": "2026-12-04T13:05:51.288Z"
+    },
+    {
+     "about": "town",
+     "value": "Hetta",
+     "sourceUrl": "https://nakkalaadventures.joikubooking.com/en/activity/707",
+     "readAt": "2026-12-04T13:05:51.288Z"
+    },
+    {
+     "about": "hours",
+     "value": "Excursion dates run from the beginning of January to mid April.",
+     "sourceUrl": "https://nakkalaadventures.joikubooking.com/en/winteractivity/reindeerherder",
+     "readAt": "2026-12-04T13:05:51.288Z"
+    },
+    {
+     "about": "area",
+     "value": "Hetta village",
+     "sourceUrl": "https://nakkalaadventures.joikubooking.com/en/activity/707",
+     "readAt": "2026-12-04T13:05:51.288Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 503554991",
+     "sourceUrl": "https://nakkalaadventures.joikubooking.com/en/activity/707",
+     "readAt": "2026-12-04T13:05:51.288Z"
+    },
+    {
+     "about": "offer",
+     "value": "ICE FISHING TRIP TO FROZEN LAKE, 50€/adult, child under 12-years 25€",
+     "sourceUrl": "https://nakkalaadventures.joikubooking.com/en/activity/707",
+     "readAt": "2026-12-04T13:05:51.288Z"
+    },
+    {
+     "about": "offer",
+     "value": "warm outfit, 12€/person",
+     "sourceUrl": "https://nakkalaadventures.joikubooking.com/en/activity/707",
+     "readAt": "2026-12-04T13:05:51.288Z"
+    },
+    {
+     "about": "offer",
+     "value": "Rekipaikka, 45 € / hlö",
+     "sourceUrl": "https://nakkalaadventures.joikubooking.com/fi/aktiviteetti/kelkkasafari-lyhyt",
+     "readAt": "2026-12-04T13:05:51.288Z"
+    },
+    {
+     "about": "offer",
+     "value": "Jaettu kelkka, 90 € / hlö",
+     "sourceUrl": "https://nakkalaadventures.joikubooking.com/fi/aktiviteetti/kelkkasafari-lyhyt",
+     "readAt": "2026-12-04T13:05:51.288Z"
+    },
+    {
+     "about": "offer",
+     "value": "Sinkkukelkka, 125 € / hlö",
+     "sourceUrl": "https://nakkalaadventures.joikubooking.com/fi/aktiviteetti/kelkkasafari-lyhyt",
+     "readAt": "2026-12-04T13:05:51.288Z"
+    },
+    {
+     "about": "offer",
+     "value": "DAY WITH A SAMI REINDEER HERDER, 215€/person",
+     "sourceUrl": "https://nakkalaadventures.joikubooking.com/en/winteractivity/reindeerherder",
+     "readAt": "2026-12-04T13:05:51.288Z"
+    },
+    {
+     "about": "offer",
+     "value": "Sleighride, 50 € / person",
+     "sourceUrl": "https://nakkalaadventures.joikubooking.com/en/activity/snowmobilesafari",
+     "readAt": "2026-12-04T13:05:51.288Z"
+    },
+    {
+     "about": "offer",
+     "value": "Shared snowmobile, 95€ / person",
+     "sourceUrl": "https://nakkalaadventures.joikubooking.com/en/activity/snowmobilesafari",
+     "readAt": "2026-12-04T13:05:51.288Z"
+    },
+    {
+     "about": "offer",
+     "value": "Child passenger, 80€/person",
+     "sourceUrl": "https://nakkalaadventures.joikubooking.com/en/activity/snowmobilesafari",
+     "readAt": "2026-12-04T13:05:51.288Z"
+    },
+    {
+     "about": "offer",
+     "value": "Single snowmobile, 130 € / person",
+     "sourceUrl": "https://nakkalaadventures.joikubooking.com/en/activity/snowmobilesafari",
+     "readAt": "2026-12-04T13:05:51.288Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Bookings from online shop or sms Jouni +35840 5745317.",
+     "sourceUrl": "https://nakkalaadventures.joikubooking.com/en/winteractivity/reindeerherder",
+     "readAt": "2026-12-04T13:05:51.288Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "8 days or more before the excursion departure: cancellation fee is 30€. 7 days or less before the excursion departure or no show fee is 100% of the value of the order.",
+     "sourceUrl": "https://nakkalaadventures.joikubooking.com/en/activity/707",
+     "readAt": "2026-12-04T13:05:51.288Z"
+    }
+   ],
+   "kind": "snowmobile tour",
+   "lat": 68.38473852512733,
+   "lng": 23.61198065709061,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-hetta-ounasloma-oy-0612618-1",
+   "name": "Ounasloma Oy",
+   "town": "Hetta",
+   "website": "https://www.ounasloma.fi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ounasloma Oy",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/0612618-1",
+     "readAt": "2026-12-04T13:04:37.571Z"
+    },
+    {
+     "about": "kind",
+     "value": "Short-stay accommodation in apartments and rooms",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/0612618-1",
+     "readAt": "2026-12-04T13:04:37.571Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.ounasloma.fi",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/0612618-1",
+     "readAt": "2026-12-04T13:04:37.571Z"
+    },
+    {
+     "about": "address",
+     "value": "Ounastie 1, 99400 ENONTEKIÖ",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/0612618-1",
+     "readAt": "2026-12-04T13:04:37.571Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 1986, status active. Business ID 0612618-1",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/0612618-1",
+     "readAt": "2026-12-04T13:04:37.571Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 68.38204216689525,
+   "lng": 23.62112283239272,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-hetta-osm-node-906931135",
+   "name": "Paavontalo",
+   "town": "Hetta",
+   "offers": [],
+   "phone": "+35816521021",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Paavontalo",
+     "sourceUrl": "https://www.openstreetmap.org/node/906931135",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hotel",
+     "sourceUrl": "https://www.openstreetmap.org/node/906931135",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.3949847",
+     "sourceUrl": "https://www.openstreetmap.org/node/906931135",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6774895",
+     "sourceUrl": "https://www.openstreetmap.org/node/906931135",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+35816521021",
+     "sourceUrl": "https://www.openstreetmap.org/node/906931135",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "hotel",
+   "lat": 68.3949847,
+   "lng": 23.6774895,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-hetta-osm-node-14333344860",
+   "name": "Roima Rantasavu",
+   "town": "Hetta",
+   "website": "https://roimarantasavu.fi/",
+   "offers": [],
+   "phone": "+358 45 134 8720",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Roima Rantasavu",
+     "sourceUrl": "https://www.openstreetmap.org/node/14333344860",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "sauna",
+     "sourceUrl": "https://www.openstreetmap.org/node/14333344860",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.3946871",
+     "sourceUrl": "https://www.openstreetmap.org/node/14333344860",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6898011",
+     "sourceUrl": "https://www.openstreetmap.org/node/14333344860",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://roimarantasavu.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/14333344860",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 45 134 8720",
+     "sourceUrl": "https://www.openstreetmap.org/node/14333344860",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "registered",
+     "value": "Registered company since 2023, status active. Business ID 3408679-7",
+     "sourceUrl": "https://tietopalvelu.ytj.fi/yritys/3408679-7",
+     "readAt": "2026-12-04T13:04:37.571Z"
+    }
+   ],
+   "kind": "sauna",
+   "lat": 68.3946871,
+   "lng": 23.6898011,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-hetta-matkakohteet-fi",
+   "name": "Suomi on lähempänä kuin luulet",
+   "town": "Hetta",
+   "website": "https://matkakohteet.fi",
+   "offers": [
+    {
+     "name": "Hotelli- ja majatalohuoneita"
+    },
+    {
+     "name": "ravintola"
+    },
+    {
+     "name": "välinevuokraus"
+    },
+    {
+     "name": "Pitopöytä"
+    },
+    {
+     "name": "Yöpyminen huoneissa ja sviiteissä"
+    },
+    {
+     "name": "Ruokailu Puistoravintola Ainossa"
+    },
+    {
+     "name": "Lounas tai ateria Park Bistrossa"
+    },
+    {
+     "name": "Sauna ja uima-allas"
+    },
+    {
+     "name": "Kokous tai juhla auditoriossa, jossa on tilaa 200 hengelle"
+    },
+    {
+     "name": "Tapahtumat tapahtumaravintola Arenassa"
+    },
+    {
+     "name": "Pääsyliput",
+     "price": "14 € aikuiset, 9 € eläkeläiset, 7 € alennettu lippu"
+    },
+    {
+     "name": "alle 18-vuotiaille sisäänpääsy on ilmainen"
+    }
+   ],
+   "hours": "Aukiympäri vuoden",
+   "phone": "016 554 0400",
+   "email": "info@hetan-majatalo.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Suomi on lähempänä kuin luulet",
+     "sourceUrl": "https://matkakohteet.fi/",
+     "readAt": "2026-12-04T13:06:53.198Z"
+    },
+    {
+     "about": "town",
+     "value": "Enontekiö",
+     "sourceUrl": "https://matkakohteet.fi/paikka/hotelli-hetan-majatalo-hetta",
+     "readAt": "2026-12-04T13:06:53.198Z"
+    },
+    {
+     "about": "hours",
+     "value": "Aukiympäri vuoden",
+     "sourceUrl": "https://matkakohteet.fi/paikka/hotelli-hetan-majatalo-hetta",
+     "readAt": "2026-12-04T13:06:53.198Z"
+    },
+    {
+     "about": "area",
+     "value": "Ahvenanmaalta Utsjoelle",
+     "sourceUrl": "https://matkakohteet.fi/",
+     "readAt": "2026-12-04T13:06:53.198Z"
+    },
+    {
+     "about": "phone",
+     "value": "016 554 0400",
+     "sourceUrl": "https://matkakohteet.fi/paikka/hotelli-hetan-majatalo-hetta",
+     "readAt": "2026-12-04T13:06:53.198Z"
+    },
+    {
+     "about": "email",
+     "value": "info@hetan-majatalo.fi",
+     "sourceUrl": "https://matkakohteet.fi/paikka/hotelli-hetan-majatalo-hetta",
+     "readAt": "2026-12-04T13:06:53.198Z"
+    },
+    {
+     "about": "offer",
+     "value": "Hotelli- ja majatalohuoneita",
+     "sourceUrl": "https://matkakohteet.fi/paikka/hotelli-hetan-majatalo-hetta",
+     "readAt": "2026-12-04T13:06:53.198Z"
+    },
+    {
+     "about": "offer",
+     "value": "ravintola",
+     "sourceUrl": "https://matkakohteet.fi/paikka/hotelli-hetan-majatalo-hetta",
+     "readAt": "2026-12-04T13:06:53.198Z"
+    },
+    {
+     "about": "offer",
+     "value": "välinevuokraus",
+     "sourceUrl": "https://matkakohteet.fi/paikka/hotelli-hetan-majatalo-hetta",
+     "readAt": "2026-12-04T13:06:53.198Z"
+    },
+    {
+     "about": "offer",
+     "value": "Pitopöytä",
+     "sourceUrl": "https://matkakohteet.fi/paikka/hotelli-hetan-majatalo-hetta",
+     "readAt": "2026-12-04T13:06:53.198Z"
+    },
+    {
+     "about": "offer",
+     "value": "Yöpyminen huoneissa ja sviiteissä",
+     "sourceUrl": "https://matkakohteet.fi/paikka/park-hotel-tornio-kemi-tornio",
+     "readAt": "2026-12-04T13:06:53.198Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ruokailu Puistoravintola Ainossa",
+     "sourceUrl": "https://matkakohteet.fi/paikka/park-hotel-tornio-kemi-tornio",
+     "readAt": "2026-12-04T13:06:53.198Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lounas tai ateria Park Bistrossa",
+     "sourceUrl": "https://matkakohteet.fi/paikka/park-hotel-tornio-kemi-tornio",
+     "readAt": "2026-12-04T13:06:53.198Z"
+    },
+    {
+     "about": "offer",
+     "value": "Sauna ja uima-allas",
+     "sourceUrl": "https://matkakohteet.fi/paikka/park-hotel-tornio-kemi-tornio",
+     "readAt": "2026-12-04T13:06:53.198Z"
+    },
+    {
+     "about": "offer",
+     "value": "Kokous tai juhla auditoriossa, jossa on tilaa 200 hengelle",
+     "sourceUrl": "https://matkakohteet.fi/paikka/park-hotel-tornio-kemi-tornio",
+     "readAt": "2026-12-04T13:06:53.198Z"
+    },
+    {
+     "about": "offer",
+     "value": "Tapahtumat tapahtumaravintola Arenassa",
+     "sourceUrl": "https://matkakohteet.fi/paikka/park-hotel-tornio-kemi-tornio",
+     "readAt": "2026-12-04T13:06:53.198Z"
+    },
+    {
+     "about": "offer",
+     "value": "Pääsyliput, 14 € aikuiset, 9 € eläkeläiset, 7 € alennettu lippu",
+     "sourceUrl": "https://matkakohteet.fi/paikka/gallen-kallelan-museo-espoo",
+     "readAt": "2026-12-04T13:06:53.198Z"
+    },
+    {
+     "about": "offer",
+     "value": "alle 18-vuotiaille sisäänpääsy on ilmainen",
+     "sourceUrl": "https://matkakohteet.fi/paikka/gallen-kallelan-museo-espoo",
+     "readAt": "2026-12-04T13:06:53.198Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Majoitus varataan hotellin verkkosivujen kautta, joilla on erillinen varauspainike huoneille.",
+     "sourceUrl": "https://matkakohteet.fi/paikka/park-hotel-tornio-kemi-tornio",
+     "readAt": "2026-12-04T13:06:53.198Z"
+    },
+    {
+     "about": "payment",
+     "value": "Museokortti ja Kaikukortti käyvät lipun maksuun.",
+     "sourceUrl": "https://matkakohteet.fi/paikka/gallen-kallelan-museo-espoo",
+     "readAt": "2026-12-04T13:06:53.198Z"
+    }
+   ],
+   "kind": "sauna",
+   "lat": 68.38433360494501,
+   "lng": 23.61772069313475,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-hetta-osm-node-2204930989",
+   "name": "Tunturi-Lapin Leipä",
+   "town": "Hetta",
+   "offers": [],
+   "hours": "Mo-Fr 09:00-17:00",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Tunturi-Lapin Leipä",
+     "sourceUrl": "https://www.openstreetmap.org/node/2204930989",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "bakery shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/2204930989",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.3854679",
+     "sourceUrl": "https://www.openstreetmap.org/node/2204930989",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6195777",
+     "sourceUrl": "https://www.openstreetmap.org/node/2204930989",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 09:00-17:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/2204930989",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "bakery shop",
+   "lat": 68.3854679,
+   "lng": 23.6195777,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-hetta-osm-node-7798798173",
+   "name": "Vaatehuone",
+   "town": "Hetta",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Vaatehuone",
+     "sourceUrl": "https://www.openstreetmap.org/node/7798798173",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "clothes shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/7798798173",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.3872327",
+     "sourceUrl": "https://www.openstreetmap.org/node/7798798173",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6052684",
+     "sourceUrl": "https://www.openstreetmap.org/node/7798798173",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "clothes shop",
+   "lat": 68.3872327,
+   "lng": 23.6052684,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-hetta-viluarcticexperience-com",
+   "name": "Vilu Arctic Experience",
+   "town": "Hetta",
+   "website": "https://viluarcticexperience.com",
+   "offers": [
+    {
+     "name": "Snowmobile Safaris"
+    },
+    {
+     "name": "Sleigh Ride & Local Flavors"
+    },
+    {
+     "name": "Guaranteed Northern Lights Expedition"
+    },
+    {
+     "name": "Ice Fishing Tour in the Spring"
+    },
+    {
+     "name": "Arctic Nature Glamping"
+    },
+    {
+     "name": "Walk Tour to the Tundra"
+    },
+    {
+     "name": "Ancient Ruins of the Old Sámi Village and the Sacred Stone"
+    },
+    {
+     "name": "Easy Scenic e-Fatbike Tour"
+    },
+    {
+     "name": "activities"
+    },
+    {
+     "name": "accommodation and holidays"
+    },
+    {
+     "name": "Lumikko Aurora Loft"
+    },
+    {
+     "name": "The Arctic Wilderness Escape for Two"
+    }
+   ],
+   "hours": "26.11. – 30.4.",
+   "phone": "+358 40 759 79 06",
+   "email": "info@viluarcticexperience.com",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Vilu Arctic Experience",
+     "sourceUrl": "https://viluarcticexperience.com/",
+     "readAt": "2026-12-04T13:05:48.445Z"
+    },
+    {
+     "about": "town",
+     "value": "Hetta",
+     "sourceUrl": "https://viluarcticexperience.com/",
+     "readAt": "2026-12-04T13:05:48.445Z"
+    },
+    {
+     "about": "hours",
+     "value": "26.11. – 30.4.",
+     "sourceUrl": "https://viluarcticexperience.com/snowmobile-safari-lapland/",
+     "readAt": "2026-12-04T13:05:48.445Z"
+    },
+    {
+     "about": "area",
+     "value": "Hetta, Enontekiö",
+     "sourceUrl": "https://viluarcticexperience.com/",
+     "readAt": "2026-12-04T13:05:48.445Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 759 79 06",
+     "sourceUrl": "https://viluarcticexperience.com/",
+     "readAt": "2026-12-04T13:05:48.445Z"
+    },
+    {
+     "about": "email",
+     "value": "info@viluarcticexperience.com",
+     "sourceUrl": "https://viluarcticexperience.com/",
+     "readAt": "2026-12-04T13:05:48.445Z"
+    },
+    {
+     "about": "offer",
+     "value": "Snowmobile Safaris",
+     "sourceUrl": "https://viluarcticexperience.com/",
+     "readAt": "2026-12-04T13:05:48.445Z"
+    },
+    {
+     "about": "offer",
+     "value": "Sleigh Ride & Local Flavors",
+     "sourceUrl": "https://viluarcticexperience.com/",
+     "readAt": "2026-12-04T13:05:48.445Z"
+    },
+    {
+     "about": "offer",
+     "value": "Guaranteed Northern Lights Expedition",
+     "sourceUrl": "https://viluarcticexperience.com/",
+     "readAt": "2026-12-04T13:05:48.445Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ice Fishing Tour in the Spring",
+     "sourceUrl": "https://viluarcticexperience.com/",
+     "readAt": "2026-12-04T13:05:48.445Z"
+    },
+    {
+     "about": "offer",
+     "value": "Arctic Nature Glamping",
+     "sourceUrl": "https://viluarcticexperience.com/",
+     "readAt": "2026-12-04T13:05:48.445Z"
+    },
+    {
+     "about": "offer",
+     "value": "Walk Tour to the Tundra",
+     "sourceUrl": "https://viluarcticexperience.com/",
+     "readAt": "2026-12-04T13:05:48.445Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ancient Ruins of the Old Sámi Village and the Sacred Stone",
+     "sourceUrl": "https://viluarcticexperience.com/",
+     "readAt": "2026-12-04T13:05:48.445Z"
+    },
+    {
+     "about": "offer",
+     "value": "Easy Scenic e-Fatbike Tour",
+     "sourceUrl": "https://viluarcticexperience.com/",
+     "readAt": "2026-12-04T13:05:48.445Z"
+    },
+    {
+     "about": "offer",
+     "value": "activities",
+     "sourceUrl": "https://viluarcticexperience.com/contact-us/",
+     "readAt": "2026-12-04T13:05:48.445Z"
+    },
+    {
+     "about": "offer",
+     "value": "accommodation and holidays",
+     "sourceUrl": "https://viluarcticexperience.com/contact-us/",
+     "readAt": "2026-12-04T13:05:48.445Z"
+    },
+    {
+     "about": "offer",
+     "value": "Lumikko Aurora Loft",
+     "sourceUrl": "https://viluarcticexperience.com/contact-us/",
+     "readAt": "2026-12-04T13:05:48.445Z"
+    },
+    {
+     "about": "offer",
+     "value": "The Arctic Wilderness Escape for Two",
+     "sourceUrl": "https://viluarcticexperience.com/contact-us/",
+     "readAt": "2026-12-04T13:05:48.445Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online",
+     "sourceUrl": "https://viluarcticexperience.com/",
+     "readAt": "2026-12-04T13:05:48.445Z"
+    },
+    {
+     "about": "payment",
+     "value": "In some cases, your booking will first be confirmed before payment.",
+     "sourceUrl": "https://viluarcticexperience.com/snowmobile-safari-lapland/",
+     "readAt": "2026-12-04T13:05:48.445Z"
+    },
+    {
+     "about": "cancellation",
+     "value": "If the cancellation is made less than 7 days before the tour, the full price will be charged. For cancellations made 8 days or more before the tour, a 40 € cancellation fee will be charged.",
+     "sourceUrl": "https://viluarcticexperience.com/snowmobile-safari-lapland/",
+     "readAt": "2026-12-04T13:05:48.445Z"
+    }
+   ],
+   "kind": "northern lights tour",
+   "lat": 68.37950249201253,
+   "lng": 23.63165525171594,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-hetta-en-viluexperience-com",
+   "name": "Vilu Arctic Experience",
+   "town": "Hetta",
+   "website": "https://en.viluexperience.com",
+   "offers": [
+    {
+     "name": "Horse Sleigh rides"
+    },
+    {
+     "name": "Ice fishing"
+    },
+    {
+     "name": "Snowmobile driving"
+    },
+    {
+     "name": "Snowshoeing"
+    },
+    {
+     "name": "Local food by open fire"
+    },
+    {
+     "name": "The Northern Lights"
+    },
+    {
+     "name": "Reindeer farm visit"
+    },
+    {
+     "name": "Wilderness excursions"
+    },
+    {
+     "name": "Excursion to visit Santa"
+    },
+    {
+     "name": "Fishing"
+    },
+    {
+     "name": "Canoeing"
+    },
+    {
+     "name": "Nature Walks"
+    }
+   ],
+   "hours": "WINTER AND SPRING",
+   "phone": "+35840 759 7906",
+   "email": "info@viluexperience.com",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Vilu Arctic Experience",
+     "sourceUrl": "https://en.viluexperience.com",
+     "readAt": "2026-12-04T13:05:49.606Z"
+    },
+    {
+     "about": "town",
+     "value": "Vuontisjärvi",
+     "sourceUrl": "https://en.viluexperience.com",
+     "readAt": "2026-12-04T13:05:49.606Z"
+    },
+    {
+     "about": "hours",
+     "value": "WINTER AND SPRING",
+     "sourceUrl": "https://en.viluexperience.com/copy-of-aurora",
+     "readAt": "2026-12-04T13:05:49.606Z"
+    },
+    {
+     "about": "area",
+     "value": "Enontekiö Lapland",
+     "sourceUrl": "https://en.viluexperience.com",
+     "readAt": "2026-12-04T13:05:49.606Z"
+    },
+    {
+     "about": "phone",
+     "value": "+35840 759 7906",
+     "sourceUrl": "https://en.viluexperience.com",
+     "readAt": "2026-12-04T13:05:49.606Z"
+    },
+    {
+     "about": "email",
+     "value": "info@viluexperience.com",
+     "sourceUrl": "https://en.viluexperience.com",
+     "readAt": "2026-12-04T13:05:49.606Z"
+    },
+    {
+     "about": "offer",
+     "value": "Horse Sleigh rides",
+     "sourceUrl": "https://en.viluexperience.com",
+     "readAt": "2026-12-04T13:05:49.606Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ice fishing",
+     "sourceUrl": "https://en.viluexperience.com",
+     "readAt": "2026-12-04T13:05:49.606Z"
+    },
+    {
+     "about": "offer",
+     "value": "Snowmobile driving",
+     "sourceUrl": "https://en.viluexperience.com",
+     "readAt": "2026-12-04T13:05:49.606Z"
+    },
+    {
+     "about": "offer",
+     "value": "Snowshoeing",
+     "sourceUrl": "https://en.viluexperience.com",
+     "readAt": "2026-12-04T13:05:49.606Z"
+    },
+    {
+     "about": "offer",
+     "value": "Local food by open fire",
+     "sourceUrl": "https://en.viluexperience.com",
+     "readAt": "2026-12-04T13:05:49.606Z"
+    },
+    {
+     "about": "offer",
+     "value": "The Northern Lights",
+     "sourceUrl": "https://en.viluexperience.com",
+     "readAt": "2026-12-04T13:05:49.606Z"
+    },
+    {
+     "about": "offer",
+     "value": "Reindeer farm visit",
+     "sourceUrl": "https://en.viluexperience.com",
+     "readAt": "2026-12-04T13:05:49.606Z"
+    },
+    {
+     "about": "offer",
+     "value": "Wilderness excursions",
+     "sourceUrl": "https://en.viluexperience.com",
+     "readAt": "2026-12-04T13:05:49.606Z"
+    },
+    {
+     "about": "offer",
+     "value": "Excursion to visit Santa",
+     "sourceUrl": "https://en.viluexperience.com",
+     "readAt": "2026-12-04T13:05:49.606Z"
+    },
+    {
+     "about": "offer",
+     "value": "Fishing",
+     "sourceUrl": "https://en.viluexperience.com",
+     "readAt": "2026-12-04T13:05:49.606Z"
+    },
+    {
+     "about": "offer",
+     "value": "Canoeing",
+     "sourceUrl": "https://en.viluexperience.com",
+     "readAt": "2026-12-04T13:05:49.606Z"
+    },
+    {
+     "about": "offer",
+     "value": "Nature Walks",
+     "sourceUrl": "https://en.viluexperience.com",
+     "readAt": "2026-12-04T13:05:49.606Z"
+    }
+   ],
+   "kind": "reindeer farm",
+   "lat": 68.38211730332301,
+   "lng": 23.620339774285156,
+   "placed": "near-centre",
+   "source": "keenable",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-hetta-osm-node-7800801400",
+   "name": "YLE",
+   "town": "Hetta",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "YLE",
+     "sourceUrl": "https://www.openstreetmap.org/node/7800801400",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "telecommunication",
+     "sourceUrl": "https://www.openstreetmap.org/node/7800801400",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "68.3849677",
+     "sourceUrl": "https://www.openstreetmap.org/node/7800801400",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "23.6369333",
+     "sourceUrl": "https://www.openstreetmap.org/node/7800801400",
+     "readAt": "2026-12-04T13:04:21.000Z"
+    }
+   ],
+   "kind": "telecommunication",
+   "lat": 68.3849677,
+   "lng": 23.6369333,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  }
+ ]
+}

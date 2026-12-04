@@ -1,0 +1,259 @@
+{
+ "town": "Rovaniemi",
+ "readBy": "FindlandBot/1.0 (+https://findland.app; reads public pages only, one page every 2 seconds)",
+ "updatedAt": "2026-12-04T13:07:36.751Z",
+ "doors": {
+  "door-hetta-en-viluexperience-com": {
+   "name": "Vilu Arctic Experience",
+   "kind": "reindeer farm",
+   "website": "https://en.viluexperience.com",
+   "readAt": "2026-12-04T13:07:21.826Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://en.viluexperience.com",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (ENOTFOUND)."
+  },
+  "door-hetta-hetta-safaris-2447921-2": {
+   "name": "Hetta Safaris",
+   "kind": "tour office",
+   "website": "https://www.hettasafaris.com",
+   "readAt": "2026-12-04T13:07:21.863Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://www.hettasafaris.com",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (ENOTFOUND)."
+  },
+  "door-hetta-hetta-travel-oy-3199058-8": {
+   "name": "Hetta Travel Oy",
+   "kind": "tour office",
+   "website": "https://www.hettatravel.com",
+   "readAt": "2026-12-04T13:07:21.865Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://www.hettatravel.com",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (ENOTFOUND)."
+  },
+  "door-hetta-hetankota-joikubooking-com": {
+   "name": "Hetan Kota",
+   "kind": "northern lights tour",
+   "website": "https://hetankota.joikubooking.com",
+   "readAt": "2026-12-04T13:07:21.857Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://hetankota.joikubooking.com",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (answer 403)."
+  },
+  "door-hetta-matkakohteet-fi": {
+   "name": "Suomi on lähempänä kuin luulet",
+   "kind": "sauna",
+   "website": "https://matkakohteet.fi",
+   "readAt": "2026-12-04T13:07:21.862Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://matkakohteet.fi",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (answer 403)."
+  },
+  "door-hetta-osm-node-6802267221": {
+   "name": "Lapland Safaris Hetta",
+   "kind": "tour office",
+   "website": "https://www.laplandhotels.com/FI/lapin-hotellit/hetta/lapland-hotels-hetta/aktiviteetit.html",
+   "readAt": "2026-12-04T13:07:21.867Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://www.laplandhotels.com/FI/lapin-hotellit/hetta/lapland-hotels-hetta/aktiviteetit.html",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (answer 429)."
+  },
+  "door-hetta-nakkalaadventures-joikubooking-com": {
+   "name": "Näkkälä Adventures",
+   "kind": "snowmobile tour",
+   "website": "https://nakkalaadventures.joikubooking.com",
+   "readAt": "2026-12-04T13:07:21.860Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://nakkalaadventures.joikubooking.com",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (answer 403)."
+  },
+  "door-hetta-viluarcticexperience-com": {
+   "name": "Vilu Arctic Experience",
+   "kind": "northern lights tour",
+   "website": "https://viluarcticexperience.com",
+   "readAt": "2026-12-04T13:07:21.858Z",
+   "engine": "moder",
+   "engineName": "Moder (ModerBooking)",
+   "bookUrl": "https://app.moder.fi/vilu-arctic-experience",
+   "evidence": "ype-custom menu-item-object-custom menu-item-7565\"><a href=\"https://app.moder.fi/vilu-arctic-experience\" class=\"elementor-sub-item menu-link\"><span class=\"ast-icon",
+   "sourceUrl": "https://viluarcticexperience.com/",
+   "pagesRead": [
+    "https://viluarcticexperience.com/"
+   ]
+  },
+  "door-hetta-hettahuskies-com": {
+   "name": "Hetta Huskies",
+   "kind": "snowmobile tour",
+   "website": "https://hettahuskies.com",
+   "readAt": "2026-12-04T13:07:21.859Z",
+   "engine": "fareharbor",
+   "engineName": "FareHarbor",
+   "bookUrl": "https://fareharbor.com/embeds/book/hettahuskies/?full-items=yes&u=15a3b3a7-5a78-4e6a-be76-cab3af4ada57&from-ssl=no",
+   "ids": {
+    "shortname": "hettahuskies"
+   },
+   "evidence": "ge fh-icon--ticket\" style=\"font-size:14px!important;\" href=\"https://fareharbor.com/embeds/book/hettahuskies/?full-items=yes&u=15a3b3a7-5a78-4e6a-be76-cab3af4ada57&from-ssl=no\">Book now</a> </div> </div>",
+   "sourceUrl": "https://hettahuskies.com/en",
+   "pagesRead": [
+    "https://hettahuskies.com/en"
+   ]
+  },
+  "door-hetta-osm-way-659137348": {
+   "name": "Hetan Lomakylä",
+   "kind": "campsite",
+   "website": "https://www.hetanlomakyla.fi/",
+   "readAt": "2026-12-04T13:07:21.870Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:info@hetanlomakyla.fi",
+   "evidence": "� <br/> puh. +358 400 205 408 & +358 40 7661 737 | <a href=\"mailto:info@hetanlomakyla.fi\">info@hetanlomakyla.fi</a></p> </div> </div> </div> <scr",
+   "sourceUrl": "https://www.hetanlomakyla.fi/",
+   "pagesRead": [
+    "https://www.hetanlomakyla.fi/",
+    "https://www.hetanlomakyla.fi/yhteystiedot.html"
+   ],
+   "note": "No booking system seen on 2 pages read. The site gives an email address."
+  },
+  "door-hetta-osm-node-3369715454": {
+   "name": "Hotelli Hetan majatalo",
+   "kind": "hotel",
+   "website": "https://www.hetan-majatalo.fi/",
+   "readAt": "2026-12-04T13:07:21.868Z",
+   "engine": "hotellinx",
+   "engineName": "Hotellinx",
+   "bookUrl": "https://cloud.hotellinx.com/NetReservationsHetanmajatalo/Home/Availability",
+   "evidence": "eserve_room_form\" class=\"reserve_room\" method=\"get\" action=\"https://cloud.hotellinx.com/NetReservationsHetanmajatalo/Home/Availability\" target=\"_blank\" _lpchecked=\"1\"> <div class=\"reserve_ro",
+   "sourceUrl": "https://hetan-majatalo.fi/en/",
+   "pagesRead": [
+    "https://hetan-majatalo.fi/en/"
+   ]
+  },
+  "door-hetta-hotelli-enontekio-0675649-0": {
+   "name": "Hotelli Enontekiö",
+   "kind": "guesthouse",
+   "website": "https://www.hetan-majatalo.fi/",
+   "readAt": "2026-12-04T13:07:21.868Z",
+   "engine": "hotellinx",
+   "engineName": "Hotellinx",
+   "bookUrl": "https://cloud.hotellinx.com/NetReservationsHetanmajatalo/Home/Availability",
+   "evidence": "eserve_room_form\" class=\"reserve_room\" method=\"get\" action=\"https://cloud.hotellinx.com/NetReservationsHetanmajatalo/Home/Availability\" target=\"_blank\" _lpchecked=\"1\"> <div class=\"reserve_ro",
+   "sourceUrl": "https://hetan-majatalo.fi/en/",
+   "pagesRead": [
+    "https://hetan-majatalo.fi/en/"
+   ]
+  },
+  "door-hetta-osm-node-4302846600": {
+   "name": "Koru laakso",
+   "kind": "cafe",
+   "website": "http://www.korulaakso.com/",
+   "readAt": "2026-12-04T13:07:23.969Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:korulaakso@suomi24.fi",
+   "evidence": "/+358405129814\">+358 (0)40 5129814</a><br />email: <a href=\"mailto:korulaakso@suomi24.fi\">korulaakso@suomi24.fi</a></p> <p>&nbsp;</p> <p>&nbsp;</p",
+   "sourceUrl": "http://www.korulaakso.com/tietoa-meista/yhteystiedot/?lang=en",
+   "pagesRead": [
+    "http://www.korulaakso.com/?lang=en",
+    "http://www.korulaakso.com/tietoa-meista/yhteystiedot/?lang=en"
+   ],
+   "note": "No booking system seen on 2 pages read. The site gives an email address."
+  },
+  "door-hetta-osm-node-2204930690": {
+   "name": "Erämaakota",
+   "kind": "cafe",
+   "website": "https://www.joensafarijakone.fi/eramaakota",
+   "readAt": "2026-12-04T13:07:21.871Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://www.joensafarijakone.fi/eramaakota",
+   "pagesRead": [
+    "https://www.joensafarijakone.fi/eramaakota",
+    "https://www.joensafarijakone.fi/safaritjamokit",
+    "https://www.joensafarijakone.fi/yhteystiedot"
+   ],
+   "note": "No booking system seen on 3 pages read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-hetta-enontekiolapland-com": {
+   "name": "Enontekiö Lapland",
+   "kind": "guesthouse",
+   "website": "https://enontekiolapland.com",
+   "readAt": "2026-12-04T13:07:21.869Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:matkailu.info@enontekio.fi",
+   "evidence": "<li class=\"elementor-icon-list-item\"> <a href=\"mailto:matkailu.info@enontekio.fi\"> <span class=\"elementor-icon-list-text\">matkai",
+   "sourceUrl": "https://enontekiolapland.com/",
+   "pagesRead": [
+    "https://enontekiolapland.com/",
+    "https://enontekiolapland.com/nae-koe/luontokohteet/",
+    "https://enontekiolapland.com/nae-koe/aktiviteetit/",
+    "https://enontekiolapland.com/matkailupalvelut/majoitus/"
+   ],
+   "note": "No booking system seen on 4 pages read. The site gives an email address."
+  },
+  "door-hetta-osm-way-320785332": {
+   "name": "Hotelli Jussan Tupa",
+   "kind": "hotel",
+   "website": "https://www.jussantupa.fi/",
+   "readAt": "2026-12-04T13:07:21.869Z",
+   "engine": "form",
+   "engineName": "enquiry form",
+   "bookUrl": "https://jussantupa.fi/yhteys/",
+   "evidence": "t-message\"></div> <div class=\"et_pb_contact\"> <form class=\"et_pb_contact_form clearfix\" method=\"post\" action=\"https://jussantupa.fi/yhteys/\"> <p class=\"et_pb_contact_field et_pb_contact_field_0 e",
+   "sourceUrl": "https://jussantupa.fi/yhteys/",
+   "pagesRead": [
+    "https://jussantupa.fi/",
+    "https://jussantupa.fi/yhteys/",
+    "https://jussantupa.fi/huoneet/",
+    "https://jussantupa.fi/aktiviteetit/"
+   ],
+   "note": "No booking system seen on 4 pages read. The site has a form to fill in."
+  },
+  "door-hetta-osm-node-14333344860": {
+   "name": "Roima Rantasavu",
+   "kind": "sauna",
+   "website": "https://roimarantasavu.fi/",
+   "readAt": "2026-12-04T13:07:21.861Z",
+   "engine": "johku",
+   "engineName": "Johku",
+   "bookUrl": "https://roimarantasavu.johku.com/fi_FI/products/8-roimarantasavu-preview?previewkey=defe8b42a2a06eef6f099f2435d56fae",
+   "ids": {
+    "shop": "https://roimarantasavu.johku.com"
+   },
+   "evidence": "_button et_pb_button_1_tb_body et_pb_bg_layout_light\" href=\"https://roimarantasavu.johku.com/fi_FI/products/8-roimarantasavu-preview?previewkey=defe8b42a2a06eef6f099f2435d56fae\">Tee saunavaraus</a> </div> </div><div class=\"et_pb_c",
+   "sourceUrl": "https://roimarantasavu.fi/",
+   "pagesRead": [
+    "https://roimarantasavu.fi/"
+   ]
+  },
+  "door-hetta-ounasloma-oy-0612618-1": {
+   "name": "Ounasloma Oy",
+   "kind": "guesthouse",
+   "website": "https://www.ounasloma.fi",
+   "readAt": "2026-12-04T13:07:21.870Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://www.ounasloma.fi/",
+   "pagesRead": [
+    "https://www.ounasloma.fi/",
+    "https://www.ounasloma.fi/yhden-makuuhuoneen-mokki/",
+    "https://www.ounasloma.fi/yhden-makuuhuoneen-mokki-copy/",
+    "https://www.ounasloma.fi/yhteystiedot/"
+   ],
+   "note": "No booking system seen on 4 pages read. The page may build itself in the browser, which this reader does not run."
+  }
+ }
+}

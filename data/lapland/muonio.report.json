@@ -1,0 +1,53 @@
+{
+ "town": "muonio",
+ "businesses": 32,
+ "byKind": {
+  "sauna": 3,
+  "restaurant": 3,
+  "tour office": 3,
+  "northern lights tour": 2,
+  "government": 2,
+  "doityourself shop": 2,
+  "guesthouse": 2,
+  "pitch": 1,
+  "religion": 1,
+  "sports shop": 1,
+  "campsite": 1,
+  "car parts shop": 1,
+  "hifi shop": 1,
+  "laundry shop": 1,
+  "sewing shop": 1,
+  "hospital": 1,
+  "ski rental": 1,
+  "business": 1,
+  "snowmobile tour": 1,
+  "cafe": 1,
+  "outdoor shop": 1,
+  "customs": 1
+ },
+ "website": 19,
+ "phone": 8,
+ "email": 8,
+ "bookingMethodKnown": 6,
+ "sourcedFact": 32,
+ "dropped": {
+  "OpenStreetMap place is not a traveller business (school)": 3,
+  "OpenStreetMap place is not a traveller business (fire station)": 2,
+  "OpenStreetMap place is not a traveller business (place of worship)": 3,
+  "OpenStreetMap place is not a traveller business (slipway)": 1,
+  "OpenStreetMap place is not a traveller business (playground)": 1,
+  "OpenStreetMap place is not a traveller business (townhall)": 1,
+  "OpenStreetMap place is not a traveller business (nature reserve)": 2,
+  "OpenStreetMap place is not a traveller business (pharmacy)": 1,
+  "OpenStreetMap place is not a traveller business (library)": 1,
+  "OpenStreetMap place is not a traveller business (police)": 1,
+  "OpenStreetMap place is not a traveller business (car repair)": 1,
+  "register company with no website, phone or email we can source": 37,
+  "a public body, not a business": 1
+ },
+ "joined": {
+  "osmToSite": 1,
+  "registerToDoor": 3,
+  "registerOnly": 4
+ }
+}

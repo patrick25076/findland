@@ -1,0 +1,49 @@
+{
+ "town": "hetta",
+ "businesses": 28,
+ "byKind": {
+  "guesthouse": 3,
+  "tour office": 3,
+  "hotel": 3,
+  "cafe": 2,
+  "northern lights tour": 2,
+  "snowmobile tour": 2,
+  "sauna": 2,
+  "massage shop": 1,
+  "campsite": 1,
+  "marina": 1,
+  "sports centre": 1,
+  "souvenir shop": 1,
+  "religion": 1,
+  "business": 1,
+  "bakery shop": 1,
+  "clothes shop": 1,
+  "reindeer farm": 1,
+  "telecommunication": 1
+ },
+ "website": 20,
+ "phone": 14,
+ "email": 8,
+ "bookingMethodKnown": 12,
+ "sourcedFact": 28,
+ "dropped": {
+  "its own address is in Morpeth, not Hetta": 1,
+  "OpenStreetMap place is not a traveller business (park)": 1,
+  "OpenStreetMap place is not a traveller business (townhall)": 1,
+  "OpenStreetMap place is not a traveller business (newspaper)": 1,
+  "OpenStreetMap place is not a traveller business (pharmacy)": 1,
+  "OpenStreetMap place is not a traveller business (parking)": 2,
+  "OpenStreetMap place is not a traveller business (disc golf course)": 1,
+  "OpenStreetMap place is not a traveller business (place of worship)": 1,
+  "OpenStreetMap place is not a traveller business (school)": 1,
+  "OpenStreetMap place is not a traveller business (clinic)": 1,
+  "OpenStreetMap place is not a traveller business (social facility)": 1,
+  "register company with no website, phone or email we can source": 6,
+  "a public body, not a business": 1
+ },
+ "joined": {
+  "osmToSite": 2,
+  "registerToDoor": 2,
+  "registerOnly": 5
+ }
+}
