@@ -7,6 +7,7 @@ import { checkAvailability, defaultDeps } from "@/availability/check";
 import { allOperators } from "@/availability/operators";
 import type { Availability } from "@/contracts/availability";
 import { engineView } from "@/engines/engines";
+import { BOARD_MAX_AGE_MS, availabilityFrom, boardDue, boardKey, readBoard, refreshBoard, type Board } from "@/atlas/board";
 import { localConditions } from "@/atlas/conditions";
 import { airportBus } from "@/atlas/ground";
 import { addDays, finnish, isIsoDate, weekdayOf } from "@/atlas/net";
@@ -52,6 +53,9 @@ const FOR_FAMILIES = /family|kid|child|mini|short/i;
 type Candidate = {
   kind: Kind;
   doorId: string;
+  /** The tour's number in the operator's booking system, when we can read its calendar. */
+  productId?: number;
+  system?: "bokun" | "fareharbor";
   business: string;
   title: string;
   priceEur: number | null;
@@ -87,6 +91,8 @@ export function catalogue(today: string): Candidate[] {
       out.push({
         kind: kinds[0],
         doorId: op.doorId,
+        productId: p.id,
+        system: op.system,
         business: op.name,
         title: p.title.replace(/\s+/g, " ").trim(),
         priceEur: p.fromPrice,
@@ -144,6 +150,45 @@ export function shortlist(all: Candidate[], kind: Kind, o: { budget: Budget; win
   if (o.smallChild) prefer(FOR_FAMILIES);
   if (o.photo && kind === "aurora") prefer(/photograph[yi]|photo tour|camera/i);
   return list;
+}
+
+const nearTarget = (list: Candidate[], budget: Budget) => {
+  const target = Math.round((list.length - 1) * SHARE[budget]);
+  return list.map((_, i) => i).sort((a, b) => Math.abs(a - target) - Math.abs(b - target));
+};
+
+const BOARD_PER_PICK = 3;
+/**
+ * The tours whose calendars are read ahead of time: for each kind of tour, each budget and each kind of group,
+ * the few tours a plan would pick first, from different operators. Only booking systems that give a whole
+ * month in one read.
+ */
+export function boardWanted(today: string): { doorId: string; productId: number; title: string }[] {
+  const all = catalogue(today);
+  const month = Number(today.slice(5, 7));
+  const winter = month >= 11 || month <= 4;
+  const out = new Map<string, { doorId: string; productId: number; title: string }>();
+  for (const { kind } of KINDS) {
+    const groups = [
+      { smallChild: false, photo: false },
+      ...(kind === "snowmobile" ? [] : [{ smallChild: true, photo: false }]),
+      ...(kind === "aurora" ? [{ smallChild: false, photo: true }] : []),
+    ];
+    for (const group of groups) {
+      for (const budget of ["low", "mid", "high"] as Budget[]) {
+        const list = shortlist(all, kind, { budget, winter, ...group });
+        const seen = new Set<string>();
+        for (const i of nearTarget(list, budget)) {
+          const c = list[i];
+          if (c.system !== "bokun" || c.productId === undefined || seen.has(c.doorId)) continue;
+          seen.add(c.doorId);
+          out.set(`${c.doorId}:${c.productId}`, { doorId: c.doorId, productId: c.productId, title: c.title });
+          if (seen.size >= BOARD_PER_PICK) break;
+        }
+      }
+    }
+  }
+  return [...out.values()];
 }
 
 /** The pick for a budget: low is near the cheap end, mid the middle, high near the dear end. An operator is used once if possible. */
@@ -248,8 +293,12 @@ export type PlanDeps = {
   now: () => number;
   check: (input: { businessId: string; date: string; people: number; offer: string }) => Promise<Availability>;
   aurora: (nights: number) => ReturnType<typeof auroraOutlook>;
-  /** Keeps a read going after the answer was sent, so the next call finds it in the 15 minute cache. */
-  later: (work: Promise<unknown>) => void;
+  /** Keeps work going after the answer was sent. */
+  later: (work: () => Promise<unknown>) => void;
+  /** The calendars read ahead of time. Null when there are none yet. */
+  board: () => Promise<Board | null>;
+  /** Starts a read of the calendars that are due. One runs at a time, whoever asks. */
+  refresh: (today: string) => Promise<unknown>;
   conditions: typeof localConditions;
   guide: typeof rovaniemiGuide;
   town: () => Promise<{ doors: MapDoor[]; centre: [number, number] | null }>;
@@ -267,11 +316,14 @@ const defaults = (): PlanDeps => ({
   aurora: (nights) => auroraOutlook({ nights }, { places: async () => ({ status: "none" as const, line: "Not read for the plan." }) }),
   later: (work) => {
     try {
-      after(() => work);
+      after(work);
     } catch {
-      // Outside a request (a script or a test) the read simply goes on.
+      // Outside a request (a script or a test) the work simply goes on.
+      void work().catch(() => {});
     }
   },
+  board: () => readBoard(),
+  refresh: (today) => refreshBoard(boardWanted(today), { budgetMs: 25_000 }),
   conditions: localConditions,
   guide: rovaniemiGuide,
   town: () => readTown("rovaniemi"),
@@ -313,12 +365,13 @@ export async function planWeekend(input: PlanArgs, deps: Partial<PlanDeps> = {})
   const nightsAhead = nightDates.length > 0 ? Math.round((Date.parse(nightDates.at(-1)!) - Date.parse(today)) / 86_400_000) + 1 : 0;
   const daysAhead = Math.round((Date.parse(arr.date) - Date.parse(today)) / 86_400_000);
 
-  const [outlook, weather, guide, town, bus] = await Promise.all([
+  const [outlook, weather, guide, town, bus, boardRead] = await Promise.all([
     nightsAhead >= 1 && nightsAhead <= 7 ? d.aurora(nightsAhead).catch(() => null) : null,
     daysAhead <= 9 ? d.conditions({ date: arr.date, days: Math.min(9, days.length) }).catch(() => null) : null,
     d.guide().catch(() => null),
     d.town().catch(() => ({ doors: [] as MapDoor[], centre: null })),
     airportBus().catch(() => null),
+    d.board().catch(() => null),
   ]);
   const doorOf = new Map(town.doors.map((x) => [x.id, x]));
   const auroraNights = outlook && !("error" in outlook) ? outlook.nights : [];
@@ -361,17 +414,81 @@ export async function planWeekend(input: PlanArgs, deps: Partial<PlanDeps> = {})
   const tourNight = wantAurora && (budget !== "low" || asked.includes("aurora")) ? (ranked.find((n) => n !== arr.date || readyAt <= "19:00") ?? ranked[0]) : undefined;
   const saunaDay = asked.includes("sauna") ? days.find((x) => x.parts.includes("evening") && x.date !== tourNight)?.date ?? days.find((x) => x.parts.includes("evening"))?.date : undefined;
 
-  type Want = { date: string; part: Part; kind: Kind; why: string; choice: NonNullable<ReturnType<typeof pick>>; list: Candidate[] };
+  // The calendars read ahead of time. With them a pick is a tour that has room, and no line waits for a read.
+  const usableBoard = boardRead && Object.values(boardRead.tours).some((t) => !t.failed && nowMs - Date.parse(t.readAt) < BOARD_MAX_AGE_MS) ? boardRead : null;
+  const onBoard = (c: Candidate, date: string): Availability | null => {
+    const t = c.productId !== undefined ? usableBoard?.tours[boardKey(c.doorId, c.productId)] : undefined;
+    return t && nowMs - Date.parse(t.readAt) < BOARD_MAX_AGE_MS ? availabilityFrom(t, date, people) : null;
+  };
+  if (boardDue(boardRead, boardWanted(today), nowMs) > 0) d.later(() => d.refresh(today));
+  const partOfTime = (t: string): Part => (t < "12:30" ? "morning" : t < "17:00" ? "afternoon" : t < "19:30" ? "evening" : "night");
+  /** The free start times the visitor can make on that day. */
+  const usableTimes = (a: Availability | null, date: string) => {
+    if (a?.status !== "done") return [];
+    const today0 = date === today ? clock(Math.min(23 * 60 + 59, minutesAt(finnish(nowMs).time) + 60)) : "00:00";
+    const ready0 = date === arr.date ? readyAt : "00:00";
+    const leave = date === dep.date ? clock(Math.max(0, minutesAt(dep.time ?? "15:00") - 120)) : "24:00";
+    return a.times.filter((t) => t.free && /^\d\d:\d\d$/.test(t.time) && t.time > today0 && t.time >= ready0 && t.time < leave).map((t) => t.time);
+  };
+  const taken = new Map<string, [number, number][]>();
+  const clash = (date: string, time: string, minutes: number) => (taken.get(date) ?? []).some(([from, to]) => minutesAt(time) < to + 30 && minutesAt(time) + minutes + 30 > from);
+
+  type Want = { date: string; part: Part; kind: Kind; why: string; choice: NonNullable<ReturnType<typeof pick>>; list: Candidate[]; time?: string; moved?: string; boardA?: Availability | null };
   const wants: Want[] = [];
   const noOffer: string[] = [];
+  /** From the board: the tour nearest the budget that has room on one of these days, in the wanted part of the day if possible. */
+  const roomOnBoard = (list: Candidate[], dates: { date: string; part: Part }[]) => {
+    const order = nearTarget(list, budget).map((i) => list[i]);
+    const byOperator = [...order.filter((c) => !used.has(c.doorId)), ...order.filter((c) => used.has(c.doorId))];
+    for (const { date, part } of dates) {
+      let other: { c: Candidate; a: Availability; time: string } | undefined;
+      for (const c of byOperator) {
+        const a = onBoard(c, date);
+        if (!a?.available) continue;
+        const minutes = c.durationMinutes ?? 150;
+        const times = usableTimes(a, date).filter((t) => !clash(date, t, minutes));
+        const inPart = times.find((t) => partOfTime(t) === part);
+        if (inPart) return { c, a, time: inPart, date, part };
+        other ??= times[0] ? { c, a, time: times[0] } : undefined;
+      }
+      if (other) return { ...other, date, part: partOfTime(other.time) };
+    }
+    return null;
+  };
   const want = (date: string, part: Part, kind: Kind, why: string) => {
     const list = shortlist(all, kind, pickOpts);
+    // When the pick is full, the other tries may come from the whole kind, not only the family or photo picks.
+    const wide = shortlist(all, kind, { ...pickOpts, smallChild: false, photo: false });
+    const full = [...list, ...wide.filter((x) => !list.includes(x))];
+    if (usableBoard) {
+      // Other days of the stay are tried when the wanted day has no room.
+      const others = part === "night" ? nightDates.filter((n) => n !== date).map((n) => ({ date: n, part })) : days.filter((x) => x.date !== date).flatMap((x) => x.parts.filter((p) => p === "morning" || p === "afternoon").slice(0, 1).map((p) => ({ date: x.date, part: p })));
+      const hit = roomOnBoard(list, [{ date, part }]) ?? roomOnBoard(full, [{ date, part }]) ?? roomOnBoard(full, others);
+      if (hit) {
+        used.add(hit.c.doorId);
+        const at = list.indexOf(hit.c);
+        const from = at >= 0 ? list : full;
+        const i = from.indexOf(hit.c);
+        const differs = (c: Candidate) => c.doorId !== hit.c.doorId && c.priceEur !== null && c.priceEur !== hit.c.priceEur;
+        taken.set(hit.date, [...(taken.get(hit.date) ?? []), [minutesAt(hit.time), minutesAt(hit.time) + (hit.c.durationMinutes ?? 150)]]);
+        wants.push({
+          date: hit.date,
+          part: hit.part,
+          kind,
+          why,
+          choice: { chosen: hit.c, cheaper: from.slice(0, i).reverse().find(differs), dearer: from.slice(i + 1).find(differs) },
+          list: full,
+          time: hit.time,
+          moved: hit.date !== date ? `Moved from ${date}: no ${kind} tour we read has room that day, and this one has room on ${hit.date}.` : undefined,
+          boardA: hit.a,
+        });
+        return;
+      }
+    }
     const choice = pick(list, budget, used);
     if (!choice) return void noOffer.push(kind);
     used.add(choice.chosen.doorId);
-    // When the pick is full, the other tries may come from the whole kind, not only the family or photo picks.
-    const wide = shortlist(all, kind, { ...pickOpts, smallChild: false, photo: false });
-    wants.push({ date, part, kind, why, choice, list: [...list, ...wide.filter((x) => !list.includes(x))] });
+    wants.push({ date, part, kind, why, choice, list: full, boardA: usableBoard ? onBoard(choice.chosen, date) : undefined });
   };
   for (const s of slots) if (s.kind) want(s.date, s.part, s.kind, s.why);
   if (tourNight) {
@@ -380,7 +497,7 @@ export async function planWeekend(input: PlanArgs, deps: Partial<PlanDeps> = {})
   }
   if (saunaDay) want(saunaDay, "evening", "sauna", "You asked for sauna.");
 
-  // 2. Live availability for the picks we can read, a few at a time.
+  // 2. Availability. With the board nothing is read now. Without it (the store is empty), a few live reads.
   let checksLeft = MAX_CHECKS;
   const deadline = Date.now() + CHECK_MS;
   let line: Promise<unknown> = Promise.resolve();
@@ -393,12 +510,13 @@ export async function planWeekend(input: PlanArgs, deps: Partial<PlanDeps> = {})
     // side by side would all finish late. This way the first lines are read in time.
     const read = line.then(() => d.check({ businessId: c.doorId, date, people, offer: c.title }).catch(() => null));
     line = read;
-    d.later(read);
+    d.later(() => read);
     return Promise.race([read, timeout]);
   };
   const checked = await Promise.all(
     wants.map(async (w) => {
       let c = w.choice.chosen;
+      if (usableBoard) return { ...w, c, a: w.boardA ?? null };
       let a = await readAvail(c, w.date);
       // Full on that day: up to four more tries with tours of the same kind from other operators, nearest in price
       // first. A read that is already kept costs no time, so a repeated call gets further down the list.
@@ -433,25 +551,25 @@ export async function planWeekend(input: PlanArgs, deps: Partial<PlanDeps> = {})
     }),
   );
 
-  const partOfTime = (t: string): Part => (t < "12:30" ? "morning" : t < "17:00" ? "afternoon" : t < "19:30" ? "evening" : "night");
   const lineFor = (w: (typeof checked)[number]): Line => {
     const { c, a } = w;
     const door = doorOf.get(c.doorId);
     const engine = engineView(c.doorId);
     const done = a?.status === "done";
     const free = done ? a.times.filter((t) => t.free && /^\d\d:\d\d$/.test(t.time)).map((t) => t.time) : [];
-    const today0 = w.date === today ? finnish(nowMs).time : "00:00";
     const ready0 = w.date === arr.date ? readyAt : "00:00";
-    const usable = free.filter((t) => t > today0 && t >= ready0);
-    const time = usable.find((t) => partOfTime(t) === w.part) ?? usable[0];
+    const usable = usableTimes(a, w.date);
+    const time = w.time ?? usable.find((t) => partOfTime(t) === w.part) ?? usable[0];
+    const age = done && a.readAt ? Math.max(0, Math.round((nowMs - Date.parse(a.readAt)) / 60_000)) : undefined;
+    const readLine = age === undefined ? "" : ` Read from the operator's booking system at ${finnish(Date.parse(a!.readAt!)).time} Finnish time, ${age} minute${age === 1 ? "" : "s"} ago.`;
     const perPerson = done && a.pricePerPerson !== undefined ? a.pricePerPerson : (c.priceEur ?? undefined);
     const notes: string[] = [];
     if (kids.length > 0) notes.push(`Age limits and child prices were not checked for children aged ${kids.join(", ")}: ask the operator (ask_business) before you book. The total uses the adult price for everyone.`);
     if (c.kind === "snowmobile") notes.push("Who may drive a snowmobile (age, driving licence) was not checked: ask the operator.");
     notes.push("Pickup place and what clothing is lent were not checked: ask_business answers from the operator's own site.");
-    if (free.length > 0 && usable.length === 0) notes.unshift(`The free start times (${free.slice(0, 4).join(", ")}) are before you are ready on this day (about ${ready0}).`);
+    if (free.length > 0 && usable.length === 0) notes.unshift(`The free start times (${free.slice(0, 4).join(", ")}) do not fit the hours you are in town on this day (ready about ${ready0}).`);
     if (w.moved) notes.unshift(w.moved);
-    if (done && a.available === false) notes.unshift("No room on this day by the operator's calendar. Other operators are read while you wait: call plan_weekend again in 20 seconds, look at the alternatives on this line, or call check_availability for another day.");
+    if (done && a.available === false) notes.unshift(usableBoard ? "No room on this day by the operator's calendar, and no other tour of this kind we read has room on a day of your stay. Look at the alternatives on this line, or call check_availability for another day." : "No room on this day by the operator's calendar. Other operators are read while you wait: call plan_weekend again in 20 seconds, look at the alternatives on this line, or call check_availability for another day.");
     if (time && partOfTime(time) !== w.part) notes.push(`The free start time is in the ${partOfTime(time)}, not in the ${w.part} as first planned.`);
     const alternatives = [w.choice.cheaper, w.choice.dearer]
       .filter((x): x is Candidate => Boolean(x) && x!.doorId !== c.doorId)
@@ -467,12 +585,12 @@ export async function planWeekend(input: PlanArgs, deps: Partial<PlanDeps> = {})
       durationMinutes: c.durationMinutes ?? minutesOf(a?.offer?.duration) ?? undefined,
       pricePerPersonEur: perPerson,
       priceTotalEur: done && a.total !== undefined ? a.total : perPerson !== undefined ? Math.round(perPerson * people * 100) / 100 : undefined,
-      priceBasis: done && a.pricePerPerson !== undefined ? `read live from the operator's booking system for ${people} on ${w.date}` : perPerson !== undefined ? `${c.priceBasis}; the price for your date can be higher` : "not checked",
+      priceBasis: done && a.pricePerPerson !== undefined ? `the adult price on ${w.date} in the operator's booking system` : perPerson !== undefined ? `${c.priceBasis}; the price for your date can be higher` : "not checked",
       availability: done
         ? a.available
-          ? { status: "free", line: `Room for ${people} on ${w.date}${usable.length ? ` at ${usable.slice(0, 6).join(", ")}` : ""}. Read from the operator's booking system. Nothing is held: it can sell out.`, freeTimes: usable.slice(0, 8), readAt: a.readAt }
+          ? { status: "free", line: `Room for ${people} on ${w.date}${usable.length ? ` at ${usable.slice(0, 6).join(", ")}` : ""}.${readLine || " Read from the operator's booking system."} Nothing is held: it can sell out.`, freeTimes: usable.slice(0, 8), readAt: a.readAt }
           : { status: "full", line: a.note, readAt: a.readAt }
-        : { status: "not checked", line: c.live ? "The operator's calendar was not read in time for this answer. Call plan_weekend again in 20 seconds, or check_availability with this doorId, date and people." : "We cannot read this operator's calendar. Look at the date on its own page." },
+        : { status: "not checked", line: !c.live ? "We cannot read this operator's calendar. Look at the date on its own page." : usableBoard ? "This tour's calendar is not among those we read ahead of time. Call check_availability with this doorId, date and people." : "The operator's calendar was not read in time for this answer. Call plan_weekend again in 20 seconds, or check_availability with this doorId, date and people." },
       bookingUrl: a?.bookingUrl ?? engine.bookUrl ?? door?.website ?? c.sourceUrl,
       bookingUrlOpens: a?.bookingUrlOpens ?? "The operator's own page. You book and pay there. Findland books nothing.",
       notes,

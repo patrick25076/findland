@@ -1,0 +1,49 @@
+{
+ "activity": {
+  "id": 1146625,
+  "title": "Arctic Paws \u2014 2 km Family-Friendly Husky Ride at Lapland Winter Park",
+  "durationText": "",
+  "capacityType": "LIMITED",
+  "defaultRateId": 2279391,
+  "rates": [
+   {
+    "id": 2279391,
+    "title": "Arctic Paws",
+    "minPerBooking": 1,
+    "maxPerBooking": 12
+   }
+  ],
+  "pricingCategories": [
+   {
+    "id": 899811,
+    "title": "Adult",
+    "fullTitle": "Adult",
+    "ticketCategory": "ADULT",
+    "defaultCategory": true,
+    "ageQualified": false,
+    "minAge": 0,
+    "maxAge": 0
+   },
+   {
+    "id": 720663,
+    "title": "Child",
+    "fullTitle": "Child (3 - 12)",
+    "ticketCategory": "CHILD",
+    "defaultCategory": false,
+    "ageQualified": true,
+    "minAge": 3,
+    "maxAge": 12
+   },
+   {
+    "id": 768295,
+    "title": "Infant",
+    "fullTitle": "Infant (0 - 2)",
+    "ticketCategory": "INFANT",
+    "defaultCategory": false,
+    "ageQualified": true,
+    "minAge": 0,
+    "maxAge": 2
+   }
+  ]
+ }
+}

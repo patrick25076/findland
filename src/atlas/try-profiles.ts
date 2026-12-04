@@ -4,7 +4,7 @@ import { writeFile } from "node:fs/promises";
 import path from "node:path";
 import { planWeekend, type PlanArgs } from "@/atlas/plan";
 
-const PROFILES: PlanArgs[] = [
+export const PROFILES: PlanArgs[] = [
   { arrival: "2026-12-04T19:00", departure: "2026-12-06T17:00", people: 2, interests: ["husky", "northern lights"], budget: "low" },
   { arrival: "2026-12-05T11:00", departure: "2026-12-07T14:00", people: 3, childAges: [4], interests: ["santa", "reindeer"], budget: "mid" },
   { arrival: "2026-12-04T20:00", departure: "2026-12-06T18:00", people: 4, interests: ["snowmobile", "husky", "sauna"], budget: "mid" },
@@ -26,4 +26,4 @@ async function main() {
   }
 }
 
-main().then(() => process.exit(0));
+if (process.argv[1]?.endsWith("try-profiles.ts")) main().then(() => process.exit(0));
