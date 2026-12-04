@@ -29,7 +29,7 @@ from findland_mcp.limits import Cache, Limiter
 from findland_mcp.log import REQUEST_ID, emit
 from findland_mcp.rank import Ask, Local, helsinki_time, normalise, rank
 from findland_mcp.receipts import Receipts
-from findland_mcp.townnow import SEEN, FakeLive, Live, Sky, kp_oval, lapland_peak, space_view
+from findland_mcp.townnow import LIVE_SKY, SEEN, FakeLive, Live, Sky, kp_oval, lapland_peak, space_view
 from findland_mcp.upstream import ASSISTANT, CALLER, DEADLINE, Failed, Reply, Upstream, assistant_of, caller_mark
 from findland_mcp.views import (
     CHANNELS,
@@ -750,6 +750,7 @@ class FindLand:
                 if oval is not None:
                     data["oval"] = tonight_band(await oval, data)
                     data["space"] = space_view(self.clock())
+                    data["live"] = LIVE_SKY
         finally:
             if oval is not None and not oval.done():
                 oval.cancel()

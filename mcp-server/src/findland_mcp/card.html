@@ -180,7 +180,12 @@ filter:invert(1) hue-rotate(180deg) brightness(.78) contrast(.92) saturate(.45)}
 .map img.t.sat{filter:none;opacity:0;z-index:1}
 .map.space img.t.sat.on{opacity:1}
 .map.space .heat{opacity:0}
-.map .sw{position:absolute;left:8px;top:8px;z-index:2;height:30px;padding:0 12px;font-size:12px;background:rgba(6,8,13,.66);color:#fff;border:1px solid rgba(255,255,255,.18);border-radius:999px;cursor:pointer}
+.seg{position:absolute;left:8px;top:8px;z-index:4;display:flex;gap:2px;padding:3px;border-radius:999px;background:rgba(6,8,13,.66);border:1px solid rgba(255,255,255,.14)}
+.seg button{height:26px;padding:0 11px;border:0;border-radius:999px;background:none;color:rgba(255,255,255,.72);font:600 12px var(--f-ui);cursor:pointer}
+.seg button.on{background:rgba(255,255,255,.16);color:#fff}
+iframe.live{position:absolute;inset:0;width:100%;height:100%;border:0;z-index:3;background:#000}
+.n-cam .lv{position:absolute;right:8px;top:8px;z-index:4;height:30px;padding:0 12px;font-size:12px;background:rgba(6,8,13,.66);color:#fff;border:1px solid rgba(255,255,255,.18);border-radius:999px;cursor:pointer}
+.map .chip,.n-cam .chip{z-index:4}
 .map .m{position:absolute;width:18px;height:18px;margin:-9px 0 0 -9px;display:grid;place-items:center;background:var(--mist);color:var(--night);
 font:700 10px/1 var(--f-ui);box-shadow:0 0 0 2px var(--night),0 0 14px rgba(189,239,217,.75)}
 .map .m.c{width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:50%;background:var(--frost);box-shadow:0 0 0 2px var(--night),0 0 10px rgba(238,242,246,.7)}
@@ -202,7 +207,7 @@ background:rgba(6,8,13,.66);backdrop-filter:blur(8px);-webkit-backdrop-filter:bl
 .chip i{width:7px;height:7px;border-radius:50%;animation:live 1.6s ease-in-out infinite}
 .chip i.r{background:#ff5a5a;box-shadow:0 0 8px #ff5a5a}
 .chip i.g{background:var(--mist);box-shadow:0 0 8px var(--mist)}
-.map .x{position:absolute;right:8px;top:8px;z-index:2;height:30px;padding:0 12px;font-size:12px;background:rgba(6,8,13,.66);
+.map .x{position:absolute;right:8px;top:8px;z-index:4;height:30px;padding:0 12px;font-size:12px;background:rgba(6,8,13,.66);
 backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
 .map.wide{height:250px}
 .heat{position:absolute;left:0;top:0;width:100%;height:100%;z-index:1;pointer-events:none;mix-blend-mode:screen;filter:blur(9px);opacity:.9}
@@ -789,6 +794,21 @@ html[data-mode=fullscreen] .map,html[data-mode=fullscreen] .map.wide{height:min(
     return b;
   }
 
+  // A live camera: the owner's own YouTube player (embedding allowed by the owner), loaded only on a tap, muted.
+  function liveOf(v) {
+    var o = obj(v), id = str(o.video);
+    return /^[A-Za-z0-9_-]{11}$/.test(id) && str(o.name) ? { id: id, name: str(o.name), by: str(o.by) } : null;
+  }
+  function liveFrame(live) {
+    var f = el("iframe", "live");
+    f.src = "https://www.youtube-nocookie.com/embed/" + live.id + "?autoplay=1&mute=1&playsinline=1&rel=0";
+    f.title = live.name + (live.by ? ", live, by " + live.by : ", live");
+    f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+    f.referrerPolicy = "strict-origin-when-cross-origin";
+    f.setAttribute("allowfullscreen", "");
+    return f;
+  }
+
   // A map of OpenStreetMap tiles turned to night, fitted to points or a box. Plain images: no script, no worker.
   // When the tiles cannot load, the markers still sit in their places on the dark ground.
   function merc(lat, lng, z) {
@@ -884,22 +904,32 @@ html[data-mode=fullscreen] .map,html[data-mode=fullscreen] .map.wide{height:min(
       add(m.box, add(el("span", "chip"), el("i", "g"), document.createTextNode(chipText)));
       var x = expandButton();
       if (x) add(m.box, x);
-      var sp = obj(d.space), day = str(sp.date), layer = str(sp.layer);
-      if (/^\d{4}-\d{2}-\d{2}$/.test(day) && /^[A-Za-z0-9_]{3,80}$/.test(layer)) {  // NASA's view of last night, one tap away
-        var sw = el("button", "go sw", "From space"), loaded = false;
-        sw.type = "button";
-        sw.addEventListener("click", function () {
-          if (!loaded) {
-            loaded = true;
-            m.tiles(function (z, x, y) {
-              return "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/" + layer + "/default/" + day + "/GoogleMapsCompatible_Level8/" + Math.min(z, 8) + "/" + y + "/" + x + ".png";
-            }, "t sat");
-          }
-          var on = m.box.classList.toggle("space");
-          sw.textContent = on ? "Aurora map" : "From space";
-          m.box.querySelector(".chip").lastChild.textContent = on ? "Last night from space · NASA" : chipText;
+      var sp = obj(d.space), day = str(sp.date), layer = str(sp.layer), loaded = false, live = liveOf(d.live);
+      var views = [{ key: "map", label: "Aurora", chip: chipText }];
+      if (/^\d{4}-\d{2}-\d{2}$/.test(day) && /^[A-Za-z0-9_]{3,80}$/.test(layer)) views.push({ key: "space", label: "From space", chip: "Last night from space · NASA" });
+      if (live) views.push({ key: "live", label: "Live sky", chip: "Live · " + live.name });
+      if (views.length > 1) {  // the same map box: NOAA's band, NASA's night picture, or a live sky camera
+        var seg = el("div", "seg"), chip = m.box.querySelector(".chip").lastChild;
+        views.forEach(function (v, k) {
+          var b = el("button", k ? "" : "on", v.label);
+          b.type = "button";
+          b.addEventListener("click", function () {
+            seg.querySelectorAll("button").forEach(function (x) { x.classList.toggle("on", x === b); });
+            if (v.key === "space" && !loaded) {
+              loaded = true;
+              m.tiles(function (z, x, y) {
+                return "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/" + layer + "/default/" + day + "/GoogleMapsCompatible_Level8/" + Math.min(z, 8) + "/" + y + "/" + x + ".png";
+              }, "t sat");
+            }
+            m.box.classList.toggle("space", v.key === "space");
+            var f = m.box.querySelector("iframe");
+            if (v.key === "live" && !f) m.box.appendChild(liveFrame(live));
+            if (v.key !== "live" && f) f.remove();
+            chip.textContent = v.chip;
+          });
+          add(seg, b);
         });
-        add(m.box, sw);
+        add(m.box, seg);
       }
     }
     if (nights.length > 1) {
@@ -972,7 +1002,21 @@ html[data-mode=fullscreen] .map,html[data-mode=fullscreen] .map.wide{height:min(
       img.onload = function () { img.classList.add("on"); resize(); };
       img.onerror = function () { box.remove(); resize(); };
       img.src = src;
-      add(box, img, add(el("span", "chip"), el("i", "r"), document.createTextNode("Santa Claus Village" + (str(cam.at) ? " · " + str(cam.at) : ""))));
+      var still = "Santa Claus Village" + (str(cam.at) ? " · " + str(cam.at) : ""), camChip = el("span", "chip"), camText = document.createTextNode(still);
+      add(box, img, add(camChip, el("i", "r"), camText));
+      var tv = liveOf(d.live);
+      if (tv) {
+        var watch = el("button", "go lv", "Watch live");
+        watch.type = "button";
+        watch.addEventListener("click", function () {
+          var f = box.querySelector("iframe");
+          if (f) { f.remove(); watch.textContent = "Watch live"; camText.textContent = still; return; }
+          box.insertBefore(liveFrame(tv), camChip);
+          watch.textContent = "Still picture";
+          camText.textContent = "Live · " + tv.name + (tv.by ? " · " + tv.by : "");
+        });
+        add(box, watch);
+      }
       add(s, box);
     }
     var stats = el("div", "a-stats"), deg = function (v) { return typeof v === "number" ? Math.round(v) + "°" : "—"; };

@@ -181,6 +181,7 @@ def assemble(
         "trains": trains or [],
         "camera": camera,
         "road": road,
+        "live": LIVE_TOWN,
         "missing": missing,
         "source": SOURCE,
     }
@@ -289,6 +290,21 @@ def kp_oval(kp: float) -> dict[str, Any]:
     rows = [[chance(lat)] * (BOX["east"] - BOX["west"] + 1) for lat in range(BOX["north"], BOX["south"] - 1, -1)]
     return {**BOX, "rows": rows, "here": chance(round(LAT)), "at": None, "estimate": True, "kp": round(kp, 1), "source": OVATION_SOURCE}
 
+
+# Live cameras: the owners' own YouTube streams with embedding allowed (checked 4 Dec 2026). The card plays them in
+# the owner's player, muted, only when tapped; nothing is copied or re-streamed.
+LIVE_TOWN: Final = {
+    "video": "LfY3ThzoXlw",
+    "name": "Santa Claus Village",
+    "by": "City of Rovaniemi",
+    "url": "https://www.youtube.com/watch?v=LfY3ThzoXlw",
+}
+LIVE_SKY: Final = {
+    "video": "wT8Zhh9MBEE",
+    "name": "Apukka Resort, Rovaniemi",
+    "by": "Apukka Resort",
+    "url": "https://www.youtube.com/watch?v=wT8Zhh9MBEE",
+}
 
 SPACE_LAYER: Final = "VIIRS_NOAA20_DayNightBand_At_Sensor_Radiance"
 SPACE_SOURCE: Final = {

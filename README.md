@@ -63,10 +63,10 @@ shows only what was asked.
 
 | Ask about | The card shows |
 |---|---|
-| The northern lights | Tonight's chance, best hours, Kp, cloud and moon, NOAA's live aurora oval as a heat map over Lapland (by day, tonight's band estimated from the Kp forecast), dark spots, "Find a tour for tonight" |
+| The northern lights | Tonight's chance, best hours, Kp, cloud and moon; one map with three views: NOAA's live aurora oval as a heat map (by day, tonight's band estimated from the Kp forecast), last night from space (NASA's night satellite picture), and a live sky camera; dark spots, "Find a tour for tonight" |
 | A stay | A plan day by day: tours with live prices and free places from each operator's own booking system, food, weather, the total, Book on each line |
 | Getting there | The cheapest and fastest flight with price and Book, the direct trains from Helsinki, the airport bus |
-| Right now | The road camera at Santa Claus Village, air and road temperature, daylight, the next trains in with their delay |
+| Right now | The road camera at Santa Claus Village with a Watch live video, air and road temperature, daylight, the next trains in with their delay |
 | The weather | Each day's high and low, sky, sun up, holidays, what to wear |
 | What travellers say | Tips from public pages, each with how many sites said it, its age and the links |
 | Free things to do | Ski tracks, trails and lean-tos on a map, from Finland's national register |
@@ -175,9 +175,9 @@ the organisers' permission. Its [README](voice-bridge/README.md) lists what was 
 [`src/atlas/`](src/atlas)) reuse parts of the owner's earlier travel app [Atlas](https://github.com/patrick25076/atlas)
 from October 2026, with the organisers' permission: the guarded Kiwi.com flight search, the sunrise maths, the
 Wikivoyage listing reader and the shape of the day plan. No Atlas key, database or stored data service is used.
-Data credits: flight quotes from Kiwi.com's public flight search; train times from Fintraffic / digitraffic.fi
+Data credits: flight quotes from Kiwi.com's public MCP server; train times from Fintraffic / digitraffic.fi
 (CC BY 4.0); weather from MET Norway (CC BY 4.0 and NLOD 2.0); sights and places to eat from Wikivoyage (CC BY-SA
-4.0); public holidays from Nager.Date (open source); usual temperatures from NASA POWER (open data, credit NASA
+4.0); public holidays from Nager.Date; usual temperatures from NASA POWER (open data, credit NASA
 POWER); the airport bus from the operator's own pages.
 
 ## For engineers
@@ -191,7 +191,13 @@ pnpm check                   # type check and build
 
 Data: each business's own website (via Keenable), © OpenStreetMap contributors, the Finnish company register
 (PRH), Statistics Finland via Aura, Lipas, Fintraffic Digitraffic (trains, road cameras, road weather, CC BY 4.0),
-the Finnish Meteorological Institute, MET Norway, NOAA SWPC, Kiwi.com, Wikivoyage (CC BY-SA 4.0). MIT licence.
+the Finnish Meteorological Institute, MET Norway, NOAA SWPC, NASA GIBS, Kiwi.com, Wikivoyage.
+
+The code is MIT. Data keeps its own licence: OpenStreetMap (ODbL), Fintraffic Digitraffic, FMI, Lipas, PRH and
+Statistics Finland (CC BY 4.0), MET Norway (CC BY 4.0, NLOD 2.0), Wikivoyage (CC BY-SA 4.0), NOAA (US public data).
+We acknowledge the use of imagery provided by services from NASA's Global Imagery Browse Services (GIBS), part of
+NASA's Earth Science Data and Information System (ESDIS). Live cameras play in their owners' own YouTube players
+(City of Rovaniemi, Apukka Resort); nothing is copied or re-streamed.
 
 <p align="center">
   <b>Patrick</b> · <b>Ioan</b> · <b>Travis</b> · <b>Daniel</b><br>

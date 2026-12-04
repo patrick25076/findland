@@ -35,6 +35,7 @@ def test_the_resource_is_listed_and_read_with_the_mcp_app_mime() -> None:
         assert r.mime_type == "text/html;profile=mcp-app" == cards.MIME
         assert r.meta == cards.CONTENT_META and r.meta["ui"]["prefersBorder"] is False
         assert r.meta["ui"]["csp"]["resourceDomains"] == r.meta["openai/widgetCSP"]["resource_domains"] == list(cards.IMAGES)
+        assert r.meta["ui"]["csp"]["frameDomains"] == r.meta["openai/widgetCSP"]["frame_domains"] == list(cards.FRAMES)
         page, meta = cards.read(cards.uri(kind)) or ("", {})
         assert f'"kind":"{kind}"' in page and meta == cards.CONTENT_META
 
@@ -54,6 +55,8 @@ def test_the_card_loads_only_the_declared_map_tiles_and_does_the_handshake() -> 
     assert "@import" not in page and "<link" not in page and "fetch(" not in page and "XMLHttpRequest" not in page
     tile_hosts = set(re.findall(r'return "(https://[a-z.]+)/', page))
     assert tile_hosts == set(cards.TILES + cards.SPACE) == {"https://tile.openstreetmap.org", "https://gibs.earthdata.nasa.gov"}
+    frame_hosts = set(re.findall(r'\.src = "(https://[a-z.-]+)/', page))
+    assert frame_hosts == set(cards.FRAMES) == {"https://www.youtube-nocookie.com"}  # the only page a card frames
     for step in ("ui/initialize", "ui/notifications/initialized", "ui/notifications/size-changed", "ui/notifications/tool-result"):
         assert step in page
     assert '"2026-01-26"' in page

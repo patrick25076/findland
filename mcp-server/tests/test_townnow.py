@@ -117,3 +117,15 @@ def test_the_space_view_is_last_nights_pass() -> None:
     assert space_view(datetime(2026, 12, 4, 10, 0, tzinfo=UTC))["date"] == "2026-12-04"
     assert space_view(datetime(2026, 12, 4, 3, 0, tzinfo=UTC))["date"] == "2026-12-03"  # tonight's pass is not in yet
     assert space_view(datetime(2026, 12, 4, 10, 0, tzinfo=UTC))["layer"] == SPACE_LAYER
+
+
+async def test_the_now_and_aurora_answers_carry_an_owners_live_camera() -> None:
+    from findland_mcp.fixtures import FakeUpstream
+    from findland_mcp.tools import FindLand
+    from findland_mcp.townnow import FakeLive, FakeSky
+
+    f = FindLand(FakeUpstream(), live=FakeLive(), sky=FakeSky())
+    now, sky = await f.call("town_now", {}), await f.call("aurora_outlook", {})
+    for env in (now, sky):
+        live = (env.data or {})["live"]
+        assert len(live["video"]) == 11 and live["url"].endswith(live["video"]) and live["by"]

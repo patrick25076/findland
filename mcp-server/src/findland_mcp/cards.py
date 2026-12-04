@@ -24,7 +24,7 @@ from findland_mcp.contracts import Kind
 
 EXTENSION: Final = "io.modelcontextprotocol/ui"
 MIME: Final = "text/html;profile=mcp-app"
-VERSION: Final = 11
+VERSION: Final = 12
 KINDS: Final[tuple[Kind, ...]] = ("comparison", "business", "booking", "aurora", "places", "now", "trip", "plan", "tips", "weather")
 OLD: Final = re.compile(r"ui://findland/(comparison|business|booking|aurora|places|now|trip|plan|tips|weather)-v\d+\.html")
 TEMPLATE: Final = (Path(__file__).parent / "card.html").read_text(encoding="utf-8")
@@ -89,9 +89,10 @@ CAMERAS: Final = ("https://weathercam.digitraffic.fi",)
 FONTS: Final = ("https://findland.app",)  # Newsreader and Geist, the site's own text fonts
 SPACE: Final = ("https://gibs.earthdata.nasa.gov",)  # NASA's night-time satellite tiles on the aurora map
 IMAGES: Final = TILES + CAMERAS + FONTS + SPACE
+FRAMES: Final = ("https://www.youtube-nocookie.com",)  # live cameras in the owners' own YouTube player, on a tap
 CONTENT_META: Final = {
-    "ui": {"prefersBorder": False, "csp": {"resourceDomains": list(IMAGES)}},
-    "openai/widgetCSP": {"connect_domains": [], "resource_domains": list(IMAGES)},
+    "ui": {"prefersBorder": False, "csp": {"resourceDomains": list(IMAGES), "frameDomains": list(FRAMES)}},
+    "openai/widgetCSP": {"connect_domains": [], "resource_domains": list(IMAGES), "frame_domains": list(FRAMES)},
 }
 
 
