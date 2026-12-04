@@ -2,6 +2,8 @@ import { createHash, randomUUID } from "node:crypto";
 import type { BookingRequest } from "@/contracts/booking-request";
 import type { Door } from "@/contracts/door";
 import type { Fact } from "@/contracts/fact";
+import { operatorFor } from "@/availability/operators";
+import { engineView } from "@/engines/engines";
 import type { FindCache } from "@/find/fast-find";
 import bookingPass from "../../data/towns/rovaniemi.tours.booking.json";
 
@@ -60,6 +62,17 @@ function howTheyBook(door: Door) {
 }
 
 function bookingLink(door: Door) {
+  // First choice (engine1): the exact address where a guest books, read from the booking system on their own site.
+  const engine = engineView(door.id);
+  if (web(engine.bookUrl) && engine.bookingEngineDetail) {
+    return {
+      url: engine.bookUrl!,
+      what: `where a guest books on their own site${engine.bookingEngine ? ` (${engine.bookingEngine})` : ""}`,
+      bookingEngine: engine.bookingEngine,
+      source: engine.bookingEngineDetail.source,
+      readAt: engine.bookingEngineDetail.readAt,
+    };
+  }
   const pass = EVIDENCE[door.id];
   if (web(pass?.bookingUrl) && pass.bookingMethod === door.bookingMethod) {
     return { url: pass.bookingUrl!, what: "their own booking page", source: pass.sourceUrl ?? pass.bookingUrl!, readAt: pass.at };
@@ -110,6 +123,12 @@ function price(door: Door, what: string) {
 function nextStep(door: Door, req: Pick<BookingRequest, "what" | "when" | "partySize">, link?: { url: string }, phone?: Sourced, email?: Sourced) {
   const ask = `"${req.what}" for ${req.partySize} on ${req.when.slice(0, 10)}`;
   const until = "Nothing is reserved until the traveller finishes it with the business.";
+  // book1 can read this operator's calendar: the assistant checks the date first and uses the page it returns.
+  if (operatorFor(door.id)) {
+    const args = `businessId "${door.id}", date "${req.when.slice(0, 10)}", people ${req.partySize} and offer "${req.what}"`;
+    const after = link ? `If the check cannot be read, open ${link.url} and book ${ask} there.` : "If the check cannot be read, use their website.";
+    return `Call check_availability with ${args}: it reads their calendar now and returns bookingUrl, the page to book on. Give the traveller that page. ${after} ${until}`;
+  }
   if (link && door.bookingMethod === "form") return `Open ${link.url} and send their form for ${ask}. ${until}`;
   if (link) return `Open ${link.url} and book ${ask} there. ${until}`;
   if (door.bookingMethod === "online" && web(door.website)) {
@@ -135,6 +154,10 @@ export function planFor(door: Door, req?: Pick<BookingRequest, "what" | "when" |
     summary: `${door.name} takes bookings ${METHOD_WORDS[how.method] ?? METHOD_WORDS.unknown}. Findland does not contact it: the traveller books directly.`,
     howTheyBook: how,
     bookingLink: link,
+    // The booking system their own site uses, when engine1 saw one.
+    bookingEngine: engineView(door.id).bookingEngine,
+    // True when check_availability can read this business's calendar.
+    liveCheck: Boolean(operatorFor(door.id)),
     phone,
     email,
     website: web(door.website),
@@ -161,7 +184,9 @@ export function makePlan(door: Door, req: BookingRequest, now = new Date()) {
     ...core,
     nextStep: core.nextStep ?? "",
     price: price(door, req.what),
-    availability: AVAILABILITY,
+    availability: operatorFor(door.id)
+      ? "Free places on that date were not checked for this plan. This business has a live check: call check_availability with this doorId as businessId and the date."
+      : AVAILABILITY,
     request: { what: req.what, when: req.when, partySize: req.partySize, guestName: req.guestName },
     madeAt: now.toISOString(),
   };

@@ -48,6 +48,9 @@ false is said, but the guest does not see the plan yet.
 | `howTheyBook.source`, `.readAt` | url, ISO time, optional | the page that sentence was read on, and when |
 | `howTheyBook.thin` | string, optional | present when the data is thin: say this sentence, do not guess |
 | `bookingLink` | `{ url, what, source, readAt }`, optional | their own booking page, or the page where booking is offered (`what` says which) |
+| `bookingLink.bookingEngine` | string, optional | added later on 4 December: the link now comes first from engine1's file, with the system's name, e.g. "FareHarbor" |
+| `bookingEngine` | string, optional | the booking system their own site uses, when one was seen |
+| `liveCheck` | boolean | true when `check_availability` can read this business's calendar. Then `nextStep` starts "Call check_availability with businessId ..." and a card can show "Check the date" before "Book on their site" |
 | `phone`, `email` | `{ value, source, readAt }` or `{ value, thin }`, optional | public contact with the page it was read on |
 | `website` | url, optional | |
 
