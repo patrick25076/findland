@@ -28,6 +28,7 @@ Kind = Literal[
     "price",
     "table",
     "answer",
+    "board",
     "text",
 ]
 

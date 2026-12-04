@@ -156,7 +156,7 @@ ORDER: Final = ("sent_to_owner", "confirmed", "in_window", "charged")
 
 
 class FakeUpstream:
-    """The FindLand app's five tools, in memory. `fail_next` makes the next call fail as given (tests)."""
+    """The FindLand app's tools, in memory. `fail_next` makes the next call fail as given (tests)."""
 
     def __init__(self, businesses: list[dict[str, Any]] | None = None, *, mode: Literal["live", "fixture"] = "fixture") -> None:
         self.businesses = {d["doorId"]: d for d in (businesses if businesses is not None else BUSINESSES)}

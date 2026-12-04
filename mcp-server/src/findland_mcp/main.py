@@ -4,9 +4,11 @@ Run: `uv run uvicorn --factory findland_mcp.main:app --port 8080`. Hosts the ser
 address and this machine; any other Host is refused.
 """
 
+import asyncio
 import os
 from collections.abc import AsyncIterator
 from contextlib import asynccontextmanager
+from datetime import datetime
 from typing import Final
 from urllib.parse import urlsplit
 
@@ -25,9 +27,11 @@ from findland_mcp.agentui import AgentUI
 from findland_mcp.aura import Context, FakeContext, OpenData
 from findland_mcp.config import VERSION, Settings, from_env
 from findland_mcp.discovery import Discovery
+from findland_mcp.feeds import Feeds
 from findland_mcp.fixtures import FakeUpstream
 from findland_mcp.limits import Limiter
 from findland_mcp.log import emit
+from findland_mcp.rank import HELSINKI
 from findland_mcp.receipts import Receipts, Signer
 from findland_mcp.rest import Rest
 from findland_mcp.server import build_server
@@ -73,6 +77,7 @@ def app(settings: Settings | None = None, upstream: Upstream | None = None) -> S
         context = FakeContext() if cfg.fixture else OpenData(aura_url=cfg.aura_url, timeout=cfg.public_data_wait)
     live = FakeLive() if cfg.fixture else Digitraffic()
     sky = FakeSky() if cfg.fixture else Ovation()
+    feeds = Feeds.fake() if cfg.fixture else Feeds.live(transit_key=cfg.transit_key)
     findland = FindLand(
         up,
         handler_timeout=cfg.handler_timeout,
@@ -82,6 +87,7 @@ def app(settings: Settings | None = None, upstream: Upstream | None = None) -> S
         context_wait=cfg.public_data_wait,
         live=live,
         sky=sky,
+        feeds=feeds,
     )
     server = build_server(findland)
     mcp_app = server.streamable_http_app(
@@ -119,8 +125,11 @@ def app(settings: Settings | None = None, upstream: Upstream | None = None) -> S
     @asynccontextmanager
     async def lifespan(_: Starlette) -> AsyncIterator[None]:
         emit("config.resolved", cfg.public_view())
+        warm = asyncio.create_task(feeds.warm(datetime.now(HELSINKI).date()))  # events, sights and parks, read once
         async with server.session_manager.run():
             yield
+        if not warm.done():
+            warm.cancel()
         if isinstance(up, HttpUpstream):
             await up.aclose()
         if isinstance(context, OpenData):
@@ -129,6 +138,7 @@ def app(settings: Settings | None = None, upstream: Upstream | None = None) -> S
             await live.aclose()
         if isinstance(sky, Ovation):
             await sky.aclose()
+        await feeds.aclose()
 
     routes: list[BaseRoute] = [
         Route("/healthz", healthz, methods=["GET", "HEAD"]),

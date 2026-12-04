@@ -35,9 +35,20 @@ use (`make tunnel` does this for its own address).
 
 ## Tools
 
-`find_businesses(query, town?, when?, party_size?)`, `get_business(id, when?)`,
-`request_booking(business_id, what, when, party_size, guest_name, idempotency_key?, area?)`, `get_booking(id)`,
-`answer_offer(id, accept)`, `cancel_booking(id)`.
+Every FindLand tool, at one address (`/mcp/server-card` lists them all). One question, one tool, one card.
+
+| Group | Tools |
+|---|---|
+| Find and book | `find_businesses`, `get_business`, `recommend`, `compare_offers`, `ask_business`, `check_availability`, `get_availability`, `price_outlook`, `request_booking`, `get_booking`, `answer_offer`, `cancel_booking` |
+| Booked for you in a cloud browser (team pass) | `book_for_me`, `get_booking_run`, `confirm_booking_run`, `cancel_booking_run` |
+| A trip | `plan_weekend`, `get_there`, `local_conditions`, `local_tips` |
+| The town now | `town_now`, `town_signals`, `aurora_outlook`, `aurora_spot` |
+| Out and about | `find_outdoor_places`, `whats_on`, `sights_near`, `nature_near`, `bus_route` |
+
+The connector reads some open data itself (`townnow.py`, `fmi.py`, `events.py`, `sights.py`, `nature.py`,
+`transit.py`, bundled in `feeds.py`); the rest comes from the FindLand app's MCP. An app tool this server has no
+name for yet is offered as it is, with the app's own hints, the minute it ships. Days in plain words ("Friday
+morning") are read for searches and checks only; a booking request always needs the exact time.
 
 Every answer: a text that is complete on its own in plain sentences (first line the outcome), the envelope as JSON
 text, and `structuredContent` (`{ok, type, mode, say, data, refusal, request_id}`), published as every tool's
@@ -105,10 +116,13 @@ Public transport routes (Digitransit) are not added: its API needs a key.
 
 ## Cards
 
-One `card.html` draws three kinds from the envelope's `type`: `comparison` (find_businesses), `business`
-(get_business) and `booking` (request_booking, get_booking, answer_offer, cancel_booking), at
-`ui://findland/{kind}-v4.html` (an older version asked for gets the current card). A waiting booking card also follows itself by calling `get_booking` every 6 s (at
-most 10 minutes) when the host lets a card call tools. Card buttons send the person's own words with `ui/message`
+One `card.html` draws every kind from the envelope's `type`, at `ui://findland/{kind}-v{VERSION}.html` (an older
+version asked for gets the current card): `comparison`, `business`, `booking`, `aurora`, `places`, `now`, `trip`,
+`plan`, `tips`, `weather`, `run`, `pick`, `spot`, `slots`, `price`, `table`, `answer` and `board`. The board
+(`board.py`) is one card for many answers: a headline, tags, a map of numbered places, rows with links and credited
+photos, and the sources. Each source fills what it has, and an app tool with no card of its own gets a board built
+from any list of named things in its answer. A waiting booking card also follows itself by calling `get_booking`
+every 6 s (at most 10 minutes) when the host lets a card call tools. Card buttons send the person's own words with `ui/message`
 (the assistant confirms and calls the tool); nothing books from a card. Bump `VERSION` in `cards.py` on every card
 change, and re-add the connector in each host after a bump.
 
@@ -139,6 +153,7 @@ Every value is read once at start (`config.py`). A bad one stops the server with
 | `FINDLAND_AURA_MCP` | `https://aura.futuai.fi/mcp` | Aura's MCP, for the forecast |
 | `FINDLAND_PUBLIC_DATA_WAIT` | 4 s | the longest a business card waits for public data |
 | `FINDLAND_READ_TIMEOUT` / `_WRITE_TIMEOUT` / `_HANDLER_TIMEOUT` | 10 / 20 / 50 s | one upstream try < the handler < the host; a write starts only with 8 s of the handler left |
+| `DIGITRANSIT_KEY` | unset: `bus_route` says the planner is off | Digitransit's subscription key (secret), from portal-api.digitransit.fi |
 | `PORT` | 8080 | set by Railway |
 
 Make a receipt key: `python3 -c "import os,base64;print(base64.b64encode(os.urandom(32)).decode())"`, paste it
@@ -202,6 +217,10 @@ result names is on the reserved `.example` domain (the FindLand app's sample bus
 
 - [Aura](https://github.com/trotor/aura), MIT licence, by Tero Rönkkö / Futuai Oy: Finland's open data over MCP.
   We call its public server for the weather forecast and used its catalogue to find the PRH search.
-- Data: Finnish Patent and Registration Office (PRH) open data, CC BY 4.0; Finnish Meteorological Institute open
-  data, CC BY 4.0.
+- Data: Finnish Patent and Registration Office (PRH), CC BY 4.0; Finnish Meteorological Institute (weather, snow,
+  magnetometers), CC BY 4.0; Fintraffic Digitraffic, CC BY 4.0; NOAA SWPC (US public data); NASA GIBS imagery;
+  SYKE and Metsähallitus protected areas, CC BY 4.0; Digitransit, CC BY 4.0 (© Digitransit 2026, with the time read); Wikidata, CC0,
+  and Wikimedia Commons photos, each shown with its author and licence; OpenStreetMap tiles, ODbL. Visit Rovaniemi
+  events appear only as names, dates and links to their pages, read with a 5 s pause between pages as their
+  robots.txt asks.
 - [MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk), MIT.

@@ -70,6 +70,9 @@ shows only what was asked.
 | The weather | Each day's high and low, sky, sun up, holidays, what to wear |
 | What travellers say | Tips from public pages, each with how many sites said it, its age and the links |
 | Free things to do | Ski tracks, trails and lean-tos on a map, from Finland's national register |
+| What's on | Events on the coming days from Visit Rovaniemi's calendar: name, date, place and a link to each event's page |
+| Sights and nature | Museums, landmarks and viewpoints near you on a map with credited photos (Wikidata, Wikimedia Commons); national parks and reserves within reach (SYKE) |
+| Getting around | The next buses between the airport, the centre, the station and Santa Claus Village (Digitransit); roads, weather warnings and the line 8 bus right now |
 | A business | The best matches with **Ask the owner**, every fact linked to its own page, and the booking moving from Asked to Credit; a business we do not ask for you gets **Book** on its own booking page |
 
 <p align="center">
@@ -194,7 +197,10 @@ Data: each business's own website (via Keenable), © OpenStreetMap contributors,
 the Finnish Meteorological Institute, MET Norway, NOAA SWPC, NASA GIBS, Kiwi.com, Wikivoyage.
 
 The code is MIT. Data keeps its own licence: OpenStreetMap (ODbL), Fintraffic Digitraffic, FMI, Lipas, PRH and
-Statistics Finland (CC BY 4.0), MET Norway (CC BY 4.0, NLOD 2.0), Wikivoyage (CC BY-SA 4.0), NOAA (US public data).
+Statistics Finland (CC BY 4.0), MET Norway (CC BY 4.0, NLOD 2.0), Wikivoyage (CC BY-SA 4.0), NOAA (US public data),
+SYKE and Metsähallitus protected areas (CC BY 4.0), Digitransit (CC BY 4.0, © Digitransit 2026), Wikidata (CC0). Each Wikimedia Commons
+photo is shown with its author and licence. Visit Rovaniemi events appear only as names, dates and links to their pages;
+their text and photos stay theirs.
 We acknowledge the use of imagery provided by services from NASA's Global Imagery Browse Services (GIBS), part of
 NASA's Earth Science Data and Information System (ESDIS). Live cameras play in their owners' own YouTube players
 (City of Rovaniemi, Apukka Resort); nothing is copied or re-streamed.

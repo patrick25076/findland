@@ -39,6 +39,8 @@ class Settings:
     proxy_key: str | None = field(default=None, repr=False)
     # Base64 of a 32-byte Ed25519 seed for receipts. Unset: a key is made at start (ephemeral) and said so.
     receipt_key: str | None = field(default=None, repr=False)
+    # Digitransit's subscription key for bus_route (DIGITRANSIT_KEY). Unset: bus_route says the planner is off.
+    transit_key: str | None = field(default=None, repr=False)
     # A JSON-lines file receipts are kept in, so a restart keeps them (a Railway volume). Unset: memory only.
     receipts_path: str | None = None
     # Tool calls that reach the FindLand app, per client IP per minute, and for everyone together.
@@ -70,6 +72,7 @@ class Settings:
             "tool_rate": self.tool_rate,
             "listing_rate": self.listing_rate,
             "public_data": self.public_data,
+            "transit_key": bool(self.transit_key),
         }
 
 
@@ -137,6 +140,7 @@ def from_env(env: Mapping[str, str] | None = None) -> Settings:
         upstream_token=env.get("FINDLAND_UPSTREAM_TOKEN") or None,
         proxy_key=env.get("FINDLAND_PROXY_KEY") or None,
         receipt_key=_seed(env),
+        transit_key=(env.get("DIGITRANSIT_KEY") or "").strip() or None,
         receipts_path=env.get("FINDLAND_RECEIPTS_PATH") or None,
         tool_rate=_number(env, "FINDLAND_TOOL_RATE", 60),
         tool_total=_number(env, "FINDLAND_TOOL_TOTAL", 600),

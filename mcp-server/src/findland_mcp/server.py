@@ -1,4 +1,4 @@
-"""The MCP server assistants connect to: five tools, three cards, stateless Streamable HTTP at /mcp.
+"""The MCP server assistants connect to: every FindLand tool with its card, stateless Streamable HTTP at /mcp.
 
 Built on the low-level `mcp` 2.3.0 Server. Every answer is one sentence-led text, the envelope again as JSON text for clients that read text only,
 and `structuredContent`.
@@ -39,7 +39,10 @@ INSTRUCTIONS: Final = (
     "person asks for them. The aurora or the sky tonight, aurora_outlook; what it is like there now, town_now; how to "
     "get there, get_there (only with a starting city); the weather and what to wear, local_conditions; a plan for their "
     "stay, plan_weekend; what travellers say, local_tips; free things to do outdoors or 'what can I do there', "
-    "find_outdoor_places, once; which one to book, recommend; prices across town, compare_offers. Find a tour or a "
+    "find_outdoor_places, once; which one to book, recommend; prices across town, compare_offers; events on the "
+    "coming days, whats_on; sights near a spot, sights_near; national parks and nature reserves, nature_near; a bus "
+    "between the airport, the centre, the station and Santa Claus Village, bus_route; roads, weather warnings and "
+    "the line 8 bus right now, town_signals. Find a tour or a "
     "local business: find_businesses. "
     "To book: when the person gives the team's pass or asks FindLand to book on the business's own page, call "
     "book_for_me with the pass and let its card follow the run; call confirm_booking_run only after the person says "
@@ -97,7 +100,7 @@ def listed_tools() -> list[Tool]:
 
 def extra_tool(x: dict[str, Any]) -> Tool:
     """An app tool offered as it is, with its own hints and a plain text answer until it gets its own card."""
-    card = EXTRA_CARDS.get(x["name"])  # a booking run's card follows it with get_booking_run
+    card = EXTRA_CARDS.get(x["name"], "board")  # a booking run's card follows it with get_booking_run; others a board
     return Tool(
         name=x["name"],
         title=x["title"],

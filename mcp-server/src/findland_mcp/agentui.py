@@ -58,6 +58,16 @@ def route_text(text: str, now: datetime | None = None) -> tuple[str, dict[str, A
             return "get_there", {"origin": m.group(1).strip()}
     if re.search(r"get there|get to rovaniemi|flight|fly to", low):
         return "get_there", {"origin": "Helsinki"}
+    if re.search(r"what'?s on|\bevents?\b|concert|festival|market", low):
+        return "whats_on", {}
+    if re.search(r"national park|nature reserve|wilderness", low):
+        return "nature_near", {}
+    if re.search(r"\bsights?\b|museum|landmark|sightseeing", low):
+        return "sights_near", {}
+    if re.search(r"\bbus\b", low):
+        return "bus_route", {"origin": "airport", "destination": "centre"}
+    if re.search(r"road|traffic|warning", low):
+        return "town_signals", {}
     if re.search(r"right now|webcam|camera|\blive\b", low):
         return "town_now", {}
     if re.search(r"weather|temperature|forecast|what to wear|how cold", low):

@@ -147,7 +147,7 @@ async def test_every_app_tool_is_offered_with_its_own_hints_but_never_payments()
     await f.call("book_for_me", {"business": "door-demo-aurora"})
     assert up.calls[-1][0] == "book_for_me" and up.calls[-1][2] is True  # a write is sent once, never retried
     env = await f.call("local_events", {"days": 3})
-    assert env.ok and env.type == "text" and env.say == "3 events in the next 3 days."
+    assert env.ok and env.type == "board" and env.say == "3 events in the next 3 days."  # a card-less app tool gets a board
     pay = await f.call("findland_pass", {})
     assert not pay.ok and pay.refusal is not None and pay.refusal.code == "INPUT_INVALID"
     huge = await f.call("local_events", {"x": "a" * 20_000})

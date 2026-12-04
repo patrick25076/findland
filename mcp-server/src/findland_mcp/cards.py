@@ -24,7 +24,7 @@ from findland_mcp.contracts import Kind
 
 EXTENSION: Final = "io.modelcontextprotocol/ui"
 MIME: Final = "text/html;profile=mcp-app"
-VERSION: Final = 16
+VERSION: Final = 17
 KINDS: Final[tuple[Kind, ...]] = (
     "comparison",
     "business",
@@ -43,9 +43,10 @@ KINDS: Final[tuple[Kind, ...]] = (
     "price",
     "table",
     "answer",
+    "board",
 )
 OLD: Final = re.compile(
-    r"ui://findland/(comparison|business|booking|aurora|places|now|trip|plan|tips|weather|run|pick|spot|slots|price|table|answer)-v\d+\.html"
+    r"ui://findland/(comparison|business|booking|aurora|places|now|trip|plan|tips|weather|run|pick|spot|slots|price|table|answer|board)-v\d+\.html"
 )
 TEMPLATE: Final = (Path(__file__).parent / "card.html").read_text(encoding="utf-8")
 SLOT: Final = '<script id="findland-card" type="application/json">{}</script>'
@@ -75,6 +76,10 @@ TITLES: Final[dict[str, tuple[str, str]]] = {
     "price": ("Price over time", "What a tour cost before, from the operator's own page: the price now and a small history line."),
     "table": ("Prices across town", "Every business that sells one kind of tour, with its price per adult, cheapest first."),
     "answer": ("Their answer", "A business's own answer to one question, quoted from its page with the source."),
+    "board": (
+        "FindLand",
+        "One card for many answers: a headline, tags, a map of numbered places, a list with links and credited photos, and the sources.",
+    ),
     "now": ("Rovaniemi right now", "The live road camera at Santa Claus Village, the temperature, daylight and the next trains in."),
 }
 WAITING: Final = {
@@ -95,6 +100,7 @@ WAITING: Final = {
     "price": "Reading past prices.",
     "table": "Comparing prices.",
     "answer": "Reading their pages.",
+    "board": "Reading the sources.",
 }
 
 
@@ -122,7 +128,8 @@ TILES: Final = ("https://tile.openstreetmap.org",)
 CAMERAS: Final = ("https://weathercam.digitraffic.fi",)
 FONTS: Final = ("https://findland.app",)  # Newsreader and Geist, the site's own text fonts
 SPACE: Final = ("https://gibs.earthdata.nasa.gov",)  # NASA's night-time satellite tiles on the aurora map
-IMAGES: Final = TILES + CAMERAS + FONTS + SPACE
+PHOTOS: Final = ("https://upload.wikimedia.org",)  # Wikimedia Commons photos on the sights board, each credited
+IMAGES: Final = TILES + CAMERAS + FONTS + SPACE + PHOTOS
 FRAMES: Final = ("https://www.youtube-nocookie.com",)  # live cameras in the owners' own YouTube player, on a tap
 CONTENT_META: Final = {
     "ui": {"prefersBorder": False, "csp": {"resourceDomains": list(IMAGES), "frameDomains": list(FRAMES)}},

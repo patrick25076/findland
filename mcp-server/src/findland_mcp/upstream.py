@@ -86,7 +86,7 @@ Outcome = Reply | Failed
 
 
 class Upstream(Protocol):
-    """The FindLand app's five tools, by their names there."""
+    """The FindLand app's tools, by their names there."""
 
     @property
     def mode(self) -> Literal["live", "fixture"]: ...

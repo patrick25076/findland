@@ -186,6 +186,12 @@ filter:invert(1) hue-rotate(180deg) brightness(.78) contrast(.92) saturate(.45)}
 iframe.live,div.live{position:absolute;inset:0;width:100%;height:100%;border:0;z-index:3;background:#000}
 div.live{display:grid;place-items:center;background:radial-gradient(ellipse at 50% 60%,rgba(127,231,190,.16),#06080d 70%)}
 .live-in{display:grid;justify-items:center;gap:10px;text-align:center}
+.board .spots li.sp-sub>span{flex:1 1 auto;min-width:0;white-space:normal;overflow-wrap:anywhere}
+.strip{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:8px;margin:4px 0 12px}
+.strip figure{margin:0;display:grid;gap:4px;min-width:0}
+.strip img{width:100%;aspect-ratio:4/3;object-fit:cover;background:var(--mist);display:block}
+.strip figcaption{font:400 11px/1.3 var(--f-ui);color:var(--faint);overflow-wrap:anywhere}
+.strip figcaption a{color:inherit}
 .slot-row{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 12px}
 .pk-price.big{font-size:40px}
 .spark{display:block;width:100%;height:auto;margin:6px 0 10px}
@@ -943,6 +949,12 @@ html[data-mode=fullscreen] .map,html[data-mode=fullscreen] .map.wide{height:min(
     add(stats, stat(typeof num.cloudPercent === "number" ? num.cloudPercent + "%" : "—", "Cloud"));
     add(stats, stat(typeof num.moonLitPercent === "number" ? num.moonLitPercent + "%" : "—", "Moon"));
     add(s, stats);
+    var mag = obj(d.magnetic), LEVEL = { quiet: "quiet", active: "active: aurora likely if the sky is dark and clear", strong: "strong: look up now if it is dark" };
+    if (LEVEL[str(mag.level)] && str(mag.station)) {  // FMI's magnetometer: is the aurora active near Rovaniemi right now
+      add(s, el("p", "r-small", "Magnetic field at " + str(mag.station) + (typeof mag.km === "number" ? " (" + mag.km + " km away)" : "") + " now: " + LEVEL[str(mag.level)] + (typeof mag.change === "number" ? " · " + Math.round(mag.change) + " nT in the last hour" : "") + "."));
+      var mv = arr(mag.series).filter(function (v) { return typeof v === "number" && isFinite(v); });
+      if (mv.length >= 2) add(s, sparkValues(mv, "2 h ago", "now"));
+    }
     if (arr(oval.rows).length && typeof d.lat === "number" && typeof d.lng === "number") {
       var m = tileMap(s, { box: { north: 71.5, south: 63.5, west: 14, east: 36 } }, "wide");
       heat(m, oval);
@@ -1115,7 +1127,8 @@ html[data-mode=fullscreen] .map,html[data-mode=fullscreen] .map.wide{height:min(
     }
     var stats = el("div", "a-stats"), deg = function (v) { return typeof v === "number" ? Math.round(v) + "°" : "—"; };
     add(stats, stat(deg(road.air_c), "Air"));
-    add(stats, stat(deg(road.road_c), "Road"));
+    var snow = obj(d.snow);  // FMI's snow depth, when it answered; else the road surface temperature
+    add(stats, typeof snow.cm === "number" ? stat(snow.cm + " cm", "Snow") : stat(deg(road.road_c), "Road"));
     add(stats, stat(light.sunrise ? light.sunrise + "–" + light.sunset : Number(light.minutes) === 0 ? "None" : "—", "Daylight"));
     add(stats, stat(light.sunrise ? hm(light.minutes) : "—", "Of sun"));
     add(s, stats);
@@ -1541,7 +1554,82 @@ html[data-mode=fullscreen] .map,html[data-mode=fullscreen] .map.wide{height:min(
     if (str(also.answer)) add(s, el("p", "r-small", "Elsewhere on their site: " + str(also.answer)));
   }
 
-  var RENDER = { comparison: contents, business: feature, booking: dateline, aurora: aurora, places: places, now: nowCard, trip: trip, plan: plan, tips: tips, weather: weather, run: runCard, pick: pickCard, spot: spotCard, slots: slotsCard, price: priceCard, table: tableCard, answer: answerCard };
+  // ---------- board: one card for many answers (board.py builds the shape) ----------
+  function sparkValues(values, from, to) {
+    var ns = "http://www.w3.org/2000/svg", W = 560, H = 56, svg = document.createElementNS(ns, "svg");
+    var lo = Math.min.apply(null, values), hi = Math.max.apply(null, values), n = values.length;
+    svg.setAttribute("viewBox", "0 0 " + W + " " + (H + 18));
+    svg.setAttribute("class", "spark");
+    var pts = values.map(function (v, i) { return [8 + i / (n - 1) * (W - 16), hi > lo ? 6 + (hi - v) / (hi - lo) * (H - 12) : H / 2]; });
+    var pl = document.createElementNS(ns, "polyline");
+    pl.setAttribute("points", pts.map(function (q) { return q[0].toFixed(1) + "," + q[1].toFixed(1); }).join(" "));
+    svg.appendChild(pl);
+    [[from, "start", 4], [to, "end", W - 4]].forEach(function (k) {
+      if (!k[0]) return;
+      var t = document.createElementNS(ns, "text");
+      t.setAttribute("x", String(k[2])); t.setAttribute("y", String(H + 14)); t.setAttribute("text-anchor", k[1]);
+      t.textContent = k[0];
+      svg.appendChild(t);
+    });
+    return svg;
+  }
+  function boardCard(env) {
+    var d = obj(env.data), b = obj(d.board), s = sheet("board");
+    add(s, add(el("div", "a-head"), el("h1", "a-night", str(b.title) || "FindLand"), el("span", "a-place", str(b.place))));
+    var rows = arr(b.rows).map(obj).filter(function (r) { return str(r.title); });
+    if (!str(b.title)) { add(s, el("p", "a-line", str(env.say) || "No answer.")); return; }
+    if (str(b.what)) add(s, el("p", "r-what", str(b.what)));
+    var big = obj(b.big);
+    if (str(big.value)) add(s, add(el("p", "pk-price big"), document.createTextNode(str(big.value)), el("span", "", " " + str(big.label))));
+    var chips = arr(b.chips).map(str).filter(Boolean);
+    if (chips.length) { var cr = el("div", "slot-row"); chips.forEach(function (c) { add(cr, el("span", "tag", c)); }); add(s, cr); }
+    var sp = obj(b.spark), vals = arr(sp.values).filter(function (v) { return typeof v === "number" && isFinite(v); });
+    if (vals.length >= 2) add(s, sparkValues(vals, str(sp.from), str(sp.to)));
+    var pts = arr(b.points).map(obj).filter(function (p) { return typeof p.lat === "number" && typeof p.lng === "number"; });
+    if (pts.length) {
+      var m = tileMap(s, { points: pts }, "wide");
+      pts.forEach(function (p) { m.mark({ lat: p.lat, lng: p.lng, name: str(p.name) }, typeof p.n === "number" ? p.n : 0); });
+      var x = expandButton();
+      if (x) add(m.box, x);
+    }
+    var seen = {}, shots = rows.filter(function (r) {  // one picture once, even when two places share it
+      var u = str(obj(r.photo).url);
+      if (!/^https:\/\/upload\.wikimedia\.org\//.test(u) || seen[u]) return false;
+      return (seen[u] = true);
+    }).slice(0, 4);
+    if (shots.length) {
+      var strip = el("div", "strip");
+      shots.forEach(function (r) {
+        var ph = obj(r.photo), f = el("figure"), img = el("img");
+        img.alt = str(r.title); img.decoding = "async"; img.referrerPolicy = "no-referrer";
+        img.onerror = function () { f.remove(); };
+        img.src = str(ph.url);
+        var cap2 = add(el("figcaption"), document.createTextNode((typeof r.n === "number" ? r.n + ". " : "") + str(r.title) + " · "));
+        add(cap2, /^https:\/\//.test(str(ph.page)) ? link("Photo: " + str(ph.credit), str(ph.page)) : el("span", "", "Photo: " + str(ph.credit)));
+        add(strip, add(f, img, cap2));
+      });
+      add(s, strip);
+    }
+    if (rows.length) {
+      var ol = el("ol", "spots");
+      rows.forEach(function (r) {
+        var url = str(r.url), go = /^https:\/\//.test(url);
+        var name = add(el("b"));
+        if (typeof r.n === "number") add(name, el("span", "n", String(r.n)));
+        name.appendChild(document.createTextNode(str(r.title)));
+        var li = add(el("li", go ? "tap" : ""), name, el("span", "", str(r.right)));
+        if (go) li.addEventListener("click", function () { openLink(url); });
+        add(ol, li);
+        if (str(r.sub)) add(ol, add(el("li", "sp-sub"), el("span", "", str(r.sub))));
+      });
+      add(s, ol);
+    }
+    if (str(b.note)) add(s, el("p", "r-small", str(b.note)));
+    var src = sources(arr(b.sources).map(obj));
+    if (src) add(s, src);
+  }
+
+  var RENDER = { board: boardCard, comparison: contents, business: feature, booking: dateline, aurora: aurora, places: places, now: nowCard, trip: trip, plan: plan, tips: tips, weather: weather, run: runCard, pick: pickCard, spot: spotCard, slots: slotsCard, price: priceCard, table: tableCard, answer: answerCard };
 
   // A tool result's envelope and its first text. A host that drops structuredContent still has the second text
   // block: the same envelope as JSON.

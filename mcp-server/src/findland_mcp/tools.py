@@ -1,4 +1,4 @@
-"""The five tools assistants see, each turned into calls to the FindLand app's MCP, and every answer as one envelope.
+"""The tools assistants see, each turned into calls to the FindLand app's MCP or to open data, and every answer as one envelope.
 
 Call path, in order, for every tool: unknown tool, arguments
 parsed here (a bad one is INPUT_INVALID naming the field, never its value, and nothing is called), the handler
@@ -24,12 +24,15 @@ from pydantic import BaseModel, ConfigDict, Field, ValidationError
 
 from findland_mcp import rules
 from findland_mcp.aura import Context
+from findland_mcp.board import BOARDS, auto_board, events_board, nature_board, short_day, sights_board, transit_board
 from findland_mcp.contracts import Code, Envelope, Kind, Mode, refusal
+from findland_mcp.feeds import Feeds, is_fake
 from findland_mcp.limits import Cache, Limiter
 from findland_mcp.log import REQUEST_ID, emit
 from findland_mcp.rank import HELSINKI, Ask, Local, helsinki_time, normalise, rank
 from findland_mcp.receipts import Receipts
 from findland_mcp.townnow import LIVE_SKY, SEEN, FakeLive, Live, Sky, kp_oval, lapland_peak, space_view
+from findland_mcp.transit import PLACES, place_of
 from findland_mcp.upstream import ASSISTANT, CALLER, DEADLINE, Failed, Reply, Upstream, assistant_of, caller_mark
 from findland_mcp.views import (
     CHANNELS,
@@ -168,6 +171,33 @@ class PriceArgs(Args):
     date: str | None = Field(default=None, pattern=r"^\d{4}-\d{2}-\d{2}$", description="The day the guest wants to go, YYYY-MM-DD.")
 
 
+class WhatsOnArgs(Args):
+    start: str | None = Field(default=None, pattern=r"^\d{4}-\d{2}-\d{2}$", description="The first day, YYYY-MM-DD. Default today.")
+    days: int = Field(default=7, ge=1, le=31, description="How many days from the first day. Default 7.")
+    about: str | None = Field(
+        default=None, min_length=2, max_length=60, description='Words in the event name, e.g. "christmas", "market" or "concert".'
+    )
+
+
+WHERE: Final = '"centre", "Santa Claus Village", "airport" or "station"'
+
+
+class SightsArgs(Args):
+    near: str | None = Field(default=None, max_length=60, description=f"Where to look around: {WHERE}. Default the centre.")
+
+
+class NatureArgs(Args):
+    km: int = Field(default=150, ge=20, le=300, description="How far from Rovaniemi, in km. Default 150.")
+
+
+class BusArgs(Args):
+    origin: str = Field(min_length=2, max_length=60, description=f"From: {WHERE}.")
+    destination: str = Field(min_length=2, max_length=60, description=f"To: {WHERE}.")
+    when: str | None = Field(
+        default=None, pattern=ISO, description="Leaving at, as an ISO date-time in Finnish local time, e.g. 2026-12-12T09:00. Default now."
+    )
+
+
 # Tools that read from the FindLand app as they are: our name -> (the app's name, our argument -> the app's argument).
 PASS: Final[dict[str, tuple[str, dict[str, str]]]] = {
     "aurora_outlook": ("aurora_outlook", {"place": "place", "nights": "nights"}),
@@ -254,7 +284,15 @@ DAY_OR_TIME: Final = r"^\d{4}-\d{2}-\d{2}(T\d{2}:\d{2})?$"
 # it is and refused with the format to send.
 WEEKDAYS: Final = ("monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday")
 PARTS: Final = {"morning": 10, "noon": 12, "midday": 12, "lunch": 12, "afternoon": 14, "evening": 18, "night": 21, "tonight": 21}
-DATE_KEYS: Final = {"when": "time", "arrival": "either", "departure": "either", "date": "day", "date_to": "day", "return_date": "day"}
+DATE_KEYS: Final = {
+    "when": "time",
+    "arrival": "either",
+    "departure": "either",
+    "date": "day",
+    "date_to": "day",
+    "return_date": "day",
+    "start": "day",
+}
 
 
 def plain_day(text: str, now: datetime) -> tuple[date, int | None, int] | None:
@@ -568,6 +606,42 @@ TOOLS: Final[dict[str, ToolDef]] = {
             "read",
             "price",
         ),
+        ToolDef(
+            "whats_on",
+            "What's on in Rovaniemi",
+            "Events in Rovaniemi on the coming days: concerts, markets, Christmas events, sports, from Visit Rovaniemi's "
+            f"calendar. Names, dates, places and a link to each event's page. {QUESTION}",
+            WhatsOnArgs,
+            "read",
+            "board",
+        ),
+        ToolDef(
+            "sights_near",
+            "Sights nearby",
+            "Museums, landmarks, bridges, churches and viewpoints near a spot in Rovaniemi, nearest first, on a map, with "
+            f"photos where their licence allows, from Wikidata and Wikimedia Commons. {QUESTION}",
+            SightsArgs,
+            "read",
+            "board",
+        ),
+        ToolDef(
+            "nature_near",
+            "National parks and reserves",
+            "National parks, wilderness areas and nature reserves within reach of Rovaniemi, nearest first, on a map, "
+            f"from the Finnish Environment Institute (SYKE). {QUESTION}",
+            NatureArgs,
+            "read",
+            "board",
+        ),
+        ToolDef(
+            "bus_route",
+            "By bus in Rovaniemi",
+            "The next local buses between the airport, the centre, the railway station and Santa Claus Village, with "
+            f"times and walking, from Digitransit's journey planner. {QUESTION}",
+            BusArgs,
+            "read",
+            "board",
+        ),
     )
 }
 
@@ -676,9 +750,11 @@ class FindLand:
         context_wait: float = 4.0,
         live: Live | None = None,
         sky: Sky | None = None,
+        feeds: Feeds | None = None,
     ) -> None:
         self.live = live  # Rovaniemi's live feeds (townnow.py); None: town_now says they are off
         self.sky = sky  # NOAA's aurora oval for the aurora card's heat map; None: no heat map
+        self.feeds = feeds or Feeds()  # events, sights, parks, buses, snow and magnetometers (feeds.py); each optional
         self.extra: dict[str, dict[str, Any]] = {}  # the app's tools this connector does not cover, offered as they are
         self._extra_at = -1e9
         self.upstream = upstream
@@ -703,6 +779,10 @@ class FindLand:
             "answer_offer": self.answer_offer,
             **{name: self._pass_handler(name) for name in PASS},
             "town_now": self.town_now,
+            "whats_on": self.whats_on,
+            "sights_near": self.sights_near,
+            "nature_near": self.nature_near,
+            "bus_route": self.bus_route,
         }
 
     async def call(
@@ -776,11 +856,104 @@ class FindLand:
             return self._refused("now", Code.INPUT_INVALID, rid, field="place", reason="Only Rovaniemi has live feeds today.")
         if self.live is None:
             return self._refused("now", Code.UPSTREAM_UNAVAILABLE, rid)
+        ground = asyncio.create_task(self.feeds.ground.now()) if self.feeds.ground is not None else None
         d = await self.live.now()
         if len(d["missing"]) == 3:
+            if ground is not None:
+                ground.cancel()
             return self._refused("now", Code.UPSTREAM_UNAVAILABLE, rid)
+        if ground is not None and (g := await ground) and g.get("snow"):
+            d = {
+                **d,
+                "snow": g["snow"],
+                "sources": [*d.get("sources", []), g["source"]] if isinstance(d.get("sources"), list) else d.get("sources"),
+            }
         mode: Mode = "fixture" if isinstance(self.live, FakeLive) else "live"
         return Envelope(ok=True, type="now", mode=mode, say=d["summary"], data=d, request_id=rid)
+
+    # ---------- the connector's own open data shown on the board card ----------
+
+    def _board(self, feed: object, say: str, data: dict[str, Any], rid: str) -> Envelope:
+        return Envelope(ok=True, type="board", mode="fixture" if is_fake(feed) else "live", say=say, data=data, request_id=rid)
+
+    def _today(self) -> date:
+        return self.clock().astimezone(HELSINKI).date()
+
+    async def whats_on(self, a: WhatsOnArgs, rid: str) -> Envelope:
+        feed = self.feeds.events
+        if feed is None:
+            return self._refused("board", Code.UPSTREAM_UNAVAILABLE, rid)
+        start = date.fromisoformat(a.start) if a.start else self._today()
+        d = await feed.upcoming(start, a.days, a.about)
+        if d is None:
+            return self._refused("board", Code.UPSTREAM_UNAVAILABLE, rid)
+        events = [e for e in d.get("events") or [] if isinstance(e, Mapping)]
+        if events:
+            first = events[0]
+            say = f"{len(events)} event{'s' if len(events) != 1 else ''} in Rovaniemi. First: {line(first.get('name'), 90)}, {short_day(first.get('start'))}."
+        else:
+            say = "Visit Rovaniemi lists nothing for those days."
+        return self._board(feed, say, {**d, "board": events_board(d)}, rid)
+
+    async def sights_near(self, a: SightsArgs, rid: str) -> Envelope:
+        feed = self.feeds.sights
+        if feed is None:
+            return self._refused("board", Code.UPSTREAM_UNAVAILABLE, rid)
+        spot = place_of(a.near or "centre")
+        if spot is None:
+            return self._refused("board", Code.INPUT_INVALID, rid, field="near", hint=f"Fix near and call again. near: one of {WHERE}.")
+        d = await feed.near(float(spot["lat"]), float(spot["lng"]))
+        if d is None:
+            return self._refused("board", Code.UPSTREAM_UNAVAILABLE, rid)
+        sights = [x for x in d.get("sights") or [] if isinstance(x, Mapping)]
+        names = ", ".join(line(x.get("name"), 60) for x in sights[:3])
+        say = f"{len(sights)} sights near {spot['name']}, nearest first: {names}." if sights else f"Nothing listed near {spot['name']}."
+        return self._board(feed, say, {**d, "near": spot["name"], "board": sights_board(d, str(spot["name"]))}, rid)
+
+    async def nature_near(self, a: NatureArgs, rid: str) -> Envelope:
+        feed = self.feeds.nature
+        if feed is None:
+            return self._refused("board", Code.UPSTREAM_UNAVAILABLE, rid)
+        centre = PLACES["centre"]
+        d = await feed.near(float(centre["lat"]), float(centre["lng"]), km=a.km)
+        if d is None:
+            return self._refused("board", Code.UPSTREAM_UNAVAILABLE, rid)
+        areas = [x for x in d.get("areas") or [] if isinstance(x, Mapping)]
+        parks = [x for x in areas if x.get("kind") == "national park"]
+        top = parks[0] if parks else areas[0] if areas else None
+        say = (
+            f"{len(areas)} protected areas within {a.km} km. Nearest national park: {line(top.get('name'), 60)}, {round(float(top.get('km') or 0))} km."
+            if top is not None and parks
+            else f"{len(areas)} protected areas within {a.km} km."
+        )
+        return self._board(feed, say, {**d, "board": nature_board(d)}, rid)
+
+    async def bus_route(self, a: BusArgs, rid: str) -> Envelope:
+        feed = self.feeds.transit
+        if feed is None or not getattr(feed, "configured", True):
+            return self._refused(
+                "board", Code.UPSTREAM_UNAVAILABLE, rid, hint="The bus planner is not switched on yet. Suggest a taxi or the airport bus."
+            )
+        origin, destination = place_of(a.origin), place_of(a.destination)
+        if origin is None or destination is None:
+            field = "origin" if origin is None else "destination"
+            return self._refused(
+                "board", Code.INPUT_INVALID, rid, field=field, hint=f"Fix {field} and call again. {field}: one of {WHERE}."
+            )
+        when = datetime.fromisoformat(a.when) if a.when else self.clock()
+        if when.tzinfo is None:
+            when = when.replace(tzinfo=HELSINKI)
+        d = await feed.route(origin, destination, when)
+        if d is None:
+            return self._refused("board", Code.UPSTREAM_UNAVAILABLE, rid)
+        trips = [t for t in d.get("trips") or [] if isinstance(t, Mapping)]
+        say = (
+            f"Next bus from {origin['name']} to {destination['name']}: leave {line(trips[0].get('leave'), 5)}, arrive {line(trips[0].get('arrive'), 5)}."
+            if trips
+            else f"No bus found from {origin['name']} to {destination['name']} at that time."
+        )
+        d = {**d, "readAt": self.clock().astimezone(HELSINKI).isoformat(timespec="minutes")}
+        return self._board(feed, say, {**d, "board": transit_board(d)}, rid)
 
     # ---------- tools that read from the FindLand app as they are ----------
 
@@ -802,11 +975,15 @@ class FindLand:
 
     async def forward(self, name: str, a: Args, rid: str) -> Envelope:
         write = not self.extra.get(name, {}).get("read_only", True)  # a write is sent once, never retried
-        card: Kind = EXTRA_CARDS.get(name, "text")
+        card: Kind = EXTRA_CARDS.get(name, "board")
         got = await self.upstream.call(name, a.model_dump(exclude_none=True), write=write)  # `pass` goes as given, never kept
         if isinstance(got, Failed) or got.is_error:
             return self._failed(got, card, rid, tool=name)
         data = dict(got.data)
+        if card == "board":  # an app tool with no card of its own: its board, or one built from any list it holds
+            built = BOARDS[name](data) if name in BOARDS else auto_board(self.extra.get(name, {}).get("title") or name, data)
+            if built is not None:
+                data["board"] = built
         say = run_sentence(data) if card == "run" else pass_sentence(name, data)
         return Envelope(ok=True, type=card, mode=self.upstream.mode, say=say, data=data, request_id=rid)
 
@@ -822,6 +999,7 @@ class FindLand:
         up = {fields[k]: v for k, v in given.items() if k in fields}
         card: Kind = TOOLS[name].card or "text"
         oval = asyncio.create_task(self.sky.oval()) if name == "aurora_outlook" and self.sky is not None else None
+        ground = asyncio.create_task(self.feeds.ground.now()) if name == "aurora_outlook" and self.feeds.ground is not None else None
         try:
             got = await self.upstream.call(upstream_name, up, write=False)
             if isinstance(got, Failed) or got.is_error:
@@ -833,12 +1011,15 @@ class FindLand:
                     data["oval"] = tonight_band(await oval, data)
                     data["space"] = space_view(self.clock())
                     data["live"] = LIVE_SKY
+                if ground is not None and (g := await ground) and g.get("magnetic"):
+                    data["magnetic"] = {**g["magnetic"], "source": g["source"]}  # is it active near Rovaniemi right now
         finally:
-            if oval is not None and not oval.done():
-                oval.cancel()
+            for task in (oval, ground):
+                if task is not None and not task.done():
+                    task.cancel()
         return Envelope(ok=True, type=card, mode=self.upstream.mode, say=pass_sentence(name, data), data=data, request_id=rid)
 
-    # ---------- the five tools ----------
+    # ---------- search, a business and its booking ----------
 
     async def find_businesses(self, a: FindArgs, rid: str) -> Envelope:
         ask = Ask(query=a.query, town=a.town, when=a.when, party_size=a.party_size)
@@ -1407,12 +1588,14 @@ def text_answer(env: Envelope) -> str:
             "price",
             "table",
             "answer",
+            "board",
             "text",
         )
         and env.ok
         and d
     ):
-        lines.append(json.dumps(d, ensure_ascii=False)[:6000])  # the app's answer as it is, for a host without cards
+        shown = {k: v for k, v in d.items() if k != "board"}  # the board repeats the answer in the card's own shape
+        lines.append(json.dumps(shown, ensure_ascii=False)[:6000])  # the app's answer as it is, for a host without cards
     if sample_note:  # text-only hosts have no card to say it; live answers never carry it
         lines.append("These are sample businesses, not real ones.")
     return "\n".join(lines)
