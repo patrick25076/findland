@@ -14,6 +14,7 @@ Failure rules (kit rules 4 and 13):
 """
 
 import asyncio
+import hashlib
 import itertools
 import json
 import time
@@ -39,8 +40,16 @@ DEADLINE: ContextVar[float | None] = ContextVar("deadline", default=None)
 # Reads that search live (flights, operators' calendars) and need more than the usual read time on a first ask.
 SLOW: Final = {"plan_weekend": 25.0, "get_there": 20.0}
 # The assistant the person uses, as one word, passed on so the app's usage counts can tell ChatGPT and Claude apart.
-# Never a per-person mark: the app would then give each person their own, smaller rate limit.
 ASSISTANT: ContextVar[str | None] = ContextVar("assistant", default=None)
+# A one-way mark of the person calling (sec1): the app then gives each person their own limits and can count
+# people, never seeing an address. 32 hex characters of SHA-256 over the address and the client's name.
+CALLER: ContextVar[str | None] = ContextVar("caller", default=None)
+
+
+def caller_mark(address: str | None, client: str | None) -> str | None:
+    if not address or address == "unknown":
+        return None
+    return hashlib.sha256(f"findland|{address}|{client or ''}".encode()).hexdigest()[:32]
 
 
 def assistant_of(user_agent: str | None) -> str | None:
@@ -91,6 +100,7 @@ class HttpUpstream:
         read_timeout: float = 10.0,
         write_timeout: float = 20.0,
         token: str | None = None,
+        proxy_key: str | None = None,
         transport: httpx.AsyncBaseTransport | None = None,
         breaker: CircuitBreaker | None = None,
     ) -> None:
@@ -104,6 +114,8 @@ class HttpUpstream:
         }
         if token:
             headers["authorization"] = f"Bearer {token}"
+        if proxy_key:
+            headers["x-findland-proxy-key"] = proxy_key
         self._client = httpx.AsyncClient(transport=transport, headers=headers, follow_redirects=False)
         self.breaker = breaker or CircuitBreaker()
         self._ids = itertools.count(1)
@@ -166,11 +178,12 @@ class HttpUpstream:
             body = {"jsonrpc": "2.0", "id": rpc_id, "method": "tools/call", "params": {"name": tool, "arguments": dict(args)}}
             try:
                 async with asyncio.timeout(limit):
-                    who = ASSISTANT.get()
+                    who, mark = ASSISTANT.get(), CALLER.get()
+                    per_call = {k: v for k, v in (("x-findland-client", who), ("x-findland-caller", mark)) if v}
                     resp = await self._client.post(
                         self.url,
                         json=body,
-                        headers={"x-findland-client": who} if who else None,
+                        headers=per_call or None,
                         timeout=httpx.Timeout(limit, connect=min(CONNECT, limit)),
                     )
             except (httpx.ConnectError, httpx.ConnectTimeout) as e:  # the request never left: nothing was sent

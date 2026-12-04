@@ -115,7 +115,10 @@ export async function checkLimit(caller: Caller | undefined, tool: string, count
     const person = caller.forwarded ?? (caller.proxy ? undefined : caller.id);
     const checks: Promise<Limited | null>[] = [];
     const add = (key: string, seconds: number, max: number, hit: Limited) => checks.push(over(counter, key, seconds, max).then((o) => (o ? hit : null)));
-    if (person) add(`m:${person}:${minute}`, 120, PER_MINUTE, tooFast);
+    // A card waiting on an answer asks get_booking or get_availability every few seconds: those reads count only in
+    // the public server's wide budget, so one waiting booking cannot use up a person's minute.
+    const poll = tool === "get_booking" || tool === "get_availability";
+    if (person && !poll) add(`m:${person}:${minute}`, 120, PER_MINUTE, tooFast);
     // sec1: counted on the address alone, so a new client name does not start a new budget.
     const address = caller.address ?? caller.id;
     add(`${caller.proxy ? "pm" : "am"}:${address}:${minute}`, 120, caller.proxy ? PROXY_PER_MINUTE : ADDRESS_PER_MINUTE, tooFast);

@@ -92,3 +92,11 @@ test("text arguments are capped and dates in the past are refused", () => {
   assert.equal(isPast("2026-12-04", now), false, "today is not past");
   assert.equal(isPast("2026-12-03", now), true);
 });
+
+test("waiting on an answer: get_booking and get_availability never use up a person's minute", async () => {
+  const store = counter();
+  const proxy = { "x-forwarded-for": "198.51.100.1", "user-agent": "findland-mcp/0.1", "x-findland-caller": "u_anna_123456" };
+  const anna = callerOf(headers(proxy));
+  for (let i = 0; i < PER_MINUTE + 10; i++) assert.equal(await checkLimit(anna, "get_booking", store, now), null);
+  assert.equal(await checkLimit(anna, "find_businesses", store, now), null, "her minute is still open");
+});

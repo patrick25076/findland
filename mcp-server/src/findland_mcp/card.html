@@ -161,8 +161,9 @@ border:1px solid var(--rule-2);transition:background .4s,border-color .4s,box-sh
 .a-chance.low{color:var(--stone)}
 .a-line{font:400 16px/1.45 var(--f-text);color:var(--paper);max-width:56ch}
 .a-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.a-stat b.long{font-size:17px;line-height:1.3}
 .a-stat{padding:10px 12px;border-radius:14px;background:rgba(238,242,246,.045);box-shadow:inset 0 0 0 1px var(--rim)}
-.a-stat b{display:block;font:400 23px/1.1 var(--f-text);color:var(--frost);white-space:nowrap}
+.a-stat b{display:block;font:400 22px/1.1 var(--f-text);color:var(--frost);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .a-stat span{display:block;margin-top:3px;font:500 11.5px/1.3 var(--f-ui);color:var(--stone)}
 .a-nights{display:flex;gap:8px;flex-wrap:wrap}
 .a-n{padding:8px 12px;border-radius:999px;background:rgba(238,242,246,.055);box-shadow:inset 0 0 0 1px var(--rim);font:500 13px/1 var(--f-ui);color:var(--paper)}
@@ -182,7 +183,8 @@ font:700 10px/1 var(--f-ui);box-shadow:0 0 0 2px var(--night),0 0 14px rgba(189,
 .spots li b{display:flex;align-items:baseline;gap:9px;font-weight:600;min-width:0;overflow-wrap:anywhere}
 .spots li .n{flex:none;width:18px;height:18px;display:inline-grid;place-items:center;background:var(--mist);color:var(--night);font:700 10px/1 var(--f-ui)}
 .spots li>span{flex:none;color:var(--stone);font-size:13px;white-space:nowrap}
-@media (max-width:460px){.a-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.a-chance{font-size:38px}.spots li{flex-direction:column;gap:2px}}
+@media (max-width:640px){.a-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.a-stat b.long{font-size:22px;line-height:1.1}}
+@media (max-width:460px){.a-chance{font-size:38px}.spots li{flex-direction:column;gap:2px}}
 
 /* ---------- now: the town through its road camera ---------- */
 .n-cam{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#0a0e15;box-shadow:inset 0 0 0 1px var(--rim)}
@@ -740,7 +742,7 @@ html[data-mode=fullscreen] .map,html[data-mode=fullscreen] .map.wide{height:min(
     });
     return n ? add(el("div", "src-row"), el("span", "", "Sources"), p) : null;
   }
-  function stat(value, label) { return add(el("div", "a-stat"), el("b", "num", value), el("span", "", label)); }
+  function stat(value, label) { return add(el("div", "a-stat"), el("b", "num" + (value.length > 7 ? " long" : ""), value), el("span", "", label)); }
   function nightLabel(iso, i) {
     if (i === 0) return "Tonight";
     var t = Date.parse(str(iso) + "T12:00:00Z");
@@ -907,7 +909,7 @@ html[data-mode=fullscreen] .map,html[data-mode=fullscreen] .map.wide{height:min(
   }
 
   function places(env) {
-    var d = obj(env.data), list = arr(d.places).map(obj).filter(function (p) { return str(p.name) && isFinite(Number(p.lat)); }).slice(0, 8);
+    var d = obj(env.data), list = arr(d.places).map(obj).filter(function (p) { return str(p.name) && typeof p.lat === "number" && typeof p.lng === "number"; }).slice(0, 8);
     var s = sheet("places");
     add(s, el("h1", "c-title", str(env.say) || "Outdoor places"));
     if (list.length) {
@@ -1008,8 +1010,14 @@ html[data-mode=fullscreen] .map,html[data-mode=fullscreen] .map.wide{height:min(
     var s = sheet("plan");
     var a = Date.parse(str(d.arrival).slice(0, 10) + "T12:00:00Z"), b = Date.parse(str(d.departure).slice(0, 10) + "T12:00:00Z");
     var fmt = function (t) { return new Date(t).toLocaleDateString("en-GB", { day: "numeric", month: "short", timeZone: "UTC" }); };
+    var span = function () {
+      if (isNaN(a)) return "";
+      if (isNaN(b) || a === b) return fmt(a);
+      var A = new Date(a), B = new Date(b);
+      return (A.getUTCMonth() === B.getUTCMonth() ? String(A.getUTCDate()) : fmt(a)) + "–" + fmt(b);
+    };
     add(s, add(el("div", "a-head"), el("h1", "a-night", "Your stay in " + (str(d.town) || "Rovaniemi")),
-      el("span", "a-place", (isNaN(a) ? "" : fmt(a) + (isNaN(b) || a === b ? "" : "–" + fmt(b)) + " · ") + people + (people === 1 ? " person" : " people"))));
+      el("span", "a-place", (span() ? span() + " · " : "") + people + (people === 1 ? " person" : " people"))));
     add(s, el("p", "p-note", "A plan, not a booking. Nothing is booked yet."));
     days.forEach(function (day) {
       var t = Date.parse(str(day.date) + "T12:00:00Z"), w = obj(day.weather), box = el("div", "p-day");

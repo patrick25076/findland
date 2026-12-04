@@ -142,7 +142,8 @@ class Digitraffic:
             self._get("trains", TRAINS_URL), self._get("camera", CAMERA_DATA), self._get("road_weather", ROAD_WEATHER)
         )
         out = assemble(self._clock(), trains_view(trains) if trains is not None else None, camera_view(camera), road_view(road))
-        self._cache.put("now", out)
+        if len(out["missing"]) < 3:  # a minute of nothing is not kept: the next ask tries again
+            self._cache.put("now", out)
         return out
 
     async def _get(self, what: str, url: str) -> Any:

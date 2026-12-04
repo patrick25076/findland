@@ -56,7 +56,13 @@ def app(settings: Settings | None = None, upstream: Upstream | None = None) -> S
     up: Upstream = upstream or (
         FakeUpstream()
         if cfg.fixture
-        else HttpUpstream(cfg.upstream_url, read_timeout=cfg.read_timeout, write_timeout=cfg.write_timeout, token=cfg.upstream_token)
+        else HttpUpstream(
+            cfg.upstream_url,
+            read_timeout=cfg.read_timeout,
+            write_timeout=cfg.write_timeout,
+            token=cfg.upstream_token,
+            proxy_key=cfg.proxy_key,
+        )
     )
     receipts = Receipts(Signer(cfg.receipt_key), cfg.public_url, path=cfg.receipts_path)
     limiter = Limiter(per_minute=cfg.tool_rate, burst=max(1.0, cfg.tool_rate / 3), total_per_minute=cfg.tool_total)

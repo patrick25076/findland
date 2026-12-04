@@ -65,21 +65,27 @@ function nightView(a: Availability, night: PlacesNight, nowMs: number) {
   };
 }
 
-// At most this many calendars per outlook, each given up after CHECK_MS, so the reads never queue a
-// check_availability on the same server behind them for minutes.
-export const MAX_OPERATORS = 10;
+// At most this many calendars per booking system per outlook (each system reads through one queue), each night
+// given up after CHECK_MS, so the reads never queue a check_availability on the same server behind them for long.
+export const MAX_PER_SYSTEM = 2;
 const CHECK_MS = 6000;
 const giveUp = <T,>(work: Promise<T>, fallback: () => T) =>
   Promise.race([work, new Promise<T>((resolve) => setTimeout(() => resolve(fallback()), CHECK_MS).unref?.())]);
 
 async function readAll(nights: PlacesNight[], people: number, deps: PlacesDeps) {
+  const perSystem = new Map<string, number>();
   const picked = deps
     .operators()
     .flatMap((op) => {
       const tour = plainAuroraTour(op);
       return tour ? [{ op, tour }] : [];
     })
-    .slice(0, MAX_OPERATORS);
+    .filter(({ op }) => {
+      const n = perSystem.get(op.system) ?? 0;
+      perSystem.set(op.system, n + 1);
+      return n < MAX_PER_SYSTEM;
+    });
+  let late = 0; // nights whose calendar did not answer in time: such a read is not kept
   const checked = await Promise.all(
     picked.map(async ({ op, tour }) => {
       const answers = await Promise.all(
@@ -88,7 +94,10 @@ async function readAll(nights: PlacesNight[], people: number, deps: PlacesDeps) 
             deps
               .check({ businessId: op.doorId, date: n.date, people, offer: tour.title })
               .catch((e): Availability => ({ status: "could_not_read", businessId: op.doorId, date: n.date, people, available: null, times: [], note: `The check failed (${String(e).slice(0, 80)}).` })),
-            (): Availability => ({ status: "could_not_read", businessId: op.doorId, date: n.date, people, available: null, times: [], note: "Their calendar did not answer in time." }),
+            (): Availability => {
+              late++;
+              return { status: "could_not_read", businessId: op.doorId, date: n.date, people, available: null, times: [], note: "Their calendar did not answer in time." };
+            },
           ),
         ),
       );
@@ -104,7 +113,7 @@ async function readAll(nights: PlacesNight[], people: number, deps: PlacesDeps) 
       };
     }),
   );
-  return { readAt: new Date(deps.now()).toISOString(), people, checked };
+  return { readAt: new Date(deps.now()).toISOString(), people, checked, late };
 }
 
 type Read = Awaited<ReturnType<typeof readAll>>;
@@ -144,8 +153,8 @@ export async function tourPlaces(nights: PlacesNight[], people: number, deps: Pl
     await deps.store.setCached(`${key}:lock`, "1", LOCK_SECONDS).catch(() => {});
     run = readAll(nights, people, deps)
       .then(async (r) => {
-        // Kept only when at least one calendar was read, so a bad minute is tried again soon.
-        if (r.checked.some((c) => c.nights.some((n) => n.available !== null))) await deps.store.setCached(key, JSON.stringify(r), KEEP_SECONDS).catch(() => {});
+        // Kept only when no calendar timed out and at least one was read, so a slow minute is tried again soon.
+        if (r.late === 0 && r.checked.some((c) => c.nights.some((n) => n.available !== null))) await deps.store.setCached(key, JSON.stringify(r), KEEP_SECONDS).catch(() => {});
         return r;
       })
       .finally(() => running.delete(key));

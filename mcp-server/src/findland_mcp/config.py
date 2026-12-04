@@ -35,6 +35,8 @@ class Settings:
     # `fixture` answers from the built-in sample businesses and never calls the FindLand app.
     fixture: bool = False
     upstream_token: str | None = field(default=None, repr=False)
+    # The FindLand app's MCP_PROXY_KEY, sent as x-findland-proxy-key so the app knows the calls are ours (sec1).
+    proxy_key: str | None = field(default=None, repr=False)
     # Base64 of a 32-byte Ed25519 seed for receipts. Unset: a key is made at start (ephemeral) and said so.
     receipt_key: str | None = field(default=None, repr=False)
     # A JSON-lines file receipts are kept in, so a restart keeps them (a Railway volume). Unset: memory only.
@@ -62,6 +64,7 @@ class Settings:
             "upstream": urlsplit(self.upstream_url).netloc,
             "fixture": self.fixture,
             "token": bool(self.upstream_token),
+            "proxy_key": bool(self.proxy_key),
             "receipt_key": "set" if self.receipt_key else "ephemeral",
             "receipts_path": bool(self.receipts_path),
             "tool_rate": self.tool_rate,
@@ -132,6 +135,7 @@ def from_env(env: Mapping[str, str] | None = None) -> Settings:
         handler_timeout=_number(env, "FINDLAND_HANDLER_TIMEOUT", 50),
         fixture=_flag(env, "FINDLAND_FIXTURE"),
         upstream_token=env.get("FINDLAND_UPSTREAM_TOKEN") or None,
+        proxy_key=env.get("FINDLAND_PROXY_KEY") or None,
         receipt_key=_seed(env),
         receipts_path=env.get("FINDLAND_RECEIPTS_PATH") or None,
         tool_rate=_number(env, "FINDLAND_TOOL_RATE", 60),

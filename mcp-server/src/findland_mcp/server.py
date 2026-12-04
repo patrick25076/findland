@@ -30,6 +30,7 @@ from findland_mcp import cards
 from findland_mcp.config import VERSION
 from findland_mcp.contracts import Envelope
 from findland_mcp.limits import client_ip
+from findland_mcp.log import emit
 from findland_mcp.tools import TOOLS, FindLand, text_answer
 
 INSTRUCTIONS: Final = (
@@ -116,17 +117,32 @@ def caller_of(ctx: ServerRequestContext[Any]) -> str:
     return client_ip(request.headers, request.client.host if request.client else None)
 
 
+def subject_of(params: Any) -> str | None:
+    """ChatGPT's anonymous id for the person (`openai/subject` in the call's _meta), when it sends one."""
+    meta: Any = getattr(params, "meta", None)
+    data: Any = (
+        meta if isinstance(meta, dict) else meta.model_dump(by_alias=True) if meta is not None and hasattr(meta, "model_dump") else {}
+    )
+    v = data.get("openai/subject")
+    return v if isinstance(v, str) and 6 <= len(v) <= 200 else None
+
+
 def build_server(app: FindLand) -> Server[Any]:
     tools = listed_tools()
     schemas = {t.name: t.input_schema for t in tools}
 
     async def on_list_tools(ctx: ServerRequestContext[Any], params: PaginatedRequestParams | None) -> ListToolsResult:
+        # An assistant lists the tools when the connector is added and when a chat starts using it: the closest
+        # thing to "who added it" a host shows. One log line, the client's name only.
+        emit("mcp.listed", {"client": client_label(ctx)})
         return ListToolsResult(tools=tools)
 
     async def on_call_tool(ctx: ServerRequestContext[Any], params: CallToolRequestParams) -> CallToolResult:
         if params.name not in TOOLS:
             raise MCPError(code=INVALID_PARAMS, message="Unknown tool.")
-        env = await app.call(params.name, params.arguments or {}, client=client_label(ctx), caller=caller_of(ctx))
+        env = await app.call(
+            params.name, params.arguments or {}, client=client_label(ctx), caller=caller_of(ctx), person=subject_of(params)
+        )
         return result(env)
 
     async def on_list_resources(ctx: ServerRequestContext[Any], params: PaginatedRequestParams | None) -> ListResourcesResult:

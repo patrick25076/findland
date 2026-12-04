@@ -63,7 +63,7 @@ async def test_a_failed_read_is_a_refusal_never_an_empty_answer() -> None:
     assert not env.ok and env.type == "aurora" and env.refusal is not None
 
 
-async def test_the_app_is_told_which_assistant_calls_but_never_who() -> None:
+async def test_the_app_is_told_which_assistant_calls_and_a_one_way_mark_of_who() -> None:
     import httpx
 
     from findland_mcp.upstream import HttpUpstream
@@ -79,7 +79,28 @@ async def test_the_app_is_told_which_assistant_calls_but_never_who() -> None:
     await f.call("aurora_outlook", {}, client="Claude-User", caller="203.0.113.8")
     await f.call("aurora_outlook", {}, client="curl/8", caller="203.0.113.9")
     assert [h.get("x-findland-client") for h in seen] == ["ChatGPT", "Claude", None]
-    assert all("x-findland-caller" not in h and h["user-agent"].startswith("findland-mcp/") for h in seen)
+    marks = [h.get("x-findland-caller") for h in seen]
+    assert all(m and len(m) == 32 and "203.0.113" not in m for m in marks) and len(set(marks)) == 3  # never the address
+    assert all(h["user-agent"].startswith("findland-mcp/") and "x-findland-proxy-key" not in h for h in seen)
+
+
+async def test_the_proxy_key_is_sent_when_set_and_chatgpts_person_id_makes_the_mark() -> None:
+    import httpx
+
+    from findland_mcp.upstream import HttpUpstream, caller_mark
+
+    seen: list[httpx.Headers] = []
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        seen.append(request.headers)
+        return httpx.Response(200, json={"jsonrpc": "2.0", "id": 1, "result": {"structuredContent": {"summary": "ok"}}})
+
+    up = HttpUpstream("https://up.example/mcp", proxy_key="k-test", transport=httpx.MockTransport(handler))
+    f = FindLand(up)
+    await f.call("aurora_outlook", {}, client="openai-mcp/1.0.0", caller="203.0.113.7", person="v1/abcdef123456")
+    await f.call("aurora_outlook", {}, client="openai-mcp/1.0.0", caller="203.0.113.7", person="v1/zzzzzz999999")
+    assert seen[0]["x-findland-proxy-key"] == "k-test"
+    assert seen[0]["x-findland-caller"] == caller_mark("v1/abcdef123456", "openai-mcp/1.0.0") != seen[1]["x-findland-caller"]
 
 
 def test_a_business_findland_does_not_ask_offers_its_own_booking_page() -> None:
