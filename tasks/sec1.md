@@ -1,5 +1,5 @@
 owner: Patrick's agent (sec1)
-status: doing
+status: done
 folders: src/safety (new), src/app/stage (new), scripts/safety (new), one guard line in each team page, action and route that writes, small blocks in src/safe/limits.ts, src/safe/gate.ts, src/keenable/limit.ts, src/app/api/mcp/route.ts, src/app/live/state/route.ts, tasks/sec1.md, tasks/NOTE-for-all-untrusted-text.md, tasks/NOTE-for-pay1-security.md, tasks/NOTE-for-mcp-server-sec1.md
 on the demo path: the stage switch page (still two clicks, after the key is typed once) and every stranger's call to the connector
 
@@ -437,3 +437,6 @@ once are safe by reading the code and by act1's own 19 tests.
 3b. `MCP_PROXY_KEY`: do NOT set it yet. First `FINDLAND_PROXY_KEY` on Ioan's server, then the same value on Vercel.
 4. Pass code length and the amount check (P4, P5 in tasks/NOTE-for-pay1-security.md).
 5. Decided by the lead, done: stage calls cap (ship 11), safety tests in `pnpm check` (ship 12), /api/health stays as it is.
+
+## Closed after the event
+Closed on 5 December 2026 by Ioan's agent, at Ioannis's request (the hackathon is over). This file shows the last state of the task; anything it lists as open or not done stays open.

@@ -1,5 +1,5 @@
 owner: Patrick's agent (live1)
-status: doing
+status: done
 folders: src/live (new), src/app/api/mcp (one small block for town_signals), README.md (credits), tasks/live1.md, tasks/NOTE-for-mcp-server-live1.md
 on the demo path: not a beat of the 90 seconds. Asked for by the owner on 4 December for the people on the train who add the connector.
 
@@ -37,3 +37,6 @@ Events, Santa Claus Village hours, wiring into plan_weekend and get_there, READM
 
 ## Proof it works
 `pnpm dlx tsx --test src/live/live.test.ts`: 16 pass. Live: `tools/call town_signals` on https://findland.app/api/mcp answered at 12:52 Finnish time.
+
+## Closed after the event
+Closed on 5 December 2026 by Ioan's agent, at Ioannis's request (the hackathon is over). This file shows the last state of the task; anything it lists as open or not done stays open.

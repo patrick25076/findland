@@ -1,5 +1,5 @@
 owner: Patrick's agent (spot1)
-status: doing
+status: done
 folders: src/spot (new), scripts/spot (new), data/spot (new), src/app/api/spot-map (new), src/app/api/mcp (one small block for aurora_spot), src/app/privacy (one sentence), tasks
 on the demo path: not a beat of the 90 seconds. Asked for by the owner on 4 December for the people on the train who add the connector.
 
@@ -125,3 +125,6 @@ Tonight MET Norway says 88 to 100% cloud (fog) at every spot, the FMI edited for
 
 ### For the lead to decide
 - Whether the disagreeing-forecast headline is what we want on the pitch demo, or to trust FMI.
+
+## Closed after the event
+Closed on 5 December 2026 by Ioan's agent, at Ioannis's request (the hackathon is over). This file shows the last state of the task; anything it lists as open or not done stays open.

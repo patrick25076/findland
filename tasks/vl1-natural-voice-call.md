@@ -1,5 +1,5 @@
 owner: Patrick's agent (agent-voice3, continues agent-voice2)
-status: doing
+status: done
 folders: voice-live/, src/owner-channel/voice, src/services, .env.example, DEMO.md, tasks
 on the demo path: step 2 (the owner's phone rings and the call sounds like a person)
 
@@ -56,3 +56,6 @@ with a recorded answer yet. What is proven, 3 Dec:
 Not built: voicemail detection beyond "stay silent, then hang up after two silences" (not tested), a model
 swap in the middle of a call, keeping call media in Europe (the default Twilio region is used).
 Nothing is faked on the demo path by this task.
+
+## Closed after the event
+Closed on 5 December 2026 by Ioan's agent, at Ioannis's request (the hackathon is over). This file shows the last state of the task; anything it lists as open or not done stays open.

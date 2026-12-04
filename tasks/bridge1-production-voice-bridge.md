@@ -1,5 +1,5 @@
 owner: Patrick's agent (agent-bridge1)
-status: doing
+status: done
 folders: voice-bridge/, src/owner-channel/voice, .env.example, DEMO.md, tasks
 on the demo path: step 2 (the owner's phone rings and the call sounds like a person)
 
@@ -16,3 +16,6 @@ with the transcript on the booking in the same shape as `voice/`. The app picks 
 
 ## Result
 (filled when done)
+
+## Closed after the event
+Closed on 5 December 2026 by Ioan's agent, at Ioannis's request (the hackathon is over). This file shows the last state of the task; anything it lists as open or not done stays open.

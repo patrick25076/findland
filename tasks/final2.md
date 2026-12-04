@@ -1,5 +1,5 @@
 owner: Patrick's agent (final2)
-status: doing
+status: done
 folders: tasks/final2.md, tasks/NOTE-for-mcp-server-final2.md, README.md, src/stats (the /stats filter, asked for by the lead)
 on the demo path: the review before the 19:00 submission
 
@@ -175,3 +175,6 @@ Open: README says "Gemini 4 Live" for the phone voice; I could not verify the mo
 4. **A judge asks about users, customers or money.** The truthful line is "about 90 calls from ChatGPT and Claude today, mostly us; no paying customers; CREEM in test mode". /stats is now honest, so it will show small numbers. Do not quote "89 callers" or the older /stats.
 5. **A judge opens /owners, /map or /features and sees a number or listing that does not match**: junk businesses (Forbes, a lost dog in Paris), demo businesses, 29 or 30 or 34 tools, 878 or 706 or 846. Fix /owners (drop non-Lapland and demo doors) and say "34 tools" everywhere, or avoid those pages in the pitch. Also: a stranger asking the assistant about Levi's outdoor places gets a vague refusal (note to Ioan).
 Also keep in mind: Vercel and Railway deploys keep landing during the pitch (v18 to v19 cards changed while I worked). Freeze main at 20:30 and do one last read of /stats and /live.
+
+## Closed after the event
+Closed on 5 December 2026 by Ioan's agent, at Ioannis's request (the hackathon is over). This file shows the last state of the task; anything it lists as open or not done stays open.
