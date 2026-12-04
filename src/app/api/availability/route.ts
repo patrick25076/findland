@@ -18,7 +18,7 @@ export async function GET(req: Request) {
     const op = operatorFor(businessId);
     const today = new Date().toISOString().slice(0, 10);
     return Response.json(
-      { businessId, canCheck: Boolean(op), system: op ? "Bokun" : undefined, offers: op ? offerList(op, q.get("date") ?? today) : [] },
+      { businessId, canCheck: Boolean(op), system: op ? (op.system === "bokun" ? "Bokun" : "FareHarbor") : undefined, offers: op ? offerList(op, q.get("date") ?? today) : [] },
       { headers: { "cache-control": "public, max-age=300" } },
     );
   }

@@ -2,9 +2,10 @@ import { createHash } from "node:crypto";
 import { z } from "zod";
 import { AvailabilitySchema, type Availability } from "@/contracts/availability";
 import type { Door } from "@/contracts/door";
-import { readBokun, type BokunDeps } from "@/availability/bokun";
+import { bokunPage, readBokun, type BokunDeps } from "@/availability/bokun";
+import { fareharborPage, readFareharbor } from "@/availability/fareharbor";
 import { takeDailyCheck, waitForSite, type LimitStore } from "@/availability/limits";
-import { offerList, operatorFor, pickProduct } from "@/availability/operators";
+import { offerList, operatorFor, pickProduct, type Operator, type Product } from "@/availability/operators";
 import { appUrl } from "@/owner-channel/form/boat-channel";
 import { sharedStore } from "@/store/shared";
 
@@ -25,7 +26,10 @@ export const CheckInput = z.object({
 export const CheckIdInput = z.object({ checkId: z.string().min(1).describe("checkId from check_availability") });
 
 export const CACHE_SECONDS = 15 * 60;
-const SYSTEM_NAME = { bokun: "Bokun" } as const;
+const SYSTEM_NAME = { bokun: "Bokun", fareharbor: "FareHarbor" } as const;
+
+/** The operator's own booking page for one tour, nothing filled in. */
+const tourPage = (op: Operator, product: Product) => (op.system === "bokun" ? bokunPage(op, product.id) : fareharborPage(op, product.id));
 
 export type CheckDeps = {
   getDoor(id: string): Promise<Door | null>;
@@ -120,11 +124,12 @@ export async function checkAvailability(input: z.infer<typeof CheckInput>, deps:
 
   // The browser path: asked for, or the fallback when the fast read fails. Answers "checking" at once.
   const viaBrowser = async (): Promise<Availability | null> => {
-    if (!deps.startBrowser) return null;
+    // The browser knows the clicks for Bokun pages only.
+    if (!deps.startBrowser || op.system !== "bokun") return null;
     const pending: Availability = {
       ...common,
       status: "checking",
-      bookingUrl: `https://widgets.bokun.io/online-sales/${op.channel}/experience/${product.id}`,
+      bookingUrl: tourPage(op, product),
       note: `A browser is opening ${name}'s booking page to read ${date} for ${people}. It only reads. Usually done in 20 to 45 seconds.`,
       nextStep: "Call get_availability with checkId in 10 seconds, and again until status is not checking.",
     };
@@ -138,7 +143,7 @@ export async function checkAvailability(input: z.infer<typeof CheckInput>, deps:
   }
 
   try {
-    const read = await readBokun(op, product, date, people, deps.bokun);
+    const read = op.system === "bokun" ? await readBokun(op, product, date, people, deps.bokun) : await readFareharbor(op, product, date, people, deps.bokun);
     const out: Availability = {
       ...common,
       status: "done",
@@ -151,7 +156,8 @@ export async function checkAvailability(input: z.infer<typeof CheckInput>, deps:
       priceNote: read.priceNote,
       otherFreeDates: read.otherFreeDates.length ? read.otherFreeDates : undefined,
       bookingUrl: read.bookingUrl,
-      bookingUrlOpens: `${name}'s own booking page for this tour. Pick ${date} and ${people} ${people === 1 ? "person" : "people"} there, then pay ${name} directly. Findland takes no money.`,
+      bookingUrlOpens:
+        read.bookingUrlOpens ?? `${name}'s own booking page for this tour. Pick ${date} and ${people} ${people === 1 ? "person" : "people"} there, then pay ${name} directly. Findland takes no money.`,
       sourceUrl: read.sourceUrl,
       readAt: deps.now().toISOString(),
       readBy: "booking system address",
@@ -171,7 +177,7 @@ export async function checkAvailability(input: z.infer<typeof CheckInput>, deps:
     const out: Availability = {
       ...common,
       status: "could_not_read",
-      bookingUrl: `https://widgets.bokun.io/online-sales/${op.channel}/experience/${product.id}`,
+      bookingUrl: tourPage(op, product),
       bookingUrlOpens: `${name}'s own booking page for this tour. Nothing is filled in.`,
       sourceUrl: op.channelSeenOn,
       readAt: deps.now().toISOString(),

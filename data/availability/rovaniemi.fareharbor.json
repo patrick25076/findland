@@ -1,0 +1,4278 @@
+{
+ "builtAt": "2026-12-04T08:30:58.256Z",
+ "operators": {
+  "door-babahusky-com": {
+   "doorId": "door-babahusky-com",
+   "name": "Baba Husky",
+   "site": "babahusky.com",
+   "system": "fareharbor",
+   "shortname": "babahusky",
+   "channelSeenOn": "https://babahusky.com/",
+   "readAt": "2026-12-04T08:31:00.985Z",
+   "products": [
+    {
+     "id": 673953,
+     "title": "Husky on Wheels: Autumn Adventure Tour",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 631213,
+     "title": "Trail of Tails: Step into the Mushing Life",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 631218,
+     "title": "The Husky Forest Escape",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 719854,
+     "title": "Meet & Greet the Huskies",
+     "fromPrice": null,
+     "duration": null
+    }
+   ]
+  },
+  "door-laplandwelcome-fi": {
+   "doorId": "door-laplandwelcome-fi",
+   "name": "Lapland Welcome",
+   "site": "laplandwelcome.fi",
+   "system": "fareharbor",
+   "shortname": "laplandwelcome",
+   "channelSeenOn": "https://www.laplandwelcome.fi/",
+   "readAt": "2026-12-04T08:31:03.663Z",
+   "products": [
+    {
+     "id": 758116,
+     "title": "Aurora Hunt by ATV - Saariselkä",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 733712,
+     "title": "Auroras Northern Lights & Photographing Tour- Saariselkä",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 733745,
+     "title": "Hunting Northern Lights by Snowmobiles - Saariselkä, Inari",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 733746,
+     "title": "Private Aurora Tour by Aurora Experts - Saariselkä, Inari",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 733768,
+     "title": "Snowmobile Safari on Tundra - Saariselkä",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 733771,
+     "title": "Full Day Snowmobiling & Ice Fishing - Saariselkä",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 733776,
+     "title": "Introduction to Snowmobiling - Saariselkä",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 733779,
+     "title": "Further to Tundra - Saariselkä",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 733792,
+     "title": "Ice Action: Snowmobiles and Ice Karting - Saariselkä",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 733795,
+     "title": "Snowmobile Safari to Reindeer Farm - Saariselka",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 733796,
+     "title": "Snowshoe Trip for Ice Fishing - Saariselkä",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 733797,
+     "title": "Cross Country Skiing trip - Saariselkä",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 733807,
+     "title": "Husky Farm Visit with Husky Safari 5km - Saariselkä",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 733810,
+     "title": "Husky Farm Visit with Husky Safari 10km - Saariselkä",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 733815,
+     "title": "Reindeer Farm and Safari in Saariselkä",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 733818,
+     "title": "Visit to Sámi Museum Siida and Inari Village - Saariselkä",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 754077,
+     "title": "King Crab Experience to Norway - Saariselkä",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 758965,
+     "title": "ATV Experience - Saariselkä",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 758970,
+     "title": "ATV Experience with Campfire Lunch - Saariselkä",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 768041,
+     "title": "Arctic Night Husky Safari 5km - Saariselkä",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 733819,
+     "title": "Aurora Hunt by ATV - Rovaniemi",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 733826,
+     "title": "Arctic reindeer hike experience - Rovaniemi",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 733833,
+     "title": "Auroras – northern lights - Rovaniemi",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 764269,
+     "title": "Private Auroras Experience - Rovaniemi",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 733836,
+     "title": "Guaranteed Northern Lights – Small Group Aurora Hunting Adventure - Rovaniemi",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 733839,
+     "title": "Hunting northern lights by snowmobiles - Rovaniemi",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 734197,
+     "title": "Snowmobile driving experience - Rovaniemi",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 734199,
+     "title": "Snowmobile safari in the Arctic nature - Rovaniemi",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 734201,
+     "title": "Santa claus safari with snowmobiles - Rovaniemi",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 734203,
+     "title": "Further to the Wilderness - Rovaniemi",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 734205,
+     "title": "Full day snowmobile with ice fishing experience - Rovaniemi",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 734206,
+     "title": "Snowmobile safari to husky farm - Rovaniemi",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 734207,
+     "title": "Snowmobile safari to reindeer farm - Rovaniemi",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 734208,
+     "title": "Snowmobile safari to reindeer and husky farm - Rovaniemi",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 734209,
+     "title": "Cross-country skiing experience - Rovaniemi",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 734210,
+     "title": "Ice fishing experience - Rovaniemi",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 734211,
+     "title": "Snowshoe experience in Lapland forest - Rovaniemi",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 734212,
+     "title": "Day trip to pyhä-luosto national park & lampivaara amethyst mine - Rovaniemi",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 734213,
+     "title": "Santa claus safari - Rovaniemi",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 734214,
+     "title": "Husky Safari - Rovaniemi",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 734215,
+     "title": "Visit to Ranua wildlife park - Rovaniemi",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 734216,
+     "title": "Korouoma Canyon Experience - Rovaniemi",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 734217,
+     "title": "Active Family Adventure - Rovaniemi",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 734218,
+     "title": "Arctic Combo, Huskies & Reindeer - Rovaniemi",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 765093,
+     "title": "Build Your Own Snow Igloo – Arctic Overnight Experience - Rovaniemi",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 765412,
+     "title": "Dream of Joulukka - Santa Claus Secret Forest - Rovaniemi",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 761127,
+     "title": "Reindeer Farm Visit with Reindeer Safari - Rovaniemi",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 776314,
+     "title": "Reindeer Farm Visit with 2km Reindeer Safari - Rovaniemi",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 776318,
+     "title": "Reindeer Farm Visit with Short Reindeer Safari - Rovaniemi",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 750320,
+     "title": "New Year Under the Northern Sky at Kätkävaara - Rovaniemi",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 734219,
+     "title": "ATV Experience - Rovaniemi",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 734220,
+     "title": "Atv Experience with Campfire Lunch - Rovaniemi",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 734221,
+     "title": "Moose safari: evening wildlife experience - Rovaniemi",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 734222,
+     "title": "Lapland nature experience: berry picking, fishing & photography - Rovaniemi",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 734223,
+     "title": "Husky Autumn Adventure - Rovaniemi",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 734224,
+     "title": "Caves, cliffs & canoe adventure at kätkävaara - Rovaniemi",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 767207,
+     "title": "ATV Safari to Reindeer Farm & Hike with Reindeer - Rovaniemi",
+     "fromPrice": null,
+     "duration": null
+    }
+   ]
+  },
+  "door-santaclaussecretforest-com": {
+   "doorId": "door-santaclaussecretforest-com",
+   "name": "Joulukka – Santa Claus Secret Forest",
+   "site": "santaclaussecretforest.com",
+   "system": "fareharbor",
+   "shortname": "santaclaussecretforest",
+   "channelSeenOn": "https://santaclaussecretforest.com/",
+   "readAt": "2026-12-04T08:31:06.160Z",
+   "products": [
+    {
+     "id": 576938,
+     "title": "Santa's Toy Factory Adventure Group Program",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 576950,
+     "title": "Private Toy Factory Magic with Santa Claus",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 564270,
+     "title": "Dream of Joulukka Group Program",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 576964,
+     "title": "Private Dream of Joulukka",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 577227,
+     "title": "Private Meeting with Santa Claus in Christmas Command Center",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 576943,
+     "title": "Santa's Grand Adventure Group Program",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 589105,
+     "title": "Private Joulukka Treasure Hunt",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 719925,
+     "title": "24.12. Christmas Dinner in the Secret Forest",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 719939,
+     "title": "25.12. Christmas Dinner in the Secret Forest",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 727781,
+     "title": "31.12 The Elves’ New Year Celebration",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 576971,
+     "title": "Private Gingerbread Masterclass with Santa Claus",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 701778,
+     "title": "Private Santa´s Secret Aurora Hideaway",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 577003,
+     "title": "Private Lappish Dinner in Kota",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 576983,
+     "title": "Guardians of Lapland",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 577454,
+     "title": "Magic of the Northern Lights",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 577458,
+     "title": "PRIVATE Magic of the Northern Lights",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 577268,
+     "title": "Arctic Floating",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 577271,
+     "title": "PRIVATE Arctic Floating",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 588277,
+     "title": "Into the Reindeer World",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 652851,
+     "title": "PRIVATE Into the Reindeer World",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 577245,
+     "title": "Arctic Reindeer Expedition",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 577255,
+     "title": "PRIVATE Arctic Reindeer Expedition",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 577449,
+     "title": "Aurora Reindeer Tour",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 577451,
+     "title": "PRIVATE Aurora Reindeer Tour",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 577465,
+     "title": "PRIVATE Traditional Lappish Sauna Experience",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 598241,
+     "title": "Scenic Snowshoeing",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 577272,
+     "title": "PRIVATE Scenic Snowshoeing",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 674235,
+     "title": "Private Wilderness Ski Trekking",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 595213,
+     "title": "Road to Aurora",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 654375,
+     "title": "PRIVATE Road to Aurora",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 577207,
+     "title": "Savour the Arctic with E-Snowmobile",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 577235,
+     "title": "PRIVATE Savour the Arctic with E-Snowmobile",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 577236,
+     "title": "E-Snowmobile under the Northern Sky",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 577239,
+     "title": "PRIVATE E-Snowmobile under the Northern Sky",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 739107,
+     "title": "Private Family Arctic Ride with E-Snowmobiles",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 732447,
+     "title": "Arctic Ice-Fishing by Heated Sledge",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 705031,
+     "title": "PRIVATE Arctic Ice Fishing by Heated Sledge",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 757879,
+     "title": "Northern Twilight & Forest Flavours",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 757681,
+     "title": "PRIVATE Northern Twilight & Forest Flavours",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 736479,
+     "title": "Private Ranua Wildlife Park Experience",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 759418,
+     "title": "Cozy Winter Journey with Heated Sledge | 30 min",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 759413,
+     "title": "Magical Sledge Experience into Lapland's Nature | 60 min",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 759414,
+     "title": "Private Glide through Lapland's Winter to Campfire Charm | 3h",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 759409,
+     "title": "Heated Sledge to Santa Claus Village | 30 min",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 766701,
+     "title": "Heated Sledge to Arctic TreeHouse Hotel | 30 min",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 577265,
+     "title": "Reindeer Encounter by Heated Sledge",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 577478,
+     "title": "PRIVATE Reindeer Encounter by Heated Sledge",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 592006,
+     "title": "Elf Visit in Your Hotel Room",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 577447,
+     "title": "PRIVATE Wool Sock Nature Walk",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 595274,
+     "title": "Ways of the Forest",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 616443,
+     "title": "Forest x Wine",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 577466,
+     "title": "PRIVATE Lappish Tasting by Campfire",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 577242,
+     "title": "PRIVATE Arctic Adventure by Heated Sledge",
+     "fromPrice": null,
+     "duration": null
+    }
+   ]
+  },
+  "door-osm-node-9191915889": {
+   "doorId": "door-osm-node-9191915889",
+   "name": "Joulutalon Joulupukki",
+   "site": "christmashousesanta.fi",
+   "system": "fareharbor",
+   "shortname": "santaclausholidayvillage",
+   "channelSeenOn": "https://christmashousesanta.fi/",
+   "readAt": "2026-12-04T08:31:08.532Z",
+   "products": [
+    {
+     "id": 763705,
+     "title": "Early Winter Husky Ride",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 658597,
+     "title": "Taste of Lapland",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 704208,
+     "title": "Husky and Reindeer Combo Ride",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 742220,
+     "title": "Christmas Celebration with Santa and his Reindeer",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 504853,
+     "title": "New Year's Eve Dinner with Santa and his Elves",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 341725,
+     "title": "Family Fun Day",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 341721,
+     "title": "Self-Drive Husky Ride",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 341739,
+     "title": "Northern Lights Adventure",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 341736,
+     "title": "Reindeer Sled Ride Through the Forest",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 763689,
+     "title": "Guide Driven Husky Adventure",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 341726,
+     "title": "Aurora Reindeer Safari",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 341738,
+     "title": "Ranua Wildlife Park Day Trip",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 658188,
+     "title": "Guided Cross-country Skiing Trip",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 703488,
+     "title": "Ounasvaara Winter Hike Adventure",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 699520,
+     "title": "Snowshoeing and Ice Fishing Experience",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 652857,
+     "title": "Meet Santa in His Private Forest Cabin",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 651808,
+     "title": "Premium Meeting with Santa in Santa Claus Village 23.11.-10.1.",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 342491,
+     "title": "Santa Claus Private Visit to Your Room",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 691468,
+     "title": "Santa Claus Private Meeting in Christmas House 11.1.-22.11.",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 674251,
+     "title": "Next Destinium 'Reindeer Snowgames'",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 402237,
+     "title": "Glass Igloo Dining by Three Elves",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 763186,
+     "title": "Glass Igloo Dining by Santa’s Cuisine",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 699127,
+     "title": "Santa Photo Post-Visit Purchase",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 672121,
+     "title": "Auttiköngäs Canyon Summer Hiking Adventure",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 657605,
+     "title": "Aurora Husky Safari",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 718067,
+     "title": "Mushroom and Berry Picking",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 722000,
+     "title": "Cycle to Summer Sauna and River Swimming",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 722037,
+     "title": "Midnight Sun Lake Floating Experience",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 726462,
+     "title": "Relaxing Daytime Floating on a Forest Lake",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 633071,
+     "title": "Fatbike Rental",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 726480,
+     "title": "Summer Fun Games in the Forest",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 647908,
+     "title": "Traditional Kota Hut Rental",
+     "fromPrice": null,
+     "duration": null
+    }
+   ]
+  },
+  "door-osm-way-995444702": {
+   "doorId": "door-osm-way-995444702",
+   "name": "Santa Park",
+   "site": "santapark.com",
+   "system": "fareharbor",
+   "shortname": "santaparkarcticworld",
+   "channelSeenOn": "https://santapark.fi/",
+   "readAt": "2026-12-04T08:31:10.972Z",
+   "products": [
+    {
+     "id": 624663,
+     "title": "Santa Park Entrance Ticket - All Day Access",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 624801,
+     "title": "Santa Park Entrance Ticket - Group",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 624683,
+     "title": "VEP Pass (Very Elfish Person) - All Day Access",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 624819,
+     "title": "VEP Pass (Very Elfish Person) with Private Elf Guide",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 637125,
+     "title": "Christmas Fairytale Dinner in SantaPark",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 637127,
+     "title": "Festive New Year's Dinner in SantaPark",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 644909,
+     "title": "Luolan Pikkujoulut",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 692060,
+     "title": "Syvä Liekki Fine-Dining Experience",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 755139,
+     "title": "Snowy Sledge Ride Upgrade",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 770709,
+     "title": "North Underground Evening",
+     "fromPrice": null,
+     "duration": null
+    }
+   ]
+  },
+  "door-osm-way-995434110": {
+   "doorId": "door-osm-way-995434110",
+   "name": "Snowman World",
+   "site": "snowmanworld.fi",
+   "system": "fareharbor",
+   "shortname": "snowmanworld",
+   "channelSeenOn": "https://snowmanworld.fi/",
+   "readAt": "2026-12-04T08:31:13.239Z",
+   "products": [
+    {
+     "id": 479749,
+     "title": "Entrance ticket to Snowman World",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 721942,
+     "title": "Entrance ticket to Snowman World - FOC",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 479803,
+     "title": "Entrance ticket and meal at Snow Restaurant",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 479810,
+     "title": "Entrance ticket and dinner at Snow restaurant in Snowman World",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 667484,
+     "title": "Early Access Ticket & Guided Tour",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 560270,
+     "title": "Lunch in Snow Restaurant, NO TICKET",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 492751,
+     "title": "Group booking",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 579630,
+     "title": "Hanki - Plushie Toy (30 cm) Now for 20 €!",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 579638,
+     "title": "Lumi - Plushie Toy (30 cm) - Now for 20 €!",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 579642,
+     "title": "Tykky - Plushie Toy (30 cm) Now for 20€!",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 694591,
+     "title": "Dinner at Snow Restaurant in Snowman World - NO TICKET",
+     "fromPrice": null,
+     "duration": null
+    }
+   ]
+  },
+  "door-66arcticadventures-fi": {
+   "doorId": "door-66arcticadventures-fi",
+   "name": "66̊ Arctic Adventures",
+   "site": "66arcticadventures.fi",
+   "system": "fareharbor",
+   "shortname": "66arcticadventures",
+   "channelSeenOn": "https://www.66arcticadventures.fi/",
+   "readAt": "2026-12-04T08:31:15.502Z",
+   "products": [
+    {
+     "id": 687382,
+     "title": "Private snowmobiling trip for couples, families",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 579564,
+     "title": "Experience the Magic of Lapland – Arctic Forest, Ice Fishing & Snowmobile Adventure",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 579341,
+     "title": "Sauna & Ice Swimming, Private",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 579568,
+     "title": "Ice Fishing for families, Private",
+     "fromPrice": null,
+     "duration": null
+    }
+   ]
+  },
+  "door-arcticsnowhotel-fi": {
+   "doorId": "door-arcticsnowhotel-fi",
+   "name": "Snow sauna and outdoor jacuzzi",
+   "site": "arcticsnowhotel.fi",
+   "system": "fareharbor",
+   "shortname": "arcticsnowhotel",
+   "channelSeenOn": "https://arcticsnowhotel.fi/",
+   "readAt": "2026-12-04T08:31:18.073Z",
+   "products": [
+    {
+     "id": 539832,
+     "title": "Visit to Ranua Wildlife park",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 539851,
+     "title": "Lapland scenic e-bike tour",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475037,
+     "title": "Visit to a traditional reindeer farm",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475041,
+     "title": "Nature walk and fireside break",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475082,
+     "title": "Ice sculpting and SnowHotel secrets",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 487843,
+     "title": "The world of snow building",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475034,
+     "title": "Visit to a traditional reindeer farm with sleigh ride",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 660215,
+     "title": "Meet and greet reindeer and their herder",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475039,
+     "title": "Snowshoeing scenic excursion",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475044,
+     "title": "Visit to Santa Claus Village with lunch",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 482712,
+     "title": "Visit to Santa Claus Village with lunch",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475046,
+     "title": "Visit to Santa Claus Village with lunch",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475040,
+     "title": "Ice Fishing",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475049,
+     "title": "Electric snow scoot safari",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475048,
+     "title": "Snow sculpting (Private group)",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475073,
+     "title": "Private Finnish sauna with outdoor jacuzzi",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475051,
+     "title": "Private Finnish sauna and snow sauna with outdoor jacuzzi",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475079,
+     "title": "Saunapackage for group",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475095,
+     "title": "Visiting package: Sauna, jacuzzi and dinner at Kota Restaurant",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 540463,
+     "title": "Visiting package: Ice sculpting and dinner at Kota Restaurant",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 540473,
+     "title": "Visiting package: Ice sculpting, sauna, jacuzzi and dinner at Kota Restaurant",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475087,
+     "title": "Dinner at Ice Restaurant with transfers Pohtimo FIT",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475089,
+     "title": "Visit to Arctic SnowHotel incl. return transfer from Pohtimo PRIVATE",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475090,
+     "title": "Visiting package: Snow sauna experience with food by the fire",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 482452,
+     "title": "Visiting package: Snow sauna experience with Chill and Dine at Ice Restaurant",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475100,
+     "title": "Visiting package: Snow sauna experience",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475104,
+     "title": "Visiting package: Chill and Dine at Ice Restaurant",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475404,
+     "title": "Visiting package: Food by the Fire at Kota Restaurant",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475409,
+     "title": "Visiting package: Introduction to Arctic SnowHotel",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 540474,
+     "title": "Visiting package: Introduction to Arctic SnowHotel & Ice Sculpting",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 721567,
+     "title": "Visiting package: Introduction to Arctic SnowHotel with lunch at the Ice Restaurant",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475410,
+     "title": "Entrance ticket to Arctic SnowHotel with Ice Restaurant dinner",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 721097,
+     "title": "Entrance ticket to Arctic SnowHotel with lunch at Ice Restaurant",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 478307,
+     "title": "Entrance ticket to Arctic SnowHotel with Kota Restaurant dinner",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475406,
+     "title": "Entrance ticket to Arctic SnowHotel",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475407,
+     "title": "Entrance ticket with Introduction to Arctic SnowHotel",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 487808,
+     "title": "PRIVATE  Guided tour",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 478705,
+     "title": "Kota Restaurant",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 482099,
+     "title": "Ice Restaurant",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 536642,
+     "title": "Log Restaurant",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 626240,
+     "title": "BearHill Husky safari",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 480070,
+     "title": "Aurora Emotion - Electric Snowmobile safaris",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 505055,
+     "title": "Safartica safari",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 487571,
+     "title": "Luggage handling",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 499185,
+     "title": "Kingdom of Snow & Ice - Safa (private)",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 482086,
+     "title": "New Year Party (without dinner)",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 531453,
+     "title": "New Year Party with dinner",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 557807,
+     "title": "New Year Eve Party (Visitors)",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 482707,
+     "title": "Safa Luxair",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 483873,
+     "title": "Transfer from Arctic SnowHotel to Pohtimo",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 483872,
+     "title": "Transfer from Pohtimo to Arctic SnowHotel",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475435,
+     "title": "Transfer from Arctic SnowHotel to Rovaniemi",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 544116,
+     "title": "Transfer from Arctic SnowHotel to hotels & railway station",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475413,
+     "title": "Transfer from Rovaniemi to Arctic SnowHotel - Time TBA",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 544448,
+     "title": "Transfer from Santa Claus Village",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 544450,
+     "title": "Transfer from the Airport",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 544452,
+     "title": "Transfer from the City Center",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 544108,
+     "title": "Transfer from the Railway Station",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475436,
+     "title": "Private transfer city center / Santa Claus Village /airport",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 742189,
+     "title": "Shuttle bus - Payment on spot",
+     "fromPrice": null,
+     "duration": null
+    }
+   ]
+  },
+  "door-osm-way-773578903": {
+   "doorId": "door-osm-way-773578903",
+   "name": "Arctic SnowHotel & Glass Igloos Reception",
+   "site": "arcticsnowhotel.fi",
+   "system": "fareharbor",
+   "shortname": "arcticsnowhotel",
+   "channelSeenOn": "https://arcticsnowhotel.fi/",
+   "readAt": "2026-12-04T08:31:18.073Z",
+   "products": [
+    {
+     "id": 539832,
+     "title": "Visit to Ranua Wildlife park",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 539851,
+     "title": "Lapland scenic e-bike tour",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475037,
+     "title": "Visit to a traditional reindeer farm",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475041,
+     "title": "Nature walk and fireside break",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475082,
+     "title": "Ice sculpting and SnowHotel secrets",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 487843,
+     "title": "The world of snow building",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475034,
+     "title": "Visit to a traditional reindeer farm with sleigh ride",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 660215,
+     "title": "Meet and greet reindeer and their herder",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475039,
+     "title": "Snowshoeing scenic excursion",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475044,
+     "title": "Visit to Santa Claus Village with lunch",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 482712,
+     "title": "Visit to Santa Claus Village with lunch",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475046,
+     "title": "Visit to Santa Claus Village with lunch",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475040,
+     "title": "Ice Fishing",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475049,
+     "title": "Electric snow scoot safari",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475048,
+     "title": "Snow sculpting (Private group)",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475073,
+     "title": "Private Finnish sauna with outdoor jacuzzi",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475051,
+     "title": "Private Finnish sauna and snow sauna with outdoor jacuzzi",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475079,
+     "title": "Saunapackage for group",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475095,
+     "title": "Visiting package: Sauna, jacuzzi and dinner at Kota Restaurant",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 540463,
+     "title": "Visiting package: Ice sculpting and dinner at Kota Restaurant",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 540473,
+     "title": "Visiting package: Ice sculpting, sauna, jacuzzi and dinner at Kota Restaurant",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475087,
+     "title": "Dinner at Ice Restaurant with transfers Pohtimo FIT",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475089,
+     "title": "Visit to Arctic SnowHotel incl. return transfer from Pohtimo PRIVATE",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475090,
+     "title": "Visiting package: Snow sauna experience with food by the fire",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 482452,
+     "title": "Visiting package: Snow sauna experience with Chill and Dine at Ice Restaurant",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475100,
+     "title": "Visiting package: Snow sauna experience",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475104,
+     "title": "Visiting package: Chill and Dine at Ice Restaurant",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475404,
+     "title": "Visiting package: Food by the Fire at Kota Restaurant",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475409,
+     "title": "Visiting package: Introduction to Arctic SnowHotel",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 540474,
+     "title": "Visiting package: Introduction to Arctic SnowHotel & Ice Sculpting",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 721567,
+     "title": "Visiting package: Introduction to Arctic SnowHotel with lunch at the Ice Restaurant",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475410,
+     "title": "Entrance ticket to Arctic SnowHotel with Ice Restaurant dinner",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 721097,
+     "title": "Entrance ticket to Arctic SnowHotel with lunch at Ice Restaurant",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 478307,
+     "title": "Entrance ticket to Arctic SnowHotel with Kota Restaurant dinner",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475406,
+     "title": "Entrance ticket to Arctic SnowHotel",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475407,
+     "title": "Entrance ticket with Introduction to Arctic SnowHotel",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 487808,
+     "title": "PRIVATE  Guided tour",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 478705,
+     "title": "Kota Restaurant",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 482099,
+     "title": "Ice Restaurant",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 536642,
+     "title": "Log Restaurant",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 626240,
+     "title": "BearHill Husky safari",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 480070,
+     "title": "Aurora Emotion - Electric Snowmobile safaris",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 505055,
+     "title": "Safartica safari",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 487571,
+     "title": "Luggage handling",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 499185,
+     "title": "Kingdom of Snow & Ice - Safa (private)",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 482086,
+     "title": "New Year Party (without dinner)",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 531453,
+     "title": "New Year Party with dinner",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 557807,
+     "title": "New Year Eve Party (Visitors)",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 482707,
+     "title": "Safa Luxair",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 483873,
+     "title": "Transfer from Arctic SnowHotel to Pohtimo",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 483872,
+     "title": "Transfer from Pohtimo to Arctic SnowHotel",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475435,
+     "title": "Transfer from Arctic SnowHotel to Rovaniemi",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 544116,
+     "title": "Transfer from Arctic SnowHotel to hotels & railway station",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475413,
+     "title": "Transfer from Rovaniemi to Arctic SnowHotel - Time TBA",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 544448,
+     "title": "Transfer from Santa Claus Village",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 544450,
+     "title": "Transfer from the Airport",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 544452,
+     "title": "Transfer from the City Center",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 544108,
+     "title": "Transfer from the Railway Station",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475436,
+     "title": "Private transfer city center / Santa Claus Village /airport",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 742189,
+     "title": "Shuttle bus - Payment on spot",
+     "fromPrice": null,
+     "duration": null
+    }
+   ]
+  },
+  "door-osm-node-9191956402": {
+   "doorId": "door-osm-node-9191956402",
+   "name": "Ice Restaurant & Ice Bar",
+   "site": "arcticsnowhotel.fi",
+   "system": "fareharbor",
+   "shortname": "arcticsnowhotel",
+   "channelSeenOn": "https://arcticsnowhotel.fi/en/eat-drink/",
+   "readAt": "2026-12-04T08:31:18.073Z",
+   "products": [
+    {
+     "id": 539832,
+     "title": "Visit to Ranua Wildlife park",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 539851,
+     "title": "Lapland scenic e-bike tour",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475037,
+     "title": "Visit to a traditional reindeer farm",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475041,
+     "title": "Nature walk and fireside break",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475082,
+     "title": "Ice sculpting and SnowHotel secrets",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 487843,
+     "title": "The world of snow building",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475034,
+     "title": "Visit to a traditional reindeer farm with sleigh ride",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 660215,
+     "title": "Meet and greet reindeer and their herder",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475039,
+     "title": "Snowshoeing scenic excursion",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475044,
+     "title": "Visit to Santa Claus Village with lunch",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 482712,
+     "title": "Visit to Santa Claus Village with lunch",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475046,
+     "title": "Visit to Santa Claus Village with lunch",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475040,
+     "title": "Ice Fishing",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475049,
+     "title": "Electric snow scoot safari",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475048,
+     "title": "Snow sculpting (Private group)",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475073,
+     "title": "Private Finnish sauna with outdoor jacuzzi",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475051,
+     "title": "Private Finnish sauna and snow sauna with outdoor jacuzzi",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475079,
+     "title": "Saunapackage for group",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475095,
+     "title": "Visiting package: Sauna, jacuzzi and dinner at Kota Restaurant",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 540463,
+     "title": "Visiting package: Ice sculpting and dinner at Kota Restaurant",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 540473,
+     "title": "Visiting package: Ice sculpting, sauna, jacuzzi and dinner at Kota Restaurant",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475087,
+     "title": "Dinner at Ice Restaurant with transfers Pohtimo FIT",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475089,
+     "title": "Visit to Arctic SnowHotel incl. return transfer from Pohtimo PRIVATE",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475090,
+     "title": "Visiting package: Snow sauna experience with food by the fire",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 482452,
+     "title": "Visiting package: Snow sauna experience with Chill and Dine at Ice Restaurant",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475100,
+     "title": "Visiting package: Snow sauna experience",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475104,
+     "title": "Visiting package: Chill and Dine at Ice Restaurant",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475404,
+     "title": "Visiting package: Food by the Fire at Kota Restaurant",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475409,
+     "title": "Visiting package: Introduction to Arctic SnowHotel",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 540474,
+     "title": "Visiting package: Introduction to Arctic SnowHotel & Ice Sculpting",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 721567,
+     "title": "Visiting package: Introduction to Arctic SnowHotel with lunch at the Ice Restaurant",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475410,
+     "title": "Entrance ticket to Arctic SnowHotel with Ice Restaurant dinner",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 721097,
+     "title": "Entrance ticket to Arctic SnowHotel with lunch at Ice Restaurant",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 478307,
+     "title": "Entrance ticket to Arctic SnowHotel with Kota Restaurant dinner",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475406,
+     "title": "Entrance ticket to Arctic SnowHotel",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475407,
+     "title": "Entrance ticket with Introduction to Arctic SnowHotel",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 487808,
+     "title": "PRIVATE  Guided tour",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 478705,
+     "title": "Kota Restaurant",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 482099,
+     "title": "Ice Restaurant",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 536642,
+     "title": "Log Restaurant",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 626240,
+     "title": "BearHill Husky safari",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 480070,
+     "title": "Aurora Emotion - Electric Snowmobile safaris",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 505055,
+     "title": "Safartica safari",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 487571,
+     "title": "Luggage handling",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 499185,
+     "title": "Kingdom of Snow & Ice - Safa (private)",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 482086,
+     "title": "New Year Party (without dinner)",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 531453,
+     "title": "New Year Party with dinner",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 557807,
+     "title": "New Year Eve Party (Visitors)",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 482707,
+     "title": "Safa Luxair",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 483873,
+     "title": "Transfer from Arctic SnowHotel to Pohtimo",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 483872,
+     "title": "Transfer from Pohtimo to Arctic SnowHotel",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475435,
+     "title": "Transfer from Arctic SnowHotel to Rovaniemi",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 544116,
+     "title": "Transfer from Arctic SnowHotel to hotels & railway station",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475413,
+     "title": "Transfer from Rovaniemi to Arctic SnowHotel - Time TBA",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 544448,
+     "title": "Transfer from Santa Claus Village",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 544450,
+     "title": "Transfer from the Airport",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 544452,
+     "title": "Transfer from the City Center",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 544108,
+     "title": "Transfer from the Railway Station",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475436,
+     "title": "Private transfer city center / Santa Claus Village /airport",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 742189,
+     "title": "Shuttle bus - Payment on spot",
+     "fromPrice": null,
+     "duration": null
+    }
+   ]
+  },
+  "door-osm-node-9191956400": {
+   "doorId": "door-osm-node-9191956400",
+   "name": "Kota Restaurant",
+   "site": "arcticsnowhotel.fi",
+   "system": "fareharbor",
+   "shortname": "arcticsnowhotel",
+   "channelSeenOn": "https://arcticsnowhotel.fi/en/eat-drink/",
+   "readAt": "2026-12-04T08:31:18.073Z",
+   "products": [
+    {
+     "id": 539832,
+     "title": "Visit to Ranua Wildlife park",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 539851,
+     "title": "Lapland scenic e-bike tour",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475037,
+     "title": "Visit to a traditional reindeer farm",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475041,
+     "title": "Nature walk and fireside break",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475082,
+     "title": "Ice sculpting and SnowHotel secrets",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 487843,
+     "title": "The world of snow building",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475034,
+     "title": "Visit to a traditional reindeer farm with sleigh ride",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 660215,
+     "title": "Meet and greet reindeer and their herder",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475039,
+     "title": "Snowshoeing scenic excursion",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475044,
+     "title": "Visit to Santa Claus Village with lunch",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 482712,
+     "title": "Visit to Santa Claus Village with lunch",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475046,
+     "title": "Visit to Santa Claus Village with lunch",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475040,
+     "title": "Ice Fishing",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475049,
+     "title": "Electric snow scoot safari",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475048,
+     "title": "Snow sculpting (Private group)",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475073,
+     "title": "Private Finnish sauna with outdoor jacuzzi",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475051,
+     "title": "Private Finnish sauna and snow sauna with outdoor jacuzzi",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475079,
+     "title": "Saunapackage for group",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475095,
+     "title": "Visiting package: Sauna, jacuzzi and dinner at Kota Restaurant",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 540463,
+     "title": "Visiting package: Ice sculpting and dinner at Kota Restaurant",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 540473,
+     "title": "Visiting package: Ice sculpting, sauna, jacuzzi and dinner at Kota Restaurant",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475087,
+     "title": "Dinner at Ice Restaurant with transfers Pohtimo FIT",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475089,
+     "title": "Visit to Arctic SnowHotel incl. return transfer from Pohtimo PRIVATE",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475090,
+     "title": "Visiting package: Snow sauna experience with food by the fire",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 482452,
+     "title": "Visiting package: Snow sauna experience with Chill and Dine at Ice Restaurant",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475100,
+     "title": "Visiting package: Snow sauna experience",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475104,
+     "title": "Visiting package: Chill and Dine at Ice Restaurant",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475404,
+     "title": "Visiting package: Food by the Fire at Kota Restaurant",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475409,
+     "title": "Visiting package: Introduction to Arctic SnowHotel",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 540474,
+     "title": "Visiting package: Introduction to Arctic SnowHotel & Ice Sculpting",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 721567,
+     "title": "Visiting package: Introduction to Arctic SnowHotel with lunch at the Ice Restaurant",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475410,
+     "title": "Entrance ticket to Arctic SnowHotel with Ice Restaurant dinner",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 721097,
+     "title": "Entrance ticket to Arctic SnowHotel with lunch at Ice Restaurant",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 478307,
+     "title": "Entrance ticket to Arctic SnowHotel with Kota Restaurant dinner",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475406,
+     "title": "Entrance ticket to Arctic SnowHotel",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475407,
+     "title": "Entrance ticket with Introduction to Arctic SnowHotel",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 487808,
+     "title": "PRIVATE  Guided tour",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 478705,
+     "title": "Kota Restaurant",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 482099,
+     "title": "Ice Restaurant",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 536642,
+     "title": "Log Restaurant",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 626240,
+     "title": "BearHill Husky safari",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 480070,
+     "title": "Aurora Emotion - Electric Snowmobile safaris",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 505055,
+     "title": "Safartica safari",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 487571,
+     "title": "Luggage handling",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 499185,
+     "title": "Kingdom of Snow & Ice - Safa (private)",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 482086,
+     "title": "New Year Party (without dinner)",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 531453,
+     "title": "New Year Party with dinner",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 557807,
+     "title": "New Year Eve Party (Visitors)",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 482707,
+     "title": "Safa Luxair",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 483873,
+     "title": "Transfer from Arctic SnowHotel to Pohtimo",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 483872,
+     "title": "Transfer from Pohtimo to Arctic SnowHotel",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475435,
+     "title": "Transfer from Arctic SnowHotel to Rovaniemi",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 544116,
+     "title": "Transfer from Arctic SnowHotel to hotels & railway station",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475413,
+     "title": "Transfer from Rovaniemi to Arctic SnowHotel - Time TBA",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 544448,
+     "title": "Transfer from Santa Claus Village",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 544450,
+     "title": "Transfer from the Airport",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 544452,
+     "title": "Transfer from the City Center",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 544108,
+     "title": "Transfer from the Railway Station",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475436,
+     "title": "Private transfer city center / Santa Claus Village /airport",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 742189,
+     "title": "Shuttle bus - Payment on spot",
+     "fromPrice": null,
+     "duration": null
+    }
+   ]
+  },
+  "door-osm-node-9191956401": {
+   "doorId": "door-osm-node-9191956401",
+   "name": "Sky Bar",
+   "site": "arcticsnowhotel.fi",
+   "system": "fareharbor",
+   "shortname": "arcticsnowhotel",
+   "channelSeenOn": "https://arcticsnowhotel.fi/en/eat-drink/",
+   "readAt": "2026-12-04T08:31:18.073Z",
+   "products": [
+    {
+     "id": 539832,
+     "title": "Visit to Ranua Wildlife park",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 539851,
+     "title": "Lapland scenic e-bike tour",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475037,
+     "title": "Visit to a traditional reindeer farm",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475041,
+     "title": "Nature walk and fireside break",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475082,
+     "title": "Ice sculpting and SnowHotel secrets",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 487843,
+     "title": "The world of snow building",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475034,
+     "title": "Visit to a traditional reindeer farm with sleigh ride",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 660215,
+     "title": "Meet and greet reindeer and their herder",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475039,
+     "title": "Snowshoeing scenic excursion",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475044,
+     "title": "Visit to Santa Claus Village with lunch",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 482712,
+     "title": "Visit to Santa Claus Village with lunch",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475046,
+     "title": "Visit to Santa Claus Village with lunch",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475040,
+     "title": "Ice Fishing",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475049,
+     "title": "Electric snow scoot safari",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475048,
+     "title": "Snow sculpting (Private group)",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475073,
+     "title": "Private Finnish sauna with outdoor jacuzzi",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475051,
+     "title": "Private Finnish sauna and snow sauna with outdoor jacuzzi",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475079,
+     "title": "Saunapackage for group",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475095,
+     "title": "Visiting package: Sauna, jacuzzi and dinner at Kota Restaurant",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 540463,
+     "title": "Visiting package: Ice sculpting and dinner at Kota Restaurant",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 540473,
+     "title": "Visiting package: Ice sculpting, sauna, jacuzzi and dinner at Kota Restaurant",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475087,
+     "title": "Dinner at Ice Restaurant with transfers Pohtimo FIT",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475089,
+     "title": "Visit to Arctic SnowHotel incl. return transfer from Pohtimo PRIVATE",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475090,
+     "title": "Visiting package: Snow sauna experience with food by the fire",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 482452,
+     "title": "Visiting package: Snow sauna experience with Chill and Dine at Ice Restaurant",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475100,
+     "title": "Visiting package: Snow sauna experience",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475104,
+     "title": "Visiting package: Chill and Dine at Ice Restaurant",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475404,
+     "title": "Visiting package: Food by the Fire at Kota Restaurant",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475409,
+     "title": "Visiting package: Introduction to Arctic SnowHotel",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 540474,
+     "title": "Visiting package: Introduction to Arctic SnowHotel & Ice Sculpting",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 721567,
+     "title": "Visiting package: Introduction to Arctic SnowHotel with lunch at the Ice Restaurant",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475410,
+     "title": "Entrance ticket to Arctic SnowHotel with Ice Restaurant dinner",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 721097,
+     "title": "Entrance ticket to Arctic SnowHotel with lunch at Ice Restaurant",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 478307,
+     "title": "Entrance ticket to Arctic SnowHotel with Kota Restaurant dinner",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475406,
+     "title": "Entrance ticket to Arctic SnowHotel",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475407,
+     "title": "Entrance ticket with Introduction to Arctic SnowHotel",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 487808,
+     "title": "PRIVATE  Guided tour",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 478705,
+     "title": "Kota Restaurant",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 482099,
+     "title": "Ice Restaurant",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 536642,
+     "title": "Log Restaurant",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 626240,
+     "title": "BearHill Husky safari",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 480070,
+     "title": "Aurora Emotion - Electric Snowmobile safaris",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 505055,
+     "title": "Safartica safari",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 487571,
+     "title": "Luggage handling",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 499185,
+     "title": "Kingdom of Snow & Ice - Safa (private)",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 482086,
+     "title": "New Year Party (without dinner)",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 531453,
+     "title": "New Year Party with dinner",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 557807,
+     "title": "New Year Eve Party (Visitors)",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 482707,
+     "title": "Safa Luxair",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 483873,
+     "title": "Transfer from Arctic SnowHotel to Pohtimo",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 483872,
+     "title": "Transfer from Pohtimo to Arctic SnowHotel",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475435,
+     "title": "Transfer from Arctic SnowHotel to Rovaniemi",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 544116,
+     "title": "Transfer from Arctic SnowHotel to hotels & railway station",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475413,
+     "title": "Transfer from Rovaniemi to Arctic SnowHotel - Time TBA",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 544448,
+     "title": "Transfer from Santa Claus Village",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 544450,
+     "title": "Transfer from the Airport",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 544452,
+     "title": "Transfer from the City Center",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 544108,
+     "title": "Transfer from the Railway Station",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475436,
+     "title": "Private transfer city center / Santa Claus Village /airport",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 742189,
+     "title": "Shuttle bus - Payment on spot",
+     "fromPrice": null,
+     "duration": null
+    }
+   ]
+  },
+  "door-osm-node-12545967766": {
+   "doorId": "door-osm-node-12545967766",
+   "name": "Restaurant Kota",
+   "site": "apukkaresort.fi",
+   "system": "fareharbor",
+   "shortname": "apukkaresort",
+   "channelSeenOn": "https://apukkaresort.fi/food-drink/restaurant-kota",
+   "readAt": "2026-12-04T08:31:20.436Z",
+   "products": [
+    {
+     "id": 106853,
+     "title": "Other Transfers",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 144859,
+     "title": "Sauna Experience with Outdoor Jacuzzi",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 263540,
+     "title": "Lakeside Sauna & Arctic Bath",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 688738,
+     "title": "Premium Finnish Sauna & Private Pier",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 132592,
+     "title": "Sauna Carriage",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 575060,
+     "title": "Private Photoshoot at Apukka",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 421743,
+     "title": "Early Winter Husky Sled Ride 3 km",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 438108,
+     "title": "Early Winter Reindeer Sleigh Ride 1-2km",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 438114,
+     "title": "Early Winter Snowmobile Safari 2 Hours",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 102207,
+     "title": "Apukka Husky Adventure",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 141965,
+     "title": "Apukka Reindeer Journey",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 380612,
+     "title": "Reindeer Sleigh Ride to Ice Fishing",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 301416,
+     "title": "Reindeer Sleigh Ride Across the Night",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 711804,
+     "title": "Become a Reindeer Herder",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 301408,
+     "title": "Horse Sleigh Ride in the Arctic",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 301415,
+     "title": "Horse Sleigh Ride under the Night Sky",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 102167,
+     "title": "Snowtrain to Northern Lights Camp",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 102219,
+     "title": "Night Snowmobile Safari",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 141975,
+     "title": "Snowmobile Safari into the Wilderness",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 422096,
+     "title": "Family Snowmobiling",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 142267,
+     "title": "Adventurer's Snowmobile Tour 4h",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 336318,
+     "title": "Snowmobile Safari to Santa Claus Village",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 336350,
+     "title": "Snowmobiling and Ice Fishing",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 702164,
+     "title": "Snowmobiling and Reindeer Farm Visit",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 141963,
+     "title": "Apukka Snow and Fun",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 271374,
+     "title": "Reindeer Ride to Santa through the Magic Forest",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 142259,
+     "title": "Ice Fishing Like a Finn",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 102234,
+     "title": "Snowshoe Walk to the Arctic Nature",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 380621,
+     "title": "Winter E-Fatbike Tour in Snowy Forest",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 736452,
+     "title": "Private Santa Claus Experience at Apukka",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 362891,
+     "title": "Autumn Husky Ride on Wheels",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 409787,
+     "title": "Husky Farm Visit",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 568804,
+     "title": "Walk with Huskies",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 459336,
+     "title": "Meet and Feed Reindeer",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 459346,
+     "title": "Walk with Reindeer",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 557479,
+     "title": "Aurora Train to Wilderness Camp",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 362913,
+     "title": "Aurora Hunt on Wheels",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 568806,
+     "title": "Meet Santa Claus and His Friends",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 362900,
+     "title": "Trekking in the Heart of Nature",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 362917,
+     "title": "Exploring Nature with E-Fatbike",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 550335,
+     "title": "Apukka Kayak Tour",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 612208,
+     "title": "Arctic Sunset Kayak Tour",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 550365,
+     "title": "Canoeing Tour on Lake Olkka",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 612212,
+     "title": "Sunset Canoeing Trip on Lake Olkka",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 613196,
+     "title": "Arctic Sunset Boat Tour",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 404870,
+     "title": "Apukka Gold Rush",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 549361,
+     "title": "Apukka Fishing Tour",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 549624,
+     "title": "Wilderness Lake Fishing Expedition",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475461,
+     "title": "Self-Guided Trip to Arctic Circle Hiking Area",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 475458,
+     "title": "Apukka Active Day",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 387479,
+     "title": "E-Fatbike Rental",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 476597,
+     "title": "Kayak Rental",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 476611,
+     "title": "The Grand Canoe Rental",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 735657,
+     "title": "Premium Breakfast",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 767206,
+     "title": "Premium Breakfast For Staying Guests",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 511656,
+     "title": "Aitta Lunch",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 414793,
+     "title": "Aitta Dinner",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 418782,
+     "title": "Restaurant Olkka",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 387450,
+     "title": "Restaurant Kota Dinner",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 478553,
+     "title": "Route to Arctic Ocean Menu - 4 courses",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 749969,
+     "title": "Signature Menu by Olkka - 6 courses",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 750272,
+     "title": "Surprise Menu - 8 courses",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 478748,
+     "title": "Private Celebration Dinner for 2-4 People",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 498820,
+     "title": "Festive Dinner",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 435811,
+     "title": "MG24% Purchases/Accounting",
+     "fromPrice": null,
+     "duration": null
+    }
+   ]
+  },
+  "door-accesslapland-com": {
+   "doorId": "door-accesslapland-com",
+   "name": "Access Lapland",
+   "site": "accesslapland.com",
+   "system": "fareharbor",
+   "shortname": "accesslapland",
+   "channelSeenOn": "https://accesslapland.com/",
+   "readAt": "2026-12-04T08:31:23.005Z",
+   "products": [
+    {
+     "id": 599188,
+     "title": "Maintenance",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 586512,
+     "title": "Transfers",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 584663,
+     "title": "Excursion to the Frozen Waterfall of Korouoma Canyon",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 584664,
+     "title": "Day Trip to Ranua Wildlife Park",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 586504,
+     "title": "Snowmobile Safari - 3 Hours Charter",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 586508,
+     "title": "Ice Karting Charter,45",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 586509,
+     "title": "Ice Karting Charter,50",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 584613,
+     "title": "Arctic Ice Karting",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 584649,
+     "title": "Arctic Ice Karting and Snowmobile Safari",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 584348,
+     "title": "Easy Snowmobile Safari - 1 Hour",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 584354,
+     "title": "Snowmobile Safari - 2 Hours",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 584652,
+     "title": "Ice Fishing in the Arctic",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 584598,
+     "title": "Snowmobile and Ice Fishing",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 584655,
+     "title": "Explore the Wilderness with Snowshoes",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 584595,
+     "title": "Arctic Snowmobile Adventure",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 584607,
+     "title": "Northern Lights Hunting on Snowshoes",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 584601,
+     "title": "Northern Lights Hunt by Car",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 593691,
+     "title": "Northern Lights Hunting & Lappish Dinner Experience",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 584611,
+     "title": "Northern Lights Hunt with Snowmobiles",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 586505,
+     "title": "Equipment Pick-Up",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 586506,
+     "title": "Equipment Drop Off",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 586511,
+     "title": "Northern Lights Charter",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 590921,
+     "title": "Early Winter - 2 day package",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 590923,
+     "title": "Early Winter - 3 day package",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 590924,
+     "title": "Early Winter - 4 day package",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 590925,
+     "title": "Christmas - 2 day package",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 590926,
+     "title": "Christmas - 3 day package",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 590928,
+     "title": "Christmas - 4 day package",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 590929,
+     "title": "Winter - 2 day package",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 590930,
+     "title": "Winter - 3 day package",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 590931,
+     "title": "Winter - 4 day package",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 654286,
+     "title": "Night safari: Chasing Northern Lights with Reindeer",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 654288,
+     "title": "The Happy Trail Tour",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 664269,
+     "title": "Ice Fishing On The Frozen Lake",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 664276,
+     "title": "Arktis Cruise From Rovaniemi: Icebreaker Arktis Cruise with Ice Floating",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 667874,
+     "title": "Visit of authentic reindeer farm in winter (with a reindeer ride if conditions permit)",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 761027,
+     "title": "Private Adventure in Lapland",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 761032,
+     "title": "Christmas Magic in Lapland",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 761033,
+     "title": "Arctic Romance Escape",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 761034,
+     "title": "Lapland Family Exclusive",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 764011,
+     "title": "Private Arctic Ice Karting",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 764015,
+     "title": "Private Arctic Ice Karting and Snowmobile Safari",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 764022,
+     "title": "Private Snowmobile Safari - 2 Hours",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 764025,
+     "title": "Private Snowmobile and Ice Fishing",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 764026,
+     "title": "Private Northern Lights Hunt by Car",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 764027,
+     "title": "Private Northern Lights Hunt with Snowmobiles",
+     "fromPrice": null,
+     "duration": null
+    }
+   ]
+  },
+  "door-arcticattitude-com": {
+   "doorId": "door-arcticattitude-com",
+   "name": "Arctic Attitude",
+   "site": "arcticattitude.com",
+   "system": "fareharbor",
+   "shortname": "arcticattitude",
+   "channelSeenOn": "https://arcticattitude.com/en/lapland-travel-winter/handicraft-workshop-rovaniemi/",
+   "readAt": "2026-12-04T08:31:26.661Z",
+   "products": [
+    {
+     "id": 745961,
+     "title": "2-Hour Snowmobile Adventure in Rovaniemi • Private",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 746607,
+     "title": "3-Hour Snowmobile Adventure in Rovaniemi • Private",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 746610,
+     "title": "4-Hour Snowmobile Adventure in Rovaniemi • Private",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 746611,
+     "title": "Full-day Snowmobile Adventure with Open-Fire Lunch • Private",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 746629,
+     "title": "Night-Time Adventure by Snowmobile • Private",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 746632,
+     "title": "Long Snowmobile Safari to the Arctic Snow Hotel • Private",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 746636,
+     "title": "Snowmobile and Ice Fishing: a Quick Introduction • Private",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 746880,
+     "title": "Snowmobile and Ice Fishing Experience with Open-Fire Cooking • Private",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 747170,
+     "title": "2-Hour Snowmobile Experience • Small Group",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 747171,
+     "title": "Night-Time Adventure by Snowmobile • Small Group",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 747907,
+     "title": "Snowmobile & Ice Fishing Introduction Combo • Small Group",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 744871,
+     "title": "2-hour Snowmobile Safari to an Authentic Reindeer Farm • Private",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 750358,
+     "title": "3-hour Snowmobile Safari to an Authentic Reindeer Farm • Private",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 744924,
+     "title": "Snowmobile Safari to an Authentic Reindeer Farm • Small Group",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 753436,
+     "title": "2-day Snowmobile Expedition",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 753446,
+     "title": "3-day Snowmobile Expedition",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 747175,
+     "title": "Rovaniemi City Sightseeing Boat Tour",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 747184,
+     "title": "Guided Fishing Boat Tour in Rovaniemi",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 747190,
+     "title": "Full Day Arctic Fishing by Boat in Rovaniemi • Private",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 747209,
+     "title": "Boat Cruise to the Reindeer Farm",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 747217,
+     "title": "Guided Jet Ski Adventure",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 747229,
+     "title": "Sauna boat experience, Swimming and Barbecue • Private",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 747305,
+     "title": "Guided Canoe Adventure",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 747472,
+     "title": "2-Day Arctic Adventure: Bear watching and discovery of the Oulanka National Park",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 747395,
+     "title": "Meet the Reindeer – Summer Farm Experience",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 747404,
+     "title": "Ranua Wildlife Park Visit",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 747418,
+     "title": "Horse Riding: a Summer Adventure in Lapland",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 747470,
+     "title": "Horse Riding Tour Under the Midnight Sun",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 747485,
+     "title": "Guided Hike in Lapland: an Immersion in the Wilderness",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 747491,
+     "title": "Full-Day Hiking Adventure in Lapland",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 747502,
+     "title": "Tastes of the Arctic: Berry Picking and Mushrooms Foraging Experience",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 747504,
+     "title": "Lappish Handicraft Workshop",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 747505,
+     "title": "Trapper’s Legacy Experience • Private",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 747511,
+     "title": "Amethyst Mine Visit and Wilderness Hike",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 747513,
+     "title": "2-Day Wilderness Camping and Bushcraft Introduction",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 748250,
+     "title": "Night-Time Hike: Discover the Arctic Between Seasons • Private",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 748255,
+     "title": "Night-Time Hike: Discover the Arctic Between Seasons • Small Group",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 747538,
+     "title": "Mountain Bike Rental",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 747769,
+     "title": "ATV/Quad Rental",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 747807,
+     "title": "SUP Board Rental",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 747910,
+     "title": "3 or 4-Hour Guided Snowshoe Adventure in Lapland – Private",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 747913,
+     "title": "Guided Snowshoe Adventure in Lapland • Small Group",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 747958,
+     "title": "Gliding Snowshoe Experience in Lapland • Private",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 747965,
+     "title": "Arctic Immersion: Snowshoeing and Ice Fishing with Open-Fire Cooking • Private",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 747983,
+     "title": "Full-Day Arctic Discovery: Snowshoeing & Campfire Lunch • Private",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 748005,
+     "title": "Full-Day Pyhä-Luosto: Snowshoeing & Amethyst Mine Visit • Small Group",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 748171,
+     "title": "Night-Time Snowshoeing Under the Northern Sky • Small Group",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 748175,
+     "title": "Night-Time Snowshoeing Under the Northern Sky • Private",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 748143,
+     "title": "Unique Sauna on Ice Experience in Rovaniemi • Private",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 748152,
+     "title": "Aurora Evening in a Traditional Tipi • Private",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 748160,
+     "title": "Aurora Evening in a Traditional  Kota or Tipi • Small Group",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 748179,
+     "title": "Ice Fishing Experience with Open-Fire Cooking • Private",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 748241,
+     "title": "5km Husky Sledding Tour at a Family-Run Kennel • Small Group",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 748245,
+     "title": "10km Husky Sledding Tour at a Family-Run Kennel • Small Group",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 748246,
+     "title": "Arctic Snow Hotel Visit • Private",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 748249,
+     "title": "Arctic Snow Hotel Visit with Ice Restaurant Dinner • Private",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 748559,
+     "title": "Meet the Reindeer - Winter Farm Experience with 2km Sleigh Ride • Small Group",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 748281,
+     "title": "Three-day Winter Clothing Rental",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 748355,
+     "title": "Four-day Winter Clothing Rental",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 748359,
+     "title": "Five-day Winter Clothing Rental",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 748361,
+     "title": "Six-day Winter Clothing Rental",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 748363,
+     "title": "Seven-day Winter Clothing Rental",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 748365,
+     "title": "Eight-day Winter Clothing Rental",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 748368,
+     "title": "Nine-day Winter Clothing Rental",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 748370,
+     "title": "Ten-day Winter Clothing Rental",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 748377,
+     "title": "Backcountry Skis (OAC) and Quality Telescopic Pole Rental",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 748540,
+     "title": "Sledge (Ahkio) & Harness Rental",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 748544,
+     "title": "Snowshoe and Pole Rental",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 748551,
+     "title": "GoPro Rental",
+     "fromPrice": null,
+     "duration": null
+    }
+   ]
+  },
+  "door-haloigloos-com": {
+   "doorId": "door-haloigloos-com",
+   "name": "Halo Igloos",
+   "site": "haloigloos.com",
+   "system": "fareharbor",
+   "shortname": "haloigloos",
+   "channelSeenOn": "https://haloigloos.com/",
+   "readAt": "2026-12-04T08:31:28.933Z",
+   "products": [
+    {
+     "id": 742540,
+     "title": "Halo Sky Odyssey",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 742588,
+     "title": "Halo Sky Exhibition",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 742527,
+     "title": "Hillside Husky Ride 5km",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 742531,
+     "title": "Hillside Husky Trek",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 733122,
+     "title": "Aurora Basecamp Sleigh Ride",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 748247,
+     "title": "Aurora Basecamp Hike",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 742591,
+     "title": "Reindeer Farm Visit with Sleigh Ride",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 742530,
+     "title": "Private Reindeer Forest Walk",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 742538,
+     "title": "Riverside Sauna with Cold Plunge",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 746393,
+     "title": "Private • Riverside Sauna with Cold Plunge",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 746599,
+     "title": "Halo Energy Flow",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 746602,
+     "title": "Halo Total Relax",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 776017,
+     "title": "Nordic Serene Full Body Relaxation Massage",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 776683,
+     "title": "Halo Arctic Reset",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 776670,
+     "title": "Nordic Serene Focused Relief Massage 45 min",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 776704,
+     "title": "Arctic Forest Bathing",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 746598,
+     "title": "Arctic Sound Bathing",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 746600,
+     "title": "Halo Arctic Release",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 759170,
+     "title": "Shuttle Halo Igloos - Rovaniemi City",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 759401,
+     "title": "Shuttle Rovaniemi City - Halo Igloos",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 777604,
+     "title": "Nordic Serene Massage 60 min",
+     "fromPrice": null,
+     "duration": null
+    }
+   ]
+  },
+  "door-osm-way-995758279": {
+   "doorId": "door-osm-way-995758279",
+   "name": "Parpalandia Main Lodge",
+   "site": "parpalandia.com",
+   "system": "fareharbor",
+   "shortname": "parpalandia",
+   "channelSeenOn": "https://parpalandia.com/",
+   "readAt": "2026-12-04T08:31:31.175Z",
+   "products": [
+    {
+     "id": 520406,
+     "title": "Husky Mushing Experience",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 520414,
+     "title": "Husky Safari and Salmon Ice Fishing",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 520416,
+     "title": "Husky Safari and Snowmobile Experience",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 520422,
+     "title": "Husky Cart Ride Safari in Summer or Autumn",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 520430,
+     "title": "Husky Sledding on Wheels in Summer or Autumn (self-driving)",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 520425,
+     "title": "Small Group Snowmobile Driving in Nature",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 520426,
+     "title": "Small Group Aurora Snowmobiling",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 520432,
+     "title": "Northern Lights",
+     "fromPrice": null,
+     "duration": null
+    },
+    {
+     "id": 528282,
+     "title": "Husky Mushing Experience self driving",
+     "fromPrice": null,
+     "duration": null
+    }
+   ]
+  }
+ }
+}

@@ -130,6 +130,35 @@ test("picks the plain tour for the traveller's words, and leaves other towns out
   assert.ok(op.products.every((p) => !/\bLevi\b|Ylläs|Saariselkä/.test(p.title)));
 });
 
+test("FareHarbor: times, seats of the first open time, a link that opens that time, and a from price that is not passed off as the total", async () => {
+  const { d, calls } = deps([]);
+  d.bokun.fetch = (async (url: string, init?: RequestInit) => {
+    calls.push({ url, method: init?.method ?? "GET" });
+    if (url.includes("/availabilities/date/"))
+      return Response.json({
+        availabilities: [
+          { pk: 11, start_at: "2026-12-06T08:45:00", is_bookable: true, is_sold_out: false, book_url: "/x/" },
+          { pk: 12, start_at: "2026-12-06T13:00:00", is_bookable: false, is_sold_out: true },
+          { pk: 13, start_at: "2026-12-06T15:00:00", is_bookable: true, is_bookable_only_by_phone: true },
+        ],
+      });
+    if (url.includes("/availabilities/11/")) return Response.json({ availability: { bookable_capacity: 6 } });
+    return Response.json({ items: [{ id: 748241, price: { low: 18500 } }], details: { currency: "EUR", currency_decimal_places: 2, prices_include_taxes: true } });
+  }) as typeof fetch;
+  const r = await checkAvailability({ businessId: "door-arcticattitude-com", date: "2026-12-06", people: 2, offer: "5km husky sledding tour" }, d);
+  assert.equal(r.status, "done");
+  assert.equal(r.system, "FareHarbor");
+  assert.equal(r.available, true);
+  assert.deepEqual(r.times.map((t) => [t.time, t.free, t.note]), [["08:45", true, undefined], ["13:00", false, "sold out"], ["15:00", false, "by phone only"]]);
+  assert.equal(r.times[0].seatsLeft, 6);
+  assert.equal(r.bookingUrl, "https://fareharbor.com/embeds/book/arcticattitude/items/748241/availability/11/book/?full-items=yes");
+  assert.match(r.bookingUrlOpens!, /already on 2026-12-06 at 08:45/);
+  assert.equal(r.total, undefined);
+  assert.match(r.priceNote!, /From €185 per person/);
+  assert.equal(calls.length, 3);
+  for (const c of calls) assert.equal(c.method, "GET");
+});
+
 test("one request per site every 2 seconds", async () => {
   const mem = new Map<string, string>();
   const store = { getCached: async (k: string) => mem.get(k) ?? null, setCached: async (k: string, v: string) => void mem.set(k, v) };

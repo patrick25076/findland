@@ -2,7 +2,7 @@ import { readPageOnBoat, type ReadJob, type ReadVisit } from "../../browser/boat
 import type { Availability } from "@/contracts/availability";
 import { summarizeBokunRaw } from "@/availability/bokun";
 import { freeBrowserSlot, takeBrowserSlot, waitForSite, type LimitStore } from "@/availability/limits";
-import { operatorFor, type Operator, type Product } from "@/availability/operators";
+import { operatorFor, type BokunOperator as Operator, type Product } from "@/availability/operators";
 
 // The browser path: a cloud browser opens the operator's own booking page, picks the date and the number of
 // people, and stops. What it brings back is what the page itself loaded, plus a screenshot.
@@ -71,7 +71,8 @@ export async function getLatest(store: LimitStore): Promise<LatestCheck | null> 
 export async function runBrowserCheck(pending: Availability, appUrl: string, deps: BrowserDeps): Promise<Availability> {
   const started = deps.now().getTime();
   const checkId = pending.checkId!;
-  const op = operatorFor(pending.businessId);
+  const found = operatorFor(pending.businessId);
+  const op = found?.system === "bokun" ? found : null;
   const product = op?.products.find((p) => String(p.id) === pending.offer?.id);
   const plain = op && product ? `https://widgets.bokun.io/online-sales/${op.channel}/experience/${product.id}` : pending.bookingUrl;
   const failed = (why: string, visit?: ReadVisit): Availability => ({

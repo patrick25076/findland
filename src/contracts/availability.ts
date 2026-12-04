@@ -5,6 +5,7 @@ export const AvailabilityTimeSchema = z.object({
   time: z.string().describe("Start time, local, HH:MM"),
   free: z.boolean().describe("Whether the asked number of people fits at this time"),
   seatsLeft: z.number().optional().describe("Seats left at this time, when the system shows it"),
+  bookingUrl: z.string().optional().describe("Opens the business's own booking page already on this date and time, when its system has such an address"),
   note: z.string().optional(),
 });
 

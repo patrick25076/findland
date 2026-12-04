@@ -1,6 +1,6 @@
 import { z } from "zod";
 import type { AvailabilityTime } from "@/contracts/availability";
-import type { Operator, Product } from "@/availability/operators";
+import type { BokunOperator as Operator, Product } from "@/availability/operators";
 
 // Bokun: the booking widget on the operator's own site loads a month of availability from a public address
 // that needs no key. We call exactly those two addresses, read only: the tour, then the month.
@@ -63,6 +63,7 @@ export type BokunRead = {
   otherFreeDates: string[];
   sourceUrl: string;
   bookingUrl: string;
+  bookingUrlOpens?: string;
   note: string;
 };
 
