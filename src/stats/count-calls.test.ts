@@ -26,3 +26,12 @@ test("other clients are counted apart, not in tools, hours or callers", async ()
   assert.equal(u.byClient.other, 2);
   assert.equal(u.unmarked, 0);
 });
+
+test("ChatGPT or Claude calling directly is counted as a call, never as a caller by its server address", () => {
+  const direct = (agent: string) => whoCalls(new Headers({ "user-agent": agent, "x-real-ip": "203.0.113.7" })).who;
+  assert.equal(direct("Claude-User"), null);
+  assert.equal(direct("openai-mcp/1.0"), null);
+  assert.equal(direct("Mistral Le Chat"), "203.0.113.7"); // other clients are counted apart, by address
+  const marked = whoCalls(new Headers({ "user-agent": "findland-mcp/1.0", "x-findland-client": "ChatGPT", "x-findland-caller": "abc123" }));
+  assert.equal(marked.who, "mark:abc123"); // a person's mark from the connector still counts
+});

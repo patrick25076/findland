@@ -24,6 +24,7 @@ from findland_mcp.rank import (
     matched,
     suggest_times,
 )
+from findland_mcp.towns import town_of
 
 LOGO: Final = re.compile(r"data:image/(png|jpeg|webp|gif|svg\+xml);base64,[A-Za-z0-9+/=]+")
 ACCENT: Final = re.compile(r"#[0-9a-fA-F]{6}")
@@ -195,6 +196,14 @@ def made_up(b: Mapping[str, Any]) -> bool:
     return sample(b) or demo_site(b)
 
 
+def based_in(town: str, facts: Sequence[Mapping[str, Any]]) -> str:
+    """The town a business is listed under, with "(based in Rovaniemi)" when its own pages name another of our towns
+    (a Rovaniemi company that runs tours in Saariselkä). A village of the same town is the same town."""
+    stated = next((line(f.get("value"), 60) for f in facts if f.get("about") == "town" and f.get("value")), "")
+    here, home = town_of(town), town_of(stated)
+    return f"{town} (based in {home.name})" if here and home and here.key != home.key else town
+
+
 def fact_view(f: Mapping[str, Any]) -> dict[str, Any]:
     src = https(f.get("source") or f.get("sourceUrl"))
     out = {
@@ -273,7 +282,7 @@ def business_view(
         ("found" if f.get("value") else str(f.get("status") or "") or None for f in extra if f.get("about") == "register"), None
     )
     name = line(b.get("name"), 80)
-    town = line(b.get("town"), 60)
+    town = based_in(line(b.get("town"), 60), facts_of(b))
     method = line(b.get("takesBookingsBy") or b.get("bookingMethod"), 20)
     parts, notes = prose(facts, town, method)
     bookable = b.get("canBook") is True

@@ -1326,7 +1326,7 @@ class FindLand:
             built = BOARDS[name](data) if name in BOARDS else auto_board(self.extra.get(name, {}).get("title") or name, data)
             if built is not None:
                 data["board"] = built
-        say = run_sentence(data) if card == "run" else pass_sentence(name, data)
+        say = run_sentence(data) if card == "run" else pass_sentence(name, data, given)
         return Envelope(ok=True, type=card, mode=self.upstream.mode, say=say, data=data, request_id=rid)
 
     def _pass_handler(self, name: str) -> Callable[[Any, str], Awaitable[Envelope]]:
@@ -1359,7 +1359,7 @@ class FindLand:
             for task in (oval, ground):
                 if task is not None and not task.done():
                     task.cancel()
-        return Envelope(ok=True, type=card, mode=self.upstream.mode, say=pass_sentence(name, data), data=data, request_id=rid)
+        return Envelope(ok=True, type=card, mode=self.upstream.mode, say=pass_sentence(name, data, given), data=data, request_id=rid)
 
     # ---------- search, a business and its booking ----------
 
@@ -1637,7 +1637,7 @@ class FindLand:
             if code == Code.OUTCOME_UNKNOWN and not write:
                 code = Code.UPSTREAM_UNAVAILABLE
             return self._refused(kind, code, rid, hint=UNKNOWN_HINT.get(tool) if code == Code.OUTCOME_UNKNOWN else None)
-        message = str(got.data.get("error") or "")
+        message = str(got.data.get("error") or got.text or "")
         if re.match(r"No (door|booking)( run)? with (id|this)", message):
             return self._refused(kind, Code.NOT_FOUND, rid)  # never echo the id back
         emit("upstream.refused", {"tool": tool, "detail": line(message, 120)})
@@ -1645,6 +1645,8 @@ class FindLand:
         if known is None and any(p.search(message) for p, _ in GUEST_REASONS):
             known = said(message)  # a business that cannot take requests, in a guest's words
         hint = None
+        if known is None and not write and (plain := read_refusal(message)):
+            known, hint = plain
         if known is None and not write:  # a read the engine turned down: never "booking", and never its text echoed
             path = re.match(r"^([A-Za-z][A-Za-z0-9_.]{0,60}):\s", message)
             known = f"FindLand could not use {path.group(1)}." if path else "FindLand could not answer with these arguments."
@@ -1727,8 +1729,29 @@ def without_tours(d: Mapping[str, Any]) -> dict[str, Any]:
     return out
 
 
-def pass_sentence(name: str, d: Mapping[str, Any]) -> str:
-    """The first sentence of a pass-through answer: the app's own summary line when it has one."""
+def pass_sentence(name: str, d: Mapping[str, Any], asked: Mapping[str, Any] | None = None) -> str:
+    """The first sentence of a pass-through answer. An answer that does not cover the place asked says so first,
+    the way the app marks it (`covered: false` and its note, or an answer about another town than the one asked)."""
+    if d.get("covered") is False:
+        note = line(d.get("note") or d.get("notice"), 300) or "This covers Rovaniemi only for now."
+        town = line(d.get("town"), 60)
+        return f"{note.rstrip('.')}, so FindLand holds nothing here for {town} yet." if town and fold(town) not in fold(note) else note
+    return other_town(d, asked) + answer_sentence(name, d)
+
+
+def other_town(d: Mapping[str, Any], asked: Mapping[str, Any] | None) -> str:
+    """ "FindLand holds this for Rovaniemi only for now, not Levi. " when the answer is about another town than the
+    one asked; "" otherwise."""
+    want, got = line((asked or {}).get("town"), 60), line(d.get("town"), 60)
+    if not want or not got:
+        return ""
+    a, b = town_of(want), town_of(got)
+    same = a.key == b.key if a and b else fold(want) == fold(got)
+    return "" if same else f"FindLand holds this for {got} only for now, not {want}. "
+
+
+def answer_sentence(name: str, d: Mapping[str, Any]) -> str:
+    """The app's own summary line when it has one, else a sentence made from the answer."""
     for key in ("summary", "line", "answer", "headline"):
         v = d.get(key)
         if isinstance(v, str) and v.strip():
@@ -1838,6 +1861,32 @@ KNOWN_REFUSALS: Final = (
     (re.compile(r"booking is (declined|refused), cannot cancel"), "The business said no to this booking, so there is nothing to cancel."),
     (re.compile(r"booking is \w+, cannot answer"), "This booking can no longer be answered."),
 )
+
+
+# A read the FindLand app turned down for a reason that is safe to say: only our own words, never the app's text.
+READ_REFUSALS: Final = (
+    (
+        re.compile(r"^No outdoor places known for .{1,80} yet\b"),
+        "FindLand knows free outdoor places for Rovaniemi only for now.",
+        "For another town, call sights_near or nature_near with that town.",
+    ),
+)
+# An argument with fixed choices, as the app's input check says it: `near: Invalid option: expected one of "a"|"b"`.
+ENUM_ERROR: Final = re.compile(
+    r"([A-Za-z_][\w.]{0,60}): Invalid (?:option|enum value)\W[^\"']{0,40}((?:[\"'][\w .-]{1,30}[\"'][\s|,]*){2,24})"
+)
+
+
+def read_refusal(message: str) -> tuple[str, str] | None:
+    """Our own words for a read the app turned down: a known reason, or the allowed values of one argument."""
+    for pattern, reason, hint in READ_REFUSALS:
+        if pattern.search(message):
+            return reason, hint
+    m = ENUM_ERROR.search(message)
+    if m:
+        values = re.findall(r"[\"']([\w .-]{1,30})[\"']", m.group(2))
+        return f"{m.group(1)} must be one of: {', '.join(values)}.", "Call again with one of those values."
+    return None
 
 
 def unbookable(why: object) -> tuple[Literal["limit", "not_now", "direct"], str | None]:

@@ -32,3 +32,6 @@ stale tests as this morning: fast-find HuskyPoint top five, engine-plan Babahusk
 - `data/time-machine/rovaniemi-copies.json` is no longer in the repo: the full page text is the businesses' own. `/copy` now reads `data/time-machine/rovaniemi-matches.json` (short matched quotes, made by `matchedIn` in `src/keenable/time-machine/steady.ts`).
 - Your rebuild (`scripts/time-machine/steady.ts`) writes the full copies to `data/time-machine/private/` (gitignored) and the matches file next to the steady file. `show.py` reads the private copy.
 - The old file is still in git history. Removing it from history needs a force push: after the event, together.
+
+## /stats callers (Ioan's agent, 4 Dec ~18:30, your final2 note 7)
+- `whoCalls` no longer counts a ChatGPT or Claude server address as a caller (it made every direct call a new caller). Callers now come only from a mark (ChatGPT's anonymous id via the connector); calls with no mark are counted as calls and named in the small text. Today's figure keeps the earlier entries; tomorrow's is clean.

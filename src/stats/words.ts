@@ -36,7 +36,9 @@ export function statsView(u: Usage): StatsView {
             ? `${u.unmarked} ${u.unmarked === 1 ? "call" : "calls"} came with no mark of who was calling, so we cannot say how many callers that was`
             : none
               ? "Nobody has used the connector yet today"
-              : "An estimate, within about 1 in 100",
+              : u.unmarked > 0
+                ? `An estimate, within about 1 in 100, of the callers whose assistant names them (ChatGPT does). ${u.unmarked} ${u.unmarked === 1 ? "call" : "calls"} came with no such id and ${u.unmarked === 1 ? "is" : "are"} not in this figure`
+                : "An estimate, within about 1 in 100",
       },
       { label: "Searches", value: String(searches), small: searches ? undefined : "No searches yet today" },
       { label: "Availability checks", value: String(checks), small: checks ? undefined : "No availability checks yet today" },

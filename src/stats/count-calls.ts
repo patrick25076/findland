@@ -13,7 +13,9 @@ export const ownTest = (label: string): boolean => OWN_TEST.test(label.trim());
 
 // Who is calling, as far as the request says. Ioan's connector server (user agent findland-mcp) calls for
 // everyone from one address, so it has to pass on the assistant's name (x-findland-client) and a mark of
-// the caller (x-findland-caller). Without the mark the call is counted, the caller is not.
+// the caller (x-findland-caller). Without the mark the call is counted, the caller is not. ChatGPT and Claude
+// calling the app directly come from their own servers, whose addresses change from call to call: an address
+// there is not a person, so it is never counted as a caller either (it made every call a new caller).
 export function whoCalls(h: Headers): { internal: boolean; label: string; who: string | null } {
   const agent = h.get("user-agent") ?? "";
   const label = h.get("x-findland-client") ?? agent;
@@ -23,7 +25,7 @@ export function whoCalls(h: Headers): { internal: boolean; label: string; who: s
   return {
     internal: h.has("x-findland-internal") || ownTest(label),
     label,
-    who: mark ? `mark:${mark}` : viaConnector ? null : address,
+    who: mark ? `mark:${mark}` : viaConnector || clientNameOf(label) !== "other" ? null : address,
   };
 }
 

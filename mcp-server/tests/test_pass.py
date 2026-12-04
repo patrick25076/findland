@@ -279,3 +279,44 @@ def test_an_app_tool_that_moves_money_is_never_offered_but_the_pass_check_is() -
     assert forwardable(
         {"name": "findland_pass", "description": "x", "inputSchema": {"type": "object"}, "annotations": {"readOnlyHint": True}}
     )
+
+
+async def test_a_read_the_app_turns_down_says_why_in_our_own_words() -> None:
+    from findland_mcp.upstream import Reply
+
+    out = Recorder({"error": "No outdoor places known for Levi yet. Rovaniemi has them."})
+    out.call = lambda tool, args, *, write: _error(out.answer)  # type: ignore[method-assign]
+    env = await FindLand(out).call("find_outdoor_places", {"query": "lean-to", "town": "Levi"})
+    assert env.refusal is not None and env.say.startswith("Refused: FindLand knows free outdoor places for Rovaniemi only for now.")
+    assert "sights_near" in env.refusal.next_step.hint
+
+    choice = 'Input validation error: Invalid arguments for tool town_signals: near: Invalid option: expected one of "airport"|"town"|"south"|"north"|"west"|"east"|"ranua"'
+
+    async def text_error(tool: str, args: Any, *, write: bool) -> Any:
+        return Reply(data={}, is_error=True, text=choice)
+
+    from findland_mcp.fixtures import FakeUpstream
+
+    enum = FakeUpstream()
+    f = FindLand(enum)
+    await f.extras()  # an app tool the connector forwards as it is (the way town_signals is live)
+    enum.call = text_error  # type: ignore[method-assign]
+    bad = await f.call("local_events", {"near": "Levi"})
+    assert bad.refusal is not None
+    assert bad.say.startswith("Refused: near must be one of: airport, town, south, north, west, east, ranua.")
+    assert "booking" not in bad.say
+
+
+def test_an_answer_about_another_town_or_none_says_so_first() -> None:
+    from findland_mcp.tools import pass_sentence
+
+    rovaniemi_only = {"covered": False, "note": "This covers Rovaniemi only for now.", "town": "Levi"}
+    assert pass_sentence("aurora_spot", rovaniemi_only, {"near": "Levi"}) == (
+        "This covers Rovaniemi only for now, so FindLand holds nothing here for Levi yet."
+    )
+    tips = {"town": "Rovaniemi", "tips": [{"tip": "Book the husky ride early."}]}
+    assert pass_sentence("local_tips", tips, {"town": "Levi"}) == (
+        "FindLand holds this for Rovaniemi only for now, not Levi. Travellers say: Book the husky ride early."
+    )
+    assert pass_sentence("local_tips", tips, {"town": "rovaniemi"}) == "Travellers say: Book the husky ride early."
+    assert pass_sentence("local_tips", tips, {}) == "Travellers say: Book the husky ride early."
