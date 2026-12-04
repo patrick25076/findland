@@ -60,7 +60,7 @@ const BODY = `    <section class="hero" aria-labelledby="headline">
         </ol>
         <a class="button ghost" href="${ADD_TO_CLAUDE}" target="_blank" rel="noopener">Add FindLand to Claude</a>
       </div>
-      <div class="phone" role="img" aria-label="A chat on a phone. Someone asks for a husky safari for two in Rovaniemi on Friday morning. FindLand finds Northwind Husky Farm, the person asks the owner, and the owner confirms Friday at 9:00 for 2 people.">
+      <div class="phone" role="img" aria-label="A sample chat on a phone. Someone asks for a husky safari for two in Rovaniemi on Friday morning. FindLand finds Northwind Husky Farm, the person asks the owner, and the owner confirms Friday at 9:00 for 2 people.">
         <div class="phone-btn b1"></div><div class="phone-btn b2"></div><div class="phone-btn b3"></div><div class="phone-btn b4"></div>
         <div class="phone-screen" id="phone-chat" aria-hidden="true">
           <div class="pc-island"></div>
@@ -107,7 +107,7 @@ const BODY = `    <section class="hero" aria-labelledby="headline">
     </div></section>
 
     <section id="connect" class="business-note connect-note" aria-labelledby="connect-title"><div class="wrap business-grid">
-      <div data-reveal><h2 id="connect-title">Book for real<br> from your chat.</h2><p>Add FindLand to Claude. It finds real businesses, reads their own websites and sends your request to the owner.</p></div>
+      <div data-reveal><h2 id="connect-title">Book for real<br> from your chat.</h2><p>Add FindLand to Claude or ChatGPT. It finds real businesses, reads their own websites and sends your request to the owner. Ask it about the aurora tonight, the weather, trains and flights, or a plan for your stay.</p></div>
       <ol class="connect-steps" data-reveal>
         <li><span>Press <a class="button bright small" href="${ADD_TO_CLAUDE}" target="_blank" rel="noopener" data-copy-mcp="claude">Add to Claude</a> Claude opens with FindLand filled in. Press Add.</span></li>
         <li><span>Anywhere else, paste this address where your assistant adds an MCP server.<span class="mcp-url"><code id="mcp-url">https://<wbr>mcp.findland.app/mcp</code><button class="quiet-action" type="button" id="copy-mcp" aria-label="Copy the MCP address">Copy</button></span></span></li>

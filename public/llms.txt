@@ -1,17 +1,17 @@
 # FindLand
 
-> Any business, bookable by AI. FindLand lets Claude and other AI assistants find and book local businesses that only take bookings by phone, starting with travel in Lapland. The owner answers from their phone and pays a fixed fee only for confirmed bookings. Places in the results are never sold.
+> Any business, bookable by AI. FindLand lets Claude, ChatGPT and other AI assistants find and book local businesses, including the ones that only take bookings by phone, email or a web form, and plan a trip around them. Rovaniemi is live today, travel first. The owner answers the way they already work and pays a fixed fee only for confirmed bookings. Places in the results are never sold.
 
 ## How it works
 
 1. Found: Keenable reads each business's own website. Every fact keeps the address of the page it came from and the time it was read.
 2. Asked: an assistant calls FindLand's MCP tools to find and compare businesses, then asks the person before it requests a booking.
-3. Answered: the owner says yes, no or offers another time, by a link on their phone, a call from a voice agent, or their own web form filled by a browser.
+3. Answered: the owner says yes, no or offers another time, the way the business already works: its own booking link, its web form, a call from a voice agent, or an email.
 4. Paid on outcome: a confirmed booking is charged from the owner's prepaid CREEM wallet after its cancellation window. Requests, questions, declines and cancellations are free.
 
 ## Connect
 
-- [MCP server](https://mcp.findland.app/mcp): Streamable HTTP, no sign-in. Tools: find_businesses, get_business, request_booking, get_booking, answer_offer, cancel_booking.
+- [MCP server](https://mcp.findland.app/mcp): Streamable HTTP, no sign in. 18 tools. Find and book: find_businesses, get_business, ask_business, check_availability, get_availability, request_booking, get_booking, answer_offer, cancel_booking. Plan a trip: plan_weekend, get_there, aurora_outlook, local_conditions, town_now, find_outdoor_places, compare_offers, price_outlook, local_tips.
 - [MCP server llms.txt](https://mcp.findland.app/llms.txt): tool details for agents
 - [MCP Server Card](https://mcp.findland.app/mcp/server-card)
 - [A2A agent card](https://mcp.findland.app/.well-known/agent-card.json)
@@ -26,7 +26,8 @@
 
 - [Home](https://findland.app/): what FindLand is, with a booking demo on sample businesses
 - [Vision](https://findland.app/vision): why FindLand exists and where it goes
-- [agents.md](https://findland.app/agents.md): step-by-step use for AI agents
+- [agents.md](https://findland.app/agents.md): every tool and step-by-step use for AI agents
+- [Connect](https://findland.app/connect): add FindLand to Claude or ChatGPT in a minute
 - [How it works](https://findland.app/how-it-works): the four steps and every channel
 - [Pricing](https://findland.app/pricing): 3 euro per confirmed booking, first 5 free
 - [Live map](https://findland.app/map): every business in Rovaniemi, and which ones take bookings

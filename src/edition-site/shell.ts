@@ -114,7 +114,7 @@ ${o.body}
 // The four steps and five channels, shared by the home page and /how-it-works.
 export const STEPS = `<ol class="how-steps">
         <li data-reveal>${icon("find")}<span class="step-n">1</span><p><b>Found.</b> Keenable reads the business’s own website. Every fact on the listing links to the page it came from.</p></li>
-        <li data-reveal>${icon("chat")}<span class="step-n">2</span><p><b>Asked.</b> You ask your assistant. It compares places through FindLand and checks with you before it books.</p></li>
+        <li data-reveal>${icon("chat")}<span class="step-n">2</span><p><b>Asked.</b> You ask your assistant. It compares places through FindLand and sends a request only when you ask it to book.</p></li>
         <li data-reveal>${icon("answer")}<span class="step-n">3</span><p><b>Answered.</b> The owner says yes, no or offers another time. The answer comes back to your chat.</p></li>
         <li data-reveal>${icon("paid")}<span class="step-n">4</span><p><b>Paid on outcome.</b> The business pays only once a confirmed booking passes its cancellation window.</p></li>
       </ol>`;

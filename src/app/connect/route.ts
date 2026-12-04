@@ -20,7 +20,7 @@ const BODY = `    <link rel="stylesheet" href="/connect/connect.css">
           <li><span>Tick <b>I understand and want to continue</b>, then press <b>Create as a plugin</b>.</span></li>
           <li><span>Start a new chat, type @ and pick FindLand.</span></li>
         </ol>
-        <p class="connect-fine">No Plugins page? Open Settings, then Apps, then Advanced settings. Turn on Developer mode, go back to Apps and press Create.</p>
+        <p class="connect-fine">ChatGPT adds custom MCP servers on the web only. Business, Enterprise and Edu plans get every tool, and Pro gets read-only access. No Plugins page? Use the older path: Workspace settings, then Apps, then Create.</p>
       </div>
       <div>
         <h2>In Claude</h2>
@@ -35,11 +35,11 @@ const BODY = `    <link rel="stylesheet" href="/connect/connect.css">
     </div></section>
 
     <section class="story travel connect-asks" aria-labelledby="asks-title"><div class="wrap">
-      <div class="story-head"><h2 id="asks-title">Five things to ask.</h2><p class="lede">Each answer comes from the business’s own website, with a link to the page.</p></div>
+      <div class="story-head"><h2 id="asks-title">Five things to ask.</h2><p class="lede">Every fact in an answer links to where it was read, most often the business’s own website.</p></div>
       <ul class="asks">
         <li>“Find a northern lights tour in Rovaniemi for tonight.”</li>
         <li>“Book a husky safari for two in Rovaniemi on Saturday at 11.”</li>
-        <li>“Where can I eat reindeer near the centre of Rovaniemi?”</li>
+        <li>“Plan three days in Rovaniemi for two, flying in from Helsinki.”</li>
         <li>“Compare two snowmobile tours in Rovaniemi for Saturday.”</li>
         <li>“Find a reindeer farm visit for a family of four on Sunday.”</li>
       </ul>

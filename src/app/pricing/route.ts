@@ -22,7 +22,7 @@ const BODY = `    <section class="page-head pricing-head" aria-labelledby="prici
         <li data-reveal class="pack-mid"><b>75</b><span>credits</span><small>About 25 bookings</small></li>
         <li data-reveal><b>150</b><span>credits</span><small>About 50 bookings</small></li>
       </ul>
-      <p class="packs-note" data-reveal>One credit is one euro, paid through CREEM. Your first 5 bookings are free. If the wallet runs out, requests wait until you top up.</p>
+      <p class="packs-note" data-reveal>One credit is one euro, paid through CREEM. Your first 5 bookings are free. If the wallet runs out, new requests stop until you top up.</p>
     </div></section>`;
 
 export function GET() {

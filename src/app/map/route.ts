@@ -14,14 +14,14 @@ export async function GET() {
     .concat(kinds.map((k) => `<button type="button" data-k="${k}" aria-pressed="false"><i class="sq k-${k}"></i><b>${r.counts[k]}</b>${REACH_LABEL[k]}</button>`))
     .join("");
   const body = `    <section class="page-head map-head" aria-labelledby="map-title"><div class="wrap story-head">
-      <h1 id="map-title">Every business, live.</h1>
-      <p class="lede" id="map-count" aria-live="polite"><b>${r.total}</b> businesses in ${r.town}, read from their own websites. Each square is one an assistant can book. The colour says how FindLand reaches the owner.</p>
+      <h1 id="map-title">${esc(r.town)}, live.</h1>
+      <p class="lede" id="map-count" aria-live="polite"><b>${r.total}</b> businesses in ${r.town}, from their own websites, OpenStreetMap and Finland’s business register. The colour shows how each one takes bookings. Grey means we hold no phone, form or email for it yet.</p>
     </div></section>
     <section class="map-stage" aria-label="Map of ${r.town}"><div class="wrap">
       <div class="map-chips" role="group" aria-label="Show on the map">${chips}</div>
       <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@6.20.0/dist/maplibre-gl.css">
       <figure class="town-map real-map" data-k="all" data-reveal>
-        <div id="town-map" class="real-map-box" role="img" aria-label="Map of ${esc(r.town)}: every business FindLand can book, coloured by how the owner is reached"></div>
+        <div id="town-map" class="real-map-box" role="img" aria-label="Map of ${esc(r.town)}: every business FindLand knows there, coloured by how it takes bookings"></div>
         <div class="map-tip" id="map-tip" hidden></div>
         <figcaption><span>${r.town}</span><span class="m-updated" id="map-updated">Updated just now</span></figcaption>
       </figure>
@@ -31,7 +31,7 @@ export async function GET() {
   return page({
     path: "/map",
     title: `FindLand live map: ${r.total} businesses in ${r.town}`,
-    description: `Every business in ${r.town} an AI assistant can book through FindLand, by phone call, web form, email or their own booking link. Updated live.`,
+    description: `Every business FindLand knows in ${r.town}, coloured by how it takes bookings: phone call, web form, email or its own booking link. Updated live.`,
     body,
     scripts: ["/edition/map.js"],
   });

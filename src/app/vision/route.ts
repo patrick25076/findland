@@ -23,7 +23,7 @@ const BODY = `    <section class="page-head" aria-labelledby="vision-title"><div
     <section class="story travel" aria-labelledby="road-title"><div class="wrap">
       <div class="story-head" data-reveal><h2 id="road-title">Where it goes.</h2><p class="lede">Rovaniemi first, because its winter is short, busy and booked by phone. Then every town.</p></div>
       <ul class="roadmap">
-        <li data-reveal><span class="road-when now">Today</span><p><b>Rovaniemi, live.</b> Every business in town read from its own website, on a live map. Bookings by link, call or web form, paid through CREEM.</p></li>
+        <li data-reveal><span class="road-when now">Today</span><p><b>Rovaniemi, live.</b> Every business in town read from its own website, on a live map. Bookings by link, call or web form, paid through CREEM. Plus the aurora, the weather, trains and flights, and a plan for each day.</p></li>
         <li data-reveal><span class="road-when">Next</span><p><b>Every town in Finland.</b> The same reading for any town on the map, starting with Lapland’s ski resorts.</p></li>
         <li data-reveal><span class="road-when">Next</span><p><b>Replies in plain words.</b> Owners answer by WhatsApp or text, and a reply like “closed on Mondays now” updates the listing.</p></li>
         <li data-reveal><span class="road-when">Next</span><p><b>Demand an owner can see.</b> What guests asked for that nobody could take, so a business knows what to offer.</p></li>
@@ -38,7 +38,7 @@ const BODY = `    <section class="page-head" aria-labelledby="vision-title"><div
         <li data-reveal>${icon("link")}<p><b>Signed receipts.</b> Every change to a booking gets a receipt anyone can check.</p></li>
         <li data-reveal>${icon("paid")}<p><b>Paid on outcome.</b> €3 per confirmed booking, up to €8 on big ones, charged after the cancellation window. The owner sees the exact fee first.</p></li>
         <li data-reveal>${icon("watch")}<p><b>Places are never sold.</b> Results are ordered by fit. No business pays to rank higher.</p></li>
-        <li data-reveal>${icon("chat")}<p><b>The person decides.</b> The assistant asks before it books, cancels or sends anything.</p></li>
+        <li data-reveal>${icon("chat")}<p><b>The person decides.</b> A request goes out only when you ask for one, and the assistant asks before it cancels.</p></li>
       </ul>
     </div></section>
 
