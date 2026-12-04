@@ -1,0 +1,752 @@
+{
+ "town": "Rovaniemi",
+ "builtAt": "2026-12-04T08:10:07.700Z",
+ "how": "Price per adult of one named product on the operator's own page: every monthly copy kept by Keenable Time Machine since November 2024, plus the page read live on the build day. A number counts only when the product name is on the copy and the price line matches.",
+ "keenableCalls": {
+  "versions": 314,
+  "copiesRead": 106,
+  "liveReads": 19
+ },
+ "counts": {
+  "offers": 9,
+  "offersWith4OrMore": 9,
+  "pricesKept": 64,
+  "readsDropped": 0
+ },
+ "offers": [
+  {
+   "id": "bearhill-happy-trail",
+   "doorId": "door-osm-node-9191949212",
+   "website": "bearhillhusky.com",
+   "business": "Bearhill Husky",
+   "product": "The Happy Trail Tour (45 minute self-driven husky tour)",
+   "kind": "husky",
+   "sourceUrl": "https://bearhillhusky.com/winter-tours/the-happy-trail-tour",
+   "priceMeans": "per adult",
+   "copiesKept": 9,
+   "points": [
+    {
+     "date": "2024-12-11",
+     "price": 182,
+     "currency": "EUR",
+     "sourceUrl": "https://bearhillhusky.com/winter-tours/the-happy-trail-tour",
+     "snapshotAt": "2024-12-11T05:26:58Z",
+     "evidence": "r 30.03.2025 snow conditions dependent) Price: 182,00€ / adult (17+), 146,00€ / teen (13-16), 117,00€",
+     "season": "02.12.2024 – 12.04.2025"
+    },
+    {
+     "date": "2025-04-26",
+     "price": 196,
+     "currency": "EUR",
+     "sourceUrl": "https://bearhillhusky.com/winter-tours/the-happy-trail-tour",
+     "snapshotAt": "2025-04-26T17:18:42Z",
+     "evidence": "n **Available 01.12.2025 – 04.04.2026 **Price: 196,00€ / adult (17+), 167,00€ / teen (13-16), 128,00€",
+     "season": "01.12.2025 – 04.04.2026",
+     "peakPrice": 201,
+     "peakEvidence": "Price: 01.12.2025-11.01.2026, 201,00€ / adult (17+), 172,00€ / te"
+    },
+    {
+     "date": "2025-07-16",
+     "price": 196,
+     "currency": "EUR",
+     "sourceUrl": "https://bearhillhusky.com/winter-tours/the-happy-trail-tour",
+     "snapshotAt": "2025-07-16T23:10:53Z",
+     "evidence": "n **Available 01.12.2025 – 04.04.2026 **Price: 196,00€ / adult (17+), 167,00€ / teen (13-16), 128,00€",
+     "season": "01.12.2025 – 04.04.2026",
+     "peakPrice": 201,
+     "peakEvidence": "Price: 01.12.2025-11.01.2026, 201,00€ / adult (17+), 172,00€ / te"
+    },
+    {
+     "date": "2025-12-05",
+     "price": 196,
+     "currency": "EUR",
+     "sourceUrl": "https://bearhillhusky.com/winter-tours/the-happy-trail-tour",
+     "snapshotAt": "2025-12-05T01:43:46Z",
+     "evidence": "n **Available 01.12.2025 – 04.04.2026 **Price: 196,00€ / adult (17+), 167,00€ / teen (13-16), 128,00€",
+     "season": "01.12.2025 – 04.04.2026",
+     "peakPrice": 201,
+     "peakEvidence": "Price: 01.12.2025-11.01.2026, 201,00€ / adult (17+), 172,00€ / te"
+    },
+    {
+     "date": "2026-03-13",
+     "price": 196,
+     "currency": "EUR",
+     "sourceUrl": "https://bearhillhusky.com/winter-tours/the-happy-trail-tour",
+     "snapshotAt": "2026-03-13T08:47:18Z",
+     "evidence": "n **Available 01.12.2025 – 04.04.2026 **Price: 196,00€ / adult (17+), 167,00€ / teen (13-16), 128,00€",
+     "season": "01.12.2025 – 04.04.2026",
+     "peakPrice": 201,
+     "peakEvidence": "Price: 01.12.2025-11.01.2026, 201,00€ / adult (17+), 172,00€ / te"
+    },
+    {
+     "date": "2026-05-16",
+     "price": 196,
+     "currency": "EUR",
+     "sourceUrl": "https://bearhillhusky.com/winter-tours/the-happy-trail-tour",
+     "snapshotAt": "2026-05-16T22:33:13Z",
+     "evidence": "ption Available 30.11.2026 – 04.04.2027 Price: 196,00€ / adult (17+), 167,00€ / teen (12-16), 128,00€",
+     "season": "30.11.2026 – 04.04.2027",
+     "peakPrice": 201,
+     "peakEvidence": "Price: 30.11.2026 – 10.01.2027, 201,00€ / adult (17+), 172,00€ / te"
+    },
+    {
+     "date": "2026-10-21",
+     "price": 196,
+     "currency": "EUR",
+     "sourceUrl": "https://bearhillhusky.com/winter-tours/the-happy-trail-tour",
+     "snapshotAt": "2026-10-21T20:30:20Z",
+     "evidence": "ption Available 30.11.2026 – 04.04.2027 Price: 196,00€ / adult (17+), 167,00€ / teen (12-16), 128,00€",
+     "season": "30.11.2026 – 04.04.2027",
+     "peakPrice": 201,
+     "peakEvidence": "Price: 30.11.2026 – 10.01.2027, 201,00€ / adult (17+), 172,00€ / te"
+    },
+    {
+     "date": "2026-11-18",
+     "price": 196,
+     "currency": "EUR",
+     "sourceUrl": "https://bearhillhusky.com/winter-tours/the-happy-trail-tour",
+     "snapshotAt": "2026-11-18T21:24:20Z",
+     "evidence": "ption Available 30.11.2026 – 04.04.2027 Price: 196,00€ / adult (17+), 167,00€ / teen (12-16), 128,00€",
+     "season": "30.11.2026 – 04.04.2027",
+     "peakPrice": 201,
+     "peakEvidence": "Price: 30.11.2026 – 10.01.2027, 201,00€ / adult (17+), 172,00€ / te"
+    },
+    {
+     "date": "2026-12-03",
+     "price": 196,
+     "currency": "EUR",
+     "sourceUrl": "https://bearhillhusky.com/winter-tours/the-happy-trail-tour",
+     "snapshotAt": "2026-12-03T11:59:18Z",
+     "evidence": "ption Available 30.11.2026 – 04.04.2027 Price: 196,00€ / adult (17+), 167,00€ / teen (12-16), 128,00€",
+     "season": "30.11.2026 – 04.04.2027",
+     "peakPrice": 201,
+     "peakEvidence": "Price: 30.11.2026 – 10.01.2027, 201,00€ / adult (17+), 172,00€ / te"
+    },
+    {
+     "date": "2026-12-04",
+     "price": 196,
+     "currency": "EUR",
+     "sourceUrl": "https://bearhillhusky.com/winter-tours/the-happy-trail-tour",
+     "snapshotAt": "2026-12-04T08:04:16.313Z",
+     "live": true,
+     "evidence": "**Available 30.11.2026 – 04.04.2027** **Price: 196,00€ / adult (17+), 167,00€ / teen (12-16), 128,00€",
+     "season": "30.11.2026 – 04.04.2027",
+     "peakPrice": 201,
+     "peakEvidence": "Price: 30.11.2026 – 10.01.2027, 201,00€ / adult (17+), 172,00€ / te"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "id": "bearhill-call-of-the-wild",
+   "doorId": "door-osm-node-9191949212",
+   "website": "bearhillhusky.com",
+   "business": "Bearhill Husky",
+   "product": "Call of the Wild Tour (1.5 hour self-driven husky tour)",
+   "kind": "husky",
+   "sourceUrl": "https://bearhillhusky.com/winter-tours/call-of-the-wild",
+   "priceMeans": "per adult",
+   "copiesKept": 7,
+   "points": [
+    {
+     "date": "2025-01-14",
+     "price": 210,
+     "currency": "EUR",
+     "sourceUrl": "https://bearhillhusky.com/winter-tours/call-of-the-wild",
+     "snapshotAt": "2025-01-14T23:36:08Z",
+     "evidence": "r 30.03.2025 snow conditions dependent) Price: 210,00€ / adult (17+), 168,00€ / teen (13-16), 127,00€",
+     "season": "02.12.2024 – 12.04.2025"
+    },
+    {
+     "date": "2025-05-14",
+     "price": 229,
+     "currency": "EUR",
+     "sourceUrl": "https://bearhillhusky.com/winter-tours/call-of-the-wild",
+     "snapshotAt": "2025-05-14T15:04:21Z",
+     "evidence": "scription Available 12.01. – 04.04.2026 Price: 229,00€ / adult (17+), 196,00€ / teen (13-16) Get away",
+     "season": "12.01. – 04.04.2026"
+    },
+    {
+     "date": "2025-07-17",
+     "price": 229,
+     "currency": "EUR",
+     "sourceUrl": "https://bearhillhusky.com/winter-tours/call-of-the-wild",
+     "snapshotAt": "2025-07-17T00:24:13Z",
+     "evidence": "scription Available 12.01. – 04.04.2026 Price: 229,00€ / adult (17+), 196,00€ / teen (13-16) Get away",
+     "season": "12.01. – 04.04.2026"
+    },
+    {
+     "date": "2026-02-26",
+     "price": 229,
+     "currency": "EUR",
+     "sourceUrl": "https://bearhillhusky.com/winter-tours/call-of-the-wild",
+     "snapshotAt": "2026-02-26T07:23:59Z",
+     "evidence": "scription Available 13.01. – 04.04.2026 Price: 229,00€ / adult (17+), 196,00€ / teen (13-16) Get away",
+     "season": "13.01. – 04.04.2026"
+    },
+    {
+     "date": "2026-06-01",
+     "price": 249,
+     "currency": "EUR",
+     "sourceUrl": "https://bearhillhusky.com/winter-tours/call-of-the-wild",
+     "snapshotAt": "2026-06-01T20:15:20Z",
+     "evidence": "ption Available 30.11.2026 – 04.04.2027 Price: 249,00€ / adult (17+), 207,00€ / teen (12-16) Get away",
+     "season": "30.11.2026 – 04.04.2027"
+    },
+    {
+     "date": "2026-10-23",
+     "price": 249,
+     "currency": "EUR",
+     "sourceUrl": "https://bearhillhusky.com/winter-tours/call-of-the-wild",
+     "snapshotAt": "2026-10-23T19:15:55Z",
+     "evidence": "ption Available 30.11.2026 – 04.04.2027 Price: 249,00€ / adult (17+), 207,00€ / teen (12-16) Get away",
+     "season": "30.11.2026 – 04.04.2027"
+    },
+    {
+     "date": "2026-11-23",
+     "price": 249,
+     "currency": "EUR",
+     "sourceUrl": "https://bearhillhusky.com/winter-tours/call-of-the-wild",
+     "snapshotAt": "2026-11-23T01:52:55Z",
+     "evidence": "ption Available 30.11.2026 – 04.04.2027 Price: 249,00€ / adult (17+), 207,00€ / teen (12-16) Get away",
+     "season": "30.11.2026 – 04.04.2027"
+    },
+    {
+     "date": "2026-12-04",
+     "price": 249,
+     "currency": "EUR",
+     "sourceUrl": "https://bearhillhusky.com/winter-tours/call-of-the-wild",
+     "snapshotAt": "2026-12-04T08:06:32.576Z",
+     "live": true,
+     "evidence": "**Available 30.11.2026 – 04.04.2027** **Price: 249,00€ / adult (17+), 207,00€ / teen (12-16)** Get awa",
+     "season": "30.11.2026 – 04.04.2027"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "id": "bearhill-born-to-run",
+   "doorId": "door-osm-node-9191949212",
+   "website": "bearhillhusky.com",
+   "business": "Bearhill Husky",
+   "product": "Born to Run (early winter self-driven husky tour, October and November)",
+   "kind": "husky",
+   "sourceUrl": "https://bearhillhusky.com/winter-tours/born-to-run-early-winter",
+   "priceMeans": "per adult",
+   "copiesKept": 8,
+   "points": [
+    {
+     "date": "2025-01-14",
+     "price": 182,
+     "currency": "EUR",
+     "sourceUrl": "https://bearhillhusky.com/winter-tours/born-to-run-early-winter",
+     "snapshotAt": "2025-01-14T23:15:08Z",
+     "evidence": "ription **Available 05.11. – 30.11.2024 Price: 182,00€ / adult (17+), 146,00€ / teen (13-16), 110,00€",
+     "season": "05.11. – 30.11.2024"
+    },
+    {
+     "date": "2025-04-26",
+     "price": 196,
+     "currency": "EUR",
+     "sourceUrl": "https://bearhillhusky.com/winter-tours/born-to-run-early-winter",
+     "snapshotAt": "2025-04-26T17:47:45Z",
+     "evidence": "ription **Available 03.11. – 29.11.2025 Price: starting from 196,00€ / adult (17+ years old) ** Huskies are not born",
+     "season": "03.11. – 29.11.2025"
+    },
+    {
+     "date": "2025-07-17",
+     "price": 196,
+     "currency": "EUR",
+     "sourceUrl": "https://bearhillhusky.com/winter-tours/born-to-run-early-winter",
+     "snapshotAt": "2025-07-17T00:07:37Z",
+     "evidence": "ription **Available 03.11. – 29.11.2025 Price: starting from 196,00€ / adult (17+ years old) ** Huskies are not born",
+     "season": "03.11. – 29.11.2025"
+    },
+    {
+     "date": "2025-11-09",
+     "price": 196,
+     "currency": "EUR",
+     "sourceUrl": "https://bearhillhusky.com/winter-tours/born-to-run-early-winter",
+     "snapshotAt": "2025-11-09T04:15:20Z",
+     "evidence": "ription **Available 03.11. – 29.11.2025 Price: starting from 196,00€ / adult (17+ years old) ** Small group, adults",
+     "season": "03.11. – 29.11.2025"
+    },
+    {
+     "date": "2026-03-13",
+     "price": 196,
+     "currency": "EUR",
+     "sourceUrl": "https://bearhillhusky.com/winter-tours/born-to-run-early-winter",
+     "snapshotAt": "2026-03-13T08:47:04Z",
+     "evidence": "ription **Available 03.11. – 29.11.2025 Price: starting from 196,00€ / adult (17+ years old) ** Small group, adults",
+     "season": "03.11. – 29.11.2025"
+    },
+    {
+     "date": "2026-05-24",
+     "price": 169,
+     "currency": "EUR",
+     "sourceUrl": "https://bearhillhusky.com/winter-tours/born-to-run-early-winter",
+     "snapshotAt": "2026-05-24T17:07:05Z",
+     "evidence": "scription Available 12.10. – 29.11.2026 Price: starting from 169,00€ / adult (17+ years old), 135,00€ / teen (12-16)",
+     "season": "12.10. – 29.11.2026"
+    },
+    {
+     "date": "2026-10-29",
+     "price": 169,
+     "currency": "EUR",
+     "sourceUrl": "https://bearhillhusky.com/winter-tours/born-to-run-early-winter",
+     "snapshotAt": "2026-10-29T11:50:50Z",
+     "evidence": "scription Available 12.10. – 29.11.2026 Price: starting from 169,00€ / adult (17+ years old), 135,00€ / teen (12-16)",
+     "season": "12.10. – 29.11.2026"
+    },
+    {
+     "date": "2026-11-29",
+     "price": 169,
+     "currency": "EUR",
+     "sourceUrl": "https://bearhillhusky.com/winter-tours/born-to-run-early-winter",
+     "snapshotAt": "2026-11-29T15:01:52Z",
+     "evidence": "scription Available 12.10. – 29.11.2026 Price: starting from 169,00€ / adult (17+ years old), 135,00€ / teen (12-16)",
+     "season": "12.10. – 29.11.2026"
+    },
+    {
+     "date": "2026-12-04",
+     "price": 169,
+     "currency": "EUR",
+     "sourceUrl": "https://bearhillhusky.com/winter-tours/born-to-run-early-winter",
+     "snapshotAt": "2026-12-04T08:06:10.840Z",
+     "live": true,
+     "evidence": "ription **Available 12.10. – 29.11.2026 Price: starting from 169,00€ / adult (17+ years old), 135,00€ / teen (12-16)",
+     "season": "12.10. – 29.11.2026"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "id": "bearhill-santas-husky-rides",
+   "doorId": "door-osm-node-9191949212",
+   "website": "bearhillhusky.com",
+   "business": "Bearhill Husky",
+   "product": "Santa's Husky Rides at Santa Claus Village (short musher-driven ride)",
+   "kind": "husky",
+   "sourceUrl": "https://bearhillhusky.com/winter-tours/husky-rides-at-santa-claus-village",
+   "priceMeans": "per adult",
+   "copiesKept": 7,
+   "points": [
+    {
+     "date": "2025-04-26",
+     "price": 60,
+     "currency": "EUR",
+     "sourceUrl": "https://bearhillhusky.com/winter-tours/husky-rides-at-santa-claus-village",
+     "snapshotAt": "2025-04-26T18:14:46Z",
+     "evidence": "fter March snow conditions dependent) **Price: 60,00€ / adult (13+), 50,00€ / child (4-12) ****Price:",
+     "season": "01.12.2025 – 04.04.2026",
+     "peakPrice": 63,
+     "peakEvidence": "Price: 01.12.2025-11.01.2026 Price: 63,00 / adult (13+), 52,00€ / chi"
+    },
+    {
+     "date": "2025-05-14",
+     "price": 60,
+     "currency": "EUR",
+     "sourceUrl": "https://bearhillhusky.com/winter-tours/husky-rides-at-santa-claus-village",
+     "snapshotAt": "2025-05-14T14:19:43Z",
+     "evidence": "fter March snow conditions dependent) **Price: 60,00€ / adult (13+), 50,00€ / child (4-12) ****Price:",
+     "season": "01.12.2025 – 04.04.2026",
+     "peakPrice": 63,
+     "peakEvidence": "Price: 01.12.2025-11.01.2026 Price: 63,00 / adult (13+), 52,00€ / chi"
+    },
+    {
+     "date": "2025-12-05",
+     "price": 60,
+     "currency": "EUR",
+     "sourceUrl": "https://bearhillhusky.com/winter-tours/husky-rides-at-santa-claus-village",
+     "snapshotAt": "2025-12-05T03:08:08Z",
+     "evidence": "fter March snow conditions dependent) **Price: 60,00€ / adult (13+), 50,00€ / child (4-12) Price: 01.",
+     "season": "22.11.2025 – 04.04.2026"
+    },
+    {
+     "date": "2026-03-13",
+     "price": 60,
+     "currency": "EUR",
+     "sourceUrl": "https://bearhillhusky.com/winter-tours/husky-rides-at-santa-claus-village",
+     "snapshotAt": "2026-03-13T08:47:13Z",
+     "evidence": "fter March snow conditions dependent) **Price: 60,00€ / adult (13+), 50,00€ / child (4-12) Price: 01.",
+     "season": "22.11.2025 – 04.04.2026"
+    },
+    {
+     "date": "2026-05-25",
+     "price": 63,
+     "currency": "EUR",
+     "sourceUrl": "https://bearhillhusky.com/winter-tours/husky-rides-at-santa-claus-village",
+     "snapshotAt": "2026-05-25T06:16:16Z",
+     "evidence": "ion Available 30.11.2026 – 04.04.2027 **Price: 63,00€ / adult (12+), 52,00€ / child (4-11) ** For all",
+     "season": "30.11.2026 – 04.04.2027"
+    },
+    {
+     "date": "2026-10-23",
+     "price": 63,
+     "currency": "EUR",
+     "sourceUrl": "https://bearhillhusky.com/winter-tours/husky-rides-at-santa-claus-village",
+     "snapshotAt": "2026-10-23T19:10:08Z",
+     "evidence": "ion Available 30.11.2026 – 04.04.2027 **Price: 63,00€ / adult (12+), 52,00€ / child (4-11) ** For all",
+     "season": "30.11.2026 – 04.04.2027"
+    },
+    {
+     "date": "2026-11-23",
+     "price": 63,
+     "currency": "EUR",
+     "sourceUrl": "https://bearhillhusky.com/winter-tours/husky-rides-at-santa-claus-village",
+     "snapshotAt": "2026-11-23T11:35:07Z",
+     "evidence": "ion Available 20.11.2026 – 04.04.2027 **Price: 63,00€ / adult (12+), 52,00€ / child (4-11) ** For all",
+     "season": "20.11.2026 – 04.04.2027"
+    },
+    {
+     "date": "2026-12-04",
+     "price": 63,
+     "currency": "EUR",
+     "sourceUrl": "https://bearhillhusky.com/winter-tours/husky-rides-at-santa-claus-village",
+     "snapshotAt": "2026-12-04T08:06:39.337Z",
+     "live": true,
+     "evidence": "**Available 20.11.2026 – 04.04.2027** **Price: 63,00€ / adult (12+), 52,00€ / child (4-11) ** For all",
+     "season": "20.11.2026 – 04.04.2027"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "id": "bearhill-running-with-the-pack",
+   "doorId": "door-osm-node-9191949212",
+   "website": "bearhillhusky.com",
+   "business": "Bearhill Husky",
+   "product": "Running with the Pack (musher-driven husky tour and kennel visit)",
+   "kind": "husky",
+   "sourceUrl": "https://bearhillhusky.com/winter-tours/running-with-the-pack-winter-tour",
+   "priceMeans": "per adult",
+   "copiesKept": 3,
+   "points": [
+    {
+     "date": "2026-06-01",
+     "price": 164,
+     "currency": "EUR",
+     "sourceUrl": "https://bearhillhusky.com/winter-tours/running-with-the-pack-winter-tour",
+     "snapshotAt": "2026-06-01T19:26:19Z",
+     "evidence": ".2027 (after March weather dependent) **Price: 164,00€ / adult, 99,00€ / child (4-11) Price: 30.11.202",
+     "season": "16.11.2026 – 04.04.2027",
+     "peakPrice": 169,
+     "peakEvidence": "Price: 30.11.2026-10.01.2027 169,00€ / adult (12+), 104,00€ / ch"
+    },
+    {
+     "date": "2026-10-31",
+     "price": 164,
+     "currency": "EUR",
+     "sourceUrl": "https://bearhillhusky.com/winter-tours/running-with-the-pack-winter-tour",
+     "snapshotAt": "2026-10-31T19:20:16Z",
+     "evidence": ".2027 (after March weather dependent) **Price: 164,00€ / adult, 99,00€ / child (4-11) Price: 30.11.202",
+     "season": "16.11.2026 – 04.04.2027",
+     "peakPrice": 169,
+     "peakEvidence": "Price: 30.11.2026-10.01.2027 169,00€ / adult (12+), 104,00€ / ch"
+    },
+    {
+     "date": "2026-11-14",
+     "price": 164,
+     "currency": "EUR",
+     "sourceUrl": "https://bearhillhusky.com/winter-tours/running-with-the-pack-winter-tour",
+     "snapshotAt": "2026-11-14T22:27:21Z",
+     "evidence": ".2027 (after March weather dependent) **Price: 164,00€ / adult, 99,00€ / child (4-11) Price: 30.11.202",
+     "season": "16.11.2026 – 04.04.2027",
+     "peakPrice": 169,
+     "peakEvidence": "Price: 30.11.2026-10.01.2027 169,00€ / adult (12+), 104,00€ / ch"
+    },
+    {
+     "date": "2026-12-04",
+     "price": 164,
+     "currency": "EUR",
+     "sourceUrl": "https://bearhillhusky.com/winter-tours/running-with-the-pack-winter-tour",
+     "snapshotAt": "2026-12-04T08:07:46.273Z",
+     "live": true,
+     "evidence": "027 (after March weather dependent)** **Price: 164,00€ / adult, 99,00€ / child (4-11) Price: 30.11.202",
+     "season": "16.11.2026 – 04.04.2027",
+     "peakPrice": 169,
+     "peakEvidence": "Price: 30.11.2026-10.01.2027 169,00€ / adult (12+), 104,00€ / ch"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "id": "aurorahunting-aurora-tour",
+   "doorId": "door-aurorahunting-fi",
+   "website": "aurorahunting.fi",
+   "business": "Aurora Hunting",
+   "product": "Aurora hunting tour (small group, all night)",
+   "kind": "northern lights",
+   "sourceUrl": "https://aurorahunting.fi/aurora-tours/",
+   "priceMeans": "per person, outside the Christmas and New Year period",
+   "copiesKept": 8,
+   "points": [
+    {
+     "date": "2024-11-03",
+     "price": 275,
+     "currency": "EUR",
+     "sourceUrl": "https://aurorahunting.fi/aurora-tours/",
+     "snapshotAt": "2024-11-03T03:45:43Z",
+     "evidence": ": Until 9-10th Jan 2025 300€ per person From 10th Jan 2025 to 10th Apr 2025 275€ per person Part of the fee, 125€ per person, is pa",
+     "peakPrice": 300,
+     "peakEvidence": "Until 9-10th Jan 2025 300€ per person From 10th Jan 2025"
+    },
+    {
+     "date": "2025-03-18",
+     "price": 275,
+     "currency": "EUR",
+     "sourceUrl": "https://aurorahunting.fi/aurora-tours/",
+     "snapshotAt": "2025-03-18T07:31:03Z",
+     "evidence": "2024 to 9-10th Jan 2025 300€ per person From 10th Jan 2025 to 6th Apr 2025 275€ per person Part of the fee, 125€ per person, is pa",
+     "peakPrice": 300,
+     "peakEvidence": "to 9-10th Jan 2025 300€ per person From 10th Jan 2025"
+    },
+    {
+     "date": "2025-05-20",
+     "price": 250,
+     "currency": "EUR",
+     "sourceUrl": "https://aurorahunting.fi/aurora-tours/",
+     "snapshotAt": "2025-05-20T00:33:26Z",
+     "evidence": "he successful ones! Pricing & schedule: From 1st Sep to 31st Oct 2025 250€ per person From 1st Nov to 30th Dec 2025 300€ per",
+     "peakPrice": 300,
+     "peakEvidence": "30th Dec 2025 300€ per person From 5th Jan to 5 A"
+    },
+    {
+     "date": "2025-11-09",
+     "price": 250,
+     "currency": "EUR",
+     "sourceUrl": "https://aurorahunting.fi/aurora-tours/",
+     "snapshotAt": "2025-11-09T22:31:00Z",
+     "evidence": "e: 12 Jan – 12 Feb 2025 225€ per person All other times 250€ per person 9 Nov –30 Dec 2025 300€ per person 125€",
+     "peakPrice": 300,
+     "peakEvidence": "30 Dec 2025 300€ per person 125€ per person is"
+    },
+    {
+     "date": "2025-12-13",
+     "price": 250,
+     "currency": "EUR",
+     "sourceUrl": "https://aurorahunting.fi/aurora-tours/",
+     "snapshotAt": "2025-12-13T01:20:47Z",
+     "evidence": "e: 12 Jan – 12 Feb 2026 225€ per person All other times 250€ per person December 300€ per person 125€ per perso",
+     "peakPrice": 300,
+     "peakEvidence": "December 300€ per person 125€ per person is"
+    },
+    {
+     "date": "2026-05-18",
+     "price": 250,
+     "currency": "EUR",
+     "sourceUrl": "https://aurorahunting.fi/aurora-tours/",
+     "snapshotAt": "2026-05-18T12:42:42Z",
+     "evidence": "k with all content! Pricing & schedule: All season 250€ per person 23 December – 3rd January 300€ per pers",
+     "peakPrice": 300,
+     "peakEvidence": "3rd January 300€ per person Advance payment is"
+    },
+    {
+     "date": "2026-10-21",
+     "price": 250,
+     "currency": "EUR",
+     "sourceUrl": "https://aurorahunting.fi/aurora-tours/",
+     "snapshotAt": "2026-10-21T09:59:52Z",
+     "evidence": "aniemi we can meet in Rovaniemi centre. Pricing & Schedule ** 250€ per person** 1 Sep–20 Dec 2026 & 4 Jan–7 Apr 2027",
+     "peakPrice": 300,
+     "peakEvidence": "Apr 2027 300€ per person 21 Dec 2026 – 3 Jan 2027 F"
+    },
+    {
+     "date": "2026-12-03",
+     "price": 250,
+     "currency": "EUR",
+     "sourceUrl": "https://aurorahunting.fi/aurora-tours/",
+     "snapshotAt": "2026-12-03T13:25:54Z",
+     "evidence": "aniemi we can meet in Rovaniemi centre. Pricing & Schedule ** 250€ per person** 1 Sep–22 Dec 2026 & 4 Jan–7 Apr 2027",
+     "peakPrice": 300,
+     "peakEvidence": "Apr 2027 300€ per person 23 Dec 2026 – 3 Jan 2027 F"
+    },
+    {
+     "date": "2026-12-04",
+     "price": 250,
+     "currency": "EUR",
+     "sourceUrl": "https://aurorahunting.fi/aurora-tours/",
+     "snapshotAt": "2026-12-04T08:07:04.335Z",
+     "live": true,
+     "evidence": "mi we can meet in Rovaniemi centre. ### Pricing & Schedule ** 250€ per person** 1 Sep–22 Dec 2026 & 4 Jan–7 Apr 2027",
+     "peakPrice": 300,
+     "peakEvidence": "Apr 2027 **300€ per person** 23 Dec 2026 – 3 Jan 2027 *"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "id": "huskypark-thrilling-day",
+   "doorId": "door-huskypark-fi",
+   "website": "huskypark.fi",
+   "business": "Husky Park (Pure Lapland)",
+   "product": "Thrilling Day with Siberian Huskies and Snowmobile Safari",
+   "kind": "husky",
+   "sourceUrl": "https://huskypark.fi/activities/pure-lapland-snowy-season/thrilling-day-with-siberian-huskies-and-snowmobile-safari/",
+   "priceMeans": "per adult",
+   "copiesKept": 4,
+   "points": [
+    {
+     "date": "2025-08-08",
+     "price": 328,
+     "currency": "EUR",
+     "sourceUrl": "https://huskypark.fi/activities/pure-lapland-snowy-season/thrilling-day-with-siberian-huskies-and-snowmobile-safari/",
+     "snapshotAt": "2025-08-08T04:34:52Z",
+     "evidence": "FICULTY Easy LOCATION Hotel Metsähirvas PRICE 328 €/ adult, 233 €/ child Dog sleds have been inval"
+    },
+    {
+     "date": "2026-05-18",
+     "price": 328,
+     "currency": "EUR",
+     "sourceUrl": "https://huskypark.fi/activities/pure-lapland-snowy-season/thrilling-day-with-siberian-huskies-and-snowmobile-safari/",
+     "snapshotAt": "2026-05-18T04:49:41Z",
+     "evidence": "hirvas, Toukolantie 49, 97130 Rovaniemi PRICE 328 €/ adult, 233 €/ child Dog sleds have been inval"
+    },
+    {
+     "date": "2026-10-29",
+     "price": 328,
+     "currency": "EUR",
+     "sourceUrl": "https://huskypark.fi/activities/pure-lapland-snowy-season/thrilling-day-with-siberian-huskies-and-snowmobile-safari/",
+     "snapshotAt": "2026-10-29T14:46:45Z",
+     "evidence": "hirvas, Toukolantie 49, 97130 Rovaniemi PRICE 328 €/ adult, 233 €/ child Dog sleds have been inval"
+    },
+    {
+     "date": "2026-11-18",
+     "price": 328,
+     "currency": "EUR",
+     "sourceUrl": "https://huskypark.fi/activities/pure-lapland-snowy-season/thrilling-day-with-siberian-huskies-and-snowmobile-safari/",
+     "snapshotAt": "2026-11-18T16:50:46Z",
+     "evidence": "hirvas, Toukolantie 49, 97130 Rovaniemi PRICE 328 €/ adult, 233 €/ child Dog sleds have been inval"
+    },
+    {
+     "date": "2026-12-04",
+     "price": 328,
+     "currency": "EUR",
+     "sourceUrl": "https://huskypark.fi/activities/pure-lapland-snowy-season/thrilling-day-with-siberian-huskies-and-snowmobile-safari/",
+     "snapshotAt": "2026-12-04T08:07:20.717Z",
+     "live": true,
+     "evidence": "610003922855?sa=X&ved=1t:8290&ictx=111) PRICE 328 €/ adult, 233 €/ child Dog sleds have been inval"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "id": "amazinglapland-snow-hotel-dinner",
+   "doorId": "door-amazinglapland-com",
+   "website": "amazinglapland.com",
+   "business": "Amazing Lapland",
+   "product": "Snow Hotel Visit + Ice Restaurant Dinner",
+   "kind": "santa and snow",
+   "sourceUrl": "https://amazinglapland.com/snow-hotel-ice-restaurant-dinner/",
+   "priceMeans": "per adult",
+   "copiesKept": 5,
+   "points": [
+    {
+     "date": "2024-12-14",
+     "price": 200,
+     "currency": "EUR",
+     "sourceUrl": "https://amazinglapland.com/snow-hotel-ice-restaurant-dinner/",
+     "snapshotAt": "2024-12-14T21:30:15Z",
+     "evidence": "Comfortable shoes Group Size 2-8 people Price €200 per adult, €110 per child (under 12) Group discou"
+    },
+    {
+     "date": "2026-03-13",
+     "price": 220,
+     "currency": "EUR",
+     "sourceUrl": "https://amazinglapland.com/snow-hotel-ice-restaurant-dinner/",
+     "snapshotAt": "2026-03-13T02:23:36Z",
+     "evidence": "Comfortable shoes Group Size 2-8 people Price €220 per adult, €130 per child (under 12) Group discou"
+    },
+    {
+     "date": "2026-08-13",
+     "price": 220,
+     "currency": "EUR",
+     "sourceUrl": "https://amazinglapland.com/snow-hotel-ice-restaurant-dinner/",
+     "snapshotAt": "2026-08-13T22:06:35Z",
+     "evidence": "Comfortable shoes Group Size 2-8 people Price €220 per adult, €130 per child (under 12) Group discou"
+    },
+    {
+     "date": "2026-10-31",
+     "price": 220,
+     "currency": "EUR",
+     "sourceUrl": "https://amazinglapland.com/snow-hotel-ice-restaurant-dinner/",
+     "snapshotAt": "2026-10-31T22:25:35Z",
+     "evidence": "Comfortable shoes Group Size 2-8 people Price €220 per adult, €130 per child (under 12) Group discou"
+    },
+    {
+     "date": "2026-12-03",
+     "price": 220,
+     "currency": "EUR",
+     "sourceUrl": "https://amazinglapland.com/snow-hotel-ice-restaurant-dinner/",
+     "snapshotAt": "2026-12-03T13:23:36Z",
+     "evidence": "Comfortable shoes Group Size 2-8 people Price €220 per adult, €130 per child (under 12) Group discou"
+    },
+    {
+     "date": "2026-12-04",
+     "price": 220,
+     "currency": "EUR",
+     "sourceUrl": "https://amazinglapland.com/snow-hotel-ice-restaurant-dinner/",
+     "snapshotAt": "2026-12-04T08:08:22.206Z",
+     "live": true,
+     "evidence": "le shoes **Group Size** 2-8 people ## **Price** **€220 per adult, €130 per child** (under 12) Group disc"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "id": "apukka-husky-adventure",
+   "doorId": "door-apukkaresort-fi",
+   "website": "apukkaresort.fi",
+   "business": "Apukka Resort",
+   "product": "Apukka Husky Adventure (6 km husky ride)",
+   "kind": "husky",
+   "sourceUrl": "https://apukkaresort.fi/activities/winter-activities/husky-tours-in-winter/apukka-husky-adventure",
+   "priceMeans": "per adult, the lowest price of the range the page states",
+   "copiesKept": 4,
+   "points": [
+    {
+     "date": "2026-07-20",
+     "price": 199,
+     "currency": "EUR",
+     "sourceUrl": "https://apukkaresort.fi/activities/winter-activities/husky-tours-in-winter/apukka-husky-adventure",
+     "snapshotAt": "2026-07-20T17:11:06Z",
+     "evidence": "ons made up to 24 hours before the tour Prices & Extras Adult 199-219 € Child 159-179 € (4-14 yo) Infant 0€ (0-"
+    },
+    {
+     "date": "2026-10-20",
+     "price": 199,
+     "currency": "EUR",
+     "sourceUrl": "https://apukkaresort.fi/activities/winter-activities/husky-tours-in-winter/apukka-husky-adventure",
+     "snapshotAt": "2026-10-20T08:50:18Z",
+     "evidence": "ons made up to 24 hours before the tour Prices & Extras Adult 199-219 € Child 159-179 € (4-14 yo) Infant 0€ (0-"
+    },
+    {
+     "date": "2026-11-27",
+     "price": 199,
+     "currency": "EUR",
+     "sourceUrl": "https://apukkaresort.fi/activities/winter-activities/husky-tours-in-winter/apukka-husky-adventure",
+     "snapshotAt": "2026-11-27T17:27:24Z",
+     "evidence": "ons made up to 24 hours before the tour Prices & Extras Adult 199-219 € Child 159-179 € (4-14 yo) Infant 0€ (0-"
+    },
+    {
+     "date": "2026-12-03",
+     "price": 199,
+     "currency": "EUR",
+     "sourceUrl": "https://apukkaresort.fi/activities/winter-activities/husky-tours-in-winter/apukka-husky-adventure",
+     "snapshotAt": "2026-12-03T21:04:18Z",
+     "evidence": "ons made up to 24 hours before the tour Prices & Extras Adult 199-219 € Child 159-179 € (4-14 yo) Infant 0€ (0-"
+    },
+    {
+     "date": "2026-12-04",
+     "price": 199,
+     "currency": "EUR",
+     "sourceUrl": "https://apukkaresort.fi/activities/winter-activities/husky-tours-in-winter/apukka-husky-adventure",
+     "snapshotAt": "2026-12-04T08:07:50.876Z",
+     "live": true,
+     "evidence": "made up to 24 hours before the tour ### Prices & Extras - Adult 199-219 € - Child 159-179 € (4-14 yo) - Infant 0€"
+    }
+   ],
+   "dropped": []
+  }
+ ]
+}

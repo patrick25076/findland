@@ -13,6 +13,7 @@ import {
   logToolCall,
   requestBooking,
 } from "./tools";
+import { PriceOutlookInput, priceOutlookTool } from "./tools";
 import { OutdoorInput, findOutdoorPlaces } from "@/outdoor/tool";
 import { CompareInput, compareOffers } from "@/compare/answer";
 import { AskInput, askBusiness } from "@/ask/ask-business";
@@ -216,6 +217,24 @@ const handler = createMcpHandler(
         annotations: { readOnlyHint: true },
       },
       run("get_availability", (input: z.infer<typeof CheckIdInput>) => getAvailability(input)),
+    );
+
+    // price1: one block, the code is in src/prices.
+    server.registerTool(
+      "price_outlook",
+      {
+        title: "Price history of a tour: book now or wait",
+        description:
+          "What a tour in Rovaniemi cost before, from the operator's own price page: the price now, the price about a year ago, the lowest and highest seen and when, " +
+          "the Christmas price when the page lists one, and one sentence of advice on booking now or waiting. " +
+          "Readings are stored monthly copies of the page (Keenable Time Machine) plus the page read on the build day. " +
+          "advice is null when fewer than 4 readings exist: then say only the facts. Advice describes what happened before, never a forecast: say how many readings stand behind it. " +
+          "count 0 means we hold no price history for it: say so and do not guess. " +
+          SOURCES,
+        inputSchema: PriceOutlookInput,
+        annotations: { readOnlyHint: true },
+      },
+      run("price_outlook", priceOutlookTool),
     );
   },
   {

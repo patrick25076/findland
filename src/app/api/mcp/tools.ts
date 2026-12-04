@@ -23,6 +23,7 @@ import { howToPayView, payBlockFor, payTerms } from "@/payment/pay-block";
 import { engineView } from "@/engines/engines";
 import { isPlanId, makePlan, planFor, readPlan, savePlan } from "@/safe/plan";
 import { STAGE_OFF_WHY, stageCallsOn } from "@/safe/stage-calls";
+import { priceOutlook, type PriceOutlookArgs } from "@/prices/outlook";
 
 // The five tools, as plain functions. The MCP route and the /chat page both call these.
 
@@ -431,3 +432,8 @@ export async function logToolCall(s: ToolServices, tool: string, args: unknown, 
 
 // aurora1: the northern lights outlook. The code lives in src/aurora, this block only passes it on.
 export { AuroraInput, auroraOutlook } from "@/aurora/tool";
+// price1: price history of a tour from the operator's own page, and what it says about book now or wait.
+export { PriceOutlookInput } from "@/prices/outlook";
+export async function priceOutlookTool(input: PriceOutlookArgs, s = defaultServices()) {
+  return priceOutlook(input, (id) => s.store.getDoor(id));
+}
