@@ -49,6 +49,8 @@ def test_an_old_version_answers_with_the_current_card_and_an_unknown_one_with_no
 def test_the_card_loads_only_the_declared_map_tiles_and_does_the_handshake() -> None:
     page = cards.html("business")
     assert not re.search(r"""<[^>]+(src|href)\s*=\s*["']https?://""", page)  # no outside file in the markup
+    fonts = set(re.findall(r"@font-face\{[^}]*url\((https://[a-z.]+)/", page))
+    assert fonts == set(cards.FONTS), fonts  # the only outside fonts are the site's own, declared in the CSP
     assert "@import" not in page and "<link" not in page and "fetch(" not in page and "XMLHttpRequest" not in page
     assert set(re.findall(r'\.src = "(https://[a-z.]+)/', page)) == set(cards.TILES) == {"https://tile.openstreetmap.org"}
     for step in ("ui/initialize", "ui/notifications/initialized", "ui/notifications/size-changed", "ui/notifications/tool-result"):

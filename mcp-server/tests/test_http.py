@@ -55,10 +55,10 @@ async def test_tools_cards_and_a_call_over_streamable_http() -> None:
         ]
         resources = (await c.list_resources()).resources
         assert {str(r.uri) for r in resources} == {
-            f"ui://findland/{k}-v8.html"
+            f"ui://findland/{k}-v9.html"
             for k in ("comparison", "business", "booking", "aurora", "places", "now", "trip", "plan", "tips", "weather")
         }
-        read = await c.read_resource("ui://findland/comparison-v8.html")
+        read = await c.read_resource("ui://findland/comparison-v9.html")
         assert read.contents[0].mime_type == "text/html;profile=mcp-app"
         old = await c.read_resource("ui://findland/comparison-v1.html")  # a host that kept v1 gets today's card
         assert old.contents[0].text == read.contents[0].text
