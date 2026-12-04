@@ -5,7 +5,7 @@ import { readFileSync } from "node:fs";
 import path from "node:path";
 import { test } from "node:test";
 import { memoryLimitStore } from "@/availability/limits";
-import { BOARD_DAILY_CAP, availabilityFrom, boardDue, boardKey, boardTourFrom, readBoard, refreshBoard, type Board } from "@/atlas/board";
+import { BOARD_DAILY_CAP, availabilityFrom, boardDue, boardKey, boardTourFrom, partyPrice, readBoard, refreshBoard, type Board } from "@/atlas/board";
 import { boardWanted, planWeekend } from "@/atlas/plan";
 import { parseListings } from "@/atlas/wikivoyage";
 
@@ -128,4 +128,41 @@ test("plan_weekend with the board: a tour with room and its start time, and no l
   assert.equal(line.pricePerPersonEur, 65);
   assert.match(line.availability.line, /Read from the operator's booking system at 10:00 Finnish time, 0 minutes ago/);
   assert.equal(line.readAt, "2026-12-04T08:00:00.000Z");
+});
+
+test("child prices: the tickets and prices the operator's booking system states, by the child's age", async () => {
+  const t = tour();
+  assert.deepEqual(partyPrice(t, "2026-12-05", 3, [4]), {
+    tickets: [{ ticket: "Adult", count: 2, eachEur: 65 }, { ticket: "Child (3 - 12)", count: 1, eachEur: 55 }],
+    totalEur: 185,
+    noTicketForAges: [],
+    ticketTypes: ["Adult", "Child (3 - 12)", "Infant (0 - 2)"],
+  });
+  assert.equal(partyPrice(t, "2026-12-05", 4, [1, 15])!.totalEur, 195, "an infant ticket at 0 and a 15 year old on an adult ticket");
+  assert.deepEqual(partyPrice(t, "2026-12-05", 4, [1, 15])!.noTicketForAges, []);
+  assert.equal(partyPrice(t, "2026-12-06", 3, [4]), null, "no price on a day with nothing on sale");
+  const noInfants = { ...t, tickets: t.tickets.filter((x) => x.type !== "INFANT") };
+  assert.deepEqual(partyPrice(noInfants, "2026-12-05", 3, [1])!.noTicketForAges, [1]);
+
+  const board: Board = { v: 1, tours: { [boardKey(husky.doorId, husky.productId)]: t } };
+  const out = await planWeekend(
+    { arrival: "2026-12-05T08:00", departure: "2026-12-06T18:00", people: 3, childAges: [4], interests: ["husky"], budget: "low" },
+    {
+      now: () => NOW,
+      board: async () => board,
+      refresh: async () => null,
+      aurora: async () => ({ error: "not used in this test" }),
+      conditions: async () => ({ error: "not used in this test" }),
+      guide: async () => ({ listings: [], readAt: "2026-12-04T08:00:00.000Z", live: false }),
+      town: async () => ({ doors: [], centre: null }),
+      later: () => {},
+    },
+  );
+  assert.ok(!("error" in out));
+  const line = out.days.flatMap((d) => d.lines).find((l) => l.type === "activity")!;
+  assert.equal(line.priceTotalEur, 185);
+  assert.deepEqual(line.tickets, [{ ticket: "Adult", count: 2, eachEur: 65 }, { ticket: "Child (3 - 12)", count: 1, eachEur: 55 }]);
+  assert.ok(line.notes.some((n) => /Child \(3 - 12\) 55 euro/.test(n)));
+  assert.equal(out.cost.activitiesForEverybodyEur.ofThePicksAsShown, 185);
+  assert.match(out.cost.childPrices!, /^1 of 1 paid lines use the child tickets/);
 });

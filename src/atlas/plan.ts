@@ -7,7 +7,7 @@ import { checkAvailability, defaultDeps } from "@/availability/check";
 import { allOperators } from "@/availability/operators";
 import type { Availability } from "@/contracts/availability";
 import { engineView } from "@/engines/engines";
-import { BOARD_MAX_AGE_MS, availabilityFrom, boardDue, boardKey, readBoard, refreshBoard, type Board } from "@/atlas/board";
+import { BOARD_MAX_AGE_MS, availabilityFrom, boardDue, boardKey, partyPrice, readBoard, refreshBoard, ticketForAge, type Board } from "@/atlas/board";
 import { localConditions } from "@/atlas/conditions";
 import { airportBus } from "@/atlas/ground";
 import { addDays, finnish, isIsoDate, weekdayOf } from "@/atlas/net";
@@ -257,6 +257,8 @@ type Line = {
   pricePerPersonEur?: number;
   priceTotalEur?: number;
   priceBasis?: string;
+  /** The tickets the total is made of, when the operator's booking system states a price for each. */
+  tickets?: { ticket: string; count: number; eachEur: number }[];
   availability: { status: "free" | "full" | "not checked"; line: string; freeTimes?: string[]; readAt?: string };
   /** For sights and places to eat: what our sources say about the hours on that day. */
   opening?: { status: "open" | "open, times not stated" | "hours not checked"; line: string; sources: HoursSource[] };
@@ -420,9 +422,18 @@ export async function planWeekend(input: PlanArgs, deps: Partial<PlanDeps> = {})
 
   // The calendars read ahead of time. With them a pick is a tour that has room, and no line waits for a read.
   const usableBoard = boardRead && Object.values(boardRead.tours).some((t) => !t.failed && nowMs - Date.parse(t.readAt) < BOARD_MAX_AGE_MS) ? boardRead : null;
-  const onBoard = (c: Candidate, date: string): Availability | null => {
+  const boardTour = (c: Candidate) => {
     const t = c.productId !== undefined ? usableBoard?.tours[boardKey(c.doorId, c.productId)] : undefined;
-    return t && nowMs - Date.parse(t.readAt) < BOARD_MAX_AGE_MS ? availabilityFrom(t, date, people) : null;
+    return t && !t.failed && nowMs - Date.parse(t.readAt) < BOARD_MAX_AGE_MS ? t : undefined;
+  };
+  const onBoard = (c: Candidate, date: string): Availability | null => {
+    const t = boardTour(c);
+    return t ? availabilityFrom(t, date, people) : null;
+  };
+  /** True when the operator's booking page sells a ticket for every child in the group. */
+  const takesKids = (c: Candidate) => {
+    const t = boardTour(c);
+    return Boolean(t) && kids.every((age) => ticketForAge(t!, age) !== undefined);
   };
   if (boardDue(boardRead, boardWanted(today), nowMs) > 0) d.later(() => d.refresh(today));
   const partOfTime = (t: string): Part => (t < "12:30" ? "morning" : t < "17:00" ? "afternoon" : t < "19:30" ? "evening" : "night");
@@ -443,7 +454,9 @@ export async function planWeekend(input: PlanArgs, deps: Partial<PlanDeps> = {})
   /** From the board: the tour nearest the budget that has room on one of these days, in the wanted part of the day if possible. */
   const roomOnBoard = (list: Candidate[], dates: { date: string; part: Part }[]) => {
     const order = nearTarget(list, budget).map((i) => list[i]);
-    const byOperator = [...order.filter((c) => !used.has(c.doorId)), ...order.filter((c) => used.has(c.doorId))];
+    const fresh = [...order.filter((c) => !used.has(c.doorId)), ...order.filter((c) => used.has(c.doorId))];
+    // With children, the tours that sell a ticket for each child's age go first.
+    const byOperator = kids.length > 0 ? [...fresh.filter(takesKids), ...fresh.filter((c) => !takesKids(c))] : fresh;
     for (const { date, part } of dates) {
       let other: { c: Candidate; a: Availability; time: string } | undefined;
       for (const c of byOperator) {
@@ -568,7 +581,13 @@ export async function planWeekend(input: PlanArgs, deps: Partial<PlanDeps> = {})
     const readLine = age === undefined ? "" : ` Read from the operator's booking system at ${finnish(Date.parse(a!.readAt!)).time} Finnish time, ${age} minute${age === 1 ? "" : "s"} ago.`;
     const perPerson = done && a.pricePerPerson !== undefined ? a.pricePerPerson : (c.priceEur ?? undefined);
     const notes: string[] = [];
-    if (kids.length > 0) notes.push(`Age limits and child prices were not checked for children aged ${kids.join(", ")}: ask the operator (ask_business) before you book. The total uses the adult price for everyone.`);
+    const bt = done ? boardTour(c) : undefined;
+    const party = bt && kids.length > 0 ? partyPrice(bt, w.date, people, kids) : null;
+    if (party) {
+      const kidTickets = party.tickets.filter((t) => t.ticket !== bt!.tickets.find((x) => x.id === bt!.adultId)?.title);
+      if (kidTickets.length > 0) notes.push(`Child tickets as the operator's booking system states them for ${w.date}: ${kidTickets.map((t) => `${t.ticket} ${t.eachEur} euro`).join(", ")}. A ticket age is not a promise that the tour suits the child: ask the operator (ask_business) about age limits.`);
+      if (party.noTicketForAges.length > 0) notes.push(`No ticket on the operator's booking page covers age ${party.noTicketForAges.join(", ")} (it sells: ${party.ticketTypes.join(", ")}). The tour may have an age limit: ask before you book. The adult price is used for that child.`);
+    } else if (kids.length > 0) notes.push(`Age limits and child prices were not checked for children aged ${kids.join(", ")}: ask the operator (ask_business) before you book. The total uses the adult price for everyone.`);
     if (c.kind === "snowmobile") notes.push("Who may drive a snowmobile (age, driving licence) was not checked: ask the operator.");
     notes.push("Pickup place and what clothing is lent were not checked: ask_business answers from the operator's own site.");
     if (free.length > 0 && usable.length === 0) notes.unshift(`The free start times (${free.slice(0, 4).join(", ")}) do not fit the hours you are in town on this day (ready about ${ready0}).`);
@@ -588,8 +607,9 @@ export async function planWeekend(input: PlanArgs, deps: Partial<PlanDeps> = {})
       why: w.why,
       durationMinutes: c.durationMinutes ?? minutesOf(a?.offer?.duration) ?? undefined,
       pricePerPersonEur: perPerson,
-      priceTotalEur: done && a.total !== undefined ? a.total : perPerson !== undefined ? Math.round(perPerson * people * 100) / 100 : undefined,
-      priceBasis: done && a.pricePerPerson !== undefined ? `the adult price on ${w.date} in the operator's booking system` : perPerson !== undefined ? `${c.priceBasis}; the price for your date can be higher` : "not checked",
+      priceTotalEur: party ? party.totalEur : done && a.total !== undefined ? a.total : perPerson !== undefined ? Math.round(perPerson * people * 100) / 100 : undefined,
+      tickets: party?.tickets,
+      priceBasis: party ? `the operator's booking system on ${w.date}: ${party.tickets.map((t) => `${t.count} x ${t.ticket} at ${t.eachEur} euro`).join(", ")}. pricePerPersonEur is the adult price` : done && a.pricePerPerson !== undefined ? `the adult price on ${w.date} in the operator's booking system` : perPerson !== undefined ? `${c.priceBasis}; the price for your date can be higher` : "not checked",
       availability: done
         ? a.available
           ? { status: "free", line: `Room for ${people} on ${w.date}${usable.length ? ` at ${usable.slice(0, 6).join(", ")}` : ""}.${readLine || " Read from the operator's booking system."} Nothing is held: it can sell out.`, freeTimes: usable.slice(0, 8), readAt: a.readAt }
@@ -825,8 +845,9 @@ export async function planWeekend(input: PlanArgs, deps: Partial<PlanDeps> = {})
       continue;
     }
     const alts = (p.line.alternatives ?? []).map((a) => a.pricePerPersonEur).filter((x): x is number => x !== null);
-    low += Math.min(price, ...alts) * people;
-    high += Math.max(price, ...alts) * people;
+    const shown = p.line.priceTotalEur ?? price * people;
+    low += Math.min(shown, ...alts.map((x) => x * people));
+    high += Math.max(shown, ...alts.map((x) => x * people));
   }
   const chosenTotal = paid.reduce((s, p) => s + (p.line.availability.status === "full" ? 0 : (p.line.priceTotalEur ?? 0)), 0);
   const liveCount = paid.filter((p) => p.line.availability.status !== "not checked").length;
@@ -851,7 +872,10 @@ export async function planWeekend(input: PlanArgs, deps: Partial<PlanDeps> = {})
       activitiesForEverybodyEur: { low: Math.round(low), high: Math.round(high), ofThePicksAsShown: Math.round(chosenTotal) },
       how: `Only the paid activities in the plan, for ${people} ${people === 1 ? "person" : "people"}. Low uses the cheaper alternative of each line, high the dearer one. ${liveCount} of ${paid.length} prices were read live for your date; the others are the operator's lowest or printed price and can be higher on your date.`,
       notIncluded: ["Travel to Rovaniemi (call get_there)", "A place to stay (call find_businesses)", "Meals: restaurant prices are given only as the guide writes them", "Buses and taxis in town", ...notInTotal],
-      childPrices: kids.length > 0 ? "Not checked. The adult price is used for every person, so the real total is likely lower." : undefined,
+      childPrices:
+        kids.length > 0
+          ? `${paid.filter((p) => p.line.tickets).length} of ${paid.length} paid lines use the child tickets the operator's booking system states (see tickets on the line). On the other lines and in the alternatives the adult price is used for every person, so the real total is likely lower.`
+          : undefined,
     },
     gettingAround: {
       how: `Each line's travel is an estimate from the straight line distance to the line before: times ${TRAVEL.roadFactor} for the roads, ${TRAVEL.walkKmh} km/h on foot, ${TRAVEL.carKmh} km/h by car plus ${TRAVEL.carExtraMinutes} minutes. No route, bus line or timetable was read. Up to ${TRAVEL.walkMaxKm} km counts as walkable.`,
@@ -865,7 +889,7 @@ export async function planWeekend(input: PlanArgs, deps: Partial<PlanDeps> = {})
     ],
     notChecked: [
       "Opening hours of sights and places to eat come from OpenStreetMap and the guide, not from the places themselves. A line with no hours in our data says hours not checked. Hours on public holidays were not checked.",
-      "Pickup places, age limits, child prices and what clothing each operator lends.",
+      "Pickup places, age limits for taking part and what clothing each operator lends. Child prices only where a line lists tickets.",
       "Routes, bus lines and timetables. Travel times are estimates from straight line distances (see gettingAround). Where a tour starts and whether the operator picks you up.",
       ...(liveCount < paid.length ? [`${paid.length - liveCount} of ${paid.length} tours: free places on your date. Call check_availability for those lines.`] : []),
     ],

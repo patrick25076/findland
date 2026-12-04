@@ -393,3 +393,40 @@ export async function refreshBoard(wanted: Wanted[], o: { budgetMs: number }, de
     await d.store.release(LOCK).catch(() => {});
   }
 }
+
+/** The ticket the operator's booking page sells for a child of this age: one with an age range that holds the age. */
+export const ticketForAge = (tour: BoardTour, age: number): TicketType | undefined =>
+  tour.tickets.find((t) => t.byAge && t.id !== tour.adultId && t.minAge !== undefined && t.maxAge !== undefined && age >= t.minAge && age <= t.maxAge);
+
+/**
+ * The price for a group with children on one day, from the ticket types and prices in the operator's booking
+ * system. A child whose age no ticket covers is counted at the adult price and named in noTicketForAges.
+ * Null when the day has no adult price.
+ */
+export function partyPrice(tour: BoardTour, date: string, people: number, childAges: number[]) {
+  const prices = tour.days[date]?.p;
+  const adult = tour.tickets.find((t) => t.id === tour.adultId);
+  const adultPrice = adult && prices ? prices[String(adult.id)] : undefined;
+  if (!adult || adultPrice === undefined) return null;
+  const count = new Map<number, number>();
+  const noTicketForAges: number[] = [];
+  for (const age of childAges.slice(0, people)) {
+    const t = ticketForAge(tour, age);
+    if (t && prices![String(t.id)] !== undefined) count.set(t.id, (count.get(t.id) ?? 0) + 1);
+    else {
+      // Older than every child ticket: an adult ticket is the normal one. Younger: the tour may not take them.
+      const oldest = Math.max(-1, ...tour.tickets.filter((x) => x.byAge && x.id !== tour.adultId && x.maxAge !== undefined).map((x) => x.maxAge!));
+      if (age <= oldest || oldest < 0) noTicketForAges.push(age);
+      count.set(adult.id, (count.get(adult.id) ?? 0) + 1);
+    }
+  }
+  const adults = people - Math.min(childAges.length, people);
+  if (adults > 0) count.set(adult.id, (count.get(adult.id) ?? 0) + adults);
+  const tickets = tour.tickets.filter((t) => count.has(t.id)).map((t) => ({ ticket: t.title, count: count.get(t.id)!, eachEur: prices![String(t.id)] }));
+  return {
+    tickets,
+    totalEur: Math.round(tickets.reduce((sum, t) => sum + t.count * t.eachEur, 0) * 100) / 100,
+    noTicketForAges,
+    ticketTypes: tour.tickets.map((t) => t.title),
+  };
+}
