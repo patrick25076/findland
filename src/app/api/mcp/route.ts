@@ -38,6 +38,9 @@ const compareCanBook = {
 const SOURCES =
   "Every fact has a source address: when you tell the user a fact, show its source link next to it.";
 
+// pay1: a pass code is never written to the log.
+const noPass = (input: unknown) => (input && typeof input === "object" && "pass" in input ? { ...input, pass: undefined } : input);
+
 function run<I>(tool: string, fn: (input: I) => Promise<object>) {
   return async (input: I) => {
     const s = defaultServices();
@@ -45,7 +48,7 @@ function run<I>(tool: string, fn: (input: I) => Promise<object>) {
     try {
       // safe1: limits per caller, text lengths and past dates, checked before the tool runs.
       const out = (await refusalFor(tool, input)) ?? (await fn(input));
-      await logToolCall(s, tool, input, Date.now() - t0, !("error" in out));
+      await logToolCall(s, tool, noPass(input), Date.now() - t0, !("error" in out));
       return {
         // A notice leads the text, so an assistant that reads only the text says it first.
         content: [{ type: "text" as const, text: `${"notice" in out && out.notice ? `${String(out.notice)}\n\n` : ""}${JSON.stringify(out, null, 2)}` }],
@@ -53,7 +56,7 @@ function run<I>(tool: string, fn: (input: I) => Promise<object>) {
         isError: "error" in out,
       };
     } catch (e) {
-      await logToolCall(s, tool, input, Date.now() - t0, false);
+      await logToolCall(s, tool, noPass(input), Date.now() - t0, false);
       const msg = e instanceof Error ? e.message : String(e);
       return { content: [{ type: "text" as const, text: `Error: ${msg}` }], isError: true };
     }

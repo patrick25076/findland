@@ -1,4 +1,5 @@
 import type { Door } from "@/contracts/door";
+import { HUSKY_DOOR_ID } from "@/demo-husky/farm";
 import { engineView } from "@/engines/engines";
 import { creemMode, type Env } from "@/pay/mode";
 import { OrderSchema, listingKey, readJson, type Kv } from "@/pay/orders";
@@ -28,9 +29,12 @@ const same = (a: string | undefined, b: string) => Boolean(a) && a!.trim().repla
 export type ListingAsk = { bookingLink: string; phone: string };
 export type ListingCheck = { ok: true; bookingLink: string; phone: string } | { ok: false; why: string };
 
-/** The hosts a booking link of this business may be on. A host many businesses share is never one of them. */
+/**
+ * The hosts a booking link of this business may be on: only the host of its own website, and never a host
+ * many businesses share. The booking page we read (often on a vendor's host) is taken only as the exact address.
+ */
 export function allowedHosts(door: Pick<Door, "id" | "website">): string[] {
-  return [...new Set([hostOf(door.website), hostOf(engineView(door.id).bookUrl)].filter((h) => h && !SHARED.test(h)))];
+  return [hostOf(door.website)].filter((h) => h && !SHARED.test(h));
 }
 
 /** The rule in plain words, for the form and for the refusal. Empty when we hold nothing to check against. */
@@ -51,10 +55,11 @@ export function checkListing(door: Pick<Door, "id" | "name" | "website" | "phone
     return { ok: false, why: `The booking link must be ${rule}: that is what we hold for ${door.name}. Is your booking page somewhere else? Write to us and we check it by hand.` };
   }
   const phone = ask.phone.trim();
-  if (phone && digits(phone) !== digits(door.phone)) {
+  // The stored phone is always the one we hold, never the typed text.
+  if (phone && (!door.phone || !digits(door.phone) || digits(phone) !== digits(door.phone))) {
     return { ok: false, why: door.phone ? `The phone must be the number we hold for ${door.name} (${door.phone}), or left empty. Has the number changed? Write to us and we check it by hand.` : `We hold no phone number for ${door.name}, so leave the phone empty, or write to us and we check it by hand.` };
   }
-  return { ok: true, bookingLink: link, phone: phone ? (door.phone ?? phone) : "" };
+  return { ok: true, bookingLink: link, phone: phone && door.phone ? door.phone : "" };
 }
 
 export type Confirmed = {
@@ -71,6 +76,8 @@ export async function confirmedFor(doorId: string, d: { env?: Env; kv?: Kv; now?
   const env = d.env ?? process.env;
   const order = await readJson(d.kv ?? sharedStore, listingKey(creemMode(env), doorId), OrderSchema).catch(() => null);
   if (!order || order.kind !== "listing") return undefined;
+  // A test payment costs nothing, so it confirms nothing: only the team's own demo farm shows one, as a sample.
+  if (order.mode === "test" && doorId !== HUSKY_DOOR_ID) return undefined;
   if (new Date(order.validUntil).getTime() < (d.now ?? (() => new Date()))().getTime()) return undefined;
   const test = order.mode === "test" ? " Made with a TEST payment: treat it as a sample, not as a real confirmation." : "";
   return {

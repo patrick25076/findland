@@ -1,7 +1,7 @@
 import { z } from "zod";
 import { auroraOutlook } from "@/aurora/tool";
 import { creemMode, type Env } from "@/pay/mode";
-import { OrderSchema, listKey, passKey, readJson, type Kv } from "@/pay/orders";
+import { OrderSchema, listKey, orderKey, passKey, readJson, type Kv } from "@/pay/orders";
 import { sharedStore } from "@/store/shared";
 
 // The northern lights email of the Findland Pass. Sent only to the address the buyer typed at checkout, only
@@ -60,7 +60,8 @@ export function mailFor(place: string, night: Night, sources: string[], code: st
   return { subject: `Northern lights ${night.label.toLowerCase()} in ${place}: ${night.chance}`, text: lines.join("\n") };
 }
 
-const helsinkiDay = (now: Date) => new Intl.DateTimeFormat("sv-SE", { timeZone: "Europe/Helsinki" }).format(now);
+// One night is one key: the hours after midnight still belong to the evening before.
+const helsinkiNight = (now: Date) => new Intl.DateTimeFormat("sv-SE", { timeZone: "Europe/Helsinki" }).format(new Date(now.getTime() - 12 * 3600_000));
 
 /** Run by the evening job. Says what it did in plain numbers. Safe to run again: one email a night per pass. */
 export async function sendAuroraEmails(deps: AuroraEmailDeps = {}) {
@@ -74,7 +75,7 @@ export async function sendAuroraEmails(deps: AuroraEmailDeps = {}) {
   const kv = deps.kv ?? sharedStore;
   const mode = creemMode(env);
   const now = (deps.now ?? (() => new Date()))();
-  const day = helsinkiDay(now);
+  const day = helsinkiNight(now);
   const codes = (await readJson(kv, listKey(mode, "pass"), z.array(z.string()))) ?? [];
   let sent = 0;
   let failed = 0;
@@ -109,9 +110,11 @@ export async function sendAuroraEmails(deps: AuroraEmailDeps = {}) {
 /** The stop link in every email. */
 export async function stopAuroraEmail(code: string, deps: { env?: Env; kv?: Kv } = {}): Promise<boolean> {
   const kv = deps.kv ?? sharedStore;
-  const key = passKey(creemMode(deps.env ?? process.env), code);
-  const order = await readJson(kv, key, OrderSchema);
+  const mode = creemMode(deps.env ?? process.env);
+  const order = await readJson(kv, passKey(mode, code), OrderSchema);
   if (!order) return false;
-  await kv.setCached(key, JSON.stringify({ ...order, auroraEmail: undefined }), 200 * 86400);
+  const without = JSON.stringify({ ...order, auroraEmail: undefined });
+  await kv.setCached(passKey(mode, code), without, 200 * 86400);
+  await kv.setCached(orderKey(mode, order.checkoutId), without, 200 * 86400);
   return true;
 }

@@ -126,6 +126,13 @@ test("an order exists only when CREEM says paid, once, and a test pass does not 
   assert.equal(first!.auroraEmail, undefined, "no tick, no email kept");
   assert.ok(![...kv.data.values()].some((v) => v.includes("buyer@example.com")));
 
+  // A real payment: CREEM names its live mode "prod".
+  const prod = recorder({ ...paidCheckout, id: "ch_live_1", mode: "prod" });
+  const real = await fulfilCheckout("ch_live_1", { env: LIVE, kv, fetcher: prod.fetcher });
+  assert.equal(real?.mode, "live");
+  assert.match(real!.code!, /^FL-/);
+  assert.equal(await fulfilCheckout("ch_live_2", { env: TEST, kv, fetcher: recorder({ ...paidCheckout, id: "ch_live_2", mode: "prod" }).fetcher }), null);
+
   // The same checkout id asked on a live site: CREEM live is asked, says it is a test checkout, nothing is given.
   const live = recorder(paidCheckout);
   assert.equal(await fulfilCheckout("ch_paid_1", { env: LIVE, kv, fetcher: live.fetcher }), null);

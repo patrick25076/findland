@@ -48,7 +48,7 @@ export async function readJson<T>(kv: Kv, key: string, schema: z.ZodType<T>): Pr
   }
 }
 
-const orderKey = (mode: CreemMode, checkoutId: string) => `pay:order:${mode}:${checkoutId}`;
+export const orderKey = (mode: CreemMode, checkoutId: string) => `pay:order:${mode}:${checkoutId}`;
 export const passKey = (mode: CreemMode, code: string) => `pay:pass:${mode}:${code}`;
 export const listingKey = (mode: CreemMode, doorId: string) => `pay:listing:${mode}:${doorId}`;
 export const listKey = (mode: CreemMode, kind: ProductKind) => `pay:all:${mode}:${kind}`;
@@ -146,7 +146,8 @@ export async function fulfilCheckout(checkoutId: string, deps: OrderDeps = {}): 
   const checkout = c.data;
   const kind = checkout.metadata?.product;
   if (checkout.status !== "completed" || checkout.order?.status !== "paid" || !isProductKind(kind)) return null;
-  if (checkout.mode && checkout.mode !== target.mode) return null;
+  // CREEM calls its live mode "prod".
+  if (checkout.mode && checkout.mode !== (target.mode === "live" ? "prod" : "test")) return null;
 
   const now = (deps.now ?? (() => new Date()))();
   const base = {

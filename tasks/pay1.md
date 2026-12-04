@@ -1,5 +1,5 @@
 owner: Patrick's agent (pay1)
-status: doing
+status: done
 folders: src/pay, src/creem, src/app/pass, src/app/sales, src/app/owners, src/app/api/creem, src/app/api/pay, one small block in src/app/api/mcp/tools.ts
 on the demo path: train challenge (10 of 30 points for real sales through CREEM)
 
@@ -67,7 +67,8 @@ Nothing is needed for test mode: everything below has a safe default.
 - `PASS_GATE=on`: optional. Default off, everything free as now.
 - `PASS_AURORA_EMAIL=on` plus `EMAIL_FROM` on a domain verified in Resend (and the existing `RESEND_API_KEY`):
   optional. Without all three the northern lights email is off, the checkout shows no tick box and /pass does
-  not promise it. `onboarding@resend.dev` cannot send to buyers, so a verified domain is a must.
+  not promise it. `onboarding@resend.dev` cannot send to buyers, so a verified domain is a must. With the
+  email on, `CRON_SECRET` must be set too: the evening job is refused without it.
 
 ## Links the owner can send in a message
 - Traveller: https://findland.app/pass (page) or https://findland.app/pass/buy (straight to the CREEM checkout).
@@ -91,7 +92,7 @@ Nothing is needed for test mode: everything below has a safe default.
 6. tasks/NOTE-for-mcp-server-pay1.md for Ioan.
 
 ## Checks I ran, with what came back
-- `pnpm dlx tsx --test src/pay/*.test.ts`: 18 tests, 18 pass. Among them: with no live variables, and with any
+- `pnpm dlx tsx --test src/pay/*.test.ts`: 18 tests, 18 pass (run again after the review fixes). Among them: with no live variables, and with any
   one of the three missing, every call goes to test-api.creem.io with the test key; with no key nothing is
   sent; a test-signed webhook on a live site answers "ignored"; an order exists only when CREEM says paid.
 - `pnpm check` green on every ship (the ship runs it).
@@ -108,6 +109,24 @@ Nothing is needed for test mode: everything below has a safe default.
 - https://findland.app/api/pay/aurora-email: `{"on":false,"sent":0}`. No email was sent to anyone.
 - POST to the live webhook with no signature: 401.
 
+## Independent review (reviewer agent, after the ships) and what I fixed
+- FIXED, the big one: CREEM names its live mode "prod", my check expected "live". Every real buyer would have
+  paid and seen "Waiting for the payment" for ever. Now mapped, with a test on a "prod" checkout.
+- FIXED: free text could be stored as a business's phone when we held no number. Now a phone is taken only when
+  we hold one and it matches, and the stored value is always ours.
+- FIXED: a link on a shared booking host (moder.fi, dinnerbooking, tableonline and others) could point at
+  another business. Now only the business's own website host is matched. A vendor page is taken only as the
+  exact address we read.
+- FIXED: a test payment no longer shows "confirmed by the business" on a real business. In test mode only our
+  own demo farm shows one, marked as a sample.
+- FIXED: the email job needs CRON_SECRET while the email is on, and one night is one key (no second email
+  after midnight). The stop link now deletes the address from both stored records.
+- FIXED: a pass code is no longer written to the tool log.
+- LEFT: two buyers fulfilled in the same second can drop one from the list used for the northern lights email
+  (the pass itself works). Low risk at today's volume.
+- LEFT: /sales makes its CREEM calls one after another with no cache. Fine for tens of sales.
+- The review found no way for a test key, test webhook or test payment to unlock anything on a live site.
+
 ## Not done, and thin spots
 - LIVE MODE IS NOT TESTED. I never used a live key. The first real payment is the test: after the lead sets the
   variables, check that /pass has no test label, /sales says "Mode: LIVE", and the first buyer gets a code.
@@ -121,7 +140,7 @@ Nothing is needed for test mode: everything below has a safe default.
   in vercel.json, a few lines). I did not touch vercel.json. Say the word and I ship it alone.
 - PASS_GATE=on needs Ioan's server to send `x-findland-caller`, or all his users share one free budget (I set
   that shared budget to 300 checks a day, so nobody is blocked by mistake).
-- /sales leaves out the team by email only. Other hackers, staff and sponsors cannot be told apart by code:
+- /sales leaves out the team by exact email only (a plus alias like name+x@ gets past it, and without TEAM_EMAILS on Vercel the team is counted). Other hackers, staff and sponsors cannot be told apart by code:
   the owner must look at the rows before quoting the number.
 - A confirmed listing takes only a link on the address we already hold and the phone we already hold. A
   business with a new phone or a booking page elsewhere must write to us. That is on purpose: paying does not
