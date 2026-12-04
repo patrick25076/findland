@@ -19,6 +19,7 @@ import { CompareInput, compareOffers } from "@/compare/answer";
 import { AskInput, askBusiness } from "@/ask/ask-business";
 import { AuroraInput, auroraOutlook } from "@/aurora/tool";
 import { countCalls } from "@/stats/count-calls";
+import { refusalFor, withCaller } from "@/safe/guard";
 import { CheckIdInput, CheckInput, checkAvailability, getAvailability } from "./tools";
 
 
@@ -39,7 +40,8 @@ function run<I>(tool: string, fn: (input: I) => Promise<object>) {
     const s = defaultServices();
     const t0 = Date.now();
     try {
-      const out = await fn(input);
+      // safe1: limits per caller, text lengths and past dates, checked before the tool runs.
+      const out = (await refusalFor(tool, input)) ?? (await fn(input));
       await logToolCall(s, tool, input, Date.now() - t0, !("error" in out));
       return {
         // A notice leads the text, so an assistant that reads only the text says it first.
@@ -248,5 +250,5 @@ const handler = createMcpHandler(
   },
 );
 
-const POST = countCalls(handler);
+const POST = withCaller(countCalls(handler));
 export { handler as GET, POST, handler as DELETE };

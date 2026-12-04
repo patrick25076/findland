@@ -400,13 +400,17 @@ async function withBooking(s: ToolServices, id: string, fn: (id: string) => Prom
 const NO_PLAN = (id: string) => ({ error: `No booking with id ${id}.` });
 
 export async function getBooking(input: z.infer<typeof BookingIdInput>, s = defaultServices()) {
-  if (isPlanId(input.bookingId)) return (await readPlan(cacheOf(s), input.bookingId)) ?? NO_PLAN(input.bookingId);
+  if (isPlanId(input.bookingId)) {
+    const plan = await readPlan(cacheOf(s), input.bookingId).catch(() => undefined);
+    if (plan === undefined) return { error: "The plan cannot be read at the moment. Try again in a minute, or call request_booking again for a new plan." };
+    return plan ?? NO_PLAN(input.bookingId);
+  }
   return withBooking(s, input.bookingId, flowFor(s).get);
 }
 
 export async function cancelBooking(input: z.infer<typeof BookingIdInput>, s = defaultServices()) {
   if (isPlanId(input.bookingId)) {
-    const plan = await readPlan(cacheOf(s), input.bookingId);
+    const plan = await readPlan(cacheOf(s), input.bookingId).catch(() => null);
     if (!plan) return NO_PLAN(input.bookingId);
     return {
       ...plan,

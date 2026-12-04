@@ -10,7 +10,7 @@ import bookingPass from "../../data/towns/rovaniemi.tours.booking.json";
 // it was read on), its own booking page, its public phone and email, the price, and one next step.
 // Nothing in a plan may say or suggest that the business was contacted.
 
-type Sourced = { value: string; source?: string; readAt?: string };
+type Sourced = { value: string; source?: string; readAt?: string; thin?: string };
 type Evidence = { at: string; bookingMethod: string; evidence?: string; sourceUrl?: string; bookingUrl?: string; note?: string };
 
 const EVIDENCE = (bookingPass as { doors: Record<string, Evidence> }).doors;
@@ -34,7 +34,11 @@ const NOT_A_BOOKING_PAGE = /privacy|terms|cookie|gdpr|tietosuoja|ehdot|rekisteri
 const web = (url?: string) => (url && /^https?:\/\//i.test(url) ? url : undefined);
 const fact = (door: Door, about: string) => door.facts.find((f) => f.about === about);
 const sourced = (value: string | undefined, f?: Fact, fallback?: string): Sourced | undefined =>
-  value ? { value, source: f?.sourceUrl ?? web(fallback), readAt: f?.readAt } : undefined;
+  value
+    ? f
+      ? { value, source: f.sourceUrl, readAt: f.readAt }
+      : { value, thin: `The page this was read on was not kept. Check it on ${web(fallback) ?? "their website"}.` }
+    : undefined;
 
 function words(text: string) {
   return text.toLowerCase().split(/[^\p{L}\p{N}]+/u).filter((w) => w.length > 2);
@@ -80,7 +84,7 @@ function price(door: Door, what: string) {
     .filter((o) => o.price)
     .map((o) => {
       const f = door.facts.find((x) => (x.about === "offer" || x.about === "price") && x.value.toLowerCase().includes(o.name.toLowerCase()));
-      return { offer: o.name, price: o.price!, source: f?.sourceUrl ?? web(door.website), readAt: f?.readAt, match: hit(o.name) };
+      return { offer: o.name, price: o.price!, source: f?.sourceUrl, readAt: f?.readAt, match: hit(o.name) };
     })
     .sort((a, b) => b.match - a.match)
     .slice(0, 5);
@@ -90,7 +94,13 @@ function price(door: Door, what: string) {
   }
   return {
     known: true,
-    items: items.map((i) => ({ offer: i.offer, price: i.price, source: i.source, readAt: i.readAt })),
+    items: items.map((i) => ({
+      offer: i.offer,
+      price: i.price,
+      source: i.source,
+      readAt: i.readAt,
+      thin: i.source ? undefined : "The page this price was read on was not kept. Check it on their website.",
+    })),
     note: matched
       ? "Prices as their own pages stated them when read (see readAt). The price on their page today is the one that counts."
       : "None of the priced offers we have matches what was asked, so these are their other prices. Do not guess the price of what was asked.",
@@ -136,10 +146,10 @@ export type BookingPlan = ReturnType<typeof makePlan>;
 
 export function makePlan(door: Door, req: BookingRequest, now = new Date()) {
   const id = req.idempotencyKey
-    ? `plan-${createHash("sha256").update(`${door.id}|${req.idempotencyKey}`).digest("hex").slice(0, 24)}`
+    ? `plan-${createHash("sha256").update(`${door.id}|${req.idempotencyKey}|${req.what}|${req.when}|${req.partySize}|${req.guestName}`).digest("hex").slice(0, 24)}`
     : `plan-${randomUUID()}`;
   const core = planFor(door, req);
-  return {
+  const plan = {
     // Said first by the route, so an assistant that reads only the text cannot miss it.
     notice:
       `NOT BOOKED YET. Findland has not contacted ${door.name}: no call, no message, no form. ` +
@@ -155,6 +165,8 @@ export function makePlan(door: Door, req: BookingRequest, now = new Date()) {
     request: { what: req.what, when: req.when, partySize: req.partySize, guestName: req.guestName },
     madeAt: now.toISOString(),
   };
+  // Fields with no value are dropped, so the plan read back from the store is the same object.
+  return JSON.parse(JSON.stringify(plan)) as typeof plan;
 }
 
 export const isPlanId = (id: string) => PLAN_ID.test(id);
