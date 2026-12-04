@@ -51,13 +51,17 @@ export function RunScreen() {
   const [liveUrl, setLiveUrl] = useState<string | null>(null);
   const [tick, setTick] = useState(0);
   const [replay, setReplay] = useState<number | null>(null);
+  const [autoplay, setAutoplay] = useState(false);
   const [credits, setCredits] = useState<number | null | undefined>(undefined);
   const askedLive = useRef(false);
   const askedCredits = useRef(false);
   const logBox = useRef<HTMLOListElement | null>(null);
 
   useEffect(() => {
-    setId(new URLSearchParams(window.location.search).get("id") ?? "");
+    const q = new URLSearchParams(window.location.search);
+    setId(q.get("id") ?? "");
+    // /live/run?id=last plays the last good run again by itself: the stage fallback when a live run fails.
+    setAutoplay(q.get("id") === "last" || q.get("replay") === "1");
   }, []);
 
   useEffect(() => {
@@ -109,9 +113,15 @@ export function RunScreen() {
   const shots = run ? run.steps.filter((s) => s.screenshotUrl) : [];
   useEffect(() => {
     if (replay === null || !shots.length) return;
-    const timer = setTimeout(() => setReplay(replay + 1 < shots.length ? replay + 1 : null), 1300);
+    const timer = setTimeout(() => setReplay(replay + 1 < shots.length ? replay + 1 : autoplay ? 0 : null), replay + 1 < shots.length ? 1300 : 3500);
     return () => clearTimeout(timer);
   }, [replay, shots.length]);
+
+  // A finished run on autoplay starts its replay once the pictures are there.
+  const finished = run ? !LIVE.includes(run.status) : false;
+  useEffect(() => {
+    if (autoplay && finished && replay === null && shots.length > 1) setReplay(0);
+  }, [autoplay, finished, replay, shots.length]);
 
   if (missing) {
     return (

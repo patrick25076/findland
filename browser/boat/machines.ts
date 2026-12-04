@@ -13,6 +13,8 @@ export interface BoatMachines {
   /** A signed-in address of the machine's desktop. Open it within 10 minutes. Anyone who has it can use the desktop. */
   liveUrl(id: string): Promise<string>;
   download(id: string, path: string): Promise<Buffer>;
+  /** Sets the time left before the machine stops by itself. Throws when the machine is gone. */
+  extend(id: string, ttlSeconds: number): Promise<void>;
   /** Deletes the machine and its disk. Billing stops. */
   remove(id: string): Promise<void>;
   list(): Promise<{ id: string; state: string }[]>;
@@ -86,6 +88,9 @@ export const realBoat: BoatMachines = {
     const res = await call("download", "GET", `/sandboxes/${id}/artifacts?path=${encodeURIComponent(path)}`, { timeoutMs: 60_000 });
     return Buffer.from(await res.arrayBuffer());
   },
+  async extend(id, ttlSeconds) {
+    await call("extend", "PATCH", `/sandboxes/${id}`, { body: { ttlSeconds } });
+  },
   async remove(id) {
     await call("delete", "DELETE", `/sandboxes/${id}`, { headers: { "X-Ascii-Confirm-Delete": id } });
   },
@@ -127,6 +132,9 @@ export function fakeBoat(): BoatMachines {
     },
     async download() {
       return PIXEL;
+    },
+    async extend(id) {
+      if (!live.has(id)) throw new Error("no such machine");
     },
     async remove(id) {
       live.delete(id);

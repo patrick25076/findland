@@ -9,6 +9,29 @@ and do nothing. `get_booking_run` needs no pass: the runId is the key.
 Today the only business that can be booked this way is our demo farm, `door-demo-husky`. Real sites are on
 an approved list that is empty until the owner names one. Any other business answers `status: "refused"`.
 
+## Where it stands (4 December, after your sync5)
+
+Your sync5 already offers all four tools through the connector, each with the app's own hints. Thank you. What
+this note adds is what each answer looks like and what the card needs. Please check these four points:
+
+1. **`pass` goes through unchanged.** `book_for_me`, `confirm_booking_run` and `cancel_booking_run` take a `pass`
+   argument. The connector must send it to /api/mcp exactly as the user's client gave it, and must not drop,
+   rewrite or log it. Without a valid pass the answer is `status: "private_testing"` and nothing happens.
+   `get_booking_run` needs no pass. Never show or store the pass in a card.
+2. **A write is sent once.** `book_for_me` and `confirm_booking_run` are never retried by you. A second
+   `confirm_booking_run` for the same run is harmless (the button is pressed once per run), a second
+   `book_for_me` starts a second run.
+3. **The yes is the user's.** The "Yes, book it" button is the user's yes and calls `confirm_booking_run` with
+   the `runId` of that card. No other path may call it.
+4. **The two addresses for the card are in every answer:** `watchUrl` (the page to link to or put in an iframe)
+   and `screenshotUrl` (a JPEG you can reload every second). See "The picture of the live browser" below.
+
+## The demo request (use this one in examples)
+
+Saturday 13 February 2027, 2 adults, the husky safari at our demo farm:
+`book_for_me { business: "door-demo-husky", offer: "husky safari", date: "2027-02-13", time: "14:00", people: 2,
+guest: { name, phone }, pass }`. Totals in the answers: 2 x €95 = €190.
+
 ## The flow for the card
 
 1. `book_for_me` answers at once: `status: "working"`, `runId`, `watchUrl`.
@@ -107,15 +130,15 @@ Arguments: `runId`, `pass`. A "Stop" button on the card while status is `working
 
 ## Example (real answers from a run on 4 December, our demo farm)
 
-`book_for_me { business: "door-demo-husky", offer: "half day husky", date: "2026-12-09", time: "14:00", people: 3, guest: { name: "...", phone: "..." }, pass: "..." }`
+`book_for_me { business: "door-demo-husky", offer: "husky safari", date: "2027-02-13", time: "14:00", people: 2, guest: { name: "...", phone: "..." }, pass: "..." }`
 
 ```json
 { "runId": "run_6b0fedfe57a89fa787f18680", "status": "working",
   "watchUrl": "https://findland.app/live/run?id=run_6b0fedfe57a89fa787f18680",
   "screenshotUrl": "https://findland.app/api/act/shot?id=run_6b0fedfe57a89fa787f18680&name=latest",
   "business": "Hankikoira Husky Farm", "demoBusiness": true,
-  "tour": "Half-day husky safari, 4 hours, with lunch by the fire",
-  "date": "2026-12-09", "time": "14:00", "people": 3, "site": "findland.app", "steps": [] }
+  "tour": "Husky safari, 2 hours",
+  "date": "2027-02-13", "time": "14:00", "people": 2, "site": "findland.app", "steps": [] }
 ```
 
 `get_booking_run { runId }` 15 seconds later (steps cut short):
@@ -128,10 +151,10 @@ Arguments: `runId`, `pass`. A "Stop" button on the card while status is `working
     { "atSecond": 12.2, "text": "Stopped on the last page. Nothing is sent until you say yes", "screenshotUrl": "..." } ],
   "needsYourYes": {
     "whatHappensOnYes": "The browser presses \"Send booking request\" on findland.app. That sends this request to Hankikoira Husky Farm.",
-    "business": "Hankikoira Husky Farm", "tour": "Half-day husky safari, 4 hours, with lunch by the fire",
-    "date": "2026-12-09", "time": "14:00", "people": 3,
+    "business": "Hankikoira Husky Farm", "tour": "Husky safari, 2 hours",
+    "date": "2027-02-13", "time": "14:00", "people": 2,
     "totalOnPage": null,
-    "ourSum": "3 x €179 = €537 (our sum from the price per person. The page shows no total)",
+    "ourSum": "2 x €95 = €190 (our sum from the price per person. The page shows no total)",
     "pricesOnPage": { "text": "Husky safari, 2 hours €95 per person ..." },
     "payNow": { "text": "Pay on arrival at the farm, by card or cash. No deposit." },
     "cancellation": { "freeCancellationOrPayLaterFound": true,
@@ -155,6 +178,12 @@ Arguments: `runId`, `pass`. A "Stop" button on the card while status is `working
       "how": "The confirmation gives no cancel link. To cancel, the user contacts the business directly and names the date and the guest name." } },
   "credit": { "charged": true, "creditsLeft": 28, "note": "1 credit taken from the team's prepaid wallet in CREEM (test mode). 28 left." } }
 ```
+
+## Phone and projector
+
+`watchUrl` works on a phone (the yes box comes first, the picture is full width) and on a projector (larger type).
+`https://findland.app/live/run?id=last` plays the last good run again by itself, in a loop, for the stage if a live run fails.
+Add `&replay=1` to any finished run's `watchUrl` for the same loop.
 
 ## Two things to keep
 

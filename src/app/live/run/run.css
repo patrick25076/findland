@@ -92,6 +92,61 @@
     grid-template-columns: 1fr;
   }
 }
+/* A phone: the status and the yes box come first, the picture is as wide as the screen, buttons are easy to hit. */
+@media (max-width: 640px) {
+  .run {
+    padding: 18px 14px 32px;
+  }
+  .run-head {
+    align-items: flex-start;
+  }
+  .run-status {
+    padding: 8px 16px;
+    white-space: normal;
+  }
+  .run-frame {
+    aspect-ratio: 4 / 3;
+    border-radius: 14px;
+  }
+  .run-body {
+    display: flex;
+    flex-direction: column;
+  }
+  .run-side {
+    order: -1;
+  }
+  .run-replay {
+    min-height: 44px;
+    margin: 8px 0 0;
+    padding: 8px 18px;
+  }
+  .run-log {
+    max-height: 220px;
+  }
+}
+/* A projector or a big screen: larger type, the picture as large as the room needs. */
+@media (min-width: 1700px) {
+  .run {
+    font-size: 1.25rem;
+    padding: 40px 64px 56px;
+  }
+  .run-soft {
+    font-size: 1rem;
+  }
+  .run-body {
+    grid-template-columns: minmax(0, 2.4fr) minmax(420px, 1fr);
+    gap: 28px;
+  }
+  .run-log {
+    max-height: 380px;
+    font-size: 1.1rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .run-status[data-status] {
+    animation: none;
+  }
+}
 .run-frame {
   aspect-ratio: 16 / 9;
   overflow: hidden;

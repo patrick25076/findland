@@ -39,6 +39,8 @@ export type ActJob = {
   typeDelayMs: number;
   /** A kept Chrome profile (a signed in session). Without it a fresh profile is used and wiped. */
   profileDir?: string;
+  /** A warm machine already runs Chrome with this debugging port, on its own empty profile. The script joins it. */
+  cdpPort?: number;
 };
 
 export type ActRemoteState = {
@@ -122,6 +124,7 @@ class Stop extends Error { constructor(status, reason) { super(reason); this.sta
 
 save();
 let ctx = null;
+let joined = null;
 let page = null;
 let shooting = false;
 const shot = async (name, quality) => {
@@ -351,21 +354,28 @@ async function pressFinal() {
 async function end() {
   clearInterval(ticker);
   for (let i = 0; i < 10 && shooting; i++) await sleep(100);
-  if (ctx) await ctx.close().catch(() => {});
+  if (joined) await joined.close().catch(() => {});
+  else if (ctx) await ctx.close().catch(() => {});
   // The guest's details were typed into this profile's pages. Nothing of it stays, unless it is a kept signed in session.
-  if (!job.profileDir) rmSync(profileDir, { recursive: true, force: true });
+  if (!job.profileDir) rmSync(job.cdpPort ? dir + "/chrome-profile" : profileDir, { recursive: true, force: true });
   save();
 }
 
 try {
-  ctx = await chromium.launchPersistentContext(profileDir, {
-    channel: "chrome",
-    headless: false,
-    viewport: null,
-    env: { ...process.env, DISPLAY: ":0" },
-    // A plain Chrome. No flags that hide automation, no changed identity.
-    args: ["--no-first-run", "--no-default-browser-check", "--window-position=0,0", "--window-size=1920,1080", "--start-maximized"],
-  });
+  if (job.cdpPort) {
+    // The warm machine opened a plain Chrome before the job came. This joins it, so no time goes on starting a browser.
+    joined = await chromium.connectOverCDP("http://127.0.0.1:" + job.cdpPort);
+    ctx = joined.contexts()[0];
+  } else {
+    ctx = await chromium.launchPersistentContext(profileDir, {
+      channel: "chrome",
+      headless: false,
+      viewport: null,
+      env: { ...process.env, DISPLAY: ":0" },
+      // A plain Chrome. No flags that hide automation, no changed identity.
+      args: ["--no-first-run", "--no-default-browser-check", "--window-position=0,0", "--window-size=1920,1080", "--start-maximized"],
+    });
+  }
   ctx.setDefaultTimeout(8000);
   page = ctx.pages()[0] || (await ctx.newPage());
   // The tab stays on the approved sites. Anything the page opens in a new tab is closed.

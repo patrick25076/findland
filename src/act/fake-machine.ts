@@ -76,6 +76,9 @@ export function fakeActMachines(opts: { freeTerms?: boolean } = {}): BoatMachine
     async download() {
       return PIXEL;
     },
+    async extend(id) {
+      if (!all.has(id)) throw new Error("no such machine");
+    },
     async remove(id) {
       all.delete(id);
     },

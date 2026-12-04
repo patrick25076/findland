@@ -13,10 +13,12 @@ import { memoryLimitStore } from "@/availability/limits";
 import { driveToTheStop } from "@/act/drive";
 import { fakeActLog, fakeActMachines } from "@/act/fake-machine";
 import { targetFor } from "@/act/recipes";
-import { DRIVE_SECONDS, RUNS_PER_DAY, YES_SECONDS, approvedSites, runsPerDay, siteVerdict, yesRefusal } from "@/act/rules";
+import { DRIVE_SECONDS, MACHINE_SECONDS, RUNS_PER_DAY, YES_SECONDS, approvedSites, runsPerDay, siteVerdict, yesRefusal } from "@/act/rules";
 import { getMeta, getRemote, saveMeta } from "@/act/run";
 import { bookForMe, cancelBookingRun, confirmBookingRun, getBookingRun, type ActDeps } from "@/act/tool";
 import { huskyDoorFixed } from "@/demo-husky/farm";
+import { ensureWarm, setWarm, takeWarm, warmState } from "@/act/warm";
+import type { FindCache } from "@/find/fast-find";
 
 const GUEST = { name: "Marjatta Virtanen", email: "marjatta.virtanen@example.org", phone: "+358 40 555 0199", notes: "One of us is vegetarian" };
 const noRecipeDoor: Door = { id: "door-example-tours", name: "Example Tours", town: "Rovaniemi", website: "https://example-tours.fi/book", offers: [{ name: "Tour" }], bookingMethod: "form", status: "unclaimed", facts: [] };
@@ -212,7 +214,7 @@ test("e) step lines lose every guest detail, in the machine and again on our sid
   const script = actRemoteScript();
   assert.match(script, /text: withoutGuest\(put\(text, safeValues\), guestValues\)/);
   assert.match(script, /const safeValues = Object\.fromEntries\(Object\.entries\(values\)\.filter\(\(\[k\]\) => !k\.startsWith\("guest_"\)\)\)/);
-  assert.match(script, /if \(!job\.profileDir\) rmSync\(profileDir, \{ recursive: true, force: true \}\)/);
+  assert.match(script, /if \(!job\.profileDir\) rmSync\(job\.cdpPort \? dir \+ "\/chrome-profile" : profileDir, \{ recursive: true, force: true \}\)/);
   const route = readFileSync("src/app/api/mcp/route.ts", "utf8");
   assert.ok(!/LOG_KEYS = \[[^\]]*"(guest|name|email|phone|notes)"/.test(route), "the tool log keeps a guest field");
 });
@@ -343,4 +345,59 @@ test("f) the recipe for a real site changes nothing while the site is not approv
   assert.deepEqual(target.hosts, ["huskypoint.fi"]);
   assert.equal(target.recipe.steps.filter((s) => s.do === "click" && !s.optional).length, 0, "no step of the recipe presses anything but the cookie banner");
   assert.ok(!JSON.stringify(target.recipe.steps).includes("gform_submit_button"), "the final button is not a step");
+});
+
+// ---- the warm machine (stage switch) ----
+function memoryCache(): FindCache {
+  const m = new Map<string, string>();
+  return { getCached: async (k) => m.get(k) ?? null, setCached: async (k, v) => void m.set(k, v) };
+}
+
+test("h) the warm machine is off by default, holds no job, and goes to one run only", async () => {
+  const cache = memoryCache();
+  const limits = memoryLimitStore();
+  const machines = fakeActMachines();
+  assert.equal((await warmState(cache)).on, false);
+  assert.equal(await takeWarm(limits, cache), null, "a machine was handed out while the switch is off");
+  await ensureWarm(machines, limits, cache);
+  assert.equal((await warmState(cache)).ready, false, "a machine was prepared while the switch is off");
+
+  const state = await setWarm(true, machines, limits, cache);
+  assert.equal(state.on, true);
+  assert.equal(state.ready, true);
+  const id = await takeWarm(limits, cache);
+  assert.ok(id);
+  assert.equal(fakeActLog.get(id)?.job, undefined, "a warm machine must not hold a job or a guest detail");
+  assert.equal(await takeWarm(limits, cache), null, "the same warm machine went to a second run");
+});
+
+test("h) a run that takes the warm machine uses it, gets a fresh lifetime, and a dead warm machine falls back to a new one", async () => {
+  const cache = memoryCache();
+  const limits = memoryLimitStore();
+  const base = fakeActMachines();
+  const calls: string[] = [];
+  const machines = { ...base, start: async (o: { label: string; idempotencyKey: string; ttlSeconds?: number }) => (calls.push(`start:${o.label.startsWith("act-warm") ? "warm" : "run"}`), base.start(o)), extend: async (id: string, t: number) => (calls.push(`extend:${t}`), base.extend(id, t)) };
+  await setWarm(true, machines, limits, cache);
+  const w = world();
+  w.deps.machines = machines;
+  w.deps.kick = async (meta, guest) => {
+    const target = targetFor(huskyDoorFixed(), { offer: meta.tour, date: meta.date, time: meta.time, people: meta.people })!;
+    await driveToTheStop(meta, target, guest, { date: meta.date, dateWords: "Saturday 13 February", time: meta.time ?? "", people: meta.people }, machines, limits, cache);
+  };
+  calls.length = 0;
+  const first = (await bookForMe(ask(TEAM_PASS), w.deps)) as Run;
+  assert.ok(calls.includes(`extend:${MACHINE_SECONDS}`), calls.join(","));
+  assert.ok(!calls.includes("start:run"), "a cold machine was started although a warm one was waiting");
+  assert.equal(((await getBookingRun({ runId: first.runId }, w.deps)) as Run).status, "needs_your_yes");
+
+  // The next warm machine was prepared while the run waited. If it died, the next run starts a cold one and still works.
+  await cancelBookingRun({ runId: first.runId, pass: TEAM_PASS }, w.deps);
+  await ensureWarm(machines, limits, cache);
+  const dead = await cache.getCached("act:warm:ready");
+  assert.ok(dead, "no warm machine was prepared for the next run");
+  await base.remove(dead);
+  calls.length = 0;
+  const second = (await bookForMe(ask(TEAM_PASS), w.deps)) as Run;
+  assert.ok(calls.includes("start:run"), calls.join(","));
+  assert.equal(((await getBookingRun({ runId: second.runId }, w.deps)) as Run).status, "needs_your_yes");
 });

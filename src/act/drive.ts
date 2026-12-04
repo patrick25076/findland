@@ -6,13 +6,15 @@ import { fakeActMachines } from "@/act/fake-machine";
 import type { Target } from "@/act/recipes";
 import { DRIVE_SECONDS, MACHINE_SECONDS, YES_SECONDS, guestStrings } from "@/act/rules";
 import { TERMINAL, isOver, getMeta, getRemote, saveLastGood, saveMeta, saveRemote, saveShot, statusOf, type RunMeta } from "@/act/run";
+import { ACT_DIR, WARM_CDP_PORT, ensureWarm, extendForRun, takeWarm } from "@/act/warm";
 import { whichElement } from "@/act/which";
+import type { FindCache } from "@/find/fast-find";
 import { sharedStore } from "@/store/shared";
 
 // Our side of a booking run: start the machine, hand it the job, read what it did once a second, pass on a
 // confirm or a cancel, and delete the machine at the end. The rules live in src/act/rules.ts and inside the machine.
 
-const DIR = "/home/user/act";
+const DIR = ACT_DIR;
 export const LOCK_KEY = "act:lock";
 
 export type Guest = { name: string; email?: string; phone?: string; hotel?: string; notes?: string };
@@ -65,11 +67,23 @@ export function jobFor(meta: RunMeta, target: Target, guest: Guest, v: RunValues
 }
 
 /** Starts the machine and the browser for a run. Returns when the machine script is running. */
-export async function startMachine(meta: RunMeta, job: ActJob, machines = actMachines(), limits: LimitStore = sharedLimitStore()): Promise<RunMeta> {
+export async function startMachine(meta: RunMeta, job: ActJob, machines = actMachines(), limits: LimitStore = sharedLimitStore(), warm: FindCache = sharedStore): Promise<RunMeta> {
   const t = Date.now();
   let id: string | undefined;
+  let fromWarm = false;
   try {
-    id = await machines.start({ label: `act-${meta.id}`, idempotencyKey: `findland-act-${meta.id}`, ttlSeconds: MACHINE_SECONDS });
+    // While the stage switch is on, a machine with the driver installed is waiting. A dead one is dropped and a new one is started.
+    const ready = await takeWarm(limits, warm).catch(() => null);
+    if (ready) {
+      try {
+        await extendForRun(machines, ready);
+        id = ready;
+        fromWarm = true;
+      } catch {
+        await machines.remove(ready).catch(() => {});
+      }
+    }
+    if (!id) id = await machines.start({ label: `act-${meta.id}`, idempotencyKey: `findland-act-${meta.id}`, ttlSeconds: MACHINE_SECONDS });
     // The run may have been cancelled or given up while the machine was starting. Then nothing goes to the machine.
     const stopped = async (): Promise<RunMeta | null> => {
       const now = await getMeta(meta.id);
@@ -82,17 +96,19 @@ export async function startMachine(meta: RunMeta, job: ActJob, machines = actMac
     }
     meta = { ...((await getMeta(meta.id)) ?? meta), machineId: id, started: true };
     await saveMeta(meta);
-    await machines.writeFile(id, `${DIR}/act-remote.mjs`, actRemoteScript());
-    const install = await machines.run(id, `cd ${DIR} && npm i playwright-core@1.65.2 --no-audit --no-fund --silent`, { timeoutSeconds: 60 });
-    if (install.exitCode !== 0) throw new Error(`the browser driver did not install (exit ${install.exitCode})`);
+    if (!fromWarm) {
+      await machines.writeFile(id, `${DIR}/act-remote.mjs`, actRemoteScript());
+      const install = await machines.run(id, `cd ${DIR} && npm i playwright-core@1.65.2 --no-audit --no-fund --silent`, { timeoutSeconds: 60 });
+      if (install.exitCode !== 0) throw new Error(`the browser driver did not install (exit ${install.exitCode})`);
+    }
     const late = await stopped();
     if (late) {
       await machines.remove(id).catch(() => {});
       return { ...late, failedToStart: late.failedToStart ?? "Stopped before the browser started. Nothing was sent." };
     }
     // The job, with the guest's details, travels in stdin: boat keeps no stdin in its command history.
-    await machines.runDetached(id, `cd ${DIR} && node act-remote.mjs`, { stdin: JSON.stringify(job) });
-    console.log(`[act] start ${meta.id} ${Date.now() - t}ms ok`);
+    await machines.runDetached(id, `cd ${DIR} && node act-remote.mjs`, { stdin: JSON.stringify(fromWarm ? { ...job, cdpPort: WARM_CDP_PORT } : job) });
+    console.log(`[act] start ${meta.id} ${Date.now() - t}ms ok${fromWarm ? " warm" : ""}`);
     return meta;
   } catch (e) {
     console.log(`[act] start ${meta.id} ${Date.now() - t}ms error ${(e as Error).message.split("\n")[0].slice(0, 200)}`);
@@ -160,10 +176,13 @@ export async function watch(id: string, whileIn: string[], maxMs: number, machin
 }
 
 /** The whole first half of a run: start, then watch until the browser stopped on the last page or gave up. */
-export async function driveToTheStop(meta: RunMeta, target: Target, guest: Guest, values: RunValues, machines = actMachines(), limits: LimitStore = sharedLimitStore()): Promise<void> {
-  const started = await startMachine(meta, jobFor(meta, target, guest, values), machines, limits);
+export async function driveToTheStop(meta: RunMeta, target: Target, guest: Guest, values: RunValues, machines = actMachines(), limits: LimitStore = sharedLimitStore(), warm: FindCache = sharedStore): Promise<void> {
+  const started = await startMachine(meta, jobFor(meta, target, guest, values), machines, limits, warm);
   if (started.failedToStart) return;
+  // The next warm machine is prepared while this run works, so a second run starts fast too (only while the stage switch is on).
+  const next = ensureWarm(machines, limits, warm);
   await watch(meta.id, ["working"], (DRIVE_SECONDS + 20) * 1000, machines, guestStrings(guest), limits);
+  await next;
 }
 
 export async function sendCmd(meta: RunMeta, cmd: { do: "confirm"; token: string; acceptNoFreeCancellation: boolean } | { do: "cancel" }, machines = actMachines()): Promise<void> {
