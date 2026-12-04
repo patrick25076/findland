@@ -1319,5 +1319,266 @@
    "moottorikelkkasafari Kemi"
   ],
   "readAt": "2026-12-04T12:57:54.251Z"
+ },
+ "suomutunturi.fi": {
+  "door": {
+   "id": "door-suomutunturi-fi",
+   "name": "Suomutunturi",
+   "town": "Kemijärvi",
+   "website": "https://suomutunturi.fi",
+   "offers": [
+    {
+     "name": "Aurora Villat"
+    },
+    {
+     "name": "Ravintola Takka"
+    },
+    {
+     "name": "Ravintola Ailo"
+    },
+    {
+     "name": "Arctic Ski Bistro"
+    },
+    {
+     "name": "Yksityistunnit"
+    },
+    {
+     "name": "50 min",
+     "price": "55 €"
+    },
+    {
+     "name": "100 min",
+     "price": "96 €"
+    },
+    {
+     "name": "Ryhmätunnit"
+    },
+    {
+     "name": "2 x 50 min",
+     "price": "316 € / ryhmä"
+    },
+    {
+     "name": "3 x 50 min",
+     "price": "455 € / ryhmä"
+    },
+    {
+     "name": "4 x 50 min",
+     "price": "589 € / ryhmä"
+    },
+    {
+     "name": "2 h",
+     "price": "120 € + petrol"
+    }
+   ],
+   "hours": "7:00 – 21:00",
+   "phone": "+358 207 199 110",
+   "email": "vuokraamo@suomutunturi.fi",
+   "bookingMethod": "online",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Suomutunturi",
+     "sourceUrl": "https://www.suomutunturi.fi/",
+     "readAt": "2026-12-04T12:58:02.235Z"
+    },
+    {
+     "about": "town",
+     "value": "Kemijärvi",
+     "sourceUrl": "https://www.suomutunturi.fi/",
+     "readAt": "2026-12-04T12:58:02.235Z"
+    },
+    {
+     "about": "hours",
+     "value": "7:00 – 21:00",
+     "sourceUrl": "https://www.suomutunturi.fi/",
+     "readAt": "2026-12-04T12:58:02.235Z"
+    },
+    {
+     "about": "area",
+     "value": "Suomu",
+     "sourceUrl": "https://www.suomutunturi.fi/en/moottorikelkkailu-ja-vuokraus/",
+     "readAt": "2026-12-04T12:58:02.235Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 207 199 110",
+     "sourceUrl": "https://www.suomutunturi.fi/hiihtokoulu/",
+     "readAt": "2026-12-04T12:58:02.235Z"
+    },
+    {
+     "about": "email",
+     "value": "vuokraamo@suomutunturi.fi",
+     "sourceUrl": "https://www.suomutunturi.fi/hiihtokoulu/",
+     "readAt": "2026-12-04T12:58:02.235Z"
+    },
+    {
+     "about": "offer",
+     "value": "Aurora Villat",
+     "sourceUrl": "https://www.suomutunturi.fi/",
+     "readAt": "2026-12-04T12:58:02.235Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ravintola Takka",
+     "sourceUrl": "https://www.suomutunturi.fi/",
+     "readAt": "2026-12-04T12:58:02.235Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ravintola Ailo",
+     "sourceUrl": "https://www.suomutunturi.fi/",
+     "readAt": "2026-12-04T12:58:02.235Z"
+    },
+    {
+     "about": "offer",
+     "value": "Arctic Ski Bistro",
+     "sourceUrl": "https://www.suomutunturi.fi/",
+     "readAt": "2026-12-04T12:58:02.235Z"
+    },
+    {
+     "about": "offer",
+     "value": "Yksityistunnit",
+     "sourceUrl": "https://www.suomutunturi.fi/hiihtokoulu/",
+     "readAt": "2026-12-04T12:58:02.235Z"
+    },
+    {
+     "about": "offer",
+     "value": "50 min, 55 €",
+     "sourceUrl": "https://www.suomutunturi.fi/hiihtokoulu/",
+     "readAt": "2026-12-04T12:58:02.235Z"
+    },
+    {
+     "about": "offer",
+     "value": "100 min, 96 €",
+     "sourceUrl": "https://www.suomutunturi.fi/hiihtokoulu/",
+     "readAt": "2026-12-04T12:58:02.235Z"
+    },
+    {
+     "about": "offer",
+     "value": "Ryhmätunnit",
+     "sourceUrl": "https://www.suomutunturi.fi/hiihtokoulu/",
+     "readAt": "2026-12-04T12:58:02.235Z"
+    },
+    {
+     "about": "offer",
+     "value": "2 x 50 min, 316 € / ryhmä",
+     "sourceUrl": "https://www.suomutunturi.fi/hiihtokoulu/",
+     "readAt": "2026-12-04T12:58:02.235Z"
+    },
+    {
+     "about": "offer",
+     "value": "3 x 50 min, 455 € / ryhmä",
+     "sourceUrl": "https://www.suomutunturi.fi/hiihtokoulu/",
+     "readAt": "2026-12-04T12:58:02.235Z"
+    },
+    {
+     "about": "offer",
+     "value": "4 x 50 min, 589 € / ryhmä",
+     "sourceUrl": "https://www.suomutunturi.fi/hiihtokoulu/",
+     "readAt": "2026-12-04T12:58:02.235Z"
+    },
+    {
+     "about": "offer",
+     "value": "2 h, 120 € + petrol",
+     "sourceUrl": "https://www.suomutunturi.fi/en/moottorikelkkailu-ja-vuokraus/",
+     "readAt": "2026-12-04T12:58:02.235Z"
+    },
+    {
+     "about": "bookingMethod",
+     "value": "online: Voit ostaa Suomun hissiliput verkosta tai paikan päältä.",
+     "sourceUrl": "https://www.suomutunturi.fi/hinnasto/",
+     "readAt": "2026-12-04T12:58:02.235Z"
+    },
+    {
+     "about": "logo",
+     "value": "https://www.suomutunturi.fi/favicon.ico",
+     "sourceUrl": "https://www.suomutunturi.fi/",
+     "readAt": "2026-12-04T12:58:02.235Z"
+    },
+    {
+     "about": "image",
+     "value": "https://www.suomutunturi.fi/wp-content/uploads/2025/05/main_snowy_scenery.jpg",
+     "sourceUrl": "https://www.suomutunturi.fi/",
+     "readAt": "2026-12-04T12:58:02.235Z"
+    }
+   ]
+  },
+  "foundBy": [
+   "moottorikelkkasafari Kemi"
+  ],
+  "readAt": "2026-12-04T12:57:56.445Z"
+ },
+ "elamyslahjat.fi": {
+  "dropped": "its pages do not mention Kemi or Kemi",
+  "foundBy": [
+   "moottorikelkkasafari Kemi"
+  ],
+  "readAt": "2026-12-04T12:57:54.175Z"
+ },
+ "mokkielamaa.fi": {
+  "dropped": "its pages do not mention Kemi or Kemi",
+  "foundBy": [
+   "majoitus mökit Kemi",
+   "majoitus mökit Kemi",
+   "majoitus mökit Kemi"
+  ],
+  "readAt": "2026-12-04T12:58:02.481Z"
+ },
+ "arcticriverresort.fi": {
+  "dropped": "its pages do not mention Kemi or Kemi",
+  "foundBy": [
+   "moottorikelkkasafari Kemi"
+  ],
+  "readAt": "2026-12-04T12:58:02.236Z"
+ },
+ "kj-experience.com": {
+  "dropped": "its pages do not mention Kemi or Kemi",
+  "foundBy": [
+   "moottorikelkkasafari Kemi"
+  ],
+  "readAt": "2026-12-04T12:57:59.434Z"
+ },
+ "chilloutfishing.fi": {
+  "dropped": "no phone or email on its pages",
+  "foundBy": [
+   "majoitus mökit Kemi"
+  ],
+  "readAt": "2026-12-04T12:58:04.560Z"
+ },
+ "himmerki.com": {
+  "dropped": "its pages do not mention Kemi or Kemi",
+  "foundBy": [
+   "majoitus mökit Kemi"
+  ],
+  "readAt": "2026-12-04T12:58:06.126Z"
+ },
+ "vuokrattavat.fi": {
+  "dropped": "its pages do not mention Kemi or Kemi",
+  "foundBy": [
+   "majoitus mökit Kemi"
+  ],
+  "readAt": "2026-12-04T12:58:07.222Z"
+ },
+ "lomamokit.net": {
+  "dropped": "its pages do not mention Kemi or Kemi",
+  "foundBy": [
+   "majoitus mökit Kemi"
+  ],
+  "readAt": "2026-12-04T12:58:05.410Z"
+ },
+ "matkatutka.fi": {
+  "dropped": "its pages do not mention Kemi or Kemi",
+  "foundBy": [
+   "majoitus mökit Kemi"
+  ],
+  "readAt": "2026-12-04T12:58:13.068Z"
+ },
+ "suomimajoitus.fi": {
+  "dropped": "its pages do not mention Kemi or Kemi",
+  "foundBy": [
+   "majoitus mökit Kemi"
+  ],
+  "readAt": "2026-12-04T12:58:15.846Z"
  }
 }
