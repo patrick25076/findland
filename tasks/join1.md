@@ -112,3 +112,84 @@ Not verified (said here, not on the page):
 5. The "Add to ChatGPT" button in the site header and the hero still open the old settings address
    (Ioan's files). Suggested: point them at /connect.
 6. No new Vercel variable is needed.
+
+## Second job, 4 December: the connector as an app in ChatGPT and in the Claude directory
+
+Shipped: 5ed216b. The full checklist with the page address for every rule is
+tasks/NOTE-for-mcp-server-directory.md. Nothing in mcp-server/ was touched.
+
+### The two answers the owner asked for
+
+- Review time: neither company gives a number. OpenAI: "Review timelines may vary as we continue to build and
+  scale our processes. Please do not contact support to request expedited review"
+  (https://developers.openai.com/plugins/deploy/app-review). Anthropic: "Review time isn't fixed"
+  (https://claude.com/docs/directory/submission-status).
+- Live for users today without review: yes, as a custom connector in both apps, which is what /connect
+  explains. OpenAI's help page: "You don't need to turn on Developer Mode first"
+  (https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt). Nothing can be in
+  either directory tonight.
+
+### What I did on the site
+
+- /privacy (pay1's page): rewrote the part "When you use the connector". It said one sentence. It now says
+  what we receive, what we keep and for how long (the latest 2,000 tool calls with what was sent, a booking
+  plan with the first name for 14 days, counts for 40 days), that search words can show on the public /live
+  screen, how the network address is hashed, why, and who else handles data (added Railway, Keenable, boat,
+  Kiwi.com). Each fact was read in the code: src/store/redis-store.ts (LOG_KEEP 2000), src/safe/plan.ts
+  (PLAN_DAYS 14), src/stats/usage.ts, src/safe/limits.ts, src/app/live/live-state.ts.
+- /terms: was there, reads true, not changed.
+- /support: new. Contact, setup, five example questions, what it does and does not do. Also serves as the
+  documentation address that Anthropic asks for.
+- /.well-known/openai-apps-challenge: new, for OpenAI's domain check. Answers 404 until a token is set.
+- /api/mcp: all 17 tools now state readOnlyHint, destructiveHint and openWorldHint (OpenAI guideline 6.3 asks
+  for all three as explicit values). Only the annotation lines changed. I did not reword other agents' tools.
+- /connect: the line "a booking request is answered by the FindLand team" was no longer true after safe1's
+  change. It now says FindLand does not contact a business and takes no payment, with links to help,
+  privacy and terms.
+
+### Checks, with output
+
+- `pnpm check` green (the ship ran it): "SHIPPED to main: 5ed216b".
+- Live after the deploy: /support 200, /privacy 200, /terms 200, /connect 200, /stats 200,
+  /.well-known/openai-apps-challenge 404 (right: no token set).
+- Live /privacy holds "latest 2,000 tool calls", "for 14 days", "Keenable (reading business websites and
+  answering a question from them)", "public tracker": 1 each.
+- Live https://findland.app/api/mcp, tools/list as client `check`: 17 tools, 17 with all three hints,
+  2 not read only (request_booking, cancel_booking), 1 destructive (cancel_booking).
+- Live https://mcp.findland.app/mcp, read only audit: 14 tools, 14 titles, 14 with all three hints, longest
+  name 19 characters, a wrong Origin gets 403, 6 UI resources with a CSP and no domain field.
+- Mail records of findland.app (dns.google, type MX): none.
+
+### Not verified
+
+- Nobody submitted anything: no OpenAI organisation, no paid Claude plan and no identity check were available to me.
+- Whether sending a user to a tour operator's booking page counts as "commerce" under OpenAI guideline 5.1.
+  The page speaks of physical goods and does not mention bookings or travel.
+- The exact value OpenAI wants in the UI domain field.
+- Anthropic's network rules (IPv4 only, Origin) come from a third party summary of its troubleshooting page.
+  I did not read that page itself.
+- The eight draft test cases in the note were not run inside ChatGPT.
+- That a ".well-known" address with a token set returns the token on Vercel. It returns 404 without one, as built.
+
+### The lead must decide
+
+1. **The support address does not work.** findland.app has no mail record, so mail to bookings@findland.app
+   cannot arrive. That address is on /privacy, /terms and the pages that take money, and /terms promises a
+   refund to people who write to it. Set up mail for the domain today. Until then /support shows only the
+   public issue tracker. When mail works, set `SUPPORT_EMAIL_LIVE=1` on Vercel and /support shows the address too.
+2. **The connector still describes the old behaviour.** It tells the assistant to "ask the business owner",
+   to call "at once... do not ask the user to confirm first" and that "the owner answers by phone or email".
+   The app now sends nothing to a business. Strangers on the train are being told a business was asked when
+   it was not. This is item 1 and 2 of the note for Ioan and matters today, review or not.
+3. **OpenAI: "Trial or demo plugins will not be accepted."** The team's sample businesses come first in
+   results. For review they have to be out of the results.
+4. **OpenAI allows commerce for physical goods only**, and no link to a checkout. The Findland Pass must
+   stay out of the reviewed connector. Ask OpenAI whether a link to an operator's own booking page is allowed.
+5. **Who publishes?** OpenAI rejects an unverified publisher and does not take a project with EU data
+   residency. Someone has to do the identity or business check.
+6. Variables to set on Vercel, both optional and safe without: `OPENAI_APPS_CHALLENGE` (the token from
+   OpenAI's portal), `SUPPORT_EMAIL_LIVE=1` (once mail works).
+7. The site footer has no links to privacy, terms and help (Ioan's file, `src/edition-site/shell.ts`).
+   They are linked from /connect, /support and the pay pages.
+8. The public /live screen shows the words of people's searches. The privacy page now says so. If the owner
+   would rather not show them, that is a change in src/app/live.
