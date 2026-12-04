@@ -349,8 +349,10 @@ const handler = createMcpHandler(
         title: "A day by day plan for Rovaniemi from checked facts",
         description:
           "Builds a day by day plan for a stay in Rovaniemi (up to 7 days) from an arrival and a departure, the number of people, children's ages, interests and a budget level. " +
-          "Every line is a real thing with its source: tours from real operators with the price, free start times read live from the operator's own booking system where we can read it, and the operator's own booking link; " +
-          "the northern lights outlook for each night with the tour on the best night; weather, what to wear and daylight for each day; sights and places to eat from the Wikivoyage guide with hours and prices as the guide writes them; public holidays. " +
+          "Every line is a real thing with its source: tours from real operators with the price, free start times from the operator's own booking system, read ahead of time every few hours (each line says when it was read), and the operator's own booking link; " +
+          "the northern lights outlook for each night with the tour on the best night; weather, what to wear and daylight for each day; sights and places to eat from the Wikivoyage guide, with opening hours from OpenStreetMap and the guide in opening (a place with none says hours not checked); public holidays. " +
+          "Each line's travel is an estimate from the straight line distance to the line before, never a route: say so. Set hasCar when the user has a car; without one, gettingAround lists every step too far to walk. " +
+          "With childAges, a tour line lists in tickets the child tickets the operator's booking system states; elsewhere child prices are not checked. " +
           "No line is invented and no model writes the plan. Each line has availability.status: free, full or not checked. Say plainly what was not checked (notChecked) and never fill a gap by guessing. " +
           "cost.activitiesForEverybodyEur is a range for the paid activities only: read cost.how and cost.notIncluded to the user. " +
           "A line that says the calendar was not read in time: call plan_weekend again with the same input in 20 seconds. " +

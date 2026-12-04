@@ -452,7 +452,8 @@ export async function planWeekend(input: PlanArgs, deps: Partial<PlanDeps> = {})
   const wants: Want[] = [];
   const noOffer: string[] = [];
   /** From the board: the tour nearest the budget that has room on one of these days, in the wanted part of the day if possible. */
-  const roomOnBoard = (list: Candidate[], dates: { date: string; part: Part }[]) => {
+  const lengthOf = (c: Candidate) => c.durationMinutes ?? minutesOf(boardTour(c)?.duration) ?? 150;
+  const roomOnBoard = (list: Candidate[], dates: { date: string; part: Part }[], evenIfItOverlaps = false) => {
     const order = nearTarget(list, budget).map((i) => list[i]);
     const fresh = [...order.filter((c) => !used.has(c.doorId)), ...order.filter((c) => used.has(c.doorId))];
     // With children, the tours that sell a ticket for each child's age go first.
@@ -462,8 +463,8 @@ export async function planWeekend(input: PlanArgs, deps: Partial<PlanDeps> = {})
       for (const c of byOperator) {
         const a = onBoard(c, date);
         if (!a?.available) continue;
-        const minutes = c.durationMinutes ?? 150;
-        const times = usableTimes(a, date).filter((t) => !clash(date, t, minutes));
+        const minutes = lengthOf(c);
+        const times = usableTimes(a, date).filter((t) => evenIfItOverlaps || !clash(date, t, minutes));
         const inPart = times.find((t) => partOfTime(t) === part);
         if (inPart) return { c, a, time: inPart, date, part };
         other ??= times[0] ? { c, a, time: times[0] } : undefined;
@@ -480,14 +481,15 @@ export async function planWeekend(input: PlanArgs, deps: Partial<PlanDeps> = {})
     if (usableBoard) {
       // Other days of the stay are tried when the wanted day has no room.
       const others = part === "night" ? nightDates.filter((n) => n !== date).map((n) => ({ date: n, part })) : days.filter((x) => x.date !== date).flatMap((x) => x.parts.filter((p) => p === "morning" || p === "afternoon").slice(0, 1).map((p) => ({ date: x.date, part: p })));
-      const hit = roomOnBoard(list, [{ date, part }]) ?? roomOnBoard(full, [{ date, part }]) ?? roomOnBoard(full, others);
+      // Last: a start time that overlaps another line of that day. The line then says so and gives the other times.
+      const hit = roomOnBoard(list, [{ date, part }]) ?? roomOnBoard(full, [{ date, part }]) ?? roomOnBoard(full, others) ?? roomOnBoard(full, [{ date, part }], true);
       if (hit) {
         used.add(hit.c.doorId);
         const at = list.indexOf(hit.c);
         const from = at >= 0 ? list : full;
         const i = from.indexOf(hit.c);
         const differs = (c: Candidate) => c.doorId !== hit.c.doorId && c.priceEur !== null && c.priceEur !== hit.c.priceEur;
-        taken.set(hit.date, [...(taken.get(hit.date) ?? []), [minutesAt(hit.time), minutesAt(hit.time) + (hit.c.durationMinutes ?? 150)]]);
+        taken.set(hit.date, [...(taken.get(hit.date) ?? []), [minutesAt(hit.time), minutesAt(hit.time) + lengthOf(hit.c)]]);
         wants.push({
           date: hit.date,
           part: hit.part,
