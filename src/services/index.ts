@@ -9,6 +9,8 @@ import { fakes } from "@/fakes/instances";
 import { BoatFormChannel } from "@/owner-channel/form/boat-channel";
 import { withEmail } from "@/owner-channel/email/email-channel";
 import { createRoutedChannel } from "@/owner-channel/router/routed-channel";
+import { isOurs } from "@/outreach/mode";
+import { gated } from "@/safe/gate";
 import { guard } from "@/services/guard";
 import { realStore } from "@/services/real-store";
 import { realReader } from "@/services/real-reader";
@@ -67,8 +69,9 @@ function routedChannel(): OwnerChannel {
   return createRoutedChannel({
     store: pick("store"),
     link: sentAs("link", fakes.channel),
-    call: isReal("channel") ? sentAs("call", pick("channel")) : undefined,
-    form: sentAs("form", new BoatFormChannel()),
+    // The hard block (src/safe/gate.ts): no call or form fill for a real business, and a call only while stage calls are on.
+    call: isReal("channel") ? gated("call", sentAs("call", pick("channel"))) : undefined,
+    form: gated("form", sentAs("form", new BoatFormChannel())),
   });
 }
 
@@ -78,11 +81,18 @@ function sentAs(way: "link" | "call" | "form", channel: OwnerChannel): OwnerChan
   return { send: async (door, booking) => ({ ...(await channel.send(door, booking)), way }) };
 }
 
+// The email is added only for the team's own demo businesses. A real business gets no email, whatever the address.
+function ownerChannel(): OwnerChannel {
+  const routed = routedChannel();
+  const mailed = withEmail(routed);
+  return { send: (door, booking) => (isOurs(door) ? mailed : routed).send(door, booking) };
+}
+
 export function getServices(): Services {
   return {
     doorBuilder: pick("doorBuilder"),
     wallet: pick("wallet"),
-    channel: withEmail(routedChannel()),
+    channel: ownerChannel(),
     reader: pick("reader"),
     store: pick("store"),
   };

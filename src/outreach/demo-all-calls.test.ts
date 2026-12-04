@@ -186,33 +186,32 @@ test("our own demo business with an empty wallet is still refused: the refusal o
   assert.equal(seen.length, 0);
 });
 
-test("the tools: find and get say canBook true and call, the booking carries the demo sentence", async () => {
+// safe1, 4 December: the connector no longer rings the team's phone for a real business. The rule above
+// still holds inside the booking flow; the tools answer with a booking plan before the flow is reached.
+test("the tools: a real business is never sent to a channel, the answer is a booking plan", async () => {
   process.env.USE_REAL_VOICE = "1";
   for (const [shape, door] of Object.entries(SHAPES)) {
-    const { store, channel, ready } = setup(door);
+    const { store, channel, ready, seen } = setup(door);
     await ready;
     const cache = { getCached: async () => null, setCached: async () => {} };
     const s = { store, wallet: noWallet, channel, reader: new FakeAnswerReader(), doorBuilder: new FakeDoorBuilder(), cache };
     const card = await getDoor({ doorId: door.id }, s);
     assert.ok(!("error" in card));
-    assert.equal(card.canBook, true, shape);
-    assert.equal(card.whyNot, undefined, shape);
-    assert.equal(card.requestsReachBy, "call", shape);
-    assert.equal(card.reachableBy[0], "call", shape);
-    assert.equal(card.demoMode, true, shape);
+    assert.equal(card.canBook, false, shape);
+    assert.match(card.whyNot ?? "", /does not contact/, shape);
+    assert.equal(card.requestsReachBy, undefined, shape);
+    assert.equal(card.bookingPlan?.status, "handoff", shape);
     if (shape === "online booking") assert.ok(card.bookingLink, "the business's own booking link is still shown");
 
     const found = await findBusinesses({ query: "northern lights tour", town: "Rovaniemi" }, s);
     assert.ok(found.businesses.length > 0);
-    for (const row of found.businesses) assert.equal(row.canBook, true, `${shape}: ${row.doorId}`);
+    for (const row of found.businesses) assert.equal(row.canBook, false, `${shape}: ${row.doorId}`);
 
     const asked = await requestBooking(req(door), s);
-    assert.equal(asked.status, "sent_to_owner", shape);
-    assert.equal("sentBy" in asked && asked.sentBy, "call", shape);
+    assert.equal(asked.status, "handoff", shape);
     assert.equal("error" in asked, false, shape);
-    assert.match(asked.notice ?? "", /^DEMO MODE, NOT A REAL BOOKING/, shape);
-    assert.match(asked.reason ?? "", /^Demo mode, not a real booking/, shape);
-    assert.equal(asked.demoMode, true, shape);
+    assert.match(("notice" in asked && asked.notice) || "", /^NOT BOOKED YET/, shape);
+    assert.equal(seen.length, 0, `${shape}: no channel was called`);
   }
 });
 

@@ -10,6 +10,7 @@ import { FakeStore } from "@/fakes/fake-store";
 import { FakeWallet } from "@/fakes/fake-wallet";
 import { HUSKY_FARM_ID } from "@/fakes/husky-farm";
 import { LIVE_CACHE_SECONDS, type FindCache } from "@/find/fast-find";
+import { setStageCalls } from "@/safe/stage-calls";
 
 // These tests describe the rules of live mode, and of demo mode with DEMO_ALL_CALLS off. The all-calls rule
 // (on by default in demo mode since husky2) is tested in src/outreach/demo-all-calls.test.ts.
@@ -72,18 +73,21 @@ test("plumber with no town answers from the town file, no live build", async () 
 
 test("a claimed door with credits comes before the town file's unclaimed doors", async () => {
   const { s, store, wallet } = setup();
+  // safe1, 4 December: the team's demo businesses can be asked only while "stage calls" is on.
+  await setStageCalls(true, s.cache);
   await wallet.topUp(HUSKY_FARM_ID, 3);
   await store.saveDoor(door("door-demo-business", "Koski Plumbing", { status: "claimed" }));
   await wallet.topUp("door-demo-business", 3);
 
   const husky = await findBusinesses({ query: "husky safari", town: "Rovaniemi" }, s);
   assert.equal(husky.businesses[0].doorId, HUSKY_FARM_ID);
-  assert.equal(husky.businesses[0].canBook, true);
-  // An unclaimed business that can be reached is bookable too: it has 5 free bookings.
-  const unclaimed = husky.businesses.find((b) => !b.claimed && b.canBook);
-  assert.ok(unclaimed, "an unclaimed, reachable business can be booked");
-  assert.equal(unclaimed.freeBookingsLeft, 5);
-  assert.equal(unclaimed.demoMode, true);
+  assert.equal(husky.businesses[0].claimed, true);
+  // safe1, 4 December: a real business is never contacted. It carries a booking plan instead.
+  const real = husky.businesses.find((b) => !b.claimed);
+  assert.ok(real, "real operators follow the demo farm");
+  assert.equal(real.canBook, false);
+  assert.equal(real.bookingPlan?.status, "handoff");
+  assert.equal(real.bookingPlan?.contacted, false);
 
   const plumber = await findBusinesses({ query: "plumber" }, s);
   assert.equal(plumber.businesses[0].doorId, "door-demo-business");
@@ -98,8 +102,10 @@ test("a town file door claimed in the store is returned as claimed", async () =>
   await store.saveDoor({ ...saved, status: "claimed" });
   await wallet.topUp(saved.id, 2);
   const out = await findBusinesses({ query: "plumber", town: "Rovaniemi" }, s);
-  assert.equal(out.businesses[0].doorId, "door-lvi-lamsa-fi");
-  assert.equal(out.businesses[0].canBook, true);
+  // safe1, 4 December: a real business, claimed or not, gets a booking plan and is never contacted.
+  const mine = out.businesses.find((b) => b.doorId === "door-lvi-lamsa-fi");
+  assert.equal(mine?.claimed, true);
+  assert.equal(mine?.canBook, false);
 });
 
 test("fewer than three matches: builds live once, then answers from the 15 minute cache", async () => {
@@ -118,8 +124,7 @@ test("fewer than three matches: builds live once, then answers from the 15 minut
   await wallet.topUp("door-b", 1);
   const third = await findBusinesses({ query: "dentist", town: "Oulu" }, s);
   assert.equal(calls.length, 1);
-  assert.equal(third.businesses[0].doorId, "door-b", "a door claimed after the build is not hidden by the cache");
-  assert.equal(third.businesses[0].canBook, true);
+  assert.equal(third.businesses.find((b) => b.doorId === "door-b")?.claimed, true, "a door claimed after the build is not hidden by the cache");
 
   await findBusinesses({ query: "dentist", town: "Kemi" }, s);
   assert.equal(calls.length, 2, "another town is another cache entry");

@@ -17,10 +17,12 @@ import { sharedStore } from "@/store/shared";
 import { steadyFor } from "@/keenable/time-machine/steady";
 import { chooseChannel, foundChannel } from "@/owner-channel/router/choose-channel";
 import { FREE_BOOKINGS, freeBookingsLeft, heldReason } from "@/outreach/free-bookings";
-import { isDemoCall, isRedirected } from "@/outreach/mode";
+import { isOurs } from "@/outreach/mode";
 import { reachWays } from "@/outreach/reach";
 import { howToPayView, payBlockFor, payTerms } from "@/payment/pay-block";
 import { engineView } from "@/engines/engines";
+import { isPlanId, makePlan, planFor, readPlan, savePlan } from "@/safe/plan";
+import { STAGE_OFF_WHY, stageCallsOn } from "@/safe/stage-calls";
 
 // The five tools, as plain functions. The MCP route and the /chat page both call these.
 
@@ -93,9 +95,12 @@ async function whyNotBookable(
   door: Door,
   partySize?: number,
   when?: string,
+  stageOn?: boolean,
 ): Promise<string | null> {
-  // Demo mode: every real business can be asked. The request is a call to the Findland team's phone.
-  if (isDemoCall(door)) return null;
+  // A real business is never contacted by us: request_booking answers with a booking plan instead.
+  if (!isOurs(door)) return handoffWhy(door);
+  // The team's own demo businesses answer only while "stage calls" is on (src/safe/stage-calls.ts).
+  if (!(stageOn ?? (await stageCallsOn(cacheOf(s))))) return STAGE_OFF_WHY;
   if (door.status === "off") return "The owner has switched this door off.";
   if (door.status === "paused") return "This business cannot take requests through us right now. Contact them directly.";
   if (door.status === "unclaimed") {
@@ -123,6 +128,13 @@ async function whyNotBookable(
   return null;
 }
 
+const cacheOf = (s: ToolServices) => s.cache ?? sharedStore;
+
+// Under 200 characters: the public connector cuts this field there.
+function handoffWhy(door: Pick<Door, "name">): string {
+  return `Findland does not contact ${door.name.slice(0, 50)} for you. Call request_booking to get a booking plan: how they take bookings, their link, phone and email.`;
+}
+
 // Optional: what two kept copies of the home page both say (Keenable Time Machine). Missing when they do not support it.
 function steadyView(door: Door) {
   const s = steadyFor(door);
@@ -140,6 +152,8 @@ function steadyView(door: Door) {
 // The way a request really goes. The router may choose a call, but the voice agent runs only when
 // USE_REAL_VOICE is on: without it the confirm link is used, so "link" is what we say.
 function reachOf(door: Door): "link" | "call" | "form" | undefined {
+  // Nothing is sent to a real business, so there is no way a request reaches it.
+  if (!isOurs(door)) return undefined;
   const { way } = chooseChannel(door);
   if (way === "none") return undefined;
   return way === "call" && !isReal("channel") ? "link" : way;
@@ -149,6 +163,7 @@ function reachOf(door: Door): "link" | "call" | "form" | undefined {
 // the site does not show (a demo business reached by call has no phone number on its page).
 function reachableBy(door: Door) {
   const found = reachWays(door);
+  if (!isOurs(door)) return found;
   const { way } = chooseChannel(door);
   return way === "call" || way === "form" ? [way, ...found.filter((w) => w !== way)] : found;
 }
@@ -173,6 +188,7 @@ export function offersTheSearch(door: Pick<Door, "name" | "offers">, query: stri
 }
 
 function doorView(door: Door) {
+  const plan = isOurs(door) ? undefined : planFor(door);
   return {
     doorId: door.id,
     name: door.name,
@@ -195,13 +211,12 @@ function doorView(door: Door) {
     // Free confirmed bookings left before the owner must claim and top up. Only while the profile is unclaimed.
     freeBookingsLeft: door.status === "unclaimed" ? freeBookingsLeft(door) : undefined,
     freeBookingsAtStart: door.status === "unclaimed" ? FREE_BOOKINGS : undefined,
-    // Demo mode: a request for this business is answered by the Findland team. Nothing reaches the business.
-    demoMode: isRedirected(door) || undefined,
-    demoNote: isRedirected(door)
-      ? `demo mode: requests for ${door.name} are answered by the Findland team, not sent to ${door.name}`
-      : undefined,
-    // Only for a business that already has its own online booking: book there, we send nothing.
-    bookingLink: foundChannel(door).bookingLink,
+    // A demo business of the Findland team, not a real company. Say so to the user.
+    demoBusiness: isOurs(door) || undefined,
+    // Every real business: how to book it directly. Findland contacts nobody. request_booking returns the full plan.
+    bookingPlan: plan,
+    // The business's own booking page when we know one: book there, we send nothing.
+    bookingLink: plan ? plan.bookingLink && { url: plan.bookingLink.url, sourceUrl: plan.bookingLink.source } : foundChannel(door).bookingLink,
     limits: door.limits,
     // How the guest pays this business. Findland never takes the guest's money. Default: the business sends payment details.
     howToPay: howToPayView(door),
@@ -284,13 +299,18 @@ export async function findBusinesses(input: z.infer<typeof FindInput>, s = defau
     cache: s.cache ?? sharedStore,
   });
 
+  // The stage switch is read once, and only when one of the team's demo businesses is in the list.
+  let stageRead: Promise<boolean> | undefined;
+  const stage = () => (stageRead ??= found.some((f) => isOurs(f.door)) ? stageCallsOn(cacheOf(s)) : Promise.resolve(false));
+
   // Doors the assistant can book come first, then the best match. Between equal matches the one whose
   // kept copies show the same phone or offers months apart goes first. Position cannot be bought.
   const checked = await Promise.all(
-    found.map(async (f) => ({ ...f, why: await whyNotBookable(s, f.door, input.partySize, input.when) })),
+    found.map(async (f) => ({ ...f, why: await whyNotBookable(s, f.door, input.partySize, input.when, await stage()) })),
   );
   const claimedMatch = (f: (typeof checked)[number]) =>
-    f.why === null && f.door.status === "claimed" && offersTheSearch(f.door, input.query, input.town);
+    // A claimed real business keeps its place although nothing is sent to it: its owner stands behind the profile.
+    (f.why === null || !isOurs(f.door)) && f.door.status === "claimed" && offersTheSearch(f.door, input.query, input.town);
   const top = checked
     .sort(
       (a, b) =>
@@ -324,6 +344,29 @@ export async function getDoor(input: z.infer<typeof DoorIdInput>, s = defaultSer
 }
 
 export async function requestBooking(input: z.infer<typeof RequestInput>, s = defaultServices()) {
+  const known = await s.store.getDoor(input.doorId);
+  if (known && !isOurs(known)) {
+    // A real business: no call, no form, no email. The booking flow and the channels are never reached.
+    const plan = makePlan(known, BookingRequestSchema.parse(input));
+    const kept = input.idempotencyKey ? await readPlan(cacheOf(s), plan.bookingId).catch(() => null) : null;
+    if (kept) return kept;
+    await savePlan(cacheOf(s), plan);
+    await s.store
+      .log({ kind: "booking", doorId: known.id, bookingId: plan.bookingId, text: `handoff: booking plan given for "${plan.request.what}". Nothing was sent to ${known.name}` })
+      .catch(() => {});
+    return plan;
+  }
+  if (known && !(await stageCallsOn(cacheOf(s)))) {
+    return {
+      doorId: known.id,
+      name: known.name,
+      status: "refused" as const,
+      demoBusiness: true,
+      contacted: false,
+      reason: `${known.name} is a demo business of the Findland team, not a real company. It answers by phone during live demos only, so nothing was sent.`,
+      nextStep: "Tell the user this is a demo business. Offer a real business from find_businesses: request_booking gives a booking plan for it.",
+    };
+  }
   // The farm's offers are stored the way a person asks for them, so the call says "a two hour husky safari".
   const asked = input.doorId === HUSKY_DOOR_ID ? { ...input, what: huskySpokenWhat(input.what) } : input;
   const b = await flowFor(s).request(asked);
@@ -353,11 +396,22 @@ async function withBooking(s: ToolServices, id: string, fn: (id: string) => Prom
   }
 }
 
+const NO_PLAN = (id: string) => ({ error: `No booking with id ${id}.` });
+
 export async function getBooking(input: z.infer<typeof BookingIdInput>, s = defaultServices()) {
+  if (isPlanId(input.bookingId)) return (await readPlan(cacheOf(s), input.bookingId)) ?? NO_PLAN(input.bookingId);
   return withBooking(s, input.bookingId, flowFor(s).get);
 }
 
 export async function cancelBooking(input: z.infer<typeof BookingIdInput>, s = defaultServices()) {
+  if (isPlanId(input.bookingId)) {
+    const plan = await readPlan(cacheOf(s), input.bookingId);
+    if (!plan) return NO_PLAN(input.bookingId);
+    return {
+      ...plan,
+      notice: `Nothing to cancel here: Findland sent nothing to ${plan.name}. If the traveller booked with ${plan.name} directly, they cancel with ${plan.name}.`,
+    };
+  }
   return withBooking(s, input.bookingId, flowFor(s).cancel);
 }
 

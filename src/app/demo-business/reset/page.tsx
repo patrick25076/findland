@@ -6,7 +6,8 @@ import { DEMO_DOOR_ID } from "@/keenable/monitor/demo-price";
 import { DEMO_FORM_DOOR_ID } from "@/owner-channel/form/demo-form-door";
 import { creditsFor, feeFor } from "@/pricing/fee";
 import { getServices } from "@/services";
-import { resetWallet, setFarmReach } from "./actions";
+import { STAGE_CALLS_MINUTES, stageCallsUntil } from "@/safe/stage-calls";
+import { resetWallet, setFarmReach, switchStageCalls } from "./actions";
 
 export const metadata: Metadata = { title: "Reset the demo business", robots: { index: false } };
 
@@ -37,6 +38,50 @@ async function FarmReach() {
       {pick("call", "phone call (default)")}
       {pick("form", "its own web form")}
     </form>
+  );
+}
+
+// The one switch that lets a booking request ring the test phone. Off by default, off by itself after 30 minutes.
+async function StageCalls() {
+  const until = await stageCallsUntil();
+  const on = until !== null;
+  const at = until
+    ? new Date(until).toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit", timeZone: "Europe/Helsinki" })
+    : "";
+  const pick = (value: "on" | "off", label: string, active: boolean) => (
+    <button
+      name="stage"
+      value={value}
+      data-testid={`stage-${value}`}
+      aria-pressed={active}
+      style={{ ...button, fontWeight: active ? 700 : 400, border: active ? "3px solid #111" : "1px solid #999" }}
+    >
+      {active ? "● " : ""}
+      {label}
+    </button>
+  );
+  return (
+    <section style={{ marginBottom: 40, padding: 16, border: on ? "3px solid #b00020" : "1px solid #999", borderRadius: 8 }}>
+      <h2 style={{ fontSize: 20, marginTop: 0 }}>Stage calls</h2>
+      <p data-testid="stage-state">
+        {on ? (
+          <strong>ON until {at} (Finnish time). A request to a demo business rings the test phone.</strong>
+        ) : (
+          <strong>OFF. No request can ring any phone.</strong>
+        )}
+      </p>
+      <form action={switchStageCalls} style={{ display: "flex", gap: 12, flexWrap: "wrap" }}>
+        {pick("on", `ON for ${STAGE_CALLS_MINUTES} minutes`, on)}
+        {pick("off", "OFF", !on)}
+      </form>
+      <p style={{ fontSize: 14, color: "#555" }}>
+        Switch it on just before the stage demo. It turns itself off after {STAGE_CALLS_MINUTES} minutes. Only the
+        demo businesses on this page can be called, and the phone that rings is always OWNER_TEST_PHONE. A real
+        business is never called, written to or sent a form: an assistant gets a booking plan with the business&apos;s own
+        booking link instead. While this is off, a request to a demo business gets the answer &quot;this demo business
+        answers by phone during live demos only&quot;.
+      </p>
+    </section>
   );
 }
 
@@ -77,6 +122,7 @@ export default async function ResetDemoBusiness() {
       <p style={{ fontSize: 14, color: "#555" }}>
         Each button also claims the door, sets its limits and cancels its open bookings. CREEM test mode only.
       </p>
+      <StageCalls />
       <DoorReset
         doorId={HUSKY_DOOR_ID}
         free={HUSKY_FREE_CREDITS}

@@ -9,6 +9,7 @@ import { FakeDoorBuilder } from "@/fakes/fake-door-builder";
 import { FakeStore } from "@/fakes/fake-store";
 import { FakeWallet } from "@/fakes/fake-wallet";
 import { demoNotice, demoReason, findBusinesses, offersTheSearch } from "@/app/api/mcp/tools";
+import { stageOnCache } from "@/safe/stage-calls";
 import { chooseChannel } from "@/owner-channel/router/choose-channel";
 import { sayWhen } from "@/owner-channel/voice/call-script";
 import { payBlock } from "@/payment/pay-block";
@@ -53,7 +54,8 @@ test("find_businesses: the farm is first for all six, with the 2 hour safari as 
   const wallet = new FakeWallet(30);
   const farm = huskyDoorFixed();
   await store.saveDoor(farm);
-  const cache = { getCached: async () => null, setCached: async () => {} };
+  // safe1, 4 December: a demo business can be asked only while "stage calls" is on.
+  const cache = stageOnCache();
   const s = { store, wallet, doorBuilder: new FakeDoorBuilder(), cache } as unknown as Parameters<typeof findBusinesses>[1];
   for (const query of SIX) {
     const out = await findBusinesses({ query, town: "Rovaniemi" }, s);
