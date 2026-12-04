@@ -1,7 +1,7 @@
 // Run: pnpm dlx tsx --test src/recommend/real-only.test.ts
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { askedById, realOnly, realOnlyNow } from "@/recommend/real-only";
+import { askedById, realOnly, realOnlyNow, wordsThatMatter } from "@/recommend/real-only";
 import { stageOnCache } from "@/safe/stage-calls";
 
 const rows = [{ doorId: "door-demo-husky" }, { doorId: "door-bearhill-husky" }, { doorId: undefined }, { doorId: "door-demo-aurora" }];
@@ -27,4 +27,11 @@ test("the stage switch is read from the store, and a store that fails counts as 
   assert.equal((await realOnlyNow(rows, id, { cache: stageOnCache() })).length, 4);
   const broken = { getCached: async () => Promise.reject(new Error("down")), setCached: async () => {} };
   assert.equal((await realOnlyNow(rows, id, { cache: broken })).length, 2);
+});
+
+test("praise words in the question do not take part in the word match", () => {
+  assert.equal(wordsThatMatter("best husky safari"), "husky safari");
+  assert.equal(wordsThatMatter("What is the most popular northern lights tour"), "northern lights tour");
+  assert.equal(wordsThatMatter("Best Western"), "Western");
+  assert.equal(wordsThatMatter("the best"), "the best");
 });

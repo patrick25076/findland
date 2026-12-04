@@ -29,6 +29,7 @@ import { tagsView } from "@/tags/filter";
 import { realOnly } from "@/recommend/real-only";
 import { evidenceOrder, forTraveller } from "@/recommend/for-traveller";
 import { CLOSE_NOTE } from "@/recommend/rotate";
+import { wordsThatMatter } from "@/recommend/real-only";
 import { TRAVELLER_ARG } from "@/recommend/traveller";
 
 // The five tools, as plain functions. The MCP route and the /chat page both call these.
@@ -308,8 +309,11 @@ export async function findBusinesses(input: z.infer<typeof FindInput>, s = defau
   const rank = (door: Door) => (husky ? huskyRank(door) : 0);
   // kn1: filters the caller set, plus the ones the guest's own words ask for ("free", "restaurant", "indoor").
   const tagged = filteredFind(input);
+  // rank1: praise words in the question ("best", "top") say nothing about what is wanted. Left in, a business
+  // whose own page calls itself the best would lead the list for everybody.
+  const asked = wordsThatMatter(input.query);
   const everyone = await fastFind(
-    { ...(husky ? { ...input, query: huskyQuery(input.query) } : input), include: tagged.include },
+    { ...input, query: husky ? huskyQuery(asked) : asked, include: tagged.include },
     { store: s.store, doorBuilder: s.doorBuilder, cache: s.cache ?? sharedStore },
   );
   const kept = tagged.keep(everyone);

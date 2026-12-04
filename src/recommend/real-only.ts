@@ -36,3 +36,10 @@ export async function realOnlyNow<T>(
   const stageOn = await stageCallsOn(o.cache).catch(() => false);
   return realOnly(items, idOf, { stageOn, asked: o.asked });
 }
+
+const PRAISE = /\b(the|a|an|best|top|good|great|nice|finest|greatest|recommended|popular|famous|favou?rite|amazing|awesome|number one|no\.? ?1|most|really|very|which|what|is|are)\b/gi;
+/** The question without praise and filler words. When nothing else is left, the question as it was. */
+export function wordsThatMatter(query: string): string {
+  const left = query.replace(PRAISE, " ").replace(/\s+/g, " ").trim();
+  return left.length > 2 ? left : query;
+}
