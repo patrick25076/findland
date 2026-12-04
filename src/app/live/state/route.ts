@@ -10,6 +10,8 @@ import { logoOf, placeDoor, readTown, townSlug, type MapDoor } from "@/app/live/
 import { withTownLine } from "@/register/town-lines";
 import { funnelWords, townFunnel } from "@/town/funnel";
 import { reachWords } from "@/outreach/words";
+import { publicLiveState } from "@/safety/live-redact";
+import { stageAllowedRequest } from "@/safety/stage-key";
 
 const ASKED_MS = 6_000;
 const WAITING = new Set<Booking["status"]>(["requested", "sent_to_owner", "counter_offer"]);
@@ -160,5 +162,6 @@ export async function GET(req: NextRequest) {
     form,
     log,
   };
-  return Response.json(state, { headers: { "cache-control": "no-store" } });
+  // sec1: only a browser with the stage key (the big screen) sees names, booking ids, the call text and the form proof.
+  return Response.json(stageAllowedRequest(req) ? state : publicLiveState(state), { headers: { "cache-control": "no-store" } });
 }

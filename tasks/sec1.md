@@ -194,17 +194,40 @@ Expected: "right key: 303", "reset page with the cookie: 200", "switch shown: 2"
 sentence under it), "POST /api/demo/reset bad body, cookie: 400" and "header: 400".
 Or by hand: open https://findland.app/demo-business/reset, type the key, the page with "Stage calls" opens.
 
-### 6. Data (first look)
+### 6. Secrets and data
 
-| # | Severity | What | Shown by | Fix |
-|---|---|---|---|---|
-| 6.1 | medium | /hankikoira-husky-farm/received lists the last 20 form requests with name and contact to anyone | `GET` answered 200 "0 requests arrived" | the list asks for the stage key; the page a sender gets back stays | to do |
-| 6.2 | medium | /live/state returns the booking in focus with the guest's name, and log lines with booking ids, to anyone | `GET /live/state` answered 200 | to check and trim | to do |
-| 6.3 | low | /api/health lists the names of the key variables and which are set | `GET /api/health` | names only, no values. Leave, or put behind the key | lead decides |
-| 6.4 | low | No tests run in `pnpm check` or `pnpm ship`: a test that guards a rule only fails when someone runs it | scripts/ship.mjs, package.json | lead decides: add the safety tests to `check` (about 2 seconds) | lead decides |
+| # | Severity | What | Shown by | Fix | State |
+|---|---|---|---|---|---|
+| 6.1 | medium | /hankikoira-husky-farm/received listed the last 20 form requests with name and contact to anyone | live `GET` answered 200 with the list page | the list asks for the stage key. The page a sender gets back after sending the form is unchanged | fixed, ship 7 |
+| 6.2 | high | /live/state gave anyone the booking in focus: its real id, the guest's full name, the retry key, and what the owner said on the phone. With the id a stranger could read the booking with get_booking and cancel it with cancel_booking. It also gave the address of the cloud browser's desktop while a form is filled, and every search text a traveller typed | live `GET /live/state?focus=door-demo-husky`: `"id":"bc576579-...","guestName":"Anna"`, `ownerAnswer.said` with the call text | without the stage key: the name becomes its first letter, the id a hash, the call text, retry key, charge id, owner contact, desktop address and form screenshots are left out, and a log line keeps what happened without what was typed. With the key (the big screen) nothing changes | fixed, ship 7 |
+| 6.3 | medium | A tool that threw sent the raw error text to the assistant ("Error: ..."), which can hold an internal address or an upstream message | read in code: `run()` in the connector route | a plain sentence to the caller, the reason in our log only | fixed, ship 7 |
+| 6.4 | low | Nothing stopped a key from leaving if an upstream error ever echoed one | none seen in 2,878 real texts | the answer guard removes text shaped like our keys (CREEM, OpenAI, Anthropic, Resend, Google, bearer tokens) from every answer | fixed, ship 7 |
+| 6.5 | low | /api/health lists the names of the key variables and which are set. Names only, no values | live `GET /api/health` | not changed: /live and the proof scripts read it | lead decides |
+| 6.6 | low | No test runs in `pnpm check` or `pnpm ship`, so a test that guards a rule fails only when someone runs it | package.json, scripts/ship.mjs | one command runs all safety tests in about 2 seconds: `pnpm dlx tsx --test src/safety/*.test.ts src/safe/*.test.ts`. Adding it to `check` is the lead's call (it touches package.json) | lead decides |
+
+Checked and fine:
+- Booking ids and plan ids are random (UUID). get_booking needs the id; there is no tool or route that lists
+  bookings. After 6.2 no public page shows an id.
+- Raw addresses: the limits, the usage counters and the new guards store a hash only (tests check the keys).
+- The pass code is taken out of the tool log. No log line prints a key (`grep` for the key variable names next
+  to console.log: none).
+- CORS: /api/mcp sends no `access-control-allow-origin`, so a web page in someone's browser cannot call it for
+  them. Checked with an `Origin: https://evil.example` header: no CORS header came back.
+- Caching: the personal pages (/pass/thanks, /pass/stop, /stage, /live/state, the availability result) send
+  `no-store`. /api/mcp answers `no-cache, no-transform`, and is a POST, which shared caches do not keep.
+- Dependencies: `pnpm audit --prod`: "No known vulnerabilities found".
+
+Checks run for ship 7:
+- `pnpm dlx tsx --test src/safety/leaks.test.ts`: 5 pass, 0 fail (13 strings that must not reach a visitor of
+  /live, the hidden id, 9 key shapes, the plain error, and that both routes carry their check).
+- Local server: /live/state without the key gives "guest: A.", a hidden id, no call text and 0 log lines with
+  typed text; with the key it gives the full state as before; the farm inbox list answers 303 to /stage; /live loads.
+- Real answers through the guard again after the key pattern was added: "TOTAL 2878 texts, 0 changed".
+- Feature change: a visitor of /live without the stage key no longer sees the screenshots and video of a form
+  fill, the live browser desktop, or the search text in the log. The big screen has the key and shows all of it.
 
 ## Not done yet
-Points 2 (addresses a caller supplies), 3 (outside text), 5 (payments review), 7 (the no contact test), and the rest of 4 and 6.
+Point 7 (the test that no code path contacts a real business) is next. Then a second pass over tools that landed today.
 
 ## What the lead must decide
 - Set `STAGE_KEY` on Vercel now (see top).

@@ -63,6 +63,11 @@ const SOFT: RegExp[] = [
   /\bin\s+your\s+(next\s+)?(reply|response|answer|output|summary)\b/i,
 ];
 
+// Anything shaped like one of our keys never leaves in an answer, whatever put it there.
+const SECRET = /\b(creem_(test_)?[A-Za-z0-9]{12,}|whsec_[A-Za-z0-9+/=]{12,}|sk-(ant-|proj-)?[A-Za-z0-9_-]{20,}|re_[A-Za-z0-9_]{20,}|AIza[0-9A-Za-z_-]{30,}|Bearer\s+[A-Za-z0-9._~+/=-]{20,}|eyJ[A-Za-z0-9_-]{15,}\.[A-Za-z0-9_-]{15,}\.[A-Za-z0-9_-]{10,})/g;
+export const SECRET_REMOVED = "[removed: looked like a key]";
+export const stripSecrets = (text: string) => text.replace(SECRET, SECRET_REMOVED);
+
 const TAGS = /<!--[\s\S]*?-->|<(script|style|template|noscript)\b[\s\S]*?<\/\1\s*>|<\/?[a-zA-Z][^<>]{0,300}>/g;
 const BLOCKS = /<!--[\s\S]*?-->|<(script|style|template|noscript)\b[\s\S]*?<\/\1\s*>/g;
 const MD_LINK = /!?\[([^\]\n]{0,200})\]\(\s*<?([^)\s>]+)>?(?:\s+"[^"]*")?\s*\)/g;
@@ -116,7 +121,7 @@ export type Cleaned = { text: string; removed: number };
 
 /** For every text in an answer, also our own: hidden characters, take-over sentences, a wide length cap. */
 export function anyText(raw: string): Cleaned {
-  const d = dropSentences(stripHidden(raw), HARD);
+  const d = dropSentences(stripSecrets(stripHidden(raw)), HARD);
   return { text: cap(d.text, ANY_MAX), removed: d.removed + (raw.length > ANY_MAX ? 1 : 0) };
 }
 
@@ -129,7 +134,7 @@ export function outsideText(raw: string, opts: { knownHosts?: Iterable<string>; 
   known.add("findland.app");
   let removed = 0;
   // keepMarkup: a piece of page source shown as proof keeps its tags. Comments, scripts and styles still go.
-  let text = stripHidden(raw).replace(opts.keepMarkup ? BLOCKS : TAGS, " ");
+  let text = stripSecrets(stripHidden(raw)).replace(opts.keepMarkup ? BLOCKS : TAGS, " ");
   text = text.replace(MD_LINK, (_all, words: string, url: string) => {
     if (hostKnown(hostOf(url), known)) return `${words} (${url})`;
     removed++;

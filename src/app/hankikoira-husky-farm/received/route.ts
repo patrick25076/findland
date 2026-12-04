@@ -2,6 +2,7 @@ import { z } from "zod";
 import { HUSKY_NAME, HUSKY_PATH } from "@/demo-husky/farm";
 import { HUSKY_INBOX_KEY } from "@/demo-husky/inbox";
 import { sharedStore } from "@/store/shared";
+import { stageAllowedRequest } from "@/safety/stage-key";
 
 const ReceivedSchema = z.object({
   fullName: z.string().min(1).max(200),
@@ -93,7 +94,9 @@ export async function POST(req: Request) {
   );
 }
 
-export async function GET() {
+export async function GET(req: Request) {
+  // sec1: the list holds names and contacts of everyone who sent the form, so only the team reads it.
+  if (!stageAllowedRequest(req)) return Response.redirect(new URL(`/stage?next=${encodeURIComponent(`${HUSKY_PATH}/received`)}`, req.url), 303);
   const all = await inbox();
   const list = all.length
     ? all

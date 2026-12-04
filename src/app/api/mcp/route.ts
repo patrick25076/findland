@@ -61,8 +61,10 @@ function run<I>(tool: string, fn: (input: I) => Promise<object>) {
       };
     } catch (e) {
       await logToolCall(s, tool, noPass(input), Date.now() - t0, false);
-      const msg = e instanceof Error ? e.message : String(e);
-      return { content: [{ type: "text" as const, text: `Error: ${msg}` }], isError: true };
+      // sec1: the reason stays in our log. A caller gets a plain sentence, never an internal address or a stack.
+      console.log(`mcp ${tool} failed: ${e instanceof Error ? e.message : String(e)}`.slice(0, 500));
+      const text = "Something went wrong on our side and this call gave no answer. Try again in a moment. Nothing is wrong with the request itself.";
+      return { content: [{ type: "text" as const, text }], structuredContent: { error: text }, isError: true };
     }
   };
 }
