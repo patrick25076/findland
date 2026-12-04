@@ -1,5 +1,6 @@
 """The tools that read from the FindLand app as they are: names mapped to the app's, no tours or prices on a sky question."""
 
+import json
 from collections.abc import Mapping
 from typing import Any, Literal
 
@@ -136,22 +137,50 @@ async def test_the_plan_sends_the_apps_own_argument_names() -> None:
     assert up.sent == [("plan_weekend", {"arrival": "2026-12-05", "departure": "2026-12-07", "childAges": [4], "budget": "low"}, False)]
 
 
-async def test_every_app_tool_is_offered_with_its_own_hints_but_never_payments() -> None:
+async def test_every_app_tool_is_offered_with_its_own_hints() -> None:
     from findland_mcp.fixtures import FakeUpstream
 
     up = FakeUpstream()
     f = FindLand(up)
     extras = {x["name"]: x for x in await f.extras()}
-    assert sorted(extras) == ["book_for_me", "local_events"]
+    assert sorted(extras) == ["book_for_me", "findland_pass", "local_events"]
     assert extras["local_events"]["read_only"] is True and extras["book_for_me"]["read_only"] is False
+    assert extras["findland_pass"]["read_only"] is True
     await f.call("book_for_me", {"business": "door-demo-aurora"})
     assert up.calls[-1][0] == "book_for_me" and up.calls[-1][2] is True  # a write is sent once, never retried
     env = await f.call("local_events", {"days": 3})
     assert env.ok and env.type == "board" and env.say == "3 events in the next 3 days."  # a card-less app tool gets a board
-    pay = await f.call("findland_pass", {})
-    assert not pay.ok and pay.refusal is not None and pay.refusal.code == "INPUT_INVALID"
+    about = await f.call("findland_pass", {})
+    assert about.ok and about.say == "No code given." and up.calls[-1] == ("findland_pass", {}, False)
     huge = await f.call("local_events", {"x": "a" * 20_000})
     assert not huge.ok
+
+
+async def test_a_pass_code_reaches_the_app_but_never_the_log_the_card_or_the_text(monkeypatch: Any) -> None:
+    from findland_mcp import tools
+    from findland_mcp.fixtures import FakeUpstream
+    from findland_mcp.tools import text_answer
+
+    logged: list[tuple[str, dict[str, Any]]] = []
+    monkeypatch.setattr(tools, "emit", lambda event, attrs=None: logged.append((event, dict(attrs or {}))))
+    up = FakeUpstream()
+    f = FindLand(up)
+    await f.extras()
+    for code in ("FL-SMPL-0001", "fl wrong code 99"):  # samples, not real codes
+        env = await f.call("findland_pass", {"pass": code})
+        assert env.ok and up.calls[-1] == ("findland_pass", {"pass": code}, False)  # sent as given, once
+        assert code not in json.dumps(env.model_dump(), ensure_ascii=False) and code not in text_answer(env)
+        assert env.data is not None and "code" not in env.data and env.data["pass"]["url"] == "https://findland.app/pass"
+    assert env.say == "The code is not known or has ended."
+
+    says = Recorder({"error": 'Error: pass "FL-SMPL-0003" could not be read'})  # an app error that echoes the code
+    says.call = lambda tool, args, *, write: _error(says.answer)  # type: ignore[method-assign]
+    g = FindLand(says)
+    g.extra = {"findland_pass": {"name": "findland_pass", "read_only": True}}
+    bad = await g.call("findland_pass", {"pass": "FL-SMPL-0003"})
+    assert not bad.ok and "FL-SMPL" not in json.dumps(bad.model_dump())
+    assert ("tool.called", {"tool": "findland_pass"}) in [(e, {"tool": a.get("tool")}) for e, a in logged]
+    assert "FL-SMPL" not in json.dumps(logged) and "wrong code" not in json.dumps(logged)
 
 
 async def test_the_traveller_and_the_tour_choice_reach_the_app() -> None:

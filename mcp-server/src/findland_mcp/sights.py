@@ -5,14 +5,19 @@ Rules: nothing about a person is sent, only a point. Every outside value is untr
 most 80 characters, links are checked against the sites they must be on. Fail-soft: a slow or broken query service
 is `None`, never an error; a broken Commons leaves the photos out. Answers are kept 6 hours per point (rounded to
 about 100 m), photos 6 hours per file. At most two outside calls per ask, within one `timeout`, one log line each.
+The query service allows 5 queries at once per address: this process sends at most 2, and after a 429 it asks nothing
+until the Retry-After has passed. A position Wikidata has wrong is put right from CORRECTIONS.
 """
 
 import asyncio
+import contextlib
+import email.utils
 import html
 import math
 import re
 import time
 import unicodedata
+from datetime import UTC, datetime
 from typing import Any, Final, Protocol
 from urllib.parse import quote, unquote
 
@@ -20,6 +25,7 @@ import httpx
 
 from findland_mcp.limits import Cache
 from findland_mcp.log import emit
+from findland_mcp.towns import km_between
 
 SIGHTS_SOURCE: Final = {
     "name": "Wikidata and Wikimedia Commons",
@@ -34,6 +40,13 @@ NAME_MAX: Final = 80
 AUTHOR_MAX: Final = 80
 KEEP: Final = 6 * 3600  # seconds
 MIN_PHOTO_WAIT: Final = 0.5  # seconds left of `timeout` below which the photos are not asked for
+AT_ONCE: Final = 2  # queries this process sends to the query service at the same time (it allows 5 per address)
+MAX_PAUSE: Final = 3600.0  # the longest Retry-After honoured, in seconds
+
+# Positions Wikidata has wrong, by item, put right after its answer is read. Santa Park (Q2539704): Wikidata places it
+# at Santa Claus Village; its cave is in Syväsenvaara, about 2 km away. The position is OpenStreetMap's way 995444702
+# (© OpenStreetMap contributors, ODbL 1.0), read once through Nominatim on 4 Dec 2026.
+CORRECTIONS: Final[dict[str, tuple[float, float]]] = {"Q2539704": (66.53925, 25.79719)}
 
 # What counts as a sight: an item that is an instance of one of these classes or of a subclass of one. The first one
 # in this order names its kind on the card (Arktikum is a science centre before it is a museum).
@@ -189,6 +202,27 @@ def sights_view(raw: object) -> list[dict[str, Any]] | None:
     return out
 
 
+def corrected(sights: list[dict[str, Any]], lat: float, lng: float) -> list[dict[str, Any]]:
+    """The sights with CORRECTIONS applied: the right position, its distance from the asked point, nearest first again."""
+    out = []
+    for s in sights:
+        right = CORRECTIONS.get(str(s.get("wikidata") or "").rsplit("/", 1)[-1])
+        out.append({**s, "lat": right[0], "lng": right[1], "km": round(km_between((lat, lng), right), 1)} if right else s)
+    return sorted(out, key=lambda s: float(s["km"]))
+
+
+def retry_after(value: str | None) -> float:
+    """Seconds to wait from a Retry-After header (a number of seconds or an HTTP date), 0 to MAX_PAUSE; 0 when unreadable."""
+    text = (value or "").strip()
+    if text.isdigit():
+        return min(MAX_PAUSE, float(text))
+    try:
+        seconds = (email.utils.parsedate_to_datetime(text) - datetime.now(UTC)).total_seconds()
+    except (TypeError, ValueError):
+        return 0.0
+    return min(MAX_PAUSE, max(0.0, seconds))
+
+
 def reusable(licence: str) -> bool:
     """True for CC0, public domain, CC BY x and CC BY-SA x: anyone may reuse the photo, with a credit."""
     return bool(REUSABLE.fullmatch(licence))
@@ -258,6 +292,8 @@ class Wikidata:
         self._client = httpx.AsyncClient(transport=transport, headers=headers, follow_redirects=False)
         self._sights: Cache[list[dict[str, Any]]] = Cache(seconds=KEEP, size=64)
         self._photos: Cache[dict[str, str] | None] = Cache(seconds=KEEP, size=1024)
+        self._at_once = asyncio.Semaphore(AT_ONCE)
+        self._quiet_until = 0.0  # after a 429 the query service is not asked again before this (monotonic)
 
     async def aclose(self) -> None:
         await self._client.aclose()
@@ -276,7 +312,7 @@ class Wikidata:
             sights = sights_view(await self._get("wikidata", "sights", SPARQL_URL, params, self.timeout, headers))
             if sights is None:
                 return None
-            sights = sights[:limit]
+            sights = corrected(sights, lat, lng)[:limit]
             self._sights.put(key, sights)
         titles = list(dict.fromkeys(s["_file"] for s in sights if s["_file"] and not self._photos.get(s["_file"])[0]))
         left = deadline - time.monotonic()
@@ -306,9 +342,16 @@ class Wikidata:
         self, service: str, what: str, url: str, params: dict[str, str], seconds: float, headers: dict[str, str] | None = None
     ) -> Any:
         started, outcome = time.monotonic(), "ok"
+        query_service = url == SPARQL_URL
         try:
-            async with asyncio.timeout(seconds):
+            if query_service and started < self._quiet_until:
+                outcome = "waiting for Retry-After"  # nothing is sent
+                return None
+            gate = self._at_once if query_service else contextlib.nullcontext()
+            async with asyncio.timeout(seconds), gate:
                 resp = await self._client.get(url, params=params, headers=headers, timeout=seconds)
+            if resp.status_code == 429 and query_service:
+                self._quiet_until = time.monotonic() + retry_after(resp.headers.get("retry-after"))
             if resp.status_code >= 400:
                 outcome = f"HTTP {resp.status_code}"
                 return None

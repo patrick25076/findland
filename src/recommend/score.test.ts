@@ -143,3 +143,15 @@ test("200 simulated travellers on the real tour data: more operators reach the t
   }
   assert.equal(MARGIN, 0.02);
 });
+
+test("children's safety: a baby is never sent on a tour with a stated age limit, or on a snowmobile safari the operator does not say suits them", () => {
+  const limit = cand({ facts: { minimumAge: { ...src(3), evidence: "Children from 3 years can join." } } });
+  assert.equal(hardFilters(limit, { children: [0] }, ctx).length, 1, "a limit on another page still removes it for a baby");
+  const drivers = cand({ facts: { minimumAge: { ...src(15), evidence: "Snowmobile drivers must be at least 15 years old." } } });
+  assert.deepEqual(hardFilters(drivers, { children: [0] }, ctx), [], "a driver's age is not a passenger's");
+  const sled = cand({ kind: "snowmobile", title: "Snowmobile safari 2 h" });
+  assert.match(hardFilters(sled, { children: [1] }, ctx)[0].reason, /do not say a child of 1 can come on a snowmobile safari/);
+  assert.deepEqual(hardFilters(cand({ kind: "snowmobile", facts: { smallChildren: src("yes" as const) } }), { children: [1] }, ctx), []);
+  const otherTour = scoreOne(cand({ kind: "snowmobile", facts: { smallChildren: src("yes" as const) } }), { children: [0] }, ctx);
+  assert.ok(otherTour.fitParts.find((p) => p.name === "children")!.value <= 0.5, "suits small children from another page is not a full fit for a baby");
+});

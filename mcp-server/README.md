@@ -225,7 +225,9 @@ result names is on the reserved `.example` domain (the FindLand app's sample bus
   magnetometers), CC BY 4.0; Fintraffic Digitraffic, CC BY 4.0; NOAA SWPC (US public data); NASA GIBS imagery;
   SYKE and Metsähallitus protected areas, CC BY 4.0; SYKE ice thickness, CC BY 4.0; Visit Finland (Rudolf) and
   Statistics Finland accommodation statistics, CC BY 4.0; Digitransit, CC BY 4.0 (© Digitransit 2026, with the time
-  read); OpenSkiMap ski areas from OpenStreetMap contributors, ODbL 1.0 (`data/ski_lapland.json` is a derived
+  read); OpenSkiMap ski areas from OpenStreetMap contributors, ODbL 1.0
+  (one sight's position, Santa Park, is corrected from OpenStreetMap, ODbL; airport bus and taxi links go to
+  Finavia's own airport pages) (`data/ski_lapland.json` is a derived
   database and is offered under ODbL 1.0 too, rebuilt with `python -m findland_mcp.ski_build`); Wikidata, CC0,
   and Wikimedia Commons photos, each shown with its author and licence; OpenStreetMap tiles, ODbL. Visit Rovaniemi
   events appear only as names, dates and links to their pages, read with a 5 s pause between pages as their

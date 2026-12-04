@@ -2,6 +2,7 @@
 
 import asyncio
 import gzip
+import time
 from datetime import UTC, datetime, timedelta
 from typing import Any
 
@@ -196,3 +197,50 @@ async def test_the_fake_has_the_shape_of_the_live_answer() -> None:
     assert d is not None and d["source"] == FMI_SOURCE and set(d) == {"snow", "magnetic", "source"}
     assert d["snow"] == {"cm": 18, "station": "Rovaniemi airport", "at": "2026-12-04T11:40:00Z"}
     assert d["magnetic"] == magnetic_view(MAG_XML, NOW)
+
+
+# fmi::observations::weather::simple for fmisid=101990 (Kittilä Pakatti, Levi): 17 cm at 14:30 UTC as read live on
+# 4 Dec 2026. One station's answer: its position is not read.
+LEVI_XML = doc(
+    member("67.66592 24.90972", "2026-12-04T14:20:00Z", "snow_aws", "17.0"),
+    member("67.66592 24.90972", "2026-12-04T14:30:00Z", "snow_aws", "17.0"),
+)
+
+
+async def test_any_towns_station_gives_its_snow_kept_five_minutes_and_none_without_a_sensor() -> None:
+    seen: list[httpx.Request] = []
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        seen.append(request)
+        if request.url.params["fmisid"] == "101990":
+            return httpx.Response(200, text=LEVI_XML)
+        return httpx.Response(200, text=doc(member("68.61 27.41", "2026-12-04T14:30:00Z", "snow_aws", "NaN")))  # no sensor
+
+    ground = FmiGround(transport=httpx.MockTransport(handler), clock=lambda: NOW)
+    levi = await ground.snow("101990", "Kittilä Pakatti")
+    assert levi == {"cm": 17, "station": "Kittilä Pakatti", "at": "2026-12-04T14:30:00Z"}
+    assert seen[0].url.params.get_list("fmisid") == ["101990"] and seen[0].url.params["parameters"] == "snow_aws"
+    assert seen[0].url.params["storedquery_id"] == "fmi::observations::weather::simple"
+    assert await ground.snow("101990", "Kittilä Pakatti") is levi and len(seen) == 1  # kept per station
+    assert await ground.snow("102033", "Ivalo airport") is None and await ground.snow("102033", "Ivalo airport") is None
+    assert len(seen) == 3  # a None is not kept
+    assert await ground.snow("1; DROP", "x") is None and len(seen) == 3  # not an fmisid: nothing is sent
+    await ground.aclose()
+
+
+async def test_past_the_budget_no_fmi_request_is_sent(monkeypatch: pytest.MonkeyPatch) -> None:
+    from collections import deque
+
+    monkeypatch.setattr(fmi, "_SENT", deque())
+    assert all(fmi.spend(100.0 + i * 0.1) for i in range(fmi.BUDGET)) and not fmi.spend(160.0)
+    assert fmi.spend(100.0 + fmi.BUDGET_SECONDS)  # the first one is 5 minutes old: room for one more
+    monkeypatch.setattr(fmi, "_SENT", deque([time.monotonic()] * fmi.BUDGET))
+    seen: list[httpx.Request] = []
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        seen.append(request)
+        return httpx.Response(200, text=SNOW_XML)
+
+    ground = FmiGround(transport=httpx.MockTransport(handler), clock=lambda: NOW)
+    assert await ground.snow("137190", "Rovaniemi airport") is None and await ground.now() is None and seen == []
+    await ground.aclose()

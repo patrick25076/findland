@@ -1,11 +1,12 @@
 """Sights near a point from Wikidata, with a Commons photo only under a licence that allows reuse with a credit."""
 
+import asyncio
 from typing import Any
 from urllib.parse import parse_qs, urlparse
 
 import httpx
 
-from findland_mcp.sights import PAGE, SIGHTS_SOURCE, THUMB, FakeSights, Wikidata, link, photos_view, reusable, sights_view
+from findland_mcp.sights import PAGE, SIGHTS_SOURCE, THUMB, FakeSights, Wikidata, link, photos_view, retry_after, reusable, sights_view
 
 FP = "http://commons.wikimedia.org/wiki/Special:FilePath/"
 
@@ -252,3 +253,54 @@ async def test_the_fake_answers_rovaniemi_nearest_first_with_credited_commons_ph
     assert any(x["photo"] for x in d["sights"]) and any(x["photo"] is None for x in d["sights"])
     near = await FakeSights().near(66.5039, 25.7294, km=1, limit=2)
     assert near is not None and len(near["sights"]) == 2 and all(x["km"] <= 1 for x in near["sights"])
+
+
+def test_santa_park_is_put_at_its_cave_in_syvasenvaara_not_at_santa_claus_village() -> None:
+    from findland_mcp.sights import CORRECTIONS, corrected
+
+    raw = {
+        "results": {
+            "bindings": [
+                row(
+                    item="http://www.wikidata.org/entity/Q135379",
+                    dist="6.8",
+                    coord="Point(25.84651 66.54354)",
+                    label_en="Santa Claus Village",
+                ),
+                row(item="http://www.wikidata.org/entity/Q2539704", dist="6.9", coord="Point(25.84444 66.54361)", label_en="Santa Park"),
+            ]
+        }
+    }
+    s = corrected(sights_view(raw) or [], 66.5039, 25.7294)
+    assert [x["name"] for x in s] == ["Santa Park", "Santa Claus Village"]  # nearer the centre once corrected
+    assert (s[0]["lat"], s[0]["lng"]) == CORRECTIONS["Q2539704"] == (66.53925, 25.79719) and s[0]["km"] == 4.9
+    assert s[1]["lat"] == 66.54354 and s[1]["km"] == 6.8  # everything else as Wikidata says
+
+
+async def test_at_most_two_queries_at_once_and_a_429_waits_out_its_retry_after() -> None:
+    running = peak = 0
+
+    async def slow(request: httpx.Request) -> httpx.Response:
+        nonlocal running, peak
+        running += 1
+        peak = max(peak, running)
+        await asyncio.sleep(0.02)
+        running -= 1
+        return httpx.Response(200, json={"results": {"bindings": []}})
+
+    live = Wikidata(transport=httpx.MockTransport(slow))
+    found = await asyncio.gather(*(live.near(66.5 + i / 10, 25.7) for i in range(5)))
+    assert all(f is not None for f in found) and peak == 2
+    await live.aclose()
+
+    seen: list[httpx.Request] = []
+
+    def busy(request: httpx.Request) -> httpx.Response:
+        seen.append(request)
+        return httpx.Response(429, headers={"retry-after": "120"})
+
+    live = Wikidata(transport=httpx.MockTransport(busy))
+    assert await live.near(66.5, 25.7) is None and await live.near(67.8, 24.8) is None
+    assert len(seen) == 1  # no retry, and nothing more is asked inside the 120 s
+    assert retry_after("30") == 30 and retry_after(None) == 0 and retry_after("soon") == 0 and retry_after("99999") == 3600
+    await live.aclose()

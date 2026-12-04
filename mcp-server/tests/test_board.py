@@ -165,3 +165,15 @@ def test_town_signals_says_the_warning_and_the_first_road() -> None:
     }
     assert pass_sentence("town_signals", d) == "Yellow traffic weather warning: Western Lapland. Road 4: poor at 14:00."
     assert pass_sentence("town_signals", {}) == "Roads and weather in Rovaniemi right now."
+
+
+def test_a_shortened_text_ends_after_a_whole_word_with_an_ellipsis() -> None:
+    from findland_mcp.board import clip, events_page_board, row
+
+    assert clip("Arctic Lights Festival in the old town", 20) == "Arctic Lights…"
+    assert clip("Arctic Lights Festival, then more", 24) == "Arctic Lights Festival…"
+    assert clip("Short enough", 20) == "Short enough" and clip("Supercalifragilisticexpialidocious", 10) == "Supercali…"
+    assert row("Christmas market on Lordi's Square with reindeer " * 3)["title"].endswith("Lordi's Square with…")
+    b = events_page_board("Levi", {"name": "Levi", "url": "https://www.levi.fi/en/events/"})
+    assert b["rows"][0]["url"] == "https://www.levi.fi/en/events/" and b["sources"][0]["url"] == "https://www.levi.fi/en/events/"
+    assert b["note"] == "FindLand reads only Visit Rovaniemi's calendar for now." and b["place"] == "Levi"

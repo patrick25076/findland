@@ -21,10 +21,24 @@ PRICE_KEYS: Final = ("priceAdultEur", "price", "fromPrice", "pricePerPerson", "t
 KM_KEYS: Final = ("km", "distanceKm")
 SKIP_LISTS: Final = ("sources", "missing", "notYet")  # lists that are about the answer, not the answer
 PHOTO_HOSTS: Final = ("https://upload.wikimedia.org/",)
+TAIL: Final = " ,;:-–(/·"  # left off the end of a shortened text before its "…"
+
+
+def clip(value: object, limit: int = 160) -> str:
+    """Outside text as one plain line of at most `limit` characters (views.line). A longer one ends with "…" after its
+    last whole word; one long word is cut where it must be."""
+    flat = line(value, 1 << 30)
+    if len(flat) <= limit:
+        return flat
+    cut = flat[: limit - 1]
+    space = cut.rfind(" ")
+    if space >= limit // 2 and not flat[limit - 1].isspace():
+        cut = cut[:space]
+    return cut.rstrip(TAIL) + "…"
 
 
 def https(value: object) -> str | None:
-    text = line(value, 500)
+    text = clip(value, 500)
     return text if text.startswith("https://") and not re.search(r"\s", text) else None
 
 
@@ -41,8 +55,8 @@ def photo_of(value: object) -> dict[str, str] | None:
     """A photo only from an allowed host and only with its credit: the card never shows an uncredited picture."""
     if not isinstance(value, Mapping):
         return None
-    url, credit = https(value.get("url")), line(value.get("author"), 80)
-    licence = line(value.get("licence"), 40)
+    url, credit = https(value.get("url")), clip(value.get("author"), 80)
+    licence = clip(value.get("licence"), 40)
     if url is None or not url.startswith(PHOTO_HOSTS) or not credit or not licence:
         return None
     return {"url": url, "credit": f"{credit}, {licence}", "page": https(value.get("page")) or url}
@@ -67,19 +81,19 @@ def board(
         if r.get("n") is not None and r.get("lat") is not None
     ][:POINTS]
     return {
-        "title": line(title, 60),
-        "place": line(place, 60),
-        "what": line(what, 160) or None,
-        "big": {"value": line(big[0], 24), "label": line(big[1], 60)} if big and big[0] else None,
-        "chips": [line(c, 40) for c in chips or [] if line(c, 40)][:6],
-        "spark": {"values": spark[0][-48:], "from": line(spark[1], 24), "to": line(spark[2], 24)} if spark and len(spark[0]) >= 2 else None,
+        "title": clip(title, 60),
+        "place": clip(place, 60),
+        "what": clip(what, 160) or None,
+        "big": {"value": clip(big[0], 24), "label": clip(big[1], 60)} if big and big[0] else None,
+        "chips": [clip(c, 40) for c in chips or [] if clip(c, 40)][:6],
+        "spark": {"values": spark[0][-48:], "from": clip(spark[1], 24), "to": clip(spark[2], 24)} if spark and len(spark[0]) >= 2 else None,
         "points": points,
         "rows": out_rows,
-        "note": line(note, 240) or None,
+        "note": clip(note, 240) or None,
         "sources": [
-            {"name": line(s.get("name"), 60), "url": u, "licence": line(s.get("licence"), 120)}
+            {"name": clip(s.get("name"), 60), "url": u, "licence": clip(s.get("licence"), 120)}
             for s in sources or []
-            if (u := https(s.get("url"))) and line(s.get("name"), 60)
+            if (u := https(s.get("url"))) and clip(s.get("name"), 60)
         ][:4],
     }
 
@@ -96,9 +110,9 @@ def row(
 ) -> dict[str, Any]:
     return {
         "n": n if at else None,
-        "title": line(title, 90),
-        "sub": line(sub, 140) or None,
-        "right": line(right, 30) or None,
+        "title": clip(title, 90),
+        "sub": clip(sub, 140) or None,
+        "right": clip(right, 30) or None,
         "url": https(url),
         "lat": at[0] if at else None,
         "lng": at[1] if at else None,
@@ -108,7 +122,7 @@ def row(
 
 def short_day(value: object) -> str:
     """2026-12-12 -> Sat 12 Dec; 2026-12-12T18:00 -> Sat 12 Dec 18:00."""
-    text = line(value, 25)
+    text = clip(value, 25)
     m = re.match(r"^(\d{4})-(\d{2})-(\d{2})(?:[T ](\d{2}):(\d{2}))?", text)
     if not m:
         return text
@@ -122,7 +136,7 @@ def short_day(value: object) -> str:
 
 def minutes_between(start: object, end: object) -> int:
     """Minutes from HH:MM to HH:MM, past midnight too; 0 when either is unreadable."""
-    a, b = re.match(r"^(\d{1,2}):(\d{2})$", line(start, 5)), re.match(r"^(\d{1,2}):(\d{2})$", line(end, 5))
+    a, b = re.match(r"^(\d{1,2}):(\d{2})$", clip(start, 5)), re.match(r"^(\d{1,2}):(\d{2})$", clip(end, 5))
     if not a or not b:
         return 0
     return (int(b.group(1)) * 60 + int(b.group(2)) - int(a.group(1)) * 60 - int(a.group(2))) % (24 * 60)
@@ -137,7 +151,7 @@ def events_board(d: Mapping[str, Any]) -> dict[str, Any]:
     for e in events:
         start, end = short_day(e.get("start")), short_day(e.get("end")) if e.get("end") else ""
         when = start if not end or end == start else f"{start} to {end}"
-        rows.append(row(e.get("name"), sub=" · ".join(x for x in (when, line(e.get("place"), 80)) if x), url=e.get("url")))
+        rows.append(row(e.get("name"), sub=" · ".join(x for x in (when, clip(e.get("place"), 80)) if x), url=e.get("url")))
     span = f"{short_day(d.get('from'))} to {short_day(d.get('to'))}" if d.get("from") and d.get("to") else None
     return board(
         "What's on",
@@ -149,6 +163,17 @@ def events_board(d: Mapping[str, Any]) -> dict[str, Any]:
     )
 
 
+def events_page_board(place: str, page: Mapping[str, Any]) -> dict[str, Any]:
+    """A town whose calendar FindLand does not read: one row, a link to the town's own events page."""
+    return board(
+        "What's on",
+        place=place,
+        rows=[row(page.get("name"), sub=f"Events in and around {clip(place, 40)}", url=page.get("url"))],
+        note="FindLand reads only Visit Rovaniemi's calendar for now.",
+        sources=[page],
+    )
+
+
 def sights_board(d: Mapping[str, Any], near: str) -> dict[str, Any]:
     sights = [s for s in d.get("sights") or [] if isinstance(s, Mapping)]
     rows = []
@@ -157,7 +182,7 @@ def sights_board(d: Mapping[str, Any], near: str) -> dict[str, Any]:
         rows.append(
             row(
                 s.get("name"),
-                sub=line(s.get("kind"), 60).capitalize() or None,
+                sub=clip(s.get("kind"), 60).capitalize() or None,
                 right=f"{km:.1f} km" if km is not None else None,
                 url=s.get("wikipedia") or s.get("wikidata"),
                 n=i,
@@ -176,7 +201,7 @@ def nature_board(d: Mapping[str, Any], place: str = "Rovaniemi") -> dict[str, An
     for i, a in enumerate(areas, 1):
         km, ha = number(a.get("km")), number(a.get("hectares"))
         size = f"{round(ha / 100):,} km²" if ha and ha >= 100 else None
-        kind = line(a.get("kind"), 40).capitalize()
+        kind = clip(a.get("kind"), 40).capitalize()
         rows.append(
             row(
                 a.get("name"),
@@ -189,8 +214,8 @@ def nature_board(d: Mapping[str, Any], place: str = "Rovaniemi") -> dict[str, An
     parks = sum(1 for a in areas if a.get("kind") == "national park")
     return board(
         "National parks and reserves",
-        place=line(place, 40) or "Rovaniemi",
-        what=f"Protected nature within reach of {line(place, 40) or 'Rovaniemi'}, nearest first.",
+        place=clip(place, 40) or "Rovaniemi",
+        what=f"Protected nature within reach of {clip(place, 40) or 'Rovaniemi'}, nearest first.",
         chips=[f"{parks} national park{'s' if parks != 1 else ''}"] if parks else None,
         rows=rows,
         sources=[d.get("source") or {}],
@@ -199,15 +224,16 @@ def nature_board(d: Mapping[str, Any], place: str = "Rovaniemi") -> dict[str, An
 
 def ride(g: Mapping[str, Any]) -> str:
     """ "bus 8", "rail IC 27", "bus (OnniBus)": the mode, then the line, or the operator when there is no line."""
-    mode = {"RAIL": "train", "COACH": "coach"}.get(line(g.get("mode"), 10), line(g.get("mode"), 10).lower())
-    name = line(g.get("line"), 10)
-    who = line(g.get("operator"), 40)
+    mode = {"RAIL": "train", "COACH": "coach"}.get(clip(g.get("mode"), 10), clip(g.get("mode"), 10).lower())
+    name = clip(g.get("line"), 10)
+    who = clip(g.get("operator"), 40)
     return f"{mode} {name}".strip() if name else f"{mode} ({who})" if who else mode
 
 
-def transit_board(d: Mapping[str, Any], title: str = "By bus") -> dict[str, Any]:
+def transit_board(d: Mapping[str, Any], title: str = "By bus", links: list[dict[str, Any]] | None = None) -> dict[str, Any]:
+    """The trips as rows, then `links` (rows from `row`, e.g. an airport's own page on buses and taxis)."""
     trips = [t for t in d.get("trips") or [] if isinstance(t, Mapping)]
-    today = line(d.get("today"), 10)
+    today = clip(d.get("today"), 10)
     rows = []
     for t in trips:
         legs = [g for g in t.get("legs") or [] if isinstance(g, Mapping)]
@@ -216,30 +242,30 @@ def transit_board(d: Mapping[str, Any], title: str = "By bus") -> dict[str, Any]
         walked = sum(minutes_between(g.get("leave"), g.get("arrive")) for g in walks)
         how = " then ".join(rides) or "walk"
         first = next((g for g in legs if g.get("mode") != "WALK"), None)
-        sub = f"{how} from {line(first.get('from'), 60)}" if first else how
+        sub = f"{how} from {clip(first.get('from'), 60)}" if first else how
         if walked > 15:
             sub += f" · {walked} min on foot"
         elif walks and rides:
             sub += " · a short walk"
         minutes = number(t.get("minutes"))
-        day = line(t.get("day"), 10)
+        day = clip(t.get("day"), 10)
         on = f"{short_day(day)} " if day and today and day != today else ""  # a coach tomorrow says the day
         rows.append(
             row(
-                f"{on}{line(t.get('leave'), 5)} → {line(t.get('arrive'), 5)}",
+                f"{on}{clip(t.get('leave'), 5)} → {clip(t.get('arrive'), 5)}",
                 sub=sub,
                 right=f"{round(minutes)} min" if minutes is not None else None,
             )
         )
-    read = line(d.get("readAt"), 40)
+    read = clip(d.get("readAt"), 40)
     at = (
         f" · read {read[11:16]}" if re.match(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}", read) else ""
     )  # Digitransit's terms: say when it was received
     return board(
         title,
-        what=f"{line(d.get('from'), 60)} to {line(d.get('to'), 60)}{at}",
-        rows=rows,
-        note=line(d.get("note"), 200) or (None if trips else "No bus found for that time. A taxi is the other way."),
+        what=f"{clip(d.get('from'), 60)} to {clip(d.get('to'), 60)}{at}",
+        rows=rows + (links or []),
+        note=clip(d.get("note"), 200) or (None if trips else "No bus found for that time. A taxi is the other way."),
         sources=[d.get("source") or {}],
     )
 
@@ -250,8 +276,8 @@ def ice_board(d: Mapping[str, Any], place: str) -> dict[str, Any]:
     rows = []
     for i, s in enumerate(stations, 1):
         cm, km = number(s.get("cm")), number(s.get("km"))
-        water = line(s.get("water"), 60)
-        name = line(s.get("name"), 60)
+        water = clip(s.get("water"), 60)
+        name = clip(s.get("name"), 60)
         reading = "weak ice, not measurable" if cm == 0 else f"{round(cm)} cm" if cm is not None else ""
         rows.append(
             row(
@@ -266,10 +292,10 @@ def ice_board(d: Mapping[str, Any], place: str) -> dict[str, Any]:
         )
     return board(
         "Ice on lakes and rivers",
-        place=line(place, 40),
-        what=f"The latest measured ice thickness near {line(place, 40)}, nearest first.",
+        place=clip(place, 40),
+        what=f"The latest measured ice thickness near {clip(place, 40)}, nearest first.",
         rows=rows,
-        note=line(d.get("safety"), 300) or None,
+        note=clip(d.get("safety"), 300) or None,
         sources=[d.get("source") or {}],
     )
 
@@ -299,7 +325,7 @@ def ski_board(d: Mapping[str, Any], place: str) -> dict[str, Any]:
     areas = [a for a in d.get("areas") or [] if isinstance(a, Mapping)]
     rows = []
     for i, a in enumerate(areas, 1):
-        name = line(a.get("name"), 60)
+        name = clip(a.get("name"), 60)
         down, lifts, km, nordic = number(a.get("downhillKm")), number(a.get("lifts")), number(a.get("km")), number(a.get("nordicKm"))
         sub = [f"{down:g} km of downhill runs" if down else "", f"{round(lifts)} lift{'s' if lifts != 1 else ''}" if lifts else ""]
         if nordic and nordic >= 5:
@@ -318,8 +344,8 @@ def ski_board(d: Mapping[str, Any], place: str) -> dict[str, Any]:
         )
     return board(
         "Ski areas",
-        place=line(place, 40),
-        what=f"Ski areas near {line(place, 40)}, nearest first: the runs and lifts on the map.",
+        place=clip(place, 40),
+        what=f"Ski areas near {clip(place, 40)}, nearest first: the runs and lifts on the map.",
         rows=rows,
         note="The runs and lifts as mapped, not today's openings. The resort's own page says what is open today.",
         sources=[d.get("source") or {}],
@@ -331,7 +357,7 @@ def busy_board(d: Mapping[str, Any]) -> dict[str, Any]:
     nights, before = number(d.get("nights")), number(d.get("nightsYearBefore"))
     occupancy, price, foreign = number(d.get("occupancy")), number(d.get("price")), number(d.get("foreignShare"))
     month = int(number(d.get("month")) or 0)
-    when = f"{MONTHS[month] if 1 <= month <= 12 else ''} {line(d.get('year'), 4)}".strip()
+    when = f"{MONTHS[month] if 1 <= month <= 12 else ''} {clip(d.get('year'), 4)}".strip()
     chips = [
         f"{occupancy:.0%} of rooms full" if occupancy is not None else "",
         f"about €{price:.0f} a room a night" if price is not None else "",
@@ -347,15 +373,15 @@ def busy_board(d: Mapping[str, Any]) -> dict[str, Any]:
             f"{MONTHS[int(first.get('month') or 0)][:3]} {first.get('year')}",
             f"{MONTHS[int(last.get('month') or 0)][:3]} {last.get('year')}",
         )
-    area = line(d.get("area"), 20)
+    area = clip(d.get("area"), 20)
     return board(
         "How busy",
-        place=line(d.get("municipality"), 60),
+        place=clip(d.get("municipality"), 60),
         what=f"Nights in hotels and other paid stays, {when}.",
         big=(f"{round(nights):,}", "nights") if nights else None,
         chips=[c for c in chips if c],
         spark=spark,
-        note=None if area in ("", "municipality") else f"Published for {line(d.get('municipality'), 60)}, not for the town alone.",
+        note=None if area in ("", "municipality") else f"Published for {clip(d.get('municipality'), 60)}, not for the town alone.",
         sources=[d.get("source") or {}],
     )
 
@@ -366,13 +392,13 @@ def signals_board(d: Mapping[str, Any]) -> dict[str, Any]:
     temp = number(air.get("tempC")) if air else None
     warnings = [w for w in d.get("weatherWarnings") or [] if isinstance(w, Mapping)]
     roads = d.get("roads") if isinstance(d.get("roads"), Mapping) else {}
-    chips = [line(w.get("headline"), 40) for w in warnings[:2]]
+    chips = [clip(w.get("headline"), 40) for w in warnings[:2]]
     for r in (roads.get("routes") or [])[:2] if roads else []:
         if isinstance(r, Mapping) and isinstance(r.get("now"), Mapping):
-            chips.append(f"{line(r.get('key'), 20).capitalize()} road: {line(r['now'].get('word'), 20)}")
+            chips.append(f"{clip(r.get('key'), 20).capitalize()} road: {clip(r['now'].get('word'), 20)}")
     rows, notes = [], []
     for x in d.get("lines") or []:  # "Town centre (Rovakatu): poor at 14:00. ..." -> the place, then what it says
-        text = line(x.get("line"), 300) if isinstance(x, Mapping) else ""
+        text = clip(x.get("line"), 300) if isinstance(x, Mapping) else ""
         head, sep, rest = text.partition(": ")
         if sep and len(head) <= 90:
             rows.append(row(head, sub=rest))
@@ -380,12 +406,12 @@ def signals_board(d: Mapping[str, Any]) -> dict[str, Any]:
             notes.append(text)
     bus = d.get("buses") if isinstance(d.get("buses"), Mapping) else None
     if bus and bus.get("toVillage"):
-        times = ", ".join(line(t, 5) for t in list(bus.get("toVillage") or [])[:3])
-        rows.insert(0, row(f"Bus {line(bus.get('line'), 6)} to Santa Claus Village", sub=f"from {line(bus.get('from'), 60)}", right=times))
+        times = ", ".join(clip(t, 5) for t in list(bus.get("toVillage") or [])[:3])
+        rows.insert(0, row(f"Bus {clip(bus.get('line'), 6)} to Santa Claus Village", sub=f"from {clip(bus.get('from'), 60)}", right=times))
     return board(
         "Roads and weather now",
-        place=line(d.get("place"), 40) or "Rovaniemi",
-        what=line(d.get("localTime"), 40) or None,
+        place=clip(d.get("place"), 40) or "Rovaniemi",
+        what=clip(d.get("localTime"), 40) or None,
         big=(f"{temp:g}°", "at the airport") if temp is not None else None,
         chips=chips,
         rows=rows,
@@ -402,7 +428,7 @@ BOARDS: Final[dict[str, Callable[[Mapping[str, Any]], dict[str, Any]]]] = {"town
 
 
 def first_text(item: Mapping[str, Any], keys: tuple[str, ...], limit: int = 90) -> str:
-    return next((t for k in keys if (t := line(item.get(k), limit))), "")
+    return next((t for k in keys if (t := clip(item.get(k), limit))), "")
 
 
 def auto_board(title: str, data: Mapping[str, Any]) -> dict[str, Any] | None:

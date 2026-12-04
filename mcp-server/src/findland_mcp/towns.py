@@ -42,14 +42,35 @@ MUNICIPALITY_CODES: Final = {
     "Utsjoki": "890",
 }
 
-# Airports with scheduled flights (positions from Wikidata). Enontekiö has winter flights only.
+# Airports with scheduled flights (positions from Wikidata). Enontekiö has winter flights only. `url`: the airport's own
+# page on getting to and from it (buses, taxis), Finavia's, each answered 200 on 4 Dec 2026. Airport buses are not in
+# the national timetable, so this page is the way in. Enontekiö left Finavia for the municipality in 2021 and has none.
+_FINAVIA: Final = "https://www.finavia.fi/en/airports/{}/parking-access"
 AIRPORTS: Final[dict[str, dict[str, Any]]] = {
-    "RVN": {"name": "Rovaniemi Airport", "lat": 66.5617, "lng": 25.8308},
-    "KTT": {"name": "Kittilä Airport", "lat": 67.6986, "lng": 24.8481},
-    "IVL": {"name": "Ivalo Airport", "lat": 68.6108, "lng": 27.4139},
-    "KEM": {"name": "Kemi-Tornio Airport", "lat": 65.7792, "lng": 24.5847},
-    "ENF": {"name": "Enontekiö Airport", "lat": 68.3644, "lng": 23.4275},
-    "KAO": {"name": "Kuusamo Airport", "lat": 65.9903, "lng": 29.2319},
+    "RVN": {"name": "Rovaniemi Airport", "lat": 66.5617, "lng": 25.8308, "url": _FINAVIA.format("rovaniemi")},
+    "KTT": {"name": "Kittilä Airport", "lat": 67.6986, "lng": 24.8481, "url": _FINAVIA.format("kittila")},
+    "IVL": {"name": "Ivalo Airport", "lat": 68.6108, "lng": 27.4139, "url": _FINAVIA.format("ivalo")},
+    "KEM": {"name": "Kemi-Tornio Airport", "lat": 65.7792, "lng": 24.5847, "url": _FINAVIA.format("kemi-tornio")},
+    "ENF": {"name": "Enontekiö Airport", "lat": 68.3644, "lng": 23.4275, "url": None},
+    "KAO": {"name": "Kuusamo Airport", "lat": 65.9903, "lng": 29.2319, "url": _FINAVIA.format("kuusamo")},
+}
+
+# The towns' FMI stations below that report snow depth (snow_aws), by FMI's own names with the plain word in English,
+# checked on 4 Dec 2026. Ivalo, Kemi-Tornio and Enontekiö airports and Luosto send no snow depth.
+FMI_SNOW: Final[dict[str, str]] = {
+    "137190": "Rovaniemi airport",
+    "101990": "Kittilä Pakatti",
+    "102005": "Saariselkä resort",
+    "102047": "Inari Kaamanen",
+    "101932": "Sodankylä Tähtelä",
+    "101851": "Tornio Kaakkuri",
+    "101950": "Kemijärvi airfield",
+    "106435": "Muonio Oustajärvi",
+    "102016": "Kilpisjärvi village centre",
+    "102035": "Utsjoki Kevo",
+    "101959": "Salla village",
+    "101873": "Ranua airfield",
+    "101914": "Pello village",
 }
 
 # Train stations a visitor arrives at, with passenger trains on 4 Dec 2026 (Digitraffic short codes and positions):
@@ -223,7 +244,7 @@ _ALL: Final = (
         aliases=("anar", "anár", "enare"),
         camera=_cam("C1454101", "Road 4 at Uruvaara, looking towards Inari village", 2.2),
         road_weather=12092,
-        fmi_station="102047",  # Kaamanen, 28 km: none closer reports
+        fmi_station="102047",  # Kaamanen, 28 km: none closer reports; temperature and snow
         events=LAPLAND_NORTH,
     ),
     _town(

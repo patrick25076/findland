@@ -29,7 +29,9 @@ from findland_mcp.board import (
     MONTHS,
     auto_board,
     busy_board,
+    clip,
     events_board,
+    events_page_board,
     ice_board,
     nature_board,
     short_day,
@@ -37,14 +39,16 @@ from findland_mcp.board import (
     ski_board,
     transit_board,
 )
+from findland_mcp.board import row as board_row
 from findland_mcp.contracts import Code, Envelope, Kind, Mode, refusal
 from findland_mcp.feeds import Feeds, is_fake
+from findland_mcp.fmi import FMI_SOURCE
 from findland_mcp.limits import Cache, Limiter
 from findland_mcp.log import REQUEST_ID, emit
 from findland_mcp.rank import HELSINKI, Ask, Local, helsinki_time, normalise, rank
 from findland_mcp.receipts import Receipts
 from findland_mcp.townnow import LIVE_SKY, SEEN, FakeLive, Live, Sky, kp_oval, lapland_peak, space_view
-from findland_mcp.towns import TOWNS, fold, town_of
+from findland_mcp.towns import AIRPORTS, FMI_SNOW, REGION, TOWNS, fold, town_of
 from findland_mcp.transit import PLACES, TRANSIT_SOURCE, place_of
 from findland_mcp.upstream import ASSISTANT, CALLER, DEADLINE, Failed, Reply, Upstream, assistant_of, caller_mark
 from findland_mcp.views import (
@@ -190,6 +194,12 @@ class WhatsOnArgs(Args):
     about: str | None = Field(
         default=None, min_length=2, max_length=60, description='Words in the event name, e.g. "christmas", "market" or "concert".'
     )
+    town: str | None = Field(
+        default=None,
+        max_length=60,
+        description="Which town in Finnish Lapland, e.g. Levi or Saariselkä. Default Rovaniemi. Another town gets a link to "
+        "its own events page.",
+    )
 
 
 WHERE: Final = '"centre", "Santa Claus Village", "airport" or "station"'
@@ -282,9 +292,27 @@ class AnyArgs(Args):
 COVERED: Final = frozenset(
     {"find_businesses", "get_door", "request_booking", "get_booking", "cancel_booking", *(v[0] for v in PASS.values())}
 )
-NEVER: Final = frozenset({"findland_pass"})  # payments are not offered (decided 4 Dec)
+NEVER: Final[frozenset[str]] = frozenset()  # none today: findland_pass is read-only (checks a code, or says what the pass is)
 TOOL_NAME: Final = re.compile(r"^[a-z][a-z0-9_]{1,63}$")
 MAX_ARGS: Final = 16_000
+# A pass code (the `pass` argument) goes to the app as given, and is never logged nor kept in an answer: wherever the
+# app echoes it, it is taken out, and these fields of an answer are dropped.
+CODE_FIELDS: Final[dict[str, tuple[str, ...]]] = {"findland_pass": ("code",)}
+MIN_CODE: Final = 4  # a shorter "code" is not a secret, and taking it out would garble the answer
+
+
+def without_code(value: Any, code: str, drop: tuple[str, ...] = ()) -> Any:
+    """An app answer with a pass code taken out of every text, quoted or not, and the `drop` fields left out. The app
+    echoes at most the code's first 20 characters."""
+    if isinstance(value, Mapping):
+        return {k: without_code(v, code, drop) for k, v in value.items() if k not in drop}
+    if isinstance(value, list):
+        return [without_code(v, code, drop) for v in value]
+    if isinstance(value, str):
+        for c in (code, code[:20]):  # the whole code first, so no tail of it is left
+            if len(c) >= MIN_CODE:
+                value = re.sub(rf'\s*"?{re.escape(c)}"?', "", value)
+    return value
 
 
 def forwardable(t: Mapping[str, Any]) -> dict[str, Any] | None:
@@ -665,7 +693,8 @@ TOOLS: Final[dict[str, ToolDef]] = {
             "whats_on",
             "What's on in Rovaniemi",
             "Events in Rovaniemi on the coming days: concerts, markets, Christmas events, sports, from Visit Rovaniemi's "
-            f"calendar. Names, dates, places and a link to each event's page. {QUESTION}",
+            "calendar. Names, dates, places and a link to each event's page. For another Lapland town (town, e.g. Levi), "
+            f"a link to that town's own events page: only Visit Rovaniemi's calendar is read. {QUESTION}",
             WhatsOnArgs,
             "read",
             "board",
@@ -960,15 +989,18 @@ class FindLand:
             return self._refused("now", Code.INPUT_INVALID, rid, field="place", hint=hint)
         if self.live is None:
             return self._refused("now", Code.UPSTREAM_UNAVAILABLE, rid)
-        home = town is None or town.key == "rovaniemi"  # FMI's snow sensor is the Rovaniemi airport one
-        ground = asyncio.create_task(self.feeds.ground.now()) if self.feeds.ground is not None and home else None
+        fmisid = (town or TOWNS["rovaniemi"]).fmi_station or ""
+        station = FMI_SNOW.get(fmisid)  # the town's own FMI station, when it has a snow sensor
+        ground = asyncio.create_task(self.feeds.ground.snow(fmisid, station)) if self.feeds.ground is not None and station else None
         d = await self.live.now(town)
         if len(d["missing"]) == 3:
             if ground is not None:
                 ground.cancel()
             return self._refused("now", Code.UPSTREAM_UNAVAILABLE, rid)
-        if ground is not None and (g := await ground) and g.get("snow"):
-            d = {**d, "snow": g["snow"], "snowSource": g["source"]}
+        if ground is not None and (snow := await ground):
+            source = {**FMI_SOURCE, "name": f"{FMI_SOURCE['name']}, snow at {snow['station']}"}
+            summary = f"{str(d['summary']).rstrip('.')}; {snow['cm']} cm of snow at {snow['station']}."
+            d = {**d, "snow": snow, "snowSource": source, "summary": summary}
         mode: Mode = "fixture" if isinstance(self.live, FakeLive) else "live"
         return Envelope(ok=True, type="now", mode=mode, say=d["summary"], data=d, request_id=rid)
 
@@ -982,6 +1014,15 @@ class FindLand:
 
     async def whats_on(self, a: WhatsOnArgs, rid: str) -> Envelope:
         feed = self.feeds.events
+        town = town_of(a.town) if a.town else None
+        if a.town and town is None:
+            hint = f"Fix town and call again. town: a town in Finnish Lapland, one of {TOWN_NAMES}."
+            return self._refused("board", Code.INPUT_INVALID, rid, field="town", hint=hint)
+        if town is not None and town.key != "rovaniemi":  # their calendars have no open licence: a link, nothing read
+            page = town.events or REGION
+            say = f"{clip(town.name, 40)}'s events are listed on {clip(page['name'], 80)}. FindLand reads only Visit Rovaniemi's calendar for now."
+            told = {"place": town.name, "events": [], "page": page}
+            return self._board(feed, say, {**told, "board": events_page_board(town.name, page)}, rid)
         if feed is None:
             return self._refused("board", Code.UPSTREAM_UNAVAILABLE, rid)
         try:
@@ -1150,20 +1191,27 @@ class FindLand:
             return self._refused("board", Code.UPSTREAM_UNAVAILABLE, rid)
         trips = [t for t in d.get("trips") or [] if isinstance(t, Mapping)]
         today = self._today().isoformat()
+        links: list[dict[str, Any]] = []
         if trips:
             t0 = trips[0]
             day = f"{short_day(t0.get('day'))} " if t0.get("day") and t0.get("day") != today else ""
             say = f"Next from {origin['name']} to {destination['name']}: leave {day}{line(t0.get('leave'), 5)}, arrive {line(t0.get('arrive'), 5)}."
         else:
             by_air = "airport" in f"{origin['name']} {destination['name']}".lower()
-            other = (
-                "The airport bus meets the flights (see the airport's own page), or a taxi."
-                if by_air
-                else "Check Matkahuolto and VR, or a taxi."
-            )
+            # Airport buses are not in the national timetable: the airport's own page on buses and taxis. Never a time.
+            port = next((p for end in (origin, destination) for p in AIRPORTS.values() if p["name"] == end["name"] and p.get("url")), None)
+            if port is not None:
+                title = f"Buses and taxis at {port['name']}"
+                links = [board_row(title, sub="The airport's own page", url=port["url"])]
+                other = f"Airport buses are not in those timetables. {clip(title, 80)}: {port['url']}"
+                d = {**d, "note": "Airport buses are not in the national timetable. The airport's own page lists buses and taxis."}
+            elif by_air:
+                other = "The airport bus meets the flights (see the airport's own page), or a taxi."
+            else:
+                other = "Check Matkahuolto and VR, or a taxi."
             say = f"No coach or train found from {origin['name']} to {destination['name']} in the timetables for the next day. {other}"
         d = {**d, "today": today, "readAt": self.clock().astimezone(HELSINKI).isoformat(timespec="minutes")}
-        return self._board(feed, say, {**d, "board": transit_board(d, "Coach and train")}, rid)
+        return self._board(feed, say, {**d, "board": transit_board(d, "Coach and train", links)}, rid)
 
     async def ice_near(self, a: IceArgs, rid: str) -> Envelope:
         feed = self.feeds.ice
@@ -1258,7 +1306,11 @@ class FindLand:
     async def forward(self, name: str, a: Args, rid: str) -> Envelope:
         write = not self.extra.get(name, {}).get("read_only", True)  # a write is sent once, never retried
         card: Kind = EXTRA_CARDS.get(name, "board")
-        got = await self.upstream.call(name, a.model_dump(exclude_none=True), write=write)  # `pass` goes as given, never kept
+        given = a.model_dump(exclude_none=True)
+        got = await self.upstream.call(name, given, write=write)  # `pass` goes as given, never kept
+        code = given.get("pass")
+        if isinstance(got, Reply) and (isinstance(code, str) or name in CODE_FIELDS):
+            got = replace(got, data=without_code(got.data, str(code or ""), CODE_FIELDS.get(name, ())), text="")
         if isinstance(got, Failed) or got.is_error:
             return self._failed(got, card, rid, tool=name)
         data = dict(got.data)
@@ -1673,6 +1725,8 @@ def pass_sentence(name: str, d: Mapping[str, Any]) -> str:
         v = d.get(key)
         if isinstance(v, str) and v.strip():
             return line(v, 400)
+    if name == "findland_pass":
+        return line(d.get("note"), 300) or "The Findland Pass: what it is and where to get it."
     if name == "get_there":
         return trip_sentence(d)
     if name == "plan_weekend":

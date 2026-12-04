@@ -131,3 +131,52 @@ def test_the_roads_sentence_carries_the_forecast_not_only_the_calm_part() -> Non
 async def test_a_coach_between_the_same_place_is_refused_with_the_airport_hint() -> None:
     env = await app().call("coach_route", {"origin": "Kittilä", "destination": "Levi"})
     assert env.refusal is not None and env.refusal.code == Code.INPUT_INVALID and "Kittilä airport" in env.refusal.next_step.hint
+
+
+async def test_whats_on_elsewhere_links_the_towns_own_page_and_reads_nothing() -> None:
+    class Never:
+        async def upcoming(self, *args: Any) -> dict[str, Any] | None:
+            raise AssertionError("no calendar but Visit Rovaniemi's is read")
+
+    f = app(Feeds(events=Never()))
+    levi = await f.call("whats_on", {"town": "Levi"})
+    assert levi.ok and levi.type == "board"
+    assert levi.say == "Levi's events are listed on Levi. FindLand reads only Visit Rovaniemi's calendar for now."
+    rows = data(levi)["board"]["rows"]
+    assert len(rows) == 1 and rows[0]["url"] == "https://www.levi.fi/en/events/"
+    posio = await f.call("whats_on", {"town": "Posio"})  # no page of its own: the region's
+    assert data(posio)["board"]["rows"][0]["url"] == "https://www.tapahtumienlappi.fi/fi-FI" and "Tapahtumien Lappi" in posio.say
+    oslo = await f.call("whats_on", {"town": "Oslo"})
+    assert oslo.refusal is not None and oslo.refusal.code == Code.INPUT_INVALID and "town" in oslo.refusal.next_step.hint
+    home = await app().call("whats_on", {"town": "Rovaniemi"})
+    assert home.ok and data(home)["board"]["big"] is not None  # Rovaniemi still reads Visit Rovaniemi
+
+
+async def test_every_town_with_a_snow_sensor_shows_its_own_snow_and_station() -> None:
+    levi = await app().call("town_now", {"place": "Levi"})
+    assert data(levi)["snow"] == {"cm": 17, "station": "Kittilä Pakatti", "at": "2026-12-04T14:30:00Z"}
+    assert levi.say.endswith("; 17 cm of snow at Kittilä Pakatti.") and data(levi)["summary"] == levi.say
+    assert data(levi)["snowSource"]["name"] == "Finnish Meteorological Institute, snow at Kittilä Pakatti"
+    home = await app().call("town_now", {})
+    assert data(home)["snow"]["station"] == "Rovaniemi airport" and "18 cm of snow at Rovaniemi airport" in home.say
+    ivalo = await app().call("town_now", {"place": "Ivalo"})  # its airport station has no snow sensor
+    assert ivalo.ok and "snow" not in data(ivalo) and "snow" not in ivalo.say
+
+
+async def test_no_coach_to_or_from_an_airport_gives_the_airports_own_page_never_a_time() -> None:
+    from findland_mcp.coaches import COACH_SOURCE
+
+    class NoTrips:
+        async def route(self, origin: dict[str, Any], destination: dict[str, Any], when: datetime) -> dict[str, Any] | None:
+            return {"from": origin["name"], "to": destination["name"], "trips": [], "source": COACH_SOURCE}
+
+    f = app(Feeds(coaches=NoTrips()))
+    env = await f.call("coach_route", {"origin": "Kittilä airport", "destination": "Levi"})
+    page = "https://www.finavia.fi/en/airports/kittila/parking-access"
+    assert env.ok and env.say.endswith(f"Airport buses are not in those timetables. Buses and taxis at Kittilä Airport: {page}")
+    rows = data(env)["board"]["rows"]
+    assert [(r["title"], r["url"]) for r in rows] == [("Buses and taxis at Kittilä Airport", page)] and rows[0]["right"] is None
+    towns = await f.call("coach_route", {"origin": "Rovaniemi", "destination": "Levi"})
+    assert towns.ok and data(towns)["board"]["rows"] == [] and "Matkahuolto" in towns.say
+    hetta = await f.call("coach_route", {"origin": "Enontekiö airport", "destination": "Kilpisjärvi"})  # no page known
+    assert hetta.ok and data(hetta)["board"]["rows"] == [] and "airport bus" in hetta.say

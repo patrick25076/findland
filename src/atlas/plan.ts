@@ -588,7 +588,7 @@ export async function planWeekend(input: PlanArgs, deps: Partial<PlanDeps> = {})
     if (party) {
       const kidTickets = party.tickets.filter((t) => t.ticket !== bt!.tickets.find((x) => x.id === bt!.adultId)?.title);
       if (kidTickets.length > 0) notes.push(`Child tickets as the operator's booking system states them for ${w.date}: ${kidTickets.map((t) => `${t.ticket} ${t.eachEur} euro`).join(", ")}. A ticket age is not a promise that the tour suits the child: ask the operator (ask_business) about age limits.`);
-      if (party.noTicketForAges.length > 0) notes.push(`No ticket on the operator's booking page covers age ${party.noTicketForAges.join(", ")} (it sells: ${party.ticketTypes.join(", ")}). The tour may have an age limit: ask before you book. The adult price is used for that child.`);
+      if (party.noTicketForAges.length > 0) notes.unshift(`No ticket on the operator's booking page covers age ${party.noTicketForAges.join(", ")} (it sells: ${party.ticketTypes.join(", ")}). The tour may not take a child that young: ask the operator before you book. The total leaves that child out.`);
     } else if (kids.length > 0) notes.push(`Age limits and child prices were not checked for children aged ${kids.join(", ")}: ask the operator (ask_business) before you book. The total uses the adult price for everyone.`);
     if (c.kind === "snowmobile") notes.push("Who may drive a snowmobile (age, driving licence) was not checked: ask the operator.");
     notes.push("Pickup place and what clothing is lent were not checked: ask_business answers from the operator's own site.");

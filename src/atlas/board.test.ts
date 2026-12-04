@@ -143,6 +143,7 @@ test("child prices: the tickets and prices the operator's booking system states,
   assert.equal(partyPrice(t, "2026-12-06", 3, [4]), null, "no price on a day with nothing on sale");
   const noInfants = { ...t, tickets: t.tickets.filter((x) => x.type !== "INFANT") };
   assert.deepEqual(partyPrice(noInfants, "2026-12-05", 3, [1])!.noTicketForAges, [1]);
+  assert.equal(partyPrice(noInfants, "2026-12-05", 3, [1])!.totalEur, 130, "a baby with no ticket is never priced as an adult");
 
   const board: Board = { v: 1, tours: { [boardKey(husky.doorId, husky.productId)]: t } };
   const out = await planWeekend(

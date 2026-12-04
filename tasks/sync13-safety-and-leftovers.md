@@ -1,0 +1,20 @@
+owner: Ioan's agent (sync13)
+status: done
+folders: mcp-server/ (tools.py, board.py, fmi.py, sights.py, townnow.py, towns.py, fixtures.py, README.md, tests);
+  src/ (at Ioan's request, see tasks/NOTE-for-patrick-safety-fixes.md): recommend/score.ts, atlas/board.ts, atlas/plan.ts,
+  app/copy, spot/tool.ts, aurora/tool.ts, recommend/eat.ts, app/api/mcp/tools.ts, prices/outlook.ts, compare/answer.ts,
+  app/api/mcp/route.ts
+on the demo path: yes
+
+## What
+- App (Patrick's code, his note lists each change): children's safety in recommend and plan; /copy shows only the
+  matched facts; aurora_spot capped at 120 km; aurora_outlook says when MET Norway disagrees; holiday hours; a town
+  search returns only that town; price_outlook names the tour and the Christmas price; compare flags a price read
+  on another tour's page; logging never turns an answer into an error.
+- Connector: whats_on links to another town's own events page; snow depth for every town with a sensor; airport
+  trips with no timetable link to Finavia's page; Santa Park position from OpenStreetMap; Wikidata at most 2 at
+  once and Retry-After honoured; FMI budget; readable train names; cut text ends with "…"; findland_pass offered,
+  its code never logged or kept.
+
+## Result
+Connector make check (399). App: pnpm check, all app tests 402 of 404 (the two old stale tests).

@@ -241,6 +241,14 @@ export function outlookFor(o: PriceOffer, date?: string) {
     }
     if (spanMonths < 9) advice += ` The readings cover only ${spanMonths} months, less than one full year, so they say little about other seasons.`;
     if (season) advice += ` ${facts.find((f) => f.includes("Christmas and New Year period"))}`;
+    // Name the tour first, and around Christmas say the higher price, so a one-line answer never quotes the usual
+    // price for a day the operator charges more.
+    const used = (date && /^\d{4}-\d{2}-\d{2}/.test(date) ? date : new Date().toISOString()).slice(0, 10);
+    const [um, ud] = [Number(used.slice(5, 7)), Number(used.slice(8, 10))];
+    if (season && ((um === 12 && ud >= 1) || (um === 1 && ud <= 10))) {
+      advice = `Around Christmas and New Year the operator's page lists ${eur(season.christmasPrice)} ${o.priceMeans}, not the usual ${eur(season.usualPrice)} (christmasEvidence has the exact dates). ${advice}`;
+    }
+    advice = `${o.product} (${o.business}): ${advice}`;
     advice = advice.replace(/\s+/g, " ").trim();
   }
 

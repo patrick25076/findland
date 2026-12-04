@@ -107,6 +107,9 @@ const defaults: SpotDeps = { now: () => Date.now(), load: loadAurora, weather: s
 const within = <T,>(work: Promise<T>, ms: number): Promise<T | null> =>
   Promise.race([work.catch(() => null), new Promise<null>((resolve) => setTimeout(() => resolve(null), ms).unref?.())]);
 
+/** Farther than this in a straight line, a dark spot is not a plan for tonight. */
+const MAX_SPOT_KM = 120;
+
 export async function auroraSpot(input: SpotArgs, hint?: LocationHint, deps: Partial<SpotDeps> = {}) {
   const d = { ...defaults, ...deps };
   const nowMs = d.now();
@@ -152,8 +155,11 @@ export async function auroraSpot(input: SpotArgs, hint?: LocationHint, deps: Par
       return { p, t, b, walkable, minutes, close, pre: 0.5 * (darkScore(b) / 100) + 0.15 * viewOf(p).score + 0.35 * close };
     })
     .sort((a, b) => b.pre - a.pre);
+  // The dark spots cover the Rovaniemi area. A spot more than MAX_SPOT_KM away is never a plan for tonight.
+  const reachable = first.filter((c) => c.t.km <= MAX_SPOT_KM);
+  const nearestFar = reachable.length === 0 ? [...first].sort((a, b) => a.t.km - b.t.km)[0] : undefined;
   const spread: typeof first = [];
-  for (const c of first) if (spread.length < 8 && !spread.some((s) => km(s.p, c.p) < 2.5)) spread.push(c);
+  for (const c of reachable) if (spread.length < 8 && !spread.some((s) => km(s.p, c.p) < 2.5)) spread.push(c);
 
   // 3. Cloud at each candidate's own coordinates, all at once, no longer than 7 seconds
   const weathers = await Promise.all(spread.map((c) => within(d.weather(c.p.lat, c.p.lng), 7000)));
@@ -241,7 +247,10 @@ export async function auroraSpot(input: SpotArgs, hint?: LocationHint, deps: Par
     const travelMs = (hasCar === false && !c.walkable ? c.t.taxi.minutes + 10 : c.walkable && hasCar !== true ? c.t.walk!.minutes : c.t.car.minutes) * 60_000;
     return Math.floor(Math.max(nowMs, start - travelMs) / 300_000) * 300_000;
   };
-  if (!lead) {
+  if (!lead && nearestFar) {
+    verdict = "uncertain";
+    headline = `FindLand's dark sky spots cover the Rovaniemi area for now. The nearest, ${nearestFar.p.name}, is ${nearestFar.t.km} km from ${where.label}: too far for tonight. Where you are, walk 10 to 15 minutes away from street lights and look north.${chance === "unknown" ? "" : ` Aurora activity ${tonightWord} is ${chance}.`}`;
+  } else if (!lead) {
     verdict = "uncertain";
     headline = "No place could be ranked: the place data did not load.";
   } else if (lead.disagree && !allClosed) {

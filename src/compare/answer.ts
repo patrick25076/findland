@@ -52,6 +52,26 @@ async function bookable(rows: CompareRow[], canBook?: CanBook): Promise<Map<stri
   return out;
 }
 
+// A price read on a page whose address names another kind of tour (a husky price page for a northern lights tour)
+// may not be this tour's price: it stays on the row with a note, and is left out of the cheapest and the median.
+const PAGE_KIND: Record<string, RegExp> = {
+  "husky safari": /husk|sled[- ]?dog|dog[- ]?sled/i,
+  "northern lights tour": /aurora|northern[- ]?lights|revontul/i,
+  "reindeer farm": /reindeer|poro/i,
+  sauna: /sauna/i,
+  other: /snowmobil|transfer|airport|ice[- ]?fishing|ski/i,
+};
+function priceFromOtherTour(kind: string, url: string | undefined): boolean {
+  let path = "";
+  try {
+    path = url ? new URL(url).pathname : "";
+  } catch {
+    return false;
+  }
+  if (!path || path === "/" || PAGE_KIND[kind]?.test(path)) return false;
+  return Object.entries(PAGE_KIND).some(([k, re]) => k !== kind && re.test(path));
+}
+
 export async function compareOffers(input: z.infer<typeof CompareInput>, canBook?: CanBook) {
   const kind = kindFor(input.kind);
   const kinds = COMPARE_KINDS.map((k) => k.kind);
@@ -66,7 +86,8 @@ export async function compareOffers(input: z.infer<typeof CompareInput>, canBook
   // rank1: the team's demo businesses are left out unless stage calls are on.
   const tableRows = await realOnlyNow(table.rows, (r) => r.doorId);
   const can = await bookable(tableRows, canBook);
-  const priced = tableRows.filter((r) => r.priceAdultEur !== undefined);
+  const otherTour = (r: (typeof tableRows)[number]) => priceFromOtherTour(kind.kind, r.price?.source ?? r.offer.source);
+  const priced = tableRows.filter((r) => r.priceAdultEur !== undefined && !otherTour(r));
   const prices = priced.map((r) => r.priceAdultEur!);
   const cheapest = priced[0];
   const rows = tableRows.map((r) => ({
@@ -78,6 +99,7 @@ export async function compareOffers(input: z.infer<typeof CompareInput>, canBook
     priceAdultEur: r.priceAdultEur,
     priceSource: r.price?.source ?? r.offer.source,
     priceQuote: r.price?.quote,
+    priceCheck: otherTour(r) ? "This price was read on a page about another kind of tour. Confirm it on their own site before you rely on it." : undefined,
     duration: cell(r.duration),
     groupSize: cell(r.groupSize),
     included: cell(r.included),

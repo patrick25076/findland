@@ -3,7 +3,7 @@ import type { Booking, BookingStatus } from "@/contracts/booking";
 import { BookingRequestSchema } from "@/contracts/booking-request";
 import { DoorSchema, type Door, type Weekday } from "@/contracts/door";
 import { lapDoorById } from "@/lapland/files";
-import { laplandTown } from "@/lapland/towns";
+import { isRovaniemi, laplandTown, laplandTownInText } from "@/lapland/towns";
 import type { AnswerReader } from "@/contracts/answer-reader";
 import type { OwnerChannel } from "@/contracts/owner-channel";
 import type { Store } from "@/contracts/store";
@@ -323,7 +323,13 @@ export async function findBusinesses(input: z.infer<typeof FindInput>, s = defau
   // ("restaurant") would drop all of them: they are ranked by the words and the kind instead.
   const isLapland = (f: (typeof everyone)[number]) => Boolean(laplandTown(f.door.town));
   const keptRov = new Set(tagged.keep(everyone.filter((f) => !isLapland(f))).map((f) => f.door.id));
-  const kept = everyone.filter((f) => (isLapland(f) ? true : keptRov.has(f.door.id)));
+  // With a town asked for, only businesses in that town ("Paris" never brings back Ranua or a business in France).
+  const flat = (t: string | undefined) => (t ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().split(",")[0].trim();
+  const askedTown = input.town ? flat(input.town) : "";
+  const askedLap = input.town ? (laplandTown(input.town) ?? laplandTownInText(input.town))?.key : undefined;
+  const inTown = (f: (typeof everyone)[number]) =>
+    !askedTown || flat(f.door.town) === askedTown || (askedLap !== undefined && laplandTown(f.door.town)?.key === askedLap) || (isRovaniemi(input.town) && isRovaniemi(f.door.town));
+  const kept = everyone.filter((f) => inTown(f) && (isLapland(f) ? true : keptRov.has(f.door.id)));
 
   // The stage switch is read once, and only when one of the team's demo businesses is in the list.
   const stageOn = kept.some((f) => isOurs(f.door)) ? await stageCallsOn(cacheOf(s)) : false;

@@ -35,9 +35,19 @@ def test_trains_show_the_next_arrivals_with_their_delay_and_skip_arrived_or_canc
         {**train(25, "2026-12-04T18:23:00.000Z"), "cancelled": True},
     ]
     assert trains_view(raw) == [
-        {"train": "IC 35", "from": "Helsinki", "at": "14:41", "expected": "14:41", "late_minutes": 0, "on": "2026-12-04"},
-        {"train": "IC 23", "from": "Helsinki", "at": "16:46", "expected": "16:52", "late_minutes": 6, "on": "2026-12-04"},
+        {"train": "InterCity 35", "from": "Helsinki", "at": "14:41", "expected": "14:41", "late_minutes": 0, "on": "2026-12-04"},
+        {"train": "InterCity 23", "from": "Helsinki", "at": "16:46", "expected": "16:52", "late_minutes": 6, "on": "2026-12-04"},
     ]
+
+
+def test_train_codes_read_as_words() -> None:
+    from findland_mcp.townnow import train_label
+
+    assert train_label("PYO", 269) == "Night train 269" and train_label("P", 265) == "Night train 265"
+    assert train_label("IC", 35) == "InterCity 35" and train_label("S", 35) == "Pendolino 35" and train_label("H", 35) == "Train 35"
+    assert train_label("HDM", 7) == "Train 7" and train_label(None, 7) == "Train 7"
+    here = {"stationShortCode": "ROI", "type": "ARRIVAL", "scheduledTime": "2026-12-04T07:00:00Z"}
+    assert trains_view([{"trainType": "PYO", "trainNumber": 269, "timeTableRows": [here]}])[0]["train"] == "Night train 269"
 
 
 async def test_a_feed_that_is_down_is_named_in_missing_and_the_rest_still_shows() -> None:
@@ -59,7 +69,7 @@ async def test_town_now_has_its_card_and_says_the_day_in_one_line() -> None:
     env = await FindLand(FakeUpstream(), live=FakeLive()).call("town_now", {})
     assert env.ok and env.type == "now" and env.mode == "fixture"
     assert env.say.startswith("Rovaniemi, 11:00; -10.2 °C; daylight 10:")
-    assert "next train in: IC 35 at 14:41, on time" in env.say
+    assert "next train in: InterCity 35 at 14:41, on time" in env.say
     other = await FindLand(FakeUpstream(), live=FakeLive()).call("town_now", {"place": "Helsinki"})
     assert not other.ok and other.refusal is not None and other.refusal.code == "INPUT_INVALID"
 

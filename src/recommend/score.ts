@@ -125,10 +125,18 @@ export function hardFilters(c: Candidate, t: Traveller | undefined, ctx: Context
   if (c.availability?.status === "full") {
     out.push({ reason: `No places on ${c.availability.date} for ${partySize(t)} people, read from the operator's own calendar.`, sourceUrl: c.availability.sourceUrl, readAt: c.availability.readAt });
   }
-  if (young !== undefined && f.minimumAge && aboutThisKind(f.minimumAge, c.kind) && f.minimumAge.value > young) {
-    out.push({ reason: `Minimum age ${f.minimumAge.value}, your youngest is ${young}.`, sourceUrl: f.minimumAge.sourceUrl, readAt: f.minimumAge.readAt });
-  } else if (young !== undefined && young < 7 && f.smallChildren?.value === "no" && aboutThisKind(f.smallChildren, c.kind)) {
+  // Children's safety: for a baby or toddler (under 3), an age limit on any of the business's pages removes the
+  // tour, unless the sentence is about who may drive. Better to miss a tour than to send a baby on one that does
+  // not take them. For older children the limit must be about this kind of tour, as before.
+  const anyPage = (x: Sourced<unknown>) => young !== undefined && young < 3 && !/\bdriv/i.test(x.evidence ?? "");
+  if (young !== undefined && f.minimumAge && f.minimumAge.value > young && (aboutThisKind(f.minimumAge, c.kind) || anyPage(f.minimumAge))) {
+    const maybe = aboutThisKind(f.minimumAge, c.kind) ? "" : " (stated on one of their pages)";
+    out.push({ reason: `Minimum age ${f.minimumAge.value}${maybe}, your youngest is ${young}.`, sourceUrl: f.minimumAge.sourceUrl, readAt: f.minimumAge.readAt });
+  } else if (young !== undefined && young < 7 && f.smallChildren?.value === "no" && (aboutThisKind(f.smallChildren, c.kind) || anyPage(f.smallChildren))) {
     out.push({ reason: `Their pages say it does not suit small children, your youngest is ${young}.`, sourceUrl: f.smallChildren.sourceUrl, readAt: f.smallChildren.readAt });
+  } else if (young !== undefined && young < 3 && c.kind === "snowmobile" && f.smallChildren?.value !== "yes" && !(f.minimumAge && f.minimumAge.value <= young)) {
+    // A baby or toddler on a snowmobile safari only when the operator itself says small children come along.
+    out.push({ reason: `Their pages do not say a child of ${young} can come on a snowmobile safari. Ask the operator first.`, sourceUrl: c.sourceUrl, readAt: c.readAt });
   }
   if (f.season && f.season.value !== "all year" && (f.season.value === "winter") !== winter) {
     out.push({ reason: `Runs in ${f.season.value} only, and ${when} is in ${winter ? "winter" : "summer"}.`, sourceUrl: f.season.sourceUrl, readAt: f.season.readAt });
@@ -275,7 +283,8 @@ export function fitOf(c: Candidate, t: Traveller | undefined, ctx: Context): { v
     add("children", 0.2, 0.25, `One of their pages states an age limit that your youngest (${young}) does not meet. It may be about another tour.`, limit);
   } else if (young !== undefined) {
     if (young < 7) {
-      if (f.smallChildren?.value === "yes") add("children", 1, 0.25, `Their pages say it suits small children, your youngest is ${young}.`, f.smallChildren);
+      if (f.smallChildren?.value === "yes" && (aboutThisKind(f.smallChildren, c.kind) || young >= 3)) add("children", 1, 0.25, `Their pages say it suits small children, your youngest is ${young}.`, f.smallChildren);
+      else if (f.smallChildren?.value === "yes") add("children", 0.5, 0.25, `One of their pages says small children are welcome, your youngest is ${young}. It may be about another tour: ask first.`, f.smallChildren);
       else if (FAMILY_TITLE.test(c.title)) add("children", 0.9, 0.25, `The tour's name says it is made for families or is short, your youngest is ${young}.`);
       else if (mins !== null && mins > 240) add("children", 0.2, 0.25, `${hours} is long for a child of ${young}.`);
       else if (mins !== null && mins <= 120) add("children", 0.7, 0.25, `${hours} is short enough for a child of ${young}. Their pages do not say whether small children can come.`);

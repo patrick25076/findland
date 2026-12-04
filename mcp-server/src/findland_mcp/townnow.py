@@ -37,6 +37,12 @@ SOURCE: Final = {"name": "Fintraffic Digitraffic", "url": "https://www.digitraff
 # Where a train starts, for the line "from Helsinki". Other stations show their code.
 STATIONS: Final = {"HKI": "Helsinki", "PSL": "Pasila", "TPE": "Tampere", "TKU": "Turku", "OL": "Oulu", "KEM": "Kemi", "KOK": "Kokkola"}
 MAX_BODY: Final = 2_000_000
+# Fintraffic's train types as a traveller says them: "PYO 269" is "Night train 269". Any other type is "Train 35".
+TRAIN_KINDS: Final = {"PYO": "Night train", "P": "Night train", "IC": "InterCity", "S": "Pendolino", "H": "Train"}
+
+
+def train_label(kind: object, number: object) -> str:
+    return f"{TRAIN_KINDS.get(str(kind or '').strip(), 'Train')} {str(number or '').strip()}".strip()
 
 
 def daylight(day: date, lat: float = LAT, lng: float = LNG) -> dict[str, Any]:
@@ -87,7 +93,7 @@ def trains_view(raw: object, code: str = "ROI") -> list[dict[str, Any]]:
         late = here.get("differenceInMinutes")
         out.append(
             {
-                "train": f"{t.get('trainType', '')} {t.get('trainNumber', '')}".strip(),
+                "train": train_label(t.get("trainType"), t.get("trainNumber")),
                 "from": STATIONS.get(start, start) or None,
                 "at": clock(here.get("scheduledTime")),
                 "expected": clock(here.get("liveEstimateTime") or here.get("scheduledTime")),
@@ -311,9 +317,9 @@ class FakeLive:
 
     async def now(self, town: Town | None = None) -> dict[str, Any]:
         trains = [
-            {"train": "IC 35", "from": "Helsinki", "at": "14:41", "expected": "14:41", "late_minutes": 0},
-            {"train": "IC 23", "from": "Helsinki", "at": "16:46", "expected": "16:52", "late_minutes": 6},
-            {"train": "IC 25", "from": "Helsinki", "at": "20:23", "expected": "20:23", "late_minutes": 0},
+            {"train": "InterCity 35", "from": "Helsinki", "at": "14:41", "expected": "14:41", "late_minutes": 0},
+            {"train": "InterCity 23", "from": "Helsinki", "at": "16:46", "expected": "16:52", "late_minutes": 6},
+            {"train": "InterCity 25", "from": "Helsinki", "at": "20:23", "expected": "20:23", "late_minutes": 0},
         ]
         camera = {"name": CAMERA["name"], "image": f"{CAMERA_IMAGE}?t=202612040852", "at": "10:52"}
         road = {"air_c": -10.2, "road_c": -8.9, "wind_ms": 0.8, "at": "10:55"}

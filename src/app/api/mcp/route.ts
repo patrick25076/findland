@@ -83,7 +83,8 @@ function run<I>(tool: string, fn: (input: I) => Promise<object>) {
       // safe1: limits per caller, text lengths and past dates, checked before the tool runs.
       // sec1: text from outside pages is cleaned and labelled before any answer leaves (src/safety/untrusted.ts).
       const out = guardAnswer((await refusalFor(tool, input)) ?? (await fn(passAdded.has(tool) ? withoutPass(input) : input)));
-      await logToolCall(s, tool, forLog(input), Date.now() - t0, !("error" in out));
+      // The log is best effort: a log store that fails never turns an answer (or a booking) into an error.
+      await logToolCall(s, tool, forLog(input), Date.now() - t0, !("error" in out)).catch((e: unknown) => console.log(`mcp log ${tool} failed: ${String(e)}`.slice(0, 200)));
       return {
         // A notice leads the text, so an assistant that reads only the text says it first.
         content: [{ type: "text" as const, text: `${"notice" in out && out.notice ? `${String(out.notice)}\n\n` : ""}${JSON.stringify(out, null, 2)}` }],
@@ -91,7 +92,7 @@ function run<I>(tool: string, fn: (input: I) => Promise<object>) {
         isError: "error" in out,
       };
     } catch (e) {
-      await logToolCall(s, tool, forLog(input), Date.now() - t0, false);
+      await logToolCall(s, tool, forLog(input), Date.now() - t0, false).catch(() => {});
       // sec1: the reason stays in our log. A caller gets a plain sentence, never an internal address or a stack.
       console.log(`mcp ${tool} failed: ${e instanceof Error ? e.message : String(e)}`.slice(0, 500));
       const text = "Something went wrong on our side and this call gave no answer. Try again in a moment. Nothing is wrong with the request itself.";

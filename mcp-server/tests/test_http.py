@@ -61,6 +61,7 @@ async def test_tools_cards_and_a_call_over_streamable_http() -> None:
             "town_busy",
             "local_events",  # the app's newer read-only tool, offered as it is
             "book_for_me",  # the app's newer write, offered with its own hints
+            "findland_pass",  # read-only: checks a pass code, or says what the pass is
         ]
         resources = (await c.list_resources()).resources
         assert {str(r.uri) for r in resources} == {

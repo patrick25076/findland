@@ -170,14 +170,16 @@ class FakeUpstream:
         return self._mode
 
     async def list_tools(self) -> list[dict[str, Any]] | None:
-        """The app's list as the fake knows it: a newer read-only tool, a newer write, and the payment pass never offered."""
+        """The app's list as the fake knows it: a newer read-only tool, a newer write, the pass check, and get_door
+        (which this server covers itself)."""
         return [
             {"name": "local_events", "title": "What's on", "description": "Events in town this week.", "annotations": {"readOnlyHint": True},
              "inputSchema": {"type": "object", "properties": {"days": {"type": "integer"}}}},
             {"name": "book_for_me", "title": "Book for me", "description": "A cloud browser books on the business's own page.",
              "annotations": {"readOnlyHint": False, "destructiveHint": False, "openWorldHint": True},
              "inputSchema": {"type": "object", "properties": {"business": {"type": "string"}, "pass": {"type": "string"}}}},
-            {"name": "findland_pass", "annotations": {"readOnlyHint": True}},
+            {"name": "findland_pass", "title": "The Findland Pass", "annotations": {"readOnlyHint": True, "destructiveHint": False},
+             "inputSchema": {"type": "object", "properties": {"pass": {"type": "string", "maxLength": 40}}}},
             {"name": "get_door", "annotations": {"readOnlyHint": True}},
         ]  # fmt: skip
 
@@ -246,6 +248,14 @@ class FakeUpstream:
             return TIPS
         if tool == "local_conditions":
             return CONDITIONS
+        if tool == "findland_pass":  # the app's shape (src/pay/gate.ts passStatus); it echoes the code it was given
+            about = {"name": "Findland Pass", "price": "5 euros, one payment, valid 30 days", "url": "https://findland.app/pass"}
+            code = str(a.get("pass") or "")
+            if not code:
+                return {"valid": False, "note": "No code given.", "pass": about}
+            if code == "FL-SMPL-0001":
+                return {"valid": True, "code": code, "validUntil": "2027-01-03T08:33:14.986Z", "note": "The pass is good.", "pass": about}
+            return {"valid": False, "note": f'The code "{code[:20]}" is not known or has ended.', "pass": about}
         if tool == "local_events":
             return {"summary": f"3 events in the next {a.get('days', 7)} days.", "events": [{"name": "Arctic Lights Festival"}]}
         if tool == "get_there":

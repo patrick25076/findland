@@ -414,10 +414,11 @@ export function partyPrice(tour: BoardTour, date: string, people: number, childA
     const t = ticketForAge(tour, age);
     if (t && prices![String(t.id)] !== undefined) count.set(t.id, (count.get(t.id) ?? 0) + 1);
     else {
-      // Older than every child ticket: an adult ticket is the normal one. Younger: the tour may not take them.
+      // Older than every child ticket: an adult ticket is the normal one. Younger (or no child tickets at all for a
+      // small child): the tour may not take them, so the child is never priced as an adult or a driver.
       const oldest = Math.max(-1, ...tour.tickets.filter((x) => x.byAge && x.id !== tour.adultId && x.maxAge !== undefined).map((x) => x.maxAge!));
-      if (age <= oldest || oldest < 0) noTicketForAges.push(age);
-      count.set(adult.id, (count.get(adult.id) ?? 0) + 1);
+      if (age <= oldest || (oldest < 0 && age < 12)) noTicketForAges.push(age);
+      else count.set(adult.id, (count.get(adult.id) ?? 0) + 1);
     }
   }
   const adults = people - Math.min(childAges.length, people);

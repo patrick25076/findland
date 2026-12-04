@@ -1,6 +1,7 @@
 import { placeHours, spansText, type DayHours } from "@/atlas/hours";
 import { addDays, weekdayOf } from "@/atlas/net";
 import { travelEstimate } from "@/atlas/plan";
+import holidaysFi from "../../data/atlas/holidays-fi.json";
 import wikivoyage from "../../data/atlas/rovaniemi.wikivoyage.json";
 import { km } from "@/aurora/sources";
 import merged from "../../data/towns/rovaniemi.merged.json";
@@ -49,6 +50,12 @@ const PLACES: { re: RegExp; name: string; lat: number; lng: number }[] = [
 const CENTRE = { name: "the centre", lat: 66.5025537, lng: 25.7303912 };
 const NUMBER_WORDS: Record<string, number> = { one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10 };
 const WEEKDAYS = ["sunday", "monday", "tuesday", "wednesday", "thursday", "friday", "saturday"];
+
+/** Finnish public holidays and the eves people go out on, by date. Weekly opening hours do not cover them. */
+const HOLIDAYS = new Map<string, string>([
+  ...(holidaysFi as { holidays: { date: string; name: string }[] }).holidays.map((h) => [h.date, h.name] as [string, string]),
+  ...["2026", "2027"].flatMap((y) => [[`${y}-12-24`, "Christmas Eve"], [`${y}-12-31`, "New Year's Eve"]] as [string, string][]),
+]);
 
 export function readAsk(need: string, t: Traveller | undefined, today: string): Ask {
   const n = need.toLowerCase();
@@ -185,6 +192,10 @@ export function scoreEat(p: Place, t: Traveller | undefined, ctx: EatContext): E
   if (!dh || dh.state === "open, times not stated") {
     hours = { line: p.hours ? `Hours not checked: the text we hold ("${p.hours.text.replace(/\s+/g, " ").slice(0, 80)}") says nothing we can read for ${dayName} ${date}. Ask them.` : `Hours not checked: we hold no opening hours for this place. Ask them for ${dayName} ${date}.`, checked: false };
     missing.push("opening hours");
+  } else if (dh.state === "open" && HOLIDAYS.has(date)) {
+    // Weekly hours say nothing about a public holiday or Christmas Eve: never show them as that day's hours.
+    hours = { line: `${HOLIDAYS.get(date)} on ${date}: holiday hours are not published in what we hold (on a normal ${dayName} it is open ${spansText(dh.spans)}). Ask them before you go.`, checked: false };
+    missing.push("holiday opening hours");
   } else if (dh.state === "closed") {
     hours = { line: `Closed on ${dayName} ${date}: ${dh.why}.`, checked: true, open: false };
     out.push({ reason: `Closed on ${dayName} ${date} (${dh.why}).`, ...hoursSrc });
