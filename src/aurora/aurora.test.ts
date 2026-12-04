@@ -9,6 +9,7 @@ import { findPlace, kpForOverhead, magneticLatitude, thresholdFor } from "@/auro
 import { buildOutlook, buildSeason } from "@/aurora/outlook";
 import { parseFmiCloud, parseKp, parseOpenMeteo, parseOutlook, parseOvation, parseRIndex, type AuroraData } from "@/aurora/sources";
 import { auroraOutlook } from "@/aurora/tool";
+import { auroraTours, darkSpots } from "@/aurora/town";
 
 const fx = (name: string) => readFileSync(path.join(process.cwd(), "src", "aurora", "fixtures", name), "utf8");
 const ROI = findPlace("Rovaniemi")!;
@@ -151,4 +152,22 @@ test("tool: unknown place is an error, the default is Rovaniemi", async () => {
   assert.ok("error" in bad);
   const ok = await auroraOutlook({}, deps);
   assert.ok(!("error" in ok) && ok.place === "Rovaniemi" && ok.nights.length === 3 && ok.season.months.length === 12);
+});
+
+test("town data: aurora tours with links and three dark spots with distances", async () => {
+  const t = await auroraTours(ROI);
+  assert.ok(t.count > 20, `tours ${t.count}`);
+  assert.equal(t.tours.length, 8);
+  for (const x of t.tours) {
+    assert.match(x.offer, /aurora|northern light|revontul/i);
+    assert.ok(x.doorId && x.source?.startsWith("http"));
+  }
+  const s = await darkSpots(ROI);
+  assert.equal(s.spots.length, 3);
+  for (const x of s.spots) {
+    assert.ok(x.kmFromCentre >= 5 && x.kmFromCentre <= 40);
+    assert.ok(!/to the north(-east|-west)? from here/.test(x.townLights), x.townLights);
+    assert.ok(x.sourceUrl.startsWith("https://api.lipas.fi/") && x.readAt);
+  }
+  assert.equal((await darkSpots(findPlace("Levi")!)).spots.length, 0);
 });

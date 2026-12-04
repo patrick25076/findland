@@ -164,7 +164,7 @@ function buildNight(place: AuroraPlace, data: AuroraData, nowMs: number, noon: n
   const act = activity ? `activity is ${activity}` : "the activity forecast is missing";
   let advice: string;
   if (solidAllNight) {
-    advice = `Solid cloud over ${place.name} all night. Do not pay for a tour tonight unless the guide can say where the sky is clear.`;
+    advice = `Solid cloud over ${place.name} all night. Do not pay for a tour ${index === 0 ? "tonight" : "that night"} unless the guide can say where the sky is clear.`;
   } else if (cloudMean === undefined) {
     advice = `We have no cloud forecast for this night and ${act}. Look at the sky before you decide.`;
   } else if (cloudMean <= 30) {
@@ -179,7 +179,7 @@ function buildNight(place: AuroraPlace, data: AuroraData, nowMs: number, noon: n
     advice = `Mostly cloudy (${cloudMean} %) from ${bestFrom} to ${bestTo} and ${act}. The clearest hour of the night still has ${clearest} % cloud, so the chance from town is small.`;
   }
   if (brightMoon && !solidAllNight) advice += " A bright moon is up, so faint aurora will look weaker.";
-  if (rough) advice = `Rough outlook only, ${index + 1} nights ahead: ${advice}`;
+  if (rough) advice = `Rough outlook only: ${advice}`;
 
   return {
     night,
@@ -289,7 +289,7 @@ export function buildSeason(place: AuroraPlace, nowMs: number) {
       `When to come: on a dark and cloudless night aurora is seen at ${place.name} on ${share.words}. ` +
       `${FMI_HOW_OFTEN.season} The nights are dark enough from late August to mid April.`,
     whatIsThin:
-      "FMI publishes one share of nights for each area, not a count for each month. The monthly numbers below are that share times the nights that get dark, " +
+      "FMI publishes one share of nights for each area, not a count for each month. The monthly numbers are that share times the nights that get dark, " +
       "and they assume a clear sky every night, which never happens: cloud is the real limit, and we have no cited cloud number per month yet.",
     usualHours: FMI_HOW_OFTEN.hours,
     age: FMI_HOW_OFTEN.age,
