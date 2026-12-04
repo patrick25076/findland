@@ -202,13 +202,14 @@ def transit_board(d: Mapping[str, Any]) -> dict[str, Any]:
     for t in trips:
         legs = [g for g in t.get("legs") or [] if isinstance(g, Mapping)]
         rides = [f"{line(g.get('mode'), 10).lower()} {line(g.get('line'), 10)}".strip() for g in legs if g.get("mode") != "WALK"]
-        walked = sum(minutes_between(g.get("leave"), g.get("arrive")) for g in legs if g.get("mode") == "WALK")
+        walks = [g for g in legs if g.get("mode") == "WALK"]
+        walked = sum(minutes_between(g.get("leave"), g.get("arrive")) for g in walks)
         how = " then ".join(rides) or "walk"
         first = next((g for g in legs if g.get("mode") != "WALK"), None)
         sub = f"{how} from {line(first.get('from'), 60)}" if first else how
         if walked > 15:
             sub += f" · {walked} min on foot"
-        elif walked and rides:
+        elif walks and rides:
             sub += " · a short walk"
         minutes = number(t.get("minutes"))
         rows.append(
