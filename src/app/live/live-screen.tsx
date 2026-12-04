@@ -9,6 +9,7 @@ import { TownMap } from "@/app/live/town-map";
 import { REGISTERED, registeredLine } from "@/register/line";
 import { TonightStrip } from "@/tonight/strip";
 import { TownFactsLine } from "@/opendata/town-facts-line";
+import { UsageLine } from "@/stats/usage-line";
 import { ComparePanel } from "@/compare/compare-panel";
 import { PixelSky } from "@/app/live/pixel-sky";
 import "@/app/live/live.css";
@@ -107,6 +108,7 @@ export function LiveScreen() {
       <div className="col-span-2 live-panel">
         <TonightStrip />
         <TownFactsLine />
+        <UsageLine />
       </div>
 
       <section className="relative overflow-hidden live-panel">

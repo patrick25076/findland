@@ -2,7 +2,7 @@
 import type { Usage } from "@/stats/usage";
 
 export type StatLine = { label: string; value: string; small?: string };
-export type StatsView = { day: string; lines: StatLine[]; assistants: StatLine[]; note: string; readAt: string };
+export type StatsView = { day: string; line: string; lines: StatLine[]; assistants: StatLine[]; note: string; readAt: string };
 
 const isSearch = (tool: string) => /^(find_|compare_|search)/.test(tool);
 const isAvailability = (tool: string) => /availab/.test(tool);
@@ -11,6 +11,8 @@ const isBooking = (tool: string) => tool === "request_booking";
 function sum(u: Usage, pick: (tool: string) => boolean): number {
   return Object.entries(u.byTool).reduce((n, [tool, c]) => (pick(tool) ? n + c : n), 0);
 }
+
+const n = (count: number, one: string, many = `${one}s`) => `${count} ${count === 1 ? one : many}`;
 
 export function statsView(u: Usage): StatsView {
   const searches = sum(u, isSearch);
@@ -21,6 +23,10 @@ export function statsView(u: Usage): StatsView {
   return {
     day: u.day,
     readAt: u.readAt,
+    line: none
+      ? "The connector today: no calls yet."
+      : `The connector today: ${n(u.callers, "caller")}, ${n(searches, "search", "searches")}, ${n(checks, "availability check")}, ${n(bookings, "booking request")}. ` +
+        `ChatGPT ${u.byClient.ChatGPT}, Claude ${u.byClient.Claude}, other ${u.byClient.other}.`,
     lines: [
       {
         label: "Different callers today",
