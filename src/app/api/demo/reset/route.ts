@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { stageRefusal } from "@/safety/stage-key";
 import { setHuskyReach } from "@/demo-husky/build";
 import { DEMO_DOOR_IDS, resetDemoDoor } from "@/keenable/monitor/demo-reset";
 
@@ -13,6 +14,8 @@ const Input = z.object({
 
 // One step before each demo run: { "credits": 30 } for a known wallet, { "credits": 0 } to empty it.
 export async function POST(req: Request) {
+  const refused = stageRefusal(req);
+  if (refused) return refused;
   const parsed = Input.safeParse(await req.json().catch(() => ({})));
   if (!parsed.success) return Response.json({ error: "Send { credits: 0-300 }" }, { status: 400 });
   try {

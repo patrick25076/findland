@@ -1,6 +1,7 @@
 import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { z } from "zod";
+import { stageRefusal } from "@/safety/stage-key";
 import { buildTown } from "@/town/build-town";
 import { SMALL_TOWN_KINDS } from "@/town/kinds";
 import { TownSchema, type TownEvent } from "@/town/town";
@@ -34,6 +35,8 @@ async function* replay(town: string, maxDoors: number): AsyncGenerator<TownEvent
 
 // Streams one JSON object per line: start, door (one per business), skip, done or error.
 export async function POST(req: Request) {
+  const refused = stageRefusal(req);
+  if (refused) return refused;
   const parsed = Input.safeParse(await req.json().catch(() => ({})));
   if (!parsed.success) return Response.json({ error: "Send { town: string, maxDoors?: 1-20 }" }, { status: 400 });
   const { town, maxDoors } = parsed.data;

@@ -7,6 +7,7 @@ import { DEMO_FORM_DOOR_ID } from "@/owner-channel/form/demo-form-door";
 import { creditsFor, feeFor } from "@/pricing/fee";
 import { getServices } from "@/services";
 import { STAGE_CALLS_MINUTES, stageCallsUntil } from "@/safe/stage-calls";
+import { requireStagePage } from "@/safety/stage-gate";
 import { resetWallet, setFarmReach, switchStageCalls } from "./actions";
 
 export const metadata: Metadata = { title: "Reset the demo business", robots: { index: false } };
@@ -116,6 +117,7 @@ async function DoorReset({ doorId, title, note, free, children }: { doorId: stri
 
 export default async function ResetDemoBusiness() {
   await connection();
+  await requireStagePage("/demo-business/reset");
   return (
     <main style={{ maxWidth: 560, margin: "0 auto", padding: "48px 24px", fontFamily: "system-ui, sans-serif", lineHeight: 1.5 }}>
       <h1 style={{ fontSize: 24 }}>Reset the demo businesses</h1>

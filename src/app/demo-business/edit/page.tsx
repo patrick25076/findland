@@ -1,11 +1,13 @@
 import { connection } from "next/server";
 import { getDemoPrice } from "@/keenable/monitor/demo-price";
+import { requireStagePage } from "@/safety/stage-gate";
 import { changePrice } from "./actions";
 
 export const instant = false;
 
 export default async function EditDemoPrice() {
   await connection();
+  await requireStagePage("/demo-business/edit");
   const price = await getDemoPrice();
   return (
     <main style={{ maxWidth: 480, margin: "0 auto", padding: "48px 24px", fontFamily: "system-ui, sans-serif" }}>
