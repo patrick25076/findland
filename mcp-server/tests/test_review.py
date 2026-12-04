@@ -17,8 +17,8 @@ NOW = datetime(2026, 12, 3, 9, 30, tzinfo=UTC)
 
 
 def test_cards_are_version_3_and_an_old_address_still_answers() -> None:
-    assert cards.uri("booking") == "ui://findland/booking-v9.html"
-    old, new = cards.read("ui://findland/booking-v1.html"), cards.read("ui://findland/booking-v9.html")
+    assert cards.uri("booking") == "ui://findland/booking-v10.html"
+    old, new = cards.read("ui://findland/booking-v1.html"), cards.read("ui://findland/booking-v10.html")
     assert old is not None and new is not None and old[0] == new[0]
 
 
