@@ -20,6 +20,7 @@ const Slot = z.object({
   activityAvailability: z.object({
     startTime: z.string().nullable().optional(),
     availabilityStatus: z.string().optional(),
+    minParticipants: z.number().optional(),
     minParticipantsToBookNow: z.number().optional(),
   }),
   availabilityCount: z.number().optional(),
@@ -142,11 +143,13 @@ function summarizeBokun(op: Operator, product: Product, date: string, people: nu
   const times: AvailabilityTime[] = (day?.availabilities ?? [])
     .map((s) => {
       const free = fits(s);
-      const min = s.activityAvailability.minParticipantsToBookNow ?? 1;
+      const min = Math.max(s.activityAvailability.minParticipantsToBookNow ?? 1, s.activityAvailability.availabilityStatus === "NOT_ENOUGH_PAX" ? (s.activityAvailability.minParticipants ?? 1) : 1);
       const seats = limited ? s.availabilityCount : undefined;
       const note = s.closed
         ? "closed"
-        : !free && seats !== undefined && seats > 0
+        : s.activityAvailability.availabilityStatus === "NOT_ENOUGH_PAX" && people < min
+          ? `needs at least ${min} people`
+        : !free && seats !== undefined && seats > 0 && seats < people
           ? `only ${seats} left`
           : !free
             ? "sold out"
@@ -189,7 +192,8 @@ function summarizeBokun(op: Operator, product: Product, date: string, people: nu
   if (!day) note = `Their calendar does not show ${date}.`;
   else if (available) note = `Free on ${date} for ${people}: ${freeTimes.join(", ")}.`;
   else if (maxPer && people > maxPer) note = `Not bookable online for ${people}: their page takes at most ${maxPer} per booking.`;
-  else if (times.length > 0) note = `No room for ${people} on ${date}. ${times.map((t) => `${t.time}: ${t.note ?? "not free"}`).join(", ")}.`;
+  else if (times.length > 0)
+    note = `Not bookable for ${people} on ${date}. ${times.slice(0, 4).map((t) => `${t.time}: ${t.note ?? "not free"}`).join(", ")}${times.length > 4 ? ` and ${times.length - 4} more times` : ""}.`;
   else note = `Not bookable online on ${date}: their calendar shows nothing on sale that day. It does not say if that means sold out, closed or not running.`;
   if (!available && otherFreeDates.length) note += ` Free the same month: ${otherFreeDates.join(", ")}.`;
   else if (!available && day) note += ` No other day that month has room for ${people} either.`;

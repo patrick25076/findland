@@ -49,8 +49,10 @@ function Result({ r }: { r: Availability }) {
         </p>
       )}
       {r.screenshotUrl && (
-        // eslint-disable-next-line @next/next/no-img-element
-        <img src={r.screenshotUrl} alt="Their booking page, as the browser saw it" className="max-h-64 w-full rounded object-cover object-top" />
+        <div className="relative h-56 shrink-0 overflow-hidden rounded bg-white">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={r.screenshotUrl} alt="Their booking page, as the browser saw it" className="absolute left-1/2 top-0 w-[300%] max-w-none -translate-x-1/2" />
+        </div>
       )}
     </div>
   );
@@ -133,7 +135,7 @@ export function CheckDateBox({ focusId, focusName }: { focusId: string | null; f
   return (
     <>
       {showLatest && (
-        <div className="absolute bottom-4 right-4 z-20 flex w-[30rem] max-w-[92%] flex-col gap-2 rounded-lg bg-black/90 p-4 ring-2 ring-[#a9c1ff]" data-testid="availability-browser">
+        <div className="absolute inset-y-3 right-4 z-20 flex w-[34rem] max-w-[92%] flex-col gap-2 overflow-hidden rounded-lg bg-black/90 p-4 ring-2 ring-[#a9c1ff]" data-testid="availability-browser">
           <div className="flex items-start justify-between gap-3 text-base">
             <span>
               {latest.status === "checking" ? <i className="mr-2 inline-block size-3 animate-pulse rounded-full bg-[#a9c1ff]" /> : null}
@@ -145,8 +147,11 @@ export function CheckDateBox({ focusId, focusName }: { focusId: string | null; f
           </div>
           {latest.note && <p className="text-base text-[#bdefd9]">{latest.note}</p>}
           {latest.screenshot && (
-            // eslint-disable-next-line @next/next/no-img-element
-            <img src={`/api/availability/shot?checkId=${latest.checkId}`} alt="Their booking page, as the browser saw it" className="max-h-72 w-full rounded bg-white object-cover object-top" />
+            <div className="relative min-h-0 flex-1 overflow-hidden rounded bg-white">
+              {/* The page sits in the middle of a 1920 wide screenshot: zoom in on it. */}
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={`/api/availability/shot?checkId=${latest.checkId}`} alt="Their booking page, as the browser saw it" className="absolute left-1/2 top-0 w-[300%] max-w-none -translate-x-1/2" />
+            </div>
           )}
         </div>
       )}
@@ -160,7 +165,7 @@ export function CheckDateBox({ focusId, focusName }: { focusId: string | null; f
         </button>
       )}
       {offers && open && !showLatest && (
-        <div className="absolute bottom-4 right-4 z-20 flex max-h-[92%] w-[30rem] max-w-[92%] flex-col gap-3 overflow-auto rounded-lg bg-[#0b0d10] p-4 ring-1 ring-zinc-500">
+        <div className="absolute bottom-3 right-4 z-20 flex max-h-[calc(100%-1.5rem)] w-[30rem] max-w-[92%] flex-col gap-3 overflow-auto rounded-lg bg-[#0b0d10] p-4 ring-1 ring-zinc-500">
           <div className="flex items-center justify-between">
             <h3 className="text-lg font-semibold">Check a date at {focusName}</h3>
             <button onClick={() => setOpen(false)} className="rounded bg-zinc-800 px-3 py-1 text-sm">

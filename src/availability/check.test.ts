@@ -83,6 +83,15 @@ test("not free: says why and names other days, never guesses", async () => {
   assert.deepEqual(r.otherFreeDates, ["2026-12-07"]);
 });
 
+test("a tour sold only to groups says how many people it needs, not sold out", async () => {
+  const group = { ...slot("11:30", 40, "NOT_ENOUGH_PAX"), activityAvailability: { startTime: "11:30", availabilityStatus: "NOT_ENOUGH_PAX", minParticipants: 10, minParticipantsToBookNow: 10 } };
+  const { d } = deps([group]);
+  const r = await checkAvailability(ask, d);
+  assert.equal(r.available, false);
+  assert.match(r.note, /11:30: needs at least 10 people/);
+  assert.doesNotMatch(r.note, /sold out/);
+});
+
 test("second call within 15 minutes comes from the store, and get_availability returns it", async () => {
   const { d, calls } = deps([slot("20:00", 6)]);
   const first = await checkAvailability(ask, d);
