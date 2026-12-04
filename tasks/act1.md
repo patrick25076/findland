@@ -1,3 +1,23 @@
+# FOR THE LEAD, 4 December: the signed in browser for the owner
+
+**Address: https://findland.app/live/session** (needs the stage key: open https://findland.app/stage once first)
+
+The three steps the owner does:
+1. Press **Start the browser on GetYourGuide** (or type another address in the field and press Start on this
+   address). A normal Chrome window opens on the page, about 5 seconds, shown right there. He clicks and types
+   in it from his laptop.
+2. He makes a NEW account or signs in **himself**, in that window. If the site shows an "are you a person" check,
+   he passes it once by hand, like anyone. If it refuses him again we stop. We never see or store the password,
+   and nothing of ours types or reads in that window.
+3. When he is done: **Save and stop** (the machine stops, costs nothing, the disk with his sign in is kept at least
+   14 days, "Open it again" brings it back). To sign out for good: Sign out on the site, then **Sign out and
+   delete** (the machine, the disk, the profile and every cookie are deleted). The site's own account settings
+   remove the account itself.
+
+Tested on the real boat with a start, the live window showing getyourguide.com, and a delete. The machine stops by
+itself after 3 hours and keeps its disk. One session at a time.
+No run uses this browser yet: that comes only if the pages work for us (see the three results below).
+
 owner: Patrick's agent (act1)
 status: doing
 folders: src/act (new), browser/boat, src/app/live, src/app/api/act (new), one small block in src/app/api/mcp, one named exception in src/safety/no-contact.test.ts and new-code.test.ts, src/safety/act-rules.test.ts (new, so `pnpm check` runs it), tasks/act1.md, tasks/NOTE-for-sec1-act1.md, tasks/NOTE-for-mcp-server-act1.md

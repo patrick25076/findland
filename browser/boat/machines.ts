@@ -15,6 +15,12 @@ export interface BoatMachines {
   download(id: string, path: string): Promise<Buffer>;
   /** Sets the time left before the machine stops by itself. Throws when the machine is gone. */
   extend(id: string, ttlSeconds: number): Promise<void>;
+  /** Saves the disk and removes the machine. Nothing is billed while stopped. The disk is kept at least 14 days. */
+  stop(id: string): Promise<void>;
+  /** Brings a stopped machine back with its disk and no account secrets. Resolves when it is ready. */
+  resume(id: string, ttlSeconds: number): Promise<void>;
+  /** The state of one machine: ready, stopped (the disk is saved) or gone. */
+  stateOf(id: string): Promise<"ready" | "stopped" | "busy" | "gone">;
   /** Deletes the machine and its disk. Billing stops. */
   remove(id: string): Promise<void>;
   list(): Promise<{ id: string; state: string }[]>;
@@ -88,6 +94,29 @@ export const realBoat: BoatMachines = {
     const res = await call("download", "GET", `/sandboxes/${id}/artifacts?path=${encodeURIComponent(path)}`, { timeoutMs: 60_000 });
     return Buffer.from(await res.arrayBuffer());
   },
+  async stop(id) {
+    await call("stop", "POST", `/sandboxes/${id}/stop`);
+  },
+  async resume(id, ttlSeconds) {
+    await call("resume", "POST", `/sandboxes/${id}/resume`, { body: { ttlSeconds, noEnv: true } });
+    const deadline = Date.now() + 90_000;
+    for (;;) {
+      const s = await realBoat.stateOf(id);
+      if (s === "ready") return;
+      if (s === "gone" || Date.now() > deadline) throw new Error(`boat machine ${id} did not come back (${s})`);
+      await new Promise((r) => setTimeout(r, 500));
+    }
+  },
+  async stateOf(id) {
+    try {
+      const s = ((await (await call("state", "GET", `/sandboxes/${id}`)).json()) as { sandbox: { state: string } }).sandbox.state;
+      if (["ready", "idle", "running"].includes(s)) return "ready";
+      if (s === "archived") return "stopped";
+      return "busy";
+    } catch {
+      return "gone";
+    }
+  },
   async extend(id, ttlSeconds) {
     await call("extend", "PATCH", `/sandboxes/${id}`, { body: { ttlSeconds } });
   },
@@ -135,6 +164,11 @@ export function fakeBoat(): BoatMachines {
     },
     async extend(id) {
       if (!live.has(id)) throw new Error("no such machine");
+    },
+    async stop() {},
+    async resume() {},
+    async stateOf(id) {
+      return live.has(id) ? "ready" : "gone";
     },
     async remove(id) {
       live.delete(id);
