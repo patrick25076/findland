@@ -28,6 +28,7 @@ from findland_mcp.fixtures import FakeUpstream
 from findland_mcp.limits import Limiter
 from findland_mcp.log import emit
 from findland_mcp.receipts import Receipts, Signer
+from findland_mcp.rest import Rest
 from findland_mcp.server import build_server
 from findland_mcp.tools import FindLand
 from findland_mcp.townnow import Digitraffic, FakeLive, FakeSky, Ovation
@@ -91,6 +92,7 @@ def app(settings: Settings | None = None, upstream: Upstream | None = None) -> S
     )
     discovery = Discovery(cfg)
     a2a = A2A(findland, cfg.public_url)
+    rest = Rest(findland, cfg.public_url)
 
     async def healthz(request: Request) -> Response:
         return JSONResponse(
@@ -131,6 +133,7 @@ def app(settings: Settings | None = None, upstream: Upstream | None = None) -> S
         Route("/preview", preview_page, methods=["GET"]),
         *discovery.routes(),
         *a2a.routes(),
+        *rest.routes(),
         *receipts.routes(),
         *onboarding.routes(
             findland,

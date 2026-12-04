@@ -57,6 +57,7 @@ class Discovery:
             Route("/.well-known/mcp/server-card.json", self.server_card, methods=methods),
             Route("/.well-known/ai-catalog.json", self.catalog, methods=methods),
             Route("/llms.txt", self.llms, methods=methods),
+            Route("/server.json", self.registry, methods=methods),
         ]
 
     def card(self) -> dict[str, Any]:
@@ -65,7 +66,7 @@ class Discovery:
             "name": f"{self.namespace}/findland",
             "version": VERSION,
             "title": "FindLand",
-            "description": "Find and book local businesses in Finland that take bookings by phone or email.",
+            "description": "A travel agent for Rovaniemi: plan, aurora, trips, and booking businesses that only take phone or email.",
             "websiteUrl": "https://findland.app/",
             "remotes": [{"type": "streamable-http", "url": f"{self.base}/mcp", "supportedProtocolVersions": list(PROTOCOL_VERSIONS)}],
             "_meta": {"app.findland/tools": list(TOOLS)},
@@ -115,6 +116,8 @@ class Discovery:
                 "## Optional",
                 "",
                 f"- [AI Catalog]({u}/.well-known/ai-catalog.json): the cards above, as JSON",
+                f"- [OpenAPI]({u}/openapi.json): the read tools as plain HTTP, GET {u}/v1/<tool>",
+                f"- [server.json]({u}/server.json): this server as the MCP Registry lists it",
                 f"- [Card preview]({u}/preview): every in-chat card, drawn the way a host draws it",
                 "",
             ]
@@ -129,6 +132,24 @@ class Discovery:
         if request.method == "OPTIONS":
             return Response(status_code=204, headers=CORS)
         return answer(request, _json(self.catalog_of()), CATALOG_TYPE)
+
+    def registry_entry(self) -> dict[str, Any]:
+        """The server as the MCP Registry lists it (server.json): name, description, version and the remote."""
+        card = self.card()
+        return {
+            "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+            "name": card["name"],
+            "title": card["title"],
+            "description": card["description"][:100],
+            "version": card["version"],
+            "websiteUrl": card["websiteUrl"],
+            "remotes": [{"type": "streamable-http", "url": f"{self.base}/mcp"}],
+        }
+
+    async def registry(self, request: Request) -> Response:
+        if request.method == "OPTIONS":
+            return Response(status_code=204, headers=CORS)
+        return answer(request, _json(self.registry_entry()), "application/json")
 
     async def llms(self, request: Request) -> Response:
         if request.method == "OPTIONS":

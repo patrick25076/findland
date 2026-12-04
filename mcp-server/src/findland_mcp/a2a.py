@@ -121,6 +121,7 @@ class A2A:
         return [
             Route("/a2a", self.rpc, methods=["POST"]),
             Route("/.well-known/agent-card.json", self.agent_card, methods=["GET", "HEAD", "OPTIONS"]),
+            Route("/.well-known/agent.json", self.agent_card, methods=["GET", "HEAD", "OPTIONS"]),  # the older A2A address
         ]
 
     def card(self) -> dict[str, Any]:
