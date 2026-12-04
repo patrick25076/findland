@@ -15,7 +15,7 @@ import { sharedStore } from "@/store/shared";
 const DIR = "/home/user/act";
 export const LOCK_KEY = "act:lock";
 
-export type Guest = { name: string; email?: string; phone?: string; notes?: string };
+export type Guest = { name: string; email?: string; phone?: string; hotel?: string; notes?: string };
 export type RunValues = { date: string; dateWords: string; time: string; people: number };
 
 /** The machines a run uses: boat with a key, a pretend one without, so the app runs when the network is down. */
@@ -30,6 +30,8 @@ export function jobFor(meta: RunMeta, target: Target, guest: Guest, v: RunValues
   const contact = guest.phone?.trim() || guest.email?.trim() || "";
   const peopleWords = v.people === 1 ? "1 person" : `${v.people} people`;
   const notes = guest.notes?.trim() ? ` Note from the guest: ${guest.notes.trim()}` : "";
+  const names = guest.name.trim().split(/\s+/);
+  const at = v.time && !target.noTime ? ` at ${v.time}` : v.time ? `, wished start ${v.time}` : "";
   return {
     dir: DIR,
     recipe: target.recipe,
@@ -39,6 +41,7 @@ export function jobFor(meta: RunMeta, target: Target, guest: Guest, v: RunValues
     driveSeconds: DRIVE_SECONDS,
     typeDelayMs: 18,
     values: {
+      ...target.extra,
       operator: target.operator,
       tour: target.tour,
       date: v.date,
@@ -47,13 +50,16 @@ export function jobFor(meta: RunMeta, target: Target, guest: Guest, v: RunValues
       people: String(v.people),
       peopleWords,
       guest_name: guest.name.trim(),
+      guest_first: names[0],
+      guest_last: names.slice(1).join(" ") || names[0],
+      guest_hotel: guest.hotel?.trim() ?? "",
       guest_email: guest.email?.trim() ?? "",
       guest_phone: guest.phone?.trim() ?? "",
       guest_contact: contact,
       guest_notes: guest.notes?.trim() ?? "",
       guest_message:
         `Booking request sent by an AI assistant (Findland) on behalf of ${guest.name.trim()}, who checked and approved it. ` +
-        `${target.tour}, ${v.date} at ${v.time}, ${peopleWords}.${notes}`,
+        `${target.tour}, ${v.date}${at}, ${peopleWords}.${notes}`,
     },
   };
 }

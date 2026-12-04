@@ -16,6 +16,12 @@ export type Target = {
   recipe: ActRecipe;
   /** The price of one person when our own data holds it, to show our sum next to what the page says. */
   pricePerPerson?: number;
+  /** Guest details this form cannot do without. book_for_me asks for them before a browser starts. */
+  needs?: ("email" | "phone" | "hotel")[];
+  /** More values the recipe types, made from the wish (a date in the form's own format). Never a guest detail. */
+  extra?: Record<string, string>;
+  /** The form has no field for a time: the business answers with one. */
+  noTime?: boolean;
 };
 
 export type Wish = { offer?: string; date: string; time?: string; people: number };
@@ -72,8 +78,69 @@ function huskyFarm(door: Door, wish: Wish): Target {
   };
 }
 
+
+/** Huskypoint's own booking request form: one page, no payment. Their staff confirm by email. Read on 4 December. */
+function huskypoint(wish: Wish): Target {
+  const PROGRAMMES = [
+    { name: "Husky Favorite + transportations 195€/person, 135€/child 3-12yrs", price: 195, words: ["favorite", "favourite"], transport: true },
+    { name: "Husky Favorite no transportations 165€/person, 115€/child 3-12yrs", price: 165, words: ["favorite", "favourite"], transport: false },
+    { name: "Deeper Forest + transportations 240€/person, 165€/child 3-12y", price: 240, words: ["deeper", "forest"], transport: true },
+    { name: "Deeper Forest no transportations 210€/person, 145€/child 3-12yrs", price: 210, words: ["deeper", "forest"], transport: false },
+  ];
+  const asked = (wish.offer ?? "").toLowerCase();
+  const noTransport = /no transport|without transport|own car/.test(asked);
+  const pick = PROGRAMMES.find((p) => p.words.some((w) => asked.includes(w)) && p.transport === !noTransport) ?? PROGRAMMES[noTransport ? 1 : 0];
+  const [y, m, d] = wish.date.split("-");
+  const url = "https://huskypoint.fi/en/booking/";
+  const form = "form#gform_1";
+  return {
+    key: "huskypoint",
+    operator: "Huskypoint",
+    tour: pick.name,
+    url,
+    hosts: ["huskypoint.fi"],
+    pricePerPerson: pick.price,
+    needs: ["email", "phone", "hotel"],
+    extra: { dateTyped: `${d}/${m}/${y}` },
+    noTime: true,
+    recipe: {
+      steps: [
+        { do: "goto", url, say: "Opened the booking page of {operator}", check: { selector: form } },
+        { do: "click", selector: "button.cmplz-deny", say: "Said no to the cookies", optional: true },
+        { do: "select", selector: `${form} #input_1_1`, value: "{tour}", say: "Chose the programme: {tour}" },
+        { do: "type", selector: `${form} #input_1_2`, value: "{dateTyped}", say: "Picked {dateWords}" },
+        { do: "select", selector: `${form} #input_1_14`, value: "{people}", say: "Set {peopleWords}" },
+        { do: "type", selector: `${form} #input_1_5_3`, value: "{guest_first}", say: "Typed the first name" },
+        { do: "type", selector: `${form} #input_1_5_6`, value: "{guest_last}", say: "Typed the last name" },
+        { do: "type", selector: `${form} #input_1_6`, value: "{guest_email}", say: "Typed the email" },
+        { do: "type", selector: `${form} #input_1_7`, value: "{guest_phone}", say: "Typed the phone" },
+        { do: "type", selector: `${form} #input_1_11`, value: "{guest_hotel}", say: "Typed the hotel" },
+        { do: "type", selector: `${form} #input_1_13_3`, value: "{guest_first}", say: "Typed the first name of the room booking" },
+        { do: "type", selector: `${form} #input_1_13_6`, value: "{guest_last}", say: "Typed the last name of the room booking" },
+        { do: "type", selector: `${form} #input_1_19`, value: "{guest_message}", say: "Typed the message. It says an AI assistant sent this for the guest" },
+      ],
+      read: {
+        prices: `${form} #input_1_1 option:checked`,
+        payNow: "div.o-primary__content > p",
+        terms: ["div.o-primary__content > p"],
+      },
+      final: { selector: "button#gform_submit_button_1", text: "Submit" },
+      after: { check: { selector: "#gform_confirmation_message_1, .gform_confirmation_message" }, text: "#gform_confirmation_message_1, .gform_confirmation_message" },
+    },
+  };
+}
+
+const hostOfSite = (url?: string) => {
+  try {
+    return new URL(url ?? "").hostname.replace(/^www\./, "");
+  } catch {
+    return "";
+  }
+};
+
 /** The page and recipe for this business, or null when no recipe exists for it yet. */
 export function targetFor(door: Door, wish: Wish): Target | null {
   if (door.id === HUSKY_DOOR_ID) return huskyFarm(door, wish);
+  if (hostOfSite(door.website) === "huskypoint.fi") return huskypoint(wish);
   return null;
 }

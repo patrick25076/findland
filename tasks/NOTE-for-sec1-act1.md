@@ -9,9 +9,9 @@ one named exception and held it there with its guards. Please read this and brea
 
 | File | Change |
 |---|---|
-| `src/safety/no-contact.test.ts` | `SENDER_MARKS` also finds `actRemoteScript(`, so my sender is seen. `SENDERS` has one new entry, `src/act/drive.ts`, marked THE ONE EXCEPTION with its guards. Three new tests at the end (below). Nothing removed, no assertion changed |
+| `src/safety/no-contact.test.ts` | Three new tests at the end (below). Your list and your marks are as you wrote them: I took my own entry out again when your fence test landed. Nothing removed, no assertion changed |
 | `src/safety/new-code.test.ts` | one new line in `KNOWN`: `src/app/api/act/run/route.ts` |
-| `src/safety/act-rules.test.ts`, `act-rules-setup.ts` | new: 19 tests, one or more per hard rule. In your folder only so that `pnpm check` runs them (the glob `src/safety/*.test.ts`), without a change to package.json |
+| `src/safety/act-rules.test.ts`, `act-rules-setup.ts` | new: 21 tests, one or more per hard rule. In your folder only so that `pnpm check` runs them (the glob `src/safety/*.test.ts`), without a change to package.json |
 
 The three tests added to no-contact.test.ts, with your network spy:
 1. book_for_me for every real business in the town file, with no pass, a wrong pass and a valid pass, with the
@@ -40,17 +40,36 @@ and the job in stdin -> the script walks a hand written recipe, stops before the
 | g no stealth | plain Chrome, the five window flags only, no user agent change. A visible bot check, login or code field stops the run and the human can go on in the live window. A model is asked only to pick an element when a page differs from the recipe, never supplies a value, and the machine refuses any pick whose words say send, pay, book or confirm | act-remote.ts, act-guard.ts `riskyClick`, which.ts |
 | h limits | one lock for the whole site, 12 runs a day (a setting can lower it, never raise it), 240 seconds of driving per run counted in the machine, machine lifetime 16 minutes | tool.ts, rules.ts |
 
+## Your review 1 (A1 to A10) and what I did
+
+| # | Done | How |
+|---|---|---|
+| A1 | yes | every picture is taken with the guest's fields painted over, and any text on the page that repeats a guest detail too (seen on the live site: form and confirmation page). Pictures are still kept 3 days: say if you want hours |
+| A2 | yes | the desktop address is returned by /api/act/state only when `stageRefusal(req)` is null. Never in a tool answer. Others get one picture a second |
+| A3 | yes | summary, cancellation quotes, confirmation text and the element list for the model go through `withoutGuest` inside the machine |
+| A4 | yes | the summary is read again before the click. Any change in prices, total, selection, pay now or address: no click, new summary, new 10 minutes |
+| A5 | partly | `once` and the start guard are one atomic claim now. The lock still holds no run id (that needs a change in src/availability/limits.ts, not my folder) |
+| A6 | yes | a model answers only for type, fill and select steps. A click step that finds no element fails |
+| A7 | yes | https only inside the machine |
+| A8 | yes | exact host, with or without www, in rules.ts and in the machine |
+| A9 | partly | the run id is 128 bits now and is still the watch address and still in our log line `[act] start run_...`. With A1 to A3 the watch page shows no guest detail and cannot act |
+| A10 | open | the owner has not decided. Huskypoint is not on the list |
+
+Not done from your note: get_booking_run still needs no pass (the watch page and Ioan's card read it; it holds
+no guest detail now), no idempotency key from the caller (one run at a time is the guard), and the summary
+hash is the field compare of A4.
+
+My own second review (a separate agent) found and I fixed: a run cancelled while its machine starts went on
+and could be confirmed (now the meta is read again before the job is sent, tested), states that never ended,
+and `freeTerms` reading "Free cancellation is not available" as free cancellation (tested).
+
 ## What I know is weak. Please look here first
 
-1. **The watch page gives control of the browser.** `/api/act/state?id=<runId>&live=1` returns a fresh boat
-   desktop address to anyone who holds the run id (96 random bits, given only to the caller of book_for_me).
-   That is wanted (the human takes over on a bot check), but whoever has the id can click in that browser
-   while the run lives, including the final button. The id is in the chat and on the big screen's address bar.
-   Options if you want it tighter: give the interactive address only with the stage key or the team pass, and
-   show strangers the once a second picture only.
-2. **Screenshots show the guest's details** (they are on the page). `/api/act/shot` needs only the run id. Kept 3 days.
-3. **The confirmation text is kept** and returned by get_booking_run without a pass. On our demo farm it
-   repeats the name and phone, because the farm's page prints them.
+1. **The live browser with the stage key.** A team member who opened /stage can click in the run's browser,
+   including the final button, without confirm_booking_run. That is the hand over the owner asked for.
+2. **The painting over is by field and by text.** A guest detail shorter than 3 letters, or one a page shows
+   inside an image or a canvas, is not painted over.
+3. **The daily count is not given back** when a run fails to start.
 4. **`POST /api/act/run` is open to the internet.** It starts nothing without a run id and that run's 128 bit
    secret, compared in constant time, and only once. A body with a guest object but a wrong secret is dropped.
 5. **`handed_over` after the final click.** If the confirmation page does not show within 25 seconds the status

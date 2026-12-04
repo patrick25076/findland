@@ -29,6 +29,7 @@ export const BookForMeInput = z.object({
       name: z.string().min(2).max(80),
       email: z.string().max(120).optional(),
       phone: z.string().max(40).optional(),
+      hotel: z.string().max(120).optional().describe("Where the guest stays, when the form asks for it"),
       notes: z.string().max(300).optional(),
     })
     .describe("Only what the user gave in this chat. Never guess a detail. Never a card number or a password."),
@@ -222,7 +223,7 @@ export async function bookForMe(input: z.infer<typeof BookForMeInput>, deps: Act
   if (!door) return { error: `No business matches "${input.business}". Use the doorId from find_businesses.` };
   if (isPast(`${input.date}T${input.time}`, deps.now())) return { error: `${input.date} ${input.time} is in the past in Finland. Ask the user for a time that is still to come.` };
   const g = input.guest;
-  if ([g.name, g.email, g.phone, g.notes].some((v) => v && CARD.test(v))) {
+  if ([g.name, g.email, g.phone, g.hotel, g.notes].some((v) => v && CARD.test(v))) {
     return { error: "A guest detail looks like a card number. Findland never takes, types or reads a card number. Remove it and call again." };
   }
 
@@ -232,6 +233,8 @@ export async function bookForMe(input: z.infer<typeof BookForMeInput>, deps: Act
   const site = siteVerdict(target.url, deps.env);
   if (!site.ok) return refused(`${site.why} No browser was started.`, { business: door.name, bookingPage: door.website });
 
+  const missing = (target.needs ?? []).filter((k) => !g[k]?.trim());
+  if (missing.length) return { error: `The booking form of ${door.name} needs the guest's ${missing.join(", ")}. Ask the user, never guess, then call again.` };
   // Rule h.
   if (!(await takeLock(deps))) return { status: "busy" as const, reason: "Another booking run is in progress. Only one runs at a time. Try again in a few minutes.", retryAfterSeconds: 120 };
   if (!(await takeDaily(deps.limits, runsPerDay(deps.env), deps.now()))) {

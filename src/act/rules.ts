@@ -85,8 +85,8 @@ export function yesRefusal(run: YesFacts, opts: { now: number; acceptNoFreeCance
 }
 
 /** Every guest detail as plain strings, for taking them out of any text that is kept. */
-export function guestStrings(guest: { name?: string; email?: string; phone?: string; notes?: string }): string[] {
-  const parts = [guest.name, guest.email, guest.phone, guest.notes].filter((v): v is string => Boolean(v && v.trim().length >= 2)).map((v) => v.trim());
+export function guestStrings(guest: { name?: string; email?: string; phone?: string; hotel?: string; notes?: string }): string[] {
+  const parts = [guest.name, guest.email, guest.phone, guest.hotel, guest.notes].filter((v): v is string => Boolean(v && v.trim().length >= 2)).map((v) => v.trim());
   const nameParts = (guest.name ?? "").split(/\s+/).filter((p) => p.length >= 3);
   return [...parts, ...nameParts];
 }

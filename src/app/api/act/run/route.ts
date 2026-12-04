@@ -15,7 +15,7 @@ export const maxDuration = 300;
 const Input = z.object({
   id: z.string().max(40),
   kick: z.string().min(16).max(64),
-  guest: z.object({ name: z.string().min(2).max(80), email: z.string().max(120).optional(), phone: z.string().max(40).optional(), notes: z.string().max(300).optional() }),
+  guest: z.object({ name: z.string().min(2).max(80), email: z.string().max(120).optional(), phone: z.string().max(40).optional(), hotel: z.string().max(120).optional(), notes: z.string().max(300).optional() }),
 });
 
 const same = (a: string, b: string) => a.length === b.length && timingSafeEqual(Buffer.from(a), Buffer.from(b));

@@ -108,14 +108,94 @@ Both sites offer partner programmes with written permission. That is the honest 
 
 ## Runs
 
-| Run | When | Where | To the stop | After the yes | Result |
-|---|---|---|---|---|---|
-| 1 | 4 Dec, from the cloud machine | our demo farm page, real boat browser | 15.2 s | 5.5 s | stopped on the last page with the terms quoted ("Free cancellation up to 24 hours before the start."), pressed "Send booking request" only after the confirm, read the received page, 1 CREEM test credit taken (29 left), 14 screenshots kept, machine deleted |
+All on our own demo farm page (findland.app/hankikoira-husky-farm) with a real Chrome on a boat machine.
+Nothing has been sent to a real business. No real site is on the approved list.
+
+| Run | How | To the stop | After the yes | Result |
+|---|---|---|---|---|
+| 1 | script, from this machine | 15.2 s | 5.5 s | booked, 14 pictures kept, machine deleted |
+| 2 | the four tools on a local copy of the app, watch page open | 12.2 s | about 6 s | booked. The watch page showed the live browser, the yes box and the steps |
+| 3 | script, after sec1's review was built in | 14.7 s | 5.4 s | booked. Guest details painted over in every picture |
+| 4 | the tools on findland.app, `run_1e1edf3d...` | 18.3 s | 3.5 s | booked |
+| 5 | the tools on findland.app, `run_c79f3069...` | 15.5 s | 4.6 s | booked |
+| 6 | the tools on findland.app, `run_2d786440...` | 22.9 s | 4.3 s | booked |
+| 7 | the tools on findland.app, `run_806a7f3d...` | 15.4 s | 4.6 s | booked |
+| 8 | the tools on findland.app, `run_9b01ae53...` | 20.2 s | 4.2 s | booked |
+
+Runs 4 to 8 are the five in a row on the live site. Each stopped on the last page with the farm's own words
+quoted ("Free cancellation up to 24 hours before the start."), pressed "Send booking request" only after
+confirm_booking_run, read the received page and took 1 CREEM test credit (26 down to 22 left).
+"To the stop" is counted from the call of book_for_me and includes starting the cloud machine.
+
+### Huskypoint, the real form, up to the stop only (run 9)
+
+`run_d1421de8...`, 4 December, with the script `src/act/prove-stop.ts`. That script holds no code that says
+yes: it fills, reads the last page, keeps the pictures, cancels and deletes the machine. Nothing was sent.
+
+| Step | At |
+|---|---|
+| Opened https://huskypoint.fi/en/booking/ | 2.6 s |
+| Said no to the cookies | 3.9 s |
+| Chose "Husky Favorite + transportations 195€/person, 135€/child 3-12yrs" | 4.2 s |
+| Typed the date 09/12/2026, 3 adults | 5.2 s |
+| First name, last name, email, phone, hotel, name of the room booking | 9.4 s |
+| Typed the message (it says an AI assistant sent this for the guest) | 15.4 s |
+| Stopped above the SUBMIT button | 15.8 s (21.1 s with the machine start) |
+
+What the stop read from the page:
+- Last button: "SUBMIT". Total on the page: none. Our sum: 3 x €195 = €585.
+- Paid now: nothing. The page says: "Notice about bookings: Your booking will not take place until we have
+  confirmed it personally. Our staff will contact you by email to confirm your dates and other travel info."
+- Free cancellation or pay later wording: NOT FOUND. So rule c applies: confirm_booking_run refuses unless
+  the human was shown that and the call carries acceptNoFreeCancellation.
+- The invisible Google bot check sits above the button. It did not stop the fill. What it does when SUBMIT is
+  pressed is not known, because we did not press. If it shows a puzzle the run hands over.
+- Test details typed: a made up name, test@findland.app, a made up phone and hotel. They were never sent.
+
+The form has no time field, so the wished time goes into the message. The form needs email, phone and hotel:
+book_for_me asks for them before a browser starts.
+
+**To switch Huskypoint on, the owner (or the lead for him) does two things:**
+1. Add `ACT_ALLOWED_SITES=huskypoint.fi` to the settings of the site on Vercel and redeploy.
+2. Make the first real confirmation himself: book_for_me with his own name, email, phone and hotel, look at
+   the last page in the watch window, then confirm_booking_run with acceptNoFreeCancellation. That sends a
+   real request to a real business. Their staff answer by email. To cancel: reply to that email or write to
+   info@huskypoint.fi.
+Until step 1, every call for Huskypoint answers "refused, not on the list". I have not sent anything to them.
+
+Replay for the stage: `https://findland.app/live/run?id=last` shows the last good run, and "Play the run again"
+steps through its pictures. Each run keeps up to 24 step pictures, the last page and the confirmation, 3 days.
+There is no video file: the pictures are the recording.
+
+What failed on the way, and why:
+- The first ship was stopped by sec1's new fence test: my tool file imported one helper from the owner
+  channel folder. The helper now lives in src/act. Nothing was pushed in between.
+- An independent review found that a run cancelled while its machine was still starting went on anyway and
+  could be confirmed. Fixed and tested. It also found three states that never ended and kept the lock for
+  16 minutes, and that "Free cancellation is not available" counted as free cancellation. All fixed.
 
 ## Shipped so far
-- The run itself: `browser/boat/act-remote.ts` (inside the machine), `browser/boat/act-guard.ts` (the rules there),
-  `src/act/` (rules, recipe for the demo farm, driver, CREEM credit). Not reachable from the connector yet:
-  the three tools, the watch page and the tests are the next ship.
+- `477e893` the run itself, on our demo farm only, not reachable.
+- `febd189` the four tools on the connector (book_for_me, get_booking_run, confirm_booking_run,
+  cancel_booking_run), the watch page `/live/run?id=...`, 19 tests for the hard rules, and sec1's first review
+  built in: pictures paint over what the guest typed, the kept texts have guest details taken out, the live
+  browser (where one can click) is given only with the stage key, a yes counts only for what the page showed
+  at the stop, approved hosts match exactly and on https only, a model never chooses what to click.
+- `7fa0618` the fixes from the second review (above), 2 more tests.
+- Notes: `tasks/NOTE-for-mcp-server-act1.md` (for Ioan: tools, arguments, answers, statuses, an example) and
+  `tasks/NOTE-for-sec1-act1.md` (what I changed in sec1's tests and what is still weak).
+
+## How the limits are counted
+- 12 runs a day are counted when book_for_me starts a run, also when the run fails. Today 5 are used by the
+  runs above. A rehearsal uses them up: the script `src/act/prove.ts` runs the same flow without the count.
+- "4 minutes of browser time" is the time the browser is being driven. Waiting for the yes (10 minutes at
+  most) is not counted. The machine deletes itself after 16 minutes whatever happens.
+
+## Not built yet, said plainly
+- The signed in session page (next).
+- cancel_booking_run after a booking gives the cancel link and the terms. It does not open the link.
+- The watch page shows the interactive browser only to someone who typed the stage key at /stage. Everyone
+  else sees one picture a second. So on stage: open /stage once on the demo laptop before the pitch.
 
 ## Result
 (in progress, 4 December)

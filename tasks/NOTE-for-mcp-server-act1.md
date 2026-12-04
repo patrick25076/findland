@@ -18,10 +18,11 @@ an approved list that is empty until the owner names one. Any other business ans
 
 ## The picture of the live browser
 
-- `watchUrl`: a page on findland.app that shows the browser live (a video stream of the cloud machine while
-  it runs, then the last picture), the step log, the yes box and the CREEM credits. Link to it from the card:
-  "Watch the browser". It works in an iframe too.
+- `watchUrl`: a page on findland.app that shows the browser (one picture a second for everyone; the real
+  desktop, where one can click, only for a team member who typed the stage key at /stage), the step log, the
+  yes box and the CREEM credits. Link to it from the card: "Watch the browser". It works in an iframe too.
 - `screenshotUrl`: a JPEG of the browser, 1920 px wide, refreshed about once a second while the run is live.
+  What the guest typed is painted over in every picture, and taken out of every text (it reads "[guest detail]").
   For a card: `<img src="{screenshotUrl}&t={counter}">` and bump the counter every second. No pass needed.
 - Each step in `steps` has its own `screenshotUrl` (kept 3 days).
 - `needsYourYes.screenshotUrl`: the last page as it was when the browser stopped. Show this one in the yes card.
@@ -35,7 +36,8 @@ Arguments:
 - `date` (string, required): `YYYY-MM-DD`
 - `time` (string, required): `HH:MM`, Finnish time
 - `people` (integer 1 to 12, required)
-- `guest` (object, required): `name` (required), `email`, `phone`, `notes`. Only what the user said in the
+- `guest` (object, required): `name` (required), `email`, `phone`, `hotel`, `notes`. When a form needs one that
+  is missing, the answer is `{ error }` naming it: ask the user. Only what the user said in the
   chat. Never a card number: a detail that looks like one is refused.
 - `pass` (string): the team code
 

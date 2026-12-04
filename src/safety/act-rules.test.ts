@@ -19,6 +19,7 @@ import { bookForMe, cancelBookingRun, confirmBookingRun, getBookingRun, type Act
 import { huskyDoorFixed } from "@/demo-husky/farm";
 
 const GUEST = { name: "Marjatta Virtanen", email: "marjatta.virtanen@example.org", phone: "+358 40 555 0199", notes: "One of us is vegetarian" };
+const noRecipeDoor: Door = { id: "door-example-tours", name: "Example Tours", town: "Rovaniemi", website: "https://example-tours.fi/book", offers: [{ name: "Tour" }], bookingMethod: "form", status: "unclaimed", facts: [] };
 const realDoor: Door = { id: "door-huskypoint-fi", name: "Huskypoint", town: "Rovaniemi", website: "https://huskypoint.fi/en/booking/", offers: [{ name: "Husky Favorite" }], bookingMethod: "form", status: "unclaimed", facts: [] };
 
 function world(opts: { env?: Record<string, string | undefined>; freeTerms?: boolean; now?: () => Date } = {}) {
@@ -28,7 +29,7 @@ function world(opts: { env?: Record<string, string | undefined>; freeTerms?: boo
   const started: string[] = [];
   const deps: ActDeps = {
     store: {
-      getDoor: async (id) => (lookups.push(id), id === "door-demo-husky" ? huskyDoorFixed() : id === realDoor.id ? realDoor : null),
+      getDoor: async (id) => (lookups.push(id), id === "door-demo-husky" ? huskyDoorFixed() : id === realDoor.id ? realDoor : id === noRecipeDoor.id ? noRecipeDoor : null),
       listDoors: async () => [huskyDoorFixed(), realDoor],
       log: async (e) => (logs.push(e.text), { ...e, at: new Date().toISOString() }),
     },
@@ -237,9 +238,9 @@ test("f) the approved list starts empty and everything else is refused", async (
 });
 
 test("f) a real business starts no browser, with the pass, even when its site is approved but has no recipe", async () => {
-  for (const env of [ENV, { ...ENV, ACT_ALLOWED_SITES: "huskypoint.fi" }]) {
+  for (const [env, door] of [[ENV, realDoor], [ENV, noRecipeDoor], [{ ...ENV, ACT_ALLOWED_SITES: "example-tours.fi" }, noRecipeDoor]] as const) {
     const w = world({ env });
-    const out = (await bookForMe(ask(TEAM_PASS, realDoor.id), w.deps)) as { status: string; reason: string };
+    const out = (await bookForMe(ask(TEAM_PASS, door.id), w.deps)) as { status: string; reason: string };
     assert.equal(out.status, "refused");
     assert.match(out.reason, /No browser was started|no browser was started/);
     assert.deepEqual(w.started, []);
@@ -328,4 +329,18 @@ test("b) a run cancelled while its machine was starting never gets the guest's d
   const after = (await getBookingRun({ runId: out.runId }, w.deps)) as Run;
   assert.equal(after.status, "cancelled");
   assert.match(JSON.stringify(await confirmBookingRun({ runId: out.runId, pass: TEAM_PASS }, w.deps)), /notConfirmed/);
+});
+
+test("f) the recipe for a real site changes nothing while the site is not approved, and asks for what its form needs when it is", async () => {
+  const closed = world();
+  assert.equal(((await bookForMe(ask(TEAM_PASS, realDoor.id), closed.deps)) as { status: string }).status, "refused");
+  assert.deepEqual(closed.started, []);
+  const open = world({ env: { ...ENV, ACT_ALLOWED_SITES: "huskypoint.fi" } });
+  const out = await bookForMe(ask(TEAM_PASS, realDoor.id), open.deps);
+  assert.match(JSON.stringify(out), /needs the guest's hotel/);
+  assert.deepEqual(open.started, []);
+  const target = targetFor(realDoor, { offer: "Husky Favorite", date: "2027-01-09", people: 3 })!;
+  assert.deepEqual(target.hosts, ["huskypoint.fi"]);
+  assert.equal(target.recipe.steps.filter((s) => s.do === "click" && !s.optional).length, 0, "no step of the recipe presses anything but the cookie banner");
+  assert.ok(!JSON.stringify(target.recipe.steps).includes("gform_submit_button"), "the final button is not a step");
 });
