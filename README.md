@@ -43,7 +43,7 @@ into the chat.
 
 ## Try it
 
-1. Add the connector `https://mcp.findland.app/mcp` in Claude or ChatGPT. No sign-in.
+1. Add the connector `https://mcp.findland.app/mcp` in Claude or ChatGPT. No sign-in. The steps for both: [findland.app/connect](https://findland.app/connect).
 2. Say: **"Book me a husky safari in Rovaniemi for two, tomorrow at 10."**
 3. A voice assistant phones the owner, asks like a customer would, and your chat shows the answer.
 

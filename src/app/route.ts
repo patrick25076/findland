@@ -111,7 +111,7 @@ const BODY = `    <section class="hero" aria-labelledby="headline">
       <ol class="connect-steps" data-reveal>
         <li><span>Press <a class="button bright small" href="${ADD_TO_CLAUDE}" target="_blank" rel="noopener" data-copy-mcp="claude">Add to Claude</a> Claude opens with FindLand filled in. Press Add.</span></li>
         <li><span>Anywhere else, paste this address where your assistant adds an MCP server.<span class="mcp-url"><code id="mcp-url">https://<wbr>mcp.findland.app/mcp</code><button class="quiet-action" type="button" id="copy-mcp" aria-label="Copy the MCP address">Copy</button></span></span></li>
-        <li><span>In ChatGPT: Settings, then Connectors, then Create. Paste the address and save.</span></li>
+        <li><span>In ChatGPT, or on a phone: <a href="/connect">follow the steps on the connect page</a>.</span></li>
         <li><span>Ask: “Find a husky safari for two in Rovaniemi on Friday.” Agents can read <a href="/agents.md">agents.md</a> and <a href="/llms.txt">llms.txt</a>.</span></li>
       </ol>
     </div></section>
