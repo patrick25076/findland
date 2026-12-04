@@ -26,7 +26,7 @@ export function statsView(u: Usage): StatsView {
     line: none
       ? "The connector today: no calls yet."
       : `The connector today: ${n(u.callers, "caller")}, ${n(searches, "search", "searches")}, ${n(checks, "availability check")}, ${n(bookings, "booking request")}. ` +
-        `ChatGPT ${u.byClient.ChatGPT}, Claude ${u.byClient.Claude}, other ${u.byClient.other}.`,
+        `ChatGPT ${u.byClient.ChatGPT}, Claude ${u.byClient.Claude}. Other clients, counted apart: ${u.byClient.other}.`,
     lines: [
       {
         label: "Different callers today",
@@ -46,12 +46,13 @@ export function statsView(u: Usage): StatsView {
     assistants: [
       { label: "From ChatGPT", value: String(u.byClient.ChatGPT) },
       { label: "From Claude", value: String(u.byClient.Claude) },
-      { label: "From other assistants", value: String(u.byClient.other) },
+      { label: "Scripts and other clients", value: String(u.byClient.other), small: "Counted apart: left out of every figure on the left" },
     ],
     note:
       "What is counted: every time an assistant uses a FindLand tool, one is added to a counter for that tool, that hour and that assistant. " +
       "A caller is one assistant on one network address. ChatGPT and Claude call from their own servers, so this is not an exact count of people. " +
-      "No personal data is kept: no names, no questions, no network addresses. Our own tests are left out." +
+      "Calls from our own test scripts are left out. Calls from other clients, such as scripts or other assistants, are counted apart and not in the figures above. " +
+      "Tests we do by hand in ChatGPT and Claude are still counted there, so these figures include our own team's testing. No personal data is kept: no names, no questions, no network addresses." +
       (u.shared ? "" : " This copy runs without the shared store, so it only counts its own calls."),
   };
 }

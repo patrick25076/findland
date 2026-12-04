@@ -107,8 +107,8 @@ Keenable is how Findland knows a business exists and what it sells. Nothing is t
 | **Read** | Keenable Fetch reads the right pages into a typed profile: offers, prices, hours, phone, how they take bookings |
 | **Prove** | Every fact keeps a link to the page it came from. 9,300+ facts, all sourced |
 | **Scale** | The same build ran over a whole town (780+ businesses in Rovaniemi in one day), then over 19 more Lapland towns and resorts: about 2,000 businesses |
-| **Compare** | Keenable SELECT builds price tables across the town (16 husky safaris, €65 to €328) |
-| **Stay true** | Keenable Monitors watch a business's page and update its profile when the page changes |
+| **Compare** | Keenable SELECT builds price tables across the town (15 husky safaris, €65 to €328) |
+| **Stay true** | Keenable Monitors watch a page and update the profile when it changes. Shown live on our own demo business page, not run over the real businesses |
 | **Answer** | "Do they take children under five?" is answered from the business's own site, read at that moment |
 
 **Next:** type any town and get it built the same way. Rovaniemi took a day, and 19 more Lapland towns followed. Finland is a list of towns.
@@ -116,7 +116,7 @@ Time Machine keeps what a page said on the day of a booking, so a dispute has a 
 
 ## How we use CREEM
 
-CREEM is the wallet. A booking cannot be confirmed without it.
+CREEM is the wallet. A booking cannot be confirmed without it. Everything here runs in CREEM test mode: no real money moves.
 
 | | Today |
 |---|---|
@@ -157,7 +157,7 @@ market. The same rails work for any business that takes bookings by phone.
 - About 2,000 businesses in 20 Lapland towns and resorts with sourced facts, 780+ of them in Rovaniemi. Search answers in under a second.
 - Real phone calls with a speech to speech voice (Gemini 4 Live), a browser that fills web forms, and email.
 - Real CREEM credits, checkout and webhooks, in test mode.
-- Every FindLand tool in one connector (34 today, listed in the [server card](https://mcp.findland.app/mcp/server-card)), live data with no key: NOAA's aurora oval every 5 minutes, Fintraffic trains and
+- Every FindLand tool in one connector (34 today: 29 for everyone and 5 for the team pass and the Findland Pass, listed in the [server card](https://mcp.findland.app/mcp/server-card)), live data with no key: NOAA's aurora oval every 5 minutes, Fintraffic trains and
   road cameras, MET Norway and FMI weather, Kiwi.com flight prices, operators' own booking calendars.
 - Demo mode: every request is answered by our team. No real business has been contacted.
 

@@ -13,7 +13,7 @@ async function main() {
   await recordCall("get_door", null, "other", DAY);
   const u = await readUsage(DAY);
   console.log(JSON.stringify(u));
-  const ok = u.calls === 4 && u.callers === 2 && u.byTool.find_businesses === 2 && u.byClient.ChatGPT === 2 && u.byClient.Claude === 1 && u.unmarked === 1;
+  const ok = u.calls === 3 && u.callers === 2 && u.byTool.find_businesses === 2 && u.byClient.ChatGPT === 2 && u.byClient.Claude === 1 && u.byClient.other === 1 && u.unmarked === 0;
   console.log(ok ? `PASS on ${u.shared ? "the shared store" : "memory"}` : "FAIL");
   process.exit(ok ? 0 : 1);
 }

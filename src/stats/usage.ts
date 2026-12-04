@@ -21,7 +21,9 @@ export type Usage = {
   readAt: string;
 };
 
-const P = "findland:usage:";
+// usage2: counted again from the day scripts and test tools were split from assistants (4 December). The older
+// "findland:usage:" counters mixed our own test scripts into the tool and caller figures, so they are not read.
+const P = "findland:usage2:";
 const KEEP_SECONDS = 40 * 24 * 3600;
 const SALT_SECONDS = 2 * 24 * 3600;
 const TIMEOUT_MS = 3000;
@@ -132,10 +134,12 @@ export async function recordCall(tool: string, callerHashOrNull: string | null, 
   const day = onDay ?? now.day;
   const hour = now.hour;
   const name = TOOL.test(tool) ? tool : "unknown";
-  const fields = [`tool:${name}`, `hour:${hour}`, `toolhour:${name}:${hour}`, `client:${clientName}`];
-  if (!callerHashOrNull) fields.push("unmarked");
+  // Scripts and clients that are not ChatGPT or Claude are only counted apart: not in the tool, hour or caller figures.
+  const assistant = clientName !== "other";
+  const fields = assistant ? [`tool:${name}`, `hour:${hour}`, `toolhour:${name}:${hour}`, `client:${clientName}`] : [`client:${clientName}`];
+  if (assistant && !callerHashOrNull) fields.push("unmarked");
   try {
-    await counts().add(day, fields, callerHashOrNull);
+    await counts().add(day, fields, assistant ? callerHashOrNull : null);
     console.log(`usage record ${name} ${Date.now() - t0}ms ok`);
   } catch (e) {
     console.log(`usage record ${name} ${Date.now() - t0}ms error ${(e as Error).message}`);

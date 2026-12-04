@@ -6,6 +6,11 @@ import { isTeamPass } from "@/safety/team-pass";
 
 type Handler = (req: Request) => Promise<Response> | Response;
 
+// Our own scripts and test clients name themselves ("check", "lap1-check", "final2-review", "findland", "node",
+// "curl"). They are left out of /stats completely, even when nobody remembered to send x-findland-internal.
+const OWN_TEST = /(^|[^a-z])(check|test|smoke|probe|review|e2e|curl|wget|node|undici|python-requests|python-httpx|httpx)([^a-z]|$)|^findland(-compare)?(\/|$)/i;
+export const ownTest = (label: string): boolean => OWN_TEST.test(label.trim());
+
 // Who is calling, as far as the request says. Ioan's connector server (user agent findland-mcp) calls for
 // everyone from one address, so it has to pass on the assistant's name (x-findland-client) and a mark of
 // the caller (x-findland-caller). Without the mark the call is counted, the caller is not.
@@ -16,7 +21,7 @@ export function whoCalls(h: Headers): { internal: boolean; label: string; who: s
   const mark = h.get("x-findland-caller");
   const address = h.get("x-real-ip") ?? h.get("x-forwarded-for")?.split(",")[0]?.trim() ?? null;
   return {
-    internal: h.has("x-findland-internal") || label.trim().toLowerCase() === "check",
+    internal: h.has("x-findland-internal") || ownTest(label),
     label,
     who: mark ? `mark:${mark}` : viaConnector ? null : address,
   };
