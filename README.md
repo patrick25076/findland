@@ -5,7 +5,8 @@
 <p align="center"><a href="https://github.com/patrick25076/findland/releases/download/v1.0.0-film/findland-film.mp4"><b>▶ Watch the launch film (46 s)</b></a> · <a href="https://github.com/patrick25076/findland/releases/download/v1.0.0-film/findland-film-long.mp4">long version (58 s)</a> · <a href="https://github.com/patrick25076/findland/releases/tag/v1.0.0-film">source and credits</a></p>
 
 <p align="center">
-  The execution layer for the physical economy, starting with tours in Rovaniemi, Finland.
+  An AI travel agent for Rovaniemi, inside ChatGPT and Claude: plan the stay, see the sky, get there, and book the
+  local businesses that only answer the phone.
 </p>
 
 <p align="center">
@@ -47,14 +48,33 @@ into the chat.
 2. Say: **"Book me a husky safari in Rovaniemi for two, tomorrow at 10."**
 3. A voice assistant phones the owner, asks like a customer would, and your chat shows the answer.
 
+Or ask what a traveller asks: "Will we see the northern lights tonight?", "Plan our weekend in Rovaniemi, we land
+Saturday at 16:00", "How do I get there from London on the 10th?", "What is it like there right now?", "Is a husky
+safari worth the money?". Each answer is one card with its sources.
+
 Today runs in demo mode: the call goes to our own phone, not to the farm, and payments use CREEM test mode.
 No real business is contacted. If your network blocks the new domain, use
 [findland-app.vercel.app](https://findland-app.vercel.app).
 
 ## In the chat
 
-The assistant answers with cards, in Claude and in ChatGPT: the best matches with **Ask the owner** on each, one
-business with every fact linked to its own page, and the booking moving from Asked to Credit as the owner answers.
+The assistant answers with cards, in Claude and in ChatGPT. Each card leads with its numbers, has one action, and
+shows only what was asked.
+
+| Ask about | The card shows |
+|---|---|
+| The northern lights | Tonight's chance, best hours, Kp, cloud and moon, NOAA's live aurora oval as a heat map over Lapland, dark spots, "Find a tour for tonight" |
+| A stay | A plan day by day: tours with live prices and free places from each operator's own booking system, food, weather, the total, Book on each line |
+| Getting there | The cheapest and fastest flight with price and Book, the direct trains from Helsinki, the airport bus |
+| Right now | The road camera at Santa Claus Village, air and road temperature, daylight, the next trains in with their delay |
+| The weather | Each day's high and low, sky, sun up, holidays, what to wear |
+| What travellers say | Tips from public pages, each with how many sites said it, its age and the links |
+| Free things to do | Ski tracks, trails and lean-tos on a map, from Finland's national register |
+| A business | The best matches with **Ask the owner**, every fact linked to its own page, and the booking moving from Asked to Credit; a business we do not ask for you gets **Book** on its own booking page |
+
+<p align="center">
+  <img src="docs/readme/chat-cards-travel.jpg" alt="FindLand travel cards in the chat: the aurora tonight with a heat map over Lapland, a plan for the stay with live prices and free places, Rovaniemi right now through the Santa Claus Village road camera, and flights and trains from London" width="100%">
+</p>
 
 <p align="center">
   <img src="docs/readme/chat-cards.png" alt="FindLand cards in the chat: a ranked list with Ask the owner, a business with sourced facts and times, a booking that reached Credit" width="100%">
@@ -133,6 +153,8 @@ market. The same rails work for any business that takes bookings by phone.
 - 780+ Rovaniemi businesses with sourced facts. Search answers in under a second.
 - Real phone calls with a speech to speech voice (Gemini 4 Live), a browser that fills web forms, and email.
 - Real CREEM credits, checkout and webhooks, in test mode.
+- 19 tools in one connector, live data with no key: NOAA's aurora oval every 5 minutes, Fintraffic trains and
+  road cameras, MET Norway and FMI weather, Kiwi.com flight prices, operators' own booking calendars.
 - Demo mode: every request is answered by our team. No real business has been contacted.
 
 ## Built with
@@ -168,7 +190,8 @@ pnpm check                   # type check and build
 ```
 
 Data: each business's own website (via Keenable), © OpenStreetMap contributors, the Finnish company register
-(PRH), Statistics Finland via Aura, Lipas, Digitraffic, the Finnish Meteorological Institute, NOAA. MIT licence.
+(PRH), Statistics Finland via Aura, Lipas, Fintraffic Digitraffic (trains, road cameras, road weather, CC BY 4.0),
+the Finnish Meteorological Institute, MET Norway, NOAA SWPC, Kiwi.com, Wikivoyage (CC BY-SA 4.0). MIT licence.
 
 <p align="center">
   <b>Patrick</b> · <b>Ioan</b> · <b>Travis</b> · <b>Daniel</b><br>
