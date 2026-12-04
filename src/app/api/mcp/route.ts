@@ -19,6 +19,7 @@ import { CompareInput, compareOffers } from "@/compare/answer";
 import { AskInput, askBusiness } from "@/ask/ask-business";
 import { AuroraInput, auroraOutlook } from "@/aurora/tool";
 import { SignalsInput, townSignals } from "@/live/signals";
+import { SpotInput, auroraSpot, hintFromMeta } from "@/spot/tool";
 import { countCalls } from "@/stats/count-calls";
 import { refusalFor, withCaller } from "@/safe/guard";
 import { UNTRUSTED_NOTE, guardAnswer } from "@/safety/untrusted";
@@ -265,6 +266,26 @@ const handler = createMcpHandler(
         annotations: { readOnlyHint: true, destructiveHint: false, openWorldHint: true },
       },
       run("town_signals", townSignals),
+    );
+
+    // spot1: one block, the code is in src/spot. The place of the user is used for the one call and never stored or logged:
+    // forLog keeps no place, and the coarse hint ChatGPT sends in _meta is read here and passed on, nothing else of the meta.
+    server.registerTool(
+      "aurora_spot",
+      {
+        title: "Where to stand to see the northern lights, near me, right now",
+        description:
+          "Where to go RIGHT NOW to see the northern lights near Rovaniemi, ranked for this person: the 3 best places to stand, each with why (darkness from NASA night lights, cloud over that exact spot hour by hour from MET Norway and FMI, " +
+          "an open view to the north, distance and minutes on foot and by car or taxi), the best time window, one line on what to wear for the temperature and wind there, a safety line, coordinates and a directions link. " +
+          "Plus one honest headline: go now, go at a time, stay in and why, or the forecasts disagree. Give near (a hotel, 'Santa Claus Village', 'the railway station', 'the airport', 'Ounasvaara', a street) when the user said where they are; " +
+          "ChatGPT's approximate location hint is used when there is no near. If locationUsed.kind is assumed, askUser says what to ask: ask the user where they are, then call again with near. Ask if they have a car (hasCar) and how long they will walk (onFoot, minutes). " +
+          "when: now (default) or a night as YYYY-MM-DD. The answer says which location it used and how exact it was: tell the user. map has what a card needs: the person, the places, a line to the best one with minutes, a darkness grid and a picture address. " +
+          "Not checked and said so in notChecked: trees, roads and parking, lake ice (never tell anyone to walk on ice), bus times. Show the sources. A forecast, not a promise.",
+        inputSchema: SpotInput,
+        annotations: { readOnlyHint: true, destructiveHint: false, openWorldHint: true },
+      },
+      (input: z.infer<typeof SpotInput>, ctx: { mcpReq?: { _meta?: Record<string, unknown> } }) =>
+        run("aurora_spot", (i: z.infer<typeof SpotInput>) => auroraSpot(i, hintFromMeta(ctx?.mcpReq?._meta)))(input),
     );
 
     // book1: live availability, read only.
