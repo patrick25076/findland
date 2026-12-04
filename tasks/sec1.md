@@ -64,6 +64,37 @@ Checks run for ship 2 (owner pages and listing removal):
 Feature change to know about: the "Build a town" box on /live calls /api/town/build, so it now works only in
 a browser that has the stage key. A stranger who tries it sees "HTTP 401".
 
+### 2. Addresses a caller supplies that our server or a browser opens
+
+Read every place the server or a browser opens an address (`grep fetch(` and `goto(` over src and browser).
+No tool takes an address from the caller. What each path opens:
+
+| Path | Where the address comes from | Verdict |
+|---|---|---|
+| check_availability, fast read | fixed hosts (Bokun, FareHarbor) plus ids from our own data file | safe |
+| check_availability, cloud browser | `widgets.bokun.io` plus ids from our data file. The browser blocks every navigation, frame and popup to a host that is not on its read list, closes new tabs, and can only click | safe |
+| ask_business | pages on the business's own site only (`siteOf(u) === site`), read by Keenable's servers, not ours | safe |
+| get_there, local_conditions, aurora_outlook, town facts | fixed hosts, numbers and codes in the path | safe |
+| form filler | only the two demo forms on findland.app (`allowed-forms.ts`) | safe |
+| **/earnings/logo/<doorId>** | **the logo address a business's web page gave us** | **hole, 2.1** |
+
+| # | Severity | What a stranger could do | Shown by | Fix | State |
+|---|---|---|---|---|---|
+| 2.1 | medium | A web page that becomes a business in our data sets its logo to any address. Our server then opened it with redirects followed (private and metadata addresses included), and passed on anything typed `image/*`. An SVG with script, served from findland.app, would run as our site in a team browser that holds the stage key | read in code: `fetch(url, { redirect: "follow" })` in the logo route | `src/safety/safe-url.ts`: http and https only, standard ports, no private, loopback, link local or metadata address in any spelling, the name is looked up and refused when it points at one, redirects followed by hand (3 at most) with the same check on each hop, optional allow list of hosts held for the business. The logo route uses it, passes on picture types only, and sends `content-security-policy: sandbox` so a logo can never run script as findland.app | fixed, ship 3 |
+
+Checks run for ship 3:
+- `pnpm dlx tsx --test src/safety/safe-url.test.ts`: 10 pass, 0 fail. One test each for private ranges in every
+  spelling (decimal, hex, octal, IPv6 mapped), local names, other schemes, passwords and ports, the allow list,
+  a public name that points at a private address, a redirect to a private address, a redirect off the allow
+  list, a redirect to file:, more than 3 redirects, and one that fails if a plain fetch returns to the logo route.
+- Local server: the logos of Huskypoint, Reindeer Journey and the demo farm still load (200, image/png or icon)
+  and carry the two new headers. A business with no logo answers 404.
+- Not weakened: logos on another host than the business's site (a file host) still load. The allow list is
+  in the helper for any tool that later opens a business's page from our own server.
+
+Any agent that adds a server side fetch of an address from a page, the store or a caller: use
+`safeFetch(url, init, { allowHosts })` from `@/safety/safe-url` instead of `fetch`.
+
 ### 4. Spend (first look, fixes to come)
 
 | # | Severity | What | Shown by | Fix |
