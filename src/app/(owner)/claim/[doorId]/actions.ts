@@ -6,7 +6,7 @@ import { DoorSchema, OwnerReachSchema, WeekdaySchema, type Door } from "@/contra
 import type { WalletService } from "@/contracts/wallet-service";
 import { creemWallet } from "@/creem/instance";
 import { mayClaim } from "@/claim/guard";
-import { feeFor, FREE_BOOKINGS, lowered, PACK_SIZES, withFee } from "@/pricing/fee";
+import { BASE_FEE, feeFor, FREE_BOOKINGS, lowered, PACK_SIZES, withFee } from "@/pricing/fee";
 import { sharedStore } from "@/store/shared";
 import { services } from "../../services";
 
@@ -36,7 +36,8 @@ export async function claimDoor(formData: FormData) {
     await store.log({ kind: "refusal", doorId: door.id, text: `Claim refused for ${door.name}: ${allowed.reason}` });
     redirect(`/claim/${encodeURIComponent(door.id)}?refused=1`);
   }
-  const fee = feeFor(door);
+  // Every business pays the same fee now (3 euro, 2% up to 8 over 150, per booking); the level stays as a label.
+  const fee = { ...feeFor(door), credits: BASE_FEE };
   // Credits first, so the door never opens with a wallet that cannot cover a booking.
   if (isFake(wallet)) {
     await wallet.topUp(door.id, FREE_BOOKINGS * fee.credits);

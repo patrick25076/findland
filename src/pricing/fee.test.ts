@@ -86,7 +86,7 @@ test("the owner can ask for a lower level, never below small", () => {
 });
 
 test("the line the owner reads", () => {
-  assert.equal(feeLine(3), "Your fee: 3 euro per confirmed booking.");
+  assert.equal(feeLine(), "Your fee: 3 euro per confirmed booking, 2% up to 8 euro over 150 euro.");
 });
 
 test("the fee per booking: €3, or 2% over €150, up to €8, in whole euros", () => {

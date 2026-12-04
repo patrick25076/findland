@@ -150,10 +150,10 @@ export function lowered(door: Door): Door | null {
 
 // The one fee sentence. Claim page, owner pages, README and DEMO.md all say exactly this.
 export const FEE_TEXT =
-  "A fixed fee per confirmed booking, 3 euro for most businesses. Your first 5 bookings are free. " +
-  "Nothing for requests, questions or bookings you decline.";
+  "3 euro per confirmed booking. A booking worth over 150 euro pays 2% of it instead, up to 8 euro. " +
+  "Your first 5 bookings are free. Nothing for requests, questions or bookings you decline.";
 
 // This business's own amount, next to the sentence above.
-export function feeLine(credits: number): string {
-  return `Your fee: ${credits} euro per confirmed booking.`;
+export function feeLine(credits: number = BASE_FEE): string {
+  return `Your fee: ${credits} euro per confirmed booking, 2% up to 8 euro over 150 euro.`;
 }

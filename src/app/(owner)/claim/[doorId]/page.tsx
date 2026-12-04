@@ -6,9 +6,9 @@ import type { Door, Weekday } from "@/contracts/door";
 import { AutoRefresh } from "../../auto-refresh";
 import { formatWhen, services } from "../../services";
 import { CODE_MINUTES, isDemoDoorId } from "@/claim/guard";
-import { FEE_TEXT, feeLine, FREE_BOOKINGS, LEVELS, lowerLevel, PACK_SIZES, shownFee } from "@/pricing/fee";
+import { BASE_FEE, FEE_TEXT, feeLine, FREE_BOOKINGS, PACK_SIZES } from "@/pricing/fee";
 import { TestModeLabel } from "@/pay/test-label";
-import { askLowerLevel, claimDoor, saveSettings, sendTestRequest, setDoorOn, topUp } from "./actions";
+import { claimDoor, saveSettings, sendTestRequest, setDoorOn, topUp } from "./actions";
 import { PaymentField } from "./payment-field";
 import { engineView } from "@/engines/engines";
 
@@ -65,9 +65,7 @@ async function Claim({
     store.listBookings(door.id),
   ]);
   const free = balance.credits - balance.held;
-  const fee = shownFee(door);
   const books = engineView(door.id);
-  const lower = door.status === "unclaimed" ? null : lowerLevel(fee.level);
   const isOn = door.status === "claimed";
   const recent = bookings.sort((a, b) => b.createdAt.localeCompare(a.createdAt)).slice(0, 5);
 
@@ -151,38 +149,21 @@ async function Claim({
           {free} <span className="text-xl font-normal">credits</span>
         </p>
         <p className="text-sm text-zinc-500">
-          1 credit = 1 euro. Enough for {Math.max(0, Math.floor(free / fee.credits))} confirmed bookings.
+          1 credit = 1 euro. Enough for {Math.max(0, Math.floor(free / BASE_FEE))} confirmed bookings at 3 euro.
           {balance.held > 0 ? ` ${balance.held} more held for bookings still in the cancel window.` : ""}
         </p>
         <p className="mt-3 text-lg font-semibold" data-testid="fee-line">
-          {feeLine(fee.credits)}
+          {feeLine()}
         </p>
         <p className="mt-1 text-sm text-zinc-600" data-testid="fee-text">
           {FEE_TEXT}
         </p>
-        <p className="mt-1 text-sm text-zinc-600" data-testid="fee-reason">
-          {LEVELS[fee.level].label} level ({LEVELS[fee.level].typical}). {fee.reason}{" "}
-          {fee.sourceUrl && (
-            <a href={fee.sourceUrl} target="_blank" rel="noreferrer" className="text-blue-700 underline">
-              See the page
-            </a>
-          )}
-        </p>
         {door.status === "unclaimed" && (
           <p className="mt-1 text-sm text-zinc-600">
-            We add {FREE_BOOKINGS * fee.credits} credits for the free bookings when you claim.
+            We add {FREE_BOOKINGS * BASE_FEE} credits for the free bookings when you claim.
           </p>
         )}
-        {lower && (
-          <form action={askLowerLevel} className="mt-1">
-            <input type="hidden" name="doorId" value={door.id} />
-            <button className="text-sm text-zinc-600 underline">
-              Too high? Move me to the {LEVELS[lower].label.toLowerCase()} level ({LEVELS[lower].credits} euro per
-              booking)
-            </button>
-          </form>
-        )}
-        {door.status !== "unclaimed" && free < fee.credits && (
+        {door.status !== "unclaimed" && free < BASE_FEE && (
           <p className="mt-2 font-semibold text-red-700">Not enough for one booking. New requests are refused.</p>
         )}
         {!unclaimed && (
