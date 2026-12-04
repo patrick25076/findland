@@ -71,6 +71,73 @@ real business. DEMO.md has the stage switch as the first step. This file and the
    - https://findland.app/demo-business/reset shows "Stage calls: OFF. No request can ring any phone."
    - https://mcp.findland.app/mcp `find_businesses` still answers (5 businesses).
 
+## Follow ups from the lead (4 December, later)
+
+### 1. The four junk profiles are deleted
+
+Only these four ids, with `src/safe/delete-junk.ts` (it reads the store address from the environment, shows
+first, deletes only with `--delete`, and keeps anything that is not unclaimed). Each was unclaimed with 0 bookings.
+
+```
+door-trust-datadoghq-com: "Datadog", unclaimed, in list 1, bookings 0
+  deleted profile 1, removed from list 1
+door-filer-medicinraadet-dk: "Medicinrådet", unclaimed, in list 1, bookings 0
+  deleted profile 1, removed from list 1
+door-codeforces-com: "C. Target Practice", unclaimed, in list 1, bookings 0
+  deleted profile 1, removed from list 1
+door-github-com: "pyphysim", unclaimed, in list 1, bookings 0
+  deleted profile 1, removed from list 1
+```
+
+Read again from the store afterwards: all four `no profile, in list 0, bookings 0`. On the live connector
+`get_door` answers `No door with id <id>. Use find_businesses first.` for each of the four.
+
+### 2. The plan uses engine1's booking address first, and points to check_availability (ships 16a7aef, da5d5a1)
+
+- `bookingLink` now comes first from `data/towns/rovaniemi.engines.json` (`bookUrl`, with `bookingEngine`, the
+  page it was seen on and the time). 299 of the 459 operators have such an address. The older evidence file
+  and the page where booking was read stay as the fallback.
+- When a booking system was seen, the plan says "takes bookings on its own website, through <system>" and
+  keeps the older sentence (for example "by email") under `howTheyBook.alsoStated`.
+- New fields: `bookingEngine` and `liveCheck`. `liveCheck` is true when book1's check_availability can read
+  the operator's calendar (5 Bokun operators today). Then `nextStep` starts "Call check_availability with
+  businessId ..., date ..., people ... and offer ...", and the direct link is the fallback in the same sentence.
+- Tests: `src/safe/engine-plan.test.ts` (3). All tests: `# pass 145, # fail 0`.
+
+Live on https://findland.app/api/mcp, three real operators with three different systems, `request_booking`
+for 2 people on 6 December, then `get_booking`:
+
+```
+deploy seen after 30 s
+== door-babahusky-com | Baba Husky | status handoff | contacted False | bookingEngine FareHarbor | liveCheck False
+   bookingLink {"url": "https://fareharbor.com/embeds/book/babahusky/?full-items=yes", "what": "where a guest books on their own site (FareHarbor)", "bookingEngine": "FareHarbor", "source": "https://babahusky.com/", "readAt": "2026-12-04T08:14:31.331Z"}
+   summary Baba Husky takes bookings on its own website, through FareHarbor. Findland does not contact it: the traveller books directly.
+   howTheyBook {"method": "online", "evidence": "ype-custom menu-item-object-custom menu-item-2726\"><a href=\"https://fareharbor.com/embeds/book/babahusky/?full-items=yes\">Tours</a></li> <li id=\"menu-item-1656\" class=\"menu-item me", "source": "https://babahusky.com/", "readAt": "2026-12-04T08:14:31.331Z", "al
+   nextStep Open https://fareharbor.com/embeds/book/babahusky/?full-items=yes and book "Husky safari" for 2 on 2026-12-06 there. Nothing is reserved until the traveller finishes it with the business.
+   price False []
+   get_booking same plan: True
+== door-reindeerfarmrovaniemi-fi | Reindeer Farm Porohaka | status handoff | contacted False | bookingEngine Johku | liveCheck False
+   bookingLink {"url": "https://porohaka.johku.com/en_US", "what": "where a guest books on their own site (Johku)", "bookingEngine": "Johku", "source": "https://www.reindeerfarmrovaniemi.fi/", "readAt": "2026-12-04T08:17:16.086Z"}
+   summary Reindeer Farm Porohaka takes bookings on its own website, through Johku. Findland does not contact it: the traveller books directly.
+   howTheyBook {"method": "online", "evidence": "Check and book online.", "source": "https://www.reindeerfarmrovaniemi.fi/", "readAt": "2026-12-03T09:33:07.761Z"}
+   nextStep Open https://porohaka.johku.com/en_US and book "Reindeer sleigh ride" for 2 on 2026-12-06 there. Nothing is reserved until the traveller finishes it with the business.
+   price False []
+   get_booking same plan: True
+== door-beyondarctic-com | Beyond Arctic | status handoff | contacted False | bookingEngine Bokun | liveCheck True
+   bookingLink {"url": "https://widgets.bokun.io/online-sales/05c75c5d-031d-4c35-9577-3fc9b5360573/experience-calendar/36152", "what": "where a guest books on their own site (Bokun)", "bookingEngine": "Bokun", "source": "https://beyondarctic.com/", "readAt": "2026-12-04T08:05:25.415Z"}
+   summary Beyond Arctic takes bookings on its own website, through Bokun. Findland does not contact it: the traveller books directly.
+   howTheyBook {"method": "online", "evidence": "</div> </div> <button data-bokun-url=\"https://widgets.bokun.io/online-sales/05c75c5d-031d-4c35-9577-3fc9b5360573/experience-calendar/36152\" class=\"ba-btn ba-btn--mint js-ba-book\" type=\"button\"><span", "source": "https://beyondarctic.com/", "readAt": "2026-12-0
+   nextStep Call check_availability with businessId "door-beyondarctic-com", date "2026-12-06", people 2 and offer "Husky safari": it reads their calendar now and returns bookingUrl, the page to book on. Give the traveller that page. If the check cannot be read, open https://widgets.bokun.io/online-sales/05c75c5d-031d-4c35-9577-3fc9b5360573/experience-calendar/36152 and book "Husky safari" for 2 on 2026-12-06 there. Nothing is reserved until the traveller finishes it with the business.
+   price False []
+   get_booking same plan: True
+```
+
+What this output also shows, so nobody is surprised:
+- `price False` on all three: our profiles hold no price for these operators, and the plan says so instead of guessing.
+- For FareHarbor and Bokun the `howTheyBook.evidence` is the piece of page source engine1 kept (HTML), not a
+  sentence. It is true and sourced, but a card should show `summary`, not `evidence`.
+- Nothing was opened or submitted on any operator's site for this check: the plan is built from stored data.
+
 ## Not done, and not checked
 
 - I did not switch stage calls ON on the live site, so the real call path with the switch on is proven by the
@@ -88,7 +155,7 @@ real business. DEMO.md has the stage switch as the first step. This file and the
 - One live test sent a 400 character nonsense search before the cap was deployed. It started a live Keenable
   build (a few credits) and saved four junk profiles in the store: `door-trust-datadoghq-com`,
   `door-filer-medicinraadet-dk`, `door-codeforces-com`, `door-github-com`. They show only for nonsense
-  searches. I did not delete them: say the word and I will.
+  searches. Deleted later the same day on the lead's word, see "Follow ups".
 - I changed assertions in five older tests that stated the rule you retired today (a real business can be
   asked and the team phone rings): `src/outreach/demo-all-calls.test.ts`, `src/find/fast-find.test.ts`,
   `src/demo-husky/husky.test.ts`. Each changed line has a comment "safe1, 4 December".
