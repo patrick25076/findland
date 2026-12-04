@@ -67,6 +67,15 @@ export function openNow(env: Env = process.env, now: Date = new Date()): boolean
   return ahead > 0 && ahead <= 24 * 3600 * 1000;
 }
 
+/** Inside the window book_for_me takes a call without the pass only when the guest name starts with this word (ACT_OPEN_GUEST, default Patrick). */
+export function bookAllowed(pass: unknown, guestName: unknown, env: Env = process.env, now: Date = new Date()): boolean {
+  if (isTeamPass(pass, env)) return true;
+  if (!openNow(env, now)) return false;
+  const want = (env.ACT_OPEN_GUEST?.trim() || "Patrick").toLowerCase();
+  const first = String(guestName ?? "").trim().split(/\s+/)[0]?.toLowerCase();
+  return first === want;
+}
+
 /** Rule a. The pass is checked by sec1's function. Without it nothing real happens, unless the owner opened tonight with ACT_OPEN_UNTIL. */
 export const teamOnly = (pass: unknown, env: Env = process.env, now: Date = new Date()): boolean => isTeamPass(pass, env) || openNow(env, now);
 

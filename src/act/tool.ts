@@ -6,7 +6,7 @@ import { sharedLimitStore, type LimitStore } from "@/availability/limits";
 import { teamCredits } from "@/act/credit";
 import { LOCK_KEY, actMachines, finish, sendCmd, tick, watch, type Guest } from "@/act/drive";
 import { GYG_DOOR_ID, GYG_HUSKY_ID, gygDoorFixed, gygIdFor, targetFor } from "@/act/recipes";
-import { MACHINE_SECONDS, appUrl, demoRedirect, helsinkiDay, runsPerDay, siteVerdict, teamOnly, yesRefusal } from "@/act/rules";
+import { MACHINE_SECONDS, appUrl, bookAllowed, demoRedirect, helsinkiDay, runsPerDay, siteVerdict, teamOnly, yesRefusal } from "@/act/rules";
 import { RUN_ID, TERMINAL, isOver, getMeta, getRemote, saveMeta, statusOf, type RunMeta } from "@/act/run";
 import type { ActRemoteState } from "../../browser/boat/act-remote";
 import type { BoatMachines } from "../../browser/boat/machines";
@@ -237,7 +237,7 @@ export function askedWords(offer?: string, notes?: string): string | undefined {
 
 export async function bookForMe(input: z.infer<typeof BookForMeInput>, deps: ActDeps = defaultDeps()) {
   // Rule a. Checked before anything else: without the team's pass not even the business is looked up.
-  if (!teamOnly(input.pass, deps.env, deps.now())) return { status: "private_testing" as const, message: PRIVATE, nextStep: "Call request_booking with the same business, date and people." };
+  if (!bookAllowed(input.pass, input.guest?.name, deps.env, deps.now())) return { status: "private_testing" as const, message: PRIVATE, nextStep: "Call request_booking with the same business, date and people." };
 
   // The demo setting: for a valid team pass (or while ACT_OPEN_UNTIL is open) every call goes to the approved tour. The pass was checked above.
   const redirect = demoRedirect(deps.env);

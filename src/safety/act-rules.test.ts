@@ -321,13 +321,22 @@ test("open) before ACT_OPEN_UNTIL no pass is needed, after it the pass is needed
   const now = new Date("2026-12-04T17:00:00Z");
   const env = { ...ENV, ACT_OPEN_UNTIL: "2026-12-04T21:30:00Z", ACT_DEMO_REDIRECT: "gyg-husky-sleigh", ACT_ALLOWED_SITES: "getyourguide.com" };
   const open = world({ env, now: () => now });
-  const run = (await bookForMe({ ...ask(undefined, "door-huskypark-fi"), date: "2027-02-13", time: "10:30", people: 2 }, open.deps)) as Run & { business: string };
+  const run = (await bookForMe({ ...ask(undefined, "door-huskypark-fi"), date: "2027-02-13", time: "10:30", people: 2, guest: { name: "Patrick Neicu" } }, open.deps)) as Run & { business: string };
   assert.equal(run.status, "working", JSON.stringify(run).slice(0, 300));
   assert.match(run.business, /Wonderlapland/);
   await cancelBookingRun({ runId: run.runId }, open.deps);
   const late = world({ env, now: () => new Date("2026-12-04T21:31:00Z") });
   assert.equal(((await bookForMe(ask(undefined, "door-huskypark-fi"), late.deps)) as { status: string }).status, "private_testing");
   assert.equal(((await cancelBookingRun({ runId: run.runId }, late.deps)) as { status: string }).status, "private_testing");
+  const anna = (await bookForMe({ ...ask(undefined, "door-huskypark-fi"), guest: { name: "Anna Virtanen" } }, open.deps)) as { status: string };
+  assert.equal(anna.status, "private_testing", "another guest name without a pass");
+  assert.equal(open.started.length, 1);
+  const patrick = (await bookForMe({ ...ask(undefined, "door-huskypark-fi"), guest: { name: "  patrick Neicu" } }, open.deps)) as Run;
+  assert.equal(patrick.status, "working", JSON.stringify(patrick).slice(0, 200));
+  await cancelBookingRun({ runId: patrick.runId }, open.deps);
+  for (const name of ["Patrick Neicu", "Anna"]) {
+    assert.equal(((await bookForMe({ ...ask(undefined, "door-huskypark-fi"), guest: { name } }, late.deps)) as { status: string }).status, "private_testing", `after the window: ${name}`);
+  }
   assert.equal(openNow({ ACT_OPEN_UNTIL: "2026-12-05T17:00:01Z" }, now), false, "more than 24 hours ahead");
   assert.equal(openNow({ ACT_OPEN_UNTIL: "2026-12-05T17:00:00Z" }, now), true);
   assert.equal(openNow({ ACT_OPEN_UNTIL: "tomorrow" }, now), false);
