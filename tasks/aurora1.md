@@ -1,5 +1,5 @@
 owner: Patrick's agent (aurora1)
-status: doing
+status: done
 folders: src/aurora (new), src/app/aurora (new), src/app/api/mcp (one small block for aurora_outlook), tasks
 on the demo path: not a beat of the 90 seconds. Asked for by the owner on 4 December for the people on the train who add the connector.
 
@@ -17,7 +17,7 @@ Then the aurora tours from our own data and three free dark spots from the outdo
 ### Shipped
 1. `ece8df3` the tool `aurora_outlook` on /api/mcp: Kp against the threshold for the place, cloud, darkness, advice per night,
    what is happening now, the season table, sources and a `missing` list.
-2. Second ship: tours and dark spots in the answer, the page /aurora, `tasks/NOTE-for-mcp-server-aurora1.md` for Ioan.
+2. `7a8c3d4` tours and dark spots in the answer, the page /aurora, `tasks/NOTE-for-mcp-server-aurora1.md` for Ioan.
 
 ### What the answer rests on (each read on 4 December 2026)
 - Kp for the next 3 days: NOAA SWPC `noaa-planetary-k-index-forecast.json`. Later nights: NOAA 27 day outlook, one number per day, marked rough.
@@ -39,6 +39,8 @@ Then the aurora tours from our own data and three free dark spots from the outdo
 - Live after the first deploy: `tools/call aurora_outlook` on https://findland.app/api/mcp answered with tonight's line
   ("Clear from 02:00 to 05:00 and activity is high. Go north of the city lights.").
 - /aurora opened locally in the browser and a full page screenshot looked at.
+- Live after the second deploy: https://findland.app/aurora answers 200 with tonight's line, the tours and the dark spots.
+  `aurora_outlook` on https://findland.app/api/mcp returns `tours.count` 140, three dark spots (first: Olkkajärven laavu) and `missing: []`.
 
 ### Not done, or thin
 - FMI does not publish a number of aurora nights for each month, and none for Rovaniemi itself. I looked at its English and Finnish
