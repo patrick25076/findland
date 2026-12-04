@@ -1026,15 +1026,15 @@ class FindLand:
 
     # ---------- the connector's own open data shown on the board card ----------
 
-    async def _thin(self, thin: tuple[str, str, dict[str, Any], Town], rid: str) -> Envelope:
+    async def _thin(self, thin: tuple[str, str, dict[str, Any], Town, str], rid: str) -> Envelope:
         """What FindLand holds for the town asked, from a tool that covers every town, said as such."""
-        what, fallback, args, town = thin
+        what, fallback, args, town, caution = thin
         tool = TOOLS[fallback]
         env = await self._run(fallback, tool, tool.args.model_validate(args), rid)
         if not env.ok:
             return env
         data = {**(dict(env.data) if isinstance(env.data, Mapping) else {}), "covers": {"rovaniemi_only": what, "town": town.name}}
-        say = f"FindLand's {what} cover Rovaniemi only for now. For {town.name}, here is what it holds: {env.say}"
+        say = f"FindLand's {what} cover Rovaniemi only for now. For {town.name}, here is what it holds: {env.say}{caution}"
         return env.model_copy(update={"say": say, "data": data})
 
     def _board(self, feed: object, say: str, data: dict[str, Any], rid: str) -> Envelope:
@@ -1772,14 +1772,34 @@ PLACE_FIELDS: Final = ("town", "place", "destination", "near")
 # Tools whose data is held for Rovaniemi only so far, each with what it covers and the tool that answers for any of
 # the 20 towns instead: thin, but real and live (businesses, weather and daylight, sights, parks, the town now).
 THIN: Final[dict[str, tuple[str, str, Callable[[Mapping[str, Any], Town], dict[str, Any]]]]] = {
-    "recommend": ("picks", "find_businesses", lambda g, t: {"query": line(g.get("need"), 100) or "things to do", "town": t.name}),
-    "compare_offers": ("price comparisons", "find_businesses", lambda g, t: {"query": line(g.get("kind"), 100) or "tours", "town": t.name}),
+    "recommend": ("picks", "find_businesses", lambda g, t: {"query": line(g.get("need"), 100) or "things to do", "town": t.name, **who(g)}),
+    "compare_offers": (
+        "price comparisons",
+        "find_businesses",
+        lambda g, t: {"query": line(g.get("kind"), 100) or "tours", "town": t.name, **who(g)},
+    ),
     "price_outlook": ("stored prices", "find_businesses", lambda g, t: {"query": line(g.get("query"), 100) or "tours", "town": t.name}),
     "plan_weekend": ("weekend plans", "local_conditions", lambda g, t: {"place": t.name, "days": 3}),
     "local_tips": ("travellers' tips", "sights_near", lambda g, t: {"near": t.name}),
     "find_outdoor_places": ("free outdoor places", "nature_near", lambda g, t: {"town": t.name}),
     "town_signals": ("road and weather signals", "town_now", lambda g, t: {"place": t.name}),
 }
+
+
+def who(given: Mapping[str, Any]) -> dict[str, Any]:
+    """The traveller as given (children's ages included), so the search still leaves out what stated facts rule out."""
+    t = given.get("traveller")
+    return {"traveller": dict(t)} if isinstance(t, Mapping) else {}
+
+
+def child_caution(given: Mapping[str, Any], town: Town) -> str:
+    """Another town's operators have few stated age limits on record yet: with a child, say so plainly."""
+    t = given.get("traveller")
+    kids = t.get("children") if isinstance(t, Mapping) else None
+    ages = [a for a in kids or [] if isinstance(a, int | float) and not isinstance(a, bool)]
+    if not ages:
+        return ""
+    return f" Age limits are not on record for most operators in {town.name} yet: with a child of {int(min(ages))}, ask each one before booking."
 
 
 def asked_town(given: Mapping[str, Any]) -> Town | None:
@@ -1792,12 +1812,12 @@ def asked_town(given: Mapping[str, Any]) -> Town | None:
     return None
 
 
-def thin_answer(name: str, given: Mapping[str, Any]) -> tuple[str, str, dict[str, Any], Town] | None:
+def thin_answer(name: str, given: Mapping[str, Any]) -> tuple[str, str, dict[str, Any], Town, str] | None:
     town = asked_town(given) if name in THIN else None
     if town is None:
         return None
     what, fallback, build = THIN[name]
-    return what, fallback, build(given, town), town
+    return what, fallback, build(given, town), town, child_caution(given, town)
 
 
 def at_town_position(name: str, given: dict[str, Any]) -> dict[str, Any]:

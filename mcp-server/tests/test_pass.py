@@ -367,3 +367,13 @@ def test_aurora_spot_near_another_town_is_asked_at_its_position_and_trips_name_i
     assert at_town_position("aurora_spot", {"near": "Rovaniemi"}) == {"near": "Rovaniemi"}
     assert "Kittilä Airport (KTT)" in nearest_airport("Levi")
     assert nearest_airport("Paris") == ""
+
+
+async def test_a_child_in_another_town_keeps_the_traveller_and_says_age_limits_are_not_on_record() -> None:
+    up = Recorder({"businesses": []})
+    baby = {"adults": 2, "children": [0]}
+    env = await FindLand(up).call("compare_offers", {"kind": "snowmobile safari", "town": "Levi", "traveller": baby})
+    assert up.sent[-1][1] == {"query": "snowmobile safari", "town": "Levi", "traveller": baby}  # the search still filters
+    assert env.ok and env.say.endswith(
+        "Age limits are not on record for most operators in Levi yet: with a child of 0, ask each one before booking."
+    )
