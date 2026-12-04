@@ -182,9 +182,9 @@ market. The same rails work for any business that takes bookings by phone.
   road cameras, MET Norway and FMI weather, Kiwi.com flight prices, operators' own booking calendars.
 - Demo mode: every request is answered by our team. No real business has been contacted.
 
-## Day two: all of Lapland
+## Day two in detail
 
-On 4 December FindLand went from Rovaniemi to 20 Lapland towns and resorts, from Kemi to Utsjoki.
+The table at the top, item by item: what works where across the 20 towns, and what we fixed.
 
 - **Any of the 20 towns:** businesses and booking requests, the town right now (road camera, temperature, daylight
   or polar night, the next train, snow depth), the weather, how busy the town is by month, coaches and trains between
@@ -206,7 +206,6 @@ On 4 December FindLand went from Rovaniemi to 20 Lapland towns and resorts, from
 - **No payment tool reaches an assistant:** the connector refuses any app tool whose name moves money. The Findland
   Pass check is offered, and its code is never logged or kept.
 - **Honest numbers:** `/stats` no longer counts an assistant's server address as a person.
-- **97 travel guides** at [/guides](https://findland.app/guides), every paragraph with its source.
 
 ## Search pages
 
@@ -255,7 +254,7 @@ POWER); the airport bus from the operator's own pages.
 
 - No paying customers yet. CREEM runs in test mode and live payments are not switched on.
 - Booking requests are answered by our team: no real business is contacted.
-- Rovaniemi only: picks, price comparisons and history, weekend plans, travellers' tips, dark sky spots, free outdoor places, roads and warnings, city buses. Asked about another town, they say so.
+- Rovaniemi only: picks, price comparisons and history, weekend plans, travellers' tips, dark sky spots, free outdoor places, roads and warnings, city buses, trips from abroad. Asked about another town, they say so and answer with what FindLand holds there (its businesses, weather, sights, parks, the town right now, its nearest airport).
 - The booking run on a real site is for the team only.
 - The 97 guides are files in the repository, not a live content system.
 - Today's usage is small and mostly our own testing; see [findland.app/stats](https://findland.app/stats).
