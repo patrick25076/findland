@@ -4,6 +4,8 @@ Six short videos made with code: five 9:16 social videos (about 30 seconds each)
 
 This folder is its own project. It is not part of the site: it has its own `package.json` and lockfile, and the app's TypeScript, lint and Vercel upload skip it.
 
+`out/screen-motion.mp4` (and `-vertical`) is the real screen recording of a booking run on GetYourGuide (4 December 2026, `out/screen-real.mp4`), rebuilt as clean held shots with a camera push, a drawn cursor and step labels. Only fully loaded frames of the real recording are used (`scripts/stills-real.sh`), and the page itself is never changed. Render: `pnpm exec remotion render src/index.ts Screen out/screen-motion.mp4`.
+
 ## Make a video
 
 ```
