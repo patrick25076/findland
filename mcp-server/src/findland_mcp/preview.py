@@ -18,6 +18,7 @@ from pathlib import Path
 from typing import Any, Final
 
 from findland_mcp import cards
+from findland_mcp.feeds import Feeds
 from findland_mcp.fixtures import FakeUpstream
 from findland_mcp.server import result
 from findland_mcp.tools import TOOLS, FindLand
@@ -36,7 +37,7 @@ button[aria-pressed=true]{border-color:var(--frost)}
 section{display:grid;grid-template-columns:minmax(0,640px) minmax(0,1fr);gap:16px 32px;padding:32px 0;border-top:1px solid var(--line)}
 @media (max-width:900px){section{grid-template-columns:1fr}}
 h2{grid-column:1/-1;margin:0;font:600 14px/18px system-ui;color:var(--stone)}h2 code{color:var(--frost)}
-.col{max-width:640px}.narrow .col{max-width:390px}
+.col{max-width:640px}.narrow .col{max-width:390px}.wide .col{max-width:900px}.wide section{grid-template-columns:1fr}
 iframe{width:100%;height:0;border:0;display:block;background:transparent}
 .log{font:11px/16px ui-monospace,monospace;color:var(--stone);margin-top:8px;overflow-wrap:anywhere}
 pre{margin:0;white-space:pre-wrap;font:12px/18px ui-monospace,monospace;color:var(--stone);background:#0B0F16;border:1px solid var(--line);border-radius:10px;padding:12px;align-self:start;overflow-wrap:anywhere}"""
@@ -99,6 +100,7 @@ HOST: Final = r"""(function () {
   document.querySelectorAll("button[data-width]").forEach(function (b) {
     b.addEventListener("click", function () {
       document.body.classList.toggle("narrow", b.getAttribute("data-width") === "390");
+      document.body.classList.toggle("wide", b.getAttribute("data-width") === "900");
       document.querySelectorAll("button[data-width]").forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); });
     });
   });
@@ -114,7 +116,7 @@ async def samples() -> list[dict[str, Any]]:
     """Each sample: title, tool, card kind, arguments, the wire result, the text, and for a booking the answers its
     card gets when it follows itself."""
     fake = FakeUpstream()
-    app = FindLand(fake, clock=lambda: NOW, live=FakeLive(), sky=FakeSky())
+    app = FindLand(fake, clock=lambda: NOW, live=FakeLive(), sky=FakeSky(), feeds=Feeds.fake())
     out: list[dict[str, Any]] = []
 
     async def take(title: str, tool: str, args: dict[str, Any]) -> dict[str, Any]:
@@ -176,6 +178,15 @@ async def samples() -> list[dict[str, Any]]:
     await take("Weather and daylight for the days ahead", "local_conditions", {"days": 3})
     await take("Getting there: flights, trains, the airport bus", "get_there", {"origin": "London", "date": "2026-12-10", "people": 2})
     await take("Free outdoor places on a map", "find_outdoor_places", {"query": "lean-to", "town": "Rovaniemi", "limit": 5})
+    await take("Levi right now: its own road camera, daylight, the next train into Kolari", "town_now", {"place": "Levi"})
+    await take("What's on in the coming days", "whats_on", {"days": 7})
+    await take("Sights nearby on a map", "sights_near", {"near": "centre"})
+    await take("National parks and reserves", "nature_near", {})
+    await take("The next city bus", "bus_route", {"origin": "centre", "destination": "Santa Claus Village"})
+    await take("Coach and train between towns", "coach_route", {"origin": "Rovaniemi", "destination": "Levi"})
+    await take("Ski areas near a resort", "ski_areas", {"near": "Levi"})
+    await take("Ice on lakes and rivers (a reading, never a promise)", "ice_near", {})
+    await take("How busy a town is in a month", "town_busy", {"town": "Rovaniemi", "month": 12})
     await take("Refusal, a bad argument", "get_business", {"id": "not a valid id!"})
     return out
 
@@ -190,7 +201,8 @@ def render(title: str, intro_html: str, shown: list[dict[str, Any]], extra_html:
         f"<h1>{html.escape(title)}</h1>\n<p>{intro_html}</p>\n{extra_html}"
         '<div class="bar"><button data-theme="dark" aria-pressed="true">Night host</button>'
         '<button data-theme="light" aria-pressed="false">Day host</button>'
-        '<button data-width="640" aria-pressed="true">640 px</button><button data-width="390" aria-pressed="false">390 px</button></div>\n'
+        '<button data-width="640" aria-pressed="true">640 px</button><button data-width="390" aria-pressed="false">390 px</button>'
+        '<button data-width="900" aria-pressed="false">900 px</button></div>\n'
         "</main>\n"
         f'<script id="docs" type="application/json">{cards.script_json(docs)}</script>\n'
         f'<script id="samples" type="application/json">{cards.script_json(shown)}</script>\n'

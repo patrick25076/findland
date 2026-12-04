@@ -21,3 +21,4 @@ Connector make check (399). App: pnpm check, all app tests 402 of 404 (the two o
 - whats_on for another town: "listed on its own events page (linked below)"; README counts 34 tools.
 - An app tool whose name says it moves money (pay, buy, charge, card, wallet, checkout, purchase, refund, invoice, billing, subscribe) is never offered by the connector; findland_pass stays.
 - From the website session: the now card named every town's camera "Santa Claus Village" (now each town's own camera); an overnight coach says the arrival day ("Sat 5 Dec 09:34 → Sun 6 Dec 17:46"). Cards v19.
+- Card preview: samples for every board tool (whats_on, sights, parks, bus, coach, ski, ice, how busy, Levi now) and a 900 px view, for the website captures.
