@@ -56,3 +56,9 @@ Checked on the live site on 4 Dec 2026, about 17:30 UTC (shipped as ca4d990):
 - Not done: a screenshot of every one of the 97 pages. Taking the 3 articles above as a sample, not a full proof.
 
 status: done is set below only for the shipped part; the held 3 and the unverified 429 or 403 links are open.
+
+## Brand pass (second round, 4 Dec 2026)
+Asked by the lead: more branded and better looking. Only `src/seo/guides-html.ts` changed (styles and markup). Article words, addresses, sitemap and the 97 published are the same.
+- Index: header in the display type at the home page size (eyebrow, big h1, serif lede, one bright button and a ghost one), three numbers in the aurora colour (guides, topics, source links), topic chips. A "Start here" row of three larger glass cards (first guide of flights, places to stay and local experiences). Each topic is its own section with a count pill. Cards use the brand glass card (glass fill, edge, 20 px corners, shadow, blur, lift on hover, the whole card is the link). The "By place" list stays.
+- Article: reading column of 68 characters, display headings, serif intro, 17 px body at line height 1.7. A facts box under the lede with place, reading time, published date and the date the sources were checked (with the source count). Numbered source marks stay in the text. Sources in one tidy box with the check date per source. Related guides as glass cards. A glass band at the end with the bright "Ask FindLand in your ChatGPT or Claude" button to `/connect` (the same button is also in the header).
+- Checked locally at 1440 and 390 px: no sideways scroll on the index and three articles. Live check is below.
