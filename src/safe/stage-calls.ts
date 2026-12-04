@@ -26,9 +26,7 @@ export async function stageCallsOn(cache: FindCache = sharedStore, now = Date.no
 
 export async function setStageCalls(on: boolean, cache: FindCache = sharedStore, now = Date.now()): Promise<void> {
   if (!on) return cache.setCached(KEY, "off", 60);
-  // Pressing ON while it is on does not add time: 30 minutes after the first press it is off.
-  const running = await stageCallsUntil(cache, now);
-  if (running) return;
+  // Every press gives 30 minutes from that press, so pressing again before the pitch keeps it on.
   await cache.setCached(KEY, new Date(now + STAGE_CALLS_MINUTES * 60_000).toISOString(), STAGE_CALLS_MINUTES * 60);
 }
 

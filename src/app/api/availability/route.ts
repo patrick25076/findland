@@ -1,10 +1,14 @@
 import { CheckIdInput, CheckInput, checkAvailability, getAvailability } from "@/availability/check";
 import { offerList, operatorFor } from "@/availability/operators";
+import { callerOf, checkLimit } from "@/safe/limits";
 
 // The same check the connector runs, for the "Check a date" box on a business card and for /live.
 export const maxDuration = 60;
 
 export async function POST(req: Request) {
+  // The same 30 checks a minute per caller as the connector: each check can start a paid cloud browser.
+  const limited = await checkLimit(callerOf(req.headers), "check_availability");
+  if (limited) return Response.json({ error: limited.message }, { status: 429, headers: { "retry-after": String(limited.retryAfterSeconds) } });
   const parsed = CheckInput.safeParse(await req.json().catch(() => null));
   if (!parsed.success) return Response.json({ error: "Send businessId, date (YYYY-MM-DD), people and optionally offer." }, { status: 400 });
   return Response.json(await checkAvailability(parsed.data));

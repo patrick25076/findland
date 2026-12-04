@@ -111,12 +111,9 @@ export async function checkLimit(caller: Caller | undefined, tool: string, count
     if (hit) console.log(`limit ${tool} caller ${(person ?? caller.id).slice(0, 8)} refused`);
     return hit;
   } catch (e) {
-    console.log(`limit store error on ${tool}: ${e instanceof Error ? e.message : String(e)}. ${write ? "refused (fail closed)" : "let through (fail open)"}`);
-    if (!write) return null;
-    return {
-      limited: true,
-      retryAfterSeconds: 60,
-      message: "Booking plans are paused for a moment: our counter cannot be reached, so we do not take new requests. Try again in a minute. Searching and reading still work.",
-    };
+    // Let through: a slow counter must not fail a booking on stage. The stage switch and the gate (gate.ts) still
+    // keep every real business out of reach, whatever the counter says.
+    console.log(`limit store error on ${tool}: ${e instanceof Error ? e.message : String(e)}. let through (fail open)`);
+    return null;
   }
 }

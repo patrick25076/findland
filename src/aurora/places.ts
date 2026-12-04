@@ -65,18 +65,31 @@ function nightView(a: Availability, night: PlacesNight, nowMs: number) {
   };
 }
 
+// At most this many calendars per outlook, each given up after CHECK_MS, so the reads never queue a
+// check_availability on the same server behind them for minutes.
+export const MAX_OPERATORS = 10;
+const CHECK_MS = 6000;
+const giveUp = <T,>(work: Promise<T>, fallback: () => T) =>
+  Promise.race([work, new Promise<T>((resolve) => setTimeout(() => resolve(fallback()), CHECK_MS).unref?.())]);
+
 async function readAll(nights: PlacesNight[], people: number, deps: PlacesDeps) {
-  const picked = deps.operators().flatMap((op) => {
-    const tour = plainAuroraTour(op);
-    return tour ? [{ op, tour }] : [];
-  });
+  const picked = deps
+    .operators()
+    .flatMap((op) => {
+      const tour = plainAuroraTour(op);
+      return tour ? [{ op, tour }] : [];
+    })
+    .slice(0, MAX_OPERATORS);
   const checked = await Promise.all(
     picked.map(async ({ op, tour }) => {
       const answers = await Promise.all(
         nights.map((n) =>
-          deps
-            .check({ businessId: op.doorId, date: n.date, people, offer: tour.title })
-            .catch((e): Availability => ({ status: "could_not_read", businessId: op.doorId, date: n.date, people, available: null, times: [], note: `The check failed (${String(e).slice(0, 80)}).` })),
+          giveUp(
+            deps
+              .check({ businessId: op.doorId, date: n.date, people, offer: tour.title })
+              .catch((e): Availability => ({ status: "could_not_read", businessId: op.doorId, date: n.date, people, available: null, times: [], note: `The check failed (${String(e).slice(0, 80)}).` })),
+            (): Availability => ({ status: "could_not_read", businessId: op.doorId, date: n.date, people, available: null, times: [], note: "Their calendar did not answer in time." }),
+          ),
         ),
       );
       const first = answers.find((a) => a.bookingUrl) ?? answers[0];
@@ -84,7 +97,7 @@ async function readAll(nights: PlacesNight[], people: number, deps: PlacesDeps) 
         doorId: op.doorId,
         business: op.name,
         tour: tour.title,
-        system: "Bokun",
+        system: op.system === "fareharbor" ? "FareHarbor" : "Bokun",
         nights: answers.map((a, i) => nightView(a, nights[i], deps.now())),
         bookingUrl: first?.bookingUrl,
         sourceUrl: first?.sourceUrl ?? op.channelSeenOn,

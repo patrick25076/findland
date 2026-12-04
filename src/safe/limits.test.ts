@@ -53,12 +53,11 @@ test("10 request_booking a day per caller, reads still work after that", async (
   assert.equal(await checkLimit(me, "request_booking", store, new Date("2026-12-05T10:00:00Z")), null, "the next day is open again");
 });
 
-test("store down: reads go through, request_booking is refused", async () => {
+test("store down: everything goes through, request_booking too (the gate still guards real businesses)", async () => {
   const me = callerOf(headers({ "x-forwarded-for": "203.0.113.7", "user-agent": "ChatGPT" }));
   assert.equal(await checkLimit(me, "find_businesses", down, now), null);
   assert.equal(await checkLimit(me, "get_booking", down, now), null);
-  const hit = await checkLimit(me, "request_booking", down, now);
-  assert.match(hit?.message ?? "", /^Booking plans are paused for a moment/);
+  assert.equal(await checkLimit(me, "request_booking", down, now), null);
 });
 
 test("our own public server: its users are counted one by one when it passes their id on", async () => {

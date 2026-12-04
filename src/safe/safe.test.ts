@@ -199,6 +199,8 @@ test("stage calls turn themselves off 30 minutes after they were switched on", a
   assert.equal(cache.kept.get("stage-calls")?.seconds, STAGE_CALLS_MINUTES * 60, "the store drops the key after 30 minutes");
   assert.equal(await stageCallsUntil(cache, t0 + 29 * 60_000), "2026-12-04T18:30:00.000Z");
   assert.equal(await stageCallsOn(cache, t0 + 30 * 60_000 + 1), false, "also off when the key outlives its time");
+  await setStageCalls(true, cache, t0 + 20 * 60_000);
+  assert.equal(await stageCallsUntil(cache, t0 + 31 * 60_000), "2026-12-04T18:50:00.000Z", "a second press gives 30 minutes from that press");
   const down: FindCache = { getCached: async () => Promise.reject(new Error("store down")), setCached: async () => {} };
   assert.equal(await stageCallsOn(down), false, "store down: off");
 });
