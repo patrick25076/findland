@@ -26,6 +26,7 @@ import { STAGE_OFF_WHY, stageCallsOn } from "@/safe/stage-calls";
 import { priceOutlook, type PriceOutlookArgs } from "@/prices/outlook";
 import { filteredFind, TagFilterShape } from "@/tags/find-filter";
 import { tagsView } from "@/tags/filter";
+import { realOnly } from "@/recommend/real-only";
 
 // The five tools, as plain functions. The MCP route and the /chat page both call these.
 
@@ -306,11 +307,13 @@ export async function findBusinesses(input: z.infer<typeof FindInput>, s = defau
     { ...(husky ? { ...input, query: huskyQuery(input.query) } : input), include: tagged.include },
     { store: s.store, doorBuilder: s.doorBuilder, cache: s.cache ?? sharedStore },
   );
-  const found = tagged.keep(everyone);
+  const kept = tagged.keep(everyone);
 
   // The stage switch is read once, and only when one of the team's demo businesses is in the list.
-  let stageRead: Promise<boolean> | undefined;
-  const stage = () => (stageRead ??= found.some((f) => isOurs(f.door)) ? stageCallsOn(cacheOf(s)) : Promise.resolve(false));
+  const stageOn = kept.some((f) => isOurs(f.door)) ? await stageCallsOn(cacheOf(s)) : false;
+  const stage = async () => stageOn;
+  // rank1: a demo business of the team is never shown to a traveller, unless stage calls are on or it was asked for by its exact id.
+  const found = realOnly(kept, (f) => f.door.id, { stageOn, asked: input.query });
 
   // Doors the assistant can book come first, then the best match. Between equal matches the one whose
   // kept copies show the same phone or offers months apart goes first. Position cannot be bought.

@@ -2,6 +2,7 @@ import { z } from "zod";
 import type { CompareRow, CompareValue } from "@/contracts/compare";
 import { COMPARE_KINDS, COMPARE_TOWN, kindFor } from "@/compare/kinds";
 import { readTable } from "@/compare/table-store";
+import { realOnlyNow } from "@/recommend/real-only";
 
 export const CompareInput = z.object({
   kind: z.string().min(1).describe('Kind of offer: "husky safari", "northern lights tour", "reindeer farm" or "sauna"'),
@@ -59,11 +60,13 @@ export async function compareOffers(input: z.infer<typeof CompareInput>, canBook
   const table = await readTable(COMPARE_TOWN, kind.kind);
   if (!table) return { error: `The table for ${kind.plural} in ${COMPARE_TOWN} is not built yet. Use find_businesses.`, kinds };
 
-  const can = await bookable(table.rows, canBook);
-  const priced = table.rows.filter((r) => r.priceAdultEur !== undefined);
+  // rank1: the team's demo businesses are left out unless stage calls are on.
+  const tableRows = await realOnlyNow(table.rows, (r) => r.doorId);
+  const can = await bookable(tableRows, canBook);
+  const priced = tableRows.filter((r) => r.priceAdultEur !== undefined);
   const prices = priced.map((r) => r.priceAdultEur!);
   const cheapest = priced[0];
-  const rows = table.rows.map((r) => ({
+  const rows = tableRows.map((r) => ({
     business: r.business,
     doorId: r.doorId,
     canBook: r.doorId ? (can.get(r.doorId) ?? false) : false,
