@@ -15,6 +15,7 @@ export type ActStep =
   | { do: "type" | "fill" | "select"; selector: string; value: string; say: string; optional?: boolean }
   | { do: "wait"; check: ActCheck; say: string }
   | { do: "card"; say: string }
+  | { do: "search"; home: string; input: string; query: string; link: string; tourId: string; say: string }
   | { do: "count"; open: string; field: string; up: string; down: string; apply: string; value: string; then?: { unless: string; click: string }; say: string };
 
 export type ActRecipe = {
@@ -50,6 +51,8 @@ export type ActJob = {
   /** This site may be paid with the owner's card saved on this machine: the card form is not a reason to stop, and the page is painted over. */
   card?: boolean;
   cardFile?: string;
+  /** Record the browser window as a screen recording on the machine (frames only, each checked to have the card and contact details hidden). */
+  record?: boolean;
 };
 
 export type ActRemoteState = {
@@ -105,52 +108,67 @@ export function actRemoteScript(): string {
 const COVER_SCRIPT = String.raw`(function(){
   if (window.top !== window) return;
   var sid = "__findland_cover_style";
+  var FIELDS = 'input[id*="cardholder"],input[autocomplete^="cc-"],input[type="email"],input[type="tel"],input[name*="mail" i],input[name*="phone" i],input[autocomplete="email"],input[autocomplete="tel"]';
   var CSS = 'iframe[src*="hosted-input"]{opacity:0!important}' +
     '*:has(> iframe[src*="hosted-input"]){position:relative!important}' +
     '*:has(> iframe[src*="hosted-input"])::after{content:"card hidden";position:absolute;left:0;top:0;right:0;bottom:0;z-index:5;background:#0b0f17;color:#f3f4f1;font:600 14px system-ui,sans-serif;display:flex;align-items:center;padding-left:12px;pointer-events:none}' +
-    'input[id*="cardholder"],input[autocomplete^="cc-"]{color:transparent!important;-webkit-text-security:disc!important;caret-color:transparent!important;background:#0b0f17!important}' +
-    'input[type="email"],input[type="tel"]{color:transparent!important;background:#0b0f17!important}' +
+    FIELDS + '{color:transparent!important;-webkit-text-security:disc!important;caret-color:transparent!important;background:#0b0f17!important}' +
     '[data-fl-hide]{color:transparent!important;background:#0b0f17!important;text-shadow:none!important;border-color:transparent!important}';
   var sensitive = function () { return /\/(pay|checkout|booking|confirmation)/.test(location.pathname); };
   var re = /[\w.+-]+@[\w-]+\.[\w.-]+|\+?\d[\d ()-]{6,}\d/;
-  function scan() {
-    var left = 0;
-    if (!document.body) return left;
-    var all = document.body.getElementsByTagName("*");
-    for (var i = 0; i < all.length; i++) {
-      var e = all[i];
-      if (e.childElementCount === 0 && !e.hasAttribute("data-fl-hide")) {
-        var t = e.textContent;
-        if (t && t.length < 90 && re.test(t)) e.setAttribute("data-fl-hide", "1");
+  function markIn(root) {
+    var n = 0;
+    if (!root) return n;
+    if (root.nodeType === 3) root = root.parentElement;
+    if (!root || root.nodeType !== 1) return n;
+    var list = [root];
+    var d = root.getElementsByTagName("*");
+    for (var i = 0; i < d.length; i++) list.push(d[i]);
+    for (var j = 0; j < list.length; j++) {
+      var e = list[j];
+      if (e.hasAttribute("data-fl-hide")) continue;
+      for (var c = e.firstChild; c; c = c.nextSibling) {
+        if (c.nodeType === 3 && c.nodeValue && c.nodeValue.length < 90 && re.test(c.nodeValue)) { e.setAttribute("data-fl-hide", "1"); n++; break; }
       }
     }
-    return left;
+    return n;
+  }
+  function style() {
+    var root = document.documentElement;
+    if (!root || document.getElementById(sid)) return;
+    var st = document.createElement("style");
+    st.id = sid;
+    st.textContent = CSS;
+    root.appendChild(st);
   }
   function tick() {
-    var root = document.documentElement;
-    var st = document.getElementById(sid);
-    if (sensitive() && root) {
-      if (!st) { st = document.createElement("style"); st.id = sid; st.textContent = CSS; root.appendChild(st); }
-      scan();
-    } else if (st) {
-      st.remove();
-    }
+    style();
+    if (sensitive() && document.body) markIn(document.body);
   }
   window.__flHidden = function () {
     if (!sensitive()) return true;
     if (!document.getElementById(sid)) return false;
-    scan();
+    if (document.body && markIn(document.body) > 0) return false;
     var fr = document.querySelectorAll('iframe[src*="hosted-input"]');
     for (var i = 0; i < fr.length; i++) if (getComputedStyle(fr[i]).opacity !== "0") return false;
-    var ins = document.querySelectorAll('input[id*="cardholder"],input[autocomplete^="cc-"],input[type="email"],input[type="tel"]');
+    var ins = document.querySelectorAll(FIELDS);
     for (var j = 0; j < ins.length; j++) if (getComputedStyle(ins[j]).color !== "rgba(0, 0, 0, 0)") return false;
-    var all = document.body ? document.body.getElementsByTagName("*") : [];
-    for (var k = 0; k < all.length; k++) {
-      var e = all[k];
-      if (e.childElementCount === 0 && !e.hasAttribute("data-fl-hide")) { var t = e.textContent; if (t && t.length < 90 && re.test(t)) return false; }
-    }
     return true;
   };
+  // A new piece of the page is hidden in the same moment it appears, before the browser paints it.
+  new MutationObserver(function (ms) {
+    if (!sensitive()) return;
+    for (var i = 0; i < ms.length; i++) {
+      var m = ms[i];
+      if (m.type === "characterData") markIn(m.target);
+      for (var k = 0; k < m.addedNodes.length; k++) markIn(m.addedNodes[k]);
+    }
+  }).observe(document, { childList: true, subtree: true, characterData: true });
+  ["pushState", "replaceState"].forEach(function (f) {
+    var o = history[f];
+    history[f] = function () { var r = o.apply(this, arguments); tick(); return r; };
+  });
+  window.addEventListener("popstate", tick);
   setInterval(tick, 40);
   tick();
 })();`;
@@ -202,6 +220,44 @@ let joined = null;
 let page = null;
 let shooting = false;
 const bankFrame = () => page.frames().some((f) => { const u = f.url(); return u && !/getyourguide\.com|primer\.io|pay\.google|usercentrics|recaptcha|about:blank/.test(u); });
+let rec = null;
+// A screen recording of the tab, made on the machine: the browser's own frames, as often as the page changes (a screencast).
+// A frame of a payment page is kept only if the page confirms in that moment that the card and the contact details are hidden;
+// no frame is kept while the bank's own step is on the page. The card is never recorded: it is hidden at the source.
+async function startRecording() {
+  const rdir = dir + "/rec";
+  rmSync(rdir, { recursive: true, force: true });
+  mkdirSync(rdir, { recursive: true });
+  const cdp = await ctx.newCDPSession(page);
+  const times = [];
+  let n = 0;
+  let dropped = 0;
+  cdp.on("Page.screencastFrame", async (f) => {
+    try {
+      let ok = true;
+      if (bankFrame()) ok = false;
+      else if (/\/(pay|checkout|booking|confirmation)/.test(new URL(page.url()).pathname)) {
+        ok = job.card !== true || (await page.evaluate(() => (typeof window.__flHidden === "function" ? window.__flHidden() : false)).catch(() => false)) === true;
+      }
+      if (ok) {
+        n++;
+        writeFileSync(rdir + "/f" + String(n).padStart(5, "0") + ".jpg", Buffer.from(f.data, "base64"));
+        times.push(n + " " + Math.round(f.metadata.timestamp * 1000));
+      } else dropped++;
+    } catch {}
+    await cdp.send("Page.screencastFrameAck", { sessionId: f.sessionId }).catch(() => {});
+  });
+  await page.bringToFront().catch(() => {});
+  await cdp.send("Page.startScreencast", { format: "jpeg", quality: 75, maxWidth: 1920, maxHeight: 1080, everyNthFrame: 1 });
+  rec = {
+    stop: async () => {
+      await cdp.send("Page.stopScreencast").catch(() => {});
+      await sleep(300);
+      writeFileSync(rdir + "/times.txt", times.join("\n") + "\n");
+      writeFileSync(rdir + "/info.txt", "kept " + n + " dropped " + dropped + "\n");
+    },
+  };
+}
 let panelJpeg = null;
 // The plain "Payment step, hidden" picture, used for a frame whose hiding cannot be confirmed.
 async function makePanel() {
@@ -416,6 +472,40 @@ async function runStep(step, id) {
     if (!(await passes(step.check, 12000))) throw new Stop("failed", "The booking page did not load as the recipe expects. Nothing was sent");
     return say(step.say);
   }
+  if (step.do === "search") {
+    // The way a person would: the home page, the search typed at a pace the eye can follow, the results, the tour opened.
+    // 15 seconds in all. If the tour is not found by then, the tour address is opened directly by the next step. No second try.
+    const t0 = Date.now();
+    const left = () => Math.max(1000, 15000 - (Date.now() - t0));
+    let found = false;
+    try {
+      if (!allowed(step.home)) throw new Error("not allowed");
+      await page.goto(step.home, { waitUntil: "domcontentloaded", timeout: Math.min(12000, left()) });
+      await guardPage();
+      await say("Opened the GetYourGuide home page");
+      const box = page.locator(step.input).first();
+      await box.waitFor({ state: "visible", timeout: Math.min(6000, left()) });
+      await box.click({ timeout: 3000 });
+      await box.pressSequentially(step.query, { delay: 110 });
+      await say("Typed the search: " + step.query);
+      await sleep(700);
+      await box.press("Enter");
+      const link = page.locator(step.link).first();
+      await link.waitFor({ state: "visible", timeout: left() });
+      await guardPage();
+      await say("The results are showing");
+      await sleep(1200);
+      await link.evaluate((e) => e.removeAttribute("target"));
+      await link.click({ timeout: 4000 });
+      await page.waitForURL((u) => u.href.includes(step.tourId), { timeout: left() });
+      found = true;
+      await say("Opened the tour from the results");
+    } catch (e) {
+      if (e instanceof Stop) throw e;
+    }
+    if (!found) await say("The search did not find the tour in 15 seconds, so the tour address is opened directly");
+    return;
+  }
   if (step.do === "count") {
     // A counter (the number of adults): open it, press plus or minus until the field shows the number asked for, apply.
     const want = parseInt(put(step.value, values), 10);
@@ -551,6 +641,7 @@ async function pressFinal() {
 
 async function end() {
   clearInterval(ticker);
+  if (rec) await rec.stop().catch(() => {});
   for (let i = 0; i < 10 && shooting; i++) await sleep(100);
   // A run in the owner's browser closes only its own tab. The browser stays open and signed in.
   if (job.ownTab && page) await page.close().catch(() => {});
@@ -586,6 +677,7 @@ try {
     return route.continue();
   });
   if (job.card) await makePanel();
+  if (job.record) await startRecording().catch(() => {});
   if (!job.ownTab) ctx.on("page", (p) => { if (p !== page) p.close().catch(() => {}); });
 
   for (let i = 0; i < recipe.steps.length; i++) await runStep(recipe.steps[i], i);

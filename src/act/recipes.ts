@@ -204,6 +204,24 @@ function getyourguide(id: string, wish: Wish): Target | null {
   };
 }
 
+/** For a screen recording only: the same recipe, but it starts on the home page and searches like a person. The stage recipe stays on the direct address. */
+export function withSearchStart(recipe: ActRecipe, query: string): ActRecipe {
+  const first = recipe.steps[0];
+  if (first?.do !== "goto") return recipe;
+  const tourId = /t\d+/.exec(first.url)?.[0] ?? "";
+  if (!tourId) return recipe;
+  const search: ActRecipe["steps"][number] = {
+    do: "search",
+    home: "https://www.getyourguide.com/",
+    input: 'input[placeholder*="Search" i], input[type="search"], [role="searchbox"], input[name="q"]',
+    query,
+    link: `a[href*="${tourId}"]`,
+    tourId,
+    say: "Searched on GetYourGuide",
+  };
+  return { ...recipe, steps: [search, ...recipe.steps] };
+}
+
 const hostOfSite = (url?: string) => {
   try {
     return new URL(url ?? "").hostname.replace(/^www\./, "");

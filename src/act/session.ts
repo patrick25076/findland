@@ -155,6 +155,8 @@ export async function useSession(machines: BoatMachines, siteKey: string, cache:
   const state = await machines.stateOf(saved.machineId);
   if (state === "gone") throw new Error("The signed in browser is gone. The owner starts a new one at /live/session.");
   if (state !== "ready") await machines.resume(saved.machineId, TTL);
+  // The newest run script goes onto the machine at every run, so a change shipped to the app is the one that runs.
+  await machines.writeFile(saved.machineId, `${ACT_DIR}/act-remote.mjs`, actRemoteScript());
   await startChrome(machines, saved.machineId, saved.startUrl ?? "about:blank");
   await machines.extend(saved.machineId, TTL);
   await write(cache, { ...saved, stopped: false });

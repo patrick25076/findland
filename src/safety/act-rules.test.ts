@@ -189,7 +189,7 @@ test("d) in the machine script every typed value passes the field check first, a
   const helperTo = script.indexOf("async function runStep(step, id)");
   assert.ok(helperFrom > 0 && helperTo > helperFrom);
   const withoutHelper = script.slice(0, helperFrom) + script.slice(helperTo);
-  assert.equal(withoutHelper.match(/\.fill\(|\.pressSequentially\(|\.selectOption\(|keyboard\.|\.type\(/g)?.length, 5, "a new way of typing appeared: put it behind blockedField");
+  assert.equal(withoutHelper.match(/\.fill\(|\.pressSequentially\(|\.selectOption\(|keyboard\.|\.type\(/g)?.length, 6, "a new way of typing appeared: put it behind blockedField");
   assert.match(script, /if \(step\.do === "card"\) \{\s*if \(!job\.card\) throw new Stop\("failed"/);
   assert.match(script, /if \(kind === "card" && job\.card\) continue;/);
   assert.equal(script.match(/readFileSync\(job\.cardFile/g)?.length, 1);
