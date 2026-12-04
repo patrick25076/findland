@@ -59,7 +59,7 @@ function Result({ r }: { r: Availability }) {
 export function CheckDateBox({ focusId, focusName }: { focusId: string | null; focusName?: string }) {
   const [offers, setOffers] = useState<Offer[] | null>(null);
   const [open, setOpen] = useState(false);
-  const [date, setDate] = useState(tomorrow);
+  const [date, setDate] = useState("");
   const [people, setPeople] = useState(2);
   const [offer, setOffer] = useState("");
   const [busy, setBusy] = useState(false);
@@ -77,6 +77,7 @@ export function CheckDateBox({ focusId, focusName }: { focusId: string | null; f
         if (!live) return;
         setOffers(j.canCheck ? j.offers : null);
         setOffer(j.offers[0]?.name ?? "");
+        setDate((d) => d || tomorrow());
       })
       .catch(() => {});
     return () => {
