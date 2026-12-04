@@ -14,13 +14,16 @@ export type ActStep =
   | { do: "click"; selector: string; say: string; check?: ActCheck; optional?: boolean }
   | { do: "type" | "fill" | "select"; selector: string; value: string; say: string; optional?: boolean }
   | { do: "wait"; check: ActCheck; say: string }
-  | { do: "card"; say: string };
+  | { do: "card"; say: string }
+  | { do: "count"; open: string; field: string; up: string; down: string; apply: string; value: string; then?: { unless: string; click: string }; say: string };
 
 export type ActRecipe = {
   /** The steps up to the last page. Values in {braces} are filled from the job. */
   steps: ActStep[];
   /** Where the facts for the human's yes are read from on the last page. All selectors. */
   read: { operator?: string; tour?: string; selection?: string; prices?: string; total?: string; payNow?: string; terms?: string[] };
+  /** Words that must be on the last page, or nothing is pressed: the date and the number of people that were asked for. */
+  expect?: string[];
   /** The one button that sends the booking, and the words it must show. */
   final: { selector: string; text: string };
   /** How the page looks after the booking went through, and where the proof is. */
@@ -325,6 +328,25 @@ async function runStep(step, id) {
     if (!(await passes(step.check, 12000))) throw new Stop("failed", "The booking page did not load as the recipe expects. Nothing was sent");
     return say(step.say);
   }
+  if (step.do === "count") {
+    // A counter (the number of adults): open it, press plus or minus until the field shows the number asked for, apply.
+    const want = parseInt(put(step.value, values), 10);
+    if (!(want >= 1 && want <= 12)) throw new Stop("failed", "The number of people is not clear. Nothing was sent");
+    await page.locator(step.open).first().click({ timeout: 6000 });
+    const field = page.locator(step.field).first();
+    await field.waitFor({ state: "visible", timeout: 6000 });
+    for (let i = 0; i < 14; i++) {
+      const cur = parseInt(await field.inputValue().catch(() => "0"), 10);
+      if (cur === want) break;
+      await page.locator(cur < want ? step.up : step.down).first().click({ timeout: 4000 });
+      await sleep(120);
+    }
+    if (parseInt(await field.inputValue().catch(() => "0"), 10) !== want) throw new Stop("failed", "The page would not show " + want + " people. Nothing was sent");
+    await page.locator(step.apply).first().click({ timeout: 6000 });
+    await sleep(700);
+    if (step.then && !(await page.locator(step.then.unless).first().isVisible().catch(() => false))) await page.locator(step.then.click).first().click({ timeout: 6000 }).catch(() => {});
+    return say(step.say);
+  }
   if (step.do === "card") {
     if (!job.card) throw new Stop("failed", "This run may not type a card. Nothing was sent");
     return typeCard(step);
@@ -367,6 +389,14 @@ async function readSummary() {
   let terms = "";
   for (const sel of r.terms || []) terms += (await textOf(sel, 1500)) + "\n";
   if (!terms.trim()) terms = await textOf("body", 20000);
+  // What was asked for must be what the page shows. If not, nothing is pressed, whatever the page was set to.
+  if (recipe.expect) {
+    const page_text = (await textOf("body", 30000)).toLowerCase();
+    for (const e of recipe.expect) {
+      const want = put(e, safeValues).toLowerCase();
+      if (!page_text.includes(want)) throw new Stop("handed_over", "The page does not show \"" + put(e, safeValues) + "\", which is what was asked for, so we will not press the last button. You can look and finish yourself in the live window");
+    }
+  }
   const finalText = await textOf(recipe.final.selector, 120);
   if (!isExpectedFinal(finalText, recipe.final.text)) throw new Stop("handed_over", "The last button on the page is not the one the recipe knows, so we will not press it. You can finish yourself in the live window");
   return {

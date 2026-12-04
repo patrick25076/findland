@@ -412,3 +412,25 @@ test("h) a run that takes the warm machine uses it, gets a fresh lifetime, and a
   assert.ok(calls.includes("start:run"), calls.join(","));
   assert.equal(((await getBookingRun({ runId: second.runId }, w.deps)) as Run).status, "needs_your_yes");
 });
+
+// ---- the GetYourGuide husky tour: the date and the people are the ones in the call ----
+test("gyg) the recipe books the date and the number of adults of the call, and the last page must show them", async () => {
+  const { gygDoorFixed, gygIdFor, targetFor } = await import("@/act/recipes");
+  assert.equal(gygIdFor("From Rovaniemi: husky sleigh ride"), "gyg-husky-sleigh");
+  assert.equal(gygIdFor("Arktikum"), "gyg-arktikum-ticket");
+  assert.equal(gygIdFor("Hankikoira Husky Farm"), null, "the demo farm keeps its own page");
+  for (const [date, people, usDate, words] of [["2027-02-13", 2, "February 13, 2027", "2 adults"], ["2027-02-20", 1, "February 20, 2027", "1 adult"], ["2027-04-10", 3, "April 10, 2027", "3 adults"]] as const) {
+    const t = targetFor(gygDoorFixed("gyg-husky-sleigh"), { date, time: "10:00", people })!;
+    const first = t.recipe.steps[0];
+    assert.match(first.do === "goto" ? first.url : "", /t434393\/\?date_from=\{date\}$/);
+    assert.equal(t.extra?.dateUs, usDate);
+    assert.equal(t.extra?.adultsWord, words);
+    assert.deepEqual(t.recipe.expect, ["{dateUs}", "{adultsWord}"]);
+    assert.equal(t.card, true);
+    assert.equal(t.session, true);
+    assert.equal(t.recipe.steps.at(-1)?.do, "card", "the last step before the stop types the card; nothing after it presses anything");
+    assert.equal(t.recipe.final.text, "Complete booking");
+  }
+  assert.equal(targetFor(gygDoorFixed("gyg-husky-sleigh"), { date: "2027-02-13", time: "10:00", people: 9 }), null);
+  assert.match(actRemoteScript(), /The page does not show/);
+});

@@ -5,7 +5,7 @@ import type { Store } from "@/contracts/store";
 import { sharedLimitStore, type LimitStore } from "@/availability/limits";
 import { teamCredits } from "@/act/credit";
 import { LOCK_KEY, actMachines, finish, sendCmd, tick, watch, type Guest } from "@/act/drive";
-import { GYG_DOOR_ID, gygDoorFixed, targetFor } from "@/act/recipes";
+import { GYG_DOOR_ID, GYG_HUSKY_ID, gygDoorFixed, gygIdFor, targetFor } from "@/act/recipes";
 import { MACHINE_SECONDS, appUrl, helsinkiDay, runsPerDay, siteVerdict, teamOnly, yesRefusal } from "@/act/rules";
 import { RUN_ID, TERMINAL, isOver, getMeta, getRemote, saveMeta, statusOf, type RunMeta } from "@/act/run";
 import type { ActRemoteState } from "../../browser/boat/act-remote";
@@ -93,14 +93,15 @@ const CARD = /(?:\d[ -]?){13,19}/;
 
 /** The demo farm is ours and fixed in code, so it is found even when the store was just emptied. */
 export async function doorById(store: Pick<Store, "getDoor">, id: string): Promise<Door | null> {
-  return (await store.getDoor(id)) ?? (id === HUSKY_DOOR_ID ? huskyDoorFixed() : id === GYG_DOOR_ID ? gygDoorFixed() : null);
+  return (await store.getDoor(id)) ?? (id === HUSKY_DOOR_ID ? huskyDoorFixed() : (id === GYG_DOOR_ID || id === GYG_HUSKY_ID) ? gygDoorFixed(id) : null);
 }
 
 async function findDoor(store: ActDeps["store"], business: string): Promise<Door | null> {
   const byId = await doorById(store, business.trim());
   if (byId) return byId;
   const want = business.trim().toLowerCase();
-  if (/getyourguide|arktikum/.test(want)) return gygDoorFixed();
+  const gyg = gygIdFor(want);
+  if (gyg) return gygDoorFixed(gyg);
   const all = await store.listDoors();
   return all.find((d) => d.name.toLowerCase() === want) ?? all.find((d) => d.name.toLowerCase().includes(want)) ?? null;
 }

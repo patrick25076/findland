@@ -135,46 +135,64 @@ function huskypoint(wish: Wish): Target {
 }
 
 export const GYG_DOOR_ID = "gyg-arktikum-ticket";
-const GYG_URL = "https://www.getyourguide.com/rovaniemi-l2653/rovaniemi-arktikum-science-centre-and-museum-entry-ticket-t833435/";
+export const GYG_HUSKY_ID = "gyg-husky-sleigh";
+const GYG_ARKTIKUM = { path: "rovaniemi-l2653/rovaniemi-arktikum-science-centre-and-museum-entry-ticket-t833435/", operator: "Arktikum (on GetYourGuide)", tour: "Arktikum Science Centre and Museum entry ticket", price: 22 };
+const GYG_HUSKY = { path: "rovaniemi-l2653/from-rovaniemi-5km-passenger-husky-sleigh-ride-t434393/", operator: "Wonderlapland (on GetYourGuide)", tour: "From Rovaniemi: 2-5km passenger Husky Sleigh Ride", price: 170 };
+const GYG_TOURS = { [GYG_DOOR_ID]: GYG_ARKTIKUM, [GYG_HUSKY_ID]: GYG_HUSKY } as const;
+const gygUrl = (id: string) => `https://www.getyourguide.com/${GYG_TOURS[id as keyof typeof GYG_TOURS].path}`;
 
-/** A ticket sold on GetYourGuide, shown to book_for_me as a business. Fixed in code, like the demo farm. */
-export function gygDoorFixed(): Door {
-  return { ...huskyDoorFixed(), id: GYG_DOOR_ID, name: "Arktikum Science Centre and Museum (entry ticket on GetYourGuide)", website: GYG_URL, offers: [{ name: "Arktikum entry ticket, 1 adult", price: "€22" }], facts: [], howToPay: { kind: "on_arrival", note: "Reserve now and pay later on GetYourGuide: nothing is charged today" } } as Door;
+/** A tour sold on GetYourGuide, shown to book_for_me as a business. Fixed in code, like the demo farm. */
+export function gygDoorFixed(id: string = GYG_DOOR_ID): Door {
+  const t = GYG_TOURS[id as keyof typeof GYG_TOURS] ?? GYG_ARKTIKUM;
+  return { ...huskyDoorFixed(), id, name: `${t.tour} (on GetYourGuide)`, website: gygUrl(id), offers: [{ name: t.tour, price: `€${t.price}` }], facts: [], howToPay: { kind: "on_arrival", note: "Reserve now and pay later on GetYourGuide: nothing is charged today" } } as Door;
+}
+
+/** Which tour a business argument means, or null. The words of the call are the only way in. */
+export function gygIdFor(business: string): string | null {
+  const w = business.trim().toLowerCase();
+  if (w === GYG_DOOR_ID || /arktikum/.test(w)) return GYG_DOOR_ID;
+  if (w === GYG_HUSKY_ID || /getyourguide|wonderlapland|sleigh ride/.test(w) || (/husky/.test(w) && !/hankikoira|farm|demo|huskypoint/.test(w))) return GYG_HUSKY_ID;
+  return null;
 }
 
 /**
  * GetYourGuide, signed in by the owner, the card saved on his machine. Read by hand on 4 December: the tour page with the date in
- * the address, "Check availability", "Continue", "Go to payment", "Pay later". The page for 1 adult only. The last button
- * ("Complete booking") is never pressed before the human's yes.
+ * the address, the number of adults, "Continue", "Go to payment", "Pay later", the card typed by the helper. The date and the
+ * number of adults are the ones in the call, and the last page must show them or nothing is pressed. "Complete booking" is never
+ * pressed before the human's yes.
  */
-function getyourguide(wish: Wish): Target | null {
-  if (wish.people !== 1) return null;
-  const url = `${GYG_URL}?date_from={date}`;
-  const btn = (t: string) => `button:has-text("${t}")`;
+function getyourguide(id: string, wish: Wish): Target | null {
+  const t = GYG_TOURS[id as keyof typeof GYG_TOURS];
+  if (!t || wish.people < 1 || wish.people > 6) return null;
+  const url = `${gygUrl(id)}?date_from={date}`;
+  const btn = (x: string) => `button:has-text("${x}")`;
   const row = (word: string, up = 1) => `xpath=//*[normalize-space(text())="${word}"]${"/..".repeat(up)}`;
+  const dateUs = new Date(`${wish.date}T12:00:00Z`).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" });
   return {
-    key: "getyourguide-arktikum",
-    operator: "Arktikum (on GetYourGuide)",
-    tour: "Arktikum Science Centre and Museum entry ticket",
+    key: `getyourguide-${id === GYG_HUSKY_ID ? "husky" : "arktikum"}`,
+    operator: t.operator,
+    tour: t.tour,
     url,
     hosts: ["getyourguide.com"],
-    pricePerPerson: 22,
+    pricePerPerson: t.price,
     needs: [],
     noTime: true,
     session: true,
     card: true,
+    extra: { dateUs, adultsWord: wish.people === 1 ? "1 adult" : `${wish.people} adults` },
     recipe: {
       steps: [
-        { do: "goto", url, say: "Opened the ticket page on GetYourGuide for {dateWords}", check: { selector: btn("Check availability") } },
-        { do: "click", selector: btn("Check availability"), say: "Checked the date: 1 adult", check: { selector: btn("Continue") } },
+        { do: "goto", url, say: "Opened the ticket page on GetYourGuide for {dateWords}", check: { selector: 'button:has-text("Adult x")' } },
+        { do: "count", open: 'button:has-text("Adult x")', field: 'input[type="number"]', up: '[aria-label="Increase quantity of Adults"]', down: '[aria-label="Decrease quantity of Adults"]', apply: btn("Apply"), value: "{people}", then: { unless: btn("Continue"), click: btn("Check availability") }, say: "Set {peopleWords} and checked the date" },
         { do: "click", selector: btn("Continue"), say: "Continued to the checkout", check: { urlHas: "/checkout" } },
         { do: "click", selector: btn("Go to payment"), say: "Went to the payment page (the page is hidden on screen)", check: { urlHas: "/pay" } },
         { do: "click", selector: "#payLater", say: "Chose Pay later: nothing is charged today", check: { selector: btn("Complete booking") } },
         { do: "card", say: "Typed the saved card into the payment form" },
       ],
+      expect: ["{dateUs}", "{adultsWord}"],
       read: {
         operator: 'xpath=//*[starts-with(normalize-space(text()),"Provided by")]',
-        selection: row("Free cancellation", 1),
+        selection: 'xpath=//*[contains(text(),", 20") and (contains(text(),"opens at") or contains(text(),"starts at"))]',
         prices: row("Due now", 2),
         total: row("Total", 1),
         payNow: row("Due now", 2),
@@ -197,6 +215,6 @@ const hostOfSite = (url?: string) => {
 export function targetFor(door: Door, wish: Wish): Target | null {
   if (door.id === HUSKY_DOOR_ID) return huskyFarm(door, wish);
   if (hostOfSite(door.website) === "huskypoint.fi") return huskypoint(wish);
-  if (door.id === GYG_DOOR_ID) return getyourguide(wish);
+  if (door.id === GYG_DOOR_ID || door.id === GYG_HUSKY_ID) return getyourguide(door.id, wish);
   return null;
 }
