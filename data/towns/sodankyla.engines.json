@@ -1,0 +1,333 @@
+{
+ "town": "Rovaniemi",
+ "readBy": "FindlandBot/1.0 (+https://findland.app; reads public pages only, one page every 2 seconds)",
+ "updatedAt": "2026-12-04T13:01:07.294Z",
+ "doors": {
+  "door-sodankyla-osm-node-2725419809": {
+   "name": "Jokkerin Hiihtomesta",
+   "kind": "cafe",
+   "website": "https://www.facebook.com/jokkerin.hiihtomesta",
+   "readAt": "2026-12-04T13:00:54.541Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://www.facebook.com/robots.txt",
+   "pagesRead": [],
+   "note": "The site's robots.txt asks robots not to read it, so we did not."
+  },
+  "door-sodankyla-osm-way-624087179": {
+   "name": "Majatalo Sova",
+   "kind": "guesthouse",
+   "website": "https://majatalosova.fi/",
+   "readAt": "2026-12-04T13:00:54.539Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://majatalosova.fi/",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (ENOTFOUND)."
+  },
+  "door-sodankyla-north-pizza-kebab-pizza-restaurant-business-site": {
+   "name": "Mervan oy",
+   "kind": "restaurant",
+   "website": "https://north-pizza-kebab-pizza-restaurant.business.site/",
+   "readAt": "2026-12-04T13:00:54.530Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://north-pizza-kebab-pizza-restaurant.business.site/",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (answer 404)."
+  },
+  "door-sodankyla-highnorth-fi": {
+   "name": "High North Tours",
+   "kind": "reindeer farm",
+   "website": "https://highnorth.fi",
+   "readAt": "2026-12-04T13:00:54.529Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://highnorth.fi/",
+   "pagesRead": [
+    "https://highnorth.fi/"
+   ],
+   "note": "No booking system seen on 1 page read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-sodankyla-osm-way-397107922": {
+   "name": "Hotelli Karhu",
+   "kind": "hotel",
+   "website": "https://hotelkarhu.fi/",
+   "readAt": "2026-12-04T13:00:54.535Z",
+   "engine": "bookvisit",
+   "engineName": "BookVisit",
+   "bookUrl": "https://reservations.bookvisit.com/accommodation?channelId=ccf27fb8-3c5d-4a18-a096-f055238276e0&culture=fi-FI",
+   "evidence": "i> </ul> </div> <div class=\"booking-cta\"> <a href=\"https://reservations.bookvisit.com/accommodation?channelId=ccf27fb8-3c5d-4a18-a096-f055238276e0&culture=fi-FI\" class=\"btn btn-primary\" target=\"_blank\" rel=\"noopener\">Var",
+   "sourceUrl": "https://hotelkarhu.fi/",
+   "pagesRead": [
+    "https://hotelkarhu.fi/"
+   ],
+   "also": [
+    {
+     "engine": "profitroom",
+     "engineName": "Profitroom",
+     "url": "https://hotelkarhu.fi/",
+     "evidence": "dle.js?ver=2.0.1\"></script> <script id=\"profitroom-js\" src=\"https://open.upperbooking.com/ccf27fb8-3c5d-4a18-a096-f055238276e0/Booking.js?locale=fi&ver=2.0.1\"></script> <script id=\"peera-magnific-popup-js-js\" src=\"htt",
+     "sourceUrl": "https://hotelkarhu.fi/"
+    }
+   ]
+  },
+  "door-sodankyla-osm-node-7152028333": {
+   "name": "Ravintola Ruususuola",
+   "kind": "restaurant",
+   "website": "https://www.ravintolaruususuola.fi/",
+   "readAt": "2026-12-04T13:00:54.533Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://www.ravintolaruususuola.fi/",
+   "pagesRead": [
+    "https://www.ravintolaruususuola.fi/"
+   ],
+   "note": "No booking system seen on 1 page read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-sodankyla-osm-node-7152028334": {
+   "name": "Turkinpippuri Sodankylä",
+   "kind": "restaurant",
+   "website": "https://sodankylanturkinpippuri.fi/",
+   "readAt": "2026-12-04T13:00:54.533Z",
+   "engine": "phone",
+   "engineName": "phone only",
+   "bookUrl": "tel:0407222910",
+   "evidence": "<li class=\"call-icon\"> <a href=\"tel:0407222910\"> <span class=\"icon\"></span>",
+   "sourceUrl": "https://sodankylanturkinpippuri.fi/",
+   "pagesRead": [
+    "https://sodankylanturkinpippuri.fi/"
+   ],
+   "note": "No booking system seen on 1 page read. The site gives a phone number."
+  },
+  "door-sodankyla-hunna-hosting-oy-3280188-1": {
+   "name": "Hunna Hosting Oy",
+   "kind": "guesthouse",
+   "website": "https://www.hunnahosting.fi",
+   "readAt": "2026-12-04T13:00:54.538Z",
+   "engine": "nettihotelli",
+   "engineName": "Nettihotelli",
+   "bookUrl": "https://hunnahosting.fi/",
+   "evidence": "Kersilössä.\" /> <link rel=\"icon\" href=\"https://nettihotelli.fi/assets/images/favicon.png\" type=\"image/x-icon\" /> <link rel=\"SHORTCUT ICO",
+   "sourceUrl": "https://hunnahosting.fi/",
+   "pagesRead": [
+    "https://hunnahosting.fi/"
+   ],
+   "note": "The Nettihotelli script is on this page. We did not see a direct booking address, so the link is the page itself."
+  },
+  "door-sodankyla-osm-node-12139235341": {
+   "name": "Kahvila Smak",
+   "kind": "cafe",
+   "website": "https://www.kahvilasmak.fi/",
+   "readAt": "2026-12-04T13:00:55.239Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:kahvilasmak@gmail.com",
+   "evidence": "6, La 10-15</span></div><div class=\"ci-mail\"><span><a href=\"mailto:kahvilasmak@gmail.com\">kahvilasmak@gmail.com</a></span></div><div class=\"ci-phone",
+   "sourceUrl": "https://www.kahvilasmak.fi/",
+   "pagesRead": [
+    "https://www.kahvilasmak.fi/"
+   ],
+   "note": "No booking system seen on 1 page read. The site gives an email address."
+  },
+  "door-sodankyla-osm-node-13069267757": {
+   "name": "Niesta Lounasravintola",
+   "kind": "restaurant",
+   "website": "https://www.niesta.fi/",
+   "readAt": "2026-12-04T13:00:54.531Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://www.niesta.fi/",
+   "pagesRead": [
+    "https://www.niesta.fi/",
+    "https://www.niesta.fi/yhteystiedot.php"
+   ],
+   "note": "No booking system seen on 2 pages read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-sodankyla-osm-node-3999417767": {
+   "name": "Piitsi Pub",
+   "kind": "pub",
+   "website": "https://piitsipubi.fi/",
+   "readAt": "2026-12-04T13:00:56.718Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:sales@nilimella.fi",
+   "evidence": "ign-left wp-block-paragraph\">+358 (0) 40 5885886 | <a href=\"mailto:sales@nilimella.fi\">sales@nilimella.fi</a></p> </div> <div class=\"wp-block-",
+   "sourceUrl": "https://piitsipubi.fi/",
+   "pagesRead": [
+    "https://piitsipubi.fi/"
+   ],
+   "note": "No booking system seen on 1 page read. The site gives an email address."
+  },
+  "door-sodankyla-luostoliving-holiday-homes-oy-3450186-6": {
+   "name": "LuostoLiving Holiday Homes Oy",
+   "kind": "guesthouse",
+   "website": "https://www.pyhaluostoliving.com",
+   "readAt": "2026-12-04T13:00:54.539Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://www.pyhaluostoliving.com/",
+   "pagesRead": [
+    "https://www.pyhaluostoliving.com/",
+    "https://www.pyhaluostoliving.com/yhteystiedot/"
+   ],
+   "note": "No booking system seen on 2 pages read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-sodankyla-punaisen-ketun-tupa-2617533-5": {
+   "name": "Punaisen ketun tupa",
+   "kind": "restaurant",
+   "website": "https://www.punakettu.fi",
+   "readAt": "2026-12-04T13:00:54.532Z",
+   "engine": "tableonline",
+   "engineName": "TableOnline",
+   "bookUrl": "https://v2.tableonline.fi/instabook/bookings/aLC2211/",
+   "evidence": "ault\"><p style=\"text-align: center\"><a class=\"button\" href=\"https://v2.tableonline.fi/instabook/bookings/aLC2211/\" target=\"_blank\">VARAA PÖYTÄ</a></p> <p style=\"text-align:",
+   "sourceUrl": "https://punakettu.fi/ravintola-punakettu/varaa-poyta/",
+   "pagesRead": [
+    "https://punakettu.fi/",
+    "https://punakettu.fi/ravintola-punakettu/varaa-poyta/"
+   ]
+  },
+  "door-sodankyla-sodankylahotel-fi": {
+   "name": "Hotel Sodankylä",
+   "kind": "guesthouse",
+   "website": "https://sodankylahotel.fi",
+   "readAt": "2026-12-04T13:00:54.537Z",
+   "engine": "bookvisit",
+   "engineName": "BookVisit",
+   "bookUrl": "https://reservations.bookvisit.com/accommodation?channelId=37700827-d571-4fe4-9448-296e4b9e4fc3&culture=fi-FI",
+   "evidence": "i> </ul> </div> <div class=\"booking-cta\"> <a href=\"https://reservations.bookvisit.com/accommodation?channelId=37700827-d571-4fe4-9448-296e4b9e4fc3&culture=fi-FI\" class=\"btn btn-primary\" target=\"_blank\" rel=\"noopener\">Var",
+   "sourceUrl": "https://sodankylahotel.fi/",
+   "pagesRead": [
+    "https://sodankylahotel.fi/"
+   ],
+   "also": [
+    {
+     "engine": "profitroom",
+     "engineName": "Profitroom",
+     "url": "https://sodankylahotel.fi/",
+     "evidence": "dle.js?ver=2.0.1\"></script> <script id=\"profitroom-js\" src=\"https://open.upperbooking.com/37700827-d571-4fe4-9448-296e4b9e4fc3/Booking.js?locale=fi&ver=2.0.1\"></script> <script id=\"peera-magnific-popup-js-js\" src=\"htt",
+     "sourceUrl": "https://sodankylahotel.fi/"
+    }
+   ]
+  },
+  "door-sodankyla-peurasuvanto-fi": {
+   "name": "Peurasuvanto mökit & camping",
+   "kind": "guesthouse",
+   "website": "https://peurasuvanto.fi",
+   "readAt": "2026-12-04T13:00:54.540Z",
+   "engine": "bookvisit",
+   "engineName": "BookVisit",
+   "bookUrl": "https://reservations.bookvisit.com/accommodation?channelId=8c85d5cd-ec21-43e1-8f9d-14852dd4a48c&culture=fi-FI",
+   "evidence": "i> </ul> </div> <div class=\"booking-cta\"> <a href=\"https://reservations.bookvisit.com/accommodation?channelId=8c85d5cd-ec21-43e1-8f9d-14852dd4a48c&culture=fi-FI\" class=\"btn btn-primary\" target=\"_blank\" rel=\"noopener\">Var",
+   "sourceUrl": "https://peurasuvanto.fi/",
+   "pagesRead": [
+    "https://peurasuvanto.fi/"
+   ],
+   "also": [
+    {
+     "engine": "profitroom",
+     "engineName": "Profitroom",
+     "url": "https://peurasuvanto.fi/",
+     "evidence": "dle.js?ver=2.0.1\"></script> <script id=\"profitroom-js\" src=\"https://open.upperbooking.com/8c85d5cd-ec21-43e1-8f9d-14852dd4a48c/Booking.js?locale=fi&ver=2.0.1\"></script> <script id=\"peera-magnific-popup-js-js\" src=\"htt",
+     "sourceUrl": "https://peurasuvanto.fi/"
+    }
+   ]
+  },
+  "door-sodankyla-osm-node-12139282998": {
+   "name": "Olohuone Tähti",
+   "kind": "bar",
+   "website": "https://www.olohuonetahti.fi/",
+   "readAt": "2026-12-04T13:00:56.937Z",
+   "engine": "form",
+   "engineName": "enquiry form",
+   "bookUrl": "https://www.olohuonetahti.fi/yhteystiedot/",
+   "evidence": "-container \" id=\"wpforms-9481\"><form id=\"wpforms-form-9481\" class=\"wpforms-validate wpforms-form\" data-formid=\"9481\" method=\"post\" enctype=\"multipart/form-da",
+   "sourceUrl": "https://www.olohuonetahti.fi/yhteystiedot/",
+   "pagesRead": [
+    "https://www.olohuonetahti.fi/",
+    "https://www.olohuonetahti.fi/yhteystiedot/"
+   ],
+   "note": "No booking system seen on 2 pages read. The site has a form to fill in."
+  },
+  "door-sodankyla-arcticsisuexperience-com": {
+   "name": "Arctic Sisu Experience",
+   "kind": "reindeer farm",
+   "website": "https://arcticsisuexperience.com",
+   "readAt": "2026-12-04T13:00:54.528Z",
+   "engine": "wix-bookings",
+   "engineName": "Wix Bookings",
+   "bookUrl": "https://www.arcticsisuexperience.com/book-online",
+   "evidence": "\"v8m4q\"},\"./sodankyla\":{\"type\":\"Static\",\"pageId\":\"dp61f\"},\"./book-online\":{\"type\":\"Static\",\"pageId\":\"hjofu\"},\"./how-many-days-should-i-spend",
+   "sourceUrl": "https://www.arcticsisuexperience.com/",
+   "pagesRead": [
+    "https://www.arcticsisuexperience.com/",
+    "https://www.arcticsisuexperience.com/sodankylatours",
+    "https://www.arcticsisuexperience.com/s-projects-basic",
+    "https://www.arcticsisuexperience.com/contact-4"
+   ],
+   "also": [
+    {
+     "engine": "woocommerce",
+     "engineName": "own web shop (WooCommerce)",
+     "url": "https://www.arcticsisuexperience.com/",
+     "evidence": "https://ecom.wix.com/storefront/add-to-cart\",\"tpaWidgetId\":\"add_to_cart_button\",\"appPage\":{},\"applicationId\":11,\"appDefinitionName\":\"Checkou",
+     "sourceUrl": "https://www.arcticsisuexperience.com/"
+    }
+   ]
+  },
+  "door-sodankyla-osm-way-397121895": {
+   "name": "Camping Nilimella",
+   "kind": "campsite",
+   "website": "https://www.nilimella.fi/",
+   "readAt": "2026-12-04T13:00:54.540Z",
+   "engine": "form",
+   "engineName": "enquiry form",
+   "bookUrl": "https://nilimella.fi/contact-us/",
+   "evidence": "fs_default_wrap'><form data-form_id=\"10\" id=\"fluentform_10\" class=\"frm-fluent-form fluent_form_10 ff-el-form-top ff_form_instance_10_1 ff-form-loading ffs_default\" data-form_instance=\"ff_form_instance_10_1\" method=\"POST\" ><",
+   "sourceUrl": "https://nilimella.fi/contact-us/",
+   "pagesRead": [
+    "https://nilimella.fi/",
+    "https://book.nilimella.fi/fi-FI/rooms",
+    "https://nilimella.fi/accommodation/",
+    "https://nilimella.fi/for-tour-operators/",
+    "https://nilimella.fi/contact-us/"
+   ],
+   "note": "No booking system seen on 5 pages read. The site has a form to fill in."
+  },
+  "door-sodankyla-taksipalveluimmonen-com": {
+   "name": "Taksi- ja Bussipalvelu Immonen Oy",
+   "kind": "taxi",
+   "website": "https://taksipalveluimmonen.com",
+   "readAt": "2026-12-04T13:00:57.064Z",
+   "engine": "form",
+   "engineName": "enquiry form",
+   "bookUrl": "https://taksipalveluimmonen.com/yhteystiedot/",
+   "evidence": "multipart/form-data' id='gform_1' action='/yhteystiedot/' data-formid='1' novalidate> <div class='gform-body gform_body'",
+   "sourceUrl": "https://taksipalveluimmonen.com/yhteystiedot/",
+   "pagesRead": [
+    "https://taksipalveluimmonen.com/",
+    "https://taksipalveluimmonen.com/yhteystiedot/"
+   ],
+   "note": "No booking system seen on 2 pages read. The site has a form to fill in."
+  },
+  "door-sodankyla-noavillas-fi": {
+   "name": "NOA Villas",
+   "kind": "husky safari",
+   "website": "https://noavillas.fi",
+   "readAt": "2026-12-04T13:00:54.494Z",
+   "engine": "woocommerce",
+   "engineName": "own web shop (WooCommerce)",
+   "bookUrl": "https://book.noavillas.fi/noa-villas-aurora-lapland-resort/?utm_source=facebook&utm_medium=cpc&utm_campaign=Daves+%7C+IC+%7C+UK_London+%7C+BF+%7C+2026_Dec&utm_term=London%7C25-65%7CAll&utm_content=Post+%7C+2026-11-16&fbclid=IwZXh0bgNhZW0BMABwZG9mBWZkaWQWUTZFxEBLIfzukKZffNsD1pdN6jJeR2FkaWQBqzdZNqsZoHNydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR-iYLTSDoTv7hLXbSGIr67z5Z6MVrGPrn8mdNwyhzUrL1DXVhVkGTIH_8JoaQ_aem__OZK1QCcUqbMxK7bxXiP0A&utm_id=120250670299480016_v2_s06_e7862_af1_i97938970",
+   "evidence": "woocommerce-blocktheme-css' href='https://book.noavillas.fi/wp-content/plugins/woocommerce/assets/css/woocommerce-blocktheme.css' media='all' /> <style id=\"global-styles-inline-css\"> :root",
+   "sourceUrl": "https://book.noavillas.fi/noa-villas-aurora-lapland-resort/?utm_source=facebook&utm_medium=cpc&utm_campaign=Daves+%7C+IC+%7C+UK_London+%7C+BF+%7C+2026_Dec&utm_term=London%7C25-65%7CAll&utm_content=Post+%7C+2026-11-16&fbclid=IwZXh0bgNhZW0BMABwZG9mBWZkaWQWUTZFxEBLIfzukKZffNsD1pdN6jJeR2FkaWQBqzdZNqsZoHNydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR-iYLTSDoTv7hLXbSGIr67z5Z6MVrGPrn8mdNwyhzUrL1DXVhVkGTIH_8JoaQ_aem__OZK1QCcUqbMxK7bxXiP0A&utm_id=120250670299480016_v2_s06_e7862_af1_i97938970",
+   "pagesRead": [
+    "https://noavillas.fi/",
+    "https://book.noavillas.fi/noa-villas-aurora-lapland-resort/?utm_source=facebook&utm_medium=cpc&utm_campaign=Daves+%7C+IC+%7C+UK_London+%7C+BF+%7C+2026_Dec&utm_term=London%7C25-65%7CAll&utm_content=Post+%7C+2026-11-16&fbclid=IwZXh0bgNhZW0BMABwZG9mBWZkaWQWUTZFxEBLIfzukKZffNsD1pdN6jJeR2FkaWQBqzdZNqsZoHNydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR-iYLTSDoTv7hLXbSGIr67z5Z6MVrGPrn8mdNwyhzUrL1DXVhVkGTIH_8JoaQ_aem__OZK1QCcUqbMxK7bxXiP0A&utm_id=120250670299480016_v2_s06_e7862_af1_i97938970",
+    "https://noavillas.fi/experiences/",
+    "https://noavillas.fi/fr/experiences-2/",
+    "https://noavillas.fi/contact-us/"
+   ]
+  }
+ }
+}

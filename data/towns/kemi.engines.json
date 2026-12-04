@@ -1,0 +1,322 @@
+{
+ "town": "Rovaniemi",
+ "readBy": "FindlandBot/1.0 (+https://findland.app; reads public pages only, one page every 2 seconds)",
+ "updatedAt": "2026-12-04T13:01:14.621Z",
+ "doors": {
+  "door-kemi-ninnin-ravintolapalvelut-oy-3655579-6": {
+   "name": "Ninnin ravintolapalvelut oy",
+   "kind": "restaurant",
+   "website": "https://www.ninninlounaskahvila.fi",
+   "readAt": "2026-12-04T13:01:07.150Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://www.ninninlounaskahvila.fi",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (ECONNREFUSED)."
+  },
+  "door-kemi-hhhusky-fi": {
+   "name": "hhhusky",
+   "kind": "husky safari",
+   "website": "https://hhhusky.fi",
+   "readAt": "2026-12-04T13:01:07.100Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:info@hhhusky.fi",
+   "evidence": "x\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:info@hhhusky.fi\" style=\"border-radius:0px\"><img src=\"https://www.hhhusky.fi",
+   "sourceUrl": "https://www.hhhusky.fi/",
+   "pagesRead": [
+    "https://www.hhhusky.fi/"
+   ],
+   "note": "No booking system seen on 1 page read. The site gives an email address."
+  },
+  "door-kemi-kemin-burger-talo-oy-1099473-1": {
+   "name": "Kemin Burger-Talo Oy",
+   "kind": "restaurant",
+   "website": "https://www.hesburger.fi",
+   "readAt": "2026-12-04T13:01:07.148Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://www.hesburger.fi/",
+   "pagesRead": [
+    "https://www.hesburger.fi/"
+   ],
+   "note": "No booking system seen on 1 page read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-kemi-chillout-oy-2370875-7": {
+   "name": "CHillout Oy",
+   "kind": "restaurant",
+   "website": "https://www.cafechillout.fi",
+   "readAt": "2026-12-04T13:01:07.144Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://www.cafechillout.fi/",
+   "pagesRead": [
+    "https://www.cafechillout.fi/"
+   ],
+   "note": "No booking system seen on 1 page read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-kemi-corner-ravintolat-oy-1975603-5": {
+   "name": "Corner Ravintolat Oy",
+   "kind": "restaurant",
+   "website": "https://www.corner-inn.fi",
+   "readAt": "2026-12-04T13:01:07.146Z",
+   "engine": "lippu",
+   "engineName": "Lippu.fi",
+   "bookUrl": "https://www.nettilippu.fi/fi/events/search/corner%20inn",
+   "evidence": "=\"image\" data-widget-type=\"image\" id=\"1057097295\"> <a href=\"https://www.nettilippu.fi/fi/events/search/corner%20inn\" id=\"1431419195\" class=\"\" target=\"_blank\" file=\"false\"><img",
+   "sourceUrl": "https://www.corner-inn.fi/",
+   "pagesRead": [
+    "https://www.corner-inn.fi/"
+   ]
+  },
+  "door-kemi-osm-way-118766680": {
+   "name": "Kivikerho",
+   "kind": "restaurant",
+   "website": "http://www.jokikeskus.net/",
+   "readAt": "2026-12-04T13:01:07.150Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "http://www.jokikeskus.net/",
+   "pagesRead": [
+    "http://www.jokikeskus.net/"
+   ],
+   "note": "No booking system seen on 1 page read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-kemi-vulpesaurora-com": {
+   "name": "Vulpes Aurora",
+   "kind": "northern lights tour",
+   "website": "https://vulpesaurora.com",
+   "readAt": "2026-12-04T13:01:07.138Z",
+   "engine": "bokun",
+   "engineName": "Bokun",
+   "bookUrl": "https://widgets.bokun.io/online-sales/1ad57cdc-99be-4154-a50a-ae140fb07094/experience-calendar/1267265?partialView=1",
+   "ids": {
+    "channelUuid": "1ad57cdc-99be-4154-a50a-ae140fb07094",
+    "activityIds": [
+     "1267265"
+    ]
+   },
+   "evidence": "<button class=\"btn bokunButton\" disabled data-src=\"https://widgets.bokun.io/online-sales/1ad57cdc-99be-4154-a50a-ae140fb07094/experience-calendar/1267265?partialView=1\">Book in Rovaniemi</button> <!-- KEMI: kad Kemi Bok",
+   "sourceUrl": "https://www.vulpesaurora.com/",
+   "pagesRead": [
+    "https://www.vulpesaurora.com/"
+   ]
+  },
+  "door-kemi-osm-node-12208501240": {
+   "name": "Cafe Bar Ankkuri",
+   "kind": "restaurant",
+   "website": "https://merihovi.fi/ravintolat/cafe-bar-ankkuri/",
+   "readAt": "2026-12-04T13:01:07.142Z",
+   "engine": "hotellinx",
+   "engineName": "Hotellinx",
+   "bookUrl": "https://cloud.hotellinx.com/NetReservationsHulluPoro/Home/SetLanguage?lang=FI",
+   "evidence": "rm\"> <div class=\"container\"> <form method=\"post\" action=\"https://cloud.hotellinx.com/NetReservationsHulluPoro/Home/SetLanguage?lang=FI\"> <div class=\"form__content\"> <div class=\"booking__",
+   "sourceUrl": "https://merihovi.fi/ravintolat/cafe-bar-ankkuri/",
+   "pagesRead": [
+    "https://merihovi.fi/ravintolat/cafe-bar-ankkuri/"
+   ],
+   "note": "Hotellinx is the room booking system of the site this place belongs to. No table booking of its own was seen."
+  },
+  "door-kemi-kemin-karaokepub-ramona-0424229-3": {
+   "name": "Kemin karaokepub Ramona",
+   "kind": "restaurant",
+   "website": "https://www.ravintolaramona.com",
+   "readAt": "2026-12-04T13:01:07.149Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:posti@ravintolaramona.com",
+   "evidence": "f=\"tel:0406309888\">040 630 9888</a><br>Sähköposti: <a href=\"mailto:posti@ravintolaramona.com\">posti@ravintolaramona.com</a></p> <p class=\"has-regular",
+   "sourceUrl": "https://ravintolaramona.com/yhteystiedot/",
+   "pagesRead": [
+    "https://ravintolaramona.com/",
+    "https://ravintolaramona.com/yhteystiedot/"
+   ],
+   "note": "No booking system seen on 2 pages read. The site gives an email address."
+  },
+  "door-kemi-sealaplandsafaris-com": {
+   "name": "Sea Lapland Safaris",
+   "kind": "snowmobile tour",
+   "website": "https://sealaplandsafaris.com",
+   "readAt": "2026-12-04T13:01:07.139Z",
+   "engine": "bokun",
+   "engineName": "Bokun",
+   "bookUrl": "https://sealaplandsafaris.com/booking/",
+   "ids": {
+    "channelUuid": "8e5f8e6e-a7a7-4b50-967c-fb88218131bd",
+    "productListIds": [
+     "26045",
+     "89431"
+    ]
+   },
+   "evidence": "-live=\"polite\"> <p><script type=\"text/javascript\" src=\"https://widgets.bokun.io/assets/javascripts/apps/build/BokunWidgetsLoader.js?bookingChannelUUID=8e5f8e6e-a7a7-4b50-967c-fb88218131bd\" async></script></p> <div class=\"bokunWidget\" data-src=\"htt",
+   "sourceUrl": "https://sealaplandsafaris.com/booking/",
+   "pagesRead": [
+    "https://sealaplandsafaris.com/",
+    "https://sealaplandsafaris.com/booking/"
+   ]
+  },
+  "door-kemi-osm-node-7834473257": {
+   "name": "Ravintola Mori",
+   "kind": "restaurant",
+   "website": "http://www.ravintolamori.fi/",
+   "readAt": "2026-12-04T13:01:09.339Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "http://www.ravintolamori.fi/",
+   "pagesRead": [
+    "http://www.ravintolamori.fi/"
+   ],
+   "note": "No booking system seen on 1 page read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-kemi-osm-node-2614502662": {
+   "name": "Huili Lapintuuli Kemi",
+   "kind": "restaurant",
+   "website": "https://huilipiste.fi/ravintola/huili-lapintuuli-kemi/",
+   "readAt": "2026-12-04T13:01:07.147Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:Lapintuuli.huili@restel.fi",
+   "evidence": "tion\"> <a href=\"mailto:Lapintuuli.huili@restel.fi\" class=\"email\">",
+   "sourceUrl": "https://huilipiste.fi/ravintola/huili-lapintuuli-kemi/",
+   "pagesRead": [
+    "https://huilipiste.fi/ravintola/huili-lapintuuli-kemi/",
+    "https://huilipiste.fi/lahjakortti/"
+   ],
+   "note": "No booking system seen on 2 pages read. The site gives an email address."
+  },
+  "door-kemi-osm-way-97980624": {
+   "name": "Puistopaviljonki",
+   "kind": "restaurant",
+   "website": "https://www.puistopaviljonki.fi/",
+   "readAt": "2026-12-04T13:01:07.152Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:myynti@puistopaviljonki.fi",
+   "evidence": "in: (016) 223 110<br> <a href=\"mailto:myynti@puistopaviljonki.fi\">myynti@puistopaviljonki.fi</a>",
+   "sourceUrl": "https://www.puistopaviljonki.fi/",
+   "pagesRead": [
+    "https://www.puistopaviljonki.fi/",
+    "https://www.puistopaviljonki.fi/lomake.html?id=1"
+   ],
+   "note": "No booking system seen on 2 pages read. The site gives an email address."
+  },
+  "door-kemi-osm-node-2618815434": {
+   "name": "Lapponia Safaris",
+   "kind": "tour guide",
+   "website": "https://www.lapponiasafaris.com/",
+   "readAt": "2026-12-04T13:01:09.762Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://www.lapponiasafaris.com/",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (ECONNREFUSED)."
+  },
+  "door-kemi-osm-way-1097443144": {
+   "name": "SnowExperience365",
+   "kind": "attraction",
+   "website": "https://experience365.fi/",
+   "readAt": "2026-12-04T13:01:07.141Z",
+   "engine": "bokun",
+   "engineName": "Bokun",
+   "bookUrl": "https://www.icebreaking.com/see-and-do/",
+   "ids": {
+    "channelUuid": "60d82e55-cb37-4eda-935b-4ad4d63befb6",
+    "activityIds": [
+     "227776",
+     "227782",
+     "1121549",
+     "227788",
+     "957163",
+     "1028575",
+     "1072248",
+     "227761",
+     "727053",
+     "227763",
+     "227772",
+     "724462"
+    ]
+   },
+   "evidence": "Lapland Safaris</p> <script type=\"text/javascript\" src=\"https://widgets.bokun.io/assets/javascripts/apps/build/BokunWidgetsLoader.js?bookingChannelUUID=60d82e55-cb37-4eda-935b-4ad4d63befb6\" async></script> <style> #bokun_dc4fd99c_2143_4cb8_ab",
+   "sourceUrl": "https://www.icebreaking.com/see-and-do/",
+   "pagesRead": [
+    "https://www.icebreaking.com/",
+    "https://www.icebreaking.com/see-and-do/"
+   ]
+  },
+  "door-kemi-osm-node-444896947": {
+   "name": "Hotelli Palomestari",
+   "kind": "hotel",
+   "website": "https://www.hotellipalomestari.com/",
+   "readAt": "2026-12-04T13:01:11.926Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://www.hotellipalomestari.com/",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (ENOTFOUND)."
+  },
+  "door-kemi-comekemi-com": {
+   "name": "Tour De Lapland",
+   "kind": "northern lights tour",
+   "website": "https://comekemi.com",
+   "readAt": "2026-12-04T13:01:07.137Z",
+   "engine": "email",
+   "engineName": "email only",
+   "bookUrl": "mailto:comm@comekemi.com",
+   "evidence": "2 6.384\"></path></svg> <!-- -->+358 40 538 8132</a><a href=\"mailto:comm@comekemi.com\" class=\"flex items-center gap-2 hover:opacity-100 hover:tex",
+   "sourceUrl": "https://www.comekemi.com/",
+   "pagesRead": [
+    "https://www.comekemi.com/",
+    "https://www.comekemi.com/tours",
+    "https://www.comekemi.com/it/tours"
+   ],
+   "note": "No booking system seen on 3 pages read. The site gives an email address."
+  },
+  "door-kemi-osm-node-3703209737": {
+   "name": "Ravintola Meritähti",
+   "kind": "restaurant",
+   "website": "https://motelkapyla.fi/",
+   "readAt": "2026-12-04T13:01:09.278Z",
+   "engine": "unknown",
+   "engineName": "not found",
+   "sourceUrl": "https://motelkapyla.fi/",
+   "pagesRead": [
+    "https://motelkapyla.fi/"
+   ],
+   "note": "No booking system seen on 1 page read. The page may build itself in the browser, which this reader does not run."
+  },
+  "door-kemi-kotisi-kemissa-asunnot-2845253-5": {
+   "name": "Kotisi Kemissä Asunnot",
+   "kind": "guesthouse",
+   "website": "https://www.villakemi.fi",
+   "readAt": "2026-12-04T13:01:12.220Z",
+   "engine": "cloudbeds",
+   "engineName": "Cloudbeds",
+   "bookUrl": "https://us2.cloudbeds.com/reservation/F0tF7z",
+   "evidence": "t_pb_button_0 et_hover_enabled et_pb_bg_layout_light\" href=\"https://us2.cloudbeds.com/reservation/F0tF7z\">Make reservation here</a> </div> </div>",
+   "sourceUrl": "https://villakemi.fi/",
+   "pagesRead": [
+    "https://villakemi.fi/"
+   ],
+   "also": [
+    {
+     "engine": "lodgify",
+     "engineName": "Lodgify",
+     "url": "https://villa-kemi.lodgify.com",
+     "evidence": "t_pb_button_1 et_hover_enabled et_pb_bg_layout_light\" href=\"https://villa-kemi.lodgify.com\">View rooms</a> </div> </div><div class=\"et_pb_column",
+     "sourceUrl": "https://villakemi.fi/"
+    }
+   ]
+  },
+  "door-kemi-osm-way-98300376": {
+   "name": "Cafe Hertta Kemi",
+   "kind": "cafe",
+   "website": "https://cafe-hertta-kemi.business.site/",
+   "readAt": "2026-12-04T13:01:12.221Z",
+   "engine": "unreadable",
+   "engineName": "not read",
+   "sourceUrl": "https://cafe-hertta-kemi.business.site/",
+   "pagesRead": [],
+   "note": "The site did not give us its home page (answer 404)."
+  }
+ }
+}

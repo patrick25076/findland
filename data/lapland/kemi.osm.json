@@ -1,0 +1,6134 @@
+{
+ "town": "Kemi",
+ "centre": {
+  "lat": 65.7369,
+  "lng": 24.5636
+ },
+ "builtAt": "2026-12-04T13:01:06.580Z",
+ "doors": [
+  {
+   "id": "door-osm-way-110918146",
+   "name": "Ajoksen kalasatama",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ajoksen kalasatama",
+     "sourceUrl": "https://www.openstreetmap.org/way/110918146",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "marina",
+     "sourceUrl": "https://www.openstreetmap.org/way/110918146",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.6742007",
+     "sourceUrl": "https://www.openstreetmap.org/way/110918146",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5158599",
+     "sourceUrl": "https://www.openstreetmap.org/way/110918146",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "marina",
+   "lat": 65.6742007,
+   "lng": 24.5158599,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-node-12035725338",
+   "name": "Ammattiopisto Lappia",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ammattiopisto Lappia",
+     "sourceUrl": "https://www.openstreetmap.org/node/12035725338",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "school",
+     "sourceUrl": "https://www.openstreetmap.org/node/12035725338",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7331443",
+     "sourceUrl": "https://www.openstreetmap.org/node/12035725338",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5622496",
+     "sourceUrl": "https://www.openstreetmap.org/node/12035725338",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "school",
+   "lat": 65.7331443,
+   "lng": 24.5622496,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-621552349",
+   "name": "Ammattiopisto Lappia",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ammattiopisto Lappia",
+     "sourceUrl": "https://www.openstreetmap.org/way/621552349",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "school",
+     "sourceUrl": "https://www.openstreetmap.org/way/621552349",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7528042",
+     "sourceUrl": "https://www.openstreetmap.org/way/621552349",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5816827",
+     "sourceUrl": "https://www.openstreetmap.org/way/621552349",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "school",
+   "lat": 65.7528042,
+   "lng": 24.5816827,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-node-13889029437",
+   "name": "Aula-Pub",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Aula-Pub",
+     "sourceUrl": "https://www.openstreetmap.org/node/13889029437",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "pub",
+     "sourceUrl": "https://www.openstreetmap.org/node/13889029437",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7298264",
+     "sourceUrl": "https://www.openstreetmap.org/node/13889029437",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.6012605",
+     "sourceUrl": "https://www.openstreetmap.org/node/13889029437",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "pub",
+   "lat": 65.7298264,
+   "lng": 24.6012605,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-1354421213",
+   "name": "Aunenpuisto",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Aunenpuisto",
+     "sourceUrl": "https://www.openstreetmap.org/way/1354421213",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "park",
+     "sourceUrl": "https://www.openstreetmap.org/way/1354421213",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7291844",
+     "sourceUrl": "https://www.openstreetmap.org/way/1354421213",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5695593",
+     "sourceUrl": "https://www.openstreetmap.org/way/1354421213",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "park",
+   "lat": 65.7291844,
+   "lng": 24.5695593,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-node-7453238376",
+   "name": "Aurora Motel",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Aurora Motel",
+     "sourceUrl": "https://www.openstreetmap.org/node/7453238376",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hotel",
+     "sourceUrl": "https://www.openstreetmap.org/node/7453238376",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.735135",
+     "sourceUrl": "https://www.openstreetmap.org/node/7453238376",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5682341",
+     "sourceUrl": "https://www.openstreetmap.org/node/7453238376",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "hotel",
+   "lat": 65.735135,
+   "lng": 24.5682341,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-117697106",
+   "name": "Autotalo Juntikka",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Autotalo Juntikka",
+     "sourceUrl": "https://www.openstreetmap.org/way/117697106",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "car shop",
+     "sourceUrl": "https://www.openstreetmap.org/way/117697106",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7994928",
+     "sourceUrl": "https://www.openstreetmap.org/way/117697106",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5793637",
+     "sourceUrl": "https://www.openstreetmap.org/way/117697106",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "car shop",
+   "lat": 65.7994928,
+   "lng": 24.5793637,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-node-12208501240",
+   "name": "Cafe Bar Ankkuri",
+   "town": "Kemi",
+   "website": "https://merihovi.fi/ravintolat/cafe-bar-ankkuri/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Cafe Bar Ankkuri",
+     "sourceUrl": "https://www.openstreetmap.org/node/12208501240",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/12208501240",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7374046",
+     "sourceUrl": "https://www.openstreetmap.org/node/12208501240",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5629218",
+     "sourceUrl": "https://www.openstreetmap.org/node/12208501240",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://merihovi.fi/ravintolat/cafe-bar-ankkuri/",
+     "sourceUrl": "https://www.openstreetmap.org/node/12208501240",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 65.7374046,
+   "lng": 24.5629218,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-98300376",
+   "name": "Cafe Hertta Kemi",
+   "town": "Kemi",
+   "website": "https://cafe-hertta-kemi.business.site/",
+   "offers": [],
+   "hours": "Mo-Fr 06:30-20:00; Sa-Su 08:00-20:00",
+   "phone": "+358 40 5914138",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Cafe Hertta Kemi",
+     "sourceUrl": "https://www.openstreetmap.org/way/98300376",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "cafe",
+     "sourceUrl": "https://www.openstreetmap.org/way/98300376",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7362535",
+     "sourceUrl": "https://www.openstreetmap.org/way/98300376",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5742556",
+     "sourceUrl": "https://www.openstreetmap.org/way/98300376",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://cafe-hertta-kemi.business.site/",
+     "sourceUrl": "https://www.openstreetmap.org/way/98300376",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 5914138",
+     "sourceUrl": "https://www.openstreetmap.org/way/98300376",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 06:30-20:00; Sa-Su 08:00-20:00",
+     "sourceUrl": "https://www.openstreetmap.org/way/98300376",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "cafe",
+   "lat": 65.7362535,
+   "lng": 24.5742556,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-node-11966140593",
+   "name": "Cafe Rantsu",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Cafe Rantsu",
+     "sourceUrl": "https://www.openstreetmap.org/node/11966140593",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/11966140593",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7307302",
+     "sourceUrl": "https://www.openstreetmap.org/node/11966140593",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5533396",
+     "sourceUrl": "https://www.openstreetmap.org/node/11966140593",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 65.7307302,
+   "lng": 24.5533396,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-node-10568205018",
+   "name": "Corner Inn",
+   "town": "Kemi",
+   "offers": [],
+   "hours": "We,Th 22:00-04:00, Fr,Sa 22:00-04:30",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Corner Inn",
+     "sourceUrl": "https://www.openstreetmap.org/node/10568205018",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "pub",
+     "sourceUrl": "https://www.openstreetmap.org/node/10568205018",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7363475",
+     "sourceUrl": "https://www.openstreetmap.org/node/10568205018",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5647346",
+     "sourceUrl": "https://www.openstreetmap.org/node/10568205018",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "We,Th 22:00-04:00, Fr,Sa 22:00-04:30",
+     "sourceUrl": "https://www.openstreetmap.org/node/10568205018",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "pub",
+   "lat": 65.7363475,
+   "lng": 24.5647346,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-node-6939644285",
+   "name": "DiMare pizzeria-ravintola",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "DiMare pizzeria-ravintola",
+     "sourceUrl": "https://www.openstreetmap.org/node/6939644285",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/6939644285",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7341851",
+     "sourceUrl": "https://www.openstreetmap.org/node/6939644285",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5683",
+     "sourceUrl": "https://www.openstreetmap.org/node/6939644285",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 65.7341851,
+   "lng": 24.5683,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-node-7834473248",
+   "name": "Disturb",
+   "town": "Kemi",
+   "website": "https://www.disturb.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Disturb",
+     "sourceUrl": "https://www.openstreetmap.org/node/7834473248",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "clothes shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/7834473248",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7990098",
+     "sourceUrl": "https://www.openstreetmap.org/node/7834473248",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5048023",
+     "sourceUrl": "https://www.openstreetmap.org/node/7834473248",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.disturb.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/7834473248",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "clothes shop",
+   "lat": 65.7990098,
+   "lng": 24.5048023,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-102308593",
+   "name": "Ekoasema Esa ja Pojat",
+   "town": "Kemi",
+   "website": "https://www.esajapojat.com/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ekoasema Esa ja Pojat",
+     "sourceUrl": "https://www.openstreetmap.org/way/102308593",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "recycling",
+     "sourceUrl": "https://www.openstreetmap.org/way/102308593",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7765567",
+     "sourceUrl": "https://www.openstreetmap.org/way/102308593",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5637186",
+     "sourceUrl": "https://www.openstreetmap.org/way/102308593",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.esajapojat.com/",
+     "sourceUrl": "https://www.openstreetmap.org/way/102308593",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "recycling",
+   "lat": 65.7765567,
+   "lng": 24.5637186,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-1529362365",
+   "name": "Finnpilot Pilotage",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Finnpilot Pilotage",
+     "sourceUrl": "https://www.openstreetmap.org/way/1529362365",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "shop",
+     "sourceUrl": "https://www.openstreetmap.org/way/1529362365",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.6729104",
+     "sourceUrl": "https://www.openstreetmap.org/way/1529362365",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5156997",
+     "sourceUrl": "https://www.openstreetmap.org/way/1529362365",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "shop",
+   "lat": 65.6729104,
+   "lng": 24.5156997,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-node-7834473247",
+   "name": "Fit Meri-Lappi",
+   "town": "Kemi",
+   "website": "https://www.fitmerilappi.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Fit Meri-Lappi",
+     "sourceUrl": "https://www.openstreetmap.org/node/7834473247",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "gym",
+     "sourceUrl": "https://www.openstreetmap.org/node/7834473247",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7992109",
+     "sourceUrl": "https://www.openstreetmap.org/node/7834473247",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5045251",
+     "sourceUrl": "https://www.openstreetmap.org/node/7834473247",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.fitmerilappi.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/7834473247",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "gym",
+   "lat": 65.7992109,
+   "lng": 24.5045251,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-node-7453238377",
+   "name": "Goodwill Kemi",
+   "town": "Kemi",
+   "website": "https://goodwill.fi/",
+   "offers": [],
+   "hours": "Mo-Fr 09:00-17:00",
+   "phone": "+358 40 0565347",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Goodwill Kemi",
+     "sourceUrl": "https://www.openstreetmap.org/node/7453238377",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "charity shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/7453238377",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7358231",
+     "sourceUrl": "https://www.openstreetmap.org/node/7453238377",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5680823",
+     "sourceUrl": "https://www.openstreetmap.org/node/7453238377",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://goodwill.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/7453238377",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 0565347",
+     "sourceUrl": "https://www.openstreetmap.org/node/7453238377",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 09:00-17:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/7453238377",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "charity shop",
+   "lat": 65.7358231,
+   "lng": 24.5680823,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-node-14288951201",
+   "name": "Goodwill Meriva",
+   "town": "Kemi",
+   "website": "https://www.meriva.com/yksikot/goodwill-kemi/",
+   "offers": [],
+   "hours": "Mo-Fr 10:00-17:00; Sa 10:00-15:00",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Goodwill Meriva",
+     "sourceUrl": "https://www.openstreetmap.org/node/14288951201",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "second hand shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/14288951201",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.733896",
+     "sourceUrl": "https://www.openstreetmap.org/node/14288951201",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5857305",
+     "sourceUrl": "https://www.openstreetmap.org/node/14288951201",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.meriva.com/yksikot/goodwill-kemi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/14288951201",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 10:00-17:00; Sa 10:00-15:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/14288951201",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "second hand shop",
+   "lat": 65.733896,
+   "lng": 24.5857305,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-113937984",
+   "name": "Hahtisaaren venesatama",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hahtisaaren venesatama",
+     "sourceUrl": "https://www.openstreetmap.org/way/113937984",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "marina",
+     "sourceUrl": "https://www.openstreetmap.org/way/113937984",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7358338",
+     "sourceUrl": "https://www.openstreetmap.org/way/113937984",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5523864",
+     "sourceUrl": "https://www.openstreetmap.org/way/113937984",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "marina",
+   "lat": 65.7358338,
+   "lng": 24.5523864,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-72574280",
+   "name": "Hahtisaarenpuisto",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hahtisaarenpuisto",
+     "sourceUrl": "https://www.openstreetmap.org/way/72574280",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "park",
+     "sourceUrl": "https://www.openstreetmap.org/way/72574280",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7350144",
+     "sourceUrl": "https://www.openstreetmap.org/way/72574280",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.551049",
+     "sourceUrl": "https://www.openstreetmap.org/way/72574280",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "park",
+   "lat": 65.7350144,
+   "lng": 24.551049,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-1458723754",
+   "name": "Harmonia",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Harmonia",
+     "sourceUrl": "https://www.openstreetmap.org/way/1458723754",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "social facility",
+     "sourceUrl": "https://www.openstreetmap.org/way/1458723754",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.750277",
+     "sourceUrl": "https://www.openstreetmap.org/way/1458723754",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5627661",
+     "sourceUrl": "https://www.openstreetmap.org/way/1458723754",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "social facility",
+   "lat": 65.750277,
+   "lng": 24.5627661,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-node-14111798277",
+   "name": "Hillen Baari",
+   "town": "Kemi",
+   "offers": [],
+   "phone": "+358 40 6716466",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hillen Baari",
+     "sourceUrl": "https://www.openstreetmap.org/node/14111798277",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/14111798277",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.8018681",
+     "sourceUrl": "https://www.openstreetmap.org/node/14111798277",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5474502",
+     "sourceUrl": "https://www.openstreetmap.org/node/14111798277",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 6716466",
+     "sourceUrl": "https://www.openstreetmap.org/node/14111798277",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 65.8018681,
+   "lng": 24.5474502,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-623500123",
+   "name": "Hjelppi",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hjelppi",
+     "sourceUrl": "https://www.openstreetmap.org/way/623500123",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "social facility",
+     "sourceUrl": "https://www.openstreetmap.org/way/623500123",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7504501",
+     "sourceUrl": "https://www.openstreetmap.org/way/623500123",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5614261",
+     "sourceUrl": "https://www.openstreetmap.org/way/623500123",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "social facility",
+   "lat": 65.7504501,
+   "lng": 24.5614261,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-1351972890",
+   "name": "Hotel Toivola",
+   "town": "Kemi",
+   "website": "https://www.hotellitoivola.fi/",
+   "offers": [],
+   "phone": "+358 40 0718822",
+   "email": "info@hotellitoivola.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hotel Toivola",
+     "sourceUrl": "https://www.openstreetmap.org/way/1351972890",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hotel",
+     "sourceUrl": "https://www.openstreetmap.org/way/1351972890",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7300436",
+     "sourceUrl": "https://www.openstreetmap.org/way/1351972890",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.6006101",
+     "sourceUrl": "https://www.openstreetmap.org/way/1351972890",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.hotellitoivola.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/way/1351972890",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 0718822",
+     "sourceUrl": "https://www.openstreetmap.org/way/1351972890",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "email",
+     "value": "info@hotellitoivola.fi",
+     "sourceUrl": "https://www.openstreetmap.org/way/1351972890",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "hotel",
+   "lat": 65.7300436,
+   "lng": 24.6006101,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-node-3666080205",
+   "name": "Hotelli Merihovi",
+   "town": "Kemi",
+   "website": "https://www.merihovi.fi/",
+   "offers": [],
+   "phone": "+358 40 6853 500",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hotelli Merihovi",
+     "sourceUrl": "https://www.openstreetmap.org/node/3666080205",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hotel",
+     "sourceUrl": "https://www.openstreetmap.org/node/3666080205",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7374375",
+     "sourceUrl": "https://www.openstreetmap.org/node/3666080205",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5625861",
+     "sourceUrl": "https://www.openstreetmap.org/node/3666080205",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.merihovi.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/3666080205",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 6853 500",
+     "sourceUrl": "https://www.openstreetmap.org/node/3666080205",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "hotel",
+   "lat": 65.7374375,
+   "lng": 24.5625861,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-node-444896947",
+   "name": "Hotelli Palomestari",
+   "town": "Kemi",
+   "website": "https://www.hotellipalomestari.com/",
+   "offers": [],
+   "phone": "+358 16 257117",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hotelli Palomestari",
+     "sourceUrl": "https://www.openstreetmap.org/node/444896947",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hotel",
+     "sourceUrl": "https://www.openstreetmap.org/node/444896947",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7373787",
+     "sourceUrl": "https://www.openstreetmap.org/node/444896947",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5658219",
+     "sourceUrl": "https://www.openstreetmap.org/node/444896947",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.hotellipalomestari.com/",
+     "sourceUrl": "https://www.openstreetmap.org/node/444896947",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 16 257117",
+     "sourceUrl": "https://www.openstreetmap.org/node/444896947",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "hotel",
+   "lat": 65.7373787,
+   "lng": 24.5658219,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-1252979534",
+   "name": "Hotelli Yöpuu",
+   "town": "Kemi",
+   "website": "https://www.hotelyopuu.com/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hotelli Yöpuu",
+     "sourceUrl": "https://www.openstreetmap.org/way/1252979534",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hotel",
+     "sourceUrl": "https://www.openstreetmap.org/way/1252979534",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7179892",
+     "sourceUrl": "https://www.openstreetmap.org/way/1252979534",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.6208227",
+     "sourceUrl": "https://www.openstreetmap.org/way/1252979534",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.hotelyopuu.com/",
+     "sourceUrl": "https://www.openstreetmap.org/way/1252979534",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "hotel",
+   "lat": 65.7179892,
+   "lng": 24.6208227,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-node-2614502662",
+   "name": "Huili Lapintuuli Kemi",
+   "town": "Kemi",
+   "website": "https://huilipiste.fi/ravintola/huili-lapintuuli-kemi/",
+   "offers": [],
+   "hours": "24/7",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Huili Lapintuuli Kemi",
+     "sourceUrl": "https://www.openstreetmap.org/node/2614502662",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/2614502662",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.6972372",
+     "sourceUrl": "https://www.openstreetmap.org/node/2614502662",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.6778164",
+     "sourceUrl": "https://www.openstreetmap.org/node/2614502662",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://huilipiste.fi/ravintola/huili-lapintuuli-kemi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/2614502662",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "24/7",
+     "sourceUrl": "https://www.openstreetmap.org/node/2614502662",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 65.6972372,
+   "lng": 24.6778164,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-node-703170837",
+   "name": "Jatan City-Burger",
+   "town": "Kemi",
+   "offers": [],
+   "hours": "Mo-Th 10:00-01:00, Fr-Sa 10:00-05:00, Su 11:00-01:00",
+   "phone": "+358 16 253700",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Jatan City-Burger",
+     "sourceUrl": "https://www.openstreetmap.org/node/703170837",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "fast food",
+     "sourceUrl": "https://www.openstreetmap.org/node/703170837",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7383122",
+     "sourceUrl": "https://www.openstreetmap.org/node/703170837",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5628264",
+     "sourceUrl": "https://www.openstreetmap.org/node/703170837",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 16 253700",
+     "sourceUrl": "https://www.openstreetmap.org/node/703170837",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Th 10:00-01:00, Fr-Sa 10:00-05:00, Su 11:00-01:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/703170837",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "fast food",
+   "lat": 65.7383122,
+   "lng": 24.5628264,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-1548321279",
+   "name": "Jokisuun Koirapuisto",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Jokisuun Koirapuisto",
+     "sourceUrl": "https://www.openstreetmap.org/way/1548321279",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "dog park",
+     "sourceUrl": "https://www.openstreetmap.org/way/1548321279",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7809522",
+     "sourceUrl": "https://www.openstreetmap.org/way/1548321279",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.4841577",
+     "sourceUrl": "https://www.openstreetmap.org/way/1548321279",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "dog park",
+   "lat": 65.7809522,
+   "lng": 24.4841577,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-1363383198",
+   "name": "Jope Ruonansuun puisto",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Jope Ruonansuun puisto",
+     "sourceUrl": "https://www.openstreetmap.org/way/1363383198",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "park",
+     "sourceUrl": "https://www.openstreetmap.org/way/1363383198",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7386763",
+     "sourceUrl": "https://www.openstreetmap.org/way/1363383198",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5654293",
+     "sourceUrl": "https://www.openstreetmap.org/way/1363383198",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "park",
+   "lat": 65.7386763,
+   "lng": 24.5654293,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-81145586",
+   "name": "Jousiammunta",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Jousiammunta",
+     "sourceUrl": "https://www.openstreetmap.org/way/81145586",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "pitch",
+     "sourceUrl": "https://www.openstreetmap.org/way/81145586",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7624924",
+     "sourceUrl": "https://www.openstreetmap.org/way/81145586",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5882447",
+     "sourceUrl": "https://www.openstreetmap.org/way/81145586",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "pitch",
+   "lat": 65.7624924,
+   "lng": 24.5882447,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-node-11365726669",
+   "name": "Jungon kaukalo",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Jungon kaukalo",
+     "sourceUrl": "https://www.openstreetmap.org/node/11365726669",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "ice rink",
+     "sourceUrl": "https://www.openstreetmap.org/node/11365726669",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.745546",
+     "sourceUrl": "https://www.openstreetmap.org/node/11365726669",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.6106446",
+     "sourceUrl": "https://www.openstreetmap.org/node/11365726669",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "ice rink",
+   "lat": 65.745546,
+   "lng": 24.6106446,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-node-6967586485",
+   "name": "K-Lataus (Neste K Lapintuuli)",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "K-Lataus (Neste K Lapintuuli)",
+     "sourceUrl": "https://www.openstreetmap.org/node/6967586485",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "charging station",
+     "sourceUrl": "https://www.openstreetmap.org/node/6967586485",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.697469",
+     "sourceUrl": "https://www.openstreetmap.org/node/6967586485",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.6777792",
+     "sourceUrl": "https://www.openstreetmap.org/node/6967586485",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "charging station",
+   "lat": 65.697469,
+   "lng": 24.6777792,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-75871686",
+   "name": "Kaakamonniemen uimaranta",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kaakamonniemen uimaranta",
+     "sourceUrl": "https://www.openstreetmap.org/way/75871686",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "bathing place",
+     "sourceUrl": "https://www.openstreetmap.org/way/75871686",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7715835",
+     "sourceUrl": "https://www.openstreetmap.org/way/75871686",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.4289202",
+     "sourceUrl": "https://www.openstreetmap.org/way/75871686",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "bathing place",
+   "lat": 65.7715835,
+   "lng": 24.4289202,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-node-14419740616",
+   "name": "Kahvila Konditoria Miorita",
+   "town": "Kemi",
+   "website": "https://www.miorita.fi/",
+   "offers": [],
+   "hours": "Mo-Fr 08:00-15:00, Sa 09:30-14:00; Su off",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kahvila Konditoria Miorita",
+     "sourceUrl": "https://www.openstreetmap.org/node/14419740616",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "cafe",
+     "sourceUrl": "https://www.openstreetmap.org/node/14419740616",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7384572",
+     "sourceUrl": "https://www.openstreetmap.org/node/14419740616",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5624375",
+     "sourceUrl": "https://www.openstreetmap.org/node/14419740616",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.miorita.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/14419740616",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 08:00-15:00, Sa 09:30-14:00; Su off",
+     "sourceUrl": "https://www.openstreetmap.org/node/14419740616",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "cafe",
+   "lat": 65.7384572,
+   "lng": 24.5624375,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-node-279248147",
+   "name": "Kahvila-Ravintola Luppo / Scanburger",
+   "town": "Kemi",
+   "website": "https://www.k-ruoka.fi/kauppa/k-citymarket-keminmaa/ruokalistat",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kahvila-Ravintola Luppo / Scanburger",
+     "sourceUrl": "https://www.openstreetmap.org/node/279248147",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "fast food",
+     "sourceUrl": "https://www.openstreetmap.org/node/279248147",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7939278",
+     "sourceUrl": "https://www.openstreetmap.org/node/279248147",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5257668",
+     "sourceUrl": "https://www.openstreetmap.org/node/279248147",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.k-ruoka.fi/kauppa/k-citymarket-keminmaa/ruokalistat",
+     "sourceUrl": "https://www.openstreetmap.org/node/279248147",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "fast food",
+   "lat": 65.7939278,
+   "lng": 24.5257668,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-97671270",
+   "name": "Kalle's Burger",
+   "town": "Kemi",
+   "website": "http://kallesburger.fi/",
+   "offers": [],
+   "hours": "Mo-Th 10:30-22:00; Fr 10:30-23:00; Sa 11:00-23:00; Su 13:00-21:00",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kalle's Burger",
+     "sourceUrl": "https://www.openstreetmap.org/way/97671270",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "fast food",
+     "sourceUrl": "https://www.openstreetmap.org/way/97671270",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7384437",
+     "sourceUrl": "https://www.openstreetmap.org/way/97671270",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5649361",
+     "sourceUrl": "https://www.openstreetmap.org/way/97671270",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "http://kallesburger.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/way/97671270",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Th 10:30-22:00; Fr 10:30-23:00; Sa 11:00-23:00; Su 13:00-21:00",
+     "sourceUrl": "https://www.openstreetmap.org/way/97671270",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "fast food",
+   "lat": 65.7384437,
+   "lng": 24.5649361,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-839632458",
+   "name": "Kallijärven uimaranta",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kallijärven uimaranta",
+     "sourceUrl": "https://www.openstreetmap.org/way/839632458",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "bathing place",
+     "sourceUrl": "https://www.openstreetmap.org/way/839632458",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7986435",
+     "sourceUrl": "https://www.openstreetmap.org/way/839632458",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5351667",
+     "sourceUrl": "https://www.openstreetmap.org/way/839632458",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "bathing place",
+   "lat": 65.7986435,
+   "lng": 24.5351667,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-node-12296090372",
+   "name": "Kalotti-Automaatio Oy",
+   "town": "Kemi",
+   "website": "https://www.k-a.fi/",
+   "offers": [],
+   "phone": "+358 50 585 2773",
+   "email": "info@k-a.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kalotti-Automaatio Oy",
+     "sourceUrl": "https://www.openstreetmap.org/node/12296090372",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "electrician",
+     "sourceUrl": "https://www.openstreetmap.org/node/12296090372",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7423039",
+     "sourceUrl": "https://www.openstreetmap.org/node/12296090372",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.568977",
+     "sourceUrl": "https://www.openstreetmap.org/node/12296090372",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.k-a.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/12296090372",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 50 585 2773",
+     "sourceUrl": "https://www.openstreetmap.org/node/12296090372",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "email",
+     "value": "info@k-a.fi",
+     "sourceUrl": "https://www.openstreetmap.org/node/12296090372",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "electrician",
+   "lat": 65.7423039,
+   "lng": 24.568977,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-744591196",
+   "name": "Kauppatori",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kauppatori",
+     "sourceUrl": "https://www.openstreetmap.org/way/744591196",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "marketplace",
+     "sourceUrl": "https://www.openstreetmap.org/way/744591196",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7352063",
+     "sourceUrl": "https://www.openstreetmap.org/way/744591196",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5586289",
+     "sourceUrl": "https://www.openstreetmap.org/way/744591196",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "marketplace",
+   "lat": 65.7352063,
+   "lng": 24.5586289,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-97863175",
+   "name": "Kemi-Tornion käräjäoikeus",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kemi-Tornion käräjäoikeus",
+     "sourceUrl": "https://www.openstreetmap.org/way/97863175",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "courthouse",
+     "sourceUrl": "https://www.openstreetmap.org/way/97863175",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7345265",
+     "sourceUrl": "https://www.openstreetmap.org/way/97863175",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5707299",
+     "sourceUrl": "https://www.openstreetmap.org/way/97863175",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "courthouse",
+   "lat": 65.7345265,
+   "lng": 24.5707299,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-1466568122",
+   "name": "Kemin autopesu",
+   "town": "Kemi",
+   "website": "https://www.keminautopesu.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kemin autopesu",
+     "sourceUrl": "https://www.openstreetmap.org/way/1466568122",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "car wash",
+     "sourceUrl": "https://www.openstreetmap.org/way/1466568122",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7411562",
+     "sourceUrl": "https://www.openstreetmap.org/way/1466568122",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.58067",
+     "sourceUrl": "https://www.openstreetmap.org/way/1466568122",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.keminautopesu.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/way/1466568122",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "car wash",
+   "lat": 65.7411562,
+   "lng": 24.58067,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-node-10875673283",
+   "name": "Kemin frisbeegolfrata Ajos",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kemin frisbeegolfrata Ajos",
+     "sourceUrl": "https://www.openstreetmap.org/node/10875673283",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "disc golf course",
+     "sourceUrl": "https://www.openstreetmap.org/node/10875673283",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.6815883",
+     "sourceUrl": "https://www.openstreetmap.org/node/10875673283",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5800735",
+     "sourceUrl": "https://www.openstreetmap.org/node/10875673283",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "disc golf course",
+   "lat": 65.6815883,
+   "lng": 24.5800735,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-77722911",
+   "name": "Kemin Golf",
+   "town": "Kemi",
+   "website": "https://www.kemingolf.fi/",
+   "offers": [],
+   "phone": "+358 50 413 2480",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kemin Golf",
+     "sourceUrl": "https://www.openstreetmap.org/way/77722911",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "golf course",
+     "sourceUrl": "https://www.openstreetmap.org/way/77722911",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7510961",
+     "sourceUrl": "https://www.openstreetmap.org/way/77722911",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5983672",
+     "sourceUrl": "https://www.openstreetmap.org/way/77722911",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.kemingolf.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/way/77722911",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 50 413 2480",
+     "sourceUrl": "https://www.openstreetmap.org/way/77722911",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "golf course",
+   "lat": 65.7510961,
+   "lng": 24.5983672,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-97867254",
+   "name": "Kemin helluntaiseurakunta",
+   "town": "Kemi",
+   "website": "https://www.keminhelluntaiseurakunta.fi/",
+   "offers": [],
+   "phone": "+358 40 5287434",
+   "email": "keminhelluntaiseurakunta@gmail.com",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kemin helluntaiseurakunta",
+     "sourceUrl": "https://www.openstreetmap.org/way/97867254",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "place of worship",
+     "sourceUrl": "https://www.openstreetmap.org/way/97867254",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7340185",
+     "sourceUrl": "https://www.openstreetmap.org/way/97867254",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5706432",
+     "sourceUrl": "https://www.openstreetmap.org/way/97867254",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.keminhelluntaiseurakunta.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/way/97867254",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 5287434",
+     "sourceUrl": "https://www.openstreetmap.org/way/97867254",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "email",
+     "value": "keminhelluntaiseurakunta@gmail.com",
+     "sourceUrl": "https://www.openstreetmap.org/way/97867254",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "place of worship",
+   "lat": 65.7340185,
+   "lng": 24.5706432,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-1525237775",
+   "name": "Kemin Jahti- Ja Kalamiehet ry",
+   "town": "Kemi",
+   "website": "https://www.kjkm.net/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kemin Jahti- Ja Kalamiehet ry",
+     "sourceUrl": "https://www.openstreetmap.org/way/1525237775",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "association",
+     "sourceUrl": "https://www.openstreetmap.org/way/1525237775",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7251822",
+     "sourceUrl": "https://www.openstreetmap.org/way/1525237775",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.6208081",
+     "sourceUrl": "https://www.openstreetmap.org/way/1525237775",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.kjkm.net/",
+     "sourceUrl": "https://www.openstreetmap.org/way/1525237775",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "association",
+   "lat": 65.7251822,
+   "lng": 24.6208081,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-node-251738129",
+   "name": "Kemin Kaupunginkirjasto",
+   "town": "Kemi",
+   "website": "https://lapinkirjasto.finna.fi/OrganisationInfo/Home#86247",
+   "offers": [],
+   "phone": "+358 16 258252",
+   "email": "kirjasto@kemi.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kemin Kaupunginkirjasto",
+     "sourceUrl": "https://www.openstreetmap.org/node/251738129",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "library",
+     "sourceUrl": "https://www.openstreetmap.org/node/251738129",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7360298",
+     "sourceUrl": "https://www.openstreetmap.org/node/251738129",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5580253",
+     "sourceUrl": "https://www.openstreetmap.org/node/251738129",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://lapinkirjasto.finna.fi/OrganisationInfo/Home#86247",
+     "sourceUrl": "https://www.openstreetmap.org/node/251738129",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 16 258252",
+     "sourceUrl": "https://www.openstreetmap.org/node/251738129",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "email",
+     "value": "kirjasto@kemi.fi",
+     "sourceUrl": "https://www.openstreetmap.org/node/251738129",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "library",
+   "lat": 65.7360298,
+   "lng": 24.5580253,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-97863168",
+   "name": "Kemin kaupungintalo",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kemin kaupungintalo",
+     "sourceUrl": "https://www.openstreetmap.org/way/97863168",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "townhall",
+     "sourceUrl": "https://www.openstreetmap.org/way/97863168",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7352526",
+     "sourceUrl": "https://www.openstreetmap.org/way/97863168",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5705927",
+     "sourceUrl": "https://www.openstreetmap.org/way/97863168",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "townhall",
+   "lat": 65.7352526,
+   "lng": 24.5705927,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-97766177",
+   "name": "Kemin kirkko",
+   "town": "Kemi",
+   "website": "https://www.keminseurakunta.fi/kirkot-ja-tilat/kemin-kirkko",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kemin kirkko",
+     "sourceUrl": "https://www.openstreetmap.org/way/97766177",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "place of worship",
+     "sourceUrl": "https://www.openstreetmap.org/way/97766177",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.73249",
+     "sourceUrl": "https://www.openstreetmap.org/way/97766177",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5632624",
+     "sourceUrl": "https://www.openstreetmap.org/way/97766177",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.keminseurakunta.fi/kirkot-ja-tilat/kemin-kirkko",
+     "sourceUrl": "https://www.openstreetmap.org/way/97766177",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "place of worship",
+   "lat": 65.73249,
+   "lng": 24.5632624,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-node-10568091865",
+   "name": "Kemin kulttuurikeskus",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kemin kulttuurikeskus",
+     "sourceUrl": "https://www.openstreetmap.org/node/10568091865",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "community centre",
+     "sourceUrl": "https://www.openstreetmap.org/node/10568091865",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7357364",
+     "sourceUrl": "https://www.openstreetmap.org/node/10568091865",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5583053",
+     "sourceUrl": "https://www.openstreetmap.org/node/10568091865",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "community centre",
+   "lat": 65.7357364,
+   "lng": 24.5583053,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-97992385",
+   "name": "Kemin linja-autoasema",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kemin linja-autoasema",
+     "sourceUrl": "https://www.openstreetmap.org/way/97992385",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "bus station",
+     "sourceUrl": "https://www.openstreetmap.org/way/97992385",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7367493",
+     "sourceUrl": "https://www.openstreetmap.org/way/97992385",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5699701",
+     "sourceUrl": "https://www.openstreetmap.org/way/97992385",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "bus station",
+   "lat": 65.7367493,
+   "lng": 24.5699701,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-1225601519",
+   "name": "Kemin Padel Oy",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kemin Padel Oy",
+     "sourceUrl": "https://www.openstreetmap.org/way/1225601519",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "sports centre",
+     "sourceUrl": "https://www.openstreetmap.org/way/1225601519",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7439797",
+     "sourceUrl": "https://www.openstreetmap.org/way/1225601519",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.6056252",
+     "sourceUrl": "https://www.openstreetmap.org/way/1225601519",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "sports centre",
+   "lat": 65.7439797,
+   "lng": 24.6056252,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-98313609",
+   "name": "Kemin paloasema",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kemin paloasema",
+     "sourceUrl": "https://www.openstreetmap.org/way/98313609",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "fire station",
+     "sourceUrl": "https://www.openstreetmap.org/way/98313609",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7425502",
+     "sourceUrl": "https://www.openstreetmap.org/way/98313609",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5885721",
+     "sourceUrl": "https://www.openstreetmap.org/way/98313609",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "fire station",
+   "lat": 65.7425502,
+   "lng": 24.5885721,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-97863166",
+   "name": "Kemin poliisiasema",
+   "town": "Kemi",
+   "website": "https://poliisi.fi/lapin-poliisilaitos",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kemin poliisiasema",
+     "sourceUrl": "https://www.openstreetmap.org/way/97863166",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "police",
+     "sourceUrl": "https://www.openstreetmap.org/way/97863166",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7351124",
+     "sourceUrl": "https://www.openstreetmap.org/way/97863166",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5721164",
+     "sourceUrl": "https://www.openstreetmap.org/way/97863166",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://poliisi.fi/lapin-poliisilaitos",
+     "sourceUrl": "https://www.openstreetmap.org/way/97863166",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "police",
+   "lat": 65.7351124,
+   "lng": 24.5721164,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-1524117989",
+   "name": "Kemin Suvikoti",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kemin Suvikoti",
+     "sourceUrl": "https://www.openstreetmap.org/way/1524117989",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "social facility",
+     "sourceUrl": "https://www.openstreetmap.org/way/1524117989",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7296075",
+     "sourceUrl": "https://www.openstreetmap.org/way/1524117989",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.6068436",
+     "sourceUrl": "https://www.openstreetmap.org/way/1524117989",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "social facility",
+   "lat": 65.7296075,
+   "lng": 24.6068436,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-97995144",
+   "name": "Kemin VPK",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kemin VPK",
+     "sourceUrl": "https://www.openstreetmap.org/way/97995144",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "fire station",
+     "sourceUrl": "https://www.openstreetmap.org/way/97995144",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7378516",
+     "sourceUrl": "https://www.openstreetmap.org/way/97995144",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5671045",
+     "sourceUrl": "https://www.openstreetmap.org/way/97995144",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "fire station",
+   "lat": 65.7378516,
+   "lng": 24.5671045,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-node-279248233",
+   "name": "Keminmaan apteekki",
+   "town": "Kemi",
+   "website": "https://keminmaanapteekki.fi/",
+   "offers": [],
+   "hours": "Mo-Fr 09:00-20:00; Sa 09:00-17:00",
+   "phone": "+358400610510",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Keminmaan apteekki",
+     "sourceUrl": "https://www.openstreetmap.org/node/279248233",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "pharmacy",
+     "sourceUrl": "https://www.openstreetmap.org/node/279248233",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.794884",
+     "sourceUrl": "https://www.openstreetmap.org/node/279248233",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5257621",
+     "sourceUrl": "https://www.openstreetmap.org/node/279248233",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://keminmaanapteekki.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/279248233",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358400610510",
+     "sourceUrl": "https://www.openstreetmap.org/node/279248233",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 09:00-20:00; Sa 09:00-17:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/279248233",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "pharmacy",
+   "lat": 65.794884,
+   "lng": 24.5257621,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-relation-21236668",
+   "name": "Keminmaan keskuskenttä",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Keminmaan keskuskenttä",
+     "sourceUrl": "https://www.openstreetmap.org/relation/21236668",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "pitch",
+     "sourceUrl": "https://www.openstreetmap.org/relation/21236668",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.8036306",
+     "sourceUrl": "https://www.openstreetmap.org/relation/21236668",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5435519",
+     "sourceUrl": "https://www.openstreetmap.org/relation/21236668",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "pitch",
+   "lat": 65.8036306,
+   "lng": 24.5435519,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-relation-17726068",
+   "name": "Keminmaan keskuskoulu",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Keminmaan keskuskoulu",
+     "sourceUrl": "https://www.openstreetmap.org/relation/17726068",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "school",
+     "sourceUrl": "https://www.openstreetmap.org/relation/17726068",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.8011176",
+     "sourceUrl": "https://www.openstreetmap.org/relation/17726068",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5431716",
+     "sourceUrl": "https://www.openstreetmap.org/relation/17726068",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "school",
+   "lat": 65.8011176,
+   "lng": 24.5431716,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-117603444",
+   "name": "Keminmaan kunnanvirasto",
+   "town": "Kemi",
+   "website": "https://www.keminmaa.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Keminmaan kunnanvirasto",
+     "sourceUrl": "https://www.openstreetmap.org/way/117603444",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "townhall",
+     "sourceUrl": "https://www.openstreetmap.org/way/117603444",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.800489",
+     "sourceUrl": "https://www.openstreetmap.org/way/117603444",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5482269",
+     "sourceUrl": "https://www.openstreetmap.org/way/117603444",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.keminmaa.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/way/117603444",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "townhall",
+   "lat": 65.800489,
+   "lng": 24.5482269,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-node-7834473258",
+   "name": "Keminmaan Kuntosali",
+   "town": "Kemi",
+   "website": "https://www.keminmaankuntosali.com/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Keminmaan Kuntosali",
+     "sourceUrl": "https://www.openstreetmap.org/node/7834473258",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "gym",
+     "sourceUrl": "https://www.openstreetmap.org/node/7834473258",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.8051745",
+     "sourceUrl": "https://www.openstreetmap.org/node/7834473258",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5424791",
+     "sourceUrl": "https://www.openstreetmap.org/node/7834473258",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.keminmaankuntosali.com/",
+     "sourceUrl": "https://www.openstreetmap.org/node/7834473258",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "gym",
+   "lat": 65.8051745,
+   "lng": 24.5424791,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-96308708",
+   "name": "Keminmaan paloasema",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Keminmaan paloasema",
+     "sourceUrl": "https://www.openstreetmap.org/way/96308708",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "fire station",
+     "sourceUrl": "https://www.openstreetmap.org/way/96308708",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7949507",
+     "sourceUrl": "https://www.openstreetmap.org/way/96308708",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5362841",
+     "sourceUrl": "https://www.openstreetmap.org/way/96308708",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "fire station",
+   "lat": 65.7949507,
+   "lng": 24.5362841,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-240503822",
+   "name": "Keminmaan terveyskeskus",
+   "town": "Kemi",
+   "offers": [],
+   "hours": "Mo-Fr 08:00-16:00",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Keminmaan terveyskeskus",
+     "sourceUrl": "https://www.openstreetmap.org/way/240503822",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hospital",
+     "sourceUrl": "https://www.openstreetmap.org/way/240503822",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7987393",
+     "sourceUrl": "https://www.openstreetmap.org/way/240503822",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5427621",
+     "sourceUrl": "https://www.openstreetmap.org/way/240503822",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 08:00-16:00",
+     "sourceUrl": "https://www.openstreetmap.org/way/240503822",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "hospital",
+   "lat": 65.7987393,
+   "lng": 24.5427621,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-node-14289135701",
+   "name": "Kirpputori Viikkotori Kemi",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kirpputori Viikkotori Kemi",
+     "sourceUrl": "https://www.openstreetmap.org/node/14289135701",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "second hand shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/14289135701",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7368669",
+     "sourceUrl": "https://www.openstreetmap.org/node/14289135701",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.565135",
+     "sourceUrl": "https://www.openstreetmap.org/node/14289135701",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "second hand shop",
+   "lat": 65.7368669,
+   "lng": 24.565135,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-113961473",
+   "name": "Kivikankaan palvelukoti",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kivikankaan palvelukoti",
+     "sourceUrl": "https://www.openstreetmap.org/way/113961473",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "social facility",
+     "sourceUrl": "https://www.openstreetmap.org/way/113961473",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7557499",
+     "sourceUrl": "https://www.openstreetmap.org/way/113961473",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5838603",
+     "sourceUrl": "https://www.openstreetmap.org/way/113961473",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "social facility",
+   "lat": 65.7557499,
+   "lng": 24.5838603,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-118766680",
+   "name": "Kivikerho",
+   "town": "Kemi",
+   "website": "http://www.jokikeskus.net/",
+   "offers": [],
+   "phone": "+358 16 220314",
+   "email": "jokikeskus@co.inet.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kivikerho",
+     "sourceUrl": "https://www.openstreetmap.org/way/118766680",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/way/118766680",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7895787",
+     "sourceUrl": "https://www.openstreetmap.org/way/118766680",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5499432",
+     "sourceUrl": "https://www.openstreetmap.org/way/118766680",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "http://www.jokikeskus.net/",
+     "sourceUrl": "https://www.openstreetmap.org/way/118766680",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 16 220314",
+     "sourceUrl": "https://www.openstreetmap.org/way/118766680",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "email",
+     "value": "jokikeskus@co.inet.fi",
+     "sourceUrl": "https://www.openstreetmap.org/way/118766680",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 65.7895787,
+   "lng": 24.5499432,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-98118550",
+   "name": "Koivuniemen puisto",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Koivuniemen puisto",
+     "sourceUrl": "https://www.openstreetmap.org/way/98118550",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "park",
+     "sourceUrl": "https://www.openstreetmap.org/way/98118550",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7308612",
+     "sourceUrl": "https://www.openstreetmap.org/way/98118550",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5735507",
+     "sourceUrl": "https://www.openstreetmap.org/way/98118550",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "park",
+   "lat": 65.7308612,
+   "lng": 24.5735507,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-node-13261238855",
+   "name": "Kolarikorjaamo Tuomaalat Oy",
+   "town": "Kemi",
+   "offers": [],
+   "hours": "Mo-Fr 08:00-17:00",
+   "phone": "+358207350700",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kolarikorjaamo Tuomaalat Oy",
+     "sourceUrl": "https://www.openstreetmap.org/node/13261238855",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "car repair",
+     "sourceUrl": "https://www.openstreetmap.org/node/13261238855",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.8002596",
+     "sourceUrl": "https://www.openstreetmap.org/node/13261238855",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5028553",
+     "sourceUrl": "https://www.openstreetmap.org/node/13261238855",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358207350700",
+     "sourceUrl": "https://www.openstreetmap.org/node/13261238855",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 08:00-17:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/13261238855",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "car repair",
+   "lat": 65.8002596,
+   "lng": 24.5028553,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-node-7784133995",
+   "name": "Kosmoskirjasto",
+   "town": "Kemi",
+   "website": "https://luc.finna.fi/",
+   "offers": [],
+   "phone": "+358 40 5425406",
+   "email": "kirjasto.kosmos@ulapland.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kosmoskirjasto",
+     "sourceUrl": "https://www.openstreetmap.org/node/7784133995",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "library",
+     "sourceUrl": "https://www.openstreetmap.org/node/7784133995",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7544199",
+     "sourceUrl": "https://www.openstreetmap.org/node/7784133995",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5811161",
+     "sourceUrl": "https://www.openstreetmap.org/node/7784133995",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://luc.finna.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/7784133995",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 5425406",
+     "sourceUrl": "https://www.openstreetmap.org/node/7784133995",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "email",
+     "value": "kirjasto.kosmos@ulapland.fi",
+     "sourceUrl": "https://www.openstreetmap.org/node/7784133995",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "library",
+   "lat": 65.7544199,
+   "lng": 24.5811161,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-node-738950524",
+   "name": "Kuivanuoron venesatama",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kuivanuoron venesatama",
+     "sourceUrl": "https://www.openstreetmap.org/node/738950524",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "marina",
+     "sourceUrl": "https://www.openstreetmap.org/node/738950524",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7671256",
+     "sourceUrl": "https://www.openstreetmap.org/node/738950524",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.4911814",
+     "sourceUrl": "https://www.openstreetmap.org/node/738950524",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "marina",
+   "lat": 65.7671256,
+   "lng": 24.4911814,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-node-1134056450",
+   "name": "Kukko",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kukko",
+     "sourceUrl": "https://www.openstreetmap.org/node/1134056450",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "bar",
+     "sourceUrl": "https://www.openstreetmap.org/node/1134056450",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7374584",
+     "sourceUrl": "https://www.openstreetmap.org/node/1134056450",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5656451",
+     "sourceUrl": "https://www.openstreetmap.org/node/1134056450",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "bar",
+   "lat": 65.7374584,
+   "lng": 24.5656451,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-1365778863",
+   "name": "Kylätalo",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kylätalo",
+     "sourceUrl": "https://www.openstreetmap.org/way/1365778863",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "community centre",
+     "sourceUrl": "https://www.openstreetmap.org/way/1365778863",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7984728",
+     "sourceUrl": "https://www.openstreetmap.org/way/1365778863",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5743948",
+     "sourceUrl": "https://www.openstreetmap.org/way/1365778863",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "community centre",
+   "lat": 65.7984728,
+   "lng": 24.5743948,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-621552350",
+   "name": "Lapin AMK, Kemi",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lapin AMK, Kemi",
+     "sourceUrl": "https://www.openstreetmap.org/way/621552350",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "university",
+     "sourceUrl": "https://www.openstreetmap.org/way/621552350",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7545698",
+     "sourceUrl": "https://www.openstreetmap.org/way/621552350",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5811356",
+     "sourceUrl": "https://www.openstreetmap.org/way/621552350",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "university",
+   "lat": 65.7545698,
+   "lng": 24.5811356,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-1525237716",
+   "name": "Lapin Manuaaliterapia",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lapin Manuaaliterapia",
+     "sourceUrl": "https://www.openstreetmap.org/way/1525237716",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "massage shop",
+     "sourceUrl": "https://www.openstreetmap.org/way/1525237716",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.725125",
+     "sourceUrl": "https://www.openstreetmap.org/way/1525237716",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.6084119",
+     "sourceUrl": "https://www.openstreetmap.org/way/1525237716",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "massage shop",
+   "lat": 65.725125,
+   "lng": 24.6084119,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-node-2618815434",
+   "name": "Lapponia Safaris",
+   "town": "Kemi",
+   "website": "https://www.lapponiasafaris.com/",
+   "offers": [],
+   "phone": "+358 16 223320",
+   "email": "lapponiasafaris@lapponiasafaris.com",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lapponia Safaris",
+     "sourceUrl": "https://www.openstreetmap.org/node/2618815434",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "tour guide",
+     "sourceUrl": "https://www.openstreetmap.org/node/2618815434",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7355139",
+     "sourceUrl": "https://www.openstreetmap.org/node/2618815434",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5598277",
+     "sourceUrl": "https://www.openstreetmap.org/node/2618815434",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.lapponiasafaris.com/",
+     "sourceUrl": "https://www.openstreetmap.org/node/2618815434",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 16 223320",
+     "sourceUrl": "https://www.openstreetmap.org/node/2618815434",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "email",
+     "value": "lapponiasafaris@lapponiasafaris.com",
+     "sourceUrl": "https://www.openstreetmap.org/node/2618815434",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "tour guide",
+   "lat": 65.7355139,
+   "lng": 24.5598277,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-node-14111798278",
+   "name": "Lapvolt",
+   "town": "Kemi",
+   "website": "https://lapvolt.com/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lapvolt",
+     "sourceUrl": "https://www.openstreetmap.org/node/14111798278",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "electrical shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/14111798278",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.8048841",
+     "sourceUrl": "https://www.openstreetmap.org/node/14111798278",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5447136",
+     "sourceUrl": "https://www.openstreetmap.org/node/14111798278",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://lapvolt.com/",
+     "sourceUrl": "https://www.openstreetmap.org/node/14111798278",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "electrical shop",
+   "lat": 65.8048841,
+   "lng": 24.5447136,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-225001193",
+   "name": "Lassilan kenttä",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lassilan kenttä",
+     "sourceUrl": "https://www.openstreetmap.org/way/225001193",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "pitch",
+     "sourceUrl": "https://www.openstreetmap.org/way/225001193",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7928057",
+     "sourceUrl": "https://www.openstreetmap.org/way/225001193",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5128865",
+     "sourceUrl": "https://www.openstreetmap.org/way/225001193",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "pitch",
+   "lat": 65.7928057,
+   "lng": 24.5128865,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-1523671185",
+   "name": "Lemmikkipalvelut Taikatassut",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lemmikkipalvelut Taikatassut",
+     "sourceUrl": "https://www.openstreetmap.org/way/1523671185",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "pet shop",
+     "sourceUrl": "https://www.openstreetmap.org/way/1523671185",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7298172",
+     "sourceUrl": "https://www.openstreetmap.org/way/1523671185",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.6018395",
+     "sourceUrl": "https://www.openstreetmap.org/way/1523671185",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "pet shop",
+   "lat": 65.7298172,
+   "lng": 24.6018395,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-1363312081",
+   "name": "Länsi-Pohjan sairaala",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Länsi-Pohjan sairaala",
+     "sourceUrl": "https://www.openstreetmap.org/way/1363312081",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hospital",
+     "sourceUrl": "https://www.openstreetmap.org/way/1363312081",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7344861",
+     "sourceUrl": "https://www.openstreetmap.org/way/1363312081",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5556159",
+     "sourceUrl": "https://www.openstreetmap.org/way/1363312081",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "hospital",
+   "lat": 65.7344861,
+   "lng": 24.5556159,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-1512259171",
+   "name": "Mainiokoti Vihtori",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Mainiokoti Vihtori",
+     "sourceUrl": "https://www.openstreetmap.org/way/1512259171",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "social facility",
+     "sourceUrl": "https://www.openstreetmap.org/way/1512259171",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7414227",
+     "sourceUrl": "https://www.openstreetmap.org/way/1512259171",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5912779",
+     "sourceUrl": "https://www.openstreetmap.org/way/1512259171",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "social facility",
+   "lat": 65.7414227,
+   "lng": 24.5912779,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-98119051",
+   "name": "Mansikkanokan matkailuvaunualue",
+   "town": "Kemi",
+   "offers": [],
+   "phone": "+358 16 259690",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Mansikkanokan matkailuvaunualue",
+     "sourceUrl": "https://www.openstreetmap.org/way/98119051",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "campsite",
+     "sourceUrl": "https://www.openstreetmap.org/way/98119051",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7263657",
+     "sourceUrl": "https://www.openstreetmap.org/way/98119051",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5694765",
+     "sourceUrl": "https://www.openstreetmap.org/way/98119051",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 16 259690",
+     "sourceUrl": "https://www.openstreetmap.org/way/98119051",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "campsite",
+   "lat": 65.7263657,
+   "lng": 24.5694765,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-98119050",
+   "name": "Mansikkanokan puisto",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Mansikkanokan puisto",
+     "sourceUrl": "https://www.openstreetmap.org/way/98119050",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "park",
+     "sourceUrl": "https://www.openstreetmap.org/way/98119050",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7275121",
+     "sourceUrl": "https://www.openstreetmap.org/way/98119050",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.561136",
+     "sourceUrl": "https://www.openstreetmap.org/way/98119050",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "park",
+   "lat": 65.7275121,
+   "lng": 24.561136,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-98119047",
+   "name": "Mansikkanokan uimaranta",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Mansikkanokan uimaranta",
+     "sourceUrl": "https://www.openstreetmap.org/way/98119047",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "bathing place",
+     "sourceUrl": "https://www.openstreetmap.org/way/98119047",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7268271",
+     "sourceUrl": "https://www.openstreetmap.org/way/98119047",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5610737",
+     "sourceUrl": "https://www.openstreetmap.org/way/98119047",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "bathing place",
+   "lat": 65.7268271,
+   "lng": 24.5610737,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-1226125885",
+   "name": "Mansikkanokan ulkokuntosali",
+   "town": "Kemi",
+   "offers": [],
+   "hours": "24/7",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Mansikkanokan ulkokuntosali",
+     "sourceUrl": "https://www.openstreetmap.org/way/1226125885",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "fitness station",
+     "sourceUrl": "https://www.openstreetmap.org/way/1226125885",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7270333",
+     "sourceUrl": "https://www.openstreetmap.org/way/1226125885",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5609847",
+     "sourceUrl": "https://www.openstreetmap.org/way/1226125885",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "24/7",
+     "sourceUrl": "https://www.openstreetmap.org/way/1226125885",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "fitness station",
+   "lat": 65.7270333,
+   "lng": 24.5609847,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-node-1135507215",
+   "name": "Mansikkanokka",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Mansikkanokka",
+     "sourceUrl": "https://www.openstreetmap.org/node/1135507215",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "marina",
+     "sourceUrl": "https://www.openstreetmap.org/node/1135507215",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7269084",
+     "sourceUrl": "https://www.openstreetmap.org/node/1135507215",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5717696",
+     "sourceUrl": "https://www.openstreetmap.org/node/1135507215",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "marina",
+   "lat": 65.7269084,
+   "lng": 24.5717696,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-node-8022062189",
+   "name": "Meri-Lapin Järjestökeskus Majakka",
+   "town": "Kemi",
+   "website": "https://www.xn--jrjesttieto-l8a3v.fi/majakka-ry",
+   "offers": [],
+   "phone": "+358 50 409 9683",
+   "email": "info@pyt.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Meri-Lapin Järjestökeskus Majakka",
+     "sourceUrl": "https://www.openstreetmap.org/node/8022062189",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "foundation",
+     "sourceUrl": "https://www.openstreetmap.org/node/8022062189",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7371936",
+     "sourceUrl": "https://www.openstreetmap.org/node/8022062189",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5647764",
+     "sourceUrl": "https://www.openstreetmap.org/node/8022062189",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.xn--jrjesttieto-l8a3v.fi/majakka-ry",
+     "sourceUrl": "https://www.openstreetmap.org/node/8022062189",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 50 409 9683",
+     "sourceUrl": "https://www.openstreetmap.org/node/8022062189",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "email",
+     "value": "info@pyt.fi",
+     "sourceUrl": "https://www.openstreetmap.org/node/8022062189",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "foundation",
+   "lat": 65.7371936,
+   "lng": 24.5647764,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-1515570216",
+   "name": "Merilapin Munkkitupa",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Merilapin Munkkitupa",
+     "sourceUrl": "https://www.openstreetmap.org/way/1515570216",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "bakery shop",
+     "sourceUrl": "https://www.openstreetmap.org/way/1515570216",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7255575",
+     "sourceUrl": "https://www.openstreetmap.org/way/1515570216",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.6218297",
+     "sourceUrl": "https://www.openstreetmap.org/way/1515570216",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "bakery shop",
+   "lat": 65.7255575,
+   "lng": 24.6218297,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-72592826",
+   "name": "Meripuisto",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Meripuisto",
+     "sourceUrl": "https://www.openstreetmap.org/way/72592826",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "park",
+     "sourceUrl": "https://www.openstreetmap.org/way/72592826",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.731462",
+     "sourceUrl": "https://www.openstreetmap.org/way/72592826",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5555897",
+     "sourceUrl": "https://www.openstreetmap.org/way/72592826",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "park",
+   "lat": 65.731462,
+   "lng": 24.5555897,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-97980618",
+   "name": "Meripuiston lava",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Meripuiston lava",
+     "sourceUrl": "https://www.openstreetmap.org/way/97980618",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "stage",
+     "sourceUrl": "https://www.openstreetmap.org/way/97980618",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7319791",
+     "sourceUrl": "https://www.openstreetmap.org/way/97980618",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5533732",
+     "sourceUrl": "https://www.openstreetmap.org/way/97980618",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "stage",
+   "lat": 65.7319791,
+   "lng": 24.5533732,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-1354421212",
+   "name": "Möllärinpuisto",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Möllärinpuisto",
+     "sourceUrl": "https://www.openstreetmap.org/way/1354421212",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "park",
+     "sourceUrl": "https://www.openstreetmap.org/way/1354421212",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.728428",
+     "sourceUrl": "https://www.openstreetmap.org/way/1354421212",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5672802",
+     "sourceUrl": "https://www.openstreetmap.org/way/1354421212",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "park",
+   "lat": 65.728428,
+   "lng": 24.5672802,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-1452320409",
+   "name": "Nauskan leikkipuisto",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Nauskan leikkipuisto",
+     "sourceUrl": "https://www.openstreetmap.org/way/1452320409",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "playground",
+     "sourceUrl": "https://www.openstreetmap.org/way/1452320409",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7539365",
+     "sourceUrl": "https://www.openstreetmap.org/way/1452320409",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5980576",
+     "sourceUrl": "https://www.openstreetmap.org/way/1452320409",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "playground",
+   "lat": 65.7539365,
+   "lng": 24.5980576,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-node-1668418489",
+   "name": "Nimbus",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Nimbus",
+     "sourceUrl": "https://www.openstreetmap.org/node/1668418489",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/1668418489",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7810535",
+     "sourceUrl": "https://www.openstreetmap.org/node/1668418489",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5760485",
+     "sourceUrl": "https://www.openstreetmap.org/node/1668418489",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 65.7810535,
+   "lng": 24.5760485,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-node-8626399977",
+   "name": "Ohjaamo Kemi",
+   "town": "Kemi",
+   "website": "https://ohjaamot.fi/web/ohjaamo-kemi",
+   "offers": [],
+   "phone": "+358 40 6433192",
+   "email": "ohjaamo@kemi.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ohjaamo Kemi",
+     "sourceUrl": "https://www.openstreetmap.org/node/8626399977",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "social facility",
+     "sourceUrl": "https://www.openstreetmap.org/node/8626399977",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7374981",
+     "sourceUrl": "https://www.openstreetmap.org/node/8626399977",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5644026",
+     "sourceUrl": "https://www.openstreetmap.org/node/8626399977",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://ohjaamot.fi/web/ohjaamo-kemi",
+     "sourceUrl": "https://www.openstreetmap.org/node/8626399977",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 6433192",
+     "sourceUrl": "https://www.openstreetmap.org/node/8626399977",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "email",
+     "value": "ohjaamo@kemi.fi",
+     "sourceUrl": "https://www.openstreetmap.org/node/8626399977",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "social facility",
+   "lat": 65.7374981,
+   "lng": 24.5644026,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-node-13833677723",
+   "name": "Ojanperä",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ojanperä",
+     "sourceUrl": "https://www.openstreetmap.org/node/13833677723",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "car parts shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/13833677723",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.742082",
+     "sourceUrl": "https://www.openstreetmap.org/node/13833677723",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5751108",
+     "sourceUrl": "https://www.openstreetmap.org/node/13833677723",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "car parts shop",
+   "lat": 65.742082,
+   "lng": 24.5751108,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-59576542",
+   "name": "Paattion kappeli",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Paattion kappeli",
+     "sourceUrl": "https://www.openstreetmap.org/way/59576542",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "parking",
+     "sourceUrl": "https://www.openstreetmap.org/way/59576542",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7715546",
+     "sourceUrl": "https://www.openstreetmap.org/way/59576542",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5509383",
+     "sourceUrl": "https://www.openstreetmap.org/way/59576542",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "parking",
+   "lat": 65.7715546,
+   "lng": 24.5509383,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-98307081",
+   "name": "Pajarinranta",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Pajarinranta",
+     "sourceUrl": "https://www.openstreetmap.org/way/98307081",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "park",
+     "sourceUrl": "https://www.openstreetmap.org/way/98307081",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7295489",
+     "sourceUrl": "https://www.openstreetmap.org/way/98307081",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5771997",
+     "sourceUrl": "https://www.openstreetmap.org/way/98307081",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "park",
+   "lat": 65.7295489,
+   "lng": 24.5771997,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-839632456",
+   "name": "Pappilanranta",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Pappilanranta",
+     "sourceUrl": "https://www.openstreetmap.org/way/839632456",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "swimming area",
+     "sourceUrl": "https://www.openstreetmap.org/way/839632456",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.8076",
+     "sourceUrl": "https://www.openstreetmap.org/way/839632456",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5511044",
+     "sourceUrl": "https://www.openstreetmap.org/way/839632456",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "swimming area",
+   "lat": 65.8076,
+   "lng": 24.5511044,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-node-13274361419",
+   "name": "Pizza & Buffa Kemi",
+   "town": "Kemi",
+   "website": "https://www.raflaamo.fi/fi/ravintola/kemi/pizza-buffa-kemi",
+   "offers": [],
+   "hours": "Mo-Sa 10:30-19:00, Su 11:00 - 19:00",
+   "phone": "+358 44 788 4771",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Pizza & Buffa Kemi",
+     "sourceUrl": "https://www.openstreetmap.org/node/13274361419",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/13274361419",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7426844",
+     "sourceUrl": "https://www.openstreetmap.org/node/13274361419",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5797303",
+     "sourceUrl": "https://www.openstreetmap.org/node/13274361419",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.raflaamo.fi/fi/ravintola/kemi/pizza-buffa-kemi",
+     "sourceUrl": "https://www.openstreetmap.org/node/13274361419",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 44 788 4771",
+     "sourceUrl": "https://www.openstreetmap.org/node/13274361419",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Sa 10:30-19:00, Su 11:00 - 19:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/13274361419",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 65.7426844,
+   "lng": 24.5797303,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-node-5272612922",
+   "name": "Pizzeria Captain",
+   "town": "Kemi",
+   "offers": [],
+   "hours": "Mo-Th 11:00-22:00, Fr-Sa 11:00-04:30, Su 12:00-22:00",
+   "phone": "+35816221751",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Pizzeria Captain",
+     "sourceUrl": "https://www.openstreetmap.org/node/5272612922",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/5272612922",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7340314",
+     "sourceUrl": "https://www.openstreetmap.org/node/5272612922",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5685854",
+     "sourceUrl": "https://www.openstreetmap.org/node/5272612922",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+35816221751",
+     "sourceUrl": "https://www.openstreetmap.org/node/5272612922",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Th 11:00-22:00, Fr-Sa 11:00-04:30, Su 12:00-22:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/5272612922",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 65.7340314,
+   "lng": 24.5685854,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-97980624",
+   "name": "Puistopaviljonki",
+   "town": "Kemi",
+   "website": "https://www.puistopaviljonki.fi/",
+   "offers": [],
+   "hours": "Mo-Th 10:30-19:00; Fr 10:30-21:00; Sa 12:00-21:00; Su 12:00-19:00",
+   "phone": "+358 16 223110",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Puistopaviljonki",
+     "sourceUrl": "https://www.openstreetmap.org/way/97980624",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/way/97980624",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7317165",
+     "sourceUrl": "https://www.openstreetmap.org/way/97980624",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5558278",
+     "sourceUrl": "https://www.openstreetmap.org/way/97980624",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.puistopaviljonki.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/way/97980624",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 16 223110",
+     "sourceUrl": "https://www.openstreetmap.org/way/97980624",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Th 10:30-19:00; Fr 10:30-21:00; Sa 12:00-21:00; Su 12:00-19:00",
+     "sourceUrl": "https://www.openstreetmap.org/way/97980624",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 65.7317165,
+   "lng": 24.5558278,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-394360218",
+   "name": "Pulla Jussi",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Pulla Jussi",
+     "sourceUrl": "https://www.openstreetmap.org/way/394360218",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "bakery shop",
+     "sourceUrl": "https://www.openstreetmap.org/way/394360218",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.6833004",
+     "sourceUrl": "https://www.openstreetmap.org/way/394360218",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.6477975",
+     "sourceUrl": "https://www.openstreetmap.org/way/394360218",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "bakery shop",
+   "lat": 65.6833004,
+   "lng": 24.6477975,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-node-7453238375",
+   "name": "Pulla-Jussi",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Pulla-Jussi",
+     "sourceUrl": "https://www.openstreetmap.org/node/7453238375",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/7453238375",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.735937",
+     "sourceUrl": "https://www.openstreetmap.org/node/7453238375",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5665062",
+     "sourceUrl": "https://www.openstreetmap.org/node/7453238375",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 65.735937,
+   "lng": 24.5665062,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-118766663",
+   "name": "Puukerho",
+   "town": "Kemi",
+   "website": "http://www.jokikeskus.net/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Puukerho",
+     "sourceUrl": "https://www.openstreetmap.org/way/118766663",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/way/118766663",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7895289",
+     "sourceUrl": "https://www.openstreetmap.org/way/118766663",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5484733",
+     "sourceUrl": "https://www.openstreetmap.org/way/118766663",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "http://www.jokikeskus.net/",
+     "sourceUrl": "https://www.openstreetmap.org/way/118766663",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 65.7895289,
+   "lng": 24.5484733,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-1504610913",
+   "name": "Pyhän Johannes Kastajan Syntymän Kirkko",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Pyhän Johannes Kastajan Syntymän Kirkko",
+     "sourceUrl": "https://www.openstreetmap.org/way/1504610913",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "place of worship",
+     "sourceUrl": "https://www.openstreetmap.org/way/1504610913",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7445462",
+     "sourceUrl": "https://www.openstreetmap.org/way/1504610913",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5595572",
+     "sourceUrl": "https://www.openstreetmap.org/way/1504610913",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "place of worship",
+   "lat": 65.7445462,
+   "lng": 24.5595572,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-96800250",
+   "name": "Pörhön autoliike",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Pörhön autoliike",
+     "sourceUrl": "https://www.openstreetmap.org/way/96800250",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "car shop",
+     "sourceUrl": "https://www.openstreetmap.org/way/96800250",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7973759",
+     "sourceUrl": "https://www.openstreetmap.org/way/96800250",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5116299",
+     "sourceUrl": "https://www.openstreetmap.org/way/96800250",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "car shop",
+   "lat": 65.7973759,
+   "lng": 24.5116299,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-node-1574275242",
+   "name": "Ravintola Melissa",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ravintola Melissa",
+     "sourceUrl": "https://www.openstreetmap.org/node/1574275242",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/1574275242",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7313128",
+     "sourceUrl": "https://www.openstreetmap.org/node/1574275242",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5612575",
+     "sourceUrl": "https://www.openstreetmap.org/node/1574275242",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 65.7313128,
+   "lng": 24.5612575,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-node-3703209737",
+   "name": "Ravintola Meritähti",
+   "town": "Kemi",
+   "website": "https://motelkapyla.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ravintola Meritähti",
+     "sourceUrl": "https://www.openstreetmap.org/node/3703209737",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/3703209737",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.72912",
+     "sourceUrl": "https://www.openstreetmap.org/node/3703209737",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5551676",
+     "sourceUrl": "https://www.openstreetmap.org/node/3703209737",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://motelkapyla.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/3703209737",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 65.72912,
+   "lng": 24.5551676,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-node-7834473257",
+   "name": "Ravintola Mori",
+   "town": "Kemi",
+   "website": "http://www.ravintolamori.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ravintola Mori",
+     "sourceUrl": "https://www.openstreetmap.org/node/7834473257",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/7834473257",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.8023128",
+     "sourceUrl": "https://www.openstreetmap.org/node/7834473257",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5464238",
+     "sourceUrl": "https://www.openstreetmap.org/node/7834473257",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "http://www.ravintolamori.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/7834473257",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 65.8023128,
+   "lng": 24.5464238,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-node-12139596407",
+   "name": "Ravintola Mori",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ravintola Mori",
+     "sourceUrl": "https://www.openstreetmap.org/node/12139596407",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/12139596407",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7372255",
+     "sourceUrl": "https://www.openstreetmap.org/node/12139596407",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5663674",
+     "sourceUrl": "https://www.openstreetmap.org/node/12139596407",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 65.7372255,
+   "lng": 24.5663674,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-node-5934578870",
+   "name": "Ravintola Pursiseura",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ravintola Pursiseura",
+     "sourceUrl": "https://www.openstreetmap.org/node/5934578870",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/5934578870",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7282357",
+     "sourceUrl": "https://www.openstreetmap.org/node/5934578870",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5557619",
+     "sourceUrl": "https://www.openstreetmap.org/node/5934578870",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 65.7282357,
+   "lng": 24.5557619,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-189108434",
+   "name": "Rental Cars",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Rental Cars",
+     "sourceUrl": "https://www.openstreetmap.org/way/189108434",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "parking",
+     "sourceUrl": "https://www.openstreetmap.org/way/189108434",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7814898",
+     "sourceUrl": "https://www.openstreetmap.org/way/189108434",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5740004",
+     "sourceUrl": "https://www.openstreetmap.org/way/189108434",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "parking",
+   "lat": 65.7814898,
+   "lng": 24.5740004,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-81145573",
+   "name": "Ristikankaan hautausmaa",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ristikankaan hautausmaa",
+     "sourceUrl": "https://www.openstreetmap.org/way/81145573",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "grave yard",
+     "sourceUrl": "https://www.openstreetmap.org/way/81145573",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.765078",
+     "sourceUrl": "https://www.openstreetmap.org/way/81145573",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.6001425",
+     "sourceUrl": "https://www.openstreetmap.org/way/81145573",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "grave yard",
+   "lat": 65.765078,
+   "lng": 24.6001425,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-relation-13973255",
+   "name": "Ruutinrannan puisto",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ruutinrannan puisto",
+     "sourceUrl": "https://www.openstreetmap.org/relation/13973255",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "park",
+     "sourceUrl": "https://www.openstreetmap.org/relation/13973255",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7417804",
+     "sourceUrl": "https://www.openstreetmap.org/relation/13973255",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.554555",
+     "sourceUrl": "https://www.openstreetmap.org/relation/13973255",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "park",
+   "lat": 65.7417804,
+   "lng": 24.554555,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-394360274",
+   "name": "Rytikarin Työväentalo",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Rytikarin Työväentalo",
+     "sourceUrl": "https://www.openstreetmap.org/way/394360274",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "community centre",
+     "sourceUrl": "https://www.openstreetmap.org/way/394360274",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.686925",
+     "sourceUrl": "https://www.openstreetmap.org/way/394360274",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.6474472",
+     "sourceUrl": "https://www.openstreetmap.org/way/394360274",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "community centre",
+   "lat": 65.686925,
+   "lng": 24.6474472,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-node-1438559647",
+   "name": "S-Rauta Kemi",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "S-Rauta Kemi",
+     "sourceUrl": "https://www.openstreetmap.org/node/1438559647",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hardware shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/1438559647",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7422864",
+     "sourceUrl": "https://www.openstreetmap.org/node/1438559647",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5778792",
+     "sourceUrl": "https://www.openstreetmap.org/node/1438559647",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "hardware shop",
+   "lat": 65.7422864,
+   "lng": 24.5778792,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-node-11880645930",
+   "name": "Satamakaffila Nuotta",
+   "town": "Kemi",
+   "offers": [],
+   "phone": "+358 40 0199605",
+   "email": "lvnuotta@gmail.com",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Satamakaffila Nuotta",
+     "sourceUrl": "https://www.openstreetmap.org/node/11880645930",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "cafe",
+     "sourceUrl": "https://www.openstreetmap.org/node/11880645930",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7298475",
+     "sourceUrl": "https://www.openstreetmap.org/node/11880645930",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5527296",
+     "sourceUrl": "https://www.openstreetmap.org/node/11880645930",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 0199605",
+     "sourceUrl": "https://www.openstreetmap.org/node/11880645930",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "email",
+     "value": "lvnuotta@gmail.com",
+     "sourceUrl": "https://www.openstreetmap.org/node/11880645930",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "cafe",
+   "lat": 65.7298475,
+   "lng": 24.5527296,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-node-11880645929",
+   "name": "Satamakonttori",
+   "town": "Kemi",
+   "website": "https://satamakonttori.com/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Satamakonttori",
+     "sourceUrl": "https://www.openstreetmap.org/node/11880645929",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "cafe",
+     "sourceUrl": "https://www.openstreetmap.org/node/11880645929",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7325565",
+     "sourceUrl": "https://www.openstreetmap.org/node/11880645929",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5513251",
+     "sourceUrl": "https://www.openstreetmap.org/node/11880645929",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://satamakonttori.com/",
+     "sourceUrl": "https://www.openstreetmap.org/node/11880645929",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "cafe",
+   "lat": 65.7325565,
+   "lng": 24.5513251,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-node-11880645928",
+   "name": "Sataman Krouwi",
+   "town": "Kemi",
+   "website": "https://satamankrouwi.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Sataman Krouwi",
+     "sourceUrl": "https://www.openstreetmap.org/node/11880645928",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/11880645928",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7309748",
+     "sourceUrl": "https://www.openstreetmap.org/node/11880645928",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5527574",
+     "sourceUrl": "https://www.openstreetmap.org/node/11880645928",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://satamankrouwi.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/11880645928",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 65.7309748,
+   "lng": 24.5527574,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-node-12334058157",
+   "name": "Satamankonttorin uimapaikka",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Satamankonttorin uimapaikka",
+     "sourceUrl": "https://www.openstreetmap.org/node/12334058157",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "swimming pool",
+     "sourceUrl": "https://www.openstreetmap.org/node/12334058157",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7327006",
+     "sourceUrl": "https://www.openstreetmap.org/node/12334058157",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5511691",
+     "sourceUrl": "https://www.openstreetmap.org/node/12334058157",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "swimming pool",
+   "lat": 65.7327006,
+   "lng": 24.5511691,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-node-1316573632",
+   "name": "Savotan Sanni",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Savotan Sanni",
+     "sourceUrl": "https://www.openstreetmap.org/node/1316573632",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/1316573632",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7999915",
+     "sourceUrl": "https://www.openstreetmap.org/node/1316573632",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.4978857",
+     "sourceUrl": "https://www.openstreetmap.org/node/1316573632",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 65.7999915,
+   "lng": 24.4978857,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-node-13169594953",
+   "name": "Savotta Resort",
+   "town": "Kemi",
+   "website": "https://savottaresort.com/",
+   "offers": [],
+   "hours": "\"for requests only\"",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Savotta Resort",
+     "sourceUrl": "https://www.openstreetmap.org/node/13169594953",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/13169594953",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7601755",
+     "sourceUrl": "https://www.openstreetmap.org/node/13169594953",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.4672184",
+     "sourceUrl": "https://www.openstreetmap.org/node/13169594953",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://savottaresort.com/",
+     "sourceUrl": "https://www.openstreetmap.org/node/13169594953",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "\"for requests only\"",
+     "sourceUrl": "https://www.openstreetmap.org/node/13169594953",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 65.7601755,
+   "lng": 24.4672184,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-529493830",
+   "name": "Sensori",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Sensori",
+     "sourceUrl": "https://www.openstreetmap.org/way/529493830",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "shop",
+     "sourceUrl": "https://www.openstreetmap.org/way/529493830",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7539672",
+     "sourceUrl": "https://www.openstreetmap.org/way/529493830",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5778904",
+     "sourceUrl": "https://www.openstreetmap.org/way/529493830",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "shop",
+   "lat": 65.7539672,
+   "lng": 24.5778904,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-node-1131119166",
+   "name": "Sisäsatama",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Sisäsatama",
+     "sourceUrl": "https://www.openstreetmap.org/node/1131119166",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "marina",
+     "sourceUrl": "https://www.openstreetmap.org/node/1131119166",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7306426",
+     "sourceUrl": "https://www.openstreetmap.org/node/1131119166",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5509904",
+     "sourceUrl": "https://www.openstreetmap.org/node/1131119166",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "marina",
+   "lat": 65.7306426,
+   "lng": 24.5509904,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-node-11370436172",
+   "name": "Sisäsataman talviuintipaikka",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Sisäsataman talviuintipaikka",
+     "sourceUrl": "https://www.openstreetmap.org/node/11370436172",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "swimming pool",
+     "sourceUrl": "https://www.openstreetmap.org/node/11370436172",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7285741",
+     "sourceUrl": "https://www.openstreetmap.org/node/11370436172",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5548985",
+     "sourceUrl": "https://www.openstreetmap.org/node/11370436172",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "swimming pool",
+   "lat": 65.7285741,
+   "lng": 24.5548985,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-1097443144",
+   "name": "SnowExperience365",
+   "town": "Kemi",
+   "website": "https://experience365.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "SnowExperience365",
+     "sourceUrl": "https://www.openstreetmap.org/way/1097443144",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "attraction",
+     "sourceUrl": "https://www.openstreetmap.org/way/1097443144",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7270427",
+     "sourceUrl": "https://www.openstreetmap.org/way/1097443144",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5671385",
+     "sourceUrl": "https://www.openstreetmap.org/way/1097443144",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://experience365.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/way/1097443144",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "attraction",
+   "lat": 65.7270427,
+   "lng": 24.5671385,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-98440292",
+   "name": "StoraEnso",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "StoraEnso",
+     "sourceUrl": "https://www.openstreetmap.org/way/98440292",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "shop",
+     "sourceUrl": "https://www.openstreetmap.org/way/98440292",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.6959961",
+     "sourceUrl": "https://www.openstreetmap.org/way/98440292",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.6102944",
+     "sourceUrl": "https://www.openstreetmap.org/way/98440292",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "shop",
+   "lat": 65.6959961,
+   "lng": 24.6102944,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-1523671278",
+   "name": "Syväkankaan Kioski",
+   "town": "Kemi",
+   "offers": [],
+   "hours": "Mo-Sa 08:00-21:00, Su 09:00-21:00",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Syväkankaan Kioski",
+     "sourceUrl": "https://www.openstreetmap.org/way/1523671278",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "fast food",
+     "sourceUrl": "https://www.openstreetmap.org/way/1523671278",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7302534",
+     "sourceUrl": "https://www.openstreetmap.org/way/1523671278",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5996777",
+     "sourceUrl": "https://www.openstreetmap.org/way/1523671278",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Sa 08:00-21:00, Su 09:00-21:00",
+     "sourceUrl": "https://www.openstreetmap.org/way/1523671278",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "fast food",
+   "lat": 65.7302534,
+   "lng": 24.5996777,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-1583917631",
+   "name": "Syväkankaan koulun lähiliikuntapaikka",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Syväkankaan koulun lähiliikuntapaikka",
+     "sourceUrl": "https://www.openstreetmap.org/way/1583917631",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "pitch",
+     "sourceUrl": "https://www.openstreetmap.org/way/1583917631",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.726799",
+     "sourceUrl": "https://www.openstreetmap.org/way/1583917631",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.6035499",
+     "sourceUrl": "https://www.openstreetmap.org/way/1583917631",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "pitch",
+   "lat": 65.726799,
+   "lng": 24.6035499,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-node-13889029438",
+   "name": "Syväkankaan sivuapteekki",
+   "town": "Kemi",
+   "offers": [],
+   "hours": "Mo-Fr 09:00-16:30",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Syväkankaan sivuapteekki",
+     "sourceUrl": "https://www.openstreetmap.org/node/13889029438",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "pharmacy",
+     "sourceUrl": "https://www.openstreetmap.org/node/13889029438",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7297979",
+     "sourceUrl": "https://www.openstreetmap.org/node/13889029438",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.6015209",
+     "sourceUrl": "https://www.openstreetmap.org/node/13889029438",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 09:00-16:30",
+     "sourceUrl": "https://www.openstreetmap.org/node/13889029438",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "pharmacy",
+   "lat": 65.7297979,
+   "lng": 24.6015209,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-96800241",
+   "name": "Tebis Second Hand & Cafe",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Tebis Second Hand & Cafe",
+     "sourceUrl": "https://www.openstreetmap.org/way/96800241",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "clothes shop",
+     "sourceUrl": "https://www.openstreetmap.org/way/96800241",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7939837",
+     "sourceUrl": "https://www.openstreetmap.org/way/96800241",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5405819",
+     "sourceUrl": "https://www.openstreetmap.org/way/96800241",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "clothes shop",
+   "lat": 65.7939837,
+   "lng": 24.5405819,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-1504147347",
+   "name": "Tukena Pohjantähti",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Tukena Pohjantähti",
+     "sourceUrl": "https://www.openstreetmap.org/way/1504147347",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "social facility",
+     "sourceUrl": "https://www.openstreetmap.org/way/1504147347",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7459271",
+     "sourceUrl": "https://www.openstreetmap.org/way/1504147347",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.55722",
+     "sourceUrl": "https://www.openstreetmap.org/way/1504147347",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "social facility",
+   "lat": 65.7459271,
+   "lng": 24.55722,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-1324323485",
+   "name": "Täiköntori",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Täiköntori",
+     "sourceUrl": "https://www.openstreetmap.org/way/1324323485",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "marketplace",
+     "sourceUrl": "https://www.openstreetmap.org/way/1324323485",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7380986",
+     "sourceUrl": "https://www.openstreetmap.org/way/1324323485",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5643588",
+     "sourceUrl": "https://www.openstreetmap.org/way/1324323485",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "marketplace",
+   "lat": 65.7380986,
+   "lng": 24.5643588,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-node-251738133",
+   "name": "Ulenin ranta / vierassatama",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ulenin ranta / vierassatama",
+     "sourceUrl": "https://www.openstreetmap.org/node/251738133",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "marina",
+     "sourceUrl": "https://www.openstreetmap.org/node/251738133",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7289581",
+     "sourceUrl": "https://www.openstreetmap.org/node/251738133",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5535738",
+     "sourceUrl": "https://www.openstreetmap.org/node/251738133",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "marina",
+   "lat": 65.7289581,
+   "lng": 24.5535738,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-node-9663617916",
+   "name": "Ulosottolaitos - Kemin toimipiste",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ulosottolaitos - Kemin toimipiste",
+     "sourceUrl": "https://www.openstreetmap.org/node/9663617916",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "government",
+     "sourceUrl": "https://www.openstreetmap.org/node/9663617916",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.73498",
+     "sourceUrl": "https://www.openstreetmap.org/node/9663617916",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5715917",
+     "sourceUrl": "https://www.openstreetmap.org/node/9663617916",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "government",
+   "lat": 65.73498,
+   "lng": 24.5715917,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-461490844",
+   "name": "Valmarinniemi",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Valmarinniemi",
+     "sourceUrl": "https://www.openstreetmap.org/way/461490844",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "park",
+     "sourceUrl": "https://www.openstreetmap.org/way/461490844",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7874759",
+     "sourceUrl": "https://www.openstreetmap.org/way/461490844",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5155522",
+     "sourceUrl": "https://www.openstreetmap.org/way/461490844",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "park",
+   "lat": 65.7874759,
+   "lng": 24.5155522,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  },
+  {
+   "id": "door-osm-way-64745334",
+   "name": "Venäläinen hautausmaa",
+   "town": "Kemi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Venäläinen hautausmaa",
+     "sourceUrl": "https://www.openstreetmap.org/way/64745334",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "grave yard",
+     "sourceUrl": "https://www.openstreetmap.org/way/64745334",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "65.7873757",
+     "sourceUrl": "https://www.openstreetmap.org/way/64745334",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "24.5475293",
+     "sourceUrl": "https://www.openstreetmap.org/way/64745334",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "grave yard",
+   "lat": 65.7873757,
+   "lng": 24.5475293,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Kemi"
+  }
+ ]
+}

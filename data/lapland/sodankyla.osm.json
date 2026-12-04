@@ -1,0 +1,4994 @@
+{
+ "town": "Sodankylä",
+ "centre": {
+  "lat": 67.4167,
+  "lng": 26.6
+ },
+ "builtAt": "2026-12-04T13:00:54.017Z",
+ "doors": [
+  {
+   "id": "door-osm-node-8530178161",
+   "name": "AD-Arctic Engineering",
+   "town": "Sodankylä",
+   "website": "https://ad-finland.com/autokorjaamo/sodankyla",
+   "offers": [],
+   "hours": "Mo-Fr 08:30-16:30",
+   "phone": "+358 40 1817945",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "AD-Arctic Engineering",
+     "sourceUrl": "https://www.openstreetmap.org/node/8530178161",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "car repair",
+     "sourceUrl": "https://www.openstreetmap.org/node/8530178161",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4093414",
+     "sourceUrl": "https://www.openstreetmap.org/node/8530178161",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5751163",
+     "sourceUrl": "https://www.openstreetmap.org/node/8530178161",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://ad-finland.com/autokorjaamo/sodankyla",
+     "sourceUrl": "https://www.openstreetmap.org/node/8530178161",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 1817945",
+     "sourceUrl": "https://www.openstreetmap.org/node/8530178161",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 08:30-16:30",
+     "sourceUrl": "https://www.openstreetmap.org/node/8530178161",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "car repair",
+   "lat": 67.4093414,
+   "lng": 26.5751163,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-12060385082",
+   "name": "Ajan Patina",
+   "town": "Sodankylä",
+   "offers": [],
+   "hours": "Mo-Fr 10:00-17:00; Sa 10:00-15:00; Su off",
+   "phone": "+358 40 6184081",
+   "email": "ajan.patina@outlook.com",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ajan Patina",
+     "sourceUrl": "https://www.openstreetmap.org/node/12060385082",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "second hand shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/12060385082",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4183289",
+     "sourceUrl": "https://www.openstreetmap.org/node/12060385082",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5930135",
+     "sourceUrl": "https://www.openstreetmap.org/node/12060385082",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 6184081",
+     "sourceUrl": "https://www.openstreetmap.org/node/12060385082",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "email",
+     "value": "ajan.patina@outlook.com",
+     "sourceUrl": "https://www.openstreetmap.org/node/12060385082",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 10:00-17:00; Sa 10:00-15:00; Su off",
+     "sourceUrl": "https://www.openstreetmap.org/node/12060385082",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "second hand shop",
+   "lat": 67.4183289,
+   "lng": 26.5930135,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-way-226433452",
+   "name": "Ampumarata",
+   "town": "Sodankylä",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ampumarata",
+     "sourceUrl": "https://www.openstreetmap.org/way/226433452",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "pitch",
+     "sourceUrl": "https://www.openstreetmap.org/way/226433452",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4344315",
+     "sourceUrl": "https://www.openstreetmap.org/way/226433452",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5132864",
+     "sourceUrl": "https://www.openstreetmap.org/way/226433452",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "pitch",
+   "lat": 67.4344315,
+   "lng": 26.5132864,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-relation-3082894",
+   "name": "Ampumarata",
+   "town": "Sodankylä",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ampumarata",
+     "sourceUrl": "https://www.openstreetmap.org/relation/3082894",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "pitch",
+     "sourceUrl": "https://www.openstreetmap.org/relation/3082894",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4379019",
+     "sourceUrl": "https://www.openstreetmap.org/relation/3082894",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.7045345",
+     "sourceUrl": "https://www.openstreetmap.org/relation/3082894",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "pitch",
+   "lat": 67.4379019,
+   "lng": 26.7045345,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-12543477518",
+   "name": "Asianajotoimisto Autonen Ky",
+   "town": "Sodankylä",
+   "offers": [],
+   "hours": "Mo-Fr 09:00-16:00",
+   "phone": "+358 40 483 8660",
+   "email": "toimisto@autonen.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Asianajotoimisto Autonen Ky",
+     "sourceUrl": "https://www.openstreetmap.org/node/12543477518",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "lawyer",
+     "sourceUrl": "https://www.openstreetmap.org/node/12543477518",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.415746",
+     "sourceUrl": "https://www.openstreetmap.org/node/12543477518",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5900507",
+     "sourceUrl": "https://www.openstreetmap.org/node/12543477518",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 483 8660",
+     "sourceUrl": "https://www.openstreetmap.org/node/12543477518",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "email",
+     "value": "toimisto@autonen.fi",
+     "sourceUrl": "https://www.openstreetmap.org/node/12543477518",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 09:00-16:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/12543477518",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "lawyer",
+   "lat": 67.415746,
+   "lng": 26.5900507,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-way-397604604",
+   "name": "Astropolistalo",
+   "town": "Sodankylä",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Astropolistalo",
+     "sourceUrl": "https://www.openstreetmap.org/way/397604604",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "shop",
+     "sourceUrl": "https://www.openstreetmap.org/way/397604604",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.3858168",
+     "sourceUrl": "https://www.openstreetmap.org/way/397604604",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.6022774",
+     "sourceUrl": "https://www.openstreetmap.org/way/397604604",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "shop",
+   "lat": 67.3858168,
+   "lng": 26.6022774,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-3999299275",
+   "name": "BarKrouvi",
+   "town": "Sodankylä",
+   "website": "https://www.sodankylahotel.fi/barkrouvi",
+   "offers": [],
+   "hours": "Mo-Fr 15:00-22:00; Sa-Su off",
+   "phone": "+358 10 2305200",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "BarKrouvi",
+     "sourceUrl": "https://www.openstreetmap.org/node/3999299275",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/3999299275",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4187943",
+     "sourceUrl": "https://www.openstreetmap.org/node/3999299275",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5877341",
+     "sourceUrl": "https://www.openstreetmap.org/node/3999299275",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.sodankylahotel.fi/barkrouvi",
+     "sourceUrl": "https://www.openstreetmap.org/node/3999299275",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 10 2305200",
+     "sourceUrl": "https://www.openstreetmap.org/node/3999299275",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 15:00-22:00; Sa-Su off",
+     "sourceUrl": "https://www.openstreetmap.org/node/3999299275",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 67.4187943,
+   "lng": 26.5877341,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-12543514277",
+   "name": "Beeti",
+   "town": "Sodankylä",
+   "website": "https://www.beeti.fi/",
+   "offers": [],
+   "phone": "+358 40 1244399",
+   "email": "info@beeti.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Beeti",
+     "sourceUrl": "https://www.openstreetmap.org/node/12543514277",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "fashion accessories shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/12543514277",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4162618",
+     "sourceUrl": "https://www.openstreetmap.org/node/12543514277",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5947686",
+     "sourceUrl": "https://www.openstreetmap.org/node/12543514277",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.beeti.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/12543514277",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 1244399",
+     "sourceUrl": "https://www.openstreetmap.org/node/12543514277",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "email",
+     "value": "info@beeti.fi",
+     "sourceUrl": "https://www.openstreetmap.org/node/12543514277",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "fashion accessories shop",
+   "lat": 67.4162618,
+   "lng": 26.5947686,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-way-397121895",
+   "name": "Camping Nilimella",
+   "town": "Sodankylä",
+   "website": "https://www.nilimella.fi/",
+   "offers": [],
+   "phone": "+358 45 6769 274",
+   "email": "info@nilimella.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Camping Nilimella",
+     "sourceUrl": "https://www.openstreetmap.org/way/397121895",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "campsite",
+     "sourceUrl": "https://www.openstreetmap.org/way/397121895",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4180331",
+     "sourceUrl": "https://www.openstreetmap.org/way/397121895",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.6104",
+     "sourceUrl": "https://www.openstreetmap.org/way/397121895",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.nilimella.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/way/397121895",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 45 6769 274",
+     "sourceUrl": "https://www.openstreetmap.org/way/397121895",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "email",
+     "value": "info@nilimella.fi",
+     "sourceUrl": "https://www.openstreetmap.org/way/397121895",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "campsite",
+   "lat": 67.4180331,
+   "lng": 26.6104,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-7129194240",
+   "name": "Disco Paradise",
+   "town": "Sodankylä",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Disco Paradise",
+     "sourceUrl": "https://www.openstreetmap.org/node/7129194240",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "nightclub",
+     "sourceUrl": "https://www.openstreetmap.org/node/7129194240",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4167475",
+     "sourceUrl": "https://www.openstreetmap.org/node/7129194240",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5940969",
+     "sourceUrl": "https://www.openstreetmap.org/node/7129194240",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "nightclub",
+   "lat": 67.4167475,
+   "lng": 26.5940969,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-9156406747",
+   "name": "Fixus Autotarvike Sodankylän Varaosa oy",
+   "town": "Sodankylä",
+   "offers": [],
+   "hours": "Mo-Fr 08:30-17:00; Sa 09:00-13:00",
+   "phone": "+358 16 611656",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Fixus Autotarvike Sodankylän Varaosa oy",
+     "sourceUrl": "https://www.openstreetmap.org/node/9156406747",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "car parts shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/9156406747",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4186295",
+     "sourceUrl": "https://www.openstreetmap.org/node/9156406747",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5904517",
+     "sourceUrl": "https://www.openstreetmap.org/node/9156406747",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 16 611656",
+     "sourceUrl": "https://www.openstreetmap.org/node/9156406747",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 08:30-17:00; Sa 09:00-13:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/9156406747",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "car parts shop",
+   "lat": 67.4186295,
+   "lng": 26.5904517,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-12543512502",
+   "name": "Hoitohuone Bella",
+   "town": "Sodankylä",
+   "website": "https://www.hoitohuonebella.com/",
+   "offers": [],
+   "phone": "+358 40 569 8099",
+   "email": "hoitohuonebella@hotmail.com",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hoitohuone Bella",
+     "sourceUrl": "https://www.openstreetmap.org/node/12543512502",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "beauty salon",
+     "sourceUrl": "https://www.openstreetmap.org/node/12543512502",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4155067",
+     "sourceUrl": "https://www.openstreetmap.org/node/12543512502",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5926139",
+     "sourceUrl": "https://www.openstreetmap.org/node/12543512502",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.hoitohuonebella.com/",
+     "sourceUrl": "https://www.openstreetmap.org/node/12543512502",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 569 8099",
+     "sourceUrl": "https://www.openstreetmap.org/node/12543512502",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "email",
+     "value": "hoitohuonebella@hotmail.com",
+     "sourceUrl": "https://www.openstreetmap.org/node/12543512502",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "beauty salon",
+   "lat": 67.4155067,
+   "lng": 26.5926139,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-way-397107922",
+   "name": "Hotelli Karhu",
+   "town": "Sodankylä",
+   "website": "https://hotelkarhu.fi/",
+   "offers": [],
+   "phone": "+358 10 230 5300",
+   "email": "info@hotelkarhu.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hotelli Karhu",
+     "sourceUrl": "https://www.openstreetmap.org/way/397107922",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hotel",
+     "sourceUrl": "https://www.openstreetmap.org/way/397107922",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4164894",
+     "sourceUrl": "https://www.openstreetmap.org/way/397107922",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5878252",
+     "sourceUrl": "https://www.openstreetmap.org/way/397107922",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://hotelkarhu.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/way/397107922",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 10 230 5300",
+     "sourceUrl": "https://www.openstreetmap.org/way/397107922",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "email",
+     "value": "info@hotelkarhu.fi",
+     "sourceUrl": "https://www.openstreetmap.org/way/397107922",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "hotel",
+   "lat": 67.4164894,
+   "lng": 26.5878252,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-way-260777328",
+   "name": "Hotelli Sodankylä",
+   "town": "Sodankylä",
+   "website": "https://www.sodankylahotel.fi/",
+   "offers": [],
+   "hours": "Mo-Fr 06:00-22:00; Sa-Su 08:00-10:00",
+   "phone": "+358 10 2305200",
+   "email": "info@sodankylahotel.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hotelli Sodankylä",
+     "sourceUrl": "https://www.openstreetmap.org/way/260777328",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hotel",
+     "sourceUrl": "https://www.openstreetmap.org/way/260777328",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.418876",
+     "sourceUrl": "https://www.openstreetmap.org/way/260777328",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5873786",
+     "sourceUrl": "https://www.openstreetmap.org/way/260777328",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.sodankylahotel.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/way/260777328",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 10 2305200",
+     "sourceUrl": "https://www.openstreetmap.org/way/260777328",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "email",
+     "value": "info@sodankylahotel.fi",
+     "sourceUrl": "https://www.openstreetmap.org/way/260777328",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 06:00-22:00; Sa-Su 08:00-10:00",
+     "sourceUrl": "https://www.openstreetmap.org/way/260777328",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "hotel",
+   "lat": 67.418876,
+   "lng": 26.5873786,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-7151980055",
+   "name": "Info Kirjakauppa Pukstaavi",
+   "town": "Sodankylä",
+   "website": "https://info.fi/info-sodankyla/",
+   "offers": [],
+   "hours": "Mo-Fr 09:30-18:00; Sa 10:00-14:00",
+   "phone": "+358 16 611340",
+   "email": "kirjakauppapukstaavi@co.inet.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Info Kirjakauppa Pukstaavi",
+     "sourceUrl": "https://www.openstreetmap.org/node/7151980055",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "books shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/7151980055",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4167996",
+     "sourceUrl": "https://www.openstreetmap.org/node/7151980055",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5928112",
+     "sourceUrl": "https://www.openstreetmap.org/node/7151980055",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://info.fi/info-sodankyla/",
+     "sourceUrl": "https://www.openstreetmap.org/node/7151980055",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 16 611340",
+     "sourceUrl": "https://www.openstreetmap.org/node/7151980055",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "email",
+     "value": "kirjakauppapukstaavi@co.inet.fi",
+     "sourceUrl": "https://www.openstreetmap.org/node/7151980055",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 09:30-18:00; Sa 10:00-14:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/7151980055",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "books shop",
+   "lat": 67.4167996,
+   "lng": 26.5928112,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-12543477517",
+   "name": "Insinööritoimisto Mauri Hietanen Oy",
+   "town": "Sodankylä",
+   "offers": [],
+   "phone": "+358 16 612470",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Insinööritoimisto Mauri Hietanen Oy",
+     "sourceUrl": "https://www.openstreetmap.org/node/12543477517",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "engineer",
+     "sourceUrl": "https://www.openstreetmap.org/node/12543477517",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4158127",
+     "sourceUrl": "https://www.openstreetmap.org/node/12543477517",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5900531",
+     "sourceUrl": "https://www.openstreetmap.org/node/12543477517",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 16 612470",
+     "sourceUrl": "https://www.openstreetmap.org/node/12543477517",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "engineer",
+   "lat": 67.4158127,
+   "lng": 26.5900531,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-way-624088699",
+   "name": "Jehovan todistajien valtakunnansali",
+   "town": "Sodankylä",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Jehovan todistajien valtakunnansali",
+     "sourceUrl": "https://www.openstreetmap.org/way/624088699",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "place of worship",
+     "sourceUrl": "https://www.openstreetmap.org/way/624088699",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4305687",
+     "sourceUrl": "https://www.openstreetmap.org/way/624088699",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5782057",
+     "sourceUrl": "https://www.openstreetmap.org/way/624088699",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "place of worship",
+   "lat": 67.4305687,
+   "lng": 26.5782057,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-2725419809",
+   "name": "Jokkerin Hiihtomesta",
+   "town": "Sodankylä",
+   "website": "https://www.facebook.com/jokkerin.hiihtomesta",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Jokkerin Hiihtomesta",
+     "sourceUrl": "https://www.openstreetmap.org/node/2725419809",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "cafe",
+     "sourceUrl": "https://www.openstreetmap.org/node/2725419809",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.432294",
+     "sourceUrl": "https://www.openstreetmap.org/node/2725419809",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.727072",
+     "sourceUrl": "https://www.openstreetmap.org/node/2725419809",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.facebook.com/jokkerin.hiihtomesta",
+     "sourceUrl": "https://www.openstreetmap.org/node/2725419809",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "cafe",
+   "lat": 67.432294,
+   "lng": 26.727072,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-12117924771",
+   "name": "Järjestökeskus Kitinen ry",
+   "town": "Sodankylä",
+   "website": "https://www.jarjestokeskus.fi/",
+   "offers": [],
+   "phone": "+358 40 189 5470",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Järjestökeskus Kitinen ry",
+     "sourceUrl": "https://www.openstreetmap.org/node/12117924771",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "community centre",
+     "sourceUrl": "https://www.openstreetmap.org/node/12117924771",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4191389",
+     "sourceUrl": "https://www.openstreetmap.org/node/12117924771",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5920519",
+     "sourceUrl": "https://www.openstreetmap.org/node/12117924771",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.jarjestokeskus.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/12117924771",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 189 5470",
+     "sourceUrl": "https://www.openstreetmap.org/node/12117924771",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "community centre",
+   "lat": 67.4191389,
+   "lng": 26.5920519,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-12139235341",
+   "name": "Kahvila Smak",
+   "town": "Sodankylä",
+   "website": "https://www.kahvilasmak.fi/",
+   "offers": [],
+   "hours": "Mo-Fr 10:00-16:00; Sa 10:00-15:00; Su off",
+   "phone": "+358 10 2993470",
+   "email": "kahvilasmak@gmail.com",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kahvila Smak",
+     "sourceUrl": "https://www.openstreetmap.org/node/12139235341",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "cafe",
+     "sourceUrl": "https://www.openstreetmap.org/node/12139235341",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4171376",
+     "sourceUrl": "https://www.openstreetmap.org/node/12139235341",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5927453",
+     "sourceUrl": "https://www.openstreetmap.org/node/12139235341",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.kahvilasmak.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/12139235341",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 10 2993470",
+     "sourceUrl": "https://www.openstreetmap.org/node/12139235341",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "email",
+     "value": "kahvilasmak@gmail.com",
+     "sourceUrl": "https://www.openstreetmap.org/node/12139235341",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 10:00-16:00; Sa 10:00-15:00; Su off",
+     "sourceUrl": "https://www.openstreetmap.org/node/12139235341",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "cafe",
+   "lat": 67.4171376,
+   "lng": 26.5927453,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-12137520247",
+   "name": "KavaNoita",
+   "town": "Sodankylä",
+   "website": "https://www.kavanoita.fi/",
+   "offers": [],
+   "phone": "+358 40 4194528",
+   "email": "kavanoita@gmail.com",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "KavaNoita",
+     "sourceUrl": "https://www.openstreetmap.org/node/12137520247",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "jewelry shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/12137520247",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4187119",
+     "sourceUrl": "https://www.openstreetmap.org/node/12137520247",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5910878",
+     "sourceUrl": "https://www.openstreetmap.org/node/12137520247",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.kavanoita.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/12137520247",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 4194528",
+     "sourceUrl": "https://www.openstreetmap.org/node/12137520247",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "email",
+     "value": "kavanoita@gmail.com",
+     "sourceUrl": "https://www.openstreetmap.org/node/12137520247",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "jewelry shop",
+   "lat": 67.4187119,
+   "lng": 26.5910878,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-12543503617",
+   "name": "Keloa Eyewear",
+   "town": "Sodankylä",
+   "website": "https://keloa.fi/",
+   "offers": [],
+   "phone": "+358 503012809",
+   "email": "info@keloa.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Keloa Eyewear",
+     "sourceUrl": "https://www.openstreetmap.org/node/12543503617",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "optician shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/12543503617",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4152783",
+     "sourceUrl": "https://www.openstreetmap.org/node/12543503617",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5926093",
+     "sourceUrl": "https://www.openstreetmap.org/node/12543503617",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://keloa.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/12543503617",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 503012809",
+     "sourceUrl": "https://www.openstreetmap.org/node/12543503617",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "email",
+     "value": "info@keloa.fi",
+     "sourceUrl": "https://www.openstreetmap.org/node/12543503617",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "optician shop",
+   "lat": 67.4152783,
+   "lng": 26.5926093,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-7756885480",
+   "name": "Keski-Lapin Lukitus",
+   "town": "Sodankylä",
+   "website": "https://lapinlukitus.fi/",
+   "offers": [],
+   "hours": "Mo-Fr 09:00-16:00; Sa-Su off",
+   "phone": "+358 40 0307630",
+   "email": "toimisto@lapinlukitus.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Keski-Lapin Lukitus",
+     "sourceUrl": "https://www.openstreetmap.org/node/7756885480",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "locksmith shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/7756885480",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4201235",
+     "sourceUrl": "https://www.openstreetmap.org/node/7756885480",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5910629",
+     "sourceUrl": "https://www.openstreetmap.org/node/7756885480",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://lapinlukitus.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/7756885480",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 0307630",
+     "sourceUrl": "https://www.openstreetmap.org/node/7756885480",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "email",
+     "value": "toimisto@lapinlukitus.fi",
+     "sourceUrl": "https://www.openstreetmap.org/node/7756885480",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 09:00-16:00; Sa-Su off",
+     "sourceUrl": "https://www.openstreetmap.org/node/7756885480",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "locksmith shop",
+   "lat": 67.4201235,
+   "lng": 26.5910629,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-7129194242",
+   "name": "Kesport",
+   "town": "Sodankylä",
+   "offers": [],
+   "hours": "Mo-Fr 09:00-17:30; Sa 10:00-14:00; Su off",
+   "phone": "+358 40 0376280",
+   "email": "harjus@urheilu-harjus.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kesport",
+     "sourceUrl": "https://www.openstreetmap.org/node/7129194242",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "sports shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/7129194242",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4168068",
+     "sourceUrl": "https://www.openstreetmap.org/node/7129194242",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.593613",
+     "sourceUrl": "https://www.openstreetmap.org/node/7129194242",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 0376280",
+     "sourceUrl": "https://www.openstreetmap.org/node/7129194242",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "email",
+     "value": "harjus@urheilu-harjus.fi",
+     "sourceUrl": "https://www.openstreetmap.org/node/7129194242",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 09:00-17:30; Sa 10:00-14:00; Su off",
+     "sourceUrl": "https://www.openstreetmap.org/node/7129194242",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "sports shop",
+   "lat": 67.4168068,
+   "lng": 26.593613,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-12117190405",
+   "name": "Kommatin rantasauna",
+   "town": "Sodankylä",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kommatin rantasauna",
+     "sourceUrl": "https://www.openstreetmap.org/node/12117190405",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "sauna",
+     "sourceUrl": "https://www.openstreetmap.org/node/12117190405",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4338736",
+     "sourceUrl": "https://www.openstreetmap.org/node/12117190405",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.7016785",
+     "sourceUrl": "https://www.openstreetmap.org/node/12117190405",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "sauna",
+   "lat": 67.4338736,
+   "lng": 26.7016785,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-way-397864157",
+   "name": "Kommatti",
+   "town": "Sodankylä",
+   "website": "https://www.kommatti.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kommatti",
+     "sourceUrl": "https://www.openstreetmap.org/way/397864157",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "pitch",
+     "sourceUrl": "https://www.openstreetmap.org/way/397864157",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4318391",
+     "sourceUrl": "https://www.openstreetmap.org/way/397864157",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.733294",
+     "sourceUrl": "https://www.openstreetmap.org/way/397864157",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.kommatti.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/way/397864157",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "pitch",
+   "lat": 67.4318391,
+   "lng": 26.733294,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-7191738301",
+   "name": "KoneVasara Oy",
+   "town": "Sodankylä",
+   "website": "https://konevasara.fi/",
+   "offers": [],
+   "hours": "Mo-Fr 09:00-17:00",
+   "phone": "+358 40 529 6712",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "KoneVasara Oy",
+     "sourceUrl": "https://www.openstreetmap.org/node/7191738301",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hardware shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/7191738301",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4317812",
+     "sourceUrl": "https://www.openstreetmap.org/node/7191738301",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5735765",
+     "sourceUrl": "https://www.openstreetmap.org/node/7191738301",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://konevasara.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/7191738301",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 529 6712",
+     "sourceUrl": "https://www.openstreetmap.org/node/7191738301",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 09:00-17:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/7191738301",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "hardware shop",
+   "lat": 67.4317812,
+   "lng": 26.5735765,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-way-397153339",
+   "name": "Koulukeskus",
+   "town": "Sodankylä",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Koulukeskus",
+     "sourceUrl": "https://www.openstreetmap.org/way/397153339",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "school",
+     "sourceUrl": "https://www.openstreetmap.org/way/397153339",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4207406",
+     "sourceUrl": "https://www.openstreetmap.org/way/397153339",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5697454",
+     "sourceUrl": "https://www.openstreetmap.org/way/397153339",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "school",
+   "lat": 67.4207406,
+   "lng": 26.5697454,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-13314871802",
+   "name": "Köysikiipeilyseinä",
+   "town": "Sodankylä",
+   "website": "https://www.lapinkiipeilijat.fi/kiipeily-sodankylassa/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Köysikiipeilyseinä",
+     "sourceUrl": "https://www.openstreetmap.org/node/13314871802",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "sports centre",
+     "sourceUrl": "https://www.openstreetmap.org/node/13314871802",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4152161",
+     "sourceUrl": "https://www.openstreetmap.org/node/13314871802",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5810686",
+     "sourceUrl": "https://www.openstreetmap.org/node/13314871802",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.lapinkiipeilijat.fi/kiipeily-sodankylassa/",
+     "sourceUrl": "https://www.openstreetmap.org/node/13314871802",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "sports centre",
+   "lat": 67.4152161,
+   "lng": 26.5810686,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-7756822430",
+   "name": "Lahjatalo",
+   "town": "Sodankylä",
+   "website": "https://lahjatalo.com/",
+   "offers": [],
+   "hours": "Mo-Fr 10:00-17:00; Sa 10:00-14:00; Su off",
+   "phone": "+358 40 7248834",
+   "email": "info@lahjatalo.com",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lahjatalo",
+     "sourceUrl": "https://www.openstreetmap.org/node/7756822430",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "souvenir shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/7756822430",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4164458",
+     "sourceUrl": "https://www.openstreetmap.org/node/7756822430",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5940565",
+     "sourceUrl": "https://www.openstreetmap.org/node/7756822430",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://lahjatalo.com/",
+     "sourceUrl": "https://www.openstreetmap.org/node/7756822430",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 7248834",
+     "sourceUrl": "https://www.openstreetmap.org/node/7756822430",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "email",
+     "value": "info@lahjatalo.com",
+     "sourceUrl": "https://www.openstreetmap.org/node/7756822430",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 10:00-17:00; Sa 10:00-14:00; Su off",
+     "sourceUrl": "https://www.openstreetmap.org/node/7756822430",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "souvenir shop",
+   "lat": 67.4164458,
+   "lng": 26.5940565,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-12211891817",
+   "name": "Lapin Kodintekniikka",
+   "town": "Sodankylä",
+   "offers": [],
+   "phone": "+358 40 7402940",
+   "email": "jukkatapio.haavisto@gmail.com",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lapin Kodintekniikka",
+     "sourceUrl": "https://www.openstreetmap.org/node/12211891817",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "electronics shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/12211891817",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4163508",
+     "sourceUrl": "https://www.openstreetmap.org/node/12211891817",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5928203",
+     "sourceUrl": "https://www.openstreetmap.org/node/12211891817",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 7402940",
+     "sourceUrl": "https://www.openstreetmap.org/node/12211891817",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "email",
+     "value": "jukkatapio.haavisto@gmail.com",
+     "sourceUrl": "https://www.openstreetmap.org/node/12211891817",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "electronics shop",
+   "lat": 67.4163508,
+   "lng": 26.5928203,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-7191803797",
+   "name": "Lapin Kumi",
+   "town": "Sodankylä",
+   "website": "https://lapinkumi.fi/sodankyla-yhteystiedot",
+   "offers": [],
+   "hours": "Mo-Fr 08:00-17:00; Sa 09:00-13:00; Su off",
+   "phone": "+358 40 1225522",
+   "email": "sodankyla@lapinkumi.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lapin Kumi",
+     "sourceUrl": "https://www.openstreetmap.org/node/7191803797",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "tyres shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/7191803797",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4290669",
+     "sourceUrl": "https://www.openstreetmap.org/node/7191803797",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5784377",
+     "sourceUrl": "https://www.openstreetmap.org/node/7191803797",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://lapinkumi.fi/sodankyla-yhteystiedot",
+     "sourceUrl": "https://www.openstreetmap.org/node/7191803797",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 1225522",
+     "sourceUrl": "https://www.openstreetmap.org/node/7191803797",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "email",
+     "value": "sodankyla@lapinkumi.fi",
+     "sourceUrl": "https://www.openstreetmap.org/node/7191803797",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 08:00-17:00; Sa 09:00-13:00; Su off",
+     "sourceUrl": "https://www.openstreetmap.org/node/7191803797",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "tyres shop",
+   "lat": 67.4290669,
+   "lng": 26.5784377,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-13184710317",
+   "name": "Lapin Talotekniikka oy",
+   "town": "Sodankylä",
+   "website": "https://lapintalotekniikka.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lapin Talotekniikka oy",
+     "sourceUrl": "https://www.openstreetmap.org/node/13184710317",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hvac",
+     "sourceUrl": "https://www.openstreetmap.org/node/13184710317",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4172459",
+     "sourceUrl": "https://www.openstreetmap.org/node/13184710317",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5947789",
+     "sourceUrl": "https://www.openstreetmap.org/node/13184710317",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://lapintalotekniikka.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/13184710317",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "hvac",
+   "lat": 67.4172459,
+   "lng": 26.5947789,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-7756885476",
+   "name": "Lapin Talous",
+   "town": "Sodankylä",
+   "offers": [],
+   "phone": "+358 40 0104006",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lapin Talous",
+     "sourceUrl": "https://www.openstreetmap.org/node/7756885476",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "accountant",
+     "sourceUrl": "https://www.openstreetmap.org/node/7756885476",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4180549",
+     "sourceUrl": "https://www.openstreetmap.org/node/7756885476",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5923424",
+     "sourceUrl": "https://www.openstreetmap.org/node/7756885476",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 0104006",
+     "sourceUrl": "https://www.openstreetmap.org/node/7756885476",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "accountant",
+   "lat": 67.4180549,
+   "lng": 26.5923424,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-1327867415",
+   "name": "Lapinsuu",
+   "town": "Sodankylä",
+   "website": "https://www.lapinsuu.fi/",
+   "offers": [],
+   "phone": "+358 40 0205681",
+   "email": "sami.salin@outlook.com",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lapinsuu",
+     "sourceUrl": "https://www.openstreetmap.org/node/1327867415",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "cinema",
+     "sourceUrl": "https://www.openstreetmap.org/node/1327867415",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4186461",
+     "sourceUrl": "https://www.openstreetmap.org/node/1327867415",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5928339",
+     "sourceUrl": "https://www.openstreetmap.org/node/1327867415",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.lapinsuu.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/1327867415",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 0205681",
+     "sourceUrl": "https://www.openstreetmap.org/node/1327867415",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "email",
+     "value": "sami.salin@outlook.com",
+     "sourceUrl": "https://www.openstreetmap.org/node/1327867415",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "cinema",
+   "lat": 67.4186461,
+   "lng": 26.5928339,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-way-396981619",
+   "name": "Leader Pohjoisin Lappi",
+   "town": "Sodankylä",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Leader Pohjoisin Lappi",
+     "sourceUrl": "https://www.openstreetmap.org/way/396981619",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "association",
+     "sourceUrl": "https://www.openstreetmap.org/way/396981619",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4188714",
+     "sourceUrl": "https://www.openstreetmap.org/way/396981619",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5924909",
+     "sourceUrl": "https://www.openstreetmap.org/way/396981619",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "association",
+   "lat": 67.4188714,
+   "lng": 26.5924909,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-13196840367",
+   "name": "Linja-autoaseman parturi Marika Lenkola",
+   "town": "Sodankylä",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Linja-autoaseman parturi Marika Lenkola",
+     "sourceUrl": "https://www.openstreetmap.org/node/13196840367",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hairdresser",
+     "sourceUrl": "https://www.openstreetmap.org/node/13196840367",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4196577",
+     "sourceUrl": "https://www.openstreetmap.org/node/13196840367",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5903071",
+     "sourceUrl": "https://www.openstreetmap.org/node/13196840367",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "hairdresser",
+   "lat": 67.4196577,
+   "lng": 26.5903071,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-way-397530656",
+   "name": "Luotaamo",
+   "town": "Sodankylä",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Luotaamo",
+     "sourceUrl": "https://www.openstreetmap.org/way/397530656",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "research institute",
+     "sourceUrl": "https://www.openstreetmap.org/way/397530656",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.3665961",
+     "sourceUrl": "https://www.openstreetmap.org/way/397530656",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.6297823",
+     "sourceUrl": "https://www.openstreetmap.org/way/397530656",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "research institute",
+   "lat": 67.3665961,
+   "lng": 26.6297823,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-13184711996",
+   "name": "LVI Kemppi",
+   "town": "Sodankylä",
+   "website": "https://lvikemppi.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "LVI Kemppi",
+     "sourceUrl": "https://www.openstreetmap.org/node/13184711996",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hvac",
+     "sourceUrl": "https://www.openstreetmap.org/node/13184711996",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4168442",
+     "sourceUrl": "https://www.openstreetmap.org/node/13184711996",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.592804",
+     "sourceUrl": "https://www.openstreetmap.org/node/13184711996",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://lvikemppi.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/13184711996",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "hvac",
+   "lat": 67.4168442,
+   "lng": 26.592804,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-7756885474",
+   "name": "Magga",
+   "town": "Sodankylä",
+   "website": "https://kellojakorukamari.fi/",
+   "offers": [],
+   "hours": "Mo-Fr 10:00-17:00; Sa 10:00-14:00; Su off",
+   "phone": "+358 40 7776626",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Magga",
+     "sourceUrl": "https://www.openstreetmap.org/node/7756885474",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "jewelry shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/7756885474",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4181591",
+     "sourceUrl": "https://www.openstreetmap.org/node/7756885474",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5922869",
+     "sourceUrl": "https://www.openstreetmap.org/node/7756885474",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://kellojakorukamari.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/7756885474",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 7776626",
+     "sourceUrl": "https://www.openstreetmap.org/node/7756885474",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 10:00-17:00; Sa 10:00-14:00; Su off",
+     "sourceUrl": "https://www.openstreetmap.org/node/7756885474",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "jewelry shop",
+   "lat": 67.4181591,
+   "lng": 26.5922869,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-way-624087179",
+   "name": "Majatalo Sova",
+   "town": "Sodankylä",
+   "website": "https://majatalosova.fi/",
+   "offers": [],
+   "hours": "24/7",
+   "phone": "+358 40 6353360",
+   "email": "myynti@majatalosova.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Majatalo Sova",
+     "sourceUrl": "https://www.openstreetmap.org/way/624087179",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "guesthouse",
+     "sourceUrl": "https://www.openstreetmap.org/way/624087179",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4234451",
+     "sourceUrl": "https://www.openstreetmap.org/way/624087179",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5871449",
+     "sourceUrl": "https://www.openstreetmap.org/way/624087179",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://majatalosova.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/way/624087179",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 6353360",
+     "sourceUrl": "https://www.openstreetmap.org/way/624087179",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "email",
+     "value": "myynti@majatalosova.fi",
+     "sourceUrl": "https://www.openstreetmap.org/way/624087179",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "24/7",
+     "sourceUrl": "https://www.openstreetmap.org/way/624087179",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 67.4234451,
+   "lng": 26.5871449,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-12543499464",
+   "name": "Metsähallitus",
+   "town": "Sodankylä",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Metsähallitus",
+     "sourceUrl": "https://www.openstreetmap.org/node/12543499464",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "government",
+     "sourceUrl": "https://www.openstreetmap.org/node/12543499464",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4154761",
+     "sourceUrl": "https://www.openstreetmap.org/node/12543499464",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.592771",
+     "sourceUrl": "https://www.openstreetmap.org/node/12543499464",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "government",
+   "lat": 67.4154761,
+   "lng": 26.592771,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-way-396964245",
+   "name": "Museo-galleria Alariesto",
+   "town": "Sodankylä",
+   "website": "https://alariestomuseo.fi/",
+   "offers": [],
+   "hours": "Tu-Sa 11:00-17:00",
+   "phone": "+358 40 1587970",
+   "email": "info@alariestomuseo.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Museo-galleria Alariesto",
+     "sourceUrl": "https://www.openstreetmap.org/way/396964245",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "gallery",
+     "sourceUrl": "https://www.openstreetmap.org/way/396964245",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4145685",
+     "sourceUrl": "https://www.openstreetmap.org/way/396964245",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5934697",
+     "sourceUrl": "https://www.openstreetmap.org/way/396964245",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://alariestomuseo.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/way/396964245",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 1587970",
+     "sourceUrl": "https://www.openstreetmap.org/way/396964245",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "email",
+     "value": "info@alariestomuseo.fi",
+     "sourceUrl": "https://www.openstreetmap.org/way/396964245",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Tu-Sa 11:00-17:00",
+     "sourceUrl": "https://www.openstreetmap.org/way/396964245",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "gallery",
+   "lat": 67.4145685,
+   "lng": 26.5934697,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-13069267757",
+   "name": "Niesta Lounasravintola",
+   "town": "Sodankylä",
+   "website": "https://www.niesta.fi/",
+   "offers": [],
+   "hours": "Mo-Fr 10:30-14:00",
+   "phone": "+358 40 0689998",
+   "email": "catering@niesta.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Niesta Lounasravintola",
+     "sourceUrl": "https://www.openstreetmap.org/node/13069267757",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/13069267757",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4201067",
+     "sourceUrl": "https://www.openstreetmap.org/node/13069267757",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.6171606",
+     "sourceUrl": "https://www.openstreetmap.org/node/13069267757",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.niesta.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/13069267757",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 0689998",
+     "sourceUrl": "https://www.openstreetmap.org/node/13069267757",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "email",
+     "value": "catering@niesta.fi",
+     "sourceUrl": "https://www.openstreetmap.org/node/13069267757",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 10:30-14:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/13069267757",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 67.4201067,
+   "lng": 26.6171606,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-3999298904",
+   "name": "North Pizza & Kebab",
+   "town": "Sodankylä",
+   "offers": [],
+   "hours": "Mo-Fr 11:00-21:00; Sa-Su 12:00-21:00",
+   "phone": "+358 40 3711111",
+   "email": "zanafi341@gmail.com",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "North Pizza & Kebab",
+     "sourceUrl": "https://www.openstreetmap.org/node/3999298904",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "fast food",
+     "sourceUrl": "https://www.openstreetmap.org/node/3999298904",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4174292",
+     "sourceUrl": "https://www.openstreetmap.org/node/3999298904",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5937461",
+     "sourceUrl": "https://www.openstreetmap.org/node/3999298904",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 3711111",
+     "sourceUrl": "https://www.openstreetmap.org/node/3999298904",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "email",
+     "value": "zanafi341@gmail.com",
+     "sourceUrl": "https://www.openstreetmap.org/node/3999298904",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 11:00-21:00; Sa-Su 12:00-21:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/3999298904",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "fast food",
+   "lat": 67.4174292,
+   "lng": 26.5937461,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-12139282998",
+   "name": "Olohuone Tähti",
+   "town": "Sodankylä",
+   "website": "https://www.olohuonetahti.fi/",
+   "offers": [],
+   "hours": "Mo,Su off; Tu-Th 12:00-19:00; Fr 12:00-02:00; Sa 13:00-02:00",
+   "phone": "+358 50 4348408",
+   "email": "info@olohuonetahti.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Olohuone Tähti",
+     "sourceUrl": "https://www.openstreetmap.org/node/12139282998",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "bar",
+     "sourceUrl": "https://www.openstreetmap.org/node/12139282998",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4171058",
+     "sourceUrl": "https://www.openstreetmap.org/node/12139282998",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5937107",
+     "sourceUrl": "https://www.openstreetmap.org/node/12139282998",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.olohuonetahti.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/12139282998",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 50 4348408",
+     "sourceUrl": "https://www.openstreetmap.org/node/12139282998",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "email",
+     "value": "info@olohuonetahti.fi",
+     "sourceUrl": "https://www.openstreetmap.org/node/12139282998",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo,Su off; Tu-Th 12:00-19:00; Fr 12:00-02:00; Sa 13:00-02:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/12139282998",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "bar",
+   "lat": 67.4171058,
+   "lng": 26.5937107,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-9686450735",
+   "name": "Pienkonekorjaamo P. Kemppainen",
+   "town": "Sodankylä",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Pienkonekorjaamo P. Kemppainen",
+     "sourceUrl": "https://www.openstreetmap.org/node/9686450735",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "car repair",
+     "sourceUrl": "https://www.openstreetmap.org/node/9686450735",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4425303",
+     "sourceUrl": "https://www.openstreetmap.org/node/9686450735",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5772326",
+     "sourceUrl": "https://www.openstreetmap.org/node/9686450735",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "car repair",
+   "lat": 67.4425303,
+   "lng": 26.5772326,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-3999417767",
+   "name": "Piitsi Pub",
+   "town": "Sodankylä",
+   "website": "https://piitsipubi.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Piitsi Pub",
+     "sourceUrl": "https://www.openstreetmap.org/node/3999417767",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "pub",
+     "sourceUrl": "https://www.openstreetmap.org/node/3999417767",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.417329",
+     "sourceUrl": "https://www.openstreetmap.org/node/3999417767",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.6055146",
+     "sourceUrl": "https://www.openstreetmap.org/node/3999417767",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://piitsipubi.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/3999417767",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "pub",
+   "lat": 67.417329,
+   "lng": 26.6055146,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-7170171142",
+   "name": "Pirita Design",
+   "town": "Sodankylä",
+   "website": "https://pirita.fi/",
+   "offers": [],
+   "hours": "Mo-Fr 09:00-18:00; Sa 10:00-14:00; Su off",
+   "phone": "+358 40 5435268",
+   "email": "pirita@pirita.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Pirita Design",
+     "sourceUrl": "https://www.openstreetmap.org/node/7170171142",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "clothes shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/7170171142",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4162442",
+     "sourceUrl": "https://www.openstreetmap.org/node/7170171142",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5921329",
+     "sourceUrl": "https://www.openstreetmap.org/node/7170171142",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://pirita.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/7170171142",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 5435268",
+     "sourceUrl": "https://www.openstreetmap.org/node/7170171142",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "email",
+     "value": "pirita@pirita.fi",
+     "sourceUrl": "https://www.openstreetmap.org/node/7170171142",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 09:00-18:00; Sa 10:00-14:00; Su off",
+     "sourceUrl": "https://www.openstreetmap.org/node/7170171142",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "clothes shop",
+   "lat": 67.4162442,
+   "lng": 26.5921329,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-7129194243",
+   "name": "Polar Gym",
+   "town": "Sodankylä",
+   "website": "https://polargym.fi/",
+   "offers": [],
+   "hours": "05:00-23:00",
+   "phone": "+358 40 0901354",
+   "email": "marja-leena.karjalainen@polargym.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Polar Gym",
+     "sourceUrl": "https://www.openstreetmap.org/node/7129194243",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "gym",
+     "sourceUrl": "https://www.openstreetmap.org/node/7129194243",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4164277",
+     "sourceUrl": "https://www.openstreetmap.org/node/7129194243",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.59486",
+     "sourceUrl": "https://www.openstreetmap.org/node/7129194243",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://polargym.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/7129194243",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 0901354",
+     "sourceUrl": "https://www.openstreetmap.org/node/7129194243",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "email",
+     "value": "marja-leena.karjalainen@polargym.fi",
+     "sourceUrl": "https://www.openstreetmap.org/node/7129194243",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "05:00-23:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/7129194243",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "gym",
+   "lat": 67.4164277,
+   "lng": 26.59486,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-7756822429",
+   "name": "Punainen Ovi",
+   "town": "Sodankylä",
+   "website": "https://www.punainenovi.fi/",
+   "offers": [],
+   "hours": "Mo-Fr 10:00-17:00",
+   "phone": "+358 16 611053",
+   "email": "info@punainenovi.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Punainen Ovi",
+     "sourceUrl": "https://www.openstreetmap.org/node/7756822429",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "beauty shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/7756822429",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4175714",
+     "sourceUrl": "https://www.openstreetmap.org/node/7756822429",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5936753",
+     "sourceUrl": "https://www.openstreetmap.org/node/7756822429",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.punainenovi.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/7756822429",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 16 611053",
+     "sourceUrl": "https://www.openstreetmap.org/node/7756822429",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "email",
+     "value": "info@punainenovi.fi",
+     "sourceUrl": "https://www.openstreetmap.org/node/7756822429",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 10:00-17:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/7756822429",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "beauty shop",
+   "lat": 67.4175714,
+   "lng": 26.5936753,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-12543477516",
+   "name": "Rakennus-Sompio Oy",
+   "town": "Sodankylä",
+   "offers": [],
+   "phone": "+358 16 611832",
+   "email": "toimisto@rakennus-sompio.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Rakennus-Sompio Oy",
+     "sourceUrl": "https://www.openstreetmap.org/node/12543477516",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "construction company",
+     "sourceUrl": "https://www.openstreetmap.org/node/12543477516",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4157827",
+     "sourceUrl": "https://www.openstreetmap.org/node/12543477516",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5900505",
+     "sourceUrl": "https://www.openstreetmap.org/node/12543477516",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 16 611832",
+     "sourceUrl": "https://www.openstreetmap.org/node/12543477516",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "email",
+     "value": "toimisto@rakennus-sompio.fi",
+     "sourceUrl": "https://www.openstreetmap.org/node/12543477516",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "construction company",
+   "lat": 67.4157827,
+   "lng": 26.5900505,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-3999298900",
+   "name": "Ravintola Revontuli",
+   "town": "Sodankylä",
+   "offers": [],
+   "hours": "Mo-Th 17:00-21:00; Fr 17:00-05:00; Sa 14:00-05:00; Su off",
+   "phone": "+358 50 0160573",
+   "email": "ravintola.revontuli@luukku.com",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ravintola Revontuli",
+     "sourceUrl": "https://www.openstreetmap.org/node/3999298900",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "bar",
+     "sourceUrl": "https://www.openstreetmap.org/node/3999298900",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4166661",
+     "sourceUrl": "https://www.openstreetmap.org/node/3999298900",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5942814",
+     "sourceUrl": "https://www.openstreetmap.org/node/3999298900",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 50 0160573",
+     "sourceUrl": "https://www.openstreetmap.org/node/3999298900",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "email",
+     "value": "ravintola.revontuli@luukku.com",
+     "sourceUrl": "https://www.openstreetmap.org/node/3999298900",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Th 17:00-21:00; Fr 17:00-05:00; Sa 14:00-05:00; Su off",
+     "sourceUrl": "https://www.openstreetmap.org/node/3999298900",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "bar",
+   "lat": 67.4166661,
+   "lng": 26.5942814,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-7152028333",
+   "name": "Ravintola Ruususuola",
+   "town": "Sodankylä",
+   "website": "https://www.ravintolaruususuola.fi/",
+   "offers": [],
+   "hours": "Mo-Fr 09:00-14:00",
+   "phone": "+358 40 5799915",
+   "email": "info@ravintolaruususuola.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ravintola Ruususuola",
+     "sourceUrl": "https://www.openstreetmap.org/node/7152028333",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/7152028333",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4196068",
+     "sourceUrl": "https://www.openstreetmap.org/node/7152028333",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5902306",
+     "sourceUrl": "https://www.openstreetmap.org/node/7152028333",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.ravintolaruususuola.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/7152028333",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 5799915",
+     "sourceUrl": "https://www.openstreetmap.org/node/7152028333",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "email",
+     "value": "info@ravintolaruususuola.fi",
+     "sourceUrl": "https://www.openstreetmap.org/node/7152028333",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 09:00-14:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/7152028333",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 67.4196068,
+   "lng": 26.5902306,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-way-1420024277",
+   "name": "REDU Sodankylä",
+   "town": "Sodankylä",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "REDU Sodankylä",
+     "sourceUrl": "https://www.openstreetmap.org/way/1420024277",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "school",
+     "sourceUrl": "https://www.openstreetmap.org/way/1420024277",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4206552",
+     "sourceUrl": "https://www.openstreetmap.org/way/1420024277",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.6126719",
+     "sourceUrl": "https://www.openstreetmap.org/way/1420024277",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "school",
+   "lat": 67.4206552,
+   "lng": 26.6126719,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-2346186890",
+   "name": "Rinki-ekopiste",
+   "town": "Sodankylä",
+   "website": "https://rinkiin.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Rinki-ekopiste",
+     "sourceUrl": "https://www.openstreetmap.org/node/2346186890",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "recycling",
+     "sourceUrl": "https://www.openstreetmap.org/node/2346186890",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4135251",
+     "sourceUrl": "https://www.openstreetmap.org/node/2346186890",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5863716",
+     "sourceUrl": "https://www.openstreetmap.org/node/2346186890",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://rinkiin.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/2346186890",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "recycling",
+   "lat": 67.4135251,
+   "lng": 26.5863716,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-12139295163",
+   "name": "Riviera Pizza",
+   "town": "Sodankylä",
+   "website": "https://www.rivierapizza.fi/",
+   "offers": [],
+   "hours": "Mo-Fr 10:30-21:00; Sa-Su 11:00-21:00",
+   "phone": "+358 50 5521552",
+   "email": "riviera.fi11@gmail.com",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Riviera Pizza",
+     "sourceUrl": "https://www.openstreetmap.org/node/12139295163",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "fast food",
+     "sourceUrl": "https://www.openstreetmap.org/node/12139295163",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4172051",
+     "sourceUrl": "https://www.openstreetmap.org/node/12139295163",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5936544",
+     "sourceUrl": "https://www.openstreetmap.org/node/12139295163",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.rivierapizza.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/12139295163",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 50 5521552",
+     "sourceUrl": "https://www.openstreetmap.org/node/12139295163",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "email",
+     "value": "riviera.fi11@gmail.com",
+     "sourceUrl": "https://www.openstreetmap.org/node/12139295163",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 10:30-21:00; Sa-Su 11:00-21:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/12139295163",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "fast food",
+   "lat": 67.4172051,
+   "lng": 26.5936544,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-7756822431",
+   "name": "Ruusunmarja",
+   "town": "Sodankylä",
+   "website": "https://www.kukkakaupparuusunmarja.fi/",
+   "offers": [],
+   "hours": "Mo-Fr 10:00-16:00; Sa 10:00-13:00; Su off",
+   "phone": "+358 40 1407780",
+   "email": "info@kukkakaupparuusunmarja.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ruusunmarja",
+     "sourceUrl": "https://www.openstreetmap.org/node/7756822431",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "florist shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/7756822431",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4178236",
+     "sourceUrl": "https://www.openstreetmap.org/node/7756822431",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.592625",
+     "sourceUrl": "https://www.openstreetmap.org/node/7756822431",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.kukkakaupparuusunmarja.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/7756822431",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 1407780",
+     "sourceUrl": "https://www.openstreetmap.org/node/7756822431",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "email",
+     "value": "info@kukkakaupparuusunmarja.fi",
+     "sourceUrl": "https://www.openstreetmap.org/node/7756822431",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 10:00-16:00; Sa 10:00-13:00; Su off",
+     "sourceUrl": "https://www.openstreetmap.org/node/7756822431",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "florist shop",
+   "lat": 67.4178236,
+   "lng": 26.592625,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-way-397619252",
+   "name": "Sakatti Mining Oy",
+   "town": "Sodankylä",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Sakatti Mining Oy",
+     "sourceUrl": "https://www.openstreetmap.org/way/397619252",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "shop",
+     "sourceUrl": "https://www.openstreetmap.org/way/397619252",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4074735",
+     "sourceUrl": "https://www.openstreetmap.org/way/397619252",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.6413766",
+     "sourceUrl": "https://www.openstreetmap.org/way/397619252",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "shop",
+   "lat": 67.4074735,
+   "lng": 26.6413766,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-13022733872",
+   "name": "Savikankaan uimapaikka",
+   "town": "Sodankylä",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Savikankaan uimapaikka",
+     "sourceUrl": "https://www.openstreetmap.org/node/13022733872",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "bathing place",
+     "sourceUrl": "https://www.openstreetmap.org/node/13022733872",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4032617",
+     "sourceUrl": "https://www.openstreetmap.org/node/13022733872",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5765908",
+     "sourceUrl": "https://www.openstreetmap.org/node/13022733872",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "bathing place",
+   "lat": 67.4032617,
+   "lng": 26.5765908,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-13069316208",
+   "name": "Scandia Rent Sodankylä",
+   "town": "Sodankylä",
+   "website": "https://scandiarent.fi/toimipisteet/autonvuokraus-sodankyla/",
+   "offers": [],
+   "phone": "+358 300 870193",
+   "email": "sodankyla@scandiarent.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Scandia Rent Sodankylä",
+     "sourceUrl": "https://www.openstreetmap.org/node/13069316208",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "car rental",
+     "sourceUrl": "https://www.openstreetmap.org/node/13069316208",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4088948",
+     "sourceUrl": "https://www.openstreetmap.org/node/13069316208",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5738344",
+     "sourceUrl": "https://www.openstreetmap.org/node/13069316208",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://scandiarent.fi/toimipisteet/autonvuokraus-sodankyla/",
+     "sourceUrl": "https://www.openstreetmap.org/node/13069316208",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 300 870193",
+     "sourceUrl": "https://www.openstreetmap.org/node/13069316208",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "email",
+     "value": "sodankyla@scandiarent.fi",
+     "sourceUrl": "https://www.openstreetmap.org/node/13069316208",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "car rental",
+   "lat": 67.4088948,
+   "lng": 26.5738344,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-13069316207",
+   "name": "SEO Autohuolto",
+   "town": "Sodankylä",
+   "offers": [],
+   "hours": "Mo-Fr 08:00-16:30",
+   "phone": "+358 40 6828 880",
+   "email": "sodankyla@seomaki.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "SEO Autohuolto",
+     "sourceUrl": "https://www.openstreetmap.org/node/13069316207",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "car repair",
+     "sourceUrl": "https://www.openstreetmap.org/node/13069316207",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4088872",
+     "sourceUrl": "https://www.openstreetmap.org/node/13069316207",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5735195",
+     "sourceUrl": "https://www.openstreetmap.org/node/13069316207",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 6828 880",
+     "sourceUrl": "https://www.openstreetmap.org/node/13069316207",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "email",
+     "value": "sodankyla@seomaki.fi",
+     "sourceUrl": "https://www.openstreetmap.org/node/13069316207",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 08:00-16:30",
+     "sourceUrl": "https://www.openstreetmap.org/node/13069316207",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "car repair",
+   "lat": 67.4088872,
+   "lng": 26.5735195,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-13069231177",
+   "name": "Serri",
+   "town": "Sodankylä",
+   "website": "https://www.sodankyla.fi/vapaa-aika-ja-hyvinvointi/sodankylan-tyopajat",
+   "offers": [],
+   "hours": "Mo-Th 08:00-16:00; Fr 08:00-14:00",
+   "phone": "+358 40 587 7137",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Serri",
+     "sourceUrl": "https://www.openstreetmap.org/node/13069231177",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "recycling",
+     "sourceUrl": "https://www.openstreetmap.org/node/13069231177",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4214456",
+     "sourceUrl": "https://www.openstreetmap.org/node/13069231177",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.6122546",
+     "sourceUrl": "https://www.openstreetmap.org/node/13069231177",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.sodankyla.fi/vapaa-aika-ja-hyvinvointi/sodankylan-tyopajat",
+     "sourceUrl": "https://www.openstreetmap.org/node/13069231177",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 587 7137",
+     "sourceUrl": "https://www.openstreetmap.org/node/13069231177",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Th 08:00-16:00; Fr 08:00-14:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/13069231177",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "recycling",
+   "lat": 67.4214456,
+   "lng": 26.6122546,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-way-396978233",
+   "name": "Seurakuntatalo",
+   "town": "Sodankylä",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Seurakuntatalo",
+     "sourceUrl": "https://www.openstreetmap.org/way/396978233",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "religion",
+     "sourceUrl": "https://www.openstreetmap.org/way/396978233",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4109809",
+     "sourceUrl": "https://www.openstreetmap.org/way/396978233",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5957236",
+     "sourceUrl": "https://www.openstreetmap.org/way/396978233",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "religion",
+   "lat": 67.4109809,
+   "lng": 26.5957236,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-way-397231975",
+   "name": "Siilashalli",
+   "town": "Sodankylä",
+   "website": "https://www.sodankyla.fi/kulttuuri-ja-vapaa-ajan-palvelut/Pages/Uimahalli-.aspx",
+   "offers": [],
+   "hours": "Tu-Fr 17:00-20:00; Sa-Su 14:00-17:00; Mo off",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Siilashalli",
+     "sourceUrl": "https://www.openstreetmap.org/way/397231975",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "sports centre",
+     "sourceUrl": "https://www.openstreetmap.org/way/397231975",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4358345",
+     "sourceUrl": "https://www.openstreetmap.org/way/397231975",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5439345",
+     "sourceUrl": "https://www.openstreetmap.org/way/397231975",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.sodankyla.fi/kulttuuri-ja-vapaa-ajan-palvelut/Pages/Uimahalli-.aspx",
+     "sourceUrl": "https://www.openstreetmap.org/way/397231975",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Tu-Fr 17:00-20:00; Sa-Su 14:00-17:00; Mo off",
+     "sourceUrl": "https://www.openstreetmap.org/way/397231975",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "sports centre",
+   "lat": 67.4358345,
+   "lng": 26.5439345,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-1327867408",
+   "name": "Simonen",
+   "town": "Sodankylä",
+   "website": "https://www.simonen.fi/paivitetaan/",
+   "offers": [],
+   "phone": "+358 20 7342390",
+   "email": "simonen@simonen.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Simonen",
+     "sourceUrl": "https://www.openstreetmap.org/node/1327867408",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "clothes shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/1327867408",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4156101",
+     "sourceUrl": "https://www.openstreetmap.org/node/1327867408",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5948236",
+     "sourceUrl": "https://www.openstreetmap.org/node/1327867408",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.simonen.fi/paivitetaan/",
+     "sourceUrl": "https://www.openstreetmap.org/node/1327867408",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 20 7342390",
+     "sourceUrl": "https://www.openstreetmap.org/node/1327867408",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "email",
+     "value": "simonen@simonen.fi",
+     "sourceUrl": "https://www.openstreetmap.org/node/1327867408",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "clothes shop",
+   "lat": 67.4156101,
+   "lng": 26.5948236,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-1327867422",
+   "name": "Sodankylän Apteekki",
+   "town": "Sodankylä",
+   "website": "https://www.sodankylanapteekki.fi/fi/",
+   "offers": [],
+   "hours": "Mo 09:00-18:00; Sa 10:00-15:00; Su off; Tu-Fr 09:00-17:00",
+   "phone": "+358 40 7384723",
+   "email": "apteekki.sodankyla@apteekit.net",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Sodankylän Apteekki",
+     "sourceUrl": "https://www.openstreetmap.org/node/1327867422",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "pharmacy",
+     "sourceUrl": "https://www.openstreetmap.org/node/1327867422",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4176728",
+     "sourceUrl": "https://www.openstreetmap.org/node/1327867422",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.59369",
+     "sourceUrl": "https://www.openstreetmap.org/node/1327867422",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.sodankylanapteekki.fi/fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/1327867422",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 7384723",
+     "sourceUrl": "https://www.openstreetmap.org/node/1327867422",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "email",
+     "value": "apteekki.sodankyla@apteekit.net",
+     "sourceUrl": "https://www.openstreetmap.org/node/1327867422",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo 09:00-18:00; Sa 10:00-15:00; Su off; Tu-Fr 09:00-17:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/1327867422",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "pharmacy",
+   "lat": 67.4176728,
+   "lng": 26.59369,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-13298220016",
+   "name": "Sodankylän geofysiikan observatorio",
+   "town": "Sodankylä",
+   "website": "https://www.sgo.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Sodankylän geofysiikan observatorio",
+     "sourceUrl": "https://www.openstreetmap.org/node/13298220016",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "research institute",
+     "sourceUrl": "https://www.openstreetmap.org/node/13298220016",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.3705031",
+     "sourceUrl": "https://www.openstreetmap.org/node/13298220016",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.6227007",
+     "sourceUrl": "https://www.openstreetmap.org/node/13298220016",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.sgo.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/13298220016",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "research institute",
+   "lat": 67.3705031,
+   "lng": 26.6227007,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-way-260777337",
+   "name": "Sodankylän helluntaiseurakunta",
+   "town": "Sodankylä",
+   "website": "https://www.sodankylanhelluntaiseurakunta.fi/",
+   "offers": [],
+   "phone": "+358 50 3563946",
+   "email": "vanhimmisto@sodankylanhelluntaiseurakunta.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Sodankylän helluntaiseurakunta",
+     "sourceUrl": "https://www.openstreetmap.org/way/260777337",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "place of worship",
+     "sourceUrl": "https://www.openstreetmap.org/way/260777337",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4158123",
+     "sourceUrl": "https://www.openstreetmap.org/way/260777337",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5868294",
+     "sourceUrl": "https://www.openstreetmap.org/way/260777337",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.sodankylanhelluntaiseurakunta.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/way/260777337",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 50 3563946",
+     "sourceUrl": "https://www.openstreetmap.org/way/260777337",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "email",
+     "value": "vanhimmisto@sodankylanhelluntaiseurakunta.fi",
+     "sourceUrl": "https://www.openstreetmap.org/way/260777337",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "place of worship",
+   "lat": 67.4158123,
+   "lng": 26.5868294,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-way-225813065",
+   "name": "Sodankylän kirkko",
+   "town": "Sodankylä",
+   "website": "https://www.sodankylanseurakunta.fi/",
+   "offers": [],
+   "hours": "Mo-Th 09:00-14:00",
+   "phone": "+358 40 0190406",
+   "email": "sodankylan.seurakunta@evl.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Sodankylän kirkko",
+     "sourceUrl": "https://www.openstreetmap.org/way/225813065",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "place of worship",
+     "sourceUrl": "https://www.openstreetmap.org/way/225813065",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4138363",
+     "sourceUrl": "https://www.openstreetmap.org/way/225813065",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5947971",
+     "sourceUrl": "https://www.openstreetmap.org/way/225813065",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.sodankylanseurakunta.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/way/225813065",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 0190406",
+     "sourceUrl": "https://www.openstreetmap.org/way/225813065",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "email",
+     "value": "sodankylan.seurakunta@evl.fi",
+     "sourceUrl": "https://www.openstreetmap.org/way/225813065",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Th 09:00-14:00",
+     "sourceUrl": "https://www.openstreetmap.org/way/225813065",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "place of worship",
+   "lat": 67.4138363,
+   "lng": 26.5947971,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-12278764347",
+   "name": "Sodankylän kunnanvirasto",
+   "town": "Sodankylä",
+   "website": "https://www.sodankyla.fi/",
+   "offers": [],
+   "hours": "Mo-Th 08:00-16:00; Fr 08:00-14:00; Sa-Su off",
+   "phone": "+358 40 0618870",
+   "email": "kirjaamo@sodankyla.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Sodankylän kunnanvirasto",
+     "sourceUrl": "https://www.openstreetmap.org/node/12278764347",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "townhall",
+     "sourceUrl": "https://www.openstreetmap.org/node/12278764347",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4138554",
+     "sourceUrl": "https://www.openstreetmap.org/node/12278764347",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5925388",
+     "sourceUrl": "https://www.openstreetmap.org/node/12278764347",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.sodankyla.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/12278764347",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 0618870",
+     "sourceUrl": "https://www.openstreetmap.org/node/12278764347",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "email",
+     "value": "kirjaamo@sodankyla.fi",
+     "sourceUrl": "https://www.openstreetmap.org/node/12278764347",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Th 08:00-16:00; Fr 08:00-14:00; Sa-Su off",
+     "sourceUrl": "https://www.openstreetmap.org/node/12278764347",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "townhall",
+   "lat": 67.4138554,
+   "lng": 26.5925388,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-way-397254684",
+   "name": "Sodankylän liikuntahalli",
+   "town": "Sodankylä",
+   "website": "https://www.sodankyla.fi/kulttuuri-ja-vapaa-ajan-palvelut/Pages/Liikuntahalli.aspx",
+   "offers": [],
+   "phone": "+358 40 0257958",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Sodankylän liikuntahalli",
+     "sourceUrl": "https://www.openstreetmap.org/way/397254684",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "sports centre",
+     "sourceUrl": "https://www.openstreetmap.org/way/397254684",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4152641",
+     "sourceUrl": "https://www.openstreetmap.org/way/397254684",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5813685",
+     "sourceUrl": "https://www.openstreetmap.org/way/397254684",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.sodankyla.fi/kulttuuri-ja-vapaa-ajan-palvelut/Pages/Liikuntahalli.aspx",
+     "sourceUrl": "https://www.openstreetmap.org/way/397254684",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 0257958",
+     "sourceUrl": "https://www.openstreetmap.org/way/397254684",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "sports centre",
+   "lat": 67.4152641,
+   "lng": 26.5813685,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-1327867398",
+   "name": "Sodankylän linja-autoasema",
+   "town": "Sodankylä",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Sodankylän linja-autoasema",
+     "sourceUrl": "https://www.openstreetmap.org/node/1327867398",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "bus station",
+     "sourceUrl": "https://www.openstreetmap.org/node/1327867398",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4195538",
+     "sourceUrl": "https://www.openstreetmap.org/node/1327867398",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.589834",
+     "sourceUrl": "https://www.openstreetmap.org/node/1327867398",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "bus station",
+   "lat": 67.4195538,
+   "lng": 26.589834,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-way-1128050514",
+   "name": "Sodankylän paloasema",
+   "town": "Sodankylä",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Sodankylän paloasema",
+     "sourceUrl": "https://www.openstreetmap.org/way/1128050514",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "fire station",
+     "sourceUrl": "https://www.openstreetmap.org/way/1128050514",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4214095",
+     "sourceUrl": "https://www.openstreetmap.org/way/1128050514",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.6075596",
+     "sourceUrl": "https://www.openstreetmap.org/way/1128050514",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "fire station",
+   "lat": 67.4214095,
+   "lng": 26.6075596,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-12278825038",
+   "name": "Sodankylän poliisiasema",
+   "town": "Sodankylä",
+   "website": "https://asiointi.poliisi.fi/",
+   "offers": [],
+   "hours": "Mo-Fr 09:00-16:00",
+   "phone": "+358 29 5460321",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Sodankylän poliisiasema",
+     "sourceUrl": "https://www.openstreetmap.org/node/12278825038",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "police",
+     "sourceUrl": "https://www.openstreetmap.org/node/12278825038",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4127713",
+     "sourceUrl": "https://www.openstreetmap.org/node/12278825038",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5903424",
+     "sourceUrl": "https://www.openstreetmap.org/node/12278825038",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://asiointi.poliisi.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/12278825038",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 29 5460321",
+     "sourceUrl": "https://www.openstreetmap.org/node/12278825038",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 09:00-16:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/12278825038",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "police",
+   "lat": 67.4127713,
+   "lng": 26.5903424,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-way-1294999284",
+   "name": "Sodankylän rauhanyhdistys",
+   "town": "Sodankylä",
+   "website": "https://rauhanyhdistys.fi/sodankyla/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Sodankylän rauhanyhdistys",
+     "sourceUrl": "https://www.openstreetmap.org/way/1294999284",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "place of worship",
+     "sourceUrl": "https://www.openstreetmap.org/way/1294999284",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4158625",
+     "sourceUrl": "https://www.openstreetmap.org/way/1294999284",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.6176986",
+     "sourceUrl": "https://www.openstreetmap.org/way/1294999284",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://rauhanyhdistys.fi/sodankyla/",
+     "sourceUrl": "https://www.openstreetmap.org/way/1294999284",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "place of worship",
+   "lat": 67.4158625,
+   "lng": 26.6176986,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-way-826605009",
+   "name": "Sodankylän skeittiparkki",
+   "town": "Sodankylä",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Sodankylän skeittiparkki",
+     "sourceUrl": "https://www.openstreetmap.org/way/826605009",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "pitch",
+     "sourceUrl": "https://www.openstreetmap.org/way/826605009",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4155688",
+     "sourceUrl": "https://www.openstreetmap.org/way/826605009",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5800221",
+     "sourceUrl": "https://www.openstreetmap.org/way/826605009",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "pitch",
+   "lat": 67.4155688,
+   "lng": 26.5800221,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-way-397135649",
+   "name": "Sodankylän Työpaja",
+   "town": "Sodankylä",
+   "website": "https://www.sodankyla.fi/vapaa-aika-ja-hyvinvointi/sodankylan-tyopajat",
+   "offers": [],
+   "hours": "Mo-Th 08:00-16:00; Fr 08:00-14:00",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Sodankylän Työpaja",
+     "sourceUrl": "https://www.openstreetmap.org/way/397135649",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "workshop",
+     "sourceUrl": "https://www.openstreetmap.org/way/397135649",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4216832",
+     "sourceUrl": "https://www.openstreetmap.org/way/397135649",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.6117443",
+     "sourceUrl": "https://www.openstreetmap.org/way/397135649",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.sodankyla.fi/vapaa-aika-ja-hyvinvointi/sodankylan-tyopajat",
+     "sourceUrl": "https://www.openstreetmap.org/way/397135649",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Th 08:00-16:00; Fr 08:00-14:00",
+     "sourceUrl": "https://www.openstreetmap.org/way/397135649",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "workshop",
+   "lat": 67.4216832,
+   "lng": 26.6117443,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-way-397056695",
+   "name": "Sodankylän vanha kirkko",
+   "town": "Sodankylä",
+   "website": "https://www.sodankylanseurakunta.fi/kirkot-ja-tilat/kirkot-ja-kappelit/vanha-kirkko",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Sodankylän vanha kirkko",
+     "sourceUrl": "https://www.openstreetmap.org/way/397056695",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "place of worship",
+     "sourceUrl": "https://www.openstreetmap.org/way/397056695",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4146176",
+     "sourceUrl": "https://www.openstreetmap.org/way/397056695",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5968502",
+     "sourceUrl": "https://www.openstreetmap.org/way/397056695",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.sodankylanseurakunta.fi/kirkot-ja-tilat/kirkot-ja-kappelit/vanha-kirkko",
+     "sourceUrl": "https://www.openstreetmap.org/way/397056695",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "place of worship",
+   "lat": 67.4146176,
+   "lng": 26.5968502,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-9256295612",
+   "name": "Sodankylän vapaaseurakunta",
+   "town": "Sodankylä",
+   "website": "https://sodankyla.svk.fi/",
+   "offers": [],
+   "phone": "+358 40 7387087",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Sodankylän vapaaseurakunta",
+     "sourceUrl": "https://www.openstreetmap.org/node/9256295612",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "place of worship",
+     "sourceUrl": "https://www.openstreetmap.org/node/9256295612",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4195475",
+     "sourceUrl": "https://www.openstreetmap.org/node/9256295612",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5923966",
+     "sourceUrl": "https://www.openstreetmap.org/node/9256295612",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://sodankyla.svk.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/9256295612",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 7387087",
+     "sourceUrl": "https://www.openstreetmap.org/node/9256295612",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "place of worship",
+   "lat": 67.4195475,
+   "lng": 26.5923966,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-9156406746",
+   "name": "Studio Unik",
+   "town": "Sodankylä",
+   "website": "https://www.studiounik.fi/",
+   "offers": [],
+   "phone": "+358 40 5946942",
+   "email": "tmiessioksanen@gmail.com",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Studio Unik",
+     "sourceUrl": "https://www.openstreetmap.org/node/9156406746",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hairdresser",
+     "sourceUrl": "https://www.openstreetmap.org/node/9156406746",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4186096",
+     "sourceUrl": "https://www.openstreetmap.org/node/9156406746",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5889584",
+     "sourceUrl": "https://www.openstreetmap.org/node/9156406746",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.studiounik.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/9156406746",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 5946942",
+     "sourceUrl": "https://www.openstreetmap.org/node/9156406746",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "email",
+     "value": "tmiessioksanen@gmail.com",
+     "sourceUrl": "https://www.openstreetmap.org/node/9156406746",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "hairdresser",
+   "lat": 67.4186096,
+   "lng": 26.5889584,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-12137447245",
+   "name": "Tarvikepiste Mäntynen",
+   "town": "Sodankylä",
+   "offers": [],
+   "hours": "Mo-Fr 08:00-17:00; Sa-Su off",
+   "phone": "+358 16 612980",
+   "email": "tarvikepiste@pp.inet.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Tarvikepiste Mäntynen",
+     "sourceUrl": "https://www.openstreetmap.org/node/12137447245",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "car parts shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/12137447245",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4188409",
+     "sourceUrl": "https://www.openstreetmap.org/node/12137447245",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5914239",
+     "sourceUrl": "https://www.openstreetmap.org/node/12137447245",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 16 612980",
+     "sourceUrl": "https://www.openstreetmap.org/node/12137447245",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "email",
+     "value": "tarvikepiste@pp.inet.fi",
+     "sourceUrl": "https://www.openstreetmap.org/node/12137447245",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 08:00-17:00; Sa-Su off",
+     "sourceUrl": "https://www.openstreetmap.org/node/12137447245",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "car parts shop",
+   "lat": 67.4188409,
+   "lng": 26.5914239,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-way-396981631",
+   "name": "Tori-Kioski",
+   "town": "Sodankylä",
+   "website": "https://www.torikioski.fi/",
+   "offers": [],
+   "hours": "Mo-Fr 10:30-21:00; Sa-Su 12:00-21:00",
+   "phone": "+358 40 1844275",
+   "email": "torikioski.skyla@gmail.com",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Tori-Kioski",
+     "sourceUrl": "https://www.openstreetmap.org/way/396981631",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "fast food",
+     "sourceUrl": "https://www.openstreetmap.org/way/396981631",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4181832",
+     "sourceUrl": "https://www.openstreetmap.org/way/396981631",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5895902",
+     "sourceUrl": "https://www.openstreetmap.org/way/396981631",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.torikioski.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/way/396981631",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 1844275",
+     "sourceUrl": "https://www.openstreetmap.org/way/396981631",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "email",
+     "value": "torikioski.skyla@gmail.com",
+     "sourceUrl": "https://www.openstreetmap.org/way/396981631",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Fr 10:30-21:00; Sa-Su 12:00-21:00",
+     "sourceUrl": "https://www.openstreetmap.org/way/396981631",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "fast food",
+   "lat": 67.4181832,
+   "lng": 26.5895902,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-12791355481",
+   "name": "Tuccabaja",
+   "town": "Sodankylä",
+   "website": "https://www.tuccabaja.com/sodankyla",
+   "offers": [],
+   "phone": "+358 40 839 3895",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Tuccabaja",
+     "sourceUrl": "https://www.openstreetmap.org/node/12791355481",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hairdresser",
+     "sourceUrl": "https://www.openstreetmap.org/node/12791355481",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4174974",
+     "sourceUrl": "https://www.openstreetmap.org/node/12791355481",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5936803",
+     "sourceUrl": "https://www.openstreetmap.org/node/12791355481",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.tuccabaja.com/sodankyla",
+     "sourceUrl": "https://www.openstreetmap.org/node/12791355481",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 839 3895",
+     "sourceUrl": "https://www.openstreetmap.org/node/12791355481",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "hairdresser",
+   "lat": 67.4174974,
+   "lng": 26.5936803,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-7152028334",
+   "name": "Turkinpippuri Sodankylä",
+   "town": "Sodankylä",
+   "website": "https://sodankylanturkinpippuri.fi/",
+   "offers": [],
+   "hours": "Mo-Th 10:30-21:00; Fr-Sa 10:30-22:00; Su 11:00-21:00",
+   "phone": "+358 40 722 2910",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Turkinpippuri Sodankylä",
+     "sourceUrl": "https://www.openstreetmap.org/node/7152028334",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/7152028334",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4202918",
+     "sourceUrl": "https://www.openstreetmap.org/node/7152028334",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5906649",
+     "sourceUrl": "https://www.openstreetmap.org/node/7152028334",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://sodankylanturkinpippuri.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/7152028334",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 722 2910",
+     "sourceUrl": "https://www.openstreetmap.org/node/7152028334",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Th 10:30-21:00; Fr-Sa 10:30-22:00; Su 11:00-21:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/7152028334",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 67.4202918,
+   "lng": 26.5906649,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-way-397254683",
+   "name": "Urheilupuisto",
+   "town": "Sodankylä",
+   "website": "https://www.sodankyla.fi/kulttuuri-ja-vapaa-ajan-palvelut/Pages/Urheilupuisto.aspx",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Urheilupuisto",
+     "sourceUrl": "https://www.openstreetmap.org/way/397254683",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "park",
+     "sourceUrl": "https://www.openstreetmap.org/way/397254683",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4171081",
+     "sourceUrl": "https://www.openstreetmap.org/way/397254683",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5805257",
+     "sourceUrl": "https://www.openstreetmap.org/way/397254683",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.sodankyla.fi/kulttuuri-ja-vapaa-ajan-palvelut/Pages/Urheilupuisto.aspx",
+     "sourceUrl": "https://www.openstreetmap.org/way/397254683",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "park",
+   "lat": 67.4171081,
+   "lng": 26.5805257,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-13022672687",
+   "name": "Urheilupuiston uimaranta",
+   "town": "Sodankylä",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Urheilupuiston uimaranta",
+     "sourceUrl": "https://www.openstreetmap.org/node/13022672687",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "bathing place",
+     "sourceUrl": "https://www.openstreetmap.org/node/13022672687",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4146385",
+     "sourceUrl": "https://www.openstreetmap.org/node/13022672687",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.58078",
+     "sourceUrl": "https://www.openstreetmap.org/node/13022672687",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "bathing place",
+   "lat": 67.4146385,
+   "lng": 26.58078,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-12543503643",
+   "name": "Utukuu",
+   "town": "Sodankylä",
+   "website": "https://www.utukuu.fi/etusivu",
+   "offers": [],
+   "hours": "Mo,Tu,We,Fr 10:00-18:00; Th 12:00-20:00",
+   "phone": "+358 44 5186812",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Utukuu",
+     "sourceUrl": "https://www.openstreetmap.org/node/12543503643",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hairdresser",
+     "sourceUrl": "https://www.openstreetmap.org/node/12543503643",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4162611",
+     "sourceUrl": "https://www.openstreetmap.org/node/12543503643",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5945212",
+     "sourceUrl": "https://www.openstreetmap.org/node/12543503643",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.utukuu.fi/etusivu",
+     "sourceUrl": "https://www.openstreetmap.org/node/12543503643",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 44 5186812",
+     "sourceUrl": "https://www.openstreetmap.org/node/12543503643",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo,Tu,We,Fr 10:00-18:00; Th 12:00-20:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/12543503643",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "hairdresser",
+   "lat": 67.4162611,
+   "lng": 26.5945212,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-way-397135603",
+   "name": "Vanhainkoti Hannuksen kartano",
+   "town": "Sodankylä",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Vanhainkoti Hannuksen kartano",
+     "sourceUrl": "https://www.openstreetmap.org/way/397135603",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "social facility",
+     "sourceUrl": "https://www.openstreetmap.org/way/397135603",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4121547",
+     "sourceUrl": "https://www.openstreetmap.org/way/397135603",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.6065603",
+     "sourceUrl": "https://www.openstreetmap.org/way/397135603",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "social facility",
+   "lat": 67.4121547,
+   "lng": 26.6065603,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-7151980057",
+   "name": "Vekkuli",
+   "town": "Sodankylä",
+   "offers": [],
+   "hours": "Mo-Sa 10:00-18:00; Su 12:00-16:00",
+   "phone": "+358 40 4872080",
+   "email": "lelukauppa@hotmail.com",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Vekkuli",
+     "sourceUrl": "https://www.openstreetmap.org/node/7151980057",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "toys shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/7151980057",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4166185",
+     "sourceUrl": "https://www.openstreetmap.org/node/7151980057",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.5927972",
+     "sourceUrl": "https://www.openstreetmap.org/node/7151980057",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 4872080",
+     "sourceUrl": "https://www.openstreetmap.org/node/7151980057",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "email",
+     "value": "lelukauppa@hotmail.com",
+     "sourceUrl": "https://www.openstreetmap.org/node/7151980057",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Sa 10:00-18:00; Su 12:00-16:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/7151980057",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "toys shop",
+   "lat": 67.4166185,
+   "lng": 26.5927972,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  },
+  {
+   "id": "door-osm-node-9156406749",
+   "name": "Värisilmä",
+   "town": "Sodankylä",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Värisilmä",
+     "sourceUrl": "https://www.openstreetmap.org/node/9156406749",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "paint shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/9156406749",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "67.4157719",
+     "sourceUrl": "https://www.openstreetmap.org/node/9156406749",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "26.59509",
+     "sourceUrl": "https://www.openstreetmap.org/node/9156406749",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "paint shop",
+   "lat": 67.4157719,
+   "lng": 26.59509,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Sodankylä"
+  }
+ ]
+}

@@ -1,0 +1,849 @@
+{
+ "town": "Kilpisjärvi",
+ "centre": {
+  "lat": 69.0467,
+  "lng": 20.7922
+ },
+ "builtAt": "2026-12-04T13:01:06.486Z",
+ "doors": [
+  {
+   "id": "door-osm-way-392357481",
+   "name": "Arctic Mutteri",
+   "town": "Kilpisjärvi",
+   "website": "https://arcticpolar.net/kahvila.htm",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Arctic Mutteri",
+     "sourceUrl": "https://www.openstreetmap.org/way/392357481",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "cafe",
+     "sourceUrl": "https://www.openstreetmap.org/way/392357481",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.0187255",
+     "sourceUrl": "https://www.openstreetmap.org/way/392357481",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "20.8737417",
+     "sourceUrl": "https://www.openstreetmap.org/way/392357481",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://arcticpolar.net/kahvila.htm",
+     "sourceUrl": "https://www.openstreetmap.org/way/392357481",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "cafe",
+   "lat": 69.0187255,
+   "lng": 20.8737417,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-osm-node-12536265201",
+   "name": "Arctic Polar Holiday Village",
+   "town": "Kilpisjärvi",
+   "website": "https://arcticpolar.net/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Arctic Polar Holiday Village",
+     "sourceUrl": "https://www.openstreetmap.org/node/12536265201",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hotel",
+     "sourceUrl": "https://www.openstreetmap.org/node/12536265201",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.0186963",
+     "sourceUrl": "https://www.openstreetmap.org/node/12536265201",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "20.8738607",
+     "sourceUrl": "https://www.openstreetmap.org/node/12536265201",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://arcticpolar.net/",
+     "sourceUrl": "https://www.openstreetmap.org/node/12536265201",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "hotel",
+   "lat": 69.0186963,
+   "lng": 20.8738607,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-osm-way-392733160",
+   "name": "Haltinmaa",
+   "town": "Kilpisjärvi",
+   "website": "https://www.haltinmaa.fi/",
+   "offers": [],
+   "email": "info@haltinmaa.fi",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Haltinmaa",
+     "sourceUrl": "https://www.openstreetmap.org/way/392733160",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "guesthouse",
+     "sourceUrl": "https://www.openstreetmap.org/way/392733160",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.0152703",
+     "sourceUrl": "https://www.openstreetmap.org/way/392733160",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "20.8820526",
+     "sourceUrl": "https://www.openstreetmap.org/way/392733160",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.haltinmaa.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/way/392733160",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "email",
+     "value": "info@haltinmaa.fi",
+     "sourceUrl": "https://www.openstreetmap.org/way/392733160",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "guesthouse",
+   "lat": 69.0152703,
+   "lng": 20.8820526,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-osm-way-201931823",
+   "name": "Hotelli Kilpis",
+   "town": "Kilpisjärvi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Hotelli Kilpis",
+     "sourceUrl": "https://www.openstreetmap.org/way/201931823",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hotel",
+     "sourceUrl": "https://www.openstreetmap.org/way/201931823",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.0164293",
+     "sourceUrl": "https://www.openstreetmap.org/way/201931823",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "20.870017",
+     "sourceUrl": "https://www.openstreetmap.org/way/201931823",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "hotel",
+   "lat": 69.0164293,
+   "lng": 20.870017,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-osm-way-1213528490",
+   "name": "Kilpisjärven ecoASEMA",
+   "town": "Kilpisjärvi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kilpisjärven ecoASEMA",
+     "sourceUrl": "https://www.openstreetmap.org/way/1213528490",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "recycling",
+     "sourceUrl": "https://www.openstreetmap.org/way/1213528490",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.0392302",
+     "sourceUrl": "https://www.openstreetmap.org/way/1213528490",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "20.8151418",
+     "sourceUrl": "https://www.openstreetmap.org/way/1213528490",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "recycling",
+   "lat": 69.0392302,
+   "lng": 20.8151418,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-osm-relation-16446202",
+   "name": "Kilpisjärven Lomakeskus Tundrea",
+   "town": "Kilpisjärvi",
+   "website": "https://tundrea.com/",
+   "offers": [],
+   "phone": "+358 400 396 684",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kilpisjärven Lomakeskus Tundrea",
+     "sourceUrl": "https://www.openstreetmap.org/relation/16446202",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "campsite",
+     "sourceUrl": "https://www.openstreetmap.org/relation/16446202",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.0134077",
+     "sourceUrl": "https://www.openstreetmap.org/relation/16446202",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "20.8805976",
+     "sourceUrl": "https://www.openstreetmap.org/relation/16446202",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://tundrea.com/",
+     "sourceUrl": "https://www.openstreetmap.org/relation/16446202",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 400 396 684",
+     "sourceUrl": "https://www.openstreetmap.org/relation/16446202",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "campsite",
+   "lat": 69.0134077,
+   "lng": 20.8805976,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-osm-way-431135414",
+   "name": "Kilpisjärven paloasema",
+   "town": "Kilpisjärvi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kilpisjärven paloasema",
+     "sourceUrl": "https://www.openstreetmap.org/way/431135414",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "fire station",
+     "sourceUrl": "https://www.openstreetmap.org/way/431135414",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.0460784",
+     "sourceUrl": "https://www.openstreetmap.org/way/431135414",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "20.8023817",
+     "sourceUrl": "https://www.openstreetmap.org/way/431135414",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "fire station",
+   "lat": 69.0460784,
+   "lng": 20.8023817,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-osm-way-47521143",
+   "name": "Kilpisjärven retkeilykeskus",
+   "town": "Kilpisjärvi",
+   "website": "http://www.kilpisjarvi.info/",
+   "offers": [],
+   "hours": "Mo-Su 08:00-23:00",
+   "phone": "+358 40 778 9445",
+   "email": "retku@kilpisjarvi.info",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kilpisjärven retkeilykeskus",
+     "sourceUrl": "https://www.openstreetmap.org/way/47521143",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "hotel",
+     "sourceUrl": "https://www.openstreetmap.org/way/47521143",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.0478125",
+     "sourceUrl": "https://www.openstreetmap.org/way/47521143",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "20.7984527",
+     "sourceUrl": "https://www.openstreetmap.org/way/47521143",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "http://www.kilpisjarvi.info/",
+     "sourceUrl": "https://www.openstreetmap.org/way/47521143",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 40 778 9445",
+     "sourceUrl": "https://www.openstreetmap.org/way/47521143",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "email",
+     "value": "retku@kilpisjarvi.info",
+     "sourceUrl": "https://www.openstreetmap.org/way/47521143",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Su 08:00-23:00",
+     "sourceUrl": "https://www.openstreetmap.org/way/47521143",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "hotel",
+   "lat": 69.0478125,
+   "lng": 20.7984527,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-osm-node-465236201",
+   "name": "Kilpisjärvi - Koltalukta",
+   "town": "Kilpisjärvi",
+   "website": "https://www.mallalaiva.com/three-country-cairn/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kilpisjärvi - Koltalukta",
+     "sourceUrl": "https://www.openstreetmap.org/node/465236201",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "ferry terminal",
+     "sourceUrl": "https://www.openstreetmap.org/node/465236201",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.0472537",
+     "sourceUrl": "https://www.openstreetmap.org/node/465236201",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "20.7939348",
+     "sourceUrl": "https://www.openstreetmap.org/node/465236201",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.mallalaiva.com/three-country-cairn/",
+     "sourceUrl": "https://www.openstreetmap.org/node/465236201",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "ferry terminal",
+   "lat": 69.0472537,
+   "lng": 20.7939348,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-osm-node-11745823611",
+   "name": "Kilpissafarit",
+   "town": "Kilpisjärvi",
+   "website": "https://www.kilpissafaris.fi/",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Kilpissafarit",
+     "sourceUrl": "https://www.openstreetmap.org/node/11745823611",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "tour guide",
+     "sourceUrl": "https://www.openstreetmap.org/node/11745823611",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.0174005",
+     "sourceUrl": "https://www.openstreetmap.org/node/11745823611",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "20.8653199",
+     "sourceUrl": "https://www.openstreetmap.org/node/11745823611",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://www.kilpissafaris.fi/",
+     "sourceUrl": "https://www.openstreetmap.org/node/11745823611",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "tour guide",
+   "lat": 69.0174005,
+   "lng": 20.8653199,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-osm-node-4303928973",
+   "name": "Lake Import",
+   "town": "Kilpisjärvi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lake Import",
+     "sourceUrl": "https://www.openstreetmap.org/node/4303928973",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "tyres shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/4303928973",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.0498135",
+     "sourceUrl": "https://www.openstreetmap.org/node/4303928973",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "20.7936312",
+     "sourceUrl": "https://www.openstreetmap.org/node/4303928973",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "tyres shop",
+   "lat": 69.0498135,
+   "lng": 20.7936312,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-osm-way-170395744",
+   "name": "Lehtojensuojelualue",
+   "town": "Kilpisjärvi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Lehtojensuojelualue",
+     "sourceUrl": "https://www.openstreetmap.org/way/170395744",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "nature reserve",
+     "sourceUrl": "https://www.openstreetmap.org/way/170395744",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.0439163",
+     "sourceUrl": "https://www.openstreetmap.org/way/170395744",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "20.8373973",
+     "sourceUrl": "https://www.openstreetmap.org/way/170395744",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "nature reserve",
+   "lat": 69.0439163,
+   "lng": 20.8373973,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-osm-node-605038220",
+   "name": "lomakyla",
+   "town": "Kilpisjärvi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "lomakyla",
+     "sourceUrl": "https://www.openstreetmap.org/node/605038220",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "internet access",
+     "sourceUrl": "https://www.openstreetmap.org/node/605038220",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.0154558",
+     "sourceUrl": "https://www.openstreetmap.org/node/605038220",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "20.8763218",
+     "sourceUrl": "https://www.openstreetmap.org/node/605038220",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "internet access",
+   "lat": 69.0154558,
+   "lng": 20.8763218,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-osm-way-431079067",
+   "name": "Malla ja Saana pysäköintialue",
+   "town": "Kilpisjärvi",
+   "website": "https://nationalparks.fi/malla",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Malla ja Saana pysäköintialue",
+     "sourceUrl": "https://www.openstreetmap.org/way/431079067",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "parking",
+     "sourceUrl": "https://www.openstreetmap.org/way/431079067",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.059995",
+     "sourceUrl": "https://www.openstreetmap.org/way/431079067",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "20.7719268",
+     "sourceUrl": "https://www.openstreetmap.org/way/431079067",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "https://nationalparks.fi/malla",
+     "sourceUrl": "https://www.openstreetmap.org/way/431079067",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "parking",
+   "lat": 69.059995,
+   "lng": 20.7719268,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-osm-way-355237571",
+   "name": "Rajavartioasema",
+   "town": "Kilpisjärvi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Rajavartioasema",
+     "sourceUrl": "https://www.openstreetmap.org/way/355237571",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "government",
+     "sourceUrl": "https://www.openstreetmap.org/way/355237571",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.0503045",
+     "sourceUrl": "https://www.openstreetmap.org/way/355237571",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "20.7905115",
+     "sourceUrl": "https://www.openstreetmap.org/way/355237571",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "government",
+   "lat": 69.0503045,
+   "lng": 20.7905115,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-osm-node-2153814445",
+   "name": "Ravintola Kilpis",
+   "town": "Kilpisjärvi",
+   "website": "http://www.kilpishalli.fi/ravintolakilpis",
+   "offers": [],
+   "hours": "Mo-Th 11:00-16:00; Fr-Sa 12:00-18:00; Su 13:00-17:00",
+   "phone": "+358 45 157 2552",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ravintola Kilpis",
+     "sourceUrl": "https://www.openstreetmap.org/node/2153814445",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/2153814445",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.0168035",
+     "sourceUrl": "https://www.openstreetmap.org/node/2153814445",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "20.8758233",
+     "sourceUrl": "https://www.openstreetmap.org/node/2153814445",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "website",
+     "value": "http://www.kilpishalli.fi/ravintolakilpis",
+     "sourceUrl": "https://www.openstreetmap.org/node/2153814445",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 45 157 2552",
+     "sourceUrl": "https://www.openstreetmap.org/node/2153814445",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "hours",
+     "value": "Mo-Th 11:00-16:00; Fr-Sa 12:00-18:00; Su 13:00-17:00",
+     "sourceUrl": "https://www.openstreetmap.org/node/2153814445",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 69.0168035,
+   "lng": 20.8758233,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-osm-node-605038225",
+   "name": "Ravintola Pikku-Kultamaa ent Tuulan Kahvila",
+   "town": "Kilpisjärvi",
+   "offers": [],
+   "phone": "+358 400 396 684",
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Ravintola Pikku-Kultamaa ent Tuulan Kahvila",
+     "sourceUrl": "https://www.openstreetmap.org/node/605038225",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "restaurant",
+     "sourceUrl": "https://www.openstreetmap.org/node/605038225",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.0145076",
+     "sourceUrl": "https://www.openstreetmap.org/node/605038225",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "20.8790118",
+     "sourceUrl": "https://www.openstreetmap.org/node/605038225",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "phone",
+     "value": "+358 400 396 684",
+     "sourceUrl": "https://www.openstreetmap.org/node/605038225",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "restaurant",
+   "lat": 69.0145076,
+   "lng": 20.8790118,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  },
+  {
+   "id": "door-osm-node-5004574926",
+   "name": "Sport Butikk Kilpis",
+   "town": "Kilpisjärvi",
+   "offers": [],
+   "bookingMethod": "unknown",
+   "status": "unclaimed",
+   "facts": [
+    {
+     "about": "name",
+     "value": "Sport Butikk Kilpis",
+     "sourceUrl": "https://www.openstreetmap.org/node/5004574926",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "kind",
+     "value": "sports shop",
+     "sourceUrl": "https://www.openstreetmap.org/node/5004574926",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lat",
+     "value": "69.0164702",
+     "sourceUrl": "https://www.openstreetmap.org/node/5004574926",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    },
+    {
+     "about": "lng",
+     "value": "20.8765722",
+     "sourceUrl": "https://www.openstreetmap.org/node/5004574926",
+     "readAt": "2026-12-04T12:59:19.000Z"
+    }
+   ],
+   "kind": "sports shop",
+   "lat": 69.0164702,
+   "lng": 20.8765722,
+   "placed": "osm",
+   "source": "osm",
+   "municipality": "Enontekiö"
+  }
+ ]
+}
