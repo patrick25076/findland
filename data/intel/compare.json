@@ -1,0 +1,40 @@
+{
+ "ranAt": "2026-12-04T09:02:35.456Z",
+ "pages": 50,
+ "results": [
+  {
+   "extractor": "OpenAI gpt-6-luna, 1 page a call",
+   "pagesAsked": 50,
+   "pagesAnswered": 50,
+   "saidNotRelevant": 0,
+   "tips": 442,
+   "tipsPerPage": 8.8,
+   "copiedNineWordsInARow": "54 (12 %)",
+   "namesAPerson": 0,
+   "longerThan280": 0,
+   "topicOutsideTheList": 0,
+   "withANumber": "52 %",
+   "aboutANamedBusiness": "45 %",
+   "wallSeconds": 50,
+   "usd": 0.049,
+   "note": "sum of call times 400 s, run 8 at a time"
+  },
+  {
+   "extractor": "Keenable fetch with schema, 20 pages a call",
+   "pagesAsked": 50,
+   "pagesAnswered": 49,
+   "saidNotRelevant": 0,
+   "tips": 379,
+   "tipsPerPage": 7.7,
+   "copiedNineWordsInARow": "32 (8 %)",
+   "namesAPerson": 0,
+   "longerThan280": 0,
+   "topicOutsideTheList": 0,
+   "withANumber": "35 %",
+   "aboutANamedBusiness": "36 %",
+   "wallSeconds": 45,
+   "usd": null,
+   "note": "Keenable credits reported on the answers: 50"
+  }
+ ]
+}
