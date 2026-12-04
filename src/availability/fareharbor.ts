@@ -42,7 +42,7 @@ const OpenDays = z.object({ availabilities: z.array(z.object({ date: z.string(),
 
 export const fareharborPage = (op: Pick<FareharborOperator, "shortname">, productId: number) =>
   `https://${HOST}/embeds/book/${op.shortname}/items/${productId}/?full-items=yes`;
-const slotPage = (op: Pick<FareharborOperator, "shortname">, productId: number, slot: number) =>
+export const fareharborSlotPage = (op: Pick<FareharborOperator, "shortname">, productId: number, slot: number) =>
   `https://${HOST}/embeds/book/${op.shortname}/items/${productId}/availability/${slot}/book/?full-items=yes`;
 
 // samePage: a read that belongs to the page view just opened (one time slot: its seats, its price list, its
@@ -71,6 +71,37 @@ async function get<T>(deps: BokunDeps, what: string, path: string, schema: z.Zod
   } finally {
     console.log(`[availability] fareharbor ${what} ${Date.now() - t}ms ${outcome}`);
   }
+}
+
+/**
+ * The price for the group from what their page lists for one time: its ticket types and the price of each.
+ * Takes the two answers as their page got them (also from a browser visit). Empty when they are not in the known form.
+ */
+export function ticketPrice(detailJson: unknown, pricingJson: unknown, people: number, time: string): { pricePerPerson?: number; total?: number; priceNote?: string } {
+  const detail = SlotDetail.safeParse(detailJson);
+  const pricing = Pricing.safeParse(pricingJson);
+  if (!detail.success || !pricing.success) return {};
+  const tickets = detail.data.availability.customer_type_rates
+    .map((r) => {
+      const p = pricing.data.price_previews.customer_types.find((c) => c.customer_type_rate === r.pk);
+      const name = [r.customer_prototype?.display_name, r.customer_prototype?.note ? `(${r.customer_prototype.note})` : ""].filter(Boolean).join(" ");
+      return p && name ? { name, plain: r.customer_prototype?.display_name ?? "", euros: (p.total + (p.booking_fee ?? 0)) / 100 } : null;
+    })
+    .filter((x): x is { name: string; plain: string; euros: number } => x !== null);
+  const taxes = pricing.data.price_previews.details?.include_taxes ? ", taxes and fees included" : "";
+  // A total only for a ticket sold per person. "Private tour" or "Sled" tickets are per group or per vehicle.
+  const person = tickets.find((x) => /^(adults?|persons?|people|guests?|participants?|travell?ers?|aikuinen)\b/i.test(x.plain.trim()));
+  const list = (xs: typeof tickets) => xs.map((x) => `${x.name} €${x.euros}`).join(", ");
+  if (person) {
+    const rest = tickets.filter((x) => x !== person);
+    return {
+      pricePerPerson: person.euros,
+      total: Math.round(person.euros * people * 100) / 100,
+      priceNote: `Price for ${people} x ${person.name} at ${time}, as their page lists it${taxes}.${rest.length ? ` Other ticket types on their page: ${list(rest)}.` : ""}`,
+    };
+  }
+  if (tickets.length) return { priceNote: `Their page lists at ${time}: ${list(tickets)}${taxes}. These are not priced per person, so the total depends on the tickets you pick.` };
+  return {};
 }
 
 /** Which of these days the tour is open online. One request. Says nothing about times or seats. */
@@ -119,27 +150,7 @@ export async function readFareharbor(op: FareharborOperator, product: Product, d
       sheet && left() > ONE_REQUEST_MS
         ? await get(deps, `prices ${firstOpen.pk}`, `/api/v1/companies/${op.shortname}/total-sheets/${sheet}/pricing/availabilities/${firstOpen.pk}/`, Pricing, true).catch(() => null)
         : null;
-    if (pricing) {
-      const tickets = detail.availability.customer_type_rates
-        .map((r) => {
-          const p = pricing.price_previews.customer_types.find((c) => c.customer_type_rate === r.pk);
-          const name = [r.customer_prototype?.display_name, r.customer_prototype?.note ? `(${r.customer_prototype.note})` : ""].filter(Boolean).join(" ");
-          return p && name ? { name, plain: r.customer_prototype?.display_name ?? "", euros: (p.total + (p.booking_fee ?? 0)) / 100 } : null;
-        })
-        .filter((x): x is { name: string; plain: string; euros: number } => x !== null);
-      const taxes = pricing.price_previews.details?.include_taxes ? ", taxes and fees included" : "";
-      // A total only for a ticket sold per person. "Private tour" or "Sled" tickets are per group or per vehicle.
-      const person = tickets.find((x) => /^(adults?|persons?|people|guests?|participants?|travell?ers?|aikuinen)\b/i.test(x.plain.trim()));
-      const list = (xs: typeof tickets) => xs.map((x) => `${x.name} €${x.euros}`).join(", ");
-      if (person) {
-        pricePerPerson = person.euros;
-        total = Math.round(person.euros * people * 100) / 100;
-        const rest = tickets.filter((x) => x !== person);
-        priceNote = `Price for ${people} x ${person.name} at ${hhmm(firstOpen.start_at)}, as their page lists it${taxes}.${rest.length ? ` Other ticket types on their page: ${list(rest)}.` : ""}`;
-      } else if (tickets.length) {
-        priceNote = `Their page lists at ${hhmm(firstOpen.start_at)}: ${list(tickets)}${taxes}. These are not priced per person, so the total depends on the tickets you pick.`;
-      }
-    }
+    if (pricing) ({ pricePerPerson, total, priceNote } = ticketPrice(detail, pricing, people, hhmm(firstOpen.start_at)));
   }
   const sorted = day.availabilities
     .map((s, i) => {
@@ -152,7 +163,7 @@ export async function readFareharbor(op: FareharborOperator, product: Product, d
         time: hhmm(s.start_at),
         free: fits,
         seatsLeft: isOpen ? seats : undefined,
-        bookingUrl: fits || unsure ? slotPage(op, product.id, s.pk) : undefined,
+        bookingUrl: fits || unsure ? fareharborSlotPage(op, product.id, s.pk) : undefined,
         note: s.is_sold_out
           ? "sold out"
           : s.is_bookable_only_by_phone

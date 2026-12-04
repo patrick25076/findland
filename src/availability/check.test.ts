@@ -1,6 +1,7 @@
 // Run: pnpm dlx tsx --test src/availability/*.test.ts
 import assert from "node:assert/strict";
 import { test } from "node:test";
+import { runBrowserCheck } from "@/availability/browser-check";
 import { checkAvailability, getAvailability, type CheckDeps } from "@/availability/check";
 import { DAILY_CAP, MAX_BROWSERS, SITE_GAP_MS, freeBrowserSlot, memoryLimitStore, takeBrowserSlot, takeDailyCheck, waitForSite } from "@/availability/limits";
 import { operatorFor, pickProduct } from "@/availability/operators";
@@ -281,6 +282,37 @@ test("Johku: a day the calendar does not let you pick is not free, and the open 
   assert.equal(r.available, false);
   assert.deepEqual(r.otherFreeDates, ["2026-12-16"]);
   assert.match(r.note, /2026-12-16 open for 2/);
+});
+
+test("FareHarbor browser visit: opens the page of the open time, clicks only the close mark of a notice, and takes the total from what the page loaded", async () => {
+  const store = memoryLimitStore();
+  const jobs: { url: string; steps: unknown[]; readPosts: string[] }[] = [];
+  const pending = { status: "checking" as const, checkId: "chk_t", businessId: "door-arcticattitude-com", businessName: "Arctic Attitude", offer: { id: "748241", name: "5km Husky" }, date: "2026-12-06", people: 2, available: null, times: [], note: "" };
+  const day = (open: boolean) => Response.json({ availabilities: open ? [{ pk: 11, start_at: "2026-12-06T08:45:00", approximate_available_capacity: 6, is_bookable: true }] : [] });
+  const run = (open: boolean) =>
+    runBrowserCheck(pending, "https://findland.app", {
+      store,
+      now: () => new Date("2026-12-04T10:00:00Z"),
+      reader: { gate: async () => 0, fetch: (async () => day(open)) as typeof fetch },
+      read: async ({ job }) => {
+        jobs.push(job);
+        const captured = {
+          slot: { availability: { bookable_capacity: 6, customer_type_rates: [{ pk: 91, customer_prototype: { display_name: "Adult" } }] } },
+          prices: { price_previews: { details: { include_taxes: true }, customer_types: [{ customer_type_rate: 91, total: 18500, booking_fee: 0 }] } },
+        };
+        return { status: "done", captured, clicks: [], refused: [], blockedRequests: 0, screenshot: Buffer.from("x"), ms: 1 };
+      },
+    });
+  const r = await run(true);
+  assert.deepEqual([r.status, r.available, r.total, r.readBy], ["done", true, 370, "browser"]);
+  assert.equal(r.screenshotUrl, "https://findland.app/api/availability/shot?checkId=chk_t");
+  assert.equal(jobs[0].url, "https://fareharbor.com/embeds/book/arcticattitude/items/748241/availability/11/book/?full-items=yes");
+  assert.deepEqual(jobs[0].steps, [{ do: "click", selector: ".flash-close", why: "close a notice" }]);
+  assert.deepEqual(jobs[0].readPosts, []);
+  // Nothing open that day: no browser is started.
+  const none = await run(false);
+  assert.deepEqual([none.status, none.available, none.screenshotUrl], ["done", false, undefined]);
+  assert.equal(jobs.length, 1);
 });
 
 test("a refusal from their booking system does not start a browser", async () => {

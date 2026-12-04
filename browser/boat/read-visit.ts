@@ -7,7 +7,7 @@ import { READ_RULES, blockedAction, blockedRequest, type ReadRules } from "./rea
 // passes read-guard.ts first. The forms we fill are still only our own pages: that is driver.ts, with its own list.
 
 // The booking pages a read only visit may open. Separate from the list of forms we fill (driver.ts).
-export const READ_ONLY_HOSTS = ["widgets.bokun.io"];
+export const READ_ONLY_HOSTS = ["widgets.bokun.io", "fareharbor.com"];
 
 const REMOTE_DIR = "/home/user/read";
 
@@ -24,6 +24,8 @@ export type ReadJob = {
   capture: { name: string; pattern: string }[];
   // The only non-GET requests that may leave: the page's own calendar reads.
   readPosts: string[];
+  // Words the page shows once it has drawn what we came to read. The browser waits for them, up to 8 seconds.
+  waitForText?: string;
 };
 
 const RemoteResult = z.object({
@@ -61,7 +63,7 @@ ${REMOTE_MAIN}`;
 }
 
 const REMOTE_MAIN = String.raw`
-const { url, steps, capture, rules, hosts, shotPath } = JSON.parse(readFileSync(0, "utf8"));
+const { url, steps, capture, rules, hosts, shotPath, waitForText } = JSON.parse(readFileSync(0, "utf8"));
 const out = { status: "error", captured: {}, clicks: [], refused: [], blockedRequests: 0, screenshot: false };
 const finish = (extra) => console.log(JSON.stringify({ ...out, ...extra }));
 const hostOf = (u) => { try { return new URL(u).hostname; } catch { return ""; } };
@@ -103,6 +105,7 @@ try {
     }
   });
   await page.goto(url, { waitUntil: "networkidle", timeout: 20000 }).catch(() => {});
+  if (waitForText) await page.getByText(waitForText).first().waitFor({ state: "visible", timeout: 8000 }).catch(() => {});
 
   let stop = null;
   if (!hosts.includes(hostOf(page.url()))) stop = "their page sent the browser somewhere else";
@@ -197,7 +200,7 @@ export async function readPageOnBoat(input: ReadInput): Promise<ReadVisit> {
     if (liveUrl) onLive?.(liveUrl);
     const shotPath = `${REMOTE_DIR}/shot.jpg`;
     const run = await machines.run(machineId, `cd ${REMOTE_DIR} && node remote-read.mjs`, {
-      stdin: JSON.stringify({ url: job.url, steps: job.steps, capture: job.capture, rules, hosts: READ_ONLY_HOSTS, shotPath }),
+      stdin: JSON.stringify({ url: job.url, steps: job.steps, capture: job.capture, rules, hosts: READ_ONLY_HOSTS, shotPath, waitForText: job.waitForText }),
       timeoutSeconds: 50,
     });
     const lastLine = run.stdout.trim().split("\n").pop() ?? "";

@@ -1,8 +1,9 @@
 import { readPageOnBoat, type ReadJob, type ReadVisit } from "../../browser/boat/read-visit";
 import type { Availability } from "@/contracts/availability";
-import { summarizeBokunRaw } from "@/availability/bokun";
+import { summarizeBokunRaw, type BokunDeps } from "@/availability/bokun";
+import { readFareharbor, ticketPrice } from "@/availability/fareharbor";
 import { freeBrowserSlot, takeBrowserSlot, waitForSite, type LimitStore } from "@/availability/limits";
-import { operatorFor, type BokunOperator as Operator, type Product } from "@/availability/operators";
+import { operatorFor, type BokunOperator as Operator, type FareharborOperator, type Product } from "@/availability/operators";
 
 // The browser path: a cloud browser opens the operator's own booking page, picks the date and the number of
 // people, and stops. What it brings back is what the page itself loaded, plus a screenshot.
@@ -48,6 +49,8 @@ export type BrowserDeps = {
   store: LimitStore;
   read: typeof readPageOnBoat;
   now(): Date;
+  /** For FareHarbor: finds the time to open before the browser starts. Default: the app's own reader. */
+  reader?: BokunDeps;
 };
 
 export const keepShot = (store: LimitStore, checkId: string, data: Buffer) =>
@@ -79,6 +82,7 @@ export async function runBrowserCheck(pending: Availability, appUrl: string, dep
   const started = deps.now().getTime();
   const checkId = pending.checkId!;
   const found = operatorFor(pending.businessId);
+  if (found?.system === "fareharbor") return fareharborVisit(pending, appUrl, deps, found);
   const op = found?.system === "bokun" ? found : null;
   const product = op?.products.find((p) => String(p.id) === pending.offer?.id);
   const plain = op && product ? `https://widgets.bokun.io/online-sales/${op.channel}/experience/${product.id}` : pending.bookingUrl;
@@ -150,6 +154,93 @@ export async function runBrowserCheck(pending: Availability, appUrl: string, dep
       nextStep: read.available
         ? "Give the traveller the times, the price and bookingUrl. Seats are not held: say when it was read."
         : "Offer another date from otherFreeDates, or another business.",
+    };
+    await setLatest(deps.store, { ...latest, status: "done", note: out.note, screenshot: kept });
+    return out;
+  } finally {
+    await freeBrowserSlot(deps.store, slot);
+  }
+}
+
+/**
+ * FareHarbor: the browser opens the operator's own page for one time of the asked day, the address our link
+ * gives a traveller, and clicks nothing but the close mark of a notice. The page shows the date, the time and
+ * the price of each ticket type. Which time to open comes from the same read the fast path makes.
+ */
+async function fareharborVisit(pending: Availability, appUrl: string, deps: BrowserDeps, op: FareharborOperator): Promise<Availability> {
+  const started = deps.now().getTime();
+  const checkId = pending.checkId!;
+  const { date, people } = pending;
+  const product = op.products.find((p) => String(p.id) === pending.offer?.id);
+  const seconds = () => (deps.now().getTime() - started) / 1000;
+  const failed = (why: string): Availability => ({
+    ...pending,
+    status: "could_not_read",
+    available: null,
+    readAt: deps.now().toISOString(),
+    seconds: seconds(),
+    note: `We could not read ${pending.businessName}'s booking page (${why}), so we do not know if ${date} is free. Check on their own page.`,
+    nextStep: "Tell the traveller we do not know, and give bookingUrl.",
+  });
+  if (!product) return failed("we do not know this tour");
+  const reader = deps.reader ?? { fetch, gate: (site: string) => waitForSite(deps.store, site) };
+  const fast = await readFareharbor(op, product, date, people, reader, { price: false }).catch(() => null);
+  if (!fast) return failed("their booking system did not answer");
+  const base: Availability = {
+    ...pending,
+    status: "done",
+    offer: fast.offer,
+    available: fast.available,
+    times: fast.times,
+    bookingUrl: fast.bookingUrl,
+    bookingUrlOpens: fast.bookingUrlOpens ?? `${pending.businessName}'s own booking page for this tour. Nothing is filled in.`,
+    sourceUrl: fast.sourceUrl,
+    readAt: deps.now().toISOString(),
+    readBy: "booking system address",
+    fromCache: false,
+    seconds: seconds(),
+    note: fast.note,
+    nextStep: fast.available ? "Give the traveller the times, the price and bookingUrl. Seats are not held: say when it was read." : "Offer another date, or another business.",
+  };
+  const open = fast.times.find((t) => t.bookingUrl);
+  const slotPk = open?.bookingUrl?.match(/\/availability\/(-?\d+)\/book\//)?.[1];
+  // Nothing open that day: there is no page for a time to show.
+  if (!open?.bookingUrl || !slotPk) return base;
+
+  const slot = await takeBrowserSlot(deps.store);
+  if (slot === null) return { ...base, note: `${base.note} All 4 of our browsers were busy, so there is no screenshot.` };
+  const latest: LatestCheck = { checkId, businessName: pending.businessName, offer: pending.offer?.name, date, people, status: "checking", startedAt: deps.now().toISOString() };
+  try {
+    await waitForSite(deps.store, "fareharbor.com");
+    await setLatest(deps.store, latest);
+    const job: ReadJob = {
+      url: open.bookingUrl,
+      readPosts: [],
+      capture: [
+        { name: "slot", pattern: `/items/${product.id}/availabilities/${slotPk}/(\\?|$)` },
+        { name: "prices", pattern: `/total-sheets/\\d+/pricing/availabilities/${slotPk}/` },
+      ],
+      // Their page shows a notice when its background messages are stopped, as ours are. Closing it types nothing.
+      steps: [{ do: "click", selector: ".flash-close", why: "close a notice" }],
+      // The tour's name, as far as its first mark: the page has drawn the time and its tickets by then.
+      waitForText: product.title.split(/[^\p{L}\p{N} ]/u)[0].trim().slice(0, 40),
+    };
+    const visit = await deps.read({ id: checkId, job, onLive: (liveUrl) => void setLatest(deps.store, { ...latest, liveUrl }) });
+    console.log(`[availability] browser ${checkId} ${visit.ms}ms ${visit.status}${visit.reason ? ` ${visit.reason}` : ""} clicks=${visit.clicks.length} refused=${visit.refused.length} blocked=${visit.blockedRequests}`);
+    const kept = visit.screenshot ? await keepShot(deps.store, checkId, visit.screenshot) : false;
+    const screenshotUrl = kept ? `${appUrl}/api/availability/shot?checkId=${checkId}` : undefined;
+    const price = visit.status === "done" ? ticketPrice(visit.captured.slot, visit.captured.prices, people, open.time) : {};
+    const out: Availability = {
+      ...base,
+      ...price,
+      currency: price.priceNote ? "EUR" : undefined,
+      priceNote: price.priceNote ?? "Their page shows the price after you pick the tickets.",
+      sourceUrl: open.bookingUrl,
+      readAt: deps.now().toISOString(),
+      readBy: visit.status === "done" ? "browser" : "booking system address",
+      screenshotUrl,
+      seconds: seconds(),
+      note: visit.status === "done" ? base.note : `${base.note} The browser could not open their page (${visit.reason ?? "it did not load"}), so there is no screenshot.`,
     };
     await setLatest(deps.store, { ...latest, status: "done", note: out.note, screenshot: kept });
     return out;

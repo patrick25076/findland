@@ -132,8 +132,8 @@ export async function checkAvailability(input: z.infer<typeof CheckInput>, deps:
 
   // The browser path: asked for, or the fallback when the fast read fails. Answers "checking" at once.
   const viaBrowser = async (): Promise<Availability | null> => {
-    // The browser knows the clicks for Bokun pages only.
-    if (!deps.startBrowser || op.system !== "bokun") return null;
+    // The browser knows Bokun's calendar page and FareHarbor's page for one time.
+    if (!deps.startBrowser || op.system === "johku") return null;
     const pending: Availability = {
       ...common,
       status: "checking",
@@ -217,7 +217,8 @@ export async function checkAvailability(input: z.infer<typeof CheckInput>, deps:
     // A browser is the fallback only when their system was slow or answered in a new form. When it refuses us
     // (an error status such as 403 or 429) we stop: a browser would be a way round their no.
     const refused = e instanceof Error && /answered \d{3}/.test(e.message);
-    const pending = input.useBrowser || refused ? null : await viaBrowser();
+    // FareHarbor's page asks the same addresses we do, so a browser is no help when they do not answer.
+    const pending = input.useBrowser || refused || op.system !== "bokun" ? null : await viaBrowser();
     if (pending) return pending;
     const out: Availability = {
       ...common,
