@@ -3,6 +3,15 @@
 Working rules for coding agents in this repo (Claude Code, Codex, Cursor and others). The full rules are in
 `CLAUDE.md`. Read it and follow it exactly. This file is the short version and the map.
 
+## Pages people see: read these two first
+
+| If you build | Read | What it gives you |
+|---|---|---|
+| Any page or text a visitor sees | `docs/brand/BRAND-GUIDE.md` | The name (FindLand), wordmark files, colour and type tokens, cards, buttons, voice, do and do not |
+| A search page (one page per traveller question) | `docs/SEO-PAGES.md` | Where pages go (`src/app/rovaniemi/<topic>/`), where facts come from, what is not allowed, the check to run before a ship |
+
+Check a search page before you ship it: `node scripts/seo/check-page.mjs /rovaniemi/<topic>`.
+
 ## Where things are
 
 | Folder | What is in it |

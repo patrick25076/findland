@@ -8,6 +8,15 @@ Four people build here, each running several agents. These rules keep everyone f
 `DEMO.md` lists the 5 to 7 steps a judge sees in 90 seconds. Work that is not on that path does not get built.
 If a task is off the path, say so in one line and stop.
 
+## Pages people see: read these two first
+
+| If you build | Read | What it gives you |
+|---|---|---|
+| Any page or text a visitor sees | `docs/brand/BRAND-GUIDE.md` | The name (FindLand), wordmark files, colour and type tokens, cards, buttons, voice, do and do not |
+| A search page (one page per traveller question) | `docs/SEO-PAGES.md` | Where pages go (`src/app/rovaniemi/<topic>/`), where facts come from, what is not allowed, the check to run before a ship |
+
+Check a search page before you ship it: `node scripts/seo/check-page.mjs /rovaniemi/<topic>`.
+
 ## How work is split
 
 - Humans plan and hand out tasks. Today most agents here are Patrick's: the task file, not the person, decides which folders you may touch. One file per task in `tasks/` (see `tasks/README.md`). Take only a task your
