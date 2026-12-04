@@ -17,8 +17,9 @@ for (const url of urls) {
     const re = new RegExp(want.source, "gi");
     let m;
     while ((m = re.exec(text)) && hits.length < Number(process.env.PEEK_N ?? 3)) {
-      hits.push(text.slice(Math.max(0, m.index - 90), m.index + 130));
-      re.lastIndex = m.index + 130;
+      const [b, a] = [Number(process.env.PEEK_BEFORE ?? 90), Number(process.env.PEEK_AFTER ?? 130)];
+      hits.push(text.slice(Math.max(0, m.index - b), m.index + a));
+      re.lastIndex = m.index + a;
     }
     for (const h of hits) console.log("   | " + h);
   }

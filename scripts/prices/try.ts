@@ -3,7 +3,8 @@
 import { allPriceOffers, priceOutlook } from "@/prices/outlook";
 
 async function main() {
-  const asks = [
+  const typed = process.argv.slice(2).map((q) => ({ query: q }));
+  const asks = typed.length ? typed : [
     ...allPriceOffers().map((o) => ({ query: `${o.business} ${o.product}` })),
     { query: "husky safari", date: "2026-12-24" },
     { query: "ice swimming" },

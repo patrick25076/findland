@@ -1,17 +1,17 @@
 {
  "town": "Rovaniemi",
- "builtAt": "2026-12-04T08:10:07.700Z",
+ "builtAt": "2026-12-04T08:25:20.471Z",
  "how": "Price per adult of one named product on the operator's own page: every monthly copy kept by Keenable Time Machine since November 2024, plus the page read live on the build day. A number counts only when the product name is on the copy and the price line matches.",
  "keenableCalls": {
-  "versions": 314,
-  "copiesRead": 106,
-  "liveReads": 19
+  "versions": 432,
+  "copiesRead": 457,
+  "liveReads": 77
  },
  "counts": {
-  "offers": 9,
-  "offersWith4OrMore": 9,
-  "pricesKept": 64,
-  "readsDropped": 0
+  "offers": 47,
+  "offersWith4OrMore": 27,
+  "pricesKept": 203,
+  "readsDropped": 38
  },
  "offers": [
   {
@@ -576,6 +576,95 @@
    "dropped": []
   },
   {
+   "id": "arcticroadtrips-aurora-tour",
+   "doorId": "door-arcticroadtrips-com",
+   "website": "arcticroadtrips.com",
+   "business": "Arctic Road Trips",
+   "product": "One night Aurora Tour from Rovaniemi",
+   "kind": "northern lights",
+   "sourceUrl": "https://arcticroadtrips.com/aurora-trips/aurora-hunting-tour-rovaniemi/",
+   "priceMeans": "per person, November to early April outside the Christmas and New Year period, paid in full only when the northern lights are seen",
+   "copiesKept": 7,
+   "points": [
+    {
+     "date": "2025-01-21",
+     "price": 200,
+     "currency": "EUR",
+     "sourceUrl": "https://arcticroadtrips.com/aurora-trips/aurora-hunting-tour-rovaniemi/",
+     "snapshotAt": "2025-01-21T05:04:13Z",
+     "evidence": "25** The costs of the Aurora Expedition is 200 Euros per person for the whole season (end of August until early April) excep",
+     "peakPrice": 220,
+     "peakEvidence": "22. of December to 6. of January the price is 220 Euros per person. You pay"
+    },
+    {
+     "date": "2025-03-18",
+     "price": 200,
+     "currency": "EUR",
+     "sourceUrl": "https://arcticroadtrips.com/aurora-trips/aurora-hunting-tour-rovaniemi/",
+     "snapshotAt": "2025-03-18T00:43:25Z",
+     "evidence": "25** The costs of the Aurora Expedition is 200 Euros per person for the whole season (end of August until early April) excep",
+     "peakPrice": 220,
+     "peakEvidence": "22. of December to 6. of January the price is 220 Euros per person. You pay"
+    },
+    {
+     "date": "2025-07-15",
+     "price": 210,
+     "currency": "EUR",
+     "sourceUrl": "https://arcticroadtrips.com/aurora-trips/aurora-hunting-tour-rovaniemi/",
+     "snapshotAt": "2025-07-15T06:53:17Z",
+     "evidence": "s per person for September and October. From November to the end of the season (early April) the price is 210 euros per person. For Christmas and New Years Holiday (2",
+     "peakPrice": 250,
+     "peakEvidence": "22nd of December – 06th of January) the price is 250 Euros per person. All pri"
+    },
+    {
+     "date": "2025-10-10",
+     "price": 210,
+     "currency": "EUR",
+     "sourceUrl": "https://arcticroadtrips.com/aurora-trips/aurora-hunting-tour-rovaniemi/",
+     "snapshotAt": "2025-10-10T09:02:00Z",
+     "evidence": "s per person for September and October. From November to the end of the season (early April) the price is 210 euros per person. For Christmas and New Years Holiday (2",
+     "peakPrice": 250,
+     "peakEvidence": "22nd of December – 06th of January) the price is 250 Euros per person. All pri"
+    },
+    {
+     "date": "2026-02-08",
+     "price": 200,
+     "currency": "EUR",
+     "sourceUrl": "https://arcticroadtrips.com/aurora-trips/aurora-hunting-tour-rovaniemi/",
+     "snapshotAt": "2026-02-08T11:03:05Z",
+     "evidence": "🙂 Pricing The cost of the Aurora Tour is 200 euros per person from September to the end of the season (early April). For Christmas and New Ye",
+     "peakPrice": 250,
+     "peakEvidence": "22nd of December – 06th of January) the price is 250 Euros per person. All pri"
+    },
+    {
+     "date": "2026-05-19",
+     "price": 200,
+     "currency": "EUR",
+     "sourceUrl": "https://arcticroadtrips.com/aurora-trips/aurora-hunting-tour-rovaniemi/",
+     "snapshotAt": "2026-05-19T22:39:35Z",
+     "evidence": "s per person for September and October. From November until the end of the season (early April) the price is 200 Euros per person. All prices include 25,5 % VAT We want"
+    },
+    {
+     "date": "2026-12-03",
+     "price": 200,
+     "currency": "EUR",
+     "sourceUrl": "https://arcticroadtrips.com/aurora-trips/aurora-hunting-tour-rovaniemi/",
+     "snapshotAt": "2026-12-03T04:06:45Z",
+     "evidence": "s per person for September and October. From November until the end of the season (early April) the price is 200 Euros per person. All prices include 25,5 % VAT We want"
+    },
+    {
+     "date": "2026-12-04",
+     "price": 200,
+     "currency": "EUR",
+     "sourceUrl": "https://arcticroadtrips.com/aurora-trips/aurora-hunting-tour-rovaniemi/",
+     "snapshotAt": "2026-12-04T08:07:10.596Z",
+     "live": true,
+     "evidence": "per person for September and October. - From November until the end of the season (early April) the price is 200 Euros per person. - All prices include 25,5 % VAT **We w"
+    }
+   ],
+   "dropped": []
+  },
+  {
    "id": "huskypark-thrilling-day",
    "doorId": "door-huskypark-fi",
    "website": "huskypark.fi",
@@ -747,6 +836,1774 @@
     }
    ],
    "dropped": []
+  },
+  {
+   "id": "bearhill-northern-exposure",
+   "doorId": "door-osm-node-9191949212",
+   "website": "bearhillhusky.com",
+   "business": "Bearhill Husky",
+   "product": "Northern Exposure (1.5 hour self-driven husky tour for adults)",
+   "kind": "husky",
+   "sourceUrl": "https://bearhillhusky.com/winter-tours/northern-exposure",
+   "priceMeans": "per adult",
+   "copiesKept": 5,
+   "points": [
+    {
+     "date": "2025-02-14",
+     "price": 222,
+     "currency": "EUR",
+     "sourceUrl": "https://bearhillhusky.com/winter-tours/northern-exposure",
+     "snapshotAt": "2025-02-14T14:16:01Z",
+     "evidence": "ion **Available 02.12.2024 – 30.03.2025 Price: starting from 222,00€ / adult ** Expose yourself to the northern elem",
+     "season": "02.12.2024 – 30.03.2025"
+    },
+    {
+     "date": "2025-05-14",
+     "price": 259,
+     "currency": "EUR",
+     "sourceUrl": "https://bearhillhusky.com/winter-tours/northern-exposure",
+     "snapshotAt": "2025-05-14T14:13:13Z",
+     "evidence": "ion **Available 01.12.2025 – 04.04.2026 Price: starting from 259,00€ / adult ** Expose yourself to the northern elem",
+     "season": "01.12.2025 – 04.04.2026"
+    },
+    {
+     "date": "2025-09-13",
+     "price": 259,
+     "currency": "EUR",
+     "sourceUrl": "https://bearhillhusky.com/winter-tours/northern-exposure",
+     "snapshotAt": "2025-09-13T16:47:38Z",
+     "evidence": "ion **Available 01.12.2025 – 04.04.2026 Price: starting from 259,00€ / adult ** Expose yourself to the northern elem",
+     "season": "01.12.2025 – 04.04.2026"
+    },
+    {
+     "date": "2025-12-05",
+     "price": 259,
+     "currency": "EUR",
+     "sourceUrl": "https://bearhillhusky.com/winter-tours/northern-exposure",
+     "snapshotAt": "2025-12-05T02:13:15Z",
+     "evidence": "ion **Available 01.12.2025 – 04.04.2026 Price: starting from 259,00€ / adult ** Expose yourself to the northern elem",
+     "season": "01.12.2025 – 04.04.2026"
+    }
+   ],
+   "dropped": [
+    {
+     "snapshotAt": "2026-05-19T13:59:20Z",
+     "reason": "the product name is not on this copy"
+    },
+    {
+     "snapshotAt": "2026-12-04T08:20:19.039Z",
+     "live": true,
+     "reason": "the product name is not on this copy"
+    }
+   ]
+  },
+  {
+   "id": "bearhill-taiga-husky-tour",
+   "doorId": "door-osm-node-9191949212",
+   "website": "bearhillhusky.com",
+   "business": "Bearhill Husky",
+   "product": "Taiga Husky Tour (6.5 hour wilderness husky tour)",
+   "kind": "husky",
+   "sourceUrl": "https://bearhillhusky.com/winter-tours/taiga-husky-tour",
+   "priceMeans": "per adult",
+   "copiesKept": 6,
+   "points": [
+    {
+     "date": "2025-03-24",
+     "price": 339,
+     "currency": "EUR",
+     "sourceUrl": "https://bearhillhusky.com/winter-tours/taiga-husky-tour",
+     "snapshotAt": "2025-03-24T23:41:07Z",
+     "evidence": "ription **Available 08.01. – 30.03.2025 Price: starting from 339,00€ / adult ** The perfect way to experience the ma",
+     "season": "08.01. – 30.03.2025"
+    },
+    {
+     "date": "2025-06-14",
+     "price": 369,
+     "currency": "EUR",
+     "sourceUrl": "https://bearhillhusky.com/winter-tours/taiga-husky-tour",
+     "snapshotAt": "2025-06-14T05:20:08Z",
+     "evidence": "ription **Available 13.01. – 04.04.2026 Price: starting from 369,00€ / adult ** The perfect way to experience the ma",
+     "season": "13.01. – 04.04.2026"
+    },
+    {
+     "date": "2025-09-13",
+     "price": 369,
+     "currency": "EUR",
+     "sourceUrl": "https://bearhillhusky.com/winter-tours/taiga-husky-tour",
+     "snapshotAt": "2025-09-13T17:37:23Z",
+     "evidence": "ription **Available 13.01. – 04.04.2026 Price: starting from 369,00€ / adult ** The perfect way to experience the ma",
+     "season": "13.01. – 04.04.2026"
+    },
+    {
+     "date": "2025-12-05",
+     "price": 369,
+     "currency": "EUR",
+     "sourceUrl": "https://bearhillhusky.com/winter-tours/taiga-husky-tour",
+     "snapshotAt": "2025-12-05T03:05:08Z",
+     "evidence": "ription **Available 13.01. – 04.04.2026 Price: starting from 369,00€ / adult ** The perfect way to experience the ma",
+     "season": "13.01. – 04.04.2026"
+    },
+    {
+     "date": "2026-03-13",
+     "price": 369,
+     "currency": "EUR",
+     "sourceUrl": "https://bearhillhusky.com/winter-tours/taiga-husky-tour",
+     "snapshotAt": "2026-03-13T08:47:17Z",
+     "evidence": "ription **Available 13.01. – 04.04.2026 Price: starting from 369,00€ / adult ** The perfect way to experience the ma",
+     "season": "13.01. – 04.04.2026"
+    }
+   ],
+   "dropped": [
+    {
+     "snapshotAt": "2026-05-17T02:31:34Z",
+     "reason": "the product name is not on this copy"
+    },
+    {
+     "snapshotAt": "2026-12-04T08:20:08.031Z",
+     "live": true,
+     "reason": "the product name is not on this copy"
+    }
+   ]
+  },
+  {
+   "id": "bearhill-campfire-tour",
+   "doorId": "door-osm-node-9191949212",
+   "website": "bearhillhusky.com",
+   "business": "Bearhill Husky",
+   "product": "Campfire Tour (15 km musher-driven husky ride with campfire coffee)",
+   "kind": "husky",
+   "sourceUrl": "https://bearhillhusky.com/winter-tours/coffee-tour",
+   "priceMeans": "per adult",
+   "copiesKept": 2,
+   "points": [
+    {
+     "date": "2026-06-01",
+     "price": 206,
+     "currency": "EUR",
+     "sourceUrl": "https://bearhillhusky.com/winter-tours/coffee-tour",
+     "snapshotAt": "2026-06-01T16:10:18Z",
+     "evidence": "tion **Available 11.01. – 04.04.2027 ** Price: 206,00€ / adult (12+), 124,00€ / child (7-11) Drive out",
+     "season": "11.01. – 04.04.2027"
+    },
+    {
+     "date": "2026-12-04",
+     "price": 206,
+     "currency": "EUR",
+     "sourceUrl": "https://bearhillhusky.com/winter-tours/coffee-tour",
+     "snapshotAt": "2026-12-04T02:15:52Z",
+     "evidence": "tion **Available 11.01. – 04.04.2027 ** Price: 206,00€ / adult (12+), 124,00€ / child (7-11) Drive out",
+     "season": "11.01. – 04.04.2027"
+    },
+    {
+     "date": "2026-12-04",
+     "price": 206,
+     "currency": "EUR",
+     "sourceUrl": "https://bearhillhusky.com/winter-tours/coffee-tour",
+     "snapshotAt": "2026-12-04T08:22:42.093Z",
+     "live": true,
+     "evidence": "ion **Available 11.01. – 04.04.2027** **Price: 206,00€ / adult (12+), 124,00€ / child (7-11)** Drive o",
+     "season": "11.01. – 04.04.2027"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "id": "santapark-ticket",
+   "website": "santapark.fi",
+   "business": "SantaPark",
+   "product": "SantaPark entry ticket",
+   "kind": "santa and snow",
+   "sourceUrl": "https://santapark.fi",
+   "priceMeans": "per adult, starting from",
+   "copiesKept": 10,
+   "points": [
+    {
+     "date": "2024-12-11",
+     "price": 39,
+     "currency": "EUR",
+     "sourceUrl": "https://santapark.fi",
+     "snapshotAt": "2024-12-11T02:12:33Z",
+     "evidence": "is December – check them out! More info Tickets Starting from 39 € / adult 33 € / child 3-12 years old Buy tickets"
+    },
+    {
+     "date": "2025-01-14",
+     "price": 39,
+     "currency": "EUR",
+     "sourceUrl": "https://santapark.fi",
+     "snapshotAt": "2025-01-14T11:49:45Z",
+     "evidence": "y 11.01.2025 from 10:00-17:00 More info Tickets Starting from 39 € / adult 33 € / child 3-12 years old Buy tickets"
+    }
+   ],
+   "dropped": [
+    {
+     "snapshotAt": "2026-05-31T00:24:07Z",
+     "reason": "no price per adult for this product on this copy"
+    },
+    {
+     "snapshotAt": "2026-06-29T20:15:08Z",
+     "reason": "no price per adult for this product on this copy"
+    },
+    {
+     "snapshotAt": "2026-07-30T05:10:09Z",
+     "reason": "no price per adult for this product on this copy"
+    },
+    {
+     "snapshotAt": "2026-08-30T10:31:10Z",
+     "reason": "no price per adult for this product on this copy"
+    },
+    {
+     "snapshotAt": "2026-09-30T11:54:51Z",
+     "reason": "no price per adult for this product on this copy"
+    },
+    {
+     "snapshotAt": "2026-10-30T12:50:53Z",
+     "reason": "no price per adult for this product on this copy"
+    },
+    {
+     "snapshotAt": "2026-11-30T20:41:52Z",
+     "reason": "no price per adult for this product on this copy"
+    },
+    {
+     "snapshotAt": "2026-12-03T14:25:55Z",
+     "reason": "no price per adult for this product on this copy"
+    },
+    {
+     "snapshotAt": "2026-12-04T08:19:07.719Z",
+     "live": true,
+     "reason": "no price per adult for this product on this copy"
+    }
+   ]
+  },
+  {
+   "id": "snowmanworld-ticket",
+   "website": "snowmanworld.fi",
+   "business": "Snowman World",
+   "product": "Snowman World entry ticket (Santa Claus Village)",
+   "kind": "santa and snow",
+   "sourceUrl": "https://snowmanworld.fi",
+   "priceMeans": "per person",
+   "copiesKept": 7,
+   "points": [
+    {
+     "date": "2026-05-31",
+     "price": 35,
+     "currency": "EUR",
+     "sourceUrl": "https://snowmanworld.fi",
+     "snapshotAt": "2026-05-31T02:48:20Z",
+     "evidence": "d friends – snow much fun for everyone! Tickets 35 € / person Kids under 2 years free of charge. Tick"
+    },
+    {
+     "date": "2026-06-30",
+     "price": 35,
+     "currency": "EUR",
+     "sourceUrl": "https://snowmanworld.fi",
+     "snapshotAt": "2026-06-30T20:20:22Z",
+     "evidence": "d friends – snow much fun for everyone! Tickets 35 € / person Kids under 2 years free of charge. Tick"
+    },
+    {
+     "date": "2026-07-30",
+     "price": 35,
+     "currency": "EUR",
+     "sourceUrl": "https://snowmanworld.fi",
+     "snapshotAt": "2026-07-30T07:39:22Z",
+     "evidence": "d friends – snow much fun for everyone! Tickets 35 € / person Kids under 2 years free of charge. Tick"
+    },
+    {
+     "date": "2026-08-29",
+     "price": 35,
+     "currency": "EUR",
+     "sourceUrl": "https://snowmanworld.fi",
+     "snapshotAt": "2026-08-29T12:31:23Z",
+     "evidence": "d friends – snow much fun for everyone! Tickets 35 € / person Kids under 2 years free of charge. Tick"
+    },
+    {
+     "date": "2026-09-29",
+     "price": 35,
+     "currency": "EUR",
+     "sourceUrl": "https://snowmanworld.fi",
+     "snapshotAt": "2026-09-29T10:27:39Z",
+     "evidence": "d friends – snow much fun for everyone! Tickets 35 € / person Kids under 2 years free of charge. Tick"
+    },
+    {
+     "date": "2026-10-30",
+     "price": 35,
+     "currency": "EUR",
+     "sourceUrl": "https://snowmanworld.fi",
+     "snapshotAt": "2026-10-30T06:16:37Z",
+     "evidence": "d friends – snow much fun for everyone! Tickets 35 € / person Kids under 2 years free of charge. Tick"
+    },
+    {
+     "date": "2026-11-30",
+     "price": 35,
+     "currency": "EUR",
+     "sourceUrl": "https://snowmanworld.fi",
+     "snapshotAt": "2026-11-30T08:19:38Z",
+     "evidence": "lso open daily 12:00–18:00. Come on in! Tickets 35 € / person Kids under 2 years free of charge. Tick"
+    },
+    {
+     "date": "2026-12-04",
+     "price": 35,
+     "currency": "EUR",
+     "sourceUrl": "https://snowmanworld.fi",
+     "snapshotAt": "2026-12-04T08:17:05.828Z",
+     "live": true,
+     "evidence": "snow much fun for everyone! --- --- ## Tickets 35 € / person Kids under 2 years free of charge. Tick"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "id": "arcticsnowhotel-day-visit",
+   "doorId": "door-arcticsnowhotel-fi",
+   "website": "arcticsnowhotel.fi",
+   "business": "Arctic SnowHotel & Glass Igloos",
+   "product": "Arctic SnowHotel day visit (snow and ice art)",
+   "kind": "santa and snow",
+   "sourceUrl": "https://arcticsnowhotel.fi",
+   "priceMeans": "per adult (13 years and above)",
+   "copiesKept": 9,
+   "points": [
+    {
+     "date": "2026-02-26",
+     "price": 35,
+     "currency": "EUR",
+     "sourceUrl": "https://arcticsnowhotel.fi",
+     "snapshotAt": "2026-02-26T06:28:45Z",
+     "evidence": "alle seikkailulle uskomattoman lumi- ja jäätaiteen maailmaan. 35 € / aikuiset (yli 13-vuotiaat) 17 € / lapset (2–12-v"
+    },
+    {
+     "date": "2026-05-29",
+     "price": 35,
+     "currency": "EUR",
+     "sourceUrl": "https://arcticsnowhotel.fi",
+     "snapshotAt": "2026-05-29T15:40:33Z",
+     "evidence": "alle seikkailulle uskomattoman lumi- ja jäätaiteen maailmaan. 35 € / aikuiset (yli 13-vuotiaat) 17 € / lapset (2–12-v"
+    },
+    {
+     "date": "2026-06-29",
+     "price": 35,
+     "currency": "EUR",
+     "sourceUrl": "https://arcticsnowhotel.fi",
+     "snapshotAt": "2026-06-29T07:19:33Z",
+     "evidence": "alle seikkailulle uskomattoman lumi- ja jäätaiteen maailmaan. 35 € / aikuiset (yli 13-vuotiaat) 17 € / lapset (2–12-v"
+    },
+    {
+     "date": "2026-07-30",
+     "price": 35,
+     "currency": "EUR",
+     "sourceUrl": "https://arcticsnowhotel.fi",
+     "snapshotAt": "2026-07-30T06:44:35Z",
+     "evidence": "alle seikkailulle uskomattoman lumi- ja jäätaiteen maailmaan. 35 € / aikuiset (yli 13-vuotiaat) 17 € / lapset (2–12-v"
+    },
+    {
+     "date": "2026-08-02",
+     "price": 35,
+     "currency": "EUR",
+     "sourceUrl": "https://arcticsnowhotel.fi",
+     "snapshotAt": "2026-08-02T05:59:34Z",
+     "evidence": "alle seikkailulle uskomattoman lumi- ja jäätaiteen maailmaan. 35 € / aikuiset (yli 13-vuotiaat) 17 € / lapset (2–12-v"
+    },
+    {
+     "date": "2026-09-30",
+     "price": 35,
+     "currency": "EUR",
+     "sourceUrl": "https://arcticsnowhotel.fi",
+     "snapshotAt": "2026-09-30T17:21:03Z",
+     "evidence": "alle seikkailulle uskomattoman lumi- ja jäätaiteen maailmaan. 35 € / aikuiset (yli 13-vuotiaat) 17 € / lapset (2–12-v"
+    },
+    {
+     "date": "2026-10-30",
+     "price": 35,
+     "currency": "EUR",
+     "sourceUrl": "https://arcticsnowhotel.fi",
+     "snapshotAt": "2026-10-30T01:37:04Z",
+     "evidence": "alle seikkailulle uskomattoman lumi- ja jäätaiteen maailmaan. 35 € / aikuiset (yli 13-vuotiaat) 17 € / lapset (2–12-v"
+    },
+    {
+     "date": "2026-11-30",
+     "price": 35,
+     "currency": "EUR",
+     "sourceUrl": "https://arcticsnowhotel.fi",
+     "snapshotAt": "2026-11-30T02:08:03Z",
+     "evidence": "alle seikkailulle uskomattoman lumi- ja jäätaiteen maailmaan. 35 € / aikuiset (yli 13-vuotiaat) 17 € / lapset (2–12-v"
+    },
+    {
+     "date": "2026-12-04",
+     "price": 35,
+     "currency": "EUR",
+     "sourceUrl": "https://arcticsnowhotel.fi",
+     "snapshotAt": "2026-12-04T03:23:05Z",
+     "evidence": "alle seikkailulle uskomattoman lumi- ja jäätaiteen maailmaan. 35 € / aikuiset (yli 13-vuotiaat) 17 € / lapset (2–12-v"
+    },
+    {
+     "date": "2026-12-04",
+     "price": 35,
+     "currency": "EUR",
+     "sourceUrl": "https://arcticsnowhotel.fi",
+     "snapshotAt": "2026-12-04T08:16:42.729Z",
+     "live": true,
+     "evidence": "alle seikkailulle uskomattoman lumi- ja jäätaiteen maailmaan. **35 € / aikuiset** (yli 13-vuotiaat) **17 € / lapset** ("
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "id": "beyondarctic-ice-fishing",
+   "doorId": "door-beyondarctic-com",
+   "website": "beyondarctic.com",
+   "business": "Beyond Arctic",
+   "product": "Ice Fishing on a Frozen Lake",
+   "kind": "ice fishing",
+   "sourceUrl": "https://beyondarctic.com/tour/ice-fishing-on-a-frozen-lake",
+   "priceMeans": "per adult",
+   "copiesKept": 3,
+   "points": [
+    {
+     "date": "2026-09-22",
+     "price": 105,
+     "currency": "EUR",
+     "sourceUrl": "https://beyondarctic.com/tour/ice-fishing-on-a-frozen-lake",
+     "snapshotAt": "2026-09-22T07:50:16Z",
+     "evidence": "n Suitable For ChildrenBeyond Originals Pricing 105 € / person Length 3.5 hours Available 1st December"
+    },
+    {
+     "date": "2026-10-24",
+     "price": 105,
+     "currency": "EUR",
+     "sourceUrl": "https://beyondarctic.com/tour/ice-fishing-on-a-frozen-lake",
+     "snapshotAt": "2026-10-24T20:51:13Z",
+     "evidence": "n Suitable For ChildrenBeyond Originals Pricing 105 € / person Length 3.5 hours Available 1st December"
+    },
+    {
+     "date": "2026-11-24",
+     "price": 105,
+     "currency": "EUR",
+     "sourceUrl": "https://beyondarctic.com/tour/ice-fishing-on-a-frozen-lake",
+     "snapshotAt": "2026-11-24T03:39:15Z",
+     "evidence": "n Suitable For ChildrenBeyond Originals Pricing 105€ / adult 75 € /children (4-12 years) Length 3.5"
+    },
+    {
+     "date": "2026-12-04",
+     "price": 105,
+     "currency": "EUR",
+     "sourceUrl": "https://beyondarctic.com/tour/ice-fishing-on-a-frozen-lake",
+     "snapshotAt": "2026-12-04T08:20:31.203Z",
+     "live": true,
+     "evidence": "/beyond-arctic/assets/img/fact-euro.svg)Pricing **105€** / adult **75 €** /children (4-12 years) ![](htt"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "id": "beyondarctic-reindeer-farm",
+   "doorId": "door-beyondarctic-com",
+   "website": "beyondarctic.com",
+   "business": "Beyond Arctic",
+   "product": "Authentic Reindeer Farm Experience",
+   "kind": "reindeer",
+   "sourceUrl": "https://beyondarctic.com/tour/authentic-reindeer-farm-experience",
+   "priceMeans": "per adult",
+   "copiesKept": 3,
+   "points": [
+    {
+     "date": "2026-09-22",
+     "price": 185,
+     "currency": "EUR",
+     "sourceUrl": "https://beyondarctic.com/tour/authentic-reindeer-farm-experience",
+     "snapshotAt": "2026-09-22T06:08:11Z",
+     "evidence": "professional photos, Rovaniemi, Finland Pricing 185 € / adult 148 € / child (4–10 years) Children und"
+    },
+    {
+     "date": "2026-10-22",
+     "price": 185,
+     "currency": "EUR",
+     "sourceUrl": "https://beyondarctic.com/tour/authentic-reindeer-farm-experience",
+     "snapshotAt": "2026-10-22T22:55:09Z",
+     "evidence": "professional photos, Rovaniemi, Finland Pricing 185 € / adult 148 € / child (4–12 years) Children 0-3"
+    },
+    {
+     "date": "2026-11-27",
+     "price": 185,
+     "currency": "EUR",
+     "sourceUrl": "https://beyondarctic.com/tour/authentic-reindeer-farm-experience",
+     "snapshotAt": "2026-11-27T00:16:11Z",
+     "evidence": "professional photos, Rovaniemi, Finland Pricing 185 € / adult 148 € / child (4–12 years) Children 0-3"
+    },
+    {
+     "date": "2026-12-04",
+     "price": 185,
+     "currency": "EUR",
+     "sourceUrl": "https://beyondarctic.com/tour/authentic-reindeer-farm-experience",
+     "snapshotAt": "2026-12-04T08:20:34.821Z",
+     "live": true,
+     "evidence": "/beyond-arctic/assets/img/fact-euro.svg)Pricing **185 €** / adult **148 €** / child (4–12 years) Children"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "id": "beyondarctic-northern-lights",
+   "doorId": "door-beyondarctic-com",
+   "website": "beyondarctic.com",
+   "business": "Beyond Arctic",
+   "product": "The Best and Original Northern Lights Experience with Pro Photographer",
+   "kind": "northern lights",
+   "sourceUrl": "https://beyondarctic.com/tour/the-best-and-original-northern-lights-experience-with-pro-photographer",
+   "priceMeans": "per adult",
+   "copiesKept": 3,
+   "points": [
+    {
+     "date": "2026-09-22",
+     "price": 145,
+     "currency": "EUR",
+     "sourceUrl": "https://beyondarctic.com/tour/the-best-and-original-northern-lights-experience-with-pro-photographer",
+     "snapshotAt": "2026-09-22T06:11:29Z",
+     "evidence": "in Rovaniemi and Levi, Lapland, Finland Pricing 145 € / adult 108 € / child (8–12 years old) Professi"
+    },
+    {
+     "date": "2026-10-22",
+     "price": 145,
+     "currency": "EUR",
+     "sourceUrl": "https://beyondarctic.com/tour/the-best-and-original-northern-lights-experience-with-pro-photographer",
+     "snapshotAt": "2026-10-22T22:55:31Z",
+     "evidence": "in Rovaniemi and Levi, Lapland, Finland Pricing 145 € / adult 108 € / child (8–12 years old) Professi"
+    },
+    {
+     "date": "2026-11-27",
+     "price": 145,
+     "currency": "EUR",
+     "sourceUrl": "https://beyondarctic.com/tour/the-best-and-original-northern-lights-experience-with-pro-photographer",
+     "snapshotAt": "2026-11-27T06:31:28Z",
+     "evidence": "in Rovaniemi and Levi, Lapland, Finland Pricing 145 € / adult 108 € / child (8–12 years old) Professi"
+    },
+    {
+     "date": "2026-12-04",
+     "price": 145,
+     "currency": "EUR",
+     "sourceUrl": "https://beyondarctic.com/tour/the-best-and-original-northern-lights-experience-with-pro-photographer",
+     "snapshotAt": "2026-12-04T08:22:50.288Z",
+     "live": true,
+     "evidence": "/beyond-arctic/assets/img/fact-euro.svg)Pricing **145 €** / adult **108 €** / child (8–12 years old) Prof"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "id": "beyondarctic-local-husky",
+   "doorId": "door-beyondarctic-com",
+   "website": "beyondarctic.com",
+   "business": "Beyond Arctic",
+   "product": "Local Husky Experience with Sled Ride and Photographer",
+   "kind": "husky",
+   "sourceUrl": "https://beyondarctic.com/tour/local-husky-experience-with-sled-ride-and-photographer",
+   "priceMeans": "per adult",
+   "copiesKept": 2,
+   "points": [
+    {
+     "date": "2026-09-23",
+     "price": 195,
+     "currency": "EUR",
+     "sourceUrl": "https://beyondarctic.com/tour/local-husky-experience-with-sled-ride-and-photographer",
+     "snapshotAt": "2026-09-23T06:31:08Z",
+     "evidence": "ventures in Rovaniemi, Lapland, Finland Pricing €195 per adult. €156 per child aged 4–10. Length 2 hou"
+    }
+   ],
+   "dropped": [
+    {
+     "snapshotAt": "2026-12-03T10:15:12Z",
+     "reason": "no price per adult for this product on this copy"
+    },
+    {
+     "snapshotAt": "2026-12-04T08:22:54.784Z",
+     "live": true,
+     "reason": "no price per adult for this product on this copy"
+    }
+   ]
+  },
+  {
+   "id": "beyondarctic-wilderness-husky",
+   "doorId": "door-beyondarctic-com",
+   "website": "beyondarctic.com",
+   "business": "Beyond Arctic",
+   "product": "Wilderness Husky Adventure with 12–18 km Husky Ride",
+   "kind": "husky",
+   "sourceUrl": "https://beyondarctic.com/tour/wilderness-husky-adventure-with-12-18km-husky-ride",
+   "priceMeans": "per adult",
+   "copiesKept": 2,
+   "points": [
+    {
+     "date": "2026-09-21",
+     "price": 229,
+     "currency": "EUR",
+     "sourceUrl": "https://beyondarctic.com/tour/wilderness-husky-adventure-with-12-18km-husky-ride",
+     "snapshotAt": "2026-09-21T13:04:30Z",
+     "evidence": "ventures in Rovaniemi, Lapland, Finland Pricing 229 € / adult 196 € / teenager (13–16 years) 327 € /"
+    },
+    {
+     "date": "2026-12-03",
+     "price": 249,
+     "currency": "EUR",
+     "sourceUrl": "https://beyondarctic.com/tour/wilderness-husky-adventure-with-12-18km-husky-ride",
+     "snapshotAt": "2026-12-03T23:25:32Z",
+     "evidence": "ventures in Rovaniemi, Lapland, Finland Pricing 249 € / adult 207 € / teenager (12–16 years) 367 € /"
+    },
+    {
+     "date": "2026-12-04",
+     "price": 249,
+     "currency": "EUR",
+     "sourceUrl": "https://beyondarctic.com/tour/wilderness-husky-adventure-with-12-18km-husky-ride",
+     "snapshotAt": "2026-12-04T08:22:59.781Z",
+     "live": true,
+     "evidence": "/beyond-arctic/assets/img/fact-euro.svg)Pricing **249 €** / adult **207 €** / teenager (12–16 years) **36"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "id": "beyondarctic-esnowmobile-reindeer",
+   "doorId": "door-beyondarctic-com",
+   "website": "beyondarctic.com",
+   "business": "Beyond Arctic",
+   "product": "3-hour Electric Snowmobile Tour and Meet the Reindeer",
+   "kind": "snowmobile",
+   "sourceUrl": "https://beyondarctic.com/tour/3-h-electric-snowmobile-and-meet-the-reindeer",
+   "priceMeans": "per adult",
+   "copiesKept": 2,
+   "points": [
+    {
+     "date": "2026-09-21",
+     "price": 179,
+     "currency": "EUR",
+     "sourceUrl": "https://beyondarctic.com/tour/3-h-electric-snowmobile-and-meet-the-reindeer",
+     "snapshotAt": "2026-09-21T15:32:04Z",
+     "evidence": "ur and Meet the Reindeer 179 € / person Pricing €179 per adult; €109 per child aged 3–12; infants aged"
+    },
+    {
+     "date": "2026-12-03",
+     "price": 179,
+     "currency": "EUR",
+     "sourceUrl": "https://beyondarctic.com/tour/3-h-electric-snowmobile-and-meet-the-reindeer",
+     "snapshotAt": "2026-12-03T15:27:06Z",
+     "evidence": "ur and Meet the Reindeer 179 € / person Pricing €179 per adult; €109 per child aged 3–12; infants aged"
+    },
+    {
+     "date": "2026-12-04",
+     "price": 179,
+     "currency": "EUR",
+     "sourceUrl": "https://beyondarctic.com/tour/3-h-electric-snowmobile-and-meet-the-reindeer",
+     "snapshotAt": "2026-12-04T08:23:04.768Z",
+     "live": true,
+     "evidence": "/beyond-arctic/assets/img/fact-euro.svg)Pricing €179 per adult; €109 per child aged 3–12; infants aged"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "id": "beyondarctic-esnowmobile-morning",
+   "doorId": "door-beyondarctic-com",
+   "website": "beyondarctic.com",
+   "business": "Beyond Arctic",
+   "product": "Electric Snowmobile Tour into the Wilderness – Morning",
+   "kind": "snowmobile",
+   "sourceUrl": "https://beyondarctic.com/tour/electric-snowmobile-tour-into-wilderness-morning",
+   "priceMeans": "per adult",
+   "copiesKept": 2,
+   "points": [],
+   "dropped": [
+    {
+     "snapshotAt": "2026-09-21T17:36:20Z",
+     "reason": "no price per adult for this product on this copy"
+    },
+    {
+     "snapshotAt": "2026-12-03T16:46:25Z",
+     "reason": "no price per adult for this product on this copy"
+    },
+    {
+     "snapshotAt": "2026-12-04T08:23:09.370Z",
+     "live": true,
+     "reason": "no price per adult for this product on this copy"
+    }
+   ]
+  },
+  {
+   "id": "polarlapland-10km-husky",
+   "doorId": "door-polarlapland-com",
+   "website": "polarlapland.com",
+   "business": "Polar Lapland",
+   "product": "Arctic Husky Safari, 10 km self-drive",
+   "kind": "husky",
+   "sourceUrl": "https://polarlapland.com/tour/10km-self-drive-husky-safari",
+   "priceMeans": "from, per adult. The page says the price changes with the date",
+   "copiesKept": 2,
+   "points": [
+    {
+     "date": "2026-10-20",
+     "price": 209,
+     "currency": "EUR",
+     "sourceUrl": "https://polarlapland.com/tour/10km-self-drive-husky-safari",
+     "snapshotAt": "2026-10-20T03:40:36Z",
+     "evidence": "asy Rovaniemi, Finland English, Spanish From209€/ adult Adult 209€ · child (3-12) 189€ · under"
+    },
+    {
+     "date": "2026-11-28",
+     "price": 209,
+     "currency": "EUR",
+     "sourceUrl": "https://polarlapland.com/tour/10km-self-drive-husky-safari",
+     "snapshotAt": "2026-11-28T06:53:39Z",
+     "evidence": "asy Rovaniemi, Finland English, Spanish From209€/ adult Adult 209€ · child (3-12) 189€ · under"
+    },
+    {
+     "date": "2026-12-04",
+     "price": 209,
+     "currency": "EUR",
+     "sourceUrl": "https://polarlapland.com/tour/10km-self-drive-husky-safari",
+     "snapshotAt": "2026-12-04T08:20:36.618Z",
+     "live": true,
+     "evidence": "- Rovaniemi, Finland - English, Spanish From209€/ adult The price changes with the date: adult"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "id": "polarlapland-5km-husky",
+   "doorId": "door-polarlapland-com",
+   "website": "polarlapland.com",
+   "business": "Polar Lapland",
+   "product": "Arctic Husky Safari, 5 km self-drive",
+   "kind": "husky",
+   "sourceUrl": "https://polarlapland.com/tour/5km-self-drive-husky-safari",
+   "priceMeans": "from, per adult. The page says the price changes with the date",
+   "copiesKept": 3,
+   "points": [
+    {
+     "date": "2026-07-26",
+     "price": 179,
+     "currency": "EUR",
+     "sourceUrl": "https://polarlapland.com/tour/5km-self-drive-husky-safari",
+     "snapshotAt": "2026-07-26T06:01:31Z",
+     "evidence": "-Restroom on board -Alcoholic beverages From 179€/ person Winter season Nov to Apr · small groups"
+    },
+    {
+     "date": "2026-10-23",
+     "price": 179,
+     "currency": "EUR",
+     "sourceUrl": "https://polarlapland.com/tour/5km-self-drive-husky-safari",
+     "snapshotAt": "2026-10-23T02:38:29Z",
+     "evidence": "nd Six sleds per group English, Spanish From179€/ adult Adult 179€ · child (3-12) 159€ · under"
+    },
+    {
+     "date": "2026-11-28",
+     "price": 179,
+     "currency": "EUR",
+     "sourceUrl": "https://polarlapland.com/tour/5km-self-drive-husky-safari",
+     "snapshotAt": "2026-11-28T02:45:28Z",
+     "evidence": "nd Six sleds per group English, Spanish From179€/ adult Adult 179€ · child (3-12) 159€ · under"
+    },
+    {
+     "date": "2026-12-04",
+     "price": 179,
+     "currency": "EUR",
+     "sourceUrl": "https://polarlapland.com/tour/5km-self-drive-husky-safari",
+     "snapshotAt": "2026-12-04T08:20:38.767Z",
+     "live": true,
+     "evidence": "Six sleds per group - English, Spanish From179€/ adult The price changes with the date: adult"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "id": "polarlapland-reindeer-long-ride",
+   "doorId": "door-polarlapland-com",
+   "website": "polarlapland.com",
+   "business": "Polar Lapland",
+   "product": "Reindeer Farm Visit and Long Sleigh Ride",
+   "kind": "reindeer",
+   "sourceUrl": "https://polarlapland.com/tour/reindeer-farm-long-sleigh-ride",
+   "priceMeans": "from, per adult. The page says the price changes with the date",
+   "copiesKept": 2,
+   "points": [
+    {
+     "date": "2026-10-20",
+     "price": 169,
+     "currency": "EUR",
+     "sourceUrl": "https://polarlapland.com/tour/reindeer-farm-long-sleigh-ride",
+     "snapshotAt": "2026-10-20T21:24:50Z",
+     "evidence": "Finland Families welcome, under 3s free From169€/ adult Adult 169€ · child (3-12) 125€ · under"
+    },
+    {
+     "date": "2026-11-27",
+     "price": 169,
+     "currency": "EUR",
+     "sourceUrl": "https://polarlapland.com/tour/reindeer-farm-long-sleigh-ride",
+     "snapshotAt": "2026-11-27T23:30:49Z",
+     "evidence": "Finland Families welcome, under 3s free From169€/ adult Adult 169€ · child (3-12) 125€ · under"
+    },
+    {
+     "date": "2026-12-04",
+     "price": 169,
+     "currency": "EUR",
+     "sourceUrl": "https://polarlapland.com/tour/reindeer-farm-long-sleigh-ride",
+     "snapshotAt": "2026-12-04T08:23:15.412Z",
+     "live": true,
+     "evidence": "nland - Families welcome, under 3s free From169€/ adult Adult 169€ · child (3-12) 125€ · under"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "id": "raitola-snowmobile-reindeer",
+   "doorId": "door-raitola-fi",
+   "website": "raitola.fi",
+   "business": "Raitola Reindeer & Husky Farm",
+   "product": "Snowmobiles, Reindeer & Traditional Tastes",
+   "kind": "snowmobile",
+   "sourceUrl": "https://raitola.fi/snowmobile-adventures/snowmobiles-reindeer-traditional-tastes/",
+   "priceMeans": "per adult",
+   "copiesKept": 3,
+   "points": [
+    {
+     "date": "2026-05-17",
+     "price": 179,
+     "currency": "EUR",
+     "sourceUrl": "https://raitola.fi/snowmobile-adventures/snowmobiles-reindeer-traditional-tastes/",
+     "snapshotAt": "2026-05-17T19:48:38Z",
+     "evidence": "t 10 AM December: daily Duration ~4,5 h Price € 179 / adult € 130 / child Additional info **Include"
+    },
+    {
+     "date": "2026-10-06",
+     "price": 179,
+     "currency": "EUR",
+     "sourceUrl": "https://raitola.fi/snowmobile-adventures/snowmobiles-reindeer-traditional-tastes/",
+     "snapshotAt": "2026-10-06T10:37:33Z",
+     "evidence": "t 10 AM December: daily Duration ~4,5 h Price € 179 / adult € 130 / child Additional info **Include"
+    },
+    {
+     "date": "2026-11-27",
+     "price": 179,
+     "currency": "EUR",
+     "sourceUrl": "https://raitola.fi/snowmobile-adventures/snowmobiles-reindeer-traditional-tastes/",
+     "snapshotAt": "2026-11-27T18:32:33Z",
+     "evidence": "t 10 AM December: daily Duration ~4,5 h Price € 179 / adult € 130 / child Additional info **Include"
+    },
+    {
+     "date": "2026-12-04",
+     "price": 179,
+     "currency": "EUR",
+     "sourceUrl": "https://raitola.fi/snowmobile-adventures/snowmobiles-reindeer-traditional-tastes/",
+     "snapshotAt": "2026-12-04T08:20:42.772Z",
+     "live": true,
+     "evidence": "December: daily ### Duration ~4,5 h ### Price € 179 / adult € 130 / child ### Additional info **Inc"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "id": "raitola-1h-husky",
+   "doorId": "door-raitola-fi",
+   "website": "raitola.fi",
+   "business": "Raitola Reindeer & Husky Farm",
+   "product": "1 h Husky Safari",
+   "kind": "husky",
+   "sourceUrl": "https://raitola.fi/husky-safaris/1-h-husky-safari",
+   "priceMeans": "per adult",
+   "copiesKept": 3,
+   "points": [
+    {
+     "date": "2026-05-18",
+     "price": 170,
+     "currency": "EUR",
+     "sourceUrl": "https://raitola.fi/husky-safaris/1-h-husky-safari",
+     "snapshotAt": "2026-05-18T09:51:36Z",
+     "evidence": "y at 9:30 am / 12:30 pm Duration ~1,5 h Price € 170 / adult € 125 € / child (4-12 years, max 140cm)"
+    },
+    {
+     "date": "2026-11-02",
+     "price": 170,
+     "currency": "EUR",
+     "sourceUrl": "https://raitola.fi/husky-safaris/1-h-husky-safari",
+     "snapshotAt": "2026-11-02T00:06:46Z",
+     "evidence": "y at 9:30 am / 12:30 pm Duration ~1,5 h Price € 170 / adult € 125 € / child (4-12 years, max 140cm)"
+    },
+    {
+     "date": "2026-12-04",
+     "price": 170,
+     "currency": "EUR",
+     "sourceUrl": "https://raitola.fi/husky-safaris/1-h-husky-safari",
+     "snapshotAt": "2026-12-04T06:24:46Z",
+     "evidence": "y at 9:30 am / 12:30 pm Duration ~1,5 h Price € 170 / adult € 125 € / child (4-12 years, max 140cm)"
+    },
+    {
+     "date": "2026-12-04",
+     "price": 170,
+     "currency": "EUR",
+     "sourceUrl": "https://raitola.fi/husky-safaris/1-h-husky-safari",
+     "snapshotAt": "2026-12-04T08:23:20.752Z",
+     "live": true,
+     "evidence": "0 am / 12:30 pm ### Duration ~1,5 h ### Price € 170 / adult € 125 € / child (4-12 years, max 140cm)"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "id": "amazinglapland-reindeer-short-ride",
+   "doorId": "door-amazinglapland-com",
+   "website": "amazinglapland.com",
+   "business": "Amazing Lapland",
+   "product": "Reindeer Farm Visit with short sleigh ride (from December)",
+   "kind": "reindeer",
+   "sourceUrl": "https://amazinglapland.com/reindeer-farm-visit",
+   "priceMeans": "per adult",
+   "copiesKept": 2,
+   "points": [
+    {
+     "date": "2026-03-13",
+     "price": 100,
+     "currency": "EUR",
+     "sourceUrl": "https://amazinglapland.com/reindeer-farm-visit",
+     "snapshotAt": "2026-03-13T02:23:48Z",
+     "evidence": "w sled ride): – adult: 80€ – child: 60€ Visit with short ride (from December): – adult: 100€ – child: 75€ Visit with 1.5km ride (fro"
+    },
+    {
+     "date": "2026-12-02",
+     "price": 100,
+     "currency": "EUR",
+     "sourceUrl": "https://amazinglapland.com/reindeer-farm-visit",
+     "snapshotAt": "2026-12-02T15:18:16Z",
+     "evidence": "w sled ride): – adult: 80€ – child: 60€ Visit with short ride (from December): – adult: 100€ – child: 75€ Visit with 1.5km ride (fro"
+    },
+    {
+     "date": "2026-12-04",
+     "price": 100,
+     "currency": "EUR",
+     "sourceUrl": "https://amazinglapland.com/reindeer-farm-visit",
+     "snapshotAt": "2026-12-04T08:20:51.150Z",
+     "live": true,
+     "evidence": "ed ride):** – adult: 80€ – child: 60€ **Visit with short ride (from December):** – adult: 100€ – child: 75€ **Visit with 1.5km ride (f"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "id": "laplandescape-family-snowmobile",
+   "website": "laplandescape.com",
+   "business": "Lapland Escape",
+   "product": "1-Hour Family Snowmobile Safari in the Arctic Forest",
+   "kind": "snowmobile",
+   "sourceUrl": "https://www.laplandescape.com/activity/1-hour-family-snowmobile-safari-in-the-arctic-forest/",
+   "priceMeans": "from, per person",
+   "copiesKept": 2,
+   "points": [
+    {
+     "date": "2026-09-16",
+     "price": 115,
+     "currency": "EUR",
+     "sourceUrl": "https://www.laplandescape.com/activity/1-hour-family-snowmobile-safari-in-the-arctic-forest/",
+     "snapshotAt": "2026-09-16T04:46:05Z",
+     "evidence": "vaniemi 5 (1 Review) Rovaniemi | Winter From: €115.00 5 (1 review) Duration 2.5 Hours Cancell"
+    },
+    {
+     "date": "2026-12-03",
+     "price": 115,
+     "currency": "EUR",
+     "sourceUrl": "https://www.laplandescape.com/activity/1-hour-family-snowmobile-safari-in-the-arctic-forest/",
+     "snapshotAt": "2026-12-03T13:06:16Z",
+     "evidence": "vaniemi 5 (1 Review) Rovaniemi | Winter From: €115.00 5 (1 review) Duration 2.5 Hours Cancell"
+    },
+    {
+     "date": "2026-12-04",
+     "price": 115,
+     "currency": "EUR",
+     "sourceUrl": "https://www.laplandescape.com/activity/1-hour-family-snowmobile-safari-in-the-arctic-forest/",
+     "snapshotAt": "2026-12-04T08:20:55.037Z",
+     "live": true,
+     "evidence": "vaniemi 5 (1 Review) Rovaniemi | Winter From: €115.00 5 (1 review) Duration 2.5 Hours Cancell"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "id": "nordicadventures-snowmobile-full-day",
+   "doorId": "door-nordicadventures-fi",
+   "website": "nordicadventures.fi",
+   "business": "Nordic Adventures",
+   "product": "Ultimate Wilderness Snowmobile Expedition (full day)",
+   "kind": "snowmobile",
+   "sourceUrl": "https://www.nordicadventures.fi/adventures/full-day-snowmobile-safari-into-the-wilderness",
+   "priceMeans": "from, per person",
+   "copiesKept": 2,
+   "points": [
+    {
+     "date": "2026-05-20",
+     "price": 245,
+     "currency": "EUR",
+     "sourceUrl": "https://www.nordicadventures.fi/adventures/full-day-snowmobile-safari-into-the-wilderness",
+     "snapshotAt": "2026-05-20T07:11:05Z",
+     "evidence": "00 Pickup & Drop off Yes Minimum age 15 Price from 245.00 EUR ABOUT THIS TOUR Rovaniemi Ultimate Wild"
+    },
+    {
+     "date": "2026-12-03",
+     "price": 245,
+     "currency": "EUR",
+     "sourceUrl": "https://www.nordicadventures.fi/adventures/full-day-snowmobile-safari-into-the-wilderness",
+     "snapshotAt": "2026-12-03T00:45:20Z",
+     "evidence": "00 Pickup & Drop off Yes Minimum age 15 Price from 245.00 EUR ABOUT THIS TOUR Rovaniemi Ultimate Wild"
+    },
+    {
+     "date": "2026-12-04",
+     "price": 245,
+     "currency": "EUR",
+     "sourceUrl": "https://www.nordicadventures.fi/adventures/full-day-snowmobile-safari-into-the-wilderness",
+     "snapshotAt": "2026-12-04T08:20:59.025Z",
+     "live": true,
+     "evidence": "0167809b538b416e5b_tag%20color.svg) ### Price from 245.00 EUR ## ABOUT THIS TOUR ### **Rovaniemi Ulti"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "id": "nordicadventures-happy-trail-husky",
+   "doorId": "door-nordicadventures-fi",
+   "website": "nordicadventures.fi",
+   "business": "Nordic Adventures",
+   "product": "10km Self-Drive Husky Safari & Kennel Visit, Happy Trail",
+   "kind": "husky",
+   "sourceUrl": "https://nordicadventures.fi/adventures/happy-trail-10km-self-driving-husky-safari",
+   "priceMeans": "from, per person",
+   "copiesKept": 4,
+   "points": [
+    {
+     "date": "2026-05-20",
+     "price": 200,
+     "currency": "EUR",
+     "sourceUrl": "https://nordicadventures.fi/adventures/happy-trail-10km-self-driving-husky-safari",
+     "snapshotAt": "2026-05-20T12:22:25Z",
+     "evidence": "ckup & Drop off Yes Minimum age 4 years Price from 200.00 EUR ABOUT THIS TOUR Rovaniemi 10km Self-Dri"
+    },
+    {
+     "date": "2026-10-28",
+     "price": 200,
+     "currency": "EUR",
+     "sourceUrl": "https://nordicadventures.fi/adventures/happy-trail-10km-self-driving-husky-safari",
+     "snapshotAt": "2026-10-28T17:58:18Z",
+     "evidence": "ckup & Drop off Yes Minimum age 4 years Price from 200.00 EUR ABOUT THIS TOUR Rovaniemi 10km Self-Dri"
+    },
+    {
+     "date": "2026-11-23",
+     "price": 200,
+     "currency": "EUR",
+     "sourceUrl": "https://nordicadventures.fi/adventures/happy-trail-10km-self-driving-husky-safari",
+     "snapshotAt": "2026-11-23T17:06:19Z",
+     "evidence": "ckup & Drop off Yes Minimum age 4 years Price from 200.00 EUR ABOUT THIS TOUR Rovaniemi 10km Self-Dri"
+    },
+    {
+     "date": "2026-12-03",
+     "price": 200,
+     "currency": "EUR",
+     "sourceUrl": "https://nordicadventures.fi/adventures/happy-trail-10km-self-driving-husky-safari",
+     "snapshotAt": "2026-12-03T21:42:26Z",
+     "evidence": "ckup & Drop off Yes Minimum age 4 years Price from 200.00 EUR ABOUT THIS TOUR Rovaniemi 10km Self-Dri"
+    },
+    {
+     "date": "2026-12-04",
+     "price": 200,
+     "currency": "EUR",
+     "sourceUrl": "https://nordicadventures.fi/adventures/happy-trail-10km-self-driving-husky-safari",
+     "snapshotAt": "2026-12-04T08:07:53.896Z",
+     "live": true,
+     "evidence": "0167809b538b416e5b_tag%20color.svg) ### Price from 200.00 EUR ## ABOUT THIS TOUR ### **Rovaniemi 10km"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "id": "nordicadventures-reindeer",
+   "doorId": "door-nordicadventures-fi",
+   "website": "nordicadventures.fi",
+   "business": "Nordic Adventures",
+   "product": "Traditional Reindeer Farm Visit & Sleigh Ride",
+   "kind": "reindeer",
+   "sourceUrl": "https://nordicadventures.fi/adventures/reindeer-safari",
+   "priceMeans": "from, per person",
+   "copiesKept": 3,
+   "points": [
+    {
+     "date": "2026-05-19",
+     "price": 105,
+     "currency": "EUR",
+     "sourceUrl": "https://nordicadventures.fi/adventures/reindeer-safari",
+     "snapshotAt": "2026-05-19T09:41:12Z",
+     "evidence": "ckup & Drop off Yes Minimum age 3 years Price from 105.00 EUR ABOUT THIS TOUR Traditional Reindeer Fa"
+    },
+    {
+     "date": "2026-10-24",
+     "price": 115,
+     "currency": "EUR",
+     "sourceUrl": "https://nordicadventures.fi/adventures/reindeer-safari",
+     "snapshotAt": "2026-10-24T10:06:42Z",
+     "evidence": "ckup & Drop off Yes Minimum age 3 years Price from 115.00 EUR ABOUT THIS TOUR Traditional Reindeer Fa"
+    },
+    {
+     "date": "2026-11-27",
+     "price": 115,
+     "currency": "EUR",
+     "sourceUrl": "https://nordicadventures.fi/adventures/reindeer-safari",
+     "snapshotAt": "2026-11-27T05:01:45Z",
+     "evidence": "ckup & Drop off Yes Minimum age 3 years Price from 115.00 EUR ABOUT THIS TOUR Traditional Reindeer Fa"
+    },
+    {
+     "date": "2026-12-04",
+     "price": 115,
+     "currency": "EUR",
+     "sourceUrl": "https://nordicadventures.fi/adventures/reindeer-safari",
+     "snapshotAt": "2026-12-04T08:23:25.626Z",
+     "live": true,
+     "evidence": "0167809b538b416e5b_tag%20color.svg) ### Price from 115.00 EUR ## ABOUT THIS TOUR ### **Traditional Re"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "id": "nordicadventures-aurora-minibus",
+   "doorId": "door-nordicadventures-fi",
+   "website": "nordicadventures.fi",
+   "business": "Nordic Adventures",
+   "product": "Small-Group Minibus Aurora Hunt",
+   "kind": "northern lights",
+   "sourceUrl": "https://nordicadventures.fi/adventures/northern-lights-hunting-by-minibus-small-group",
+   "priceMeans": "from, per person",
+   "copiesKept": 1,
+   "points": [
+    {
+     "date": "2026-05-19",
+     "price": 105,
+     "currency": "EUR",
+     "sourceUrl": "https://nordicadventures.fi/adventures/northern-lights-hunting-by-minibus-small-group",
+     "snapshotAt": "2026-05-19T16:51:27Z",
+     "evidence": "kup & Drop off Yes Minimum age 10 years Price from 105.00 EUR ABOUT THIS TOUR Small-Group Minibus Aur"
+    },
+    {
+     "date": "2026-12-04",
+     "price": 105,
+     "currency": "EUR",
+     "sourceUrl": "https://nordicadventures.fi/adventures/northern-lights-hunting-by-minibus-small-group",
+     "snapshotAt": "2026-12-04T08:23:29.251Z",
+     "live": true,
+     "evidence": "0167809b538b416e5b_tag%20color.svg) ### Price from 105.00 EUR ## ABOUT THIS TOUR ### **Small-Group Mi"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "id": "goldencircle-easy-snowmobile",
+   "website": "goldencirclesuites.com",
+   "business": "Golden Circle Suites",
+   "product": "Easy Snowmobile Safari 1h",
+   "kind": "snowmobile",
+   "sourceUrl": "https://www.goldencirclesuites.com/easy-snowmobile-safari-1h/",
+   "priceMeans": "per adult",
+   "copiesKept": 2,
+   "points": [
+    {
+     "date": "2026-07-21",
+     "price": 101,
+     "currency": "EUR",
+     "sourceUrl": "https://www.goldencirclesuites.com/easy-snowmobile-safari-1h/",
+     "snapshotAt": "2026-07-21T03:06:29Z",
+     "evidence": "e frozen rivers..” Duration – 1,5 hours Price – 101 €/adult Please ensure that you have a valid dri"
+    },
+    {
+     "date": "2026-12-04",
+     "price": 101,
+     "currency": "EUR",
+     "sourceUrl": "https://www.goldencirclesuites.com/easy-snowmobile-safari-1h/",
+     "snapshotAt": "2026-12-04T06:22:35Z",
+     "evidence": "e frozen rivers..” Duration – 1,5 hours Price – 101 €/adult Please ensure that you have a valid dri"
+    },
+    {
+     "date": "2026-12-04",
+     "price": 101,
+     "currency": "EUR",
+     "sourceUrl": "https://www.goldencirclesuites.com/easy-snowmobile-safari-1h/",
+     "snapshotAt": "2026-12-04T08:21:01.854Z",
+     "live": true,
+     "evidence": "e frozen rivers..” Duration – 1,5 hours Price – 101 €/adult ***P****lease ensure that you have a va"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "id": "wildnordic-husky-park-2km",
+   "doorId": "door-wildnordic-fi",
+   "website": "wildnordic.fi",
+   "business": "Wild Nordic",
+   "product": "Husky Park Visit with 2 km Husky Ride",
+   "kind": "husky",
+   "sourceUrl": "https://wildnordic.fi/husky-park-visit-and-2-km-husky-ride/",
+   "priceMeans": "starting from, per person",
+   "copiesKept": 3,
+   "points": [
+    {
+     "date": "2026-06-01",
+     "price": 65,
+     "currency": "EUR",
+     "sourceUrl": "https://wildnordic.fi/husky-park-visit-and-2-km-husky-ride/",
+     "snapshotAt": "2026-06-01T07:56:07Z",
+     "evidence": "Husky Park Visit with 2 km Husky Ride Starting from 65 € per person Available: December – March Duration: a"
+    },
+    {
+     "date": "2026-09-25",
+     "price": 65,
+     "currency": "EUR",
+     "sourceUrl": "https://wildnordic.fi/husky-park-visit-and-2-km-husky-ride/",
+     "snapshotAt": "2026-09-25T20:21:09Z",
+     "evidence": "Husky Park Visit with 2 km Husky Ride Starting from 65 € per person Available: December – March Duration: a"
+    },
+    {
+     "date": "2026-11-14",
+     "price": 65,
+     "currency": "EUR",
+     "sourceUrl": "https://wildnordic.fi/husky-park-visit-and-2-km-husky-ride/",
+     "snapshotAt": "2026-11-14T19:12:07Z",
+     "evidence": "Husky Park Visit with 2 km Husky Ride Starting from 65 € per person Available: December – March Duration: a"
+    },
+    {
+     "date": "2026-12-04",
+     "price": 65,
+     "currency": "EUR",
+     "sourceUrl": "https://wildnordic.fi/husky-park-visit-and-2-km-husky-ride/",
+     "snapshotAt": "2026-12-04T08:23:32.891Z",
+     "live": true,
+     "evidence": "Husky Park Visit with 2 km Husky Ride **Starting from 65 € per person** **Available:** December – March **Dur"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "id": "wildnordic-reindeer-farm",
+   "doorId": "door-wildnordic-fi",
+   "website": "wildnordic.fi",
+   "business": "Wild Nordic",
+   "product": "Visit a Local Reindeer Farm",
+   "kind": "reindeer",
+   "sourceUrl": "https://wildnordic.fi/visit-to-a-local-reindeer-farm/",
+   "priceMeans": "starting from, per person",
+   "copiesKept": 3,
+   "points": [
+    {
+     "date": "2026-06-01",
+     "price": 89,
+     "currency": "EUR",
+     "sourceUrl": "https://wildnordic.fi/visit-to-a-local-reindeer-farm/",
+     "snapshotAt": "2026-06-01T02:00:02Z",
+     "evidence": "Visit a Local Reindeer Farm Starting from 89,00 € / person Available: November – April Duration: 1"
+    },
+    {
+     "date": "2026-11-08",
+     "price": 89,
+     "currency": "EUR",
+     "sourceUrl": "https://wildnordic.fi/visit-to-a-local-reindeer-farm/",
+     "snapshotAt": "2026-11-08T10:11:04Z",
+     "evidence": "Visit a Local Reindeer Farm Starting from 89,00 € / person Available: November – April Duration: 1"
+    },
+    {
+     "date": "2026-12-04",
+     "price": 89,
+     "currency": "EUR",
+     "sourceUrl": "https://wildnordic.fi/visit-to-a-local-reindeer-farm/",
+     "snapshotAt": "2026-12-04T02:41:15Z",
+     "evidence": "Visit a Local Reindeer Farm Starting from 89,00 € / person Available: November – April Duration: 1"
+    },
+    {
+     "date": "2026-12-04",
+     "price": 89,
+     "currency": "EUR",
+     "sourceUrl": "https://wildnordic.fi/visit-to-a-local-reindeer-farm/",
+     "snapshotAt": "2026-12-04T08:23:39.627Z",
+     "live": true,
+     "evidence": "# Visit a Local Reindeer Farm **Starting from 89,00 € / person** **Available:** November – April **Dur"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "id": "huskypoint-husky-favorite",
+   "doorId": "door-huskypoint-fi",
+   "website": "huskypoint.fi",
+   "business": "Husky Point",
+   "product": "Husky Favorite Husky Safari",
+   "kind": "husky",
+   "sourceUrl": "https://huskypoint.fi/en/winter-safaris/husky-favorite/",
+   "priceMeans": "per adult",
+   "copiesKept": 2,
+   "points": [
+    {
+     "date": "2026-10-24",
+     "price": 195,
+     "currency": "EUR",
+     "sourceUrl": "https://huskypoint.fi/en/winter-safaris/husky-favorite/",
+     "snapshotAt": "2026-10-24T16:20:17Z",
+     "evidence": "in – 2, 5 hours. Times are approximate. Price/adult: EUR 195 Price/child: 3-12 yrs: EUR 135 prices i"
+    },
+    {
+     "date": "2026-11-27",
+     "price": 195,
+     "currency": "EUR",
+     "sourceUrl": "https://huskypoint.fi/en/winter-safaris/husky-favorite/",
+     "snapshotAt": "2026-11-27T22:28:18Z",
+     "evidence": "in – 2, 5 hours. Times are approximate. Price/adult: EUR 195 Price/child: 3-12 yrs: EUR 135 prices i"
+    },
+    {
+     "date": "2026-12-04",
+     "price": 195,
+     "currency": "EUR",
+     "sourceUrl": "https://huskypoint.fi/en/winter-safaris/husky-favorite/",
+     "snapshotAt": "2026-12-04T08:23:43.539Z",
+     "live": true,
+     "evidence": "– 2, 5 hours. Times are approximate. **Price/adult: EUR 195** **Price/child: 3-12 yrs: EUR 135** pr"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "id": "rnlt-5km-husky",
+   "doorId": "door-rovanieminorthernlightstours-com",
+   "website": "rovanieminorthernlightstours.com",
+   "business": "Rovaniemi Northern Lights Tours",
+   "product": "5 km Husky Safari & Kennel Visit",
+   "kind": "husky",
+   "sourceUrl": "https://rovanieminorthernlightstours.com/husky-safari-rovaniemi/",
+   "priceMeans": "per adult",
+   "copiesKept": 2,
+   "points": [
+    {
+     "date": "2026-10-31",
+     "price": 200,
+     "currency": "EUR",
+     "sourceUrl": "https://rovanieminorthernlightstours.com/husky-safari-rovaniemi/",
+     "snapshotAt": "2026-10-31T11:39:14Z",
+     "evidence": "ugh the snow-draped forests of Lapland. €200 per adult · €180 per child (4–11) Home › Tours ›"
+    },
+    {
+     "date": "2026-11-26",
+     "price": 200,
+     "currency": "EUR",
+     "sourceUrl": "https://rovanieminorthernlightstours.com/husky-safari-rovaniemi/",
+     "snapshotAt": "2026-11-26T12:55:15Z",
+     "evidence": "ugh the snow-draped forests of Lapland. €200 per adult · €180 per child (4–11) Home › Tours ›"
+    },
+    {
+     "date": "2026-12-04",
+     "price": 200,
+     "currency": "EUR",
+     "sourceUrl": "https://rovanieminorthernlightstours.com/husky-safari-rovaniemi/",
+     "snapshotAt": "2026-12-04T08:23:45.426Z",
+     "live": true,
+     "evidence": "ugh the snow-draped forests of Lapland. €200 per adult · €180 per child (4–11) [Home](https://"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "id": "wildaboutlapland-northern-lights",
+   "doorId": "door-wildaboutlapland-com",
+   "website": "wildaboutlapland.com",
+   "business": "Wild About Lapland",
+   "product": "Guaranteed Northern Lights Wilderness Tour with Professional Camera",
+   "kind": "northern lights",
+   "sourceUrl": "https://wildaboutlapland.com/northern-lights-tours-in-rovaniemi/guaranteed-northern-lights-wilderness-tour-with-professional-camera",
+   "priceMeans": "per adult",
+   "copiesKept": 2,
+   "points": [
+    {
+     "date": "2026-11-04",
+     "price": 155,
+     "currency": "EUR",
+     "sourceUrl": "https://wildaboutlapland.com/northern-lights-tours-in-rovaniemi/guaranteed-northern-lights-wilderness-tour-with-professional-camera",
+     "snapshotAt": "2026-11-04T21:46:35Z",
+     "evidence": "ilderness Tour with Professional Camera Price 155€ / adult 125€ / child Tour info Duration: 4 hour"
+    },
+    {
+     "date": "2026-12-03",
+     "price": 155,
+     "currency": "EUR",
+     "sourceUrl": "https://wildaboutlapland.com/northern-lights-tours-in-rovaniemi/guaranteed-northern-lights-wilderness-tour-with-professional-camera",
+     "snapshotAt": "2026-12-03T23:37:37Z",
+     "evidence": "ilderness Tour with Professional Camera Price 155€ / adult 125€ / child Tour info Duration: 4 hour"
+    },
+    {
+     "date": "2026-12-04",
+     "price": 155,
+     "currency": "EUR",
+     "sourceUrl": "https://wildaboutlapland.com/northern-lights-tours-in-rovaniemi/guaranteed-northern-lights-wilderness-tour-with-professional-camera",
+     "snapshotAt": "2026-12-04T08:23:50.370Z",
+     "live": true,
+     "evidence": "ilderness Tour with Professional Camera Price 155€ / adult 125€ / child ## Tour info Duration: 4 h"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "id": "wildaboutlapland-taava-reindeer",
+   "doorId": "door-wildaboutlapland-com",
+   "website": "wildaboutlapland.com",
+   "business": "Wild About Lapland",
+   "product": "Taava Reindeer Farm visit",
+   "kind": "reindeer",
+   "sourceUrl": "https://wildaboutlapland.com/arctic-animals-tours/taava-reindeer-farm-reindeer-lapland-traditions-year-round",
+   "priceMeans": "per adult",
+   "copiesKept": 2,
+   "points": [
+    {
+     "date": "2026-11-27",
+     "price": 79,
+     "currency": "EUR",
+     "sourceUrl": "https://wildaboutlapland.com/arctic-animals-tours/taava-reindeer-farm-reindeer-lapland-traditions-year-round",
+     "snapshotAt": "2026-11-27T03:36:03Z",
+     "evidence": "pprox. 1.5 hours at Taava Reindeer Farm FIT Price: 79€/adult, 59€/child (3 – 12 years), infant foc,"
+    },
+    {
+     "date": "2026-12-04",
+     "price": 79,
+     "currency": "EUR",
+     "sourceUrl": "https://wildaboutlapland.com/arctic-animals-tours/taava-reindeer-farm-reindeer-lapland-traditions-year-round",
+     "snapshotAt": "2026-12-04T08:23:56.618Z",
+     "live": true,
+     "evidence": "1.5 hours at Taava Reindeer Farm** - **FIT Price: 79€/adult, 59€/child (3 – 12 years), infant foc,"
+    }
+   ],
+   "dropped": [
+    {
+     "snapshotAt": "2026-07-13T15:07:18Z",
+     "reason": "no price per adult for this product on this copy"
+    }
+   ]
+  },
+  {
+   "id": "johka-reindeer-herder-day",
+   "website": "johka.fi",
+   "business": "Johka",
+   "product": "Private Reindeer Herder Day Experience",
+   "kind": "reindeer",
+   "sourceUrl": "https://johka.fi/activity/private-reindeer-herder-day-experience",
+   "priceMeans": "per adult",
+   "copiesKept": 2,
+   "points": [
+    {
+     "date": "2026-07-21",
+     "price": 209,
+     "currency": "EUR",
+     "sourceUrl": "https://johka.fi/activity/private-reindeer-herder-day-experience",
+     "snapshotAt": "2026-07-21T19:00:14Z",
+     "evidence": "ation approx 4,5 hours Level Easy Price 209€/ adult 125€ /child (3-12 years) Group Min. 4 p"
+    },
+    {
+     "date": "2026-12-04",
+     "price": 209,
+     "currency": "EUR",
+     "sourceUrl": "https://johka.fi/activity/private-reindeer-herder-day-experience",
+     "snapshotAt": "2026-12-04T04:35:45Z",
+     "evidence": "ation approx 4,5 hours Level Easy Price 209€/ adult 125€ /child (3-12 years) Group Min. 4 p"
+    },
+    {
+     "date": "2026-12-04",
+     "price": 209,
+     "currency": "EUR",
+     "sourceUrl": "https://johka.fi/activity/private-reindeer-herder-day-experience",
+     "snapshotAt": "2026-12-04T08:24:05.700Z",
+     "live": true,
+     "evidence": "prox 4,5 hours ### Level Easy ### Price 209€/ adult 125€ /child (3-12 years) ### Group Min."
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "id": "experiencetours-northern-lights-bus",
+   "doorId": "door-experiencetours-fi",
+   "website": "experiencetours.fi",
+   "business": "Experience Tours",
+   "product": "Guaranteed Northern Lights Tour by bus",
+   "kind": "northern lights",
+   "sourceUrl": "https://experiencetours.fi/northern-lights-tour",
+   "priceMeans": "from, per person",
+   "copiesKept": 4,
+   "points": [
+    {
+     "date": "2026-12-04",
+     "price": 99,
+     "currency": "EUR",
+     "sourceUrl": "https://experiencetours.fi/northern-lights-tour",
+     "snapshotAt": "2026-12-04T03:27:56Z",
+     "evidence": "tour day Vehicle Warm, comfortable bus From €99 / Per Person Check Availability How We Hunt The Ligh"
+    },
+    {
+     "date": "2026-12-04",
+     "price": 99,
+     "currency": "EUR",
+     "sourceUrl": "https://experiencetours.fi/northern-lights-tour",
+     "snapshotAt": "2026-12-04T08:07:56.781Z",
+     "live": true,
+     "evidence": "our day - Vehicle Warm, comfortable bus From €99 / Per Person Check Availability How We Hunt The Ligh"
+    }
+   ],
+   "dropped": [
+    {
+     "snapshotAt": "2025-12-16T09:10:12Z",
+     "reason": "no price per adult for this product on this copy"
+    },
+    {
+     "snapshotAt": "2026-04-04T15:21:14Z",
+     "reason": "no price per adult for this product on this copy"
+    },
+    {
+     "snapshotAt": "2026-07-02T03:11:16Z",
+     "reason": "no price per adult for this product on this copy"
+    }
+   ]
+  },
+  {
+   "id": "polarised-northern-lights",
+   "doorId": "door-polarisedtours-com",
+   "website": "polarisedtours.com",
+   "business": "Polarised Tours",
+   "product": "Northern Lights Tour",
+   "kind": "northern lights",
+   "sourceUrl": "https://polarisedtours.com/",
+   "priceMeans": "per adult",
+   "copiesKept": 3,
+   "points": [
+    {
+     "date": "2026-03-15",
+     "price": 120,
+     "currency": "EUR",
+     "sourceUrl": "https://polarisedtours.com/",
+     "snapshotAt": "2026-03-15T00:48:13Z",
+     "evidence": "or maximum chances of success Pricing – Adults: 120€ – Children (under 12): 80€ Experience t"
+    },
+    {
+     "date": "2026-10-24",
+     "price": 120,
+     "currency": "EUR",
+     "sourceUrl": "https://polarisedtours.com/",
+     "snapshotAt": "2026-10-24T16:03:15Z",
+     "evidence": "or maximum chances of success Pricing – Adults: 120€ – Children (under 12): 80€ Experience t"
+    },
+    {
+     "date": "2026-11-11",
+     "price": 120,
+     "currency": "EUR",
+     "sourceUrl": "https://polarisedtours.com/",
+     "snapshotAt": "2026-11-11T06:01:16Z",
+     "evidence": "or maximum chances of success Pricing – Adults: 120€ – Children (under 12): 80€ Experience t"
+    },
+    {
+     "date": "2026-12-04",
+     "price": 120,
+     "currency": "EUR",
+     "sourceUrl": "https://polarisedtours.com/",
+     "snapshotAt": "2026-12-04T08:24:08.581Z",
+     "live": true,
+     "evidence": "maximum chances of success - Pricing – Adults: 120€ – Children (under 12): 80€ ## Experienc"
+    }
+   ],
+   "dropped": []
+  },
+  {
+   "id": "laplandxtours-reindeer-sledge",
+   "website": "laplandxtours.com",
+   "business": "Lapland X Tours",
+   "product": "Reindeer Sledge Ride",
+   "kind": "reindeer",
+   "sourceUrl": "https://laplandxtours.com/reindeer-sledge-2/",
+   "priceMeans": "per person",
+   "copiesKept": 4,
+   "points": [
+    {
+     "date": "2026-10-25",
+     "price": 160,
+     "currency": "EUR",
+     "sourceUrl": "https://laplandxtours.com/reindeer-sledge-2/",
+     "snapshotAt": "2026-10-25T08:02:28Z",
+     "evidence": "dge in Snowy Forest in Rovaniemi Price: €160 per person · Duration: 3 hours in total, including"
+    },
+    {
+     "date": "2026-11-30",
+     "price": 160,
+     "currency": "EUR",
+     "sourceUrl": "https://laplandxtours.com/reindeer-sledge-2/",
+     "snapshotAt": "2026-11-30T03:39:27Z",
+     "evidence": "from your accommodationChildren welcome €160 per person Minimum two paying adults · campfire sn"
+    },
+    {
+     "date": "2026-12-03",
+     "price": 160,
+     "currency": "EUR",
+     "sourceUrl": "https://laplandxtours.com/reindeer-sledge-2/",
+     "snapshotAt": "2026-12-03T11:27:28Z",
+     "evidence": "from your accommodationChildren welcome €160 per person Minimum two paying adults · campfire sn"
+    },
+    {
+     "date": "2026-12-04",
+     "price": 160,
+     "currency": "EUR",
+     "sourceUrl": "https://laplandxtours.com/reindeer-sledge-2/",
+     "snapshotAt": "2026-12-04T08:08:25.487Z",
+     "live": true,
+     "evidence": "om your accommodationChildren welcome **€160** per person Minimum two paying adults · campfire sn"
+    }
+   ],
+   "dropped": [
+    {
+     "snapshotAt": "2026-07-23T04:57:33Z",
+     "reason": "no price per adult for this product on this copy"
+    }
+   ]
+  },
+  {
+   "id": "safartica-snowmobiling-quick-spin",
+   "doorId": "door-osm-node-4127450359",
+   "website": "safartica.com",
+   "business": "Safartica",
+   "product": "Snowmobiling Quick Spin, 2 h snowmobile safari",
+   "kind": "snowmobile",
+   "sourceUrl": "https://safartica.com/activities",
+   "priceMeans": "per person, as listed on the operator's activity list",
+   "copiesKept": 11,
+   "points": [
+    {
+     "date": "2024-12-05",
+     "price": 119,
+     "currency": "EUR",
+     "sourceUrl": "https://safartica.com/activities",
+     "snapshotAt": "2024-12-05T12:58:56Z",
+     "evidence": "-trip-to-yllas/) Book 298 € [ Rovaniemi Snowmobiling Quick Spin - 2 h snowmobile experience Master the art of driving a snowmobile on 2 hour snowmobile safari](https://www.safartica.com/activity/snowmobiling-quick-spin-2-h-snowmobile-safari-rovaniemi/) Book 119 € [ Rovaniemi Aurora ice floating Dip "
+    },
+    {
+     "date": "2025-03-16",
+     "price": 126,
+     "currency": "EUR",
+     "sourceUrl": "https://safartica.com/activities",
+     "snapshotAt": "2025-03-16T09:35:46Z",
+     "evidence": "riselkä** Winter Highlights [ Rovaniemi Snowmobiling Quick Spin - 2 h snowmobile experience Master the art of driving a snowmobile on 2 hour snowmobile safari](https://www.safartica.com/activity/snowmobiling-quick-spin-2-h-snowmobile-safari-rovaniemi/) Book 126 € [ Rovaniemi Aurora ice floating Dip "
+    },
+    {
+     "date": "2025-09-15",
+     "price": 126,
+     "currency": "EUR",
+     "sourceUrl": "https://safartica.com/activities",
+     "snapshotAt": "2025-09-15T03:25:57Z",
+     "evidence": "and-tasty-food/) Book 209 € [ Rovaniemi Snowmobiling Quick Spin - 2 h snowmobile experience Master the art of driving a snowmobile on 2 hour snowmobile safari](https://www.safartica.com/activity/snowmobiling-quick-spin-2-h-snowmobile-experience/) Book 126 € [ Rovaniemi Arctic Floating Come and ex"
+    },
+    {
+     "date": "2026-01-14",
+     "price": 126,
+     "currency": "EUR",
+     "sourceUrl": "https://safartica.com/activities",
+     "snapshotAt": "2026-01-14T23:12:29Z",
+     "evidence": "re. Most loved in Rovaniemi [ Rovaniemi Snowmobiling Quick Spin - 2 h snowmobile experience Master the art of driving a snowmobile on 2 hour snowmobile safari](https://www.safartica.com/activity/snowmobiling-quick-spin-2-h-snowmobile-experience/) Book 126 € [ Rovaniemi Wild Run - 5 km husky safar"
+    },
+    {
+     "date": "2026-03-21",
+     "price": 126,
+     "currency": "EUR",
+     "sourceUrl": "https://safartica.com/activities",
+     "snapshotAt": "2026-03-21T14:55:24Z",
+     "evidence": "re. Most loved in Rovaniemi [ Rovaniemi Snowmobiling Quick Spin - 2 h snowmobile experience Master the art of driving a snowmobile on 2 hour snowmobile safari](https://www.safartica.com/activity/snowmobiling-quick-spin-2-h-snowmobile-experience/) Book 126 € [ Rovaniemi Wild Run - 5 km husky safar"
+    }
+   ],
+   "dropped": [
+    {
+     "snapshotAt": "2025-07-08T01:53:25Z",
+     "reason": "the product name is not on this copy"
+    },
+    {
+     "snapshotAt": "2026-05-17T17:32:15Z",
+     "reason": "the product name is not on this copy"
+    },
+    {
+     "snapshotAt": "2026-09-23T14:48:26Z",
+     "reason": "the product name is not on this copy"
+    },
+    {
+     "snapshotAt": "2026-10-25T08:34:25Z",
+     "reason": "the product name is not on this copy"
+    },
+    {
+     "snapshotAt": "2026-11-25T03:17:21Z",
+     "reason": "the product name is not on this copy"
+    },
+    {
+     "snapshotAt": "2026-12-03T11:13:22Z",
+     "reason": "the product name is not on this copy"
+    }
+   ]
+  },
+  {
+   "id": "safartica-aurora-ice-floating",
+   "doorId": "door-osm-node-4127450359",
+   "website": "safartica.com",
+   "business": "Safartica",
+   "product": "Aurora ice floating",
+   "kind": "northern lights",
+   "sourceUrl": "https://safartica.com/activities",
+   "priceMeans": "per person, as listed on the operator's activity list",
+   "copiesKept": 11,
+   "points": [
+    {
+     "date": "2024-12-05",
+     "price": 124,
+     "currency": "EUR",
+     "sourceUrl": "https://safartica.com/activities",
+     "snapshotAt": "2024-12-05T12:58:56Z",
+     "evidence": "fari-rovaniemi/) Book 119 € [ Rovaniemi Aurora ice floating Dip yourself into frozen lake under the Auroras and let your mind and body float wearing rescue suit that covers your whole body and keeps you dry. ](https://www.safartica.com/activity/aurora-ice-floating/) Book 124 € [ Rovaniemi Aurora hun"
+    },
+    {
+     "date": "2025-03-16",
+     "price": 124,
+     "currency": "EUR",
+     "sourceUrl": "https://safartica.com/activities",
+     "snapshotAt": "2025-03-16T09:35:46Z",
+     "evidence": "fari-rovaniemi/) Book 126 € [ Rovaniemi Aurora ice floating Dip yourself into frozen lake under the Auroras and let your mind and body float wearing rescue suit that covers your whole body and keeps you dry. ](https://www.safartica.com/activity/aurora-ice-floating/) Book 124 € [ Rovaniemi Sunrise Sa"
+    }
+   ],
+   "dropped": [
+    {
+     "snapshotAt": "2025-07-08T01:53:25Z",
+     "reason": "the product name is not on this copy"
+    },
+    {
+     "snapshotAt": "2025-09-15T03:25:57Z",
+     "reason": "the product name is not on this copy"
+    },
+    {
+     "snapshotAt": "2026-01-14T23:12:29Z",
+     "reason": "the product name is not on this copy"
+    },
+    {
+     "snapshotAt": "2026-03-21T14:55:24Z",
+     "reason": "the product name is not on this copy"
+    },
+    {
+     "snapshotAt": "2026-05-17T17:32:15Z",
+     "reason": "the product name is not on this copy"
+    },
+    {
+     "snapshotAt": "2026-09-23T14:48:26Z",
+     "reason": "the product name is not on this copy"
+    },
+    {
+     "snapshotAt": "2026-10-25T08:34:25Z",
+     "reason": "the product name is not on this copy"
+    },
+    {
+     "snapshotAt": "2026-11-25T03:17:21Z",
+     "reason": "the product name is not on this copy"
+    },
+    {
+     "snapshotAt": "2026-12-03T11:13:22Z",
+     "reason": "the product name is not on this copy"
+    }
+   ]
   }
  ]
 }

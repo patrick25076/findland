@@ -54,7 +54,17 @@ const host = (url: string | undefined) => {
   }
 };
 
-const words = (s: string) => s.toLowerCase().split(/[^\p{L}\p{N}]+/u).filter((w) => w.length > 2);
+// Words of 3 letters or more and all numbers, in a base form: huskies = husky, snowmobiling = snowmobile, tours = tour.
+const stem = (w: string) => (w.length > 4 ? w.replace(/ies$/, "y").replace(/ing$/, "e").replace(/s$/, "") : w);
+const words = (s: string) => [
+  ...new Set(
+    s
+      .toLowerCase()
+      .split(/[^\p{L}\p{N}]+/u)
+      .filter((w) => w.length > 2 || /^\d+$/.test(w))
+      .map(stem),
+  ),
+];
 const month = (iso: string) =>
   new Intl.DateTimeFormat("en-GB", { month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(iso));
 const eur = (n: number) => `${Number.isInteger(n) ? n : n.toFixed(2)} €`;
@@ -68,18 +78,27 @@ export function offersForBusiness(doorId: string | undefined, website?: string):
 }
 
 function offersForQuery(query: string): PriceOffer[] {
-  const stop = new Set(["rovaniemi", "tour", "tours", "the", "and", "price", "prices", "safari"]);
+  const stop = new Set(["rovaniemi", "tour", "the", "and", "for", "with", "price", "safari"]);
   const all = words(query);
   const q = all.some((w) => !stop.has(w)) ? all.filter((w) => !stop.has(w)) : all;
   if (q.length === 0) return [];
-  const same = (a: string, b: string) => a.startsWith(b) || b.startsWith(a);
-  return file.offers
+  const scored = file.offers
     .filter((o) => o.points.length > 0)
     .map((o) => {
-      const hay = words(`${o.business} ${o.product} ${o.kind}`);
-      return { o, hits: q.filter((w) => hay.some((h) => same(h, w))).length };
+      const product = words(`${o.product} ${o.kind}`);
+      const business = words(o.business);
+      return {
+        o,
+        inProduct: q.filter((w) => product.includes(w)).length,
+        hits: q.filter((w) => product.includes(w) || business.includes(w)).length,
+      };
     })
-    .filter((x) => x.hits * 2 > q.length)
+    .filter((x) => x.hits * 2 > q.length);
+  // A match on the tour itself wins. The operator's name alone counts only when no tour matches:
+  // "reindeer farm" is not the husky safari of a farm that has reindeer in its name.
+  const onTour = scored.filter((x) => x.inProduct > 0);
+  const pool = onTour.length > 0 ? onTour : scored.filter((x) => x.hits === q.length);
+  return pool
     .sort((a, b) => b.hits - a.hits || b.o.points.length - a.o.points.length)
     // Only the best matches: "Bearhill Call of the Wild" is one tour, "husky" is every husky tour.
     .filter((x, _, all) => x.hits === all[0].hits)
@@ -147,15 +166,24 @@ export function outlookFor(o: PriceOffer, date?: string) {
       }
     : null;
 
+  // The newest reading is old: the page stopped showing this product or its price. Then nothing is said about today.
+  const stale = days(now.snapshotAt, file.builtAt) > 45;
   const facts: string[] = [];
-  facts.push(
-    sameSince.date === first.date
-      ? `The price has been ${eur(now.price)} in all ${n} readings since ${month(first.date)}.`
-      : `The price has been ${eur(now.price)} since the reading of ${month(sameSince.date)}.`,
-  );
+  if (stale) {
+    facts.push(
+      `The newest reading is from ${month(now.date)}: ${eur(now.price)}. On ${file.builtAt.slice(0, 10)} the operator's page did not show a price for this product, so we do not know what it costs now.`,
+    );
+  } else {
+    facts.push(
+      sameSince.date === first.date
+        ? `The price has been ${eur(now.price)} in all ${n} readings since ${month(first.date)}.`
+        : `The price has been ${eur(now.price)} since the reading of ${month(sameSince.date)}.`,
+    );
+  }
   if (yearAgo && near.price !== now.price) {
     const d = pct(now.price, near.price);
-    facts.push(`It was ${eur(near.price)} in ${month(near.date)}, ${Math.abs(d)} percent ${d < 0 ? "less" : "more"} than now.`);
+    const when = near === held && after ? `in the readings of ${month(near.date)} and ${month(after.date)}, on both sides of a year ago` : `in ${month(near.date)}`;
+    facts.push(`It was ${eur(near.price)} ${when}, ${Math.abs(d)} percent ${d < 0 ? "less" : "more"} than ${stale ? "the newest reading" : "now"}.`);
   } else if (yearAgo) {
     facts.push(`It was the same in ${month(near.date)}.`);
   } else {
@@ -175,15 +203,19 @@ export function outlookFor(o: PriceOffer, date?: string) {
   let advice: string | null = null;
   let verdict: "no_price_reason_to_wait" | "no_clear_pattern" | "no_advice" = "no_advice";
   let confidence: "none" | "low" | "medium" = "none";
-  if (n < MIN_POINTS_FOR_ADVICE) {
+  if (stale) {
+    facts.push("Without a current price we give no advice.");
+  } else if (n < MIN_POINTS_FOR_ADVICE) {
     facts.push(`We only have ${n} reading${n === 1 ? "" : "s"}, so we give no advice.`);
   } else {
     confidence = n >= 6 && spanMonths >= 12 ? "medium" : "low";
     if (downs === 0) {
       verdict = "no_price_reason_to_wait";
       advice =
-        `${facts[0]} ${yearAgo ? facts[1] : ""} In ${basis} the price never went down` +
-        `${ups > 0 ? ` and went up ${ups} time${ups === 1 ? "" : "s"}` : ""}, so waiting has not paid off in the past. ` +
+        `${facts[0]} ${yearAgo ? facts[1] : ""} In ${basis} ` +
+        (ups > 0
+          ? `the price never went down and went up ${ups} time${ups === 1 ? "" : "s"}, so waiting has not paid off in the past. `
+          : "the price did not change, so waiting would not have saved anything. ") +
         "If the date suits you, there is no price reason to wait. This is what happened before, not a forecast.";
     } else if (now.price === lowest.price) {
       verdict = "no_price_reason_to_wait";
@@ -210,7 +242,8 @@ export function outlookFor(o: PriceOffer, date?: string) {
     readings: n,
     firstReading: first.date,
     lastReading: now.date,
-    now: view(now),
+    // "now" is the newest reading. current false means it is old and today's price is not known.
+    now: { ...view(now), current: !stale },
     yearAgo,
     lowest: view(lowest),
     highest: view(highest),
