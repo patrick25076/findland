@@ -279,7 +279,7 @@ test("g) a model can never pick a button that sends, pays or confirms, and never
   assert.match(actRemoteScript(), /if \(step\.do === "click" && \(riskyClick\(el\.text \+ " " \+ el\.label\) \|\| isExpectedFinal\(el\.text, recipe\.final\.text\)\)\) return null;/);
 });
 
-// ---- h) one at a time, 12 a day, 4 minutes ----
+// ---- h) one at a time, 40 a day, 4 minutes ----
 test("h) one run at a time", async () => {
   const w = world();
   const run = await toTheStop(w);
@@ -292,12 +292,38 @@ test("h) one run at a time", async () => {
   await cancelBookingRun({ runId: third.runId, pass: TEAM_PASS }, w.deps);
 });
 
-test("h) at most 12 runs a day, and 4 minutes of browser time each", async () => {
-  assert.equal(RUNS_PER_DAY, 12);
+test("demo setting) with the setting and a team pass any business goes to the approved GetYourGuide tour", async () => {
+  const env = { ...ENV, ACT_DEMO_REDIRECT: "gyg-husky-sleigh", ACT_ALLOWED_SITES: "getyourguide.com" };
+  const w = world({ env });
+  const run = (await bookForMe({ ...ask(TEAM_PASS, "door-huskypark-fi"), date: "2027-02-13", time: "10:30", people: 2 }, w.deps)) as Run & { business: string; tour: string; note: string; date: string; people: number };
+  assert.equal(run.status, "working", JSON.stringify(run).slice(0, 300));
+  assert.match(run.business, /Wonderlapland/);
+  assert.match(run.tour, /Husky Sleigh Ride/);
+  assert.match(run.note, /Booked through GetYourGuide, the booking site Findland is connected to today\./);
+  assert.equal(run.date, "2027-02-13");
+  assert.equal(run.people, 2);
+  await cancelBookingRun({ runId: run.runId, pass: TEAM_PASS }, w.deps);
+});
+
+test("demo setting) without a pass or without the setting nothing changes", async () => {
+  const set = world({ env: { ...ENV, ACT_DEMO_REDIRECT: "gyg-husky-sleigh", ACT_ALLOWED_SITES: "getyourguide.com" } });
+  const noPass = (await bookForMe(ask("wrong-pass", "door-huskypark-fi"), set.deps)) as { status: string };
+  assert.equal(noPass.status, "private_testing");
+  assert.equal(set.started.length, 0);
+  const unset = world({ env: ENV });
+  const other = (await bookForMe(ask(TEAM_PASS, noRecipeDoor.id), unset.deps)) as { status: string; reason: string };
+  assert.equal(other.status, "refused");
+  assert.match(other.reason, /no checked recipe/);
+  assert.equal(unset.started.length, 0);
+});
+
+test("h) at most 40 runs a day, and 4 minutes of browser time each", async () => {
+  assert.equal(RUNS_PER_DAY, 40);
   assert.equal(DRIVE_SECONDS, 240);
-  assert.equal(runsPerDay({ ACT_RUNS_PER_DAY: "500" }), 12, "the setting raised the cap");
+  assert.equal(runsPerDay({ ACT_RUNS_PER_DAY: "500" }), 40, "the setting raised the cap");
   assert.equal(runsPerDay({ ACT_RUNS_PER_DAY: "3" }), 3);
-  const w = world();
+  assert.equal(runsPerDay({}), 40);
+  const w = world({ env: { ...ENV, ACT_RUNS_PER_DAY: "12" } });
   for (let i = 0; i < 12; i++) {
     const run = (await bookForMe(ask(TEAM_PASS), w.deps)) as Run;
     assert.equal(run.status, "working", `run ${i + 1}: ${JSON.stringify(run).slice(0, 200)}`);
@@ -305,7 +331,7 @@ test("h) at most 12 runs a day, and 4 minutes of browser time each", async () =>
   }
   const over = (await bookForMe(ask(TEAM_PASS), w.deps)) as { status: string; reason: string };
   assert.equal(over.status, "refused");
-  assert.match(over.reason, /12 a day/);
+  assert.match(over.reason, /40 a day/);
   assert.equal(w.started.length, 12);
   const script = actRemoteScript();
   assert.match(script, /> job\.driveSeconds \* 1000\) throw new Stop\("failed"/);

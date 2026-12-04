@@ -29,6 +29,8 @@ export const RunMetaSchema = z.object({
   viaSession: z.boolean().optional(),
   /** What was asked in the chat, shown on the watch page: the tour in the caller's words and the note, with every email, phone and long number taken out. */
   words: z.string().max(400).optional(),
+  /** Plain lines about what the browser really books, when the call was sent to the approved target. */
+  note: z.string().max(600).optional(),
   started: z.boolean().default(false),
   cancelled: z.boolean().default(false),
   /** Set once, when the machine was deleted and the lock given back. */

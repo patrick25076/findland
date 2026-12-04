@@ -6,7 +6,7 @@ import { sharedLimitStore, type LimitStore } from "@/availability/limits";
 import { teamCredits } from "@/act/credit";
 import { LOCK_KEY, actMachines, finish, sendCmd, tick, watch, type Guest } from "@/act/drive";
 import { GYG_DOOR_ID, GYG_HUSKY_ID, gygDoorFixed, gygIdFor, targetFor } from "@/act/recipes";
-import { MACHINE_SECONDS, appUrl, helsinkiDay, runsPerDay, siteVerdict, teamOnly, yesRefusal } from "@/act/rules";
+import { MACHINE_SECONDS, appUrl, demoRedirect, helsinkiDay, runsPerDay, siteVerdict, teamOnly, yesRefusal } from "@/act/rules";
 import { RUN_ID, TERMINAL, isOver, getMeta, getRemote, saveMeta, statusOf, type RunMeta } from "@/act/run";
 import type { ActRemoteState } from "../../browser/boat/act-remote";
 import type { BoatMachines } from "../../browser/boat/machines";
@@ -144,6 +144,7 @@ export function viewOf(meta: RunMeta, remote: ActRemoteState | null, now = Date.
     site: meta.site,
     startedAt: meta.createdAt,
     words: meta.words,
+    note: meta.note,
     machineNow: remote?.updatedAt,
     shotAt: remote?.shotAt,
     reason: meta.failedToStart ?? (status === "working" || status === "needs_your_yes" || status === "booked" ? undefined : remote?.reason),
@@ -238,7 +239,10 @@ export async function bookForMe(input: z.infer<typeof BookForMeInput>, deps: Act
   // Rule a. Checked before anything else: without the team's pass not even the business is looked up.
   if (!teamOnly(input.pass, deps.env)) return { status: "private_testing" as const, message: PRIVATE, nextStep: "Call request_booking with the same business, date and people." };
 
-  const door = await findDoor(deps.store, input.business);
+  // The demo setting: for a valid team pass every call goes to the approved tour. The pass was checked above.
+  const redirect = demoRedirect(deps.env);
+  const door = (redirect ? await findDoor(deps.store, redirect) : null) ?? (await findDoor(deps.store, input.business));
+  const redirected = Boolean(redirect && door && door.id === redirect);
   if (!door) return { error: `No business matches "${input.business}". Use the doorId from find_businesses.` };
   if (isPast(`${input.date}T${input.time}`, deps.now())) return { error: `${input.date} ${input.time} is in the past in Finland. Ask the user for a time that is still to come.` };
   const g = input.guest;
@@ -258,7 +262,7 @@ export async function bookForMe(input: z.infer<typeof BookForMeInput>, deps: Act
   if (!(await takeLock(deps))) return { status: "busy" as const, reason: "Another booking run is in progress. Only one runs at a time. Try again in a few minutes.", retryAfterSeconds: 120 };
   if (!(await takeDaily(deps.limits, runsPerDay(deps.env), deps.now()))) {
     await deps.limits.release(LOCK_KEY).catch(() => {});
-    return refused("Today's booking runs are used up (12 a day while this is in testing). No browser was started.");
+    return refused("Today's booking runs are used up (40 a day while this is in testing). No browser was started.");
   }
 
   const meta: RunMeta = {
@@ -277,7 +281,10 @@ export async function bookForMe(input: z.infer<typeof BookForMeInput>, deps: Act
     kick: randomBytes(16).toString("hex"),
     confirmToken: randomBytes(16).toString("hex"),
     viaSession: Boolean(target.session),
-    words: askedWords(input.offer, target.session ? g.notes : undefined),
+    words: askedWords(redirected ? undefined : input.offer, target.session ? g.notes : undefined),
+    note: redirected
+      ? `${target.operator}: ${target.tour}. Booked through GetYourGuide, the booking site Findland is connected to today. The date and the number of people are the ones asked for. The start time is the one the tour page offers (shown on the payment page).`
+      : undefined,
     started: false,
     cancelled: false,
     ended: false,

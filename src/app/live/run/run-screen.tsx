@@ -17,6 +17,7 @@ type Run = {
   site: string;
   startedAt?: string;
   words?: string;
+  note?: string;
   machineNow?: number;
   shotAt?: number;
   reason?: string;
@@ -201,6 +202,7 @@ export function RunScreen() {
           <span>Asked in the chat:</span> {run.words}
         </p>
       ) : null}
+      {run.note ? <p className="run-asked">{run.note}</p> : null}
       {share ? (
         <p className="run-soft">
           {share.sharing && share.url ? (

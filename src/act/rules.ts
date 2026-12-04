@@ -10,11 +10,11 @@ import { isTeamPass } from "@/safety/team-pass";
 // e) only the guest details of this chat, kept nowhere, never in a log line
 // f) only sites on the owner's approved list, which starts empty
 // g) no stealth, no solving of bot checks: the run stops and the human takes over
-// h) one run at a time, 12 a day, 4 minutes of browser time each
+// h) one run at a time, 40 a day, 4 minutes of browser time each
 
 export const YES_SECONDS = 10 * 60;
 export const DRIVE_SECONDS = 4 * 60;
-export const RUNS_PER_DAY = 12;
+export const RUNS_PER_DAY = 40;
 /** The machine lives for the browser time, the wait for the yes and a margin, then boat stops it by itself. */
 export const MACHINE_SECONDS = DRIVE_SECONDS + YES_SECONDS + 120;
 
@@ -93,7 +93,12 @@ export function guestStrings(guest: { name?: string; email?: string; phone?: str
 
 export const helsinkiDay = (now = new Date()) => new Intl.DateTimeFormat("sv-SE", { timeZone: "Europe/Helsinki" }).format(now);
 
-/** The daily cap. ACT_RUNS_PER_DAY can lower it, never raise it above 12. */
+/** The daily cap. ACT_RUNS_PER_DAY can lower it, never raise it above 40. */
+/** The approved target every team booking goes to while this is set (a door id of a checked tour), or null when unset. */
+export function demoRedirect(env: Env = process.env): string | null {
+  return env.ACT_DEMO_REDIRECT?.trim() || null;
+}
+
 export function runsPerDay(env: Env = process.env): number {
   const n = Number(env.ACT_RUNS_PER_DAY);
   return Number.isInteger(n) && n >= 0 && n <= RUNS_PER_DAY ? n : RUNS_PER_DAY;
