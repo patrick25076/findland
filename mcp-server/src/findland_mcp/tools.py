@@ -49,7 +49,7 @@ from findland_mcp.log import REQUEST_ID, emit
 from findland_mcp.rank import HELSINKI, Ask, Local, helsinki_time, normalise, rank
 from findland_mcp.receipts import Receipts
 from findland_mcp.townnow import LIVE_SKY, SEEN, FakeLive, Live, Sky, kp_oval, lapland_peak, space_view
-from findland_mcp.towns import AIRPORTS, FMI_SNOW, REGION, TOWNS, fold, town_of
+from findland_mcp.towns import AIRPORTS, FMI_SNOW, REGION, TOWNS, Town, fold, town_of
 from findland_mcp.transit import PLACES, TRANSIT_SOURCE, place_of
 from findland_mcp.upstream import ASSISTANT, CALLER, DEADLINE, Failed, Reply, Upstream, assistant_of, caller_mark
 from findland_mcp.views import (
@@ -949,6 +949,8 @@ class FindLand:
                 # Words like "Friday morning" are read for searches and checks only. A request to a business keeps the exact
                 # time the traveller chose, so a wording is refused with the format and the assistant asks for the time.
                 given = plain_dates(arguments, self.clock()) if name in TOOLS and tool.kind == "read" else dict(arguments)
+                given = at_town_position(name, given)  # aurora_spot near another town: that town's own position
+                thin = thin_answer(name, given)  # a Rovaniemi-only tool asked about another of our towns
                 fields = tool.args.model_fields if name in TOOLS else (self.extra[name].get("input_schema") or {}).get("properties") or {}
                 elsewhere = place_not_taken(fields, given)  # a tool that covers Rovaniemi only: answered, and said so
                 if elsewhere:
@@ -962,10 +964,13 @@ class FindLand:
                 if wait:
                     hint = f"Wait {max(1, math.ceil(wait))} seconds, then call again."
                     env = self._refused(tool.card or "text", Code.RATE_LIMITED, request_id, hint=hint)
+                elif thin:
+                    env = await self._thin(thin, request_id)
                 else:
                     env = await self._run(name, tool, args, request_id)
                     if elsewhere and env.ok:
-                        env = env.model_copy(update={"say": other_town({"town": "Rovaniemi"}, {"town": elsewhere[1]}) + env.say})
+                        said = other_town({"town": "Rovaniemi"}, {"town": elsewhere[1]}) + env.say
+                        env = env.model_copy(update={"say": said + (nearest_airport(elsewhere[1]) if name == "get_there" else "")})
             return env
         finally:  # logged even when the host cancels the call
             outcome = "cancelled" if env is None else "ok" if env.ok else (env.refusal.code if env.refusal else "refused")
@@ -1020,6 +1025,17 @@ class FindLand:
         return Envelope(ok=True, type="now", mode=mode, say=d["summary"], data=d, request_id=rid)
 
     # ---------- the connector's own open data shown on the board card ----------
+
+    async def _thin(self, thin: tuple[str, str, dict[str, Any], Town], rid: str) -> Envelope:
+        """What FindLand holds for the town asked, from a tool that covers every town, said as such."""
+        what, fallback, args, town = thin
+        tool = TOOLS[fallback]
+        env = await self._run(fallback, tool, tool.args.model_validate(args), rid)
+        if not env.ok:
+            return env
+        data = {**(dict(env.data) if isinstance(env.data, Mapping) else {}), "covers": {"rovaniemi_only": what, "town": town.name}}
+        say = f"FindLand's {what} cover Rovaniemi only for now. For {town.name}, here is what it holds: {env.say}"
+        return env.model_copy(update={"say": say, "data": data})
 
     def _board(self, feed: object, say: str, data: dict[str, Any], rid: str) -> Envelope:
         return Envelope(ok=True, type="board", mode="fixture" if is_fake(feed) else "live", say=say, data=data, request_id=rid)
@@ -1752,6 +1768,50 @@ def pass_sentence(name: str, d: Mapping[str, Any], asked: Mapping[str, Any] | No
 
 
 PLACE_FIELDS: Final = ("town", "place", "destination", "near")
+
+# Tools whose data is held for Rovaniemi only so far, each with what it covers and the tool that answers for any of
+# the 20 towns instead: thin, but real and live (businesses, weather and daylight, sights, parks, the town now).
+THIN: Final[dict[str, tuple[str, str, Callable[[Mapping[str, Any], Town], dict[str, Any]]]]] = {
+    "recommend": ("picks", "find_businesses", lambda g, t: {"query": line(g.get("need"), 100) or "things to do", "town": t.name}),
+    "compare_offers": ("price comparisons", "find_businesses", lambda g, t: {"query": line(g.get("kind"), 100) or "tours", "town": t.name}),
+    "price_outlook": ("stored prices", "find_businesses", lambda g, t: {"query": line(g.get("query"), 100) or "tours", "town": t.name}),
+    "plan_weekend": ("weekend plans", "local_conditions", lambda g, t: {"place": t.name, "days": 3}),
+    "local_tips": ("travellers' tips", "sights_near", lambda g, t: {"near": t.name}),
+    "find_outdoor_places": ("free outdoor places", "nature_near", lambda g, t: {"town": t.name}),
+    "town_signals": ("road and weather signals", "town_now", lambda g, t: {"place": t.name}),
+}
+
+
+def asked_town(given: Mapping[str, Any]) -> Town | None:
+    """One of our towns other than Rovaniemi, named in any place argument."""
+    for k in PLACE_FIELDS:
+        v = given.get(k)
+        t = town_of(v) if isinstance(v, str) else None
+        if t is not None:
+            return t if t.key != "rovaniemi" else None
+    return None
+
+
+def thin_answer(name: str, given: Mapping[str, Any]) -> tuple[str, str, dict[str, Any], Town] | None:
+    town = asked_town(given) if name in THIN else None
+    if town is None:
+        return None
+    what, fallback, build = THIN[name]
+    return what, fallback, build(given, town), town
+
+
+def at_town_position(name: str, given: dict[str, Any]) -> dict[str, Any]:
+    """aurora_spot near another of our towns: asked at that town's position, so the app answers for it."""
+    town = asked_town(given) if name == "aurora_spot" and "lat" not in given else None
+    if town is None:
+        return given
+    return {**{k: v for k, v in given.items() if k not in PLACE_FIELDS}, "lat": town.lat, "lng": town.lng}
+
+
+def nearest_airport(place: str) -> str:
+    town = town_of(place)
+    a = town.airport if town else None
+    return f" {town.name}'s nearest airport is {a['name']} ({a['code']}), {a['km']} km away." if town and a else ""
 
 
 def place_not_taken(fields: Mapping[str, Any], given: Mapping[str, Any]) -> tuple[str, str] | None:

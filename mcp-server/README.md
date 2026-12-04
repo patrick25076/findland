@@ -57,8 +57,11 @@ Where each tool works today (checked with a Levi question to every tool, 4 Decem
   Rovaniemi's calendar and links any other town to its own events page.
 - **Rovaniemi only for now:** `recommend`, `compare_offers`, `price_outlook`, `plan_weekend`, `get_there`,
   `local_tips`, `aurora_outlook`, `aurora_spot`, `town_signals`, `find_outdoor_places`, `bus_route` (city buses).
-  Asked about another town, each says so in its first sentence ("FindLand holds this for Rovaniemi only for now, not
-  Levi."), never a Rovaniemi answer passed off as the other town. A place argument a tool has no field for is read
+  Asked about one of the other 19 towns, each says so first and answers with what FindLand holds there (`THIN` in
+  `tools.py`): picks, prices and comparisons give that town's businesses, a weekend plan its weather and daylight,
+  tips its sights, outdoor places its national parks, roads and warnings the town right now, `aurora_spot` asks at the
+  town's own position, `get_there` names its nearest airport. Asked about a place outside the 20, the first sentence
+  says "FindLand holds this for Rovaniemi only for now, not Oulu." A place argument a tool has no field for is read
   from the tool's own schema, so an app tool that gains a `town` field later is covered with no change here.
 
 The connector reads some open data itself (`townnow.py`, `fmi.py`, `events.py`, `sights.py`, `nature.py`,

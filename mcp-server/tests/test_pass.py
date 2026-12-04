@@ -284,9 +284,9 @@ def test_an_app_tool_that_moves_money_is_never_offered_but_the_pass_check_is() -
 async def test_a_read_the_app_turns_down_says_why_in_our_own_words() -> None:
     from findland_mcp.upstream import Reply
 
-    out = Recorder({"error": "No outdoor places known for Levi yet. Rovaniemi has them."})
+    out = Recorder({"error": "No outdoor places known for Oulu yet. Rovaniemi has them."})
     out.call = lambda tool, args, *, write: _error(out.answer)  # type: ignore[method-assign]
-    env = await FindLand(out).call("find_outdoor_places", {"query": "lean-to", "town": "Levi"})
+    env = await FindLand(out).call("find_outdoor_places", {"query": "lean-to", "town": "Oulu"})  # not one of our 20 towns
     assert env.refusal is not None and env.say.startswith("Refused: FindLand knows free outdoor places for Rovaniemi only for now.")
     assert "sights_near" in env.refusal.next_step.hint
 
@@ -324,18 +324,18 @@ def test_an_answer_about_another_town_or_none_says_so_first() -> None:
 
 async def test_tips_asked_for_another_town_say_they_are_about_rovaniemi() -> None:
     up = Recorder({"town": "Rovaniemi", "tips": [{"tip": "Book the husky ride early."}]})
-    env = await FindLand(up).call("local_tips", {"question": "best husky safari", "town": "Levi"})
-    assert up.sent[-1] == ("local_tips", {"question": "best husky safari", "town": "Levi"}, False)
-    assert env.ok and env.say == "FindLand holds this for Rovaniemi only for now, not Levi. Travellers say: Book the husky ride early."
+    env = await FindLand(up).call("local_tips", {"question": "best husky safari", "town": "Paris"})
+    assert up.sent[-1] == ("local_tips", {"question": "best husky safari", "town": "Paris"}, False)
+    assert env.ok and env.say == "FindLand holds this for Rovaniemi only for now, not Paris. Travellers say: Book the husky ride early."
 
 
 async def test_a_town_a_rovaniemi_only_tool_cannot_take_is_left_out_and_said() -> None:
     from findland_mcp.fixtures import FakeUpstream
 
     up = Recorder({"summary": "Your weekend in Rovaniemi."})
-    env = await FindLand(up).call("plan_weekend", {"arrival": "2026-12-12", "departure": "2026-12-13", "people": 2, "town": "Levi"})
+    env = await FindLand(up).call("plan_weekend", {"arrival": "2026-12-12", "departure": "2026-12-13", "people": 2, "town": "Paris"})
     assert "town" not in up.sent[-1][1]
-    assert env.ok and env.say == "FindLand holds this for Rovaniemi only for now, not Levi. Your weekend in Rovaniemi."
+    assert env.ok and env.say == "FindLand holds this for Rovaniemi only for now, not Paris. Your weekend in Rovaniemi."
     same = await FindLand(up).call("plan_weekend", {"arrival": "2026-12-12", "departure": "2026-12-13", "people": 2, "town": "Rovaniemi"})
     assert same.ok and same.say == "Your weekend in Rovaniemi."
 
@@ -346,3 +346,24 @@ async def test_a_town_a_rovaniemi_only_tool_cannot_take_is_left_out_and_said() -
     told = await f.call("local_events", {"days": 3, "town": "Levi"})  # an app tool with no town field
     assert "town" not in app.calls[-1][1]
     assert told.ok and told.say.startswith("FindLand holds this for Rovaniemi only for now, not Levi. ")
+
+
+async def test_a_rovaniemi_only_tool_asked_about_another_town_answers_with_what_findland_holds_there() -> None:
+    up = Recorder({"businesses": []})
+    env = await FindLand(up).call("compare_offers", {"kind": "husky safari", "town": "Levi"})
+    assert up.sent[-1][0] == "find_businesses" and up.sent[-1][1] == {"query": "husky safari", "town": "Levi"}
+    assert env.ok and env.type == "comparison"
+    assert env.say.startswith("FindLand's price comparisons cover Rovaniemi only for now. For Levi, here is what it holds: ")
+    assert env.data is not None and env.data["covers"] == {"rovaniemi_only": "price comparisons", "town": "Levi"}
+
+
+def test_aurora_spot_near_another_town_is_asked_at_its_position_and_trips_name_its_airport() -> None:
+    from findland_mcp.tools import at_town_position, nearest_airport
+    from findland_mcp.towns import town_of
+
+    levi = town_of("Levi")
+    assert levi is not None
+    assert at_town_position("aurora_spot", {"near": "Levi", "hasCar": True}) == {"hasCar": True, "lat": levi.lat, "lng": levi.lng}
+    assert at_town_position("aurora_spot", {"near": "Rovaniemi"}) == {"near": "Rovaniemi"}
+    assert "Kittilä Airport (KTT)" in nearest_airport("Levi")
+    assert nearest_airport("Paris") == ""

@@ -161,6 +161,32 @@ market. The same rails work for any business that takes bookings by phone.
   road cameras, MET Norway and FMI weather, Kiwi.com flight prices, operators' own booking calendars.
 - Demo mode: every request is answered by our team. No real business has been contacted.
 
+## Day two: all of Lapland
+
+On 4 December FindLand went from Rovaniemi to 20 Lapland towns and resorts, from Kemi to Utsjoki.
+
+- **Any of the 20 towns:** businesses and booking requests, the town right now (road camera, temperature, daylight
+  or polar night, the next train, snow depth), the weather, how busy the town is by month, coaches and trains between
+  towns, sights, national parks, ski areas and lake ice. Another town's events link to its own events page.
+- **Rovaniemi first:** picks, price comparisons, price history, weekend plans, travellers' tips, dark sky spots, free
+  outdoor places, roads and warnings, city buses and trips from abroad. Asked about another town, each says so and
+  answers with what FindLand holds there (its businesses, its weather, its sights, the town right now, its nearest
+  airport). A Rovaniemi answer is never passed off as another town's.
+- **New open data, each credited:** coaches and trains (Digitransit), ski areas (OpenSkiMap, ODbL), lake ice (SYKE),
+  hotel nights by town (Visit Finland and Statistics Finland, CC BY 4.0), snow depth (FMI), airport bus and taxi pages
+  (Finavia).
+- **Safer answers:** a tour's stated age limit is respected, and a baby is never priced as an adult or sent on a
+  snowmobile safari the operator does not say suits small children. Dark sky spots are offered only within 120 km.
+  A second cloud forecast (MET Norway) is read, and the answer says when the two disagree. Holiday opening hours are
+  never guessed. A search for a town returns only that town. A price read on another tour's page is flagged and left
+  out of the cheapest and the median.
+- **Businesses' own words stay theirs:** the full copies of 24 home pages left this repository; the `/copy` pages show
+  only the short facts we matched.
+- **No payment tool reaches an assistant:** the connector refuses any app tool whose name moves money. The Findland
+  Pass check is offered, and its code is never logged or kept.
+- **Honest numbers:** `/stats` no longer counts an assistant's server address as a person.
+- **97 travel guides** at [/guides](https://findland.app/guides), every paragraph with its source.
+
 ## Search pages
 
 Travellers ask a search engine before they ask an assistant. FindLand answers those questions with one page per
