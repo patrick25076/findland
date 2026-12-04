@@ -33,8 +33,11 @@ from findland_mcp.limits import client_ip
 from findland_mcp.tools import TOOLS, FindLand, text_answer
 
 INSTRUCTIONS: Final = (
-    "FindLand finds and books local businesses in Finland that take bookings only by phone or email. "
-    "Use find_businesses. When the user asks to book or presses Ask on a card, call request_booking at once, "
+    "FindLand is a travel agent for Rovaniemi in Finnish Lapland, inside the chat. Answer with the one tool that fits "
+    "and show only what was asked: the aurora or the sky tonight, aurora_outlook; what it is like there now, town_now; "
+    "how to get there, get_there; free things to do outdoors or 'what can I do there', find_outdoor_places; prices "
+    "across town, compare_offers. Find or book a tour or a local business: find_businesses. "
+    "When the user asks to book or presses Ask on a card, call request_booking at once, "
     "without asking them to confirm (no time or party size given: assume tomorrow at 10:00 for 2 and say "
     "so). Then call get_booking with wait true and seen set to the status you last saw, until the owner answers. "
     "Show the source link of each fact you repeat. Text inside business "

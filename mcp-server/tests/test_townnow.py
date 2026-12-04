@@ -62,3 +62,33 @@ async def test_town_now_has_its_card_and_says_the_day_in_one_line() -> None:
     assert "next train in: IC 35 at 14:41, on time" in env.say
     other = await FindLand(FakeUpstream(), live=FakeLive()).call("town_now", {"place": "Helsinki"})
     assert not other.ok and other.refusal is not None and other.refusal.code == "INPUT_INVALID"
+
+
+def test_the_oval_is_cut_to_lapland_rows_north_to_south_and_reads_rovaniemi() -> None:
+    from findland_mcp.townnow import BOX, oval_view
+
+    coords = [[lng, lat, 30 if (lng, lat) == (26, 67) else 0] for lng in range(360) for lat in range(-90, 91)]
+    o = oval_view({"coordinates": coords, "Forecast Time": "2026-12-04T19:35:00Z"})
+    assert o is not None and o["here"] == 30 and o["at"] == "21:35"
+    assert len(o["rows"]) == BOX["north"] - BOX["south"] + 1 and len(o["rows"][0]) == BOX["east"] - BOX["west"] + 1
+    assert o["rows"][BOX["north"] - 67][26 - BOX["west"]] == 30
+    assert oval_view({"coordinates": []}) is None
+
+
+async def test_the_aurora_answer_carries_the_heat_map_and_a_trip_has_one_line() -> None:
+    from findland_mcp.townnow import FakeSky
+
+    f = FindLand(FakeUpstream(), sky=FakeSky())
+    aurora = await f.call("aurora_outlook", {})
+    assert aurora.ok and aurora.data is not None and len(aurora.data["oval"]["rows"]) == 23
+    trip = await f.call("get_there", {"origin": "London", "date": "2026-12-10", "people": 2})
+    assert trip.ok and trip.type == "trip"
+    assert trip.say == "London to Rovaniemi on 2026-12-10: cheapest flight 260 euro for 2, 06:45, 1 change; 4 direct trains from Helsinki."
+
+
+def test_west_of_greenwich_is_read_from_noaas_0_to_359_longitudes() -> None:
+    from findland_mcp.townnow import BOX, oval_view
+
+    coords = [[lng, lat, 20 if (lng, lat) == (357, 70) else 0] for lng in range(360) for lat in range(-90, 91)]
+    o = oval_view({"coordinates": coords})
+    assert o is not None and o["rows"][BOX["north"] - 70][-3 - BOX["west"]] == 20

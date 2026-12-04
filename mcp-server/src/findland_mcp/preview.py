@@ -21,7 +21,7 @@ from findland_mcp import cards
 from findland_mcp.fixtures import FakeUpstream
 from findland_mcp.server import result
 from findland_mcp.tools import TOOLS, FindLand
-from findland_mcp.townnow import FakeLive
+from findland_mcp.townnow import FakeLive, FakeSky
 
 NOW: Final = datetime(2026, 12, 3, 9, 30, tzinfo=UTC)
 FRI_9: Final = "2026-12-04T09:00"
@@ -114,7 +114,7 @@ async def samples() -> list[dict[str, Any]]:
     """Each sample: title, tool, card kind, arguments, the wire result, the text, and for a booking the answers its
     card gets when it follows itself."""
     fake = FakeUpstream()
-    app = FindLand(fake, clock=lambda: NOW, live=FakeLive())
+    app = FindLand(fake, clock=lambda: NOW, live=FakeLive(), sky=FakeSky())
     out: list[dict[str, Any]] = []
 
     async def take(title: str, tool: str, args: dict[str, Any]) -> dict[str, Any]:
@@ -167,6 +167,7 @@ async def samples() -> list[dict[str, Any]]:
     )
     await take("Aurora tonight, a question: no businesses, no prices", "aurora_outlook", {"nights": 3})
     await take("Rovaniemi right now: road camera, daylight, trains", "town_now", {})
+    await take("Getting there: flights, trains, the airport bus", "get_there", {"origin": "London", "date": "2026-12-10", "people": 2})
     await take("Free outdoor places on a map", "find_outdoor_places", {"query": "lean-to", "town": "Rovaniemi", "limit": 5})
     await take("Refusal, a bad argument", "get_business", {"id": "not a valid id!"})
     return out

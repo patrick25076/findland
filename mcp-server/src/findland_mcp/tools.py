@@ -29,7 +29,7 @@ from findland_mcp.limits import Cache, Limiter
 from findland_mcp.log import REQUEST_ID, emit
 from findland_mcp.rank import Ask, Local, helsinki_time, normalise, rank
 from findland_mcp.receipts import Receipts
-from findland_mcp.townnow import FakeLive, Live
+from findland_mcp.townnow import FakeLive, Live, Sky
 from findland_mcp.upstream import ASSISTANT, DEADLINE, Failed, Reply, Upstream, assistant_of
 from findland_mcp.views import (
     CHANNELS,
@@ -161,8 +161,25 @@ PASS: Final[dict[str, tuple[str, dict[str, str]]]] = {
     "check_availability": ("check_availability", {"business_id": "businessId", "date": "date", "people": "people"}),
     "get_availability": ("get_availability", {"check_id": "checkId"}),
     "price_outlook": ("price_outlook", {"business_id": "businessId", "query": "query", "date": "date"}),
+    "get_there": ("get_there", {"origin": "from", "date": "date", "date_to": "dateTo", "return_date": "returnDate", "people": "people"}),
 }
 QUESTION: Final = "For a question it shows no businesses and no prices."
+
+
+class TripArgs(Args):
+    origin: str = Field(
+        min_length=2, max_length=60, description='Where the trip starts: a city or an airport code, e.g. "London", "HEL", "Tampere".'
+    )
+    date: str | None = Field(
+        default=None, pattern=r"^\d{4}-\d{2}-\d{2}$", description="Day of travel to Rovaniemi, YYYY-MM-DD. Default tomorrow."
+    )
+    date_to: str | None = Field(
+        default=None,
+        pattern=r"^\d{4}-\d{2}-\d{2}$",
+        description="Latest day of travel when the day is flexible, at most 7 days after date.",
+    )
+    return_date: str | None = Field(default=None, pattern=r"^\d{4}-\d{2}-\d{2}$", description="Day of the trip back, YYYY-MM-DD.")
+    people: int | None = Field(default=None, ge=1, le=9, description="How many people travel. Default 1.")
 
 
 class NowArgs(Args):
@@ -268,12 +285,24 @@ TOOLS: Final[dict[str, ToolDef]] = {
         ToolDef(
             "find_outdoor_places",
             "Free outdoor places",
-            "Free public outdoor places from Finland's national register (Lipas): ski tracks, trails, lean-tos with a "
-            f"fireplace, ice rinks, viewpoints, with distance from the centre and a map. They are not businesses and "
-            f"cannot be booked. {QUESTION} {SOURCES}",
+            "Free public outdoor places from Finland's national register (Lipas), on a map with the distance from the "
+            "centre: ski tracks, trails, lean-tos with a fireplace, ice rinks, viewpoints. Call it when the person asks for "
+            "one of these, or asks in general what they can do there; query only the kind they asked for. They are not "
+            f"businesses and cannot be booked. {QUESTION} {SOURCES}",
             PlacesArgs,
             "read",
             "places",
+        ),
+        ToolDef(
+            "get_there",
+            "Getting to Rovaniemi",
+            "How to get to Rovaniemi from a city or airport on a date: the cheapest and the fastest flight to Rovaniemi "
+            "airport with total price, times and a booking link (a quote read a moment ago, it can change), the direct day "
+            "and night trains from Helsinki with their real times (prices on VR's site), and the airport bus into town. "
+            "Nothing is booked.",
+            TripArgs,
+            "read",
+            "trip",
         ),
         ToolDef(
             "town_now",
@@ -437,8 +466,10 @@ class FindLand:
         context: Context | None = None,
         context_wait: float = 4.0,
         live: Live | None = None,
+        sky: Sky | None = None,
     ) -> None:
         self.live = live  # Rovaniemi's live feeds (townnow.py); None: town_now says they are off
+        self.sky = sky  # NOAA's aurora oval for the aurora card's heat map; None: no heat map
         self.upstream = upstream
         self.receipts = receipts
         self.limiter = limiter
@@ -540,12 +571,17 @@ class FindLand:
         given = a.model_dump(exclude_none=True)
         up = {fields[k]: v for k, v in given.items() if k in fields}
         card: Kind = TOOLS[name].card or "text"
+        oval = asyncio.create_task(self.sky.oval()) if name == "aurora_outlook" and self.sky is not None else None
         got = await self.upstream.call(upstream_name, up, write=False)
         if isinstance(got, Failed) or got.is_error:
+            if oval is not None:
+                oval.cancel()
             return self._failed(got, card, rid, tool=name)
         data = dict(got.data)
         if name == "aurora_outlook":
             data = without_tours(data)  # a question about the sky shows no businesses and no prices
+            if oval is not None:
+                data["oval"] = await oval
         return Envelope(ok=True, type=card, mode=self.upstream.mode, say=pass_sentence(name, data), data=data, request_id=rid)
 
     # ---------- the five tools ----------
@@ -872,10 +908,33 @@ def pass_sentence(name: str, d: Mapping[str, Any]) -> str:
         v = d.get(key)
         if isinstance(v, str) and v.strip():
             return line(v, 400)
+    if name == "get_there":
+        return trip_sentence(d)
     if name == "find_outdoor_places":
         n = len(d.get("places") or [])
         return f"{n} free outdoor place{'s' if n != 1 else ''} in {line(d.get('town'), 60) or 'town'}."
     return "Here is what FindLand found."
+
+
+def trip_sentence(d: Mapping[str, Any]) -> str:
+    """One line for a trip: the cheapest flight and how many direct trains."""
+    parts: list[str] = []
+    flights = d.get("flights")
+    options = flights.get("options") if isinstance(flights, Mapping) else None
+    cheap = next((o for o in options or [] if isinstance(o, Mapping) and o.get("label") == "cheapest"), None)
+    if cheap and isinstance(cheap.get("out"), Mapping):
+        out = cheap["out"]
+        stops = "direct" if out.get("changes") == 0 else f"{out.get('changes')} change{'s' if out.get('changes') != 1 else ''}"
+        parts.append(
+            f"cheapest flight {cheap.get('priceTotalEur')} euro for {d.get('people') or 1}, {line(out.get('departs'), 20)[-5:]}, {stops}"
+        )
+    trains = d.get("trains")
+    there = trains.get("there") if isinstance(trains, Mapping) else None
+    rides = there.get("rides") if isinstance(there, Mapping) else None
+    if rides:
+        parts.append(f"{len(rides)} direct trains from Helsinki")
+    head = f"{line(d.get('from'), 60) or 'Here'} to Rovaniemi on {line(d.get('date'), 10)}"
+    return head + (": " + "; ".join(parts) if parts else "") + "."
 
 
 def say_refusal(reason: str, hint: str) -> str:
@@ -978,7 +1037,7 @@ def text_answer(env: Envelope) -> str:
         lines.append(f"Booking id: {d.get('id')}.")
         if d.get("next_step"):
             lines.append(f"Next: {d['next_step']}")
-    elif env.type in ("aurora", "places", "now", "text") and env.ok and d:
+    elif env.type in ("aurora", "places", "now", "trip", "text") and env.ok and d:
         lines.append(json.dumps(d, ensure_ascii=False)[:6000])  # the app's answer as it is, for a host without cards
     if sample_note:  # text-only hosts have no card to say it; live answers never carry it
         lines.append("These are sample businesses, not real ones.")

@@ -24,9 +24,9 @@ from findland_mcp.contracts import Kind
 
 EXTENSION: Final = "io.modelcontextprotocol/ui"
 MIME: Final = "text/html;profile=mcp-app"
-VERSION: Final = 6
-KINDS: Final[tuple[Kind, ...]] = ("comparison", "business", "booking", "aurora", "places", "now")
-OLD: Final = re.compile(r"ui://findland/(comparison|business|booking|aurora|places|now)-v\d+\.html")
+VERSION: Final = 7
+KINDS: Final[tuple[Kind, ...]] = ("comparison", "business", "booking", "aurora", "places", "now", "trip")
+OLD: Final = re.compile(r"ui://findland/(comparison|business|booking|aurora|places|now|trip)-v\d+\.html")
 TEMPLATE: Final = (Path(__file__).parent / "card.html").read_text(encoding="utf-8")
 SLOT: Final = '<script id="findland-card" type="application/json">{}</script>'
 if TEMPLATE.count(SLOT) != 1:
@@ -41,6 +41,10 @@ TITLES: Final[dict[str, tuple[str, str]]] = {
         "The chance of northern lights tonight, the best hours, cloud, darkness and moon, the next nights, and free dark spots on a map.",
     ),
     "places": ("Outdoor places", "Free public outdoor places on a map: trails, ski tracks, lean-tos, ice rinks, viewpoints."),
+    "trip": (
+        "Getting to Rovaniemi",
+        "The cheapest and fastest flights with prices and booking links, the direct trains, and the airport bus.",
+    ),
     "now": ("Rovaniemi right now", "The live road camera at Santa Claus Village, the temperature, daylight and the next trains in."),
 }
 WAITING: Final = {
@@ -50,6 +54,7 @@ WAITING: Final = {
     "aurora": "Reading the sky.",
     "places": "Finding places.",
     "now": "Looking outside.",
+    "trip": "Finding the way.",
 }
 
 

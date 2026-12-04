@@ -164,10 +164,6 @@ border:1px solid var(--rule-2);transition:background .4s,border-color .4s,box-sh
 .a-stat{padding:10px 12px;border-radius:14px;background:rgba(238,242,246,.045);box-shadow:inset 0 0 0 1px var(--rim)}
 .a-stat b{display:block;font:400 23px/1.1 var(--f-text);color:var(--frost);white-space:nowrap}
 .a-stat span{display:block;margin-top:3px;font:500 11.5px/1.3 var(--f-ui);color:var(--stone)}
-.a-kp{position:relative;height:6px;margin:2px 0 4px;border-radius:99px;background:rgba(238,242,246,.08)}
-.a-kp i{position:absolute;left:0;top:0;bottom:0;border-radius:99px;background:linear-gradient(90deg,var(--glacier),var(--mist));transform-origin:left;animation:grow 1s var(--ease) both}
-.a-kp em{position:absolute;top:-5px;width:2px;height:16px;border-radius:2px;background:var(--frost);opacity:.75}
-@keyframes grow{from{transform:scaleX(0)}}
 .a-nights{display:flex;gap:8px;flex-wrap:wrap}
 .a-n{padding:8px 12px;border-radius:999px;background:rgba(238,242,246,.055);box-shadow:inset 0 0 0 1px var(--rim);font:500 13px/1 var(--f-ui);color:var(--paper)}
 .a-n b{margin-left:7px;font-weight:600;color:var(--mist)}
@@ -177,10 +173,9 @@ border:1px solid var(--rule-2);transition:background .4s,border-color .4s,box-sh
 .map img.t{position:absolute;width:256px;height:256px;max-width:none;user-select:none;pointer-events:none;opacity:0;transition:opacity .5s;
 filter:invert(1) hue-rotate(180deg) brightness(.78) contrast(.92) saturate(.45)}
 .map img.t.on{opacity:.9}
-.map .m{position:absolute;width:18px;height:18px;margin:-9px 0 0 -9px;padding:0;border:0;display:grid;place-items:center;background:var(--mist);color:var(--night);
-font:700 10px/1 var(--f-ui);box-shadow:0 0 0 2px var(--night),0 0 14px rgba(189,239,217,.75);cursor:pointer;transition:transform .15s var(--ease)}
-.map .m:hover{transform:scale(1.18)}
-.map .m.c{width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:50%;background:var(--frost);box-shadow:0 0 0 2px var(--night),0 0 10px rgba(238,242,246,.7);cursor:default}
+.map .m{position:absolute;width:18px;height:18px;margin:-9px 0 0 -9px;display:grid;place-items:center;background:var(--mist);color:var(--night);
+font:700 10px/1 var(--f-ui);box-shadow:0 0 0 2px var(--night),0 0 14px rgba(189,239,217,.75)}
+.map .m.c{width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:50%;background:var(--frost);box-shadow:0 0 0 2px var(--night),0 0 10px rgba(238,242,246,.7)}
 .map .attr{position:absolute;right:8px;bottom:6px;font:400 10px/1.2 var(--f-ui);color:rgba(238,242,246,.55)}
 .spots{list-style:none;padding:0;display:grid;gap:7px}
 .spots li{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font:400 14.5px/1.35 var(--f-ui);color:var(--paper)}
@@ -193,9 +188,35 @@ font:700 10px/1 var(--f-ui);box-shadow:0 0 0 2px var(--night),0 0 14px rgba(189,
 .n-cam{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#0a0e15;box-shadow:inset 0 0 0 1px var(--rim)}
 .n-cam img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .6s var(--ease)}
 .n-cam img.on{opacity:1}
-.n-cam span{position:absolute;left:10px;bottom:10px;display:flex;align-items:center;gap:7px;padding:6px 10px;border-radius:999px;
+.chip{position:absolute;left:10px;bottom:10px;z-index:2;display:flex;align-items:center;gap:7px;padding:6px 10px;border-radius:999px;
 background:rgba(6,8,13,.66);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);font:500 12px/1 var(--f-ui);color:var(--paper)}
-.n-cam span i{width:7px;height:7px;border-radius:50%;background:#ff5a5a;box-shadow:0 0 8px #ff5a5a;animation:live 1.6s ease-in-out infinite}
+.chip i{width:7px;height:7px;border-radius:50%;animation:live 1.6s ease-in-out infinite}
+.chip i.r{background:#ff5a5a;box-shadow:0 0 8px #ff5a5a}
+.chip i.g{background:var(--mist);box-shadow:0 0 8px var(--mist)}
+.map .x{position:absolute;right:8px;top:8px;z-index:2;height:30px;padding:0 12px;font-size:12px;background:rgba(6,8,13,.66);
+backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.map.wide{height:250px}
+.heat{position:absolute;left:0;top:0;width:100%;height:100%;z-index:1;pointer-events:none;mix-blend-mode:screen;filter:blur(9px);opacity:.9}
+.map .m,.map .attr{z-index:2}
+.label{font:600 12px/1 var(--f-ui);letter-spacing:.02em;color:var(--stone);margin-top:2px}
+.src-row{display:flex;gap:10px;align-items:baseline;font:400 12px/1.5 var(--f-ui);color:var(--faint)}
+.src-row>span{flex:none}
+.src{font:inherit;color:var(--faint)}
+.src a{color:var(--stone);border-bottom:1px solid var(--rule-2);cursor:pointer}
+.src a:hover{color:var(--frost)}
+.spots li.tap{cursor:pointer;border-radius:8px;transition:background .2s}
+.spots li.tap:hover{background:rgba(238,242,246,.04)}
+.legs{list-style:none;padding:0;display:grid}
+.legs li{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:14px;align-items:center;padding:9px 0;border-top:1px solid var(--rule)}
+.legs li:first-child{border-top:0}
+.legs li:not(:has(.price)){grid-template-columns:minmax(0,1fr)}
+.legs b{display:block;font:400 19px/1.1 var(--f-text);color:var(--frost);font-variant-numeric:lining-nums tabular-nums}
+.legs em{display:block;margin-top:4px;font:500 12.5px/1.3 var(--f-ui);font-style:normal;color:var(--stone);overflow-wrap:anywhere}
+.price{text-align:right}
+.price strong{display:block;font:400 21px/1 var(--f-text);color:var(--frost)}
+.price small{display:block;margin-top:4px;font:500 11.5px/1 var(--f-ui);color:var(--faint)}
+html[data-mode=fullscreen] .sheet{max-width:none;min-height:100vh;border-radius:0}
+html[data-mode=fullscreen] .map,html[data-mode=fullscreen] .map.wide{height:min(66vh,680px)}
 @keyframes live{50%{opacity:.35}}
 .n-trains{list-style:none;padding:0;display:grid;gap:2px}
 .n-trains li{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:12px;align-items:baseline;padding:7px 0;border-top:1px solid var(--rule)}
@@ -263,6 +284,12 @@ background:rgba(6,8,13,.66);backdrop-filter:blur(8px);-webkit-backdrop-filter:bl
     if (c.theme === "light" || c.theme === "dark") html.setAttribute("data-theme", c.theme);
     var vars = c.styles && c.styles.variables;
     if (vars && typeof vars["--font-sans"] === "string") html.style.setProperty("--host-sans", vars["--font-sans"]);
+    if (Array.isArray(c.availableDisplayModes)) MODES = c.availableDisplayModes.map(str);
+    if (typeof c.displayMode === "string" && c.displayMode !== MODE) {
+      MODE = c.displayMode;
+      html.setAttribute("data-mode", MODE);
+      if (shown && MAPS.test(str(obj(read(shown).env).type))) show(shown);  // the map is fitted again to the new size
+    }
     var dims = c.containerDimensions;
     if (dims && typeof dims.maxHeight === "number") { html.style.maxHeight = dims.maxHeight + "px"; html.style.overflowY = "auto"; }
   }
@@ -651,126 +678,172 @@ background:rgba(6,8,13,.66);backdrop-filter:blur(8px);-webkit-backdrop-filter:bl
   }
 
 
-  // ---------- the sky tonight and free places, on a map ----------
+  // ---------- the sky, places, the town and the trip: the numbers first, few words ----------
 
+  var MODE = "inline", MODES = [], shown = null, MAPS = /^(aurora|places)$/;
   function cap(t) { t = str(t); return t ? t.charAt(0).toUpperCase() + t.slice(1) : t; }
   var GOOD = /^(very good|good|excellent|high)/i, FAIR = /^(fair|possible|moderate|some|ok)/i;
   function tone(chance) { return GOOD.test(chance) ? "" : FAIR.test(chance) ? "mid" : "low"; }
   function mapsUrl(lat, lng) { return isFinite(lat) && isFinite(lng) ? "https://www.google.com/maps/search/?api=1&query=" + lat + "," + lng : ""; }
-
-  // A small map from OpenStreetMap's own tiles, turned to night with a filter: plain images, no script and no worker. When the tiles
-  // cannot load, the numbered squares still sit in their right places on the dark ground.
-  function merc(lat, lng, z) {
-    var n = 256 * Math.pow(2, z), r = lat * Math.PI / 180;
-    return { x: (lng + 180) / 360 * n, y: (1 - Math.log(Math.tan(r) + 1 / Math.cos(r)) / Math.PI) / 2 * n };
+  function hm(min) { min = Math.round(Number(min)); return isFinite(min) ? Math.floor(min / 60) + " h" + (min % 60 ? " " + (min % 60) + " min" : "") : ""; }
+  function clockOf(t) { var m = /(\d{2}:\d{2})/.exec(str(t)); return m ? m[1] : ""; }
+  function link(name, url) {
+    var a = el("a", "", name);
+    a.href = url;
+    a.addEventListener("click", function (e) { e.preventDefault(); openLink(url); });
+    return a;
   }
-  function tileMap(s, points, centre) {
-    var pts = points.filter(function (p) { return isFinite(p.lat) && isFinite(p.lng) && Math.abs(p.lat) < 85; });
-    if (centre && isFinite(centre[0]) && isFinite(centre[1])) pts = pts.concat([{ lat: centre[0], lng: centre[1], centre: true }]);
-    if (!pts.length) return null;
-    var box = el("div", "map");
-    add(s, box);
-    var W = box.clientWidth || 560, H = box.clientHeight || 230, z = 14, P;
-    function span(z) { P = pts.map(function (p) { return merc(p.lat, p.lng, z); }); var xs = P.map(function (q) { return q.x; }), ys = P.map(function (q) { return q.y; });
-      return { x0: Math.min.apply(null, xs), x1: Math.max.apply(null, xs), y0: Math.min.apply(null, ys), y1: Math.max.apply(null, ys) }; }
-    var b = span(z);
-    while (z > 4 && (b.x1 - b.x0 > W - 56 || b.y1 - b.y0 > H - 56)) b = span(--z);
-    var left = (b.x0 + b.x1) / 2 - W / 2, top = (b.y0 + b.y1) / 2 - H / 2, n = Math.pow(2, z);
-    for (var tx = Math.floor(left / 256); tx <= Math.floor((left + W) / 256); tx++) {
-      for (var ty = Math.floor(top / 256); ty <= Math.floor((top + H) / 256); ty++) {
-        if (ty < 0 || ty >= n) continue;
-        var wx = ((tx % n) + n) % n, img = el("img", "t");
-        img.alt = ""; img.decoding = "async";
-        img.onload = function () { this.classList.add("on"); };
-        img.onerror = function () { this.remove(); };
-        img.src = "https://tile.openstreetmap.org/" + z + "/" + wx + "/" + ty + ".png";
-        img.style.left = (tx * 256 - left) + "px"; img.style.top = (ty * 256 - top) + "px";
-        box.appendChild(img);
-      }
-    }
-    pts.forEach(function (p, i) {
-      var m = el(p.centre ? "span" : "button", "m" + (p.centre ? " c" : ""), p.centre ? "" : String(p.n || ""));
-      m.style.left = (P[i].x - left) + "px"; m.style.top = (P[i].y - top) + "px";
-      var label = p.centre ? "Town centre" : str(p.name);
-      m.title = label; m.setAttribute("aria-label", label);
-      if (!p.centre) { m.type = "button"; if (/^https:\/\//.test(str(p.url))) m.addEventListener("click", function () { openLink(p.url); }); }
-      box.appendChild(m);
-    });
-    add(box, el("span", "attr", "\u00a9 OpenStreetMap contributors"));
-    return box;
-  }
-  function spotList(list, meta) {
-    var ol = el("ol", "spots");
-    list.forEach(function (x, i) {
-      var name = add(el("b"), el("span", "n num", String(i + 1)), document.createTextNode(str(x.name)));
-      add(ol, add(el("li"), name, el("span", "", meta(x))));
-    });
-    return ol;
-  }
-  function sourceNotes(list) {
-    var notes = el("ol", "notes"), k = 0, seen = {};
+  // One quiet line of sources: names linked to their pages, the licence on hover.
+  function sources(list) {
+    var p = el("p", "src"), n = 0;
     list.forEach(function (x) {
-      var url = str(x.url), name = str(x.name);
-      if (!/^https:\/\//.test(url) || !name || seen[url]) return;
-      seen[url] = true;
-      var a = el("a", "", name);
-      a.href = url;
-      a.addEventListener("click", function (e) { e.preventDefault(); openLink(url); });
-      var body = add(el("span"), a);
-      if (str(x.licence)) body.appendChild(document.createTextNode(" \u00b7 " + str(x.licence).slice(0, 48)));
-      add(notes, add(el("li"), el("span", "", String(++k)), body));
+      var url = str(x.url);
+      if (!/^https:\/\//.test(url) || !str(x.name)) return;
+      if (n++) p.appendChild(document.createTextNode(" · "));
+      var a = link(str(x.name), url);
+      if (str(x.licence)) a.title = str(x.licence).slice(0, 60);
+      add(p, a);
     });
-    return k ? notes : null;
+    return n ? add(el("div", "src-row"), el("span", "", "Sources"), p) : null;
   }
-  function firstUrl(t) { var m = /https:\/\/[^\s,)]+/.exec(str(t)); return m ? m[0] : ""; }
   function stat(value, label) { return add(el("div", "a-stat"), el("b", "num", value), el("span", "", label)); }
   function nightLabel(iso, i) {
     if (i === 0) return "Tonight";
     var t = Date.parse(str(iso) + "T12:00:00Z");
     return isNaN(t) ? str(iso) : new Date(t).toLocaleDateString("en-GB", { weekday: "short", day: "numeric", timeZone: "UTC" });
   }
+  function rowList(list, meta, url) {
+    var ol = el("ol", "spots");
+    list.forEach(function (x, i) {
+      var li = el("li"), name = add(el("b"), el("span", "n num", String(i + 1)), document.createTextNode(str(x.name)));
+      add(li, name, el("span", "", meta(x)));
+      var go = url(x);
+      if (/^https:\/\//.test(go)) { li.classList.add("tap"); li.addEventListener("click", function () { openLink(go); }); }
+      add(ol, li);
+    });
+    return ol;
+  }
+
+  // Fullscreen when the host offers it (MCP Apps ui/request-display-mode; ChatGPT's own call as a fallback).
+  function canExpand() { return MODES.indexOf("fullscreen") >= 0 || !!(window.openai && window.openai.requestDisplayMode); }
+  function expandButton() {
+    if (!canExpand()) return null;
+    var full = MODE === "fullscreen", b = el("button", "go x", full ? "Close" : "Expand");
+    b.type = "button";
+    b.addEventListener("click", function () {
+      var want = full ? "inline" : "fullscreen";
+      request("ui/request-display-mode", { mode: want }, function (r) {
+        if (r) return;
+        try { if (window.openai && window.openai.requestDisplayMode) window.openai.requestDisplayMode({ mode: want }); } catch (e) {}
+      }, 4000);
+    });
+    return b;
+  }
+
+  // A map of OpenStreetMap tiles turned to night, fitted to points or a box. Plain images: no script, no worker.
+  // When the tiles cannot load, the markers still sit in their places on the dark ground.
+  function merc(lat, lng, z) {
+    var n = 256 * Math.pow(2, z), r = lat * Math.PI / 180;
+    return { x: (lng + 180) / 360 * n, y: (1 - Math.log(Math.tan(r) + 1 / Math.cos(r)) / Math.PI) / 2 * n };
+  }
+  function tileMap(s, fit, cls) {
+    var box = el("div", "map" + (cls ? " " + cls : ""));
+    add(s, box);
+    var W = box.clientWidth || 560, H = box.clientHeight || 230, pad = fit.box ? 0 : 40, z = 14, b;
+    function bounds(z) {
+      var ps = fit.box ? [merc(fit.box.north, fit.box.west, z), merc(fit.box.south, fit.box.east, z)] : fit.points.map(function (p) { return merc(p.lat, p.lng, z); });
+      var xs = ps.map(function (q) { return q.x; }), ys = ps.map(function (q) { return q.y; });
+      return { x0: Math.min.apply(null, xs), x1: Math.max.apply(null, xs), y0: Math.min.apply(null, ys), y1: Math.max.apply(null, ys) };
+    }
+    b = bounds(z);
+    while (z > 3 && (b.x1 - b.x0 > W - 2 * pad || b.y1 - b.y0 > H - 2 * pad)) b = bounds(--z);
+    var left = (b.x0 + b.x1) / 2 - W / 2, top = (b.y0 + b.y1) / 2 - H / 2, n = Math.pow(2, z);
+    for (var tx = Math.floor(left / 256); tx <= Math.floor((left + W) / 256); tx++) {
+      for (var ty = Math.floor(top / 256); ty <= Math.floor((top + H) / 256); ty++) {
+        if (ty < 0 || ty >= n) continue;
+        var img = el("img", "t");
+        img.alt = ""; img.decoding = "async";
+        img.onload = function () { this.classList.add("on"); };
+        img.onerror = function () { this.remove(); };
+        img.src = "https://tile.openstreetmap.org/" + z + "/" + (((tx % n) + n) % n) + "/" + ty + ".png";
+        img.style.left = (tx * 256 - left) + "px"; img.style.top = (ty * 256 - top) + "px";
+        box.appendChild(img);
+      }
+    }
+    add(box, el("span", "attr", "© OpenStreetMap contributors"));
+    return {
+      box: box, w: W, h: H,
+      at: function (lat, lng) { var q = merc(lat, lng, z); return { x: q.x - left, y: q.y - top }; },
+      mark: function (p, n) {
+        var q = this.at(p.lat, p.lng), m = el("span", "m" + (n ? "" : " c"), n ? String(n) : "");
+        m.style.left = q.x + "px"; m.style.top = q.y + "px";
+        m.title = str(p.name);
+        box.appendChild(m);
+        return m;
+      }
+    };
+  }
+  // NOAA's chance of aurora per 1 degree cell, as a soft glow: one pixel per cell, drawn row by row so each row sits
+  // at its true latitude on the map, smoothed across and blurred down.
+  function heat(map, oval) {
+    var rows = arr(oval.rows).map(arr), R = rows.length, C = R ? rows[0].length : 0;
+    if (!R || !C) return;
+    var off = el("canvas"), og = off.getContext("2d"), c = el("canvas", "heat"), k = Math.min(2, window.devicePixelRatio || 1), g = c.getContext("2d");
+    if (!og || !g) return;
+    off.width = C; off.height = R;
+    var img = og.createImageData(C, R);
+    rows.forEach(function (row, i) {
+      row.forEach(function (v, j) {
+        v = Number(v) || 0;
+        var a = Math.max(0, Math.min(1, (v - 2) / 38)), hot = Math.max(0, Math.min(1, (v - 40) / 40)), o = (i * C + j) * 4;
+        img.data[o] = 70 + 160 * hot; img.data[o + 1] = 235; img.data[o + 2] = 160 + 80 * hot; img.data[o + 3] = Math.round(230 * a);
+      });
+    });
+    og.putImageData(img, 0, 0);
+    c.width = map.w * k; c.height = map.h * k;
+    g.scale(k, k);
+    g.imageSmoothingEnabled = true;
+    var west = Number(oval.west), east = Number(oval.east), north = Number(oval.north);
+    for (var i = 0; i < R; i++) {
+      var a = map.at(north - i + 0.5, west - 0.5), b2 = map.at(north - i - 0.5, east + 0.5);
+      g.drawImage(off, 0, i, C, 1, a.x, a.y, b2.x - a.x, b2.y - a.y + 0.5);
+    }
+    map.box.insertBefore(c, map.box.querySelector(".attr"));
+  }
 
   function aurora(env) {
     var d = obj(env.data), nights = arr(d.nights).map(obj), n0 = obj(nights[0]), num = obj(n0.numbers), best = obj(n0.bestHours);
-    var dark = obj(n0.darkness), now = obj(d.now), cloud = obj(n0.cloud), chance = str(n0.chance), t = tone(chance);
+    var chance = str(n0.chance), t = tone(chance), oval = obj(d.oval);
     var s = sheet("aurora" + (t === "" ? " ok" : t === "low" ? " off" : ""));  // the pixel sky glows with the chance
-    add(s, add(el("div", "a-head"), el("h1", "a-night", cap(str(n0.label)) || "Tonight"), el("span", "a-place", str(d.place))));
+    add(s, add(el("div", "a-head"), el("h1", "a-night", "Tonight"), el("span", "a-place", str(d.place))));
     add(s, el("p", "a-chance " + t, cap(chance) || "No forecast"));
-    if (str(n0.advice) || str(env.say)) add(s, el("p", "a-line", str(n0.advice) || str(env.say)));
-    var kp = typeof num.kp === "number" ? num.kp : null, need = typeof num.kpNeededOverhead === "number" ? num.kpNeededOverhead : null;
-    var stats = el("div", "a-stats");
-    add(stats, stat(best.from && best.to ? best.from + "\u2013" + best.to : "\u2014", "Best hours"));
-    add(stats, stat(kp !== null ? kp.toFixed(1) : "\u2014", need !== null ? "Kp, needs " + need : "Kp"));
-    add(stats, stat(typeof num.cloudPercent === "number" ? num.cloudPercent + "%" : "\u2014", "Cloud"));
-    add(stats, stat(typeof num.moonLitPercent === "number" ? num.moonLitPercent + "%" : "\u2014", "Moon lit"));
+    if (str(n0.advice)) add(s, el("p", "a-line", str(n0.advice)));
+    var stats = el("div", "a-stats"), kp = num.kp, need = num.kpNeededOverhead;
+    add(stats, stat(best.from && best.to ? best.from + "–" + best.to : "—", "Best hours"));
+    add(stats, stat(typeof kp === "number" ? kp.toFixed(1) : "—", typeof need === "number" ? "Kp · needs " + need : "Kp"));
+    add(stats, stat(typeof num.cloudPercent === "number" ? num.cloudPercent + "%" : "—", "Cloud"));
+    add(stats, stat(typeof num.moonLitPercent === "number" ? num.moonLitPercent + "%" : "—", "Moon"));
     add(s, stats);
-    if (kp !== null) {
-      var bar = el("div", "a-kp"), fill = el("i");
-      fill.style.width = Math.min(100, kp / 9 * 100) + "%";
-      add(bar, fill);
-      if (need !== null) { var at = el("em"); at.style.left = Math.min(100, need / 9 * 100) + "%"; at.title = "Kp " + need + " brings the aurora overhead here"; add(bar, at); }
-      bar.setAttribute("role", "img");
-      bar.setAttribute("aria-label", "Kp " + kp + (need !== null ? " against " + need + " needed" : ""));
-      add(s, bar);
+    if (arr(oval.rows).length && typeof d.lat === "number" && typeof d.lng === "number") {
+      var m = tileMap(s, { box: { north: 71.5, south: 63.5, west: 14, east: 36 } }, "wide");
+      heat(m, oval);
+      m.mark({ lat: d.lat, lng: d.lng, name: str(d.place) }, 0);
+      add(m.box, add(el("span", "chip"), el("i", "g"), document.createTextNode("Aurora now" + (str(oval.at) ? " · " + str(oval.at) : ""))));
+      var x = expandButton();
+      if (x) add(m.box, x);
     }
     if (nights.length > 1) {
       var row = el("div", "a-nights");
       nights.slice(0, 7).forEach(function (n, i) { add(row, add(el("span", "a-n"), document.createTextNode(nightLabel(n.night, i)), el("b", tone(str(n.chance)), cap(str(n.chance))))); });
       add(s, row);
     }
-    var sky = [];
-    if (dark.darkFrom && dark.darkTo) sky.push("Dark from " + dark.darkFrom + " to " + dark.darkTo + (now.darkNow ? ", and it is dark now." : "."));
-    if (str(now.line)) sky.push(str(now.line));
-    if (sky.length) add(s, el("p", "f-why", sky.join(" ")));
     var ds = obj(d.darkSpots), close = obj(ds.closest), spots = [];
     if (close.name) spots.push(close);
     arr(ds.spots).map(obj).forEach(function (x) { if (x.name && x.name !== close.name) spots.push(x); });
-    spots = spots.slice(0, 4);
     if (spots.length) {
-      add(s, el("p", "f-why", "Free dark spots, away from the town lights:"));
-      tileMap(s, spots.map(function (x, i) { return { lat: Number(x.lat), lng: Number(x.lng), name: str(x.name), url: str(x.map) || mapsUrl(x.lat, x.lng), n: i + 1 }; }),
-        typeof d.lat === "number" && typeof d.lng === "number" ? [d.lat, d.lng] : null);
-      add(s, spotList(spots, function (x) { var km = Number(x.kmFromCentre); return (isFinite(km) ? Math.round(km) + " km " : "") + str(x.direction).replace(/ of the centre$/, ""); }));
+      add(s, el("p", "label", "Dark spots"));
+      add(s, rowList(spots.slice(0, 3), function (x) { var km = Number(x.kmFromCentre); return (isFinite(km) ? Math.round(km) + " km " : "") + str(x.direction).replace(/ of the centre$/, ""); },
+        function (x) { return str(x.map) || mapsUrl(x.lat, x.lng); }));
     }
     var said = el("p", "said"), cta = el("div", "f-cta");
     if (canMessage()) {
@@ -790,35 +863,36 @@ background:rgba(6,8,13,.66);backdrop-filter:blur(8px);-webkit-backdrop-filter:bl
       add(cta, go);
     }
     add(s, cta, said);
-    var notes = sourceNotes([
-      { name: "NOAA, 3 day Kp forecast", url: str(obj(n0.kpSource).sourceUrl), licence: str(obj(n0.kpSource).licence) },
-      { name: "FMI, cloud forecast", url: str(cloud.sourceUrl), licence: str(cloud.licence) },
-      { name: "NOAA, aurora nowcast", url: str(obj(now.nowcast).sourceUrl), licence: str(obj(now.nowcast).licence) },
-      { name: "Lipas, outdoor places", url: firstUrl(ds.source), licence: str(ds.licence) },
+    var src = sources([
+      { name: "NOAA", url: str(oval.source && oval.source.url) || str(obj(n0.kpSource).sourceUrl), licence: "US government public data" },
+      { name: "FMI", url: str(obj(n0.cloud).sourceUrl), licence: str(obj(n0.cloud).licence) },
+      { name: "Lipas", url: "https://www.lipas.fi", licence: str(ds.licence) }
     ]);
-    if (notes) add(s, notes);
+    if (src) add(s, src);
     add(s, folio());
   }
 
   function places(env) {
-    var d = obj(env.data), list = arr(d.places).map(obj).filter(function (p) { return str(p.name); }).slice(0, 8);
+    var d = obj(env.data), list = arr(d.places).map(obj).filter(function (p) { return str(p.name) && isFinite(Number(p.lat)); }).slice(0, 8);
     var s = sheet("places");
     add(s, el("h1", "c-title", str(env.say) || "Outdoor places"));
     if (list.length) {
-      tileMap(s, list.map(function (p, i) { return { lat: Number(p.lat), lng: Number(p.lng), name: str(p.name), url: mapsUrl(p.lat, p.lng), n: i + 1 }; }), null);
-      add(s, spotList(list, function (p) { var km = Number(p.kmFromCentre); return (isFinite(km) ? Math.round(km) + " km \u00b7 " : "") + str(p.type).split(/[,(]/)[0].trim(); }));
+      var m = tileMap(s, { points: list.map(function (p) { return { lat: Number(p.lat), lng: Number(p.lng) }; }) });
+      list.forEach(function (p, i) { m.mark({ lat: Number(p.lat), lng: Number(p.lng), name: str(p.name) }, i + 1); });
+      var x = expandButton();
+      if (x) add(m.box, x);
+      add(s, rowList(list, function (p) { var km = Number(p.kmFromCentre); return (isFinite(km) ? Math.round(km) + " km · " : "") + str(p.type).split(/[,(]/)[0].trim(); },
+        function (p) { return mapsUrl(p.lat, p.lng); }));
     }
-    var note = str(d.note).split(/(?<=\.)\s+/).filter(function (x) { return !/\b[a-z]+_[a-z_]+\b/.test(x); }).join(" ");  // no tool names for people
-    if (note) add(s, el("p", "f-why", note));
-    var notes = sourceNotes([{ name: "Lipas, Finland's register of outdoor places", url: firstUrl(d.source), licence: str(d.licence) }]);
-    if (notes) add(s, notes);
+    var src = sources([{ name: "Lipas", url: "https://www.lipas.fi", licence: str(d.licence) }]);
+    if (src) add(s, src);
     add(s, folio());
   }
 
   function nowCard(env) {
     var d = obj(env.data), light = obj(d.daylight), road = obj(d.road), cam = obj(d.camera);
     var s = sheet("now");
-    add(s, add(el("div", "a-head"), el("h1", "a-night", (str(d.place) || "Rovaniemi") + " right now"), el("span", "a-place", str(d.local_time))));
+    add(s, add(el("div", "a-head"), el("h1", "a-night", str(d.place) || "Rovaniemi"), el("span", "a-place", str(d.local_time))));
     var src = str(cam.image);
     if (/^https:\/\/weathercam\.digitraffic\.fi\/C\d{7}\.jpg(\?t=\d{0,14})?$/.test(src)) {
       var box = el("div", "n-cam"), img = el("img");
@@ -827,33 +901,74 @@ background:rgba(6,8,13,.66);backdrop-filter:blur(8px);-webkit-backdrop-filter:bl
       img.onload = function () { img.classList.add("on"); resize(); };
       img.onerror = function () { box.remove(); resize(); };
       img.src = src;
-      add(box, img, add(el("span"), el("i"), document.createTextNode(str(cam.name) + (str(cam.at) ? " \u00b7 " + str(cam.at) : ""))));
+      add(box, img, add(el("span", "chip"), el("i", "r"), document.createTextNode("Santa Claus Village" + (str(cam.at) ? " · " + str(cam.at) : ""))));
       add(s, box);
     }
-    var stats = el("div", "a-stats"), deg = function (v) { return typeof v === "number" ? (v > 0 ? "+" : "") + v.toFixed(0) + "\u00b0" : "\u2014"; };
+    var stats = el("div", "a-stats"), deg = function (v) { return typeof v === "number" ? Math.round(v) + "°" : "—"; };
     add(stats, stat(deg(road.air_c), "Air"));
-    add(stats, stat(deg(road.road_c), "Road surface"));
-    var mins = Number(light.minutes);
-    add(stats, stat(light.sunrise ? light.sunrise + "\u2013" + light.sunset : mins === 0 ? "None" : "\u2014", "Daylight"));
-    add(stats, stat(isFinite(mins) && light.sunrise ? Math.floor(mins / 60) + " h " + (mins % 60) + " m" : "\u2014", "Of sun today"));
+    add(stats, stat(deg(road.road_c), "Road"));
+    add(stats, stat(light.sunrise ? light.sunrise + "–" + light.sunset : Number(light.minutes) === 0 ? "None" : "—", "Daylight"));
+    add(stats, stat(light.sunrise ? hm(light.minutes) : "—", "Of sun"));
     add(s, stats);
     var trains = arr(d.trains).map(obj);
     if (trains.length) {
-      add(s, el("p", "f-why", "Trains into Rovaniemi station:"));
+      add(s, el("p", "label", "Trains in"));
       var ol = el("ol", "n-trains");
-      trains.slice(0, 4).forEach(function (t) {
-        var late = Number(t.late_minutes) > 0, when = add(el("div"), el("strong", "num", str(t.expected)), el("small", late ? "late" : "", late ? t.late_minutes + " min late" : "On time"));
+      trains.slice(0, 3).forEach(function (t) {
+        var late = Number(t.late_minutes) > 0, when = add(el("div"), el("strong", "num", str(t.expected)), el("small", late ? "late" : "", late ? "+" + t.late_minutes + " min" : "On time"));
         add(ol, add(el("li"), el("b", "", str(t.train)), el("em", "", str(t.from) ? "from " + str(t.from) : ""), when));
       });
       add(s, ol);
     }
-    if (arr(d.missing).length) add(s, el("p", "f-why", "Not available right now: " + arr(d.missing).map(str).join(", ") + "."));
-    var notes = sourceNotes([{ name: "Fintraffic Digitraffic: trains, road camera, road weather", url: str(obj(d.source).url), licence: str(obj(d.source).licence) }]);
-    if (notes) add(s, notes);
+    var srcs = sources([{ name: "Fintraffic", url: str(obj(d.source).url), licence: str(obj(d.source).licence) }]);
+    if (srcs) add(s, srcs);
     add(s, folio());
   }
 
-  var RENDER = { comparison: contents, business: feature, booking: dateline, aurora: aurora, places: places, now: nowCard };
+  function trip(env) {
+    var d = obj(env.data), f = obj(d.flights), there = obj(obj(d.trains).there), bus = obj(d.airportBus), people = Number(d.people) || 1;
+    var s = sheet("trip");
+    var day = Date.parse(str(d.date) + "T12:00:00Z");
+    add(s, add(el("div", "a-head"), el("h1", "a-night", (str(d.from) || "Here") + " → Rovaniemi"),
+      el("span", "a-place", (isNaN(day) ? str(d.date) : new Date(day).toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short", timeZone: "UTC" })) + " · " + people + (people === 1 ? " person" : " people"))));
+    var flights = arr(f.options).map(obj).filter(function (o) { return obj(o.out).departs; });
+    if (flights.length) {
+      add(s, el("p", "label", "Flights"));
+      var ol = el("ol", "legs");
+      flights.slice(0, 3).forEach(function (o) {
+        var out = obj(o.out), ch = Number(out.changes);
+        var what = add(el("div"), el("b", "", clockOf(out.departs) + " → " + clockOf(out.arrives)),
+          el("em", "", [cap(str(o.label)), str(out.airlines), ch === 0 ? "direct" : ch + (ch === 1 ? " change" : " changes"), hm(out.durationMinutes)].filter(Boolean).join(" · ")));
+        var li = add(el("li"), what, add(el("div", "price"), el("strong", "num", "€" + Math.round(Number(o.priceTotalEur))), el("small", "", people > 1 ? "for " + people : "")));
+        var url = str(o.bookingUrl);
+        if (/^https:\/\//.test(url)) { var b = el("button", "go", "Book"); b.type = "button"; b.addEventListener("click", function () { openLink(url); }); add(li, b); }
+        add(ol, li);
+      });
+      add(s, ol);
+    }
+    var rides = arr(there.rides).map(obj);
+    if (rides.length) {
+      add(s, el("p", "label", "Trains from Helsinki"));
+      var tl = el("ol", "legs");
+      rides.slice(0, 4).forEach(function (r) {
+        var what = add(el("div"), el("b", "", clockOf(r.departs) + " → " + clockOf(r.arrives)), el("em", "", [str(r.train), str(r.kind), hm(r.durationMinutes)].filter(Boolean).join(" · ")));
+        add(tl, add(el("li"), what));
+      });
+      add(s, tl);
+      var vr = str(there.bookingUrl);
+      if (/^https:\/\//.test(vr)) { var tb = el("button", "go", "Train tickets on VR"); tb.type = "button"; tb.addEventListener("click", function () { openLink(vr); }); add(s, add(el("div", "f-cta"), tb)); }
+    }
+    if (typeof bus.priceAdultEur === "number") add(s, el("p", "f-why", "Airport bus into town: €" + bus.priceAdultEur + "."));
+    var srcs = sources([
+      { name: "Kiwi.com", url: str(obj(flights[0]).sourceUrl) },
+      { name: "Fintraffic", url: str(there.sourceUrl), licence: str(there.licence) },
+      { name: "Airport bus", url: str(bus.priceSource) }
+    ]);
+    if (srcs) add(s, srcs);
+    add(s, folio());
+  }
+
+  var RENDER = { comparison: contents, business: feature, booking: dateline, aurora: aurora, places: places, now: nowCard, trip: trip };
 
   // A tool result's envelope and its first text. A host that drops structuredContent still has the second text
   // block: the same envelope as JSON.
@@ -869,6 +984,7 @@ background:rgba(6,8,13,.66);backdrop-filter:blur(8px);-webkit-backdrop-filter:bl
   }
 
   function show(result) {
+    shown = result;
     var got = read(result), env = got.env, d = obj(env.data);
     // A booking this card already followed to an answer keeps it if the host replays the first result.
     if (env.type === "booking" && settled[str(d.id)]) env = settled[str(d.id)];
@@ -889,7 +1005,7 @@ background:rgba(6,8,13,.66);backdrop-filter:blur(8px);-webkit-backdrop-filter:bl
   if (window.parent === window) return;  // opened on its own: no host to talk to
   request("ui/initialize", {
     appInfo: { name: "findland-card", version: VERSION },
-    appCapabilities: { availableDisplayModes: ["inline"] },
+    appCapabilities: { availableDisplayModes: ["inline", "fullscreen"] },
     protocolVersion: PROTOCOL
   }, function (result) {
     result = obj(result);

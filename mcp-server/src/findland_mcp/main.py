@@ -30,7 +30,7 @@ from findland_mcp.log import emit
 from findland_mcp.receipts import Receipts, Signer
 from findland_mcp.server import build_server
 from findland_mcp.tools import FindLand
-from findland_mcp.townnow import Digitraffic, FakeLive
+from findland_mcp.townnow import Digitraffic, FakeLive, FakeSky, Ovation
 from findland_mcp.upstream import HttpUpstream, Upstream
 
 LOCAL: Final = ("localhost", "127.0.0.1", "0.0.0.0")  # noqa: S104  Host header names allowed, not a bind
@@ -64,6 +64,7 @@ def app(settings: Settings | None = None, upstream: Upstream | None = None) -> S
     if cfg.public_data:
         context = FakeContext() if cfg.fixture else OpenData(aura_url=cfg.aura_url, timeout=cfg.public_data_wait)
     live = FakeLive() if cfg.fixture else Digitraffic()
+    sky = FakeSky() if cfg.fixture else Ovation()
     findland = FindLand(
         up,
         handler_timeout=cfg.handler_timeout,
@@ -72,6 +73,7 @@ def app(settings: Settings | None = None, upstream: Upstream | None = None) -> S
         context=context,
         context_wait=cfg.public_data_wait,
         live=live,
+        sky=sky,
     )
     server = build_server(findland)
     mcp_app = server.streamable_http_app(
@@ -115,6 +117,8 @@ def app(settings: Settings | None = None, upstream: Upstream | None = None) -> S
             await context.aclose()
         if isinstance(live, Digitraffic):
             await live.aclose()
+        if isinstance(sky, Ovation):
+            await sky.aclose()
 
     routes: list[BaseRoute] = [
         Route("/healthz", healthz, methods=["GET", "HEAD"]),

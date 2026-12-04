@@ -228,6 +228,8 @@ class FakeUpstream:
             return aurora
         if tool == "find_outdoor_places":
             return {**PLACES, "places": PLACES["places"][: int(a.get("limit") or 10)]}
+        if tool == "get_there":
+            return {**TRIP, "from": a.get("from", "London"), "date": a.get("date", "2026-12-10"), "people": a.get("people", 1)}
         return {"error": "Unknown tool."}
 
     @staticmethod
@@ -339,4 +341,93 @@ PLACES: Final[dict[str, Any]] = {
         for i, x in enumerate(_SPOTS)
     ],
     "note": "Public outdoor places, information only. They are not businesses and cannot be booked. For guided tours use find_businesses.",
+}
+
+# get_there in the app's shape: a sample trip from London, prices made up for the preview.
+_KIWI: Final = {"source": "Kiwi.com flight search", "sourceUrl": "https://mcp.kiwi.com/", "readAt": "2026-12-04T09:06:30.454Z"}
+TRIP: Final[dict[str, Any]] = {
+    "to": "Rovaniemi",
+    "flights": {
+        "status": "ok",
+        "options": [
+            {
+                "label": "cheapest",
+                "priceTotalEur": 260,
+                "pricePerPersonEur": 130,
+                "out": {
+                    "route": "LGW to RVN",
+                    "departs": "2026-12-10 06:45",
+                    "arrives": "2026-12-10 14:30",
+                    "durationMinutes": 405,
+                    "changes": 1,
+                    "airlines": "Norwegian",
+                    "flights": "D85512, D82522",
+                },
+                "bookingUrl": "https://www.kiwi.com/",
+                **_KIWI,
+            },
+            {
+                "label": "fastest",
+                "priceTotalEur": 270,
+                "pricePerPersonEur": 135,
+                "out": {
+                    "route": "LGW to RVN",
+                    "departs": "2026-12-10 16:15",
+                    "arrives": "2026-12-10 20:55",
+                    "durationMinutes": 220,
+                    "changes": 0,
+                    "airlines": "easyJet",
+                    "flights": "U28427",
+                },
+                "bookingUrl": "https://www.kiwi.com/",
+                **_KIWI,
+            },
+        ],
+    },
+    "trains": {
+        "note": "Trains are shown from Helsinki: from abroad, the usual way by rail is a flight to Helsinki and then the day train or the night train.",
+        "there": {
+            "status": "ok",
+            "rides": [
+                {
+                    "train": "IC 23",
+                    "kind": "day train",
+                    "departs": "2026-12-10 08:20",
+                    "arrives": "2026-12-10 16:46",
+                    "durationMinutes": 506,
+                    "changes": 0,
+                },
+                {
+                    "train": "IC 25",
+                    "kind": "day train",
+                    "departs": "2026-12-10 12:20",
+                    "arrives": "2026-12-10 20:23",
+                    "durationMinutes": 483,
+                    "changes": 0,
+                },
+                {
+                    "train": "PYO 265",
+                    "kind": "night train",
+                    "departs": "2026-12-10 19:29",
+                    "arrives": "2026-12-11 07:20",
+                    "durationMinutes": 711,
+                    "changes": 0,
+                },
+                {
+                    "train": "PYO 273",
+                    "kind": "night train",
+                    "departs": "2026-12-10 23:13",
+                    "arrives": "2026-12-11 10:59",
+                    "durationMinutes": 706,
+                    "changes": 0,
+                },
+            ],
+            "bookingUrl": "https://www.vr.fi/en",
+            "source": "Fintraffic / digitraffic.fi",
+            "licence": "CC BY 4.0",
+            "sourceUrl": "https://rata.digitraffic.fi/",
+        },
+    },
+    "airportBus": {"name": "Airport Express bus", "priceAdultEur": 8, "priceSource": "https://www.airportbus.fi/"},
+    "thin": ["Train prices are not checked."],
 }

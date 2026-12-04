@@ -219,3 +219,87 @@ class FakeLive:
         camera = {"name": CAMERA["name"], "image": f"{CAMERA_IMAGE}?t=202612040852", "at": "10:52"}
         road = {"air_c": -10.2, "road_c": -8.9, "wind_ms": 0.8, "at": "10:55"}
         return assemble(self._clock(), trains, camera, road)
+
+
+# ---------- the aurora oval over Lapland (NOAA SWPC OVATION, every 5 minutes) ----------
+
+OVATION_URL: Final = "https://services.swpc.noaa.gov/json/ovation_aurora_latest.json"
+OVATION_SOURCE: Final = {
+    "name": "NOAA SWPC aurora forecast (OVATION)",
+    "url": "https://www.swpc.noaa.gov/products/aurora-30-minute-forecast",
+}
+BOX: Final = {"south": 56, "north": 78, "west": -5, "east": 55}  # Fennoscandia and around it, 1 degree cells
+
+
+def oval_view(raw: object) -> dict[str, Any] | None:
+    """The chance of aurora (0 to 100) in each 1 degree cell of the box, rows from north to south, west to east."""
+    coords = raw.get("coordinates") if isinstance(raw, dict) else None
+    if not isinstance(coords, list):
+        return None
+    grid: dict[tuple[int, int], int] = {}
+    for c in coords:
+        if isinstance(c, list) and len(c) == 3 and all(isinstance(v, (int, float)) for v in c):
+            lng, lat = int(c[0]), int(c[1])
+            lng = lng - 360 if lng > 180 else lng  # NOAA counts 0 to 359 east
+            if BOX["west"] <= lng <= BOX["east"] and BOX["south"] <= lat <= BOX["north"]:
+                grid[(lng, lat)] = max(0, min(100, int(c[2])))
+    if len(grid) < 100:
+        return None
+    rows = [[grid.get((lng, lat), 0) for lng in range(BOX["west"], BOX["east"] + 1)] for lat in range(BOX["north"], BOX["south"] - 1, -1)]
+    here = grid.get((round(LNG), round(LAT)), 0)
+    return {
+        **BOX,
+        "rows": rows,
+        "here": here,
+        "at": clock(raw.get("Forecast Time")) if isinstance(raw, dict) else None,
+        "source": OVATION_SOURCE,
+    }
+
+
+class Sky(Protocol):
+    async def oval(self) -> dict[str, Any] | None: ...
+
+
+class Ovation:
+    """NOAA's grid over HTTP, one shared answer for 5 minutes."""
+
+    def __init__(self, *, timeout: float = 4.0, transport: httpx.AsyncBaseTransport | None = None) -> None:
+        self.timeout = timeout
+        self._client = httpx.AsyncClient(transport=transport, headers={"user-agent": "findland-mcp/0.1"}, follow_redirects=False)
+        self._cache: Cache[dict[str, Any]] = Cache(seconds=300, size=2)
+
+    async def aclose(self) -> None:
+        await self._client.aclose()
+
+    async def oval(self) -> dict[str, Any] | None:
+        found, hit = self._cache.get("oval")
+        if found and hit is not None:
+            return hit
+        started, outcome, out = time.monotonic(), "ok", None
+        try:
+            async with asyncio.timeout(self.timeout):
+                resp = await self._client.get(OVATION_URL, timeout=self.timeout)
+            if resp.status_code >= 400:
+                outcome = f"HTTP {resp.status_code}"
+            else:
+                out = oval_view(resp.json()) if len(resp.content) <= MAX_BODY else None
+                outcome = "ok" if out else "unreadable"
+        except (httpx.HTTPError, TimeoutError, ValueError) as e:
+            outcome = type(e).__name__
+        finally:
+            emit("live.call", {"service": "noaa", "tool": "ovation", "ms": round((time.monotonic() - started) * 1000), "outcome": outcome})
+        if out:
+            self._cache.put("oval", out)
+        return out
+
+
+class FakeSky:
+    """A clear evening: a band of aurora across northern Lapland, strongest around 69 to 70 degrees."""
+
+    async def oval(self) -> dict[str, Any] | None:
+        coords = [
+            [lng, lat, round(45 * math.exp(-(((lat - 69.5) / 1.6) ** 2)) * (0.75 + 0.25 * math.sin(lng / 4)))]
+            for lng in range(BOX["west"], BOX["east"] + 1)
+            for lat in range(BOX["south"], BOX["north"] + 1)
+        ]
+        return oval_view({"coordinates": coords, "Forecast Time": "2026-12-04T19:35:00Z"})
