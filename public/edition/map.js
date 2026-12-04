@@ -110,6 +110,23 @@
     } catch { /* keep the last picture */ }
   }
 
+  // The towns: a tap flies the map there; All Lapland fits every business in view.
+  const place = document.getElementById('map-place');
+  document.querySelectorAll('.map-towns button').forEach((b) => b.addEventListener('click', () => {
+    document.querySelectorAll('.map-towns button').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+    if (place) place.textContent = b.dataset.town === 'all' ? 'Lapland' : b.firstChild.textContent;
+    if (!map) return;
+    const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (b.dataset.town === 'all') {
+      const pts = (data?.dots || []).filter((x) => typeof x.lat === 'number');
+      if (!pts.length) return;
+      const lng = pts.map((x) => x.lng), lat = pts.map((x) => x.lat);
+      map.fitBounds([[Math.min(...lng), Math.min(...lat)], [Math.max(...lng), Math.max(...lat)]], { padding: 40, duration: still ? 0 : 1400 });
+    } else {
+      map.flyTo({ center: [Number(b.dataset.lng), Number(b.dataset.lat)], zoom: 12.2, duration: still ? 0 : 1800, essential: true });
+    }
+  }));
+
   start().catch(() => { box.classList.add('real-map-off'); box.textContent = 'The map could not load. Refresh the page.'; });
   setInterval(refresh, 15000);
   setInterval(() => {

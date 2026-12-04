@@ -1,0 +1,9 @@
+/* /map: the row of towns under the reach chips. A tap flies the map to that town. */
+.map-towns{display:flex;gap:6px;margin:-6px 0 18px;padding-bottom:6px;overflow-x:auto;scrollbar-width:none;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity}
+.map-towns::-webkit-scrollbar{display:none}
+.map-towns button{flex:none;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:12px;border:1px solid rgba(238,242,246,.12);background:rgba(5,7,12,.5);color:#c4cac4;font:500 .84rem/1 var(--ui);cursor:pointer;scroll-snap-align:start;transition:background .2s,color .2s,border-color .2s}
+.map-towns button b{color:#8f9aa3;font-weight:600;font-variant-numeric:tabular-nums}
+.map-towns button:hover{border-color:rgba(238,242,246,.3);color:#fff}
+.map-towns button[aria-pressed="true"]{background:rgba(189,239,217,.14);border-color:rgba(189,239,217,.5);color:#fff}
+.map-towns button[aria-pressed="true"] b{color:var(--aurora)}
+.map-towns button:focus-visible{outline:2px solid #b8d1ff;outline-offset:2px}

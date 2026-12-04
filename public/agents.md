@@ -1,7 +1,7 @@
 # FindLand for AI agents
 
 FindLand lets an AI assistant find and book local businesses in Finland, including the ones that only take
-bookings by phone, email or a web form, and plan a trip around them. Finnish Lapland is live today, travel first: Rovaniemi and 18 more towns and resorts.
+bookings by phone, email or a web form, and plan a trip around them. Finnish Lapland is live today, travel first: Rovaniemi and 19 more towns and resorts.
 recommend, compare_offers, price_outlook, check_availability, plan_weekend, local_tips and aurora_spot hold Rovaniemi
 data only for now and say so for another town.
 Every fact comes from the business's own website or an open public source, with its link and the time it was read.

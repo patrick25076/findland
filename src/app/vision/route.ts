@@ -44,7 +44,7 @@ const STEPS: [string, string, string][] = [
 
 const ROAD: [boolean, string, string][] = [
   [true, "Rovaniemi, live.", "Tours, saunas and stays, the aurora, trains and flights, in any assistant."],
-  [true, "Lapland’s towns, live.", "Levi, Ylläs, Saariselkä, Inari, Kemi and 13 more, read the same way."],
+  [true, "Lapland’s towns, live.", "Levi, Ylläs, Saariselkä, Inari, Kemi and 14 more, read the same way."],
   [false, "Every town in Finland.", "Any place on the map, then beyond."],
   [false, "Everyday trades.", "Plumbers, clinics and garages: anyone who answers the phone."],
   [false, "Replies in plain words.", "An owner’s text like “closed on Mondays now” updates the listing."],
@@ -68,7 +68,7 @@ const BODY = `    <link rel="stylesheet" href="/vision/vision.css">
         <div class="vz-cta enter"><a class="button bright" href="${ADD_TO_CLAUDE}" target="_blank" rel="noopener">Add FindLand to Claude</a><a class="button ghost" href="/features">See it running</a></div>
       </div>
       <ul class="vz-proof enter" aria-label="What runs today">
-        <li><b>19</b><span>Lapland towns live today</span></li>
+        <li><b>20</b><span>Lapland towns live today</span></li>
         <li><b data-tool-count>29</b><span>Tools in any assistant</span></li>
         <li><b>4</b><span>Ways to reach an owner</span></li>
         <li><b>€3</b><span>Per confirmed booking</span></li>

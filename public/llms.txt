@@ -1,6 +1,6 @@
 # FindLand
 
-> Any business, bookable by AI. FindLand lets Claude, ChatGPT and other AI assistants find and book local businesses, including the ones that only take bookings by phone, email or a web form, and plan a trip around them. Finnish Lapland is live today, travel first: Rovaniemi and 18 more towns and resorts, about 2,000 businesses. The owner answers the way they already work and pays a fixed fee only for confirmed bookings. Places in the results are never sold.
+> Any business, bookable by AI. FindLand lets Claude, ChatGPT and other AI assistants find and book local businesses, including the ones that only take bookings by phone, email or a web form, and plan a trip around them. Finnish Lapland is live today, travel first: Rovaniemi and 19 more towns and resorts, about 2,000 businesses. The owner answers the way they already work and pays a fixed fee only for confirmed bookings. Places in the results are never sold.
 
 ## How it works
 
@@ -12,7 +12,7 @@
 ## Connect
 
 - [MCP server](https://mcp.findland.app/mcp): Streamable HTTP, no sign in. 29 tools. Find and book: find_businesses, recommend, get_business, ask_business, check_availability, get_availability, request_booking, get_booking, answer_offer, cancel_booking. Plan a trip: plan_weekend, get_there, coach_route, bus_route, aurora_outlook, aurora_spot, local_conditions, town_now, town_signals, town_busy, whats_on, sights_near, nature_near, ski_areas, ice_near, find_outdoor_places, compare_offers, price_outlook, local_tips.
-- Where: businesses, the town right now, sights, nature, ski areas, ice and coaches work for Rovaniemi and 18 more Lapland towns and resorts (Levi, Ylläs, Saariselkä, Inari, Ivalo, Kemi, Tornio and more). recommend, compare_offers, price_outlook, check_availability, plan_weekend, local_tips and aurora_spot hold Rovaniemi data only for now and say so for another town.
+- Where: businesses, the town right now, sights, nature, ski areas, ice and coaches work for Rovaniemi and 19 more Lapland towns and resorts (Levi, Ylläs, Saariselkä, Inari, Ivalo, Kemi, Tornio and more). recommend, compare_offers, price_outlook, check_availability, plan_weekend, local_tips and aurora_spot hold Rovaniemi data only for now and say so for another town.
 - [MCP server llms.txt](https://mcp.findland.app/llms.txt): tool details for agents
 - Cards: the tools that show something return MCP Apps cards (ranked list, business, booking, recommendation, aurora map, outdoor places map, Rovaniemi right now, trip, plan, tips, weather).
 - [Plain HTTP](https://mcp.findland.app/openapi.json): GET https://mcp.findland.app/v1/{tool}?arg=value for every read tool, OpenAPI 3.1, open CORS.
