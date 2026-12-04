@@ -8,6 +8,8 @@ export interface BoatMachines {
   writeFile(id: string, path: string, content: string): Promise<void>;
   /** stdin is not kept in boat's command history, so the booking's values travel there. */
   run(id: string, command: string, opts?: { stdin?: string; timeoutSeconds?: number }): Promise<RunResult>;
+  /** Starts a command that keeps running after this call returns. stdin is not kept in boat's history either. */
+  runDetached(id: string, command: string, opts?: { stdin?: string }): Promise<void>;
   /** A signed-in address of the machine's desktop. Open it within 10 minutes. Anyone who has it can use the desktop. */
   liveUrl(id: string): Promise<string>;
   download(id: string, path: string): Promise<Buffer>;
@@ -71,6 +73,9 @@ export const realBoat: BoatMachines = {
     const j = (await res.json()) as Partial<RunResult>;
     return { exitCode: j.exitCode ?? -1, stdout: j.stdout ?? "", stderr: j.stderr ?? "" };
   },
+  async runDetached(id, command, { stdin } = {}) {
+    await call("run detached", "POST", `/sandboxes/${id}/commands`, { body: { command, stdin, detached: true } });
+  },
   async liveUrl(id) {
     const res = await call("live view", "POST", `/sandboxes/${id}/desktop?theme=dark`);
     const url = ((await res.json()) as { desktopUrl: string }).desktopUrl;
@@ -116,6 +121,7 @@ export function fakeBoat(): BoatMachines {
       };
       return { exitCode: 0, stdout: JSON.stringify(out), stderr: "" };
     },
+    async runDetached() {},
     async liveUrl(id) {
       return `https://example.invalid/fake-live/${id}`;
     },

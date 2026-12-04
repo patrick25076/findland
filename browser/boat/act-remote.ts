@@ -1,0 +1,400 @@
+import { ACT_BLOCKERS, blockedField, freeTerms, isExpectedFinal, riskyClick, withoutGuest } from "./act-guard";
+
+// THE BOOKING RUN, the part that lives inside the boat machine. One process, one Chrome on the machine's desktop.
+// It walks a recipe (a list of steps with a check after each), STOPS before the final button and waits.
+// The final button is pressed only when a confirm command arrives that carries this run's own token, inside
+// the 10 minutes of the yes, and never twice. Our server talks to it through files in its folder:
+//   state.json   what it did so far (no guest details), rewritten after every step
+//   latest.jpg   the page, once a second
+//   cmd.json     confirm, cancel, or the answer to a question about a page that differs from the recipe
+
+export type ActCheck = { selector?: string; urlHas?: string };
+export type ActStep =
+  | { do: "goto"; url: string; say: string; check?: ActCheck }
+  | { do: "click"; selector: string; say: string; check?: ActCheck; optional?: boolean }
+  | { do: "type" | "fill" | "select"; selector: string; value: string; say: string; optional?: boolean }
+  | { do: "wait"; check: ActCheck; say: string };
+
+export type ActRecipe = {
+  /** The steps up to the last page. Values in {braces} are filled from the job. */
+  steps: ActStep[];
+  /** Where the facts for the human's yes are read from on the last page. All selectors. */
+  read: { operator?: string; tour?: string; selection?: string; prices?: string; total?: string; payNow?: string; terms?: string[] };
+  /** The one button that sends the booking, and the words it must show. */
+  final: { selector: string; text: string };
+  /** How the page looks after the booking went through, and where the proof is. */
+  after: { check: ActCheck; text?: string; number?: string; cancelLink?: string };
+};
+
+export type ActJob = {
+  dir: string;
+  recipe: ActRecipe;
+  /** Every value the browser may type. Keys starting with guest_ are the guest's details. */
+  values: Record<string, string>;
+  /** The only sites the tab may open. */
+  hosts: string[];
+  confirmToken: string;
+  yesSeconds: number;
+  driveSeconds: number;
+  typeDelayMs: number;
+  /** A kept Chrome profile (a signed in session). Without it a fresh profile is used and wiped. */
+  profileDir?: string;
+};
+
+export type ActRemoteState = {
+  status: "working" | "needs_your_yes" | "confirming" | "booked" | "handed_over" | "failed" | "cancelled" | "expired";
+  steps: { t: number; text: string; shot?: string }[];
+  reason?: string;
+  pressed?: boolean;
+  yesBy?: number;
+  driveMs: number;
+  updatedAt: number;
+  ask?: { id: number; want: string; kind: string; elements: { i: number; tag: string; type: string; name: string; id: string; label: string; text: string }[] };
+  summary?: {
+    operator: string;
+    tour: string;
+    selection: string;
+    prices: string;
+    total: string;
+    payNow: string;
+    cancellation: { found: boolean; quotes: string[]; against: string[] };
+    finalButton: string;
+    pageUrl: string;
+  };
+  confirmation?: { text: string; number: string | null; cancelUrl: string | null; pageUrl: string; howToCancel: string[] };
+};
+
+/** The script for the machine. The guard's source goes with it, so the same rules run there. */
+export function actRemoteScript(): string {
+  return [
+    "// Runs INSIDE the boat machine: node act-remote.mjs < job.json",
+    'import { existsSync, mkdirSync, readFileSync, renameSync, rmSync, unlinkSync, writeFileSync } from "node:fs";',
+    'import { chromium } from "playwright-core";',
+    "const __name = (f) => f;",
+    `const BLOCKERS = ${JSON.stringify(ACT_BLOCKERS)};`,
+    `const blockedField = ${blockedField.toString()};`,
+    `const freeTerms = ${freeTerms.toString()};`,
+    `const isExpectedFinal = ${isExpectedFinal.toString()};`,
+    `const riskyClick = ${riskyClick.toString()};`,
+    `const withoutGuest = ${withoutGuest.toString()};`,
+    REMOTE_MAIN,
+  ].join("\n");
+}
+
+// No template literals in here: this text is sent as it is.
+const REMOTE_MAIN = String.raw`
+const job = JSON.parse(readFileSync(0, "utf8"));
+const { dir, recipe, values, hosts, confirmToken } = job;
+mkdirSync(dir, { recursive: true });
+const profileDir = job.profileDir || dir + "/profile";
+const t0 = Date.now();
+const S = { status: "working", steps: [], driveMs: 0, updatedAt: 0 };
+const guestValues = Object.keys(values).filter((k) => k.startsWith("guest_")).map((k) => values[k]);
+const safeValues = Object.fromEntries(Object.entries(values).filter(([k]) => !k.startsWith("guest_")));
+const put = (text, map) => String(text).replace(/\{(\w+)\}/g, (all, k) => (k in map ? map[k] : all));
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+const hostOf = (u) => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return ""; } };
+const allowed = (u) => hosts.some((h) => hostOf(u) === h || hostOf(u).endsWith("." + h));
+
+let driveFrom = Date.now();
+const driving = () => S.status === "working" || S.status === "confirming";
+function save() {
+  if (driveFrom) { S.driveMs += Date.now() - driveFrom; driveFrom = driving() ? Date.now() : 0; }
+  else if (driving()) driveFrom = Date.now();
+  S.updatedAt = Date.now();
+  writeFileSync(dir + "/state.tmp", JSON.stringify(S));
+  renameSync(dir + "/state.tmp", dir + "/state.json");
+}
+function takeCmd() {
+  const f = dir + "/cmd.json";
+  if (!existsSync(f)) return null;
+  try { const c = JSON.parse(readFileSync(f, "utf8")); unlinkSync(f); return c; } catch { return null; }
+}
+class Stop extends Error { constructor(status, reason) { super(reason); this.status = status; } }
+
+save();
+let ctx = null;
+let page = null;
+let shooting = false;
+const shot = async (name, quality) => {
+  if (!page || shooting) return false;
+  shooting = true;
+  try {
+    await page.screenshot({ path: dir + "/" + name + ".tmp.jpg", type: "jpeg", quality: quality || 50, timeout: 3000 });
+    renameSync(dir + "/" + name + ".tmp.jpg", dir + "/" + name + ".jpg");
+    return true;
+  } catch { return false; } finally { shooting = false; }
+};
+const ticker = setInterval(() => { void shot("latest", 45); }, 1000);
+
+async function say(text) {
+  const n = S.steps.length + 1;
+  const line = { t: Math.round((Date.now() - t0) / 100) / 10, text: withoutGuest(put(text, safeValues), guestValues) };
+  await sleep(250);
+  for (let i = 0; i < 4 && shooting; i++) await sleep(120);
+  if (n <= 24 && (await shot("step-" + n, 55))) line.shot = "step-" + n;
+  S.steps.push(line);
+  save();
+}
+
+async function blocker() {
+  for (const kind of ["captcha", "login", "code", "card"]) {
+    const all = page.locator(BLOCKERS[kind]);
+    const n = Math.min(await all.count().catch(() => 0), 6);
+    for (let i = 0; i < n; i++) {
+      const el = all.nth(i);
+      if (!(await el.isVisible().catch(() => false))) continue;
+      const box = await el.boundingBox().catch(() => null);
+      const src = (await el.getAttribute("src").catch(() => "")) || "";
+      // The small badge of an invisible check is on many pages and asks nothing of the visitor.
+      if (kind === "captcha" && (!box || box.width < 60 || box.height < 40 || /size=invisible/.test(src))) continue;
+      return kind;
+    }
+  }
+  return null;
+}
+const WORDS = {
+  captcha: "The page asks to prove a human is there (a bot check). We do not solve those. You can go on yourself in the live window",
+  login: "The page asks for a login. We never type a password. You can sign in yourself in the live window",
+  code: "The page asks for a one time code. You can type it yourself in the live window",
+  card: "The page asks for a card number. We never type or read a card. You can finish yourself in the live window",
+};
+async function guardPage() {
+  if (S.driveMs + (driveFrom ? Date.now() - driveFrom : 0) > job.driveSeconds * 1000) throw new Stop("failed", "The run used its " + Math.round(job.driveSeconds / 60) + " minutes of browser time and stopped. Nothing was sent");
+  const cmd = takeCmd();
+  if (cmd && cmd.do === "cancel") throw new Stop("cancelled", "Stopped because you asked. Nothing was sent");
+  if (!allowed(page.url()) && page.url() !== "about:blank") throw new Stop("failed", "The page sent the browser to a site that is not on the approved list. Nothing was sent");
+  const kind = await blocker();
+  if (kind) throw new Stop("handed_over", WORDS[kind]);
+}
+
+async function passes(check, ms) {
+  if (!check) return true;
+  const until = Date.now() + (ms || 8000);
+  for (;;) {
+    let ok = true;
+    if (check.urlHas && !page.url().includes(check.urlHas)) ok = false;
+    if (ok && check.selector && !(await page.locator(check.selector).first().isVisible().catch(() => false))) ok = false;
+    if (ok) return true;
+    if (Date.now() > until) return false;
+    await sleep(200);
+  }
+}
+
+async function outline() {
+  return page.evaluate(() => {
+    const out = [];
+    let n = 0;
+    for (const e of document.querySelectorAll("input,select,textarea,button,a[href],[role=button],[role=option],[role=gridcell],[role=radio],[role=checkbox]")) {
+      const r = e.getBoundingClientRect();
+      if (r.width < 4 || r.height < 4) continue;
+      const st = getComputedStyle(e);
+      if (st.visibility === "hidden" || st.display === "none") continue;
+      const field = ["INPUT", "TEXTAREA", "SELECT"].includes(e.tagName);
+      e.setAttribute("data-act-el", String(n));
+      out.push({
+        i: n, tag: e.tagName.toLowerCase(), type: e.getAttribute("type") || "", name: e.getAttribute("name") || "", id: e.id || "",
+        label: (e.getAttribute("aria-label") || (e.closest("label") ? e.closest("label").innerText : "") || e.getAttribute("placeholder") || "").replace(/\s+/g, " ").slice(0, 80),
+        text: field ? "" : (e.innerText || "").replace(/\s+/g, " ").slice(0, 80),
+      });
+      if (++n >= 120) break;
+    }
+    return out;
+  });
+}
+
+// The page differs from the recipe: ask our server which element is meant. It may pick one or say none.
+async function askWhich(step, id) {
+  S.ask = { id, want: put(step.say, safeValues), kind: step.do, elements: await outline() };
+  save();
+  const until = Date.now() + 30000;
+  let pick = null;
+  while (Date.now() < until) {
+    const cmd = takeCmd();
+    if (cmd && cmd.do === "cancel") throw new Stop("cancelled", "Stopped because you asked. Nothing was sent");
+    if (cmd && cmd.do === "answer" && cmd.id === id) { pick = cmd.pick; break; }
+    await sleep(300);
+  }
+  const asked = S.ask;
+  delete S.ask;
+  save();
+  if (pick === null || pick === undefined) return null;
+  const el = asked.elements.find((e) => e.i === pick);
+  if (!el) return null;
+  // A model never picks a button that sends, pays or confirms. Only the recipe knows the final button, and only a yes presses it.
+  if (step.do === "click" && (riskyClick(el.text + " " + el.label) || isExpectedFinal(el.text, recipe.final.text))) return null;
+  return page.locator('[data-act-el="' + pick + '"]').first();
+}
+
+async function find(step, id) {
+  const loc = page.locator(step.selector).first();
+  try { await loc.waitFor({ state: "visible", timeout: 6000 }); return { loc, byModel: false }; } catch {}
+  if (step.optional) return null;
+  const picked = await askWhich(step, id);
+  if (!picked) throw new Stop("failed", "The page differs from the recipe at the step \"" + put(step.say, safeValues) + "\". Nothing was sent");
+  return { loc: picked, byModel: true };
+}
+
+async function fieldOf(loc) {
+  return loc.evaluate((e) => ({
+    tag: e.tagName.toLowerCase(), type: e.getAttribute("type") || "", name: e.getAttribute("name") || "", id: e.id || "",
+    autocomplete: e.getAttribute("autocomplete") || "", placeholder: e.getAttribute("placeholder") || "",
+    label: (e.getAttribute("aria-label") || (e.closest("label") ? e.closest("label").innerText : "") || "").slice(0, 120),
+  }));
+}
+
+async function runStep(step, id) {
+  await guardPage();
+  if (step.do === "goto") {
+    const url = put(step.url, safeValues);
+    if (!allowed(url)) throw new Stop("failed", "The booking page is not on the approved list. Nothing was sent");
+    await page.goto(url, { waitUntil: "domcontentloaded", timeout: 25000 });
+    await guardPage();
+    if (!(await passes(step.check, 12000))) throw new Stop("failed", "The booking page did not load as the recipe expects. Nothing was sent");
+    return say(step.say);
+  }
+  if (step.do === "wait") {
+    if (!(await passes(step.check, 12000))) throw new Stop("failed", "The page did not show what the recipe expects after \"" + put(step.say, safeValues) + "\". Nothing was sent");
+    return say(step.say);
+  }
+  const found = await find(step, id);
+  if (!found) return;
+  const { loc, byModel } = found;
+  const note = byModel ? " (the page differs from the recipe here: a model chose the element, the value is still yours)" : "";
+  if (step.do === "click") {
+    await loc.scrollIntoViewIfNeeded().catch(() => {});
+    await loc.click({ timeout: 6000 });
+    if (!(await passes(step.check, 10000))) throw new Stop("failed", "The page did not show what the recipe expects after \"" + put(step.say, safeValues) + "\". Nothing was sent");
+    return say(step.say + note);
+  }
+  const value = put(step.value, values);
+  if (value === "" || /\{\w+\}/.test(value)) { if (step.optional) return; throw new Stop("failed", "A detail the form needs was not given: " + put(step.say, safeValues)); }
+  const why = blockedField(await fieldOf(loc));
+  if (why) throw new Stop("handed_over", "The form has " + why + " here. We never type into one. You can finish yourself in the live window");
+  await loc.scrollIntoViewIfNeeded().catch(() => {});
+  if (step.do === "select") await loc.selectOption(value).catch(() => loc.selectOption({ label: value }));
+  else if (step.do === "fill") await loc.fill(value);
+  else { await loc.click({ timeout: 4000 }).catch(() => {}); await loc.fill(""); await loc.pressSequentially(value, { delay: job.typeDelayMs, timeout: 30000 }); }
+  const got = await loc.inputValue().catch(() => null);
+  if (got !== null && step.do !== "select" && got.trim() !== value.trim()) throw new Stop("failed", "A field did not take the value at \"" + put(step.say, safeValues) + "\". Nothing was sent");
+  return say(step.say + note);
+}
+
+const textOf = async (selector, max) => {
+  if (!selector) return "";
+  const t = await page.locator(selector).first().innerText({ timeout: 2500 }).catch(() => "");
+  return t.replace(/[ \t]+/g, " ").replace(/\n\s*\n+/g, "\n").trim().slice(0, max || 500);
+};
+
+async function readSummary() {
+  const r = recipe.read;
+  let terms = "";
+  for (const sel of r.terms || []) terms += (await textOf(sel, 1500)) + "\n";
+  if (!terms.trim()) terms = await textOf("body", 20000);
+  const finalText = await textOf(recipe.final.selector, 120);
+  if (!isExpectedFinal(finalText, recipe.final.text)) throw new Stop("handed_over", "The last button on the page is not the one the recipe knows, so we will not press it. You can finish yourself in the live window");
+  return {
+    operator: await textOf(r.operator, 160), tour: await textOf(r.tour, 200), selection: await textOf(r.selection, 400),
+    prices: await textOf(r.prices, 600), total: await textOf(r.total, 160), payNow: await textOf(r.payNow, 400),
+    cancellation: freeTerms(terms), finalButton: finalText, pageUrl: page.url().split("?")[0],
+  };
+}
+
+async function pressFinal() {
+  await guardPage();
+  const btn = page.locator(recipe.final.selector).first();
+  if (!isExpectedFinal(await textOf(recipe.final.selector, 120), recipe.final.text)) throw new Stop("handed_over", "The last button changed since you were asked, so we did not press it. You can finish yourself in the live window");
+  // Written down before the click: this run never presses the final button a second time.
+  S.pressed = true;
+  S.status = "confirming";
+  save();
+  await btn.scrollIntoViewIfNeeded().catch(() => {});
+  await btn.click({ timeout: 8000 });
+  await say("Pressed \"" + recipe.final.text + "\" after your yes");
+  if (!(await passes(recipe.after.check, 25000))) {
+    throw new Stop("handed_over", "The final button was pressed but the confirmation page did not show. Look at the live window before you do anything else. We will not press it again");
+  }
+  await sleep(600);
+  const text = await textOf(recipe.after.text || "body", 1800);
+  let number = null;
+  if (recipe.after.number) { const m = text.match(new RegExp(recipe.after.number, "i")); if (m) number = m[1] || m[0]; }
+  let cancelUrl = null;
+  const links = page.locator(recipe.after.cancelLink || 'a[href*="cancel" i]');
+  if ((await links.count().catch(() => 0)) > 0) {
+    const href = await links.first().evaluate((a) => a.href).catch(() => null);
+    if (href && /^https:/.test(href)) cancelUrl = href;
+  }
+  await shot("confirmation", 60);
+  S.confirmation = { text, number, cancelUrl, pageUrl: page.url().split("?")[0], howToCancel: freeTerms(await textOf("body", 20000)).quotes };
+  S.status = "booked";
+  await say("Read the confirmation page");
+}
+
+async function end() {
+  clearInterval(ticker);
+  for (let i = 0; i < 10 && shooting; i++) await sleep(100);
+  if (ctx) await ctx.close().catch(() => {});
+  // The guest's details were typed into this profile's pages. Nothing of it stays, unless it is a kept signed in session.
+  if (!job.profileDir) rmSync(profileDir, { recursive: true, force: true });
+  save();
+}
+
+try {
+  ctx = await chromium.launchPersistentContext(profileDir, {
+    channel: "chrome",
+    headless: false,
+    viewport: null,
+    env: { ...process.env, DISPLAY: ":0" },
+    // A plain Chrome. No flags that hide automation, no changed identity.
+    args: ["--no-first-run", "--no-default-browser-check", "--window-position=0,0", "--window-size=1920,1080", "--start-maximized"],
+  });
+  ctx.setDefaultTimeout(8000);
+  page = ctx.pages()[0] || (await ctx.newPage());
+  // The tab stays on the approved sites. Anything the page opens in a new tab is closed.
+  await ctx.route("**/*", (route) => {
+    const r = route.request();
+    if (r.isNavigationRequest() && r.frame() === page.mainFrame() && r.url().startsWith("http") && !allowed(r.url())) return route.abort();
+    return route.continue();
+  });
+  ctx.on("page", (p) => { if (p !== page) p.close().catch(() => {}); });
+
+  for (let i = 0; i < recipe.steps.length; i++) await runStep(recipe.steps[i], i);
+  await guardPage();
+  S.summary = await readSummary();
+  await shot("review", 60);
+  S.yesBy = Date.now() + job.yesSeconds * 1000;
+  S.status = "needs_your_yes";
+  await say("Stopped on the last page. Nothing is sent until you say yes");
+
+  while (S.status === "needs_your_yes") {
+    if (Date.now() > S.yesBy) throw new Stop("expired", "No yes came within " + Math.round(job.yesSeconds / 60) + " minutes, so the browser was closed. Nothing was sent");
+    const cmd = takeCmd();
+    if (cmd && cmd.do === "cancel") throw new Stop("cancelled", "Stopped because you asked. Nothing was sent");
+    if (cmd && cmd.do === "confirm") {
+      // The yes must carry this run's own token, come in time, and say so when the page shows no free cancellation.
+      const ok = cmd.token === confirmToken && Date.now() <= S.yesBy && !S.pressed && (S.summary.cancellation.found || cmd.acceptNoFreeCancellation === true);
+      if (ok) await pressFinal();
+    }
+    await sleep(300);
+  }
+} catch (err) {
+  if (err instanceof Stop) { S.status = err.status; S.reason = err.message; }
+  else { S.status = S.pressed ? "handed_over" : "failed"; S.reason = (S.pressed ? "Something went wrong after the final button was pressed. Look at the live window. " : "The browser stopped before anything was sent. ") + String((err && err.message) || err).split("\n")[0].slice(0, 200); }
+  S.reason = withoutGuest(S.reason, guestValues);
+  save();
+}
+
+// Handed over: the human may go on in the live window. The script touches nothing more, it only keeps the picture fresh.
+if (S.status === "handed_over") {
+  const until = S.yesBy || Date.now() + job.yesSeconds * 1000;
+  S.yesBy = until;
+  save();
+  while (Date.now() < until) {
+    const cmd = takeCmd();
+    if (cmd && cmd.do === "cancel") break;
+    await sleep(500);
+  }
+}
+await end();
+process.exit(0);
+`;
