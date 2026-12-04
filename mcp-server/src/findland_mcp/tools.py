@@ -262,6 +262,7 @@ def plain_day(text: str, now: datetime) -> tuple[date, int | None, int] | None:
     t = " ".join(text.lower().replace(",", " ").split())
     today = now.astimezone(HELSINKI).date()
     day: date | None = None
+    named = False  # a weekday name: if that time today has passed, it means next week
     if re.search(r"\bday after tomorrow\b", t):
         day = today + timedelta(days=2)
     elif re.search(r"\btomorrow\b", t):
@@ -273,6 +274,7 @@ def plain_day(text: str, now: datetime) -> tuple[date, int | None, int] | None:
             if re.search(rf"\b{name[:3]}(?:{name[3:]})?\b", t):
                 ahead = (i - today.weekday()) % 7
                 day = today + timedelta(days=ahead or (7 if re.search(r"\bnext\b", t) else 0))
+                named = True
                 break
     if day is None:
         return None
@@ -288,6 +290,9 @@ def plain_day(text: str, now: datetime) -> tuple[date, int | None, int] | None:
         hour = next((h for word, h in PARTS.items() if re.search(rf"\b{word}\b", t)), None)
     if hour is not None and not (0 <= hour <= 23 and 0 <= minute <= 59):
         return None
+    local = now.astimezone(HELSINKI)
+    if named and day == today and (hour if hour is not None else 23, minute) <= (local.hour, local.minute):
+        day += timedelta(days=7)
     return day, hour, minute
 
 
@@ -1212,6 +1217,23 @@ def pass_sentence(name: str, d: Mapping[str, Any]) -> str:
     if name == "find_outdoor_places":
         n = len(d.get("places") or [])
         return f"{n} free outdoor place{'s' if n != 1 else ''} in {line(d.get('town'), 60) or 'town'}."
+    if name in ("check_availability", "get_availability"):
+        if d.get("status") == "choose_offer":
+            return f"{line(d.get('businessName'), 80) or 'They'} sell several tours: ask which one, then check it."
+        note = line(d.get("note"), 300)
+        return note.split(". ")[0].rstrip(".") + "." if note else "Their calendar was read."
+    if name == "compare_offers":
+        low, high = (list(d.get("priceRangeAdultEur") or []) + [None, None])[:2]
+        rows = len(d.get("rows") or [])
+        if isinstance(low, int | float) and isinstance(high, int | float):
+            mid = d.get("medianPriceAdultEur")
+            middle = f", middle €{mid}" if isinstance(mid, int | float) else ""
+            return f"{line(d.get('kind'), 60).capitalize()} in {line(d.get('town'), 60) or 'town'}: €{low} to €{high} per adult{middle}, {rows} tours."
+        return f"{rows} tours compared."
+    if name == "price_outlook":
+        outlook = next((o for o in d.get("outlooks") or [] if isinstance(o, Mapping)), None)
+        advice = line(outlook.get("advice"), 300) if outlook else ""
+        return advice.split(". ")[0].rstrip(".") + "." if advice else "No stored prices for that yet."
     return "Here is what FindLand found."
 
 

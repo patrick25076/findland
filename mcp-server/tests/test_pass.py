@@ -204,7 +204,8 @@ def test_a_day_in_plain_words_is_read_as_finnish_time() -> None:
     from findland_mcp.tools import plain_dates
 
     now = datetime(2026, 12, 4, 10, 0, tzinfo=UTC)  # Friday 4 December, 12:00 in Rovaniemi
-    assert plain_dates({"when": "Friday morning"}, now) == {"when": "2026-12-04T10:00"}
+    assert plain_dates({"when": "Friday evening"}, now) == {"when": "2026-12-04T18:00"}  # later today
+    assert plain_dates({"when": "Friday morning"}, now) == {"when": "2026-12-11T10:00"}  # this morning has passed
     assert plain_dates({"when": "next Friday at 14"}, now) == {"when": "2026-12-11T14:00"}
     assert plain_dates({"when": "tomorrow 6pm"}, now) == {"when": "2026-12-05T18:00"}
     assert plain_dates({"date": "Saturday evening", "people": 2}, now) == {"date": "2026-12-05", "people": 2}
