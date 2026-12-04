@@ -76,6 +76,9 @@ const words = (s: string) =>
   fold(s)
     .replace(/\b\d+\s*(year|yr|month)s?[ -]old\b/g, "$& child")
     .replace(/\bcentre\b/g, "center")
+    .replace(/\b(kids?|children|toddlers?)\b/g, "child")
+    .replace(/\blicence\b/g, "license")
+    .replace(/\b(huskies|sled ?dogs?)\b/g, "husky")
     .replace(/\bkilometres?\b/g, "km")
     .split(/[^a-z0-9]+/)
     .filter((w) => (w.length > 1 || /\d/.test(w)) && !STOP.has(w))
@@ -287,9 +290,9 @@ export function lookupTips(args: { question: string; business?: string; topic?: 
     // A business or topic filter with a question that matches nothing still lists that business or topic.
     let s = score[i] || (args.business || args.topic ? 0.5 : 0);
     if (s <= 0) continue;
-    if (topics.includes(t.topic as Topic)) s *= t.topic === topics[0] ? 1.5 : 1.25;
+    if (topics.includes(t.topic as Topic)) s *= 1.4;
     if (business && !args.business && ((t.doorId && t.doorId === business.doorId) || (t.business && nameKey(t.business) === nameKey(business.name)))) s *= 2;
-    s *= 1 + 0.3 * Math.log(t.sourceCount);
+    s *= 1 + 0.2 * Math.log(t.sourceCount);
     // First hand pages (threads, trip reports, reviews) before guides.
     if (FIRST_HAND.has(t.sources[0]?.kind)) s *= 1.15;
     if (asksForWarnings && t.sentiment === "warning") s *= 1.6;

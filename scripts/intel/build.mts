@@ -81,6 +81,7 @@ function gramSet(text: string, n: number) {
 }
 const COPY_RUN = 9; // nine words in a row that are also on the page: not our own words
 const PERSONAL = /\bu\/\w|(^|\s)@\w{3,}|\b(reviewer|user|blogger|author|guide|host|driver|owner) (named|called) |\b(Mr|Mrs|Ms|Dr)\.? [A-Z]/;
+const SERIOUS = /\b(unsafe|dangerous|injur\w*|accident|crash\w*|broken (rib|bone|arm|leg)\w*|hospital|scam\w*|fraud\w*|cheat\w*|stole\w*|theft|dishonest|lied|lying|rip-?off|abus\w*|cruel\w*|mistreat\w*|neglect\w*|starv\w*|malnourish\w*|beaten|beat the|illegal\w*|expired|food poisoning|harass\w*|racis\w*|assault\w*|drunk)\b/i;
 const cleanDate = (s: string | undefined): string | undefined => {
   const m = (s ?? "").match(/^(\d{4})(-\d{2})?(-\d{2})?/);
   if (!m) return undefined;
@@ -153,7 +154,8 @@ for (const f of listJson(join(CACHE, "extract"))) {
       opKey: door?.id ?? fold(t.operator),
       doorId: door?.id,
       sentiment: t.sentiment as Raw["sentiment"],
-      harm: t.operator.trim() ? t.harm : "none",
+      // The model marks serious claims. Words like these mark one too, in case the model missed it.
+      harm: !t.operator.trim() ? "none" : t.harm !== "none" ? t.harm : t.sentiment === "warning" && SERIOUS.test(text) ? "other_serious" : "none",
       keywords: t.keywords.map((k) => k.toLowerCase().trim()).filter((k) => k.length > 1 && k.length < 30).slice(0, 6),
       source: {
         url: page.url,
@@ -214,13 +216,14 @@ const order = raw
   .sort((a, b) => Number(/\d/.test(raw[b].text)) - Number(/\d/.test(raw[a].text)) || (raw[b].source.date ?? "").localeCompare(raw[a].source.date ?? ""));
 type Group = { lead: number; members: number[] };
 const groups: Group[] = [];
+const groupsOf = new Map<string, Group[]>();
 for (const i of order) {
   const r = raw[i];
   let best: Group | undefined;
   let bestCos = JOIN;
-  for (const g of groups) {
-    const l = raw[g.lead];
-    if (l.opKey !== r.opKey || l.sentiment !== r.sentiment) continue;
+  const bucket = groupsOf.get(`${r.opKey}|${r.sentiment}`) ?? [];
+  groupsOf.set(`${r.opKey}|${r.sentiment}`, bucket);
+  for (const g of bucket) {
     const c = cos(vec[g.lead], vec[i]);
     if (c >= bestCos) {
       best = g;
@@ -228,7 +231,11 @@ for (const i of order) {
     }
   }
   if (best) best.members.push(i);
-  else groups.push({ lead: i, members: [i] });
+  else {
+    const g = { lead: i, members: [i] };
+    groups.push(g);
+    bucket.push(g);
+  }
 }
 
 if (process.argv.includes("--debug")) {
@@ -248,6 +255,10 @@ if (process.argv.includes("--debug")) {
 // ---- the two source rule for serious claims about a named business ---------------------------------------
 const sitesOf = (idx: number[]) => new Set(idx.map((i) => raw[i].source.site));
 let seriousKept = 0;
+const seriousOf = new Map<string, number[]>();
+raw.forEach((r, i) => {
+  if (r.harm !== "none") seriousOf.set(r.opKey, [...(seriousOf.get(r.opKey) ?? []), i]);
+});
 const keptGroups: (Group & { someReport?: boolean })[] = [];
 for (const g of groups) {
   const lead = raw[g.lead];
@@ -257,7 +268,7 @@ for (const g of groups) {
     continue;
   }
   // Other pages that make a like claim about the same business, on another site.
-  const like = raw.map((_, i) => i).filter((i) => raw[i].opKey === lead.opKey && raw[i].harm !== "none" && cos(vec[g.lead], vec[i]) >= JOIN_HARM);
+  const like = (seriousOf.get(lead.opKey) ?? []).filter((i) => cos(vec[g.lead], vec[i]) >= JOIN_HARM);
   if (sitesOf([...g.members, ...like]).size >= 2) {
     const members = [...new Set([...g.members, ...like])];
     if (keptGroups.some((k) => k.someReport && k.members.some((m) => members.includes(m)))) continue; // already shown once

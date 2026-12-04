@@ -4,7 +4,7 @@
 import { existsSync } from "node:fs";
 import { join } from "node:path";
 import { CACHE, countKeenable, hash, hostOf, keenable, keenableCalls, pool, readJson, writeJson } from "./lib.mjs";
-import { businessHosts, operatorQueries, topicQueries } from "./queries.mjs";
+import { businessHosts, moreQueries, operatorQueries, topicQueries } from "./queries.mjs";
 
 const arg = (name: string, fallback: number) => {
   const i = process.argv.indexOf(`--${name}`);
@@ -35,7 +35,7 @@ const found = readJson<Record<string, Found>>(foundFile, {});
 const done = new Set(readJson<string[]>(doneFile, []));
 const ownSites = businessHosts();
 
-const queries = [...topicQueries(), ...operatorQueries(OPERATORS)].filter((q) => !done.has(`${q.site ?? ""}|${q.query}`));
+const queries = [...topicQueries(), ...moreQueries(), ...operatorQueries(OPERATORS)].filter((q) => !done.has(`${q.site ?? ""}|${q.query}`));
 console.log(`searches to run: ${queries.length} (already done: ${done.size})`);
 
 const cleanUrl = (raw: string) => {
