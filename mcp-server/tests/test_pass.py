@@ -409,3 +409,12 @@ async def test_read_only_offers_and_runs_nothing_that_books() -> None:
         assert env.say.startswith("Refused: FindLand is read-only for now") and len(up.calls) == before, name  # nothing sent
     found = await f.call("find_businesses", {"query": "husky safari", "town": "Rovaniemi"})
     assert found.ok
+
+
+def test_the_instructions_never_guess_a_booking_and_say_read_only_when_it_is() -> None:
+    from findland_mcp.server import INSTRUCTIONS, instructions
+
+    assert "assume" not in INSTRUCTIONS and "never guess" in INSTRUCTIONS
+    told = instructions(read_only=True)
+    assert "read-only for now" in told and "request_booking" not in told and "book_for_me" not in told
+    assert instructions(read_only=False) == INSTRUCTIONS

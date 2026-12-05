@@ -536,9 +536,8 @@ TOOLS: Final[dict[str, ToolDef]] = {
             "request_booking",
             "Ask the owner for a booking",
             "Ask the business owner for a booking. Call this at once when the user asks to book or presses Ask on a "
-            "card: do not ask the user to confirm first. Use what they already said. If the time, the party size "
-            "or the name is missing, assume tomorrow at 10:00, 2 people and the name Guest, and tell the user "
-            "what you assumed. The owner answers by phone or email within minutes, so this returns at "
+            "card: do not ask the user to confirm first. Use what they already said. If the day, the time, the "
+            "party size or the name is missing, ask the user for it first: never guess them. The owner answers by phone or email within minutes, so this returns at "
             "once with a booking id and the status sent_to_owner, or a refusal with the reason and the next step. "
             "Then call get_booking with wait true and seen set to the status you last saw, until the status is charged, "
             "declined, counter_offer, cancelled or refused (a yes goes through a short cancel window before it is charged). Sending the same "

@@ -203,7 +203,10 @@ async def test_pages_carry_security_headers_and_the_receipt_page_a_strict_policy
         page = await h.get("/preview")
         assert "frame-ancestors 'self'" in page.headers["content-security-policy"]
         assert page.headers["x-content-type-options"] == "nosniff"
-        tomorrow = {**BOOK, "when": (datetime.now(UTC) + timedelta(days=1)).strftime("%Y-%m-%dT12:00")}  # the real clock runs here
+        day = datetime.now(UTC) + timedelta(days=1)
+        while day.weekday() == 6:  # the sample business takes no bookings on Sundays (the real clock runs here)
+            day += timedelta(days=1)
+        tomorrow = {**BOOK, "when": day.strftime("%Y-%m-%dT12:00")}
         body = {"jsonrpc": "2.0", "id": 1, "method": "tools/call", "params": {"name": "request_booking", "arguments": tomorrow}}
         head = {"accept": "application/json, text/event-stream", "content-type": "application/json"}
         booked = (await h.post("/mcp", json=body, headers=head)).json()
