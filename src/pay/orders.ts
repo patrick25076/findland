@@ -124,10 +124,19 @@ function ticked(fields: z.infer<typeof CheckoutSchema>["custom_fields"], key: st
   return box?.value === true || field.value === true;
 }
 
+/**
+ * Adds an id to an index list. The store has no atomic add, so it reads back what it wrote and adds again when a
+ * write at the same moment dropped it (two checkouts finished together), up to 3 times.
+ */
 async function addToList(kv: Kv, key: string, id: string) {
-  const list = (await readJson(kv, key, z.array(z.string()))) ?? [];
-  if (!list.includes(id)) await kv.setCached(key, JSON.stringify([...list, id]), KEEP_SECONDS);
+  for (let i = 0; i < 3; i++) {
+    const list = (await readJson(kv, key, z.array(z.string()))) ?? [];
+    if (list.includes(id)) return;
+    await kv.setCached(key, JSON.stringify([...list, id]), KEEP_SECONDS);
+  }
 }
+
+const indexed = (o: Order) => (o.kind === "pass" ? o.code : o.doorId);
 
 /**
  * Turns a paid checkout into an order. Safe to call any number of times: the same checkout gives the same
@@ -138,7 +147,12 @@ export async function fulfilCheckout(checkoutId: string, deps: OrderDeps = {}): 
   const target = creemTarget(deps.env ?? process.env);
   const kv = kvOf(deps);
   const kept = await readJson(kv, orderKey(target.mode, checkoutId), OrderSchema);
-  if (kept) return kept;
+  if (kept) {
+    // A retry: make sure the order is in its index too (an older order, or one written before this fix).
+    const id = indexed(kept);
+    if (id) await addToList(kv, listKey(target.mode, kept.kind), id);
+    return kept;
+  }
 
   const { data } = await payCreem<unknown>("GET", `/v1/checkouts?checkout_id=${encodeURIComponent(checkoutId)}`, undefined, deps);
   const c = CheckoutSchema.safeParse(data);
@@ -182,8 +196,10 @@ export async function fulfilCheckout(checkoutId: string, deps: OrderDeps = {}): 
     await kv.setCached(listingKey(target.mode, doorId), JSON.stringify(order), KEEP_SECONDS);
   }
   order = OrderSchema.parse(JSON.parse(JSON.stringify(order)));
+  // The index first, the order record last: the record means "done", so a write that fails half way is finished
+  // by the next call (CREEM's webhook or the thanks page), never skipped because the record already exists.
+  await addToList(kv, listKey(target.mode, kind), indexed(order)!);
   await kv.setCached(orderKey(target.mode, checkoutId), JSON.stringify(order), KEEP_SECONDS);
-  await addToList(kv, listKey(target.mode, kind), kind === "pass" ? order.code! : order.doorId!);
   console.log(`[pay ${target.mode}] order ${kind} from checkout ${checkoutId.slice(0, 10)} stored`);
   return order;
 }

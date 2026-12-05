@@ -5,7 +5,8 @@ import { OrderSchema, listKey, orderKey, passKey, readJson, type Kv } from "@/pa
 import { sharedStore } from "@/store/shared";
 
 // The northern lights email of the Findland Pass. Sent only to the address the buyer typed at checkout, only
-// when they ticked the box there, at most once a night, and only on a night whose outlook is good.
+// when they ticked the box there, at most once a night, and only on a night whose outlook is good. A night counts
+// as sent only when Resend has accepted the email.
 // OFF unless PASS_AURORA_EMAIL=on, RESEND_API_KEY and EMAIL_FROM (a sender on our own verified domain) are
 // all set. While off, the checkout shows no box and the pass page makes no such promise.
 
@@ -84,8 +85,8 @@ export async function sendAuroraEmails(deps: AuroraEmailDeps = {}) {
     if (!order?.auroraEmail || new Date(order.validUntil).getTime() < now.getTime()) continue;
     const sentKey = `pay:aurora-sent:${mode}:${code}:${day}`;
     if (await kv.getCached(sentKey)) continue;
-    // Marked before sending: a crash can skip one email, it can never send two.
-    await kv.setCached(sentKey, "1", 3 * 86400);
+    // Marked only once Resend accepts it, so a failed send is tried again on the next run. Two runs at once, or a
+    // run after a send whose answer was lost, cannot send two: Resend keeps one email per idempotency key.
     const mail = mailFor(tonight.place, tonight.night, tonight.sources, code, cfg.appUrl);
     const started = Date.now();
     let ok = false;
@@ -101,8 +102,10 @@ export async function sendAuroraEmails(deps: AuroraEmailDeps = {}) {
       ok = false;
     }
     console.log(`[resend] aurora email ${Date.now() - started}ms ${ok ? "ok" : "error"}`);
-    if (ok) sent += 1;
-    else failed += 1;
+    if (ok) {
+      await kv.setCached(sentKey, "1", 3 * 86400);
+      sent += 1;
+    } else failed += 1;
   }
   return { on: true, sent, failed, chance: tonight.night.chance, note: `Outlook ${tonight.night.chance}. ${sent} sent.` };
 }
